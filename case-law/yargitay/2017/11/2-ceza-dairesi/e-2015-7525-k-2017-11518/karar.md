@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2015/7525 E. , 2017/11518 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Katılan sıfatını alabilecek şekilde suçtan zarar gören ve davaya katılma hakkı bulunan ... Hijyenik Ürünler San. ve Tic. A.Ş. adına Av. ...'nın 19/08/2011 tarihli dilekçe ile şikayetçi olduğunun, 14/05/2013 tarihli dilekçesi ile vekaletnamesinin süresinin 10/05/2012 tarihinde dolması nedeniyle vekillik sıfatı kalmadığından dosyadan vekilliğinin kaldırılmasını talep ettiğinin, Karaman 1. Asliye Ceza Mahkemesince talimatla yapılan 27/12/2013 tarihli duruşmada, şirketi temsile yetkili Av. ...'ın vekaletname ibraz ederek şikayetlerinin devam ettiğini bildirdiğinin, müşteki ve vekilinin yokluğunda verilen hükmün yine Av. ...'ya 22/04/2014 tarihinde tebliğ edildiğinin, adı geçen avukat tarafından 24/04/2014 tarihli dilekçe ile kendisine yapılan tebligat iade edilerek bir kez daha vekilliğinin kaldırılması talebinde bulunduğunun anlaşılması karşısında; 5271 sayılı CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkı bulunan ve yokluğunda hüküm verilen müşteki vekili Av. ...'a hükmün tebliğinin gerektiği ancak dosya içerisinde gerekçeli kararın Av. ...'a tebliğ edildiğine dair bilgi ve belgeye rastlanmadığından, gerekçeli kararın Av. ...'a usulüne uygun olarak tebliğ edilmesi, tebligat belgesi ve sunması halinde temyiz dilekçesi de eklenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 08/11/2017 tarihinde oy birliğiyle karar verildi.
