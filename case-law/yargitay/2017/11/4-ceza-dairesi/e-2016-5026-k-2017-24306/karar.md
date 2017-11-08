@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2016/5026 E. , 2017/24306 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre dosya görüşüldü:
+İddianamede açıklanıp, hükümlerde kabul edilen eylemlere, Yargıtay Kanunu’nun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına ve temyize konu suçlardan en ağırı olan TCK'nın 125/1. maddesine uyan hakaret suçundan kurulan hükme yönelik temyizi inceleme görevi Yüksek 18. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 08/11/2017 tarihinde oybirliğiyle karar verildi.
