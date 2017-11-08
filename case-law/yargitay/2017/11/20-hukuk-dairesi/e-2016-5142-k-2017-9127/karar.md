@@ -1,0 +1,23 @@
+20. Hukuk Dairesi 2016/5142 E. , 2017/9127 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine, Orman Yönetimi ve ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ..., dava dilekçesinde sınırlarını bildirdiği Girmeler köyünde bulunan yaklaşık 2.074 m2 yüzölçümündeki taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescilini istemiştir.
+Mahkemece davanın kabulüne, 08/04/2014 tarihli fen bilirkişi rapor ve 6 nolu krokisinde (A) harfi ile işaretli 2.074,04 m2’lik taşınmazın davacı adına tapuya tesciline karar verilmiş, hüküm davalılar Hazine, Orman Yönetimi ve Seydikemer Belediye Başkalnlığı tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tesciline ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde ilk orman kadastrosu 3116 sayılı Kanun hükümlerine göre 1949 yılında yapılarak kesinleşmiştir. 21.05.1986 tarihinde ilan edilerek kesinleşen aplikasyon ve 6831 sayılı Kanunun 2896 sayılı Kanunla değişik 2/B madde uygulama çalışmaları bulunmaktadır. Ayrıca 18.05.1990 tarihinde ilan edilerek kesinleşen 6831 sayılı Kanunun 3302 sayılı Kanunla değişik 2/B madde uygulama çalışmaları bulunmaktadır.
+Arazi kadastrosu ise 766 sayılı Kanun hükümlerine göre 1975 yılında yapılarak kesinleşmiş ve çekişmeli taşınmaz orman olarak tespit harici bırakılmıştır.
+6100 sayılı HMK'nın 50. maddesinde medenî haklardan yararlanma ehliyetine sahip olanın davada taraf ehliyetine de sahip olacağı, 51. maddesinde dava ehliyetinin medenî hakları kullanma ehliyetine göre belirleneceği, 114/d maddesinde ise taraf ve dava ehliyetinin dava şartlarından olduğu ve 115. madde uyarınca da mahkemenin dava şartlarının mevcut olup olmadığını davanın her aşamasında kendiliğinden araştıracağı belirtilmektedir.
+4721 sayılı TMK'nın 47, 48, 49 ve 50. maddelerinde de tüzel kişiliğin kazanılması, hak ehliyeti ile fiil ehliyeti ve bunun kullanılmasına ilişkin hükümler yer almaktadır.
+442 sayılı Köy Kanununun 37/7. maddesi uyarınca da köy tüzel kişiliği adına dava açmak ve açılan davayı takip yetkisi köy muhtarına aittir. Köy muhtarının hukukî bir engelinin çıkması durumunda bu yetki aynı Kanunun 33/b maddesine göre köy derneğinin seçeceği temsilciye tanınmıştır.
+Ancak, On Dört İlde Büyükşehir Belediyesi ve Yirmi Yedi İlçe Kurulması İle Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair 6360 sayılı Kanunun 1. maddesi gereğince;1) ...,...,...,...,...,...,...,...,...,...,... ve ... illerinde, sınırları il mülki sınırları olmak üzere aynı adla büyükşehir belediyesi kurulmuş ve bu illerin il belediyeleri büyükşehir belediyesine dönüştürülmüştür.
+2) ..., ..., ...,...,...,...,...,...,...,...,...,...,...,...,...,...,...,... ve ...Büyükşehir Belediyelerinin sınırları il mülkî sınırlarıdır.
+3) Birinci ve ikinci fıkrada sayılan illere bağlı ilçelerin mülkî sınırları içerisinde yer alan köy ve belde belediyelerinin tüzel kişiliği kaldırılmış, köyler mahalle olarak, belediyeler ise belde ismiyle tek mahalle olarak bağlı bulundukları ilçenin belediyesine katılmıştır.
+Aynı Kanunun Geçici 1. maddesinin onüçüncü fıkrasında; "1. maddeye göre tüzel kişiliği kaldırılan belediye ve köylerin mahkemelerde süren davalarında katıldıkları ilçe belediyesi taraf olur" hükmü yer almaktadır.
+Bu hüküm Kanunun "Yürürlük" başlıklı 36. maddesi uyarınca ilk mahalli idareler genel seçiminin yapıldığı 30.03.2014 tarihinde yürürlüğe girmiş bulunmaktadır.
+Somut olayda, davalı köyün 6360 sayılı Kanun gereğince köy tüzel kişiliği ortadan kalkmış ve Seydikemer ilçesinin mahallesi haline gelmiştir. Mahkemece taraf sıfatı kalmayan köyün yerine sadece katıldığı ilçenin belediyesi olan Seydikemer Belediyesi davaya dahil edilmiş olup, aynı Kanunla büyükşehir sınırlarının il mülki sınırı haline gelmesi nedeniyle Muğla Büyükşehir Belediyesinin de ilgili kamu tüzel kişisi sıfatıyla davada taraf olarak yer alması gerekli olacağından, 6360 sayılı Kanunun Geçici 1. maddesinin onüçüncü fıkrası gereğince işlem yapılması için kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalılar Hazine, Orman Yönetimi ve Seydikemer Belediye Başkanlığının temyiz isteminin kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, temyiz harcının istek halinde iadesine 08/11/2017 günü oy birliğiyle karar verildi.
