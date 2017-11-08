@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5980 E. , 2017/4846 K.
+
+"İçtihat Metni"Silahlı terör örgütü kurma veya yönetme ve Terörizmin Finansmanının Önlenmesi Hakkında Kanuna muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında; Kırşehir Ağır Ceza Mahkemesiyle Samsun 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırşehir Ağır Ceza Mahkemesinin 30/06/2017 gün ve 2017/255 E. 2017/265 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/11/2017 tarihinde oybirliğiyle karar verildi.
