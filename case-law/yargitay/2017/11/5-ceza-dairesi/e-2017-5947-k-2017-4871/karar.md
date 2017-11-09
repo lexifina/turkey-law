@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5947 E. , 2017/4871 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve Terörizmin Finansmanının Önlenmesi Hakkında Kanuna muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 35. Ağır Ceza Mahkemesiyle Samsun 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 35. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 4. Ağır Ceza Mahkemesinin 27/07/2017 gün ve 2017/166 E. 2017/20 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/11/2017 tarihinde oybirliğiyle karar verildi.
