@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/5960 E. , 2017/4884 K.
+
+"İçtihat Metni" İnfazın ertelenmesi talebi Düzce Cumhuriyet Başsavcılığı tarafından reddedilen hükümlünün itirazı üzerine yapılan yargılama sonunda; Düzce İnfaz Hakimliğiyle Kocaeli 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Düzce İnfaz Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Kocaeli 2. Ağır Ceza Mahkemesinin 11/04/2017 gün ve 1992/142 E. 1995/304 K. sayılı GÖREVSİZLİK Ek Kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/11/2017 tarihinde oybirliğiyle karar verildi.
