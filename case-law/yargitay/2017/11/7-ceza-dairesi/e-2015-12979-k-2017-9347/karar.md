@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/12979 E. , 2017/9347 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+31.12.2012 tarihli tutanak içeriğinde, sanık ...'un işlettiği Karadavut Madeni Yağ isimli iş yerinin önünde sanık ...'in kullandığı minibüsün deposuna sanık ...'in huni yardımı ile yağ tenekesini boşaltmakta olduğu sırada kolluk görevlilerince durumun tespit edildiği,.... Laboratuarı'nın 25.01.2013 tarihli analiz raporunda; incelenen numunenin 5015 sayılı Petrol Piyasası Kanunu'nun 2. maddesinin 5 numaralı bendinde verilen akaryakıt tanımına uymadığı, söz konusu numunenin kimyasal kompozisyonunun teknik düzenlemelere uygun akaryakıt olmadığı ve numunenin %1,2 oranında çözücü(solvent) %98,8 oranında ise mineral yağ içerdiğinin belirtildiği, suç tarihinde yürürlükte bulunan 5015 sayılı Yasanın kaçak petrol başlıklı 2. maddesinin 21. fıkrasının c alt bendi hükmüne göre; Kurumdan izin alınmadan; akaryakıt haricinde kalan solvent, madeni ve baz yağ, asfalt, solvent nafta ve benzeri petrol ürünlerinden elde edilen akaryakıt ya da akaryakıta dönüştürmek maksadıyla kullanılan veya bulundurulan akaryakıt haricinde kalan solvent, madeni yağ ve baz yağ, asfalt, solvent nafta ve benzeri petrol ürünlerinin kaçak petrol kapsamı içinde sayıldığı, sanıkların atılı suçtan mahkumiyetleri yerine yasal ve yerinde olmayan gerekçeyle beraatlerine karar verilmesi,
+Yasaya aykırı olup, katılan EPDK vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 09/11/2017 tarihinde oybirliğiyle karar verildi.
