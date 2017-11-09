@@ -1,0 +1,14 @@
+1. Hukuk Dairesi 2017/3722 E. , 2017/6297 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ECRİMİSİL
+
+Taraflar arasında görülen davada;
+Davacı, kayden maliki olduğu 317 ada 118 parsel sayılı taşınmazın davalı şirketlerin oluşturduğu adi ortaklık tarafından toprak stoklamak suretiyle işgal edildiğini ileri sürerek 01.11 2007-30.06.2008 dönemine ilişkin toplam 48.000,00 TL (ıslah ile birlikte 112.000,00 TL) ecrimisile ve geriye dönük 1.018,00 TL işlemiş faize karar verilmesini istemiştir.
+Davalılar, şirket şantiyesinin davacının arazisinin komşu parselinde Şubat 2008 tarihinde kurulduğunu, söz konusu alanda hafriyat işleminin Nisan 2008 tarihinde başladığını, davacının ... Belediyeler Birliği'ne verdiği 07.04.2008 tarihli muvafakat dilekçesi ile kendi arsası üzerine dolgu malzemesinin bedelsiz olarak konulmasına rıza gösterdiğini belirtip davanın reddini savunmuştur.
+Asıl ve birleştirilen davaların kısmen kabulüne dair verilen karar Dairece; “... Hemen belirtilmelidir ki, hükmüne uyulan bozma kararı doğrultusunda kira metodu üzerinden hesap yapılarak asıl ve birleşen davada haksız işgal tazminatı olan ecrimisile karar verilmiş olmasında bir isabetsizlik yoktur. Asıl ve birleşen davada davalılar vekilinin bu yöne değinen temyiz itirazları yerinde değildir.Reddine. Ne var ki; asıl davada davanın 23.06.2008 tarihinde açıldığı hâlde mahkemece, dava tarihinden sonraki dönemi de kapsayacak şekilde ecrimisile hükmedilmesi isabetli değildir. Hâl böyle olunca, asıl davada dava tarihine kadar bilirkişi marifetiyle belirlenecek ecrimisile hükmedilmesi gerekirken anılan hususun gözardı edilmiş olması doğru olmadığı gibi, davanın kabul ve reddedilen miktarları gözetilerek yargılama giderlerinin bu oranlara göre taraflar arasında paylaştırılması gerekirken davalılar aleyhine fazla yargılama gideri ve asıl dava ile birleşen davada reddedilen ecrimisil miktarı üzerinden davalılar yararına avukatlık ücretine hükmedilmesi gerekirken eksik vekâlet ücreti takdir edilmesi de isabetsizdir ...” gerekçesiyle bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonunda asıl ve birleştirilen davaların kısmen kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'in raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+
+-KARAR-
+
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle, hükmüne uyulan bozma ilamı uyarınca ecrimisil asıl davanın açıldığı 23.06.2008 tarihine kadar hesaplanıp hüküm altına alınmış ancak kararda 30.06.2008 ibaresinin kullanılmış olması sonuca etkili görülmediğinden; davalının temyiz itirazı yerinde değildir. Reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 4.528.38.-TL. bakiye onama harcının temyiz eden davalıdan alınmasına, 09.11.2017 tarihinde oybirliğiyle karar verildi.
