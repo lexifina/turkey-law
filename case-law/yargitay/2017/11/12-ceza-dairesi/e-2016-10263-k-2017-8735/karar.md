@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/10263 E. , 2017/8735 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK nın 179/3, 62/1, 50/3, 52/2-4. maddeleri ile CMK'nın 231. maddesi gereğince mahkumiyet hükmünün açıklanması
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Mahkemece 12.06.2014 tarihinde sanık hakkında TCK'nın 179/3, 62, 50/3, 52/2-4. maddeleri gereğince 500.TL adli para cezasından ibaret mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verildiği, söz konusu kararın 26.06.2014 tarihinde kesinleştiği, denetim süresi içinde sanığın yeniden kasıtlı bir suç işlemesi nedeniyle Bandırma 2. Asliye Ceza Mahkemesi tarafından sanık hakkında TCK'nın 179/3-2, 62/1, 50/1-a, 52, 52/4. maddeleri gereğince 500.TL adli para cezasına hükmolunduğu, bu ikinci suçtan kurulan mahkumiyet hükmünün suç tarihinin 14.10.2014 olduğunun anlaşıldığı, bunun üzerine mahkemece ilk hükme yönelik dosya yeniden ele alınarak, hükmün açıklanmasına dair kararını kapsayan dosyanın incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, sübuta, beraat kararı verilmesi gerektiğine, kararın hakkaniyete ve hukuka aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanık hakkında temel cezanın tayini sırasında uygulama maddesi olan 5237 Sayılı TCK'nın 179/2. maddesine yer verilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 1. bendinde yer alan ''TCK'nın 179/3. maddesi'' ibaresinin çıkarılarak yerine ''TCK'nın 179/3. maddesi delaletiyle TCK'nın 179/2. maddesi'' ibaresinin yazılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09/11/2017 tarihinde oybirliğiyle karar verildi.
