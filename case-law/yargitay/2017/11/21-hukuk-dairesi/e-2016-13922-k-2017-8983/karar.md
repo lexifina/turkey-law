@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2016/13922 E. , 2017/8983 K.
+
+"İçtihat Metni"
+
+Davacı, 19.06.1992-31.12.1992 tarihleri arasındasigortalısı olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, davacının 19/06/1992-31/12/1992 tarihleri arasında 1479 sayılı Yasa kapsamında sigortalı olduğunun tespiti istemine ilişkindir.
+Mahkemece, davanın kabulü ile hükümde yazılı şekilde karar verilmiştir.
+1.4.1972 tarihinde yürürlüğe giren 1479 sayılı Yasanın 24. maddesinde zorunlugortalılığı için esnaf sicili veya kanunla kurulu meslek kuruluşu kaydı aranırken 20.4.1982 tarihinde yürürlüğe giren 2654 sayılı Yasa ile 1479 sayılı Yasanın 24. maddesi değiştirilecek zorunlusigortalılığı için gelir vergisi mükellefi olması şartı getirilmiş ancak gelir vergisinden muaf olanlar için meslek kuruluşuna kayıtlı olma yeterli görülmüş, 22.3.1985 tarihinde yürürlüğe giren 3165 sayılı Yasa ile 24. madde değiştirilerek zorunlu Bağ-Kur sigortalılığı için vergi kaydı veya esnaf sicil kaydı veya oda kaydının bulunması yeterli görülmüş, 2.8.2003 tarihinde yürürlüğe giren 4956 sayılı Yasa ile 24. madde değiştirilerek zorunlu sigortalılığı için gelir vergisi mükellefi olma şartı getirilmiş ancak gelir vergisinden muaf olanlar için esnaf sicil kaydı ve oda kaydının bir arada bulunması yeterli görülmüştür.
+1479 sayılı Yasa'ya 4956 sayılı Yasa ile eklenen Geçici 18. maddesinde; bu Kanuna göre sigortalılık niteliği taşıdıkları halde 04.10.2000 tarihine kadar kayıt ve tescilini yaptırmamış olan sigortalıların sigortalılık hak ve mükellefiyetlerinin 04.10.2000 tarihinden itibaren başlayacağı, ancak bu Kanuna göre zorunlu sigortalı olarak tescil edilmiş olanların sigortalılıklarının, bu kanunun yürürlük tarihinden itibaren altı ay içinde kuruma yazılı olarak başvurmaları ve 20.4.1982-4.10.2000 tarihleri arasındaki vergi kayıtlarını belgelemek ve belgelenen bu sürelere ilişkin olarak prim borçlarının tamamını tebliğ tarihinden itibaren 1 yıl içinde ödemek kaydıyla bu sürelerin sigortalılık süresi olarak değerlendirileceği bildirilmiştir.
+4956 sayılı Yasanın yürürlüğe girdiği 02/08/2003 tarihine kadar tescilleri, prim ödemeleri veya tescil başvuruları yoksa aynı tarihten sonra sadece aynı yasa ile 1479 sayılı Yasaya eklenen geçici 18. maddeye göre vergide kayıtlı olan süreleri için borçlanma haklarını kullanarak sigortalılık süresi elde edebilirler. Geçmişe yönelik hizmetlerini tespit ettiremezler. 02/08/2003 tarihinden önceki tarihte Kuruma tescil edilmiş, giriş bildirgesi vermiş veya bir şekilde kendi adına tescil isteği yerine geçecek şekilde prim ödemiş olan ve 1479 sayılı Yasa kapsamında kendi adına veya hesabına bağımsız çalışanlar, 20/04/1982 tarihinden itibaren vergi kaydına dayalı olarak, 22/03/1985 tarihinden itibaren de esnaf sicili veya meslek kuruluşu kayıtlarına dayalı olarak sigortalılıklarının tespitini isteyebilirler.
+Somut olayda, davacı 19/06/1992-31/12/1992 tarihleri arasında vergi mükellefiyetinin olması nedeniyle 1479 sayılı Yasa'nın 24. maddesi kapsamında sigortalı sayılmalıdır. Ancak, davacının zorunlu Esnaf sigortalılığına ilişkin dosyasının Kurumdan getirtilip giriş bildirgesinin hangi tarihte Kuruma verildiğinin belirlenmesi gerekmektedir.
+Yapılacak iş, davacının sigortalılığına ilişkin dosyası ile giriş bildirgesini Kurumdan getirtmek ve yukarıda yer alan yasal mevzuat doğrultusunda değerlendirme yapıp davacının talebini de göz önünde bulundurarak sigortalılık durumunu belirlemekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 09/11/2017 gününde oybirliğiyle karar verildi.
