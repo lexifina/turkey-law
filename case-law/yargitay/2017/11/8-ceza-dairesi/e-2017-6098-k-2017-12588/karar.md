@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/6098 E. , 2017/12588 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 10.03.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca hükümlülüğüne dair; ACIPAYAM 1. Asliye Ceza Mahkemesinin 28.01.2015 gün ve 2014/262 esas, 2015/67 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanığa gerekçeli karar tebliğinin 21.02.2015 tarihinde yapıldığı, sanığın da süresinde temyiz talebinde bulunduğu anlaşıldığından tebliğnamedeki görüşe iştirak edilmeyerek dosya görüşüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sübut bulmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 09.11.2017 gününde oybirliğiyle karar verildi.
