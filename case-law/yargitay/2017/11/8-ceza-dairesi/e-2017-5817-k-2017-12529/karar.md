@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/5817 E. , 2017/12529 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 26.05.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; KÜTAHYA 1. Asliye Ceza Mahkemesinin 13.12.2016 gün ve 2016/599 esas, 2016/531 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi Cumhuriyet Savcısı ve sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 12. madde ile değişik 5237 sayılı TCK.nun 75/1. maddesi ile 6136 sayılı Yasanın 13/4. maddesindeki suçun ön ödeme kapsamına alındığı nazara alınarak, mahkemece sanığa usulüne uygun şekilde ön ödeme ihtarı yapılıp sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, Cumhuriyet Savcısı ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 09.11.2017 gününde oybirliğiyle karar verildi.
