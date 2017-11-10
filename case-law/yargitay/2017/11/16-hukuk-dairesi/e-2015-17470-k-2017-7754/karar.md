@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/17470 E. , 2017/7754 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 101 ada 26 parsel sayılı 161,78 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... Tüzel Kişiliği adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne çekişmeli 101 ada 26 parsel sayılı taşınmazın davalı adına olan tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı ... temsilcisinin sair temyiz itirazları yerinde değildir. Ancak tapu iptal ve tescil davalarında husumetin tapu maliklerine yöneltilmesi zorunludur. Davalı ... tapu maliki olmadığına göre ... yönünden davanın husumet yokluğu nedeniyle reddine karar verilmesi gerekir. Davalı ... temsilcisinin temyiz itirazı açıklanan nedenle yerinde görüldüğünden kabulüyle hükmün ... yönünden BOZULMASINA, 10.11.2017 gününde oybirliğiyle karar verildi.
