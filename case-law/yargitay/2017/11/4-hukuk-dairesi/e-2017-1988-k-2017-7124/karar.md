@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2017/1988 E. , 2017/7124 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve ... aleyhine 10/05/2011 gününde verilen dilekçe ile haksız el koymadan kaynaklanan tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; açılan davanın kısmen kabulüne dair verilen 24/06/2015 günlü kararın Yargıtay’ca incelenmesi taraf vekilleri ve davalı ... temsilcisi tarafından tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü. Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre tarafların yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA ve aşağıda yazılı onama harcının davacıya edene yükletilmesine 13/11/2017 gününde oybirliğiyle karar verildi.
