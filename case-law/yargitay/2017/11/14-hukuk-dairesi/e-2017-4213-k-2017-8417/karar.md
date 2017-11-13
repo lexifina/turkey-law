@@ -1,0 +1,10 @@
+14. Hukuk Dairesi 2017/4213 E. , 2017/8417 K.
+
+"İçtihat Metni"
+Taraflar arasındaki ortaklığın giderilmesi davasından dolayı mahal mahkemesinden verilen hüküm davalı ... tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+_ K A R A R _
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hüküm, davalı ... tarafından temyiz edilmiştir.
+Davalılardan ... ve ...'a yapılan gerekçeli karar tebliğleri 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin hükümlerine uygun değildir.
+Dairemizin 29.05.2017 tarihli mahalline iade kararında; davalılardan ...’a yapılan gerekçeli karar tebligatının muhatabı bilinen en son adresine çıkarılması, bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilip tebligatın buraya yapılacağı hükmü gözardı edilerek, ilk seferde doğrudan Kanunun 21/2. maddesine göre tebligat yapılması usulüne uygun olmadığından, adı geçen davalıya 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli kararın tebliği sağlanarak ve yasal temyiz süresi beklenildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, karar verilmiş ise de, davalı ...'a yapılan gerekçeli karar tebliğinin ilk seferde doğrudan Kanunun 21/2. maddesine göre yapıldığı ve usulüne uygun olmadığı 29.05.2017 tarihli (mahalline iade) kararının gereklerinin yerine getirilmediği görülmüştür. Mahalline iade kararının dikkatlice okunması ve gereğinin yerine getirilmesi ve bir daha yazışmaya sebebiyet verilmemesi için gerekli özenin gösterilerek davalı ...'ın adresine 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli kararların tebliği sağlanarak ve yasal temyiz süresi beklenildikten sonra, temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 13.11.2017 tarihinde oybirliği ile karar verildi.
