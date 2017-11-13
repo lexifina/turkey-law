@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/5066 E. , 2017/7699 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+I-Sanık hakkında “başkasına ait kimlik veya kimlik bilgilerinin kullanılması” suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık hakkında “resmi belgede sahtecilik” suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde ise;
+1-Sanığın başka bir suç soruşturması kapsamında yakalandığında, kolluk güçlerine müştekiye ait kimlik bilgilerini içeren sahte sürücü belgesi ibraz ettiğinin iddia ve kabul edildiği olayda; belgelerde sahtecilik suçlarında, belgenin nesnel olarak aldatıcılık yeteneğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma yeteneğinin varlığını göstermeyeceği ve fotokopi üzerinde mahkemece söz konusu belgenin objektif olarak aldatma yeteneğinin bulunup bulunmadığının tespitinin mümkün olmaması karşısında; sahte sürücü belgesinin araştırılarak, aslının temini halinde duruşmaya getirtilip incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması, aldatıcı nitelikte olup olmadığının kararda tartışılması ve belge aslının denetime olanak verecek şekilde dosya içine konulması, sürücü belgesinin aslının ele geçmemesi halinde ise, sanığın unsurları oluşmayan resmi belgede sahtecilik suçundan beraatine karar verilmesi gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde mahkumiyetine karar verilmesi,
+2-Kabule göre de; 5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13.11.2017 tarihinde oybirliğiyle karar verildi.
