@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2015/13908 E. , 2017/10407 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki rücuen tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, ...-... İlköğretim Okulunca düzenlenen ... gezisi sırasında meydana gelen kazada 34 kişinin öldüğünü, 30 kişinin yaralandığını, davalı tarafa ait aracın işleteni, sürücüsü ve aracı kendi adına çalıştıran şirketin kusurlu ve sorumlu olduklarını, davalı ...'un okul müdürü olup basiretli bir amir gibi davranmaması, denetim, kontrol görevlerini tam olarak yapmaması sebebiyle kusurlu ve sorumlu bulunduğunu, kazada yaşamını yitiren dava dışı ...'in mirasçıları tarafından müvekkili aleyhine ... 2.İdare Mahkemesinde açılan tazminat davasında verilen hükmün kesinleştiğini, ... müdürlüğüne 86.756,99 TL ödendiğini belirterek şimdilik bu meblağın ödeme tarihinden işleyecek faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
+Davalı ... Ltd. Şti yetkilisi, şirketin işleten sıfatının olmadığını, kusuru kabul etmediğini ve davanın zamanaşımına uğradığını belirterek davanın reddini savunmuştur.
+Davalı ..., olayda kusur ve sorumluluğunun olmadığını, bütün hazırlıkların valilik kararıyla, şahsının kontrolünde yapıldığını belirterek davanın reddini savunmuştur.
+Davalı ..., aracın kendi adına trafikte kayıtlı olduğunu, ...Ltd. Şti adına çalıştırıldığını, sürücü ...'un da şirket ortaklarından olduğunu ... şirketlerinin hak sahiplerine ödeme yaptığını savunmuştur.
+Davalılar ..., ... ve ... davanın reddini isteyerek, ... 2.Sulh Hukuk Mahkemesinin 2007/541 sayılı dosyasından mirasın reddi kararı sunmuşlardır.
+Mahkemece, davalı ... yönünden açılan davanın pasif husumet yokluğu nedeniyle usulden reddine, davalılar ..., ... ve ... yönünden açılan davanın mirasın reddi nedeniyle pasif husumet yokluğu nedeniyle usulden reddine; rücuen tazminat talebinin kısmen kabulü ile 84.390,00 TL rücuen tazminatın davalı ... Ltd Şti yönünden tamamının 15/07/2010 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline, davalı ... yönünden ise yukarıdaki tazminattan 21.097,50 TL'lik rücuen tazminat kısmının 15/07/2010 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, 492 Sayılı Harçlar Yasası'nın 13/J maddesi uyarınca davacı ...'ndan harç alınmamasına 13.11.2017 gününde oybirliğiyle karar verildi.
