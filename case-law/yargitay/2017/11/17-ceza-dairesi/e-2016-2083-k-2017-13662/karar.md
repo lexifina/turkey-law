@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/2083 E. , 2017/13662 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1)Kızıltepe 2. Asliye Ceza Mahkemesi tarafından 2011/128 Esas sayılı dosyasından 15.08.2011 tarihinde keşif yapıldığı sırada tarımsal sulama kuyusunun faal olduğu ancak sayacının bulunmadığının tespit edilmesi karşısında, suç konusu tarlada ziraat ve elektrik bilirkişi ile birlikte keşif yapılarak, ziraat bilirkişisinin; sulama yapılan arazinin miktarı, ekilen ürün cinsi, bu ürünlerin sulama zaman, aralık ve toplam süresini tespitini takiben, bu verilere göre elektrik bilirkişisinden usulünce rapor alınmak suretiyle katılan kurumun uğramış olduğu vergili ve cezasız gerçek zarar miktarı tespit edilmeden eksik kovuşturma ile karar verilmesi,
+2)Alınacak bilirkişi raporu sonucunda, 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, “bilirkişi tarafından tespit edilecek normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin zararı gidermesi halinde 6352 sayılı Yasa'nın geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine” dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 13.11.2017 tarihinde oybirliğiyle karar verildi.
