@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2015/4860 E. , 2017/10373 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasındaki, ölümlü trafik kazası nedeniyle maddi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın reddine ilişkin verilen hüküm, davacılar vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalının trafik sigortacısı olduğu aracı sevk ve idare eden davacıların eşi/ babası ...'in yaptığı tek taraflı kazada öldüğünü, davacıların ölenin desteğinden yoksun kaldıklarını, davalının zarardan sorumlu olduğunu belirterek belirsiz alacak davası olarak açtıkları davada fazlaya ilişkin hakları saklı kalmak kaydıyla 300,00 TL. destekten yoksun kalma tazminatının, dava tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, davaya konu alacağın zamanaşımına uğradığını, davacılar murisinin tam kusuruyla gerçekleşen kazada ölmesi nedeniyle davacıların tazminat talep hakkının bulunmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davacı tarafa verilen kesin sürede bilirkişi incelemesi için gerekli masrafın yatırılmadığı ve davanın ispat edilemediği gerekçesiyle, davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+1-Davacılar vekili, hükümden sonra verdiği 23.05.2016 tarihli dilekçeyle, davaya konu taleple ilgili olarak davalı ... şirketi ile sulh olduklarını ve davadan feragat ettiklerini, feragat istemleri hakkında karar verilmesini talep ettiklerini beyan etmiştir. Davacılar vekili tarafından dosyaya sunulan, davadan feragate ilişkin dilekçenin mahkemece değerlendirilmesi yönünden kararın bozulması gerekmiştir.
+2-Bozma ilamının kapsam ve şekline göre, davacılar vekilinin diğer temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA; (2) nolu bentte açıklanan nedenlerle, davacılar vekilinin diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına; peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 13.11.2017 gününde oybirliğiyle karar verildi.
