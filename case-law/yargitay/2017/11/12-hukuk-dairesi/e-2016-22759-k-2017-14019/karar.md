@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/22759 E. , 2017/14019 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 4. maddesi gereğince; takip hangi icra dairesinde başlamış ise, bu takiple ilgili itiraz ve şikayetler, takibin yapıldığı yer icra müdürlüğünün bağlı bulunduğu icra mahkemesinde çözümlenir. Bu husus, kamu düzenine ilişkin kesin yetki niteliğindedir.
+Somut olayda, alacaklı tarafından borçlu aleyhine ... İcra Dairesinin 2015/373 Esas sayılı dosyası ile bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, örnek 10 nolu ödeme emrinin tebliği üzerine borçlunun yasal süre içerisinde icra mahkemesine başvurarak sair itirazlarla birlikte icra dairesinin yetkisine ve borca itirazda bulunduğu, mahkemece, dilekçenin yetki yönünden reddine, ... İcra Hukuk Mahkemesinin yetkili bulunduğuna karar verildiği görülmektedir.
+Yukarıda açıklanan maddeler ve kurallar gereğince, ... İcra Dairesinde yapılan takiple ilgili olarak yetki itirazı ve borca itirazı inceleme yetkisi, ... İcra Dairesinin bağlı olduğu ... İcra Mahkemesi'ne aittir.
+O halde mahkemece, öncelikle icra dairesinin yetkisine yönelik itirazın incelenmesi, anılan itiraz yerinde görülmezse borca itirazın değerlendirilmesi ve oluşacak sonuca göre karar verilmesi gerekirken, dilekçenin yetki yönünden reddine hükmedilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçlunun sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13/11/2017 gününde oybirliğiyle karar verildi.
