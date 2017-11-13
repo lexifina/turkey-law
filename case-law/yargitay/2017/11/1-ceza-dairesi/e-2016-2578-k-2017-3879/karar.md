@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2016/2578 E. , 2017/3879 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : 5237 sayılı TCK'nun 81/1, 35/2, 29/1, 62/1, 53/1-2-3, 63 ve 54. maddeleri uyarınca 4 yıl 2 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+1-Sanık ... hakkında 6136 sayılı Yasaya muhalefet suçu nedeniyle 5271 sayılı CMK’nun 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar, aynı kanunun 231/12. maddesi uyarınca itiraz yasa yoluna tabi olup temyiz kabiliyeti bulunmadığı gibi, sanık müdafiinin itirazının reddine dair Malatya 1. Ağır Ceza Mahkemesinin 2015/2 değişik iş sayılı kararı ile aynı kanunun 271/4. maddesi uyarınca kararın kesinleşmiş olması karşısında bu hüküm inceleme dışı bırakılmıştır.
+2-Sanık ...'in mağdur ...'ya bıçak ile vurarak, sol göğüs üst ve alt kısmından birer, batın sol üst kadrandan bir adet olmak üzere pnömotoraksa ve bağırsak yaralanmasına neden olan toplam üç adet yaranın her birinin ayrı ayrı hayati tehlike oluşturduğu olayda; meydana gelen zarar ve tehlikenin ağırlığı nazara alınarak makul bir ceza tayini yerine yazılı şekilde 10 yıl cezaya hükmolunması ile mağdurdan kaynaklanan haksız tahrik oluşturan söz ve davranışların niteliği ve ulaştığı boyut nazara alındığında asgari hadden indirim yapılmasının yeterli olduğu gözetilmeden 1/2 oranında indirim tatbiki suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+3-Toplanan deliller, karar yerinde incelenip, sanık ...'ın mağdur ...'e yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, eleştiri nedeni saklı kalmak kaydıyla tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme ve eleştiri nedenleri dışında isabetsizlik görülmemiş olduğundan sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddiyle ;
+Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında, mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de;
+Bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 13.11.2017 gününde oybirliği ile karar verildi.
