@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2017/578 E. , 2017/14557 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Sanığın 5237 sayılı TCK'nin 86/1. maddesi uyarınca belirlenen cezasının TCK'nin 86/3-e maddesi uyarınca (1/2) oranında artırılması sırasında hesap hatası yapılarak 1 yıl 15 ay hapis cezası yerine 2 yıl 3 ay hapis cezasına hükmedilmesi,
+2) Sanığın TCK'nin 86/1, 86/3-e, 87/1-d maddeleri uyarınca hükmedilen cezasının 5 yıldan az olması nedeniyle TCK'nin 87/1-son maddesi uyarınca 5 yıla çıkartılması gerektiği gözetilmeden, yazılı şekilde takdiren ve teşdiden 6 yıl 6 ay hapis cezasına hükmedilmesi suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, hükümde TCK'nin 86/3-e maddesinin uygulanmasına ilişkin paragrafta yer alan " 2 yıl 3 ay " ibaresinin çıkartılması yerine " 1 yıl 15 ay " ibaresinin eklenmesi, TCK'nin 87/1-d-son maddesinin uygulanmasına ilişkin (3) numaralı paragrafın hükümden çıkartılması, yerine "Sanığın mağduru yaşamını tehlikeye sokan bir duruma neden olacak şekilde yaraladığı anlaşılmakla, TCK'nin 87/1-d maddesi uyarınca cezası bir kat artırılarak 2 yıl 30 ay hapis cezası ile cezalandırılmasına, TCK'nin 87/1-son maddesi uyarınca hükmedilen ceza 5 yıldan az olamayacağından sanığın 5 yıl hapis cezası ile cezalandırılmasına," şeklindeki paragrafın eklenmesi, TCK'nin 29. maddesinin uygulanmasına ilişkin paragrafta yer alan "4 yıl 10 ay 15 gün" ibaresinin çıkartılması, yerine " 3 yıl 9 ay " ibaresinin eklenmesi, TCK'nin 62. maddesinin uygulanmasına ilişkin paragrafta yer alan " 4 yıl 22 gün " ibaresinin çıkartılması yerine " 3 yıl 1 ay 15 gün " ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 13.11.2017 gününde oybirliğiyle karar verildi.
