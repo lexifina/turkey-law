@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2016/2141 E. , 2017/7156 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ... vekilleri Avukat ... tarafından, davalılar ... Ltd. Şti. ve ... aleyhine 06/06/2012 gününde verilen dilekçe ile taksirle ölüme neden olma eylemi nedeniyle haksız eylem nedenine dayalı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; maddi tazminat istemlerinin kabulüne, manevi tazminat istemlerinin ise kısmen kabulüne dair verilen 20/11/2014 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 13/11/2017 gününde oybirliğiyle karar verildi.
