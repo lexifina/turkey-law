@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2015/14138 E. , 2017/7149 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 17/04/2009 gününde verilen dilekçe ile kurum zararı nedeniyle alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 02/06/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde, davaya konu olay nedeniyle davalı hakkında ... Sulh Ceza Mahkemesinde 16/07/2009 tarih, 2009/221-2009/524 sayılı ilamı ile beraat kararı verilmiştir. Ancak davacı tarafından bu kararın temyiz edilmesi neticesinde, Yargıtay 15. Ceza Dairesinin 27/10/2014 tarih, 2014/2788-2014/17328 sayılı ilamı ile bozulmasına karar verilmiştir. Bozma üzerine; ... 2. Asliye Ceza Mahkemesinin 19/03/2015 tarih, 2014/1107-2015/260 sayılı ilamı ile davalıya isnat edilen suç nedeniyle görevsizlik kararı verilerek Karşıyaka Ağır Ceza Mahkemesine gönderilmesine karar verildiği anlaşılmakla, ilgili ceza dosyasının aslı veya onaylı suretinin dosyamız arasına alınarak temyiz incelemesi için Dairemize gönderilmesinin sağlanması için dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay'a yeniden gönderilmesi için, dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE 13/11/2017 gününde oybirliğiyle karar verildi.
