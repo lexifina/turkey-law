@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/20309 E. , 2017/7804 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 123 ada 43 parsel sayılı 2.899,02 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle tarla vasfıyla davacı adına; 123 ada 55 parsel sayılı 6.348,26 metrekare yüzölçümündeki taşınmaz ise irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle kargir iki katlı ev, ahır, samanlık ve tarla vasfıyla 1/2 hisse ile davalılar ..., ... adına tespit ve tescil edilmiştir. Davacı kendisine ait taşınmazın bir bölümünün davalı taşınmaz içerisinde bırakıldığını öne sürerek bu bölümün adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile 123 ada 55 parsel sayılı taşınmazın fen bilirkişisi tarafından düzenlenen rapor ve haritada (A) harfiyle göstermiş olduğu 224,04 metrekarelik bölümünün davalılardan eşit olarak iptali ile davacıya ait aynı yer 123 ada 43 (134) parsele eklenmek suretiyle davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, 13.11.2017
+gününde oybirliği ile karar verildi.
