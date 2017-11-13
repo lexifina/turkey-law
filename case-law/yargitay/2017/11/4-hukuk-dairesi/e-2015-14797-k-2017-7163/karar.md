@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/14797 E. , 2017/7163 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 10/02/2014 gününde verilen dilekçe ile kurum zararı nedeniyle alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 09/07/2015 günlü kararın Yargıtay’ca incelenmesi taraflarca süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dava, kurum zararı nedeniyle alacak istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.Dosya kapsamından, temyiz eden davacı vekilinin vekaletnamesinin süreli olduğu, temyiz tarihi itibariyle vekalet süresinin sona ermiş olduğu anlaşılmakla; öncelikle adı geçen davacı tarafından verilmiş başkaca vekaletname olup olmadığının araştırılarak mevcut ise dosya içerisine alınması, şayet mevcut değil ise gerekçeli kararın adı geçen davacı asıla tebliğinin yapılması ve yasal temyiz süresi beklenildikten sonra gönderilmek üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 13/11/2017 gününde oybirliğiyle karar verildi.
