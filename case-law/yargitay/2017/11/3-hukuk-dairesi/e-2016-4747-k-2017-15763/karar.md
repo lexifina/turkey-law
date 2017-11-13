@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2016/4747 E. , 2017/15763 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen (asıl ve birleşen davada) alacak davasının mahkemece yapılan yargılaması sonucunda, asıl davanın reddine; birleşen davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde asıl davada davacılar vekili ve birleşen davada davacı vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı birleşen dosya davalıları vekillerinin dosyaya sunduğu 20.08.2015 tarihli temyiz dilekçesinden ve Dairemizce davalı birleşen dosya davacısı ...’e ait nüfus kayıtları üzerinden yapılan incelemede; davalı birleşen dosya davacısı ...’ün mahkeme karar tarihi olan 16.06.2015 tarihinden önce 20.03.2015 tarihinde vefat ettiği anlaşılmaktadır.Davalı birleşen dosya davacısı ... vekili de 12.08.2015 tarihli temyiz dilekçesi ile hükmün bozulmasını talep etmiştir.
+Ancak,yukarıda da belirtildiği üzere, davalı birleşen dosya davacısı ... 20.03.2015 tarihinde vefat etmiş olmakla,davalı birleşen dosya davacısı ... vekilinin vekalet görevinin ölüm ile sona ermesi nedeniyle ,bu tarihten sonra vekile yapılan tebligatların geçersiz olduğu açıktır.Bu aşamada mahkemece yapılacak iş;davalı birleşen dosya davacısı ...’e ait nüfus kayıt tablosunun getirtilmesi suretiyle tüm mirasçılarına usulüne uygun tebligat yapılmasının sağlanması veya davalı birleşen dosya davacısı ... vekili olarak yargılama sürecinde görev yapan Av....’e tüm mirasçıların vekaletnamelerini verip vermediklerinin araştırılması,tüm mirasçılar için temyiz süresinin beklenilmesinden sonra Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 13.11.2017 gününde oybirliği ile karar verildi.
