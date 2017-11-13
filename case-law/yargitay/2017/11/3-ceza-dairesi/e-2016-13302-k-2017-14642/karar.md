@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2016/13302 E. , 2017/14642 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Sanıkların mahkumiyetine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanıklar ..., ..., ..., ..., ... ve ... hakkında ...'ı yaralama, ... ve ...'ı basit yaralama; sanık ... hakkında silahla tehdit; sanıklar ... ve ... hakkında ... ve ...'i basit yaralama; sanık ... hakkında ...'i basit yaralama suçlarından kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Sanık ...'ın adli sicil belgesine göre tekerrüre esas sabıkası olduğu halde sanık hakkında TCK'nin 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık ... ve sanıklar müdafiilerinin temyiz itirazlarının reddiyle hükümlerin isteme uygun olarak ONANMASINA,
+2) Sanık ... hakkında ruhsatsız silah taşıma suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak,
+28/06/2014 tarihinde Resmi Gazetede yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğine karar verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılanmayı gerektirmediğinden, aynı Yasanın 322 nci maddesi uyarınca, hüküm fıkrasındaki “ para cezasının ödenmemesi halinde adli para cezalarının hapse çevrilmesine” ifadelerinin hükümden çıkarılması ile diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 13.11.2017 gününde oybirliğiyle karar verildi.
