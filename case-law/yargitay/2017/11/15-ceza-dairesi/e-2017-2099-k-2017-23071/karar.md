@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/2099 E. , 2017/23071 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'un 2011 yılı üretim sezonunda sertifikalı tohum kullanımının desteklenmesinden istifade etmek için müracaat ettiği ancak, Yüreğir İlçe Komisyonu’nca yapılan tespitte sanık ...’un sertifikalı tohum kullanmak için belirttiği alana ekim yapmadığının tespit edildiği, diğer sanık ...’nın sanık ...'tan sertifikalı tohum üretimi yapmış gibi ürün satın aldığı, bu şekilde sanıkların nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda; sanıkların savunmaları ve dosya kapsamı göre; katılan kurumun sertifikalı tohum kullanmak için belirtilen alana ekim yapılıp yapılmadığını denetleme imkanının mevcut olması, sanık ...’un bu denetim imkanını ortadan kaldıracak hileli herhangi bir davranışının da söz konusu olmaması , sanık ...'nın satın aldığı ürünlerin sertifikalı olup olmadığını araştırma yükümlülüğünün olmaması, düzenlenen belgelerin sahteliğinden bahsedilemeyeceği hususları birlikte değerlendirildiğinde, sanık ...’un savunmasının aksine mahkumiyetine yeter derecede her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediği, sanık ...’nın atılı suçu işlemediği gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanık ...’un savunmasının aksine mahkumiyetine yeter derecede her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediği, sanık ...’nın atılı suçu işlemediği gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik inceleme ve araştırma ile hüküm verildiğine, suçun sabit olduğuna ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 13/11/2017 tarihinde oybirliğiyle karar verildi.
