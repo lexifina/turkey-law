@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2017/3648 E. , 2017/7776 K.
+
+"İçtihat Metni"
+
+... adına Av. ... ile 1- ... Vinç Ağır Nakliye İnş. San. Tic. Ltd. Şti. adına Av. ..., 2-... Çelik Kontrüksiyon İmalat Taah. Mak. San. Tic. Ltd. Şti. aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 25.05.2017 tarih 2016/19 E, 2017/175 K sayılı hükmün, temyizen incelenmesi davacı Kurum ile davalılardan ... Vinç Ağır Nakliye İnş. San. Tic. Ltd. Şti. adına Av. ... tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapasamındaki kayıt ve belgelerden; davalı ... Çelik Kontrüksiyon İmalat Taah. Mak. San. Tic. Ltd. Şti. 'ye Tebligat Kanunu 35. maddeye göre tebliğ yapılmadan önce kanunun gösterdiği usullere göre tebliğ yapılıp iade üzerine Tebligat Kanunu 35. maddesine göre tebligat yapılmadığı, doğrudan Tebligat Kanunu 35. maddesine göre gerekçeli kararın tebliğ edildiği anlaşılmaktadır. Öncelikle Tebligat Kanunu 12 ve 13. maddelerine göre tebligat yapılarak, tebligatın iade olarak dönmesi halinde davalı şirketin sicile kayıtlı mevcut son adesine Tebligat Kanunu 35. maddesine göre tebligat yapılarak gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.11.2017 gününde oybirliğiyle karar verildi.
