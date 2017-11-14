@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2015/11853 E. , 2017/11753 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet, beraat
+
+Dosya incelenerek gereği düşünüldü;
+Katılan vekilinin temyiz isteminin sanık hakkında mala zarar verme suçundan kurulan beraat hükmüne yönelik olduğu belirlenerek yapılan incelemede;
+I-Sanık hakkında mala zarar verme suçu yönünden kurulan hükme yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik sanık müdafiinin temyiz itirazlarına gelince;
+Olay günü katılanın en son saat 18:55’de yaptığı kontrolde aracının yerinde olduğunu beyan etmesi ve 03.01.2014 tarihli yakalama tutanağına göre sanığın o gece saat 01.20’de yakalanması ve UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre, suç tarihinde gece vaktinin saat 17.52'de başlayıp saat 06.25’de bittiğinin anlaşılması karşısında, sanık atılı hırsızlık suçunu gece vakti gerçekleştirdiği halde, 5237 sayılı TCK'nın 143/1. maddesi uyarınca cezasından arttırım yapılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma sebebi yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın tekerrüre esas alınan Ankara 2. Asliye Ceza Mahkemesinin 25.03.2011 tarih ve 2010/455-2011/281 sayılı ilamında iki ayrı suçtan hükümlülük kararı bulunması karşısında; 5275 sayılı Kanun'un 108/2. maddesi dikkate alınarak, en ağır cezaya ilişkin hükümlülüğün mükerrerliğe esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından TCK’nın 58. maddesinin uygulanmasına ilişkin bölüm çıkartılarak yerine "sanığın adli sicil kaydına esas Ankara 2. Asliye Ceza Mahkemesinin 25.03.2011 tarih, 2010/455-2011/281 sayılı ilamına konu konut dokunulmazlığını bozma suçu nedeniyle hükmolunan 6 ay hapis cezasına ilişkin mahkumiyet hükmünün tekerrüre esas alınarak sanık hakkında hükmolunan hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestik tedbirinin uygulanmasına" ibaresinin eklenmesine karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14.11.2017 tarihinde oy birliğiyle karar verildi.
