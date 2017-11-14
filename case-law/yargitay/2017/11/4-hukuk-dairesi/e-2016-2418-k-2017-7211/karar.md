@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/2418 E. , 2017/7211 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı... Ltd. Şti. aleyhine 14/09/2012 gününde verilen dilekçe ile haksız fiil nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 25/09/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiil nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.Dosya kapsamından, davalı vekilinin vekaletnamesinin süreli olduğu, süresinin 31/12/2013 tarihinde dolduğu; temyiz tarihi olan 31/07/2015 itibariyle vekalet süresinin sona ermiş olduğu anlaşılmakla; öncelikle davalı şirket tarafından verilmiş başkaca vekaletname olup olmadığının araştırılarak vekaletname mevcut ise dosya içerisine alınması, şayet mevcut değil ise, gerekçeli kararın davalı asıla tebliğinin yapılması ve yasal temyiz süresi beklenildikten sonra gönderilmek üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklik tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 14/11/2017 gününde oybirliğiyle karar verildi.
