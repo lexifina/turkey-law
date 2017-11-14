@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2017/1289 E. , 2017/10533 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... Ltd. Şti. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacılar vekili, davalıların sürücüsü ve maliki olduğu aracın küçük yaya murise tam kusurlu olarak çarpması sonucu murisin vefat ettiğini, müvekkillerinin murisin anne, baba ve kardeşleri olduğunu, elem çektiklerini beyanla, davacı anne ... ve baba ... için ayrı ayrı 20.000’er TL manevi, davacı kardeşler için ayrı ayrı 10.000’er TL manevi tazminatın kaza tarihinden işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
+Davalı ... Ltd. Şti. vekili, müvekkili şirkete ait aracın davalı sürücüsünün olayda kusursuz ya da az kusurlu olduğunu, davacı anne babanın çocuğunun gözetiminde yeterli özeni göstermediğini beyanla davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davacıların davasının kısmen kabulü ile baba ... ve anne ... için ayrı ayrı 20.000,00 TL, kardeşler ..., ..., ..., ..., ... ve ...için ayrı ayrı 7,500,00 TL olmak üzere toplam 85.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsilde tekerrüre yer verilmeyecek şekilde müştereken ve müteselsilen tahsil edilerek davacılara ödenmesine, fazlaya ilişkin talebin
+reddine karar verilmiş; hüküm, davalı ... Ltd. Şti. vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle, oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına, manevi tazminatın takdirinde B.K.’nun 47. maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalı ... Ltd. Şti. vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 4.354,75 TL kalan onama harcının temyiz eden davalı... Ltd. Şti.'nden alınmasına 14.11.2017 gününde oybirliğiyle karar verildi.
