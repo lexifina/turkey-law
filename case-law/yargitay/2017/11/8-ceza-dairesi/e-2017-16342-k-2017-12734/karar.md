@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/16342 E. , 2017/12734 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 27.12.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. ve 5237 sayılı Yasanın 86/1. madde ve fıkraları uyarınca hükümlülüğüne dair; ... 9. Asliye Ceza Mahkemesinin 25.12.2014 gün ve 2014/660 esas, 2014/632 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin delillerin mahkumiyete yeterli olmadığına, beraat kararı verilmesi gerektiğine ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 14.11.2017 gününde oybirliğiyle karar verildi.
