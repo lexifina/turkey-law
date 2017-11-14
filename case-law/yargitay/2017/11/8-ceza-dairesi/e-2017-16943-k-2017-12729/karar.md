@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/16943 E. , 2017/12729 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 16.05.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; TUTAK Asliye Ceza Mahkemesinin 10.01.2017 gün ve 2016/71 esas, 2017/2 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+TCK.nun 52/4. maddesi karşısında adli para cezasının taksitlendirilmesine karar verilirken, taksit süresinin iki yılı geçemeyeceğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, hükmün usul ve yasaya aykırı olduğuna ilişkin temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 14.11.2017 gününde oybirliğiyle karar verildi.
