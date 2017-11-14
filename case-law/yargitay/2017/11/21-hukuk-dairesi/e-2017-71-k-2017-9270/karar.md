@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2017/71 E. , 2017/9270 K.
+
+"İçtihat Metni"
+Davacılar murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle 205.076.98 maddi ve manevi tazminatın yasal faiziyle birlikte davalılardan müştereken ve müteslsilen alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalılar vekilince istenilmesi ve de duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 29/11/2016 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılar vekili Avukat ... le karşı taraf vekili geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlenlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü ve eksikliğin ikmali açısından geri çevrilmesine karar verilen dava dosyası yeniden Dairemize gelmiş ve 05/01/2017 tarihinde esasa kaydedilmiş olmakla dosya üzerinde yeniden yapılan inceleme sonucunda aşağıdaki karar verildi.
+
+K A R A R
+
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına temyiz kapsam ve nedenlerine göre, davalılar vekillerinin yerinde görülmeyen bütün itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, Davacı yararına takdir edilen 1.350.00.TL. Duruşma avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz eden davalılara yükletilmesine, 14/11/2017 gününde oybirliğiyle karar verildi.
