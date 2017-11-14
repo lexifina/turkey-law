@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/11662 E. , 2017/11798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydına göre İzmir 7.Asliye Ceza Mahkemesinin 25/01/2007 tarih, 2006/205 E.-2007/40 K.sayılı ilamı ile verilmiş 13/04/2007 tarihinde kesinleşen 3 yıl hapis cezasının daha ağır olması sebebiyle tekerrüre esas alınması gerekirken, İzmir 27.Asliye Ceza Mahkemesinin 23/10/2008 tarih ve 2006/703 E.-2008/528 K. sayılı erteli 12 ay hapis cezasına ilişkin ilamın tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'nın 322. maddesine göre düzeltilmesi mümkün olduğundan hüküm fıkrasından sanık hakkında İzmir 27.Asliye Ceza Mahkemesinin 23/10/2008 tarih ve 2006/703 E.-2008/528 K. sayılı kararının tekerrüre esas alınmasına ilişkin bölümlerin çıkartılarak ‘İzmir 7.Asliye Ceza Mahkemesinin 25/01/2007 tarih, 2006/205 E.-2007/40 K.sayılı kararına konu 3 yıl hapis cezasına ilişkin kararın mükerrirliğe esas alınmasına’, ancak karşı temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek sürenin, İzmir 27.Asliye Ceza Mahkemesinin 23/10/2008 tarih ve 2006/703 E.-2008/528 K. sayılı kararındaki ceza süresine göre belirlenmesine, karar verilmesi suretiyle, diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 14/11/2017 gününde oybirliğiyle karar verildi.
