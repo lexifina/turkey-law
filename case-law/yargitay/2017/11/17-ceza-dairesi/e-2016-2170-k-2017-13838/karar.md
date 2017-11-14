@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/2170 E. , 2017/13838 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Hakkında zati sayaçtan elektrik kullandığına dair tutanak düzenlenen sanığın suça konu yeri ne kadar süredir işlettiği ve dava konusu tutanak tarihi itibarıyla suça konu sayacı kullanım süresinin belirlenmesinin ardından, iş yerinde kullanılan sayacın tüketimi eksik gösterip göstermediği veya tüketim miktarının belirlenmesini engelleyecek şekilde sayaca müdahale edilip edilmediğinin tespit edilebilmesi için; sanığın suça konu yeri halen işletiyor olması durumunda; mümkünse mahallinde keşif yapılıp, söz konusu iş yerindeki elektrikli aletlerin durumu itibarıyla kurulu güç ve bu aletlerin çalışma süreleri belirlenip böylece söz konusu dönemde normal kullanıma göre tüketilebilinecek ortalama elektrik miktarı bilirkişiye hesaplattırıldıktan sonra bulunacak değerin suça konu sayaçtan geçirilen tüketim miktarıyla uyumlu olup olmadığı ve tutanak öncesi tüketimlerle tutanak sonrası tüketimler arasında fark oluşup oluşmadığı; mümkün olmadığı takdirde ise; sayacı kullanım süresine göre tespit tutanağında belirtilen endeks değerinin uyumlu olup olmadığı ve vergiler dahil cezasız usulsüz kullanım bedeli konusunda teknik bilirkişiden rapor alınıp sanığın karşılıksız yararlanma kastıyla hareket edip etmediği bu suretle tespit edildikten sonra sanığın hukuki durumunun değerlendirilmesi gerekirken, eksik kovuşturma sonucu yazılı şekilde beraatine karar verilmiş olması,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, 14.11.2017 tarihinde oybirliğiyle karar verildi.
