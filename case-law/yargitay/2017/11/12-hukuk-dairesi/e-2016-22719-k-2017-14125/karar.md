@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/22719 E. , 2017/14125 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan takipte; borçlunun, icra mahkemesine başvurarak imzaya itirazda bulunduğu ve takibin durdurulmasını talep ettiği, mahkemece, hak düşürücü süre nedeniyle istemin reddine karar verildiği anlaşılmaktadır.
+İİK'nun 168/1. maddesinin 4. bendi hükmüne göre, borçlunun imzaya itirazını yasal 5 günlük süre içerisinde icra mahkemesine yapması zorunludur. Bu süre, ödeme emrinin, itiraz edene tebliğinden sonra başlar. Anılan süre, hak düşürücü nitelikte olup mahkemece re'sen gözetilmelidir.
+Somut olayda, muteriz borçluya ait tebligat mazbatası icra müdürlüğü dosyasına dönmediğinden, icra müdürlüğünden alınan PTT sorgusuna dayalı cevaba göre, örnek 10 nolu ödeme emrinin bila tebliğ iade edildiği, itiraz dilekçesinde takibe hangi tarihte muttali olunduğunun açıkça belirtilmediği, ancak muteriz borçlunun takip dosyasındaki ilk işleminin 15/05/2015 tarihinde olduğu görülmekle, 20/05/2015 tarihinde yapılan itirazın İİK'nun 168. maddesinde belirtilen yasal (5) günlük süre içinde olduğunun kabulü gerekir.
+O halde mahkemece, borçlunun imzaya itirazının esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, itirazın süre yönünden reddine karar verilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz isteminin kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/11/2017 gününde oybirliğiyle karar verildi.
