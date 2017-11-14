@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2017/2117 E. , 2017/8469 K.
+
+"İçtihat Metni"
+Davacı vekili tarafından, davalılar aleyhine 21.03.2007 gününde verilen dilekçe ile miras paylaşım sözleşmesinin iptali talebi üzerine Yargıtay 8. Hukuk Dairesi'nin bozma ilamına uyularak yapılan muhakeme sonunda; davanın reddine dair verilen 28.01.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı vekili ve davalı ... vekili tarafından istenilmekle, tayin olunan 14.11.2017 günü için yapılan tebligat üzerine temyiz eden davacılar vekili Av. ... ile karşı taraftan davalı ... vekili geldiler. Başka gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece 8. Hukuk Dairesi'nin bozma ilamı doğrultusunda hüküm kurulmuş olmasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 1480 TL Yargıtay vekalet ücretinin davacıdan alınarak davalı ...'e verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 14.11.2017 tarihinde oybirliği ile karar verildi.
