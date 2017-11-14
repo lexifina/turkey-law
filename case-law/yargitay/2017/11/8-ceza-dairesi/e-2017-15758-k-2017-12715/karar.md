@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2017/15758 E. , 2017/12715 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerini kullanma
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Yargıtay Cumhuriyet Başsavcılığı'nın 31.05.2017 gün ve 2017/24192 sayılı itirazının, 6325 sayılı Kanunun 99. maddesi ile değişik 5271 sayılı CMK.nun 308/3. madde ve fıkrası gereğince kabulüyle; Dairemizin 22.05.2013 gün ve 2013/3726 esas, 2013/8169 karar sayılı "onama" kararının kaldırılmasına, dosyanın yeniden yapılan incelemesi sonunda gereği görüşüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında yer alan ... 2. Asliye Ceza Mahkemesi'nin 2007/1336 esas, 2007/848 karar sayılı ilamının tekerrüre esas alınması gerekirken, 21.05.2005 infaz tarihinden itibaren suç tarihi olan 10.04.2010 tarihine kadar 3 yıldan fazla sürenin geçmiş olması nedeniyle 5237 sayılı TCK.nun 58/2-b. madde ve fıkrası uyarınca tekerrüre esas alınamayacağı anlaşılan ... 2. Ağır Ceza Mahkemesi'nin 2003/584 esas, 2004/91 karar sayılı ilamındaki mahkumiyetinin tekerrüre esas alınması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden TCK.nun 58. maddesinin uygulanmasına ilişkin bölümün çıkarılarak yerine "... 2. Asliye Ceza Mahkemesi'nin 2007/1336 esas, 2007/848 karar sayılı ilamı ile mükerrir olduğundan, hakkında 5237 sayılı TCK.nun 58/6 maddesi gereğince mükerrirlere özgü infaz rejiminin uygulanmasına cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirlerinin uygulanmasına, ancak; 5275 sayılı Yasanın 108. maddesinin uygulanması yönünden kazanılmış hakkı gözetilerek tekerrür nedeniyle koşullu salıverilme süresine eklenecek miktar açısından, mahkemece tekerrüre esas alınan ilamda yer alan 2 ay hapis cezasının esas alınmasına" yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14.11.2017 gününde oybirliğiyle karar verildi.
