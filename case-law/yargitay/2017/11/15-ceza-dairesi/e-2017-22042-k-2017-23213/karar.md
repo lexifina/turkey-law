@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/22042 E. , 2017/23213 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK 155/1, 52 ve 53. maddeleri gereğince mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ile katılanın besicilik üzerine faaliyette bulunan ... şirketinin ortaklarından olduğu, bu şirkete ait Beyşehir’de bulunan besi çiftliğinin işlerinin sanık tarafından takip edildiği ve şirket müdürü tarafından ayrıca bu konuda kendisine vekalet verildiği, sanığın ise bir süre sonra bu çiftlikte bulunan süt sağım ünitesi ve tankını ortaklardan habersiz bir şekilde sattığı, sanığın bu surette güveni kötüye kullanma suçunu işlediği iddia ve kabul olunan somut olayda,
+1)Gerekçeli kararda sanığın eyleminin TCK 155/2. maddesinde düzenlenen “hizmet nedeniyle güveni kötüye kullanma” suçunu oluşturduğunun kabul edilmesine rağmen, hükümde sanığın eyleminin TCK 155/1. maddesinde düzenlenen “güveni kötüye kullanma” suçunu oluşturduğu belirtilerek bu şekilde hüküm kurulması suretiyle gerekçeyle hüküm arasında çelişki oluşturulması,
+2)Sanığın temyiz dilekçesinde, dilekçe ekinde sunduğu katılanın da imzasını taşıyan 10/02/2016 tarihli protokol başlıklı yazı ile katılanın tüm zararının bu tarih itibari ile giderdiğini, ancak devlet memuru olması ve işlerinin bulunması nedeni ile bu belgeyi mahkemeye sunma fırsatı bulamadığına ilişkin beyanı ve katılanın 26/04/2016 tarihli şikayetinden vazgeçme dilekçesi karşısında, suça konu olay nedeni ile katılanın zararının giderilip giderilmediği, giderilmiş ise hüküm tarihinden önce mi sonra mı giderildiği hususları araştırılarak, sanık hakkında TCK’nın 168. maddesinde düzenlenen “etkin pişmanlık” hükümlerinin uygulanıp uygulanmayacağının tartışılmasının zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, aynı yasanın 326/son maddesi gereğince kazanılmış hakkın saklı tutulmasına 14/11/2017 tarihinde oybirliğiyle karar verildi.
