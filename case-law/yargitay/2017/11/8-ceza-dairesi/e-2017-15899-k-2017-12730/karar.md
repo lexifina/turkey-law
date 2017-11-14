@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/15899 E. , 2017/12730 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 31.03.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; MUT Asliye Ceza Mahkemesinin 25.12.2014 gün ve 2006/548 esas, 2008/327 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, lehe hükümlerin uygulanmadığına,beraat kararı verilmesi gerektiğine ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 14.11.2017 gününde oybirliğiyle karar verildi.
