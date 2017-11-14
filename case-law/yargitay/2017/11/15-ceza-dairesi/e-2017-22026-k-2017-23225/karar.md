@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/22026 E. , 2017/23225 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 62, 52 ve 51. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+7201 sayılı Tebligat Kanunu'nun bilinen adreste tebligatı düzenleyen 10. maddesinin 1. fıkrasına göre tebligat, muhatabın bilinen en son adresinde yapılır. 6099 sayılı Kanun'un 3. maddesi ile eklenen aynı maddenin 2. fıkrasına göre ise bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır. Kayıtlı mernis bulunmaması halinde, kendisine daha önce kanuni usullere göre tebligat yapılmış olması şartı ile aynı adrese anılan yasanın 35. Maddesine göre tebligat yapılması, daha önce kendisine tebligat yapılan adresin de olmaması halinde ise, adres araştırması ile yeni adres tesbitine çalışılıp, bulunamaması halinde ilanen tebligat yapılması gerektiği, bu bilgiler ışığında somut olay değerlendirildiğinde,
+Hükmü temyiz etmeyen katılanın mahkemede alınan beyanında ikamet adresi olarak “... Mah. 84/B Sok. No:2 D.6 ...” adresini vermesine rağmen, gerekçeli kararın bu adres yerine doğrudan “...Mah. 75/3. Sok. No:2, ...” adresine çıkartıldığı, muhatabın tanınmaması üzerine de aynı adreste Tebligat Kanunu 35. maddesine göre tebligat yapılması karşısında, yapılan tebligatın usulsüz olduğu anlaşıldığından, gerekçeli kararın usulüne uygun bir şekilde katılana tebliğ edilip, temyiz dilekçesi vermesi halinde, temyiz dilekçesi içeriğine göre de ek tebliğname de düzenlenmesinden sonra incelenmek üzere Dairemize gönderilmesi için, dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14/11/2017 tarihinde oybirliğiyle karar verildi.
