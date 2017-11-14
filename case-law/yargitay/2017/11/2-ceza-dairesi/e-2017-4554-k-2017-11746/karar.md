@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2017/4554 E. , 2017/11746 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında Bağcılar Cumhuriyet Başsavcılığının 2007/3328 esas sayılı iddianamesi ile elektrik enerjisi hakkında hırsızlık suçundan dava açıldığı,Bakırköy 20. Asliye Ceza Mahkemesi'nin 03/12/2009 gün ve 2007/1271-2009/890 sayılı kararı ile elektrik enerjisi hakkında hırsızlık suçundan mahkumiyet hükmü kurulduğu, 6352 sayılı Kanun'un 2. maddesinin 2. fıkrası uyarınca Yargıtay Cumhuriyet Başsavcılığının 12/07/2012 tarihli iade kararı üzerine ilk derece mahkemesi dosyayı tekrar ele aldığı ve 05/03/2013 tarihli 2012/741-2013/119 sayılı kararı ile karşılıksız yararlanma suçu nedeniyle mahkumiyet hükmü kurulduğu, sanık müdafiinin temyizi üzerine Dairemizin 04/06/2014 tarihli 2014/5321-2014/15784 sayılı ilamı ile karşılıksız yararlanma suçundan kurulan mahkumiyet hükmünün bozulduğu, bozma kararına uyan ilk derece mahkemesi 19/09/2014 tarihli 2014/330-2014/473 sayılı kararıyla karşılıksız yararlanma suçundan ceza verilmesine yer olmadığına karar verdiği, kararın temyizi üzerine Dairemizin 22/03/2016 tarihli 2016/3048-2016/5132 sayılı kararıyla ceza verilmesine yer olmadığına ilişkin kararın onanmasına karar verilerek hükmün kesinleştiği gözetildiğinde daha sonra duruşma yapılarak verilen 12/04/2017 gün ve 297-324 sayılı karar hukuken geçersiz olup ortada temyizi kabil bir hüküm bulunmadığından dosyanın incelenmeksizin mahalline İADESİNE, 14.11.2017 tarihinde oybirliğiyle karar verildi.
