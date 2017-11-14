@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2016/3706 E. , 2017/6139 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3. Asliye Hukuk Mahkemesi'nce verilen 05/05/2015 gün ve 2014/902 - 2015/403 sayılı kararı onayan - bozan Daire'nin 04/11/2015 gün ve 2015/12218 - 2015/11531 sayılı kararı aleyhinde borcu üstlenen TMSF vekili vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/1II-1 nci maddesi uyarınca 01.01.2015 tarihinden itibaren karar düzeltme sınırı 12.707,00 TL'ye yükseltilmiştir.
+Her ne kadar Dairemizin 04.11.2015 günlü ilamında dava değeri 17.356,99 TL, mahkemece kabul edilen miktar 13.800 TL olarak gösterilmişse de, ilamda maddi hata yapıldığı anlaşılmaktadır. Gerçekte dava değeri 13.407,80 TL olup, mahkemece davanın kısmen kabulüne, 11.535,87 TL'nin davalı banka ile borcu üstlenen TMSF'den tahsiline karar verilmiştir. Mahkemece verilen kararın davalı banka vekili ve borcu üstlenen TMSF vekilince temyiz edilmesi üzerine Dairemizin 04.11.2015 günlü TMSF aleyhine kurulan hükmün onama ilamına karşı borcu üstlenen TMSF vekili tarafından karar düzeltme isteminde bulunulmuş ise de, dava değerinin ve davada kabul edilen kısmın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığı anlaşıldığından borcu üstlenen TMSF vekilinin karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle borcu üstlenen TMSF vekilinin karar düzeltme dilekçesinin REDDİNE, 14/11/2017 tarihinde oybirliğiyle karar verildi.
