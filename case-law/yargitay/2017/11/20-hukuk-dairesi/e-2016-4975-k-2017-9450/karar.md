@@ -1,0 +1,21 @@
+20. Hukuk Dairesi 2016/4975 E. , 2017/9450 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı ... 20/06/2014 tarihli dilekçesinde özetle; dilekçesinde sınırlarını bildirdiği tapuya kayıtlı olmayan taşınmazda lehine eklemeli kazandırıcı zamanaşımı koşullarının oluştuğunu ileri sürerek taşınmazın adına tescilini istemiştir.
+Mahkemece davanın kabulü ile; fen bilirkişilerinin 22.04.2015 tarihli rapor ve krokisinde (A) harfi ile gösterdikleri 3.017,92 m2 lik yerin davacı adına hükmen tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapusuz taşınmazın tescili istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yörede 38 nolu Orman Kadastro Komisyonu tarafından 6831 sayılı Kanuna göre orman kadastrosu ve 2/B madde uygulamasına 1996 yılında başlanmış, sonuçları 16/07/1999 yılında ilan edilmiş ve kesinleşmiştir. Daha sonra orman kadastro düzeltme çalışması yapılmış, sonuçları 07/09/2010 tarihinde ilan edilerek kesinleşmiştir. Genel arazi kadastrosu 1975 yılında kesinleşmiştir.
+Dava, Medenî Kanunun 713. maddesi hükmü uyarınca tapusuz olan taşınmazın tescili istemine ilişkin olup aynı Kanunun 713/3. maddesinde tescil davasının, Hazineye ve ilgili kamu tüzel kişilerine veya varsa tapuda malik gözüken kişinin mirasçılarına karşı açılacağı belirtilmiş olmasına karşın mahkemece çekişmeli taşınmazın sınırları içinde bulunduğu Büyükşehir Belediye Başkanlığı dahil edilmeden davaya devamla hüküm kurulması usûl ve kanuna aykırıdır.
+6100 sayılı HMK'nın 50. maddesinde medenî haklardan yararlanma ehliyetine sahip olanın davada taraf ehliyetine de sahip olacağı, 51. maddesinde dava ehliyetinin medenî hakları kullanma ehliyetine göre belirleneceği, 114/d maddesinde ise taraf ve dava ehliyetinin dava şartlarından olduğu ve 115. madde uyarınca da mahkemenin dava şartlarının mevcut olup olmadığını davanın her aşamasında kendiliğinden araştıracağı belirtilmektedir. 4721 sayılı TMK'nın 47, 48, 49 ve 50. maddelerinde de tüzel kişiliğin kazanılması, hak ehliyeti ile fiil ehliyeti ve bunun kullanılmasına ilişkin hükümler yer almaktadır.
+On Dört İlde Büyükşehir Belediyesi ve Yirmi Yedi İlçe Kurulması İle Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair 6360 sayılı Kanunun 1. maddesi gereğince;
+1) ...,...,..., ...,..., ...,..., ..., ..., ..., ..., ..., ... ve ... illerinde, sınırları il mülki sınırları olmak üzere aynı adla büyükşehir belediyesi kurulmuş ve bu illerin il belediyeleri büyükşehir belediyesine dönüştürülmüştür.
+2) ..., ..., ..., ..., ..., ..., ...,...,..., ..., ..., ..., ... ve... Büyükşehir Belediyelerinin sınırları il mülkî sınırlarıdır.
+3) Birinci ve ikinci fıkrada sayılan illere bağlı ilçelerin mülkî sınırları içerisinde yer alan köy ve belde belediyelerinin tüzel kişiliği kaldırılmış, köyler mahalle olarak, belediyeler ise belde ismiyle tek mahalle olarak bağlı bulundukları ilçenin belediyesine katılmıştır. Aynı Kanunun geçici 1. maddesinin onüçüncü fıkrasında; "1. maddeye göre tüzel kişiliği kaldırılan belediye ve köylerin mahkemelerde süren davalarında katıldıkları ilçe belediyesi taraf olur" hükmü yer almaktadır. Bu hüküm Kanunun "Yürürlük" başlıklı 36. maddesi uyarınca ilk mahalli idareler genel seçiminin yapıldığı 30.03.2014 tarihinde yürürlüğe girmiş bulunmaktadır.
+Mahkemece 6360 sayılı Kanunun geçici 1. maddesinin onüçüncü fıkrası gereğince, davalı taşınmazın idari sınırları içinde bulunduğu Kahramanmaraş Büyükşehir Belediye Başkanlığının davaya katılımı sağlanarak taraf teşkili oluşturulmalı, delilleri toplanmalı, ondan sonra davanın esası hakkında bir karar verilmelidir.
+Kabule göre de; davanın kabulüne karar verildiği halde taşınmazın niteliği ve bulunduğu yer ve adına tescil edilecek kişi belirtilmeden fen bilirkişi raporu ve ekli krokisinde (A) harfi ile gösterdikleri 3.017,92 m2’lik yerin davacı adına hükmen tesciline karar verilmesi ile yetinilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 15/11/2017 günü oy birliği ile karar verildi.
