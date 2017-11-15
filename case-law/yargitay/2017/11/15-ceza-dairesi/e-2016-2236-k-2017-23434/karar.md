@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2016/2236 E. , 2017/23434 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-d, 52/2-4 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Sanığın nitelikli dolandırıcılık suçundan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Kaman İlçe merkezinde hububat alım satım işi ile uğraşan katılan ...'ın, Mersin iline nohut nakliye ettirmek için Ankara ilindeki bir nakliye şirketinden araç istediği, bunun üzerine sanığın ... plakalı kamyon ile Kaman'a geldiği ve kendisini ... olarak tanıtıp üzerinde kendi fotoğrafının bulunduğu, ... adına düzenlenmiş sürücü belgesi ile ve araç ruhsatını katılana ibraz ederek 19.840 kg nohutu nakliye amacı ile aracına yükleyip ortadan kaybolduğu anlaşılmakla; sanığın eyleminin TCK'nın 158/1-d maddesinde düzenlenen nitelikli dolandırıcılık suçunu oluşturduğunu takdir eden mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Sanık hakkında kurulan 12/11/2009 tarih ve 2013/1019 (E) ve 2014/15350 (K) sayılı ilk hükme yönelik aleyhe temyiz bulunmadığı halde, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 326/son maddesine aykırı davranılıp, ceza miktarı itibariyle sanığın kazanılmış hakkı gözetilmeyerek yazılı şekilde fazla cezaya hükmolunması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasına "Ceza miktarı itibariyle kazanılmış hak gözetilerek, sanık hakkında hükmolunan hapis cezasının infazının 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 326/son maddesi uyarınca 1 yıl 6 ay hapis ve 8.000 TL adli para cezası üzerinden yapılmasına” cümlesinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 15/11/2017 tarihinde oy birliğiyle karar verildi.
