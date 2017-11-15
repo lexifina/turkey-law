@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/3959 E. , 2017/6201 K.
+
+"İçtihat Metni"MAHKEMESİ : 1.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 08/12/2015 tarih ve 2015/28-2015/235 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin “...” markasını 1898 yılından bu yana kullandığını, markanın aynı zamanda müvekkilinin ticaret unvanını ve alan adının unsurunu oluşturduğunu, davalı tarafın ise “...” markası ile birebir aynı ibareden oluşan markayı 18, 25, 35 ve 38.sınıflarda haksız ve kötü niyetli olarak adına tescil ettirdiğini ancak kullanmadığını ileri sürerek 2007/35637 nolu markanın iptalini ve sicilden terkinini talep ve dava etmiştir.
+Davalı vekili; markanın kullanılmadığı iddiasının doğru olmadığını savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; ispat yükü üzerinde olan davalı tarafça markasal kullanıma ilişkin delil sunulmadığı gerekçesiyle davanın kabulü ile davalı adına tescilli 2007/35637 nolu markanın hükümsüzlüğüne, sicilden terkinine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1- Dava, kullanmama nedenine dayalı markanın iptali istemine ilişkin olup, mahkemece yazılı şekilde 556 sayılı KHK’nin 14. maddesi gereğince markanın kullanmama nedeniyle iptaline karar verilmiştir. Ancak, karar tarihinden sonra 06.01.2017 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.12.2016 tarihli 2016/148 Esas ve 2016/189 karar sayı ile 556 sayılı KHK’nin 14. maddesinin iptaline karar verilmiştir. Bu durumda, söz konusu iptal kararının görülmekte davaya etkisi değerlendirilerek sonucuna göre bir karar verilmesi gerektiğinden kararın bozulması gerekmiştir.
+2- Bozma sebep ve şekline göre, davalı vekilinin temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle hükmün resen BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 15/11/2017 tarihinde oybirliğiyle karar verildi.
