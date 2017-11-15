@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2857 E. , 2017/1355 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki “itirazın iptali” davasından dolayı bozma üzerine direnme yoluyla Nevşehir Sulh Hukuk Mahkemesinden verilen 06.11.2014 gün ve 2014/481 E., 2014/925 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 05.04.2017 gün ve 2017/6-973 E., 2017/638 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kağıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma ilamında yer alan açıklamalara göre 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440'ncı maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanun'un 442/3. ve 4421 sayılı Kanun'un 4/b-1 maddeleri gereğince takdiren 270,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, gerekli karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 15.11.2017 gününde oybirliği ile kesin olarak karar verildi.
