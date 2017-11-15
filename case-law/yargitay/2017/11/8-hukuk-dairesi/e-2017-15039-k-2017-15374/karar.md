@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2017/15039 E. , 2017/15374 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+
+Dava konusu 1468 tapulama parseli hakkında Tapulama Mahkemesi'nin 10/07/1970 tarih 27-133 E.ve K. sayılı görevsizlik kararı hakkında Yargıtay 7. Hukuk Dairesi tarafından 18/11/1971 tarihli 236-196 E ve K sayılı düzelterek onama ilamı ile '...dava konusu parsele ait tutanağın kesinleşmiş olması nedeni ile Tapulama Müdürlüğü'ne verilmesi gerekirken bu yönde bir karar verilmemiş olması isabetsiz ise de; bu yönde bir karar verilmemesi yargılamanın tekrarını gerektirmediğinden vaki temyiz itirazlarının reddi ile tutanağın Tapulama Müdürlüğüne iadesi" sözünün eklenmesi suretiyle onama kararı verildiği halde, düzelterek onama kararına istinaden Tapu Müdürlüğü tarafından herhangi bir işlem yapılıp yapılmadığı dosya kapsamından tam olarak anlaşılamadığından, söz konusu Mahkeme ve Yargıtay ilamı ile ilgili istenecek tüm belgelerin Tapu Müdürlüğüne gönderilmek sureti ile tapu kaydının oluşturulup oluşturulmadığının araştırılması, tapu kaydı oluşturulmamış ise, yukarıda yazılı düzeltilerek onama ilamının gereğinin yapılması suretiyle tapu kaydının oluşturulmasının istenilmesi, tapu kaydı oluşturulduktan sonra tapu kaydı eklenmek suretiyle dosya arasına konulması ve ondan sonra temyiz incelemesi için Dairemiz'e gönderilmek üzere dosyanın Mahal Mahkemesi'ne GERİ ÇEVRİLMESİNE, 15.11.2017 gününde oybirliğiyle karar verildi.
