@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/9026 E. , 2017/12802 K.
+
+"İçtihat Metni" Suç delillerini yok etme, gizleme veya değiştirme suçundan sanık ... hakkında 08.06.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 281/1. madde ve fıkrası uyarınca hükümlülüğüne dair; İZMİR 17. Asliye Ceza Mahkemesinin 24.04.2014 gün ve 2014/228 esas, 2014/225 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sübutuna ilişkin yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 15.11.2017 gününde oybirliğiyle karar verildi.
