@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2017/4092 E. , 2017/7276 K.
+
+"İçtihat Metni"MAHKEMESİ: Adliye Mahkemesi
+
+Taraflar arasında ilk derece mahkemesinde görülen manevi tazminat davasında verilen hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; istinaf başvurusunun esastan reddine dair verilen hükme ilişkin temyiz isteminde bulunulması neticesinde; bölge adliye mahkemesi tarafından verilen temyiz talebinin reddine yönelik kararın, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:Hükmü temyiz eden tarafın temyiz istemi ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi tarafından miktar itibariyle kararın kesin olduğu gerekçesiyle reddedilmiştir. Bölge Adliye Mahkemesince bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin kararın ONANMASINA 15/11/2017 gününde oybirliğiyle karar verildi.
