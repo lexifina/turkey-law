@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/24403 E. , 2017/23419 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62/1, 52/2, 53 maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler Sanık ..., sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+14.01.2014 tarihli iddianamede; sanıkların müştekiyi arayıp, müştekiye kendisini polis olarak tanıttıkları, müştekinin kimlik bilgilerinin yasa dışı işlerde kullanıldığını, kimlik bilgilerini yasa dışı işlerde kullanan kişileri yakalamaları için banka hesaplarında hareket olması gerektiğini söylediği, müştekinin de buna inandığı, müştekinin hesabında bulunan 4.000 TL nakit parayı çektiği, yine telefondaki şahsın isteği üzerine bankadan 5.500 TL kredi çektiği, bankanın yaptığı kesinti ile beraber eline 5.200 TL para geçtiği, toplamda 9.200 TL parayı telefondaki sanığın yönlendirmesi üzerine Sancaktar Mezarlığı civarına bıraktığı, paranın sanıklar tarafından alındığı, iddia edilmesi karşısında sanığın eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 14.maddesi ile değişik 5237 sayılı TCK'nın 158/1. maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık fiiline ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerektiği zorunluluğu;
+Bozmayı gerektirmiş, sanık ..., sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına 15/11/2017 tarihinde oybirliğiyle karar verildi.
