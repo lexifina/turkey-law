@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2017/1464 E. , 2017/4018 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+5411 sayılı Bankacılık Kanununa aykırı davranmak suçundan sanık ...'ın, 7 yıl 6 ay hapis ve 40.000.00 Türk Lirası adli para cezasına mahkumiyeti ile müdahil bankaya 186.198 Türk Lirası tazminat ödemesine dair Kütahya 1. Ağır Ceza Mahkemesinin 25/05/2010 tarihli ve 2007/32 esas, 2010/150 sayılı kararının Yargıtay 7. Ceza Dairesinin 30/12/2013 tarihli ve 2012/19343 esas, 2013/25281 karar sayılı ilamı ile onanarak kesinleşip infaza geçilmesini müteakip, hükümlünün zimmetine geçirdiği parayı hazineye veya fona yatırmadığından bahisle hakkında 5411 sayılı Kanunun 167. maddesi uyarınca şartla tahliye hükümlerinin uygulanmamasına ilişkin Kütahya 1. Ağır Ceza Mahkemesinin 10/02/2015 tarihli ve 2007/32 esas, 2010/150 sayılı ek kararı ile ilgili olarak;
+Dosya kapsamına göre; 5411 sayılı Bankacılık Kanununun 167. maddesi gereğince, Fona veya Hazineye olan borçları ve tazminatları ödemediği veya bu borçlar ve tazminatlar malvarlıklarından tahsil olunamadığı sürece anılan Kanunun 160. maddesi uyarınca cezalandırılan kişilerin, koşullu salıverilme hükümlerinden faydalanmamasının gerekmesi karşısında, sanık hakkında Kütahya 1. Ağır Ceza Mahkemesince mezkur dava kapsamında hükmedilen tazminatın, Fona veya Hazineye ait bulunmadığı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 Sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 22/05/2017 gün ve 94660652-105-43-13168-2016-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Kütahya 1. Ağır Ceza Mahkemesinin 10/02/2015 tarihli ve 2007/32 esas, 2010/150 sayılı ek kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin
+yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16/11/2017 gününde oybirliğiyle karar verildi.
