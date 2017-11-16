@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/11326 E. , 2017/8946 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokmak
+Hüküm : TCK'nın 179/3-2, 62/1, 53/1-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, olay tarihinde 3,16 promil alkollü olarak yönetimindeki otomobil ile seyir halindeyken, maddi hasarlı kaza yapan sanığın kastının yoğunluğu, almış olduğu alkolün derecesi ve meydana gelen tehlikenin ağırlığı gözetilerek, temel ceza tayininde alt sınırdan daha fazla uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilebilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kan testi yapılmaması nedeniyle tespit edilen alkol miktarının gerçeği yansıtmadığına, meydana gelen kazada kusurunun bulunmadığına, diğer araç sürücüsünün kusurlu olduğuna, sübuta, trafik güvenliğini tehlikeye düşürmediğine, tayin edilen cezaya, lehe takdiri indirim hükümlerinin uygulanmasının tayin edilen ceza ile çelişki oluşturduğuna, kararın usul ve kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 16/11/2017 tarihinde oybirliğiyle karar verildi.
