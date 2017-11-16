@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2017/1629 E. , 2017/8480 K.
+
+"İçtihat Metni"
+Davacı vekili tarafından, davalılar aleyhine 17.08.2011 gününde verilen dilekçe ile Türk Borçlar Kanunu'nun 27. maddesi uyarınca kesin hükümsüzlük, Türk Borçlar Kanunu'nun 30 v.d maddelerinde yer alan irade bozukluklarına dayalı olarak açılan mirasta feragat sözleşmesinin iptali olmadığı takdirde tenkis veya feragat karşılığı olarak alınan bedelin iadesiyle miras paylaşımına katılma talebi üzerine Yargıtay 8. Hukuk Dairesi'nin bozma ilamına uyularak yapılan duruşma sonunda; davanın reddine dair verilen 17.11.2016 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Mahkemece, Yargıtay 8. Hukuk Dairesi'nin bozma ilamı doğrultusunda araştırma ve inceleme yapılarak verilmiş olan karar usul ve yasaya uygun bulunduğundan yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 16.11.2017 tarihinde oybirliği ile karar verildi.
