@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/3203 E. , 2017/8045 K.
+
+"İçtihat Metni"
+... adına Av. ... ...ile 1-... adına Av. ... 2- ... 3- ... Ra .İnş. İmlt. ve Taah. Ltd. Şti. 4-... aralarındaki dava hakkında ... İş Mahkemesi'nden verilen 06.02.2015 günlü ve 2014/80-2015/89 sayılı hükmün, davacı Kurum vekili ve davalılardan ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamında, davalı .... İnş. İmlt. ve Taah. Ltd. Şti'nin 35. mad. göre tebligatın yapıldığı adresin ticaret sicil adresi olup olmadığının araştırılması için dosyanın mahalline geri çevrildiği, ticaret sicil müdürlüğünden gelen yazı cevaplarından davalı şirketin tasfiye halinde olduğu anlaşıldığı, tasifiye memuru araştırılıp tebligatın tasfiye memuruna yapılması gerekirken bildirilen ticaret sicil adresine tebligatın yapıldığı anlaşılmakla,gerekçeli kararın tasfiye memuruna tebliğ edilerek, dosyanın bu eksik giderildikten sonra dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.11.2017 tarihinde oybirliğiyle karar verildi.
