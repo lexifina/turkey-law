@@ -1,0 +1,10 @@
+21. Hukuk Dairesi 2016/5986 E. , 2017/9372 K.
+
+"İçtihat Metni"i
+
+K A R A R
+
+Hüküm, İş Mahkemesi sıfatıyla verilmiştir. 5521 sayılı İş Mahkemeleri Kanunu'nun 8.maddesi hükmüne göre İş Mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+Olayda hüküm davalı Kurum vekiline 03.01.2016 tarihinde tebliğ edilmiş, temyiz ise 22.01.2016 tarihinde vuku bulmuştur. Şu duruma göre davada 8 günlük temyiz süresi fazlası ile geçmiştir.
+O halde, 01.06.l990 tarih ve 1989/3 E. 1990/4 K. sayılı Yargıtay İçtihadı Birleştirme kararı da gözönünde tutularak, davalının temyiz dilekçesinin süre aşımı yönünden reddi cihetine gitmek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz dilekçesinin süre aşımı yönünden REDDİNE, 16/11/2017 gününde oybirliğiyle karar verildi.
