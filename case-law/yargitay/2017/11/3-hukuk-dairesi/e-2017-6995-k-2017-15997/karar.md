@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2017/6995 E. , 2017/15997 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali ve tahliye davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı; davalının 22.08.2011 tarihinden itibaren sözlü sözleşme ile kiracı olduğunu, kira bedellerinin ödenmediğini, davalının icra takibine de haksız itiraz ettiğini ileri sürerek, davalının itirazının iptaline ve kiralanandan tahliyesine karar verilmesini istemiştir.
+Davalı, taraflar arasında yazılı veya sözlü sözleşme bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece davalının icra takibine yapmış olduğu itirazında kira ilişkisine karşı çıkmadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+İspatın konusunu tarafların üzerinde anlaşamadıkları ve uyuşmazlığın çözümünde etkili olabilecek çekişmeli vakıalar oluşturur. HMK’nun ispat yükünü düzenleyen 190. maddesine göre ispat yükü; kanunda özel bir düzenleme bulunmadıkça, iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir. Kanunun belirli delillerle ispatını emrettiği hususlar, başka delillerle ispat edilemez.
+Kural olarak kira ilişkisinin varlığını ve aylık kira bedelinin ne kadar olduğunu ispat külfeti davacıya, davalı tarafından kabul edilen kira bedelinin ödendiğinin ispat külfeti ise davalıya düşer. Davalı akdi ilişkiye karşı çıkmıştır. Taraflar arasında yazılı kira sözleşmesi bulunmadığına göre, öncelikle davacının kira ilişkisinin varlığını ve aylık kira bedelinin ne miktar olduğunu kanıtlanması gerekir.
+Mahkemece uyuşmazlığın bu ilkelere göre çözülerek, davacıya kira ilişkisini ispat hakkı tanınarak sonucuna göre bir karar verilmesi gerekirken; yazılı şekilde icra takibinde kira ilişkisine karşı çıkılmadığından bahisle karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 16.11.2017 tarihinde oybirliğiyle karar verildi.
