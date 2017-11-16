@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2016/6882 E. , 2017/8475 K.
+
+"İçtihat Metni"
+Davacı tarafından, davalılar aleyhine 10.04.2015 gününde verilen dilekçe ile terekeye temsilci atanması talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 22.07.2015 günlü hükmün Yargıtayca incelenmesi bir kısım davalılar tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Davacı, muris 15.09.2013 tarihinde vefat ettiğini, sayılı dosyada terekeye temsilci atanması için süre verildiğini belirterek terekeye temsilci atanmasını talep etmiştir.
+Mahkemece, temsilci atanmasına karar verilmiştir.
+Hükmü, davalılar ..., ... ve ... temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan davalıların temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Davalıların tereke temsilcisinin şahsına yönelik yaptığı temyiz itirazlarının incelenmesine gelince; Miras ortaklığı temsilcisi özel kayyım niteliğindedir (TMK m. 640). Türk Medeni Kanununun 431. maddesi uyarınca vasi tayininde usul kayyım (mümessil) için de uygulanır. Türk Medeni Kanununun 422. maddesi gereğince vasinin sıfatına karşı yapılan itirazları veya vasinin ileri sürdüğü kaçınma sebeplerini (özürleri) inceleme görevi ile ilgili yasal hükümlerin mümessile yapılan itirazın ya da kaçınma sebeplerinin incelenmesinde de gözetilmesi zorunludur. Vesayet makamının itirazı reddetmesi halinde itirazı denetim makamının incelemesi gerekir. Türk Medeni Kanununun 397. maddesinde belirtilen denetim makamı görevi; asliye hukuk mahkemesine aittir (5133 s. K. m. 2-3, TMK m. 397/2). Öyle ise miras ortaklığı temsilcisinin (TMK m. 640/3) şahsına yönelik itiraza ilişkin dilekçenin görev yönünden reddiyle yukarıda açıklanan kurallar çerçevesinde değerlendirilip gereği yapılmak üzere dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalıların temyiz itirazlarının reddiyle hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine, (2.) bentte açıklanan nedenlerle dilekçenin görev yönünden reddi ile dosyanın gereği yapılmak üzere MAHALLİNE İADESİNE, 16.11.2017 gününde oybirliği ile karar verildi.
