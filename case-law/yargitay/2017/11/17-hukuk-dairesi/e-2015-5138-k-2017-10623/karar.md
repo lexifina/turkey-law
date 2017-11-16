@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2015/5138 E. , 2017/10623 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+
+Hükmü temyiz eden davalının temyiz ilam harcının 1/4'ünü peşin olarak yatırması gerekmektedir. (10.05.1965 gün ve 1/1 Sayılı İçtihadı Birleştirme Kararı) Bu durumda 25.01.1985 gün ve 5/1 sayılı İ.B.K. gözönünde tutularak, davalı vekiline harcı ikmal etmesi için 6100 Sayılı HMK'nun geçici 3/2 maddesi delaletiyle, 1086 Sayılı HUMK'nun 434. maddesi gereğince süre verilmesi, süresi içerisinde harç yatırılmadığı takdirde aynı madde gereğince işlem yapılması, süresi içerisinde harç yatırıldığı takdirde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 16.11.2017 gününde oybirliğiyle karar verildi.
