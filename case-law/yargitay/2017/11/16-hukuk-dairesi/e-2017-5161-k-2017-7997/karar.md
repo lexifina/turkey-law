@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2017/5161 E. , 2017/7997 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVALILAR : ... MİRASÇILARI ... VE MÜŞTEREKLERİ
+DAVA TÜRÜ : KADASTRO
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 08.03.2017 tarih, 2016/10781 Esas, 2017/1390 Karar sayılı ilamında önceki geri çevirme ilamlarımızın gereğinin yerine getirilmediği belirtilmek suretiyle dava konusu 437 parsel sayılı taşınmaza komşu 434, 435, 436, 438 parsel sayılı taşınmazların Hazine adına hükmen tesciline esas kesinleşme şerhli mahkeme kararlarının ve varsa bu kararlara esas alınan tapu kayıtlarının tesisinden itibaren tedavülleriyle birlikte getirtilerek dosya içerisine konulmasının istendiği, mahkemece Tapu Müdürlüğüne yazılan müzekkere üzerine bu taşınmazlara ait dosyaların daha önce dosyaya gönderildiğinin bildirildiği ve yine geri çevirme gereğinin yerine getirilemediği anlaşılmaktadır.
+Dosya içerisinde bulunan bahsi geçen taşınmazlara ait dosyalar zaten, daha önce geri çevirme kararı verilmeden evvel Dairemizce incelenmiş, istenen belgeler bu dosyaların içerisinde bulunmadığından geri çevrilmiştir. Dava konusu taşınmaza komşu 434, 435, 438 parsellerin tapu kayıtlarının incelenmesinde 19.08.1997 tarihinde, 436 parselin ise 21.05.1962 tarihinde hükmen tescil edildikleri görülmekle birlikte Tapu Müdürlüğünden gönderildiği belirtilen dosyalarda hükmen tescil ilamları bulunmamaktadır. Buna rağmen ilgili dosyaların daha önce gönderildiğinden bahisle geri çevirme gereğinin yerine getirilmemiş ve mahkemece de belgelerin gelip gelmediği kontrol edilmeden geri gönderilmiştir. Yargılamanın uzamasına sebebiyet verecek bu gibi hallerin yasal sorumluluk doğuracağı dikkate alınarak, istenen belgeler titizlikle araştırıldıktan ve geri çevirme ilamının gerekleri eksiksiz olarak yerine getirildikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.11.2017 gününde oybirliğiyle karar verildi.
