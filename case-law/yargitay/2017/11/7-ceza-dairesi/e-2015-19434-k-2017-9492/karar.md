@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/19434 E. , 2017/9492 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, Müsadere, İade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+5271 sayılı CMK.nun 260/1. maddesi gereğince, katılan sıfatını alabilecek surette suçtan zarar görmüş bulunan Gümrük İdaresi'nin hükmü temyize hakkı bulunduğu gözetilerek müşteki Gümrük İdaresi vekilinin ve sanıklar müdafiinin temyiz taleplerinin incelenmesinde;
+1-Kaçağa konu eşyanın, gümrük kapısından veya sınırdan yurda sokulmak istenirken ya da hemen sonrasında veya bu eylemlerin kesintiye uğramadan devamı sırasında yakalanması halinde, eylemin 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun kapsamında kalacağı cihetle; suç tarihinde Suriye topraklarından yurdumuza giriş yapan sanıkların içinde bulunduğu aracın Doğançay Köyü Suriye sınır hattından takip edilerek Kilis merkez Ekremçetin Mahallesinde durdurulup sanıkların yakalandığı, araçta yapılan aramada 1.435 karton kaçak sigara ele geçirildiği gözetildiğinde sanıklara atılı eylemin 5607 sayılı Yasanın 3/1. maddesi kapsamındaki suçu oluşturduğu gözetilmeden yazılı şekilde 4733 sayılı Yasaya muhalefetten hüküm tesisi,
+2-24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3-01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9., yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının yürürlükten kaldırılmış olması göz önüne alındığında, hükümde infaz yetkisini kısıtlayacak şekilde, ödenmeyen adli para cezasının hapis cezasına çevrileceğinin ihtarına karar verilmesi,
+4-Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Tütün ve Alkol Piyasası Düzenleme Kurumu'nun davaya katılan olarak kabul edilip lehine vekalet ücretine hükmedilmesi,
+
+5-Taşınan yükün ağırlıklı bölümünü oluşturduğundan aracın müsaderesinin gerektiği ancak, sanık ...'nin ifadesinde aracı akrabası olan Muhammed'den aldığını beyan ettiğinden öncelikle aracın ruhsatının kimin üzerine kayıtlı olduğu ve kayıt sahibi Muhammed adlı kişinin tespiti ile hepsi dinlendikten sonra aracın iyi niyetli 3. kişiye ait olup olmadığı belirlenip buna göre müsaderesine ya da iadesine karar verilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar müdafiinin ve müşteki Gümrük İdaresi vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 16.11.2017 tarihinde oybirliğiyle karar verildi.
