@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2016/3900 E. , 2017/6288 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi'nce verilen 25/11/2014 gün ve 2014/948 - 2014/481 sayılı kararı temyiz istemini reddederek onayan Daire'nin 25/11/2015 gün ve 2015/5478 - 2015/12564 sayılı kararı aleyhinde fer'i müdahil TMSF vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/III-1 nci maddesi uyarınca 01/01/2015 tarihinden itibaren karar düzeltme sınırı 12.707,00 TL’ye yükseltilmiştir.
+Dava değeri 6.000,00 TL olup, mahkemece davanın kabulüne dair verilen kararın davalı ... Bank A.Ş. vekili ile feri müdahiller TMSF ve ... vekillerince temyiz edilmesi üzerine Dairemizin 25/11/2015 günlü fer’i müdahil ... vekilinin temyiz isteminin reddine, davalı ... Bank A.Ş. vekili ile fer'i müdahil TMSF vekilinin temyiz itirazlarının reddi ile hükmün onanmasına ilişkin ilamına karşı fer'i müdahil TMSF vekili tarafından karar düzeltme isteminde bulunulmuş ise de, dava değerinin yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığı anlaşıldığından ve feri müdahil sıfatıyla karar düzeltme isteminde bulunan TMSF mülga HUMK'un 57 ve yürürlükteki HMK'nın 66 ve devamı maddeleri uyarınca yanında katıldığı tarafla birlikte hareket etmek zorunda olup, mahkemece fer’i müdahil aleyhine de bir hüküm kurulmadığından fer’i müdahilin tek başına karar düzeltme hakkı bulunmadığından karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle fer'i müdahil TMSF vekilinin karar düzeltme dilekçesinin REDDİNE, 16/11/2017 tarihinde oybirliğiyle karar verildi.
