@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2016/4840 E. , 2017/12833 K.
+
+"İçtihat Metni" İnşaat veya yıkımla ilgili emniyet kurallarına uymama suçundan sanık ... hakkında 27.02.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 176/1. madde ve fıkrası uyarınca hükümlülüğüne dair; SAMSUN 9. Asliye Ceza Mahkemesinin 24.09.2014 gün ve 2014/323 esas, 2014/297 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına göre; ... Mahallesi ... Caddesi 26 numaralı yerde bulunan binaya ait ağaç pencerelerin tadilatı sırasında çevrede bulunan can ve mal güvenliğini ve araç trafiğini olumsuz yönde etkileyecek şekilde tedbir almamak suretiyle atılı suçu işlediği kabul olunan sanığın eyleminin; olay yerinde keşif de yapılmamış olması karşısında ne şekilde insan hayatı veya beden bütünlüğü açısından tehlike oluşturduğu karar yerinde tartışılmadan yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 16.11.2017 gününde oybirliğiyle karar verildi.
