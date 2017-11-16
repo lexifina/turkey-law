@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2017/1770 E. , 2017/4011 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Adana E Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olan ...'in, kurum görevlilerine hakaret veya tehditte bulunduğu gerekçesiyle 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 44/2-j maddesi uyarınca 1 gün hücre hapsi cezası ile cezalandırılmasına dair anılan Ceza İnfaz Kurumu Müdürlüğü Disiplin Kurulu Başkanlığının 25/07/2016 tarihli ve 2016/1210 sayılı kararına yönelik şikayetin kabulüne dair Adana 1. İnfaz Hakimliğinin 10/08/2016 tarihli ve 2016/2818 esas, 2016/2876 sayılı kararını müteakiben, anılan Ceza İnfaz Kurumu Müdürlüğü Disiplin Kurulu Başkanlığının 25/07/2016 tarihli ve 2016/1210 sayılı kararına yönelik şikayetin reddine ilişkin Adana 1. İnfaz Hâkimliğinin 31/08/2016 tarihli ve 2016/2936 esas, 2016/3702 sayılı kararına yönelik itirazın reddi ile onanmasına dair Adana 2. Ağır Ceza Mahkemesinin 27/09/2016 tarihli ve 2016/1366 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, Adana E Tipi Kapalı Ceza İnfaz Kurumu Müdürlüğü Disiplin Kurulu Başkanlığının 25/07/2016 tarihli ve 2016/1210 sayılı kararına yönelik ilişkin şikayetin kabulüne dair Adana İnfaz Hakimliğinin 10/08/2016 tarihli itiraz edilmeden kesinleşen kararı nazara alınarak, aynı konuda yapılan mükerrer şikayetin reddine karar verilmesi gerektiği cihetle, itirazın bu yönden kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi gereğince anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 21/08/2017 gün ve 94660652-105-01-13090- 2016-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya
+kapsamına göre yerinde görüldüğünden, Adana 2. Ağır Ceza Mahkemesinin 27/09/2016 tarihli ve 2016/1366 değişik iş sayılı kararının 5271 sayılı CMK’nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16/11/2017 gününde oybirliğiyle karar verildi.
