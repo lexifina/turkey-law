@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/11309 E. , 2017/8948 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile; TCK'nın 179/3, 62/1, 53/1-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 10. maddesinde de belirtildiği üzere, sanığın yokluğunda verilen kararın, bilinen en son adresine yapılması, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya bu adrese tebligat yapılamaması halinde ise adres kayıt sistemindeki adresin bilinen en son adres olarak kabul edileceği ve tebligatın buraya yapılması gerekmekte olup, incelemeye konu olayda; sanığın bilinen en son adresinin, 31.01.2012 tarihinde alınan savunmasında bildirdiği adres olmasına karşın, sanığın bildirdiği adresten farklı olduğu anlaşılan adrese Tebligat Kanunu'nun 21/2. maddesi uyarınca yapılan tebligatın usulsüz olduğu ve bu nedenle 16.03.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin kararın kesinleşmediği, bu kararın usulüne uygun olarak kesinleşmemesi halinde denetim süresinin başlamasının da söz konusu olamayacağı ve 5271 sayılı CMK.nun 231/11. maddesi uyarınca hükmü açıklama koşullarının oluşmadığı gözetilmeden, deneme süresi içinde kasıtlı bir suç işlendiğinden bahisle yazılı biçimde hükmün açıklanmasına karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince hükmün isteme uygun olarak BOZULMASINA, 16.11.2017 gününde oybirliğiyle karar verildi.
