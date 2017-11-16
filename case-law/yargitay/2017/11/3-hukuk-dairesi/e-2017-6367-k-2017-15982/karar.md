@@ -1,0 +1,12 @@
+3. Hukuk Dairesi 2017/6367 E. , 2017/15982 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kiralananın tahliyesi davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı, davalının arazide bulunan depoda kiracı olduğunu, araziye dikilen fidanların büyüdüğünü, davaya konu depoya sebze-meyve işi için ihtiyaç olduğunu ileri sürerek, davalının kiralanandan tahliyesini istemiştir.
+Davalı, ihtiyacın samimi olmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, ihtiyacın samimi ve zorunlu olmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+İhtiyaç iddiasına dayalı davalarda tahliyeye karar verilebilmesi için ihtiyacın gerçek, samimi ve zorunlu olduğunun kanıtlanması gerekir. Devamlılık arzetmeyen geçici ihtiyaç tahliye nedeni yapılamayacağı gibi henüz doğmamış veya gerçekleşmesi uzun bir süreye bağlı olan ihtiyaç da tahliye sebebi olarak kabul edilemez. Davanın açıldığı tarihte ihtiyaç sebebinin varlığı yeterli olmayıp, bu ihtiyacın yargılama sırasında da devam etmesi gerekir.
+Somut olayda; hükme esas alınan 15.11.2010 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Mahkemece taşınmaz başında keşif yapılmış, bilirkişiler; davacının soğuk hava deposu yapma düşüncesinin ekonomik bir yatırım olmadığını, mevcut depoları kullanabileceği yönünde rapor sunmuştur. Davacının taşınmazda meyve ağaçlarının büyüdüğü, sebze ve meyvecilik yaptığı, kiralanan depoyu da bu amaçla depo olarak kullanacağı, davacı tanıklarının da davacının ihtiyacını doğruladığı anlaşılmakla, ihtiyacın samimi ve zorunlu olduğunun kabulü gerekir. Mahkemece davalının kiralanandan tahliyesine karar verilmesi gerekirken, yazılı şekilde davanın reddine karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 16.11.2017 tarihinde oybirliğiyle karar verildi.
