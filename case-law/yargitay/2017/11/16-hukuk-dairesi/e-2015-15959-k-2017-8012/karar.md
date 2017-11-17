@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/15959 E. , 2017/8012 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Mahallesi çalışma alanında bulunan 235 ada 9, 284 ada 10 ve 289 ada 186 parsel sayılı 4.036.93, 5.323.75 ve 4.059,40 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesi'nde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmiştir. Davacı ... ve müşterekleri tarafından davalı ... aleyhine Asliye Hukuk Mahkemesi’nde açılan el atmanın önlenmesi davası, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanakları ile aktarılan dava dosyası birleştirilerek yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların davalı ... adına tescillerine karar verilmiş; hüküm, davacılardan ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacı ...'dan alınmasına, 17.11.2017 gününde oybirliği ile karar verildi.
