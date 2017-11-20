@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/2110 E. , 2017/14182 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Katılan sıfatını alabilecek surette suçtan zarar görmüş olan ve kovuşturma evresinde davaya katılmak istediklerini beyan ettiği halde, hakkında usulüne uygun olarak katılma kararı verilmeyen şikayetçi kurum vekilinin, 5271 sayılı CMK'nın 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek aynı Yasa'nın 237/2. maddesi gereğince katılma kararı verilerek yapılan incelemede,
+Kurumun 21.04.2014 tarihli cevabi yazısında sanığın mahkemeye sunduğu makbuzların 3245967 no'lu tesisata ait başka faturalarına yapılan ödemeleri gösterir makbuzlar olduğu belirtilmesi karşısında, bilirkişi tarafından belirlenen vergili cezasız kullanım bedelinin ödenip ödenmediği sorularak ödeme hususu kesin olarak saptanması, 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin 1. Fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, gidermediğinin tespiti halinde, "bilirkişi tarafından tespit edilen normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin zararı gidermesi halinde 6352 sayılı Yasa'nın geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" dair bildirimde bulunularak sonucuna göre, karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, katılan .... vekilinin temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 20.11.2017 tarihinde oybirliğiyle karar verildi.
