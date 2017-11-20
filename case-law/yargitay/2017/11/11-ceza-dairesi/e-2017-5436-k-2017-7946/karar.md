@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/5436 E. , 2017/7946 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkasına ait kimlik veya kimlik bilgilerini kullanmak
+HÜKÜM : Mahkumiyet
+
+Suç tarihinde kolluk görevlilerince yapılan kontrolde durdurularak nüfus cüzdanı istenen sanığın, görevlilere üzerinde kendisine ait fotoğraf bulunan, .... adına düzenlenmiş sahte nüfus cüzdanını ibraz etmek suretiyle resmi belgede sahtecilik ve başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçunu işlediğinin iddia ve kabul olunduğu olayda; tüm işlemlerin sanığın kendi ismiyle yapıldığı, böylece sanığın gerçeğe aykırı bir tutanağın düzenlenmesine sebebiyet vermediği gibi, başkasının kimliğini ya da kimlik bilgilerini kullanarak kendisini suçsuz, kimlik bilgilerini kullandığı ....‘yü işlemediği bir suçun faili olarak göstermediği olayda, TCK'nın 268. maddesinde düzenlenen "başkasına ait kimlik veya kimlik bilgilerinin kullanılması" suçunun yasal unsurlarının oluşmadığı, dosya içerisinde bulunan suça konu nüfus cüzdanı üzerinde heyetimizce yapılan gözlemde de, nüfus cüzdanında bulunması zorunlu olan soğuk mühür izinin, fotoğraf üzerinde olmadığının tespit edilmesi nedeniyle, belgenin aldatma kabiliyeti bulunmayıp, yüklenen “resmi belgede sahtecilik” suçunun yasal unsurlarının da oluşmadığı gözetilmeden, sanığın yüklenen suçlardan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca istem gibi BOZULMASINA, 20.11.2017 tarihinde oybirliğiyle karar verildi.
