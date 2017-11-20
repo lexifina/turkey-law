@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2016/3418 E. , 2017/7384 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 04/06/2012 gününde verilen dilekçe ile haksız ihtiyati tedbirden kaynaklanan maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 01/10/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü. Dosyanın incelenmesinde; talebe esas oluşturan ... 2. Asliye Hukuk Mahkemesi'nin 2007/1149 esas sayılı dosyası ile mahkemenin davayı ret sebebi olarak gösterdiği ...5. Asliye Hukuk Mahkemesi'nin 2012/5 esas sayılı dosyalarının dosya içinde bulunmadığı anlaşılmıştır.Belirtilen dava dosyaları dosya içine alınmak üzere dosyanın geri çevrilmesi gerekmiştir.SONUÇ : Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 20/11/2017 gününde oybirliğiyle karar verildi.
