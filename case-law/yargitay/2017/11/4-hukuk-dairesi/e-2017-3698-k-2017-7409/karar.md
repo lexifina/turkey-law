@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/3698 E. , 2017/7409 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 18/04/2017 gün ve 2015/13502-2017/2031 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Yargıtay onama kararında, dosyadaki yazılara, delillere ve gerektirici nedenlere göre yerel mahkeme kararının doğru olduğu, bu açıdan temyiz itirazlarının yerinde bulunmadığı vurgulanmıştır. Mahkeme gerekçesinin benimsendiği açıklandığına göre onun yinelenerek yazılmasına gerek görülmemiştir. Belirtilen nedenler karşısında HUMK’nun değişik 440. maddesinde sayılanlardan hiçbirine uygun olmayan karar düzeltme isteğinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 271,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine 20/11/2017 gününde oybirliğiyle karar verildi.
