@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2017/424 E. , 2017/9057 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacı ... yönünden; davanın kısmen kabulü ile 975,48 TL maddi, 3.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+Davacı ... yönünden; davanın kısmen kabulü ile 849,69 TL maddi, 3.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacıların tazminat taleplerinin kısmen kabulüne ilişkin hüküm, davacılar vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında "koruma tedbirleri nedeniyle tazminat" yerine "kanun dışı yakalanan veya tutuklanan kişilere tazminat verilmesi", "dava yeri" ibarelerine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden yapılan araştırmada aynı konu ve haksız gözaltı nedenine dayalı olarak açılmış başkaca mükerrer bir dava tespit edilmediği, temyiz incelemesi sırasında davacının nüfus kayıt örneği de Ulusal Yargı Ağı Sistemi ortamından temin edilip dosya arasına alınmakla, belirtilen eksikliklerin tespit edilmesi gerektiğinin gözetilmemesi, bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacılar vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Geliri ve tutuklu kaldıkları döneme ilişkin kazanç kaybı miktarı konusunda itibar edilebilecek herhangi bir belge ibraz edemeyen davacıların, bahse konu döneme ilişkin olarak Çalışma ve Sosyal Güvenlik Bakanlığınca 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden hesaplanacak "722,76" TL'nin gelir kaybı olarak ödenmesine karar verilmesi gerekirken, bu miktarın üzerinde olacak şekilde ... için ''975,48 '' TL, ... için ''849,69'' TL olarak tayin edilmesi suretiyle, fazla maddi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 1-a ve 2-a bentlerinde yer alan maddi tazminat miktarlarının "722,76" TL ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 20/11/2017 tarihinde oybirliğiyle karar verildi.
