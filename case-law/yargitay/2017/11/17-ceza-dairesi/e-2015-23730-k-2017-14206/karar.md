@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/23730 E. , 2017/14206 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1)Suç eşyasının satın alınması veya kabul edilmesi suçu için TCK'nın 165/1. maddesinde "altı aydan üç yıla kadar hapis ve onbin güne kadar adli para cezası" yaptırımlarının her ikisinin de birlikte öngörüldüğü, yasada hapisle birlikte öngörülen adli para cezasının gün sayısının alt sınırının gösterilmediği hallerde aynı Yasa'nın 52/1. maddesi gereğince alt sınırın 5 gün olduğu, somut olayda sanık hakkında yüklenen suçtan dolayı alt sınırdan hapis cezası belirlendiği halde, adli para cezasında alt sınırdan uzaklaşılarak, 30 gün karşılığı fazla adli para cezasına hükmolunması,
+2)T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, ''sanığın 5237 sayılı TCK'nın 165/1. maddesi uyarınca 5 gün karşılığı adli para cezası ile cezalandırılmasına, TCK'nın 52/2. maddesi uyarınca bir günü 20,00 TL hesabıyla paraya çevrilmek suretiyle sanığın sonuç olarak 100,00 TL adli para cezası ile cezalandırılmasına'' ve hükümden TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresi eklenmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.11.2017 tarihinde oybirliğiyle karar verildi.
