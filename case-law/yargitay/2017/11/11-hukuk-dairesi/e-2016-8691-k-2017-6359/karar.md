@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2016/8691 E. , 2017/6359 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasında görülen davada ... 5. Tüketici Mahkemesi’nce verilen 03/12/2015 tarih ve 2015/2046-2015/2080 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Karar tarihinde yürürlükte bulunan HUMK 21/07/2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2 maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar karar tarihi olan 03/12/2015 tarihi itibariyle 1.890,00 TL'dir.
+Davacı, dava dilekçesinde 1.390,78 TL'nin davalıdan tahsiline karar verilmesini talep etmiş olup, mahkemece davanın reddine karar verilmiştir. Davacı vekilince yerel mahkeme kararına karşı temyiz isteminde bulunulmuş olup temyiz istemine konu edilen miktar yukarıda anılan madde hükmüne göre temyiz sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kurulu kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davacı vekilinin temyiz isteminin mahkeme hükmünün kesin olması nedeniyle miktardan reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin miktardan REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 20/11/2017 tarihinde oybirliğiyle karar verildi.
