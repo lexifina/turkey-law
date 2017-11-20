@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/3275 E. , 2017/7390 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 07/02/2017 gün ve 2015/11028 - 2017/729 sayılı ilamı ile bozulmasına karar verilmiştir. Süresi içinde davalı .... Şti. vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; 14.06.2017 tarihli Yargıtay'a dosya gönderme formu ekinde, dava dosyası karar düzeltme incelemesi için dairemize gönderilirken Yargıtay ilamı tebliğ tarihi ve tarafların karar düzeltme yoluna başvuru tarihlerinin doğru olarak işlenmediği anlaşılmıştır. Ayrıca davacı tarafın da karar düzeltme kanun yoluna başvurduğuna dair bilgi şerh edildiği halde, davacı tarafça verilmiş herhangi bir karar düzeltme dilekçesine dosya içerisinde rastlanılmamıştır. Bu durumda, hak kaybına sebebiyet vermemek için, davacı tarafın karar düzeltme dilekçesi verip vermediği usulünce araştırılarak yapılacak açıklama ile birilikte dosyanın karar düzeltme incelemesi için dairemize gönderilmesi gerekmektedir.
+SONUÇ : Yukarıda açıklandığı şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra karar düzeltme incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 20/11/2017 gününde oybirliğiyle karar verildi.
