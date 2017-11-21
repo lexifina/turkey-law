@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/3129 E. , 2017/9510 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+31.10.2011 tarihli arama tutanağına göre, olay günü Konya-Afyonkarahisar karayolu Kapaklı mevkiinde faaliyet gösteren sanığa ait akaryakıt istasyonunda yapılan marker denetiminde 1. ada 1 numaralı pompada yapılan ulusal marker ölçümünde ''geçersiz''' sonucu alınması üzerine sanığın kendine ait evin bahçesindeki gizli tankın bu pompaya bağlı bulunduğunu belirttiği ve bahse konu yerde mucurların altında vaziyet planına dahil olmayan bir tankta 10350 kg akaryakıt ele geçtiği, Tübitak Mam 21.11.2011-28.11.2011 tarihli raporuna göre; numunenin ulusal marker seviyesinin geçersiz, yağ ve solvent karışımı olup, teknik düzenlemelere aykırı olduğunun belirtildiği, sonradan mahkemece sanığın ibraz ettiği şahit numune bakımından aldırılan 27.08.2012-14.09.2012 tarihli ODTÜ PAL raporuyla numunenin ulusal marker seviyesinin geçerli olup teknik düzenlemelere uygun olduğu belirtilmiş ise de, ODTÜ PAL düzenlediği aynı raporda "..Ancak ilgili yazınız ekinde gönderilen önceki raporların sonuçları ile merkezimizde analiz edilen motorin analiz sonuçları farklı olup her iki motorin numunesinin aynı yerden alınan numuneler olmadığı sonucuna varıldığının" bildirilmesi ile Tübitak'a gönderilen numunenin rapor sonuçlarına göre aynı yerden alınan numuneler olmadığı anlaşılmakla sanığın mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMK.nun 321.maddesi uyarınca hükmün BOZULMASINA, 21.11.2017 tarihinde oybirliğiyle karar verildi.
