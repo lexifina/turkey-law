@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2017/1353 E. , 2017/16262 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, duruşmalı olarak incelenmesi davalı vekili tarafından istenilmekle; daha önceden belirlenen, 21.11.2017 tarihli duruşma günü için yapılan tebligat üzerine; temyiz eden davalı vekili Av.... geldi. Karşı taraf davacı vekili Av. ... geldi. Açık duruşmaya başlandı ve hazır bulunan vekillerin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Nispi harca tabi davalarda verilen esasa ilişkin hükümlerin temyizi sırasında, mahkeme kararında gösterilen nispi karar ve ilam harcının dörtte biri, temyiz harcı olarak peşin alınır. Yargıtay Daireleri ve Hukuk Genel Kurulu, yasa uyarınca alınması gereken miktarda temyiz harcının temyiz edenden alınmış olup olmadığını re'sen inceler. Harçlar Kanununun 32.maddesine göre yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemler yapılamaz.
+Somut olayda, Yerel Mahkemece, davacı tarafından yatırılan peşin harca göre başkaca harç alınmasına yer olmadığına karar verildiğine göre yatırılan peşin harç miktarına göre nispi harç alınması gerekirken temyiz eden davalıdan Yargıtay temyiz karar harcı maktu alınmıştır. Bu durumda mahkemece, davalıdan, nispi temyiz karar harcının alınmasından sonra temyiz incelemesi yapılmak üzere yeniden gönderilmesi için, dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21/11/2017 tarihinde oybirliğiyle karar verildi.
