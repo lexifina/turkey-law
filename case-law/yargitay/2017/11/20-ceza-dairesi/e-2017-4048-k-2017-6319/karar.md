@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2017/4048 E. , 2017/6319 K.
+
+"İçtihat Metni"Mahkeme : Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1-Dosya içerisinde soruşturma evraklarının bulunmadığı anlaşılmakla soruşturma evraklarının varsa aslı veya onaylı örneklerinin getirtilerek sanıkta uyuşturucu madde ele geçirilip geçirilmediğinin tespit edilmesi gerektiği gözetilmeden eksik araştırma ile hüküm kurulması,
+2-Sanık hakkında uyuşturucu madde kullanmak suçundan TCK. nın 191. maddesi uyarınca cezalandırılması talebiyle kamu davası açıldığı ve aynı suçtan 10.06.2010 tarih, 2009/82 esas, 2010/830 karar sayılı kararla TCK. nın 191/2-3-4-5. maddeleri uyarınca cezalandırılmasına karar verildiği,tedavi ve tedbire uymayan sanık hakkında yapılan ihbar üzerine yeniden duruşma açıldığı ancak; bu kez tehdit suçundan TCK. nın 106/1. maddesi uyarınca cezalandırılmasına karar verilmek suretiyle hükmün karıştırılması,
+3-Sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+a) Sanık hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse, bu suç nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılmasına",
+b) Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve Cumhuriyet savcısının temyiz itirazı bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün BOZULMASINA, 21.11.2017 tarihinde oybirliğiyle karar verildi.
