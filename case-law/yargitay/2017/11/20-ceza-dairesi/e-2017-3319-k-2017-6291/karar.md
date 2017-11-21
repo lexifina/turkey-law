@@ -1,0 +1,10 @@
+20. Ceza Dairesi 2017/3319 E. , 2017/6291 K.
+
+"İçtihat Metni"Mahkeme : Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Beraat
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Suç tarihinde sanığa ait bahçe içerisinde asma dalları arasında yer alan siyah poşet içerisinde net 69,3 gr esrar ve aynı bahçede dikili vaziyette 8 kök hint keneviri ele geçirilmesine ilişkin olayda; sanık hakkında 2313 sayılı yasanın 23/5 ve TCK.'nın 191/1, 53/1 ve 54/4 maddeleri uyarınca cezalandırılması istemiyle 18.02.2009 tarihinde iddianame düzenlendiği, Feke Asliye Ceza Mahkemesi'nin 2009/18 esas sayılı sırasına kaydedilen dosyada "kullanmak için uyuşturucu madde bulundurma" suçundan açılan davanın tefrik edilerek Feke Sulh Ceza Mahkemesine görevsizlik kararı verildiği ve Feke Sulh Ceza Mahkemesi'nin 2009/70 esas sırasına kaydedilen "kullanmak için uyuşturucu madde bulundurma" suçundan dolayı mahkemece sanık hakkında beraat kararı verildiği ve dairemizce incelenen hükmün buna ilişkin olduğu, ancak Feke Asliye Ceza Mahkemesinin aynı eylem nedeniyle "kullanmak için uyuşturucu madde bulundurma" suçu yönünden 06.04.2009 tarihinde verdiği görevsizlik kararı bulunmasına rağmen 2009/18 esas sayılı dosya üzerinden yargılamaya devam ettiği ve iddianameye konu "Kenevir ekme" ve "kullanmak için uyuşturucu madde bulundurma" suçlarından dolayı sanık hakkında "Hükmün açıklanmasının geri bırakılması"na karar verildiği anlaşıldığından Feke Asliye Ceza Mahkemesi'nce yapılan yargılamaya ilişkin dava dosyası getirtilerek, davanın derdest olması halinde birleştirilmesi, hüküm verilerek kesinleşmiş ise dava dosyasının bu dosya içine konulmasından sonra sanığın iddianamede anlatılan eylemleri birlikte değerlendirilerek mükerrer mahkûmiyete neden olmayacak şekilde sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırmaya dayalı olarak yazılı şekilde karar verilmesi,
+Kanuna aykırı, Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde olduğundan hükmün BOZULMASINA, 21.11.2017 tarihinde oybirliğiyle karar verildi.
