@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/11770 E. , 2017/8156 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, davalı işyerinde 19/08/2003 ile Şubat 2007 tarihleri arasındaki çalışmalarının tüm sigorta kollarına tabii tutulması gerektiğinin tespitine, buna göre prim belgelerinde gerekli düzeltmelerin yapılması istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği görüşülüp düşünüldü ve aşağıdaki karar tespit edildi.
+1- Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, aşağıdaki bent dışındaki tüm temyiz itirazlarının reddi gerekir.
+2- Mahkemece her ne kadar, “Davacının 19/08/2003 - 31/01/2007 tarihleri arasındaki çalışmalarının 506 sayılı Kanun'un 3/II-c maddesi uyarınca tüm sigorta kollarına tabii tutulması gerektiğinin tespitine” şeklinde hüküm kurulmuş ise de, ilgili madde “Bunlardan kendi kanunlarına göre görev malullüğü aylığı bağlanmış olanlar Kurumdan yazılı talepte bulunurlarsa, bunlar hakkında talep tarihini takip eden aybaşından itibaren, malullük, yaşlılık ve ölüm sigortaları da uygulanır.” hükmüne amir olduğundan, ilk prim ödemeyi takip eden aybaşından itibaren sigortalılığa karar verilmesi gerekirken, yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılığın giderilmesi, yeniden yargılama yapılmasını gerektirmediğinden, hüküm bozulmamalı, 6100 sayılı Kanunun geçici 3. maddesi dikkate alınarak 1086 sayılı Kanunun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hükmün 1. bendinin 2. paragrafı silinerek yerine, “Davacının ilk prim ödeme tarihini takip eden aybaşı olan 01/09/2003 tarihinden 31/01/2007 tarihine kadar olan çalışmalarının 506 sayılı Kanun'un 3/II-c maddesi uyarınca tüm sigorta kollarına tabii tutulması gerektiğinin tespitine,” ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde davalılardan ... Büyükşehir Belediye Başkanlığına iadesine, 21.11.2017 gününde oy birliğiyle karar verildi.
