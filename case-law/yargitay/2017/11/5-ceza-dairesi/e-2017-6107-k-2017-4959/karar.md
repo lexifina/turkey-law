@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6107 E. , 2017/4959 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Bakırköy 2. Ağır Ceza Mahkemesiyle Kozan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun içeriğine, iddianamede olayın anlatılış biçimine ve Bakırköy 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kozan Ağır Ceza Mahkemesinin 22/06/2017 gün ve 2017/149 E. 2017/158 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2017 tarihinde oybirliğiyle karar verildi.
