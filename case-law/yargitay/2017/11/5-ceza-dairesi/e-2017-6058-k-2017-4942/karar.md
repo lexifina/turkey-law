@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6058 E. , 2017/4942 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Karşıyaka 1. Ağır Ceza Mahkemesiyle Mersin 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karşıyaka 1. Ağır Ceza Mahkemesinin 22/08/2017 gün ve 2017/439 E. 2017/205 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2017 tarihinde oybirliğiyle karar verildi.
