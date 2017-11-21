@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2016/19502 E. , 2017/9547 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz talebinin yapılan incelemesinde;
+Temyiz incelemesi yapılan bu dosya ile UYAP kayıtlarının incelenmesi sonunda Yargıtay Cumhuriyet Başsavcılığı’nın 2015/427687 sırasında kayıtlı Elazığ 1. Asliye Ceza Mahkemesi'nin 2015/46 Esas, 2015/550 Karar sayılı dosyasında, sanığa atılı eylemlerin benzer suç vasfına yönelik olduğu gözetilerek Yargıtay Ceza Genel Kurulu'nun 08/04/2014 gün ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özelliklerin birlikte değerlendirilmesiyle sanığın eylemlerinin TCK.nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından sanığa ait dosyaların incelenmesi, gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık ... ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca sair yönü incelenmeksizin BOZULMASINA,
+II-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz talebinin yapılan incelemesinde;
+1-Sanık hakkında 5607 sayılı Yasanın 3/18. maddesi uyarınca cezalandırılması istemi ile dava açıldığı halde, 5271 sayılı CMK.nun 226. maddesi uyarınca ek savunma hakkı tanınmadan 5607 sayılı Yasanın 3/18. maddesi yollamasıyla 5607 sayılı Yasanın 3/5. ve 3/10. maddeleri uyarınca mahkumiyetine karar verilmesi,
+2-Suç konusu 798 karton sigaranın miktarı gözetildiğinde, cezanın hakça oranda alt sınırdan uzaklaşılarak tayini gerekirken, sanık hakkında asgari hadden hüküm kurulması,
+3-01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9., yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının yürürlükten kaldırılmış olması göz önüne alındığında, hükümde infaz yetkisini kısıtlayacak şekilde, verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğinin belirtilmesi,
+4-Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle bir karar verilmesinin gerekmesi,
+5-Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan TAPDK'nun davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+6-Katılan ... İdaresi lehine hükmolunan vekalet ücretinin, sanıklardan eşit olarak alınacağının hükümde belirtilmemesi,
+7-Gerekçeli karar başlığında suç tarihinin 15/10/2014 yerine 16/10/2014 olarak yazılması,
+Yasaya aykırı, sanık ... ve katılan ... İdaresi vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 21/11/2017 tarihinde oybirliğiyle karar verildi.
