@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2016/1017 E. , 2017/7485 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... A.Ş. ve ... vekili Avukat ... tarafından, davalı ... aleyhine 13/08/2014 gününde verilen dilekçe ile yayın yoluyla kişilik haklarının ihlalinden kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 18/06/2015 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, yayın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacılar vekili ve davalı vekili tarafından temyiz edilmiştir.
+Dosya kapsamından, temyiz eden davacılar ... A.Ş. ve ... vekili Av. ...’ın vekaletnamesinin süreli olup 31/12/2014’e kadar geçerli olduğu, gerekçeli kararın tebliği tarihi itibariyle vekalet süresinin sona ermiş olduğu anlaşılmakla; öncelikle adı geçen davacılarca avukata verilmiş başkaca vekaletname olup olmadığının araştırılarak mevcut ise dosya içerisine alınması, şayet mevcut değil ise gerekçeli kararın ve davalı tarafın temyiz dilekçesinin adı geçen davacı asıllara tebliğinin yapılması ve yasal temyiz süresi beklenildikten sonra gönderilmek üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 21/11/2017 gününde oybirliğiyle karar verildi.
