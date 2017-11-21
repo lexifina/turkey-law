@@ -1,0 +1,11 @@
+22. Hukuk Dairesi 2017/9962 E. , 2017/25525 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVATÜRÜ:ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Somut uyuşmazlıkta, yıllık izin ücreti alacağının brüt 20.533,50 TL tutarında hesaplanması yerindedir. Ne var ki, Mahkemece, 04/02/2015 tarihli bilirkişi raporunda, brüt 20.533,50 TL yıllık izin ücreti alacağının net tutarı olarak gösterilen miktar ( net 14.679,60 TL) hüküm altına alınmıştır. Söz konusu net tutarın hesaplanmasında ise, gelir vergisi kesintisinin uygulanmasında vergi dilimlerindeki değişen oranların gözardı edildiği anlaşılmakta olup, bu yön hatalıdır. Anılan husus bozma sebebi ise de, yeniden yargılamayı gerektirmediğinden, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca halen yürürlükte olan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca hükmün aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda yazılı sebepten;
+1-Temyiz olunan kararın hüküm sonucunun birinci bendinde yer alan "1-14.679.60 TL yıllık izin ücreti alacağının 5.000.00 TL'nin dava tarihinden itibaren 9.679.60 TL'nin ıslah tarihi olan 23.02.2015 tarihinden itibaren yasal faizi ile birlikte, davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine” rakam ve sözcüklerinin hükümden çıkarılarak yerine;“1- Net 13.790,92 TL yıllık izin ücreti alacağının 5.000,0 TL'nin dava tarihinden itibaren 8.790,2 TL'nin ıslah tarihi olan 23.02.2015 tarihinden itibaren yasal faizi ile birlikte, davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine,” rakam ve sözcüklerinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 21.11.2017 gününde oybirliğiyle karar verildi.
