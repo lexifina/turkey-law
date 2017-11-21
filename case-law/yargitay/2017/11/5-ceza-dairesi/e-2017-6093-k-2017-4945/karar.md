@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6093 E. , 2017/4945 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanık ... hakkında yapılan yargılama sırasında; Dikili Asliye Ceza Mahkemesiyle Konya 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Dikili Asliye Ceza Mahkemesinin 09/08/2017 gün ve 2017/490 E. 2017/419 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/11/2017 tarihinde oybirliğiyle karar verildi.
