@@ -1,0 +1,32 @@
+21. Hukuk Dairesi 2016/8575 E. , 2017/9563 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, iş kazası sonucu sürekli iş göremezliğe uğrayan sigortalının maddi zararının giderilmesi istemine ilişkindir.
+Mahkemece, davacının dava dışı Dadaş şirketinin işçisi olup bu şirketin davalı şirket ile arasında asıl-alt işveren ilişkisi olmadığı ve davalı şirketin olayınmeydana gelmesinde ksurunun da bulunmadığı gerekçeleriyle davanın reddine karar verilmiştir.
+Uyuşmazlığın sağlıklı bir çözüme kavuşturulabilmesi için öncelikle asıl işveren-alt işveren kavramlarının açıklanması gerekir.
+4857 sayılı Kanun'un 2.maddesine göre bir iş sözleşmesine dayanarak çalışan gerçek kişiye işçi, işçi çalıştıran gerçek veya tüzel kişiye yahut tüzel kişiliği olmayan kurum ve kuruluşlara işveren, işçi ile işveren arasında kurulan ilişkiye iş ilişkisi denir.
+İş Kanunu'nun 2.maddesinin 7.fıkrasına göre bir işverenden, işyerinde yürüttüğü mal veya hizmet üretimine ilişkin yardımcı işlerinde veya asıl işin bir bölümünde işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işlerde iş alan ve bu iş için görevlendirdiği işçilerini sadece bu işyerinde aldığı işte çalıştıran diğer işveren ile iş aldığı işveren arasında kurulan ilişkiye asıl işveren-alt işveren ilişkisi denir. Bu ilişkide asıl işveren, alt işverenin işçilerine karşı o işyeri ile ilgili olarak bu Kanundan, iş sözleşmesinden veya alt işverenin taraf olduğu toplu iş sözleşmesinden doğan yükümlülüklerinden alt işveren ile birlikte sorumludur.
+5510 sayılı Kanun'un 12/6.maddesi ile de asıl işveren, bu Kanunun işverene yüklediği yükümlülüklerden dolayı alt işveren ile birlikte sorumlu tutulmuştur.
+4857 sayılı Kanun'un 2/7.maddesi ile işçilerin İş Kanunu'ndan, sözleşmeden ve toplu iş sözleşmesinden doğan hakları, 5510 sayılı Kanun'un 12/6.maddesi ile de Kurumun alacakları ve işçinin sosyal güvenlik hakkı daha geniş koruma-güvence altına alınmak istenmiştir. Aksi halde, 4857 veya 5510 sayılı Kanun'dan kaynaklanan yükümlülüklerinden kaçmak isteyen işverenlerin işin bölüm veya eklentilerini muvazaalı bir biçimde başka kişilere vermek suretiyle yükümlülüklerinden kaçması mümkün olurdu.
+Asıl işveren ile alt işverenin birlikte sorumluluğu "müteselsil sorumluluktur". Asıl işveren, doğrudan bir hizmet sözleşmesi bulunmamakla birlikte İş Kanunu'nun 2.maddesinin 6.fıkrası gereğince alt işverenin işçilerinin iş kazası veya meslek hastalığı nedeniyle uğrayacakları maddi ve manevi zarardan alt işveren ile birlikte müteselsilen sorumludur. Bu nedenle meslek hastalığına veya iş kazasına uğrayan alt işverenin işçisi veya ölümü halinde mirasçıları tazminat davasını müteselsil sorumlu olan asıl işveren ve alt işverene karşı birlikte açabilecekleri gibi yalnızca asıl işverene veya alt işverene karşı da açabilirler.
+Alt işverenden söz edebilmek ve asıl işvereni, aracının borçlarından sorumlu tutabilmek için bir takım zorunlu unsurlar bulunmaktadır.
+a) İşyerinde işçi çalıştıran bir asıl işveren bulunmalıdır. Sigortalı çalıştırmayan “işveren” sıfatını kazanamayacağı için, bu durumdaki kişilerden iş alanlar da aracı sayılmayacak ve anılan madde kapsamında dayanışmalı sorumluluk doğmayacaktır.
+b) Bir başka işveren, işyerinde yürüttüğü mal veya hizmet üretimine ilişkin bir işte veya bir işin bölüm veya eklentilerinde iş almalı ve sigortalı çalıştırmalıdır.
+c) İşverenlik sıfatını, alınan işte ve o iş nedeniyle sigortalı çalıştırılması sonucunda kazanmış olması aranacaktır. Bu kişinin diğer bir takım işyerlerinde çalıştırdığı sigortalılar nedeniyle kazandığı işverenlik sıfatının sonuca etkisi bulunmamaktadır.
+d) İşverenden alınan iş, işverenin sigortalı çalıştırdığı işe göre ayrı ve bağımsız bir işyeri olarak değerlendirilebilecek nitelikte olmamalıdır, aksi halde iş alan kimse aracı değil, bağımsız işveren niteliğinde bulunacaktır.
+e) İşin bütünü başka bir işverene bırakıldığında, iş anahtar teslimi verildiğinde veya işveren kendi iştigal konusu olmayan bir işi kendisi sigortalı çalıştırmaksızın bölerek ihale suretiyle farklı kişilere vermişse, iş sahibi (ihale makamı) Yasanın tanımladığı anlamda asıl işveren olmayacağından, bir alt-üst işveren ilişkisi bulunmayacaktır.
+f) Alt işverenin aldığı iş, işverenin asıl işinin bölüm ve eklentilerindeki işin bir kesimi yada yardımcı işler kapsamında bulunmalıdır. Asıl işverenden alınan iş, onun sigortalı çalıştırdığı işe göre ayrı ve bağımsız bir nitelik taşımaktaysa, işi alan kimse alt işveren değil, bağımsız işveren sayılacaktır. Bu noktada belirleyici yön; yapılan işin, diğerinin bütünleyici, yardımcı parçası olup olmadığıdır. İş yerindeki üretimle ilgili olmayan ve asıl işin tamamlayıcısı niteliğinde bulunmayan bir işin üstlenilmesi halinde, alt işverenden söz etme olanağı kalmayacak, ortada iki bağımsız işveren bulunacaktır. (Yargıtay Hukuk Genel Kurulu’nun 24.05.1995 gün ve 1995/9-273-548 sayılı kararı da aynı yöndedir.)
+Bu açıklamalardan yola çıkılarak somut olayda, davalı ...nin nakliye işlerini ....nin üstlendiği, nakliye işinin asıl işin bir parçası durumunda olduğu, davacı ve diğer arkadaşlarının dava dışı ... Çalışanı olarak ...nin fabrika binasındaki masa örtülerini imalat atölyesine götürme görevi sırasında davacının yerde bulunan plastik masa örtülerini alırken sol gözüne plastik tozu kaçması nedeniyle iş gücü kaybı oluştuğu, davalılar arasındaki nakliye ilişkisinin süreklilik arzettiği, davalı ile dava dışı ... Arasında asıl işveren-alt işveren ilişkisi bulunduğu, taşınan plastiğin niteliği itibariyle davalı ...nin ağır kusurlu olduğu anlaşılmaktadır.
+Yapılacak iş; yukarıda belirtilen hususlar çerçevesinde iş güzenliği uzmanlarından oluşacak heyetten kusura ilişkin bilirkişi raporu aldırılarak sonucuna göre karar vermektir.
+Mahkemece yukarıda açıklanan maddi ve hukuksal olgular dikkate alınmadan yazılı şekilde davanın reddine karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+O halde davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 21.11.2017 gününde oybirliğiyle karar verildi.
+
+...
