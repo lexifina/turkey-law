@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2016/7494 E. , 2017/13095 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+2013 yılı haziran ayı içerisinde, mağdurun evde bulunmadığı zaman diliminde (19:30-23:00 arası), yatak odası penceresi zorlanmak suretiyle içeri girilerek evin dağıtıldığı, ancak değerli bir şey bulunamadığı için herhangi bir şey alınmadığı, mağdurun da çalınan eşyası bulunmadığından yetkili makamlara müracaat etmediği, olaydan yaklaşık 5 ay sonra başka eylemleri nedeniyle yakalanan tüm sanıkların, kolluk beyanlarında, sanıklar ... ve ...'in ise ayrıca savcılık ve sorgu aşamalarında, iş bu suçu da ikrar ettikleri, bunun üzerine mağdurun alınan müracaatında sanıkların bildirdiği şekilde hırsızlık ve konut dokunulmazlığını ihlal suçlarının gerçekleştirildiğinin anlaşıldığı, her ne kadar sanıkların mahkeme aşamasında alınan beyanlarında, müştekisi... olan ve suç tarihi ve saati aynı olan olayı ikrar ettiklerini, aynı yerde birden hırsızlık yapmalarının mümkün olmadığını söyleyerek ikrarlarından dönmüş ise ler de; Uyap ekranı üzerinden ...'a ait dosya sorgulandığında, suç tarihinin 29/08/2013 olduğu ve olayımızdan yaklaşık iki ay sonra işlendiği ve sanıkların bu anlamda savunmalarının doğru olmadığı, tüm dosya içeriğine göre, eylemlerinin sübut bulduğunun anlaşılması karşısında; yüklenen suçlardan mahkumiyetleri yerine, kanıtların takdirinde yanılgıya düşülerek yazılı gerekçe ile beraatlerine karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle isteme uygun olarak BOZULMASINA, 21/11/2017 gününde oy birliğiyle karar verildi.
