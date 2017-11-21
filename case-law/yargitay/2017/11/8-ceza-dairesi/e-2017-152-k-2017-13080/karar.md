@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/152 E. , 2017/13080 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 04.07.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1-1 madde ve fıkrası uyarınca hükümlülüğüne dair; İSKENDERUN 7. Asliye Ceza Mahkemesinin 13.01.2015 gün ve 2014/1166 esas, 2015/40 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Hükmün, Türkiye Cumhuriyeti Anayasası'nın 141/3, 5271 sayılı Ceza Muhakemesi Kanunu'nun 34. ve 230. maddeleri uyarınca, Yargıtay denetimine olanak sağlayacak biçimde açık olması ve Yargıtay’ın bu işlevini yerine getirebilmesi için, kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığa yüklenen suçun unsurlarının nelerden ibaret olduğunun açık olarak gerekçeye yansıtılması ve CMK.nun 230. maddesinde yazılı hususları kapsaması gerekirken, bu kurallara uyulmaksızın gerekçesiz olarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 21.11.2017 gününde oybirliğiyle karar verildi.
