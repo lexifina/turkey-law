@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/5907 E. , 2017/9733 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Dava konusu ...İli, ...ilçesi ... köyü, ... mevkii 745 parsel sayılı 5242,00 m2 yüzölçümlü taşınmaz tarla vasfıyla davalı Hazine adına tapuda kayıtlıdır.
+Davacı Orman Yönetimi vekili 24.07.2013 tarihli dilekçesinde; 3402 sayılı Kanuna göre 2/B'ye ayrılan alanların kullanımlarını ve fiili durumlarını belirlemek amacıyla yapılan kadastrosunun 06.09.2012 tarihinde kesinleştiğini, dava konusu taşınmazın fiili durumu orman olmasına rağmen çalışmada tarla olarak belirlendiğini, çekişmeli taşınmazın fiili durumu itibariyle orman olduğunu, tapu kaydındaki vasfın iptali ile orman vasfıyla tescilini talep etmiştir.
+Mahkemece, davanın kabulü ile 745 parsel sayılı taşınmazın tapu kaydının iptali ile orman vasfıyla Hazine adına tapuya kayıt ve tesciline ve tapu kaydındaki şerhlerin iptali ile kaldırılmasına karar verilmiş, hüküm davalı Hazine vekili tarafından yargılama gideri ve vekalet ücreti yönünden temyiz edilmiştir.
+Dava, tapu iptali ve tescil istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre çekişmeli taşınmazın orman sayılan yerlerden olduğu anlaşıldığından davanın kabulüne karar verilmesinde isabetsizlik yoktur, ancak, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesiyle 3402 sayılı Kanuna eklenen "Kadastro işlemi ile oluşan tesbit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekâlet ücreti dahil, yargılama giderine hükmolunmaz.” şeklindeki 36/A maddesi ve 17. maddesi ile eklenen "Bu Kanunun 36/A maddesi hükmü, henüz infaz edilmemiş yargı kararlarındaki vekâlet ücreti dâhil yargılama giderleri için de uygulanır.” şeklindeki geçici 11. maddesi hükümleri gereğince Orman Yönetiminin açtığı davalar nedeniyle davalılar aleyhine yargılama giderleri ve vekâlet ücretine hükmedilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür.
+Bu sebeple, hükmün yargılama giderlerine ilişkin 5 ve 6 nolu bendlerinin kaldırılarak, yerine “6099 sayılı Kanun ile 3402 sayılı Kanuna eklenen 36/A maddesi gereğince yargılama giderlerinin davacı Orman Yönetimi üzerinde bırakılmasına ve davacı Orman Yönetimi lehine vekâlet ücreti takdirine yer olmadığına” ibaresinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA 21/11/2017 tarihinde oy birliği ile karar verildi.
