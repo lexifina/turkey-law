@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/16264 E. , 2017/8163 K.
+
+"İçtihat Metni"... Endüstriyel ve Kurumsal Hizmetler ve Ürünler San. Tic. A.Ş. adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... 16. İş Mahkemesinden verilen 28/04/2015 günlü ve 2014/227 E. - 2015/654 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İşbu dava dosyası kapsamında, davacı vekili için verilmiş bir vekaletnamenin bulunmadığı anlaşılmakla, söz konusu eksikliğin giderilmesi, vekaletnamenin gerekçeli karar tebliğinden sonra çıkartıldığının anlaşılması durumunda, gerekçeli hükmün usulüne uygun tebliği ile;
+İhale makamı tarafından, davacı işveren için söz konusu iş nedeniyle 5 puanlık kesinti yapılıp yapılmadığının ilgili idareden sorularak ikmal edilecek cevabi yazının gönderilmesi için, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 21/11/2017 gününde oybirliğiyle karar verildi.
