@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2016/3266 E. , 2017/4114 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, 6136 sayılı Yasaya aykırılık
+HÜKÜM : 1-Sanık ... hakkında;
+Kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarından CMK'nun 223/2-e maddesi uyarınca beraaat,
+2-Sanık ... hakkında;
+Maktule yönelik kasten öldürme suçundan TCK'nun 81, 62, 53. maddeleri uyarınca 25 yıl hapis cezası,
+6136 sayılı Yasaya aykırılık suçundan 13/1, TCK.nun 62, 52/2. maddeleri uyarınca 10 ay hapis ve 500 TL adli para cezası.
+
+Toplanan deliller karar yerinde incelenip, sanık ...‘ın maktul ...’ı kasten öldürme, 6136 sayılı Yasaya aykırılık suçlarının sübutları kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen cezayı azaltıcı sebebinin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanık ...’nin maktul ...’ı kasten öldürme, 6136 sayılı Yasaya aykırılık suçları ile ilgili olarak elde edilen delillerin mahkumiyete yeter nitelik ve derecede bulunmadığından ayrı ayrı beraatine karar verilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ...’ın tahrik hükümleri uygulanması gerektiğine, Cumhuriyet savcısının sanık ... hakkındaki suçların sübuta erdiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri dikkate alındığında, mahkemenin bu madde ile yaptığı uygulamalar yasaya aykırı ise de, CMUK'nun 322. maddesi gereğince bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine” şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hüküm ile sanık ...’nin maktul ...’ı kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarından kurulan beraatına dair, kısmen re’sen de temyize tâbi bulunan hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 21/11/2017 gününde oybirliği ile karar verildi.
