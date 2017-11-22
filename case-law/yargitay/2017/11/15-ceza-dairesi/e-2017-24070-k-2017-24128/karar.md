@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/24070 E. , 2017/24128 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 43, 62, 52/2-4, 53/1 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine dair hüküm sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın 02.04.2012 günü cep telefonundan müştekiyi arayıp kendisinin başkomiser olduğunu, kimlik bilgilerinin terör örgütünün eline geçtiğini, adına fatura düzenlendiğini, vereceği hesap numarasına para göndermesi halinde şahsı yakalayabileceklerini söylediği, müştekinin korkarak bu senaryoya inandığı, Akbank ... Şubesi ATM'sine giderek sanık adına Akbank ... Şubesinde açtırılmış 161903 numaralı hesabına iki farklı ATM'den önce 2.000 lira gönderdiği, sanığın 03.04.2012 günü tekrar müştekiyi arayıp kendisini başkomiser olarak tanıttığı, verdiği telefon numarası ve 161903 numaralı hesabına toplam 21.500 lira yatırmasını sağladığı, son olarak sanığın 09.04.2012 günü müştekiyi arayıp verdiği telefon numaralarına toplam 590 lira yatırmasını sağladığı, müştekinin daha sonra dolandırıldığını anlayıp başvuruda bulunduğu iddia olunan olayda; sanığın kendisini kamu görevlisi olarak tanıtması karşısında eylemin 5237 sayılı TCK'nın 158/1-L maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 22/11/2017 tarihinde oybirliğiyle karar verildi.
