@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2855 E. , 2017/1438 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “itirazın iptali ” davasından dolayı, bozma üzerine direnme yoluyla İstanbul 9. Asliye Hukuk Mahkemesinden verilen 17.12.2013 gün ve 2013/185 E., 2013/397 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 05.04.2017 gün, 2017/3-440 E., 2017/636 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kâğıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre, 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı kanunun 442/3. ve 4421 sayılı kanunun 4/b-1 maddeleri gereğince takdiren 270,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 22.11.2017 gününde oybirliği ile karar verildi.
