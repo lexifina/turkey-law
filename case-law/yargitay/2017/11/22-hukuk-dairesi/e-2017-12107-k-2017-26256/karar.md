@@ -1,0 +1,13 @@
+22. Hukuk Dairesi 2017/12107 E. , 2017/26256 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 6. maddesi; "Anlaşmazlık, davanın konusuz kalması, feragat, kabul, sulh veya herhangi bir nedenle; ön inceleme tutanağı imzalanıncaya kadar giderilirse, Tarife hükümleriyle belirlenen ücretlerin yarısına, ön inceleme tutanağı imzalandıktan sonra giderilirse tamamına hükmolunur." düzenlemesini, 13. maddesi ise; "Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir. (2) Ancak hükmedilen ücret kabul veya reddedilen miktarı geçemez. " hükmünü içermektedir.
+Somut olayda, davalı Belediye vekilinin 01/04/2015 havale tarihli dilekçesi ile davayı kabul ettiklerini beyan ettiği görülmektedir. Ön inceleme tutanağı 14.04.2015 tarihinde imzalanmıştır. Bu durumda davacı yararına, yukarıda açıklanan tarife hükümleri gereğince 750,00 TL vekalet ücreti taktir edilmesi gerekirken, 1.500,00 TL'ye hükmedilmesi hatalıdır. Ne var ki, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ:Temyize konu kararın hüküm fıkrasının vekalet ücretine ilişkin üçüncü bendinin çıkartılmasına, yerine; "Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. ve 6. maddeleri gereğince hesaplanan 750,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine," rakam ve sözcüklerinin yazılmasına, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 22/11/2017 gününde oybirliğiyle karar verildi.
