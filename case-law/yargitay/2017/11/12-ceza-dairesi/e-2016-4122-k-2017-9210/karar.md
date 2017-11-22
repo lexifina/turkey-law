@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/4122 E. , 2017/9210 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluşa ve kabule göre tam kusurlu olarak kazaya sebebiyet verdiği bilirkişi raporları ile belirlenen sanık hakkında TCK'nın 50/4. maddesinin uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, yargılama sürecinde duyduğu pişmanlık ve suçun işlenmesindeki özelliklerin nazara alınması gerektiği, sanığın kusur durumu, meydana gelen zararın ağırlığı, suçun işlenmesindeki özellikler dikkate alındığında mahkemenin takdirinde bir isabetsizlik bulunmadığından tebliğnamedeki bozma görüşüne iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik inceleme ile fazla ceza verildiğine, katılan vekilinin az ceza verildiğine, bilinçli taksir şartlarının oluşmasına rağmen uygulanmadığına ilişkin temyiz itirazlarının reddine,ancak
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (b) bendinde yer alan "suçun işlenmesinde kullanılan araç" gerekçesine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanığa verilen temel cezanın belirlenmesinde gösterilen diğer gerekçeler yasal ve yeterli olduğundan, hüküm fıkrasının 1. bendinde yer alan “suçun işlenmesinde kullanılan araç” ibaresinin çıkartılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22.11.2017 tarihinde oybirliğiyle karar verildi.
