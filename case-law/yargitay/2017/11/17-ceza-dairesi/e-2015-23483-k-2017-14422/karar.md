@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2015/23483 E. , 2017/14422 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık ... hakkında kurulan hükümlere yönelik temyiz talebinin incelenmesinde;
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden ve hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4. maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20,00 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de; hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin miktarından az olması halinde, Devlet Hazinesi üzerinde bırakılmasının, infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II-Sanık ... hakkında kurulan hükümlere yönelik temyiz talebinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak
+1-Sanık ... hakkında hırsızlık ve işyeri dokunulmazlığının ihlali suçlarından kurulan hükümlerde, temel cezanın teşdiden belirlenme gerekçesi olarak suç ortağı olan sanık ... hakkında temel cezanın belirlenmesine esas alınan kriterlere ek olarak benzer suçları işlemeyi meslek edinmiş olmasının gösterildiği sanık ... hakkında "suç işlemeyi hayat tarzı haline getirmiş olması“ dışındaki aynı gerekçelerle temel ceza alt hadden belirlenerek uygulandığı halde temel cezanın belirlenmesinde TCK”nın 61. maddesinde tahdidi neden olarak gösterilen sebeplerden biri olmayan suç işlemeyi hayat tarzı haline getirmiş olması hususu esas alınarak her iki suç açısından temel cezanın teşdiden belirlenerek sanık hakkında fazla cezaya hükmolunması,
+2-Yargılama gideri olarak hesaplanan 16,00 TL'nın, CMK’nın 324/4. maddesine 6352 sayılı Kanun'un 100. maddesiyle eklenen değişiklik doğrultusunda terkin edilecek miktar olan 20,00 TL'nin altında kaldığından hâzineye yükletilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 22.11.2017 tarihinde oybirliğiyle karar verildi.
