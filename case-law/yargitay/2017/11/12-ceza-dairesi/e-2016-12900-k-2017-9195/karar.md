@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/12900 E. , 2017/9195 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5271 sayılı CMK'nın 231/11 maddesi uyarınca hükmün açıklanması ile TCK'nın 179/3-2,62/1,50/1-a,52/2-4 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 213 promil alkollü olarak ... kullandığı gözetilerek, alt sınırdan biraz daha fazla uzaklaşılarak ceza tayin edilmesi gerektiği gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1, maddeleri gereğince 25 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Foça Sulh Ceza Mahkemesinin 06.10.2011 tarih, 2011/145 esas, 2011/313 karar sayılı, 06.09.2011 tarihinde kesinleşmesi yapılan kararını müteakip denetim süresi içerisinde sanığın kasıtlı bir suç işlemesi nedeniyle hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Foça Asliye Ceza Mahkemesi'nin 24/03/2015 tarih, 2015/115 - 2015/206 karar sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, eksik inceleme ile hüküm kurulduğunda ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 22.11.2017 tarihinde oybirliğiyle karar verildi.
