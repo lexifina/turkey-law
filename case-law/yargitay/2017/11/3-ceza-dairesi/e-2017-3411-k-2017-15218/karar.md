@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2017/3411 E. , 2017/15218 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Ayrıntıları CGK'nin 04.06.2013 tarih, 2012/12-1526 Esas ve 2013/286 Karar,17.12.2013 tarih, 2012/12-1519 Esas ve 2013/613 Karar sayılı ilamlarında da açıklandığı gibi sanığın dosyaya yansıyan gelir durumuna ve sanığın temyiz dilekçesinde belirttiği üzere bozma ilamından önceki kararda verilen ertelemenin lehine olduğunu beyan etmesi karşısında, sanığa verilen 8 ay 22 gün hapis cezasının ertelenmesi yerine bozmadan sonra kurulan hükümde hükmedilen hapis cezasının adli para cezasına çevrilmesi,
+Kabul ve uygulamaya göre de;
+2) 5237 sayılı TCK'nin 86/1, 87/3,29,62,50 maddeleri gereğince belirlenen 262 gün adli para cezasının, TCK'nin 52/2 maddesi uyarınca günlüğü 20 TL 'den paraya çevrilerek 5240 TL adli para cezası ile cezalandırılması yerine 5100TL adli para cezası ile cezalandırılmasına karar verilmek suretiyle sanık hakkında eksik ceza tayini,
+3) 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesindeki “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde hükmolunan adli para cezasının ödenmemesi durumunda hapse çevrileceğinin ihtarına karar verilmesi,
+Bozmayı gerektirmiş,sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkı saklı kalmak kaydı ile 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 22/11/2017 gününde oybirliğiyle karar verildi.
