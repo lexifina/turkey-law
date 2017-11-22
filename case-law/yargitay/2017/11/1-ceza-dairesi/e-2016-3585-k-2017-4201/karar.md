@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2016/3585 E. , 2017/4201 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Çocuğu öldürmeye teşebbüs
+HÜKÜM : TCK'nun 82/1-e, 35/2, 29, 62, 53/1, 63, 54. maddeleri uyarınca 8 yıl 9 ay hapis cezası.
+
+1- Hükmedilen ceza miktarına göre yasal imkan bulunmadığından, sanık müdafiinin duruşmalı inceleme talebinin REDDİNE karar verilmiştir.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'in, mağdur ...'a yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, haksız tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma ilamına uyularak verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin suç vasfına, Cumhuriyet savcısının haksız tahrik bulunmadığına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, 24.11.2015 tarihli Resmi Gazetede yayımlanan Anayasa Mahkmesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 22/11/2017 gününde oybirliği ile karar verildi.
