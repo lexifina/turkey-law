@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2437 E. , 2017/1433 K.
+
+"İçtihat Metni"MAHKEMESİ : Bakırköy 2. İcra (Hukuk) Mahkemesi
+
+Taraflar arasındaki “ödeme emri ve takibin iptali ile imzaya itiraz” istemli şikâyetten dolayı bozma üzerine direnme yoluyla Bakırköy 2. İcra (Hukuk) Mahkemesinden 07.04.2016 gün ve 2016/119 E., 2016/328 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 05.04.2017 gün ve 2017/12-714 E., 2017/639 K. sayılı kararın, karar düzeltme yoluyla incelenmesi şikâyet eden vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kâğıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma ilamında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 270 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, gerekli karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına, 22.11.2017 gününde oybirliği ile kesin olarak karar verildi.
