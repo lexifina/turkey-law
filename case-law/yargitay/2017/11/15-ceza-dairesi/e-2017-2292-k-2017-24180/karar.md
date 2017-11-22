@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/2292 E. , 2017/24180 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nın 155/2,43/1, 62/1, 52/2,51/1-3 maddeleri gereğince mahkumiyet
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet hükmü sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanığın sahibi ve yetkili müdürü olduğu .... Ltd. Şti. ile merkezi İstanbul' da bulunan katılan .... arasında 30/07/2004 tarihinde acentelik sözleşmesi yapıldığı, bu sözleşme uyarınca sanığın Antalya'da katılan şirket adına acentelik hizmeti yapmaya başladığı, sanığın sigortacılık hizmetleri sırasında tahsil etmiş olduğu paraları katılan şirkete göndermediğinin iddia edildiği olayda; sanık, katılan beyanları ve dosya kapsamından sanığın atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Hapis cezasının alt sınırdan tayin edilmesine rağmen, adli para cezasının belirlenmesi sırasında, yeterli ve yasal gerekçe gösterilmeksizin aynı gerekçeye dayanılarak tam gün sayısının asgari hadden uzaklaşılması suretiyle sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla “120 gün”, “150 gün”, “125 gün” ve “2500 TL” adli para cezası terimlerinin tamamen çıkartılarak yerine sırasıyla “5 gün”, "6 gün" “ 4 gün” ve “ 80 TL” adli para cezası terimlerinin, belirlenen gün adli para cezasının TL cinsinden adli para cezasına çevrilmesine ilişkin paragrafın başına eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 22/11/2017 tarihinde oybirliğiyle karar verildi.
