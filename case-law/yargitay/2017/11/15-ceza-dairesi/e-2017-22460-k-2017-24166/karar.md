@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/22460 E. , 2017/24166 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nun 155/1,62/1, 52/2, 51/1-3-6-8. maddeleri uyarınca mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ile müştekinin ... Ticaret Ltd Şti 'nin ortağı oldukları, katılanın askerlik vazifesini yaparken şirket işlerini yürütmesi için sanığın kurum temsilciliği ve şirket müdürlüğüne getirilmesi konusunda anlaştıkları, sanığın ... şirketinin Manisa İl Milli Eğitim Müdürlüğünden tahsil edilmek üzere 132.556,10 TL tutarında hakedişi, araç ve demirbaş listesine kayıtlı liste halinde belirtilen menkul eşyalar olmasına Manisa SGK İl Müdürlüğüne ise toplam 101.547,27 TL de borç bulunmasına ve borçtan da sözleşme gereğince ... şirketinin sorumluluğu devam etmesine rağmen, yönetim yetkisini kötüye kullanarak şirketin devir hakkını 12.000 TL'ye ... Tic. Ltd. Şti'ne yaptığının iddia edildiği olayda; sanığın hizmet ilişkisinin gereği olarak kendisine belli bir amaç için teslim edilmiş olan mallar zilyetliğin devri amacı dışında tasarrufta bulunduğunun anlaşılması karşısında, sanığın eylemlerinin 5237 sayılı TCK'nın 155/2 maddesinde düzenlenen "hizmet nedeniyle güveni kötüye kullanma" suçunu oluşturacağı gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde dolandırıcılık suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, aynı kanunun 326/son maddesi uyarınca kazanılmış hakkın saklı tutulmasına, 22/11/2017 tarihinde oybirliğiyle karar verildi.
