@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/2815 E. , 2017/9663 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+20.03.2013 tarihli olay yeri tespit tutanağında, Şanlı Hudut Karakolu sorumluluk bölgesinde icra edilen pusu faaliyeti esnasında 333-334 numaralı hudut taşları arasında traktör ile intikal eden bir şahıs tespit edildiği, şahsın dur ikazına uymadığı, traktör ve traktör römorkundaki bidonları bırakıp Türkiye Cumhuriyeti'ne ait ... Köyüne doğru kaçtığı, yapılan aramada 1 adet ... plakalı Fiat marka traktör ve içinde 124 adet 20'şer litrelik zeytinyağı bulunan römork ele geçtiğinin belirtilmesi, 20.03.2013 tarihli tutanakta ise zeytinyağı tenekelerinin üzerinde Arapça yazılı ibarelerin bulunduğunun belirtilmesi karşısında; Sanık suça konu zeytinyağlarının kendi işlettiği yağlar olduğunu beyan ederek fatura sunmuş olmasına göre, mahkemece "sanığın icarda bulunan zeytinliğinin bulunup bulunmadığı, faturaların araştırılmasına" yönelik 25.04.2013 tarihli duruşma verilen ara kararın sonucunun beklenilmemesi ve suça konu zeytinyağının yerli ya da yabancı üretim olup olmadığı, ibraz edilen faturanın suça konu zeytinyağını temsil edip etmediği hususunda bilirkişi incelemesi de yaptırılarak ve gerekirse tutanak tanıklarının beyanları alınarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri yerine yazılı şekilde eksik incelemeye dayalı hüküm kurulması,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.11.2017 günü oybirliği ile karar verildi.
