@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/21717 E. , 2017/24117 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 51, 52, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan, sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Müşteki ... 27/08/2012 tarihinde kullandığı cep telefonundan arandığı, arayan kişinin Keçiören Emniyetinde görevli komiser olduğunu, ev telefonunun terör örgütü tarafından kullanıldığını, hesabından bir miktar para çekerek kendilerinin söyleyeceği hesaba yatırması gerektiğini söylediği, eşini arayıp sorduğunda onun dolandırıcıların tembih ettikleri gibi evde polislerin bulunduğunu bildirdiği buna inanan müştekinin kredi kartından nakit çekerek ve altın alıp bozdurarak toplam 10200 TL parayı şüphelilerin verdikleri hesap numaralarına Yapı Kredi ve Denizbank ATM cihazlarından kartsız işlem yaparak yatırdığı, hesabına para yatırılan ve Gaziantep'te bulunan şüpheli ...'ın para yatırılan kartını arkadaşı olan diğer şüpheli ...'ya verdiği iddia olunan olayda; sanığın kendisini kamu görevlisi olarak tanıtması karşısında eylemin 5237 sayılı TCK'nın 158/1-L maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delilerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekiren, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 22/11/2017 tarihinde oybirliğiyle karar verildi.
