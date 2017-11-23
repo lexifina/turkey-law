@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/12208 E. , 2017/9282 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3 delaletiyle 179/2, 53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay sonrası kolluk görevlisi Fikret Girgin tarafından düzenlenen 22/11/2014 tarih, test nosu 000718 olan, 00.35 zaman dilimli alkolmetre ölçümünde sanığın alkol düzeyinin 0.79 olarak belirlendiği, Prof. Dr. Celal Ertuğ Etimesgut İlçe Devlet Hastanesi tarafından düzenlenen 22/11/2014 tarih ve 01.39 zaman dilimli raporda sanığın alkolmetreyle yapılan ölçümde 1.48 promil alkollü olduğu belirlenmiş ise de, sanığın savunmasında alkollü olduğunu belirtmesi, maddi hasarlı kazaya neden olması ve 2918 sayılı Kanunun 48. maddesi karşısında tebliğnamedeki bozma öneren 1 numaralı görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçun sübütuna, kararın haksız olduğuna, hükmün açıklanmasının geri bırakılması kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddine,ancak;
+1- 5237 sayılı TCK'nın 50/3. maddesi uyarınca, daha önce hapis cezasına mahkum edilmemiş bulunan 18 yaşını doldurmamış veya altmışbeş yaşını bitirmiş sanıkların kısa süreli, diğer sanıkların ise otuz gün ve daha az süreli hapis cezalarının aynı maddenin birinci fıkrasında yazılı yaptırımlara çevrilmesi zorunlu olup, adli sicil kaydında hapis cezasına mahkumiyeti bulunmayan sanık hakkında 3 ay 10 gün hapis cezasının aynı maddenin birinci fıkrasında yazılı seçenek yaptırımlara çevrilmesinin gerektiği nazara alınmaksızın yazılı şekilde karar verilmesi,
+2- T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 23/11/2017 tarihinde oybirliğiyle karar verildi.
