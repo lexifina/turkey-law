@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2015/5126 E. , 2017/10892 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar ... ve ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davacının sevk ve idaresindeki araca davalıların sürücüsü, işleteni ve trafik ... şirketi olan aracın çarpması sonucu davacının aracının hasarlandığını ve değer kaybına uğradığını, kazanın davalı tarafın kusurundan kaynaklandığını belirterek 5000,00 TL değer kaybının ... şirketi açısından dava tarihi, diğer davalılar açısından kaza tarihinden işleyecek yasal faizi ile davalılardan tahsiline karar verilmesini talep etmiştir.
+Davalılar vekilleri, davanın reddini savunmuştur.
+Mahkemece, toplanan delillere ve bilirkişi raporuna dayanılarak; davanın kabulü ile 5.000,00 TL'nin davalı ... şirketi açısından dava tarihi, diğer davalılar açısından olay tarihinden işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm davalı ... ve ... vekili tarafından temyiz edilmiştir.
+Dava trafik kazasından kaynaklanan hasar bedeli, değer kaybı talebine ilişkindir.
+Hükme esas alınan bilirkişi raporunda araçtaki değer kaybının tespiti, Dairemizce değer kaybının belirlenmesi hususunda esas alınan, aracın kaza tarihindeki hasar görmemiş 2.el piyasa değeri ile kazadan sonra onarılmış haldeki 2.el piyasa değeri arasındaki fark kriterine uyulmaksızın hesaplama yapılarak sağlanmıştır. Bilirkişi raporunda belirtilen yöntemle değer kaybının tespit olunduğu rapora dayalı olarak hüküm kurulamaz.
+Bu durumda mahkemece aracın modeli, markası, özellikleri, hasarı, yapılan onarım işlemleri, kilometresi, olay tarihindeki yaşı, davacı tarafın iddiaları, davalının savunmaları ve tüm dosya kapsamı birlikte değerlendirilerek aracın kaza öncesi hasarsız ikinci el piyasa rayiç değeri ile kaza meydana geldikten ve tamir edildikten sonraki ikinci el piyasa rayiç değeri arasındaki farka göre değer kaybının zararının belirlenmesi, meydana gelebilecek çelişkilerin giderilmesi yönünden ayrıntılı, gerekçeli ve denetime açık yeni bir rapor alınması ondan sonra dosyadaki tüm deliller birlikte değerlendirilerek varılacak sonuca göre karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılar ... ve ... vekilinin temyiz itirazlarının kabulü ile verilen hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalılar ... ve ...'e geri verilmesine 23.11.2017 gününde oybirliğiyle karar verildi.
