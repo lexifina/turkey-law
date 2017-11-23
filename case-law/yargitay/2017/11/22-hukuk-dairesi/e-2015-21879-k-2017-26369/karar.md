@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2015/21879 E. , 2017/26369 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVATÜRÜ:ALACAK
+
+Mahkeme, davalı vekiline temyiz tamamlama harcı olan 123,98 TL ve temyiz posta gideri olan 80.00 TL yatırması hususunda 10.02.2015 muhtıra ile birlikte tebligat düzenlendiği, ancak iş bu muhtırayı tebliğ etmek için tebligat gideri göndermediği, yazı işleri müdürünce davalı vekili ve davalı şirket temsilcisi aranmasına rağmen masrafın yatırılmadığı ve bu hususta 10.03.2015 tarihli tutanak düzenlendiği, bu nedenle davalı taraf tebligat posta gideri, bakiye temyiz harcını ve temyiz posta giderini yatırmadığından, davalı vekilinin temyiz talebini 11/03/2015 tarihli ek karar ile reddetmiştir. Temyiz isteminin reddine ilişkin verilen ek karar davalı vekilince süresi içerisinde temyiz edilmiştir.Mahkemece eksik temyiz harcı ve giderinin yatırılması için davalı tarafa usulüne uygun tebligat yapılmadığı halde, temyiz harç ve giderinin yatırılmadığı gerekçesiyle davalının temyiz isteminin reddine karar verilmesi hatalı olup, temyiz isteminin reddine ilişkin 11/03/2015 tarihli ek kararın ortadan kaldırılmasına karar verilmiştir.Hüküm süresi içinde davalı vekili tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 23.11.2017 gününde oybirliği ile karar verildi.
