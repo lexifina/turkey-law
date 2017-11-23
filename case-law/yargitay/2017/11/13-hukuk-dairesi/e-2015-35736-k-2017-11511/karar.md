@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/35736 E. , 2017/11511 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalı ile 28.05.2011 tarihli hisseli gayrimenkul satış sözleşmesi imzaladığını, toplamda 10.000,00 TL ödeme yaptığını, hisseli gayrimenkul satış sözleşmesi ile taşınmazların 31.12.2012 tarihine kadar teslim edileceğinin vaad edildiğini, ancak taşınmazların bugüne kadar teslim edilmediğini, ... 3.Noterliğinin 31.01.2014 tarih ve 00349 yevmiye nolu ihtarnamesi ile sözleşmeden caydığını ve ödediği bedelin iadesini talep ettiğini, ihtara rağmen bedel iadesi yapılmadığını belirterek fazlaya dair hakları saklı kalmak kaydıyla ödenen bedel olan 10.000,00 TL nin ödeme tarihlerinden itibaren faizi ile iadesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, Davanın kabulü ile 10.000,00 TL nin ödeme tarihlerinden itibaren işleyecek yasal faizi hesaplanarak davalıdan tahsiline, karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle sözleşmenin geçersiz olmasının gerekçede belirtildiği nazara alınarak ileri sürülen temyiz sebeplerine göre davalının yerinde bulunmayan sair temyiz itirazlarının reddi gerekir.
+2-Dava, devremülk satış sözleşmesi nedeniyle ödenen bedelin iadesi istemine ilişkindir. 6098 sayılı Türk Borçlar Kanunu’nun 117. maddesi gereğince muaccel bir borcun borçlusu, alacaklının ihtarı ile mütemerrit olur. Davacı, 31.01.2014 tarihli ihtarname ile sözleşmenin feshi ile ödediği 10.000,00 TL bedelin iadesini istemiş ve söz konusu ihtarname davalıya 10.02.2014 tarihinde tebliğ edilmiştir. Bu durumda davalı ihtarname tebliği tarihi itibariyle mütemerrit olur. Mahkemece faiz başlangıcı yönünden ihtarnamenin tebliği tarihi olan 10.02.2014 tarihi esas alınması gerekirken, ödeme tarihlerinin esas alınması usul ve yasaya aykırıdır.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, usulün 438/7. maddesi uyarınca hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenle davalının sair temyiz itirazlarının reddine, 2. bent uyarınca mahkeme kararının hüküm bölümünün birinci bendinin ilk satırında yer alan “ödemelerin yapıldığı tarihten” sözlerinin hüküm fıkrasından çıkartılarak yerine "10.02.2014 tarihinden” rakam ve sözlerinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 23/11/2017 gününde oybirliğiyle karar verildi.
