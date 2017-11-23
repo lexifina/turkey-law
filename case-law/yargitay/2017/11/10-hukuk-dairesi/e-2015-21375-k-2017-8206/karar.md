@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/21375 E. , 2017/8206 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... adına Av. ... ve İhbar Olunanlar ... A.Ş. adına Av. ... ile ... Gıda İnş. Paz. San. ve Tic. Ltd. Şti. aralarındaki dava hakkında ... 2. İş Mahkemesi'nden verilen 28.05.2015 günlü ve 2011/519-2015/167 sayılı hükmün davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davacı Kuruma müzekkere yazılarak, davaya konu dava dışı kurum sigortalısı ...’nın T.C. Kimlik numarası da belirtilmek suretiyle sigorta sicil dosyası ile 27.06.2008 tarihindeki iş kazası sebebiyle hak sahiplerine yapılan ödemeler ile bağlanan gelirlere dayanak tüm belge ve kayıtların eklenmesi ile ilgili evrakların dosya içerisine celbi sağlandıktan sonra gönderilmek üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 23.11.2017 gününde oybirliğiyle karar verildi.
