@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/34535 E. , 2017/11505 K.
+
+"İçtihat Metni" MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın ... İnş. Turizm Tic. San. A.Ş. yönünden reddine, davalı ... Tr. Turizm Org. Rent A Çar Emlak Dan. Tic. Ltd. Şti. yönünden kabulüne yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı; davalı ... TUR.ORG. RENT A CAR EMLAK DAN. TİC. LTD. ŞTİ ile 18.07.2012 tarihinde davalı ... İNŞ. TURİZM TİC. SAN. A.Ş' nin sağlayıcı olarak yer aldığı devre tatil sözleşmesi imzalandığını, sözleşmeye konu ... Resort tesisini hiç görmediğini ve sözleşmeye konu tatilden faydalanmadığını, taraflar arasında imzalanan sözleşmenin kapıdan satış niteliğinde olduğunu, cayma hakkının hizmetin ifasıyla başlayacağını belirterek 18.07.2012 tarihli devre tatil sözleşmesinin feshi ile 28.07.2012 tarihinde yaptığı 6.000,00-TL'lik ödemenin işlemiş faizi ile birlikte iadesini talep etmiştir.
+Davalı ... İNŞ. TURİZM TİC. SAN. A.Ş.; davaya konu devre tatil sözleşmesinin ... TUR.ORG. RENT A CAR EMLAK DAN. TİC. LTD. ŞTİ. ile yapıldığını, kendisi ile herhangi bir sözleşme akdedilmediği, şirketinin sözleşmede imza ve kaşesi bulunmadığını beyan ederek davanın husumet yokluğu nedeniyle reddine karar verilmesini talep etmiştir.
+Davalı ... TUR.ORG. RENT A CAR EMLAK DAN. TİC. LTD. ŞTİ. cevap vermemiştir.
+Mahkemece, Davalı ... İNŞ. TURİZM TİC. SAN. A.Ş. hakkındaki davanın reddine, Davalı ... TUR.ORG. RENT A CAR EMLAK DAN. TİC. LTD. ŞTİ hakkındaki davanın kabulüne, 6.000,00-TLnin davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
+Dava, taraflar arasında imzalanan devre tatil sözleşmesinin iptali ve ödenen bedelin iadesi istemine ilişkindir. Davacı ile davalı ... TUR.ORG. RENT A CAR EMLAK DAN. TİC. LTD. ŞTİ 18.07.2012 tarihli devre tatil sözleşmesi yapılmış ve bu sözleşme nedeni ile davalı ... TUR.ORG. RENT A CAR EMLAK DAN. TİC. LTD. ŞTİ’ye 6.000,00 TL ödeme yapılmıştır. Davacı ile davalı ... TUR.ORG. RENT A CAR EMLAK DAN. TİC. LTD. ŞTİ arasında yapılan 18.07.2012 tarihli devre tatil sözleşmesinde diğer davalı ... İNŞ. TURİZM TİC. SAN. A.Ş.'nin malik-sağlayıcı olarak yer aldığı görülmekle her iki davalı arasında organik bağ bulunduğundan davanın davalı ... İNŞ. TURİZM TİC. SAN. A.Ş. yönünden de diğer davalı ile birlikte müşterek ve müteselsilen sorumluluğuna karar verilmesi gerekirken davalı ... İNŞ. TURİZM TİC. SAN. A.Ş. yönünden davanın reddine karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenle hükmün davacı yararına BOZULMASINA, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 23/11/2017 gününde oybirliğiyle karar verildi.
