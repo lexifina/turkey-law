@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2017/7649 E. , 2017/6002 K.
+
+"İçtihat Metni"Adalet Bakanlığı'nın, 02/11/2017 tarihli yazısı ile kullanmak için uyuşturucu madde bulundurma suçundan sanık ...’ın mahkûmiyetine ilişkin Mersin 3. Ağır Ceza Mahkemesi'nin 07/09/2012 tarihli ve 2012/306 esas, 2012/295 sayılı kararının kanun yararına bozulmasına yönelik talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 10/11/2017 tarihli yazı ekinde dosyanın Dairemize gönderildiği anlaşıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A) Konuyla İlgili Bilgiler:
+1- Sanık hakkında, 04/12/2011 tarihinde işlediği iddia olunan uyuşturucu madde ticareti yapma suçundan yapılan yargılama sonucunda eylemin kullanmak için uyuşturucu madde bulundurma suçunu oluşturduğundan bahisle, Mersin 3. Ağır Ceza Mahkemesi'nin 01/03/2012 tarihli ve 2012/13 esas, 2012/71 sayılı kararı ile 5560 sayılı Kanun ile değişik TCK’nın 191/2. maddesi gereğince tedavi ve denetimli serbestlik tedbiri uygulanmasına karar verildiği,
+2- Sanığın tedavi ve denetimli serbestlik tedbirine uymadığının ihbar edilmesi üzerine, yargılamaya devam edilerek Mersin 3. Ağır Ceza Mahkemesi'nin 07/09/2012 tarihli ve 2012/306 esas, 2012/295 sayılı kararı ile 5560 sayılı Kanun ile değişik TCK’nın 191/1 ve 62/1. maddeleri gereğince 10 ay hapis cezası ile cezalandırılmasına, 51. maddesi gereğince cezasının ertelenmesine ve 1 yıl denetim süresi belirlenmesine karar verildiği, kararın yasa yolu incelemesinden geçmeksizin kesinleştiği,
+Anlaşılmıştır.
+B) Kanun Yararına Bozma Talebi:
+Kanun yararına bozma talebi ve ihbar yazısında, "Dosya kapsamına göre, kayden 07/04/1994 doğumlu olup, suçun işlendiği 04/12/2011 tarihinde 18 yaşını ikmâl etmediği anlaşılan sanık hakkında tayin olunan cezadan, 5237 sayılı Kanun’un 31/3. maddesi gereğince indirim yapılmamış bulunulmasında isabet görülmemiştir." denilerek, Mersin 3. Ağır Ceza Mahkemesi'nin 07/09/2012 tarihli ve 2012/306 esas, 2012/295 sayılı kararının bozulması istenmiştir.
+C) Konunun Değerlendirilmesi:
+Nüfus kaydına göre 07/04/1994 doğumlu olan sanığın, suç tarihi olan 04/12/2011 tarihinde henüz 18 yaşını doldurmadığı ve 15-18 yaş grubunda olduğu anlaşılmakla, kullanmak için uyuşturucu madde bulundurma suçu bakımından TCK’nın 191/1 ve 62/1. maddeleri gereğince hükmedilen 10 ay hapis cezasından TCK’nın 31/3. maddesi uyarınca 1/3 oranında indirim yapılmadan fazla ceza tayin edilmesi, ayrıca sanığın suç tarihinden önce hapis cezasına mahkûm edilmediğinin anlaşılması karşısında, hakkında tayin olunan kısa süreli hapis cezasının TCK’nın 50/3. maddesi uyarınca aynı maddenin 1. fıkrasındaki tedbirlerden birine çevrilmesi gerektiğinin gözetilmemesi yasaya aykırı olup, kanun yararına bozma talebi bu değişik gerekçe ile yerindedir.
+D) Karar :
+Açıklanan nedenlere göre; sanığın kullanmak için uyuşturucu madde bulundurma suçundan mahkûmiyetine ilişkin Mersin 3. Ağır Ceza Mahkemesi'nin 07/09/2012 tarihli ve 2012/306 esas, 2012/295 sayılı kararının 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, aynı Kanun’un 309. maddesinin 4. fıkrasının (d) bendinin verdiği yetkiye dayanılarak;
+1- Hüküm fıkrasında sanığın TCK’nın 191/1. maddesi uyarınca 1 yıl hapis cezası ile cezalandırılmasına ilişkin birinci paragraftan sonra gelmek üzere;
+“Suç tarihinde sanığın onbeş yaşını doldurmuş olup da onsekiz yaşını doldurmamış olduğu anlaşılmakla TCK’nın 31/3. maddesi uyarınca cezasından 1/3 oranında indirim yapılarak 8 ay hapis cezası ile cezalandırılmasına” şeklindeki paragrafın EKLENMESİNE,
+2- Bu şekilde oluşan yeni duruma göre, takip eden paragrafta TCK’nın 62. maddesinin uygulanmasına ilişkin kısımda yer alan “10 ay hapis cezası ile cezalandırılmasına” şeklindeki ibarenin “6 ay 20 gün hapis cezası ile cezalandırılmasına” olarak DEĞİŞTİRİLMESİNE,
+3- Bu paragraftan sonra gelmek üzere “Sanığa verilen 6 ay 20 gün kısa süreli hapis cezasının suçun işleniş biçimi, sanığın şahsi, sosyal ve ekonomik durumu gözönüne alınarak TCK'nın 50/1-a, 3 ve 52/2 maddeleri gereğince günlüğü 20 TL'den paraya çevrilerek 4.000 TL adli para cezası ile cezalandırılmasına” şeklindeki paragrafın EKLENMESİNE,
+4- Hükmün değiştirilen bu şekli ile infazına, dosyanın Adalet Bakanlığı'na iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na gönderilmesine,
+23.11.2017 tarihinde oybirliğiyle karar verildi.
