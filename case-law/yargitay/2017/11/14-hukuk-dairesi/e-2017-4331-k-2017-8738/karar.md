@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2017/4331 E. , 2017/8738 K.
+
+"İçtihat Metni"
+Davacılar vekili tarafından, davalılar aleyhine 29.08.2013 gününde verilen dilekçe ile mirasın hükmen reddi talebi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 10.07.2015 günlü hükmün Yargıtayca incelenmesi davacılar tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+_ K A R A R_
+Mahkeme kararı ve dayandığı gerekçeler, yapılan yargılamaya, toplanan delillere ve dosya içeriğine uygun olduğu gibi özellikle davacıların da katıldığı 05.07.2011 tarih 12 numaralı ortaklar kurulu kararıyla muris ...'in şirketteki 136 payın davacılara intikalinin sağlandığı, yine şirkete ait aynı tarihli 13 numaralı ortaklar kurulu kararıyla şirketin tasfiyesine karar verildiği, bu işlemlerle davacıların terekeyi kabul anlamına gelen davranışlarda bulunduğu anlaşıldığından yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere 23.11.2017 tarihinde oybirliği ile karar verildi.
