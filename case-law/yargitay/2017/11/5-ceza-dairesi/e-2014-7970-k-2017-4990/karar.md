@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2014/7970 E. , 2017/4990 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet verme (sanık ... hakkında), rüşvet alma (diğer sanıklar hakkında)
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+İstanbul 1. Sulh Ceza Mahkemesinin 13/10/2010 tarih ve 2010/2887 D.İş sayılı Kararı ile parada sahtecilik suçundan iletişimin tespitine karar verildiği, dosyamız sanıkları hakkında iletişimin tespitine ilişkin karar bulunmamakla birlikte Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 12/06/2007 gün ve 2006/5.MD-154/145 sayılı Kararında da belirtildiği üzere rüşvet suçu gibi 5271 sayılı CMK'nın 135/6. fıkrasında yer alan suçlar yönünden iletişimin tespiti suretiyle elde edilen delillerin CMK'nın 138/2. maddesi uyarınca hakkında iletişimin tespiti kararı bulunmayan, görüşmelerin diğer tarafı olan kişiler için de yasal delil olarak kabul edileceğinden, dosyamız sanıkları hakkında CMK'nın 138/2. maddesine göre elde edilen delillerin yasal delil niteliğinde bulunduğu da gözetilerek; hakkında rüşvet suçundan ek kovuşturmaya yer olmadığına dair karar verilen Hüseyin Yiğit ile Coşkun Deniz Dayıoğlu'nun tanık sıfatıyla dinlenilerek olayın gelişimine ilişkin beyanları alındıktan sonra hasıl olacak sonuca göre sanıkların hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ve yetersiz gerekçeyle yazılı şekilde beraat kararları verilmesi,Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA, 23/11/2017 tarihinde oybirliğiyle karar verildi.
