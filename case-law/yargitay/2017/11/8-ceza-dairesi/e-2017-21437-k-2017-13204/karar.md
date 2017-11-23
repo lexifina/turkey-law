@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/21437 E. , 2017/13204 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Sahte banka veya kredi kartını kullanmak suretiyle yarar sağlama eyleminin mağduru, sahte oluşturulan banka veya kredi kartlarıyla ilişkilendirilen banka olduğu, suç tarihi itibariyle aynı bankaya ait sahte kartın değişik yer ve zamanlarda kullanılması halinde zincirleme şekilde işlenen ve 5377 sayılı Yasanın 27. maddesi ile değiştirilen TCK.nun 245. maddesinin 2. fıkrasında düzenlenen suçun oluştuğu cihetle, UYAP sorgulaması ve dosya kapsamından suça konu sahte kartın 31.03.2008 günü Amasya'da ilinde kullanılmaya teşebbüs edildiği iddiası ile sanık hakkında açılan dava sonucunda Amasya Asliye Ceza Mahkemesinin 03.05.2013 tarih ve 2012/547 esas, 2013/251 sayılı kararı ile TCK.nun 245/3. ve 35. maddeleri uyarınca verilen mahkumiyet kararına yönelik temyiz isteminin Dairemizin 10.06.2015 gün ve 2014/21900 esas, 2015/18773 karar sayılı ilamı ile onanmasına karar verilerek kesinleştiğinin anlaşılması karşısında, eylemlerin bir bütün halinde zincirleme tek suç oluşturduğu suç tarihi itibariyle lehe olan 5377 sayılı Yasanın 27. maddesi ile yapılan değişiklikten önceki TCK.nun 245. maddesinin 2. fıkrası ve aynı Yasanın 43/1. maddesi uyarınca sanığın mahkumiyetine karar verilip, Amasya Asliye Ceza Mahkemesinin 2012/547 esas sayılı dosyası üzerinden verilen cezasının, verilecek cezadan mahsup edilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 23.11.2017 gününde oybirliğiyle karar verildi.
