@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/6503 E. , 2017/13167 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 14.07.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 765 sayılı TCK.nun 316/3. madde ve fıkrası uyarınca hükümlülüğüne dair; İSTANBUL 18. Ağır Ceza Mahkemesinin 20.03.2015 gün ve 2014/307 esas, 2015/85 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 11. maddesi uyarınca vekille takip edilen işlerde, tebligatın vekile yapılması zorunlu olup, sanık müdafinin yokluğunda verilen gerekçeli kararın yöntemine uygun olarak sanık müdafine tebliği sağlanıp, tebellüğ belgesi ve temyiz ettiği takdirde dilekçesi eklenip ve buna göre ek tebliğname düzenlendikten sonra, temyiz etmemesi halinde ise sanığın temyizine hasren inceleme yapılmak üzere iadesi için mahalline gönderilmek üzere dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılğına TEVDİİNE, 23.11.2017 gününde oybirliğiyle karar verildi.
