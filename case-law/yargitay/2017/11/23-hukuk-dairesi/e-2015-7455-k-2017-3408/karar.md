@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/7455 E. , 2017/3408 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+Taraflar arasında görülen kooperatif üyeliğinin devredildiğinin ve kooperatife üye olmadığının tespiti davası sonucunda verilen hükmün düzeltilerek onanmasına ilişkin Dairemizin 13.04.2015 gün ve 2731 Esas, 2507 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi asıl ve birleşen davalarda davacı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Asıl davada davacı vekili, müvekkilinin, kooperatif üyeliğini ...’e devrettiğini ileri sürerek, müvekkilinin kooperatif üyeliğinin 22.02.2011 tarihi itibariyle iptalini, ıslah yoluyla, talebinin kabul edilmemesi halinde, dava tarihi itibariyle üyeliğin sona erdiğinin tespitini; birleşen davada ise, kooperatif üyeliğinin 22.02.2011 tarihi itibariyle, davalı ...’e devredildiğinin tespitini talep ve dava etmiştir.
+Asıl ve birleşen davalarda, davalılar vekilleri, davaların reddini istemişlerdir.
+Mahkemece, taşınmazın üçüncü kişiye devredilmiş olmasının, kooperatif üyeliğinin de devri sonucunu doğurmayacağı, davacının üyeliğinin halen devam ettiği gerekçesiyle, asıl ve birleşen davaların reddine dair verilen karar, Dairemizin 13.04.2015 tarih ve 2731 E., 2507 K. sayılı ilamıyla, davacının parasal yükümlülüklerinin üyeliğin devir suretiyle sona erdiği tarihe kadar devam ettiği hususunu icra takibine itirazında bildirmesi, itirazın iptali davasında savunması ve o mahkemece bu savunma üzerinde durulması ya da takibin kesinleşmesinden sonra ya da takip öncesinde açacağı menfi tespit davasında ileri sürmesi mümkün olup, üyeliğin sona erdiği tarihin tespitinde davacının HMK'nıın 106/2. madde hükmünde belirtilen korunmaya değer güncel bir yararının bulunmadığı gözetilerek, her iki davanın HMK'nın 114/1-h ve 115/2. madde hükümleri uyarınca usulden reddine karar verilmesi gerekirken, her iki davanın esastan reddine karar verilmesinin doğru olmadığı belirtilerek, hükmün gerekçesi değiştirilmek ve hüküm fıkrası düzeltilmek suretiyle onanmıştır.
+Asıl ve birleşen davalarda davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+
+SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davalarda davacı vekilinin karar düzeltme isteminin REDDİNE, 7,80 TL harç ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 23.11.2017 tarihinde oybirliğiyle karar verildi.
