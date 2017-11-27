@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/1192 E. , 2017/7617 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 04/04/2014 gününde verilen dilekçe ile kurum zararı nedeniyle alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 11/06/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kurum zararı nedeniyle alacak istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm davacı tarafından temyiz edilmiştir.Dosya kapsamından; bir kısım davalılarca, davacı kurum ile aralarında sözleşme olduğu iddia edilmekle; sözleşme asıl veya onaylı örneklerinin dosyamız arasına alınarak temyiz incelemesi için Dairemize gönderilmesinin sağlanması için dosyanın mahal mahkemesine geri çevrilmesine karar vermek gerekmiştir.SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE 27/11/2017 gününde oybirliğiyle karar verildi.
