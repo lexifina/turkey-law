@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2016/3019 E. , 2017/5015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı, 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren TCK'nın 53. maddesiyle ilgili iptal kararının infaz aşamasında nazara alınması mümkün bulunmuş, bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık hakkında kesinleşen dosyadaki verilen cezanın mahsubu yapılırken hesap hatası sonucu adli para cezasının 5840 TL yerine yazılı şekilde 6840 TL olarak hükmedilmesi suretiyle fazla ceza tayini,
+Ceza Genel Kurulunun 14/10/2014 gün ve 675-427 ile 27/05/2014 gün ve 54-280 sayılı kararları başta olmak üzere birçok kararına ve yerleşik uygulamasına göre, uyma kararı, ara kararı niteliğinde olmayıp, davanın esasını çözümleyen kararlardan olduğu cihetle, bozmaya uymakla yerel mahkemenin bozma kararında gösterilen esaslara göre işlem yapıp karar verme görevi doğması karşısında, uyulmasına karar verilen bozma ilamında "Suçun; sanığın adli sicil kaydında yer alan hükmün açıklanmasının geri bırakılmasına dair kararın kesinleşme tarihinden önce, dolayısıyla denetim süresi başlamadan işlendiği nazara alınmadan, ilgili dosyanın yeniden ele alınmasının temini amacıyla mahkemesine ihbarda bulunulmasına karar verilmesi" bozma nedeni yapılmış olmasına rağmen, şartları oluşmadığı halde yeniden sanığın adli sicil kaydındaki hükmün açıklanmasının geri bırakılması kararının re'sen ele alınmasına karar verilmesi,
+Kanuna aykırı, katılan vekili ve sanık müdafiin temyiz itirazları bu nedenle yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu cihetin yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasındaki mahsup uygulamasına ilişkin kısımda yer alan "6840 TL adli para cezası" ibaresinin "5840 TL adli para cezası'' şeklinde değiştirilmesi ve hükmün açıklanmasının geri bırakılmasına dair kararın re'sen ele alınmasına ilişkin 8 no'lu bendin hüküm fıkrasından çıkarılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 27/11/2017 tarihinde oybirliğiyle karar verildi.
