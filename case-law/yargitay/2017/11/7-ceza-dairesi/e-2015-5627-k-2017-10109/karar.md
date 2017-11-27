@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/5627 E. , 2017/10109 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında beraat, diğer sanıklar hakkında Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan ... Müdürlüğü Vekilinin temyizinin, sanık ... hakkındaki beraat ve sanıklar ..., ..., ..., ..., ..., ..., ... ve ... hakkındaki hükme yönelik olduğu gözetilerek, bu sanıklar yönünden ve sanık ...'nun temyizine göre yapılan incelemede;
+İddianamede sanıklar hakkında teşekkül halinde kaçakçılık suçundan dava açılmış ise de, oluş, tutanaklar ve dosya içeriğine göre, sanıkların eyleminin suç tarihinde yürürlükte bulunan ve lehe olan 4926 sayılı Yasanın 3/a-3. maddesi yollamasıyla 4/a-1. ve 5/son maddeleri kapsamında toplu kaçakçılık suçunu oluşturacağı, bu suçtan dolayı zamanaşımının suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4. ve 104/2. maddelerinde öngörülen zamanaşımına tabi olduğu, sanık ... nun savunmasının alındığı tarih itibariyle, temyiz inceleme gününde, zamanaşımı tamamlanmış bulunduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK.nun 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜRÜŞÜLMESİNE, diğer sanıklar yönünden ise; yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... Müdürlüğü vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, nakil vasıtası olan 34 KZB 01 plaka sayılı aracın müsaderesine yer olmadığına, araç üzerindeki tedbirin kaldırılmasına, 27.11.2017 günü oybirliği ile karar verildi.
