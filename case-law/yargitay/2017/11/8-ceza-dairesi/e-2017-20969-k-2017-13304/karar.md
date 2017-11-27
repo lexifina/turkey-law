@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/20969 E. , 2017/13304 K.
+
+"İçtihat Metni" Genel güvenliği tehlikeye sokacak şekilde kasten yangın çıkarma suçundan sanık ... hakkında 09.05.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine TCK.nun 170/1-a. madde ve fıkrası uyarınca hükümlülüğüne dair; AKSARAY 3. Asliye Ceza Mahkemesinin 23.02.2017 gün ve 2016/534 esas, 2017/90 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına göre; sanığın, kiracı olarak oturduğu mağdur ...'a ait evde yangın çıkartması eyleminin 5237 sayılı TCK.nun 151/1. ve 152/2-a maddelerine uyan yakarak mala zarar verme suçunu oluşturduğu gözetilmeden, genel güvenliğin kasten tehlikeye sokulması suçundan mahkumiyetine hükmolunması,
+Yasaya aykırı sanığın, temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı ceza miktarı itibarıyla kazanılmış hakkı saklı kalmak kaydıyla 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. ve 326/son maddeleri uyarınca BOZULMASINA, 27.11.2017 gününde oybirliğiyle karar verildi.
