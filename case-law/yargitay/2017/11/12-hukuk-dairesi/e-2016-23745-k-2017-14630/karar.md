@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/23745 E. , 2017/14630 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+2004 sayılı İcra ve İflas Kanunu'nun 58/4. maddesinde; senet, senet yoksa borcun sebebinin, takip talebinde gösterilmesi gerektiği, aynı maddenin 3. fıkrasında da, "alacak belgeye dayanmakta ise, belgenin aslının veya alacaklı yahut mümessili tarafından tasdik edilmiş, borçlu sayısından bir fazla örneğinin takip talebi anında icra dairesine tevdiinin mecburi" olduğu hususları hüküm altına alınmış olup alacak belgeye dayandığı halde belgenin icra dairesine sunulmaması takibin iptali sebebidir.
+Somut olayda, takipte ve ödeme emrinde borcun sebebi “Diğer Alacak Bilgisi: 04.05.2016 tarihli 79.056,00 TL tutarında taraflar arasındaki sözleşme gereği” olarak gösterilmiştir. Alacak belgeye dayandığından, belgenin takip talebi anında icra dairesine sunulması zorunlu iken bu zorunluluğun yerine getirilmediği görülmüştür.
+O halde mahkemece, borçlunun şikayet dilekçesinde “takibin iptali” yerine “ödeme emrinin iptali” ne ilişkin istemi gözetilerek, şikâyetin kabulü ile ödeme emrinin iptaline karar verilmesi gerekirken, yazılı gerekçeyle istemin reddi yönünde hüküm isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/11/2017 gününde oybirliğiyle karar verildi.
