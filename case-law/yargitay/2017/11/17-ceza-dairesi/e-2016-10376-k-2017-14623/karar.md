@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/10376 E. , 2017/14623 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Hükmün sanık ...'e Tebligat Kanunu 35. maddesine göre 19.02.2011 tarihinde tebliğ edildiği, sanığın 10.05.2011 tarihli eski hale getirme talebinin ise mahkemenin 12.05.2011 tarihli ek kararıyla reddedildiği, cezaevinde olan sanığa ek kararın 31.10.2011 tarihli tebliğinin 5271 sayılı CMK'nın 35. maddesine uygun olarak yapılmaması nedeniyle Yargıtay 22. Ceza Dairesi'nin 2015/10540 Esas ve 2016/1933 Karar sayılı ilamı ile iade kararı verildiği, sanık ...'e hem hükmün hem de ek kararın tebliğ edildiği, sanığın temyiz dilekçesi vermediği, ancak sanığa ek kararın tebliğinden önce sanık tarafından verilen 10.08.2011 tarihli bir temyiz dilekçesinin bulunduğu, sanığın mahkemeye bildirdiği adrese daha önceden usulüne uygun bir tebligat yapılmamış olması nedeniyle Tebligat Kanunu'nun 35. maddesine göre yapılan tebligatın geçersiz olduğu anlaşılmakla sanığın 10.08.2011 tarihli temyiz dilekçesi dikkate alınarak sanığın eski hale getirme talebinin kabulüne karar verilerek yapılan incelemede;
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı Kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ...'in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, diğer yönleri usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 27.11.2017 tarihinde oybirliğiyle karar verildi.
