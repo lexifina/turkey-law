@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/5632 E. , 2017/24764 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-g, 62, 52, 51. Maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın ''sahibinden.com'' isimli internet sitesine satılık araç ilanı verdiğini gören katılanın, sanık ile telefon aracılığı ile irtibata geçerek suça konu aracın alım-satımı konusunda anlaştığı, sanığın katılandan 100 TL kapora istediği, katılanın 100 TL'yi sanığa ait olan banka hesabına havale gönderdiği, sanığın katılandan ihtiyacı olduğunu ve 100 TL daha göndermesi gerektiğini söylemesi üzerine aynı gün katılan tarafından 100 TL daha sanığa ait olan hesaba para gönderildiği ancak sanığın suça konu aracın satışını katılana vermediği ve teslimini de yapmadığı, katılanın da bir daha sanığa ulaşamadığı, sanığın bu şekilde haksız menfaat sağladığı, sanık savunması, katılan beyanı ve tüm dosya kapsamından anlaşıldığından, sanığın nitelikli dolandırıcılık suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet hükmünde bir isabetsizlik görülmemiştir.
+Sanığın eyleminin 5237 sayılı TCK'nın 158/1-f maddesinde düzenlenen "Bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık" suçunu oluşturacağı gözetilmeden sanık hakkında TCK'nın 158/1-g maddesi gereği hüküm kurulması, aleyhe temyiz bulunmadığından ayrıca sanık hakkında verilen mahkumiyetin yasal sonucu olarak uygulanması gereken TCK'nın 53. maddesindeki hak yoksunluklarına hükümde yer verilmemiş olması, bu hususun infaz aşamasında gözetilmesi mümkün görüldüğünden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın verilen karara itiraz ettiğine dair yerinde görülmeyen temyiz itirazlarının reddiyle mahkumiyet hükmünün ONANMASINA, 27/11/2017 tarihinde oybirliği ile karar verildi.
