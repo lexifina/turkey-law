@@ -1,0 +1,17 @@
+1. Hukuk Dairesi 2015/5529 E. , 2017/6782 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın reddine ilişkin olarak verilen karar davacılar vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'in raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, vekalet görevinin kötüye kullanılması ve muris muvazaası hukuksal nedenlerine dayalı tapu iptal ve tescil, olmadığı takdirde tazminat isteğine ilişkindir.
+Davacılar; mirasbırakanları ...’in oğlu davalı ...’a maliki olduğu birçok taşınmazı satması yetkisini içeren 06.08.2012 tarihli vekaletname verdiğini, davalının bu vekaletname ile aynı gün mirasbırakanın maliki olduğu 168 parsel sayılı taşınmazı diğer davalı ...’ye satış suretiyle devrettiğini, mirasbırakanları ...'in ehliyetsizliği ve vekalet görevinin kötüye kullanılması nedeniyle yapılan satışın iptali ile terekeye iadesine, eğer mahkemece ehliyetsizlik ve vekalet görevinin kötüye kullanılması iddiası uygun görülmezse muvazaa nedeniyle tapunun iptali ile terekeye iadesine ve muvazaa olgusunda 3. kişinin iyi niyetli olması ihtimaline binaen taşınmazın gerçek bedeli üzerinden davalı ... aleyhine tazminata hükmedilmesine ve bu miktarın terekeye iadesine karar verilmesini istemişler, yargılama devam ederken davacılar vekili, ehliyetsizlik iddiasına dayalı istemlerinden vazgeçtiklerini bildirmiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davacı ... tarafından açılan dava yönünden vekilin vekalet ehliyetine sahip olmaması nedeniyle dava şartı yokluğundan davanın reddine, davacılar ..., ... ve ... tarafından açılan dava yönünden feragat nedeniyle davanın reddine, diğer davacılar ... ve ... tarafından açılan dava yönünden ise, iştirak halinde mülkiyetteki tüm işlemlerde ortakların birlikte hareket etmeleri gerektiği, bir kısım davacıların davadan feragat ettiği ve davacı ...'in açılan davaya muvafakat etmediği, bu nedenle taraf teşkili sağlanamadığı gerekçesiyle davanın usulden reddine karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; ... mirasçılarından ...’in davaya muvafakat vermediği, davacılar vekilinin 04/11/2014 tarihli celsede ... Sulh Hukuk Mahkemesi’nin 2014/4 Tereke dosyası üzerinden tereke temsilcisi atanması için dava açtığını ve mirasbırakan ...l’in terekesine ...’ün temsilci olarak atandığını bildirdiği anlaşılmıştır.
+Ne var ki, davacılar vekilinin tereke temsilcisi atanması için 13/08/2014 tarihinde ... Sulh Hukuk Mahkemesi’nin 2014/4 Tereke sayılı dava dosyası üzerinden dava açtığı ve anılan dosyada 15/10/2014 tarihinde karar verilerek mirasbırakan ...’in terekesine ...’ün temsilci olarak atandığı gözetilmeksizin davanın usulden reddine karar verilmesi isabetsizdir.
+Hal böyle olunca, ... Sulh Hukuk Mahkemesi’nin 2014/4 Tereke, 2014/5 Karar sayılı ilamının kesinleşmesinin beklenilmesi, kesinleşmesi halinde tereke temsilcisi marifetiyle davaya devam edilmesi, tarafların iddia ve savunmaları doğrultusunda delillerin toplanması ve değerlendirilmesi, hasıl olacak sonuca göre bir karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi doğru değildir.
+Davacıların temyiz itirazı açıklanan nedenden ötürü yerindedir. Kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 27.11.2017 tarihinde oybirliğiyle karar verildi.
