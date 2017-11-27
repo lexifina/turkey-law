@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2016/3122 E. , 2017/4267 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : Sanığın mağdur ...'e yönelik kasten öldürmeye teşebbüs suçundan; TCK'nun 81, 35, 62, 53. maddeleri uyarınca 9 yıl 2 ay hapis cezası ve CMK'nun 326/son maddesi uyarınca 5 yıl hapis cezası.
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın mağdur ...'yı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozmaya uyularak verilen hükümde düzeltme nedenleri dışında bir isabetsizlik görülmediğinden, sanık müdafilerinin eksik incelemeye, öldürme kastı bulunmadığına, haksız tahrikin varlığına, tüm lehe hükümlerin uygulanması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+1-24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu maddeyle yaptığı uygulama ile ;
+2-2013/1-68 esas-karar sayılı hükmün yalnızca sanık müdafilerince temyiz edilmiş olması nedeniyle ,kararın bozulması sonucu verilecek cezanın bozma öncesi verilen cezadan fazla olamayacağına karar verilirken uygulama maddesinin gösterilmemiş olması kanuna aykırı ise de;
+Bu hususlar yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasındaki 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde, yine hüküm fıkrasının sonuç ceza yönünden kazanılmış hakkın saklı tutulmasına ilişkin 6. bendinde yer alan "olmaması nedeniyle" ifadelerinden sonra gelmek üzere "CMUK'nun 326/son maddesi uyarınca" ibareleri eklenmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 27.11.2017 tarihinde oybirliğiyle karar verildi.
