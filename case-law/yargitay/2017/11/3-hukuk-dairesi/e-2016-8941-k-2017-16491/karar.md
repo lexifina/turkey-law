@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2016/8941 E. , 2017/16491 K.
+
+"İçtihat Metni" MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki vasiyetnamenin tenfizi davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-)Temyiz incelemesi için gerekli olan dava konusu vasiyetnameye ilişkin ... Sulh Hukuk Mahkemesi'nin 2006/201 esas, 2006/269 karar sayılı "vasiyetnamenin açılması" dosyasının, dosya arasında bulunmadığı anlaşılmaktadır.
+2-)Tebligat Kanunu'nun 10. maddesine göre; "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Şu kadar ki; kendisine tebliğ yapılacak şahsın müracaatı veya kabulü şartiyle her yerde tebligat yapılması caizdir."
+"(Ek fıkra: 11/01/2011-6099 S.K./3.mad.) Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır."
+Belirtilen yasal düzenleme uyarınca, muhataba çıkarılacak tebligat, öncelikle muhatabın bilinen en son adresinde Tebligat Kanunu'nun ilgili hükümlerine göre yapılacak, bilinen en son adrese çıkartılan bu tebligattan sonuç alınamaz ise, Tebligat Kanunu'nun 10. maddesi gereği muhatabın adres kayıt sistemindeki adresi esas alınarak (Tebligat Kanunu'nun madde 21/2 uyarınca) tebliğ işlemleri yapılacaktır.
+Tebligat Kanununun 35.maddesine göre; ''Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.''
+7201 sayılı Tebligat Kanununun 35. ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 57. maddelerine göre tebligat yapılabilmesi için, daha önce aynı adrese kanunun gösterdiği usullere göre bir tebligat yapılmış olması gerekmektedir.
+Somut olayda, gerekçeli karara ile davalının temyiz dilekçesinin tebliği için davalı ...' çıkarılan tebligat evrakının, daha önce dava dilekçesinin tebliği edildiği adresinde Tebligat Kanunu 35. Maddesine göre tebliğ edildiği ancak yukarıda açıklanan yasal hükümler gereğince, öncelikle muhatabın bilinen en son adresinin araştırılmadığı, buna göre davalı ...'e yapılan tebligatın usulsüz olduğu anlaşılmaktadır.
+O halde mahkemece, dava konusu vasiyetnameye ilişkin ... Sulh Hukuk Mahkemesi'nin 2006/201 esas, 2006/269 karar sayılı vasiyetnamenin açılması dosyasının dosya içerisine konulması, ayrıca davalı ...'in adresinin ayrıntılı olarak araştırılmak sureti ile, işbu davalıya gerekçeli kararın ve davacının temyiz dilekçesinin Tebligat Kanunu'nda belirlenen usullere uygun şekilde tebliği sağlanarak, temyiz süresinin beklenilmesi ve ondan sonra temyiz incelemesi yapılmak üzere dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 27.11.2017 gününde oybirliğiyle karar verildi.
