@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2016/4 E. , 2017/8876 K.
+
+"İçtihat Metni"
+Davacı vekili tarafından, davalılar aleyhine 07.04.2010 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 20.01.2015 günlü hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dosyanın incelenmesinde; dava konusu 221 ada 2 parsel sayılı taşınmaza ait tapu kaydında, davalı ... Belediyesine ait hissede davalı ... lehine 24.11.2011 tarihli ve “Haczedilemez ve üzerinde 3. kişiler lehine herhangi bir sınırlı ayni hak tesis edilemez. Taşınmazın satılması durumunda satış bedelinin tamamı tahsil edilmeden alıcısı adına tapuda devir işlemi yapılamayacaktır. Taşınmaz adına tescil edildiği tarihten itibaren 3 yıl içinde satılmadığı takdirde Belediyesinin muvafakatına ve hükme gerek olmaksızın Hazine adına resen tescil edilecektir” şeklinde beyan olduğu, 4706 sayılı yasanın 5. maddesi gereği satış için tanınan sürenin uzatılması hususunda aşvuru yapıldığı anlaşılmış ancak yapılan bu başvurunun sonucuna dair bilgi ve belgeye dosya içerisinde rastlanamamış olup,
+aşkanlığınca 4706 sayılı yasanın 5. maddesi gereği satış için tanınan sürenin uzatılması hususunda yapılan başvurunun akıbeti sorularak verilecek cevap ve
+2)Dava konusu taşınmaza ait güncel tapu kaydı dosyaya eklendikten sonra Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 27.11.2017 tarihinde oybirliği ile karar verildi.
