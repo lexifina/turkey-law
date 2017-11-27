@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2017/4609 E. , 2017/8110 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... vs. tarafından istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+1- Davalılar ... ve ...'nın 3327 ada 2 parsel hakkındaki karar düzeltme talebi yönüyle;
+Dairemizin 27.01.2017 günlü ve 2015/6362 Esas, 2017/237 Karar sayılı onama kararı karar düzeltme isteminde bulunan davalılara 04.07.2017 tarihinde usulüne uygun şekilde tebliğ edilmiş; 21.07.2017 havale ve harç tarihli dilekçe ile karar düzeltme isteminde bulunulmuştur. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi hükmüne göre 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun temyiz ve karar düzeltmeye ilişkin hükümleri yürürlükte olup Hukuk Usulü Muhakemeleri Kanunu’nun 440/1. maddesi uyarınca karar düzeltme süresi 15 gündür. Dairemizin onama kararının tebliğ tarihi ile karar düzeltme isteminde bulunma tarihi arasında 15 günlük karar düzeltme süresi geçmiştir. Bu nedenlerle davalıların karar düzeltme isteminin süre yönünden REDDİNE,
+2- Müdahiller ... ve ... vekilinin 3327 ada 3, 4, 5 parsel sayılı taşınmazlar hakkındaki karar düzeltme taleplerine gelince;
+Dosya içeriğine, mahkeme kararında belirtilip, Yargıtay ilamında benimsenen gerektirici sebeplere göre müdahiller vekilinin Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, HUMK'nın 442. maddesi uyarınca 274.73 TL para cezasının düzeltme isteminde bulunan müdahillerden alınmasına, karar düzeltme harcı müdahiller tarafından peşin yatırıldığından red harcı alınmasına yer olmadığına, 27.11.2017 gününde oybirliğiyle karar verildi.
