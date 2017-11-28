@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/16531 E. , 2017/13421 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçundan sanık ... hakkında 06.06.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1., 5237 sayılı TCK.nun 86/1. maddeleri ve fıkraları uyarınca hükümlülüğüne dair; GAZİANTEP 8. Asliye Ceza Mahkemesinin 04.02.2015 gün ve 2014/552 esas, 2015/50 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Açıklanması geri bırakılan hükmün açıklanmasına dayanak oluşturan suçla ilgili davanın 6763 sayılı Kanun'la değişik uzlaşma hükümlerinin uygulanarak düşürülmesine karar verilmesi halinde bu hususta mahkemesince yeniden karar alınması mümkün görülmüştür.
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, atılı suçu işlemediğine ilişkin temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 28.11.2017 gününde oybirliğiyle karar verildi.
