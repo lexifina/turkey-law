@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/14837 E. , 2017/24903 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK'nun 158/1-d, 62, 52/2, 52/4, 53, 58. maddeleri gereğince mahkumiyet,
+- TCK'nun 204/1, 43/1, 62, 53, 58. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılan ...'in oto kiralama işyerinden ... adına düzenlenmiş sahte sürücü belgesi ile .... plakalı aracı 18/06/2011 tarihinde kiraladığı ve oto kiralama sözleşmesini ... ismiyle imzaladığı, 04/07/2011 tarihinde ise kiralamış olduğu bu araç ile seyir halinde iken kolluk görevlileri tarafından yol kontrolü sırasında durdurulduğu, sanığın ... adına düzenlenen sahte sürücü belgesini görevlilere verdiği, görevlilerce kontrol yapıldığı sırada ise araçla kaçtığı, sanığın bu eylemleri ile sanığın sahte sürücü belgesini kullanarak katılan ...'ten araç kiralayarak kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle dolandırıcılık ve sahte sürücü belgesi tanzim etmek ve bu sürücü belgesini kullanarak oto kiralama sözleşmesi düzenlemek ve kontrol sırasında görevlilere vermek suretiyle zincirleme suç niteliği kazanan resmi belgede sahtecilik suçlarını işlediği sanığın ikrarı ve tüm dosya kapsamından anlaşıldığından mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanun'u ile Bazı Kanunlar'da Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri düzenlenmiş ve sanığın tekerrüre esas alınan Bursa 3. Sulh Ceza Mahkemesi'nin 2006/1028 esas 2007/977 karar sayılı ilamına konu güveni kötüye kullanma suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla, bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 28/11/2017 tarihinde oybirliğiyle karar verildi.
