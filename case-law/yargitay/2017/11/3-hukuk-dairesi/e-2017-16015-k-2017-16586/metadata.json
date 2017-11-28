@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "3. Hukuk Dairesi",
+  "chamber_as_listed": "3. Hukuk Dairesi",
+  "esas_no": "2017/16015",
+  "karar_no": "2017/16586",
+  "decision_date": "2017-11-28",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=386023200",
+  "source_id": "386023200",
+  "source_sha256": "4bf2c5eb62b23f5063b4fe0dd7e43a62d303e806278da9cb9faf8ce89a993b86",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:386023200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
