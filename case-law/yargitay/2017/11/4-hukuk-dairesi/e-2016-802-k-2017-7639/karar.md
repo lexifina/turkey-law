@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/802 E. , 2017/7639 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ...Ş. vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 04/04/2013 gününde verilen dilekçe ile basın yolu ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın davalılardan ... yönünden husumet nedeniyle reddine, diğer davalılar yönünden kısmen kabulüne dair verilen 08/09/2015 günlü kararın Yargıtay’ca incelenmesi davalılardan ... ve ... vekilleri tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; bir kısım davalılar vekili ...'ye davalılardan ... tarafından verilmiş bir vekaletname bulunmamaktadır. Belirtilen eksiklik tamamlanarak, davalılardan ...'in vekil ile temsil edilmiş olması durumunda vekaletnamenin aslının veya onaylı bir suretinin dosya içerisine konulması; vekil ile temsil edilmemiş olması halinde gerekçeli kararın kendisine usulüne uygun şekilde tebliğinin sağlanmasından sonra dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 28/11/2017 gününde oybirliğiyle karar verildi.
