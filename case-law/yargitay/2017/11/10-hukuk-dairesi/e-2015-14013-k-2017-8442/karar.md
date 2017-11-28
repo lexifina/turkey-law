@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/14013 E. , 2017/8442 K.
+
+"İçtihat Metni" 1-... 2-... adlarına Av.... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av.... aralarındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 12.02.2015 günlü ve 2014/201 E. 2015/73 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Ödeme emirlerinde asıl borçlu olarak gözüken dava dışı ...Aracılığı Ltd. Şti ye ait ticaret sicil kayıtları, ilgili şirketin tasfiye edilip edilmediği, edilmiş ise tasfiye memurlarının kim olduğu, edilmemiş ise yetkili temsilcilerinin açık kimlik bilgilerinin ilgili ticaret sicil müdürlüğünden ikmal edilmesi,
+Davacı ...’ın kendi adına ödeme emri gönderilip gönderilmediği, gönderilmemiş ise, kendi adına Av. ...’ya vekaletname verdiği gözetilmek suretiyle, şirket adına temsilen vekalet verip vermediğinin araştırılarak ikmal edilecek evrakların gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 28.11.2017 gününde oybirliğiyle karar verildi.
