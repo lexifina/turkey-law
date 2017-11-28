@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/36616 E. , 2017/11666 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı ile 1997 yılında tanıştıklarını, aralarındaki duygusal ilişkinin 9 yıl sürdüğünü, bu süre içinde diş hekimi olan davalının işlerinin kötü gitmesi nedeniyle kendisinden ödünç para istediğini, banka havalesi ile muhtelif tarih ve miktarlarda 6.000 Euro, TL hesabından 225.590.00 TL ve USD hesabından toplam 128.350 USD gönderdiğini, bu paraların iadesini istediğinde, davalının borcunu inkar ettiğini, alacağın tahsili amacıyla yapılan yapılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına ve % 40 icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece bozmaya uyularak, davanın reddine, takip dosyası üzerinden asıl alacak üzerinden % 40 kötü niyet tazminatının davacıdan tahsil edilerek davalıya verilmesine, karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-İ.İ.K.nun 67/2. maddesinde itirazın iptali davasında alacaklının takibinde haksız ve kötü niyetli olması halinde alacaklı aleyhine tazminata hükmedileceğini hükme bağlamaktadır. Anılan kanun hükmü uyarınca borçlu davalı lehine tazminata hükmedilebilmesi için davacı alacaklı tarafından yapılan icra takibinin haksız olmasının yanı sıra takibin kötü niyetle yapılması şarttır. Eldeki davada davacının kötüniyetli olduğu ispat edilememiştir. Hal böyle olunca, davacının kötüniyetinden söz edilemez ve onun aleyhine kötüniyet tazminatına hükmedilemez. Mahkemece, değinilen bu yön gözardı edilerek davacı aleyhine kötüniyet tazminatına hükmedilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir. Ne varki, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması usulün 438/son maddesi gereğidir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenle davacının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenle hükmün 2. bendinin karardan tamamen çıkartılarak yerine “koşulları oluşmadığından davalının kötüniyet tazminatı talebinin reddine” cümlesi yazılarak hükmün DÜZELTEREK ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 28/11/2017 gününde oybirliğiyle karar verildi.
