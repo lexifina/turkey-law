@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/23773 E. , 2017/14716 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- Borçlulardan ...'ün temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçlunun temyiz itirazlarının REDDİNE;
+2- Alacaklının sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlunun icra mahkemesine başvurusunda; dayanak senedin tarafları arasında düzenlenen 21.10.2015 tarihli adi ortaklık sözleşmesi nedeniyle teminat senedi olduğunu iddia ederek takibin iptalini talep ettiği, mahkemece itirazın kabulü ile borçlu şirket yönünden takibin iptaline karar verildiği görülmüştür.
+Borçlunun başvurusu, bu hali ile İİK'nun 168/5. maddesine dayalı borca itiraz niteliğindedir. Bu durumda, itiraz hakkında İİK'nun 169/a maddesinin uygulanması gerekmekte olup, anılan maddenin 5. fıkrasında; “İtirazın kabulü kararı ile takip durur” hükmüne yer verilmiştir.
+Somut olayda, takibe konu senedin, taraflar arasında düzenlenen sözleşmeye dayalı olarak teminat amacıyla verildiği gerekçesiyle borçlu şirketin borca itirazı kabul edildiğine göre, İİK'nun 169/a-5. maddesi uyarınca borçlu şirket hakkındaki takibin durdurulmasına karar verilmesi gerekirken, takibin iptali yönünde hüküm tesisi isabetsiz olup, mahkeme kararının belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi, yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile, ... 3. İcra Hukuk Mahkemesi'nin 02/06/2016 tarih ve 2016/112 E.-321 K. sayılı kararının hüküm bölümünün ikinci bendinde yer alan, "iptaline" sözcüğünün karar metninden çıkarılmasına, yerine "durdurulmasına" sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 28/11/2017 gününde oybirliğiyle karar verildi.
