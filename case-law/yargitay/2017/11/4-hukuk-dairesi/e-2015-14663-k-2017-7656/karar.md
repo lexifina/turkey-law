@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/14663 E. , 2017/7656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Bakanlığı vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 19/10/2009 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 16/04/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından Deniz Kuvvetleri Komutanlığı,... Komutanlığı Askeri Mahkemesinin 2009/78 esas 2009/96 sayılı karar dosyasının ... Cumhuriyet Başsavcılığının 2010/61650 savcılık esasına kayden ... 20. Ağır Ceza Mahkemesi’nin 2011/206 esas sayılı dosyası içine gönderildiği anlaşılmaktadır. Şu halde uyuşmazlığın çözümü için gerekli görülen ... 20. Ağır Ceza Mahkemesi’nin 2011/206 esas sayılı dava dosyasının temin edilerek dosya içine alınması ve eksiklik ikmal edildikten sonra tekrar gönderilmek üzere geri çevrilmesine karar verilmesi gerekmiştir. SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 28/11/2017 gününde oybirliğiyle karar verildi.
