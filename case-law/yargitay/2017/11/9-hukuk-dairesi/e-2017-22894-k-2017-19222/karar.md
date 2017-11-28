@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2017/22894 E. , 2017/19222 K.
+
+"İçtihat Metni"MAHKEMESİ : ADLİYE MAHKEMESİ 10. HUKUK DAİRESİ
+
+DAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın yargı yolu yönünden reddine karar verilmiştir.
+İlk Derece Mahkemesinin red kararına karşı davalı avukatı istinaf başvurusunda bulunmuştur.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesi davalı avukatının istinaf başvurusunu kabulüne, yerel mahkemece verilen kararın ortadan kaldırılmasına karar vermiştir.
+... Bölge Adliye Mahkemesi 10. Hukuk Dairesi'nin kararı süresi içinde davacı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, İlk Derece Mahkemesinin objektif, mantıksal ve hayatın olağan akışına uygun, dosyadaki verilerle çelişmeyen tespitlerine ve uyuşmazlığa uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nun 370. maddesi uyarınca ONANMASINA, dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesi'ne gönderilmesine, 28/11/2017 gününde oybirliği ile karar verildi.
