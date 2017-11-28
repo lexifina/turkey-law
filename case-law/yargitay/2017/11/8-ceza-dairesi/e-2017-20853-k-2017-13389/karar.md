@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/20853 E. , 2017/13389 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 17.02.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; KÖRFEZ 2. Asliye Ceza Mahkemesinin 02.05.2017 gün ve 2017/85 esas, 2017/301 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, toplanan kanıtlara, hükmün dayandığı gerekçe ve takdire göre yerinde görülmeyen sair itirazların reddine, ancak;
+Suç tarihi itibari ile sanık hakkında hapis cezası yanında tayin edilen adli para cezasının 5252 sayılı Yasanın 5/2. madde ve fıkraları uyarınca 450 TL'den fazla olamayacağı gözetilmeden, suç tarihinden sonra yürürlüğe giren 5728 sayılı Yasa ile değişik 6136 sayılı Yasanın 13/1. maddesi uyarınca yazılı şekilde karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden; 6136 sayılı Yasanın 13/1. maddesi uyarınca hapis cezası yanında hükmolunan "30 gün" ibaresi çıkarılarak yerine “450 TL”, TCK.nun 62. maddesi uygulamasıyla belirlenen "25 gün" ibaresi çıkarılarak yerine "375 TL" yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 28.11.2017 gününde oybirliğiyle karar verildi.
