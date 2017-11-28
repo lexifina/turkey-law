@@ -1,0 +1,25 @@
+21. Hukuk Dairesi 2016/8948 E. , 2017/9879 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVACILAR : ... vs. Vek. Av. ...
+
+Davacılar murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, kanuni gerektirici nedenler ile temyiz edenin sıfatına, temyiz kapsam ve nedenlerine göre davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Dava, sigortalının 07/07/2009 tarihinde meydana gelen iş kazası sonucu vefatı nedeniyle anne ve babası ile kardeşlerinin, maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, maddi ve manevi tazminat istemlerinin kısmen kabulüne karar verilmiştir.
+İş kazası nedeniyle işçinin ölümü halinde ana ve baba yararına maddi tazminata karar verilebilmesi için ana ve babaya Sosyal Güvenlik Kurumu tarafından kısa vadeli sigorta kolundan ölüm geliri bağlanması gerekmektedir. Kendilerine gelir bağlanan ana ve babanın destekten yararlandığı varsayılmaktadır. Bu nedenle mükerrer ödemeyi önlemek için tespit edilen tazminat miktarından bağlanan gelirlerin peşin sermaye değeri düşülmelidir.
+Sigortalının iş kazası veya meslek hastalığı sonucu ölümü durumunda anne ve babaya ölüm geliri bağlanması koşullarının belirlenmesi ile ilgili yasal düzenlemelere baktığımızda; 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Kanunun hak sahiplerine gelir bağlanılması ile ilgili 20/1. maddesinde, İş kazası veya meslek hastalığına bağlı nedenlerden dolayı ölen sigortalının hak sahiplerine, 17 nci madde gereğince tespit edilecek aylık kazancının % 70'i, 55 inci maddenin ikinci fıkrasına göre güncellenerek 34 üncü madde hükümlerine göre gelir olarak bağlanacağı, 34/d maddesinde ise hak sahibi eş ve çocuklardan artan hisse bulunması halinde her türlü kazanç ve irattan elde etmiş olduğu gelirinin asgari ücretin net tutarından daha az olması ve diğer çocuklarından hak kazanılan gelir ve aylıklar hariç olmak üzere gelir ve/veya aylık bağlanmamış olması şartıyla ana ve babaya toplam % 25'i oranında; ana ve babanın 65 yaşın üstünde olması halinde ise artan hisseye bakılmaksızın yukarıdaki şartlarla toplam % 25'i, oranında aylık bağlanacağı kabul edilmiştir.
+
+.../...
+
+Söz konusu değişiklikle, ana ve babaya gelir bağlanabilmesi için birinci olarak hak sahibi eş ve çocuklara bağlanan gelirlerden artan hisse bulunması, ikinci olarak ana ve babanın her türlü kazanç ve irattan elde etmiş olduğu gelirlerden asgari ücretin net tutarından daha az olması ve diğer çocuklardan hak kazanılan gelir ve aylıklar dışında gelir ve/veya aylık bağlanmamış olması koşulu ile toplam % 25 oranında gelir bağlanacağı kabul edilmiştir. Ayrıca ana ve babanın 65 yaşın üstünde olması halinde ise hak sahibi eş ve çocuklardan artan hisse bulunmasa bile ana ve babanın her türlü kazanç ve irattan elde etmiş olduğu gelirlerden asgari ücretin net tutarından daha az olması ve diğer çocuklardan hak kazanılan gelir ve aylıklar dışında gelir ve/veya aylık bağlanmamış olması koşulu ile toplam % 25 oranında gelir bağlanacağı benimsenmiştir.
+Somut olayda, zararlandırıcı olayın tahkikat sonucunda ... iş kazası kabul edildiği ve davacı anneye Kurumca gelir bağlanıp bağlanmadığının anlaşılamadığıve mahkemece araştırılmadığı anlaşıldığından eksik inceleme ile davacı annenin murisin desteğinden yararlandığı sonucuna ulaşılması hatalı olmuştur.
+Yapılacak iş, maddi tazminat isteminde bulunan davacı anneye iş kazası sigorta kolundan gelir bağlanıp bağlanmadığı Kurumdan sorularak, gelen yanıta göre gerekirse davacıya ... Başkanlığını hasım göstererek iş kazası sigorta kolundan kendilerine ölüm geliri bağlanması gerektiğinin tespiti davası açması için önel vermek, dava açılması halinde 6100 sayılı HMK'nun 165/2. maddesi gereğince bu dava için bekletici mesele yapmak, tarafların önele rağmen dava açmaması veya kesinleşen mahkeme kararı ile davanın reddedilmiş olması halinde gelir bağlanmayan davacı anne yönünden maddi tazminat isteminin reddine karar vermek, dava kabul edilmiş ise yapılan maddi zarara ilişkin hesaptan; kurumca davacı anneye bağlanan gelirlerin ilk peşin sermaye değerlerinin rücuya tabi kısımlarının ve ...arafından yapılan 100.000,00 TL‘lik ödemenin - annenin miras payına isabet eden oranda - tenzil ederek, çıkacak sonuca göre bir karar vermekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular göz önünde tutulmaksızın yazılı şekilde kabulüne karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+O halde davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine, 28/11/2017 gününde oybirliğiyle karar verildi.
