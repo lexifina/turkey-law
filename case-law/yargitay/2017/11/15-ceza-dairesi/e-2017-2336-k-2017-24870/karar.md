@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/2336 E. , 2017/24870 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık (değişen suç vasfına göre hizmet nedeniyle güveni kötüye kullanma)
+HÜKÜM : TCK 155/2, 62, 50/1-a ve 52 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Müşteki ....'ün lojistik müdürü olarak görev yaptığı .... Mağazası'nda şoför olarak çalışan sanığın, suç tarihinde sevk irsaliyesinde belirtilen çeşitli marka ve miktardaki, 150.000 TL değerindeki sigaraları mağazaya getirmek üzere teslim almasına rağmen, sigaraları mağazaya getirmeyerek sattığı, bu şekilde sanığın hizmet ilişkisinin gereği olarak kendisine teslim edilmiş olan sigaralar üzerinde zilyetliğin devri amacı dışında tasarrufta bulunduğu, sanığın ikrar içeren savunması, müşteki ve tanık beyanları ile olay yeri tespit tutanağı ve tüm dosya kapsamından anlaşıldığından, hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik mahkeme kabulünde bir isabetsizlik görülmemiştir.
+Sanık hakkında uygulanan TCK'nın 155/2 maddesinde, hapis ve adli para cezası birlikte öngörülmesine rağmen, sanık hakkında sadece hapis cezasına hükmolunması suretiyle eksik ceza tayini ve ayrıca sanığın, müştekiye 150.000 TL zarar verdiğinin kabul edilmesi karşısında; mahkemece dayanılan, suçun işleniş biçimi ve failin kastının ağırlığı gerekçelerine göre, temel hürriyeti bağlayıcı cezanın tayininde 5237 sayılı TCK'nın 3. ve 61. maddesinde sayılan cezanın üst sınırlar arasında makul bir belirleme yapılması gerekirken, hak ve nesafet kuralları ile orantılılık ilkesine aykırı olarak hapis cezasının alt sınırdan tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın her hangi bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün ONANMASINA, 28/11/2017 tarihinde oybirliğiyle karar verildi.
