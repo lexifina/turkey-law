@@ -1,0 +1,10 @@
+15. Hukuk Dairesi 2017/2509 E. , 2017/4173 K.
+
+"İçtihat Metni"Davacılar ... vs. ile davalı ... arasındaki davadan dolayı ... 12. Tüketici Mahkemesince verilen 02.07.2015 gün ve 2014/1487-2015/1065 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahalli mahkemesince verilen kararın temyiz edildiğinden bahisle dosya Dairemize gönderilmiş ise de, temyiz incelemesinin yapılabilmesi için aşağıda açıklanan işlemlerin tamamlanması gerekmektedir.
+Bilindiği üzere, 6502 sayılı Tüketici Kanunu'nun 73/2. maddesinde "Tüketici Mahkemesi nezdinde Bakanlık, tüketiciler ve tüketici örgütleri tarafından asılan davalar 02.07.1964 tarihli ve 492 sayılı Harçlar Kanunu'nda düzenlenen harçlardan muaftır" hükmü düzenlenmiş olup, bu doğrultuda aynı Kanun'un 3. maddesinin 1 nolu fıkrasının (1) bendi uyarınca sağlayıcı sıfatını haiz olan davalı yüklenicinin yerel mahkeme kararını temyiz etmesi halinde harçtan muaf olamayacağı açık olup, bahse konu eksikliğin tamamlanmadığı anlaşılmıştır.
+Harçlar Kanunu Genel Tebliği uyarınca nisbi temyiz karar harcının oranı %068,31 olarak belirlenmiştir. 492 sayılı Harçlar Kanunu'nun 16. 30. ve 32. maddeleri uyarınca davalının temyiz itirazlarının incelenmesinin yapılabilmesi için kabul edilen toplam 20.200,00 TL'nin %068,31'nin 1/4'ü olan 344,96 TL nispi temyiz karar harç ile temyiz tarihinde geçerli olan 136,00 TL temyiz başvuru harcının yatırılması zorunludur. Davalı tarafından ise hiç harç yatırılmamıştır. Harçlar Kanunu'nun 32. maddesi uyarınca eksik harçlar ikmâl edilmeden temyiz incelemesi yapılamayacaından, davalının temyiz itirazlarının incelenmesinin yapılabilmesi için 136,00 TL temyiz başvuru harcı ile 344,96 TL nispi temyiz karar harcının 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1036 sayılı HUMK'nın 434/III. maddesinde açıklanan prosedürün uygulanması suretiyle ikmâlinin sağlanması, ondan sonra dosyanın Dairemize gönderilmesi için mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.11.2017 gününde oybirliğiyle karar verildi.
