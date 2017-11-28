@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/19898 E. , 2017/13391 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 19.11.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; FOÇA Asliye Ceza Mahkemesinin 07.03.2017 gün ve 2016/556 esas, 2017/161 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Ceza Genel Kurulu'nun 09.02.2016 tarih ve 2014/71 esas, 2016/42 karar sayılı ilamı da gözetildiğinde, bozmadan önce verilen 13.02.2007 tarihli, 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından hükmedilen hapis cezalarının TCK.nun 51. maddesine göre ertelenmelerine karar verildiği, bu kararın da sanık tarafından temyiz edildiği gözetilmeden, bozma sonrası verilen mahkumiyet hükümlerinin ertelenmelerine karar verilmemesi suretiyle CMUK.nun 326/son maddesinde yer alan kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.11.2017 gününde oybirliğiyle karar verildi.
