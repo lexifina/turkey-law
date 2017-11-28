@@ -1,0 +1,23 @@
+10. Ceza Dairesi 2013/1134 E. , 2017/6106 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suçlar : a- Uyuşturucu madde ticareti yapma
+b- 6136 sayılı Yasa'ya muhalefet
+Hüküm : a- Değişen suç vasfına göre kullanmak için uyuşturucu madde bulundurma suçundan mahkûmiyet
+b- 6136 sayılı Yasa'ya muhalefet suçundan mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+A) Sanık hakkında 6136 sayılı Yasa'ya muhalefet suçundan verilen mahkûmiyet hükmünün incelenmesi:
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile aşağıda belirtilenin dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrüre esas alınan Aydın 2. Ağır Ceza Mahkemesi'nin 2006/404 esas 2007/282 karar sayılı ilamına konu erteli 10 ay hapis cezasının infaz edilmiş sayıldığı 18/07/2008 tarihinden itibaren suç tarihine kadar TCK'nın 58/2. fıkrasının (b) bendinde öngörülen 3 yıllık sürenin geçmesi nedeniyle tekerrür oluşturmadığından, sanık hakkında 5237 sayılı TCK'nın 58. maddesi hükümlerinin uygulanmaması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, CMUK’nın 321. maddesi gereğince hükmün BOZULMASINA; ancak, bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, tekerrür uygulamasına ilişkin bölümün hüküm fıkrasından çıkarılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA,
+B) Sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan verilen mahkûmiyet hükmünün incelenmesi:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, Mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre diğer temyiz itirazlarının reddine, ancak;
+1- Sanık hakkında tekerrüre esas alınan Aydın 2. Ağır Ceza Mahkemesi'nin 2006/404 esas 2007/282 karar sayılı ilamına konu erteli 10 ay hapis cezasının infaz edilmiş sayıldığı 18/07/2008 tarihinden itibaren suç tarihine kadar TCK'nın 58/2. fıkrasının (b) bendinde öngörülen 3 yıllık sürenin geçmesi nedeniyle tekerrür oluşturmadığından, sanık hakkında 5237 sayılı TCK'nın 58. maddesi hükümlerinin uygulanmaması gerektiğinin gözetilmemesi,
+2- Mevcut belge ve deliller, hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrası ve aynı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesinin, olaya tatbik kabiliyeti bulunup bulunmadığının tesbiti açısından yeterli görülmediğinden, öncelikle, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı, bu suç tarihinden önce açılmış başka bir dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+a) Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine”,
+b) Sanık hakkında bu suç tarihinden önce,aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse, bu suç nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, 6545 sayılı Kanun'un 68. maddesi ile değişik TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesinin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde “hükmün açıklanmasının geri bırakılmasına”,
+Karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA,
+28.11.2017 tarihinde oybirliğiyle karar verildi.
