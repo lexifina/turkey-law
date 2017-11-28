@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2017/4608 E. , 2017/15538 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanmasının geri bırakılmasına, mahkumiyetlere dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında mağdur ...’ı kasten yaralama suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz talebinin incelenmesinde,
+Sanık hakkında verilen dava sonuçlandırıcı nitelikte olmayan hükmün açıklanmasının geri bırakılmasına dair karara karşı 5271 sayılı CMK'nin 231/12. maddesi gereğince itiraz kanun yoluna gidilebilecek olup, CMK'nin 264. maddesine göre de, kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından, sanık ... müdafiinin temyiz istemi itiraz niteliğinde kabul edilerek, itiraz merciince karar verilmek üzere, dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE,
+2) Sanıklar Ahmet, Metin, Erdal, Fehim, Harun ve ... haklarında mağdur ...’ı kasten yaralama suçlarından verilen mahkumiyet hükümlerine yönelik temyiz talebinin incelenmesinde,
+Sanıklar Ahmet, Metin, Erdal ve Fehim'e 5237 sayılı TCK'nin 86/1 ve 86/3-a-e maddeleri uygulanarak verilen 3 yıl hapis cezasının TCK'nin 87/1-d maddesi gereğince bir kat artırılması ile 6 yıl hapis cezasını çıkartılması ile yetinilmesi gerekirken, cezanın 5 yılın altında kalması halinde uygulanan TCK’nin 87/1-son maddesinin de gösterilmesi, mahallinde düzeltilebilir maddi hata kabul edildiğinden bozma nedeni yapılmamıştır.
+Sanıklar Harun ve Orhan'a 5237 sayılı TCK'nin 86/1 ve 86/3-e maddeleri uygulanarak verilen 1 yıl 15 ay hapis cezasının TCK'nin 87/1-d maddesi gereğince bir kat artırılması ile 2 yıl 30 ay hapis cezasını çıkartılması, ardından TCK'nin 87/1-son fıkrası uygulanarak 5 yıl hapis cezasına hükmedilmesi gerekirken, doğrudan 5 yıl hapis cezasına hükmedilmesi, sonuca etkili olmadığı ve sonuç ceza doğru olarak belirlendiğinden, bozma nedeni yapılmamıştır.
+Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıklar müdafiinin temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+3) Sanık ... hakkında mağdur ...’ı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Sanığın eylemine uyan 5237 sayılı TCK’nin 86/2 ve 86/3-e maddeleri uyarınca kasten basit yaralama suçu için öngörülen cezanın türü ve üst sınırına göre, TCK’nin 66/1-e ve 67/4. maddelerinde belirtilen 12 yıllık olağanüstü zamanaşımı süresinin, suç tarihi olan 23.06.2005 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeple, 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı BOZULMASINA ve gerçekleşen zamanaşımı nedeniyle sanık hakkında açılan kamu davasının 5271 sayılı CMK'nin 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE, 28.11.2017 gününde oybirliğiyle karar verildi.
