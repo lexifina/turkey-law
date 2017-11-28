@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2015/5301 E. , 2017/11098 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili ve davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili; davalı şirkete ait diğer davalının idaresindeki aracın müvekkilinin sevk ve idaresindeki aracına çarpması sonucu meydana gelen kazada müvekkilinin aracının kaza sonrasında kullanılamaz duruma geldiğini, ... şirketinin araçta meydana gelen hasarı karşılamasına rağmen araçta değer kaybı meydana geldiğini, ... 2.Sulh Hukuk Mahkemesi' nin 2013/18 Değ.İş sayılı tespit dosyasında yapılan bilirkişi incelemesinde 6.000,00 TL civarında değer kaybı tespit edildiğini belirterek fazlaya dair hakları saklı kalmak kaydıyla müvekkili aracında meydana gelen değer kaybı olarak 6.000,00 TL'nin 21.01.2013 tarihinden itibaren işleyecek faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; 3.000,00.-TL araçtaki değer kaybının 21.01.2013 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiş; hüküm, davacı vekili ve davalılar vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına göre, davalılar vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, trafik kazası nedeniyle araçta meydana gelen değer kaybı tazmini istemine ilişkindir.
+Mahkemece hükme esas alınan bilirkişi raporunda araçtaki değer kaybının tespiti, Dairemizce değer kaybının belirlenmesi hususunda esas alınan, aracın kaza tarihindeki hasar görmemiş 2. el piyasa değeri ile kazadan sonra onarılmış haldeki 2. el piyasa değeri arasındaki fark kriterine uyulmaksızın genel bir değerlendirme yapılarak sağlanmıştır. Araçta meydana gelen değer kaybının; aracın serbest piyasa koşullarına göre kaza tarihi itibariyle hasarsız haldeki ikinci el rayiç değeri ile aracın yaşı, özellikleri, hasar miktarı ve hasarlı kısımların özelliği dikkate alınarak kazadan sonraki tamir edilmiş halinin rayiç değeri tespit edilip bu iki miktar arasındaki azalmaya (farka) göre hesaplanması gerekir. Bu durumda mahkemece yukarıda açıklanan ilkeler ışığında araçtaki değer kaybının tespiti hususunda yeniden bilirkişi raporu alınarak sonucuna göre karar verilmesi gerekirken yetersiz bilirkişi raporu benimsenerek yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar vekilinin sair temyiz itirazlarının reddine,(2) nolu bentte açıklanan nedenlerle davacı vekili ve davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacı ve davalılara geri verilmesine 28/11/2017 gününde oybirliğiyle karar verildi.
