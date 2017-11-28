@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2017/16183 E. , 2017/16637 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hüküm süresi içinde taraf vekillerince temyiz edilmiştir. Hükmün duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle daha önceden belirlenen 16/02/2016 duruşma günü için tebligat üzerine temyiz eden davacı vekili Av. ... ve davalı vekili Av. ... geldiler. Açık duruşmaya başlandı ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra nevakısın giderilmesi bakımından dosya mahalline geri çevrilmiş, bu kez yeniden gelmekle; belli gün ve saatte dosyadaki bütün kağıtlar okunarak Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+1-) Hükmü temyiz eden davacı vekili, 25/04/2017 tarihli dilekçesi ile temyiz isteminden feragat ettiğini bildirmiştir. Bu nedenle davacı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+2-) Davalı vekilinin temyiz itirazlarına gelince,
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacı vekilinin temyiz dilekçesinin REDDİNE, ikinci bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilen davalı taraf için duruşma tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre takdir edilen 1.350 TL vekalet ücretinin davalıdan alınıp davacı tarafa verilmesine, 1.350 TL vekalet ücretinin de davalıdan alınıp davacıya verilmesine, 21.071.75 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, peşin alınan temyiz harcının istek halinde temyiz eden davacıya iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK'nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere
+, 28/11/2017 gününde oybirliğiyle karar verildi.
