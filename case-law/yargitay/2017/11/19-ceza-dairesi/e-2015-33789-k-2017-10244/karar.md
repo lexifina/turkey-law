@@ -1,0 +1,20 @@
+19. Ceza Dairesi 2015/33789 E. , 2017/10244 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Kamu davasının niteliğine göre suçtan doğrudan zarar görmediği ve bu nedenle davaya katılma hakkı bulunmadığı halde ... mahkemece Kanuna aykırı gerekçeyle kamu davasına katılan olarak kabul edilmişse de, bu husus mahallinde düzeltilebilir nitelikte maddi hata kabul edilerek bozma yapılmamıştır.
+Birden fazla tekerrüre esas sabıkası bulunan sanığın, en ağır cezayı içeren Erzincan 1. Asliye Ceza Mahkemesi'nin 07.10.2010 tarih 2010/78 Esas 2010/447 karar sayılı ve 21.12.2010 tarihinde kesinleşen ilamına konu erteli 1 yıl 11 ay 10 gün hapis cezasından ibaret sabıkasının tekerrüre esas alınması gerektiği halde, aynı karar ile verilip kesinleşen erteli 1 yıl 8 ay hapis cezasının tekerrüre esas alınması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçun sanık tarafından işlendiğinin kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tiplerine uyduğu,
+Cezanın kanuni bağlamda uygulandığı,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+1-Sanık hakkında hükmolunan 4 gün karşılığı adli para cezasının paraya çevrilmesi sırasında uygulama maddesi olan 5237 sayılı TCK'nın 52/2. maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+2-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+3-Sanık hakkında hapis ve adli para cezasına birlikte hükmedildiği dikkate alınarak yapılan incelemede, 5275 sayılı Kanun'un 108/2. maddesi uyarınca mükerrirlere özgü infaz rejiminin ancak hapis cezalarında uygulanabileceği gözetilmeden, hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerekirken, ayrım yapılmadan hükmolunan adli para cezası hakkında da tekerrür hükümlerinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, bu aykırılık yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca, hükümden TCK’nın 53. maddesinin uygulanmasına ilişkin bölümün çıkartılıp, yerine ''24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı iptal kararı da gözetilerek, kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak, TCK’nın 53. maddesinin uygulanmasına," ibaresi yazılmak, adli para cezasının hesabına ilişkin fıkranın "4 birim gün" şeklindeki kısımdan sonra gelmek üzere "TCK’nın 52/2. maddesi uyarınca" ibaresi eklenmek suretiyle, hükmün tekerrüre ilişkin fıkrasındaki, "Sanığın" şeklindeki kısımlardan sonra gelmek üzere "hapis" ibaresi yazılmak suretiyle başkaca yönleri kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28/11/2017 tarihinde oybirliğiyle karar verildi.
