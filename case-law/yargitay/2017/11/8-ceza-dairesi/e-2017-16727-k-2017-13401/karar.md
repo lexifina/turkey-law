@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/16727 E. , 2017/13401 K.
+
+"İçtihat Metni" Silahla tehdit suçundan sanık ... hakkında 19.03.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 106/2-a madde ve fıkrası uyarınca hükümlülüğüne dair; İSKENDERUN 4. Asliye Ceza Mahkemesinin 26.05.2016 gün ve 2016/147 esas, 2016/412 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozma üzerine yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 28.11.2017 gününde oybirliğiyle karar verildi.
