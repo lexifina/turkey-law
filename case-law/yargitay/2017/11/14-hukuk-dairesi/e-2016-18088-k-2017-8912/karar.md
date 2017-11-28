@@ -1,0 +1,6 @@
+14. Hukuk Dairesi 2016/18088 E. , 2017/8912 K.
+
+"İçtihat Metni"
+Davacı vekili tarafından, davalılar aleyhine 12.03.2008 gününde verilen dilekçe ile tapu iptali ve tescil, olmadığı takdirde tazminat talebi üzerine görev yönünden bozma ilamına uyularak yapılan duruşma sonunda; davalı aleyhine açılan davanın husumet nedeniyle REDDİNE; davalı Ltd. Şti aleyhine açılan davanın KABULÜ ile 75.000,00 TL'nin Ltd. Şti'den alınarak davacıya verilmesine, tapu iptal ve tescil talebinin REDDİNE, dair verilen 14.07.2016 günlü hükmün Yargıtayca duruşmalı olarak incelenmesi davacı ... vekili tarafından, istenilmekle, tayin olunan 28.11.2017 günü için yapılan tebligat üzerine taraflardan gelen olmadı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28.11.2017 tarihinde oybirliği ile karar verildi.
