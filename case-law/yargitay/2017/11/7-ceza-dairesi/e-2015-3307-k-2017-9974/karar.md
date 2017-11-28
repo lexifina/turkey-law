@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/3307 E. , 2017/9974 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, Erteleme, Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- 5271 sayılı CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar bakımından engel hali bulunmadığı anlaşılan, savunmasında hükmün açıklanmasının geri bırakılmasına karar verilmesini talep eden ve savunmasının alındığı 05.04.2013 tarihinde dosyada KEMT varakası bulunmadığından kamu zararından haberdar olmayan sanığa, dava konusu kaçak eşyalar yönüyle dosyada mevcut KEMT varakasında yer alan gümrüklenmiş değere dahil olan dava konusu eşyanın “ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler” toplam tutarı olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde 5271 sayılı CMK.nun 231/9. fıkrası da gözetilerek bir karar verilmesi gerekirken, sanığın kamu zararını gidermediği şeklinde yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmedilmesi,
+2- Takdiri indirim uygulanması sırasında uygulama maddesinin ilgili fıkrasının gösterilmemesi suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+3- 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9., yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının yürürlükten kaldırılmış olması göz önüne alındığında, hükümde infaz yetkisini kısıtlayacak şekilde, ödenmeyen adli para cezasının 5275 sayılı Kanun hükümlerine göre hapse çevrilerek infazına karar verileceğinin belirtilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28/11/2017 tarihinde oybirliğiyle karar verildi.
