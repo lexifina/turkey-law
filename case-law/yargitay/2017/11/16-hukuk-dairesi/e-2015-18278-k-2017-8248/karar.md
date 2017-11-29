@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/18278 E. , 2017/8248 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... Köyü çalışma alanında bulunan ve 2006 yılında yapılan kadastro sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak 11.11.2014 tarihinde tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın davacı ... adına tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava, TMK'nın 713/2, 3402 sayılı Kadastro Kanunu'nun 14 ve 17. maddelerine dayalı tescil isteğine ilişkindir. Bu nitelikteki davalarda TMK'nın 713/4 ve 5. fıkraları gereğince keşif sonucu elde edilen bilirkişinin rapor ve krokisine göre gerekli yerel ve gazete ilanlarının yöntemine uygun bir biçimde yapılması, ilanın yapıldığı gazete ile ilan tutanaklarının dosya arasına konulması, yasal 3 aylık sürenin dolmasının beklenilmesi gerekir. Mahkemece söz edilen yasal ilanlar yapılmamış, menfaati olanlara itiraz hakkı tanınmamış olması isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle sair yönler incelenmeksizin hükmün BOZULMASINA, 29.11.2017 gününde oybirliğiyle karar verildi.
