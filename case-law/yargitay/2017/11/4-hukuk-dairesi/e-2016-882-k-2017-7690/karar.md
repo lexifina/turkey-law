@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2016/882 E. , 2017/7690 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 05/09/2012 gününde verilen dilekçe ile basın yolu ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 30/09/2014 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü. Dosya kapsamından, dava konusu edilen ve uyuşmazlığın çözümünde incelenmesi gerekli görülen 18/08/2012 tarihli ... Gazetesi’nin (magazin ekiyle birlikte) dosya arasında bulunmadığı anlaşılmıştır. Dava konusu yayının ekleriyle birlikte aslının veya onaylı örneğinin mahkemesinden istenerek gönderilmesi için geri çevirme kararı verilmesi gerekmiştir.SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a iadesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 29/11/2017 gününde oybirliğiyle karar verildi.
