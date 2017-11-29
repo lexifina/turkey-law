@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2017/4265 E. , 2017/12774 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Karar verilmesine yer olmadığına
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında Edirne 1. Asliye Ceza Mahkemesinin 29.01.2009 gün ve 2008/331 E., 2009/17 K. sayılı kararı ile TCK’nın 142/1-f maddesi uyarınca mahkûmiyete ve hükmün açıklanmasının geri bırakılmasına karar verilerek bu kararın 06.02.2009 tarihinde kesinleştiği, bilahare 5 yıllık denetim süresi içerisinde yeni bir suç işlenmemesi sebebiyle mahkemece 09.04.2014 gün ve 2008/331 E., 2009/17 K. sayılı ek karar ile kamu davasının CMK’nın 223/8.maddesi uyarınca düşürülmesine karar verildiği, bu kararın temyiz edilmeksizin kesinleşmesinden sonra denetim süresi içerisinde yeni suç işlendiğinden bahisle, kesinleşen düşme kararına karşı kanun yararına bozma yoluna başvurulduğu ve Edirne 1. Asliye Ceza Mahkemesinin 09.04.2014 gün ve 2008/331 E., 2009/17 K. sayılı ek kararı hakkında Dairemizce 21.09.2016 tarihinde yapılan incelemede “kurum zararını soruşturma sırasında gidermiş olan hükümlü hakkında 6352 sayılı Kanun'un geçici 2/2. maddesi uyarınca ceza verilmesine yer olmadığına” karar verildiğinin anlaşılması karşısında; bu kanun yolu incelemesi sırasında başka mahkemeden denetim süresi içerisinde yeni suç işlenmesi nedeniyle yapılan ihbar üzerine mahkemece dosyanın yeni esas numarasına kaydedilmek suretiyle ele alınarak “karar verilmesine yer olmadığına” dair verilen karar hukuki değerden yoksun bulunduğundan dosyanın incelenmeksizin İADE edilmek üzere Yargıtay Cumhuriyet Başsavcılığına gönderilmesine, 29/11/2016 gününde oybirliğiyle karar verildi.
