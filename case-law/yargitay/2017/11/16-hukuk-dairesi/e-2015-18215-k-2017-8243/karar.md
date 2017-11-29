@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/18215 E. , 2017/8243 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... Mahallesi çalışma alanında bulunan ve kadastro sırasında tescil harici bırakılan taşınmaz hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak adına tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle, yasaya uygun gerektirici nedenlere göre, davacı ...'ın sair temyiz itirazları yerinde değildir. Ancak, red sebebi ortak olduğu halde davalılar lehine tek vekalet ücreti takdir edileceği düşünülmeksizin davalılar lehine ayrı ayrı vekalet ücreti takdir edilmesi isabetsiz ise de; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün 4, 5 ve 6. bentleri çıkarılarak yerine "davalı ..., davalı ... ve davalı ... kendilerini vekil ile temsil ettirdiğinden AAÜT gereğince 1500,00 TL vekalet ücretinin davacıdan alınarak davalılara verilmesine" cümlesinin yazılmasına ve hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, 29.11.2017 gününde oybirliğiyle karar verildi.
