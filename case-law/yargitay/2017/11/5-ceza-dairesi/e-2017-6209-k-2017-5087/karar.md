@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6209 E. , 2017/5087 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 6. Ağır Ceza Mahkemesiyle Kırşehir Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırşehir Ağır Ceza Mahkemesinin 31/05/2017 gün ve 2017/208 E. 2017/191 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/11/2017 tarihinde oybirliğiyle karar verildi.
