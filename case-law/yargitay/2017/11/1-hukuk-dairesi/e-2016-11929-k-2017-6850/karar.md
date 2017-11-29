@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2016/11929 E. , 2017/6850 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada;
+Davacı, kayden paydaşı olduğu 'tarla' vasfındaki 1108 parsel sayılı taşınmazda payından az yer kullandığını, hakkı olan 32.994 m² alanın davalılar tarafından tasarruf edildiğini, 23.7.2007 tarihinde ihtarname keşide ettiğini ve önceki dönemlerle ilgili olarak açtığı ecrimisil davalarının derecattan geçerek kesinleştiğini ileri sürerek, 13.10.2011 tarihinden 29.1.2012 tarihine kadar 2.040,11-TL ecrimisile karar verilmesini istemiş, yargılama sırasında talebini 3.982,00-TL olarak ıslah etmiştir.
+Davalılar, çekişmeli taşınmazda davacının da yer kullandığını, payından az yer kullandığını ileri süren paydaşın açtığı ecrimisil davasının dinlenemeyeceğini belirtip davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulüne ilişkin verilen karar Dairece ‘...Bir çok paydaşı olan çekişmeli taşınmazın davanın tarafları ile, dava dışı ... tarafından kullanıldığı, tüm paydaşları bağlayan fiili kullanma biçiminin oluşmadığı görülmektedir.Davacının da 1108 parsel sayılı taşınmazda çekişmesiz olarak kullandığı bir bölüm bulunduğuna göre ihtilafın ortaklığın giderilmesi davasında çözümlenebileceği, payından az yer kullanıldığı iddiasıyla açılan davanın dinlenmesine olanak bulunmadığı açıktır. Hâl böyle olunca; davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı olduğu üzere hüküm tesisi isabetsizdir.’ gerekçesiyle oy çokluğu ile bozulmuş, bozmaya uyularak yapılan yargılama sonucunda davanın reddine karar verilmiştir.
+Karar, davacı tarafından süresinde duruşma istemli temyiz edilmiş olmakla Tetkik Hakimi ...'un raporu okundu, düşüncesi alındı. Dosya incelendi, duruşma istemi değerden reddedildi, gereği görüşülüp düşünüldü. -KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 2.20.-TL. bakiye onama harcının temyiz eden davacıdan alınmasına, 29.11.2017 tarihinde oybirliğiyle karar verildi.
