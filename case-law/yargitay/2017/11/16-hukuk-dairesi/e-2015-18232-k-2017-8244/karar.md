@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/18232 E. , 2017/8244 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 111 ada 55 parsel sayılı ve 7.273,17 metrekare yüzölçümlü ve 111 ada 59 parsel sayılı 10.043,34 metrekare yüzölçümlü taşınmazlar tapu kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanılarak davalılar adına tespit ve tescil edilmiştir. Davacı Hazine, tapu kaydına ve davalı taraf lehine zilyetlikle edinme koşullarının oluşmadığı iddiasına dayanarak dava açmıştır. Mahkemece davalar birleştirilerek yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve Hazine tapusunun oluşturulduğu tarihe kadar 3402 sayılı Kadastro Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 29.11.2017 gününde oybirliği ile karar verildi.
