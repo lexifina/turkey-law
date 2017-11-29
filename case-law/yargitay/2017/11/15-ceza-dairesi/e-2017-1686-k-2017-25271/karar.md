@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2017/1686 E. , 2017/25271 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1-Sanık hakkından resmi belgede sahtecilik suçundan CMK 231/5 maddesi uyarınca hükmün açıklanmasının geri bırakılması
+2-Sanık hakkında;dolandırıcılık suçundan 5237 sayılı 158/1-f-son, 62/1 ve 52/2-4,53 maddeleri gereğince mahkumiyet
+
+Sanık hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmü ile resmi belgede sahtecilik suçundan verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın Türkiye Finans Katılım Bankası ... şubesine ait, 400014 nolu, keşidecisi ...Ltd. Şti olan, 25/01/2009 keşide tarihli,3.800 TL bedelli sahte çeki temyiz dışı hakkında beraat hükmü verilen ...'e satın aldığı kuruyemiş karşılığında verdiği, bu şekilde üzerine atılı nitelikli dolandırıcılık ve resmi belgede sahtecilik suçunu işlediğinin iddia edildiği olayda,
+1-Sanık hakkında resmi belgede sahtecilik suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz incelemesinde,
+5271 Sayılı CMK'nın 231.maddesine göre verilen ve davayı sonuçlandırıcı nitelikte olmayan "hükmün açıklanmasının geri bırakılmasına" ilişkin karara karşı aynı kanunun 231/12. maddesine göre itiraz yolu açık olup temyiz olanağı bulunmadığından 5271 Sayılı CMK'nın 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2-Sanık hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde,
+Sanık savunması, tanık ifadeleri ve dosya kapsamından;sanığın mahkumiyetine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f) (i) ve (k), (l) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeden, yazılı şekilde hüküm kurmak suretiyle sanık hakkında eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin usul ve yasaya aykırı karar verildiğine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 29/11/2017 tarihinde oybirliğiyle karar verildi.
