@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2016/2031 E. , 2017/4215 K.
+
+"İçtihat Metni"Davacı ... SS Yapı Kooperatifleri Merkez Birliği ile davalı ... arasındaki davadan dolayı ... 12. Asliye Hukuk Hakimliğince verilen 18.09.2015 gün ve 2014/177-2015/369 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davada, ıslahla arttırılan miktarda dikkate alınarak 10.550.433,85 TL'ye hükmedilmiş olup Harçlar Yasası uyarınca binde 68,31 oranı üzerinden 720.700,15 TL ilâm harcının 1/4'ü olan 180.175,03 TL peşin nispi temyiz harcı yatırılması gerekirken hükmü temyiz eden davalı tarafça 23.12.2015 tarihli Sayman Mutemet Alındısı'nda 170.176,00 TL harç alındığı ve harcın 10.069,03 TL eksik yatırıldığı anlaşıldığından mahkemece 1086 sayılı HUMK'nın 434/II. fıkrası hükmünce bu miktardaki noksan harcı tamamlaması konusunda davalı vekiline 7 gün süreli ve bu sürede tamamlanmaması halinde temyizden vazgeçmiş sayılacağı hususları yazılı meşruhatlı davetiye çıkartılıp, tamamlanmaması halinde mahkeme kararının temyiz edilmemiş sayılmasına karar verilmesi bu kararın da temyiz edilmesi halinde HUMK'nın 432. maddesinin son fıkrası hükmü kıyasen uygulanması, eksik harcın tamamlanması durumunda temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 29.11.2017 gününde oybirliğiyle karar verildi.
