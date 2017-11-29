@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6212 E. , 2017/5090 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Akşehir Ağır Ceza Mahkemesiyle İstanbul Anadolu 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Akşehir Ağır Ceza Mahkemesinin 21/06/2017 gün ve 2017/86 E. 201765 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/11/2017 tarihinde oybirliğiyle karar verildi.
