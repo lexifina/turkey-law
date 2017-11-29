@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6214 E. , 2017/5092 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Gölbaşı (Ankara) 2. Asliye Ceza Mahkemesiyle Tokat 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gölbaşı (Ankara) 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat 2. Asliye Ceza Mahkemesinin 23/02/2017 gün ve 2016/363 E. 2017/44 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/11/2017 tarihinde oybirliğiyle karar verildi.
