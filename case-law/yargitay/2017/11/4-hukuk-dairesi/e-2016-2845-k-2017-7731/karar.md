@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2016/2845 E. , 2017/7731 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Genel Müdürlüğüne izafeten ... 1. Bölge Müdürlüğü vekili Avukat ...tarafından, davalı ... aleyhine 10/10/2012 gününde verilen dilekçe ile rücuen alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 14/07/2015 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince,
+Dava, rücuen alacak istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, davalının ....Eğitim ve Araştırma Hastanesinde çalışırken, 4958 sayılı Sosyal Sigortalar Kurumu Kanunu'nun 17/5. maddesine göre kendisine yapılan döner sermaye ek ödemelerinden eksik gelir vergisi ve damga vergisi hesaplanarak tevkifat yapıldığının, bu hususun muhasebat başkontrolörü tarafından düzenlenen 25/02/2009 tarih ve 89/İR.2/3 sayılı inceleme raporu ile tespit edilip davalı adına idarece ödendiğini belirterek ödenen bedelin iadesini istemiştir.
+Davalı, davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece, eksik tevkifatın tespitinden sonra davacı ile vergi dairesi arasında uzlaşmaya gidildiği, 6111 sayılı yasa gereği taksitler halinde uzlaşılan vergi aslının ve faizlerinin ödendiği davacının bu ödemeleri davalı adına yaptığı, davacının rücuen tazminat hakkının mevcut olduğu gerekçesi ile davanın kabulüne karar verilmiştir.
+Dosya kapsamında, davalının eksik vergi ödenmesinde kastının bulunmaması, bilgisi olması halinde süresinde vergi mahkemesinde iptali için başvuruda bulunabilecek olması, verginin yasal itiraz yollarına gidilmeden uzlaşma yoluyla ödenmesi karşısında, 818 sayılı BK m. 43-44 (6098 sayılı TBK m.51-52) gereğince hükmedilecek tazminat miktarından uygun bir indirim yapılması gerekirken mahkemece bu yönün değerlendirilmemiş olması doğru değildir. Kararın açıklanan nedenlerle bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte açıklanan nedenle BOZULMASINA, davalının diğer temyiz itirazlarının (1) sayılı bentte açıklanan nedenle reddine ve peşin alınan harcın istek halinde geri verilmesine 29/11/2017 gününde oybirliğiyle karar verildi.
