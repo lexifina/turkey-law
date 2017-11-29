@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2017/4220 E. , 2017/15910 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kesinleşen Takip Nedeniyle Tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Dava, kesinleşen icra takibi nedeniyle tahliye istemine ilişkindir. Mahkemece davanın kabulü ile kiralananın tahliyesine karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Türk Borçlar Kanununun 315.maddesi hükmü uyarınca temerrüt nedeniyle açılacak tahliye davasının kural olarak kiralayan tarafından açılması gerekir. Kiralayanlar birden fazla ise aralarında zorunlu dava arkadaşlığı bulunduğundan ihtarnameyi birlikte göndermeleri ve yine davayı da birlikte açmaları zorunludur. Kiralayan durumunda olmayan malik veya kiralananı sonradan iktisap eden yeni malikin önceden kiracıya ihbar göndererek kira paralarının kendisine ödenmesini istemesi bu ihbarın sonuçsuz kalması halinde yasal içerikli ihtarname tebliğ ettirmek suretiyle dava açması gerekir. Kiralanan paylı mülkiyete konu ise, pay ve paydaş çoğunluğunun sağlanması, elbirliği mülkiyetine tabi ise, tüm ortakların davaya katılmaları gerekir. Dava hakkına ilişkin bu husus mahkemece kendiliğinden gözönünde bulundurulmalıdır.
+Olayımızda, takibe dayanak yapılan ve karara esas alınan 30.09.2010 başlangıç tarihli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşme, kiraya veren olarak davacı ... ve dava dışı ...ile davalı kiracı ... arasında düzenlenmiştir. Kiraya verenlerden birinin sözleşmedeki kira bedelinden payına düşen kısmın tahsili için icra takibi yapmasında bir usulsüzlük bulunmamaktadır. Ancak kiraya verenlerin birden fazla olması halinde temerrüt nedeniyle tahliye kararı verilebilmesi için icra takibinin tüm kiralayanlar tarafından yapılması ve davanın da birlikte açılması zorunludur. Bu husus kamu düzenine ilişkin olup mahkemece kendiliğinden göz önünde bulundurulmalıdır. Oysaki temerrüt ihtarnamesi yerine geçen icra takibi kiraya verenlerden yalnızca ... tarafından yapılmıştır. Davanın açılmasındaki noksanlığın sonradan giderilmesi mümkün ise de icra takibindeki eksikliğin sonradan giderilmesi mümkün bulunmadığından, mahkemece davanın reddine karar verilmesi gerekirken kiralananın tahliyesine karar verilmesi doğru değildir.
+Kararın bu nedenle bozulması gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen Geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve istek halinde peşin harcın temyiz edene iadesine, 29.11.2017 tarihinde oybirliğiyle karar verildi.
