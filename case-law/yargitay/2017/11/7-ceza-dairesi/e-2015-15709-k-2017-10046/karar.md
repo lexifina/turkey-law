@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/15709 E. , 2017/10046 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I.Katılan Gümrük İdaresi vekilinin sanık ...'a ilişkin hükme yönelik temyiz talebinin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan Gümrük İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II.Katılan Gümrük İdaresi vekilinin sanık ...'a ilişkin hükme yönelik temyiz talebinin incelenmesinde;
+Uyap aracılığıyla elektronik ortamda MERNİS'ten alınan nüfus kayıt örneğine göre sanığın hükümden sonra 01.12.2016 tarihinde öldüğü anlaşıldığından, hakkındaki kamu davasının ölüm nedeniyle düşürülmesine karar verilmesi zorunluluğu,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 29.11.2017 tarihinde oybirliğiyle karar verildi.
