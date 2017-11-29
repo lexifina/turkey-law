@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2017/3021 E. , 2017/15698 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında verilen hükmün açıklanmasının geri bırakılması kararına yönelik yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 03.02.2009 gün 2009/13-12 sayılı kararı uyarınca sanık hakkında verilen 5271 sayılı CMK 231. maddesi gereğince hükmün açıklanmasının geri bırakılması kararının aynı kanunun 231/12. maddesi uyarınca itirazı kabil olup temyizi mümkün bulunmadığından, itiraz mercii tarafından itiraz incelenip reddedildiğinden, temyizen incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE;
+2) Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Uzun süreli hapis cezası ertelendiğinden, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmesi de, gözetilerek bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık ... ve katılan sanık ... müdafiinin temyiz itirazlarının reddiyle hükmün ONANMASINA; 29.11.2017 gününde oybirliğiyle karar verildi.
