@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2016/3179 E. , 2017/25274 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1-Sanık hakkında resmi belgede sahtecilik suçundan TCK'nun 204/1, 62 ve 53.maddeleri gereğince mahkumiyet
+2-Sanık hakkında;nitelikli dolandırıcılık suçundan TCK'nun 158/1-f-son, 52 ve 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından, sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılandan 6,000 TL karşılığında 84 adet keçi aldığı, karşılığında 500 TL peşin para ile ... Akbank Şubesine ait, 12/09/2005 vade tarihli 5,500 TL vadeli çeki verdiği,çekin bankaya ibrazında sahte olduğunun anlaşıldığı, sanığın bu şekilde atılı resmi belgede sahtecilik ve nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda;
+1-Sanık hakkında resmi belgede sahtecilik suçundan verilen hükmün temyiz incelemesinde;
+12/06/2005 olan suç tarihinden temyiz inceleme gününe kadar 5237 sayılı TCK’nın 66/1-e, 67/4 maddelerinde öngörülen 12 yıllık kesintili dava zamanaşımının dolduğu anlaşıldığından; 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak, bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,
+2-Sanık hakkında nitelikli dolandırıcılık suçundan verilen hükmün temyiz incelemesinde;
+Sanık savunması, katılan beyanı, tanık ifadeleri ve dosya kapsamından; sanığın mahkumiyetine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine; ancak;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f) (j) ve (k )bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin, yazılı şekilde hüküm kurmak suretiyle fazla adli para cezası tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "600 gün" ve “12.000 TL” terimlerinin tamamen çıkartılarak yerine, sırasıyla "550 gün" ve “11.000 TL” ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29.11.2017 tarihinde oybirliğiyle karar verildi.
