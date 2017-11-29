@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2017/1284 E. , 2017/15624 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın ve sanık müdafiinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 29/11/2017 gününde oybirliğiyle karar verildi.
