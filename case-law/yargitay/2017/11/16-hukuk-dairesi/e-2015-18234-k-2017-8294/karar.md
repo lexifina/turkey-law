@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/18234 E. , 2017/8294 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 115 ada 132 parsel sayılı ve 116 ada 1 parsel sayılı 15.601,96 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek ham toprak vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 115 ada 132 sayılı parselin ifrazı ile oluşan 115 ada 248 parsel ve 115 ada 249 parsel sayılı taşınmazlar ile, 116 ada 1 parsel sayılı taşınmazın ifrazı ile oluşan 116 ada 39 parsel, 116 ada 40 parsel, 116 ada 41 parsel sayılı taşınmazların tapu kayıtlarının iptali ile taşınmazların davacı ... adına tapuya tesciline karar verilmiş; hüküm, Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 30.11.2017 gününde oybirliği ile karar verildi.
