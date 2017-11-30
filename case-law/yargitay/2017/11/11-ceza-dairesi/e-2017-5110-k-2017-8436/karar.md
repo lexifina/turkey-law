@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/5110 E. , 2017/8436 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, hırsızlık
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında "hırsızlık" suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanığın başka bir suçtan cezaevine girmemek için kayınbiraderi olan mağdur ...'a ait sürücü belgesini kendisine yarar sağlamak maksadıyla mağdurun evinde misafir olarak kaldığı esnada habersiz alarak TCK'nın 142/1-b maddesindeki hırsızlık suçunu işlediğinin iddia ve kabul olunduğu olayda; TCK'nın 145.maddesindeki “malın değerinin azlığı” kavramının, 5237 sayılı Yasaya özgü ayrı ve yeni bir kavram olduğu, Yasa koyucunun amacı ile suçun işleniş biçimi, sanığın özgülenen kastı ve olayın özelliği de gözetilmek suretiyle, daha çoğunu alma olanağı varken yalnızca gereksinimi kadar ve değer olarak da gerekiyorsa ceza vermekten vazgeçilebileceği ölçüdeki düşük değerler esas alınarak, yasal ve yeterli gerekçeleri de açıklanmak koşuluyla somut olayda TCK'nın 145. maddesinin uygulanıp uygulanmayacağının tartışılmaması,
+2-Sanık hakkında "resmi belgede sahtecilik" suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz itirazlarının incelenmesinde;
+Sanığın kayınbiraderi olan mağdur ...'a ait sürücü belgesini mağdurdan habersiz alarak mağdura ait fotoğrafı çıkartarak yerine kendi fotoğrafını yapıştırmak suretiyle resmi belgede sahtecilik suçunu işlediğinin iddia ve kabul olunduğu olayda; sanığın savunmalarında emniyet tarafından olay tarihinde yakalanıp serbest bırakıldıktan sonra parmak izi alındığı ve ....kimliği ile aranılacağı için bu kimliği yırtarak attığını belirtmesi karşısında dosya kapsamında ele geçmeyen sahte sürücü belgesinin aldatma niteliği tespit edilemeyeceğinden resmi belgede sahtecilik suçunun unsurları itibariyle oluşmadığı gözetilmeden sanık hakkında yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 30.11.2017 tarihinde oybirliği ile karar verildi.
