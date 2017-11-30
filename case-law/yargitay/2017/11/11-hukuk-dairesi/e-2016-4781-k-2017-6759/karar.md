@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2016/4781 E. , 2017/6759 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 15. Asliye Ticaret Mahkemesi’nce verilen 25/12/2014 gün ve 2013/289-2014/484 sayılı kararı onayan Daire’nin 14/12/2015 gün ve 2015/6049-2015/13449 sayılı kararı aleyhinde fer'i müdahil ... ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu’nun 5219 sayılı Kanun ile değişik 440/III-1 nci maddesi uyarınca 01.01.2015 tarihinden itibaren karar düzeltme sınırı 12.707,00 TL’ye yükseltilmiştir.
+Davacı tarafça 5.000,00 TL’nin tahsili talep edilmiş olup mahkemece davanın davanın kabulüne dair verilen kararın davalı banka vekili ve feri müdahil ... vekilince temyiz edilmesi üzerine Dairemizin 14.12.2015 günlü ilamıyla onanması kararına karşı ... vekili ve ... vekili tarafından karar düzeltme isteminde bulunulmuş ise de dava konusu meblağın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kaldığı anlaşıldığından ve “Fer'i müdahil sıfatıyla karar düzeltme isteminde bulunan ... ve ..., mülga HUMK'nın 57 ve yürürlükteki HMK'nın 66 ve devamı maddeleri uyarınca yanında katıldığı tarafla birlikte hareket etmek zorunda olup, mahkemece feri müdahil aleyhine de bir hüküm kurulmadığından feri müdahilin tek başına karar düzeltme hakkı bulunmadığıdan karar düzeltme dilekçesinin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle feri müdahil ... vekili ve ... vekilinin karar düzeltme dilekçesinin REDDİNE, 30/11/2017 tarihinde oybirliğiyle karar verildi.
