@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2017/3540 E. , 2017/16786 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kira bedelinin tespiti davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde taraf vekillerince temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı, davalı kiracının halen aylık 7.010 TL kira bedeli, 12.594 TL ortak gider ödediğini, rayice göre ödenen bedellerin düşük kaldığını ileri sürerek 01.01.2013 tarihinden itibaren aylık kira bedelinin 29.500 TL, ortak giderin 19.944 TL olarak tespitine karar verilmesini talep etmiştir.
+Davalı, davanın reddine karar verilmesini istemiştir.
+Mahkemece; 01.01.2013 tarihinden itibaren aylık kira bedelinin brüt 22.125 TL, ortak giderin 19.344 TL olarak tespitine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1-) Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davacının tüm, davalının sair temyiz itirazlarının reddi gerekir.
+2-) Davalının ilam harcına yönelik temyiz itirazının incelenmesinde;
+Bilindiği üzere, yargılama harçları (temyiz harçları da dahil) 492 sayılı Harçlar Kanunu'nda ve çeşitli özel yasalarda düzenlenmiş olup, mahkemelerce verilen kararların temyizi esnasında yine mahkemelerce kararı temyiz edenden alınması gereken temyiz harçları ve bu harçların ne şekilde alınacağı 492 sayılı Harçlar Kanunu'nda açıklanmıştır.
+Vergi ve harçlar yalnızca yasa ile konulur (ihdas edilir). Yine bir kişi ya da kurumun harçtan muaf olup olmayacağı, kişi ya da kurumlarca yapılan bir işlemin harçtan müstesna olup olmayacağı yalnız yasa ile düzenlenir. Harçlardan muafiyeti ya da istisnaları düzenleyen kanun, genel nitelikteki Harçlar Kanunu olabileceği gibi başkaca her hangi bir kanun da olabilir. Bir kişi ya da kurumun yargılama harçlarından muaf olabilmesi için muafiyeti düzenleyen yasada o kurumun "yargılama harçlarından muaf olduğu" açık ve net bir şekilde hüküm altına alınmalıdır. Vergi ve harçların yasallığı ilkesi bunu gerektirir.
+5441 sayılı Devlet Tiyatroları Kuruluş Kanunu 14. maddesi uyarınca devlet tiyatorları her türlü harçtan muaftır. Mahkemece, davalı harçtan muaf olduğundan peşin harcın davacıya iadesine karar verilmesi gerekirken, bakiye ilam harcının harçtan muaf olan davalıdan tahsiline karar verilmesi doğru değildir.
+Ancak, bu yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediği ve "hakimin takdir yetkisi kapsamında" kalmadığından; hükmün, HUMK'nun 438/7, C2 hükmü ve 6100 Sayılı HMK 370/2 ek 3/1 maddesi gereğince düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının tüm, davalının diğer temyiz itirazlarının reddine, ikinci bentte açıklanan yöne ilişkin temyiz itirazlarının kabulü ile hüküm fıkrasından harca ilişkin 4. fıkranın karar metninden çıkartılarak yerine “492 sayılı Harçlar Kanununun 5281 Sayılı Kanunla değişik 13/c maddesi gereğince davalı harçtan muaf olduğundan peşin alınan harcın davacıya iadesine” cümlesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde temyiz eden tarafa iadesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 30.11.2017 gününde oybirliğiyle karar verildi.
