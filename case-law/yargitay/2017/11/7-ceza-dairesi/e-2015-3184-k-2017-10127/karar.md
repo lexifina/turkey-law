@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/3184 E. , 2017/10127 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılığa konu eşyayı bu özelliğini bilerek ticari amaçla nakletmek
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Ele geçen eşyanın niteliğine ve suç tarihine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasanın 8/4. maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi aleyhe temyiz bulunmadığından, yine kaçakçılık suçunda kamu zararının "eşyanın ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler" toplam tutarı olan gümrük vergileri olduğu ve sanık tarafından giderilmediği cihetle adli sicil kaydında CMK.nun 231. maddesi uyarınca hükmün açıklanması geri bırakılması ilamı dışında kaydı bulunmayan sanık hakkında daha önce CMK.nun 231. maddesi uygulandığından bahisle yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi bozma nedeni yapılmamıştır.
+5237 sayılı TCK.nun 51/7. maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde ertelenen cezanın tamamen infaz kurumunda çektirilmesine karar verilmesi,
+Kısa süreli hapis cezası ertelenen sanık hakkında, TCK.nun 53/4. fıkrası uyarınca 1. fıkradaki hak yoksunluklarının uygulanamayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresi'nin davaya katılan olarak kabul edilip lehine dilekçe yazım ücretine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca hüküm fıkrasında 5237 sayılı TCK.nun 51/7. maddesinin uygulandığı bentte yer alan “...tamamının...” ibaresi hükümden çıkartılarak yerine “kısmen veya tamamen” ibaresinin hükme yazılması, hüküm fıkrasından, TCK.nun 53. maddesindeki hak yoksunluklarının uygulanmasına ilişkin kısmın çıkartılması, yine hüküm fıkrasından katılan ... İdaresi lehine hükmedilen vekalet ücretine ilişkin kısmın çıkartılarak, diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 30/11/2017 tarihinde oybirliğiyle karar verildi.
