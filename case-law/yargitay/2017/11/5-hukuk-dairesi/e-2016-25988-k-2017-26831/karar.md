@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2016/25988 E. , 2017/26831 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ile tapu iptali ve tescili davalarının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 19/01/2016 gün ve 2015/14914 Esas - 2016/274 Karar sayılı ilama karşı davalı- davacı ... vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+-K A R A R-
+
+2942 sayılı Kamulaştırma Kanununun l4/3 maddesi gereğince, kamulaştırma davalarında paydaşlar arasında zorunlu dava arkadaşlığı yoktur.
+Davalı için hükmedilen miktar 13.390,00 liradan azdır. Dairemiz karar tarihinde yürürlükte bulunan HUMK.nun 5219 sayılı Yasa ile değişik 440.maddesi uyarınca, miktar ve değeri 13.390,00 liradan az olan davalara ait hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararlarına karşı karar düzeltme yoluna gidilemez.
+Yukarıda açıklanan nedenle davalı-davacının karar düzeltme dilekçesinin REDDİNE, 30/11/2017 gününde oybirliğiyle karar verildi.
