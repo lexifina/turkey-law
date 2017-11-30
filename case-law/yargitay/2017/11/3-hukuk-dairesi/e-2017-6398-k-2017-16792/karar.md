@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2017/6398 E. , 2017/16792 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kiralananın tahliyesi davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde taraf vekillerince temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı; davalıya ihtarname gönderdiklerini, buna rağmen taşınmazı tahliye etmediğini, işgal ettiğini, taşınmazda esaslı tadilat yapacağını ileri sürerek; kiralananın tahliyesini istemiştir.
+Davalı; tahliye koşullarının olmadığını savunarak; davanın reddine karar verilmesini istemiştir.
+Mahkemece yapılacak işlerin esaslı tadilat olmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+1-) İhtiyaç iddiasına dayalı davalarda tahliyeye karar verilebilmesi için ihtiyacın gerçek, samimi ve zorunlu olduğunun kanıtlanması gerekir. Devamlılık arzetmeyen geçici ihtiyaç tahliye nedeni yapılamayacağı gibi henüz doğmamış veya gerçekleşmesi uzun bir süreye bağlı olan ihtiyaç da tahliye sebebi olarak kabul edilemez. Davanın açıldığı tarihte ihtiyaç sebebinin varlığı yeterli olmayıp, bu ihtiyacın yargılama sırasında da devam etmesi gerekir.
+HMK.'nun 31. (HUMK.'nın 75/2-3.) maddesi gereğince; maddi olayları anlatmak taraflara, hukuki nitelendirmeyi yapmak hakime aittir. Dava dilekçesindeki anlatımdan davacının asıl talebinin işyeri ihtiyacı nedeniyle tahliye olduğu, davacının, davalıya gönderdiği13.08.2014 tarihli ihtarnamede ihtiyaç iradesini bildirdiği anlaşılmaktadır. Bu durumda mahkemece davacının talebi TBK' nun 350/1 maddesi uyarınca işyeri ihtiyacı talebi olarak değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+2-) Bozma nedenine göre davalının temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, ikinci bentte açıklanan nedenle davalı tarafın temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 30.11.2017 tarihinde oybirliğiyle karar verildi.
