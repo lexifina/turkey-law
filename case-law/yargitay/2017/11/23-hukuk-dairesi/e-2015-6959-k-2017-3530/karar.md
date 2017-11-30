@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2015/6959 E. , 2017/3530 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen menfi tespit davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 08.04.2015 gün ve 2014/7052 Esas, 2015/2373 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+
+- KARAR -
+
+Davacı vekili, müvekkili kooperatifin kurucusu, eski başkanı, yüklenicisi ve arsa sahiplerinden olan davalının, müvekkili aleyhine kambiyo senedine dayalı takip başlattığını, takibe dayanak senetteki alacağın bulunmadığını, kooperatife alınan arsanın tüm bedelinin davalıca ödenmediğini, müvekkilinin arsa sahibine ödeme yaptığını ve faturanın kapalı fatura olarak müvekkili adına düzenlendiğini, ancak davalının önceki yönetime kendi lehine olacak şekilde arsa alım taahhütnamesi imzalattığını, kooperatif adına oluşan tapu kaydının Hiçbir zaman davalı adına kayıt edilmeden doğrudan satıcıdan kooperatife geçtiğini, ileri sürerek, takip konusu senet nedeniyle borçlu olmadığının tespitine ve kötüniyet tazminatına karar verilmesini istemiştir.
+Davalı vekili, takip konusu senedin müvekkiline ait arsanın 4608 m²'lik kısmının kooperatife arsa payı karşılığı inşaat sözleşmesi nedeniyle bedelsiz olarak devir edilmesi nedeniyle sözleşmedeki edimlerin teminatı olarak verildiğini, sözleşmeden itibaren 48 ayda teslimi gereken bağımsız bölümlerin teslim edilmemesi üzerine takibe giriştiğini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; arsa sahibi olan dava dışı şirket tarafından davacı, davalı ve dava dışı kişiler adına keşide edilen faturalarla arsanın anılan kişilere satıldığı, davalının, takip konusu bononun arsa payı karşılığı inşaat sözleşmesi uyarınca davacıya bedelsiz olarak devir edilen arsa payının ve sözleşmenin ifasının teminatı olarak verildiğini belirttiğini, ancak arsa satıcı tarafından düzenlenen faturanın davalı adına düzenlenmesi nedeniyle davacı tarafından ödendiğinin kabulü gerektiği, adi şekilde düzenlenen arsa payı karşılığı inşaat sözleşmesinin geçerli olmadığı gerekçesiyle davanın kabulüne dair verilen karar, davalı vekilinin temyizi üzerine Dairemiz'in 08.04.2015 tarih, 2014/7052 Esas ve 2015/2373 Karar sayılı ilamı ile onanmıştır.
+Bu kez, davalı vekili karar düzeltme isteminde bulnumuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, 07,80 TL harç ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 30.11.2017 tarihinde oybirliğiyle karar verildi.
