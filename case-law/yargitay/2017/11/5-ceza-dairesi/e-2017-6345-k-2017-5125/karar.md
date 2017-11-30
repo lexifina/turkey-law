@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6345 E. , 2017/5125 K.
+
+"İçtihat Metni"1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 113/A maddesine muhalefet suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Gebze 6. Asliye Ceza Mahkemesiyle İstanbul Anadolu 5. Aile Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve İstanbul Anadolu 5. Aile Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gebze 6. Asliye Ceza Mahkemesinin 20/09/2017 gün ve 2016/536 E. 2017/376 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/11/2017 tarihinde oybirliğiyle karar verildi.
