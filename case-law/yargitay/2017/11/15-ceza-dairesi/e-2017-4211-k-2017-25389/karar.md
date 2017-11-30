@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/4211 E. , 2017/25389 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nun 158/1-f, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, www.araba.com isimli internet sitesine araç satış ilanı verdiği, kendisini arayan katılanla pazarlık yaparak 100 TL kapora istediği, katılanın 100 TL parayı sanığa ait posta çeki hesabına yatırdıktan sonra sanık ile telefonda görüştüğünde, sanığın katılana "Ben aracı sattım, hiçbir şekilde kaporayı da iade etmeyi düşünmüyorum" diyerek katılanı dolandırıdığı iddia edilen somut olayda, sanığın üzerine atılı suçu işlediğine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiş, sanığın suçu sübut bulduğundan tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (i) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin önce TCK'nın 158/1-f maddesi gereğince 5 birim gün sayısı belirlenip, daha sonra TCK'nın 52/2 maddesi gereğince günlüğü 20 TL'den hesaplanarak sanık hakkında 100 TL adli para cezasına hükmedildikten sonra TCK'nın 158/1-f-son maddesi gereğince bu miktarın haksız menfaatin iki katına çıkarılması suretiyle yazılı şekilde hüküm kurulması sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 30/11/2017 tarihinde oybirliğiyle karar verildi.
