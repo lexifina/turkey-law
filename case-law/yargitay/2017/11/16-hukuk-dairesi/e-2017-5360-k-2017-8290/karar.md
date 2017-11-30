@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/5360 E. , 2017/8290 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... ve arkadaşları tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 22.06.2017 tarih, 2017/3328 Esas, 2017/4976 Karar sayılı geri çevirme kararı gereklerinin ikinci kez yerine getirilmediği anlaşılmakla;
+1- Dava konusu 124 ada 11 ve 12 parsel sayılı taşınmazlarla davacı tarafa ait 124 ada 10 (ifrazen 124 ada 78 ve 79) parsel sayılı taşınmaza komşu olduğu anlaşılan 124 ada 8, 9, 13, 58, 77 parsel sayılı taşınmazların kadastro tespit tutanaklarının, tapu kayıtlarının, varsa bu taşınmazların tespitine esas alınan kayıt ve belgeler ile mahkeme ilamlarının onaylı suretlerinin getirtilmesi,
+2- Dava konusu taşınmazlara revizyon gören davalı tarafın dayanağı 16.01.1967 tarih, 1 sıra ve 22.03.1968 tarih, 7 sıra numaralı tapu kayıtlarının ifrazen oluştukları anlaşılmakla ifrazı gösterir harita bulunup bulunmadığının Tapu Müdürlüğünden araştırılarak, bulunması halinde dosya içerisine alınması, geri çevirme gerekleri yerine getirilmeden dosyanın gönderilmesinin yargılamanın uzamasına sebebiyet vereceği ve yasal sorumluluk doğuracağı dikkate alınarak, istenen belgeler titizlikle araştırıldıktan ve mahkemece istenen belgelerin eksiksiz olarak geldiği kontrol edildikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 30.11.2017 gününde oybirliğiyle karar verildi.
