@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/21028 E. , 2017/13585 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 01.07.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 197/1. madde ve fıkrası uyarınca hükümlülüğüne dair; BARTIN Ağır Ceza Mahkemesinin 16.03.2017 gün ve 2017/5 esas, 2017/59 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Bozma öncesi verilen ve yalnızca sanık müdafii tarafından temyiz edilen 20.12.2005 tarihli hükümde, hükmolunan hapis cezalarının ertelendiği gözetilmeden, bozma kararından sonra hakkında hükmün açıklanmasının geri bırakılmasına karar verilen ancak denetim süresi içerisinde kasıtlı suç işlemesi nedeniyle hakkındaki hükmün açıklanmasına karar verilen sanık hakkında CMUK.nun 326/son maddesine aykırı olarak erteleme hükümleri uygulanmayarak kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 30.11.2017 gününde oybirliğiyle karar verildi.
