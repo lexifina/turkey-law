@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2015/24616 E. , 2017/8556 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... Plastik San.ve Tic. Ltd. Şti. arasındaki dava hakkında ... i 1. Asliye Hukuk (İş) Mahkemesinden verilen 19.02.2015 günlü ve 2014/38-2015/100 sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+6099 sayılı Kanunun 9. maddesi ile değişik 7201 sayılı Kanunun 35. maddesinin dördüncü fıkrasına göre, “Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır.” düzenlemesine yer verilmiştir.
+Somut olaya ilişkin olarak; gıyabi hükmün, aleyhine dava açılarak hüküm kurulan davalı ... Tic. Ltd. Şti.'nin dosyada bulunan adresine tebliğ edildiği, tebligatın ilgili şirketin taşınması ve yeni adresinin bilinmemesi nedeniyle iade edilmesi üzerine aynı adrese Tebligat Kanunu 35. maddeye göre tebligat yapıldığı anlaşılmaktadır.
+Yukarıda yapılan açıklamalar gereğince davalı şirketin ticaret sicilinde kayıtlı adresi tespit edilerek ve gerekçeli karar ile temyiz dilekçesi Tebligat Kanunu madde 35. göre usulüne uygun olarak tebliğ edilerek; temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanununun geçici 3. maddesi gereği, Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra başkaca bir şey yapılmaksızın gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 04.12.2017 gününde oybirliğiyle karar verildi.
