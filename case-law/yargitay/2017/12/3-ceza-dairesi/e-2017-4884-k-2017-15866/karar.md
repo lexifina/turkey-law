@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2017/4884 E. , 2017/15866 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Sanığın savunmasında, olay tarihinden önce katılan ... ile facebook isimli sosyal paylaşım sitesi üzerinden mesajlaştıklarını, katılanın kendisine hakaret içeren mesajlar gönderdiğini, olay günü katılan ile tesadüfen karşılaştıklarını, katılana neden kendisine hakaret içeren mesajlar gönderdiğini sorduğunda katılanın kendisine sert bir şekilde cevap verdiğini ve yakasından tutarak iteklediğini, sonrasında karşılıklı birbirlerine yumrukla vurduklarını belirtmesi ve sanığın da adli raporunda belirtildiği şekilde yaralanmış olması karşısında, haksız tahrik hükümlerini düzenleyen 5237 sayılı TCK'nin 29. Maddesinin ve 129. maddesinin sanık lehine uygulanıp uygulanmayacağı hususunun karar yerinde tartışılması gerektiğinin gözetilmemesi,
+2) Hakaret suçunun aleni bir yer olan yolda işlenmesine rağmen sanık hakkında TCK'nin 125/4. maddesinin uygulanmaması,
+3) 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 72. maddesi ile 5271 sayılı CMK'nin 231/8. maddesinde "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." şeklinde değişiklik yapılmış ise de; suç tarihinden sonra yapılan söz konusu değişikliğin sanık aleyhine olduğu ve değişiklik tarihinden sonra işlenen suçlar bakımından uygulanabileceği gözetilmeden, yasal olmayan gerekçe ile sanık hakkında daha öncesinde hükmün açıklanmasının geri bırakılması kararı verilmiş olması nedeniyle koşulları bulunmadığından sanık hakkında hakaret ve tehdit suçlarından kurulan hükümlerde uygulanmasına yer olmadığına karar verilmesi,
+4) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas-2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, CMUK'un 326/son maddesi uyarınca sanığın ceza miktarı bakımından kazanılmış hakkının saklı tutulmasına, 04.12.2017 gününde oybirliğiyle karar verildi.
