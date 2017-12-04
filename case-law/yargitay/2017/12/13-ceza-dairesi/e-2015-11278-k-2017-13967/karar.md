@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2015/11278 E. , 2017/13967 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Karşılıksız yararlanma suçu bakımından özel bir etkin pişmanlık düzenlemesi olan TCK'nın 168/5. maddesi gereğince ve kanun koyucunun amacı doğrultusunda katılan kurumun uğradığı zararı, vergisi dahil suç tutanağı ile belirlenmiş veya belirlenecek olan cezasız tutarı, ödemesi halinde hakkında kamu davası açılamayacağının, ödeme süresi ve yerinin soruşturma merciince sanığa bildirilmeden, bildirime ilişkin belge denetime esas şekilde dosyaya konmadan, sanığa dava açılmasını engelleme imkanı tanınmadan kamu davası açılması karşısında; bunun iddianamenin iadesi sebebi olduğu gözetilmeden kabul edilip yapılan yargılamada, sanığa belirtilen bildirimin yapılması ve sonucuna göre hakkında etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının takdiri gerekirken, eksik işlem ile yazılı şekilde hüküm kurulması,
+2-Sanığın tekerrüre esas alınan hükümlülüğünün 5237 sayılı TCK'nın 142/1-f. maddesinde düzenlenen su hakkında hırsızlık suçuna ilişkin olduğu, söz konusu ilamla ilgili olarak 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yasanın 83. maddesi ile karşılıksız yararlanma suçu kapsamında yeniden suç olarak düzenlenmesi, 84. maddesinde karşılıksız yararlanma suçu yönünden etkin pişmanlık hükümlerinin yeniden düzenlenmesi ve geçici 2/2. maddesinde de kesinleşen hükümler yönünden zararın yasada belirlenen koşul ve sürede karşılanması durumunda verilen cezanın tüm sonuçlarıyla ortadan kalkacağının belirlenmesi karşısında bu suça ilişkin sanık hakkında tekerrür hükümlerinin uygulanamayacağının,
+3-Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 Sayılı TCK 53.madde 1.fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'nun temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 04.12.2017 gününde oy birliğiyle karar verildi.
