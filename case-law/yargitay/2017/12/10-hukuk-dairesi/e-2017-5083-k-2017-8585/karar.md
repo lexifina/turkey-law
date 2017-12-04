@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2017/5083 E. , 2017/8585 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyarak ilamında belirtildiği şekilde; asıl dava ve birleşen dava yönünden davanın kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece verilen ilk karar, Dairemiz 20.10.2015 tarih 2015/14296 E,2015/17351 K sayılı kararıyla”sigortalının açtığı tazminat davasında iş göremezlik oranı % 42,2 iken % 37,20 olarak belirlenmiş olup, o davada kurum taraf olmayıp, ihbar yoluna da gidilmediğinden, 506 sayılı Yasa'nın 109. maddesinde öngörülen prosedür gereğince iş göremezlik oranı ve ilk peşin değere etkisi üzerinde durulması gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.” şeklinde bozulmuştur.
+Mahkemece, bozma ilamı gerekleri yerine getirilmemiştir.
+Sürekli iş göremezlik ve malullük halinin belirlenmesinde izlenecek yol; 5510 sayılı Kanunun “Sağlık Raporlarının Usul ve Esasları”na dair 95. maddesinde ( 506 sayılı Kanunun 109. maddesinde) hükme bağlanmıştır. Buna göre, kurum sağlık tesisleri tarafından raporlara dayanılarak verilen kararlara karşı ilgililerin S.S. Yüksek Sağlık Kurulu'na itiraz hakları mevcuttur. Söz konusu kurulun raporlarının Kurumu bağlayacağı diğer ilgililer yönünden bağlayıcı olmayıp, ... Başkanlığı veya Tıp Fakültelerinin ilgili ana bilim dalı konseylerinden Sosyal Sigorta Sağlık İşlemleri Tüzüğü çerçevesinde inceleme ve araştırma yapılmasını isteyebilecekleri 28.06.1976 tarih ve 6/4 sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu kararının gereğidir. Öte yandan; Yargıtay Hukuk Genel Kurulu’nun 17.02.2010 gün ve 2010/21-60 Esas, 2010/90 Karar sayılı ilamı ile 06.10.2010 gün ve 2010/10-390 Esas, 2010/448 Karar sayılı ilamların da belirtildiği üzere ... Kurumu Başkanlığı’nın ilgili ihtisas kurulu ile üniversitelerin tıp fakülteleri ilgili bilim dalı başkanlıklarınca ya da S. S. Yüksek Sağlık Kurulu'nca düzenlenen raporlar arasında çelişkinin mevcut olması halinde, çelişkinin Adlî Tıp
+Kurumu Başkanlığı ... Genel Kurulu tarafından giderilerek, sigortalının sürekli iş göremezlik oranı ve başlangıç tarihi kesin olarak karar bağlanması da zorunludur.
+506 Sayılı Kanunun 109. maddesinde yukarıda belirtilen prosedür yerine getirilerek bozma gereği getirilmeli, sonucuna göre ilk peşin değere etkisi de gözetilerek karar verilmelidir.
+O hâlde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 04.12..2017 gününde oybirliğiyle karar verildi.
