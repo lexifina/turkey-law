@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2017/4633 E. , 2017/10013 K.
+
+"İçtihat Metni"MAHKEMESİ:Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava dilekçesinde, ortak yere izinsiz olarak yaptırılan kapalı garajın kaldırılarak bahçe duvarının, garajın yapılması için sökülen çimlerin yeniden yerine ekilmesine, bahçe duvarının boyatılarak sitenin genel görünümünün eski haline getirilmesine, haksız ve hukuka aykırı müdahale neticesinde davacılar tarafından yapılan zorunlu giderlerin davalıdan alınarak davacılara verilmesi istenilmiştir.
+Mahkemece davanın kabulüne, davalının ortak mülkiyete haksız müdahalesinin önlenmesine, kapalı garajın kaldırılarak bahçe duvarının garajın yapılması için sökülen çimlerin yeniden yerine ekilmesine, bahçe duvarının boyatılarak site genel görünümünün eski hale getirilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir. Dava müdahalenin meni ve eski hale getirme istemine ilişkindir.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasal gerektirici nedenlere ve özellikle kanıtların takdirinde bir isabetsizlik görülmemesine göre sair temyiz itirazları yerinde değildir.Ancak;Mahkemece, yapılmasına hükmedilen işlemlerin yerine getirilmesi için davalı tarafa Kat Mülkiyeti Kanununun 33. maddesi hükmü uyarınca uygun süre verilmemesi bu eksikliğin tahsis şerhi ile giderilmeye çalışılması doğru değil ise de, bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasının birinci bendinin sonuna gelmek üzere “bu iş için davalıya 1 ay süre verilmesine” ibaresi yazılmak suretiyle ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, temyiz harcının istek halinde iadesine 04/12/2017 günü oy birliğiyle karar verildi.
