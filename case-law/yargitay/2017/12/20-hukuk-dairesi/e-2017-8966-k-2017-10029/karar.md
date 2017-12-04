@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2017/8966 E. , 2017/10029 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 03.05.2017 gün ve 2015/15932 - 2017/3932 sayılı ilâmıyla onanmasına karar verilmiş, süresi içinde ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip, gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1)Dosya konusu ...ili, ... ilçesi, ... köyü 23 pafta 634 ve 635 parsellere komşu bulunan ve... 2. Asliye Hukuk Mahkemesinin 2004/434 Esas 2006/234 Karar sayılı dosyasındaki tapu iptali ve tescili davasına konu olan ... köyü 1 pafta 20, 26, 29, 30 parseller 3 pafta 75 parsel, 5 pafta 183 parsel, 10 pafta 323, 331 parseller, 11 pafta 374, 397 parseller, 13 pafta 400 parsel, 17 pafta 404 parsel, 12 pafta 409 parsel, 14 pafta 445, 454 parseller, 15 pafta 473 parsel, 16 pafta 493, 495, 498 parseller, 17 pafta 496, 497, 17, 507 parseller, 18 pafta 540 parsel, 21 pafta 587, 599 parseller, 23 pafta 642 parsel, 24 pafta 898 parsel, 21 pafta 1378 parsel, 22 pafta 500 parsel ... köyü 6 pafta 203, 205, 242, 243 parseller, ... 7 pafta 1065 parsel, 1 pafta 262 parsel, 3 pafta 299 parsel sayılı taşınmazlar hakkında eldeki davada olduğu gibi aynı nedenle Orman Yönetimi tarafından ... aleyhine tapu iptali ve tescili davası açılıp açılmadığı davacı Orman Yönetiminden mahkeme yazı işleri müdürlüklerinden sorularak mahkeme esas defterlerine bakılarak dava açılmışsa esas numaraları tespit edilmesi buna dosyaların derdest olanlarının fotokopi örneklerinin sonuçlanıp kesinleşmiş ise, kesinleşmiş dava örnekleri ile tapu kayıtlarının çıkartılması,
+2)... 5. Sulh Hukuk Mahkemesinin 2012/1130 E. 2014/73 Karar sayılı dava dosyasının bu dosya içine konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 04/12/2017 günü oybirliğiyle karar verildi.
