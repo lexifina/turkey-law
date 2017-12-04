@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6303 E. , 2017/5197 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 5. Ağır Ceza Mahkemesiyle Bayburt Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bayburt Ağır Ceza Mahkemesinin 09/08/2017 gün ve 2017/250 E. 2017/194 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/12/2017 tarihinde oybirliğiyle karar verildi.
