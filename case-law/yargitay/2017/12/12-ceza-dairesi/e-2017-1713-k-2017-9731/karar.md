@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/1713 E. , 2017/9731 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacının sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK'nun 141. maddesinde suç soruşturması veya kovuşturması sırasında, 141. maddenin 1. fıkrasında düzenlenen haller nedeni ile zarar gördüğünü iddia eden kişilerin maddî ve manevî her türlü zararlarını Devletten isteyebilecekleri düzenlenmiştir. 18.06.2014 gün ve 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun ile eklenen 5320 sayılı Kanun'nun geçici 8. maddesinde düzenlenen ''Bu Kanun’un yürürlüğe girdiği tarihten önce suç soruşturması ve kovuşturması sırasında yapılan her türlü işlem veya alınan karar nedeniyle hâkimler ve Cumhuriyet savcıları hakkında hukuk mahkemelerinde açılan ve hâlen derdest olan tazminat davasına ilişkin dosyaların mahkemesince, Yargıtay incelemesinde bulunan dosyaların ise esası incelenmeksizin, ilgili dairece yetkili ağır ceza mahkemesine gönderilir. Bu davaların ağır ceza mahkemelerince, Ceza Muhakemesi Kanununun 141'inci ve devamı maddeleri uyarınca Devlet aleyhine yürütülmek suretiyle karara bağlanır" hükmü karşısında, inceleme konusu dava kapsamında davanın Maliye Hazinesine ihbar edilerek davaya dahil olması sağlandıktan sonra davanın esası hakkında bir karar tesis edilmesi gerektiği gözetilmeden yazılı gerekçelerle davanın usulden reddine karar verilmesi,
+Kanuna aykırı olup, davacının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepden dolayı sair yönleri incelenmeksizin 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 04/12/2017 tarihinde oybirliğiyle karar verildi.
