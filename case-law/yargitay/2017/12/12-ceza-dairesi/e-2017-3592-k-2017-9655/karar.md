@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/3592 E. , 2017/9655 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 15.064,52 -TL maddi, 20.000,00-TL manevi tazminatın davalı hazineden alınarak davacıya verilmesine
+
+Davacının tazminat taleplerinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında "koruma tedbirleri nedeniyle tazminat" yerine "haksız tutuklama sebebiyle tazminat", "25/07/2014 " olan dava tarihi yerine "05/08/2014" ibarelerine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Geliri ve tutuklu kaldığı döneme ilişkin kazanç kaybı miktarı konusunda itibar edilebilecek herhangi bir belge ibraz edemeyen davacının tutuklu kaldığı döneme ilişkin olarak Çalışma ve Sosyal Güvenlik Bakanlığınca 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden hesaplama yapılarak "15.624,70" TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, "15.064,52" TL'ye hükmedilmesi suretiyle maddi tazminatın eksik tayini, nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar yasal faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nasafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin tazminat miktarına ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak, ONANMASINA, 04/12/2017 tarihinde oybirliğiyle karar verildi.
