@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/24489 E. , 2017/15070 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu, icra mahkemesine başvurusunda, takip dosyasında haczedilen taşınmazın, İİK'nun 82. maddesinin 1.fıkrasının 12. bendi kapsamında haline münasip evi olduğunu ileri sürerek haczin kaldırılmasını talep etmiş, mahkemece, şikayetin süre aşımı nedeniyle reddine karar verildiği görülmüştür.
+İİK'nun 82/12. maddesi gereğince haczedilmezlik şikayeti, aynı Kanunun 16/1. maddesine göre 7 günlük süreye tâbi olup, şikayet süresi haczin öğrenildiği tarihten itibaren başlar.
+Somut olayda; borçlunun meskeniyet şikayetinde bulunduğu taşınmazında, 29.06.2015 tarihinde kıymet takdirine yönelik keşif yapılmış olup, kıymet takdir tutanağında; "adres kapalı olduğundan içeriye girilemedi, soruldu, borçlunun çarşıda dükkan işlettiği beyan edildi, çarşıya gidildi saat 13.30’da borçlu alınarak adrese tekrar gelindi adresi açtı bilirkişiyle birlikte girildi, gezildi, notlar alındı" ibaresi yazılı ise de, tutanakta borçlunun imzası olmadığı gibi, imzadan imtina ettiğine dair bir kayıt da mevcut değildir.
+Asıl olan, borçlunun öğrendiğini bildirdiği tarih olup, bu tarihin aksi ancak yazılı belge ile ispatlanabilir. Bu durumda, borçlunun taşınmazına konulan haczi şikayet dilekçesinde beyan ettiği tarihte öğrendiğinin kabulü gerekir.
+Borçlu tarafından, öğrenme tarihi olarak bildirilen kıymet takdir raporunun tebliğ tarihine (13.07.2015) göre 7 günlük yasal süre içinde icra mahkemesine meskeniyet şikayetinde bulunulmuş olup, mahkemece başvurunun esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, istemin süre aşımı nedeniyle reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/12/2017 gününde oybirliğiyle karar verildi.
