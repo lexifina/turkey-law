@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2016/7363 E. , 2017/9059 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, 15.07.2015 gününde verilen dilekçe ile mirasçılık belgesi verilmesi talebi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 10.02.2016 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava; mirasçılık belgesi verilmesi isteğine ilişkindir.
+Mahkemece, ... ... arasında karşılıklılık olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Hüküm, davacı vekili tarafından temyiz edilmiştir.
+Mirasçılık belgesi, bir şahsın mirasçı olduğunu gösteren ve kanıtlayan belgedir. Mirasçılık belgesi, muris ile mirasçılar arasındaki kanuni veya ölüme bağlı tasarrufla oluşan miras bağını gösterir. Mirasçılık belgesinde gösterilen mirasçının, aksi sabit oluncaya kadar mirasçı olduğu kabul edilir. Mirasçılık belgesi ile tereke üzerinde tasarrufta bulunma hakkı elde edilmektedir. Yabancılar mirasçılık belgesi isteyebilir. Tapu sicil memuru, mirasçılık belgesinin geçerliliğini sorgulayamaz. Taşınmazlar için Türk mahkemelerinden mirasçılık belgesi alınması zorunludur ve Türk kanunları uygulanmalıdır.
+Ancak, Anayasamızın 35. maddesi hükmünde de temel haklar arasında sayılan miras hakkının kamu yararı amacıyla kanunla sınırlandırılabileceği öngörülmüştür.
+Türk Medeni Kanunu, bu kanunun yürürlüğüne ilişkin kanun ile 5718 sayılı Milletlerarası Özel Hukuk ve Usul Hukuku Hakkında Kanun hükümlerinde mirasın, murisin ölümüyle açılacağı, mirasçılık ve mirasın geçişinin murisin ölümü tarihinde yürürlükte bulunan hükümlere göre belirleneceği, mirasın ölenin milli hukukuna tabi olduğu, Türkiye’de bulunan taşınmaz mallar hakkında Türk hukukunun uygulanacağı belirtilmiştir. Tapu Kanununun 35. maddesinde de yabancı uyruklu gerçek kişilerin ancak karşılıklılık bulunması ve kanuni sınırlamalara uyulması koşuluna bağlı olarak Türkiye’de taşınmaz mal edinebilecekleri, karşılıklılığın tespitinde hukuki ve fiili durumun esas alınacağı açıklanmıştır. 18.05.2012 tarihinde yürürlüğe gire Tapu Kanunun 35. maddesinde 6302 sayılı yasa ile yapılan değişiklikle, karşılıklılık ilkesi kaldırılarak sadece Bakanlar Kurulunca belirlenen ülke vatandaşlarının Türkiye’de taşınmaz mal ve sınırlı ayni hak edinebileceği düzenlenmiştir. Kanunun açık hükmünden de anlaşılacağı üzere Tapu Kanununda belirtilen bu sınırlama yalnızca taşınmaz mallar yönünden uygulanabileceğinden yabancı uyruklu kişilerin taşınır mallar ile para veya diğer haklar yönünden mirasçı olmalarında yasal herhangi bir engel bulunmamaktadır.
+Somut olaya gelince, mirasın açıldığı tarih itibariyle Tapu Kanununun 35. maddesine dayalı olarak 2644 sayılı yasayı değiştiren 6302 sayılı yasaya göre Bakanlar Kurulunun belirlediği ülkeler arasında Letonya’nın olup olmadığı ilgili kurumdan sorulmak suretiyle Türkiye ile Letonya arasında miras yoluyla mülk edinmeye yönelik sınırlama olup olmadığı saptanmalı, murisin ölüm tarihi itibariyle miras yoluyla mülk edinmeye yönelik sınırlama olduğu takdirde gayrimenkuller yönünden murisin eşinin mirasçı olamayacağı gözetilmelidir.
+Mahkemece, belirtilen hususlar gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 04.12.2017 tarihinde oybirliği ile karar verildi.
