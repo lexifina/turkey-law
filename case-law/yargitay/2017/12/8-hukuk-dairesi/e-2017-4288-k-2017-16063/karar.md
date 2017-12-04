@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2017/4288 E. , 2017/16063 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması ve Tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne karar verilmiş olup hükmün davalı tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Dava, kira alacağının tahsiline yönelik icra takibine yapılan itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece, itirazın kaldırılmasına ve kiralananın tahliyesine karar verilmiş, karar davalı borçlu tarafından temyiz edilmiştir.
+1- Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve mevcut deliller mahkemece takdir edilerek karar verildiğine, takdirde bir isabetsizlik bulunmadığına göre, davalı borçlunun itirazın kaldırılmasına yönelik temyiz itirazları yerinde görülmemiştir.
+2-Davalı borçlunun tahliyeye yönelik temyiz itirazlarına gelince; Kira alacağının tahsili ve kiralananın tahliyesi istemi ile İİK'nun 269 vd. maddeleri gereğince yapılan icra takibinde, borçluya gönderilen ödeme emrinin Türk Borçlar Kanunu'nun 315/2 ve 362/2 nci maddelerinde yazılı ihtarı (kira sözleşmesinin niteliğine ve süresine göre 30 veya 60 gün içerisinde takibe konu kira parasının ödenmesi gerektiği) ve kanuni müddet geçtikten sonra icra mahkemesinden borçlunun kiralanan yerden çıkarılması istenebileceği tebliğini ihtiva etmesi gerekir. Ayrıca borca itiraz edilmesi halinde, İİK'nun 269/c maddesi gereğince icra mahkemesinden itirazın kaldırılması yanında kiralananın tahliyesi de talep edilecekse, TBK'nun 315/2 veya 362/2 maddeleri gereğince verilen ödeme süresinin beklenilmesi bundan sonra davanın açılması gerekir. Ödeme için kanunda öngörülen süre sona ermeden kiralananın tahliyesi talep edilemez.
+Somut olayda; Takibe dayanak yapılan ve karara esas alınan 06.11.2014 başlangıç tarihli 6 yıl süreli yazılı kira sözleşmesi ile tapuda 133 ada 77 parselde kayıtlı taşınmazın muz bahçesi olarak kiraya verildiği konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kiralananın niteliğine göre hasılat (ürün) kirası söz konusu olup Türk Borçlar Kanunu'nun 362/2. maddesi gereğince, davalı kiracıya 60 günlük ödeme süresini içeren ödeme emrinin tebliğ edilmesi gerekirken otuz gün ödeme süreli ödeme emri düzenlenmiş ve tebliğ edilmiş olduğundan bu ödeme emri temerrüde esas teşkil etmez. Bu nedenle tahliye isteminin reddine karar verilmesi gerekirken bu husus gözetilmeden tahliye isteminin kabulüne karar verilmesi doğru değildir.
+
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın itirazın kaldırılmasına ilişkin kısmının ONANMASINA, (2) nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın tahliyeye ilişkin kısmının BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine, 04.12.2017 tarihinde oybirliğiyle karar verildi
