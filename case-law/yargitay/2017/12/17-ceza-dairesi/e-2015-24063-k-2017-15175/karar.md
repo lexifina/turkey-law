@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2015/24063 E. , 2017/15175 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ...'in yokluğunda verilen gerekçeli karar 30.10.2013 tarihinde 7201 sayılı Tebligat Kanunu'nun 21. maddesine göre sanığa tebliğ edilmiş ise de; sanığın söz konusu tarihte Kocaeli Kapalı Ceza İnfaz Kurumunda başka suçtan hükümlü olduğunun anlaşılması karşısında; sanık adına müdafiinin temyiz talebinin, öğrenme üzerine ve süresinde olduğu kabul edilerek yapılan incelemede;
+1-Sanık ... hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Doğrudan tayin edilen adli para cezasının miktarı itibarıyla hüküm tarihinde yürürlükte bulunan ve 14.04.2011 tarihinde yayınlanarak yürürlüğe giren Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a 6217 sayılı Yasa ile eklenen geçici 2. maddesi uyarınca kesin nitelikte olup, temyizi olanaklı bulunmadığından, sanık ... müdafiinin temyiz isteminin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+2-Sanık ... hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından, sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde;
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/ 85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya kapsamına, sanıkların savunmalarına, arama ve teslim tutanağına göre; suça konu eşyaların bir kısmının temyiz dışı sanık ...'ın beyanları uyarınca sanık ...'in evinde yapılan arama neticesinde görevliler tarafından bulunarak katılana iadesinin sağlandığı, sanıkların soruşturma ve kovuşturma aşamasında etkin pişmanlık göstererek iadeye yönelik herhangi bir eylemleri bulunmadığından, tebliğnamede sanıklar hakkında hırsızlık suçundan kurulan hükümlerde etkin pişmanlık hükümlerinin uygulanması yönündeki bozma isteyen görüşe iştirak olunmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... ve sanık ... müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye kısmen uygun olarak ONANMASINA, 04.12.2017 tarihinde oybirliğiyle karar verildi.
