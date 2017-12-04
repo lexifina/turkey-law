@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/3465 E. , 2017/10144 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, Erteleme, Tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. maddesinde yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. ve yine 18.06.2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının yürürlükten kaldırılmış olması göz önüne alındığında, hükümde infaz yetkisini kısıtlayacak şekilde, verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğinin belirtilmesi,
+2- 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3- Suçtan zarar görmeyen ve katılma hakkı bulunmayan ...'nün davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+Yasaya aykırı, sanık ...'in temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğindenr, 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi gereğince, hükmün adli para cezasına ilişkin bendinde yer alan "...adli para cezasının ödenmemesi halinde TCK.nun 52/4. maddesi uyarınca hapis cezasına çevrileceğinin sanığa ihtaratına" kısmının çıkartılması ve ayrıca hükmün TCK.nun 53. maddesinin uygulanmasına ilişkin bendinden sonra gelecek şekilde "24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK.nun 53/1...3. madde ve fıkralarının ("e" bendi dışında) tatbikine," ifadesinin eklenmesi ve yine ... lehine vekalet ücreti hükmedilmesine ilişkin bendin hükümden çıkartılması ile diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04/12/2017 tarihinde oybirliğiyle karar verildi.
