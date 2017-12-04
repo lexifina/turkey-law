@@ -1,0 +1,36 @@
+9. Hukuk Dairesi 2017/7367 E. , 2017/19706 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, kıdem tazminatı, ihbar tazminatı ile ücret ve ihtarname giderleri alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde taraflar avukatlarınca temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin 29/08/2012-27/12/2013 tarihleri arasında davalı işyerinde çalıştığını ve iş akdinin haksız şekilde feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile ücret ve ihtarname gideri alacakları istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili, davacının müvekkiline ait işyerinde 29/08/2012-27/12/2013 tarihleri arasında müşteri temsilcisi olarak çalıştığını ve iş akdinin iş disiplinine aykırı davranışları nedeniyle haklı olarak feshedildiğini, ayrıca davacının 16/12/2013-27/12/2013 arası haklı bir mazeret sunmadan devamsızlık yaptığını ve davacının hiçbir işçilik tazminat ve alacağının bulunmadığını savunarak, davanın reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporu ile davacının bir müşteriye hakaret etmesi sonucu gerçekleşmiş bir eylemi bulunduğunun sabit olduğunu, tanıklarca bu durumun fesihten çok önce gerçekleştirdiği ifade edilmiş ise de, davalı tarafça hazırlanan fesih bildiriminin içeriğinde bu durumun 16/12/2013 tarihli kalite dinlememeleri ile tespit edildiği ve davacıdan bu hususta savunmasının istenildiği ve isnat edilen hakaret eyleminin davacı tarafından yapıldığı ve bu haliyle yapılan feshin haklı gerekçesine dayanılarak davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı taraflar vekilleri temyiz etmiştir.
+E) Gerekçe:
+1- Davalı tarafından temyize konu edilen miktar 448,00 TL. olup, karar tarihi itibariyle 2.080,00 TL. kesinlik sınırı kapsamında kaldığından davalı vekilinin temyiz isteminin HUMK'un 427/2, 432/4 maddeleri gereğince REDDİNE, nisbi temyiz harcının istek halinde ilgiliye iadesine,
+
+2- Davacı temyizine gelince;
+a-) Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+b-) İş sözleşmesinin hak düşürücü süre içinde feshedilip feshedilmediği hususu taraflar arasında uyuşmazlık konusudur.
+İşçi veya işveren bakımından haklı fesih nedenlerinin ortaya çıkması halinde, iş sözleşmesinin diğer tarafının sözleşmeyi haklı nedenle fesih yetkisinin kullanılma süresi sınırsız değildir. Bu bakımdan 4857 İş Kanunu’nun 26’ncı maddesinde, fesih nedeninin öğrenildiği tarih ile olayın gerçekleştiği tarih başlangıç esas alınmak üzere iki ayrı süre öngörülmüştür. Bu süreler içinde fesih yoluna gitmeyen işçi ya da işverenin feshi, haklı bir feshin sonuçlarını doğurmaz. Bu süre, feshe neden olan olayın diğer tarafça öğretilmesinden itibaren altı işgünü ve herhalde fiilin gerçekleştiği tarihten itibaren bir yıl olarak belirlenmiştir.
+4857 sayılı İş Kanunu’nda, işçinin maddî çıkar sağlamış olması halinde bir yıllık sürenin işlemeyeceği öngörülmüştür. O halde, haklı feshe neden olan olayda işçinin maddî bir menfaati olmuşsa, altı işgününe riayet etmek koşuluyla olayın üzerinden ne kadar süre geçerse geçsin işverenin haklı fesih imkânı vardır.
+Altı iş günlük süre işçi ya da işverenin haklı feshe neden olan olayı öğrendiği günden itibaren işlemeye başlar. Olayı öğrenme günü hesaba katılmaksızın, takip eden iş günleri sayılarak altıncı günün bitiminde haklı fesih yetkisi sona erer.
+İşverenin tüzel kişi olması durumunda altı iş günlük süre feshe yetkili merciin öğrendiği günden başlar. Bu konuda müfettiş soruşturması yapılması, olayın disiplin kurulunca görüşülmesi süreyi başlatmaz. Olayın feshe yetkili kişi ya da kurula intikal ettirildiği gün altı iş günlük sürenin başlangıcını oluşturur. Bir yıllık süre ise her durumda olayın gerçekleştiği günden başlar.
+Haklı fesih nedeninin devamlı olması durumunda hak düşürücü süre işlemez (Yargıtay 9.HD. 15.2.2010 gün, 2008/16869 E, 2010/3345 K). Örneğin, ücreti ödenmeyen işçi ödeme yapılmadığı sürece her zaman haklı nedenle iş sözleşmesini feshedebilir. Bu örnekte işçi açısından haklı fesih nedeni her an devam etmektedir. Ancak işçinin daimî olarak bir başka göreve atanması veya iş şartlarının esaslı şekilde ağırlaştırılması halinde, bu değişikliğin sonuçları sürekli gibi görünse de işlem anlıktır. Buna göre sözleşmesini feshetmeyi düşünen işçinin bunu altı işgünü içinde işverene bildirmesi gerekir. Yine işyerinde işi yavaşlatma ve üretimi düşürme eyleminin süreklilik göstermesi durumunda, altı iş günlük süre eylemin bittiği tarihten başlar.
+İşçinin ücretinin ödenmemesi temadi eden bir durum olmakla birlikte fesih hakkı ödemenin yapıldığı ana kadar kullanılabilir. Aksi halde Yasanın 24/III-e maddesinde öngörülen neden ortadan kalkmış olur. Fesih iradesinin altı iş günü içinde açıklanması yeterli olup, bu süre içinde tebligatın muhatabına ulaşmış olması şart değildir
+4857 sayılı Yasanın 26 ncı maddesinde öngörülen altı işgünlük ve bir yıllık süreler ayrı ayrı hak düşürücü niteliktedir. Bir başka anlatımla fesih hakkının öğrenmeden itibaren altı iş günü ve olayın gerçekleşmesinden itibaren bir yıl içinde kullanılması şarttır. Sürelerden birinin dahi geçmiş olması haklı fesih imkânını ortadan kaldırır. Hak düşürücü sürenin niteliğinden dolayı taraflar ileri sürmese dahi, hâkim resen dikkate almak zorundadır.
+Bu maddede belirtilen süreler geçtikten sonra bildirimsiz fesih hakkını kullanan taraf, haksız olarak sözleşmeyi bozmuş sayılacağından ihbar tazminatı ile şartları oluşmuşsa kıdem tazminatından sorumlu olur.
+Yukarıda değinilen altı iş günlük ve bir yıllık hak düşürücü süreler, işçi açısından 24/II madde, işveren açısından ise 25/II maddede belirtilen sebeplere dayanan fesihler yönünden aranmalıdır. Bu itibarla, geçerli nedene dayanan fesih durumlarında, 26’ncı maddede öngörülen hak düşürücü süreler işlemez. Dairemizin istikrar kazanmış uygulaması bu yönde olup, geçerli nedene dayanılarak yapılan fesihlerde belirtilen hak düşürücü sürelerin yerine “makul süre” içinde sözleşmenin feshedilebileceğini kabul etmektedir (Yargıtay 9. HD. 2.2.2009 gün 2008/9790 E. 2009/1003 K.).
+Somut uyuşmazlıkta; davalıya ait çağrı merkezinde çalışan davacının 21/09/2013 tarihinde telefonla görüştüğü bir müşteriye çağrı aktarımı yaparken “geri zekalı adam ya,” diyerek aktarım yaptığı, davacıdan bu olayla ilgili olarak 16/12/2013 tarihinde savunma istendiği, feshin ise 27/12/2013 tarihinde yapıldığı anlaşılmaktadır. Feshe yetkili kişi ya da kurul tespit edilip feshe konu edilen olayın bu makama ulaşma tarihi araştırılarak, yukarıdaki ilkeler doğrultusunda 6 iş günlük hak düşürücü sürenin denetlenmesi ve buna göre sonuca gidilmesi gerekirken, hak düşürücü süre geçirilerek fesih hakkının kullanılıp kullanmadığı ortaya çıkarılmadan mahkemece feshin haklı olduğunun kabulü hatalıdır.
+F) SONUÇ:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 04/12/2017 tarihinde oybirliğiyle karar verildi.
