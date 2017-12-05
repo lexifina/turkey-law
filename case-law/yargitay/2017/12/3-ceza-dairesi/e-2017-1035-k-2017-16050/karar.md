@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2017/1035 E. , 2017/16050 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetlere dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü.
+1) Sanıklar ... ve ... haklarında kasten yaralama suçlarından verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanık ... hakkında müşteki ...’nu yüzünde sabit ize neden olacak nitelikte yaralama suçundan verilen mahkumiyet hükmünde, sanığa 5237 sayılı TCK’nin 86/1 ve 86/3-e maddeleri uyarınca verilen 3 yıl hapis cezasının, TCK’nin 87/1-c maddesi uyarınca bir kat artırılması halinde 6 yıl hapis cezası ile cezalandırılmasına karar verilmesi gerekirken, TCK’nin 87/1-c,son maddesi uyarınca 5 yıl hapis cezası ile cezalandırılmasına karar verilmesi suretiyle, sanık hakkında eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Sanık ... hakkında müşteki ...’i yüzünde sabit ize neden olacak nitelikte yaralama suçundan verilen mahkumiyet hükmünde, sanık hakkında 5237 sayılı TCK'nin 86/1 ve 86/3-e maddeleri uygulanarak verilen 1 yıl 6 ay hapis cezasının TCK'nin 87/1-c maddesi gereğince bir kat artırılması ile 2 yıl 12 ay hapis cezasını çıkartılması, ardından TCK'nin 87/1-son fıkrası uygulanarak 5 yıl hapis cezasına hükmedilmesi gerekirken, doğrudan 5 yıl hapis cezasına hükmedilmesi sonuca etkili olmadığından, bozma nedeni yapılmamıştır.
+Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıklar müdafiilerinin temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+2) Sanık ... hakkında müşteki ...’i kasten yaralama suçu ile infaz kurumunda yasak eşya bulundurma suçundan verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Uyap'tan alınan kayda göre, sanığın mahkemenin hüküm tarihinden sonra temyiz inceleme tarihinden önce 13/06/2017 tarihinde öldüğü anlaşıldığından, sanık hakkında açılan kamu davalarının 5237 sayılı TCK’nin 64/1. maddesi gereğince düşürülmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerle, 6723 sayılı Yasanın 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA,
+3) Sanıklar ... ve ... haklarında infaz kurumunda yasak eşya bulundurma suçlarından verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanıkların infaz kurumunda bulundurdukları jilet parçası ile kalemtraş bıçağının, hükümden sonra 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 20. maddesi ile yapılan düzenleme uyarınca 5237 sayılı TCK'nın 297/2-b maddesi kapsamında kalıp kalmadığı tartışılarak sonucuna göre sanıkların hukuki durumunun yeniden tayin ve takdirinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin bu sebeple, 6723 sayılı Yasanın 33. maddesiyle değişik 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı BOZULMASINA, 05.12.2017 gününde oybirliğiyle karar verildi.
