@@ -1,0 +1,8 @@
+1. Ceza Dairesi 2017/1365 E. , 2017/4749 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Taksirle ölüme neden olma
+HÜKÜM : TCK'nun 85/1, 22/3, 62/1. maddeleri uyarınca 7 yıl 6 ay hapis cezası.
+TÜRK MİLLETİ ADINA
+20/11/2012 tarihli “sanık hakkında en üst sınırdan ceza tayini gerektiği” görüşüyle, düzenlenen tebliğname ile Dairemize gelen dosyanın temyiz incelemesinde; sanık ...’in, ölen ...’a yönelik bilinçli taksir suçunun sübutunun ve oluşa ve soruşturma sonuçlarına uygun şekilde tayin edilen suç niteliğinin kabul edilmesine ve tebliğnamedeki düşünceye uygun olarak sanık hakkında üst sınırdan ceza tayini gerektiği gerekçesiyle önceki hükmün bozulmuş olmasına göre, Mahkemenin bozma ilamına uyarak yaptığı yargılamada sanığın eyleminin bilinçli taksirle ölüme neden olma suçunu oluşturacağı yönündeki oluşa uygun kabul ve uygulamasında bir isabetsizlik bulunmadığından, tebliğnamedeki bu hususta bozma öneren düşünceye iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanık ...'in taksirle ölüme neden olma suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin, delillerin hatalı değerlendirildiğine, bilinçli taksirin koşullarının oluşmadığına, sübuta, kararın hakkaniyete uygun olmadığına, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 05/12/2017 gününde oybirliği ile karar verildi.
