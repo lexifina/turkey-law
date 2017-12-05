@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2017/4266 E. , 2017/10583 K.
+
+"İçtihat Metni"
+
+Borçlunun ödeme şartını ihlal suçundan sanık ... hakkında yapılan yargılama neticesinde, müştekinin şikayet hakkının düşürülmesine dair Gemlik İcra Ceza Mahkemesinin 17/05/2016 tarihli ve 2016/27 esas, 2016/42 sayılı kararına karşı yapılan itirazın kabulü ile anılan kararının kaldırılmasına ilişkin mercii Gemlik 2. Asliye Ceza Mahkemesinin 25/05/2016 tarihli ve 2016/158 değişik iş sayılı kararı aleyhine Adalet Bakanlığının 12/09/2017 gün ve 6818 sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 27/10/2017 gün ve KYB.2017-51508 sayılı ihbarnamesi ile dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, yapılan itiraz incelemesi sonucunda mercii tarafından itirazın kabulüne karar verilmesi halinde, 2004 sayılı İcra ve İflâs Kanunu'nun 353/2. maddesi yollaması ile 5271 sayılı Ceza Muhakemesi Kanunu'nun 271/2. maddesi hükmü doğrultusunda itirazın esası hakkında da karar verilmesi gerekirken bu konuda herhangi bir karar verilmemesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden Gemlik 2. Asliye Ceza Mahkemesinin 25/05/2016 tarihli ve 2016/158 değişik iş sayılı kararının CMK’nın 309/4-d. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına, 05/12/2017 tarihinde oybirliğiyle karar verildi.
