@@ -1,0 +1,6 @@
+11. Hukuk Dairesi 2017/4922 E. , 2017/6902 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki dava sonucu mahkemece verilen hükmün Dairemizce bozulması üzerine, verilen direnme kararına ilişkin dava dosyası 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın geçici 4/1. maddesi uyarınca Dairemize gönderilmiş olmakla, dosyadaki kağıtlar okundu gereği görüşülüp, düşünüldü:
+Dairemizce verilen 19/09/2016 gün ve 2016/8039 E. 2016/7305 K. sayılı karar usul ve yasaya uygun olup mahkemece ihyasına karar verilen ...Deri Tekstil San. ve Dış Tic. Ltd. Şti'nin davalı olduğu ... 13. Asliye Ticaret Mahkemesi'nin 2014/91 Esas nolu davanın 21.03.2014 tarihinde şirketin terkininden sonra açılmış ve ... 18. Asliye Ticaret Mahkemesi'nin 2013/12 Esas sayılı dosyası ile birleştirilmiş olmasına, ... 5. Asliye Ticaret Mahkemesinin 2014/679 E. (... 18. Asliye Ticaret Mahkemesinin 2013/12 ve 8. Asliye Ticaret Mahkemesi'nin 2011/55 Esas sayılı) dava dosyasında ise davalı tarafta ...Deri Tekstil San. ve Dış Tic. Ltd. Şti'nin yer almamasına göre, mahkemece verilen direnme kararının yerinde olmadığı anlaşıldığından, temyiz incelemesi yapılmak üzere 6763 sayılı Kanunun 43. maddesi ile değişik 6100 sayılı HMK’nın 373. maddesinin 5. fıkrası uyarınca dosyanın Yargıtay Hukuk Genel Kurulu'na GÖNDERİLMESİNE, 05/12/2017 tarihinde oybirliğiyle karar verildi.
