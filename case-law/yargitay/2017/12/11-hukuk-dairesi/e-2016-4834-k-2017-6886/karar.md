@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/4834 E. , 2017/6886 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada... 1. Asliye Hukuk Mahkemesi’nce verilen 26/12/2014 gün ve 2014/358-2014/604 sayılı kararı onayan Daire’nin 18/01/2016 gün ve 2015/15193-2016/439 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, dava dışı ticari minibüs sahibinin, davalı belediyenin meclisi tarafından alınan karar ile toplu ulaşım sistemine kabul edildiğini, toplu ulaşım sistemine dahil olacak minibüs esnafından meclis kararı uyarınca para alınmasının kararlaştırıldığını, bu karar uyarınca 60.000,00 TL toplu ulaşım hat uzatma bedelinin davalının banka hesabına yatırdığını, ... İdare Mahkemesi'nin yaptığı yargılama sonucu bu meclis kararını iptal ettiğini, davalı belediyenin tahsil ettiği bu paranın hukuki dayanağının ortadan kalktığını, dava dışı minübüs sahibinin paranın tahsili için takip başlattığını ve alacağını davacıya temlik ettiğini, davalının icra takibine itiraz ettiğini ileri sürerek, itirazının iptalini ve asıl alacağın %20'si oranında icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizin 18.01.2016 tarihli ilamı ile onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı,davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 4,60 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 275,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 05/12/2017 tarihinde oybirliğiyle karar verildi.
