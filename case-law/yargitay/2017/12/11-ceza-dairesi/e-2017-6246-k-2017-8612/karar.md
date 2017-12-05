@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/6246 E. , 2017/8612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Delice İlçe Seçim Kurulu Başkanlığının 07.01.2014 tarihli yazısı ile 30 Mart 2014 pazar günü yapılacak olan Mahalli İdareler Seçimi nedeniyle askı yeri görevlisi olarak görevlendirilen...Köyü muhtarı olan sanığın, suça konu muhtarlık bölgesi askı listesini düzenlemekle görevli olmadığı, görevinin İlçe Seçim Kurulu Başkanlığı tarafından kendisine teslim edilen askı listelerini halkın kolaylıkla görüp okuyabileceği yerlerde askıya çıkartmakla sınırlı olduğu anlaşıldığından, tebliğnamedeki görev yönünden bozma düşüncesine iştirak edilmemiştir.
+Şahçalı Köyü muhtarı olan sanığın, İlçe Seçim Kurulu Başkanlığı tarafından mühürlenerek kendisine teslim edilen 89 seçmenden ibaret gerçek liste yerine, 73 seçmenden ibaret sahte muhtarlık bölgesi askı listesini, köy muhtarlığının mührünü basmak suretiyle askıya çıkardığının iddia ve kabul olunduğu olayda; suça konu, aslı dosya içerisinde bulunan sahte muhtarlık bölgesi askı listesi ile İlçe Seçim Müdürü tarafından Seçsis Programından çıktısı alınmak suretiyle mühürlenmiş gerçek muhtarlık bölgesi askı listesi üzerinde heyetimizce yapılan incelemede; suça konu belgede basılı bulunan mührün ve üzerindeki yazıların okunamaması karşısında, yapılan sahtecilik ilk bakışta kolaylıklı anlaşıldığından suça konu belgenin mevcut haliyle aldatma niteliğinin bulunmadığı, bu nedenle suçun yasal unsurlarının oluşmadığı ve sahtecilik suçundan sanığın beraatine karar verilmesi gerektiği gözetilmeden, yazılı şekilde resmi belgede sahtecilik suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05.12.12017 tarihinde oybirliği ile karar verildi.
