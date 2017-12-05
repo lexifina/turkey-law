@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2015/10840 E. , 2017/13054 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Oluşa ve dosya içeriğine göre sanığın suça doğrudan ve birlikte katıldığının anlaşılması karşısında, TCK'nın 39. maddesi gereğince yardım eden sıfatıyla cezalarından indirim yapılması sonucu eksik ceza tayini ile tanık beyanlarına göre sanık haricinde iki kişinin kaçtığını görmeleri karşısında, konut dokunulmazlığını bozma suçunun birden fazla kişi tarafından birlikte işlendiği halde, sanığa konut dokunulmazlığını bozma suçundan verilen cezanın TCK'nın 119/1-c maddesi uyarınca artırılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, sanığın tekerrüre esas alınan mahkumiyetinin, uyuşturucu madde bulundurmak suçuna ilişkin olup, 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile değişik 5237 sayılı TCK'nın 191. maddesi ile aynı Kanunla 5320 sayılı Kanun'a eklenen geçici 7/2. maddesi uyarınca koşulları oluştuğu takdirde "davanın düşmesi" ve "hükmün açıklanmasının geri bırakılması" seçeneklerine de yer verilmesi nedeniyle, öncelikle tekerrüre esas alınan bu ilamla ilgili uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin ve TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 05/12/2017 gününde oybirliğiyle karar verildi.
