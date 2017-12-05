@@ -1,0 +1,9 @@
+10. Ceza Dairesi 2013/9641 E. , 2017/6378 K.
+
+"İçtihat Metni"Mahkeme : Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Beraat
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yapılan duruşmaya, mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 05/12/2017 tarihinde oybirliğiyle karar verildi.
