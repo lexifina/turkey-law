@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2017/13969 E. , 2017/17039 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, duruşmalı olarak incelenmesi davalılar vekili tarafından istenilmekle daha önceden belirlenen 03.02.2015 duruşma günü için tebligat üzerine taraflardan kimsenin gelmediği anlaşılmakla noksanlığın giderilmesi bakımından dosya mahalline geri çevrilmiş, bu kez yeniden gelmekle; belli gün ve saatte dosyadaki bütün kağıtlar okunarak Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü.
+Y A R G I T A Y K A R A R I
+
+03/02/2015 tarihli kararda, incelenmesine gerek görülen ... ... İcra Müdürlüğü'nünün 2012/... Esas sayılı takip dosyasının, ... İcra Mahkemesinin 2012/394-2012/844 E.K. sayılı dosyasının, ... 14.İcra Müdürlüğü'nün 2012/... Esas sayılı dosyasının, ... ....Asliye Ticaret Mahkemesinin 2011/...-2013/... E.K.sayılı dosyasının, ... İcra Müdürlüğünün 2013/... Esas sayılı dosyasının, ... Sulh Hukuk Mahkemesi'nin 2013/... D.İşler dosyası ve dava konusu taşınmaza ait en son tapu kaydının ilgili yerlerden celbedilerek bu dosya içine konulması ve ondan sonra gönderilmesi için dosyanın mahalline geri çevrilmesine karar verildiği halde Mahkemece, dava konusu taşınmazın tapu kaydının gönderilmediği anlaşılmıştır. Bu nedenle dava konusu taşınmaza ait en son tapu kaydının ve ... 14.İcra Müdürlüğünün 2011/... Esas sayılı takip dosyasının evraka eklenmesi ondan sonra inceleme yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05/12/2017 tarihinde oybirliğiyle karar verildi.
