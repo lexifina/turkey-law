@@ -1,0 +1,17 @@
+18. Ceza Dairesi 2016/15839 E. , 2017/14312 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, müştekilerin soruşturma aşamasındaki beyanlarında, olay günü 16:00 sıralarında haciz mahallinde gittiklerini, on dakika sonra da sanığın eve geldiğini ifade ettikleri, 27.10.2009 tarihli haciz tutanağında, borçlu ...’nın söz alarak, “eşime telefon açacağım, bekleyin” dediğinin belirtildiği, sanığın kovuşturma aşamasındaki beyanında 17:00’da eve geldiğinde, müştekilerin evde olduğunu söylediği anlaşılmakla birlikte güneş batış saati de dikkate alındığında haciz işlemlerinin gündüz vakti sayılan zaman dilimi içerisinde başlamış olması ve tüm dosya kapsamı bir bütün olarak değerlendirildiğinde müştekilerin sanığa yönelik haksız tahrik teşkil eden bir davranışının bulunmaması nedeniyle tebliğnamedeki düşünceye iştirak edilmeyerek, dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- TCK’da hapis cezası ile adli para cezasının seçenekli yaptırım olarak öngörüldüğü hallerde öncelikle hapis ya da adli para cezasının neden seçildiği kanuni ve yeterli gerekçe gösterilerek açıklanmalı, daha sonra da alt ve üst sınırlar arasında kanuni ve yeterli gerekçe gösterilerek temel ceza belirlenmeli, TCK’nın 3. maddesinde yer alan “suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur” ilkesi de gözetilmelidir.
+Her ne kadar TCK'nın 125/3. maddesinde hapis cezasının alt sınırının 1 yıldan az olamayacağı düzenlenmiş ise de, bu düzenlemenin temel cezanın adli para cezası olarak seçilmesine engel olmayacağı göz önünde bulundurulmadan, sanık hakkında yeterli gerekçe gösterilmeden temel ceza olarak hapis cezası tercih edilmesi,
+2- Görevi yaptırmamak için direnme suçunun birden fazla görevliye karşı işlendiğinin kabul edilmesi karşısında, sanık hakkında TCK'nın 43/2. maddesinin uygulanmaması,
+3- Adli sicil kaydında kasıtlı bir suçtan üç aydan fazla hapis cezasına mahkumiyeti bulunmayan sanığın pişmanlığı, kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işleyip işlemeyeceği konusunda bir değerlendirme yapılıp, sonucuna göre bir karar verilmesi gerektiği gözetilmeden, dosyadaki adli sicil kaydı nazara alınarak sanığın cezasının ertelenmesi halinde tekrar suç işlemekten çekineceği hususunda mahkememize tam bir vicdani kanat gelmediğinden” biçimindeki kanuni ve yeterli olmayan gerekçe ile hapis cezalarının ertelenmesine yer olmadığına karar verilmesi,
+4- TCK'nın 53/1-c maddesindeki hak yoksunluklarından, kendi alt soyu yönünden koşullu salıverme tarihine, kendi alt soyu dışındakiler bakımından ise cezanın infazı tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi yerine, (c) bendindeki tüm haklardan koşullu salıverme tarihine kadar yoksunluğa karar verilmesi,
+Kanuna aykırı, sanık ...’nın temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken aleyhe temyiz olmadığından, 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 05/12/2017 tarihinde oy birliğiyle karar verildi.
