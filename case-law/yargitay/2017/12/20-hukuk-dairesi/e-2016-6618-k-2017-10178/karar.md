@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2016/6618 E. , 2017/10178 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+2003 yılında yapılan kadastro sırasında ... ilçesi, ... köyü 113 ada 2 parsel sayılı 144,14 m² yüzölçümündeki taşınmaz, senetsizden-zilyetliğe istinaden içerisinde ahşap iki katlı ev ve arsa niteliğiyle davalı adına tespit ve tescil edilmiştir.Davacı Hazine vekili 03.06.2013 tarihli dilekçesinde taşınmazın zilyetlikle mülk edinme şartlarını oluşmadığı iddiasıyla dava açmış, mahkemece, davanın reddine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.Dava, tapu iptali ve tescil istemine ilişkindir.Çekişmeli taşınmazların bulunduğu yerde 1966 yılında seri bazda yapılan orman kadastrosu, 3402 sayılı Kanunun 4. maddesine göre yapılıp kesinleşen evelce sınırlaması yapılmamış ormanların kadastrosu ile aplikasyon ve 2/B uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosu, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen kişi yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına
+05/12/2017 günü oy birliği ile karar verildi.
