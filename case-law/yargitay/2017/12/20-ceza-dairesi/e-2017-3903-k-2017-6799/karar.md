@@ -1,0 +1,20 @@
+20. Ceza Dairesi 2017/3903 E. , 2017/6799 K.
+
+"İçtihat Metni"Mahkeme : Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet(Mehmet yönünden hükmün açıklanmasının geri
+bırakılması, ... yönünden erteleme)
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+A-)Sanık ... hakkında kullanmak için uyuşturucu madde bulundurma suçundan verilen hükmün incelenmesinde;
+Sanık hakkında 5271 sayılı CMK'nın 231/5. maddesi uyarınca verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararın, aynı maddenin 12. fıkrasına göre temyizi mümkün olmayıp, itiraza tabi olması nedeniyle, sanık müdafiinin bu konudaki temyiz istemi itiraz olarak kabul edilerek, itirazla ilgili gerekli kararın yetkili ve görevli itiraz merciince verilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+B-)Sanık ... hakkında kullanmak için uyuşturucu madde bulundurma suçundan verilen hükmün incelenmesinde;
+1-) 5237 sayılı Türk Ceza Kanunu'nun 191/2. maddesinde yer alan "Bu suçtan dolayı açılan davada mahkeme, birinci fıkraya göre hüküm vermeden önce uyuşturucu veya uyarıcı madde kullanan kişi hakkında, tedaviye ve denetimli serbestlik tedbirine; kullanmamakla birlikte, kullanmak için uyuşturucu veya uyarıcı madde satın alan, kabul eden veya bulunduran kişi hakkında, denetimli serbestlik tedbirine karar verebilir." şeklindeki düzenleme karşısında, sanığın uyuşturucu madde kullanıp kullanmadığına ilişkin teknik bir tespitin yapılmamış olması ve savunmasında ilk defa kullanmak için uyuşturucu madde satın aldığını, kullanamadan yakalandığı ifade etmesi de nazara alınarak sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun l91/2. maddesinin 2. cümlesi uyarınca yalnızca "denetimli serbestlik tedbirine" karar verilmesi gerekirken yazılı gerekçe ile hapis cezasına hükmedilmesi,
+2-)Sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+a) Sanık hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse, bu suç nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılmasına",
+b) Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” karar verilmesinde zorunluluk bulunması,
+Kabule göre de;
+3-)Hapis cezası ertelenen sanığın, denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezasının "kısmen veya tamamen" infaz kurumunda çektirilmesine karar verileceğinin ihtarı yerine, ertelenen cezanın "aynen infazına" karar verileceğinin belirtilmesi suretiyle TCK'nın 51/7. maddesine aykırı davranılması,
+4-)Adana Kriminal Polis Laboratuvarınca alınan tanık numunenin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz itirazı bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün BOZULMASINA, 05/12/2017 tarihinde oybirliğiyle karar verildi.
