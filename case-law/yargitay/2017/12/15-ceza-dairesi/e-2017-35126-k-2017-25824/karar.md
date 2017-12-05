@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/35126 E. , 2017/25824 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : 5237 sayılı TCK'nın 158/1-g, 168/2, 58 maddeleri uyarınca mahkumiyet (3 kez)
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+02/12/2016 gün ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 38. maddesi ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna; (1) Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlarla ilgili Yargıtay Ceza Daireleri tarafından verilen bozma kararları üzerine mahkemelerce verilen direnme kararları, kararına direnilen daireye gönderilir. (2) Bu Kanunun yürürlüğe girdiği tarih itibarıyla Yargıtay Ceza Genel Kurulunda bulunan dosyalar kararına direnilen daireye gönderilir. (3) Daire, mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Ceza Genel Kuruluna gönderir" biçiminde geçici 10. madde eklenerek direnme üzerine gelen dosyaların kararına direnilen daireye gönderileceğinin belirtilmiş olması ve Yargıtay 1. Başkanlık Kurulu'nun 22/12/2016 tarihli ve 398 sayılı kararı uyarınca kapatılan 23. Ceza Dairesi'nin işlerinin 15. Ceza Dairesine devredilmesi nedeniyle dosya yeniden okunarak gereği görüşülüp düşünüldü;
+Dosya içeriği ve Yargıtay (kapatılan) 23. Ceza Dairesi'nin ilamındaki gerekçeye göre Erzurum 1. Ağır Ceza Mahkemesi'nin 02/12/2013 tarih ve 2016/248 (E) ve 2017/7 (K) sayılı direnme hükmü yerinde görülmediğinden, 6763 sayılı Kanunun 38. maddesi ile eklenen 5320 sayılı Kanunun geçici 10. maddesi gereğince direnme konusunda karar verilmesi için dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 05/12/2017 gününde oybirliği ile karar verildi.
