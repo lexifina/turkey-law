@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2889 E. , 2017/1545 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki “itirazın iptali” davasından dolayı, bozma üzerine direnme yoluyla Bakırköy 2. Asliye Ticaret Mahkemesinden verilen 13.03.2014 gün ve 2014/13 E., 2014/80 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 10.05.2017 gün ve 2017/19-809 Esas, 2017/943 Karar sayılı kararın karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kâğıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanunun 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440’ıncı maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 270 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, gerekli karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına, 06.12.2017 gününde oybirliği ile kesin olarak karar verildi.
