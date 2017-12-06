@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/5793 E. , 2017/13851 K.
+
+"İçtihat Metni" Milli piyango biletinde sahtecilik suçundan sanık ... hakkında 16.12.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 765 sayılı TCK.nun 316/3. madde ve fıkrası uyarınca hükümlülüğüne dair; İSTANBUL 1.Ağır Ceza Mahkemesinin 01.12.2016 gün ve 2016/188 esas, 2016/300 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan sanık müdafiinin savunma hakkına yönelik ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 06.12.2017 gününde oybirliğiyle karar verildi.
