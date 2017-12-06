@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2016/7299 E. , 2017/3617 K.
+
+"İçtihat Metni"....
+
+Taraflar arasında görülen sözleşmenin iptali, tapu iptali ve tescil davası sonucunda verilen hükmün düzeltilerek onanmasına ilişkin Dairemizin 21.06.2016 gün ve 2015/5902 Esas, 2016/3803 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekilince istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacı vekili, davalı yüklenicinin arsa payı karşılığı inşaat sözleşmesini taşınmazın paylı mülkiyete tabi olması sebebiyle tüm arsa sahipleriyle yapmadığını, sözleşme sonrası imar planının iptal edilmesi nedeniyle sözleşmenin ifasının mümkün olmadığını ileri sürerek, sözleşmenin feshine ve tapudaki şerhin terkinine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece; sözleşme sonrası imar planının iptali, paylı mülkiyetteki ortaklığın halen giderilmemiş olması, sözleşmenin ifasına fiili ve hukuki imkansızlık nedeniyle başlanamaması gerekçesiyle sözleşmenin başından beri geçersiz olduğu ve iptaline dair verilen kararın davalı vekilince temyiz edilmesi üzerine Dairemiz'in 21.06.2016 tarih ve 2015/5902 E., 2016/3803 K. sayılı ilamıyla; taraflar arasında imzalanan 27.07.2004 tarihli arsa payı karşılığı inşaat sözleşmesine konu taşınmazın davacı dışında başkaca hissedarlarının da olmasına, davalı yüklenicinin tüm hissedarlarla sözleşme imzalamamasına, TMK'nın 692. maddesi uyarınca arsa payı karşılığı inşaat sözleşmesi yapılması hususunda tüm arsa sahiplerinin birlikte hareket etmesinin zorunlu olmasına ve davalı yüklenicinin inşaat faaliyetine başlamamasına, bu nedenlerle de, taraflar arasındaki sözleşmenin geçersiz olduğu nazara alınarak, sözleşmenin geçersizliğinin tespitine karar verilmesi gerekirken, ifa imkansızlığı nedeniyle feshine karar verilmesinin doğru olmamasına, ancak, sonucu itibariyle doğru olan hükmün HUMK'nın 438/7. maddesi uyarınca düzeltilerek onanmasına karar verilmiştir.
+Davalı vekili, bu defa karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, 04,60 TL harç ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 06.12.2017 tarihinde oybirliğiyle karar verildi.
