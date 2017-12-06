@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2016/589 E. , 2017/10630 K.
+
+"İçtihat Metni"
+
+6762 sayılı Türk Ticaret Kanunu'na muhalefet suçundan sanık ... ve ...'un, 6762 sayılı Kanun'un 67/3. maddesi gereğince 450,00 Türk Lirası adli para cezası ile ayrı ayrı cezalandırılmalarına dair Ankara 38. Asliye Ceza Mahkemesinin 16/06/2015 tarihli ve 2014/71 esas, 2015/520 sayılı kararı aleyhine Adalet Bakanlığı’nın 08/01/2016 gün ve 94660652-105-06-13780-2017-Kyb sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığı’nın 01/02/2016 gün ve KYB.2016-17271 sayılı ihbarnamesi ile Dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, sanıkların eylemlerinin cezasının, hükümden önce 30/06/2012 gün ve 28339 sayılı Resmî Gazetede yayımlanarak 01/07/2012 tarihinde yürürlüğe giren 6335 sayılı Kanunun 30. maddesiyle değişik 6102 sayılı Türk Ticaret Kanunu'nun 562. maddesi gereğince idarî para cezasına dönüştürüldüğü cihetle, sanıklar hakkında idarî para cezasına hükmetmek gerekirken yazılı şekilde karar verilmesinde, isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, Ankara 38. Asliye Ceza Mahkemesinin 16/06/2015 tarihli ve 2014/71 esas, 2015/520 sayılı kararının CMK’nın 309/4-d. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına; 06/12/2017 tarihinde oybirliğiyle karar verildi.
