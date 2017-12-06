@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/12143 E. , 2017/9866 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/2-3, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. maddesinde yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, 195 promil alkollü olarak araç kullanan sanığın alkol oranının yüksekliği ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınırdan daha fazla uzaklaşılarak ceza tayini gerektiğinin gözetilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak,
+Sanık hakkında hükmedilen hapis cezasının adli para cezasına çevrilmesi esnasında, adli para cezasının belirlenmesine esas tam gün sayısının ve uygulanan kanun maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6, 5237 sayılı TCK'nın 52/3. maddelerine aykırı davranılması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 3. bendine “TCK'nın 50 ve 52/2 maddesi" ibaresinden sonra gelmek üzere “TCK'nın 52/3. maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 60 tam gün olarak belirlenmesine“ ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.12.2017 tarihinde oybirliğiyle karar verildi.
