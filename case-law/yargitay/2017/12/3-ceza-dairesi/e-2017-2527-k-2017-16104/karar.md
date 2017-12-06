@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/2527 E. , 2017/16104 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34 ve 35 inci maddeleriyle, 5271 sayılı Ceza Muhakemesi Kanunun 253 ve 254 üncü maddelerinde yapılan değişiklik çerçevesinde, 6763 sayılı Kanun ile yapılan düzenlemenin yürürlüğe girdiği tarihten önce usulüne uygun olarak yapılan uzlaşma tekliflerinin geçerli olduğu ve bu nedenle uzlaşma teklifi yapılmış ve kabul edilmemiş olan dosyalarda yeniden uzlaşma teklifi yapılmasına gerek bulunmadığı cihetle, somut olayda 5237 sayılı Türk Ceza Kanunu’nun 86/1. maddesi kapsamında kalan eylemin kanun değişikliği öncesinde de uzlaştırma kapsamında bulunduğu ve katılanın uzlaşmak istemediğini bildirmesi, yapılan uzlaşma teklifinin de usulüne uygun olması karşısında, tebliğnamedeki bozma görüşüne iştirak edilmemiştir.
+Diğer temyiz itirazları yerinde görülmediğinden reddine, Ancak;
+Sanık hakkında Antalya 7. Asliye Ceza Mahkemesi'nin 25.12.2008 tarih ve 2007/717 Esas- 2008/1347 karar sayılı ilamı ile 5237 sayılı TCK'nin 86/1. maddesi gereğince verilen 1 yıl hapis cezasının TCK'nin 51. maddesi gereğince ertelendiği, hükmün sanık tarafından temyizi üzerine 5271 sayılı CMK'nin 231. maddesi yönünden değerlendirilmesi gerekçesi ile Dairemizin 06.12.2010 tarih ve 2010/11311 Esas- 2010/19363 karar sayılı ilamı ile bozulduğu, bozma sonrası yapılan yargılama sonucunda sanık hakkında hükmün açıklanmasının geri bırakılmasına dair karar verildiği, sanığın denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle mahkemece açıklanması geri bırakılan hükmün açıklanmasına karar verilmiş ise de; Ceza Genel Kurulu'nun 09.02.2016 tarih, 2014/71 Esas- 2016/42 karar sayılı ilamı gereğince sanığın 1412 sayılı CMUK'un 326/son maddesi gereğince kazanılmış hakkı nedeniyle hapis cezasının ertelenmesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA; 06.12.2017 gününde oybirliğiyle karar verildi.
