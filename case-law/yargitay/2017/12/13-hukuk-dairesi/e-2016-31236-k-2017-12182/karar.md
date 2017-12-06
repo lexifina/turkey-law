@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2016/31236 E. , 2017/12182 K.
+
+"İçtihat Metni" ... vekili avukat ... ile ... Spor Kulübü Derneği vekili avukat ... ... aralarındaki dava hakkında ... 7. Asliye Hukuk Mahkemesinden verilen 26/04/2016 tarih ve 2015/73 - 2016/276 sayılı hükmün Dairemizin 24/10/2016 tarih ve 2016/24435-2016/19282 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+KARAR
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 275,00 (ikiyüzyetmişbeş) Lira para cezası ile aşağıda dökümü yazılı 4,60 TL. kalan harcın karar düzeltme isteyene yükletilmesine, 06/12/2017 gününde oybirliğiyle karar verildi.
