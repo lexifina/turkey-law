@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/16410 E. , 2017/9884 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 70, TCK'nın 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafiinin eksik inceleme ile hüküm tesis edildiğine ilişkin temyiz itirazlarının reddine; ancak;
+1-Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesi sırasında, taksit aralığının gösterilmemesi suretiyle TCK'nın 52/4. maddesine aykırı davranılması,
+2-Hükmedilen adli para cezasının, 5237 sayılı TCK'nın 52/4. maddesi uyarınca taksitlendirilmesine karar verildikten sonra, taksitlerden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı ile yetinilmesi gerekirken, “Taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilmesine ve ödenmeyen adli para cezalarının hapse çevrilmesine” karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak; yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün taksitlendirme ile ilgili (6) numaralı bendindeki “20 eşit taksitte ödenmesine” ibaresinin “birer ay ara ile 20 eşit taksitte ödenmesine” ve (7) numaralı bendinin,“taksitlerden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına” şeklinde düzeltilmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06/12/2017 tarihinde oybirliğiyle karar verildi.
