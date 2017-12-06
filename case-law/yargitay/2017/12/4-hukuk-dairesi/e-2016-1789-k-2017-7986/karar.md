@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2016/1789 E. , 2017/7986 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 12/07/2012 gününde verilen dilekçe ile haksız fiilden kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 16/09/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davacı vekilinin temyiz dilekçesine karşı davalı vekili tarafından sunulan cevap dilekçesinde, kararın düzeltilerek onanması talep edilmiş; ancak temyiz harç ve giderleri yatırılmamıştır.
+Şu halde öncelikle, davalı vekiline kararı temyiz edip etmediği sorulmalı, temyiz ediyor ise temyiz harç ve giderlerinin tamamlattırılması gerekmektedir. Nitekim Hukuk Usulü Muhakemeleri Kanunu’nun değişik 434. maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilir.
+SONUÇ: Yukarıda belirtilen şekilde işlem yapılıp eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere yeniden Yargıtay'a gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 06/12/2017 gününde oybirliğiyle karar verildi.
