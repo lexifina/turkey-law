@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2015/26155 E. , 2017/15374 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Yasa'nın 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağının anlaşılması karşısında; sanık ...'ın adli sicil kaydına ve getirtilen ilamlarına göre, önceki suçlarının içinde tekerrüre esas alınabilecek en ağır mahkumiyetin Nazilli 2. Asliye Ceza Mahkemesinin 11.06.2012 kesinleşme tarihli, 2011/116 Esas ve 2012/387 Karar sayılı kararına konu hırsızlık suçundan hükmedilen 1 yıl 11 ay 10 gün hapis cezası olduğu ve bu hükümlülüğün tekerrüre esas alınması gerektiği gözetilmeden, daha az cezayı içeren Bolu 2 Asliye Ceza Mahkemesinin 2010/619 Esas sayılı dosyasında 1 yıl 8 ay hapis cezasına ilişkin ilamı tekerrüre esas alınmış ise de, bu husus aleyhe temyiz bulunmadığından ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/ 85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ...’ın temyiz sebepleri yerinde görülmemiş olduğundan reddiyle,eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 06.12.2017 tarihinde oybirliğiyle karar verildi.
