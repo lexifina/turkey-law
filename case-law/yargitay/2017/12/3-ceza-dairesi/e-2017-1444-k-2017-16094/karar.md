@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2017/1444 E. , 2017/16094 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Hükmolunan adli para cezasının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan, katılan sanık müdafiinin temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca istem gibi REDDİNE,
+2) Sanık ... hakkında kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34 ve 35 inci maddeleriyle, 5271 sayılı Ceza Muhakemesi Kanunun 253 ve 254 üncü maddelerinde yapılan değişiklik çerçevesinde, 6763 sayılı Kanun ile yapılan düzenlemenin yürürlüğe girdiği tarihten önce usulüne uygun olarak yapılan uzlaşma tekliflerinin geçerli olduğu ve bu nedenle uzlaşma teklifi yapılmış ve kabul edilmemiş olan dosyalarda yeniden uzlaşma teklifi yapılmasına gerek bulunmadığı cihetle, somut olayda 5237 sayılı Türk Ceza Kanunu’nun 86/1. maddesi kapsamında kalan eylemin kanun değişikliği öncesinde de uzlaştırma kapsamında bulunduğu ve sanık ile katılanın uzlaşmak istemediklerini beyan etmeleri, yapılan uzlaşma teklifinin de usulüne uygun olması karşısında, tebliğnamedeki bozma görüşüne iştirak edilmemiş, sanığın tekerrüre esas alınan ilamında mükerrirlere özgü infaz rejiminin uygulanmış olması karşısında, hakkında ikinci kez mükerrirlere özgü infaz rejimine tabi tutulma hükümleri uygulanması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından ve yine, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedenleri yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin temyiz itirazlarının reddiyle hükmün isteme aykırı ONANMASINA; 06.12.2017 gününde oybirliğiyle karar verildi.
