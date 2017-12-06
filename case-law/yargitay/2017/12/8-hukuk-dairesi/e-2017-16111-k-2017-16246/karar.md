@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2017/16111 E. , 2017/16246 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 19. Hukuk Dairesi
+
+MAHKEMESİ : ... 12. İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda ... 12. İcra Mahkemesi hükmüne karşı davacı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 19. Hukuk Mahkemesince istinaf başvurularının reddine karar verilmiş, bu kez davacı Bölge Adliye Mahkemesi kararının temyizi üzerine Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+26.09.2004 tarih ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanuna paralel olarak, 2004 sayılı İcra ve İflas Kanunu'nun temyiz ve karar düzeltmeye ilişkin hükümlerinde değişiklik yaparak istinaf ve temyiz ile ilgili hükümleri yeniden düzenleyen 18.3.2005 tarih ve 5311 sayılı Kanun ile İcra İflas Kanunu'na eklenen geçici 7.maddeye göre, 5311 sayılı Kanun hükümleri Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilen kararlar hakkında uygulanır.
+02/03/2005 tarih ve 5311 sayılı Kanunun 24. maddesi ile değişik 2004 sayılı İİK'nun 363/1. maddesine göre; istinafı kabil olan icra mahkemesi kararlarına karşı, ait olduğu alacak, hak veya malın değer veya miktarı 1.000 TL’yi geçmesi şartıyla istinaf yoluna başvurulabilir. Anılan hükümdeki kesinlik sınırının, aynı Kanunun ek (1). maddesi dikkate alındığında, 20.07.2016 tarihinden itibaren 2.190 TL, 02.12.2016 tarih ve 6373 sayılı Kanunun 3. maddesi ile yapılan değişiklik sonucu 02.12.2016 tarihinden itibaren 7.000 TL, yine aynı Kanunun ek (1). maddesi uyarınca da 01.01.2017 tarihinden itibaren 7.260 TL olarak uygulanması gerekmektedir.
+Somut olayda, davacının icra mahkemesine başvurduğu, ... 12. İcra Hukuk Mahkemesi'nin 15.12.2016 tarih ve 2016/696 E. -2016/823 .... sayılı kararı ile şikayetin reddine karar verildiği, davacı tarafından, ilk derece mahkemesi kararına karşı istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 19. Hukuk Dairesi'nin 18.04.2017 tarih ve 2017/865 E. - 2017/456 .... sayılı kararı ile istinaf başvurusunun İİK’nun 363. ve 365. maddesi gereği reddedildiği, bu kararın temyiz edilmesi üzerine Bölge Adliye Mahkemesince temyiz talebinin de reddine karar verildiği, bu kez son kararın temyiz konusu yapıldığı anlaşılmaktadır.
+Uyuşmazlık konusu değerin, ilk derece mahkemesinin karar tarihine göre kesinlik sınırını geçmediği anlaşıldığından İİK’nun 365 maddesi gereğince istinaf isteminin reddi kararı doğru olup, anılan Bölge Adliye Mahkemesi'nin temyiz talebinin reddine ilişkin son kararının onanması gerekmiştir.
+SONUÇ : Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi’nin temyiz talebinin reddine dair son kararının 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddeleri uyarınca ONANMASINA, 06.12.2017 tarihinde oybirliğiyle karar verildi.
