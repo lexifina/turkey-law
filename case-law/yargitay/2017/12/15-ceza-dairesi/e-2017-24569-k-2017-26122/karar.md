@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/24569 E. , 2017/26122 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 1- Sanıklar hakkında ; TCK'nun 157/1,35/2,62/1,52/2- 4,53/1,58.maddeleri gereğince mahkumiyet
+2- Sanıklar hakkında TCK’nın 157/1,168/1,62/1,52/2- 4,53/1,58.maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler Sanık ... müdafii, sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların Müşteki ...’ı arayarak kendilerini polis olarak tanıtıp, kimliğini bulduklarını belirterek değişik olaylara karıştığını söyledikleri, müşteki üzerinde korku sağlayıp telefonla yönlendirmek suretiyle bankadaki 5900 TL parasını çektirip teslim aldıkları,yine müşteki ...’i telefonla arayarak kendilerini polis olarak tanıtıp kimlik bilgilerinin PKK terör örgütünün eline geçtiğini, bankalarda bulunan paralarının örgüt tarafından çekilebileceği ve bu suretle örgüte yardım ve yataklıkta bulunma suçunu işlemiş olabileceğini söyleyerek, bankadaki parasını çekmesini söyledikleri, müştekinin durumdan şüphelenerek emniyet birimlerine haber vermesi üzerine sanıkların yakalandıklarının iddia edilmesi karşısında;sanığın eyleminin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 14.maddesi ile değişik 5237 sayılı TCK'nın 158/1. maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık fiiline ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerektiği zorunluluğu;
+Bozmayı gerektirmiş, sanık ... müdafii ve sanık ...’in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına 06.12.2017 tarihinde oybirliğiyle karar verildi.
