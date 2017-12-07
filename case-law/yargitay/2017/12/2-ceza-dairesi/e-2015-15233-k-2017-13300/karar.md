@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2015/15233 E. , 2017/13300 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+24/02/2009 tarihli tutanağa göre, şikayetçiye ait cep telefonunun, sanığın kendi rızası ile cep telefonunu aldığı yeri belirterek yaptığı yer gösterme sonucunda şikayetçiye teslim edildiğinin ancak telefon içindeki sım kartının iade edilmediğinin anlaşılması karşısında kısmi iadenin gerçekleştiği kabul edilerek, kısmi iadeye rızasının bulunup bulunmadığı şikayetçiden sorulup sonucuna göre sanık hakkında TCK'nın 168.maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanıp uygulanmayacağının belirlenmesi gerektiğinin gözetilmemesi ve 5271 sayılı CMK'nın 231/11. madde ve fıkrasında "Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkumiyet hükmü kurabilir." şeklindeki düzenleme karşısında; denetim süresi içinde suç işlemesi sebebiyle hükmün açıklanması halinde hapis cezasının seçenek yaptırıma çevrilmesi mümkün olmadığı halde yazılı şekilde hapis cezasının paraya çevrilip taksitlendirilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 07/12/2017 gününde oybirliğiyle karar verildi.
