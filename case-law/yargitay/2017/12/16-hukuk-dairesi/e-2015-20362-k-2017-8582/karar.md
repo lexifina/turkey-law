@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/20362 E. , 2017/8582 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "çekişmeli parselin yenilemeden önceki tutanak ve haritaları ile yenilemeden sonraki (çapı) haritası ve tutanağının getirtilmesi, harita ve jeodezi uzmanı bilirkişi marifetiyle inceleme yapılması, yapılan çalışmanın 3402 sayılı Kanun'un 22/2-a maddesine uygun yapılıp yapılmadığının saptanması, bu konuda bilirkişiden bilimsel verileri içeren rapor alınması, yapılan çalışmaların kanun ve yönetmelik hükümlerine aykırı olduğu belirlenirse, bu aykırılıkları giderecek şekilde hüküm kurulması, çalışmanın kanun ve yönetmelik hükümlerine uygun yapıldığı saptanırsa, Orman Yönetiminin bu yöne temas eden davasının reddine ve düzeltme işleminin tapuya aynen aktarılmasına karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, taşınmazın uygulama tutanağındaki gibi tapu kütüğüne aktarılmasına karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 07.12.2017 gününde oybirliği ile karar verildi.
