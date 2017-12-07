@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/20725 E. , 2017/13924 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 26.12.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine TCK.nun 197/1. madde ve fıkrası uyarınca hükümlülüğüne dair; MALATYA 1. Ağır Ceza Mahkemesinin 14.02.2017 gün ve 2017/3 esas, 2017/56 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, eksik incelemeye yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 07.12.2017 gününde oybirliğiyle karar verildi.
