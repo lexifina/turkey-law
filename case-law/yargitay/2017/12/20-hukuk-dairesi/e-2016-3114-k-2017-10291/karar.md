@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/3114 E. , 2017/10291 K.
+
+"İçtihat Metni"MAHKEMESİ : ...Asliye Ceza Mahkemesi
+
+Vesayet davası sırasında kısıtlı adayı tarafından reddi hâkim yoluna başvurulmuş, reddi hâkim talebini merci sıfatıyla inceleyip karar veren sulh ceza hâkimi hakkında da reddi hâkim istenmiştir.
+Ret talebini inceleyen asliye ceza mahkemesi tarafından temyiz talebinin reddine ilişkin verilen 05.08.2015 tarihli ek kararın Yargıtayca incelenmesi kısıtlı adayı tarafından istenilmiş olmakla, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Vesayet davası sırasında kısıtlı adayı ... ... tarafından reddi hâkim yoluna başvurulmuş, reddi hakim talebini merci sıfatıyla inceleyıp karar veren sulh ceza hâkimi hakkında da reddi hâkim istenmiştir. Reddi hâkim dilekçesinde özetle "...Reddi hâkim talebini inceleyen mahkeme hâkiminin taraflı ve hukuka aykırı karar verdiği..." belirtilerek reddi hâkim talebinde bulunulmuştur
+Reddedilen hâkim tarafından, talebin reddinin gerektiği yönünde görüş belirtilmesi üzerine dosyayı inceleyen merci tarafından reddi hâkim talebinin reddine itirazı kabil olmak üzere karar verilmiş, kısıtlı adayı tarafından süresinde temyiz edilmesi üzerine ... Ağır Ceza Mahkemesince kısıtlı adayının temyiz dilekçesi itiraz olarak kabul edilip itirazın reddine karar verilmiş, bu kararında kısıtlı adayı tarafından temyiz edilmesi üzerine bu kez ... 1. Asliye Ceza Mahkemesi 05.08.2015 tarihli ek karar ile reddi hâkim isteminin reddine ilişkin kararın CMK'nın 28. maddesi uyarınca itiraza tabi olduğu, kısıtlı adayının itirazınında ... Ağır Ceza Mahkemesince reddedildiğinden ... ... 'ın temyiz talebinin reddine karar verilmiş, kısıtlı adayı tarafından ek karar süresinde temyiz edilmiştir.
+Reddi hâkim istemine konu olan asıl dava vesayete ilişkin olup, sulh ceza mahkemesi hâkimi merci sıfatıyla yaptığı yargılama ve vermiş olduğu karar sebebiyle reddedildiğinden 6100 sayılı HMK'nın geçici 3. maddesinin göndermesiyle 1086 sayılı Kanunun 36/A maddesi uygulanacaktır. Bu durumda, vesayet davalarının temyizi kabil olup 1086 sayılı HUMK'nın 36/A-1.maddesi uyarınca asliye ceza mahkemesince verilen reddi hakim talebinin reddine ilişkin kararın temyiz yolu açık olduğuna göre ... 1. Asliye Ceza Mahkemesinin 05.08.2015 tarihli ek kararının kaldırılmasına ve temyiz incelemesi yapılmasına karar vermek gerekmiştir.
+İncelenen dosya kapsamına göre, hâkimin reddi için ileri sürülen hususlar HMK’nın 36. maddesinde tanımı yapılan sebeplerden değildir. Açıklanan nedenlerle yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 07/12/2017 günü oybirliğiyle karar verildi.
