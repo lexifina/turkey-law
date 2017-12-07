@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/12374 E. , 2017/13950 K.
+
+"İçtihat Metni" Suç üstlenme suçundan sanık ... hakkında 11.01.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 270/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ALAPLI Asliye Ceza Mahkemesinin 10.06.2014 gün ve 2014/65 esas, 2014/121 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, lehe hükümler uygulanmadığına, kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 07.12.2017 gününde oybirliğiyle karar verildi.
