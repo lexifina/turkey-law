@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2015/21483 E. , 2017/15552 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Sanık ... hakkında TCK'nın 58. maddesinin uygulanmasında tekerrüre esas alınan ilamın TCK'nın 86/1. maddesi uyarınca 9 ay hapis cezasını içerdiği ve tekerrüre esas teşkil ettiği fakat 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 86/1. maddesinde tanımı yapılan kasten yaralama suçunun da uzlaşma kapsamına alınmış olması nedeniyle, Diyarbakır 5. Asliye Ceza Mahkemesi'nin 2008/403 Esas ve 2009/258 Karar sayılı ilamı hakkında uzlaşma hükümlerinin uygulanıp uygulanmadığının tetkiki ile uzlaşma hükümleri uygulanmamışsa tekerrüre esas alınabileceği hususunun infaz aşamasında gözetilmesi olanaklı görüldüğünden bozma nedeni yapılmamıştır.
+Sanık ...’un adli sicil kaydında yer alan tekerrüre esas alınabilecek mahkumiyetleri içinde en ağırı olan Beyoğlu 1. Ağır Ceza Mahkemesi'nin 19.12.2011 tarih, 2005/13 Esas ve 2005/480 sayılı kararına konu olan kasten öldürme suçundan hükmedilen 8 yıl 4 ay hapis cezasına ilişkin hükümlülüğünün tekerrüre esas alınması gerektiğinin gözetilmemesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, sanıklar ... ve ...'in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 07.12.2017 tarihinde oybirliğiyle karar verildi.
