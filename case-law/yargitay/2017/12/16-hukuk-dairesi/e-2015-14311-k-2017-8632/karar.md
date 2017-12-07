@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/14311 E. , 2017/8632 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında .... Köyü çalışma alanında bulunan 220 ada 11 parsel sayılı 2.409,70 metrekare yüzölçümündeki taşınmaz, beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi gereğince orman sınırları dışına çıkarıldığı ve taşınmazın 1981 yılından beri .... oğlu ...'ün kullanımında olduğu şerhi verilerek Hazine adına tespit edilmiştir. Davacılar ... ve arkadaşları, dava konusu taşınmazın kendi kullanımlarında olduğunu ileri sürerek beyanlar hanesindeki şerhin iptali ile adlarına kullanıcı olarak şerh verilmesi istemiyle dava açmışlardır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, taşınmazın beyanlar hanesindeki "taşınmaz 1981 yılından beri .... oğlu ...'ün kullanımındadır" şerhinin iptali ile bunun yerine, "taşınmaz 1987 yılından beri Hamit Turhan ve ölümünden sonra eşi ..., çocukları...., ..., ..., ... ve ...'ın kullanımındadır" şerhinin yazılmasına karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan bakiye nispi temyiz karar harcının temyiz edene iadesine, 07.12.2017 gününde oybirliği ile karar verildi.
