@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/4515 E. , 2017/9912 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar tarihi : 06/02/2014
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 73/4 ve CMK'nın 223/8 maddeleri gereğince düşme
+
+Taksirle yaralama suçundan sanık hakkındaki davanın düşmesine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay 3. Ceza Dairesi'nin 08.03.2016 tarih 2015/27134 Esas - 2016/6059 Karar sayılı ilamı ile dosya Dairemize gönderilmiş ise de; sanık hakkında düzenlenen iddianamede, 5237 sayılı TCK'nın 86/1, 87/3, 53, 61 maddeleri uyarınca cezalandırılması talep edildiği halde, yapılan yargılama sonunda sanığın eyleminin taksirle yaralama suçunu oluşturduğu ve müştekinin şikayetinden vazgeçmesi nedeniyle mahkemece sanık hakkında TCK'nın 73/4 ve CMK 223/8 maddeleri gereğince düşme kararı verildiği anlaşılmakla, 28.06.2014 tarihli ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik Yargıtay Kanunu'nun 14. maddesindeki; “Ceza dairelerinde: a) Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. b) Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir.” hükmü gereğince iddianamedeki sevk ve nitelendirmeye ve tebliğname tarihine göre; mahkemece kurulan hükme yönelik temyiz itirazlarının incelenmesi Yargıtay Büyük Genel Kurulunun 20.01.2017 tarihli ve 2017/1 sayılı kararı gereğince temyize konu hükmün incelenmesi görevi Yargıtay 3. Ceza Dairesine ait bulunduğundan, görev ihtilafının çözülmesi için dosyanın YÜKSEK CEZA DAİRELERİ BAŞKANLAR KURULUNA GÖNDERİLMESİNE, 07/12/2017 gününde oybirliğiyle karar verildi.
