@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/15934 E. , 2017/8729 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında "2006 takvim yılında sahte fatura düzenlemek" suçundan verilen mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Bozmaya uyularak yapılan yargılama sonunda, toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık hakkında "2005 takvim yılında sahte fatura düzenlemek" suçundan verilen mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Sahte fatura düzenleme suçunda suçun maddi konusunun fatura olması ve suçun oluşabilmesi için sahte faturaların 213 sayılı VUK'nın 230. maddesinde sayılan zorunlu unsurları taşıması gerektiği, aksi takdirde ilgili kanunun 227/3.maddesine göre hiç düzenlenmemiş sayılacağı ve sanığın ortağı ve yetkilisi olduğu şirketin düzenlediği iddia olunan faturaların asılları veya onaylı örneklerinin dosya içerisinde bulunmaması karşısında; sahte fatura düzenleme suçunda suç tarihinin düzenlenen son fatura tarihi olduğu cihetle, 2005 takvim yılında düzenlendiği iddia olunan sahte faturaların dava zamanaşımı yönünden önemli olduğu da nazara alınarak, gerçeğin kuşkuya yer vermeyecek bir biçimde belirlenebilmesi bakımından; fatura asıllarından kanaat oluşturacak sayıda temin edilip dosya arasına konulduktan ve yasada öngörülen zorunlu bilgileri içerip içermediği incelendikten sonra, zamanaşımı süresi de dikkate alınarak sanığın hukuki durumunun takdir ve tayini yerine eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 07.12.2017 tarihinde oybirliği ile karar verildi.
