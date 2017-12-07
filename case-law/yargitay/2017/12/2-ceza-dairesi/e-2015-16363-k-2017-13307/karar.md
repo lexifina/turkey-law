@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/16363 E. , 2017/13307 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkûmiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve daha ağır cezayı içeren Bakırköy 31. Asliye Ceza Mahkemesinin 26.05.2008 tarih ve 2007/66 E.-2008/230 K. sayılı ilamın tekerrüre esas alınması gerekirken Fatih 6. Asliye Ceza Mahkemesinin 18.03.2008 tarih ve 2006/1101 E - 2006/263 K. sayılı ilamının tererrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin 5 no'lu bölümün çıkarılmasına ve yerine''...Bakırköy 31. Asliye Ceza Mahkemesinin 26.05.2008 tarih ve 2007/66 E.-2008/230 K. sayılı ilamının tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi'' cümlesinin eklenmesine, ancak aleyhe temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun’un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Fatih 6. Asliye Ceza Mahkemesinin 18.03.2008 tarih ve 2006/1101 E, 2006/263 K. sayılı kararına konu 1 yıl hapis cezası esas alınarak belirlenmesine karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 07/12/2017 gününde oybirliğiyle karar verildi.
