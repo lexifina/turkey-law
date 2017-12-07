@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/3990 E. , 2017/9974 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile; TCK'nın 179/3-2, 62/1, 53/1-3. maddeleri gereğince mahkumiyet
+
+Trafik Güvenliğini Tehlikeye Sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik Güvenliğini Tehlikeye Sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 179/3-2, 62/1, 53. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Çubuk (Kapatılan) Sulh Ceza Mahkemesinin 01.04.2013 tarihli ve 2013/3 - 2013/142 sayılı kararını müteakip sanığın deneme süresi içerisinde 23.02.2016 tarihinde, "Trafik Güvenliğini Tehlikeye Sokma" suçunu işlediği ve Alaca Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 29.06.2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Çubuk Asliye Ceza Mahkemesinin 11/01/2017 tarihli ve 2016/904 - 2017/12 sayılı kararını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın lehine olan hükümlerin uygulanması gerektiğine, sübuta, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 07/12/2017 tarihinde oybirliğiyle karar verildi.
