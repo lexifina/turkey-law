@@ -1,0 +1,13 @@
+20. Ceza Dairesi 2017/4016 E. , 2017/6879 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1-Sanık hakkında düzenlenmiş olan Balıkesir 2. Ağır Ceza Mahkemesi'nin 2009/240 Esas ve 2009/208 Karar sayılı kovuşturma dosyası ile Balıkesir Denetimli Serbestlik ve Yardım Merkezi Şube Müdürlüğü ilgili dosyasının aslı yada onaylı suretlerinin hukuki denetime elverecek şekilde dosya arasına alınmadan hüküm kurulması,
+2-Sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” karar verilmesinde zorunluluk bulunması,
+3-Hükümden sonra 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanunla yapılan değişiklikle, TCK'nın 191. maddesinin 4. fıkrasının (a) bendinde yer alan, "kişinin erteleme süresi zarfında; kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi halinde, hakkında kamu davası açılır" hükmü gereğince sanığa Balıkesir Denetimli Serbestlik Şube Müdürlüğü'nün çağrı davetnamesi ile 10 gün içerisinde adı geçen müdürlüğe gelmesi konusunda ihtarda bulunulduğu; ancak sanığın yasal sürede müracaat etmemesi üzerine, sanığa tekrar yeni bir süre verilerek başvuru yapması konusunda meşruhatlı davetiye ile ihtarat gönderilmediğinin anlaşılması karşısında; sanığın ilk ihtarata uymamasının, kendisine yüklenen yükümlülüklere uygun davranmamakta ısrar etmesi olarak kabul edilemeyeceği gözetilmeden sanık hakkında mahkûmiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, CMK'nın 321. maddesi uyarınca diğer yönleri incelenmeksizin hükmün BOZULMASINA, 07/12/2017 tarihinde oybirliğiyle karar verildi.
