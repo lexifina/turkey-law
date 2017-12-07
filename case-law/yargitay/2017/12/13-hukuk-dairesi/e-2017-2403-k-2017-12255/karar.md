@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2017/2403 E. , 2017/12255 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı Araştırma ... Eğitim Merkezi Hizmetleri Tic. A.Ş. ile 01/02/2015 tarihinde sözleşme imzaladığını, bu sözleşme ile birlikte internet ortamından eğitim hizmeti verileceğinin taahhüt edildiğini, sözleşmenin imzalanmasından bir gün sonra hizmeti veren ... isimli kişinin kullanmakta olduğu gsm hattını aramak suretiyle yasal süresi içerisinde sözleşmeden cayma hakkını kullandığını, cayma hakkını süresinde iletmesine rağmen herhangi bir iptalin yapılmadığını belirterek, internet ortamından eğitim hizmeti verilmesine ilişkin 01.02.2015 tarihli sözleşmenin iptaline karar verilmesini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne, taraflar arasında düzenlenen 01/02/2015 tarihli kapıdan satış sözleşmesinin iptaline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 68/1. maddesine göre; dava tarihi olan 2015 yılı itibariyle değeri 2.200,00 Türk Lirasının altında bulunan uyuşmazlıklarda ilçe tüketici hakem heyetlerine, 3.300,00 Türk Lirasının altında bulunan uyuşmazlıklarda il tüketici hakem heyetlerine, büyükşehir statüsünde bulunan illerde ise 2.200,00 Türk Lirası ile 3.300,00 Türk Lirası arasındaki uyuşmazlıklarda il tüketici hakem heyetlerine başvuru zorunludur. Bu değerlerin üzerindeki uyuşmazlıklar için tüketici hakem heyetlerine başvuru yapılamaz. Buna göre dava tarihi itibariyle, büyükşehir statüsünde bulunmayan illerde, 3.300,00 TL’ye kadar olan uyuşmazlıklarda il tüketici hakem heyetleri, 3.300,00 TL ve üzerindeki uyuşmazlıklarda ise tüketici mahkemelerine gidilmesi gerekecektir.
+Somut olayda davacı, 01/02/2015 tarihinde davalı şirketten 3.120,00 TL bedelle satın aldığı eğitim hizmetine ilişkin sözleşmenin iptaline ilişkin talepte bulunmuş; mahkemece, davanın kabulüne karar verilmiştir. Ancak dava değerinin 6502 sayılı yasanın 68. maddesi gereğince Tüketici Hakem Heyetine başvuruda bulunmasını zorunlu kılan miktarda olduğu ve bu miktar için mahkemeye dava açılmasının yasa gereği mümkün olmadığı gerekçesiyle davanın dava şartı noksanlığı nedeniyle usulden reddine karar verilmesi gerekirken, yazılı şekilde işin esasına girilerek karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, (2) numaralı bentte açıklanan nedenle davalının sair temyiz itirazlarının incelenmesine yer olmadığına, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 07/12/2017 gününde oybirliğiyle karar verildi.
