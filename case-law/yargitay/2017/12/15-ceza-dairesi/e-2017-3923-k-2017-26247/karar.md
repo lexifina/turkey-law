@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/3923 E. , 2017/26247 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK.nın 158/1-g, 62/1, 52, 52/4, 53 maddeleri gereğince mahkumiyet (iki defa)
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, www.sahibinden.com ve www.araba.com isimli internet sitelerine araç satış ilanı verdiği, kendisini arayan katılanlar ile aracın satışı konusunda anlaşarak katılanlardan kapora isteyip kendisine ait posta çeki hesabını bildirdiği, katılan ...'nin 200 TL ve katılan ...'ün 150 TL parayı sanığın verdiği posta çeki hesabına yatırdıkları ancak daha sonra sanığa ulaşamadıklarının iddia edildiği somut olayda, sanığın üzerine atılı suçları işlediğine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanığa yüklenen eylemin, Yargıtay CGK'nın 16/04/2013 tarih ve 2012/15-1407; 2013/140 E. K. sayılı kararında da vurgulandığı üzere; 5237 sayılı TCK'nın 158/1-f maddesinde öngörülen bilişim sistemlerinin araç olarak kullanmak suretiyle dolandırıcılık suçu kapsamında kaldığı gözetilmeden saç vasfında yanılgıya düşmek suretiyle basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık suçundan hükümler kurularak sanık hakkında eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanık hakkında fazla ceza tayini,
+Kanuna aykırı olup, hükümlerin bu nedenlerle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkralarından adli para cezasına ilişkin sırasıyla “120 gün” , “100 gün” ve “2000 TL” adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla “5 gün“, “4 gün” ve “80 TL“ adli para cezası ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 07/12/2017 tarihinde oybirliğiyle karar verildi.
