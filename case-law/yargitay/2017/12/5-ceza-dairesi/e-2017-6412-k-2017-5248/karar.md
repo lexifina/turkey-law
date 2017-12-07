@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6412 E. , 2017/5248 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 35. Ağır Ceza Mahkemesiyle ... 22. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 35. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 22. Ağır Ceza Mahkemesinin 24/08/2017 gün ve 2017/197 E. 2017/19 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/12/2017 tarihinde oybirliğiyle karar verildi.
