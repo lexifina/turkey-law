@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2015/25046 E. , 2017/15563 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında hırsızlık suçundan verilen hapis cezası hakkında hükmün açıklanmasına yer olmadığına karar verilirken, 5271 sayılı CMK'nın 231. maddesinde sayılan nesnel ve özel koşulların değerlendirilip buna göre ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydında daha önce kasıtlı suçtan mahkumiyetinin bulunmadığı, adli sicil kaydının hükmün açıklanmasına ilişkin olduğu ve atılı suçun 6545 sayılı Kanun'un 72. maddesi ile değişik 5271 sayılı CMK'nın 231/8. maddesinin yürürlüğe girmesinden önce işlendiği, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verebilmek için aranan 5271 sayılı CMK'nın 231/6-a maddesinde gösterilen ''Kasıtlı suçtan mahkum olmama''nesnel koşulunun bulunduğu, hırsızlık suçunun konusunu oluşturan malların bulunarak şikayetçiye teslim edilmesi ile de hükmün açıklanmasının geri bırakılmasına ilişkin nesnel koşullardan bir diğeri olan mağdurun maddi zararının olmadığı da gözetilerek, sanık hakkında 5271 sayılı CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, ''Sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işleyip işlemeyeceği hususunda kanaate varılması'' öznel koşulununda hükmolunan cezanın TCK'nın 51. maddesi uyarınca ertelenmiş olması karşısında gerçekleştiği anlaşıldığından sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesi gerekirken yasal ve yeterli olmayan gerekçe ile hırsızlık suçundan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kabule göre de;
+2- T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 07.12.2017 gününde oybirliğiyle karar verildi.
