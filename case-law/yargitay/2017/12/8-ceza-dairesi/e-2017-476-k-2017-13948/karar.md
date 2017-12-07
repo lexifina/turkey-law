@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/476 E. , 2017/13948 K.
+
+"İçtihat Metni" Kumar oynanması için yer ve imkan sağlama suçundan sanık ... hakkında 10.03.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCKnun 228/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ANTALYA (Kapatılan) 2. Sulh Ceza Mahkemesinin 08.04.2014 gün ve 2012/1031 esas, 2014/383 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mahkemenin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre sanığın, sair itirazlarının reddine, ancak;
+5326 sayılı Kabahatler Kanunu'nun 34. maddesine göre, adli emanete alınan 210,00-TL parayla ilgili karar verme yetkisinin mülki amirliğe ait olduğu gözetilmeksizin, yasal olmayan gerekçeyle müsaderesine karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden suçtan elde edilen paranın müsaderesine ilişkin bölümün çıkarılarak, "suçtan elde edilen toplam 210,00-TL paranın 5326 sayılı Kabahatler Kanunu'nun 34. maddesine göre mülkiyeti kamuya geçirilmek üzere mülki amirliğe gönderilmesine" ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 07.12.2017 gününde oybirliğiyle karar verildi.
