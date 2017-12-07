@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2017/7704 E. , 2017/10883 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük,müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Adana Cumhuriyet Başsavcılığı tarafından yürütülen 2013/76926 sayılı soruşturma kapsamında, ... ve ... isimli şahıslar tarafından doğu illerinden kaçak sigara temin edildiği, Adana’da depolandığı ve hem Adana’da hem de batı illerinde piyasaya sürüldüğü bilgilerinin edinilmesi üzerine projeli çalışma başlatıldığı, ... ve ... isimli şahısların da hedef şahıslarla bağlantılı olabileceği değerlendirilmekle teknik takip yapıldığı, elde edilen bilgiler doğrultusunda da ara yakalamalar yapıldığı anlaşılmakla;
+Dairemizce aynı gün incelenen 2016/21341 E. sayılı, 2017/10808 E. sayılı ve 2017/11386 E. sayılı dosyaları ile incelemeye konu dosya arasında hukuki ve fiili bağlantı olduğu gözetilerek bahse konu tüm dosyalar birleştirildikten sonra sanığın hukuki durumunun değerilendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321.maddesi uyarınca, sair yönleri incelenmeksizin BOZULMASINA, 07/12/2017 tarihinde oybirliğiyle karar
