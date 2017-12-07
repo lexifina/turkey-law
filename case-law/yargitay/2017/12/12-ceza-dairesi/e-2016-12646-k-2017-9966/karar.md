@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/12646 E. , 2017/9966 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/3-1-a, 52/2-4 ve 5275 Sayılı Kanunun 106/3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+TCK'nın 52/4. maddesi gereğince, ödenmeyen adli para cezasının hapse çevrileceği ihtarı yerine, infaz yetkisini kısıtlar biçimde 5275 SK'nın 6545 SK'nın 81. maddesi ile değişik 106/3. maddesi uyarınca ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, sanığın iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılma şeklinde yaptırıma dönüştürüleceğinin sanığa ihtarına karar verilmesi,
+İsabetsiz olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükümden " 5275 SK.nın 6545 SK'nın 81. maddesi ile değişik 106/3. maddesi uyarınca ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, sanığın iki saat çalışması karşılığı bir gün olmak üzere KAMUYA YARARLI BİR İŞTE ÇALIŞTIRILMA şeklinde yaptırıma dönüştürüleceğinin SANIĞA İHTARINA (İHTARAT YAPILDI)" ibarelerinin çıkartılarak yerine, ''TCK'nın 52/4. maddesi gereğince, ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına'' ibaresinin yazılması suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün isteme uygun olarak, DÜZELTİLEREK ONANMASINA; 07.12.2017 tarihinde oybirliğiyle karar verildi.
