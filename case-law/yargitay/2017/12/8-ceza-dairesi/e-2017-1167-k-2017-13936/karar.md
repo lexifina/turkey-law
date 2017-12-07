@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/1167 E. , 2017/13936 K.
+
+"İçtihat Metni" Dilencilik suçundan sanık ... hakkında 12.06.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 229/1. madde ve fıkrası uyarınca hükümlülüğüne dair; GİRESUN 1. Asliye Ceza Mahkemesinin 14.04.2014 gün ve 2013/598 esas, 2014/302 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazının reddine, ancak;
+1- Sanığın deneme süresi içerisinde yeniden suç işlemesi sebebiyle hakkındaki hükmün açıklanmasına karar verilmiş ise de, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. fıkrasında yer alan "Denetim süresi içinde kasten yeni bir suç işlemesi halinde, mahkeme hükmü açıklar." şeklindeki düzenleme nazara alındığında, mahkemece sanığın celp edilmesi, varsa diyecekleri sorulup, anılan fıkra uyarınca değerlendirme yapıldıktan sonra hüküm kurulması gerektiği gözetilmeden, sanığın savunması alınmadan yazılı şekilde karar verilmesi,
+2- Denetim süresi içerisinde yeniden suç işlenmesi halinde hükmün aynen açıklanması gerektiği cihetle; mahkemece açıklanması geri bırakılan hükmün aynen açıklanması gerekirken, yazılı şeklide hapis cezasının ertelenmesine karar verilmesi suretiyle CMK.nun 231/11. madde ve fıkrasına aykırılık yapılması,
+Yasaya aykırı, Cumhuriyet Savcısının temyizinin sanık lehine olduğu belirlendiğinden CMUK.nun 326/son maddesi gereği kazanılmış hakları saklı tutularak itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 07.12.2017 gününde oybirliğiyle karar verildi.
