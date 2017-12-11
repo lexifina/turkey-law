@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6390 E. , 2017/5325 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Patnos Ağır Ceza Mahkemesiyle ... Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Patnos Ağır Ceza Mahkemesinin 09/06/2017 ve 2017/91 E. 2017/68 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/12/2017 tarihinde oybirliğiyle karar verildi.
