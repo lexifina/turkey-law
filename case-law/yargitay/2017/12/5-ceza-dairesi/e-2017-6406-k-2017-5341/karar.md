@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6406 E. , 2017/5341 K.
+
+"İçtihat Metni"Dolandırıcılık ve sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle Giresun 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Giresun 2. Ağır Ceza Mahkemesinin 14/07/2017 gün ve 2017/89 E. 2017/20 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/12/2017 tarihinde oybirliğiyle karar verildi.
