@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2017/5249 E. , 2017/15585 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle, başvurunun kapsamı, süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık müdafiinin temyiz dilekçesinde, suç olarak sadece hırsızlık suçunun belirtildiği anlaşılmakla sanık müdafiinin sadece hırsızlık suçundan dosyayı temyiz ettiği kabul edilerek yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, suçun yasal unsurlarının oluşmadığı, sanığın eylem sırasında alkollü olması nedeniyle kendinde olmadığı, verilen ceza miktarının fazla olduğuna yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin suçun yasal unsurlarının oluşmadığına, sanığın alkollü olması nedeniyle kendinde olmadığına, verilen ceza miktarına ilişkin yerinde görülmeyen temyiz nedenlerinin reddiyle, CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik olarak TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 11.12.2017 tarihinde oybirliğiyle karar verildi.
