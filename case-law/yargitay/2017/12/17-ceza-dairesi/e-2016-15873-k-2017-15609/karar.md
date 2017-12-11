@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/15873 E. , 2017/15609 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Hakkında Yağızlar Köyü'nde bulunan tarımsal sulama alanında abonesiz ve sayaçsız olarak elektrik kullandığına dair tutanak düzenlenen sanığın kovuşturma aşamasında alınan 06/01/2015 tarihli ifadesinde, tutanağa konu sulama kuyusunun kendisine ait olmadığını beyan ettiği, ancak kaçak elektrik tespit tutanağına konu tarımsal sulama alanında bulunan trafo ile abonesiz ve sayaçsız kaçak elektrik kullanıldığının tespit edilmesi karşısında; sanığın Doğrudan Gelir Destek Sistemi’ne kayıtlı bir çiftçi olup olmadığının araştırılıp, soruşturma aşamasında Viranşehir Cumhuriyet Başsavcılığı tarafından 20/11/2013 tarih ve 2013/3165 sayılı Viranşehir İlçe Jandarma Komutanlığı’na yazılan kolluk araştırma yazı cevabının yeterli olmaması nedeni ile tutanağa konu tarımsal sulama arazisinin fiilen kimin kullandığının tespiti amacı ile yeniden kolluk araştırması yapılması, yine tutanağa konu tarımsal arazinin etrafında bulunan özel şahıslara ait gayrimenkul sahiplerinden söz konusu alanı suç tarihinde fiilen kimin kullandığı sorularak fiilen kullanan kişilerin tespiti ile sanıktan başkaca kişilerin ekim yaptığının tespiti halinde sonucuna göre, suç duyurusunda bulunularak, kamu davası açıldığı takdirde bu dosya ile birleştirilip yapılacak yargılama sonucunda sanığın ve varsa başka kişilerin hukuki durumlarının tespiti yerine eksik kovuşturma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün bu sebepten dolayı tebliğnameye uygun olarak BOZULMASINA, 11/12/2017 tarihinde oybirliğiyle karar verildi.
