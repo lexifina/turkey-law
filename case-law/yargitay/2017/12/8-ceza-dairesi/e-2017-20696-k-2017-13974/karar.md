@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/20696 E. , 2017/13974 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 10.06.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; TEFENNİ Asliye Ceza Mahkemesinin 09.02.2017 gün ve 2016/378 esas, 2017/29 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya göre sanığın, yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında kısa süreli hapis cezasının adli para cezasına çevrilirken, uygulama maddesi olarak TCK.nun 50/1-a maddesi yerine ve 51/1-a maddesinin gösterilmesi suretiyle CMK.nun 232/6 maddesine aykırı davranılması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden 4. paragraftaki ''51/1-a'' ibaresinin çıkarılıp yerine ''50/1-a'' ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.12.2017 gününde oybirliğiyle karar verildi.
