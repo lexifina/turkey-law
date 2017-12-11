@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "14. Hukuk Dairesi",
+  "chamber_as_listed": "14. Hukuk Dairesi",
+  "esas_no": "2016/903",
+  "karar_no": "2017/9220",
+  "decision_date": "2017-12-11",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=392184700",
+  "source_id": "392184700",
+  "source_sha256": "b6a0f5b3b9a2fc083564de172c9af48540f2a91b58d036a7bb0cb3820ad4d68e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:392184700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
