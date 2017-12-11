@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2017/5245 E. , 2017/15586 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : İstinaf başvuralarının esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle, başvurunun kapsamı, süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık hakkında işyeri dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde;
+Hükmolunan cezaların miktarları ve türleri gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizleri mümkün olmadığından, sanık ... müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin, TCK'nın 145 ve 62. maddesinin uygulanması gerektiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Müştekinin kovuşturma aşamasındaki beyanında 150,00 TL parasının ve 180,00 TL değerinde yazar kasa çekmecesinin çalındığını belirttiği, suça konu para ve eşyanın maddi değerlerinin az olmadıkları ve sanık hakkında kurulan hükümde 5237 sayılı TCK'nın 145. madde uyarınca indirim yapılamayacağı, sanık hakkında TCK'nın 62. maddesinin uygulanmama gerekçesinin de yasal ve yeterli olduğu anlaşılmakla, istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık ... müdafiinin temyiz nedenlerinin reddiyle, CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik olarak TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 11.12.2017 tarihinde oybirliğiyle karar verildi.
