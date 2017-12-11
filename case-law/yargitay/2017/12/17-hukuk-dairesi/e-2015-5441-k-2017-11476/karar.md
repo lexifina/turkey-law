@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2015/5441 E. , 2017/11476 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki, ölümlü trafik kazası nedeniyle manevi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kısmen kabulüne ilişkin verilen hüküm, davacılar vekili ve davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+
+Davacılar vekili, davalı kuruma ait trenin hemzemin geçit üzerinden geçmekte olan araca çarpması ve bu aracın yola savrulup davacıların annesi ... çarpmasıyla ölümlü kaza meydana geldiğini, hemzemin geçitte gerekli önlemleri almayan davalının kazada kusurlu olduğunu, davacıların ölüm olayı nedeniyle manevi zarara uğradıklarını belirterek 120.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, davada idari yargının görevli olduğunu, davaya konu edilen alacağın zamanaşımına uğradığını, hemzemin geçitteki emniyet tedbirlerini alma yükümlülüğünün belediyelere ve karayollarına ait olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davanın kısmen kabulü ile her bir davacı için 10.000,00 TL. olmak üzere toplam 60.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş; hüküm, davacılar vekili ve davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; 2918 sayılı Karayolları Trafik Kanunu'nun 109/2. maddesi gereğince, uzamış ceza zamanaşımı süresi içinde davanın açılmış olmasına; konusunda uzman bilirkişi heyetinin, oluşa ve dosya kapsamına uygun raporundaki kusur oranlarının benimsenmesinde bir usulsüzlük bulunmamasına; manevi tazminatın takdirinde TBK'nun 56. (BK'nun 47.) maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre; davacılar vekili ve davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA; aşağıda yazılı 31,40 TL onama harcının davacılardan alınmasına, aşağıda dökümü yazılı 4.098,60 TL temyiz peşin harcın onama harcına mahsubuna, 11/12/2017 gününde oybirliğiyle karar verildi.
