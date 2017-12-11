@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2015/24681 E. , 2017/8801 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, taraflarca temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 14.03.2009 tarihinde meydana gelen iş kazası sonucu kazalıya bağlanan gelirin rücuan tahsili istemine ilişkin olup davanın yasal dayanağı 5510 sayılı Kanununun 21/1 maddesidir.
+Davalı işverene ait maden işletmesinde pano ayak üretim yedek işçisi olarak çalışan kazalının iş kazası sonucunda sağ ayağından yaralanarak % 11 oranında sürekli iş göremez hale gelmesiyle bağlanan gelirin rücuen tazmini talebiyle açılan davaya ilişkin Kurum müfettişi tarafından düzenlenen raporda işverenin % 80, kazalının % 10, kazalının ustası ...'in % 10 kusurlu olduğu; kesinleşen tazminat dosyasında işverenin % 80, kazalının % 20 kusurlu olduğu; Mahkemece alınan 15.05.2015 tarihli bilirkişi raporunda işverenin % 50, kazalının % 40, kazalının ustası ...'in % 10 kusurlu olduğu; Mahkemece hükme esas alınan kusur raporunda ise işverenin % 80, kazalının % 20 kusurlu olduğu ifade edilmekte olup kusura ilişkin tüm bu tespitler incelendiğinde açık çelişki bulunduğu anlaşılmaktadır.
+Bu tür iş kazalarında kusurun belirlenmesinde; öncelikle zararlandırıcı sigorta olayının ne şekilde oluştuğu belirlenmeli, belirlenen ve kabul edilen maddi olgular doğrultusunda; tarafların kusur oran ve aidiyetleri işçi sağlığı ve iş güvenliği konularında uzman bilirkişilerden alınacak bilirkişi raporu uyarınca saptanmalıdır. Kusur durumu saptanırken, iş güvenliği mevzuatına göre hangi önlemlerin alınması gerektiğinin, bu önlemlerin işverence alınıp alınmadığının ve alınmış önlemlere sigortalı işçinin uyup uymadığının, 5510 sayılı Kanunun 21., 4857 sayılı Kanunun 77., İşçi Sağlığı ve İş Güvenliği Tüzüğü hükümleri çerçevesinde değerlendirilerek belirlenmesi ile oluşa uygun kusur raporu alınması gerekir. Mahkemece, tarafların kusur durum ve oranlarının belirlenmesi için yeniden alanında uzman bilirkişilerden oluşan heyet raporu alınmalı ve oluşacak sonuca göre karar verilmelidir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, Mahkemece, eksik inceleme ve araştırma sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 11.12.2017 gününde oybirliğiyle karar verildi.
