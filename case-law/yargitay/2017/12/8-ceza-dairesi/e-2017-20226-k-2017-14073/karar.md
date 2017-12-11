@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/20226 E. , 2017/14073 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerini kullanma, hükümlü veya tutuklunun kaçması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+1- Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçuna ilişkin olarak, UYAP sorgulaması ve dosya kapsamına göre sanık hakkında mağdur ...’a yönelik olarak TCK.nun 268/1. maddesi delaletiyle aynı yasanın 267/1. maddesi uyarınca cezalandırılması istemi ile Bakırköy 16. Asliye Ceza Mahkemesi’nin 2014/467 esas, İstanbul 35. Asliye Ceza Mahkemesi’nin 2013/28 esas ve İstanbul 54. Asliye Ceza Mahkemesi’nin 2012/315 esas sayılı dosyalarında dava açıldığının anlaşılması karşısında, mükerrer cezalandırmanın önlenmesi veya eyleminin incelenerek tek suç oluşturup oluşturmayacağı bakımından sanık hakkındaki söz konusu dava dosyalarının sonucu araştırılarak mümkün olduğunda davaların birleştirilmesi, mümkün olmadığı taktirde getirtilerek incelenmesi, bu davayı ilgilendiren delillerin onaylı örnekleri dosyaya konularak tüm deliller birlikte değerlendirilip sonucuna göre sanığın hukuki durumunun tayini gerekirken, eksik araştırmayla yazılı şekilde hüküm kurulması,
+2- Hükümlü veya tutuklunun kaçması suçuna ilişkin olarak, ...’a ait kimlik bilgilerini kullanması sonucu 30.10.2012 günü tutuklanan ancak gerçek kimliğinin ... olduğuna ilişkin yazdığı dilekçe sonucu 29.11.2012 günü tahliye edilerek başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan hakkında soruşturma yapılmak üzere getirildiği polis merkezinden kaçan sanık hakkında tutuklama veya kesinleşmiş mahkumiyet kararı bulunmadığının anlaşılması karşısında TCK.nun 292/1. düzenlenen suçun yasal unsurlarının oluşmayacağı gözetilmeden sanığın beraati yerine yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 11.12.2017 gününde oybirliğiyle karar verildi.
