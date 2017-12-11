@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2015/15587 E. , 2017/16608 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVALILAR : ... vd.
+DAVA TÜRÜ : Şikayet
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın redddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+İİK'nun 4949 sayılı Kanun'la Değiştirilen 363/1. maddesinin son cümlesindeki kesinlik sınırının aynı Kanunun Ek 1. maddesinin 1. fıkrası uyarınca 01.01.2014 tarihinden itibaren artırılan miktarı dikkate alındığında temyize konu değerin 5.440,00 TL'yi geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur.
+SONUÇ : Yukarda açıklanan nedenle temyiz dilekçesinin REDDİNE, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 11.12.2017 tarihinde oybirliğiyle karar verildi.
