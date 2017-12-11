@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6285 E. , 2017/5318 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kilis Ağır Ceza Mahkemesiyle ... 10. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kilis Ağır Ceza Mahkemesinin 13/04/2017 gün ve 2017/57 E. 2017/103 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/12/2017 tarihinde oybirliğiyle karar verildi.
