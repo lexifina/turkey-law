@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/10758 E. , 2017/8740 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu taşınmazlara komşu 102 ada 3, 15, 17, 19, 205, 206, 207, 208, 214, 263, 264; 114 ada 3, 4, 5, 7, 8, 11, 12, 13; 115 ada 3, 5, 6, 7, 8, 9, 10, 11, 12, 13; 116 ada 2, 3, 4, 5 parsel sayılı taşınmazlara ait kadastro tutanaklarının onaylı suretleri ile varsa dayanağını oluşturan kayıt ve belgelerin tesisinden itibaren tüm tedavüllerinin, kadastro tespitleri kesinleşmiş ise, kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşenlere ait mahkeme kararları ile Yargıtay ilamlarının onaylı suretlerinin,
+2- Dava konusu 115 ada 4 parsel ve 116 ada 1 parsel sayılı taşınmazlar ile komşu 102 ada 205, 206, 207, 208; 114 ada 11, 12 ve 115 ada 11 parsel sayılı taşınmazları bir arada gösterir birleşik krokinin,
+3- Dava konusu taşınmazların komşularına ait kadastro tutanaklarında, daha önce 63 numaralı Toprak Tevzi Komisyonu’nun çalışması olduğu belirtilmekte olup Toprak Tevzi Komisyonu tarafından tanzim edilen belgelerin hangi kurumda olduğu belirlendikten sonra .... Köyü’nde bulunan (30 M paftasına ait) 281, 282, 283 ve 290 sayılı toprak tevzi parselleri ile aynı köyde bulunan 326, 329, 338 (ifrazla 546 ve 547) ve 339 (ifrazla 666 ve 667) sayılı toprak tevzi parsellerine ait belirtmelik paftası, belirtmelik tutanağı, tablendikatif listesi ve varsa toprak tevzi haritasının onaylı örneklerinin,
+4- Davacı Hazinenin dayandığı 11.12.1962 tarih 281 ve 284 sıra numaralı tapu kayıtlarının tesisinden itibaren tüm tedavüllerinin Tapu Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığın'dan sorularak getirtilmesi, tapu kayıtları revizyon görmüş ise revizyon gördüğü taşınmazların da tutanak örnekleri ile tapu kayıtlarının getirtilerek dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 11.12.2017 gününde oybirliğiyle karar verildi.
