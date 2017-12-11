@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2016/1323 E. , 2017/8140 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... Haber ve Görsel Yayıncılık A.Ş. ve ... İletişim Radyo TV Habercilik Hizmetleri A.Ş. aleyhine 30/03/2012 gününde verilen dilekçe ile tespit ve muarazanın giderilmesi istenmesi üzerine mahkemece yapılan yargılama sonunda; tespit ve muarazanın giderilmesine dair verilen 18/06/2015 günlü kararın Yargıtay’ca incelenmesi davalılardan ... Haber ve Görsel Yayıncılık A.Ş. vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, tespit ve muarazanın giderilmesi istemine ilişkindir. Mahkemece, tespite karar verilmiş; hüküm, davalılardan ... Haber ve Görsel Yayıncılık A.Ş. vekili tarafından temyiz edilmiştir.
+Dosya kapsamından, davalılardan ... Haber ve Görsel Yayıncılık A.Ş. vekilinin vekaletnamesinin süreli olduğu, süresinin 31/12/2012 tarihinde dolduğu; temyiz tarihi olan 28/08/2015 itibariyle vekalet süresinin sona ermiş olduğu anlaşılmakla; öncelikle davalı şirket tarafından verilmiş başkaca vekaletname olup olmadığının araştırılarak vekaletname mevcut ise dosya içerisine alınması, şayet mevcut değil ise, gerekçeli kararın davalı asıla tebliğinin yapılması ve yasal temyiz süresi beklenildikten sonra gönderilmek üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklik tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 11/12/2017 gününde oybirliğiyle karar verildi.
