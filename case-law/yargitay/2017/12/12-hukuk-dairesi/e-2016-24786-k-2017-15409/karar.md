@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/24786 E. , 2017/15409 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVALILAR : ALACAKLILAR : ..., ...
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından genel haciz yolu ile başlatılan ilamsız icra takibinde; borçlunun icra mahkemesine başvurusunda, örnek 7 ödeme emrinin usulüne uygun olarak tebliğ edilmediğini ileri sürerek, tebliğ tarihinin öğrenme tarihi olan 23.05.2016 olarak düzeltilmesini talep ettiği, mahkemece; usulsüz tebligat şikayetinin kabulü ile ödeme emri tebliğ tarihinin 23.05.2016 olarak düzeltilmesine karar verildiği anlaşılmaktadır.
+7201 sayılı Tebligat Kanunu'nun 32. maddesi gereğince; "Tebliğ usulüne aykırı yapılmış olsa bile, muhatabı tebliğe muttali olmuş ise muteber sayılır. Muhatabın beyan ettiği tarih, tebliğ tarihi addolunur."
+Borçlunun, kendisine gönderilen ödeme emri tebliğ işleminin usulsüz olduğunu ileri sürerek, tebliğ tarihinin düzeltilmesi ve bu tarihe göre icra dosyasına yaptığı itirazın süresinde olduğu nedeniyle takibin durdurulması istemiyle icra mahkemesine başvurması “şikayet” niteliğinde olup, İİK’nun 16/1. maddesi gereğince, şikayetin, öğrenme tarihinden itibaren yedi günlük sürede yapılması zorunludur (HGK. 05.06.1991 tarih ve 1991/12-258 E., 1991/344 K.).
+Somut olayda; borçlu tarafından icra mahkemesine sunulan 03/06/2016 tarihli şikayet dilekçesinde, takipten haberdar olma tarihi olarak 23.05.2016 tarihinin bildirilmiş olduğu gözetildiğinde, 03/06/2016 tarihinde icra mahkemesine yapılan şikayet, yukarıda açıklanan Yasa hükmünde öngörülen 7 günlük şikayet süresinden sonradır.
+O halde, mahkemece, usulsüz tebligat şikayetinin süre aşımı nedeniyle reddine karar verilmesi gerekirken, işin esası incelenerek yazılı gerekçe ile istemin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklıların temyiz isteminin kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca re'sen (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/12/2017 gününde oybirliğiyle karar verildi.
