@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/21431 E. , 2017/13982 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık, genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme, hakaret ve tehdit suçlarından sanık ... hakkında 15.03.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1., 5237 sayılı TCK.nun 170/1-c, 125/3-a, 106/1. maddeleri ve fıkraları uyarınca hükümlülüğüne dair; SAMSUN 3. Asliye Ceza Mahkemesinin 23.05.2017 gün ve 2017/252 esas, 2017/296 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Tehdit suçu diğer suçlarla birlikte işlenmekle; CMK.nun 253/3. maddesi gereğince uzlaşma kapsamında kalmadığı belirlenerek yapılan incelemede;
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir nedene dayanmayan, sanık müdafinin ise sübuta, eksik araştırmaya, lehe hükümlerin uygulanmadığına ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 11.12.2017 gününde oybirliğiyle karar verildi.
