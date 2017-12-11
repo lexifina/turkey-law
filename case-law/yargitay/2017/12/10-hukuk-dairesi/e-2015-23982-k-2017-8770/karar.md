@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2015/23982 E. , 2017/8770 K.
+
+"İçtihat Metni"
+
+... Başkanlığı adına Av. ... ile...Taş. İnş. Taah. Tic. Ltd. Şti. arasındaki dava hakkında ... 4. İş Mahkemesinden verilen 09.07.2015 günlü ve 2010/1014-2015/694 sayılı hükmün, davacı Kurum avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Gıyabi hükmün davalı ... Taş. İnş. Taah. Tic. Ltd. Şti.'ne tebliğinin usulüne uygun bulunmadığı anlaşılmaktadır.
+Gıyabi hükmün, 7201 sayılı Yasa'nın 28. maddesinde belirtilen usule göre tespit edilecek adresine yöntemince tebliğ edilmesi, adresi tespit edilemediği takdirde, anılan Yasa'nın 35. maddesine 6099 sayılı Yasa'nın 9. maddesi ile eklenen "daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır." hükmü nazara alınarak, Ticaret Sicil Memurluğu ve sair resmi kurumlardaki tescilli adresi sorularak belirlenecek adrese tebliğ edilmesini, şirket kaydının terkin edilmiş olması halinde ise davalı şirketin ihya edilmesi için yasal prosedür işletilmek suretiyle, şirketin ihyasına dair karar alındıktan sonra, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesindeki düzenleme gereği, Hukuk Usulu Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 11.12.2017 gününde oybirliğiyle karar verildi.
