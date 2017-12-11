@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/14554 E. , 2017/8764 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1-)01.01.2011 tarihinde yürürlüğe giren, 23.07.2010 gün ve 6009 sayılı Kanun'un 13. maddesi ile değişik 213 sayılı Vergi Usul Kanunu'nun 367. maddesinin birinci fıkrasında "Yaptıkları inceleme sırasında 359 ve 360. maddelerde yazılı suçların işlendiğini tespit eden vergi müfettişleri ve vergi müfettiş yardımcıları tarafından ilgili rapor değerlendirme komisyonunun mütalaasıyla doğrudan doğruya ve vergi incelemesine yetkili olan diğer memurlar tarafından ilgili rapor değerlendirme komisyonunun mütalaasıyla vergi dairesi başkanlığı veya defterdarlık tarafından keyfiyetin Cumhuriyet Başsavcılığına bildirilmesi mecburidir." hükmünün bulunması ve dosya içerisinde yapılan incelemede sanık hakkında “2007 takvim yılında sahte fatura kullanmak” suçundan verilmiş bir komisyon mütalaasının bulunmadığının anlaşılması karşısında; “2007 takvim yılında sahte fatura kullanmak” suçundan durma kararı verilerek sanık hakkında anılan Kanunun 367. maddesi uyarınca dava şartı olan “mütalaanın” verilip verilmeyeceği sorulup sonucuna göre sanığın hukuki durumun takdir ve tayini gerektiği gözetilmeden yargılamaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+2-)Resmi belgede sahtecilik ve sahte fatura kullanmak suçlarından açılan kamu davasında iddianamede ve gerekçeli kararda anlatılan eylemin kül halinde 2007 takvim yılında 213 sayılı Vergi Usul Kanununa muhalefet kapsamında sahte fatura kullanmak suçunu oluşturduğu halde suç vasfı ikiye bölünerek resmi belgede sahtecilik suçundan beraat, 213 sayılı Kanun'a muhalefet suçlarından mahkumiyet hükmü kurulması,
+3-)Kabule göre de;
+a-)Mahkum olduğu uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasındaki yazılı hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi isabetsizliğinin, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+b-)Faturaların KDV indiriminde kullanılmış olmaları nedeniyle, “25.09.2007“ olan suç tarihinin, gerekçeli karar başlığında “2007“ şeklinde yanlış yazılması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 11.12.2017 tarihinde oybirliğiyle karar verildi.
