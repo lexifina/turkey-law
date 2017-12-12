@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/10908 E. , 2017/14126 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 06.07.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 267/1. madde ve fıkrası uyarınca hükümlülüğüne dair; AFŞİN 1. Asliye Ceza Mahkemesinin 03.12.2014 gün ve 2014/162 esas, 2014/552 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi Cumhuriyet Savcısı ve sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık müdafinin huzurunda verilen hükümde, kanun yolunun temyiz yasa yolu yerine itiraz yasa yolu olarak gösterilmesi, sanık ve müdafine bu hususta daha sonra meşruhatlı davetiye gönderilmesi ve durumdan haberdar olunması karşısında bu husus bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre Cumhuriyet Savcısının, yasa yolunun yanlış gösterildiğine yönelik ve sanığın, bir sebebe dayanmayan temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 12.12.2017 gününde oybirliğiyle karar verildi.
