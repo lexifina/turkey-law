@@ -1,0 +1,10 @@
+21. Hukuk Dairesi 2016/16420 E. , 2017/10450 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle 31.000,00 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi, davalı vekilince duruşmalı, ihbar olunan Kurum vekilince de duruşmasız olarak istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 12/12/2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat ... geldi. Davacı ile İhbar olunan Kurum adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+1-Dava kendisine ihbar olunan gerçek ve tüzel kişi, davada taraf sıfatını kazanamaz. Bir davada hüküm, davanın tarafları arasında kurulur. Bu nedenle hükmü temyiz etme hakkı sadece davada taraf olan kişilere aittir. Kural olarak kendisine dava ihbar olunan davaya katılmadıkça (müdahil olmadıkça) mahkemece verilen kararı temyiz etme hakkı yoktur. Ancak mahkemece, usul ve yasaya aykırı olarak, taraf sıfatını almayan dava ihbar olunan kişi hakkında hüküm kurulmuşsa, ihbar olunan hükmün ancak kendisiyle ilgili bölümünü temyiz edebilir. İşbu davada ise ihbar olunan SGK aleyhine bir hüküm kurulmadığından temyiz hakkı bulunmamakta olup SGK'nın temyiz itirazının reddi gerekmiştir.
+2-Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine temyiz edenin sıfatına temyiz kapsam ve nedenlerine göre, davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının temyiz edenlerden davalıya yükletilmesine, 12/12/2017 gününde oybirliğiyle karar verildi.
