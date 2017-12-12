@@ -1,0 +1,7 @@
+20. Hukuk Dairesi 2017/1039 E. , 2017/10497 K.
+
+"İçtihat Metni"MAHKEMESİ:Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, davalıların apartmanın yasal otopark yolunu değiştirip bahçeyi iptal ederek otopark yolu açtıklarını beyanla ortak alanlara yapılan müdahalenin önlenerek eski hale getirilmesini talep ve dava etmiş; mahkemece, otopark girişinin değiştirilmesi konusunda kat malikleri kurulunca 10.06.2001 tarihli toplantıda oy çokluğu ile karar alındığı, otopark yolunun değiştirilmesi işleminin tasdikli mimari projeye uygun olduğu ve ortak yerlere el atma niteliğinde bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.Dava, ortak alana müdahalenin önlenmesi ve eski hale getirilmesi istemidir.Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, davalılar tarafından otopark yolunun anataşınmazın mimari projesine uygun hale getirildiği ve ortak alana müdahalelerinin bulunmadığı anlaşılmakla yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 12/12/2017 gününde oy birliği ile karar verildi.
