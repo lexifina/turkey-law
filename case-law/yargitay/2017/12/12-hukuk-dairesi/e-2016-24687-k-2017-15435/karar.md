@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/24687 E. , 2017/15435 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine başlatılan kambiyo senetlerine mahsus iflas yoluyla (örnek 12) takipte, borçlunun icra mahkemesine başvurusunda, takibin kesinleşmesinden önceki döneme ilişkin zamanaşımı itirazı ile birlikte faize itirazda bulunduğu, mahkemece itirazların esasının incelenerek kabulüne karar verildiği görülmüştür.
+Kambiyo senetlerine mahsus iflas yoluyla takipte itiraz ve şikayeti düzenleyen İİK.'nun 172. maddesinde; “Ödeme emrine itiraz veya şikayet etmek isteyen borçlu, ödeme emrinin tebliğinden itibaren beş gün içinde her türlü itiraz veya şikayetini sebepleri ile birlikte diğer tarafa tebliğ edilecek nüshadan bir fazla dilekçe ile icra dairesine bildirmeye mecburdur. Bu dilekçenin bir nüshası derhal alacaklıya tebliğ olunur.” denilerek itiraz ve şikayetin ödeme emrinin tebliğinden itibaren 5 gün içinde icra dairesine bildirilmesi gerektiği açıklanmıştır (HGK 05/10/2012 tarih, 2012/12-310 E. 2012/653 K.).
+Somut olayda; kambiyo senetlerine mahsus iflas yoluyla takipte borçlu mahkemeye başvurarak zamanaşımı ve faize ilişkin itirazda bulunmuş olup anılan itirazların takip yoluna göre İİK'nun 172. maddesi gereğince icra dairesine yapılması gerekir.
+O halde mahkemece, yukarıda yazılı gerekçe ile itirazın reddi gerekirken, işin esasının incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 12/12/2017 gününde oybirliğiyle karar verildi.
