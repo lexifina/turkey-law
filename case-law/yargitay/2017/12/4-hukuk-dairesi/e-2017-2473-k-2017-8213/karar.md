@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/2473 E. , 2017/8213 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 27/09/2012 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırıdan kaynaklanan manevi tazminat ve saldırının durdurulması ve önlenmesinin istenmesi üzerine yapılan yargılama sonunda; mahkemece davanın reddine dair verilen 08/11/2016 günlü kararın Yargıtay'da duruşmalı olarak incelenmesi davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 12/12/2017 duruşma günü için yapılan tebligat üzerine, temyiz eden davacı vekili Avukat ... geldi, karşı taraftan davalı vekili gelmedi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 12/12/2017 gününde oybirliğiyle karar verildi.
