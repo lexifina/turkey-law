@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2015/10144 E. , 2017/16698 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVALILAR : ... vd.
+DAVA TÜRÜ : İstihkak
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı ... vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı 3. kişi vekili, 24.12.2011 tarihinde müvekkiline ait olan menkullerin haczedildiğini öne sürerek haczin kaldırılmasına karar verilmesini talep etmiştir.
+Davalı borçlu vekili, davanın reddini istemiştir.
+Mahkemece, davalı borçlu tarafından davacı 3. kişi aleyhine açılan haciz adresindeki malların aidiyetinin tespiti ve müdahalenin meni istemli davada ... Anadolu 10. Asliye Hukuk Mahkemesince, davalının dava devam ederken haciz adresini tahliye ettiği ve mevcut malların alacaklılarca haczedildiği, bu durumda davanın konusu kalmadığından esas hakkında karar verilmesine yer olmadığına, davacının iddiası da kanıtlanamadığından yargılama giderlerinin takdiren davacı üzerinde bırakılmasına karar verildiği gerekçesi ile davanın kabulüne karar verilmiş; hüküm davalı borçlu vekili tarafından temyiz edilmiştir.
+Dava, üçüncü kişinin İİK’nun 96. vd. maddelerine dayalı istihkak iddiasına ilişkindir.
+Dosya içerisindeki bilgi ve belgelere göre, haciz adresinin takip dayanağı senette yer alan adres ile aynı olduğu haciz adresinde bulunan ve borçlunun şube adresi olarak işlettiği anlaşılan ... ünvanlı işyerine ait kira sözleşmesinin, vergi kayıtlarının ve ödeme kaydedici cihazlara ilişkin cihaz levhasının borçlu adına kayıtlı olduğu,yine haciz adresine ilişkin ... işyeri bildirgesinin borçlu tarafından verilmiş olduğu,dosya kapsamında mevcut haciz tarihinden beş gün sonrasına ilişkin 29.12.2010 tarihli,borçlu ve davacı 3. kişinin eşinin imzalarını içeren vergi yoklama fişinde haciz adresinin borçlu tarafından işletildiğinin,3. kişinin haciz adresinde borçlunun çalışanı iken 2010 yılı Haziran ayında çıkışının verildiğinin, 3. kişinin eşinin ise 01.09.2010 tarihinde işyerinde çalışmaya başladığının beyan edildiği,benzer içerikteki ... kayıtlarına göre 3. kişinin 03.03.2010-20.06.2010 tarihleri arasında haciz adresinde borçlunun sigortalı işçisi olarak çalıştığı,bu kapsamda İİK 97/a maddesinde düzenlenen karinenin borçlu dolayısıyla alacaklı yararına olduğu,davacı 3. kişinin dayandığı faturaların ise kendi adına olmadığı gibi davalı borçlu adına olduğu ve ayırt edici özelliklerinin bulunmadığı,bu maddi ve hukuki olgular ile mevcut deliller birlikte değerlendirildiğinde, davacı 3. kişinin İİK'nun 97/a maddesindeki mülkiyet karinesinin aksini güçlü ve inandırıcı delillerle ispatlayamaması nedeniyle davanın reddine karar verilmesi gerekirken, yazılı şekilde borçlu ile 3. kişi arasındaki uyuşmazlığın esasına ilişkin çözümleme getirmeyen başka bir mahkeme kararının yargılama giderlerinin aidiyetine ilişkin açıklama kısmı kesin delil niteliğinde kabul edilerek, davanın kabulüne karar verilmesi doğru olmadığından kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı borçlu vekilinin temyiz itirazlarının kabulüyle hükmün İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca
+BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 12.12.2017 tarihinde oybirliğiyle karar verildi.
