@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/2552 E. , 2017/8199 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve .... vekili Avukat ... tarafından, davalılar ... Gazetecilik basın Yayın Matbaacılık Ltd. Şti. ve diğerleri aleyhine 31/12/2014 gününde verilen dilekçe ile basın yoluyla kişilik haklarının ihlali nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 12/11/2015 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ile davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından, temyiz eden davacılar .... ve ... vekili Av. ...’ın vekaletnamesinin süreli olup 31/12/2015’e kadar geçerli olduğu, temyiz tarihi itibariyle vekalet süresinin sona ermiş olduğu anlaşılmakla; öncelikle adı geçen davacılarca avukata verilmiş başkaca vekaletname olup olmadığının araştırılarak mevcut ise dosya içerisine alınması, şayet mevcut değil ise gerekçeli kararın adı geçen davacı asıllara tebliğinin yapılması ve yasal temyiz süresi beklenildikten sonra gönderilmek üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 12/12/2017 gününde oybirliğiyle karar verildi.
