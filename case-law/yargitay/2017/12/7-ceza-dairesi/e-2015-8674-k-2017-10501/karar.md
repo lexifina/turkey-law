@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/8674 E. , 2017/10501 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Hükmün açıklanmasının geri bırakılmasına engel adli sicil kaydı olmayan sanığın savunmasında, hükmün açıklanmasının geri bırakılmasına karar verilmesini talep ettiği ve dosya içerisinde KEMTV ... da kamu zararını belirten bir belgede bulunmadığı nazara alınarak, kamu zararı tespit edilip sanığa bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken usulüne uygun zarar bildirimi yapılmaksızın zararın giderilmediğinden bahisle yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- Sanık hakkında hükmolunan hapis cezasının "geçmişteki haline göre pişmanlığı da gözetilerek, ileride tekrar suç işlemeyeceği konusunda olumlu kanaat oluştuğundan" bahisle ertelenmesine karar verildiği halde, hükmün açıklanmasının geri bırakılması müessesesinin uygulanmamasına ilişkin karar verilmesi sırasında sanığın geçmişte aynı mahiyette suçtan mahkumiyeti nedeniyle ileride bir daha suç işlemekten çekinmeyeceği hususunda kanaat oluşmamasının esas alınması suretiyle hükümde çelişki yaratılması,
+3- Temel gün adli para cezası tayin edilip, artırım ve indirim nedenleri uygulandıktan sonra gün adli para cezasının paraya çevrilmesi gerektiği kuralının gözetilmemesi ve tayin olunan adli para cezasının 1 gününün 20,00 TL'den hesabı sırasında uygulama maddesi olan TCK.nun 52/2. maddesinin gösterilmemesi suretiyle CMK.nun 232/6 . madde ve fıkrasına aykırı davranılması,
+4- Hapis cezası ertelenen sanık hakkında sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine ve denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağına karar verilirken uygulama maddelerinin gösterilmemesi suretiyle 5271 sayılı CMK.nun 232/6. maddesine aykırı davranılması,
+5- 5237 sayılı TCK.nun 53/4. maddesinde yer alan "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz" hükmüne aykırı olarak, sanık hakkında erteli 1 yıl 8 ... hapis cezasına hükmolunduğu halde TCK.nun 53/1. maddesi gereğince hak yoksunluklarına hükmedilmemesi,
+6- Gerekçeli karar başlığında suç tarihinin 06/12/2009 yerine 04/12/2009 olarak yazılması,
+7- ... davaya katılan sıfatı ile kabul edildiği halde gerekçeli karar başlığında suçtan zarar gören olarak gösterilmesi,
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 12/12/2017 tarihinde oybirliğiyle karar verildi.
