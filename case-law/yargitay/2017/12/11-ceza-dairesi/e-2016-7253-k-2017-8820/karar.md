@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2016/7253 E. , 2017/8820 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+213 sayılı Kanunun 01.08.2010 tarih ve 27659 sayılı Resmi Gazetede yayımlanan 6009 sayılı Kanun ile değişik 367. maddesi uyarınca “Rapor Değerlendirme Komisyonu”ndan mütalaa alınmasına ilişkin hükmün 01.01.2011 tarihinde yürürlüğe girmesi nedeniyle, tebliğnamedeki bu konuya ilişkin bozma düşüncesine iştirak edilmemiştir. Ancak;
+1-Mükelle.... Tic. Ltd. Şti yetkilisi olan sanığın 2006 takvim yılında sahte fatura kullandığı iddia ve kabul edilen kamu davasında; sanığın atılı suçlamaları kabul etmediği, faturaların gerçek mal alış verişini yansıttığını savunduğu anlaşılmakla, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, sahte olduğu iddia olunan faturaları düzenleyen şirketler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin, hakkında dava açılıp açılmadığının araştırılması, açıldığının tespiti halinde birleştirilmesi, mümkün olmadığı takdirde, dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler, faturaları düzenleyenlerin yeterli mal girişi veya üretimi olup olmadığı da dikkate alınarak faturaları düzenleyen şirket ile sanığın ticari defter ve belgeleri üzerinde gerekli görülmesi halinde bilirkişi incelemesi yaptırılması, faturaları düzenleyen şirket yetkililerinin dinlenilmesinden sonra sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+2- Kabule göre de;
+a-Suç tarihi itibarıyla 213 sayılı Kanun'un 359/b-1 maddesinde öngörülen temel cezanın alt sınırının 18 ay olduğu cihetle, lehe kanun değerlendirmesi yapılması gerektiği gözetilmeden ve teşdit uygulanmasına ilişkin bir gerekçe de gösterilmeden temel cezanın 3 yıl hapis olarak tayini,
+b-Aynı takvim yılı içinde birden fazla sahte fatura kullanma eyleminin zincirleme suç oluşturduğu ve sanık hakkında TCK'nın 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+c-Katılan sıfatını almayan şikayetçi lehine dilekçe yazım ücretine hükmedilmesi,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 12.12.2017 tarihinde oybirliğiyle karar verildi.
