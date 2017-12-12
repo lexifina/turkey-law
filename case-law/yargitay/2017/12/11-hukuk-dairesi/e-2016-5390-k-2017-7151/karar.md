@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/5390 E. , 2017/7151 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... Asliye Ticaret Mahkemesi’nce verilen 21/01/2016 gün ve 2015/397-2016/13 sayılı hükmün Yargıtayca incelenmesi davalı vekili ile katılma yoluyla davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihinde yürürlükte bulunan HUMK'nin 21/07/2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'ni geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi itibariyle 2.190,00 TL'dir. Dava dilekçesinde, 1.579,69 TL'nin davalıdan tahsili istenilmiş, mahkemece davanın kabulüne karar verilmiştir. Davacı tarafça talep edilen ve mahkemece hükmedilen miktar, yukarıda anılan madde hükmüne göre temyiz sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01/06/1990 gün, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davalı vekili ile katılma yoluyla davacı vekilinin temyiz isteminin mahkeme hükmünün kesin olması nedeniyle miktardan reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekili ile katılma yoluyla davacı vekilinin temyiz isteminin miktardan REDDİNE, ödedikleri peşin temyiz harcının istekleri halinde temyiz edenlere iadesine, 12/12/2017 tarihinde oybirliğiyle karar verildi.
