@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2016/4114 E. , 2017/15699 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığı
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Suç tarihinin gerekçeli karar başlığında sayaç değiştirme tutanak tarihi olan 10.10.2012 olarak yazılması gerekirken kaçak/usulsüz elektrik tespit tutanak tarihi olan 10.09.2013 olarak yazılması mahallinde düzeltilmesi mümkün olduğundan bozma sebebi yapılmamıştır.
+Ancak;
+6352 sayılı Kanun'un 84. maddesi ile 5237 sayılı TCK'nın 168. maddesine eklenen 5. fıkra uyarınca, 05.07.2012 tarihinden sonra işlenen suçlar yönünden zararın soruşturma tamamlanmadan önce tazmin edilmesi halinde kamu davası açılamayacağı, başka bir anlatımla zararın giderilmemesinin dava şartı olduğu ve dava şartının gerçekleşmemesine rağmen dava açılması halinde 5271 sayılı CMK'nın 223. maddesinin 8. fıkrası uyarınca kamu davasının düşürülmesine karar verilerek, ayrıca sanığın 5237 sayılı TCK'nın 168. maddesinin 5. fıkrası hükmünden kaç kez yararlandığının denetimi açısından verilecek kararın 6352 sayılı Kanun'un 103. maddesi ile 5352 sayılı Adli Sicil Kanunu'nun 6. maddesine eklenen 2. fıkra uyarınca adli sicilde bunlara mahsus sisteme kaydının sağlanması gerekir.
+Somut olayda; sanığın bilirkişi tarafından belirlenen kaçak kullanım bedelinden fazla bir bedeli soruşturma aşamasında ödendiğinin anlaşılması karşısında, 5271 sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma koşulu gerçekleşmediğinden, düşme kararı verilmesi gerekirken yazılı şekilde ceza verilmesine yer olmadığına kararı verilmesi,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün açıklanan nedenle tebliğnamaye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5237 sayılı TCK'nın 168/5. ve 5271 sayılı CMK'nın 223/8. maddesi gereğince DÜŞMESİNE, karar kesinleştiğinde bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adlî Sicil ve İstatistik Genel Müdürlüğü'ne yerel mahkemesince GÖNDERİLMESİNE, 12.12.2017 tarihinde oybirliğiyle karar verildi.
