@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2015/15043 E. , 2017/8208 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 03/02/2014 gününde verilen dilekçe ile kişilik haklarına saldırıdan kaynaklanan tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 28/05/2015 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı tarafından süresinde istenilmekle daha önceden belirlenen 12/12/2017 duruşma günü için yapılan tebligat üzerine temyiz eden davalı vekili Avukat ... ile karşı taraftan davacı vekili ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davacı vekili, davacının emekli hakim olduğunu ve avukatlık yaptığını, davalının ticaret mahkemesine verdiği reddi hakim talepli dilekçesi içeriğinde dosyada hakim, taraf ya da vekil olarak bulunmayan davacıya yönelik hakaret ve iftira içeren sözler sarf ettiğini iddia ederek, oluşan zararının tazmini isteminde bulunmuştur.
+Davalı vekili, davacıyla ilgili iddiaların ticaret mahkemesinde devam eden dava ve somut uyuşmazlıkla ilgili olduğunu, iddiaların savunma hakkı kapsamında kaldığını belirterek davanın reddi gerektiğini savunmuştur.
+Mahkemece, dilekçe içeriğinde kullanılan ifadelerin davacının kişilik haklarına saldırı içerdiği gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Dosyanın incelenmesinde; davacının talebine dayanak oluşturan ... 3. Ağır Ceza Mahkemesi'nin 2014/350 esas ve 2015/37 karar sayılı dosyasının dosya içinde bulunmadığı anlaşılmıştır. Belirtilen dosya dosya içine alınmak üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 12/12/2017 gününde oybirliğiyle karar verildi.
