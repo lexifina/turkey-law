@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2015/12130 E. , 2017/8817 K.
+
+"İçtihat Metni".........
+Dava, Kurum işleminin iptali ile yaşlılık aylığı bağlanması ve geriye dönük farkların ödenmesi istemine ilişkindir.
+Mahkemece, ilâmında belirtildiği şekilde davanın kabulüne, karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Yargıtay Hukuk Genel Kurulu’nun 2011/10-642 E., 2012/38 sayılı Kararında da vurgulandığı üzere, Medeni usul hukukunda hukuki yarar, mahkemeden hukuksal korunma istemi ile bir davanın açılabilmesi için davacının bu davayı açmakta (veya mahkemeden hukuksal korunma istemekte) bir çıkarının bulunmasıdır. Bu çıkarın da karar verilene kadar sürmesi gerekir.
+Davacının dava açmakta hukuk tarafından haklı bulunan (korunan) bir yararı olmalı, hakkını elde edebilmesi için mahkeme kararına ihtiyacı bulunmalı ve davacı mahkemeyi gereksiz yere uğraştırmamalıdır (........ 2001/458 K. sayılı kararlarında da belirtildiği üzere buna hukuki korunma (himaye) ihtiyacı da denir ............ değer bir yarar olmalıdır.
+Mülga 1086 sayılı Hukuk Muhakemeleri Usulü Kanunu’nun yürürlükte olduğu dönem içinde öğreti ve yargısal kararlar, dava açarken hukuki yararın bulunması gereğini, "dava şartı" olarak kabul etmiştir. Bu şart, "dava konusuna ilişkin genel dava şartlarından biri" olup, davanın esası hakkında inceleme yapılabilmesi ve esas hakkında hüküm verilebilmesi için varlığı gerekli olduğundan "olumlu dava şartları" arasında sayılmaktadır.
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nda öğreti ve yargısal kararların bu uygulaması aynen benimsenerek, davacının, dava açmakta hukuki yararının bulunması “Dava Şartları” başlıklı 114. maddesinin 1. fıkrasının (h) bendinde açıkça dava şartları arasında sayılmıştır.
+Bir davada, hukuki yarar ilkesinin dava şartı olarak gözetilmesinin, yargılamanın amacına ve usul ekonomisi ilkesine uygun olarak yargılama yapılmasına yarar sağlayacağı, her türlü duraksamadan uzaktır.
+Davacının hukuki ilişkinin derhal tespitinde menfaatinin (hukuki yararının) varlığı için öncelikle, bir hakkı veya hukuki durumu güncel (halihazır) ve ciddi bir tehlike ile tehdit edilmelidir. Bu tehdit çoğunlukla davalının davranışları ile ortaya çıkar.
+Söz konusu bu tehdidin davacı için bir tehlike oluşturabilmesi, bu tehdit nedeniyle, davacının hukuki durumunun tereddüt içinde olmasına ve bu hususun, davacıya zarar verebilecek nitelikte bulunmasına bağlıdır (Hanağası, Emel: a.g.e., s.133 vd).
+Eldeki davada, davacı dava dilekçesinde davalı kurumca bağlanan yaşlılık aylığının az olduğunu belirterek, 5454 gün üzerinden aylık bağlanması istemi ile dava açmış ise de, davalı Kurumca hali hazırda davacı adına 5454 gün dikkate alınarak aylık bağlandığının anlaşılması karşısında, Mahkemece davacıdan istenecek açıklama ile bağlanan yaşlılık aylığının 5454 günlük kısmı dışında hangi kısmına itiraz ettiği ve yasal dayanaklarının neler olduğu hususunun açıkça belirlenmesi ile sonucuna göre, gerekirse aylık miktarı bakımından aylık hesabı yapabilecek yeterlilikte bir bilirkişiden rapor aldırılmak suretiyle infazı mümkün olacak şekilde, bir karar verilmesi gereğinin dikkate alınmaması usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 12/12/2017 gününde oybirliğiyle karar verildi.
+
+...........
