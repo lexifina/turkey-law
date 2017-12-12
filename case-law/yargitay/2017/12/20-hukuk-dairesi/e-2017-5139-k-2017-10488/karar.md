@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2017/5139 E. , 2017/10488 K.
+
+"İçtihat Metni"MAHKEMESİ : ...Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılardan Hazine ve Orman Yönetimi vekilleri tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1) Dava konusu yapılan ... ili, Merkez ... köyünde kain fen bilirkişileri ... Aydın ve ... Yalman tarafından hazırlanan 02/10/2013 tarihli rapor ve raporun ekinde yer alan kroki eklenerek, ... köyünde genel arazi kadastrosunun yapılıp yapılmadığının, yapılmış ise, krokide (E) harfi ile gösterilen 3900,39 m²'lik taşınmaz hakkında kadastro tespit tutanağı düzenlenip düzenlenmediğinin, düzenlenmiş ise bu taşınmazlar hakkındaki kadastro tutanak asıllarının ve yine bu taşınmazlarla birlikte geniş çevrelerini gösterir orijinal kadastro paftasının kadastro müdürlüğünden sorulup getirtilmesi,
+2) Dava konusu taşınmaza komşu olan; ... köyü 175 ve 176 parsel sayılı taşınmazların kadastro tespit tutanaklarının var ise dayanak belgelerinin, tutanakları kesinleşmiş ise tapu kayıtlarının, davalı ise dava dosyalarının ilgili tapu müdürlüğünden istenmesi,
+3) Dava konusu taşınmaza keşif sırasında uygulandığı anlaşılan 1958 tarihli memleket haritası ve bu memleket haritasının yapımında kullanılan hava fotografı ile davanın açıldığı 2013 yılından 20 yıl öncesine ait hava fotoğrafları ile memleket haritası bulunduğu yerden getirtildikten sonra dava dosyası, raporları hükme dayanak yapılan fen ve orman bilirkişilere verilerek; hava fotoğraflarının ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine ablike edilmek suretiyle, dava konusu taşınmazın konumunu çevre parsellerle birlikte hava fotoğrafları üzerinde ayrı ayrı gösterilmesi ayrıca hava fotoğrafları, kadastro paftası ile çakıştırılıp stereoskop aletiyle incelenerek, davaya konu taşınmazın üzerindeki bitki örtüsünün ve bitki örtüsünü oluşturan unsurların sayı olarak tarif edildiği, ağaçların cinsi, yaşı, kapalılık oranı, hakim ağaç türü ve varsa kullanım durumunu belirtir şekilde müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın yerel mahkemeye gönderilmesine 12/12/2017 günü oy birliğiyle karar verildi.
