@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/3640 E. , 2017/10534 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif koşullar yönünden engel hali bulunmayan, tutanaklara yansıyan olumsuz bir davranışı olmayan, talimat ile alınan 18.01.2013 tarihli savunmasında 10.077,07 kamu zararını taksitler halinde ödeyebileceğini beyan eden sanık hakkında Ceza Muhakemesi Kanunu'nun 231/9. fıkrası gözetilerek bir karar verilmesi gerekirken "Sanığın müdahil kurumun uğradığı vergi zararını tazmin sureti ile gidermemesi, sanığın yeniden suç işlemeyeceği hususunda kanaate varılmaması ve sanığa verilen hürriyeti bağlayıcı cezanın adli para cezasına çevrilmiş olması" şeklindeki gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-Hükümden önce 01.03.2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde ödenmeyen para cezasının hapse çevrileceğinin sanığa ihtarına ve 5237 sayılı Yasanın 52/6. madde ve fıkrası uyarınca hükmün kesinleşmesinden sonra Cumhuriyet Savcılığınca yapılan tebligata rağmen 30 gün içinde seçenek yaptırımın gereklerine başlanmaması veya başlanıp da devam edilmemesi halinde, kısa süreli hapis cezasının tamamen infaz edileceğinin sanığa ihtarına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.12.2017 tarihinde oybirliğiyle karar verildi.
