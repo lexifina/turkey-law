@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2686 E. , 2017/1718 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “alacak” davasından dolayı, bozma kararı üzerine direnme yoluyla Gönen Asliye Hukuk Mahkemesinden verilen 10.01.2014 gün ve 2013/298 E., 2014/6 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 29.03.2017 gün ve 2017/15-245 Esas, 2017/574 Karar sayılı kararın, karar düzeltme yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kâğıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun temyiz isteminin reddi kararında ve bozma kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici 3. maddesi” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE aynı kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1. maddeleri gereğince takdiren 270 TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine, 492 sayılı Harçlar Kanunu uyarınca 65,40 TL karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 13.12.2017 gününde oy birliği ile kesin olarak karar verildi.
