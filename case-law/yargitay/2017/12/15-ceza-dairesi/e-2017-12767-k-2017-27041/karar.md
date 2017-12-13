@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/12767 E. , 2017/27041 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'un 2010 yılında ...Gıda Şirketi tarafından ... market ve depo sorumlu satış şefi olarak atandığı, 15/10/2012 tarihinde sanığın işten ayrılması nedeniyle yapılan sayımda 5966 Kg muhtelif tavuk etinin (yaklaşık değeri 42 Bin TL) ... Markette eksik olduğunun tespit edildiği, sanığın kasadan şahsi işleri için kayıt dışı para aldığının iş yeri çalışanlarının beyanları ile anlaşıldığı, sanığın bu şekilde atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda, gerçeğin hiç bir kuşkuya yer bırakmayacak şekilde ortaya çıkartılması amacıyla, katılan şirkete ait tüm defter ve belgelerin getirtilmesi, söz konusu belge ve kayıtlar üzerinde bilirkişi incelemesinin yaptırılması, suç tarihleri itibariyle sanığın şirkette ki görev ve sorumluluğu ve kendisine teslim edilen mal-para ve diğer malzemelere ilişkin kayıtların sorulması ve kayıtlar mevcut olduğu takdirde getirtilerek mahkemece incelenmesi, sanığın sorumluluğunda şirkete gelen ve satışı yapılan tavuk ürünleri bulunduğu takdirde buna bağlı kasa açığı olup olmadığı belirlendikten sonra sanığın hukuki durumunun tayin ve tespiti gerekirken, eksik inceleme sonucu yazılı şekilde hüküm kurulması;
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA 13/12/2017 tarihinde oybirliğiyle karar verildi.
