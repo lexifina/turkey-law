@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2016/5311 E. , 2017/7231 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+(TİCARET MAHKEMESİ SIFATIYLA)
+
+Hasımsız olarak görülen davadan dolayı ... Asliye Hukuk Mahkemesi’nce verilen 06/07/2015 gün ve 2015/144-2015/295 sayılı hükmün Yargıtayca incelenmesi müdahil ... A.Ş. vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, zayi nedeniyle çek iptali istemine ilişkindir. Çek iptali davaları, özelliği itibari ile hasımsız açılan davalardan olup, yapılan yargılama sırasında çek hamilinin ortaya çıkması durumunda, çek iptali davasını açan davacıya, mevcut çek hamiline karşı çek istirdadı davası açması konusunda süre verilmeli, istirdat davasının açılması halinde, çek iptali davasının konusuz kaldığından bahisle karar verilmesine yer olmadığına, açılmaması halinde ise çek iptali davasının reddi yönünde hüküm kurulmalıdır. Hasımsız olarak açılan davalarda, üçüncü kişilerin davaya müdahaleleri halinde davanın çekişmeli duruma gelmesi mümkün ve gerekliyse de, çek iptali davalarında yukarıda açıklanan prosedür gereğince, kararda üçüncü kişilerin hakkını zedeleyen hükümler bulunsa dahi karar onun bakımından kesin hüküm teşkil etmeyeceğinden, hasımsız şekilde açılan davaya üçüncü kişilerin asli ya da fer’i müdahale imkanı yoktur.
+Somut olayda, mahkemece görülüp, sonuçlandırılan davada verilen hükmün, müdahil çek hamili sıfatı ile üçüncü kişi tarafından temyiz edildiği, bu hali ile değinilen ilkeler ışığında, mümeyyiz çek hamilinin davada taraf sıfatının olmadığı ve esasen eldeki davanın tarafı olma imkanının da bulunmadığı anlaşılmakla, müdahil ... A.Ş. vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, müdahil ... A.Ş. vekilinin temyiz isteminin REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 13/12/2017 tarihinde oybirliğiyle karar verildi.
