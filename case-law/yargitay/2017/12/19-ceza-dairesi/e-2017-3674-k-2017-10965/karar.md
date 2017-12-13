@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2017/3674 E. , 2017/10965 K.
+
+"İçtihat Metni"
+
+Borçlunun ödeme şartını ihlal suçundan sanık ...'in, 2004 sayılı İcra İflas Kanunu'nun 340. maddesi uyarınca 3 aya kadar tazyik hapsi ile cezalandırılmasına dair İstanbul 18. İcra Ceza Mahkemesinin 25/02/2016 tarihli ve 2015/298 esas, 2016/57 sayılı kararına yönelik itirazın reddine ilişkin İstanbul 19. İcra Ceza Mahkemesinin 07/12/2016 tarihli ve 2016/60 değişik iş sayılı kararı aleyhine Adalet Bakanlığının 12/06/2017 gün ve 94660652-105-34-3685-2017-Kyb sayılı kanun yararına bozma istemini içeren yazısı ekindeki dava dosyası Yargıtay Cumhuriyet Başsavcılığının 19/06/2017 gün ve KYB.2017/38071 sayılı ihbarnamesi ile Dairemize gönderilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, 04/05/2015 tarihli ödeme taahhüdünde taahhüt tarihinden son taksit tarihine kadar işleyecek faiz miktarı gösterilmediği gibi, alacaklı vekilinin son ödeme tarihine kadar işleyecek faizden feragat beyanının da taahhütnamede yer almadığı, bu kapsamda borçlu sanığın üzerine atılı suçun unsurlarının oluşmayacağı gözetilmeden, merciince yapılan itirazın kabulü yerine reddine karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, İstanbul 19. İcra Ceza Mahkemesinin 07/12/2016 tarihli ve 2016/60 değişik iş sayılı kararının CMK’nın 309/4-d maddesi uyarınca BOZULMASINA, sanık hakkında ödeme şartını ihlal eyleminden dolayı hükmolunan tazyik hapsinin kaldırılmasına, 13/12/2017 tarihinde oybirliğiyle karar verildi.
