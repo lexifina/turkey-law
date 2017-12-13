@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2863 E. , 2017/1687 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “itirazın iptali” davasından dolayı, bozma üzerine direnme yoluyla İstanbul Anadolu 4. Asliye Hukuk Mahkemesince verilen 03.12.2015 gün ve 2015/405 E., 2015/466 K. sayılı kararın oy çokluğu ile bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 24.05.2017 gün ve 2017/13-667 Esas, 2017/1006 Karar sayılı kararın, karar düzeltme yoluyla incelenmesi davacılar vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kâğıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3’üncü maddesinin atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440’ıncı maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1. maddeleri gereğince takdiren 270,00-TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine, 492 sayılı Harçlar Kanunu uyarınca 65,40-TL karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 13.12.2017 gününde oy çokluğu ile kesin olarak karar verildi.
