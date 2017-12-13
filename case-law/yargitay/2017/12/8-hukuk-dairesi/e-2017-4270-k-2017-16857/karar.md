@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2017/4270 E. , 2017/16857 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+DAVA TÜRÜ : İtirazın Kaldırılması ve Tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne, kısmen reddine karar verilmiş olup hükmün davalı ... tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı alacaklı 05.03.2010 başlangıç tarihli yazılı kira akdine dayanarak 26.06.2015 tarihinde tahliye talepli olarak başlattığı icra takibi ile aylık 925,00 TL’den 2015 yılı Nisan ve Mayıs ayları kira alacağı ve 2015 yılı Haziran ayı bakiye kira alacağı 350,00 TL olmak üzere toplam 2.200,00 TL kira alacağının faiziyle tahsilini istemiş, davalı borçlu adına gönderilen ilk ödeme emri tebliği iade edilmekle birlikte, daha sonra ödeme emri 07.12.2015 tarihinde tebliğ edilmiştir. Davalı borçlu 07.07.2015 tarihli itiraz dilekçesinde, ödeme emrinden 01.07.2015 tarihinde haberdar olduğunu, kira borcunun taraflarınca ödendiğini, borcunun olmadığını bildirerek ödeme emrine, borca ve faize itiraz etmiştir. Ödeme emrine davalı borçlular tarafından itiraz edilmesi üzerine, davacı alacaklı icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur.
+Mahkemece, davanın davalı kefil ... yönünden reddine, davalı kiracı ... yönünden kabulü ile davalı ...’in itirazının kaldırılmasına, kiralananın tahliyesine karar verilmiş, karar davalı ... tarafından temyiz edilmiştir.
+Dava, kira alacağının tahsili için başlatılan takibe itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
+Takip dosyasında borçlu kiracıya ödeme emrinin tebliği için çıkarılan ilk tebligatın bila tebliğ iade edildiği, daha sonra davalı kiracı ...’e 07.12.2015 tarihinde ödeme emrinin tebliğ edildiği görülmüştür. Ödeme emri tebliğ edilmediği halde borçlu tarafından 07.07.2015 tarihinde borca itiraz edilmesi üzerine, davacı alacaklı itirazın kaldırılması ve kiralananın tahliyesini istemiştir. İİK.'nun 269. maddesi gereğince, ödeme emrinin tebliği üzerine borçlu yedi gün içinde itiraz sebeplerini, İİK 62. madde hükümleri dahilinde icra dairesine bildirmeye mecburdur. Ancak iş bu dava açılmadan önce davacı alacaklı tarafından başlatılan icra takibinde borçlu kiracıya tahliye ihtarlı ödeme emri tebliğ edilememiştir. Ödeme emri tebliğ işlemi yapılmadığından, yukarıda anılan maddedeki süreler işlemez. Borçlunun haricen takibi öğrenip icra dairesine itiraz etmesi, yasanın emredici hükümleri karşısında hukuki sonuç doğurmaz. Mahkemece, bu nedenle istemin reddine karar vermek gerekirken, işin esasına girilerek yazılı gerekçeyle karar verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca kararın BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz eden davalıya iadesine, 13.12.2017 tarihinde oybirliğiyle karar verildi.
