@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2017/6693 E. , 2017/28573 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında 18.Hukuk Dairesinden çıkan kararı kapsayan 09/02/2016 gün ve 2015/11041 Esas - 2015/1672 Karar sayılı ilama karşı davalı vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davanın kabulüne dair mahkemece verilen karar, taraf vekillerinin temyizi üzerinde (Kapatılan) 18. Hukuk Dairesince bozulmuş, bu karara karşı davalı vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre davalı vekilinin aşağıdaki bent kapsamı dışında kalan sair karar düzeltme istekleri HUMK’nun 440.maddesinde yazılı nedenlerden hiç birisine uymadığından yerinde değildir. Şöyle ki;
+Yapılan incelemede; aynı yörede bulunan benzer nitelikteki taşınmazlara ilişkin açılan ve Dairemize intikal eden dava dosyalarında hükme esas alınan bilirkişi raporunda ele alınan münavebe şeklinin kabul edildiği, bu kez yapılan incelemede anlaşıldığından,
+Davalı vekilinin karar düzeltme isteminin kabulüne, (Kapatılan) 18. Hukuk Dairesinin 09.02.2016 gün ve 2015/11041 Esas - 2016/1672 Karar sayılı bozma ilamının kaldırılmasına karar verildikten sonra, işin esasının incelenmesinde;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Dosyadaki delil ve belgelere göre davacı idare vekilinin tüm, davalı vekilinin sair temyiz itirazları yerinde değildir. Şöyle ki;
+2942 sayılı Kamulaştırma Yasasının 10. maddesince 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, tespit edilen kamulaştırma bedelinden acele el koyma bedelinin mahsubundan sonra kalan fark bedel olan toplam 328.724,70-TL'lik kısma 29.04.2012 tarihinden ilk karar tarihi olan 15.06.2012 tarihine kadar yasal faiz işletilmesi gerektiğinin gözetilmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a-Gerekçeli kararın hüküm fıkrasının 3-A numaralı bendinin sonuna (tespit edilen kamulaştırma bedelinden acele el koyma bedelinin mahsubundan sonra kalan fark bedel olan 185.840,00-TL'lik kısma 29.04.2012 tarihinden ilk karar tarihi olan 15.06.2012 tarihine kadar yasal faiz işletilmesine,) ibaresinin eklenmesine,
+b-Gerekçeli kararın hüküm fıkrasının 3-B numaralı bendinin sonuna (tespit edilen kamulaştırma bedelinden acele el koyma bedelinin mahsubundan sonra kalan fark bedel olan 142.884,70-TL'lik kısma 29.04.2012 tarihinden ilk karar tarihi olan 15.06.2012 tarihine kadar yasal faiz işletilmesine,) ibaresinin eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine, davacı idareden peşin alınan temyiz ve tarafların temyize başvurma harçlarının Hazineye irad kaydedilmesine, 13/12/2017 gününde oybirliğiyle karar verildi.
