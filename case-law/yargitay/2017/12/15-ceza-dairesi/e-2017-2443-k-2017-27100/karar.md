@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/2443 E. , 2017/27100 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 49 adet büyükbaş hayvanı hakkında katılan şirket ile sigorta sözleşmesi imzaladığı, sözleşme süresi içerisinde sigortalı olmayan bir adet hayvanın ölü yavru doğurduğu ve kulağındaki küpenin düşmüş olduğu, sanık tarafından sigorta eksperine sigortalı olan hayvanlardan birisinin küpe numarasının verildiği ve bu şekilde hasar raporu tanzimin sağlandığı ancak katılan şirketin yaptığı kontrolde küpe numarasının ölü yavru doğuran büyükbaş hayvana ait olmadığının tespit edilmesi ile sanığa ödeme yapılmadığı, bu suretle sanığın nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda; sanığın ifadesinde, ağılında sigortasız hayvan bulunmadığını, aynı tarihte iki hayvanın doğum yaptığını ve hayvanların küpelerinin düştüğünü, hangi küpenin hangi hayvana ait olduğunu bilmediğini, veteriner hekim tarafından hayvanın doğum yapıp yapmadığının kontrol edildiğini ve suç kastı olmadığını beyan ettiği ve katılan kurumun denetim imkanı kapsamında yaptığı araştırma ile beyan edilen küpe numarasının sigortalı hayvana ait olmadığının tespit edildiği anlaşılmakla, sanığın beraatine yönelik mahkemenin kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 13/12/2017 tarihinde oybirliğiyle karar verildi.
