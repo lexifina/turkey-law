@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2017/2595 E. , 2017/5861 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işlemek, Görevi yaptırmamak için direnme
+Hüküm : -TCK'nın 314/3 ve 220/6 maddeleri yollamasıyla 314/2, 220/6, 3713 sayılı Kanunun 5, TCK'nın 62, 53, 58/9 ve 63 maddeleri uyarınca mahkumiyet -TCK'nın 265/1-3, 3713 sayılı Kanunun 5., TCK'nın 62, 53, 58/9 maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Temel cezadan TCK'nın 220. maddesinin 6. fıkrasının 2. cümlesi uyarınca indirim yapıldıktan sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince artırım yapılırken ''4 yıl 19 ay 15" yerine ''5 yıl 7 ay 15 gün'' hapis cezası belirlenmesi sonuç ceza doğru tayin edildiğinden bozma nedeni yapılmamış, görevini yaptırmamak için direnme suçunu silahla işlediği anlaşılan sanık hakkında, bozmaya uyularak TCK'nın 265/4 maddesindeki artırım uygulandıktan sonra CMK'nın 326/son maddesi uyarınca kazanılmış hakkının korunup netice cezanın bozma öncesi verilen netice ceza miktarınca belirlenmesi gerekirken yazılı şekilde uygulama yapılması sonuca etkili görülmemiş, Anayasa Mahkemesinin 24. 11. 2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E, 2015/85 K. sayılı iptal kararının TCK'nın 53. maddesinin uygulanması yönünden infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 14.12.2017 tarihinde oybirliğiyle karar verildi.
