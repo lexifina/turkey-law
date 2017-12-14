@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/23168 E. , 2017/8942 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-... 3-...Tarımsal Hayvansal Gıda Ürünleri San. Tic.Ltd.Şti. arasındaki dava hakkında ... Asliye Hukuk (İş Mahkemesi sıfatıyla) Mahkemesinden verilen 12.03.2015 günlü 2012/123 E. -2015/139 K. sayılı hükmün, davacı vekili ve davalılardan 1- ... vekili ile 2-... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi uyarınca halen uygulanmakta olan, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir.
+Dosya içeriğinden, temyiz yoluna başvuran ve harçtan muaf olan davacı Kurum vekilinin temyiz dilekçesinin hangi tarihte temyiz defterine kaydedildiği anlaşılmadığından, bu hususun araştırılarak bildirilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE 14.12.2017 gününde oybirliğiyle karar verildi.
