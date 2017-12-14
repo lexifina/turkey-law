@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/17480 E. , 2017/13696 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığa ait adli sicil kaydında yer alan ve tekerrür esas alınan Konya 7. Asliye Ceza Mahkemesince 14.04.2011 karar tarih ve 2008/335 E, 2011/196 K, sayılı ilamı uyarınca verilen erteli 10 ay hapis cezasının TCK'nın 141/1 maddesi uyarınca verilmiş olduğu, bahse konu suçun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi uyarınca uzlaştırma kapsamına alındığı, ancak sanığın adli sicil kaydında yer alan TCK'nın 165/1 maddesi uyarınca verilmiş 6 ay hapis ve 5 gün adli para cezasını içeren Konya 6. Asliye Ceza Mahkemesinin 12.06.2008 tarih ve 2006/850 E.-2008/638 K. sayılı ilamın tekerrüre esas olduğu ve bu mahkumiyet hükmünün tekerrüre esas alınmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine ''... Konya 6. Asliye Ceza Mahkemesinin 12.06.2008 tarih ve 2006/850 E.-2008/638 K. sayılı ilamı tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 14/12/2017 gününde oybirliğiyle karar verildi.
