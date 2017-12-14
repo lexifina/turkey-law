@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/6887 E. , 2017/14347 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+5237 sayılı TCK.nun 268/1. maddesinde düzenlenen başkalarına ait kimlik veya kimlik bilgilerini kullanma suçunun oluşabilmesi için işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik veya kimlik bilgilerinin kullanılarak soruşturma ve kovuşturma işlemlerinin kimlik bilgileri verilen mağdur hakkında yapılmasına neden olunması gerekir. Bir adli soruşturma ya da kovuşturma işlemi olmaksızın kimlik bilgilerinin gizlenmesi amacıyla başkalarına ait kimlik bilgilerinin kullanılması ve verilen kimlik bilgilerine göre resmi belge düzenlenmesi halinde TCK.nun 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyanda bulunma suçu, bir resmi belge düzenlenmemiş olması halinde 5326 sayılı Kabahatler Kanunu'nun 40/1. maddesinde düzenlenen kimliği bildirmeme kabahati oluşur.
+Sanığın kollukça yapılan rutin kontroller sırasında mı, işlediği şüphesi bulunan bir suç nedeniyle yapılan soruşturma işlemleri sırasında mı yakalandığı dosya kapsamından anlaşılamadığından öncelikle bu hususun araştırılması, suç soruşturması kapsamında yakalandığının tespit edilememesi durumunda, kayıp olarak aranan kardeşi ... adına resmi nitelikteki teslim tutanağı düzenlenmesine neden olması karşısında eylemin TCK.nun 206. maddesinde tanımlanan suçu oluşturduğu gözetilmeden eksik soruşturma ile yazılı şekilde hüküm kurulması,Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 14.12.2017 gününde oybirliğiyle karar verildi.
