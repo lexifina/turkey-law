@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/25009 E. , 2017/15614 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine kambiyo senetlerine mahsus haciz yoluyla icra takibi başlatıldığı, borçlunun icra mahkemesine başvurusunda; senedin teminat amaçlı verildiğini ileri sürerek takibin iptalini talep ettiği, mahkemece itirazın reddine karar verildiği anlaşılmaktadır.
+İİK'nun 169. maddesinin göndermesiyle uygulanması gereken aynı Kanun'un 168/5. maddesine göre; borçlunun, borçlu olmadığı, borcun itfa edildiği, mehil verildiği, alacağın zamanaşımına uğradığı veya yetki itirazını icra mahkemesinde beş gün içinde ileri sürmesi zorunlu olup, bu süre hak düşürücü niteliktedir ve mahkemece re'sen gözetilmelidir.
+Somut olayda, borçlunun icra mahkemesine başvurusu borca itiraz niteliğindedir. Borçluya gönderilen ödeme emrinin 11/02/2016 tarihinde bizzat tebliğ edildiği, borçlunun ise icra mahkemesine 29/02/2016 tarihinde başvurduğu görülmekte olup, itirazın İİK'nun 168/5. maddesinde düzenlenen yasal 5 günlük süreden sonra yapıldığı anlaşılmaktadır.
+O halde mahkemece, borçlunun itirazının süre aşımı sebebiyle reddi gerekirken, işin esasının incelenerek yazılı gerekçe ile ret kararı verilmesi doğru değil ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 31,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/12/2017 gününde oybirliğiyle karar verildi.
