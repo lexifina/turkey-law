@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/835 E. , 2017/14366 K.
+
+"İçtihat Metni" Kumar oynanması için yer ve imkan sağlama suçundan sanık ... hakkında 31/03/2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 228/1. madde ve fıkrası uyarınca hükümlülüğüne dair; KASTAMONU 3. Asliye Ceza Mahkemesinin 17/02/2015 gün ve 2015/66 esas, 2015/117 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Kastamonu 3.Asliye Ceza Mahkemesi'nin 31.03.2011 gün, 2010/1509 esas, 2011/543 sayılı kararı ile sanık hakkında kumar oynanması için yer ve imkan sağlama suçundan hükmün açıklanmasının geri bırakılmasına karar verilip bu kararın kesinleşmesinin ardından, sanığın denetim süresi içerisinde kasıtlı suç işlediğinden bahisle yapılan yargılamada, 17.02.2015 tarihinde hüküm açıklanmış ise de, temyiz incelemesine esas olmak üzere gönderilen dosya içerisinde, soruşturma ve kovuşturma evresine ait evrakları içeren dava dosyası aslının bulunmadığı anlaşılmakla, dosya aslının veya tüm dosyanın onaylı suretinin evraka eklenerek geri gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 14.12.2017 gününde oybirliğiyle karar verildi.
