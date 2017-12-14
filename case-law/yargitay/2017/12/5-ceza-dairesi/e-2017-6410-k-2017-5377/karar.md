@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6410 E. , 2017/5377 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 10. Ağır Ceza Mahkemesiyle ... 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 10. Ağır Ceza Mahkemesinin 05/10/2017 gün ve 2017/234 E. 2017/35 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/12/2017 tarihinde oybirliğiyle karar verildi.
