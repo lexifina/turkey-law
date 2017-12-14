@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2017/28628 E. , 2017/28737 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 14/03/2017 gün ve 2016/1829 Esas - 2017/8205 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R –
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın Hazine adına tescili istemine ilişkin davanın kabulüne dair mahkemece verilen karar, taraf vekillerinin temyizi üzerine Dairemizce bozulmuş, bu karara karşı davacı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre, davacı idare vekilinin aşağıdaki bent kapsamı dışında kalan sair karar düzeltme istekleri HUMK'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Şöyle ki;
+Dava konusu taşınmazın kamulaştırılan bölümünün davalı adına olan tapu kaydının iptali ile Hazine adına tescili yerine, davacı idare adına tesciline karar verildiği bu kez yapılan incelemede anlaşıldığından;
+Dairemizin 14.03.2017 tarihli 2016/1829 Esas - 2017/8205 Karar sayılı bozma ilamına ilave bent olarak (Dava konusu taşınmazın kamulaştırılan bölümünün davalı adına olan tapu kaydının iptali ile Hazine adına tesciline karar verilmesi gerektiğinin gözetilmemesi) cümlesinin eklenmesine, karardaki bu düzeltmenin Dairemizdeki ilam aslına da İŞLENMESİNE, bozma ilamındaki sair hususların aynen MUHAFAZASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 14/12/2017 gününde oybirliğiyle karar verildi.
