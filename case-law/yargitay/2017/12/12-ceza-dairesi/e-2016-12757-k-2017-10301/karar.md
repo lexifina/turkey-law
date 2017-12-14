@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2016/12757 E. , 2017/10301 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 53/1, 50/1-a, 52/2-4 ve 5275 Sayılı Kanunun 106/3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Sanığın Bitlis Orman İşletme Müdürlüğüne ait resmi araçla gece vakti seyir halindeyken, olay saatinden yaklaşık 21 dakika sonra yapılan ölçüme göre 97,5 promil alkollü halde araç kullandığı esnada direksiyon hakimiyetini kaybederek tek taraflı kazaya sebebiyet vererek kendisinin yaralanmasına sebebiyet verdiği somut olayda; güvenli sürüş yeteneğini ortadan kaldıracak şekilde alkollü olarak araç kullandığı tespit edilen sanık hakkında, temel cezanın asgari hadden uzaklaşılarak belirlenmesinde bir isabetsizlik bulunmamakta ise de, temel ceza belirlenirken, TCK'nın 61/1. maddesinde yer alan ölçütler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle, aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerektiği gözetilmeden, benzer olaylarla karşılaştırıldığında eylem ile ceza arasındaki muvazeneyi bozacak, adalet ve hakkaniyete uygun düşmeyecek biçimde teşdidin derecesinde yanılgıya düşülerek, temel hapis cezası 1 yıl olarak belirlenmek suretiyle, fazla ceza verilmesi,
+Kabul ve uygulamaya göre de;
+2-Sanık hakkında adli para cezasına hükmolunduğu gözetilmeden, TCK'nın 53/1. maddesindeki hak yoksunluklarına hükmolunması,
+3-Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesine ilişkin hüküm fıkrasında, TCK'nın 52/4. maddesi gereğince ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmesi ile yetinilmesi yerine, infaz aşamasında nazara alınması gereken 5275 sayılı Kanun'un 106/3. maddesi gereğince de ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince tebliğnamedeki isteme uygun olarak BOZULMASINA, 14.12.2017 tarihinde oybirliği ile karar verildi.
