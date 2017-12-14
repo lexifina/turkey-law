@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/22412 E. , 2017/14288 K.
+
+"İçtihat Metni" Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçundan sanık ... hakkında 08.06.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 170/1-c madde ve fıkrası uyarınca hükümlülüğüne dair; DENİZLİ 7. Asliye Ceza Mahkemesinin 09.02.2017 gün ve 2016/612 esas, 2017/39 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına göre, sanığın tartıştığı mağdurun arabayla kaçması üzerine takip ederek mağdurun aracına doğru ateş etmek şeklinde gerçekleşen eyleminin TCK.nun 106/2-a madde ve fıkrası kapsamında silahla tehdit suçunu oluşturduğu gözetilmeden, yazılı şekilde genel güvenliğin kasten tehlikeye sokulması suçundan mahkumiyetlerine hükmolunması,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi gereğince BOZULMASINA, 14.12.2017 gününde oybirliğiyle karar verildi.
