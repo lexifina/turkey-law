@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2017/3257 E. , 2017/8898 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmadan sonra ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili ile davalılardan ... ve ...... vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacı Kurum vekilinin tüm, davalılardan ... ile.... Tekn. Merkezi İnş. Taah. Tur. San. Tic. Ltd. Şti. vekillerin aşağıda belirtilen hususlar dışındaki temyiz itirazlarının reddi gerekir.
+2-Yargıtay Hukuk Genel Kurulun 16.03.2005 tarihli 2005/13 - 97 Esas, 2005/150 Karar sayılı ilamında ayrıntıları açıklandığı üzere; bilindiği gibi, ıslah, taraflardan birinin usule ilişkin bir işlemini, bir defaya mahsus olmak üzere kısmen veya tamamen düzeltmesine olanak tanıyan ve karşı tarafın onayını gerektirmeyen bir yoldur. Hüküm tarihinde yürürlükte bulunan Hukuk Muhakemeleri Kanunu’nun 176. ve ardından gelen maddelerinde ıslah kurumu ayrıntılı şekilde düzenlenmiş; 176. maddede, davanın her iki tarafının da, yargılama usulüyle ilgili bir işlemini kısmen veya tamamen ıslah edebileceği, ancak aynı dava içerisinde bu yola sadece bir kez başvurulabileceği; 177. maddede, ıslahın tahkikatın sona ermesine kadar yapılabileceği belirtilmiştir. Bunun yanında Hukuk Muhakemeleri Kanunu’nun 176/2. maddesine göre de; aynı davada, tarafların ancak bir kez ıslah yoluna başvurulabileceği belirtilmiştir. Uyuşmazlıkla doğrudan ilgisi bulunduğundan, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu’nun, 04.02.1948 tarih ve 1944/10 E. - 1948/3 K. ve belirtilen içtihatın değiştirilmesine gerek olmadığına dair 13.05.2016 tarih ve 2015/1 E. - 2016/1 K. sayılı kararları uyarınca bozmadan sonra ıslah yapılabilmesinin mümkün olmadığı sonucuna varılmış olmakla, bozma sonrası ıslah dilekçesi ile arttırılan talep miktarı nazara alınmaksızın karar verilmesi gerekirken, yazılı şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup bozma nedenidir.
+Bunun yanında davalı ......’nin yargılama sırasında davaya konu borcu, davacı Kuruma ödediğine dair beyanı ve sunduğu kayıtların araştırılmadan hüküm kurulması da isabetsizdir.
+Bu maddi ve hukuki olgular gözönünde bulundurulmaksızın, mahkemece yanılgılı değerlendirme sonucu yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalılardan ... ve ... vekillerinin bu yönleri amaçlayan itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ... ve ...... Merkezi İnş. Taah. Tur. San. Tic. Ltd. Şti.'ne iadesine 14/12/2017 gününde oybirliğiyle karar verildi.
