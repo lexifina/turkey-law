@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2016/26025 E. , 2017/15573 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile takip başlatıldığı, aval veren borçlunun süresi içinde icra mahkemesine başvurarak, keşideci imzası bulunmadığından bonoların kambiyo vasfında olmadığını ileri sürerek takibin iptaline karar verilmesini talep ettiği, mahkemece, şikayetçi borçlunun iki imzayı da kabul ettiği gerekçesiyle itirazın reddine karar verildiği görülmektedir.
+Takibe dayanak yapılan 11.11.2014 tanzim 30.01.2015 vade tarihli 7.260 TL bedelli bonoda düzenleyen olarak ...Geri Dönüşüm Ltd. Şti. isminin yazılı olduğu, şikayetçi ...'un ise avalist olarak senette yer aldığı, senette birbirinin aynı olan iki adet imzanın bulunduğu, takibin ... Geri Dönüşüm Ltd. Şti. ve ... aleyhinde başlatıldığı görülmektedir.
+6102 sayılı T.T.K.’nun 778. maddesinin göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanunun 701. maddesi gereğince; bononun yüzüne konulan her imza aval niteliğinde olduğundan ve bono üzerine "kefil" ibaresi konsa dahi bu ibare, aval olarak nitelendirileceğinden, takip dayanağı senedi kefil sıfatıyla imzalayan muteriz borçlu da aval veren sıfatını taşır.
+TTK'nun 702/1. maddesi hükmüne göre; aval veren kimin için taahhüt altına girmiş ise tıpkı onun gibi sorumludur. Ayrıca, bonoda lehine aval verilen kimse, mutlaka bono borçlusu olmalıdır. Bonoda sorumlu olarak görülmeyen bir kimse için verilen aval geçersizdir (Prof. Dr. ...Evrak Hukuku sayf. 802).
+Somut olayda, muteriz borçlu, senette düzenleyenin imzasının bulunmadığını ileri sürmektedir. Düzenleyenin imzasının bulunmaması halinde, düzenleyen için aval vermiş olan şikayetçi, senet bedelinden dolayı sorumlu tutulamaz. Bunun tek istisnası, kambiyo senedi düzenlenmesi için vekaletname verilmesidir. Ancak dosyada, düzenleyen tarafından, avaliste verilen ve kambiyo senedi düzenleme yetkisini de içeren bir vekaletname bulunmamaktadır.
+Bu durumda, senette düzenleyen imzasının bulunmadığı çekişmesiz olup, senet üzerinde atılı olan her iki imza da aval verene ait olduğundan, düzenleyen için aval vermiş olan şikayetçi borçlu, bono bedelinden dolayı sorumlu tutulamaz.
+O halde mahkemece şikayetçi borçlu hakkındaki takibin iptaline karar verilmesi gerekirken, yazılı gerekçe ile şikayetin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/12/2017 gününde oybirliğiyle karar verildi.
+
+GB
