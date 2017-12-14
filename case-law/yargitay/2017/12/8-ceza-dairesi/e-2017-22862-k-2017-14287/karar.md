@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/22862 E. , 2017/14287 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın, yerinde görülmeyen diğer itirazlarının reddine, ancak;
+5237 sayılı TCK.nun 245/3. maddesi uyarınca temel ceza olarak belirlenen 4 yıl hapis ve 500 gün adli para cezasından aynı Kanunun 62. maddesi uyarınca 1/6 oranında indirim yapılmak suretiyle sonuç ceza olarak 3 yıl 4 ay hapis ve 416 gün karşılığı 8320 TL adli para cezasına hükmedildikten sonra "CMUK.nun 326/son maddesi uyarınca kazanılmış hak gözetilerek sanığın cezasının 2 yıl 6 ay hapis ve 80 TL adli para cezası üzerinden infazına" karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün 1. paragrafından "sanığın önceki ceza miktarı yönünden kazanılmış hakkı saklanılmak suretiyle TCK.nun 245/1. maddesi uyarınca takdiren 3 yıl hapis ve 5 tam gün adli para cezası ile cezalandırılmasına", 2. paragraftan "2 yıl 6 ay hapis ve 4 tam gün adli para cezası ile cezalandırılması" ibareleri ile 3. paragrafın tamamının çıkartılarak 2. paragraftan çıkartılan bölümün yerine "3 yıl hapis ve 416 gün adli para cezası ile cezalandırılmasına" ibaresinin 2. paragraftan sonra gelmek üzere "sanığa verilen gün adli para cezasının ekonomik durumu dikkate alınarak TCK.nun 52/2. maddesi uyarınca bir günü 20 TL'den paraya çevrilerek 8320 TL adli para cezası ile cezalandırılmasına, CMUK.nun 326/son maddesi uyarınca kazanılmış hak gözetilerek sanığın cezasının "2 yıl 6 ay hapis ve 80 TL adli para cezası üzerinden infazına" ibareleri eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 14.12.2017 gününde oybirliğiyle karar verildi.
