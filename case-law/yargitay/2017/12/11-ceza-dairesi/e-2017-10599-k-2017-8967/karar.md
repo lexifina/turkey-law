@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/10599 E. , 2017/8967 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK'nın 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamade açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; 13.05.2013 tarihli iddianame ile 213 sayılı Yasanın 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık ... hakkında, "2008-2009 takvim yıllarında Defterlere Kaydı Gereken Hesap ve İşlemleri Vergi Matrahının Azalması Sonucunu Doğuracak Şekilde Tamamen veya Kısmen Başka Defter, Belge veya Diğer Kayıt Ortamlarına Kaydetmek" suçundan kamu davası açıldığı, “ defter ve belgelerin ibraz edilmemesi” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "Defterlere Kaydı Gereken Hesap ve İşlemleri Vergi Matrahının Azalması Sonucunu Doğuracak Şekilde Tamamen veya Kısmen Başka Defter, Belge veya Diğer Kayıt Ortamlarına Kaydetmek" ve “defter ve belgelerin ibraz edilmemesi” suçlarının birbirine dönüşmeyeceği gözetilmeden, iddianame dışına çıkılarak sanık hakkında “defter ve belgelerin ibraz edilmemesi ” suçundan beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 14.12.2017 tarihinde oybirliğiyle karar verildi.
