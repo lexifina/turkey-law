@@ -1,0 +1,18 @@
+18. Ceza Dairesi 2017/4363 E. , 2017/15002 K.
+
+"İçtihat Metni"
+
+KARAR
+
+Hakaret suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 125/1, 62/1 ve 52/2. maddeleri gereğince beş kez 1.500,00 Türk lirası adli para cezası ile cezalandırılmasına dair Gaziantep 27. Asliye Ceza Mahkemesinin 23/05/2015 tarihli ve 2015/442 esas, 2015/752 sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının, 26/05/2017 gün ve 32957 sayılı istem yazısıyla Dairemize gönderilen dava dosyası incelendi.
+İstem yazısında; “5237 sayılı Kanun'un 125/1. maddesinin son cümlesinde yer alan; "Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilat ederek işlenmesi gerekir." şeklindeki düzenleme karşısında, gıyapta hakaret suçunun "ihtilat" unsurunun somut olayda müştekiler ..., ..., ..., ... ve...... için gerçekleşmemesi nedeniyle sanığın anılan müştekilere yönelik eylemlerinden dolayı beraatine karar verilmesi gerektiği gözetilmeden, yazılı şekilde mahkumiyetine karar verilmesinde isabet görülmemiştir.” denilmektedir.
+Hukuksal Değerlendirme:
+5237 sayılı TCK’nın “hakaret” başlıklı 125. maddesinde; “Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilât ederek işlenmesi gerekir.” hükmü yer almaktadır.
+Hakaret suçu mağdurun olmadığı veya mağdurun doğrudan vakıf olamayacağı bir şekilde işlendiğinde gıyapta hakaret suçu oluşmaktadır. Ancak gıyapta hakaret suçunun cezalandırılması için, failin mağdur dışında toplu veya dağınık en az üç kişiyle ihtilat ederek bu suçu işlemesi gerekmektedir. Suçun faili ihtilatı bilerek ve isteyerek gerçekleştirmelidir. İhtilat kişilerle birebir görüşerek gerçekleşebileceği gibi, üç veya daha fazla kişiye mektup göndermek, telefon etmek, SMS veya e-mail göndermek suretiyle de gerçekleştirilebilir. Ancak ihtilat unsurunun gerçekleşmesi için, failin sözleri en az üç kişinin duyabileceği bir ortamda ve şekilde söylemesi yeterli olmayıp, muhatapların bizzat anlamaları ve vakıf olmaları lazımdır.
+İnceleme konusu somut olayda; sanık ...’ın, müştekiler ..., ..., ..., ... ve ...... gıyabında, müşteki ... huzurunda hakaret içerikli sözler sarfettiği iddiasıyla dava açılmış, mahkemece de eylem bu şekilde kabul edilerek müşteki sayısınca mahkumiyet kararı verilmiştir.
+Ancak sanığın gıyapta hakaret teşkil eden bu sözleri yalnızca müşteki ... tarafından duyulmuş ve bu kişi tarafından diğer müştekilere iletilmiştir. Bu nedenle gıyapta hakaretin gerçekleşmesi için aranan “fiilin en az üç kişiyle ihtilât ederek işlenmesi” unsuru somut olayda müştekiler ..., ..., ..., ... ve ......açısından gerçekleşmediğinden, bu kişilere karşı eylemler bakımından sanık hakkında beraat kararı verilmesi gerekirken, mahkumiyetine karar verilmesi hukuka aykırıdır.
+Sonuç ve Karar:
+Yargıtay Cumhuriyet Başsavcılığının, düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Hakaret suçundan sanık ... hakkında, Gaziantep 27. Asliye Ceza Mahkemesinin 23/05/2015 tarihli ve 2015/442 esas, 2015/752 sayılı kararının, 5271 sayılı CMK'nın 309. maddesi uyarınca BOZULMASINA,
+2- Hükümdeki hukuka aykırılık sanığa verilen cezaların kaldırılmasını gerektirmekle, anılan Kanun maddesinin 4-d fıkrası gereğince, sanığın, müştekiler ..., ..., ..., ... ve ..... karşı hakaret suçundan ayrı ayrı BERAATİNE,
+3- Hükmolunan cezaların çektirilmemesine, kararın diğer yönlerinin olduğu gibi bırakılmasına, 18.12.2017 tarihinde oy birliğiyle karar verildi.
