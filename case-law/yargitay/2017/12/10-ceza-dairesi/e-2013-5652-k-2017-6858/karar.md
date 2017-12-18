@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2013/5652 E. , 2017/6858 K.
+
+"İçtihat Metni"Mahkeme : 10. Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında, 16.03.2011 tarihli 2010/3193 esas ve 2011/341 karar sayılı, tedavi ve denetimli serbestlik tedbiri uygulanmasına ilişkin kararın infazı sırasında, Bakırköy Denetimli Serbestlik ve Yardım Merkezi Şube Müdürlüğü'nün sanığın denetime uymadığı gerekçesiyle 18.10.2011 tarihinde sanık hakkındaki kaydın kapatılarak evrakın iadesi ve 30.01.2012 tarihli Bakırköy Cumhuriyet Başsavcılığı'nın, 5237 sayılı TCK'nın 191/5. maddesi uyarınca sanık hakkındaki yargılamaya devam edilerek bir karar verilmesine ilişkin talebi üzerine, Mahkemece açılan duruşmaya ilişkin davetiyenin 13.07.2012 tarihinde sanığın yengesine tebliğ edildiği ve yargılamaya yokluğunda devam olunarak hüküm verildiği, sanığın temyiz dilekçesindeki beyanları ve ekinde bulunan askeri kimlik belgesine göre, 27.02.2012 tarihinden itibaren asker olduğu, bu nedenle 13.07.2012 tarihli tebligatın usulüne uygun olmadığı anlaşıldığından, “denetimli serbestlik tedbirine uymadığının iddia edilmesi nedeniyle, bir mazereti varsa gelip bildirmesi, gelmediği ve bir mazeret bildirmediği takdirde denetimli serbestlik tedbirine uymadığı kabul edilerek hakkında cezaya hükmolunacağı” şerhini de içerir usulüne uygun duruşma gününü bildirir davetiye tebliğ edilerek, tedavi ve denetimli serbestlik tedbirine uymamasının haklı bir gerekçesi olup olmadığı belirlenmeden, savunma hakkının kısıtlanması suretiyle mahkûmiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 18/12/2017 tarihinde oybirliğiyle karar verildi.
