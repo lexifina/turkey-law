@@ -1,0 +1,7 @@
+13. Ceza Dairesi 2017/6137 E. , 2017/14795 K.
+
+"İçtihat Metni"Hırsızlık (iki kez) ve İftira suçlarından sanık...hakkında yapılan duruşma sonunda; Hırsızlık (iki kez) ve İftira suçlarından mahkumiyetine ilişkin Üsküdar 3. Asliye Mahkemesince verilen 18.09.2008 tarih 2007/510 esas 2008/483 sayılı hükmün sanık tarafından temyizi üzerine Dairemizin 13.11.2017 tarih ve 2016/2462-2017/12599 sayılı ilamı ile oybirliği ile Hırsızlık (iki kez) suçlarından kurulan hükümlerin düzeltilerek onanmasına iftira suçu bakımından ise bozulmasına dair kararına karşı, Yargıtay Cumhuriyet Başsavcılığı’nın 06.12.2017 tarih ve 2013/351837 sayılı itirazı ile dosya Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+
+T Ü R K M İ L L E T İ A D I N A
+
+Dairemizin anılan kararlarında sanıklardan bir kısmı hakkında da olsa mahkumiyet kararı verilmesi halinde zamanaşımının kesileceğini düzenleyen TCK'nın 67/2-d maddesi ile diğer sanık ... hakkında verilmiş bulunan 25.01.2011 tarihli mahkumiyet kararı gözetildiğinde, usul ve yasaya aykırı bir yön bulunmadığının anlaşılması karşısında, Yargıtay Cumhuriyet Başsavcılığı’nın 06.12.2017 tarih ve 2013/351837 sayılı itiraz istemi yerinde görülmemiş olduğundan itirazın REDDİ ile 5271 sayılı CMK’nın 308/2. fıkrası uyarınca Dairemizin 13.11.2017 tarih ve 2016/2462-2017/12599 sayılı Hırsızlık (iki kez) suçlarından düzeltilerek onama ve İftira suçundan ise bozma kararı ile ilgili itirazı incelemek üzere dosyanın Yargıtay Ceza Genel Kuruluna GÖNDERİLMESİNE, 18.12.2017 tarihinde oybirliği ile karar verildi.
