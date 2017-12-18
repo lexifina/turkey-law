@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2015/15577 E. , 2017/16980 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Borçlu vekili, salt alacaklının beyanı doğrultusunda bulunamayan icra dosyasının eksik bir şekilde oluşturularak müvekkiline muhtıra gönderildiğini, ödemelerin alacaklının hesabına yapıldığını, herhangi bir borcunun olmadığını beyan ederek 23.07.2014 tarihli muhtıranın iptalini talep etmiştir.
+Mahkemece, bilirkişi raporu doğrultusunda borçlunun halen borcu bulunduğu gerekçesiyle davanın reddine karar verilmiş, hüküm borçlu vekilince temyiz edilmiştir.
+4473 Sayılı Yangın, Yersarsıntısı, Seylap veya Heyelan Sebebiyle Mahkeme ve Adliye Dairelerinde Ziyaa Uğrayan Dosyalar Hakkında Yapılacak Muamelelere Dair Kanun'un 18. maddesinde; "İcra dosyalarının yenileme muamelesi yazılı deliller ve vesikalar üzerine icra ve iflas tetkik mercii vazifesini gören icra hakimleri tarafından yapılır. Tetkik mercii icabında zayi olan delilleri tesbit için şahit de dinleyebilir" düzenlemesi yer almaktadır. Yerleşik Yargıtay İçtihatları ve ... Bakanlığı Hukuk İşleri Genel Müdürlüğü genelgeleri uyarınca anılan yasa hükmü, başka nedenlerle kaybolan icra dosyalarının ihyası hakkında da kıyasen uygulanır. Bu genelgeye göre öncelikle zayi olduğu ileri sürülen dosyanın ilgili mahkeme veya icra dairelerinin kalem ve arşivinde titizlikle aranması, bulunamadığı takdirde düzenlenecek tutanağın onaylı bir suretinin Bakanlığa gönderilmesi, Bakanlıkça dosyanın yenilenmesine karar verilmesi halinde bu kararın bir an önce mahallinde mutat vasıtalarla neşir ve ilan edilmesinin sağlanması, dosyanın yenilenmesine ilişkin kararın Bakanlıkça yaptırılacak resmi gazete ilanı ve kıyasen mahallinde yapılacak olan ilandan sonra Hukuk Muhakemeleri Kanunu'nun 150. maddesi hükmünün uygulanabileceği dava dosyaları ile icra dosyalarının zayi olması durumunda 4473 Sayılı Kanun'un 3. maddesinde belirtilen kişilerin dosyanın ihyası talebi üzerine; ziyaa uğrayan dosyaların yenilenmesi için gereken işlemlerin yapılması gerektiği belirtilmiştir.
+Mahkemece, yukarıda açıklanan yasal düzenlemelerde belirtildiği şekilde icra dosyasının ihyasına karar verilip dosya ihya edildikten sonra borçlunun itirazı incelenerek sonucuna göre karar verilmesi gerekirken eksik inceleme sonucunda yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca
+BOZULMASINA, taraflarca İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 18.12.2017 tarihinde oybirliğiyle karar verildi.
