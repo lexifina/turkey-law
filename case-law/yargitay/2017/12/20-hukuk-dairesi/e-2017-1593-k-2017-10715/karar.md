@@ -1,0 +1,8 @@
+20. Hukuk Dairesi 2017/1593 E. , 2017/10715 K.
+
+"İçtihat Metni"MAHKEMESİ:Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki ortak alana elatmanın önlenmesi ve kal davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Kapatılan 18. Hukuk Dairesinin 08.03.2016 gün 2015/13802 E. - 2016/3996 K. sayılı ilâmıyla düzeltilerek onanmasına karar verilmiş, süresi içinde davalılardan ... Telekomünikasyon A.Ş. vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+K A R A R
+Yargıtay ilâmında usûl ve kanuna aykırı yön bulunmamakta olup, karar düzeltme dilekçesinde yazılı sebepler HUMK m. 440/I’de belirtilen dört hâlden hiçbirine uymamaktadır.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı Kanunun geçici 3. maddesinin ve 5235 sayılı Kanunun geçici 2. maddesinin göndermesiyle uygulanmasına devam edilen HUMK’nın 440/I. maddesinde sayılan sebeplerden hiçbirisine uymayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442. maddesi uyarınca takdiren 275.00.-TL para cezası ile Harçlar Kanunu uyarınca 65.40.-TL ret harcının düzeltme isteyenden alınmasına 18/12/2017 günü oy birliğiyle karar verildi.
