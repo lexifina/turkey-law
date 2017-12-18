@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6183 E. , 2017/5422 K.
+
+"İçtihat Metni"Hükümlü...veya tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle ... Batı 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... Batı 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Asliye Ceza Mahkemesinin 04/10/2017 gün ve 2017/495 E. 2017/610 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/12/2017 tarihinde oybirliğiyle karar verildi.
