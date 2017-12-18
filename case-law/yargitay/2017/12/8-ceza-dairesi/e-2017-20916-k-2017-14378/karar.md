@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/20916 E. , 2017/14378 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçlarından sanık ... hakkında 16.02.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nun 170/1-c madde ve fıkraları uyarınca hükümlülüğüne dair; ÇORLU 3. Asliye Ceza Mahkemesinin 01.06.2017 gün ve 2017/81 esas, 2017/234 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazının reddiyle hükümlerin ONANMASINA, 18.12.2017 gününde oybirliğiyle karar verildi.
