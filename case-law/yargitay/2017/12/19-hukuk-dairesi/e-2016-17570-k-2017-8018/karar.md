@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2016/17570 E. , 2017/8018 K.
+
+"İçtihat Metni"Davacı/karşı davalılar 1-... 2-... 3-... 4-... vek. Av. ... ile davalı/karşı davacı Yapı Kredi Bankası A.Ş. vek. Av. ... arasında görülen dava hakkında ... 4. Asliye Ticaret Mahkemesi'nden verilen 26/11/2013 gün ve 2009/524 E.-2013/604 K. sayılı hükmün onanmasına ilişkin Dairemizin 30/03/2015 gün ve 2014/7071 E.-2015/4468 K. sayılı ilamına karşı davalı/karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+10/03/2016 günlü geri çevirme kararımızda dava konusu ipotekli taşınmazların tüm takyidatlarını içerir güncel tapu kayıtlarının çıkarılarak gönderilmesi istenmiş ise de, mahkemece getirtilen kayıtlarda taşınmazların yeni maliki gösterilmiş olup bu malikin edinme sebebini ayrıntılı olarak gösterecek akit tablosu gönderilmemiştir. Dairemizce tashihi karar aşamasında da davalı bankanın bu taşınmazların cebri icra yoluyla satıldığına ilişkin iddiasının araştırılması için bu kayıtlar istenmiştir. Bu itibarla dava konusu 6,13,15,16, 18, 25 ve 27 no'lu bağımsız bölümlerin cebri icra kanalıyla veya iradi satışa konu olup olmadığı hususlarını da gösterir şekilde tüm takyidatları veya tedavüllerini gösterir şekilde güncel tapu kayıtlarının çıkarılması ve bu işlemlere ilişkin akit tablolarının onaylı örneklerinin temin edilmesi, herhangi bir hak kaybına sebebiyet vermemek için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 18/12/2017 gününde oybirliğiyle karar verildi.
