@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/20900 E. , 2017/9084 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu 103 ada 1 parsel sayılı taşınmaz ile bu taşınmazı batı ve kuzey yönlerinde dıştan çevreleyen komşu (başka çalışma alanında bulunanlar dahil) parsellerin ada ve parsel numaralarını da bir arada gösterir geniş çaplı kadastro paftasının getirtilerek bu paftaya göre belirlenecek komşu taşınmazların tutanak örnekleri ve varsa dayanak kayıtları ile kadastro tespitleri kesinleşmişse kadastro sonucunda oluşmuş sicil kayıt örneklerinin, hükmen tescil edilmiş iseler kesinleşme şerhini içerir mahkeme ilamı ve Yargıtay denetiminden geçmiş iseler Yargıtay ilamlarının onaylı örneklerinin,
+2- Dava konusu 104 ada 1 parsel sayılı taşınmaz ile bu taşınmazı batı ve güney yönlerinde dıştan çevreleyen komşu parselleri ada ve parsel numaralarını da bir arada gösterir geniş çaplı kadastro paftasının getirtilerek bu paftaya göre belirlenecek komşu taşınmazların tutanak örnekleri ve varsa dayanak kayıtları ile kadastro tespitleri kesinleşmişse kadastro sonucunda oluşmuş sicil kayıt örneklerinin,
+3- Dava konusu 107 ada 1 ve 108 ada 1 parsel sayılı taşınmazlar ile bu taşınmazları kuzey ve güney yönlerinde dıştan çevreleyen komşu (başka çalışma alanında bulunanlar dahil) parsellerin ada ve parsel numaralarını da bir arada gösterir geniş çaplı kadastro paftasının getirtilerek bu paftaya göre belirlenecek komşu taşınmazların tutanak örnekleri ve varsa dayanak kayıtları ile kadastro tespitleri kesinleşmişse kadastro sonucunda oluşmuş sicil kayıt örneklerinin, hükmen tescil edilmiş iseler kesinleşme şerhini içerir mahkeme ilamı ve Yargıtay denetiminden geçmiş iseler Yargıtay ilamlarının onaylı örneklerinin getirtilerek dosyaya konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 18.12.2017 gününde oybirliğiyle karar verildi.
