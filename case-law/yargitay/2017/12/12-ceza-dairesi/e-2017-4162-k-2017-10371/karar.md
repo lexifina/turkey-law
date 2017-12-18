@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/4162 E. , 2017/10371 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanun'un 70, 5237 sayılı TCK'nın 62, 50/1-a, 52/2-4, 1412 sayılı CMUK'nın 321. maddeleri gereğince mahkumiyet
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, hükmedilen cezanın ortadan kaldırılması gerektiğine ilişkin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+TCK'nın 52. maddesi 4. fıkrası, son cümlesi uyarınca adli para cezasının zamanında ödenmemesi halinde ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı ile yetinilmesi gerekirken infaz aşamasında dikkate alınması gereken, 5275 sayılı Kanunun 106/3. maddesinde düzenlenen tedbirlerinin uygulanacağının belirtilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususların yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 5. paragrafında yer alan, “taksitlerden birinin ödenmemesi halinde 5275 Sayılı Yasanın 106. maddesindeki tedbirlerin uygulanacağının ihtarına (ihtar edilemedi)” ibaresinin hükümden çıkartılarak yerine, “TCK'nın 52/4. maddesi gereğince taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına'' ibaresinin eklenmesi, suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA; 18/12/2017 tarihinde oybirliği ile karar verildi.
