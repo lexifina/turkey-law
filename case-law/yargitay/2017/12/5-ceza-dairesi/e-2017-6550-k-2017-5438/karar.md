@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6550 E. , 2017/5438 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 22. Ağır Ceza Mahkemesiyle ... Nöbetçi Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; ... 22. Ağır Ceza Mahkemesince verilen yetkisizlik kararı üzerine dosyanın ... Nöbetçi Ağır Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, ... Nöbetçi Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 18/12/2017 tarihinde oybirliğiyle karar verildi.
