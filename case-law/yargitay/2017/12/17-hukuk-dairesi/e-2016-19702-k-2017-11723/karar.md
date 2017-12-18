@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2016/19702 E. , 2017/11723 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+-K A R A R-
+Dosyanın incelenmesinden; davalıya trafik sigortalı aracın sebep olduğu cismani zarar nedeniyle maddi tazminat istemiyle açılan davanın kabulüne karar verildiği; mahkemenin 26.12.2013 tarihli kararının davalı .... vekili tarafından temyiz edildiği, ancak temyiz sırasında nisbi temyiz karar harcının yatırılmadığı; yatırılmayan nisbi temyiz karar harcının 7 günlük kesin süre içinde yatırılması konusunda davalı vekiline çıkartılan muhtıra, 01.03.2016 tarihinde tebliğ edilmesine rağmen, davalı tarafça eksik harcın tamamlanmadığı; kesin sürede eksik temyiz harcının yatırılmaması nedeniyle, mahkemenin 25.07.2016 tarihli ek karar ile davalı vekilinin temyiz talebinin reddine ve temyiz başvurusunun yapılmamış sayılmasına karar verildiği; ek kararın davalı vekiline 31.08.2016 tarihinde tebliğ edildiği, ancak, ek karara ilişkin herhangi bir temyiz talebinin olmadığı görülmüştür.
+İfade olunan nedenlerle; davalı tarafın temyiz isteminin reddine dair ek kararın temyiz edilmemiş olması ve mahkemece verilen 26.12.2013 tarihli kararın kesinleşmiş olması karşısında, temyiz incelemesi yapılmasının mümkün olamayacağı gözetilerek, dosyanın işlem yapılmaksızın mahkemesine GERİ ÇEVİRİLMESİNE; 18.12.2017 tarihinde oybirliğiyle karar verildi.
