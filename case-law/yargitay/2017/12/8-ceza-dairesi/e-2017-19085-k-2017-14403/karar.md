@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/19085 E. , 2017/14403 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hükümlü veya tutuklunun kaçması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Temel ceza belirlenirken uygulama maddesinin ''5275 sayılı Kanunun 58/3 ve 97/1. maddeleri delaletiyle TCK.nun 292. maddesi'' olduğunun belirtilmemesi suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün birinci fıkrasında yer alan ''eylemine uyan'' ibaresinden sonra gelmek üzere ''5275 sayılı Kanunun 58/3 ve 97/1. maddeleri yollamasıyla'' ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 18.12.2017 gününde oybirliğiyle karar verildi.
