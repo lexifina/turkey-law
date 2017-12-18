@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2017/9458 E. , 2017/12669 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı bankanın ... şubesinden 27.01.2016 tarihinde kredi kullandığını, kredinin kullanımı sırasında kendisinden 11.812,50 TL tahsis ücreti adı altında kesinti yapıldığını ileri sürerek, bunun tahsiline karar verilmesini istemiştir.
+Davalı, kredinin ticari nitelikte olduğunu savunmuş ve davanın reddini dilemiştir.
+Mahkemece, dosyaya kazandırılan bilirkişi raporuna uyularak, davanın kabulüne karar verilmiş; hüküm, davalı banka vekilince temyiz edilmiştir.
+1-Dava, kredinin kullanımı sırasında haksız kesildiği iddia olunan tahsis ücretinin iadesi istemine ilişkindir. Dosya kapsamından, kullananı dava dışı .... olan 19.02.2015 tarihli Genel Kredi Sözleşmesine, davacının müşterek borçlu ve müteselsil kefil sıfatıyla imza koyduğu, 27.01.2016 tarihli Proje Geri Ödeme ... başlıklı belgeye göre, davacının 1.500.000 TL tutarlı kredi kullandığı, bu kredi nedeniyle de kendisinden 11.812,50 TL tahsis ücreti kesildiği anlaşılmaktadır. Davalı taraf, kredinin ticari olduğunu savunmuştur. Gerçekten de, dosya arasına alınan ve yukarıda bahsedilen belgelerden kulanılan kredinin türü belirlenememektedir. Hükme esas alınan bilirkişi raporunda da bu husus yeterince ele alınmamış, tereddüt giderilememiştir. Bilindiği üzere, görev hususu kamu düzenine ilişkin olup taraflar ileri sürmese de mahkemece resen dikkate alınması gerekir. Hal böyle olunca mahkemece, dava dosyası konusunun uzmanı bilirkişiye verilip, kredi türünün duraksamaya yer verilmeyecek şekilde belirlenmesi, ticari kredi olduğunun anlaşılması halinde, müstakil Asliye Ticaret Mahkemesi var ise davaya bakmakla Asliye Ticaret Mahkemeleri görevli olduğundan görevsizlik kararı verilmesi, müstakil Asliye Ticaret Mahkemesi yok ise ara kararı ile uyuşmazlığa Asliye Ticaret Mahkemesi sıfatı ile bakılmasına karar verilmek suretiyle inceleme yapılarak esas hakkında hüküm kurulması gerekirken, eksik inceleme ve araştırma ile yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre davalının diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle; temyiz olunan kararın BOZULMASINA, (2) numaralı bent uyarınca davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, peşin alınan harcın istek halinde iadesine, 18/12/2017 gününde oybirliğiyle karar verildi.
