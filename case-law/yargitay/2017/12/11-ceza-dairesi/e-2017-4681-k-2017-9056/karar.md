@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/4681 E. , 2017/9056 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 Tarih ve 2014/140 Esas-2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre Cumhuriyet savcısının yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrüre esas alınan Balıkesir 2. Sulh Ceza Mahkemesinin 28.04.2009 tarih ve 2007/1061 Esas-2009/318 Karar sayılı ilamının suç tarihi olan 13.09.2012 tarihinden sonra 12/11/2012 tarihinde kesinleştiği anlaşılmakla, suç tarihi itibarıyla henüz kesinleşmeyen ilamın TCK‘nın 58. maddesinin uygulanmasına esas alınamayacağı, sanığın tekerrüre esas alınabilecek başkaca bir hükümlülüğünün bulunmadığı gözetilmeden hakkında TCK'nın 58. maddesinin uygulanması; sanık hakkında resmi belgenin düzenlenmesinde yalan beyan suçundan hüküm kurulurken temel ceza olarak TCK'nın 206/1 maddesi gereğince 4 ay hapis cezası tayin edildikten sonra, TCK'nın 62 maddesine göre indirim yapılması sırasında "TCK'nın 62. maddesi uyarınca takdiren 1/6 oranında indirim yapılarak 3 ay 15 gün hapis cezası ile cezalandırılmasına" karar verilerek fazla ceza tayin edilmesi,
+Yasaya aykırı, Cumuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından tekerrüre ilişkin bölümün çıkarılması ile hüküm fıkrasında yer alan "3 ay 15 gün hapis" ibaresi çıkartılıp yerine "3 ay 10 gün hapis" ibaresinin yazılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.12.2017 tarihinde oybirliği ile karar verildi.
