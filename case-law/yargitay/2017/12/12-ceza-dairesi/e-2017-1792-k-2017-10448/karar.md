@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2017/1792 E. , 2017/10448 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 2918 sayılı yasanın 48/6. maddesi yollamasıyla TCK'nın 179/2- 3, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın herhangi bir nedene dayanmayan sair temyiz itirazlarının reddine, ancak;
+1-Kasıtlı suçlar bakımından uygulama olanağı bulunmayan “kusurun ağırlığı” gerekçesine dayanılması,
+2-Sanık hakkında trafik güvenliğini tehlikeye sokma suçundan hüküm kurulduğu sırada yasal dayanak olan maddenin 5237 sayılı TCK'nın 179/3. maddesi delaletiyle 179/2. maddesi olarak belirtilmesi gerektiği halde, “TCK'nın 179/2-3” maddesi olarak belirtilmesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+3-Sanık hakkında hükmedilen hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasına esas alınan tam gün sayısı belirtilmeyerek TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+4-Sanığa verilen taksitli adli para cezasında taksitlerin hangi aralıkta ödeneceğinin belirtilmeyerek infazda tereddüt oluşturulması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 1. fıkrasındaki “kusurunun ağırlığı” ibaresinin çıkarılmak, yine aynı fıkradaki “179/2-3” ibaresinin “179/3-2” şeklinde değiştirilmek, hükmün 4. fıkrasının hükümden çıkarılarak yerine “sanığın kişilik ve sosyal özellikleri nazara alınarak, sanığa verilen hapis cezasının TCK'nın 50/1-a. maddesi gereğince adli para cezasına çevrilmesine, sanığa verilen adli para cezasının TCK'nın 52/3. maddesi gereğince 50 tam gün karşılığı adli para cezası olarak belirlenmesine, TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve şahsi halleri gözönünde bulundurularak bir gün karşılığı adli para cezasının takdiren 25 TL olarak hesabıyla 1250 TL adli para cezası ile cezalandırılmasına” ibaresinin eklenmek ve yine hükmün 5. fıkrasındaki “birbirini takip eden eden” ibaresinin “birer ay ara ile” ibaresiyle değiştirilmek suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19/12/2017 tarihinde oybirliğiyle karar verildi.
