@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2016/9192 E. , 2017/14985 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, 6136 sayılı Yasaya muhalefet
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında 6136 sayılı Yasaya muhalefet suçundan kurulan hükmün incelenmesinde;
+14/04/2011 tarihinde yayınlanarak yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanuna eklenen ek 2. madde uyarınca doğrudan verilen 3.000. TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, sanık hakkında tayin edilen 500 TL adli para cezasına ilişkin hükmün, cezanın türü ve miktarı itibariyle temyizi mümkün bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 317. maddesi gereğince temyiz itirazlarının tebliğnameye uygun olarak REDDİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Suça konu olayda sanığın 4.99 Tl değerli kolonya ile 9.90 Tl değerli pastırma çaldığının anlaşılması karşısında sanık hakkında suçun işleniş şekli ve özellikleri itibariyle ceza vermekten vazgeçilemeyecek ise de; hırsızlık konusunu oluşturan malın değerinin az olması nedeniyle TCK’nun 145. maddesi gereğince sanığa verilen cezadan belirlenecek oranda indirim yapılması gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...’nın temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 19/12/2017 tarihinde oybirliği ile karar verildi.
