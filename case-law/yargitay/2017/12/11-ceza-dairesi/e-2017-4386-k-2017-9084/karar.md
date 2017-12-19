@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/4386 E. , 2017/9084 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, başkasına ait kimlik bilgilerini kullanmak
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında resmi belgede sahtecilik ve başkasına ait kimlik bilgilerini kullanma suçlarından verilen hükümlere yönelik sanığın temyiz itirazlarının incelenmesinde;
+Olay günü hırsızlık şüphesi ile yakalandığında, polislere önce ... adına düzenlemiş sahte nüfus cüzdanını ibraz edip bu kimlikle tutanak düzenlenmesine sebep olan, kimliğine ilişkin sorulara doğru cevap verememesi nedeniyle nüfus cüzdanının sahteliğinden şüphelenen polislere bu kez kendisini ... olarak tanıtıp sonraki soruşturma tutanaklarının bu kimlikle düzenlenmesine yol açan sanığın, iki kez TCK 268. madde delaletiyle 267/1. maddeleri ile cezalandırılması gerekirken, eylemleri zincirleme suç kabul edilerek TCK 267/1,43/1. maddeleri gereğince hüküm kurulması ve adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık hakkında 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmemesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, 5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamada toplanan deliller karar yerinde incelenip yüklenen suçların sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümlerde eleştiriler dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA, 19.12.2017 tarihinde oybirliği ile karar verildi.
