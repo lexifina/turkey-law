@@ -1,0 +1,14 @@
+22. Hukuk Dairesi 2015/32368 E. , 2017/29574 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen karar, süresi içinde taraflar vekilleri tarafından temyiz edilmiş ve davalı vekili tarafından duruşma talep edilmiş ise de; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince duruşma isteğinin miktardan reddine ve incelemenin dosya üzerinden yapılmasına karar verildikten sonra Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinde Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirleneceği ancak hükmedilen ücretin kabul veya reddedilen miktarı geçemeyeceği düzenlenmiştir.
+Somut olayda, davalı ... Taş. Loj. A.Ş açısından; davacının talep etmiş olduğu kötüniyet tazminatı ile yıllık izin alacakları yönünden toplam 12.162,00 TL için davanın reddine karar verilmiş olması doğrultusunda, davalı lehine Avukatlık Asgari Ücret Tarifesinin 13. maddesine uyarınca vekalet ücretine karar verilmesi gerektiği halde eksik vekalet ücretine hükmedilmesi hatalıdır. Yine davacının kıdem tazminatı, ihbar tazminatı ileişe başlatmama tazminatı olarak toplam 17.743,64 TL olmasına rağmen kabul miktarı ile orantılı olarak tarifede geçen mikatra göre vekalet ücretine hükmedilmemiş olması bozma sebebi ise de, bu yanlışlıkların düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Temyiz olunan kararın hüküm fıkrasında yer alan 7 ve 8. maddelerin çıkarılarak;
+"7-Davacı kendini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereği 2.129,23 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+8-Davalı kendini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereği 1.500,00 TL maktu vekalet ücretinin davacıdan alınarak davalıya verilmesine," cümlelerinin eklenmesine, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 19/12/2017 gününde oybirliğiyle karar verildi.
