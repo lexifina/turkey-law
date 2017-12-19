@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2016/16110 E. , 2017/29142 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 19/12/2017 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Mahkemece bozma ilamına uyularak inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Dosya içindeki bilgi, belge ve tüm resmi verilere göre, hükme esas alınan bilirkişi raporunda arazi niteliğindeki taşınmaza münavebeye esas alınan ürünlerin toptan kg satış fiyatı, dekara ortalama masrafları ile alt ve üst verim miktarları arasında alınan verimlerine göre net geliri esas alınarak üzerinde bulunan ve taşınmaz mala bahçe niteliği vermeyen ağaçlara maktuen değer biçilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz harçlarının Hazineye irad kaydedilmesine, 19/12/2017 gününde oybirliğiyle karar verildi.
