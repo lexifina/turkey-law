@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/5197 E. , 2017/7368 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ...(Kapatılan) 50. Asliye Ticaret Mahkemesi'nce verilen 05/06/2014 gün ve 2013/214 - 2014/209 sayılı kararı onayan Daire'nin 23/11/2015 gün ve 2015/5187 - 2015/12423 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin davalı şirket ortağı olduğu halde ticaret sicil kayıtlarının incelenmesinde şirket ortağı olmadığını öğrendiğini, yapılan araştırmalar sonucunda müvekkilinin hissesinin davalı ... tarafından davalı ...'e, müvekkiline ait olmayan, ancak müvekkilinden sadır olduğu iddia edilen imzalı vekaletnameye istinaden hisse devir sözleşmesi ile devredildiğinin tespit edildiğini, vekalet ilişkisinin kötüye kullanılarak ve sahte belge ile hisse devri yapıldığını ileri sürerek hisse devrinin iptali ile müvekkili adına ticaret siciline tesciline; vekaletnamenin sahte olmadığının tespiti halinde ise, devir işleminin müvekkilinin iradesine aykırı olması sebebiyle, hisselerinin gerçek bedelinin tespiti ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar, davanın reddini istemişlerdir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizin 23/11/2015 tarihli ilamı ile onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 4,60 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 275,00 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 19/12/2017 tarihinde oybirliğiyle karar verildi.
