@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2015/6061 E. , 2017/9522 K.
+
+"İçtihat Metni"MAHKEMESİ:Tüketici Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil veya tazminat davasından dolayı mahal mahkemesinden verilen hüküm davacı vekili ve davalı ... vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R
+1-7201 sayılı Tebligat Kanununun;
+"Bilinen Adreste Tebligat" kenar başlıklı 10. maddesinin birinci ve ikinci fıkralarında, "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır.
+Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.",
+"Adres değiştirmenin bildirilmesi mecburiyeti" kenar başlıklı 35. maddesinin birinci ve ikinci fıkralarında, "Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır.
+Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.
+TK'nın 35. maddesinin dördüncü fıkrasında ise; daha önce tebligat yapılmamış olsa bile tüzel kişiler bakımından resmi kayıtlardaki adresleri esas alınır ve madde hükümleri uygulanır."
+Hükümlerine yer verilmiştir.
+Tebligat Kanununun 35. maddesine göre tebligat yapılabilmesi için öncelikle, mahkemece aynı adrese usulüne uygun olarak en azından bir kere tebliğ yapılabilmiş olması gerekir. Bu şarta ilave olarak, muhatabın adres kayıt sisteminde herhangi bir adresinin de bulunmaması gerekir. Ancak, tarafın tüzel kişi olması halinde ise adresinin ilgili ticaret sicil memurluğundan araştırılması gerekmektedir. Somut olaya gelince; gerekçeli karar tebligatının, davalı... Yapı İnşaat San. ve Tic. Ltd. Şti.'nin, dava dilekçesi usulüne uygun tebliğ edilen aynı adresine TK'nın 35. maddesine göre tebliğ edildiği ancak adres araştırması yapılmaksızın yapılan bu tebligatın usulüne uygun olmadığı anlaşıldığından, adı geçen davalının adresi araştırılarak 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli kararın tebliği ile temyiz süresinin beklenilmesi için,
+2-... Tüketici Mahkemesinin 2011/474 Esas sayılı dosyasının karara bağlanmış ise ilam örneğinin (kesinleşmişse kesinleşme şerhli olarak), karar bağlanmamış ise dava dilekçesinin onaylı suretinin ve ... 5. Asliye Ticaret Mahkemesinin 2012/322 Esas, 2013/313 Karar sayılı dosyasının ilam örneğinin (kesinleşmişse kesinleşme şerhli olarak) temin edilmesi,
+3- ... ili, ... ilçesi, ... mahallesi, 162 parsel sayılı taşınmazın tüm tedavülleri ile birlikte tapu kaydının (2009 yılından bu yana satış ve devirleri de gösteren resmi senetler de eklenmek suretiyle) ilgili tapu müdürlüğünden getirtilmesi,
+4- Davalı ... Yapı İnşaat San. ve Tic. Ltd. Şti.'nin ve dava dışı ... İnş. Tic. Ltd. Şti.'nin 2009 yılından itibaren ortakları ve şirketi temsile yetkili kişilerinin ticaret sicili memurluğundan getirtilerek evraka eklendikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 19.12.2017 tarihinde oybirliği ile karar verildi.
