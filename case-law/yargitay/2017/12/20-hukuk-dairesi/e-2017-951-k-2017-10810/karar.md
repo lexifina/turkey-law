@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2017/951 E. , 2017/10810 K.
+
+"İçtihat Metni"MAHKEMESİ:Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, ortak gider alacağının tahsiline yönelik takibe itirazın iptali ile icra inkar tazminatına karar verilmesini istemiş, mahkemece davacı sitenin yıllar itibariyle aidat ve kömür ödemelerini gösteren yıllık genel kurul toplantı tutanaklarının olmadığı, bu nedenle davalının borçlu gösterilemeyeceği ve davanın ispatlanamadığı gerekçesiyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
+634 sayılı Kat Mülkiyeti Kanununun 20. maddesine göre; kat maliklerinden her biri aralarında başka türlü anlaşma olmadıkça anataşınmazın ortak giderlerini ve bununla ilgili avansı kendi arsa payları oranında ödemekle yükümlüdür ve yukarıda belirtilen ortak giderler her türlü delille ispat edilebilir. Anataşınmaz kullanılan bir mekan olduğuna göre, anataşınmaza ait karar defteri, işletme defteri, reddiyat ve tahsilat makbuzları ile banka hesapları ve burada oturan ve yukarıda gösterilen ortak giderlere katılan kat malikleri de tanık olarak dinlenilip, her yıla ait aidat miktarları, yakıt gideri ve harcamalar saptanıp, denetime elverişli bilirkişi raporu alınmak suretiyle varsa yapılan ödemeler de mahsup edilerek davalının borç miktarının tespiti ile oluşacak sonuç doğrultusunda bir karar verilmesi gerekirken, davalının ödemediği ortak gider ve aidatları diğer kat maliklerinin ödemeleri sonucunu doğuracak, adalete ve hakkaniyete aykırı düşecek şekilde ve yerinde olmayan gerekçeyle davanın reddine karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 19/12/2017 günü oy birliğiyle karar verildi.
