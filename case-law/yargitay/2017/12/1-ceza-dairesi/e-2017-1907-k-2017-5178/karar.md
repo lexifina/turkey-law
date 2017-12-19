@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2017/1907 E. , 2017/5178 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Çocuk öldürmeye teşebbüs, kasten öldürmeye teşebbüs
+HÜKÜM : 1- Sanıklar ... ve ... hakkında;
+Katılan ...'ye yönelik eylemleri nedeniyle, TCK.nun 82/1-e, 35, 29, 62, 63 ve 54. maddeleri uyarınca 10'ar yıl hapis cezası.
+2- Sanık ... hakkında;
+...'ye yönelik eylemi nedeniyle, TCK.nun 81/1, 35, 29, 62, 63 ve 54. maddeleri uyarınca 6 yıl 3 ay hapis cezası.
+TÜRK MİLLETİ ADINA
+
+Mağdur ...'de birden fazla ateşli silah yarasının bulunması, dosya kapsamına göre de sanıklar Seyit ve Feyzullah'ın, öldürme kastıyla ellerindeki silahlarla ateş etmeleri karşısında tebliğnamedeki 2-A kısmındaki bozma öneren düşünceye iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanık ...' in mağdur ...' yi kasten öldürmeye teşebbüs ve sanıklar ... ve ... haklarında ayrı ayrı çocuk yaştaki mağdur ...'yi kasten nitelikli öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, cezaları azaltıcı haksız tahrik ve takdiri indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, sanık ... müdafiinin sübuta, delillerin değerlendirilmesine, suç vasfına, ağır tahrike vesaireye, sanık ... müdafiinin sübuta, delillerin değerlendirilmesine, suç vasfına, ağır tahrike vesaireye, sanık ... müdafiinin kararın usul ve yasaya aykırı olduğuna, delillerin değerlendirilmesine vesaireye, yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin sanıklar hakkında bu madde ile yaptığı uygulamalar yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkralarında yer alan 5237 sayılı TCK.nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünceye kısmen aykırı olarak ONANMASINA, 19/12/2017 tarihinde oybirliğiyle karar verildi.
