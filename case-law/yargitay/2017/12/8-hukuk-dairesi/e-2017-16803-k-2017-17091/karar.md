@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2017/16803 E. , 2017/17091 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tescil
+
+... A R A R
+
+Taraflar arasındaki uyuşmazlık, TMK'nun 713/1, 3402 Sayılı Kanunun 14 ve 17. maddeleri gereğince kadastro çalaşmaları sırasında tespit dışı bırakılan taşınmazın tapuya tescili istemine ilişkindir. 2797 Yargıtay Kanunu'nun 14. maddesi uyarınca Yargıtay Başkanlar Kurulu'nun 20.01.2017 tarih, 2017/1 sayılı Kararı ile hazırlanıp, 27.01.2017 tarihli ve 29961 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Hukuk Daireleri'ne ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (16.) Hukuk Dairesi'nin görevi cümlesinden bulunmakla, dosyanın anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 19.12.2017 tarihinde oybirliğiyle karar verildi.
