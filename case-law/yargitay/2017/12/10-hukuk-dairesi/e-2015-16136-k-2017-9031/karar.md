@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2015/16136 E. , 2017/9031 K.
+
+"İçtihat Metni"... ile ... Başkanlığı aralarındaki dava hakkında ... 2. Asliye Hukuk (İş) Mahkemesinden verilen 05.06.2014 günlü ve 2014/976-2014/413 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı hakkında düzenlenen haciz bildirisindeki ödeme emri nosu olarak belirtilen 2005/11049 (tevhitli) prim-işsizlik-dmv-ipc içerikli ödeme emrine konu tevhit edilen bütün ödeme emirlerinin ayrı ayrı kesinleşmelerine ilişkin evrakların (her bir ödeme emri ile bunların davacıya tebliğine ilişkin evraklar) ikmal edilerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 19.12.2017 gününde oybirliğiyle karar verildi.
