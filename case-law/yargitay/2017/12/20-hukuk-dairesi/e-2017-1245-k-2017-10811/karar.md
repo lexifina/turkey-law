@@ -1,0 +1,7 @@
+20. Hukuk Dairesi 2017/1245 E. , 2017/10811 K.
+
+"İçtihat Metni"MAHKEMESİ:Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, arsa paylarının yeniden düzenlenerek tapuya tescilini istemiş, mahkemece arsa paylarının belirlenerek kat irtifakı kurulmasından sonra bağımsız bölümlerde meydana gelen değişikliklerin Kat Mülkiyeti Kanununun 3. maddesi gereği dikkate alınamayacağı ve arsa paylarının değiştirilemeyeceği gerekçesiyle davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.Dava, arsa paylarının düzeltilmesi istemine ilişkindir.Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere, 30.11.1966 tarihli maliklerce imzalı yönetim planı ekli 22.02.1967 tarihli kat mülkiyeti kurulması talepnamesinde, “7 nolu çekme kat bağımsız bölümün 23.11.1963 tarih ve 4449 sayılı tadilat projesi ile bütün maliklerin rızasıyla yaptırılan tadilatı eski hisseler üzerinde bir değişiklik yapılmadan kat mülkiyetine çevrilmesi” istendiğine göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 19/12/2017 günü oy birliği ile karar verildi.
