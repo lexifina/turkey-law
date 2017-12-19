@@ -1,0 +1,13 @@
+20. Ceza Dairesi 2015/8662 E. , 2017/7129 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Müsadere talep edilmeyen ancak Bursa Kriminal Polis Laboratuvarınca suça konu uyuşturuculardan alınan numunelerin müsaderesine zamanaşımı süresi içerisinde mahallinde bir karar verilmesi mümkün görülmüştür.
+1-)Gerekçeli kararda, "06.10.2011, 11.10.2011, 23.10.2011, 24.10.2011" olan suç tarihlerinin "24/10/2011" olarak eksik gösterilmesi,
+2-)Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 28.04.2015 tarih, 2014/462 esas, 2015/135 karar ve 2014/848 esas, 2015/136 karar sayılı kararlarında da bahsedildiği üzere; gizli soruşturmacı tarafından sanıktan birden fazla kez esrar satın alınmasının, ayrıca suç oluşturmayacağı ve gerçek anlamda bir "alım -satım" söz konusu olmadığı gözetilmeden atılı suçun zincirleme olarak işlendiği kabul edilerek, sanığın cezasının TCK’nın 43. maddesi ile artırılması suretiyle fazla ceza tayin edilmesi,
+3-)Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu nedenlerle yerinde olduğundan, hükümün BOZULMASINA, 19.12.2017 tarihinde oybirliğiyle karar verildi.
