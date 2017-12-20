@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/18176 E. , 2017/11066 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Mersin 1.Asliye Ceza Mahkemesi'nin 16/06/2011 tarihli kararı ile sanık hakkında tayin edilen 3.000,00 TL. ve 80,00 TL. adli para cezası Dairemizin 05/06/2014 tarihli kararı ile sanığın cezada kazanılmış hakkı saklı tutulmak şartıyla bozulduğu, yine Mersin 1.Asliye Ceza Mahkemesi'nin 15/09/2011 tarihli kararı ile sanık hakkında tayin edilen 3.000,00 TL. ve 80,00 TL. adli para cezası Dairemizin 05/06/2014 tarihli kararı ile sanığın cezada kazanılmış hakkı saklı tutulmak şartıyla bozulduğu, daha sonra Mersin 1. Asliye Ceza Mahkemesinin 10/12/2014 tarihli kararı bahse konu dosyaların birleştirilmesine karar verildiği anlaşılmakla, sanık hakkında cezada kazanılmış hakkı gözetilerek 6.000,00 TL. ve 160,60 TL. adli para cezası üzerinden hüküm kurulması gerekirken 3.750,00 TL. ve 100,00 TL. üzerinden hüküm kurulması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan “yaptırım” ibaresinin “tedbir” olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. yine 18/06/2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler gözönüne alındığında, ayrıca 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde, verilen adli para cezasının ödenmemesi durumunda, ödenmeyen para cezasının hapis cezasına çevrilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, hükümde ödenmeyen adli para cezasının hapse çevrileceğinin belirtildiği ifadelerin bentten çıkartılması ile diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 20/12/2017 günü oybirliğiyle karar verildi.
