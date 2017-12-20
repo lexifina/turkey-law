@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/17619 E. , 2017/13952 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan Bitlis Asliye Ceza Mahkemesi'nin 07/10/2002 tarihinde kesinleşen 2000/271 esas ve 2002/110 karar sayılı ilamı ile 765 sayılı TCK.nun 516/3, 522, 81/1 maddeleri gereğince tayin olunan 4 ay hapis cezasının 647 sayılı Kanunun 4. maddesinin 1. fıkrası uyarınca para cezasına çevrildiği, aynı Kanun 4. maddesinin 4. fıkrasına göre, uygulamada asıl mahkumiyetin bu madde hükümlerine göre, çevrilen para cezası veya tedbir olduğu ve sanığın adli sicil kaydında bahsi geçen ilamdaki sonuç 390,00 YTL adli para cezası tekerrüre esas olduğu halde tekerrüre esas alınan cezanın 4 ay hapis cezası ve kesinleşme tarihinin de 07/10/2012 olarak gösterilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümden “...Bitlis Asliye Ceza Mahkemesi'nin 07/10/2012 tarihinde kesinleşen 2000/271 esas ve 2002/110 karar sayılı 4 ay hapis cezasına ilişkin...” ibaresinin çıkarılmasına ve yerine ''Bitlis Asliye Ceza Mahkemesi'nin 07/10/2002 tarihinde kesinleşen 2000/271 esas ve 2002/110 karar sayılı ilamı ile 390,00 YTL adli para cezasına ilişkin” ibaresinin eklenmesine karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 20/12/2017 gününde oybirliğiyle karar verildi.
