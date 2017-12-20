@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/27467 E. , 2017/28338 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 58/6, 53/1-3. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, istihbaratta çalıştığını söyeleyerek dolandırıcılık suçunu işlediğinin iddia edildiği olayda;
+Hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 14. maddesi ile 5237 sayılı TCK'nın 158/1. maddesine eklenen (L) bendi kapsamında kaldığı ve delillerin takdiri ile değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu anlaşılmış ise de; halen geçerliliğini sürdüren 10/06/1942 gün 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Yargıtay Ceza Genel Kurulu’nun 09/05/2017 gün ve 2014/469, 2017/260 sayılı kararlarında da vurgulandığı üzere merci tayini kararları kesin olup, tekrar değerlendirme konusu yapılamayacağı, somut olaya ilişkin yapılan yargılama sırasında da, Kocaeli 1. Ağır Ceza Mahkemesi ile Kocaeli 6. Asliye Ceza Mahkemesi arasında çıkan görev uyuşmazlığı sonucunda, Yargıtay 5. Ceza Dairesinin 30/09/2014 tarih ve 2014/6906-2014/9299 sayılı ilamıyla Kocaeli 6. Asliye Ceza Mahkemesinin görevsizlik kararının kaldırılmasına karar verildiği anlaşılmakla, bu kapsamda yapılan incelemede;
+Suç tarihinde 5237 sayılı TCK'nın 158/1-L maddesinin yürürlükte bulunmaması nedeniyle eylemin sanık lehine olan aynı sayılı TCK'nın 157/1 maddesi kapsamında kaldığı dikkate alınarak, sanığa yüklenen basit dolandırıcılık suçu nedeniyle hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253 ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 20/12/2017 tarihinde oybirliğiyle karar verildi.
