@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2016/4148 E. , 2017/16311 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık hakkında; kuruma abone olmadan kayıtsız sayaç ile elektrik kullandığının kaçak elektrik tespit tutanağı ile tesbiti karşısında sanığın işyerinde kullandığı sayacın kullanıcı tarafından her zaman değiştirilmesinin mümkün olduğu da dikkate alınarak, tüketimi eksik gösterip göstermediği veya sayaca tüketim miktarının belirlenmesini engelleyecek şekilde müdahale edilip edilmediğinin tesbiti için, Ceza Genel Kurulu'nun 16/05/2006 tarih, 2006/7-137 Esas ve 142 Karar ile 13/06/2006 tarih, 2006/7-160 Esas ve 161 Karar sayılı kararlarında da belirtildiği gibi, suça konu gerçek kullanım miktarını belirlemek amacıyla; sanık halen suça konu yerini çalıştırıyor ise; keşif yapılıp elektrikle çalıştırılan cihazlardan hareketle tesbit edilecek kurulu güce veya tüketim ihtiyacına göre, çalıştırmıyor ise;
+- Kaçak eletkrik tespit tutanağındaki kurulu güce göre,
+-Tesbit tutanağında belirtilen devreden geçen anlık akım miktarına göre,
+-İhtilafsız aynı dönemdeki tüketim miktarına göre,
+-Aynı yörede bulunan benzer kullanım yerlerine göre,
+-Projesinde belirtilen güce, ortalama çalışma saatlerine göre, suç tarihine kadar tüketilmesi gereken elektrik miktarının ve vergiler dahil cezasız usulsüz elektrik kullanım bedelinin, sayaçtan geçen miktara ilişkin endeksin belirlenen gerçek ihtiyaç ile karşılaştırılıp orantılı olup olmadığına dair yeterli içerik ve nitelikte bilirkişi görüşü alınması,
+2- Alınacak bilirkişi raporu ile sanığın tüketim miktarının belirlenmesini engelleyecek bir eyleminin olmadığı, karşılıksız yararlanma kastıyla hareket etmediğinin tesbiti halinde beraat kararı verilmesi gerekeceği,
+3- Bilirkişi raporu ile sanığın tüketim miktarının belirlenmesini engelleyerek karşılıksız yararlanma kastıyla hareket ettiğinin tesbiti halinde; 02/07/2012 tarihli 28344 sayılı Resmi Gazete'de yayımlanıp 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanun'un geçici 2/1 ve 2. fıkraları gereğince kurum zararının yürürlük tarihinden itibaren 6 aylık sürede ödenmemesinin, dosyaların mahkemelerin elinde olmaması, gerçek zararın usulünce belirlenememiş olması vb sebeplere de dayanması, hak kaybına yol açmamak amacıyla 15/03/2016 tarih 2014/13-409 Esas ve 2016/124 Karar sayılı Ceza Genel Kurulu kararı ile de kabul edildiği üzere bilirkişi tarafından normal tarifeye göre hesaplanan vergili ve cezasız kurum zararının, varsa daha önce yapılan ödemeler kurumdan sorulup mahsup edildikten sonra kalan miktar belirlenip verilecek makul sürede ödenmesi halinde suç tarihine göre ceza verilmesine yer olmadığına karar verileceği, ödenmediği takdirde yargılamaya devamla dosyadaki delillere göre hüküm kurulacağı tebliğ ve ihtar edilip yüze karşı ise talep etmesi halinde, tebligat yapılıyorsa makul bir süre verilerek sonucuna göre hüküm kurulması gerektiği halde, eksik kovuşturma ile beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan Boğaziçi Elektrik Dağıtım A.Ş. vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 20.12.2017 tarihinde oybirliğiyle karar verildi.
