@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/24500 E. , 2017/28262 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıklar hakkında; TCK'nun 157/1, 62, 52, 51 maddeleri gereğince mahkumiyet(2 kez)
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar müdafiileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Hükmolunan ceza miktarlarına nazaran sanık ... müdafiinin duruşmalı inceleme talebinin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 318. maddesi uyarınca reddine karar verilerek yapılan incelemede;
+7201 sayılı Tebligat Kanununun 10.maddesine 11/01/2011 tarih ve 6099 S.K./3.maddesi ile eklenen "Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." hükmüne göre sanığın yokluğunda verilen 24/11/2016 tarih ve 2009/1166 esas ve 2013/335 karar sayılı ek kararın dosyada bilinen son adresine yapılan tebligatın adres bırakmadan taşındığından dolayı tebliğ edilememesi üzerine, nüfus müdürlüğünden sanığın yerleşim yeri adresinin tebligat yapıldığı tarihte neresi olduğunun tespiti ile bilinen son adresten farklı bir adres olduğu anlaşıldığı taktirde tebligatın bu adrese çıkarılması gerekeceği, bu nedenle bilinen son adresine aynı kanunun 35.maddesine göre yapılan tebligatın geçersiz olduğu anlaşılmakla, sanığın eski hale getirme talebinin kabulü ile temyiz talebinin öğrenme üzerine ve süresinde olduğu kabul edilerek yapılan incelemede,
+Sanıklara yüklenen dolandırıcılık suçu nedeniyle, hükümlerden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanıkların hukuki durumlarının takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanıklar müdafiilerin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 20.12.2017 tarihinde oybirliğiyle karar verildi.
