@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/20649 E. , 2017/14708 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 18.09.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 197/1. madde ve fıkrası uyarınca hükümlülüğüne dair; KOCAELİ 2. Ağır Ceza Mahkemesinin 06.04.2017 gün ve 2017/125 esas, 2017/182 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sübutuna ve ertelemeye yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.12.2017 gününde oybirliğiyle karar verildi.
