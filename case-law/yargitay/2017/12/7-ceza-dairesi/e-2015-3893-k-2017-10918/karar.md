@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2015/3893 E. , 2017/10918 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, Hükümlülük, Müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan ... İdaresi vekilinin sanık ...'...ilişkin beraat hükmüne yönelik temyiz talebinin yapılan incelemesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık ...'...ilişkin mahkumiyet hükmüne yönelik sanığın ve Katılan ... İdaresi vekilinin temyiz talebinin yapılan incelemesinde;
+Dosya kapsamına göre, sanığın ... işlemlerine tabi tutulmaksızın kaçak olarak ülkeye sokulan 43.000 paket bandrolsüz sigarayı ticari maksatla bulundurmak eyleminden ibaret somut olayda, sanığın 5607 sayılı Kanunun 3/18. maddesi uyarınca teşdiden cezalandırılmasına karar verilmiş ise de, hükümden sonra 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile 5607 sayılı Kanunun 3/18. maddesinde değişiklik yapıldığı, sanığın eyleminin kaçakçılık fiiline iştirak etmeksizin kaçak olarak ülkeye sokulan suça konu eşyayı ticari maksatla bulundurmak eyleminden dolayı 5607 sayılı Kanunun 3/10. maddesindeki "Kaçakçılık suçunun konusunu oluşturan eşyanın akaryakıt ile tütün, tütün mamulleri, etil alkol, metanol ve alokollü içkiler olması halinde, yukardaki fıkralara göre verilecek cezalar yarısından iki katına kadar artırılır, ancak bu fıkranın uygulanması suretiyle verilecek ceza üç yıldan ... olamaz." şeklindeki düzenlemeye nazaran 6545 sayılı Yasa ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/5, 3/10, 3/22. maddeleri ile 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddelerinin ilgili tüm hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe Yasanın belirlenmesinin gerekmesi,
+Kabule göre ise;
+1-01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan "yaptırım" ibaresinin "tedbir" olarak değiştirilip, 5275 sayılı Yasanın 106. maddesinin 4. ve 9. fıkralarının yeniden düzenlenip, yine 01/06/2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler ve 10. fıkrasının da yürürlükten kaldırılması karşısında adli para cezasının ödenmemesi durumunda hapse çevrileceğinin ihtar edilmesi,
+2-Suçtan doğrudan zarar görmeyen ... lehine vekalet ücretine hükmolunması, Yasaya aykırı, sanığın ve katılan vekilinin temyiz itirazları yerinde görüldüğünden 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 20.12.2017 tarihinde oybirliğiyle karar verildi.
