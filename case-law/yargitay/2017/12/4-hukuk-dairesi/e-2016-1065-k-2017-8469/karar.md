@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2016/1065 E. , 2017/8469 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... İnşaat Ltd. Şti. ve diğerleri aleyhine 01/03/2011 gününde verilen dilekçe ile tacirler arası haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 13/05/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı ... İletişim Hizmetleri A.Ş. vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, tacirler arası haksız eylem nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş; hüküm, davacı vekili ve davalılardan ... İletişim Hizmetleri A.Ş vekili tarafından temyiz edilmiştir.
+Dosya kapsamından, davacı vekilinin hükümden sonra, UYAP sisteminden alınan 17.02.2016 tarihli dilekçesi ile davadan feragat ettiklerini bildirdiği anlaşılmaktadır.
+Feragat, davaya son veren taraf işlemlerinden olup, davacı tarafın dava konusu haktan feragat etmesidir. Feragat, hüküm kesinleşinceye kadar her aşamada gözetilir ve kesin hüküm gibi sonuç doğurur (6100 sayılı HMK'nın 311.maddesi). Davacı vekilinin davadan feragat etme yetkisine sahip olduğu anlaşıldığından, bu aşamada feragat hakkında karar verme yetkisi yerel mahkemeye ait bulunduğuna göre, davacı vekilinin davadan feragat beyanı hakkında bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre tarafların temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve taraflardan peşin alınan harçların istekleri halinde geri verilmesine 20/12/2017 gününde oybirliğiyle karar verildi.
