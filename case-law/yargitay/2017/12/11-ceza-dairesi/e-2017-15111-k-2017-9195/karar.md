@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/15111 E. , 2017/9195 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Memurun resmi belgede sahteciliği, resmi belgede sahtecilik
+HÜKÜM : Sanıklar hakkında memurun resmi belgede sahteciliği suçundan; beraat
+Sanık ... hakkında resmi belgede sahtecilik suçundan; düşme
+
+I-Sanık ... hakkında resmi belgede sahtecilik suçundan zamanaşımı nedeniyle verilen düşme kararına yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde:
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “resmi belgede sahtecilik” suçunun yasada gerektirdiği cezasının üst sınırı itibariyle tabi olduğu, 01.06.2005 tarihinde yürürlüğe giren ve sanık lehine olan 5237 sayılı TCK'nun 204/1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının zamanaşımı nedeniyle düşürülmesi gerektiği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+
+II-Sanık ... ve ... hakkında kamu görevlisinin resmi belgede sahteciliği suçundan verilen beraat kararına yönelik Cumhuriyet savcısının temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanununun 7. ve 5349 Sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “kamu görevlisinin resmi belgede sahteciliği" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK’nın 102/3 ve 104/2. maddelerinde öngörülen dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nın 321 maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nın 102/3, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 21.12.2017 tarihinde oybirliği ile karar verildi.
