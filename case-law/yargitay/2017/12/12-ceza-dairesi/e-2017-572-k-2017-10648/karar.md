@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/572 E. , 2017/10648 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : Karar Verilmesine Yer Olmadığına
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında karar verilmesine yer olmadığına ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 179/2, 62/1. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Kuşadası 1. Sulh Ceza Mahkemesi'nin 22/05/2008 tarih ve 2008/120 esas, 2008/391 sayılı kararının 11.09.2008 tarihinde kesinleşmesini müteakip sanığın öngörülen denetim süresinin adli sicil kaydına göre kasıtlı bir suç işlenmeksizin iyi halli olarak geçirilmiş olduğunun anlaşılması nedeniyle, mahkemece 10/10/2013 tarihinde 2013/752-678 sayılı dosya üzerinden CMK' nın 231/10. maddesi gereğince yapılan değerlendirme sonucunda "Davanın Düşürülmesine" karar verildiği ve bu kararın temyiz edilmeksizin kesinleştiği, ihbar üzerine dosya yeniden ele alınarak daha önce dosyada düşme kararı verilmiş olduğu gerekçesiyle, ihbar doğrultusunda “karar verilmesine yer olmadığına” dair kararı kapsayan dosya incelendi;
+Karar verilmesine yer olmadığına ilişkin kararın CMK'nın 223/1. maddesinde belirtilen hüküm türleri arasında yer almaması sebebiyle temyiz kabiliyetinin bulunmadığının anlaşılması karşısında; dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.12.2017 tarihinde oybirliğiyle karar verildi.
