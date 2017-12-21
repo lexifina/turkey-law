@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2017/4684 E. , 2017/11483 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1163 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- 1163 sayılı Kanun'un Ek 1. maddesinde “Bu Kanunda geçen Bakanlık isimleri "İlgili bakanlık" olarak değiştirilmiştir. İlgili bakanlık deyiminden, bu Kanun kapsamındaki tarımsal amaçlı kooperatifler ve üst kuruluşları için Tarım ve Köyişleri Bakanlığı, yapı kooperatifleri ve üst kuruluşları için Bayındırlık ve İskan Bakanlığı ve diğer kooperatifler ve üst kuruluşlar için ise Sanayi ve Ticaret Bakanlığı anlaşılır.” aynı Kanun'un Ek 2/son. maddesinde “ İlgili bakanlık, kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunabilir.” hükümleri karşısında Gümrük ve Ticaret Bakanlığı' nın söz konusu davaya katılma hakkının bulunduğu, suçtan zarar görenin kovuşturma evresinde duruşmalardan haberdar edilme ve kovuşturmanın her aşamasında kamu davasına katılma hakkı bulunması karşısında, suçtan zarar görene duruşma gününü bildirir davetiye çıkartılmadan yargılamaya devam edilerek hüküm kurulmak suretiyle, CMK'nın 234. maddesinin 1. fıkrasının (b) bendine aykırı davranılması,
+2- 1163 sayılı Kanun'un 57. maddesinde yönetim kurulu üyelerinin en çok dört yıl için seçilebileceğinin ve aynı Kanunun ek 2/2. maddesinde de olağan genel kurul toplantı çağrısının yönetim kurulu üyeleri tarafından yapılacağının hükme bağlandığı ile sanıkların 07/08/2010 tarihli olağan genel kurul toplantısında iki yıllığına yönetim kurulu üyeliğine seçildiklerinin anlaşılması karşısında; sanıkların genel kurul toplantısını süresinde yapmadıkları anlaşıldığından atılı suçtan mahkumiyetleri yerine yerinde görülmeyen gerekçe ile beraatlerine karar verilmesi,
+3-Gerekçeli karar başlığında suç tarihinin "01/07/2012" yerine "01/01/2012" olarak yazılması,
+Kanuna aykırı ve O Yer Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak, HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 21/12/2017 tarihinde oybirliğiyle karar verildi.
