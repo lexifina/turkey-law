@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2015/20440 E. , 2017/9219 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacılar, .... Köyü çalışma alanında bulunan ve 1967 yılında yapılan kadastro sırasında tespit harici bırakılan taşınmaz hakkında irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle, dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulü ile, fen bilirkişi raporunda ve ekli krokisinde (A) harfi ile gösterilen 1.284,45 metrekarelik yerin davacılar adına iştirak halinde mülkiyet olarak tapuya kayıt ve tesciline, karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava; kadastro çalışmaları sırasında tespit harici bırakılan taşınmaz bölümünün tescili istemine ilişkindir. Mahkemece çekişmeli taşınmazda muris ... mirasçıları davacılar ... ve arkadaşları yararına zilyetlikle taşınmaz edinme koşullarının oluştuğu kabul edilmek suretiyle hüküm kurulmuş ise de; hüküm tarihinden önce yürürlüğe giren 6360 sayılı Yasa'nın 1. maddesi uyarınca Büyükşehir Belediyesi sınırları tüm ilin idari sınırları olacak şekilde genişletilmiş olduğu halde, ilgili kamu tüzel kişisi olarak Antalya Büyükşehir Belediye Başkanlığı davaya dahil edilmeden taraf koşulu sağlanmaksızın karar verilmiştir. Taraf koşulu; 6100 sayılı HMK’nın 114/1-d maddesi gereğince dava şartı olup mahkemelerce re’sen gözetilecektir (HMK 115/1). Bu açıklamalar ışığında; 30.03.2014 tarihinde yürürlüğe giren 6360 sayılı Yasa'nın 1. maddesi uyarınca, mahkemece öncelikle yukarıda anlatılan şekilde husumet yaygınlaştırılmalı,....Büyükşehir Belediye Başkanlığı davaya dahil edilerek taraf teşkili sağlanmalıdır, bu yolla taraf koşulu sağlandıktan sonra yasal hasım olan ilgili ...çerçevesinde toplanan tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmelidir. Taraf teşkili sağlanmadan karar verilmesi isabetsiz olup, davalı Hazine vekilinin temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 21.12.2017 gününde oybirliğiyle karar verildi.
