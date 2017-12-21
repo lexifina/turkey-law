@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/5950 E. , 2017/10674 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : Sanıklar hakkında ayrı ayrı; TCK'nın 85/2, 62/1. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar müdafiileri ve katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar ... ve ... müdafinin, sanık ... müdafinin, sanık ... müdafinin ve katılanlar vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Olay günü saat 20:15 sıralarında sürücü ... sevk ve idaresindeki minibüs ile devlet karayolunun yol çalışması nedeni ile trafiğe kapalı bulunan yolda ters yönde seyir halindeyken, olay mahalline geldiğinde, yol içine kazılmış bulunan menfez çukuruna düşmesi sonucu, altı kişinin ölümü ile dokuzu nitelikli olmak üzere 10 kişinin yaralandığı somut olayda; taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanun'un 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, olayda ölü ve yaralı sayısı, yaralanmaların niteliği ile hak ve nesafet kuralları da gözetilerek alt sınır daha fazla aşılarak ceza tayin ve tespiti gerekirken, temel cezanın eylemin oluş ve sonuçlarına uygun düşmeyecek şekilde 6 yıl hapis cezası olarak belirlenmek suretiyle yazılı şekilde hüküm kurularak sanıklar hakkında eksik cezaya hükmolunması,
+Kanuna aykırı olup, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 21/12/2017 tarihinde oybirliğiyle karar verildi.
