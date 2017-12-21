@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/21761 E. , 2017/14949 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 27.11.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca hükümlülüğüne dair; BURSA 20. Asliye Ceza Mahkemesinin 19.02.2015 gün ve 2014/870 esas, 2015/157 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma ve kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, kanuni ve yeterli olarak açıklanan gerekçeye göre sanığın, suç kastının bulunmadığına yönelik yerinde görülmeyen temyiz itirazının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 21.12.2017 gününde oybirliğiyle karar verildi.
