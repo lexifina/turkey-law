@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/3865 E. , 2017/9112 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 8. İş Mahkemesinden verilen 22.03.2017 günlü 2014/538 E. - 2017/79 K. sayılı hükmün, taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+06.08.2005 tarihli iş kazası sonucu vefat eden sigortalı ...’nın hak sahiplerine bağlanan gelirlerden oluşan Kurum zararının 506 sayılı Yasanın 26. maddesi kapsamında tahsili istemine ilişkin davada, Sosyal Güvenlik Kurumu Başkanlığının 23.11.2015 tarihli müzekkere cevabında, “adı geçenin ölümünün geçirdiği iş kazası sonucu olup olmadığına karar verilemediğinden hak sahiplerinin gelirleri durdurularak ölümün iş kazası sonucu olup olmadığına dair mahkeme kararının temini istenmiştir.” denildiği anlaşıldığından, Hak sahiplerine bağlanan gelirlerin devam edip etmediği davacı Kurumdan sorularak, yapılan Kurum işleminin tespiti ile bu işlem üzerine hak sahiplerince açılan dava olup olmadığının ve varsa sonucunun bildirilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.12.2017 gününde oybirliğiyle karar verildi.
