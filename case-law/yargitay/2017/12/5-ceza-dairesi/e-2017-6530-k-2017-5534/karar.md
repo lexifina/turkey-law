@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6530 E. , 2017/5534 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; Çifteler Asliye Ceza Mahkemesiyle ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çifteler Asliye Ceza Mahkemesinin 01/08/2017 gün ve 2017/194 E. 2017/353 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/12/2017 tarihinde oybirliğiyle karar verildi.
