@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2017/5755 E. , 2017/17256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın suç tarihinde müştekiyle aralarında çıkan kavga sonrasında aracına binerek hareket ettiği, müşteki ve tanık ...’ın aşamalardaki beyanlarına göre geri dönerek üzerine sürdüğü ve müştekiyi vücudunda ağır (5) derece kemik kırığına yol açacak şekilde yaraladığı olayda, sanığın eylemini haksız tahrik altında doğrudan kast ile işlediği gözetilmeden yerinde olmayan gerekçe ile sanık hakkında hükmolunan cezada 5237 sayılı TCK'nin 21/2. maddesi gereğince olası kast hükümlerinin uygulanması ve TCK'nin 87/3. maddesindeki, kasten yaralamanın vücutta kemik kırılmasına veya çıkığına neden olması halinde, TCK'nin 86/1. maddesine göre belirlenen cezanın, kırık veya çıkığın hayat fonksiyonlarındaki etkisine göre yarısına kadar artırılacağına dair düzenleme karşısında, mağdurdaki kırığın hayat fonksiyonlarına etkisi ağır (5) derece olarak belirlendiği halde, TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak sanık hakkında TCK'nin 86/1. maddesine göre belirlenen cezada (1/4) oranında artırım yapılmak suretiyle sanığa eksik ceza verilmesi karşı temyiz bulunmadığından ve yine Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 21/12/2017 gününde oybirliğiyle karar verildi.
