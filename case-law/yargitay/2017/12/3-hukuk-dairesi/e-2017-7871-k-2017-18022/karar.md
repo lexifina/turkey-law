@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2017/7871 E. , 2017/18022 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali ve tahliye davasının mahkemece yapılan yargılaması sonucunda, itirazın iptali davasının kabulüne, tahliyeye ilişkin davanın ise reddine yönelik olarak verilen hükmün süresi içerisinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, 42.000 TL kira alacağının tahsiline yönelik davalı aleyhine başlatılan icra takibine vaki itirazın 19.500 TL üzerinden kısmi iptali ile icra inkar tazminatının tahsiline ve davalının temerrüt nedeniyle kiralanandan tahliyesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, itirazın iptali davasının kabulü ile davalının ... İcra Müdürlüğü'nün 2016/398 E. Sayılı icra takibine konu alacağın 19.500 TL kısmına yönelik itirazının iptaline , takibin bu miktar üzerinden devamına , tahliyeye ilişkin davanın ise reddine karar verilmiş, hüküm davacı vekili tarafından reddedilen tahliye davasına hasren temyiz edilmiştir.
+1-) Harca tabi davalarda, başvurma harcı ve nisbi karar ve ilam harcının dörtte biri peşin olarak alınır (Harçlar Kanunu 27-28 mad). Dava açılırken harcın eksik alınmış olması halinde, mahkemece davaya devam olunabilmesi için harcın Harçlar Kanun'unun 30 ve 33. maddeleri uyarınca tamamlanması yoluna gidilir ve davacıya eksik harcı yatırması için süre verilir. Şayet verilen süreye rağmen eksik harç ikmal edilmez ise dosya işlemden kaldırılır ve HMK 150. maddesi uyarınca süresinde harç tamamlanarak dava yenilenmez ise davanın açılmamış sayılmasına karar verilir.
+Somut olayda; itirazın iptali ve tahliye davasında harca tabi dava değerinin son dönemde ödenen bir yıllık kira bedeli ve alacağın toplamı olduğu halde davacı tarafça sadece itirazın iptali davasına yönelik harç yatırıldığı, tahliye davasına ilişkin peşin harcın ise ödenmediği, mahkemece de eksik harcın ikmali için mehil verilmediği anlaşılmaktadır. Mahkemece, yıllık kira bedeli üzerinden eksik harcın tamamlattırılması, yatırılmadığı takdirde dosyanın işlemden kaldırılmasına karar verilmesi ve süresi içinde harç ikmaliyle yenilenme yapılmadığı takdirde davanın açılmamış sayılmasına karar verilmesi gerekirken, bu yönler gözetilmeksizin uyuşmazlığın esası incelenerek hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+2- ) Bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle tahliyeye ilişkin hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA, ikinci bentte açıklanan nedenle davacının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 21/12/2017 tarihinde oybirliğiyle karar verildi.
