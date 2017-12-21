@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/17476 E. , 2017/15016 K.
+
+"İçtihat Metni" Mala zarar verme suçundan sanık ... hakkında 17/11/2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 151/1. madde ve fıkrası uyarınca hükümlülüğüne dair; BURSA 5. Ağır Ceza Mahkemesinin 04/07/2014 gün ve 2014/215 esas, 2014/333 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Açıklanmasına karar verilen 17/11/2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karardan sonra, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 65. maddesiyle 5237 sayılı TCK.nun 152/2. maddesinde yapılan değişiklik neticesinde, mala zarar verme suçunun yakarak, yakıcı veya patlayıcı madde kullanılarak işlenmiş olması halinde, “verilecek ceza iki katına kadar artırılır” cümlesi, “bir katına kadar arttırılır” şeklinde değiştirilmiş olması karşısında; sanığın hukuki durumunun lehe kanun değişikliği kapsamında yeniden değerlendirilmesinde zorunluluk bulunması,
+Kabule göre ise,
+Sanığın adli sicil kaydında yer alan mahkumiyet kararlarından Bursa 5. Asliye Ceza Mahkemesi'nin görevi kötüye kullanma suçuna ilişkin 07.10.2002 tarih ve 2002/742 esas, 2002/610 karar sayılı ilamının tekerrüre esas olmasına rağmen hakkında, TCK.nun 58. maddesinin uygulanmaması,
+Bozmayı gerektirmiş, müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. ve 326/son maddesi gereğince BOZULMASINA, 21.12.2017 tarihinde oybirliğiyle karar verildi.
