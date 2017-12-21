@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/10934 E. , 2017/9122 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... Kömür İşletmeleri A.Ş adına Av. ... 3-... İşl. ... Lin. İşl. Mües. Müd. adına Av. ... 4-Türkiye Kömür İşletmeleri Genel Müd. adına Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 04.02.2016 günlü ve 2015/178 – 2016/117 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-(...) ve (...5) sicil nolu işyerlerine ilişkin kayıtların davalı Kurumdan (SGK) celp edilerek dosya içerisine alınmasına,
+2-Davacıya ait davalı Kurum nezdindeki şahsi sicil dosyası (özellikle; 5510 sayılı Yasanın 86. ve 506 sayılı Yasanın değişik 79. maddesi hükmüne göre ay içerisinde bazı iş günlerinde çalıştırılmadığı beyan edilen sigortalıların 30 günden az çalıştıklarını belgeleyen bilgilerin prim bildirgelerine eklenmesi suretiyle bildirilmesi gerekmekte olup eksik bildirilen günlere ilişkin tüm prim bildirgelerinin ekleriyle birlikte içerecek şekilde) celbedilip, dosyaya eklendikten sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine 21.12.2017 gününde oybirliğiyle karar verildi.
