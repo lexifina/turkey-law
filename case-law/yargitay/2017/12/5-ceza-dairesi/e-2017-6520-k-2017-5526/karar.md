@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6520 E. , 2017/5526 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 2. Ağır Ceza Mahkemesiyle ... 10. Ağır Ceza Mahkemesi ve ... 14. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, ... 2. Ağır Ceza Mahkemesi ve ... 14. Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen ... 10. Ağır Ceza Mahkemesinin 23/08/2017 gün ve 2017/186 E. 2017/23 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/12/2017 tarihinde oybirliğiyle karar verildi.
