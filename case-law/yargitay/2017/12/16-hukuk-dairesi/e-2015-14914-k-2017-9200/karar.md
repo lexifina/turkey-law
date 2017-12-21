@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2015/14914 E. , 2017/9200 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... Mahallesi çalışma alanında bulunan ve tapuda ... adına kayıtlı bulunan eski 643 parsel sayılı 7640 metrekare yüzölçümündeki taşınmaz, 117 ada 27 parsel numarasıyla ve 6.223,96 metrekare yüzölçümlü olarak; ... ve arkadaşları adına tapuda kayıtlı bulunan eski 644 parsel sayılı 9450 metrekare yüzölçümündeki taşınmaz, 117 ada 23 parsel numarasıyla ve 10.260,07 metrekare yüzölçümlü olarak; ... adına tapuda kayıtlı bulunan eski 642 parsel sayılı 457 metrekare yüzölçümündeki taşınmaz, 117 ada 28 parsel numarasıyla ve 641,68 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı ..., uygulama kadastrosu sırasında kendisine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin davalılara ait 117 ada 23 ve 28 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne; fen bilirkişi tarafından hazırlanan 28.04.2015 ve 03.06.2015 tarihli rapor ve ekleri krokide çekişme konusu 117 ada 23 parsel sayılı taşınmazın (A) harfi ile gösterilen 763,26 metrekare yüzölçümündeki bölümün davacıya ait 117 ada 27 parsel sayılı taşınmaza, 117 ada 28 parsel sayılı taşınmazın (B) harfi ile gösterilen 259,78 metrekare yüzölçümündeki bölümünün davalıya ait 117 ada 27 parsel sayılı taşınmaza ilavesine, çekişme konusu 117 ada 23 sayılı parsel sayılı taşınmazın 9.496,51 metrekare, 117 ada 27 parsel sayılı taşınmazın 7.242,30 metrekare, 117 ada 28 parsel sayılı taşınmazın ise 381,90 metrekare yüzölçümüyle tapuya tesciline karar verilmiş; hüküm, davalı ... ile davalı ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına,
+21.12.2017 gününde oybirliği ile karar verildi.
