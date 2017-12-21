@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2017/6568 E. , 2017/10959 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacılar vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Dairenin 08/12/2016 tarihli kararı ile; çekişmeli taşınmazın bulunduğu ... köyü ile komşu köy olan ... köylerinde yapılan orman kadastrosuna ilişkin tutanaklar ve haritalar için dosyanın mahalline iadesine karar verilmişse de iade ile istenen hususların tam olarak yerine getirilmediği anlaşılmaktadır.İşin sürüncemede kalmasına neden olmamak adına, iade kararının bizzat mahkeme hakimince takibi ile eksiksiz ve en kısa sürede yerine getirilmesi gerekmektedir.Temyiz incelemesi yapılabilmesi için;
+Çekişmeli taşınmazın bulunduğu... köyü ile komşu ... köyünde yapılan orman kadastrosuna ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile (her iki köyde yapılan orman kadastro çalışmalarına ilişkin tutanakların ayrı ayrı gönderilmesi) çekişmeli taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir ... ve ... köylerine ait kenarlaştırılmış orman tahdit haritasının orijinalinden çekilmiş renkli fotokopi örneğinin Orman Yönetiminden getirtilmesi, ayrıca dava edilen yerin hangi köyün orman kadastro ve arazi kadastro çalışma alanı içinde kaldığının belirtilmesi,Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri H0izmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 21/12/2017 günü oybirliğiyle karar verildi.
