@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2017/9065 E. , 2017/15013 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Muhafaza görevini kötüye kullanma
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, sair temyiz itirazlarının reddine, ancak;
+1- Seçenek yaptırım olan adli para cezaları ile doğrudan hükmedilen adli para cezalarının yerine getirilmemesi halinde 5275 sayılı kanunun 6545 sayılı kanunla değişik 106/3.maddesi uyarınca infaz aşamasında re'sen uygulama yapılabileceğinden hüküm fıkrasında sanık hakkında hükmedilen adli para cezasının ödenmemesi halinde hapse çevrileceğine dair ihtaratın yapılması,
+2- TCK.nın 289/1 maddesinde yaptırım olarak üç aydan iki yıla kadar hapis ve üç bin güne kadar adli para cezasının öngörüldüğü ve TCK.nın 52/1 maddesi gereğince adli para cezalarının alt sınırının 5 gün adli para cezası olduğu gözönüne alındığında, sanık hakkında temel ceza tayin edilirken hapis cezasının alt sınırdan tayin edilmesine rağmen kanuni ve yeterli gerekçe gösterilmeden gün adli para cezasının alt sınırından uzaklaşılarak 12 gün olarak belirlenmesi suretiyle fazla ceza tayini,
+Kanuna aykırı bulunduğundan, sanığın temyiz itirazları da bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı CMK.nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASI, ancak bu husus yeniden yargılanmayı gerektirmediğinden, aynı kanunun 322. maddesi uyarınca, hükmün 6. paragrafından "ve ödenmeyen adli para cezasının hapse çevrileceğinin" kısmının hükümden çıkarılması ile "sanığa verilen cezalardan gün adli para cezasının 5 gün olarak belirlenip, TCK.nun 62. maddesi gereğince 1/6 oranında indirim yapılarak 4 gün adli para cezası ve 52. maddesi gereğince de günlüğü 20.00 TL hesabı ile paraya çevrilerek sonuç adli para cezasının 80 TL'ye indirilmek" suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.12.2017 gününde oybirliğiyle karar verildi.
