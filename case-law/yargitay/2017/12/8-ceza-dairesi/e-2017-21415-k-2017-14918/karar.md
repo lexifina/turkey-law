@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/21415 E. , 2017/14918 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 30.12.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; BÜYÜKÇEKMECE 16. Asliye Ceza Mahkemesinin 24.01.2017 gün ve 2016/496 esas, 2017/38 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, kastının bulunmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 21.12.2017 gününde oybirliğiyle karar verildi.
