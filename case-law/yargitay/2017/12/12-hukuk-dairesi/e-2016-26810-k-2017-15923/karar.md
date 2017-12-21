@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/26810 E. , 2017/15923 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından ipoteğin paraya çevrilmesi yolu ile icra takibine başlandığı, borçlunun icra mahkemesine başvurusunda, meskeniyet şikayetinde bulunarak taşınmaz üzerindeki haczin kaldırılmasını istediği, mahkemece, şikayetin reddine karar verildiği görülmüştür.
+İİK'nun 82/1-12. maddesinde yer alan borçlunun haline uygun meskeninin haczedilemeyeceğine ilişkin haczedilmezlik şikayeti, haciz yoluyla yapılan takipler hakkında uygulanır. İpoteğin paraya çevrilmesi yolu ile yapılan icra takibinde haciz safhası olmadığından, bir diğer anlatımla haciz bulunmadığından, haczedilmezlik (meskeniyet) şikayetinde bulunma olanağı yoktur.
+Mahkemece, şikayetin bu gerekçe ile reddine karar verilmesi gerekirken, taşınmazın tapu kaydındaki ipoteğin zorunlu olmaması nedeniyle borçlunun meskeniyet iddiasından vazgeçmiş sayılacağı gerekçesiyle istemin reddine hükmolunması isabetsiz ise de, sonuçta şikayet reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 31,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/12/2017 gününde oybirliğiyle karar verildi.
