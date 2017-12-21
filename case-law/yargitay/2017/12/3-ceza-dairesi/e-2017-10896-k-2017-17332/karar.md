@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2017/10896 E. , 2017/17332 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1)Van 1. Sulh Ceza Mahkemesi'nin 03/02/2011 tarih ve 2010/1027 E. 2011/57 K. sayılı kararı ile ... çocuk hakkında kasten yaralama suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın 11/03/2011 tarihinde kesinleşmesinden sonra denetim süresi içerisinde Yüksekova Sulh Ceza Mahkemesi'nin 05/06/2013 tarih 2012/117 E. 2013/191 K. sayılı ilamıyla 5237 sayılı TCK'nin 106/1-1. cümle gereğince 3.000 adli para cezası ile cezalandırılmasına karar verildiği, kararın 10/09/2013 tarihinde kesinleştiği anlaşılmakla; sanığın denetim süresi içinde işlediği ve ihbara konu TCK'nin 106/1-1.cümlesi maddesinde tanımlanan tehdit suçunun, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile yeniden düzenlenen uzlaşma kapsamına alındığı anlaşılmakla; söz konusu ilamın akıbetinin mahkemesinden sorularak sonucuna göre, kararın açıklanma koşullarının oluşup oluşmadığının değerlendirilmesinde zorunluluk bulunması,
+2)... çocuğun üzerine atılı silahla basit yaralama suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamında kaldığı anlaşılmakla; ... çocuk ile mağdur arasında 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması lüzumu,
+Bozmayı gerektirmiş, ... çocuğun temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 21.12.2017 gününde oybirliğiyle karar verildi.
