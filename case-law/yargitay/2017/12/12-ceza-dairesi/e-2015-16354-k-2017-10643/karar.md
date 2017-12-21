@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2015/16354 E. , 2017/10643 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 223/2-e maddesi uyarınca Beraat
+
+2863 sayılı Kanuna aykırılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, Konya Kültür ve Tabiat Varlıklarını Koruma Kurulunun 01/07/1992 tarih, 1368 sayılı ve Eskişehir Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun 21/03/2008 tarih, 2613 sayılı kararları ile tescilli Akşehir Gölü 1. derece doğal sit alanı içerisindeki hissedarı olduğu taşınmazı sürüp arpa ekerek, alana izinsiz fiziki müdahalede bulunduğu, her ne kadar dosya kapsamında, sit tesciline ilişkin kurul kararlarının mahallinde duyurulduğuna dair bilgi - belge mevcut değil ise de, sanığın, kovuşturma aşamasında doğruluğunu ve kendisine ait olduğunu kabul ettiği kolluk ifadesinde, arazinin, Akşehir gölü çevresi, 1. derece doğal sit alanı içerisinde kaldığını bildiğini, ancak, tapusu olduğu için araziyi sürüp ektiğini söylediği anlaşılmakla;
+Olay yerinde keşif yapılarak, üzerinde müdahale gerçekleştirilen taşınmazın tespit edilmesi, taşınmazı sürüp arpa ekme fiilinden dolayı 1. derece doğal sit alanının zarar görüp görmediğinin, bitki örtüsünde tahribat ve ekolojik dengede bozulma olup olmadığının tereddütsüz şekilde belirlenmesi, sonucuna göre zararın varlığı halinde, “tescil edilen sit alanının zarar görmesine kasten sebebiyet verme” suçundan; zararın yokluğu halinde ise, “izinsiz inşai ve fiziki müdahalede bulunma” suçundan sanığın mahkumiyetine karar verilmesi gerektiği gözetilmeksizin, eksik araştırma ve “sanığın taşınmazın sit alanında kaldığını bilerek sürüp ektiğine dair delil elde edilemediği” şeklindeki gerekçe ile beraatine hükmedilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince beraate ilişkin hükmün isteme uygun olarak BOZULMASINA, 21/12/2017 tarihinde oybirliğiyle karar verildi.
