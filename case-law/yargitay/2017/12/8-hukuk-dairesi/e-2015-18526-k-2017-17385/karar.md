@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2015/18526 E. , 2017/17385 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtiraz
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Borçlu aleyhine .. 2.Asliye Hukuk Mahkemesi'nin 2014/582Esas-2015/112 Karar sayılı ilamına dayanılarak ilamlı icra takibine başlandığı; borçlunun İcra Mahkemesi'ne başvurarak,takip konusu borcun icra emri tebliğinden önce alacaklının banka hesabına ödendiğinden itfa nedeniyle icranın geri bırakılmasını talep ettiği, alacaklı vekilinin yapılan ödemenin taraflarına bildirilmediğini, ödemeden takipten sonra haberdar olduklarını beyan ettiği, Mahkemece ilamda hüküm altına alınan alacak kalemlerinin takipten önce ödendiğine ilişkin taraflar arasında ihtilaf olmadığı ve takipten önce alacaklının bu ödemeden haberdar edilmemesi nedeniyle takip başlatılmasında borçlu kusurlu olduğundan borçlu lehine vekalet ücreti ve yargılama giderine hükmedilemeyeceği belirterek icranın geri bırakılmasına karar verildiği,hükmün alacaklı vekili tarafından temyiz edildiği anlaşılmıştır.
+Başvuru bu hali ile İİK'nun 33/1. maddesine dayalı, icra emri tebliğinden önceki döneme ilişkin itfa itirazıdır.
+6098 Sayılı T.B....'nun 100. maddesinde, ''Borçlu faiz veya masrafları tediyede gecikmiş değil ise, kısmen yaptığı ödemeyi ana borçta düşme hakkına sahiptir. '' hükmü yer almaktadır.
+Somut olayda,dayanak ilamdaki alacak ,yargılama gideri,ilam vekalet ücreti ve faizlerinin tahsili amacıyla toplam 7039,00TL üzerinden icra takibinin 28.04.2015 tarihinde başlatıldığı, icra emrinin borçlu vekiline 29.04.2015 tarihinde tebliğ edildiği, 15.04.2014 tarihinde 7006,32TLTL ödemenin banka hesabına havale edildiği anlaşılmaktadır. Mahkemenin de kabulünde olduğu üzere, ödemeden takipten önce alacaklı veya vekilinin haberdar edildiği ispatlanamamıştır. Bu durumda alacaklı tarafından takip başlatılmasında bir usulsüzlük bulunmamaktadır. Bu nedenle yapılan bu ödemenin kısmi ödeme olduğunun ve borçlunun takip masrafları, icra vekalet ücreti ve faizden sorumlu olduğunun kabulü gerekir.
+Mahkemece, TBK'nun 100. maddesi ve İİK'nun 33. maddesi gözetilerek Yargıtay denetimine imkan verecek şekilde, bilirkişi incelemesi yaptırılmak suretiyle işlemiş faiz, icra vekalet ücreti ve takip masrafları dikkate alınarak borç miktarının belirlenmesi ve oluşacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca ve İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 21.12.2017 tarihinde oybirliğiyle karar verildi.
