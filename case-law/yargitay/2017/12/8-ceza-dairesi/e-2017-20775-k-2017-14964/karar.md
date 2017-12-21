@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/20775 E. , 2017/14964 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 12.10.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; SİLİVRİ 4. Asliye Ceza Mahkemesinin 10.04.2015 gün ve 2015/114 esas, 2015/371 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma ve kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, kanuni ve yeterli olarak açıklanan gerekçeye göre sanığın, eksik inceleme yapıldığına yönelik yerinde görülmeyen temyiz itirazının reddiyle usul ve kanuna uygun hükmün ONANMASINA, 21.12.2017 gününde oybirliğiyle karar verildi.
