@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/20680 E. , 2017/14965 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 13/12/2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ANKARA 14. Asliye Ceza Mahkemesinin 13/12/2012 gün ve 2012/622 esas, 2012/713 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma ve kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, kanuni ve yeterli olarak açıklanan gerekçeye göre sanığın lehe hükümlerin uygulanmasına yönelik yerinde görülmeyen temyiz itirazının reddiyle usul ve kanuna uygun hükmün ONANMASINA, 21.12.2017 gününde oybirliğiyle karar verildi.
