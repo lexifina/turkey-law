@@ -1,0 +1,17 @@
+23. Hukuk Dairesi 2017/2137 E. , 2017/3807 K.
+
+"İçtihat Metni"....
+
+Taraflar arasında görülen sözleşmenin iptali davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 28.03.2017 gün ve 2016/5381 Esas, 2017/966 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi asıl davada davacı-karşı davada davalı S.S. ... Kooperatifleri Birliği vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Asıl davada davacı vekili, müvekkili arsa sahibi ile davalı yüklenici ... arasında 16.02.2011 tarihli arsa payı karşılığı inşaat sözleşmesi imzalandığını, sözleşmenin 5. maddesinde sözleşme tarihinden itibaren 12 ay içinde imar durum belgesinin alınmaması halinde sözleşmenin feshinin kabul edileceğinin düzenlendiğini, sözleşmenin imzalanmasından sonra davalı yüklenicinin imar durumu ile ilgili hiçbir müraacatının bulunmadığını, bu haliyle taraflara hak ve sorumluluk yüklemeyeceğini ileri sürerek sözleşmenin baştan itibaren geçersiz ve yok hükmünde olduğunun tespiti ile arsa payı karşılığı inşaat sözleşmesinin geriye etkili feshini, sözleşmesinin baştan yok hükmünde olması sebebiyle 01.07.2013 tarihli fesih sözleşmesiyle aynı tarihli temlik sözleşmelerinin de müvekkilini borç altına sokamayacağını, işbu sözleşmelerin de geçersizliğinin tespiti ile gabin nedeniyle iptallerine ve 14.000.000,00 TL borçlu olunmadığının tespitine karar verilmesini talep ve dava etmiş, karşı davanın ise reddini savunmuştur.
+Karşı davada davacı vekili, halen yürürlükte olan arsa payı karşılığı inşaat sözleşmesine rağmen davalı birliğin, diğer davalı ... ile sözleşme imzaladığını, bu nedenle kötü niyetli olduğunu, davalı birliğin arsa payı karşılığı inşaat sözleşmesinden kaynaklanan edimlerini ifa etmek yerine üçüncü şahıslarla görüşmeler yaparak yeni sözleşme yaptığını, böylelikle geçerli sözleşmeye aykırı davrandığını, fesih sözleşmesinin 9. maddesi uyarınca henüz yürürlüğe girmeyen fesih sözleşmesi nedeniyle arsa payı karşılığı inşaat sözleşmesinin halen yürürlükte olduğunu ileri sürerek, arsa payı karşılığı inşaat sözleşmesinin aynen ifası ile müvekkili adına tekrar tapuda tescili ve şerhine, bu talepleri kabul görmediği takdirde sözleşmenin feshi ile yaklaşık 400.000.000,00 TL tutarındaki müspet zarar ve mahrum .../...
+
+S.2.
+
+kalınan kârın tespiti şimdilik 1.000.000,00 TL'nin davalı birlikten tahsiline karar verilmesini talep ve dava etmiştir.
+Asıl davada davalı ... Şirket vekili, davacı birliğin 14.000.000,00 TL'yi ödememek amacıyla açtığı davanın hakkın kötüye kullanılması mahiyetinde olduğunu savunarak, davanın reddini istemiştir.
+Mahkemenin15.07.2013 tarih ve 2014/903 E, 2016/349K sayılı ilamı ile asıl davanın ve karşı davanın reddine dair kararı asıl davada davacı birlik vekili tarafından temyiz edilmesi üzerine Dairemizin 28.03.2017 tarih ve 2016/5381 E, 2017/966 K sayılı ilamı ile onanmıştır.
+Bu kez, asıl davada davacı-karşı davada davalı ...Kooperatifleri Birliği vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davacı-karşı davada davalı vekilinin karar düzeltme isteminin REDDİNE, alınması gereken karar düzeltme harcı peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, ve takdiren 275,00 TL para cezasının karar düzeltme isteyenden alınarak ... gelir kaydedilmesine, 21.12.2017 tarihinde oybirliğiyle karar verildi.
