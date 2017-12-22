@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/25659 E. , 2017/15998 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından ipoteğin paraya çevrilmesi yolu ile ilamlı icra takibine başlanıldığı ve borçluya örnek 6 nolu icra emri tebliğ edildiği, borçlunun icra mahkemesine başvurusunda meskeniyet şikayetinde bulunarak taşınmaz üzerindeki haczin kaldırılmasını istediği, mahkemece, istemin kabulü ile haczin kaldırılmasına karar verildiği görülmüştür.
+Takip, ipotek alacağına dayalı olarak başlatılmıştır. Borçlu, ipotek kurulurken bu evi mesken olarak kullanmaktan vazgeçmiş sayılır. İİK'nun 82/1-12. maddesinde yer alan borçlunun haline uygun meskeninin haczedilemeyeceği düzenlemesi haczedilmezlik şikayeti olup, haciz yoluyla yapılan takipler hakkında uygulanır. İpoteğin paraya çevrilmesi yolu ile ilamlı icra takibinde haciz safhası bulunmadığı gibi meskeniyet şikayetine konu edilecek bir “haciz işlemi” de mevcut olmadığından bir diğer anlatımla haciz bulunmadığından haczedilmezlik (meskeniyet) şikayetinde bulunma olanağı yoktur.
+O halde mahkemece, şikayetin reddine karar verilmesi gerekirken, eksik inceleme ve yazılı gerekçe ile şikayetin kabulü ile haczin kaldırılması yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/12/2017 gününde oybirliğiyle karar verildi.
