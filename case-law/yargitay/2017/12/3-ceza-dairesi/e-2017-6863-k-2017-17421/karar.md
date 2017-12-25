@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/6863 E. , 2017/17421 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Hükmün açıklanmasına dair kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerektiği dikkate alınmaksızın, yazılı şekilde hüküm kurulmak suretiyle Anayasa'nın 141. ve 5271 sayılı CMK'nin 34 ve 223, 230. maddelerine aykırı davranılması,
+2) Sanık hakkında, denetim süresinde kasten yeni bir suç işlemesi nedeniyle hükmün açıklanmasına karar verilirken 5271 sayılı CMK'nin 195/1. maddesine göre sanığa yokluğunda karar verilebileceği ihtarını içeren usulüne uygun meşruhatlı davetiye çıkarılarak duruşmaya çağrılması gerekirken, usulüne uygun olmayan davetiye ile yetinilmesi suretiyle CMK'nin 231/11. maddesi gereği hükmün açıklanmasına karar verilerek, sanığın savunma hakkının kısıtlanması,
+3) Müştekinin kemik kırığının hayat fonksiyonlarını orta (2.) derecede etkileyecek nitelikte olduğunun kabul edilmesine göre, 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarındaki etkisine göre cezanın yarısına kadar artırılabileceğinin öngörülmesi, adli tıp kriterlerinde de kemik kırıklarının hayat fonksiyonlarını etkileme derecelerinin hafif (1. derece), orta (2. ve 3. derece) ve ağır (4., 5. ve 6. derece) olarak sınıflandırılması karşısında, 5237 sayılı TCK'nin 87/3. maddesi uyarınca kırığın hayat fonksiyonlarına etkisi dikkate alınarak makul oranda bir artırım yapılması gerekirken, 5237 sayılı TCK'nin 3. maddesindeki orantılılık ilkesini ihlal edecek şekilde (1/3) oranında artırım yapılmak suretiyle sanık hakkında fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, 25.12.2017 gününde oybirliğiyle karar verildi.
