@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/23085 E. , 2017/16620 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak,
+Sanık hakkında mükerrirlere özgü infaz rejiminin uygulanmasına karar verilirken, adli sicil kaydındaki mahkumiyetlerden en ağırı olan Gebze 3. Asliye Ceza Mahkemesi'nin 03.02.2009 tarih, 2007/668 Esas ve 2009/71 Karar sayılı ilamının esas alınması gerekirken, daha az hapis cezası verilen mahkumiyete ait ilamın tekerrüre esas alınması;
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “...Tuzla 1. Asliye Ceza Mahkemesi'nin 2009/1672 Esas - 2011/343 Karar sayılı ilamı ile verilen 01.07.2011 tarihinde kesinleşen neticeten 6 ay erteli hapis cezasına ilişkin cezası...” ibaresi çıkarılarak yerine “... Gebze 3. Asliye Ceza Mahkemesi'nin 2007/668 Esas ve 2009/71 Karar sayılı ilamı ile verilen ve 03.03.2009 tarihinde kesinleşen neticeten 2 yıl hapis cezasına ilişkin cezası...” ibarelerinin eklenmesi ve bu paragraftan sonra gelmek üzere, ''aleyhe temyiz bulunmadığından infaz aşamasında sanık hakkında 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun'un 108/2 maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın 6 ay hapis cezası olarak esas alınmasına'' ibaresinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25/12/2017 tarihinde oy birliğiyle karar verildi.
