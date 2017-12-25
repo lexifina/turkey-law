@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/35736 E. , 2017/29033 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm o yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+Sanığın, olay gecesi saat 01.00 sıralarında şikayetçinin çalıştığı taksi durağını arayıp bir araç istediği, şikayetçinin, sanığı ... 2010 isimli siteden aldığı, sanığın Adapazarı'na gideceğini söylemesi üzerine katılanın ... Petrol isimli akaryakıt istasyonunda durduğu sırada sanığın bir arkadaşının da araca bindiği, ... Sitesi'nde inen sanığın birkaç parça eşyalarını bırakıp tekrar İstanbul'a döneceklerini söylediği şikayetçinin kendilerini beklemesini istediği, aradan yarım saat geçmesine rağmen sanığın geri gelmediği gibi telefonlara da cevap vermediği olayda; Yargıtay Ceza Genel Kurulu’nun 19.11.2002 tarih ve 272-402 E.K. sayılı kararında da açıklandığı üzere, 1412 sayılı CMUK'nın 223/son maddesi ile aynı mahiyette hüküm içeren ve 5271 Sayılı CMK'nın 193/2. maddesine göre; mahkemeye gelmemiş sanık hakkında duruşma yapılamayacağına ilişkin temel kuralın istisnasının, dosya kapsamına göre ilk bakışta eylemin suç oluşturmayacağının anlaşılması halinde verilen beraat kararı ile sınırlı olduğu, buna göre sanığın sorgusu yapılmadan mevcut kanıtlar tartışılarak ve delil takdirine girmek suretiyle beraat kararı verilmesinin mümkün bulunmadığı gözetilmeden, sorgusu yapılmayan sanık hakkında yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 25/12/2017 tarihinde oybirliğiyle karar verildi.
