@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/5160 E. , 2017/10804 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 8.876.02 TL maddi, 13.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekili ve davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-) Geliri ve tutuklu kaldığı döneme ilişkin kazanç kaybı miktarı konusunda itibar edilebilecek herhangi bir belge ibraz edemeyen davacının, bahse konu döneme ilişkin olarak Çalışma ve Sosyal Güvenlik Bakanlığınca 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden hesaplanacak 7.639.41 TL'nin gelir kaybı olarak ödenmesine karar verilmesi gerekirken, hatalı bilirkişi raporuna dayanılarak bu miktarın üstünde olacak şekilde şekilde ''8.876.02'' TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+2-) Davacı tarafça sunulan 27/07/2009, 26/04/2010, 28/01/2011, 27/06/2011 ve 25/08/2011 tarihli toplamda 4500 TL tutarındaki serbest meslek makbuzlarının tazminat talebinin dayanağı olan 05/02/2013 tarihli hükümden önce düzenlendiğinin anlaşılması karşısında, karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesine göre 2640 TL vekalet ücretinin bu tutardan düşüldükten sonra kalan 1860 TL'nin maddi tazminat hesabına dahil edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davacı vekilinin ve davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının 1. bendinde davacı lehine hükmolunan maddi tazminat miktarının ''9.499.41'' TL'ye yükseltilmesi suretiyle, sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 25/12/2017 tarihinde oybirliğiyle karar verildi.
