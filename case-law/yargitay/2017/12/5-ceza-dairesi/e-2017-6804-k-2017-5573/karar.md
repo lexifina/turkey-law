@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6804 E. , 2017/5573 K.
+
+"İçtihat Metni"Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin 21/06/2017 gün ve 2017/282 E. 2017/228 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/12/2017 tarihinde oybirliğiyle karar verildi.
