@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6732 E. , 2017/5542 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ünye Ağır Ceza Mahkemesiyle Doğubayazıt Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ünye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Doğubayazıt Ağır Ceza Mahkemesinin 14/09/2017 gün ve 2017/149 E. 2017/183 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/12/2017 tarihinde oybirliğiyle karar verildi.
