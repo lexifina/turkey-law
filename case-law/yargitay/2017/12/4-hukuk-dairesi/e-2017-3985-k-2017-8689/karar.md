@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/3985 E. , 2017/8689 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki basın yoluyla kişilik haklarının ihlalinden kaynaklanan manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 29/05/2017 gün ve 2015/9849-2017/3394 sayılı ilamıyla bozulmasına karar verilmiştir. Süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hukuk Usulü Muhakemeleri Kanunu’nun 5236 sayılı Yasa ile eklenen Ek Madde 4’e göre davanın ya da mahkemece kabul edilmeyen bölümünün 13.900,00 TL’den az olması durumunda karar düzeltilmesi yoluna gidilemez. Somut olayda davanın kısmen, her bir davacı için 4.000,00’er TL olmak üzere 12.000,00 TL’lik kısmının kabulüne ilişkin karar davacılar tarafından temyiz edilmediğinden, dava konusu miktar her bir davacı için 4,000'er TL olarak kesinleşmiş olup davacılar bu miktara yönelik karar düzeltme isteminde bulunduğundan ve bu miktar yukarıda açıklandığı üzere karar düzeltme sınırının altında kaldığından dilekçenin reddine ve peşin alınan harcın istek halinde geri verilmesine 26/12/2017 gününde oybirliğiyle karar verildi.
