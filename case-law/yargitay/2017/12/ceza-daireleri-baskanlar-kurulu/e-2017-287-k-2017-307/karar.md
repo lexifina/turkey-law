@@ -1,0 +1,27 @@
+Ceza Daireleri Başkanlar Kurulu 2017/287 E. , 2017/307 K.
+
+"İçtihat Metni"Görevsizlik Kararı Veren
+Yargıtay Daireleri : 4 ve 9. Ceza
+Mahkemesi :Asliye Ceza
+Günü : 08.06.2016
+Sayısı : 102-373
+
+Sanık ... hakkında hakaret, tehdit ve mala zarar verme suçlarından açılan kamu davasında yapılan yargılama sonucunda, sanığın aynı suçlardan mahkûmiyetine ilişkin Besni Asliye Ceza Mahkemesince verilen 05.04.2007 gün ve 92-259 sayılı hükümlerin sanık tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 9. Ceza Dairesince 01.06.2010 gün ve 711-6626 sayı ile hakaret ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin reddine, tehdit suçundan kurulan mahkûmiyet hükmünün ise bozulmasına karar verilmiştir.
+Bozmaya uyan yerel mahkemece 02.11.2010 gün ve 401-572 sayı ile tehdit suçundan hükmün açıklanmasının geri bırakılmasına karar verilmiş; 08.06.2016 gün ve 102-373 sayı ile de denetim süresi içinde sanığın kasıtlı suç işlemesi nedeniyle hükmün açıklanmasına karar verilmiştir.
+Bu hükmün de sanık tarafından temyiz edilmesi üzerine Yargıtay 4. Ceza Dairesince 22.05.2017 gün ve 11074-15094 sayı ile;
+"Dosya kapsamına, Yargıtay Kanununun 14. maddesi ile Yargıtay Birinci Başkanlık Kurulunun 20.01.2017 tarih 2017/1 sayılı iş bölümü kararına, dosya içerisinde yer alan Yargıtay 9. Ceza Dairesinin 2010/711 E.-2010/6626 K. sayılı ve 01.06.2010 tarihli bozma ilamına göre, işin incelenmesi Yargıtay 9. Ceza Dairesinin görevine girdiği",
+Dosyanın gönderildiği Yargıtay 9. Ceza Dairesince de 06.07.2017 gün ve 2142-1576 sayı ile;
+"Mahkeme kararındaki nitelendirmeye, tebliğname tarihine, 6572 sayılı Kanun ile değişik Yargıtay Kanunu'nun 27. maddesi hükmü ile 27.01.2017 tarih ve 29961 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun 20.01.2017 tarih ve 2017/1 sayılı kararında Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümler II/A(4)'te yer alan 'Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olmuş bulunan dosyaların, tekrar Yargıtay'a gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır.' hükmüne ve Yargıtay Ceza Daireleri Başkanlar Kurulu'nun 19.04.2017 tarih ve 2017/48-68 sayılı emsal kararına göre işin incelenmesi Yargıtay 4. Ceza Dairesi'ne ait olduğu",
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Oluşan olumsuz görev uyuşmazlığının çözülmesi için Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+TÜRK MİLLETİ ADINA
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 4 ve 9. Ceza Daireleri arasında oluşan ve çözümlenmesi gereken uyuşmazlık; temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanununun 6110 sayılı Kanunla değişik 14. maddesi uyarınca hazırlanıp 01.02.2017 günü yürürlüğe giren ve tebliğname tarihi itibarıyla uygulanması gereken 20.01.2017 tarih ve 2017/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri iş bölümü Ortak Hükümler" kısmının ikinci maddesinde; "Bu işbölümündeki düzenlemeler, yürürlüğe girdiği tarih dahil olmak üzere tebliğnamesi bu tarihten sonra tanzim olunan işler için geçerli olup, temyiz incelemesi bu işbölümüne göre görevli bulunan ceza dairesi tarafından yapılır." denildikten sonra, dördüncü maddesinde; "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına gönderen dairece yapılır. Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut hâlleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay’a gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır." hükmü getirilmiştir.
+2017/1 sayılı iş bölümüne göre bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu, bu suçun dairenin temyizen inceleme görevine giren suç ile birlikte geri gelmesi durumunda söz konusu olacaktır.
+İncelemeye konu dosyada, yerel mahkemece kurulan ilk hükmün, Yargıtay 9. Ceza Dairesince incelenerek 01.06.2010 gün ve 711-6626 sayı ile bozulmasına karar verildiği, bozma sonrası yapılan yargılama sonucunda sanık hakkında tehdit suçundan mahkûmiyet hükmü kurulduğu anlaşıldığından, hükmü temyizen inceleme görevi, 16.03.2017 olan tebliğname tarihi itibarıyla uygulanması gereken 20.01.2017 tarih ve 2017/1 sayılı iş bölümü kararı uyarınca Yargıtay 4. Ceza Dairesine aittir.
+Bu itibarla, Yargıtay 9. Ceza Dairesinin görevsizlik kararı isabetli bulunduğundan, Yargıtay 4. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın temyiz incelemesi yapılmak üzere anılan daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle;
+1-Yargıtay 4. Ceza Dairesinin 22.05.2017 gün ve 11074-15094 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın Yargıtay 4. Ceza Dairesine GÖNDERİLMESİNE, 26.12.2017 tarihinde oybirliğiyle karar verildi.
