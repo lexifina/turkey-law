@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2017/16688 E. , 2017/17582 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+DAVA TÜRÜ : İhtiyati Tedbirin Kaldırılması
+
+Davacının dava dilekçesinde tedbir talebinde bulunduğu, mahkemenin 11.06.2015 tarihli kararı ile görevsizlik kararı verdiği, görevsizlik kararının Dairemiz'in 19.04.2016 gün, 2016/1972-7214 Esas ve Karar sayılı bozulduğu, bozma sonrasında davacının dava dilekçesindeki tedbir talebi hakkında 30.01.2017 tarihli ara kararla kabulüne karar verildiği, davalının tedbir kararına itirazı üzerine Mahkemece 26.04.2017 tarihli ara kararla davalının talebinin reddine karar verildiği, iş bu karara karşı davalı vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 10 Hukuk Dairesi'nin inceleme görevi Yargıtay Hukuk Dairesi'ne ait olduğu gerekçesi ile mahkemesine iade edildiği görülmektedir. Mahkemece ihtiyati tedbir kararının da tedbir kararının kaldırılmasının reddine dair ara kararın da, bölge adliye mahkemelerinin göreve başladığı 20/07/2016 tarihinden sonra olup, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 341. maddesi gereğince kanun yolu olarak öncelikle istinaf yoluna tâbi bulunmaktadır
+Buna göre ihtiyati tedbirin kaldırılmasına yönelik ara kararın istinaf incelemesinin bölge adliye mahkemeleri tarafından yapılması zorunlu olduğundan, HMK'nun 343/4. maddesi gereğince ilgili Bölge Adliye Mahkemesi'ne gönderilmek üzere dosyanın mahalli mahkemesine geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle gereği yapılmak üzere dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 26/12/2017 tarihinde oybirliğiyle karar verildi.
