@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6729 E. , 2017/5655 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak veya kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; ... 2. Asliye Ceza Mahkemesiyle ... 27. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 27. Asliye Ceza Mahkemesinin 12/06/2017 gün ve 2017/326 E. 2017/334 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/12/2017 tarihinde oybirliğiyle karar verildi.
