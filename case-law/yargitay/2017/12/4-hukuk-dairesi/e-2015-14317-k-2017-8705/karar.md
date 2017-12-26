@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2015/14317 E. , 2017/8705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılıra ... ve diğerleri aleyhine 13/09/2010 gününde verilen dilekçe ile haksız fiilden kaynaklanan maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılar ..., ... ve ... mirasçıları ..., ... ve ... yönünden davanın husumet nedeniyle reddine, davalılar ... ve ... yönünden davanın reddine, davalı ... yönünden maddi tazminat isteminin kısmen kabulüne, manevi tazminat isteminin reddine dair verilen 15/04/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiilden kaynaklanan maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davalılar ..., ... ve ... mirasçıları ..., ... ve ... yönünden davanın husumet nedeniyle reddine, davalılar ... ve ... yönünden davanın reddine, davalı ... yönünden maddi tazminat isteminin kısmen kabulüne, manevi tazminat isteminin ise reddine karar verilmiş; hüküm, davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Uyuşmazlığın çözümünde incelenmesi gerekli görülen ... 2. İcra Müdürlüğünün 2004/6327 sayılı dosyasının aslının veya okunaklı suretinin eklenerek gönderilmesi için geri çevirme kararı verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay'a yeniden gönderilmesi için, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 26/12/2017 gününde oybirliğiyle karar verildi.
