@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2017/8701 E. , 2017/16228 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Dairemizin 03.05.2017 tarih ve 2016/15202 E.-2017/7070 K. sayılı ilamının 1 nolu bendi ile taşınmazın tapu kaydı üzerinde bulunan ipoteğin hangi nedenle konulduğunun ve haciz tarihi itibariyle ipotek borcunun tamamen ödenip ödenmediğinin ilgili banka şubesinden sorularak alınacak cevabın gönderilmesi istenilmiş olup, bu karar gereğince ilgili banka şubesine müzekkere yazılmış, ancak, bankaca verilen cevabın yetersiz olmasına rağmen dosyanın Dairemize gönderildiği görülmektedir.
+Dairemiz ilamının yukarıda belirtilen kararının gerektiği şekilde yerine getirilmemesi işin uzamasına neden olduğu gibi, yasal sorumluluk da doğurabileceğinden Dairemiz ilamının (1) nolu bendinde belirtildiği üzere, taşınmaz üzerinde bulunan ipoteğin hangi nedenle konulduğunun ve haciz tarihi olan 25.03.2015 tarihi itibariyle ipotek borcunun tamamen ödenip ödenmediğinin ivedi olarak...Bankası'nın ilgili şubesinden sorularak alınacak cevabın birlikte gönderilmesi için dosyanın yeniden mahalline GERİ ÇEVRİLMESİNE, 26/12/2017 gününde oybirliğiyle karar verildi.
