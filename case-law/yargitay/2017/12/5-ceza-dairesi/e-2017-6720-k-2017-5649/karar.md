@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6720 E. , 2017/5649 K.
+
+"İçtihat Metni"Anayasal düzeni ortadan kaldırmaya teşebbüs etme ve silahlı terör örgütüne üye olma suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 18/10/2017 gün ve 2017/6 E. 2017/33 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/12/2017 tarihinde oybirliğiyle karar verildi.
