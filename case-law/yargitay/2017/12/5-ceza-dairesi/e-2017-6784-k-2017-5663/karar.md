@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6784 E. , 2017/5663 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 3. Ağır Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi, ... Asliye Ceza Mahkemesi, ... 2. Ağır Ceza Mahkemesi ve ... 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 11/10/2017 gün ve 2017/1 E. 2017/28 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/12/2017 tarihinde oybirliğiyle karar verildi.
