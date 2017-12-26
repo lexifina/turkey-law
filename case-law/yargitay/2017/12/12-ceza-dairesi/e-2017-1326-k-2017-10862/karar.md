@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2017/1326 E. , 2017/10862 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3, 62, 50/1-a, 52/4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet Savcısının sair temyiz itirazlarının reddine, ancak;
+İki sınır arasında temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, sanığın kasta dayalı kusurunun yoğunluğu nazara alınmak suretiyle adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği nazara alınıp, 2,84 promil alkollü olarak araç kullanan ve başka bir araca çarparak maddi hasar verdikten sonra olay yerinden uzaklaşan sanık hakkında alt sınırdan uzaklaşılarak ceza tayin edilmesi gerektiği gözetilmeden yazılı şekilde ceza tayini,
+Kabule göre de;
+1)Sanık hakkında trafik güvenliğini tehlikeye sokma suçundan hüküm kurulduğu sırada yasal dayanak olan 5237 sayılı TCK'nın 179/3. maddesi delaletiyle 179/2. maddesinin belirtilmesi gerekirken sadece 179/3. maddesinin belirtilmesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+2)Sanık hakkında hükmedilen 25 hapis cezasının adli para cezasına çevrilmesi esnasında, adli para cezasına çevrilmesi ve bir gün karşılığının belirlenmesi sırasında yasal dayanak olan yasa hükümlerinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesi ile TCK'nın 52/3. maddelerine aykırı davranılması,
+Kanuna aykırı olup, mahalli Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 26/12/2017 tarihinde oybirliğiyle karar verildi.
