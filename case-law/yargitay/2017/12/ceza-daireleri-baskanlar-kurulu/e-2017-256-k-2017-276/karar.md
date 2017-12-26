@@ -1,0 +1,30 @@
+Ceza Daireleri Başkanlar Kurulu 2017/256 E. , 2017/276 K.
+
+"İçtihat Metni"Görevsizlik Kararı Veren
+Yargıtay Daireleri : 16 ve 14. Ceza
+Mahkemesi :Ağır Ceza
+Günü : 20.06.2013
+Sayısı : 68-147
+
+Sanıklar ..., ..., ..., ..., ..., ..., ... ve ... hakkında suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma, kişiyi hürriyetinden yoksun kılma ve fuhşa teşvik etme suçlarından açılan kamu davasında yapılan yargılama sırasında Büyükçekmece 3. Asliye Ceza Mahkemesince 26.05.2008 gün ve 317-974 sayı ile yargılama görevinin özel yetkili ağır ceza mahkemesine ait olduğu gerekçesiyle görevsizlik kararı verilmiş, dosyanın gönderildiği İstanbul 12. Ağır Ceza Mahkemesince de 24.12.2008 gün ve 224-362 sayı ile karşı görevsizlik kararı verilmesi üzerine, oluşan olumsuz görev uyuşmazlığı, Yargıtay 5. Ceza Dairesinin 08.06.2009 gün ve 8065-6839 sayılı kararı uyarınca İstanbul 12. Ağır Ceza Mahkemesinin görevsizlik kararının kaldırılmasıyla son bulmuş olup yapılan yargılama sonucunda sanıkların suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma ve kişiyi hürriyetinden yoksun kılma suçlarından beraatlerine, fuhşa teşvik etme suçundan ise mahkûmiyetlerine karar verilmiştir.
+Hükümlerin Cumhuriyet savcısı ve sanık müdafileri tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 14. Ceza Dairesince 16.02.2011 gün ve 14506-1785 sayı ile tüm sanıklar bakımından kişiyi hürriyetinden yoksun kılma suçu ile sanık ... bakımından suç işlemek amacıyla kurulan örgüte üye olmak suçundan verilen beraat hükümlerinin onanmasına, diğer sanıklar hakkında suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma ve fuhşa teşvik etme suçlarından kurulan hükümlerin ise bozulmasına karar verilmiştir.
+Bozmaya uyularak yapılan yargılama sonucunda İstanbul 12. Ağır Ceza Mahkemesince 20.06.2013 gün ve 68-147 sayı ile sanıkların suç işlemek amacıyla örgüt kurma, suç işlemek amacıyla kurulan örgüte üye olma ve fuhşa teşvik etme suçlarından mahkûmiyetlerine karar verilmiştir.
+Bu hükümlerin de sanıklar ve müdafileri tarafından temyiz edilmesi üzerine Yargıtay 14. Ceza Dairesince 2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. maddesi uyarınca hazırlanan ve Yargıtay Büyük Genel Kurulunun 22.01.2015 gün ve 8 sayılı kararıyla kabul edilerek 02.02.2015 tarihinde yürürlüğe giren yeni iş bölümü nedeniyle, Daire Başkanı tarafından imzalanan 13.03.2015 gün ve 986-3311 sayılı tevdi kararıyla dosyanın devredildiği Yargıtay 18. Ceza Dairesince 24.02.2016 gün ve 24008-3353 sayı ile;
+“İddianamede açıklanan eylemlere, Yargıtay Kanununun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına, tebliğname tarihi ve temyizin kapsamına göre, işin incelenmesi Yüksek 16. Ceza Dairesinin görevine girdiği",
+Dosyanın gönderildiği Yargıtay 16. Ceza Dairesince de 14.03.2017 gün ve 2672-1129 sayı ile;
+“Dosya içeriğindeki bozma ilamına, 2797 sayılı Yargıtay Kanununun 14. maddesi hükmü ile 27.01.2017 tarih ve 29961 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Yargıtay Başkanlar Kurulunun 20.01.2017 tarih ve 2017/1 sayılı kararında Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümler II/A(4)'de yer alan 'Ceza Daireleri Yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle Daire dışına gönderdiği işlerden kendisine geri gelenlere bakar' hükmüne göre, işin incelenmesi Yüksek 14. Ceza Dairesinin görevine girdiği",
+Yargıtay 14. Ceza Dairesince de 18.05.2017 gün ve 2617-2705 sayı ile;
+“İddianamedeki sevklere, hükümlerin içeriğine, temyizin kapsamına, Yargıtay Kanununun 14. maddesine, Yargıtay Büyük Genel Kurulunun 27.01.2017 günlü Resmi Gazete'de yayımlanarak 01.02.2017 tarihinde yürürlüğe giren 20.01.2017 günlü, 2017/1 sayılı iş bölümü kararı ile anılan kararın Yargıtay Ceza Daireleri Ortak Hükümler kısmında yer alan 4/2. maddesi düzenlemesine göre temyiz incelemesini yapma görevi ceza miktarı itibarıyla ağır olan suç işlemek amacıyla örgüt kurma suçu yönünden Yargıtay 16. Ceza Dairesine ait bulunduğu",
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Oluşan olumsuz görev uyuşmazlığının çözülmesi için Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+
+TÜRK MİLLETİ ADINA
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 16 ve 14. Ceza Daireleri arasında oluşan ve çözümlenmesi gereken uyuşmazlık; temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanununun 6110 sayılı Kanunla değişik 14. maddesi uyarınca hazırlanıp 01.02.2013 günü yürürlüğe giren ve 20.12.2013 olan tebliğname tarihi itibarıyla uygulanması gereken 21.01.2013 tarih ve 1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri iş bölümü Ortak Hükümler" kısmının birinci maddesinde; "İş bölümünün yürürlüğe girdiği tarih dâhil olmak üzere, tebliğnamesi bu tarihten sonra düzenlenen işlerin temyiz incelemesi, bu iş bölümüne göre görevli bulunan ceza dairesi tarafından yapılır" denildikten sonra, ikinci maddesinde; "daireler, bu iş bölümü kararının yürürlüğe girdiği tarihte esasına kayıtlı olan işler ile daha önce kendisine gelip bozma veya herhangi bir nedenle daire dışına gönderdiği işlerden geri gelenlere bakarlar" hükmü getirilmiştir.
+İncelemeye konu dosyada, mahalli mahkemece kurulan ilk hükümlerin, Yargıtay 14. Ceza Dairesince incelenerek 16.02.2011 gün ve 14506-1785 sayı ile bir kısım hükümlerin onanmasına, bir kısım hükümlerin ise bozulmasına karar verilmesi ve tebliğname tarihinin de 20.12.2013 olması nedeniyle dosyayı temyizen inceleme görevi Yargıtay 14. Ceza Dairesine aittir.
+Bu itibarla, Yargıtay 16. Ceza Dairesinin görevsizlik kararı isabetli olduğundan, Yargıtay 14. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın anılan daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle;
+1- Yargıtay 14. Ceza Dairesinin 18.05.2017 gün ve 2617-2705 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın, Yargıtay 14. Ceza Dairesine GÖNDERİLMESİNE, 26.12.2017 tarihinde yapılan müzakerede oybirliğiyle karar verildi.
