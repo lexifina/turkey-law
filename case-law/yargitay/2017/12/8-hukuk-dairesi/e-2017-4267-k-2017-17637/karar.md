@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2017/4267 E. , 2017/17637 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması ve Tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+... A R A R
+
+Davacı alacaklı 18.02.2012 başlangıç tarihli yazılı kira akdine dayanarak 13.04.2015 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile aylık 120.000,00 TL’den 2014 yılı Temmuz ayından 2015 yılı Mart ayına kadarki 9 aylık kira alacağı 1.080.000,00 TL kira alacağının faiziyle tahsilini talep etmiştir. Ödeme emri davalı borçluya 14.04.2015 tarihinde tebliğ edilmiş, davacı 20.05.2015 tarihinde takibe itiraz edilmediğinden bahisle kesinleşen takip nedenine dayalı tahliye istemiyle bu davayı açmıştır.
+Davalı borçlu takibe 26.06.2015 tarihinde itiraz ederek, dayanak icra takibindeki ödeme emri tebliğ tarihinin düzeltilmesi istemi ile icra mahkemesinde dava açmıştır. ... İcra Hukuk Mahkemesi’nin 06.11.2015 tarih ve E.2015/366 – ....2015/470 sayılı kararı ile, ... 2. İcra Müdürlüğü’nün 2015/2184 esas sayılı takip dosyasında borçluya yapılan ödeme emri tebliğ tarihinin 25.06.2015 olarak düzletilmesine karar verilmiştir.
+Davacı alacaklı, davalı borçlu aleyhine kira alacağının tahsili amacıyla tahliye istekli olarak başlatılan icra takibine davalının itiraz etmeyerek takibin kesinleştiği gerekçesi ile açtığı tahliye davasında, 05.02.2016 havale tarihli ıslah dilekçesi ile itirazın kaldırılmasını da talep etmiştir.
+Mahkemece, davalı şirketin borcu ödediğine dair herhangi bir yazılı belge ibraz edemediği, bahsedilen çeklerin binanın yıpranma ve bakımına ait olduğu, bu sebeple kira bedeli ödemesi yerine geçmeyeceği anlaşılmakla, davalı yasal süre içerisinde borcunu ödemediğinden kiralananın tahliyesine ve davacı vekilinin ıslah talebine konu edilen itirazın kaldırılması talebinin de kabulüne karar verilmiş, karar davalı vekili tarafından temyiz edilmiştir.
+Taraflar, Hukuk Mahkemeleri Kanunu'nun 176 ve devamı maddelerine göre ıslah yolu ile dava konusu iddialarını ve savunmalarını genişletip, değiştirebilirler. Ancak daha önce dava konusu edilmeyen bir hususun ıslah yoluyla istem konusu yapılmasına yasal açıdan olanak yoktur. Davacı alacaklı tahliye olan ilk davasına, itirazın kaldırılması davasını ıslah yoluyla ekleyemez. Bu durumda Mahkemece ıslah talebinin reddi ile süresinde yapılmış bir itiraz bulunduğundan, takip kesinleşmediğinden ve itirazın kaldırılması istenilmeden tahliye istenemeyeceğinden davanın reddine karar verilmesi gerekirken, yazılı gerekçe ve ıslah talebinin kabul edilerek, davanın kabulüne karar verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca kararın BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine,
+istek halinde peşin harcın temyiz edene iadesine, 26.12.2017 tarihinde oybirliğiyle karar verildi.
