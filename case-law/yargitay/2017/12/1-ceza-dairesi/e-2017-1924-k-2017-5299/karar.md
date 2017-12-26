@@ -1,0 +1,16 @@
+1. Ceza Dairesi 2017/1924 E. , 2017/5299 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : 1- Sanık ... hakkında; sanığın, ...'yı kasten öldürmek suçundan 5237 sayılı TCK'nun 81, 29, 62/1, 53/1/a-b-c-d-e,2-3, 63. maddeleri uyarınca 12 yıl 6 ay hapis cezası,
+2- Sanıklar ..., ..., ..., ... hakkında; sanıkların ...'nın kasten öldürülmesine yardım etme suçundan 5237 sayılı TCK'nun 81, 39/1, 29, 62/1, 53/1-a-b-c-d-e,2-3, 63. maddeleri uyarınca 4 yıl 2 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında maktul ...'i kasten öldürme, sanıklar Mehmet, Ersen, Ercan ve Tuncay hakkında maktul ...'i kasten öldürmeye yardım suçlarından kurulan hükümler yönünden yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ...'in maktul ...'i kasten öldürme suçu ile sanıklar Mehmet, Ersen, Ercan ve Tuncay'ın maktule yönelik eylemlerinin sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde sanık ...'in maktul ...'i kasten öldürme suçunun niteliği tayin, takdire ilişen cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bozma nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin, sanık ... müdafiinin, sanık ... müdafiinin, sanık ... müdafiinin, sanık ... müdafiinin ve katılanlar vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+1- Sanıklar Mehmet, Tuncay, Ercan ve Ersen'in maktule sopalarla vurarak direncini kırdıkları, sanık ...'in de maktulü bıçaklayarak öldürdüğü olayda; sanıkların, diğer sanık ... ile fikir ve irade birliği içerisinde hareket ederek maktulü öldürdükleri anlaşılmasına rağmen, sanıklar Mehmet, Tuncay, Ercan ve Ersen'in TCK'nun 37/1. maddesi uyarınca müşterek fail olarak cezalandırılmaları gerekirken, suça katılımlarının yardım eden olarak kabul edilmesi suretiyle sanıklara eksik cezalar tayini,
+2- Maktulün olay günü ve olaydan önceki süreçte sanıkları ve eşlerini kastederek hakaret içeren sözler söylemekten ibaret haksız tahrik oluşturan eylemleri nedeniyle sanık ... hakkında 12 yıldan 18 yıla kadar hapis cezası öngören TCK'nun 29. maddesinin uygulanması sırasında üst sınıra yakın bir ceza verilmesi yerine, 15 yıl hapis cezasına hükmolunması, sanıklar Mehmet, Tuncay, Ercan ve Ersen hakkında 1/4 ile 3/4 oranları arasında cezadan indirim öngören TCK'nun 29. maddesinin uygulanması sırasında asgariye yakın oranda indirim yapılması yerine, 1/2 oranında indirim yapılması suretiyle sanıklara eksik cezalar tayini,
+3- 24.11.2015 tarihli Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alınarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanık ... müdafiinin, sanık ... müdafiinin, sanık ... müdafiinin, sanık ... müdafiinin, sanık ... müdafiinin ve katılanlar vekilinin temyiz itirazları bu nedenlerle yerinde görüldüğünden hükümlerin kısmen tebliğnamedeki düşünce gibi BOZULMASINA, bozma nedenlerine ve tutuklulukta geçen süreye göre sanık ... müdafiinin tahliye isteminin reddine, 26/12/2017 gününde oybirliği ile karar verildi.
