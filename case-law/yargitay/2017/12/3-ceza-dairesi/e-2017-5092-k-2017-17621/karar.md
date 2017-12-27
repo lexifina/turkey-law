@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/5092 E. , 2017/17621 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Diğer temyiz itirazları yerinde görülmediğinden reddine, Ancak;
+Hükümde, TCK'nin 58. maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağına karar verilmesiyle yetinilmesi gerekirken, ayrıca infazı kısıtlayacak biçimde 1 yıl denetimli serbestlik süresi belirlenmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasının 5237 sayılı TCK'nin 58. maddesinin uygulanmasına ilişkin kısmından “1 sene” ibaresinin karar metninden çıkarılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA; 27.12.2017 gününde oybirliğiyle karar verildi.
