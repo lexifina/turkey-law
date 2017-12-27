@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2015/6413 E. , 2017/15690 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Katılan vekilinin temyiz talebi yönünden yapılan incelemede,
+Yokluğunda verilen ve 04.06.2014 tarihinde usulüne uygun olarak tebliğ edilen hükmü, katılan vekili 1412 sayılı CMUK'un 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra 16.06.2014 tarihinde temyiz ettiğinden, aynı Kanunun 317. maddesi uyarınca, temyiz isteminin tebliğnameye uygun olarak REDDİNE,
+II- Sanıkların temyiz talepleri yönünden yapılan incelemeye gelince,
+Karşılıksız yararlanma suçu bakımından özel bir etkin pişmanlık düzenlemesi olan 5237 sayılı TCK' nın 168/5. maddesi gereğince ve kanun koyucunun amacı doğrultusunda katılan kurumun uğradığı zararı, suç tutanağı ile belirlenmiş veya belirlenecek olan vergili ve cezasız tutarı, ödemeleri halinde haklarında kamu davası açılamayacağı hususu, ödeme süresi ve yeri soruşturma merciince sanıklara bildirilmeden, bildirime ilişkin belge denetime esas şekilde dosyaya konmadan, sanıklara dava açılmasını engelleme imkanı tanınmadan kamu davası açılması karşısında; bunun iddianamenin iadesi sebebi olduğu gözetilmeden kabul edilip yapılan yargılamada, zirai bilirkişinin harcanabilecek maksimum su miktarını hesapladığı göz önünde bulundurularak söz konusu su miktarının suça konu pompa ile kaç saatte temin edilebileceğinin ve bu itibarla ne kadar elektrik tüketileceğinin tespiti ile zirai bilirkişinin görüşleri çerçevesinde normal tarifeye göre (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere bilirkişiden ek rapor aldırılıp belirlenecek bedeli sanıkların ödemesi halinde 5271 sayılı CMK' nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanıklar hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak elektrik kullanım bedelini hükümden önce ödemesi halinde TCK' nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermeleri için kendilerine süre verilerek sonucuna göre sanıkların hukuki durumlarının değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ...’ın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 27/12/2017 tarihinde oybirliği ile karar verildi.
