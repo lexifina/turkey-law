@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/25674 E. , 2017/16301 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 16. maddesine göre; "Kanunun hallini mahkemeye bıraktığı hususlar müstesna olmak üzere, icra ve iflâs dairelerinin yaptığı muameleler hakkında kanuna muhalif olmasından veya hadiseye uygun bulunmamasından dolayı icra mahkemesine şikayet olunabilir. Şikayet bu muamelelerin öğrenildiği tarihten yedi gün içinde yapılır. Bir hakkın yerine getirilmemesinden veya sebepsiz sürüncemede bırakılmasından dolayı her zaman şikayet olunabilir."
+Somut olayda, alacaklının icra mahkemesine başvurusu, süresinde satış talep ettiğinden haczin düşmediğine ilişkin olup, başvuru bu haliyle bir hakkın yerine getirilmemesine ilişkin olduğundan İİK'nun 16/2. maddesi gereğince süresiz şikayete tâbidir. Bir başka anlatımla, anılan konuda icra mahkemesine her zaman şikayet olunabilir.
+O halde mahkemece, başvurunun süresiz şikayete tâbi olduğu gözetilerek işin esasının incelenmesi gerekirken, yazılı gerekçe ile istemin süre aşımından reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre alacaklının sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/12/2017 gününde oybirliğiyle karar verildi.
