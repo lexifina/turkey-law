@@ -1,0 +1,17 @@
+19. Ceza Dairesi 2015/33370 E. , 2017/11806 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+UYAP ortamında yapılan araştırmada aynı suç tarihinde ve aynı yayın saati içerisinde katılan Musiki Eseri Sahipleri Grubu Meslek Birliği'ne (MSG) üye sanatçının eserinin sanığın yetkilisi olduğu ... Radyo'da hak sahiplerinin izni dışında umuma iletilmesi sebebiyle yapılan yargılama sonucunda, sanık hakkında Ceyhan 3. Asliye Ceza Mahkemesi'nin 20.02.2014 tarih 2013/282 Esas, 2014/45 Karar sayılı kararı ile verilip kesinleşen dava dosyasının da mevcut bulunduğunun anlaşılması karşısında;
+Anılan dava dosyasının akıbeti araştırılarak, katılan meslek birliklerine üye birden çok sanatçının eserini, telif ücreti ödemeden radyoda yayınlama kastıyla hareket eden sanığın yayın tarihi ve saati de dikkate alındığında, aynı suçu tek bir fiille birden fazla kişiye karşı işleyip işlemediğinin ve hakkında TCK'nın 43/2. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+Kabule göre;
+1-Katılan meslek birliği vekilinin 11/02/2013 ve 30/05/2013 havale tarihli dilekçelerinde uzlaşmayı kabul etmediklerini beyan ettiği tespit edilmişse de, bir hakkın doğmadan önce kullanılması söz konusu olamayacağından, uzlaştırma teklifinin ve uzlaştırmaya yönelik beyanların hukuken geçerli olmadığı anlaşılmakla, 02.12.2016 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu’nun 253. maddesinde değişiklik yapılarak madde içeriğinden “etkin pişmanlık hükümlerine yer verilen suçlar ile” ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan 5846 sayılı Fikir ve Sanat Eserleri Kanunu’nun 71. maddesinde öngörülen suçlar yönünden de uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, uzlaştırmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza hukuku ve ceza muhakemesi hukuku kurumu olması karşısında, sanık hakkında 6763 sayılı Kanunun 34. maddesiyle değişik CMK’nın 253 ve 254 maddelerinin uygulanması zorunluluğu,
+2-Seçimlik ceza öngörülen suçlarda hapis cezasının tercih edilmesi halinde bu cezanın adli para cezasına çevrilemeyeceği ancak adli para cezası dışındaki diğer seçenek yaptırımlara çevrilebileceği gözetilmeyerek, TCK'nın 50/2. maddesine aykırı davranılması,
+3-01/06/2005 gün ve 25832 sayılı Resmi Gazete'de yayınlanarak yürürlüğe giren “Ceza Muhakemesi Kanunu'na Göre İl Adli Yargı Adalet Komisyonlarınca Bilirkişi Listelerinin Düzenlenmesi Hakkında Yönetmelik” gereği bilirkişi listesine kaydı yapılıp yapılmadığı anlaşılamayan ve tanzim ettiği raporu hükme esas alınan Nedim Hamitgil'in kimlik tespiti ve yemininin yaptırılmaması,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, sanık hakkında CMUK 326/son fıkrasının gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 27/12/2017 tarihinde oybirliğiyle karar verildi.
