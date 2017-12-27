@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/5446 E. , 2017/10985 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1-2(b), 62/1, 52/ 2-3-4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kararın hukuka aykırı olduğuna ilişkin temyiz itirazının reddine, ancak;
+Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesine ilişkin hüküm fıkrasında, TCK'nın 52/4. maddesi gereğince taksitlerden birinin süresinde ödenmemesi halinde geri kalan kısmın tamamının tahsil edileceği, ödenmeyen adli para cezasının hapse çevrileceğinin ihtarı gerekirken infaz yetkisini kısıtlar biçimde, taksitlerden birisinin süresinde ödenmemesi halinde geriye kalan kısmın tamamının tahsil edilmesine, ödenmeyen adli para cezasının hapse çevrilmesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 7. paragrafındaki ''taksitlerden birinin zamanında ödenmemesi halinde geri kalan miktarın tamamının tahsil edilmesine ve ödenmeyen adli para cezasının hapse çevrilmesine,sanığa bu hususta ihtarat yapılmasına" ibaresinin çıkarılarak, "TCK'nın 52/4. maddesi gereğince taksitlerden birinin zamanında ödenmemesi hâlinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adlî para cezasının hapse çevrileceğinin ihtarına'' ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.12.2017 tarihinde oybirliğiyle karar verildi.
