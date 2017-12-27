@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/9817 E. , 2017/15439 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Muhafaza görevini kötüye kullanma
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Bozma üzerine; mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan, katılan vekilinin suçun oluştuğuna yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.12.2017 gününde oybirliğiyle karar verildi.
