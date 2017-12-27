@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/3612 E. , 2017/10966 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Olay günü saat 22:30 civarında sanık ...'nun idaresindeki motosiklet ile yerleşim yerinde, bölünmüş, tek yönlü, ışık kontrollü, asfalt kaplı yolda, kendisine yanan yeşil ışıkta seyri sırasında istikametine göre sol taraftan orta refüjden yola girip karşı tarafa geçmek isteyen yaya ...'ye çarpması ile yayanın ölümüne sebebiyet verdiği olayda, mahkemece her ne kadar 10/06/2014 tarihli Adli Tıp Trafik İhtisas Dairesi raporuna dayanılarak sanığın beraatine karar verilmiş ise de, İTÜ öğretim üyeleri tarafından düzenlenen 08/01/2014 tarihli bilirkişi raporunda, "sanığın ışık kontrollü yaya geçidine yaklaşırkan burada bekleyen yayalar olduğunu gördüğünde, yayalardan birinin yola girebileceğini göz önüne alarak süratini iyice azaltması ve ölenin yola girdiğini görünce derhal fren ve direksiyon tedbirine başvurması gerekirken bu tedbirlerde geciktiğinden Karayolları Trafik Kanunun 52/b maddesi gereğince tali kusurlu olduğu" yönünde görüş bildirdiği anlaşılmakla, sanığın olayda kusurlu olup olmadığının belirlenmesi bakımından Karayolları Fen Heyetinden oluşacak bilirkişi heyeti aracılığıyla yeniden inceleme yaptırılıp raporlar arasındaki çelişki giderildikten sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 27/12/2017 tarihinde oybirliğiyle karar verildi.
