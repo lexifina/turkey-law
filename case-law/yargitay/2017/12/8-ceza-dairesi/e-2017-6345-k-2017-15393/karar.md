@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/6345 E. , 2017/15393 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hileli iflas
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Sanığın yetkilisi olduğu....Madencilik İnşaat Sanayi Tic. Ltd. Şti.'ni malvarlığını eksiltmeye yönelik hileli tasarruflarda bulunarak iflasına neden olmak suretiyle hileli iflas suçunu işlediği iddia edilen olayda;
+Eylemin temas ettiği 5237 sayılı TCK.nun 161/1 maddesinde düzenlenen “hileli iflas” suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve tartışmanın Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken duruşmaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca sanığın kazanılmış haklarının saklı tutulmasına, 27.12.2017 günü oybirliğiyle karar verildi.
