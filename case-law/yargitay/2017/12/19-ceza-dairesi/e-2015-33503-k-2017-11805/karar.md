@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2015/33503 E. , 2017/11805 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+5846 sayılı Kanuna 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun ile değişik soruşturma ve kovuşturma usulünü düzenleyen 75. maddesindeki "71 ve 72. maddelerde sayılan suçlardan dolayı soruşturma ve kovuşturma yapılması şikayete bağlıdır. Yapılan şikayetin geçerli kabul edilebilmesi için hak sahiplerinin veya üyesi oldukları meslek birliklerinin haklarını kanıtlayan belge ve sair delilleri Cumhuriyet Başsavcılığına vermeleri gerekir. Bu belge ve sair delillerin şikayet süresi içinde Cumhuriyet Başsavcılığına verilmemesi halinde kovuşturmaya yer olmadığı kararı verilir” şeklindeki düzenlemeye göre, şikayetçi Mü-yap Meslek Birliği vekilinin dava konusu materyaller ile ilgili olarak 6 aylık yasal şikayet süresi içerisinde hak sahipliğine ilişkin hukuken geçerli belgeleri ibraz etmediği, şikayetçi Müyorbir Meslek Birliği tarafından ise hak sahipliğine ilişkin herhangi bir belge sunulmadığı gözetildiğinde, sanık hakkında şikayet yokluğu sebebiyle düşme kararı verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Kabule göre;
+1-Şikayetçiler vekilinin hak sahipliği belgelerini ibraz etmediği gözetilmeden, anılan meslek birliklerinin davaya katılmalarına karar verilip lehlerine vekalet ücretine hükmedilmesi,
+2-Şikayetçiler vekilinin 23/07/2012 ve 20/11/2012 havale tarihli dilekçesinde uzlaşmak istemediklerine ilişkin beyanda bulunduğu, 27/07/2012 tarihinde ise kollukta düzenlenen matbu form üzerinde uzlaşmayı kabul etmediğine dair seçeneği imzaladığı tespit edilmişse de, bir hakkın doğmadan önce kullanılması söz konusu olamayacağından, uzlaştırma teklifinin ve uzlaştırmaya yönelik beyanların hukuken geçerli olmadığı anlaşılmakla, 02.12.2016 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6763 sayılı
+Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu’nun 253. maddesinde değişiklik yapılarak madde içeriğinden “etkin pişmanlık hükümlerine yer verilen suçlar ile” ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan 5846 sayılı Fikir ve Sanat Eserleri Kanunu’nun 71. maddesinde öngörülen suçlar yönünden de uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, uzlaştırmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza hukuku ve ceza muhakemesi hukuku kurumu olması karşısında, sanık hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK’nın 253 ve 254 maddelerinin uygulanması zorunluluğu,
+Bozmayı gerektirmiş ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 27/12/2017 tarihinde oybirliğiyle karar verildi.
