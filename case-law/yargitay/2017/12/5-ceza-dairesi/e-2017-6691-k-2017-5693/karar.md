@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6691 E. , 2017/5693 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; ... 18. Asliye Ceza Mahkemesiyle Sandıklı Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sandıklı Asliye Ceza Mahkemesinin 09/10/2017 gün ve 2017/384 E. 2017/285 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/12/2017 tarihinde oybirliğiyle karar verildi.
