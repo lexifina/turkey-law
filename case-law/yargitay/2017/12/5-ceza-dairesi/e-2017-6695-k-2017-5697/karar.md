@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6695 E. , 2017/5697 K.
+
+"İçtihat Metni"Terör örgütü propagandası yapma suçundan sanık ... hakkında yapılan yargılama sırasında; ... 33. Ağır Ceza Mahkemesiyle Gümüşhane Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve ... 33. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gümüşhane Ağır Ceza Mahkemesinin 17/06/2017 gün ve 2017/16 E. 2017/103 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/12/2017 tarihinde oybirliğiyle karar verildi.
