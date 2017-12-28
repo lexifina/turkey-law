@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2016/8619 E. , 2017/18342 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki vasiyetnamenin açılması davasının mahkemece yapılan yargılaması sonucunda, vasiyetnamenin açılıp okunduğunun tespitine yönelik olarak verilen hükmün, süresi içinde ..., ... ve ... tarafından temyiz edilmesi üzerine; dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Mirasçılar ... ve ...'den kararı temyizi için temyiz harcı alındığını gösteren harç makbuzuna dosya içerisinde rastlanılmamış olup, temyiz edenlerden temyiz harçları alınmış ise, buna ait makbuzun dosyasına konulması, harç alınmamışsa HUMK. nun 434/3. maddesine göre temyiz harç ve giderlerinin tamamlatılması yönünde işlem yapılması,
+2-Mirasçı ...'ye gerekçeli kararın tebliği için çıkarılan tebligatta, tebliğ evrakının "birlikte sakin oturan çalışan kardeşi"ne yapıldığı, ancak tebliğ evrakında muhatabın o yerde bulunmadığının yazılmadığı görülmüştür.
+7201 Sayılı Tebligat Kanunu'nun 16.maddesi hükmüne göre, “kendisine tebliğ yapılacak şahıs adresinde bulunmazsa tebliğ kendisi ile aynı konutta oturan kişilere veya hizmetçilerinin birine yapılır”. Muhatap adına tebliği alacak kişinin, muhatap ile aynı konutta birlikte oturmuş, orayı adres olarak seçmiş olması gerekir.
+Tebligat Kanunu madde 16'da belirtilen şahıslara muhatap adına adli tebligatın yapılabilmesi için, muhatap o adreste olmakla beraber sadece tebligatın yapılacağı sırada orada bulunmaması gerekir, muhatabın tebliğ sırasında orada bulunmadığı saptanmadan tebligat yapılamaz. Aksi halde yapılacak tebliğ, usulsüz olur.
+Buna göre, gerekçeli kararın tebliği için mirasçı ...'ye çıkarılan tebliğ evrakının, muhatabın o yerde bulunup bulunmadığının saptanmamış olması nedeniyle, 7201 sayılı Tebligat Kanunun 16. maddesine göre usulsüz olduğu anlaşılmakla, gerekçeli kararın mirasçı ...'ye usulüne uygun olarak tebliğ edilerek temyiz süresi beklenmesi,
+3- 7201 Sayılı Tebligat Kanununun 10. ve 21. maddelerine göre; kişiye önce bilinen en son adresi esas alınarak (bilinen bir adresi yok ise adres kayıt sistemindeki adresi esas alınarak) Tebligat Kanunu'nun 21/1. maddesine göre tebligat çıkartılmalı, adres tebligata elverişli değilse ya da tebligat yapılamazsa adres kayıt sistemindeki adresine buna ilişkin şerh de düşülerek 21/2. madde uyarınca tebligat çıkartılması gerekmekte olup, gerekçeli kararın mirasçılar ... ve ... ... doğrudan adres kayıt sistemine kayıtlı adresine buna ilişkin şerh de düşülerek Tebligat Kanunu 21/2. maddesine göre yapıldığı anlaşıldığından, adı geçenlere yapılan tebliğ işlemi usulsüz olduğundan, mahkemece; gerekçeli kararın mirasçılar ... ve ...'ye tebliğ edilerek temyiz süresi beklendikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 28.12.2017 gününde oybirliğiyle karar verildi.
