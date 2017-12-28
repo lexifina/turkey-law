@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2017/4776 E. , 2017/9339 K.
+
+"İçtihat Metni"Mahkemesi:... Bölge Adliye Mahkemesi
+
+Davacı tarafından davalı işveren yanında geçen çalışmaları yönünden fiili hizmet süresi zammının tespiti istemli açılan davada yapılan yargılama sonucu ... 16. İş Mahkemesince davanın kabulüne dair verilen hükme karşı davalılar vekili tarafından İstinaf yoluna başvurulması ve ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine dair verilen kararın temyizen incelenmesi davalılar vekili tarafından istenmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalılar vekillerinin sair temyiz itirazının reddi gerekir.
+2-Mahkemece, hizmet döküm cetveli ve davacının Kuruma bildirilen çalışma süreleri birlikte değerlendirildiğinde, davacının fiili hizmet zammı süresi 229,66 gün olması gerekirken maddi hata yapılmak suretiyle yazılı şekilde 230 gün olarak belirlenerek hüküm kurulması usûl ve yasaya aykırı olup, bozma nedenidir.Ne var ki; bu aykırılığın giderilmesi yeniden yargılamayı gerektirmediğinden karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usûlü Muhakemeleri Kanunu'nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ : Hükmün 1. fıkrasında yer alan “230” rakamlarının silinerek yerine “229,66” rakamlarının yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, dosyanın kararı veren ilk derece mahkemesine gönderilmesine, 28.12.2017 gününde oybirliğiyle karar verildi.
