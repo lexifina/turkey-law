@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2017/7839 E. , 2017/18427 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki tazminat davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalılar tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalıların mülkiyeti kendisine ait konut vasfındaki taşınmazında kiracı olarak kaldıklarını, kira süresince taşınmazına ciddi zarar verdiklerini, 2012/1 D.İş sayılı dosyada zararın tespit edildiğini belirterek 4.641,85 TL tazminatın tespit tarihi itibari ile işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar, davanın reddini istemiştir.
+Mahkemece, davanın kabulü ile 4.641,85 TL tazminat alacağının dava tarihi olan 19/09/2012 tarihinden itibaren işleyecek yasal faizi birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine karar verilmiş, hüküm davalılar tarafından temyiz edilmiştir.
+6098 Sayılı Türk Borçlar Kanunu'nun 316. (BK 256) maddesi hükmü uyarınca kiracı kiralananı tam bir özenle kullanmak ve aynı Kanunun 334. (BK 266) maddesi gereğince sözleşme sonunda aldığı hali ile kiralayana teslim etmekle yükümlüdür. Ancak kiracı sözleşmeye uygun kullanma dolayısıyla oluşan eskime ve bozulmalardan sorumlu olmayıp münhasıran kötü kullanım nedeniyle oluşan zarar ve hasardan sorumludur. Davalının kiralananı kullandığı süre ve kullanma amacı gözetildiğinde olağan kullanımdan kaynaklanan yıpranma ve eskimelerin olacağı kuşkusuzdur.
+Mahkemece hükme esas alınan bilirkişi raporunda taşınmazda oluşan hasar kalemlerinin her biri için ayrı ayrı olağan kullanımdan mı yoksa hor kullanmadan mı kaynaklandığına ilişkin değerlendirme yapılmadığı anlaşılmaktadır. Kural olarak hasar kalemleri içerisinde yer alan boya masrafının normal kullanım sonucu oluştuğu kabul edilmektedir. Kira sözleşmesinde kiralanan taşınmazın tahliye sırasında boya ve badanasının yenileneceğine dair hüküm yer almadığı gibi eski hale getirmeye ilişkin düzenleme de
+bulunmamaktadır. Bu durumda az önce yukarıda açıklanan hususlar gözetilerek hasar kalemlerinin hor kullanmadan mı yoksa normal kullanmadan mı kaynaklandığının belirlenmesi ve tespit edilen yenilenmesi gereken kalemlerden yıpranma (eskime) payı da düşürülerek, denetime elverişli bilirkişi raporu alınarak sonucuna göre bir karar verilmesi gerekirken, yazılı şekilde eksik incelemeye dayalı olarak hüküm kurulması doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davalılar yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 28/12/2017 tarihinde oybirliğiyle karar verildi.
