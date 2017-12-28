@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2017/22236 E. , 2017/30049 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün temyizi isteminin Yargıtay'ca REDDİ hakkında Daireden çıkan kararı kapsayan 10/10/2016 gün ve 2015/26828 Esas - 2016/13969 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davanın kabulüne dair mahkemece verilen karar, davacı idare vekilinin temyizi üzerine Dairemizce temyiz dilekçesi süre geçtikten sonra verildiğinden bahisle, dilekçenin reddine karar verilmiş; bu karara karşı, davacı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelerden, davacı idare vekilinin kararı süresinde Uyap yolu ile temyiz ettiği anlaşılmakla, karar düzeltme talebinin kabulü ile Dairemizin 10/10/2016 gün ve 2015/26828 Esas - 2016/13969 Karar sayılı dilekçenin reddine dair kararın kaldırılmasına karar verildikten sonra işin esasının incelenmesinde;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Tarım arazisi niteliğindeki ... mahallesi 350 ada 132 parsel sayılı taşınmazın olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tespit edilmesinde; üzerinde bulunan ve taşınmaz mala bahçe niteliği vermeyen ağaçlara maktuen değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden, davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, 28/12/2017 gününde oybirliğiyle karar verildi.
