@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/9891 E. , 2017/15634 K.
+
+"İçtihat Metni" Suç uydurma suçundan sanık ... hakkında 19.02.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 271/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ANKARA Batı 1. Asliye Ceza Mahkemesinin 11.03.2014 gün ve 2013/870 esas, 2014/219 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayalı olmayan temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 28.12.2017 gününde oybirliğiyle karar verildi.
