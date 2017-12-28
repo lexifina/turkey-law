@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/4291 E. , 2017/8753 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 20/06/2017 gün ve 2017/3066 - 2017/4202 sayılı ilamıyla onanmasına karar verilmiştir. Davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+HUMK'nun 440. maddesi uyarınca Yargıtay Kararlarına karşı karar düzeltme süresi onbeş gündür. HUMK'nun 442/A. maddesi uyarınca onama kararının sonucunun tarafa bildirilmesiyle karar düzeltme isteme süresi işlemeye başlar. Kararın onandığının 31/07/2017 gününde bildirilmiş, karar düzeltme dilekçesi ise 11/09/2017’de verilmiştir. Her ne kadar karar düzeltme süresinin bitmesinin adli ara verme zamanına tesadüf etmesi karşısında bu süre 6100 sayılı HMK’nın 104. maddesi (HUMK m. 177) gereğince ayrıca bir karar vermeye gerek olmaksızın adli tatilin bittiği günden itibaren bir hafta uzatılmış sayılırsa da karar düzeltme dilekçesi belirtilen bir haftalık süre geçtikten sonra verilmiştir. Açıklanan nedenle süresinde yapılmayan karar düzeltme isteğinin REDDİNE ve peşin alınan harcın istek halinde geri verilmesine 28/12/2017 gününde oybirliğiyle karar verildi.
