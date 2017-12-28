@@ -1,0 +1,20 @@
+16. Ceza Dairesi 2017/2499 E. , 2017/5895 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Görevi yaptırmamak için direnme, Silahlı terör örgütüne üye olma, Tehlikeli maddeleri izinsiz olarak bulundurma, Terör örgütünün propagandasını yapma, 2911 sayılı Kanuna muhalefet
+Hüküm : 1- Silahlı terör örgütüne üye olma suçundan; TCK’nın 314/2, 31/3, 62, 63 maddeleri uyarınca mahkumiyet.
+2- 2911 sayılı Kanunun 33/1’e maddesine muhalefet suçundan (13 kez); 2911 sayılı Kanunun 33/1, TCK’nın 62, 63 maddeleri uyarınca mahkumiyet
+3- 2911 sayılı Kanunun 32/1 maddesine muhalefet suçundan (13 kez); 2911 sayılı Kanunun 33/2, 32/1, TCK’nın 62/1, 63 maddeleri uyarınca mahkumiyet
+4- Görevi yaptırmamak için direnme suçundan (13 kez); TCK’nın 265/1-3, 62, 63 uyarınca mahkumiyet
+5- Terör örgütünün propagandasını yapma suçundan (4 kez); 3713 sayılı Kanunun 7/a, 7/2, TCK’nın 62, 63 maddeleri uyarınca mahkumiyet
+6- Tehlikeli maddelerin izinsiz olarak bulundurulması suçundan (13 kez) ; TCK’nın 174/1-2, 3713 sayılı Kanun’un 5/2, TCK’nın 62, 52/2-4, 63 maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Silahlı terör örgütüne üye olma suçu mütemadi bir suç olup, temadinin hukuki ve fiili kesinti tarihine kadar devam edeceği, hakkında iddianame düzenlenen sanığın yakalandığı tarih olan 13.09.2014 tarihinden önce örgütten ayrıldığına dair bir tespitin bulunmaması karşısında, sanığın silahlı terör örgütüne üye olma suçu açısından suç tarihi itibariyle onsekiz yaşını doldurmuş olmasına rağmen hakkında hüküm kurulurken TCK’nın 31/3 maddesi uyarınca yaş küçüklüğü nedeniyle indirim uygulanması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır. Ancak;
+1-30.10.2013 günü öğle saatlerinde kimliği belirsiz şahıslar tarafından PKK/KCK terör örgütünün kırsal alanına götürülmek amacıyla kaçırılmasına teşebbüs edilen 12.06.1999 doğumlu ... adlı çocuk, 30.10.2013 günü Hakkari İl Emniyet Müdürlüğünde alınan ifadesindeki sanık hakkındaki beyanı açısından olayın mağduru olup tanık sıfatı bulunmadığı gibi, tanık sıfatıyla mahkemede alınan beyanlarında da aşamalarda içeriğini inkar ettiği fotoğraf teşhisi ve ifadesi sırasında onsekiz yaşından küçük olduğu halde müdafii hazır bulundurulmaması nedeniyle teşhis işlemi ve ifadesinin hukuka uygun olarak elde edilmiş delil niteliği bulunmadığının gözetilmesi, delillerin değerlendirilmesinde yanılgıya düşülerek yazılı biçimde hüküm kurulması,
+2-12.06.1999 doğumlu ... adlı çocuğun PKK/KCK terör örgütünün kırsal alanına götürülmek amacıyla kaçırılmasına teşebbüs edilmesi eylemi ile ilgili olarak, sanık hakkında kişiyi hürriyetten yoksun bırakma, silahlı terör örgütü üyeliği, örgüt adına suç işleme ya da geçitli suç nedeniyle TCK'nın 302. maddesi kapsamında açılmış bir dava var ise araştırılarak derdest olması halinde birleştirilmesi, sonuçlanmış ise denetime imkan verecek biçimde dosya içerisine konularak sanığın hukuki durumunun tayin ve takdirinin gerekmesi,
+3-Van Cumhuriyet Başsavcılığının 2012/1292 sayılı soruşturma dosyası kapsamında tutuklanan ...’ın 17.03.2013 tarihinde Hakkari Cumhuriyet savcısı tarafından Hakkari İl Emniyet Müdürlüğünde alınan ifadesinde; sanığın ... ile birlikte hareket ettiği yönündeki beyanı göz önünde bulundurulduğunda, ... adlı kişi hakkında yürütüldüğü tespit edilen soruşturmanın akıbeti araştırılmaksızın eksik incelemeyle yazılı şekilde hüküm kurulması,
+3-Gizli tanık beyanlarının 5726 sayılı Kanunun 9/8. maddesi uyarınca tek başına hükme esas alınamayacağının gözetilmemesi,
+5-Kabul ve uygulamaya göre ise;
+2911 sayılı Kanuna muhalefet, görevi yaptırmamak için direnme, terör örgütünün propagandasını yapma, tehlikeli maddelerin izinsiz olarak bulundurulması suçlarından kurulan hükümler açısından; suç tarihleri itibariyle onsekiz yaşından küçük olan sanık hakkında yaş küçüklüğü nedeniyle TCK’nın 31/3 maddesi uyarınca indirim yapılmamış olması,
+Bozmayı gerektirmiş, sanık müdafiinin, temyiz itirazları bu itibarla yerinde görülmemiş olduğundan, sair yönleri incelenmeyen hükümlerin öncelikle bu sebeplerden dolayı BOZULMASINA, 28.12.2017 tarihinde oybirliğiyle karar verildi.
