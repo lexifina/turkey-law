@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/8800 E. , 2017/9490 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Mahkumiyet
+
+Sanığın 2005 ve 2006 takvim yıllarında sahte fatura kullanmak fiilleri nedeniyle cezalandırılması istemiyle kamu davası açıldığı ve mahkemece de sübut bu şekilde kabul edildiği halde; her takvim yılında işlenen sahte fatura kullanmak eylemlerinin birbirinden bağımsız ve ayrı suçları oluşturduğu, aynı takvim yılında birden fazla fatura kullanılması halinde teselsül hükümlerinin uygulanması gerektiği gözetilmeden teselsül hükümleri uygulanmaksızın ve hangi takvim yılından hüküm kurulduğu da belirtilmeksizin tek suç kabulü ile eksik ceza tayini isabetsizliği aleyhe temyiz olmadığından bozma nedeni yapılmamış, uzun süreli hapis cezası ertelenen sanık hakkında, kasten işlenmiş suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olan ve kazanılmış hakka konu edilemeyen 5237 sayılı TCK’nın 53. maddesinin, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı nedenin bulunmadığı, azaltıcı sebeplerin ise nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 28.12.2017 tarihinde oybirliği ile karar verildi.
