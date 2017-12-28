@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2016/7009 E. , 2017/18356 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki istirdat davasının mahkemece yapılan yargılaması sonucunda, dava dilekçesinin usulden reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalı elektrik şirketinin düzenlediği faturalar ile kendisinden hukuka aykırı olarak kayıp-kaçak, sayaç okuma, psh, iletim ve dağıtım bedeli bu bedeller üzerinden alınan % 2 ... payı ve KDV adı altında fazladan ücret tahsil ettiğini ileri sürerek; fazlaya ilişkin hakkı saklı kalmak üzere şimdilik 2.000,00 TL'nin işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı, EPDK kararlarının iptali hususunda idari yargının görevli olduğunu, kayıp-kaçak ve diğer bedellerin ilgili mevzuat çerçevesinde abonelere yansıtıldığını ve uygulanmasının yasal bir zorunluluk olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece; EPDK tarafından onaylanarak yürürlüğe giren tarifelerin, mevzuat kapsamında dağıtım şirketlerince aynen uygulanmasının yasal bir zorunluluk olduğu, EPDK Kararları'nın iptali hususunda ilk derece mahkemesi sıfatıyla Danıştay görevli olduğu gerekçesiyle dava şartı yokluğundan davanın usulden reddine karar verilmiş; hüküm davacı tarafça temyiz edilmiştir.
+Dava, yersiz tahsil edildiği iddia edilen, elektrik faturalarına yansıtılan kayıp-kaçak bedeli, dağıtım bedeli, sayaç okuma bedeli, perakende satış hizmeti bedeli ve iletim bedeli adı altında haksız tahsil edildiği iddia edilen bedellerin istirdadına ilişkin olup; uyuşmazlık taraflar arasındaki abonelik sözleşmesine dayalı özel hukuk ilişkisinden kaynaklanmaktadır. Davada; EPDK kararlarının kanuna aykırı olduğu iddia edilerek, iptali istenmediğine ve davalının hizmet kusuruna dayalı olarak nitelendirilebilecek bir talep bulunmadığına göre; davaya bakmaya Adli Yargı görevlidir.
+Bu durumda, mahkemece; davacı ve davalının tüm delilleri toplanarak, bu davanın görülmesi sırasında yürürlüğe giren 6719 sayılı Kanunla değişik 6446 sayılı Elektrik Piyasası Kanununun 17.maddesi ile Geçici 19 ve 20.maddeleri de dikkate alınarak bir karar verilmesi gerekirken; yazılı şekilde davanın usulden reddine karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+2-) Bozma nedenlerine göre davacının diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bendde açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davacı yararına BOZULMASINA, ikinci bendde açıklanan nedenle davacı tarafın diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 28/12/2017 gününde oybirliğiyle karar verildi.
