@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/7402 E. , 2017/15646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Sanığın park halindeki araç içerisinde bulunduğu esnada durumundan şüphelenilerek görevlilerce kimlik istenilmesi üzerine, nüfus cüzdanının üzerinde olmadığını beyan edip, kendisini akrabası ... olarak tanıttığı ve tutanakların gerçek kimlik bilgilerine göre tanzim edildiği olayda, hakkındaki bütün adli işlemlerin gerçek kimlik bilgileriyle yapıldığı, başkasının kimliğini ya da kimlik bilgilerini kullanarak kendisini suçsuz, diğer kişiyi ise işlemediği bir suçun faili olarak göstermediği anlaşılmakla, 5237 sayılı TCK.nun 268. maddesinde düzenlenen “başkasına ait kimlik veya kimlik bilgilerinin kullanılması” suçunun unsurlarının oluşmadığı ,sanığın eyleminin 5326 sayılı Kabahatler Kanununun 40/1. madde ve fıkrasında düzenlenen "kimliği hakkında gerçeğe aykırı beyanda bulunmak" kabahatini oluşturduğunun gözetilmeyerek yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak sanığın lehine bulunan ve eylemine uyan 5326 sayılı Yasanın 40/1. maddesinde öngörülen idari para cezasının miktarına göre aynı Yasanın 20/2-c maddesinde yazılı soruşturma zamanaşımının eylemin gerçekleştiği 23.09.2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK.nun 322 ve Kabahatler Kanununun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan Kabahatler Kanununun 20/1. maddesi uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 28.12.2017 gününde oybirliğiyle karar verildi.
