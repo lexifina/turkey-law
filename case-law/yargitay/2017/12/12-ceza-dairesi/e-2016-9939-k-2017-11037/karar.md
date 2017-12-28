@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/9939 E. , 2017/11037 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62, 53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+1-5237 sayılı TCK'nın 50. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın geçmişi, kişiliği, sosyal ve ekonomik durumu, suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılmasının gerektiği, dosya içeriğine göre; olay gecesi 1.14 promil alkollü araç kullandığı tespit edilen sanık hakkında tayin edilen temel ceza miktarında bir isabetsizlik bulunmamakla birlikte, aşamalardaki beyanlarında suçunu ikrar eden, dosyaya olumsuz bir tavrı da yansımayan, aynı zamanda lehe hükümler istemi bulunan sanık hakkında, TCK'nın 50. maddesindeki paraya çevirme hükümlerinin tartışılması gerektiğinin gözetilmemesi;
+2-Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında değerlendirilmesinde zorunluluk bulunması;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme aykırı olarak BOZULMASINA; 28.12.2017 tarihinde oybirliğiyle ile karar verildi.
