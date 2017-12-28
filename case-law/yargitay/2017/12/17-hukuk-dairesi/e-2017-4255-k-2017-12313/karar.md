@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2017/4255 E. , 2017/12313 K.
+
+"İçtihat Metni"
+Asıl davada davacıları ..., ... ile davalılar ... Sigorta A.Ş., ... Sigorta A.Ş., ... Nak ve Tur. Tic. Ltd. Şti., ... A.Ş., ..., vasi ..., ..., birleşen dava davacıları ..., ..., davalılar ... Sigorta A.Ş., ... Nak ve Tur. Tem ve Güv. Tic. Ltd. Şti, ... A.Ş., ... Sigorta A.Ş., ... Gayrimenkul Yat. Gel. ve İşl. A.Ş., ..., ..., vasi ..., ... Holding A.Ş. aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 5.6.2014 gün ve 2007/69 2014/400 (birleştirilen dava ... Asliye Hukuk Mahkemesi, 2009/6 Esas-2009/165 Karar) sayılı hükmün Dairenin 1.6.2017 gün ve 2014/22757 2017/6289 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalı ...Ş. tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, Gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 275,00 TL para cezasının davalı ...den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 65,40 TL peşin harcın karar düzeltme harcına mahsubuna 28.12.2017 tarihinde oybirliğiyle karar verildi.
