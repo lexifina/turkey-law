@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2016/1104 E. , 2017/8800 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 31/03/2014 gününde verilen dilekçe ile 4915 sayılı Kanun'a muhalefetten kaynaklı maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 10/04/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, 4915 sayılı Kanun'a muhalefetten kaynaklı maddi tazminat istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davanın dayanağı olan eylem haksız fiil niteliğinde olduğundan, olay tarihinden itibaren faiz talep edilebilir. Mahkemece, taleple bağlılık ilkesi gereği olay tarihinden itibaren yasal faize hükmedilmesi gerekir. Dava dilekçesinde olay tarihinden itibaren faiz talebinde bulunulmasına rağmen; faiz istemi hususunda dava tarihinden itibaren faize hükmedilmesi doğru değil ise de; bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden kararın HMK’nın 370/2. maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenlerle, hüküm bölümünün 1 nolu bendinde geçen "dava tarihinden” sözcük dizisinin çıkarılarak yerine "haksız eylem tarihi olan 29/09/2013 tarihinden" cümlesinin eklenmesine, kararın düzeltilmiş bu biçimi ile ONANMASINA 28/12/2017 gününde oybirliğiyle karar verildi.
