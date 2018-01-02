@@ -1,0 +1,21 @@
+T.C. BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2017/234 Esas
+KARAR NO : 2018/1
+
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 09/03/2017
+KARAR TARİHİ : 02/01/2018
+KARARIN YAZILDIĞI
+TARİH : 02/01/2018
+Mahkememizde açılan İtirazın İptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Mahkememizin 19/09/2017 tarihli celsesine taraflar gelmemiş ve mazeret de bildirmemiş olduklarından HMK' nun 150. maddesi gereğince davanın yenileninceye kadar işlemden kaldırılmasına karar verilmiştir.
+6100 sayılı HMK' nun 150. maddesinin 5. fıkrasında davanın işlemden kaldırıldığı tarihten itibaren 3 ay içerisinde yenilenmemesi halinde davanın açılmamış sayılmasına karar verilerek esas kaydının kapatılacağı düzenlenmiştir.Yasal 3 aylık süre içinde yenilenmemesi nedeniyle davanın açılmamış sayılmasına karar vermek gerekmiştir.
+HÜKÜM: Yukarıda açılanan nedenlerle:
+1-Davanın HMK' nun 150/5 maddesi uyarınca açılmamış sayılmasına ,
+2-Karar ve ilam harcı olan 35,90 TL'nin peşin yatırılan 76,33 TL'den mahsubuna, fazla yatırılan 112,23 TL'nin karar kesinleştiğinde ve talebi halinde davacıya iadesine,
+3- Davacı tarafından yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-6100 Sayılı HMK'nun 333. Maddesi gereğince hükmün kesinleşmesinden sonra davacı tarafından yatırılmış olan gider avansının kullanılmayan kısmının davacıya iadesine,
+Dair, tarafların yokluğunda, kararın tebliğ tarihinden itibaren 2 haftalık süre içerisinde İstanbul Bölge Adliye Mahkemelerinde İstinaf yolu açık olmak üzere dosya üzerinde yapılan inceleme sonucunda karar verildi 02/01/2018
+Katip ... Hakim ...
