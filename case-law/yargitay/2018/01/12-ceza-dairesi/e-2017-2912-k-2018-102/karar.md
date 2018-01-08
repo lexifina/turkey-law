@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/2912 E. , 2018/102 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 231. maddesi gereğince açıklanan TCK 'nın 179/3, 179/2, 62, 53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2,62.maddeleri gereğince 75 gün hapis cezası ile cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair İpsala (Kapatılan) Sulh Ceza Mahkemesinin 29.11.2012 tarihli 2012/112 esas 2012/166 karar sayılı kararının 27.02.2013 tarihinde kesinleşmesini müteakip denetim süresi içerisinde 17.08.2014 tarihinde sanığın işlediği “evi terk eden çocuğu, ailesini veya yetkili makamları durumdan haberdar etmeksizin yanında tutmak” suçu nedeniyle İpsala Asliye Ceza Mahkemesi'nin 2014/392 esas, 2014/476 karar sayılı ilamı ile 1500.00TL para cezasına ilişkin 24.10.2014 tarihli, kararının 06.01.2015 tarihinde kesinleşmesi üzerine hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin İpsala Asliye Ceza Mahkemesi'nin 06.03.2015 tarih, 2015/12 esas– 2015/126 karar sayılı kararını kapsayan dosya incelendi.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan sair temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 08/01/2018 tarihinde oy birliğiyle karar verildi.
