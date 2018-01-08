@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/839 E. , 2018/23 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kuyumcu olan sanığın, müştekiden satılmasını sağlamak maksadıyla 36,74 gram ağırlığında 14 ayar altın küpe, bilezik ve kolye setini aldığı, ancak söz konusu altın seti bir başkasına satmasına rağmen, müştekiye satış bedeline istinaden herhangi bir ödemede bulunmadığı, bu şekilde sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda, sanığın, altın setin satış bedelini müştekiye ödediğine yönelik soyut beyanı dışında, ödemeyi ispatlar nitelikte geçerli bir yazılı belge yada delil sunamaması, müştekinin aşamalardaki istikrarlı beyanları ve dosya kapsamı birlikte değerlendirildiğinde; sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir, ancak;
+5237 sayılı TCK'nın cezaların toplanması kuralına yer vermediği dikkate alınarak sanık hakkında hükmolunan her bir cezanın diğerinden bağımsız olduğu gözetilmeden hükmolunan adli para cezalarının toplanmasına hükmedilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan cezaların içtimaına ilişkin “Sanığın sonuç olarak 6.080 TL.(altıbin seksen) adli para cezası ile mahkumiyetine” kısmının tamamen çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08/01/2018 tarihinde oybirliğiyle karar verildi.
