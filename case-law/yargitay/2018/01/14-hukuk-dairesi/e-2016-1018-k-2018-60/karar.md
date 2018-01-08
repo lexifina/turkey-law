@@ -1,0 +1,9 @@
+14. Hukuk Dairesi 2016/1018 E. , 2018/60 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulhukukahkemesi
+
+KARAR_
+Dava,rtaklığıniderilmesisteğinelişkinlup,avalırtaklığınatülkiyetiurulmasıuretileiderilmesiniavunmuşeükmüuöndenemyiztmiştir.
+2797ayılıargıtayanununun723ayılıanunun1.addesileeğişik0/3.addesiereğince,argıtayirinciaşkanlıkurulununukukairelerininşbölümünüüzenleyen2.02.2016arihlie016/1ayılıararınaveavanınçıklananiteliğineöreemyizncelemeöreviargıtay0.ukukairesineitulunmaktadır.
+ONUÇ:ukarıdaelirtilenedenlerleosyanınözüdilenörevliüksekaireaşkanlığınaÖNDERİLMESİNE,8.01.2018arihindeybirliğiyleararerildi.
