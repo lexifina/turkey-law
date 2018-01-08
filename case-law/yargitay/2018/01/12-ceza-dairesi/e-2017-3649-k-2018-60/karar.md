@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/3649 E. , 2018/60 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 1.246 TL maddi ve 1.500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında, ''dava'' yerine ''suç'', ''dava tarihi'' yerine, ''suç tarihi/saati'' yazılması ve ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Kanun dışı yakalanan veya tutuklanan kişilere tazminat verilmesi'' olarak belirtilmesi ile ''davacı: K.H.'' ve ''suç yeri'' ibarelerine yer verilmesi mahallinde düzeltilebilir yazım yanlışlıkları kabul edilmiş, nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Davacı tarafça faiz talep edilmediği dikkate alınmadan, kabul edilen maddi ve manevi tazminat miktarlarına dava tarihinden itibaren yasal faize hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 4. fıkrasındaki ''Dava tarihi olan 21.05.2014 tarihi itibari ile YASAL FAİZİ İLE BİRLİKTE'' ibaresinin çıkarılması suretiyle eleştirilen husus dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.01.2018 tarihinde oybirliğiyle karar verildi.
