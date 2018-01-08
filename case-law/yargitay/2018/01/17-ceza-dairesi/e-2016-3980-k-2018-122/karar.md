@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2016/3980 E. , 2018/122 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında sayaçsız elektrik enerjisi kullandığının tespit edilmesi karşısında, mahallinde keşif yapılıp, normal kullanıma göre tüketilebilecek ortalama elektrik miktarı bilirkişiye hesaplattırıldıktan, vergiler dahil cezasız kaçak kullanım bedeli konusunda tüm tutanaklar göz önünde bulundurularak ayrı ayrı değerlendirme yapılacak şekilde teknik bilirkişiden bilirkişi raporu alındıktan sonra 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanığı hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, sanığa bilirkişi tarafından normal tarifeye göre hesaplanacak olan vergili cezasız kaçak kullanım bedellerini ödeyerek şikayetçi kurumun zararını gidermesi halinde, 6352 sayılı Yasa'nın geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun belirlenmesi zorunluluğu,
+Kabule göre de;
+2-Sanığın her iki eylemi arasında hukuki veya fiili kesinti olmadığı gözetilerek eylemin teselsül eden tek fiil kabul edilerek sanığın belirlenecek cezasının TCK'nın 43. maddesi gereğince arttırılması gerekirken, her iki eylemden ayrı ayrı ceza verilmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenlerle 1412 sayılı CMUK’nun 321. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, sanığın CMUK'nun 326/son maddesi uyarınca kazanılmış haklarının saklı tutulmasına, 08.01.2018 tarihinde oybirliğiyle karar verildi.
