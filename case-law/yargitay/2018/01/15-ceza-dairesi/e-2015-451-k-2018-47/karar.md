@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2015/451 E. , 2018/47 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 1-Sanıklar ... ve ... hakkında; TCK 157/1, 35/2, 62, 52, 53, 63 maddeleri gereği mahkumiyet
+2-Sanık ... hakkında; Beraat
+
+Dolandırıcılık suçundan sanıklar ... ve ... mahkumiyetine ilişkin hükümler sanıklar müdafii tarafından, sanık ...'in beraatine ilişkin hüküm ise vekalet ücreti yönünden sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Dolandırıcılık suçundan sanık ... hakkında verilen beraat hükmüne yönelik, vekalet ücreti yönünden sanık müdafii tarafından yapılan temyiz başvurusunun incelemesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak ;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekille temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, fakat bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün ilgili kısmına "sanığın kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 1320 TL vekalet ücretinin hazineden alınarak sanık ...'e verilmesi" fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+2-Dolandırıcılık suçundan sanıklar ... ve ... mahkumiyetine yönelik hükümlere karşı sanıklar müdafii tarafından yapılan temyiz başvurusunun incelemesinde;
+Katılanın telefonunu arayan şahsın kendisini Başkomiser ... olarak tanıtıp, katılanı aldatarak haksız menfaat sağladığı, sanıkların bu şekilde dolandırıcılık suçunu işledikleri iddia olunan olayda; eylemin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 14.maddesi ile değişik 5237 sayılı TCK'nın 158/1.maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık suçunun oluşup oluşmayacağına ilişkin delillerin takdiri ve değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerektiği zorunluluğu;
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 08/01/2018 tarihinde oybirliğiyle karar verildi.
