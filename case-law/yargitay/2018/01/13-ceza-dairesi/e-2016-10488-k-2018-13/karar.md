@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2016/10488 E. , 2018/13 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+26.09.2009 olan suç tarihinin gerekçeli kararda yanlış gösterilmiş olması mahalinde düzeltilebilir yazım hatası olarak görülmüştür.
+Sanıkların tanık...in iş yerinden kiraladıkları araç ile yakalandıkları ve suçta kullanılan aracı kiraladıklarının tanığın ve sanık ...'ın beyanlarından sabit olduğu, tanığın beyanına göre sanıkların aracı kiraladıktan sonra tekrar işyerine gelerek mazot çaldıklarını ve polisten kaçtıklarını söyledikleri, ihbarı yapan muhbirin de mazotu çalan şahısların iki kişi olduklarını söylediği, olaydan birkaç gün sonra İstanbul ilinde aynı araçla sanıkların birlikte yakalandıkları, yakalandıklarında araçta yoğun mazot kokusunun olduğunun tutanağa geçirildiği, sanık ...'in diğer sanık ...'i 2005 yılından beri görmediğini söylediği halde aynı araçta birlikte yakalanmalarının tanık...nın sanıkların birlikte gelerek araç kiraladıklarına ilişkin beyanını doğruladığı, sanıkların savunmalarının suçtan kurtulmaya yönelik olduğunun görüldüğü olayda; suçun sübut bulduğu anlaşıldığından tanığın yeniden duruşmaya çağrılarak dinlenmesinde yarar görülmeyerek tebliğnamedeki aksi görüşe iştirak olunmamıştır.
+Katılanın kamyonunun deposunun kilitli olduğunu söylediği anlaşıldığından, sanıklar hakkında 5237 sayılı TCK'nın 142/1-b maddesinden uygulama yapılması gerektiği gözetilmeyerek yazılı şekilde hüküm kurulması sonuç ceza değişmediğinden bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53.madde 1.fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ... ve ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye kısmen uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarından “TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerden “b” bendinin çıkartılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 08/01/2018 tarihinde oybirliği ile karar verildi.
