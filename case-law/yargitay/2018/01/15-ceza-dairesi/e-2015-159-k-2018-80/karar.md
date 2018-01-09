@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2015/159 E. , 2018/80 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıklar hakkında ayrı ayrı; 5237 sayılı TCK'nın 158/1-f , 62, 52, 53. maddeleri uyarınca mahkumiyet TCK'nın 204/1, 62, 53 maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanık ...'un mahkumiyetine ilişkin hüküm sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'ün yokluğunda verilen hükmün, sorgusunda bildirdiği bilinen en son adresine tebliğe çıkartıldığı, tebliğ yapılmaması üzerine aynı adrese 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre tebliğ yapıldığı görülmüş ise de, 7201 sayılı Tebligat Kanunu'nun 10/2. maddesine göre bilinen en son adreste tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde yer alan adresi araştırılarak buraya tebligat yapılması, bunun da bulunmaması halinde, kendisine daha önce kanuni usullere göre tebligat yapılmış olması şartı ile aynı adrese anılan yasanın 35. maddesine göre tebligat yapılması, daha önce kendisine tebligat yapılan adresin de olmaması halinde ise, adres araştırması ile yeni adres tespitine çalışılıp, bulunamaması halinde ilanen tebligat yapılması gerektiği, en son bilinen adresine çıkartılan tebligatın iadesi üzerine, daha önce aynı adrese kanuni usullere göre yapılmış bir tebligat bulunmamasına rağmen, 7201 sayılı Tebligat Kanunu'nun 35. maddesine göre yapılan tebliğin hukuki geçerliliğinin bulunmaması karşısında gerekçeli kararın usulüne uygun bir şekilde sanık ...'e tebliğ edilip temyiz dilekçesi vermesi halinde ek tebliğname de düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 09/01/2018 tarihinde oybirliğiyle karar verildi.
