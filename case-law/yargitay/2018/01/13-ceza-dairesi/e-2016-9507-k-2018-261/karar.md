@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2016/9507 E. , 2018/261 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın suç eşyasının satın alınması veya kabul edilmesi suçu bakımından 1 yıl hapis ve 3000 TL adli para cezasının CMK'nın 231. maddesi gereğince hükmün açıklanmasının geri bırakılması kararının kesinleşmesine müteakip, denetim süresinde suç işlediğinden bahisle yapılan ihbarı üzerine, sanık hakkında erteli 1 yıl hapis ve 3000 TL adli para cezasına hükmedildiği anlaşılmakla, kurulan yeni hükümde, 5271 sayılı CMK'nın 231/11. maddesinde düzenlenen "Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir" şeklindeki hüküm karşısında; sanığın denetim süresi içinde yeniden kasıtlı bir suç işlemesi nedeniyle mahkemenin hükmü değiştirmeden önceki gibi açıklamakla yetinmesi gerekirken, açıklanan kararda TCK'nın 51/1. maddesi uyarınca erteleme hükümlerinin uygulanması suretiyle yeni bir hüküm kurulması, aleyhe temyiz nedeni olmadığından, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; sanığın temyiz itirazları yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 09/01/2018 tarihinde oybirliği ile karar verildi.
