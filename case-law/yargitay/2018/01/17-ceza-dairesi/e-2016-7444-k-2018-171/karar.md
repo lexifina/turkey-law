@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/7444 E. , 2018/171 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Suç tarihi olan 07.09.2008 günü yaz saati uygulaması ile birlikte güneşin saat 19:01'de battığı, saat 20:01'den sonrasının gece vakti olduğu, suçun ise saat 19:45 sıralarında gündüz vakti işlendiğinin anlaşılması karşısında; sanık ... hakkında TCK'nın 143/1.maddesinin uygulanması suretiyle fazla ceza tayin edilmesi,
+2- T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümlerden çıkartılması ile yerlerine "Sanık Ahmet Öztürk hakkında TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlelerinin eklenmesi ve hüküm fıkrasından ''Sanığın eylemini geceleyin gerçekleştirdiği anlaşıldığından, sanığa verilen cezadan TCK'nın 143/1. maddesi gereğince takdiren 1/12 oranında artırım yapılarak, sanığın 2 sene 2 ay hapis cezası ile cezalandırılmasına ve ilişkin kısmın çıkartılması, ardından gelen fıkranın da "Sanığın yargılama sürecindeki davranışı lehine değerlendirildiğinden
+sanığa verilen cezadan TCK'nın 62. maddesi gereğince takdiren 1/6 oranında indirim yapılarak sanığın 1 yıl 8 ay hapis cezası ile cezalandırılmasına," şeklinde değiştirilmesi suretiyle, diğer yönleri usul ve Yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09/01/2018 günü oybirliğiyle karar verildi.
