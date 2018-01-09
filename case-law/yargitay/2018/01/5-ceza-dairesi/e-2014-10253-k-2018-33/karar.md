@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2014/10253 E. , 2018/33 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıkların işyerinde herhangi bir alışveriş yapılmadığı halde, alışveriş yapılmış gibi kendilerine para ihtiyacı nedeniyle başvuran tanık...r'a hamili olduğu kredi kartı ile POS cihazı aracılığıyla işlem yapıp, gerçek olmayan bu alışveriş tutarlarından belli bir komisyon kesintisi yaparak geriye kalan kısmı nakit olarak ödeme biçiminde eylemler gerçekleştirmesi ve bankaya komisyon ödememesi veya kredi kartı sahiplerinden aldığı komisyon miktarından az ödemesi halinde, eylemin kazanç elde etmek maksadıyla başkasına ödünç para verme niteliğinde olacağı gözetilerek, öncelikle kovuşturma aşamasında dinlenilmeyen tanık...r'a dosyada kayıtlı tüm adreslerinden ulaşılarak beyanının alınması, bankalardan sanıkların çalıştığı işyerleri adına alınmış POS cihazı olup olmadığının sorulması, belirlenir ise buna ilişkin tespiti yapılan POS cihazlarına ilişkin suç tarihlerini kapsayacak şekilde hesap dökümlerinin getirtilmesi, suç tarihlerine göre POS cihazlarından yapılan alışverişler karşılığında bankaya komisyon ödenip ödenmediği ve ödenmiş ise miktarlarının sorulması, hesap dökümlerinde adı geçen kişilerin bir kısmı dinlenilerek gerçekten alışveriş yapıp yapmadıklarının tespit edilmesi, sanıkların bağlı bulunduğu Vergi Dairesi Müdürlüklerinden vergi beyannameleri getirtilerek dosya arasına konulması, vergi mükellefi olması halinde ilgili Vergi Dairesine ihbarda bulunularak vergi tekniği raporu düzenlenmesinin istenmesi, sanıkların tefecilik yapıp yapmadığına dair kolluk marifetiyle araştırma yaptırılmasından sonra toplanan tüm kanıtlar irdelenerek hasıl olacak sonuca göre suçun sübutunun ve niteliğinin tayini gerekirken, eksik araştırma ile yazılı şekilde hükümler kurulması,
+-2-
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 09/01/2018 tarihinde oybirliğiyle karar verildi.
