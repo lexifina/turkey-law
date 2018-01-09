@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/1069 E. , 2018/161 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62, 53/1, 58/6-7. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Sanığa ait adli sicil kaydında bulunup tekerrüre esas alınan Çubuk Sulh Ceza Mahkemesi'nin 20.04.2011 tarih, 2011/187 – 2011/184 sayılı ilamı ile birden çok suçtan mahkumiyet hükmü tesis edilmiş olması karşısında, tekerrür hükümlerinin uygulanmasında bunlardan en ağır olanının dikkate alınması zorunluluğunun gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 8. bendinin hükümden çıkarılıp “sanık hakkında Çubuk Sulh Ceza Mahkemesinin 2011/187 esas, 2011/184 sayılı ilamı ile hakaret suçundan verilen 1 yıl 2 ay hapis cezasının tekerrüre esas olduğu anlaşılmakla, TCK'nın 58/6. maddesi gereğince sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, CGTİK'nin 108/2. maddesinin miktar itibariyle mahkemenin esas aldığı ilamdaki cezanın esas alınmasına, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 09.01.2018 tarihinde oybirliğiyle karar verildi.
