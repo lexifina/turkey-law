@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/15065 E. , 2018/119 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 21.10.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 267/1. madde ve fıkrası uyarınca hükümlülüğüne dair; VEZİRKÖPRÜ Asliye Ceza Mahkemesinin 04.03.2014 gün ve 2013/297 esas, 2014/29 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sair temyiz itirazlarının reddine, ancak;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararın Vezirköprü Ağır Ceza Mahkemesinin 28.02.2017 tarihli red kararıyla kesinleştiği, ihbara konu olan Vezirköprü Asliye Ceza Mahkemesinin 2013/171 E., 2013/448 K. sayılı ilamına konu olan suçun tarihinin ise 05.07.2012 olması karşısında CMK.nun 231/11. maddesindeki koşulların oluşmadığı gözetilmeden hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince BOZULMASINA, 09.01.2018 gününde oybirliğiyle karar verildi.
