@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/21888 E. , 2018/55 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 22/04/2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; BOLVADİN Asliye Ceza Mahkemesinin 08/03/2017 gün ve 2016/418 esas, 2017/99 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Ceza Genel Kurulu'nun 09.02.2016 tarih ve 2014/71 esas, 2016/42 karar sayılı ilamı da gözetildiğinde, bozmadan önce verilen 06.11.2007 tarihli kararda hükmedilen hapis cezasının TCK.nun 51. maddesine göre ertelenmesine karar verilmesi ve kararın da sanık tarafından temyiz edildiği gözetildiğinde, bozma sonrası verilen mahkumiyet hükmünün ertelenmelerine karar verilmemesi suretiyle CMUK.nun 326/son maddesinde yer alan kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 09.01.2018 gününde oybirliğiyle karar verildi.
