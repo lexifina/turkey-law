@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/21660 E. , 2018/131 K.
+
+"İçtihat Metni"
+Resmi belgede sahtecilik ve banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında 18.04.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın bozulması üzerine 5237 sayılı TCK.nun 204/1., 245/3 maddeleri ve fıkraları uyarınca hükümlülüğüne dair; BAKIRKÖY 13. Asliye Ceza Mahkemesinin 26.12.2016 gün ve 2016/560 esas, 2016/625 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Gerekçeli karar başlığında hatalı yazılan suç tarihinin 26.11.2005 olarak mahallinde düzeltilmesi mümkün görülmüş, denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezasının ertelenmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin bir sebebe dayanmayan temyiz itirazının reddiyle hükmün ONANMASINA, 10.01.2018 gününde oybirliğiyle karar verildi.
