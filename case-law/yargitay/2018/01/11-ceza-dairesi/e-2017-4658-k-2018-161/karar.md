@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/4658 E. , 2018/161 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Cumhuriyet savcısının temyiz talebinin sanıklar hakkında Resmi Belgede Sahtecilik ve Resmi Belgenin Düzenlenmesinde yalan beyan suçlarından verilen beraat kararlarına yönelik olduğu kabul edilerek yapılan incelemede;
+1-Sanık ... hakkında Resmi Belgede Sahtecilik suçundan verilen beraat kararına yönelik Cumhuriyet savcısının temyiz itirazlarının incelenmesinde;
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanıklar ... ve ... hakkında resmi belgenin Düzenlenmesinde yalan beyan suçundan verilen beraat kararları ile sanık ... hakkında resmi belgede sahtecilik suçundan verilen beraat kararına yönelik Cumhuriyet Savcısının temyiz itirazlarına gelince;
+a)Sanıkların kolluk görevlillerince yapılan dur ihtarına uymayıp kaçmaya başladıktan sonra araçtan altın bilezikleri atıldığının tespit edilip takip sonucu yakalandıklarında suça konu sürücü belgesi ve nüfus cüzdanını ibraz ettikleri, hırsızlık soruşturması kapsamında gözaltına alınıp Cumhuriyet savcısı huzurunda verdikleri ifadelerinde de gerçek kimlik bilgileri tespit edilene kadar gerçek şahıslara ait bu kimlik bilgilerini kullandıkları tüm dosya kapsamından anlaşılmakla, sanıkların eylemlerinin 5237 sayılı TCK'nın 268. maddesi yollamasıyla 267/1. maddesinde düzenlenen başkasının kimlik bilgilerini kullanma suçunu oluşturduğu gözetilmeden resmi belgenin düzenlenmesinde yalan beyan suçununun unsurlarının oluşmadığı gerekçesiyle beraat kararı verilmesi,
+b) Dairemizce dosya içinde bulunan suça konu Seyfettin Bilgiç kimlik bilgilerini içerir nüfus cüzdanı üzerinde heyet olarak yapılan incelemede; belgenin orjinal boyutlarda olduğu, fotograf üzerinde ve belgenin arkasında soğuk damga izi izlenimi veren yuvarlak yapıda bir izin mevcut olduğu,yapılan sahteciliğin objektif olarak ilk bakışta ve kolaylıkla fark edilebilecek nitelikte olmadığı, bu nedenle aldatıcılık niteliğinin bulunduğunun belirlenmesi karşısında, unsurları itibariyle oluşan resmi belgede sahtecilik suçundan sanık ...'ın mahkumiyetine karar verilmesi gerektiği gözetilmeden yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 10.01.2018 tarihinde oybirliği ile karar verildi.
