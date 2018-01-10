@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/2615 E. , 2018/178 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanık hakkında; TCK’nun 155/2, 62, 52/2, 50/1-a maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ...’in annesine ait otomobil ile eşi ...'i de alarak sanığın barmen olarak çalıştığı bara gittikleri, otomobili park yerine bıraktıkları, daha sonra bar çalışanlarından parkla ilgilenen temyiz dışı sanık ...’ın müşteki ...'in yanına gelerek kocası katılan ... 'dan bahsederek ‘.... abinin bilgisi var, arabanın anahtarının kendisine verilmesini ve arabayı barın önüne çekeceğini’ söyleyerek müşteki ...'den arabanın anahtarını aldıktan sonra sanığın idaresindeki araçla temyiz dışı sanık ... ile birlikte dolaşmaya çıktıkları sırada kaza yaptıkları; bu şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; sanık savunması, katılan beyanları, tanık ifadeleri ve dosya kapsamından; sanığın mahkumiyetine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Hapis cezası alt sınırdan tayin edilmesine rağmen, adli para cezasının belirlenmesi sırasında, yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeye dayanılarak tam gün sayısının asgari hadden uzaklaşılması suretiyle sanık hakkında fazla ceza tayin edilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun’un 8. maddesine istinaden halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, anılan maddenin verdiği yetkiye istinaden hüküm fıkrasından, sanık hakkında uygulanan adli para cezasına ilişkin sırasıyla “12 gün”, “10 gün”, “200,00 TL" terimlerinin çıkarılarak yerlerine sırasıyla "5 gün", “4 gün”, “80,00 TL" adli para cezası ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 10/01/2018 tarihinde oybirliğiyle karar verildi.
