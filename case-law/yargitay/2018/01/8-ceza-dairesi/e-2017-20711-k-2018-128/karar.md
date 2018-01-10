@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/20711 E. , 2018/128 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 03.12.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 197/1. madde ve fıkrası uyarınca hükümlülüğüne dair; İSTANBUL 2. Ağır Ceza Mahkemesinin 03.05.2017 gün ve 2017/119 esas, 2017/106 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, sübuta yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 10.01.2018 gününde oybirliğiyle karar verildi.
