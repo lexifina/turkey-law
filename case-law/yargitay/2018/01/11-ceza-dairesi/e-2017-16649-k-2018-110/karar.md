@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/16649 E. , 2018/110 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Adana 6. Asliye Ceza Mahkemesinin 07.07.2009 tarih ve 2008/300 Esas, 2009/510 karar sayılı kararıyla sanık hakkında vergi incelemesi ve mütalaaya uygun olarak “2005 takvim yılında sahte fatura düzenlemek ve kullanmak” suçundan açılan kamu davasında kurulan mahkumiyet hükmünün temyiz edilmeden kesinleştiği,işbu davanın dayanağını oluşturan 24.08.2008 günlü iddianame ile ise "2006 takvim yılında sahte fatura düzenlemek ve kullanmak” suçundan kamu davası açıldığı, 18.02.2008 gün ve ... sayılı vergi suçu raporu ile bu rapora atıf yapan 05.03.2008 tarihli mütalaa yazısının “2006 takvim yılında sahte fatura düzenlemek ve kullanmak” suçu ile ilgili olduğu, 5271 sayılı CMK'nın 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı gözetilmeden iddianame dışına çıkılarak ve bozmaya uyulmasına karar verildiği halde 21.10.2015 tarihli bozmanın gerekleri yerine getirilmeyerek sanık hakkında “2005 takvim yılında sahte fatura kullanmak” suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 10.01.2018 tarihinde oybirliğiyle karar verildi.
