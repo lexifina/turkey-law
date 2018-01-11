@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/688 E. , 2018/237 K.
+
+"İçtihat Metni" Kumar oynanması için yer ve imkan sağlama suçundan sanık ... hakkında 18.07.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 228/1. madde ve fıkrası uyarınca hükümlülüğüne dair; TEFENNİ Asliye Ceza Mahkemesinin 17.02.2015 gün ve 2014/201 esas, 2015/58 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazının reddiyle hükmün ONANMASINA, 11.01.2018 gününde oybirliğiyle karar verildi.
