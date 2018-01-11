@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2014/12398 E. , 2018/112 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıkların, mağdur ...'e yönelik eylem dışındaki dava konusu eylemleri nedeniyle mahkemenin kabulünde bir isabetsizlik görülmemiş ise de;
+Sanıklara isnat edilen görevi kötüye kullanma eylemi neticesinde objektif cezalandırma şartları olan "kamu zararı", "kişi mağduriyeti" veya "kişilere haksız menfaat sağlama" unsurlarından birinin oluşması gerektiği, hakkı bulunan kişiler yerine hakkı olmayanların atanması halinde kişilerin mağduriyetinin ve haksız menfaat sağlama unsurlarının gerçekleşmiş olacağı gözetilerek, 2006-2007 yıllarında vekil ebe/hemşire atamaları ile ilgili Sağlık Bakanlığı Personel Genel Müdürlüğü'nün 18/09/2006 ve sonraki tarihli yazılarında öncelikle sağlık biriminin olduğu yerde veya ilde ikamet edenlerin müracaatlarının kabul edilmesi, bu şekilde birden fazla müracaat olması halinde öncelik sırasına göre lisans mezunu, önlisans mezunu ve lise mezunu olmak üzere KPSS puanı yüksek olandan başlanarak alım yapılması, müracaat edenler arasında yeterli sayıda KPSS puanına sahip aday bulunmaması halinde ise diploma notu usulünün uygulanmasının talep edildiği, 4 yıllık yüksek okul mezunu ebe olan mağdur ...'ün ... Köyü'nde ikamet ettiğini bildirerek bu yerdeki sağlık evi için başvuruda bulunduğu, diğer adayların ise lise mezunu oldukları, dolayısı ile bu köyde ikamet etmesi halinde öncelik hakkının...'e ait olacağı da nazara alınarak, mağdurun başvuru tarihinde ... Köyü'nde ikamet edip etmediği hususunun araştırılması sonrasında sanıkların hukuki durumlarının tayin ve takdiri gerekirken eksik inceleme ve yetersiz gerekçe ile yazılı şekilde beraat hükümleri kurulması,
+Kanuna aykırı, O yer Cumhuriyet Savcısı'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA, 11/01/2018 tarihinde oybirliğiyle karar verildi.
