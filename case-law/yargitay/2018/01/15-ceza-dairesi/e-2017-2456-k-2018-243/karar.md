@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/2456 E. , 2018/243 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2, 51 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve o yer Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın 1994 yılından suç tarihi olan 2010 yılına kadar ... Merkezi'nin otoparkında ücret tahsilinden sorumlu kişilerden biri olarak görev yaptığı, görevinin alışveriş merkezindeki mağazalardan alışveriş yapıldığına dair fatura veya kasa fişi ibraz eden müşterilerden otopark ücreti almadan otoparktan faydalanmalarına onay vermek, alışveriş yaptığını belgeleyemeyen müşterilerden ise otopark ücreti tahsil ederek yazar kasa fişi tanzim etmek olduğu, sanığın suç tarihinde otopark ücreti aldığı müşterilere fiş vermeyerek aldığı paraları uhdesinde tuttuğunun iddia edildiği olayda,
+Sanığın savunmasında olay günü otomasyon sisteminde arıza meydana geldiğini, kabloların lehiminde temassızlık olduğunu, bu nedenle bazen fiş kesemediğini, bu durumu bilgi işlem sorumlusu ...'a ilettiğini, ...'ın da gelerek bilgisayarının kablolarını kontrol ettiğini belirttiği, tanık tarafından bilgisayar kablolarını rutin olarak kontrol ettiğini, kendisine herhangi bir arıza bildirimi yapılmadığını belirterek sanık savunmasını doğrulamadığı, ancak güvenlik kamerası kayıtlarında sanığın savunmasını doğrulayacak şekilde kabloların kontrol edildiği, bilgi işlem sorumlusunun rutin olarak iki günde bir bilgisayar kablolarını kontrol etmesinin hayatın olağan akışına uygun olmadığı da gözetilerek sanığın üzerine atılı suçu işlediğine dair mahkumiyete yeter delil bulunmadığından sanığın beraatine karar verilmesi gerekirken yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafii ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanunu'nun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 11/01/2018 tarihinde oybirliğiyle karar verildi.
