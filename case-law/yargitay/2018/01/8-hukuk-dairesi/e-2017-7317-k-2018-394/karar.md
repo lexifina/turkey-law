@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2017/7317 E. , 2018/394 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kayyım Atanması
+
+KARAR
+
+Davacı ... vekili mahkemenin davanın kabulü kararında; kayyım için ücret takdirine ilişkin hüküm yönünden düzeltilerek onanmasını talep ederek kararı katılma yoluyla temyiz etmiştir.Ancak temyiz karar harcı ile temyiz başvuru harcının yatırıldığına ilişkin herhangi bir tahsilat ya da para makbuzu dosya arasında bulunmamaktadır. Bu nedenle, hükmü katılma yoluyla temyiz eden davacı Botaş vekili temyiz karar harcı ile temyiz başvuru harcını yatırmışsa; buna ait tahsilat, saymanlık ya da para makbuzunun bulunarak dosya arasına konulması, temyiz karar harcı yatırılmamışsa; HUMK'nun 434/3. maddesi gereğince temyiz karar harcını yatırması için muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının yatırılması, aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi; verilen kesin süre içinde istenen temyiz harcı tamamlanmadığı taktirde, Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenmesi; verilen kesin süre içinde harcın yatırılması halinde, dosyanın temyiz incelemesi için gönderilmesi; harcın yatırılmaması, halinde Mahkemece, kararın temyiz edilmemiş sayılmasına karar verilerek 7 günlük temyiz süresinin beklenilmesi, ve bu kararın temyiz edilmesi halinde temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Yerel Mahkemesi'ne GERİ ÇEVRİLMESİNE, 15.01.2018 tarihinde oybirliğiyle karar verildi.
