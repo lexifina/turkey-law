@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/21935 E. , 2018/317 K.
+
+"İçtihat Metni"çundan sanık ... hakkında 27.07.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca hükümlülüğüne dair; İSTANBUL 3. Ağır Ceza Mahkemesinin 13.04.2017 gün ve 2017/65 esas, 2017/109 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsacılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 15.01.2018 gününde oybirliğiyle karar verildi.
