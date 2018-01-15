@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/4132 E. , 2018/243 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+İstanbul İli Zeytinburnu İlçesinde faaliyet gösteren ... Denizcilik ve Gemi Adamları Kursu yöneticisi olduğu iddia olunan sanığın kurstaki görev ve unvanı tespit edilerek, suç tarihinden önce 14.02.2007 tarih ve 26434 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 5580 sayılı Özel Öğretim Kurumları Kanunu’nun 9/son maddesindeki "Kurumlarda görev yapan yönetici, öğretmen, uzman öğretici ve usta öğreticiler, görevleri sırasında suç işlemeleri veya görevleri nedeniyle kendilerine karşı işlenen suçlardan dolayı 5237 sayılı Türk Ceza Kanununun uygulanması ve ceza kovuşturması bakımından kamu görevlisi sayılır.” amir hükmü uyarınca, anılan Yasanın 9. maddesinin 5. fıkrasının (b) bendi gereğince 4483 sayılı Memurlar ve Diğer Kamu Görevlilerinin Yargılanması Hakkında Kanun hükümlerine göre soruşturma izni alınması, izin koşulunun gerçekleşmesi halinde ise aynı Yasanın 9/son maddesi de dikkate alınmak suretiyle sanığın eyleminin TCK'nın 204/2. maddesindeki kamu görevlisinin resmi belgede sahteciliği suçunu oluşturup oluşturmayacağına dair delilleri değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ceza miktarı bakımından kazanılmış hakkın saklı tutulmasına, 15.01.2018 tarihinde oybirliği ile karar verildi.
