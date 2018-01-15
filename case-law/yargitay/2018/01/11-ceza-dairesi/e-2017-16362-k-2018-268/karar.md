@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/16362 E. , 2018/268 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Red
+
+Sakarya Cumhuriyet Başsavcılığı‘nın 13.12.2012 tarih ve 2012/17778 soruşturma-2012/7214 esas sayılı iddianamesi ile sanığın 2007 takvim yılında sahte fatura kullandığı iddiasıyla cezalandırılmasının talep edildiği, Dairemizin 21.09.2017 tarih ve 2016/4942 Esas-2017/5843 Karar sayılı ilamı ile mahkemenin red kararına dayanak teşkil eden Sakarya 3. Asliye Ceza Mahkemesinin 2010/393-2011/644 E. K sayılı ilamı ile sanığın 2005, 2006, 2007, 2008 ve 2009 takvim yıllarında sahte fatura kullanmak suçundan mahkumiyetine dair ilamın bozulduğu ve UYAP sisteminden yapılan kontrolde halen Mahkemenin 2017/893 Esas sırasında derdest olduğu, bu itibarla sanığın aynı takvim yılında başka mükelleflerden de temin ettiği sahte faturaları kullandığına ilişkin tespitin, yeni bir suçu oluşturmayıp, zincirleme suç içinde değerlendirilmesi gerekeceği cihetle, mükerrer yargılama yapılmaması ve eylemin zincirleme suç içinde kalıp kalmadığının değerlendirilmesi açısından; söz konusu dosyanın duruşmaya getirtilip incelenmesi, mümkün olması halinde davaların birleştirilmesi ile sanığın eylemlerinin zincirleme suç niteliğinde olup olmadığının belirlenmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden davaların mükerrer olduğu gerekçesiyle davanın reddine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca istem gibi BOZULMASINA, 15.01.2018 tarihinde oybirliği ile karar verildi.
