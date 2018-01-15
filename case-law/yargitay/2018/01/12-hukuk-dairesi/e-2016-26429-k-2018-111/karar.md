@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/26429 E. , 2018/111 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Şikayetçinin icra mahkemesine başvurusunda, ... 11. İcra Dairesi'nin 2011/2009 Esas sayılı dosyasından konulan haczin düştüğünü ileri sürerek, anılan icra dairesinin haczin devam ettiğine dair 13/05/2016 tarihli kararının kaldırılmasını talep ettiği, mahkemece şikayetin kabulüne karar verildiği görülmektedir.
+Somut olayda, şikayetçi, şikayete konu ettiği haczin konulduğu ... 11. İcra Dairesi'nin 2011/2009 Esas sayılı icra takibinin tarafı olmayıp, 3. kişi olmakla, anılan dosyadan uygulanan haczin düştüğünü ileri süremeyeceği gibi, haczin devam ettiğine dair kararın kaldırılmasını da talep edemez. Aynı taşınmaz üzerinde ... İcra Dairesi'nin 2013/1219 Esas sayılı dosyasından dolayı kendisinin de haczi bulunan şikayetçi 3. kişinin, şikayet konusu yaptığı hususların, ileride sıra cetveli yapılmasından sonra, sıra cetveline itiraz yoluyla ileri sürülmesi durumunda değerlendirme konusu yapılabileceği tartışmasızdır.
+O halde, mahkemece, istemin aktif husumet yokluğu nedeni ile reddi gerekirken, şikayetin esasının incelenerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklı ...'nun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15.01.2018 gününde oybirliğiyle karar verildi.
