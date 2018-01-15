@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/7017 E. , 2018/310 K.
+
+"İçtihat Metni" Muhafaza görevini kötüye kullanma suçundan sanık ... hakkında 20.07.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 289/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ALANYA (Kapatılan) 1. Sulh Ceza Mahkemesinin 07.01.2014 gün ve 2013/389 esas, 2014/27 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 15.01.2018 gününde oybirliğiyle karar verildi.
