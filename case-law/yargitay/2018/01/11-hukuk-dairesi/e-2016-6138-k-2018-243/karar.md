@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/6138 E. , 2018/243 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 16/04/2015 tarih ve2014/2491-2015/1382 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalının 2007/04464 tescil sayılı ambalaj kutusu ve ambalaj kutusu iç separatör kapağı tasarımına dair endüstriyel tasarım tescil belgesinin sahibi olduğunu, ancak davalı adına tescilli çoklu tasarımın yenilik ve ayırt edicilik kriterlerini taşımadığını, zira tasarım konusu gıda ambalajlanmasında kullanılan metal kutuların Türkiye'de 30 yıldan beri tasarlanmakta ve üretilmekte olduğunu ileri sürerek davalı adına tescilli 2007/04464 sayılı endüstriyel tasarım tescil belgesinin hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili; müvekkili adına tescil edilmiş tasarımın kullanım alanı, tasarım şekli, üç ürünün kombinasyonu şeklinde düşünülmesi ve diğer yönleriyle 554 sayılı KHK'nın ilgili maddelerinde belirtilen yenilik ve ayırtedici özellik kriterlerini fazlasıyla barındırdığını savunarak davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre; dava konusu davalı adına tescilli tasarımın yenilik ve ayırt edicilik niteliklerinin bulunmadığının tespit edildiği gerekçesiyle davanın kabulü ile 2007/04464 sayılı endüstriyel tasarım tescil belgesinin hükümsüzlüğüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz edenden alınmasına, 15/01/2018 tarihinde oybirliğiyle karar verildi.
