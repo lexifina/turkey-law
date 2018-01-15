@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2015/19555 E. , 2018/311 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Şikayet
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davacı tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Takip borçlusu İcra Mahkemesi'ne başvurusunda; haciz konulan taşınmaz üzerinde konut olarak oturmakta olduğu evinin bulunduğunu ve yaşamım idame ettirdiğini, ayrıca zirai faliyette bulunarak geçimini sağladığını, bağ, bahçe ve sebze yetiştiriciliği ile uğraştığını, meskeninin olduğu ve ziraat yaparak geçimini sağladığı arazi üzerindeki haczin kaldırılmasına karar verilmesini istemiştir. Mahkemece şikayetin kabulüne, haczin kaldırılmasına karar verilmiş, hüküm alacaklı vekili tarafından temyiz edilmiştir.
+1- Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve mevcut deliller mahkemece takdir edilerek karar verildiğine, takdirde bir isabetsizlik bulunmadığına göre, alacaklı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2- Alacaklı vekilinin diğer temyiz itirazlarının incelenmesine gelince; Borçlu haciz konulan taşınmaz bakımından hem meskeniyet iddiasında bulunulmuş aynı zamanda taşınmazın geçimini sağladığı zorunlu tarım arazisi olduğunu belirterek İİK'nun 82/1. maddesinin 4. bendi gereğince haczin kaldırılmasını talep etmiştir. İİK'nun 82/1. maddesinin 4. bendi uyarınca; “Borçlu çiftçi ise kendisinin ve ailesinin geçimi için zaruri olan arazi” haczedilemez. Borçlunun bu maddeden yararlanabilmesi için asıl uğraşının çiftçilik olması gerekir. Yani geçimini çiftçilik ile temin etmelidir. Şikayetinin çiftçi olması halinde borçlunun kendisi ve ailesinin geçimi için zaruri olan arazinin miktarı, haczedilen, haczedilmeyen tüm taşınmazları keşif ve bilirkişi incelemesi ile belirlenmeli ve borçlunun elde ettiği ek gelirler de dikkate alınarak hesaplama yapılmalıdır.
+Dosya kapsamından davacının emekli aylığı aldığı anlaşılmaktadır. Davacı vekili borçlunun su sattığını iddia etmiş, ziraat raporunda taşınmazın üzerinde derin sulama kuyusu bulunduğu belirtilmiştir. Bu durumda borçlunun tüm gelirlerinin değerlendirilerek yıllık geçimi için gerekli miktarın belirlenmesi ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile karar verilmesi doğru görülmemiştir.
+SONUÇ: Açıklanan nedenler temyiz itirazlarının yukarıda (1) numaralı bentte yazılı sebepler ile reddine, (2) numaralı bentte yazılı sebepler ile kabulüne, Mahkeme kararının İİK'nun 366/3. maddesi ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine 15.01.2018 tarihinde oybirliği ile karar verildi.
