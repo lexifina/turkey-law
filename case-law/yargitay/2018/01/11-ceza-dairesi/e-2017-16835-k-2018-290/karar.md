@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/16835 E. , 2018/290 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Sanığın 2003 ve 2004 yıllarındaki eylemi nedeniyle düşme, Sanığın 2005 yılındaki eyleminden dolayı mahkumiyet
+
+213 sayılı Kanunun 367. maddesi uyarınca dava şartı olan vergi dairesi başkanlığı mütalaası ve dayanağı olan vergi suçu raporu ile eklerinin “2005 takvim yılında sahte fatura düzenlemek” suçuna ilişkin olduğu, Tuzla Cumhuriyet Başsavcılığının 06.02.2009 gün ve 2009/295 esas sayılı iddianamesi ile mütalaaya aykırı olarak “2005 takvim yılında sahte fatura kullanmak” suçundan kamu davası açıldığı, sahte fatura kullanmak suçundan usulüne uygun olarak verilmiş dava şartı olan mütalaa bulunmadığı, her takvim yılı bakımından sahte fatura düzenleme ve kullanma eylemlerinin birbirinden bağımsız ve ayrı suçları oluşturduğu ve birbirine dönüşmeyeceği gözetilip, 2005 takvim yılında sahte fatura düzenleme suçundan Cumhuriyet Başsavcılığı'na ihbarda bulunulup dava açılması halinde birleştirilerek sahte fatura kullanma suçundan verilmiş dava şartı olan mütalaa bulunmadığından davanın düşürülmesine, sahte fatura düzenleme suçundan ise sonucuna göre karar verilmesi gerekirken; vergi incelemesine konu yapılmayıp, dava şartı olan “mütalaa” verilmeyen sahte fatura kullanma suçundan yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, 15.01.2018 tarihinde oybirliği ile karar verildi.
