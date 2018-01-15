@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/26428 E. , 2018/112 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu hakkında genel haciz yolu ile başlatılan icra takibinde, borçlunun icra mahkemesine başvurusunda, ödeme emrine yapılan itiraz nedeniyle takibin durdurulması talebinin reddine dair 01/12/2015 tarihli icra müdürlüğü işleminin iptali ile takibin durdurulmasına karar verilmesini talep ettiği, mahkemece, icra müdürlüğünün 01/12/2015 tarihli şikayete konu kararının borçlunun yüzüne karşı verildiği gerekçesiyle 11/01/2016 tarihinde yapılan şikayetin süreden reddine karar verildiği görülmektedir.
+Borçlunun başvurusu İİK'nun 16. maddesi anlamında bir "şikayet" olup, aynı Yasanın 16/l. maddesi gereğince bu şikayetin, işlemi öğrenme tarihinden itibaren yedi günlük sürede icra mahkemesine yapılması gerekir.
+Somut olayda; itiraz dilekçesinin, 17/11/2015 tarihinde ... ... 1. İcra Dairesinin 2015/25376 Muhabere numarası ile gönderildiği, itirazın reddine ilişkin şikayete konu kararın, şikayetçinin yüzüne karşı verilmediği gibi, şikayetçi-borçluya tebliğ de edilmediği, dolayısıyla 11/01/2016 tarihinde yapılan şikayetin süresinde olduğunun kabulü gerekmektedir.
+O halde, işin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yanılgılı değerlendirme ile şikayetin süreden reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/01/2018 gününde oybirliğiyle karar verildi.
