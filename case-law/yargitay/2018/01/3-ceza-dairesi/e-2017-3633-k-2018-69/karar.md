@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2017/3633 E. , 2018/69 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece, verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın savunması alınırken bildirdiği adresine gerekçeli kararın tebliğ edildiği, tebliğatın iade edilmesi üzerine, yokluğunda verilen gerekçeli kararın sanık adına mernis adresine tebliğe çıkartıldığı ve tebliğ imkansızlığı nedeniyle muhtara tebliğ edildiği görülmüş olup, 7201 sayılı Tebligat Kanunu'nun 21/1 ve Tebligat Kanunun Uygulanmasına Dair Yönetmeliğin 30. ve 31. maddelerine göre, sanığın mernis adresinde oturup oturmadığı veya mernis adresinden sürekli olarak ayrılıp ayrılmadığı tespit edilmeden, doğrudan aynı Kanun'un 21/2. maddesine göre işlem yapılarak tebliğ evrakının muhtara teslim edilmesi nedenleriyle tebligatın usulsüz olduğu anlaşılmakla, sanığın hükmü süresinde temyiz ettiği kabul edilerek yapılan incelemede;
+Yerinde görülmeyen diğer itirazların reddine; Ancak;
+1) Sanığın üzerine atılı suçun TCK'nin 86/1, 86/3-e, 87/2-b-son maddeleri kapsamında olup alt sınırı 5 yıl hapis cezasından fazla olduğundan CMK'nin 150/3. maddesinin açık hükmü karşısında sanığa zorunlu müdafii tayini gerektiğinden müdafii atanmadan yargılama yapılmak suretiyle sanığın savunma hakkı kısıtlanarak CMK’nin 188/1. maddesine muhalefet edilmesi,
+2) Sanığın, katılanı, hayati tehlike geçirecek, organlardan birinin işlevinin yitirilmesine ve ağır (4.) derecede kemik kırığına neden olacak şekilde yaraladığı olayda, birden fazla nitelikli halin birleşmesi halinde sanığa verilecek cezanın TCK'nin 87. maddesinden ancak bir kez arttırılabileceği, bu durumun TCK'nin 3. maddesindeki orantılılık ilkesi ve TCK'nin 61. maddesi dikkate alınarak, temel cezanın belirlenmesinde alt sınırdan uzaklaşma nedeni yapılması gerektiğinin gözetilmemesi,
+3) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca, 1412 sayılı CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakları saklı kalmak kaydı ile isteme aykırı BOZULMASINA, 15/01/2018 gününde oy birliğiyle karar verildi.
