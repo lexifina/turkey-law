@@ -1,0 +1,12 @@
+22. Hukuk Dairesi 2017/38736 E. , 2018/201 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, süresi içinde duruşmalı olarak temyizen incelenmesi davalı vekilince istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 16/01/2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı adına vekili Avukat ... ile karşı taraf adına vekili Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+1-Davalı ... ile ... Tek. ve Tur. Hiz. İnş. San. ve Ltd. Şti. arasında imzalanan 2009 ve 2010 yıllarına ilişkin hizmet alım sözleşmelerinin davalı ...’ndan istenilmesi,
+2-Davacının hizmet döküm cetvelinde, 01/04/2013-09/04/2013 tarihleri arasında çalışmasının kayıtlı olduğu işveren “... Tem. Bilg. İnş. Turizm Oto. Kirala. San. Tic. Ltd. Şti.” ile davalı ... arasında hizmet alım veya sair bir sözleşme imzalanıp imzalanmadığının sorulması ile imzalanmışsa sözleşme örneğinin gönderilmesinin davalı ...’ndan istenilmesi,
+3-Yukarıda “2” numaralı bent uyarınca yazılacak yazıya olumsuz yanıt verilmesi halinde ise; Sosyal Güvenlik Kurumu’nun ilgili birimine yazı yazılarak, davacının hizmet döküm cetvelinde, 01/04/2013-09/04/2013 tarihleri arasında çalışmasının kayıtlı olduğu “...” tescil numaralı işyerinin ( ... Tem. Bilg. İnş. Turizm Oto. Kirala. San. Tic. Ltd. Şti. adına kayıtlı) varsa ihale makamı veya asıl-alt işveren kaydının bulunup bulunmadığının sorulması ile işyeri açılış bildirgesi örneğinin gönderilmesinin istenilmesi,
+4-5747 sayılı Kanun’la tüzel kişiliği kaldırılarak ... Belediyesi’ne katıldığı anlaşılan ... Belediyesi ile ... İmar Teknik ve Turizm Hiz. İnş. San. ve Tic. Ltd. Şti. arasında imzalanan 2006-2007-2008-2009 yıllarına ilişkin hizmet alım sözleşmelerinin davalı ...’ndan istenilmesi,
+5-Türkiye Belediyeler ve Genel Hizmetler İşçileri Sendikası’na ( Belediye-İş Sendikası) yazı yazılarak, davacının sendika üyeliğinin ...’na bildirilip bildirilmediğinin sorulması, bildirilmişse bildirim tebliğ evrakının istenilmesi, sendika üyeliği sona ermişse ne zaman sona erdiği hakkındaki bilginin de sorulması ile alınacak cevabi yazılar ve eklerinin dosyaya eklendikten sonra, dosyanın tekrar Dairemize gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 16/01/2018 tarihinde oybirliğiyle karar verildi.
