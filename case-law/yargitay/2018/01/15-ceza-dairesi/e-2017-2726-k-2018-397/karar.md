@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/2726 E. , 2018/397 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Sanık hakkında TCK'nun 155/2, 62, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Güveni kötüye kullanma suçundan sanıkların mahkumiyetine ilişkin hükümler,sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların, Finansal Kiralama sözleşmesi uyarınca katılan kurumdan nakış makineleri kiralayarak teslim aldıkları ancak sanıkların yetkilisi olduğu şirket tarafından ödemelerin aksatıldığı, bunun üzerine katılan şirket tarafından nakış makinelerinin iadesine dair 24/06/2009 ve 07/09/2009 tarihlerinde tebliğ yapılmasına karşın makineleri tebliğden 60 gün sonrasını takip eden üç gün içinde iade etmedikleri iddia edilen olayda; sanıkların kiraladıkları tek makineyi iade ettiklerine dair beyanları, katılan vekilinin sanıkların 3 adet makineyi kiralayıp iki tanesini iade edip bir tanesini iade etmediklerinden bahisle kısmi ödemeye muvafakat etmediklerine ilişkin beyanları karşısında gerçeğin hiçbir kuşkuya yer vermeyecek şekilde tespiti bakımından; 2051 nolu proformo faturasına göre sanıklara bir adet nakış makinesi kiralandığının belirtildiği gözetilerek katılan şirket tarafından sanıklara kaç adet makine kiralandığı, sanıkların kaç adet makineyi iade ettiği iadenin ne şekilde ve kime yapıldığı, buna ilişkin belge bulunup bulunmadığı araştırılarak sonucuna göre sanıkların hukuki hukuki durumunun takdir ve tayini gerekirken yazılı şekilde eksik inceleme ile hüküm kurulması,
+Kanuna aykırı olup, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesine istinaden halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 16/01/2018 tarihinde oybirliğiyle karar verildi.
