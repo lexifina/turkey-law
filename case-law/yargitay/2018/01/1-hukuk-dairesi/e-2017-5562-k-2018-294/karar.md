@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2017/5562 E. , 2018/294 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada;
+Davacı, maliki olduğu 2072 ada 4 parsel sayılı taşınmazdaki 7 numaralı bağımsız bölümü banka kredi borcundan dolayı haciz konulması endişesiyle 36.000.-TL karşılığı satış suretiyle davalı oğluna temlik ettiğini, ardından davalının taşınmazı satılığa çıkardığını ileri sürerek, tapu kaydının iptali ile adına tesciline karar verilmesini istemiştir.
+Davalı, zamanaşımı ve hak düşürücü süre itirazında bulunup, taşınmazın alımı için çekilen kredinin kendisi tarafından ödendiğini belirterek davanın reddini savunmuştur.
+Mahkemece, iddianın sabit olduğu gerekçesiyle davanın kabulüne dair verilen karar, Dairece;"... Dosya içeriği ve toplanan delillerden, çekşime konusu 2072 ada 4 parsel sayılı taşınmazdaki dubleks mesken nitelikli 7 numaralı bağımsız bölüm davacı adına kayıtlı iken 16.11.2011 tarihli resmi akitle 70.000.-TL karşılığı satış suretiyle davalıya temlik edildiği, tarafların baba-oğul oldukları anlaşılmaktadır... Somut olaya gelince; davacı tarafından inançlı işlem hukuksal nedenine dayanıldığı, iddianın 05.02.1947 tarihli 20/6 sayılı İçtihatları Birleştirme Kararı uyarınca yazılı delille kanıtlanamadığı, davacının dava dilekçesi ile delil listesinde açıkça yemin deliline dayanmadığı da gözetilmek suretiyle davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme yapılarak yazılı olduğu üzere hüküm kurulmuş olması doğru değildir." gerekçesiyle bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama neticesinde davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla;Tetkik Hakimi ...'ın raporu okundu,düşüncesi alındı.Dosya incelendi,gereği görüşülüp düşünüldü: -KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 4.50.-TL. bakiye onama harcının temyiz eden davacıdan alınmasına, 16.01.2018 tarihinde oybirliğiyle karar verildi.
