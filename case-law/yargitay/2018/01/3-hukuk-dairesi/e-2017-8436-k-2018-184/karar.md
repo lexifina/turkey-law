@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2017/8436 E. , 2018/184 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki ihtiyati haciz davasının mahkemece yapılan yargılaması sonucunda, davanın usulden reddine yönelik olarak verilen hükmün, süresi içinde davacılar tarafından temyiz edilmesi üzerine; dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacılar, davalının kiracı olduğunu, ... 10. Sulh Hukuk Mahkemesinin 2013/23 Esas, 2014/751 Karar sayılı ve Yargıtay denetiminden geçerek kesinleşen karar ile, 10.01.2013 tarihinden geçerli olmak üzere her bir davacı için brüt kira bedelinin 10.890 TL olarak tespitine karar verildiğini belirterek, oluşan kira bedelleri farklarının tahsili amacıyla davalı hakkında ihtiyati haciz istemiştir.
+Mahkemece, ihtiyati haciz talebinin, Sulh Hukuk Mahkemelerinin görevini düzenleyen 6100 sayılı HMK. nın 4.maddesinde belirtilen davalardan olmadığı gibi çekişmesiz yargı işleri kapsamında da olmadığından ihtiyati haciz isteminin reddine karar verilmiş hüküm, davacılar tarafından temyiz edilmiştir.
+Uyuşmazlık, İİK 257. maddesine dayalı olarak asıl alacaktan bağımsız olarak talep edilen ihtiyati haciz isteminde hangi mahkemenin görevli olduğu noktasında toplanmaktadır.
+01/10/2011 tarihinde yürürlüğe giren 6100 sayılı HMK’ nın 1-4. maddelerinde mahkemelerin görevi düzenlenmiş olup aynı kanunun 4. maddesinde; Sulh Hukuk Mahkemesinin görev alanına giren dava ve işler sayılmış, 4/1-Ç bendinde de bu kanun ve diğer kanunların sulh hukuk mahkemesi ve hakimini görevlendirdiği davalar şeklinde ifadeye yer verilmiştir.
+Basit yargılama usulü 6100 sayılı HMK’nın 316-322 maddelerinde düzenlenmiş olup, 316/1-a maddesinde; Sulh Hukuk Mahkemelerinin görev alanına giren tüm dava ve işlerin basit yargılama usulüne göre yapılacağı, 316/1-c maddesinde de ihtiyati haciz isteminin basit yargılama usulüne tabi işlerden olduğu belirtilmiştir.
+Yukarıda açıklanan yasal düzenlemelerden; İhtiyati haciz isteminin basit yargılamaya tabi işlerden olduğu açıktır. Öte yandan taraflar arasında kira sözleşmesi ilişkisi olduğu, ve ihtiyati hacze konu alacak isteminin de ... 10. Sulh Hukuk Mahkemesinin 2013/23 esas, 2014/751 karar sayılı mahkeme kararından kaynaklandığı hususunda uyuşmazlık bulunmamaktadır. Görev hususunun mahkemesince re’sen yargılamanın her aşamasında öncelikle gözetilmesi gerekir. Davanın 05.02.2016 tarihinde 6100 sayılı HMK ‘nun yürürlüğünden sonra açılmış olması da gözetildiğinde asıl uyuşmazlığa bakmakla görevli mahkemenin Sulh Hukuk Mahkemesi olduğu anlaşılmaktadır. İhtiyati haciz istemi asıl uyuşmazlığa bağlı bir istem olup Sulh Hukuk Mahkemesince karara bağlanması gerekirken yazılı şekilde karar verilmiş olması doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edenlere iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 16.01.2018 tarihinde oybirliğiyle karar verildi.
