@@ -1,0 +1,11 @@
+16. Ceza Dairesi 2017/3438 E. , 2018/153 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK’nın 221/2 maddesi gereğince ceza verilmesine
+yer olmadığı
+
+Dosya incelenerek gereği düşünüldü:
+Oluş, tutanaklar ve tüm dosya kapsamına göre; sanığın 29.11.2014 tarihinde askerlik görevini yaparken izinli olarak geldiği evinden kuzeninin düğününe gittiğini söyleyerek PKK terör örgütünün ... kampına gittiği, ideolojik ve silahlı eğitim aldığı, “ ...” kod adını kullandığı, örgütün elektronik malzeme işlerine baktığı, herhangi bir eyleme katılmadığı, 29.07.2015 tarihinde örgütten kaçmaya karar vererek KDP güçlerine teslim olduğu, 26.08.2015 tarihinde de Habur sınır kapısından güvenlik güçlerimize teslim edildiği ve mahkemece alınan savunmasında örgütün yapısı ve faaliyeti çerçevesinde işlenen suçlarla ilgili yeterli bilgi vermediği anlaşılan olayda; 29.03.2015 tarihinde eşinin başvurusu sonucu kollukça düzenlenen araştırma tutanağında sanığın PKK/KCK terör örgütü lehine kurye/işbirlikçilik faaliyetlerinde bulunduğunun bildirilmesi üzerine başlatılan soruşturma kapsamında 19.08.2015 tarihli iddianame ile silahlı terör örgütüne üye olma suçundan kamu davası açılarak hakkında yakalama kararı çıkarılan sanığın, ancak gönüllü olarak teslim olabileceği gözetilerek örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ilgili konumuna uygun bilgi vermesi halinde TCK’nın 221/4. maddesinin 1. cümlesinin uygulanmasının gerekeceği gözetilmeden, uygulama imkanı bulunmayan TCK’nın 221/2. maddesi gereğince ceza verilmesine yer olmadığına dair karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Gerekçeli karar başlığında suç tarihinin sanığın Habur sınır kapısından güvenlik güçlerimize teslim edildiği tarih olduğu anlaşılan “26.08.2015” yerine "27.03.2015" olarak yazılması mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle ceza verilmesine yer olmadığına ilişkin hükmün ONANMASINA, 16.01.2018 tarihinde oybirliğiyle karar verildi.
