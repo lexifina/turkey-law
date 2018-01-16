@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/15248 E. , 2018/146 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 12.05.2015 gün ve 2014/244-2015/151 sayılı hükmün temyizen incelenmesi davalı avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Dosya arasından, uyuşmazlığı aydınlatmaya yeterli belgelerin bulunmadığı anlaşılmakla,
+Davacı hakkında davalı Kurumca yapıldığı belirtilen sosyal güvenlik destek primi borcu, borç dönemi ve bu borcun kaynağına dair tüm belgeler ile davacının yaşlılık aylığı ve aylığından sosyal güvenlik destek primleri nedeniyle yapılan kesinti tarihleri ile tutarlarını gösterir diğer belgeler ile özellikle davacının kuruma başvuru mahiyetindeki belgeler ve Kurum cevabının onaylı ve okunaklı birer suretinin davalı Kurumdan celbi ile bu dosya arasına celbedildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 16.01.2018 gününde oybirliğiyle karar verildi.
