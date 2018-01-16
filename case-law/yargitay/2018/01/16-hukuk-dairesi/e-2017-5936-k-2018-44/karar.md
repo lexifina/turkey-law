@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/5936 E. , 2018/44 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ... Köyü çalışma alanında bulunan 112 ada 3 parsel sayılı 5.123,70 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar İmam, Hüseyin ve ... adına 1/3'er paylı olarak tespit ve tescil edilmiştir. Davacı ... tapu kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak adına tespit ve tescil edilen 112 ada 4 parsel sayılı taşınmazın bir bölümünün davalı taşınmaz içinde bırakıldığını öne sürerek bu bölümün adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın 12.08.2014 tarihli fen bilirkişi raporunda (A) ile gösterilen 426,22 metrekare yüzölçümündeki bölüme ait tapu kaydının iptali ile bu bölümün davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalılardan ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 16.01.2018 gününde oybirliği ile karar verildi.
