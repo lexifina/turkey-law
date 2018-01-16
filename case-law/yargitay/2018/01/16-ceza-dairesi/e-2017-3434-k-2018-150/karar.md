@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2017/3434 E. , 2018/150 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Beraat
+
+Dosya incelenerek gereği düşünüldü:
+1-Yapılan UYAP sorgulamasında, sanık hakkında Adıyaman Cumhuriyet Başsavcılığının 2016/817 sayılı dosyasında suç tarihi 12.12.2015 olan silahlı terör örgütüne üye olma suçundan halen açık gözüken soruşturma dosyası ve Adıyaman 1. Ağır Ceza Mahkemesinin 2014/347 esas, 2015/245 karar sayılı silahlı terör örgütüne üye olma suçundan temyiz edilmeden kesinleşen beraat kararına konu dosyasının bulunduğunun anlaşılması karşısında; silahlı terör örgütüne üye olma suçunun temadi eden suçlardan olması da nazara alınarak, sanık hakkında açılan tüm dava ve soruşturma dosyalarının ... veya onaylı örneklerinin Yargıtay denetimine olanak verecek şekilde getirtilip incelenmesi, anılan soruşturma dosyası kapsamında dava açılmış ise birleştirme hususunun değerlendirilmesi; sanığın, ailesinin kayıp başvurusunda bulunduğu tarihlerde cep telefonu kullanıp kullanmadığının araştırılması, kullandığının tespit edilmesi halinde baz istasyonlarını da içerir şekilde HTS raporlarının getirtilmesi ile sanığın savunmalarında bahsettiği kişilerle bir irtibatının olup olmadığını ve bulunduğu yerlerin araştırılması ve sonucuna göre tüm delillerin bir bütün halinde değerlendirilerek hukuki durumunun takdir veya tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-Kabul ve uygulamaya göre de;
+a-İddia makamını temsil eden Cumhuriyet savcısı, karar verilmeden önce, toplanan kanıtlara göre esasa ilişkin görüşünü açık ve anlaşılır bir biçimde ve eğer görüşü mahkumiyete ilişkin ise oluşan suçu mevzuatta yer alan kanun ve maddeleri ile göstermek suretiyle açıklamak zorunda olduğu, oluşan suç ve kanun maddeleri belirtilmeksizin açıklanmasının esas hakkında mütalaa olarak geçerli ve yeterli kabul edilmesi olanağı bulunmadığının anlaşılması karşısında, Cumhuriyet savcısının usulüne uygun şekilde esas hakkındaki görüşü alınmadan hüküm kurularak CMK'nın 216. maddesine aykırı davranılması, suretiyle savunma hakkının kısıtlanması,
+b-Sanıktan ele geçirilen ve adli emanette kayıt altına alınan delil niteliğindeki emanet eşyalarının dosyada saklanmasına karar verilmesi gerekirken yazılı şekilde karar kesinleştiğinde sanığa iadesine karar verilmesi,
+Kanuna aykırı, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı BOZULMASINA, 16.01.2018 tarihinde oybirliğiyle karar verildi.
