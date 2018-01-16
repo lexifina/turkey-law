@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/2641 E. , 2018/105 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Bakanlığı aleyhine 30/12/2009 gününde verilen dilekçe ile İİK.'nın 5. maddesi uyarınca maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davacının maddi tazminat isteminin kısmen kabulüne, manevi tazminat isteminin reddine dair verilen 22/12/2016 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından, duruşmasız olarak incelenmesi davalı vekili tarafından istenilmekle, daha önceden belirlenen 16/01/2018 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacı vekili Avukat ... ile karşı taraftan davalı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği düşünüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı yararına takdir olunan 1.630,00 TL. duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davacıya yükletilmesine 16/01/2018
+gününde oybirliğiyle karar verildi.
