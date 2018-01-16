@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2017/12744 E. , 2018/366 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- O yer Cumhuriyet Savcısı’nın sanık ... hakkında verilen beraat kararına yönelik temyiz talebinin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre o yer Cumhuriyet Savcısı’nın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II- O yer Cumhuriyet Savcısı ile sanık ...’ın temyizlerine gelince;
+1- Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarih ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK.nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+İncelemeye konu bu dosyaya ilişkin suç tarihinin 16.06.2011, iddianame düzenleme tarihinin ise 29.06.2011 olduğu,
+30.05.2017 tarihinde incelenerek, bozma kararı verilen Dairemizin 2017/11003 Esas numarasında kayıtlı Güroymak Asliye Ceza Mahkemesi'nin 2011/115 E. - 2013/369 K. sayılı dosyasında sanığa atılı eylem ile ilgili olarak suç tarihinin 07.06.2011 iddianame düzenleme tarihinin ise 07.07.2011 olduğu,
+Anılan dosyada sanığın eyleminin benzer mahiyette olduğu dikkate alınarak, anılan dosyanın incelenip, gerektiğinde birleştirilerek sanığın bu eylemi bir suç işleme kararı icrası kapsamında işleyip işlemediği ve hakkında TCK.nun 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanıp uygulanamayacağı hususu tartışıldıktan sonra bir karar verilmesi gerektiğinin düşünülmemesi,
+2- Kayden araç maliki olan ...'in usulüne uygun tebligat ile duruşmadan haberdar edilip, dinlenilmesinin ardından davaya katılma hakkı tanınarak malen sorumlunun iyiniyetli 3. kişi durumunda oIup olmadığı tespit edilerek, mahkemece suça konu aracın müsaderesi için 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 13. maddesinde belirtilen müsadere şartlarının gerçekleşip gerçekleşmediğinin değerlendirilmesinden sonra şartların oluştuğunun kabul edilmesi halinde 5237 sayılı TCK.nun 54/3. maddesi uyarınca müsaderenin hakkaniyete uygun olup olmadığı da tartışılarak sonucuna göre aracın müsadere edilip edilmeyeceğine karar verilmesi gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde hüküm tesisi.
+Yasaya aykırı, o yer Cumhuriyet Savcısı ile sanık ...’ın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 16/01/2018 tarihinde oybirliğiyle karar verildi.
