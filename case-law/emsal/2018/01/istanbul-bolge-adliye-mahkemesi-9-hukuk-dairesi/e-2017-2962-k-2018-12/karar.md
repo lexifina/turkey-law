@@ -1,0 +1,24 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+9. HUKUK DAİRESİ
+
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F M A H K E M E S İ K A R A R I
+
+ESAS NO : 2017/2962
+KARAR NO : 2018/12
+İNCELENEN DOSYANIN
+MAHKEMESİ : İSTANBUL 7. ASLİYE TİCARET MAHKEMESİ
+KARAR TARİHİ : 03/11/2017
+NUMARASI : 2017/942 E.- 2017/774 K.
+DAVANIN KONUSU : Maddi ve Manevi Tazminat
+KARAR TARİHİ : 17/01/2018
+
+Yukarıda yazılı ilk derece mahkemesi kararına karşı istinaf yasa yoluna başvurulması üzerine yapılan ön inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Dava konusu uyuşmazlık, yolcu taşıma ilişkisine dayalı maddi ve manevi tazminat isteminden kaynaklanmaktadır.
+İstanbul Bölge Adliye Mahkemesi Hukuk Daireleri ve Ceza Daireleri arasındaki 03/05/2016 tarihli İş Bölümü düzenlemesi uyarınca, uyuşmazlık konusunda istinaf incelemesi için görevli daire 12., 13. veya 14. Hukuk Daireleri olup, dosyanın görevli daireye gönderilmesine dair aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM : Gerekçe uyarınca;
+Dosyanın istinaf incelemesi için görevli 12. Hukuk Dairesi'ne GÖNDERİLMESİNE,
+Dosya üzerinde yapılan ön inceleme sonucunda, 5235 Sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkındaki Kanun'un 35/1-b maddesi hükümleri saklı kalmak kaydıyla kesin olmak üzere oy birliği ile karar verildi. 17/01/2018
