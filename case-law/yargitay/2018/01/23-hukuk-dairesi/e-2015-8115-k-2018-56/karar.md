@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/8115 E. , 2018/56 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili yüklenici ve arsa sahibi davalılar arasındaki 27.07.2011 tarihli arsa payı karşılığı inşaat sözlemesinın ... 18. Asliye Hukuk Mahkemesi'nin 23.09.2014 tarih ve 2013/7 esas, 2014/505 karar sayılı kararı ile geriye etkili olarak feshine karar verildiğini, müvekkilinin sözleşmenin ifa edileceği inancı ile proje hazırlanabilmesi, arsa tevhidi, imar işleri, peyzaj projesi, jeolojik etütler için zaruri masraflar yaptığını ileri sürerek, şimdilik 10.000,00 TL alacağın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, sözleşmenin davacı yüklencinin tam kusuru sebebiyle feshedildiğini, masraflardan sorumlu olmadıklarını savunmuş, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, deliller ve tüm dosya kapsamından; davacının sözleşme tarihinden itibaren 4 ay içinde yapı ruhsatı alıp işe başlamadığı ve davacının kendi kusuru sonucu zarar gördüğü gerekçesiyle TBK.'nun 52. maddesi gereğince davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Arsa payı karşılığı inşaat sözleşmelerinde sözleşmenin geriye etkili feshi hâlinde kusur yüklenici de olsa da arsa sahibinin sözleşme dolayısıyla bir kazanımı olup olmadığı, kazanım var ise bunun tazmininin kusur durumuna bakılmaksızın değerlendirilmesi gerekmektedir. Dava dosyasının incelenmesinde arsadaki tevhit işlemi (davacının diğer talepleri de dikkate alınrak) sonucu arsa sahibinin herhangi bir kazanımının olup olmadığı mahkemece değerlendirilmemiş olup, söz konusu değerlendirmenin yapılarak kazanım var ise, sebepsiz zenginleşme hükümleri çerçevesinde davacı yararına tazminata karar verilmesi; kazanım yok ise, şimdiki gibi davanın reddine karar verilmesi gerekli iken eksik incelemeye dayalı yazılı şekilde hüküm tesisi doğru olmamış hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabülü ile hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 17.01.2018 tarihinde oybirliğiyle karar verildi.
