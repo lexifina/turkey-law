@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/16804 E. , 2018/426 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Sanık ... hakkında; beraat
+Diğer sanıklar hakkında; mahkumiyet
+
+1- Sanıklar hakkında, 2006 ve 2007 takvim yıllarında sahte fatura düzenleme suçlarından açılan kamu davasında, gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; her takvim yılı için suça konu fatura asıllarından kanaat oluşturacak sayıda temin edilip, dosya arasına konulmasından sonra incelenerek, 213 sayılı Yasanın 227. maddesinin 3. fıkrasındaki düzenleme de gözetilip, aynı yasanın 230. maddesinde öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesi, sanık ...’ın hangi tarihlerde cezaevinde bulunduğunun araştırılması, sanıkların savunmalarında ve vergi tekniği raporunda ismi geçen mali müşavir ...’nun, CMK’nın 46 ve 48. maddeleri de dikkate alınıp tanık olarak dinlenmesi, suça konu faturaları kullanan şirket veya kişilerin tespiti ile suça konu faturaları hangi hukuki ilişkiye dayanarak aldıkları ve sanıkları tanıyıp tanımadıklarının sorulması, sanıkların işletmenin faaliyetleriyle ilgili beyanname, işletmeye ait bir belge düzenleyip düzenlemediklerinin araştırılması, vergi dairesi ve ilgili kurumlara sunulan tüm belge asılları ile faturalardaki imza ve yazıların sanıklara aidiyeti yönünden bilirkişi incelemesi yaptırılması, suç ve cezaların şahsiliği ilkesinin bir gereği olarak, suça konu faturaların düzenlenme tarihleri dikkate alınıp, yüklenen suçların oluşumunda sanıkların rol ve sorumluluklarının her yıl için ayrı ayrı tartışılması suretiyle, eylemleri gerçekleştiren gerçek sorumlu veya sorumlular belirlenerek sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerekirken eksik inceleme ve araştırma ile yazılı şekilde hükümler kurulması,
+2- Kabule göre de;
+a- Adli sicil kayıtlarında tekerrüre esas ve ertelemeye engel sabıkaları bulunan sanıklar ... ve ... hakkında, hapis cezalarının ertelenmesine karar verilip, tekerrür hükümlerinin uygulanmaması,
+b- 5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17.01.2018 tarihinde oybirliği ile karar verildi.
