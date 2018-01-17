@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/549 E. , 2018/417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, dolandırıcılık
+HÜKÜM : Beraat
+
+Özel belgede sahtecilik ve dolandırıcılık suçlarından, sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların ... Gıda Ltd. Adlı şirketin ortakları oldukları, sanık ...'in katılandan kendisine ait binaya takılmak üzere klima ve kombi sipariş edip ürünleri teslim aldığı, ancak katılana parasını ödemeden, ... adlı kişiye olan borcuna karşılık sanıkların ortağı oldukları ... Gıda Ltd. Şirketi üzerinden içeriği itibarı ile sahte fatura düzenleyip verdikleri,bu şekilde sanıkların birlikte hereket ederek katılanı dolandırdıkları ve sahte fatura düzenlemek suretiyle sahtecilik suçunu işlediklerinin iddia edildiği olayda;; sanık savunmaları,katılan beyanı, tanık ifadeleri ve dosya kapsamından;sanıkların suç kastı ile katılanı dolandırmak amacıyla hareket ettiğine ilişkin mahkumiyetlerine yeterli, şüpheden uzak, kesin ve inandırıcı delillerin elde edilemediği, özel belgede sahtecilik suçunun yasal unsurlarının oluşmadığı gerekçesi ile verilen beraat hükümlerinde bir isabetsizlik görülmemiş olup; dosya kapsamından sanık ... hakkında 213 sayılı yasaya muhalefet suçundan Denizli 8. Asliye Ceza Mahkemesi’nin 2009/834 Esas sayılı dosyası ile yapılan yargılama neticesinde sanık ... hakkında beraat hükmü verildiği anlaşılmakla sonuca etkili görülmediğinden tebliğnamede bu yönde araştırma yapılması görüşüne iştirak edilmemiştir.
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin atılı suçların yasal unsurlarının oluştuğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin ONANMASINA,17.01.2018 tarihinde oybirliğiyle karar verildi.
