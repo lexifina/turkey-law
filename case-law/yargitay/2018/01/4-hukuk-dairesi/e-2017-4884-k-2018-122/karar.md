@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/4884 E. , 2018/122 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 4. Hukuk Dairesi
+MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasında ilk derece mahkemesinde görülen ... ve Tahkim Kurulu'nun aldığı kararlar hakkında görevsiz ve yetkisiz olduğunun tespiti, aldığı kararların iptali ve alınan hakların iadesi davasında verilen hüküm hakkında Bölge Adliye Mahkemesi tarafından yapılan istinaf incelemesi sonucunda; istinaf başvurusunun reddine yönelik olarak verilen kararın, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, temyiz dilekçelerinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+... ve Tahkim Kurulunun aldığı kararlar hakkında görevsiz ve yetkisiz olduğunun tespiti, Tahkim Kurulu kararlarının iptali ve alınan hakların iadesi istemine ilişkin davada ilk derece mahkemesince Tahkim Kurulu kararlarının nihai ve kesin olduğu, bu kararlara karşı adli yargıya müracaat edilemeyeceği gerekçesiyle mahkemenin görevsizliğine ilişkin verilen kararın istinaf incelemesi sonucunda, ilk derece mahkemesi kararının usul ve yasaya uygun olduğu kabulü ile istinaf başvurusunun reddine dair karar verildiği anlaşılmakla; dosyadaki yazılara, yasaya uygun gerektirici nedenlere göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 17/01/2018 gününde oybirliğiyle karar verildi.
