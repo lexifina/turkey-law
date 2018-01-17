@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2016/19161 E. , 2018/473 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna aykırılık
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geriye bırakılması müessesine engel hali bulunmayan sanığın talimatla alınan savunmasında, hükmün açıklanmasının geriye bırakılması müessesesinden yararlanmak istediğini beyan ettiği nazara alınarak, kaçakçılık suçlarında yasal olmayan yollardan yurda getirilen veya yurt içinde alım satıma konu edilen eşyanın, ithalinde öngörülen ... vergileri ile diğer eş etkili vergiler ve mali yüklerin ödenmemesi nedeniyle, yoksun kalınan miktarın kamu zararı olduğu ve bu zararın ödenmesi için süre verilerek sonucuna göre gerektiğinde CMK.nun 231/9. maddesi de gözetilerek bir karar verilmesi gerekirken, “Sanığın meydana gelen kamu zararını gidermemiş olması nedeniyle sanık hakkındaki hükmün açıklanmasının geri bırakılmasına yer olmadığına,” şeklindeki hatalı ve yasal olmayan gerekçelerle 5271 sayılı CMUK.nun 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kabule göre ise;
+1) 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+2) 01/03/2008 tarihinde yürürlüğe giren 5739 sayılı Yasanın 5. maddesi ile yapılan değişiklikle 5237 sayılı TCK.nun 50/6. madde ve fıkrasında yer alan “yaptırım” ibaresinin “tedbir” olarak değiştirilip, 5275 sayılı yasanın 106. maddesinin 4. ve 9. yine 18/06/2014 tarihli 6545 sayılı Yasanın 81. maddesi ile 3. ve 8. fıkralarındaki değişiklikler gözönüne alındığında, ayrıca 10. fıkrasının da yürürlükten kaldırılması karşısında, hükümde infaz yetkisini kısıtlayacak şekilde, verilen adli para cezasının ödenmemesi durumunda, ödenmeyen para cezasının hapis cezasına çevrilmesine karar verilmesi,
+3) Suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan ... davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarlarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 17/01/2018 günü oybirliğiyle karar verildi.
