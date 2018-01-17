@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/20876 E. , 2018/542 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 09.12.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 197/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ÇANKIRI Ağır Ceza Mahkemesinin 04.05.2017 gün ve 2017/45 esas, 2017/45 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak kurulan hükme yönelik yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1) Temel ceza tayin olunurken hapis cezası üst sınırdan tayin olunduğu halde, aynı gerekçeyle adli para cezasına esas alınan birim gün sayısının alt sınırdan belirlenmesi suretiyle çelişkiye neden olunması,
+2) Ceza Genel Kurulu'nun 09.02.2016 tarih ve 2014/71 esas, 2016/42 karar sayılı ilamı da gözetildiğinde, bozmadan önce verilen 13.06.2007 tarihli kararda hükmedilen hapis cezasının TCK.nun 51 maddesine göre ertelenmesine karar verildiği, bu kararın da sanık müdafii tarafından temyiz edildiği gözetilmeden, bozma sonrası verilen mahkumiyet hükmünde hapis cezasının ertelenmesine karar verilmemesi suretiyle, CMUK.nun 326/son maddesinde yer alan kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 17.01.2018 gününde oybirliğiyle karar verildi.
