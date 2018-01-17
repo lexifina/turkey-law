@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2017/5402 E. , 2018/406 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 11.11.2013 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 09.02.2015 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, ortaklığın giderilmesi isteğine ilişkindir.
+Davacı vekili, 116 Ada 53, 54, 55 115 Ada 7, 21 parsel sayılı taşınmazlarda ortaklığın aynen taksim olmazsa satış sureti ile giderilmesini istemiştir.
+Mahkemece, davanın kabulü ile ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalı’nın aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Mahkemece; Hükmün 3. bendinde 115 ada 21 parsel sayılı taşınmazda bulunan binanın satışından elde edilecek bedelin davalı ...’a aidiyetine karar verilmiş ise de, 27.11.2014 tarihli bilirkişi raporunda 115 ada 21 parsel sayılı taşınmaz üzerinde bulunan muhdesatın toplam değere oranının % 46.86 olduğunun belirtildiği halde mahkemece bilirkişilerce belirlenen oranın hükümde gösterilmemesi ve hükmün 7. bendinde satış bedeli üzerinden alınacak binde 11,38 oranındaki harcın tapu kaydı ve mirasçılık belgelerindeki payları oranında taraflardan alınmasına karar verilmesi gerekirken satış bedeli üzerinden binde 11,38 oranında harç alınmasına karar verilmesi doğru görülmemiş ise de; bu hususlar kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nın 438/7. maddesi uyarınca hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca hüküm fıkrasının 3. bendinin hükümden çıkartılarak yerine “115 ada 21 parsel sayılı taşınmazın satışından elde edilecek bedelin % 46.86 sının ... mirasçısı davalı ...’a verilmesine, geri kalan bedelin ise tapu kaydı ve mirasçılık belgelerindeki payları oranında paydaşlara dağıtılmasına "cümlelerinin eklenmesine; hükmün 4. bendine "Taşınmazların" ibaresinden önce gelmek üzere "116 Ada 53, 54, 55 115 Ada 7 parsel sayılı" ibarelerinin eklenmesine, hükmün 7. bendinin hükümden çıkartılarak yerine "satış bedeli üzerinden alınacak binde 11,38 oranındaki harcın satış bedelinin dağıtılmasındaki oranlarda taraflardan alınmasına" cümlesinin eklenmesine; hükmün HUMK'nın 438/7. maddesi uyarınca DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 17.01.2018 tarihinde oybirliğiyle karar verildi.
