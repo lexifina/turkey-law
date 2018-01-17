@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/2868 E. , 2018/437 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılığa teşebbüs
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılığa teşebbüs suçundan sanık hakkında verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın katılan .... den araç aldığı ve sözleşme karşılığında teminat olarak iki adet senet verdiği, borç ödenmeyince katılan ... tarafından senetlerin İstanbul 13. İcra Müdürlüğü tarafından 2011/3768 Esas sayılı dosyası ile takibe verilerek alacağın tahsili için adı geçen şahısların üçüncü şahıs ve kurumlardaki hak ve alacaklarına haciz konulduğu, söz konusu takip konusu dosya borcu henüz kapanmadan ve .... nin de herhangi bir muhafakati bulunmadan sanık ...'un İstanbul 13. Icra Müdürlüğü'nün Ziraat Bankası Göynücek Şubesi'ndeki alacakları üzerindeki hacizlerin kaldırıldığına ilişkin sahte evrak fotokopisi ile 29/12/2011 tarihinde Ziraat Bankası Göynücek Şube Müdürlüğü'ne gittiği bu suretle hacizlerin kaldırılmasını talep ettiği iddia olunan olayda; sanık tarafından Göynücek Ziraat Bankası Şubesine ibraz edilen suça konu belgenin fotokopiden ibaret olduğu ve aslına ulaşılamaması, Göynücek Ziraat Bankası Şube Müdürü tanık ...'in; fotokopiden ibaret bu belge ile işlem yapılmasının mümkün olmadığı gibi yazı aslı aslı da dahi olsa icra müdürlüğünden teyit alınmadan yalnızca yazı ibrazı ile haczin de kaldırılamayacağı yönündeki beyanı karşısında, sanığın eyleminin denetim imkanını ortadan kaldırmadığı ve basit yalan kapsamında kaldığı, olayda dolandırıcılık suçunun yasal unsurlarının bulunmadığı yönündeki mahkemenin kabulünde isabetsizilk bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, beraatine ilişkin hükmün ONANMASINA, 17/01/2018 tarihinde oybirliğiyle karar verildi.
