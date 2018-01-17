@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/5569 E. , 2018/306 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Yargılamanın yenilenmesi talebinin reddi
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Mahkemenin yargılamanın yenilenmesi isteminin kabulüne karar vermesine müteakip duruşma açmak suretiyle yargılamaya başlayıp, dava ile ilgili delilleri topladıktan sonra vermiş olduğu kararın; 5271 sayılı CMK’nin 319 ve 321/1 maddesi kapsamı dışında olması nedeniyle itiraz yasa yoluna tabi olmayıp temyiz incelemesine tabi bulunduğu ve sanık müdafiinin başvurusunun temyiz istemi niteliğinde olduğu belirlenerek yapılan incelemede;
+Diğer temyiz itirazları yerinde görülmediğinden reddine, Ancak;
+Sanığın 15 yıldır cezai ehliyetinin olmadığını ve bu yönde Adli Tıp Kurumu raporu bulunduğunu belirterek yeniden yargılama isteminde bulunması üzerine mahkemece yargılamanın yenilenmesi isteminin kabulü ile duruşma açıldığı, yargılama sırasında sanık ile mağdurun dinlendiği ve kanıtların toplandığı, bu bağlamda ilgili dosya ve belgelerin getirtildiği, belge içeriklerine göre sanığın başka dava dosyalarına konu olan 14/04/2008 tarihinde işlediği fiilinden ceza sorumluluğu bulunmadığına dair Adli Tıp Kurumu Başkanlığı 4.İhtisas Kurulunun 26/05/2014 tarih ve 2477 sayılı, 19 01 2012 tarihinde işlediği eylem nedeniyle ceza sorumluluğunun bulunmadığına ilişkin aynı Dairenin 26/05/2014 gün ve 2478 sayılı raporlarının mevcut olduğunun anlaşılması karşısında; sanığın dava konusu olan 02/09/2007 tarihinde işlediği kasten yaralama suçları açısından ceza ehliyetinin bulunup bulunmadığı hususunda Adli Tıp Kurumundan rapor aldırıldıktan sonra rapor sonucuna göre 5271 sayılı CMK’nin 323/1.maddesi uyarınca önceki hükmün onaylanması veya hükmün iptali ile yeniden hüküm kurulması gerekirken yargılamanın yenilenmesi talebinin reddine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA; 17.01.2018 gününde oybirliğiyle karar verildi.
