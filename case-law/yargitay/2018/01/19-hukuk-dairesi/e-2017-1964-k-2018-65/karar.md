@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2017/1964 E. , 2018/65 K.
+
+"İçtihat Metni"Davacı/davalılar 1-... Üretim San. ve Tic. A.Ş. 2-... vek. Av. ..., davalı ... Ltd. vek. Av. ... ile davalı/davacı ...Gıda San. ve Tic. A.Ş. vek. Av. ..., asli müdahil ... vek. Av. ... aralarındaki menfi tespit-ipoteğin kaldırılması-istirdat-alacak davaları hakkında ... 16. Asliye Ticaret Mahkemesinden verilen 08/12/2016 gün ve 2016/935 E. - 2016/850 K. sayılı hükmün davalı ... Ltd. vekilince duruşmalı, davalı/davacı ...Gıda San. ve Tic. A.Ş. vekilince duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacılar vek. Av. ..., davalılardan ... Marketing vek. Av. ... 'in gelmiş olmalarıyla duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Heyetçe incelenmesine gerek görülen ... 24. İcra Müdürlüğü'nün (... 1. İcra Müdürlüğü'nün) 2008/5720, 2004/15438, 2006/10775 esas sayılı takip dosyaları, ... 31. İcra Müdürlüğü'nün (... 6. İcra Müdürlüğü'nün) 2005/8753, 2005/8754,2005/8755,2005/24590,2007/17335 esas sayılı takip dosyalarının aslı veya tüm evrakının okunaklı onaylı bir sureti ile takipler dayanağı senetlerin önlü arkalı, okunaklı ve onaylı bir suretlerinin eklenerek birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 17/01/2018 gününde oybirliğiyle karar verildi.
