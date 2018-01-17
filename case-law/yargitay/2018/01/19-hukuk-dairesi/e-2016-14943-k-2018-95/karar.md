@@ -1,0 +1,15 @@
+19. Hukuk Dairesi 2016/14943 E. , 2018/95 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabul kısmen reddine yönelik olarak verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili , davalı şirket yetkilisi ve yönetim kurulu başkanı olan ...'in, müvekkilinden ve oğlundan toplamda 3.060 gr altını borç olarak aldığını ve gram karşılığının TL olarak sözleşmeye yazıldığını, 3.060 kg altının 328.940,82 TL'ye tekabül ettiğini, davalının borcunu ödememesi üzerine ... 22. İcra Müdürlüğü'nün 2011/7459 sayılı dosyasında icra takibi başlattıklarını, davalının haksız itirazı sonucunda takibin durduğunu ileri sürerek itirazın iptali ile alacağın % 40'ı oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili,takibe dayanak belgenin tarihsiz olup yetkili tarafından verilmediğini, müvekkilinin altın alım satımı yönünde bir ticaretinin bulunmadığını, altınların müvekkiline teslimi konusunda herhangi bir faturanın bulunmadığını belirterek davanın reddini savunmuştur.
+Mahkemece tüm dosya kapsamı ve hükme esas alınan bilirkişi raporuna göre takibin ve davanın dayanağı olan tarihsiz olarak düzenlemiş olan "belgedir" başlıklı belgeye göre nakit olarak 85.000,00 TL'nin, 5.000 USD'nin ve 8.850,00 TL'nin, 589,40 gr 14 ayar altın, 353,53 gr 22 ayar altın, 162,50 gr altın ve 320,00 gr 22 ayar altının davacı tarafından davalıya borç olarak verildiği, takip tarihindeki kur ve altın fiyatları üzerinden yapılan hesaplamaya göre verilen toplam borç miktarının 240.613,06 TL olduğu, davalının davacıya verdiği 180491 numaralı, 45.000,00 TL bedelli çeki Ziraat Bankası'ndan ödediği ve ödenen bu miktar düşüldükten sonra davalının davacıya hala 195.613,06 TL borcunun bulunduğu gerekçesiyle davanın kısmen kabulüne karar verilmiş hüküm taraf vekillerince temyiz edilmiştir.
+Davacı tarafından başlatılan ilamsız icra takibinin dayanağı tarihsiz olarak düzenlenmiş ve imzası davalıya ait “belgedir” başlıklı ödünç senedidir.
+Dayanak senedin incelenmesinde davalı tarafın davacıdan nakit para ile altın (mal) aldığı anlaşılmakta olup, alınan ödüncün ödeme zamanı ve şekli kararlaştırılmamıştır.
+Bu durumda nakit olarak alınan borç (altınların bozdurularak nakde çevrilip nakit olarak verilen ) para yönünden temerrüd tarihinden itibaren faiz uygulanmak, altın olarak verilen kısım için ise aynen iade söz konusu olacağından temerrüd tarihindeki altının değeri dikkate alınarak (talep para olduğundan) alacağın tespiti gerekirken eksik inceleme ile düzenlenen bilirkişi raporuna göre yazılı şekilde karar verilmesi isabetsizdir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, bozma nedenine göre tarafların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin harçların istek halinde taraflara iadesine, 17/01/2018 gününde oybirliğiyle karar verildi.
