@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2908 E. , 2018/44 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “tapu iptali ve tescil” davasından dolayı bozma kararı üzerine direnme yoluyla Antalya 8. Asliye Hukuk Mahkemesinden verilen 07.02.2014 gün ve 2013/527 E., 2014/44 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 24.05.2017 gün ve 2017/23-856 E., 2017/1014 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı ... Isıtıl vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün kâğıtlar okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma ilamında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 9,40 TL harcın karar düzeltme talep edenden alınmasına, 17.01.2018 gününde oy birliği ile kesin olarak karar verildi.
