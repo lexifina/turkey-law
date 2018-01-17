@@ -1,0 +1,22 @@
+19. Ceza Dairesi 2017/6061 E. , 2018/325 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-5846 sayılı Fikir ve Sanat Eserleri Kanunu'nun 76. maddesine gereğince, "(l)Bu Kanun'un düzenlediği hukukî ilişkilerden doğan davalarda, dava konusunun miktarına ve Kanunda gösterilen cezaya bakılmaksızın, görevli mahkeme Adalet Bakanlığı tarafından kurulacak ihtisas mahkemeleridir. İhtisas mahkemeleri kurulup yargılama faaliyetlerine başlayıncaya kadar, asliye hukuk ve asliye ceza mahkemelerinden hangilerinin ihtisas mahkemesi olarak görevlendireceği ve bu mahkemelerin yargı çevreleri Adalet Bakanlığının teklifi üzerine Hâkimler ve Savcılar Yüksek Kumlunca belirlenir." hükmü gereğince; Hakimler ve Savcılar Yüksek Kurulunun 24/03/2005 gün ve 188 sayılı kararıyla,
+Fikri ve Sınai Haklar Ceza Mahkemeleri Konusunda;
+I-İstanbul, Ankara ve İzmir'de kurulup faaliyete geçirilen Fikri ve Sınai Haklar Ceza Mahkemelerinin, 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile yargılama aşamasında yürürlükte bulunan 551 sayılı Patent Haklarının Korunması, 554 sayılı Endüstriyel Tasarımların Korunması, 555 sayılı Coğrafi İşaretlerin Korunması, 556 sayılı Markaların Korunması Hakkında Kanun Hükmündeki Kararnamelerinden kaynaklanan ceza davaları için ihtisas mahkemeleri olarak belirlenmesine ve yargı çevrelerinin de kuruldukları yer mülki hudutları olarak tespit edilmesine,
+II- Fikri ve Sınai Haklar Ceza Mahkemesi kurulmayan yerlerde, yukarıda zikredilen Kanun ve Kanun Hükmünde Kararnamelerden kaynaklanan; ceza davaları için;
+1-Bir Asliye Ceza Mahkemesi olan yerlerde bu mahkemenin,
+2-İki Asliye Ceza Mahkemesi bulunan yerlerde 1 numaralı Asliye Ceza Mahkemesinin,
+3-İkiden fazla Asliye Ceza Mahkemesi bulunan yerlerde ise 3 numaralı Asliye Ceza Mahkemesinin yetkilendirilmesine,
+İlgili mahkemelerin yargı çevrelerinin ise adli yargı adalet komisyonlarının merkez ve mülhakatları olan ilçeleri kapsayacak şekilde belirlenmesine" karar verilmiş bulunduğundan görevsizlik kararı verilip dosyanın görevli mahkemeye gönderilmesi gerekirken yargılamaya devam edilerek yazılı şekilde mahkumiyet kararı verilmesi,
+Kabule göre de;
+1-Konutta kullanılmak üzere abonelik sözleşmesi ile teslim alınan yayın kartı ve decoder vasıtasıyla,...Platform İletişim Hizmetleri A.Ş. ile yapılan sözleşmeye aykırı olarak sanığın kardeşine ait işyerinde ... yayınlarını gösterime sunduğu iddiasıyla açılan davada eylemin hukuki ihtilaf niteliğinde olduğu ve suçun yasal unsurlarının oluşmadığı gözetilmeden beraati yerine mahkûmiyetine karar verilmesi,
+2-02.12.2016 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu’nun 253. maddesinde değişiklik yapılarak madde içeriğinden “etkin pişmanlık hükümlerine yer verilen suçlar ile” ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan 5846 sayılı Fikir ve Sanat Eserleri Kanunu’nun 71. maddesinde öngörülen suçlar yönünden de uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, uzlaştırmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza hukuku ve ceza muhakemesi hukuku kurumu olması karşısında, sanık hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK’nın 253 ve 254 maddelerinin uygulanması zorunluluğu,
+3-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 17/01/2018 tarihinde oybirliğiyle karar verildi.
