@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/13099 E. , 2018/399 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 4. Asliye Ticaret Mahkemesi’nce verilen 12/11/2015 gün ve 2014/312-2015/626 sayılı hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihinde yürürlükte bulunan HUMK'nın 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi olan 12/11/2015 tarihi itibariyle 2.080 TL'dir. Davacı otomatik ödeme talimatının yerine getirilmemesi nedeniyle haksız olarak ödediğini ileri sürdüğü 575.17 TL’nin tahsilini istemiş, mahkemece davanın reddine karar verilmiştir. Bu durumda, reddedilen dava değeri, yukarıda anılan madde hükmüne göre davacı yönünden temyiz sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davacının temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz isteminin REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 17/01/2018 tarihinde oybirliğiyle karar verildi.
