@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/16499 E. , 2018/387 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Beraat
+
+I-Katılan vekilinin, “2006 takvim yılında sahte fatura düzenlemek” suçundan verilen beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanığa yüklenen sahte fatura düzenlemek suçunun oluşabilmesi için düzenlenen belgelerin 213 sayılı VUK'nun 230. maddesinde sayılan zorunlu unsurları taşıması gerektiği aksi takdirde ilgili Kanunun 227/3. maddesine göre hiç düzenlenmemiş sayılacağı cihetle; bozmaya uyularak yapılan yargılamada, 2006 yılında düzenlendiği iddia olunan faturaların asıl veya onaylı örneklerinin temin edilememesi karşısında, mahkumiyet hükmü kurulmasının mümkün olmadığı anlaşılmakla, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamada, elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığından sanığın CMK'nın 223/2-e madde ve bendi uyarınca beraati gerektiği mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II-Katılan vekilinin, “2005 takvim yılında sahte fatura düzenlemek” suçundan verilen beraat hükmüne yönelik temyiz itirazlarına gelince;
+Bozmaya uyularak yapılan yargılamada, sanığa yüklenen “2005 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 66/1- ve 67/4 maddelerinde öngörülen dava zamanaşımının,en aleyhe kabulle 31.12.2005 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e, 67/4 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE,17.01.2018 tarihinde oybirliği ile karar verildi.
