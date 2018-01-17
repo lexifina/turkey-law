@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/7775 E. , 2018/543 K.
+
+"İçtihat Metni"Parada sahtecilik suçundan sanık ... hakkında 07.10.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 765 sayılı TCK.nun 316/3. madde ve fıkrası uyarınca hükümlülüğüne dair; GAZİANTEP 3. Asliye Ceza Mahkemesinin 15.11.2016 gün ve 2016/368 esas, 2016/334 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak kurulan hüküme yönelik yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Ceza Genel Kurulu'nun 09.02.2016 tarih ve 2014/71 esas, 2016/42 sayılı ilamı da gözetildiğinde, bozmadan önce verilen 11.05.2005 tarihli kararda hükmedilen sonuç cezasının 3.725 lira adli para cezası olduğu ve 20 eşit taksitte ödenmesine karar verildiği, bu kararın da sanık tarafından temyiz edildiği gözetilmeden, bozma sonrası verilen mahkumiyet hükmününde CMUK.nun 326/son maddesinde yer alan kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi gereğince BOZULMASINA, 17.01.2018 gününde oybirliğiyle karar verildi.
