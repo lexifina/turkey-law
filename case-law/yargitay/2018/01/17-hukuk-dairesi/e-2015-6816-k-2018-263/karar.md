@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2015/6816 E. , 2018/263 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline zorunlu mali sorumluluk sigortalı, davalıya ait aracın alkollü sürücünün kullanımında iken gerçekleşen kazada hak sahiplerine ödenen tazminatın rücuan tahsili amacı ile başlatılan takibe davalının itiraz ettiğini açıklayıp itirazın iptali ile takibin devamın, %20'den aşağı olmamak üzere davalı aleyhine icra inkar tazminatına karar verilmesini talep etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece, talebin kabulü ile itirazın iptaline, takibin devamına, asıl alacağın %20'si oranında inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına rücu edilecek miktarın bilirkişi tarafından tespit edilmesine göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, zorunlu mali sorumluluk sigorta sözleşmesinden kaynaklanan rücuan tazminat amacıyla başlatılan takibe vaki itirazın iptali istemine ilişkindir.
+Davalının sorumlu tutulacağı alacak miktarı likit (belirli, muaccel) olmayıp, alacak miktarının tespiti yargılama yapılmasını gerektirdiğinden davalı aleyhine icra inkar tazminatına hükmedilmemesi gerekirken yazılı olduğu şekilde karar verilmesi doğru değil, bozma sebebi ise de davalı vekilince bu yönde bir temyiz bulunmadığından anılan husus bozma sebebi yapılmayıp; inkar tazminatının miktarına yönelik olarak yapılan incelemede İ.İ.K.'nın 67/2. maddesinde
+02.07.2012 tarihinde yapılan değişiklik ile inkar tazminatı
+miktarı %40 iken %20 olarak değiştirilmiş olup mahkemece %40 oranında icra inkar tazminatına karar verilmesi doğru olmayıp bozma sebebi ise de bu yöndeki yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden 6100 sayılı HMK'nun geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nun 438/7 maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasında yer alan “%20 icara inkar tazminatının davalıdan alınarak davacıya verilmesine" ibaresinin hükümden çıkarılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 18.1.2018 gününde oybirliğiyle karar verildi.
