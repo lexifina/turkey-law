@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/2716 E. , 2018/521 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2-4, 53 ayrıca katılan ...'ya karşı eylemi nedeni ile TCK'nın 43/1. maddeleri gereğince mahkûmiyet
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanığın mahkûmiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+Sanığın, ilgili kurumlar ile anlaşması olmadığı halde ... Telekom isimli iş yerinde katılanlara ait telefon faturalarının birer kez tahsilatını yaptığı, ayrıca katılan ...'ya ait telefon faturası ile elektrik faturası bedellerini de değişik zamanlarda tahsil edip, haksız menfaat temin ettiği olayda, sanığın, yetkisi olmadığı halde fatura tahsilatı yapmak için işyeri açıp hile kullanmak suretiyle katılanları aldatarak haksız menfaat temin etmek şeklindeki eylemde, dosya içerisinde bulunan tahsilat makbuzları incelendiğinde sanığın Türk Ticaret Kanunu anlamında tacir olarak faaliyet göstermediği anlaşıldığından, işyeri açıp, tabela asmak suretiyle hileli hareketlerde bulanarak haksız menfaat temin etmesinin TCK'nın 157/1. maddesinde düzenlenen dolandırıcılık suçunun temel şeklini oluşturduğu ve bu suç nedeniyle, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34.maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 18/01/2018 tarihinde oybirliğiyle karar verildi.
