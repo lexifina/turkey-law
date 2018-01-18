@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2017/4358 E. , 2018/340 K.
+
+"İçtihat Metni"Mahkeme : Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya İncelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1)Sanık hakkında bu suç nedeniyle tedavi ve denetimli serbestlik tedbiri uygulandığı ve dolayısı ile hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 2. fıkrası uyarınca, somut olayda, "hükmün açıklanmasının geri bırakılması koşullarının" bulunmadığı anlaşılmakla;
+Sanığın bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği araştırılarak, işlediği tespit edildiği takdirde, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine” karar verilmesinde,
+2)Hükümden sonra 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanunla TCK'nın 191. maddesinde yapılan değişiklik nedeniyle, TCK'nın 191. maddesinin 4. fıkrasının (a) bendinde yer alan, "kişinin, erteleme süresi zarfında; kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi hâlinde, hakkında kamu davası açılır." hükmü gereğince, sanığa İzmir Denetimli Serbestlik Şube Müdürlüğü'nün çağrı yazısı ile 10 gün içerisinde adı geçen müdürlüğe gelmesi konusunda ihtarda bulunulduğu; ancak sanığın yasal sürede herhangi bir başvuru yapmaması üzerine, sanığa tekrar yeni bir süre verilerek başvuru yapması konusunda belirtilen uyarıyı içerir tebligat gönderilerek ihtaratta bulunulmadığının anlaşılması karşısında; sanığın ilk ihtarata uymamasının, kendisine yüklenen yükümlülüklere uygun davranmamakta ısrar etme olarak kabul edilemeyeceğinden, sanık hakkında "tedavi ve denetimli serbestlik tedbirinin infazına devam edilmesine" karar verilmesinde,
+3)Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının Resmi Gazetenin 24.11.2015 tarih ve 29542 sayılı sayısında yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında,
+Zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde olduğundan, bozma nedenleri dışında diğer yönleri incelenmeyen hükmün BOZULMASINA, 18/01/2018 tarihinde oybirliği ile karar verildi.
