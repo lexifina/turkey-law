@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2017/8479 E. , 2018/308 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Tapuda davalılar murisleri... adına kayıtlı olan ... Köyü eski 26 sayılı parsel, 5304 sayılı Kanunun 6. maddesi ile değişik 3402 sayılı Kanunun 22. madde 2. fıkra (a) bendi hükmüne göre yapılan kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması sırasında, 271 ada 5 parsel sayılı 6.209,25 m2 yüzölçümü ve yeni haritası ile malik hanesi “tapu kütüğünde olduğu gibi” şeklinde tesbit edilmiş, 3402 sayılı Kanunun 11. maddesine göre 23.02.2011 ila 24.03.2011 tarihinde ilan edildiği tutanak arkasına yazılmıştır.
+Orman Yönetimi, açtığı davada, parselin kısmen yörede 6831 sayılı Kanuna göre orman kadastrosu ve 1744 sayılı Kanun ile değişik 2. madde uygulaması ve aplikasyon işlemleri sırasında orman kadastrosu sınırları içinde bırakıldığını belirterek, bu bölümün tespitinin iptali ve orman niteliğiyle Hazine adına tapuya tescilini istemiştir.
+Mahkemece, 3402 sayılı Kadastro Kanununun 22/ a maddesine yapılan itirazın reddi ile, ... İlçesi, ... köyü eski 26 parsel, yeni 271 ada 5 parselde kayıtlı taşınmaz yönünden Kadastro Kanununun 22/a maddesi uyarınca oluşturulan uygulama tutanağındaki gibi tapuya tesciline, dava konusu taşınmazın orman sınırları içerisinde kaldığı iddiası yönünden mahkemenin görevsizliğine karar verilmiş, anılan karar temyiz edilmeksizin kesinleşmiş, akabinde davacı ... Yönetiminin talebi üzerine dosya asliye hukuk mahkemesine gönderilmiştir.
+Asliye hukuk mahkemesince yapılan yargılama sonunda dava konusu taşınmaz yenileme çalışmalarından önce 26 parsel iken Antalya 2. Sulh Hukuk Mahkemesinde 1987/397 Esas, 1989/1358 Karar sayılı ilamı ile eldeki davanın tarafları, konusu ve sebebi aynı olan yargılamanın yapıldığı ve usulünce kesinleştiği gerekçesiyle davanın kesin hüküm nedeniyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, kesinleşen orman kadastrosuna dayalı tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 1940 yılında 3116 sayılı Kanuna göre yapılıp kesinleşen orman kadastrosu, 1744 sayılı Kanuna göre 1981 yılında yapılıp 24.09.1982 tarihinde ilân edilerek kesinleşen aplikasyon ve 6831 sayılı Kanunun 1744 sayılı Kanun ile değişik 2. madde uygulaması, 1984 yılında yapılıp 11.12.1985 tarihinde ilân edilen aplikasyon ve 2896 sayılı Kanun ile değişik 6831 sayılı Kanunun 2/B madde uygulaması, 1987 yılında yapılıp 25.05.1988 tarihinde ilân edilen, aplikasyon ve 3302 sayılı Kanun ile değişik 6831 sayılı Kanunun 2/B madde uygulaması vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 18/01/2018 gününde oy birliği ile karar verildi.
