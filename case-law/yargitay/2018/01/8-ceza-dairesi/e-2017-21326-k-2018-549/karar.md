@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/21326 E. , 2018/549 K.
+
+"İçtihat Metni" Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında 06.06.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 245/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ANKARA 9. Asliye Ceza Mahkemesinin 15.02.2017 gün ve 2016/339 esas, 2017/144 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık hakkındaki hükmün açıklanmasının geri bırakılması kararının, deneme süresi içerisinde yeni bir suç işlemesi sebebiyle CMK.nun 231/11. madde ve fıkrası uyarınca açıklanabilmesi için kesinleşmiş bir mahkumiyet kararının bulunması zorunlu olup, işlendiği iddia edilen sonraki suç hakkında da hükmün açıklanmasının geri bırakılması kararı verilmesi ve bu kararın mahkumiyet hükmü niteliğinde olmaması sebebiyle hükmün açıklanamayacağının gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 18.01.2018 gününde oybirliğiyle karar verildi.
