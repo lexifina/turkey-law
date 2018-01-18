@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/25986 E. , 2018/318 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin davacılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Taşkın hacze ilişkin şikayet üzerine verilen mahkeme kararına yönelik temyiz isteminin incelenmesinde;
+İcra mahkemesi kararlarından hangilerinin temyiz olunabileceği özel hükümlerle ve genel olarak da İİK.nun 363. maddesinde birer birer açıklanıp gösterilmiştir. Bunların dışında kalan mahkeme kararları kesindir. Yargıtay’ca incelenmesi istenen karar bu maddelerle tespit edilen kararlar arasına girmeyip kesin nitelikte bulunduğundan temyiz dilekçesinin (REDDİNE),
+2-Seferden men'e ilişkin şikayet üzerine verilen mahkeme kararına yönelik temyiz itirazlarına gelince;
+Haciz tarihi itibariyle yürürlükte olan 6102 sayılı TTK'nun 1382/1. maddesinin göndermesiyle uygulanması gereken aynı Kanunun 1366. maddesi uyarınca haczine karar verilen geminin, icra müdürlüğü tarafından seferden men edilerek muhafaza altına alınacağının tabii bulunmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/01/2018 gününde oybirliğiyle karar verildi.
