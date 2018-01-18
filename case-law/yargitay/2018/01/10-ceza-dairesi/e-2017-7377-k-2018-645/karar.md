@@ -1,0 +1,4 @@
+10. Ceza Dairesi 2017/7377 E. , 2018/645 K.
+
+"İçtihat Metni"Adalet Bakanlığı'nın, 23/08/2017 tarihli yazısı ile İstanbul 73. Asliye Ceza Mahkemesi’nin 02/08/2016 tarihli ve 2014/754 esas, 2015/143 sayılı ek kararının kanun yararına bozulmasına yönelik talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 12/09/2017 tarihli yazı ekinde dosyanın Dairemize gönderildiği anlaşılmış ise de,
+Dosya kapsamına göre İstanbul 73. Asliye Ceza Mahkemesi’nin 02/08/2016 tarihli ve 2014/754 esas, 2015/143 sayılı ek kararında sanığın adının “...’' olduğu halde Adalet Bakanlığı'nın ihbar yazısında ve Yargıtay Cumhuriyet Başsavcılığı'nın talepnamesinde sanık adının “Ferhan Yıldız” olarak yazıldığı anlaşıldığından, yazım hatasının düzeltilerek sanık “...” hakkında kanun yararına bozma talebinde bulunulmasının takdiri için dosyanın Yargıtay Cumhuriyet Başsavcılığı’na GÖNDERİLMESİNE, 18.01.2018 tarihinde oybirliğiyle karar verildi.
