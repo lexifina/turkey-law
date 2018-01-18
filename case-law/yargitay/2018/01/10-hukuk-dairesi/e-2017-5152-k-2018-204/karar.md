@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/5152 E. , 2018/204 K.
+
+"İçtihat Metni"... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 21. İş Mahkemesinden verilen 11.6.2015 günlü ve 2014/395 E – 2015/336 K sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Önce geri çevirme kararı ile, yeni tarihli TR-4 (yurtdışı çalışma) belgesinin celp edilip dosyaya konulması istenildiği halde, dosyada mevcut olan 29.11.2012 tarihli TR-4 belgesinin aynısının davalı Kurumdan celp edilerek, dosyanın gönderildiği anlaşılmaktadır.
+Yeniden geri çevirmeye neden olunmayacak şekilde, önceki geri çevirme kararımız dogrultusunda, davacının aylık için yurda kesin dönüş şartlarının denetimine imkan verecek şekilde Almanya’daki sigortalılık durumunun tamamını gösterir yeni tarihli TR 4 (yurtdışı çalışma) belgesi getirtilip, dosyaya konulduktan sonra, gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 18.01.2018 gününde oybirliğiyle karar verildi.
