@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2017/1248 E. , 2018/196 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalıya trafik sigortalı, müvekkillerinin desteği ...'in sürücüsü olduğu aracın tek taraflı kaza yapması sonucu desteğin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere davacı anne ve davacı baba için 500,00'er TL destekten yoksun kalma tazminatının olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş, ıslah dilekçesi ile davacı anne için istenen 500,00 TL’yi 59.500,00 TL’ye çıkarmıştır.
+Davalı vekili, kazanın oluşumunda desteğin tam kusurlu olması nedeniyle davacıların tazminat talep edemeyeceğini, davacı ...’nın araç işleteni olması nedeni ile talep hakkının bulunmadığını ileri sürerek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre, davanın kabulüne, davacı ... için 500,00 TL destek zarar tazminatının dava tarihi olan 28/08/2012 tarihinden itibaren işleyecek avans faizi ile birlikte, davacı ... için 59.500,00 TL destek zarar tazminatının 500,00 TL'si için dava tarihi olan 28/08/2012 tarihinden itibaren, 59.000,00 TL'si için ıslah tarihi olan 28/03/2013 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacılara verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-)Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddi gerekmiştir.
+2-)Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın “Sigortanın Kapsamı” başlıklı A-1.maddesindeki, “Sigortacı, bu poliçede tanımlanan motorlu aracın işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermesinden dolayı, 2918 sayılı Karayolları Trafik Kanunu’na göre işletene düşen hukuki sorumluluğu, zorunlu sigorta limitlerine kadar temin eder” şeklinde düzenlemesi karşısında, araç işleteni olan (sigortalı) davacı ...'in, kendisinin üçüncü kişilere karşı hukuki sorumluluğunu teminat altına alan davalı ... şirketinden tazminat talep edemeyeceği gözden kaçırılarak yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile davacı ... yönünden davanın kabulüne dair verilen hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine, 18/01/2018 gününde oybirliğiyle karar verildi.
