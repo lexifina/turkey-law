@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2017/8986 E. , 2018/806 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Vesayet
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün ek karar vasi tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+1-01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakameleri Kanunun Geçici 3. maddesinde; bölge adliye mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı ... Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihi olan 20.07.2016 dan sonra verilen hükümler hakkında HMK'nın 361 ve devamı maddelerinde düzenlenmiş olan temyize dair hükümler uygulanır. Buna göre bölge adliye mahkemeleri hukuk dairelerinden verilen temyiz edilebilir nihai kararlarına karşı temyiz yoluna başvurulabilir. Bölge adliye mahkemelerinin nihai kararlarına karşı temyiz yolunun açık olması kural ise de, bu kuralın istisnaları 362.madde de sayılmıştır.
+Somut uyuşmazlıkta ise, vasinin geçici olarak işten el çektirilmesi kararını inceleyen denetim makamı kararı 4721 sayılı Türk Medeni Kanunu'nun 488. maddesi gereği kesin olup istinaf ve temyiz yolu kapalıdır. HMK'nın 366.maddesinin yollaması ile istinafa dair 346 ve devamı maddeleri temyiz konusunda da kıyasen uygulanacağından; kesin olan bir kararın temyiz edilmesi halinde, kararı veren bölge adliye mahkemesi hukuk dairesi temyiz dilekçesinin reddine karar verir ve ret kararını kendiliğinden ilgiliye tebliğ eder. Bu ret kararına karşı, tebliği tarihinden itibaren bir hafta içinde ilgili temyiz yoluna başvurulabilir. Özetle bölge adliye mahkemesi hukuk dairesinin istinaf başvurusunu esastan red kararının temyiz edilmesi halinde iş bu temyiz istemini ilk dereceli mahkeme değil, kararı veren bölge adliye mahkemesi hukuk dairesinin değerlendirmesi gerektiğinden ilk dereceli Menemen 2.Asliye Hukuk Mahkemesi'nin 21.11.2016 gün ve 2016/142 D.iş sayılı Ek kararın kaldırılmasına,
+2-Vasinin geçici olarak işten el çektirilmesi kararını inceleyen denetim makamı kararı 4721 sayılı Türk Medeni Kanunu'nun 488. maddesi gereği kesin olup istinaf ve temyiz yolu kapalıdır.
+
+01/06/1990 gün ve 1989/3 E. 1990/4 K. Sayılı Yargıtay İçtihadi Birleştirme Kararı gereği temyiz kabiliyeti bulunmayan bir kararın temyiz edilmesi halinde, kararı temyiz edilen mahkemece temyiz isteminin reddine karar verilmeden dosyanın Yargıtay’a gönderilmesi durumunda, bu konuda bir karar verilmek üzere dosyanın mahalline geri çevrilmeden Yargıtayca da temyiz isteminin reddine karar verilebileceğinden, ... Bölge Adliye Mahkemesi (6.) Hukuk Dairesinin istinaf isteminin reddine yönelik vasinin Temyiz dilekçesinin reddine,
+SONUÇ: Bu itibarla, (1) numaralı bentte açıklanan gerekçeyle temyiz isteminin reddine dair Menemen 2.Asliye Hukuk Mahkemesinin 21.11.2016 gün ve 2016/142 D.iş sayılı EK KARARININ KALDIRILMASINA, vasinin temyiz dilekçesinin (2) numaralı bentte açıklanan gerekçeyle REDDİNE, taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine,
+18.01.2018 tarihinde oybirliğiyle karar verildi.
