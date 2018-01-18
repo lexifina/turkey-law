@@ -1,0 +1,32 @@
+22. Hukuk Dairesi 2017/46661 E. , 2018/531 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılardan ... vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı, iş sözleşmesinin haklı bir sebep olmadan işverence feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile bir kısım işçilik alacaklarının tahsilini istemiştir.
+Davalı Cevabının Özeti:
+Davalılar davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+Kararın davacı ... davalı ... tarafından temyizi üzerine Yargıtay (Kapatılan) 7. Hukuk Dairesi tarafından davacının tüm, davalının sair temyiz itirazlarının reddine karar verilerek, ıslaha karşı zamanaşımı defi dikkate alınarak karar verilmesi gerektiği ve davalı Bakanlık harçtan muaf olmasına rağmen harca mahkum edilmesinin de hatalı olduğu gerekçesi ile bozulmasına karar verilmiştir.
+Bozmaya uyan Mahkemece, bozma dışı kalan alacak hakkında karar verilmeksizin davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı ... temyiz etmiştir.
+Gerekçe :
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesi uyarınca, mahkeme kararlarının;
+a) Hükmü veren mahkeme ile hâkim veya hâkimlerin ve zabıt kâtibinin ad ve soyadları ile sicil numaraları, mahkeme çeşitli sıfatlarla görev yapıyorsa hükmün hangi sıfatla verildiğini,
+b) Tarafların ve davaya katılanların kimlikleri ile Türkiye Cumhuriyeti kimlik numarası, varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerini,
+c) Tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri,
+ç) Hüküm sonucu, yargılama giderleri ile taraflardan alınan avansın harcanmayan kısmının iadesi, varsa kanun yolları ve süresini,
+d) Hükmün verildiği tarih ve hâkim veya hâkimlerin ve zabıt kâtibinin imzalarını,
+e) Gerekçeli kararın yazıldığı tarihi,
+İçermesi, hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi zorunludur. Bu biçim yargıda açıklık ve netlik prensibinin gereğidir. Aksi hal, hükmün infazında zorluklara ve tereddütlere, yargılamanın ve davaların gereksiz yere uzamasına, davanın tarafı bulunan kişi ve kurumların mağduriyetlerine sebebiyet verecek ve kamu düzeni ve barışını olumsuz yönde etkileyecektir (Hukuk Genel Kurulu - 2007/14-778 esas 2007/611 karar, Dairemizin 01.04.2008 gün ve 2007/38353 esas, 2008/7142 karar sayılı ilamı).
+Somut olayda, bozma sonrası Mahkemece “Mahkememiz 10/07/2014 tarih, 2012/326 esas, 2014/414 karar sayılı kararı ile; kıdem tazminatı, ihbar tazminatı, yıllık izin ve hafta tatili ücreti alacağı talepleri hakkında verilen kararların Yargıtay (Kapatılan) 7. Hukuk Dairesi Başkanlığının 08/09/2015 tarih, 2014/19485 esas, 2015/14211 karar sayılı bozma ilamı kapsamı dışında tutuldukları ve bu yönlere ilişkin temyiz itirazlarının yerinde olmadığına karar verildiği anlaşılmakla;” denilerek bozma dışı kalan alacaklar hakkında yeniden hüküm kurulmamıştır.
+Yargıtay Hukuk Genel Kurulu'nun 22.02.2012 tarih, 2012/13-747 esas, 2012/84 karar sayılı ilamında ve Dairemizin emsal kararlarında belirtildiği gibi, Yargıtayca bozulan karar, sonraki kararın eki niteliğinde değildir. Bozma ile birlikte önceki hüküm ortadan kalkarak hukukî geçerliliğini yitirir. Mahkemece bozulan karara atıf yapılarak yeni hüküm oluşturulamaz. Bozmadan önceki ve bozmadan sonraki kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesine uygun olmalıdır.
+Mahkemece yukarıdaki kanuni düzenlemeler ve ilkeler dikkate alınmaksızın, bozma sebebi yapılmayan alacak kalemleri hakkında yeniden hüküm kurulmadan sonuca gidilmesi hatalı olup bozmayı gerektirmiştir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten BOZULMASINA, bozma sebebine göre davalının sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 18.01.2018 tarihinde oybirliğiyle karar verildi.
