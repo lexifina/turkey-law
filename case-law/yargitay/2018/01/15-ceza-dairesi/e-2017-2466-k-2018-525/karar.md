@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/2466 E. , 2018/525 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanıklar hakkında TCK'nın 155/2, 62, 52/2, 50/1-a, 52/2-4 maddeleri gereğince ayrı ayrı mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların mahkumiyetine ilişkin hükümler, sanık ... müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'un diğer sanık ...'in yanında işçi olarak çalışmaktayken buradan ayrılarak katılan ...'ın yanında toptan gıda işi yapmaya başladığı, sanık ...'un katılana ait malları katılanın deposundan çekerek düşük fiyatlarla sanık ... ile birlikte piyasaya sürdükleri, bu malların bir kısmını sanık ... tarafından kendi kantininde kullanılarak tüketildiği bu suretle sanıkların iştirak halinde katılana karşı hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerinin iddia edildiği olayda, sanıkların fikir ve eylem birliği içerisinde, sanık ...'ın katılana ait gıda maddelerini diğer sanık ...'a piyasa fiyatının çok altında sattığını, sanık savunması, tanık beyanı ve dosya kapsamından anlaşılması karşısında sanıkların üzerilerine atılı suçları işlediğine dair mahkemenin mahkumiyet kararında isabetsizlik görülmemiş sanığın diğer sanıkla birlikte katılana ait malları piyasa fiyatının altında satarak uhdelerine para geçirdiği sabit olmakla bilirkişi incelemesine gerek olmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ... müdafiinin ve katılan vekilinin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 18/01/2018 tarihinde oybirliğiyle karar verildi.
