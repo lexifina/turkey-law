@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/3843 E. , 2018/231 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı-birleşen dosyada davalı ... ile ... vekilleri Avukat ... tarafından, davalı-birleşen dosyada davacı ... ... aleyhine 28/06/2012 gününde verilen dilekçe ile maddi ve manevi tazminat, davalı-birleşen dosyada davacı ... ... vekili Avukat ... tarafından, davacı-birleşen dosyada davalılar ... aleyhine 25/09/2012 gününde verilen dilekçe ile adli yardım talepli olarak maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın ve birleşen davanın reddine dair verilen 05/05/2017 günlü kararın Yargıtay’ca incelenmesi asıl davada davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 18/01/2018 gününde oybirliğiyle karar verildi.
