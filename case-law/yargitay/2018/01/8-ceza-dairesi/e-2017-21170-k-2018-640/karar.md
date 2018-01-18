@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/21170 E. , 2018/640 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 16.07.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. ve 5237 sayılı TCK.nun 86/2. maddeleri ve fıkraları uyarınca hükümlülüğüne dair; NİZİP 2. Asliye Ceza Mahkemesinin 21.04.2015 gün ve 2014/519 esas, 2015/48 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma ve kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, kanuni ve yeterli olarak açıklanan gerekçeye göre sanığın, bir nedene dayanmayan yerinde görülmeyen temyiz itirazının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 18.01.2018 gününde oybirliğiyle karar verildi.
