@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2015/15739 E. , 2018/597 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 70, 75, TCK'nın 62, 50/1-a, 52/2-4.maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın duruşmalı inceleme isteminin, hükmedilen cezanın on yıl hapis cezasından aşağı olması nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318 ve 5271 sayılı CMK'nın 299. maddeleri gereğince reddine karar verilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın beraat kararı verilmesi gerektiğine ve teşdite ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen adli para cezasının, 5237 sayılı TCK'nın 52/4. maddesi uyarınca taksitlendirilmesine karar verildikten sonra, taksitlerden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceği ihtarı yapılması gerekirken, “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilmesine ve ödenmeyen adli para cezasının hapse çevrilmesine” karar verilmesi,
+2-2863 sayılı Kanunun 23. maddesi kapsamında müzelik değer taşıyan, tasnif ve tescile tabi taşınır kültür varlıklarının, aynı Kanunun 75. maddesi uyarınca Müze Müdürlüğüne teslimine karar verilmesi ile yetinilmesi gerekirken, müsaderelerine de hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (7). paragrafındaki son cümlenin çıkarılarak yerine, “taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilmesine ve ödenmeyen adli para cezasının hapse çevrilmesine” cümlesinin eklenmesi ve (9) numaralı bendinden “TCK'nun 54. maddesi gereği müsaderesi ve” ibarelerinin çıkarılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18/01/2018 tarihinde oybirliğiyle karar verildi.
