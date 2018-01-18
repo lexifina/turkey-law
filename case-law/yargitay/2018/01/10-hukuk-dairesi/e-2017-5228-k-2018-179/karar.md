@@ -1,0 +1,20 @@
+10. Hukuk Dairesi 2017/5228 E. , 2018/179 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozma ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan ... ve ... vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 24.02.2004 tarihinde meydana gelen trafik kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelir 1479 sayılı Kanunun 63. maddesi gereğince rücuen tazminine ilişkindir.
+04.10.2013 tarihli bozma “Dava dosyasının incelenmesinde, davacının dava dilekçesinde davalıların müşterek ve müteselsilen sorumlu tutulmalarını talep ettiği ve güvence hesabı tarafından 05.03.2007 tarihinde vefat eden sigortalının hak sahiplerine 29.746,00 TL ödemede bulunduğu anlaşılmakla; mahkemece güvence hesabı yönünden ödediği meblağ harici kalan miktardan poliçe limitiyle sorumlu olduğu, diğer davalıların ise talep edilen 45.961,27 TL'nin tamamından müştereken ve müteselsilen sorumlu olduğu göz önüne alınmaksızın, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı” şeklinde bozulmuşsa da toplam Kurum zararının, % 80 kusur karşılığından güvence hesabı, ... ve ... müşterek ve müteselsilen sorumludur. Toplam Kurum zararı 44.634,10 TL olup kusur karşılığı 35.707,28 TL olduğu ancak bozmada maddi hatadan kaynaklanarak kusur karşılığı Kurum zararının 45.961,27 TL olarak belirtilmiştir.
+Mahkemece davanın kuiur karşılığı Kurum zararı 35.707,28 TL olduğu Kurum talebi üzerinden kısmen kabul kısmen reddine karar verilmesi ve güvence hesabının 29.746,00 TL'nin ödeme yaptığı bakiye sorumluluğu 5.961,28 TL kaldığı hususu gözetilmeden, Kurum toplam zararı 45.961,27 TL nin 10.254,00 TL sinden davalı güvence hesabı dava tarihinden itibaren sorumlu olmak üzere diğer davalılar ile birlikte müşterek ve müteselsilen sorulu tutularak hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu konunun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hükmün tamamı silinerek,yerine “1- Davanın kısmen kabul kısmen reddine
+2-35.707,28 TL Kurum zararının 10.04.2004 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan(davalı güvence hesabının yasal faiz başlangıcı 24.01.2008 tarihi olan 5.961,28 TL den sorumlu olmasına) müştereken ve müteselsilen alınarak davacı tarafa verilmesine,
+3-Davacı harçtan muaf olduğundan başlangıçta harç alınmadığından karar tarihinde alınması gerekli 3.139,61 TL harcın davalılardan(davalı güvence hesabı 524,15 TL sorumlu olmasına) müştereken ve müteselsilen alınarak hazineye irat kaydına,
+4-Davacı kendisini vekille temsil ettirdiğinden yürürlükte bulunan AAÜT'ye göre vekalet ücreti 4.277,80 TL'nin davalılardan(davalı güvence hesabı 714,17 TL sorumlu olmasına) alınarak davacıya verilmesine,
+5-Davalılar kendisini vekille temsil ettirdiğinden yürürlükte bulunan AAÜT'ye göre asgari vekalet ücreti 1.980,00 TL'nin davacıdan alınarak davalılara verilmesine,
+6-Davacı tarafından karşılanan 570,00 TL yargılama giderinin kabul ve red oranına göre 438,90 TL sinin davalılardan alınarak davacıya verilmesine,
+7-Karar kesinleştikten sonra ... Asliye Ceza Mahkemesinin 2005/233 E. 2005/263 K. sayılı dosyanın mahkemesine iadesine,
+8-Karar kesinleştikten sonra artan gider avansının iadesine,
+9-Davacı vekilinin yüzüne karşı davalıların yokluğunda 8 günlük süre içerisinde Yargıtay temyiz yolu açık olmak üzere karar verildi.” hükmünün yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde davalılardan ... ve ...'ne iadesine, 18.01.2018 gününde oybirliğiyle karar verildi.
