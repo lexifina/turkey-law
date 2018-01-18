@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/2785 E. , 2018/596 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/11 maddesi uyarınca hükmün açıklanması ile, 2863 sayılı 65/b, TCK'nın 62, 53. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, 20/05/2011 tarihli karar ile sanığın 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62, 5271 sayılı CMK'nın 231/5. maddeleri uyarınca 1 yıl 8 ay hapis ve 80 TL adli para cezası ile cezalandırılmasına, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verildiği, anılan kararın 03/08/2011 tarihinde kesinleştiği, daha sonra sanığın, 21/02/2012 tarihinde 2873 sayılı Kanuna aykırılık suçunu işlediği sabit kabul edilerek, Didim (Yenihisar) 2. Sulh Ceza Mahkemesinin 22/10/2013 tarihli ilamı ile mahkumiyetine hükmedildiği ve anılan hükmün 20/03/2014 tarihinde kesinleştiği, ihbar üzerine yeniden ele alınan dosyada, 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasına karar verildiği anlaşılmakla;
+Dava konusu yerin, 1. derece doğal sit alanı içerisinde kalması karşısında, 17/08/2011 tarih ve 28028 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 648 sayılı Kanun Hükmünde Kararname uyarınca, doğal sit alanlarında izinsiz gerçekleştirilen müdahaleler nedeniyle açılan davalara katılma hakkını haiz olan Çevre ve Şehircilik Bakanlığı adına Çevre ve Şehircilik İl Müdürlüğüne dava ihbar edilmediğinden, gerekçeli kararın adı geçen kuruma tebliğinden sonra, hükmün temyiz edilmesi halinde temyiz dilekçesi ve düzenlenecek ek tebliğname ile birlikte iade edilmesinin temini için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18/01/2018 tarihinde oybirliğiyle karar verildi.
