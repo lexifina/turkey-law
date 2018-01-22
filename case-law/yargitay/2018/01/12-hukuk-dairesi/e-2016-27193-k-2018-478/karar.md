@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/27193 E. , 2018/478 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi-ihale alıcısı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İhale alıcısı icra mahkemesine başvurusunda; 26/05/2016 tarihinde yapılan ihalede, ihale konusu taşınmazı aldığını, KDV'nin %1 oranında tahakkuk ettirilmesi gerekirken %18 olarak uygulanmasının usul ve yasaya uygun olmadığını ileri sürerek, icra müdürlüğü işleminin iptalini talep ettiği, mahkemece, şikayete konu taşınmaz alanının 150 m2’nin çok üzerinde olduğu gerekçesiyle şikayetin reddine karar verildiği görülmektedir.
+Somut olayda, ihale konusu taşınmaza ilişkin satış ilanında ve şartnamede, KDV oranının %18 olarak gösterildiği ve satış ilanının 04/04/2016 tarihinde tüm ülkede yayımlanan bir gazetede ve alınan satış kararı doğrultusunda diğer vasıtalarla ilan edildiği gibi, 2004 sayılı İcra ve İflas Kanunu'nun 16/1. maddesinde öngörülen yasal sürede icra mahkemesine başvurularak KDV oranının şikayet konusu da yapılmadığı anlaşılmaktadır.
+Görüldüğü gibi ihale alıcısı, ihale şartlarını bilerek ihaleye girmiş ve ihale konusu taşınmazı 26/05/2016 tarihinde sürdüğü pey ile almıştır.
+Buna göre, herkes için kesinleşmiş olan “ihale şartları” çerçevesinde yapılan ihaleden sonra, KDV oranının %1 (daha düşük) olarak uygulanması isteminin icra mahkemesinde ileri sürülemeyeceğinin kabulü gerekir.
+Bu durumda, mahkemece, yukarıda yer verilen sebeplerle şikayetin reddi gerekirken, yazılı gerekçe ile reddi isabetsiz ise de, sonuçta istem reddedildiğinden sonucu doğru mahkeme kararının onanması gerekmiştir.
+SONUÇ: Şikayetçi-ihale alıcısının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/01/2018 gününde oybirliğiyle karar verildi.
