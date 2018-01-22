@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2018/257 E. , 2018/326 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+K A R A R
+
+Dosya kapsamına, iddia ve savunmaya, mahkemece kabul edilen hukukî niteliğe göre uyuşmazlık, kamulaştırmadan kaynaklı tapu iptali ve tescile ilişkindir.
+2797 sayılı Yargıtay Kanununun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 20.01.2017 gün ve 2017/1 sayılı kararı uyarınca temyiz incelemesi Yargıtay 5. Hukuk Dairesine ait olup, Dairemizin görevi dışındadır.
+SONUÇ: Yukarıda açıklanan nedenlerle, 2797 sayılı Yargıtay Kanununun 01/07/2016 kabul tarihli ve 6723 sayılı Kanunun 21. maddesiyle değişik 60/3. maddesi gereğince dosyanın görevli Yargıtay 5. Hukuk Dairesi Başkanlığına gönderilmesine 22/01/2018 gününde oy birliğiyle karar verildi.
