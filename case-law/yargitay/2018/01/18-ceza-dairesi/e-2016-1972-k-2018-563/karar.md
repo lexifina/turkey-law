@@ -1,0 +1,10 @@
+18. Ceza Dairesi 2016/1972 E. , 2018/563 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Kişilerin huzur ve sükununu bozma
+HÜKÜM : Mahkumiyet
+
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın yokluğunda verilen kararın, aynı zamanda bilinen en son adresi olan MERNİS adresine, öncelikle Tebligat Kanunu’nun 21/1. maddesine göre tebliği, mümkün olmaması durumunda aynı maddenin 2. fıkrası uyarınca tebliğ edilmesi gerekirken, doğrudan Tebligat Kanunu'nun 21/2. maddesi gereğince yapılan tebligatın usulsüz olduğu ve temyiz iradesinin belirlenmesi bakımından gerekçeli kararın yöntemince tebliğ olunması gerektiği,
+Anlaşıldığından, O Yer Cumhuriyet Savcısının temyiz davası isteği hakkında şimdilik bir KARAR VERMEYE YER OLMADIĞINA, dosyanın sanıklar ...’ya gerekçeli kararın tebliğ işlemleri usulünce gerçekleştirildikten sonra ve temyiz dilekçesi verildiği takdirde ek tebliğname düzenlenerek Dairemize yollanılmak üzere, incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 22/01/2018 tarihinde oy birliğiyle karar verildi.
