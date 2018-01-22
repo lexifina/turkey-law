@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/36 E. , 2018/259 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... 2-... adına Av. ... arasındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden (İş Mahkemesi sıfatıyla) verilen 04.03.2015 günlü 2012/316 E. - 2015/91 K. sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı vekilinin hak sahibinin evlenmesi nedeniyle gelirden çıkmış olduğu savunması karşısında, hak sahibinin gelirden çıkıp çıkmadığı, gelirden çıkılmış olması halinde gelirin kesildiği tarihe kadar yapılan fiili ödeme miktarlarının Sosyal Güvenlik Kurumundan sorularak, ilk peşin sermaye değerli gelir tablosunun Kurumdan istenmesi ve dosyaya eklenmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosyanın gönderilmesinden sonra incelenmesine, 22.01.2018 gününde oybirliğiyle karar verildi.
