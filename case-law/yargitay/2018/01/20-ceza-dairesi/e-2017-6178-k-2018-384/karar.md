@@ -1,0 +1,10 @@
+20. Ceza Dairesi 2017/6178 E. , 2018/384 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suç : Kişilerin hayatını ve sağlığını tehlikeye sokacak biçimde ilaç satma
+Hüküm : Beraat
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanığın, ... Mah. ... Bulvarı No:..., ... adresinde bulunan ... adlı iş yerinde yapılan aramada 52 adet sildenafil etken maddesi içeren farklı markalarda cinsel uyarıcı hap ele geçirildiği, 24.03.2014 tarihli Adli Tıp Kurumu 5. İhtisas Kurulunun raporunda "içeriğinde SİLDENAFİL bulunduğu ve bu maddenin erektil disfonksiyonu ve pulmoner hipertansiyon tedavisinde kullanılan bir ilaç etkin maddesi olduğu, bu etkin maddeyi içeren ilaçların ancak Sağlık Bakanlığınca onaylanmış yerlerde üretilmiş ve ruhsatlanmış olduğu taktirde normal reçete ile verilen ilaçlardan olduğu, ayrıca bu ürünlerin T.C. Sağlık Bakanlığı üretim izni ve ruhsatlarının olmadığı, yapılan toksikolojik analizde, sistematikteki maddeler bulunmamakla birlikte, mikrobiyolojik analizlerin yapılmadığı, dava konusu ürünlerin gerekli izin ve ruhsatlarının bulunmaması, mikrobiyolojik analizlerin yapılmamış olması birlikte değerlendirildiğinde, tedavi vasıflarını azaltacak veya kaybedecek şekilde imal edildiği, ayrıca üretim, taşıma, saklama koşulları, son kullanma tarihleri ve ne şekilde verileceğinin bilinememesi nedeniyle kullananların sağlığına az veya çok zarar verebileceği, hatta söz konusu Sildenafil ilaç etkin maddesini içeren ürünlerin risk grubu bireylerde uygun olmayan durumlarda kullanılması halinde ölüme kadar varan yan etkilerinin de görülebileceğinin" belirtilmesi karşısında sanığın eyleminin TCK’nın 187/1 maddesinde düzenlenen kişilerin hayatını ve sağlığını tehlikeye sokacak biçimde ilaç yapma veya satma suçunu oluşturduğu gözetilmeden dosya kapsamına uygun olmayan gerekçeyle yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz itirazı bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 22.01.2018 tarihinde oybirliğiyle karar verildi.
