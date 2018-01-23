@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2015/42565 E. , 2018/458 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... geldi. Karşı taraftan gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, galerici olan davalıdan satın aldığı aracın çalıntı çıkması nedeniyle araca el konulduğunu ve dava dışı 3.kişinin davacı aleyhine başlatmış olduğu takip nedeniyle 28.000,00 TL ödeme yapmak zorunda kaldığını, zapta karşı tekeffül hükümleri çerçevesinde davacının ... olduğu bu bedelin tahsili için davalıya karşı başlatmış olduğu icra takibine davalının haksız itiraz ettiğini ileri sürerek itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, adına çıkarılan usulüne uygun tebligata rağmen davaya cevap vermemiş, beyanda bulunmamış, son duruşma gününden sonra dosyaya vekaletname sunmuştur.
+Mahkemece, davanın kısmen kabul kısmen reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-6502 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde "bu kanun her türlü tüketici işlemini kapsar" hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları, hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut olay değerlendirildiğinde, davalının oto satış galerisi işlettiği ve bu işi meslek edindiği ve 6502 sayılı yasa kapsamında satıcı sıfatını taşıdığı, davacının da tüketici kapsamında olduğu ve bu itibarla davaya bakmanın Tüketici Mahkemesinin görev alanı içinde bulunduğu anlaşılmaktadır. Görev kamu düzenine ilişkin olup yargılamanın her aşamasında resen gözetilir. Mahkemece, tüketici mahkemesi sıfatıyla davaya bakılması gerekirken, Genel Mahkeme Sıfatıyla davanın görülmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birince bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, ikinci bentte açıklanan nedenlerle davalının temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 23/01/2018 gününde oybirliğiyle karar verildi.
