@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2017/2827 E. , 2018/599 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 27.02.2013 gününde verilen dilekçe ile elatmanın önlenmesi, kal, ecrimisil, karşı dava ile tapu iptali ve tescil ikinci kademede irtifak hakkı kurulması talebi üzerine yapılan muhakeme sonunda; asıl davanın kısmen kabulüne, karşı davanın reddine dair verilen 15.04.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı-karşı davacılar vekili tarafından istenilmekle, tayin olunan 23.01.2018 günü için yapılan tebligat üzerine temyiz eden davalı-karşı davacılar vekili Av. ... ile karşı taraftan davacılar-karşı davalılar vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Dava konusu ... İli ... Mahallesi 873 ada 12 parsel sayılı taşınmazın, 873 ada 7 parsel sayılı taşınmazdan tevhit edilerek oluştuğu anlaşıldığından, 873 ada 12 parsel ve 873 ada 7 parsel sayılı taşınmazların kadastro tutanakları, tescile esas mahkeme kararları, ilk tesis ve tedavülleri ile birlikte tüm intikalleri gösterir şekilde tapu kayıtlarının tapu müdürlüğünden getirtilerek Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 23.01.2018 tarihinde oybirliği ile karar verildi.
