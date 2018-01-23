@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2017/13014 E. , 2018/612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya aykırılık
+HÜKÜM : Temyiz talebinin reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 17.06.2013 günlü ilamında öncelikle yabancı ülkede ikamet eden sanığa yabancı ülke vatandaşlarına tebligat usulünü düzenleyen 7201 sayılı Yasanın ilgili hükümleri uygulanmadan tebligata kolayca ulaşma ve öğrenme olanağını kısıtlayan Resmi Gazete yoluyla yapılan ilanen tebligatın geçerli sayılamayacağı cihetle, gerektiğinde sanığın adresleri de araştırılmak suretiyle, 7201 sayılı Yasa uyarınca yabancı ülkede ikamet eden sanığa gıyabi kararın tebliğ edilmesi gerektiğinin belirtildiği halde ilamın gereğinin yapılmadığı, sanık ...'ın dosyada mevcut yetersiz adresine tebligat yapılması için İran yetkili adli makamlarına iletilen yutdışı istinabe evrakının adres bilgisi eksikliği nedeniyle iade edildiği anlaşılmakla; İran adli makamlarından sanığın pasaport sureti de eklenmek suretiyle istinabe yoluyla öncelikle adres tespiti istenerek akabinde belirlenen adreste gerekçeli kararın sanığa usulüne uygun olarak tebliğinin yapılması, bu da mümkün olmaz ise 7201 sayılı Yasanın ilanen tebligat usulünü düzenleyen 28 ve 29. maddelerine göre işlem yapılması, sanığın hükmü temyiz etmesi halinde temyiz dilekçesi eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23/01/2018 tarihinde oybirliğiyle karar verildi.
