@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/12654 E. , 2018/334 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 15.04.2015 gün ve 2014/15-2015/190 sayılı hükmün temyizen incelenmesi davacı Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Dosya arasından, uyuşmazlığı aydınlatmaya yeterli belgelerin bulunmadığı anlaşılmakla,
+Davalı hakkında, davacı kurumca 15.08.1992 tarihi itibari ile bağlanan yaşlılık aylığında, sonradan iptal edilen 1967 yılındaki 82 günlük süre de dâhil olmak üzere, esas alınan süreleri net olarak gösterir cetvel ile davalının 02.01.2013 tarihli talebine istinaden davacı kurumca bağlanan yaşlılık aylığında esas alınan süreler arasında farklılık olduğu anlaşılmakla, bu farklılığın nedeni ile her iki aylık bakımından tüm süreleri gösterir hizmet dökümünün davacı Kurumdan alınacak cevabi yazı ile birlikte dosya arasına celbedildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 23.01.2018 gününde oybirliğiyle karar verildi.
