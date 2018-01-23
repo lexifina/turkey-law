@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/14375 E. , 2018/792 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine ancak;
+Sanık hakkında, katılanı yaralama eyleminden dolayı 5237 sayılı TCK'nin 86/1, 86/3-a-e maddeleri uyarınca tayin olunan 1 yıl 6 ay hapis cezası, TCK'nin 87/3. maddesi uyarınca (1/12) oranında artırıldığında “1 yıl 17 ay 7 gün hapis cezası” yerine, hesap hatası yapılarak ”1 yıl 17 ay 8 gün hapis cezasına” karar verilmesi ve buna bağlı olarak hatalı hesaplama ile sonuç cezanın “1 yıl 4 ay 7 gün hapis cezası” yerine “1 yıl 4 ay 15 gün hapis cezası” olarak belirlenmek suretiyle sanık hakkında fazla ceza tayini,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeple 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, kasten yaralama suçundan kurulan mahkumiyet hükmünün 5237 sayılı TCK'nin 87/3 maddesinin uygulandığı kısmındaki "1 yıl 17 ay 8 gün hapis cezası ile cezalandırılmalarına" ibaresinin karar metninden çıkarılarak yerine " 1 yıl 17 ay 7 gün hapis cezası ile cezalandırılmasına" ibaresinin eklenmesi, haksız tahrik indiriminin yapıldığı kısmındaki "1 yıl 7 ay 25 gün hapis cezası ile cezalandırılmalarına” ibaresinin karar metninden çıkarılarak yerine “1 yıl 7 ay 14 gün hapis cezası ile cezalandırılmasına” ibaresinin eklenmesi ve TCK'nin 62. maddesinin uygulandığı kısımdaki "1 yıl 4 ay 15 gün hapis cezası ile cezalandırılmasına” ibaresinin çıkarılması yerine "1 yıl 4 ay 7 gün hapis cezası ile cezalandırılmasına” ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 23.01.2018 gününde oybirliğiyle karar verildi.
