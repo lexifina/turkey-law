@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2017/2812 E. , 2018/187 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etmek
+Hüküm : 5237 sayılı TCK'nın 314/3 maddesi delaleti ile 220/7. maddesi yollamasıyla TCK'nın 314/2, 3713 sayılı Kanunun 5/1. maddesi, TCK'nın 53, 58/9 ve 63 maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında ceza hükmü tesis edilirken TCK'nın 220/7 maddesi uygulanmak suretiyle tayin olunan 1 yıl 8 ay hapis cezasının 3713 sayılı Kanunun 5/1. maddesi uyarınca yapılan artırım sonucu, 1 yıl 18 ay hapis cezasına hükmedilmesi gerekirken 2 yıl 6 ay hapis cezasına; keza TCK’nın 62. maddesinin uygulanmasında 1 yıl 13 ay hapis cezası yerine 2 yıl 1 ay hapis cezasına hükmolunmak suretiyle yazılı şekilde fazla ceza tayini,
+2-Sanık hakkında 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 107. maddesinin dördüncü fıkrası ile 108. maddesi hükümleri yerine olayda koşulları oluşmayan TCK'nın 58/9. maddesinin uygulanması,
+3-TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararının gözetilmesi lüzumu,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde
+görülmüş olduğundan hükümlerin 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların yine aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan hükmün 3. maddesinde yer alan "2 yıl 6 ay" ibaresi çıkarılarak "1 yıl 18 ay" yazılması, hükmün 4. maddesinde yer alan "2 yıl 1 ay" ibaresi çıkarılarak yerlerine " 1 yıl 13 ay" ibaresinin yazılması, "TCK'nın 58/9. maddesinin uygulanmasına ilişkin kısımların" bütünüyle çıkarılması ve hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının da bütünüyle çıkarılarak yerlerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibarelerinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 23.01.2018 tarihinde oybirliğiyle karar verildi.
