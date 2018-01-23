@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2017/6091 E. , 2018/170 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5320 sayılı Ceza Muhakemesi Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un (6723 Kanun’un 33 maddesi ile değişik) 8/1 maddesinde, ‘’Bölge Adliye Mahkemesinin, 26.09.2004 tarihli ve 5235 sayılı Kanun’un geçici 2 maddesi uyarınca Resmi Gazete’de ilan edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1412 sayılı CMUK’nın 322 maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ila 326 maddelerinin uygulanacağı, bu kararlara ilişkin dosyaların Bölge Adliye Mahkemesine gönderilmeyeceğinin belirtilmesi ve 5271 sayılı CMK’nın 264. maddesine göre de, kanun yolunun ve merciinin belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından, sanık müdafiinin istinaf başvurusuna ilişkin dilekçesi temyiz talebi niteliğinde kabul edilerek yapılan incelemede;
+I-Sanık hakkında 22.06.2005, 20.09.2005, 23.12.2005 tarihli eylemleri için karşılıksız yararlanma suçundan kurulan hükme yönelik yapılan temyiz itirazlarının incelenmesinde;
+Sanığın 22.06.2005, 20.09.2005, 23.12.2005 tarihli eylemlerine uyan 5237 sayılı TCK'nın 163/3. maddesindeki karşılıksız yararlanma suçu için öngörülen cezanın üst sınırına göre, aynı Kanun'un 66/1-e ve 67/4. maddelerinde belirtilen 12 yıllık dava zamanaşımının, suç tarihi ile inceleme tarihi arası geçmiş bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının DÜŞÜRÜLMESİNE,
+II-Sanık hakkında 14.04.2006 tarihli eylemi için karşılıksız yararlanma suçundan kurulan hüküm yönünden yapılan temyiz itirazlarına gelince;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Sanık hakkında, sayaçsız kaçak elektrik kullandığından bahisle kaçak tespit tutanağı düzenlenmesi karşısında, öncelikle bilirkişiden rapor alınarak, şikayetçi kurumun vergisiz ve cezasız zararı hesaplattırılıp, sanığa “şikayetçi kurumun bilirkişi tarafından hesaplanan zararı gidermesi durumunda 6352 sayılı Kanun'un geçici 2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" ilişkin usulüne uygun olarak bildirimde bulunularak makul bir süre verilip, sonucuna göre hakkında 6352 sayılı Kanun'un geçici 2. maddesi gereğince ceza verilmesine yer olmadığına karar verilip verilmeyeceğinin değerlendirilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+2-Sanık hakkında 22.06.2005, 20.09.2005, 23.12.2005 tarihli tutanaklar için karşılıksız yararlanma suçundan zamanaşımının dolması karşısında, sanık hakkında sadece 14.04.2006 tarihli tutanak için hüküm kurulurken TCK’nın 43. maddesi gereğince artırım yapılmaması zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı istem gibi BOZULMASINA, 23/01/2018 tarihinde oybirliğiyle karar verildi.
