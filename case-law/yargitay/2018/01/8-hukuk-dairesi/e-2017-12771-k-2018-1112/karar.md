@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2017/12771 E. , 2018/1112 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Kayyım Atanması
+
+K A R A R
+
+Davanın reddine dair hüküm, davalı Kayyım vekili tarafından temyiz edilmiş olup, temyiz başvurma ve karar harcına ilişkin makbuzun dosya içerisinde bulunmadığı anlaşılmıştır.
+3561 sayılı Mal Memurlarının Kayyım Tayin Edilmesine Dair Kanun'un 2/4. maddesinde kayyımlıkla ilgili işlemler, her türlü vergi, resim, harç, katkı payı gibi mali yükümlülüklerden müstesnadır hükmü yer almakta ise de maddede yer alan harçlardan müstesna olunan haller kapsamına yargı harçlarının dahil olduğuna dair açık bir hüküm bulunmadığından (Y.H.G.K.'nun 08.06.2011 gün ve 2011/3-243-392 sayılı kararı) temyiz eden taraftan harç alınmışsa buna ait belgenin dosyasına konulması ve dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, temyiz harcı alınmamışsa HUMK'nun 2494 sayılı Kanun ile değiştirilen 434. maddesinin 3. fıkrası hükmü uyarınca temyiz karar harcını yatırması (tamamlaması) için adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının yatırılması (tamamlaması) aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde temyiz harcının yatırılmaması (tamamlanmaması) halinde mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenmesi, verilen kesin süre içinde harcın yatırılması (tamamlanması) halinde dosyanın temyiz incelemesi için gönderilmesi, yatırılmaması (tamamlanmaması) halinde ise, mahkemece, kararın temyiz edilmemiş sayılmasına karar verilerek, yedi günlük temyiz süresinin beklenmesi, ondan sonra temyiz incelemesi için gönderilmek üzere dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 23.01.2018 tarihinde oybirliğiyle karar verildi.
