@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2015/33737 E. , 2018/470 K.
+
+"İçtihat Metni"
+
+.... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 1. Tüketici Mahkemesinden verilen 26/05/2015 gün ve 2014/693-2015/838 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+
+Davacı vekili, davalının müvekkili banka ile imzalamış olduğu kredi sözleşmesi gereği, davacı bankaya geri ödeme yapması gereken taksitlerinin ödenmemesi nedeni ile hesabının kat edildiğini ve ihtarname gönderildiğini, ihtarda öngörülen süreler içinde borcun ödenmediğini, ... 2. İcra Müdürlüğünün 2014/12043 E. Sayılı dosyası üzerinden ilamsız icra takibi başlatıldığını, davalının takibe itiraz ettiğini, davalı itirazının haksız olduğunu bildirmiş, itirazın iptali ile takibin devamına, itiraza konu edilen alacağın % 20' sinden az olmamak üzere icra inkar tazminatının hüküm altına alınmasına karar verilmesini talep etmiştir.
+Davalı taraf, dava dilekçesine bir yanıt vermeyerek davayı inkar etmiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2015 tarihinden itibaren 2.080,00 TL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Eldeki davada, temyiz edilen kısım 400,29.- TL olup, karar tarihi (26.05.2015) itibariyle 2.080,00 TL.yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davacının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davacının temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 23/01/2018 gününde oybirliğiyle karar verildi.
