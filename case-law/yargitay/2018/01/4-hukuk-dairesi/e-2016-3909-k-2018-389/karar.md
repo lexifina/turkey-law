@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/3909 E. , 2018/389 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 19/08/2014 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 14/05/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından; davalıların, dava dışı polis memurlarının yaralama eylemi nedeniyle şikayetçi oldukları, polis memurları hakkında kamu görevlisinin sahip bulunduğu nüfuz kötüye kullanılmak suretiyle kasten yaralama ve görevi kötüye kullanma suçlarından soruşturma başlatıldığı ancak polis memurları hakkındaki bu soruşturmanın tefrik edilerek ... Cumhuriyet Başsavcılığının 2013/7098 soruşturma sayılı esasına kaydedildiği anlaşılmıştır. Şu durumda; uyuşmazlığın çözümü için gerekli olan ... Cumhuriyet Başsavcılığı'nın 2013/7098 soruşturma sayılı dosyasının temin edilerek dosya içine alınması ve eksiklikler tamamlandıktan sonra Yargıtay'a yeniden gönderilmek üzere dosyanın yerel mahkemesine geri çevrilmesine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp eksiklikler tamamlandıktan sonra Yargıtay'a yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 24/01/2018 gününde oybirliğiyle karar verildi.
