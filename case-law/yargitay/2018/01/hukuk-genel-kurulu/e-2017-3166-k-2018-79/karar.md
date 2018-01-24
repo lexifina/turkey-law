@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/3166 E. , 2018/79 K.
+
+"İçtihat Metni"MAHKEMESİ : Yargıtay 11. Hukuk Dairesi (İlk Derece Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki “tazminat” davasından dolayı, ilk derece mahkemesi sıfatıyla Yargıtay 11. Hukuk Dairesinden verilen 25.11.2014 gün ve 2013/1 E.- 2014/1 K. sayılı kararın onanmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 26.04.2017 gün ve 2016/11-17 Esas, 2017/853 Karar sayılı kararın, karar düzeltme yoluyla incelenmesi davacılar vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün bilgi ve belgeler okunduktan sonra gereği görüşüldü:
+Temyiz kararında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 9,40 TL harcın karar düzeltme talep edenlerden alınmasına, 24.01.2018 gününde oy birliğiyle karar verildi.
