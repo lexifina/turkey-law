@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/3021 E. , 2018/84 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki “tazminat” davasından dolayı, bozma kararı üzerine direnme yoluyla Eskişehir 1. Asliye Ticaret Mahkemesinden verilen 28.01.2014 gün ve 2013/462 E., 2014/18 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 31.05.2017 gün ve 2017/11-4 Esas, 2017/1051 Karar sayılı kararın, karar düzeltme yoluyla incelenmesi davacılardan Emine Demir vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün bilgi ve belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre, 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik kalan 9,40 TL ilam harcının karar düzeltme talep edenden alınmasına, 24.01.2018 gününde oy birliği ile karar verildi.
