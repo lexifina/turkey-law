@@ -1,0 +1,18 @@
+18. Ceza Dairesi 2016/1505 E. , 2018/753 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, görevi yaptırmamak için direnme
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Anayasanın 141, CMK’nın 34. ve 230. maddeleri uyarınca mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet Savcısını ve herkesi inandıracak ve Yargıtay denetimine imkan verecek biçimde olması gerekir.
+Yargıtay’ın gerekçelerde tutarlılık denetimini yapabilmesi için; kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddia, savunma ile mağdur ve tanık anlatımlarına ilişkin değerlendirmelerin, hangi anlatımın ne gerekçeyle diğerine üstün tutulduğunun açık olarak hükmün gerekçesine yansıtılması ve mahkemece ulaşılan vicdani kanı sonucunda sanığın hangi fiillerinin suç sayıldığı açıklandıktan sonra kabul edilen bu fiillerin hukuki nitelendirilmesinin yapılması, cezada artırım ve indirim gerektiren nedenlerin kanuni bağlamda tartışılması gerekirken, açıklanan bu hususlara uyulmayarak gerekçesiz hüküm kurulması,
+2-TCK'nın 125/1. maddesi uyarınca, gıyapta hakaret suçunun en az üç kişi ile ihtilat edilerek işlenmesi gerektiğinin anlaşılması karşısında, sanığın mağdur ...'ın yokluğunda iddianamede belirtilen sözleri söylemesi, diğer müşteki ... ve tanık ...'ın hakaret sözlerini duyması biçimindeki eylemde ihtilat unsurunun oluşmadığı gözetilmeden, sanığın beraati yerine kanuni ve yeterli olmayan gerekçeyle mahkumiyet kararı verilmesi,
+3-TCK'nın 125/4. maddesinde ağırlaştırıcı neden olarak öngörülen aleniyetin gerçekleşmesi için olay yerinde başkalarının bulunması yeterli olmayıp, hakaretin belirlenemeyen sayıda kişi ve herkes tarafından görülme, duyulma ve algılanabilme olasılığının bulunması, herhangi bir sınırlama olmaksızın herkese açık olan yerlerde işlenmesinin gerekmesi, dosya kapsamından olayın, hastanenin Adli Tabiplik bölümünde gerçekleştiğinin anlaşılması karşısında, öncelikle bu yerin taraf ve tanık beyanlarıyla niteliğinin tespit edilmesi, bu yönde doğru bir tespite ulaşılamaması halinde ise, mahallinde keşif yapılarak suç yerinin niteliğinin tespit edilmesi, denetime imkan sağlayacak olay yeri fotoğraflarının dosya arasına alınması ve buna göre aleniyet ögesinin ne şekilde oluştuğunun tartışılması gerekirken, eksik inceleme ve yetersiz gerekçeyle cezanın anılan Kanun maddesi gereğince artırılması,
+4-Sanığın adli sicil kaydında tekerrüre esas başka ilamları bulunmasına karşın, infaz tarihinden itibaren üç yıl geçmiş olan ilamın TCK'nın 58. maddesi uyarınca tekerrüre esas alınması,
+5-Hakaret suçunda teselsül hükümlerinin uygulama şartlarının nasıl oluştuğu açıklanmadan sanık hakkında TCK'nın 43/1-2'nci maddesinin tatbiki suretiyle fazla ceza tayini,
+6-Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının gözetilmesinde zorunluluk bulunması,
+Kanuna aykırı, sanık ... ve O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görülmekle tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 24/01/2018 tarihinde oy birliğiyle karar verildi.
