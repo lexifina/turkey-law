@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/3028 E. , 2018/87 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki “takibin iptali” istemli şikâyetten dolayı bozma kararı üzerine direnme yoluyla İstanbul 9. İcra (Hukuk) Mahkemesinden verilen 15.05.2014 gün ve 2014/83 E., 2014/439 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 14.06.2017 gün ve 2017/8-1682 E., 2017/1194 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bilgi ve belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma ilamında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 9,40 TL harcın karar düzeltme talep edenden alınmasına, 24.01.2018 gününde oy birliği ile kesin olarak karar verildi.
