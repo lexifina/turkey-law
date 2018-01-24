@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2014/250 E. , 2018/881 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet (Aynen infaz mahiyetinde )
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+13.10.2008 tarih 2007/390 esas ve 2008/577 sayılı denetimli serbestlik tedbirine ilişkin kararın sanığın sorgusunda belirttiği “Kayabaşı Mahallesi Hınıs Erzurum” adresine tebliğe çıkarıldığı, çıkarılan tebligatın sanığın belirtilen adresten taşındığı gerekçesiyle iade edildiği, iade üzerine kararın bu kez aynı adrese Tebligat Kanunu'nun 35. maddesine göre 11.02.2009 günü tebliğ edildiği ancak 7201 sayılı Tebligat Kanunu'nun 10. maddesinin 1. fıkrasına göre tebligatın bilinen en son adrese yapılması gerektiği, dosyada bulunan 10.07.2008 tarihli yakalama evrakına göre sanığın bilinen en son adresinin “...Mahallesi ...Caddesi B-4 Blok D:....” olduğu anlaşıldığından, sanığa usulüne uygun olarak tebliğ edilmeyen kararın kesinleşmediği, bu nedenle daha sonra verilen 19/09/2013 tarihli kararın yok hükmünde olduğu, sanığın 24.10.2013 tarihli kanun yoluna başvurma dilekçesinin 13.10.2008 tarihli denetimli serbestlik tedbiri kararına yönelik olduğu kabul edilerek yapılan incelemede:
+Yargıtay Ceza Genel Kurulu'nun Dairemiz tarafından da benimsenen 20.03.2012 tarih ve 2011/785 - 2012/101 sayılı kararında açıklandığı üzere;"kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme veya bulundurma" suçundan dolayı, 5237 sayılı TCK'nın 191. maddesinin 2. fıkrası gereğince verilen “denetimli serbestlik tedbiri uygulanmasına” veya “tedavi ve denetimli serbestlik tedbiri uygulanmasına” ilişkin kararlar, sözü edilen fıkraya 6217 sayılı Kanun'un 20. maddesi ile eklenen son cümlenin yürürlüğe girdiği 14.04.2011 tarihinden önce ya da sonra verilip verilmediğine bakılmaksızın, temyiz değil itiraz kanun yoluna tabi olması nedeniyle, itirazla ilgili gerekli kararın yetkili ve görevli itiraz merciince verilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 24.01.2018 tarihinde oybirliğiyle karar verildi.
