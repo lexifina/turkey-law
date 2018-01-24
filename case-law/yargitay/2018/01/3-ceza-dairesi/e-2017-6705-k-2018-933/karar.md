@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/6705 E. , 2018/933 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık hakkında hüküm kurulurken, 5237 sayılı TCK'nin 86/1, 86/3-a maddeleri gereğince belirlenen "1 yıl 10 ay 15 gün" hapis cezası üzerinden TCK'nin 62. maddesi gereğince (1/6) oranında indirim yapıldığında, sonuç cezanın "1 yıl 6 ay 22 gün" hapis cezası yerine "1 yıl 6 ay 21 gün" olarak hesaplanması suretiyle eksik ceza tayini,
+2) Sanık hakkında, 12.07.2007 tarih ve 2007/72 Esas - 2007/90 sayılı karar ile 5237 sayılı TCK'nin 86/1, 86/3-a, 62. maddeleri gereğince verilen hapis cezasının TCK'nin 51. maddesi gereğince ertelendiği, hükmün sanık tarafından temyizi üzerine CMK'nin 231. maddesi yönünden değerlendirilmesi gerektiği gerekçesi ile bozulduğu, bozma sonrası yapılan yargılama sonucunda sanık hakkında hükmün açıklanmasının geri bırakılmasına dair karar verildiği, sanığın denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle mahkemece açıklanması geri bırakılan hükmün aynen açıklanmasına karar verilmiş ise de; Yargıtay Ceza Genel Kurulu'nun 09/02/2016 tarih, 2014/71 Esas - 2016/42 sayılı kararı gereğince, sanığın 1412 sayılı CMUK'un 326/son maddesi gereğince kazanılmış hakkı nedeniyle hapis cezasının 5237 sayılı TCK'nin 51. maddesi gereğince ertelenmesine karar verilmesi gerektiğinin gözetilmemesi,
+3) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ceza miktarı açısından CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 24.01.2018 gününde oybirliğiyle karar verildi.
