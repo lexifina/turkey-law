@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2017/4286 E. , 2018/632 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 12.07.2012 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 30.03.2015 günlü hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı ...temyiz etmiştir.
+1) Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalı ...'ın sair temyiz itirazlarının reddine,
+2) Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etmek ve ona satış bedelinden pay vermek mümkün değildir.
+Somut olaya gelince; ... 2. Asliye Hukuk Mahkemesinin 2013/77 Esas-148 Karar sayılı dava dosyasındaki muhdesatın aidiyetine ilişkin davayla, muhdesatın davacıya ait olduğu kesinleşmiştir. Bu durumda ortaklığın satış yoluyla giderilmesi yönünde ve muhdesatın davacıya ait olduğu kabul edilerek karar verilmesinde bir isabetsizlik bulunmamakta ise de, hükme esas alınan bilirkişi raporunda davacının muhdesat oranı hesaplanırken sadece muhdesat değerinin, arzın ve muhdesatın toplamı olan tüm değere oranlanması gerekirken; davacının hissesi hesaplanıp muhdesat ile toplanarak tüm değere oranlanması suretiyle hesaplama yapılması doğru değildir. Mahkemece bilirkişiden arz-muhdesat oranını gösterir şekilde ek rapor aldırılması, satıştan elde edilecek bedelin muhdesata isabet eden kısmının muhdesat sahibi paydaşa, geri kalan kısmının ise tapu kaydı ve veraset ilamındaki hisseleri oranında paydaşlara dağıtılmasına karar verilmesi gerekirken hatalı bilirkişi raporuna dayanarak karar verilmesi doğru görülmemiş bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatıranlara iadesine, 24.01.2018 tarihinde oybirliği ile karar verildi.
