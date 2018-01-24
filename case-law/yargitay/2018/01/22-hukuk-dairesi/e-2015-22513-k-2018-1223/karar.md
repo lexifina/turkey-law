@@ -1,0 +1,27 @@
+22. Hukuk Dairesi 2015/22513 E. , 2018/1223 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı isteminin özeti:
+Davacı vekili, kıdem ve ihbar tazminatları ile bazı işçilik alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı cevabının özeti:
+Davalı vekili, davanın reddine karar verilmesini istemiştir.
+Mahkeme kararının özeti:
+Mahkemece, toplanan delillere göre ve bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+Taraflar arasında verilen sürede davacının tanık listesinin bildirilmemesi nedeniyle davacı tanıklarının dinlenip dinlenmeyeceği noktasında uyuşmazlık bulunmaktadır.
+Hukuk Muhakemeleri Kanunu 240/2 madde de; "Tanık gösteren taraf, tanık dinletmek istediği vakıayı ve dinlenilmesi istenen tanıkların adı ve soyadı ile tebliğe elverişli adreslerini içeren listeyi mahkemeye sunar. Bu listede gösterilmemiş olan kimseler tanık olarak dinlenemez ve ikinci bir liste verilemez " hükmü yer almaktadır.
+Davaların kısa zamanda sonuçlandırılması, adaletin bir an önce tecellisi için, taraflarca veya mahkemelerce yapılması gereken bir kısım adli işlemler sürelere bağlanmıştır. Bu sürelerin bazılarını kanun bizzat belirlerken bir kısmını işin özelliğine, tarafların durumlarına göre belirlemesi için hakime bırakmıştır. Kanuni süreler açıkça belirtilen ayrıcalıklar dışında kesindir. Bu nedenle kanunun tayin ettiği süreler hakim tarafından azaltıp çoğaltılamaz. Hakimin belirlediği süreler ise kural olarak kesin değildir. Hakim tayin ettiği süreyi henüz dolmadan azaltıp çoğaltacağı gibi, süre geçtikten sonra da tarafın isteği üzerine yeni bir süre tanıma yoluna da gidebilir. Bu takdirde verilen ikinci süre kesindir. Ancak, hakim kendi belirlediği sürenin kesin olduğuna da karar verebilir. Kesin sürenin tayin edilmesi halinde, karşı taraf yararına usulü kazanılmış hak doğacağı da kuşkusuzdur.
+Hemen belirtmek gerekir ki, ister kanun, isterse hakim tarafından tayin edilmiş olsun kesin süre içerisinde yerine getirilmeyen bir işlemin bu süre geçtikten sonra yerine getirilmesine yasal olanak yoktur. Böylece kesin sürenin kaçırılması; o delile veya hakka dayanamamak gibi ağır sonuçları birlikle getirmekte, bazen davanın kaybedilmesine dahi neden olmaktadır. Bu itibarla geciken adaletin de bir adaletsizlik olduğu düşüncesinden hareketle, davaların yok yere uzamasını veya uzatılmak istenmesini engellemek üzere konan kesin süre kuralı, kanunun amacına uygun olarak kullanılmalı, davanın reddi için bir araç sayılmamalıdır. Öncelikle, kesin süreye ilişkin ara kararı her türlü yanlış anlaşılmayı önleyecek biçimde açık ve eksiksiz yazılmalı, yapılacak işler teker teker belirtilmelidir. Bunun yanında verilen süre yeterli, emredilen işler, gerekli ve yapılabilir nitelik taşımalı, ayrıca hakim süreye uymamanın sonuçlarını açıkça anlatmalı, tarafları uyarmalıdır. Öte yandan, kesin süre tarafların yanında hakimi de bağlayacağından uyulmaması halinde gereği hakim tarafından hemen yerine getirilmelidir.
+Savunma hakkı Anayasamızın hak arama hürriyeti başlıklı 36. maddesinde "Herkes, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahiptir." düzenlemesi ile açıkça hüküm altına alınmıştır.
+İddia ve savunma hakkı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun hukuki dinlenilme haklı başlıklı 27. maddesi ile usûl hukukumuza yansıtılmıştır.
+Anılan maddenin birinci fıkrasında davanın taraflarının kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip oldukları belirtildikten sonra maddenin ikinci fıkrasında bu hakkın "açıklama ve ispat hakkı"nı da içerdiği vurgulanmıştır. Davanın taraflarının, usul hukuku hükümlerine aykırı olarak ispat hakkını kullanmalarının kısıtlanması, iddia ve savunma hakkının kısıtlanması sonucunu doğurur
+Somut uyuşmazlıkta; davalı, cevap dilekçesinde tanık deliline dayanmıştır. 19.12.2014 tarihli celsede, ön inceleme aşaması tamamlanarak tahkikat aşamasına geçilmiş ve davalı vekiline tanıklarını bildirmesi için iki hafta kesin süre verilmiş, 04.03.2015 tarihli bir sonraki celsede tanıklarını dinlenmek üzere hazır eden davalının tanık dinletme talebi, kesin süreye rağmen süresinde tanık listesi verilmemesi ve davacı tarafın da gelinen aşamada tanık dinletilmesine muvafakati olmaması nedeniyle reddedilmiştir. Mahkemece, davalıya tanık listesini sunması için verilen kesin süreye ilişkin ara kararda, kesin sürenin yasal sonuçları hatırlatılmadığı gibi, delillerin celbinde kullanılmak üzere yatırılması gereken avans da dökümü yapılarak açıklanmamıştır.
+Hal öyle olunca; Mahkemece, davalı tarafa tanık delili için ikame etmesi gereken avansı da yatırmak üzere usulüne uygun kesin süre verilerek sonucuna göre yargılamaya devam edilmesi gerekir. Bu husus gözetilmeden karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan yukarıda yazılı nedenlerle BOZULMASINA, bozma nedenine göre davalının sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, temyiz harcının istek halinde davalıya iadesine, 24.01.2018 gününde oybirliği ile karar verildi.
