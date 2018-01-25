@@ -1,0 +1,12 @@
+20. Ceza Dairesi 2017/3219 E. , 2018/521 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Değişen suç vasfına göre kullanmak için uyuşturucu madde bulundurma suçundan mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1-Sanık hakkında, uyuşturucu madde ticareti yaptığı iddiasıyla 5237 sayılı Türk Ceza Kanunu’nun 188/3. maddesi gereğince cezalandırılması talebiyle açılan kamu davasında yapılan yargılama sonucunda, sanığın eyleminin 5237 sayılı Kanun’un 191. maddesinde düzenlenen uyuşturucu madde kullanma suçunu oluşturduğunun kabul edilmesi karşısında, hüküm tarihinden sonra yürürlüğe giren 28/06/2014 tarihli ve 29044 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Türk Ceza Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun’un 68. maddesi ile yeniden düzenlenen 5237 sayılı Türk Ceza Kanunu'nun 191. maddesinin 8. fıkrasında yer alan “Bu Kanunun; a) 188 inci maddesinde tanımlanan uyuşturucu veya uyarıcı madde imal ve ticareti, b) 190'ıncı maddesinde tanımlanan uyuşturucu veya uyarıcı madde kullanılmasını kolaylaştırma, suçundan dolayı yapılan kovuşturma evresinde, suçun münhasıran bu madde kapsamına girdiğinin anlaşılması hâlinde, sanık hakkında bu madde hükümleri çerçevesinde hükmün açıklanmasının geri bırakılması kararı verilir.” şeklindeki düzenleme gereği, 5271 sayılı Kanun’un 231/6. maddesinde belirtilen şartlar aranmaksızın sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesinde zorunluluk bulunması,
+2-Kabule göre de;
+Sanık hakkında sonuç olarak 10 ay hapis cezasına ayrıca tedavi ve denetimli serbestlik tedbiri uygulanmasına hükmolunduğu, 5237 sayılı TCK'nın 191. maddesinin (7). fıkrasına göre sanığın tedavi ve denetimli serbestlik tedbirine uyması durumunda hapis cezasının infaz edilmiş sayılacağı ve bu durumun “özel bir erteleme” niteliğinde olduğu, 5237 sayılı Türk Ceza Kanunu'nun 53. maddesinin 4. fıkrasına göre "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanamaz" düzenlemesi karşısında kısa süreli hapis cezası ertelenmiş olan sanık hakkında aynı Kanun'un 53/1. maddesindeki hak yoksunluklarına hükmedilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, bozma nedenleri dışında diğer yönleri incelenmeksizin hükmün BOZULMASINA, 25.01.2018 tarihinde oybirliğiyle karar verildi.
