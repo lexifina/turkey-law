@@ -1,0 +1,14 @@
+16. Hukuk Dairesi 2015/17477 E. , 2018/160 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli taşınmazın tespitine esas Nisan 1330 tarih ve 12 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavüllerinin Tapu Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığın'dan sorularak getirtilmesi, tapu kayıtları revizyon görmüş ise revizyon gördüğü taşınmazların da tutanak örnekleri ile tapu kayıtlarının getirtilerek dosya içerisine konulması,
+2- Nisan 330 tarih ve 5 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavüllerinin Tapu Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığın'dan sorularak getirtilmesi, tapu kayıtları revizyon görmüş ise revizyon gördüğü taşınmazların da tutanak örnekleri ile tapu kayıtlarının getirtilerek dosya içerisine konulması,
+3- K.sani 290 D.32'den intikalen gelen Kasım 1959 tarih ve 930 sıra numaralı tapu kaydındaki yüzölçümündeki azalmanın neden kaynaklandığının sorulması,
+4- Temyize konu dava dosyası ile birleştiği belirtilen 1985/122 Esas sayılı dava dosyasının getirtilerek dosyasına konulması,
+5- Dava dilekçesinin dosya arasında yer almadığı anlaşıldığından dava dilekçesinin temin edilerek dosyaya konulması,
+6- 27.10.1966 tarihli senette bahsi geçen ... Asliye Hukuk Mahkemesi'nin 25.10.1966 tarihli veraset ilamının onaylı örneğinin getirtilerek dosyasına konulması,
+7- Tapu kayıt maliki ...ın ölüm tarihini belirtir, kapalı kayıt kalmayacak şekilde tüm mirasçılarını gösterir nüfus aile kayıt tablosunun ve varsa veraset ilamının getirtilerek dosyasına konulması,
+8- Dosya arasında gerekçeli kararın müdahil davacı ...'na tebliğ edildiğine dair bir bilgi ve belge bulunmamaktadır. Karar adı geçene tebliğ edilmişse buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse kararın, adı geçene 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilmesi, temyiz süresinin beklenmesi,
+9- Davacılar ..., ..., ... ve ... ile ... ile farklı adreslerde ikamet etmelerine karşın ..., ..., ... ve ... adlarına çıkartılan gerekçeli kararın aynı adreste oturduklarından bahisle ... imzasına tebliğ edildiği anlaşıldığından adı geçenlere yapılan gerekçeli karar tebliğleri usulsüz olup, gerekçeli kararın ..., ..., ... ve ...'a 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilmesi, temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 25.01.2018 gününde oybirliğiyle karar verildi.
