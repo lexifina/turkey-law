@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/325 E. , 2018/498 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 18. İş Mahkemesinden verilen 15.05.2017 günlü ve 2015/387 E. - 2017/95 K. sayılı hükmün, davacı Kurum vekili ve davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+12.10.2017 tarihli geri çevirme kararında mahkemeden, davalı ve eski eşinin dava konusu 01.11.2008 - 31.05.2010 arası döneme ait medula kayıt sistemindeki belgeler, adres geri izleme belgeleri ve seçmen geri izleme belgeleri eklenerek dosyanın gönderilmesi istenmiş ancak mahkeme geri çevirme gerekleri yerine getirmemiştir.
+Mahkemece, adres geri izleme belgeleri ve seçmen geri izleme belgeleri istenmemiş dosya arasına getirtilen medula kayıt sistemindeki belgelere ait tarihlerse; 01.11.2008 - 31.05.2010 arası dönemini kapsamamakta olup, dava konusu döneme ait medula kayıtları ve diğer geri çevirme hususları yerine getirilmediğinden, dosyanın mahkemesine GERİ ÇEVRİLMENE, 25/01/2018 tarihinde oy birliğiyle karar verildi.
