@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/20523 E. , 2018/183 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 1451 parsel sayılı 1400 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle... adına tespit ve tescil edilmiş, 02.09.1992 tarihinde satış işlemi ile davacı ...’ye intikal etmiş, 1452 parsel sayılı 1085 metrekare yüzölçümündeki taşınmaz vergi kaydı, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle ...adına tespit ve tescil edilmiş, 13.06.1995 tarihinde satış işlemi ile davalı ...’a intikal etmiştir. Davacı ..., kendisine ait taşınmazın bir bölümünün davalıya ait 1452 parsel içerisinde kaldığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 25.01.2018 gününde oybirliği ile karar verildi.
