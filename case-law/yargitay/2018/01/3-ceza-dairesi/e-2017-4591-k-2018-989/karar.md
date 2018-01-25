@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2017/4591 E. , 2018/989 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34 ve 35 inci maddeleriyle, 5271 sayılı Ceza Muhakemesi Kanunun 253 ve 254 üncü maddelerinde yapılan değişiklik çerçevesinde, 6763 sayılı Kanun ile yapılan düzenlemenin yürürlüğe girdiği tarihten önce usulüne uygun olarak yapılan uzlaşma tekliflerinin geçerli olduğu ve bu nedenle uzlaşma teklifi yapılmış ve kabul edilmemiş olan dosyalarda yeniden uzlaşma teklifi yapılmasına gerek bulunmadığı cihetle, somut olayda 5237 sayılı Türk Ceza Kanunu’nun 86/2. maddesi kapsamında kalan eylemin kanun değişikliği öncesinde de uzlaştırma kapsamında bulunduğu sanık ve müştekinin uzlaşmak istemediklerini bildirmeleri, yapılan uzlaşma teklifinin de usulüne uygun olması karşısında, tebliğnamenin (3) numaralı bozma görüşüne iştirak edilmemiştir.
+1) Sanığın aralarında çıkan tartışma esnasında müştekiyi eliyle göğsüne vurup ittirerek yaraladığı ve kavganın devamında eline aldığı av tüfeği ile müştekinin bulunduğu tarafa doğru 4 el ateş ettiği olayda, sanığın eylemlerinin tamamlanmış tek bir basit yaralama suçunun yanı sıra silahla tehdit suçunu da oluşturacağı ve sanık hakkında ayrıca silahla tehdit suçundan usulüne uygun şekilde kamu davası açılması sağlanarak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+2) Sanığa, iddianamede gösterilmeyen 5237 sayılı TCK'nin 58. maddesi nedeniyle, 5271 sayılı CMK'nin 226. maddesi uyarınca ek savunma hakkı verilmeden, adli sicil kaydı da okunmadan sanık hakkında tekerrür hükümlerinin uygulanması,
+3) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerle 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 25/01/2018 gününde oybirliğiyle karar verildi.
