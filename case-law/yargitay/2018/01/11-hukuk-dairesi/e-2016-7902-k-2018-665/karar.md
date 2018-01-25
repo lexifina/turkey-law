@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/7902 E. , 2018/665 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 9. Asliye Ticaret Mahkemesi’nce verilen 23.03.2015 gün ve 2014/578-2015/252 sayılı kararı düzeltilerek onayan Daire’nin 29.03.2016 gün ve 2015/7376-2016/3441 sayılı kararı aleyhinde davalı banka vekili ve fer'i müdahil ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı bankaya devrinden önce ... Bank A.Ş'nin ... Şubesi'ne vadeli olarak 23/09/1999 tarihinde 19.500,00 TL ve 28/09/1999 tarihinde 4.000,00 TL olmak üzere toplam 23.500,00 TL yatırdığını, ... Bank'ın yetkililerinin kendisine menfaat temin etmek amacıyla bankalara olan güveni kötüye kullanarak müvekkillerinin mevduatını grup şirketlere aktarılmasının sağladığını ileri sürerek, davacı tarafından ... Bank Off-shore hesabına yatırılan 23.500,00 TL'nin 28/09/1999 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı banka vekili, fer'i müdahil ... vekili ve fer'i müdahil ... vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davanın kabulüne dair verilen kararın davalı banka vekili ve fer'i müdahil ... vekilince temyizi üzerine karar Dairemizce düzeltilerek onanmıştır.
+Davalı Banka vekili ve fer'i müdahil ... vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı banka vekili ve fer'i müdahil ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı banka vekili ve fer'i müdahil ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı Banka'ya iadesine, karar düzeltme isteyen fer'i müdahil ... harç ve cezadan muaf olduğundan harç ve ceza alınmasına mahal olmadığına, 25.01.2018 tarihinde oybirliğiyle karar verildi.
