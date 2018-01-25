@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2017/3278 E. , 2018/229 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 62, 53, 58/9 ve 63 ve 3713 sayılı Kanunun 5. maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Sanığın Bankasya hesabının 07.02.2005 tarihinde açılıp örgüt liderinin talimatından çok daha önce 28.04.2011 tarihinde kapatılmış olduğu dikkate alınarak yapılan incelemede;
+1-Yapılan yargılama sonunda; sanık ...'un ... numaralı telefonuna BYLOCK programını indirerek kullandığı ve banka kayıtları doğrultusunda eylemlerinin çeşitliliği ve yoğunluğu dikkate alınarak FETÖ/PDY silahlı terör örgütü üyeliği suçundan cezalandırılmasına karar verilmiş ise de; sanığın BYLOCK kullanıcısı olduğuna dair delilin suçun sübutu açısından belirleyici olması karşısında, Dairemizin 2015/3 Esas 2017/3 Karar sayılı ilk derece mahkemesi sıfatıyla verdiği kararı ve 2017/1800 esas ve 2017/4837 karar sayılı dosyaları ile Bylock iletişim sistemine ilişkin açıklamalar ışığında, FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle; örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaata ulaştıracak teknik verilerle tepiti halinde, kişinin örgütle bağlantısını gösteren delil olacaktır.
+Bu kapsamda; sanığı Bylock uygulamasını kullandığının teknik verilerle tespit edilmesinin gerektiği ve bu nedenle sanık ...'un (TC: ...) üzerine kayıtlı olan ve kendisinin kullandığını beyan ettiği ... İMEİ numaralı cihaza takılı ... nolu hat ile ByLock programına ilk kullanım tarihi olan 10.09.2014 tarihinden son kullanım tarihine kadar (17.01.2017 tarihli tutanaktan şahsın son kullanma tarihi tespit edilemediği) ByLock uygulamasına ait IP adresine (46.166.160.137, 46.166.164.176, 46.166.164.177, 46.166.164.178, 46.166.164.179, 46.166.164.180, 46.166.164.181, 46.166.164.182, 46.166.164.184) kaç defa bağlandığının, Bilgi Teknolojileri İletişim Kurumu Başkanlığı veya İl Emniyet Müdürlüğü Kom Daire Başkanlığı'na yazı yazılarak gelen cevaba göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması
+2-Silahlı terör örgütüne üye olma suçunda suç tarihinin sanığın yakalandığı tarih olan 25.07.2016 olduğu gözetilmeden gerekçeli kararda suç tarihinin 15.07.2016 olarak yazılması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebepten dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 25.01.2018 tarihinde oybirliğiyle karar verildi.
