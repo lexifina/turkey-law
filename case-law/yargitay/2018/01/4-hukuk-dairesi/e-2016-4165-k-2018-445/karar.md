@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/4165 E. , 2018/445 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl davada davacı ... İnşaat ve Ticaret Ltd. Şti. vekili Avukat ..., birleşen davalarda davacı ... İl Özel İdaresine izafeten ... Valiliği vekili ... ve davacı ... İl Özel İdaresi vekili Avukat ... tarafından, asıl davada davalı ... İlçe Merkezi ve Köylere Hizmet Götürme Birliği ve diğerleri aleyhine 30/10/2007, birleşen davalarda davalılar ... Tic. Maden. ve San. Ltd. Şti. ve diğerleri aleyhine 04/03/2008 ve 07/03/2011 günlerinde verilen dilekçeler ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın reddine, birleşen davaların ise açılmamış sayılmasına dair verilen 26/05/2015 günlü kararın Yargıtay’ca incelenmesi davacı ... İnşaat ve Ticaret Ltd. Şti. vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 25/01/2018 gününde oybirliğiyle karar verildi.
