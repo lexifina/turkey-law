@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2016/8863 E. , 2018/698 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı tarafından imzalanıp verilen senede dayanarak 10.000,00 TL'lik alacağının davalıdan tahsilini istemiştir.
+Davalı, imzanın kendisine ait olmadığını savunarak davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmesi üzerine Dairemizin 22.12.2014 tarih ve 2014/16493 E.-2014/41054. K.S.lı ilamı ile bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonucu davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Her ne kadar mahkemece, Dairemizin 22.12.2014 tarih ve 2014/16493 E.-2014/41054. K.s.lı ilamına uyulmasına karar verilmişse de bozma gereğinin yerine getirilmediği anlaşılmaktadır. Dairemiz bozma ilamında,’’ Adli Tıp Kurumu Başkanlığı Adli Belge İnceleme Şubesinin 28.01.2014 tarihli raporunda, söz konusu imzaların isim yazısıyla birlikte değerlendirildiğinde davalı ...'nin eli ürünü olduğunun kabulü gerektiği bildirilmiştir. Dosya içerisinde bulunan ve.... İcra Hukuk Mahkemesince adli tıp uzmanı grafolog Dr. .....dan alınan rapor incelendiğinde ise senet aslındaki borçlu imzalarının ...'nin eli ürünü olmadığı kanaatine varıldığı anlaşılmaktadır. Davaya dayanak yapılan senet üzerinde yapılan imza incelemesi sonucu düzenlenen ve hükme dayanak yapılan Adli Tıp Kurumu raporu ile 31.12.2012 tarihli adli tıp uzmanından alınan raporun sonuçları itibariyle birbiri ile çelişmekte olduğu, hukuk davalarında Adli Tıp Kurumu son inceleme mercii de olmadığından, yeniden inceleme yaptırılması gerekir. Hal böyle olunca mahkemece, üniversitelerin... Fakültesinden oluşturulacak konusunda uzman bilirkişi kurulu aracılığıyla, davaya konu senet altındaki imzanın aidiyeti konusunda inceleme yaptırılıp sonucuna göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde davanın kabulüne karar verilmesi bozmayı gerektirir’’ gerekçesiyle bozulmuştur. Bozmaya uyulmakla, bozma ilamında belirtilen hususların eksiksiz ve harfiyen yerine getirilmek zorundadır. Mahkemece, bozma ilamında belirtilen şekilde, ...Fakültesinden oluşturulacak konusunda uzman bilirkişi kurulu aracılığıyla davaya konu senet altındaki imzanın aidiyeti konusunda inceleme yaptırılıp rapor alınarak sonucuna uygun bir karar verilmesi gerekirken adli tıp uzmanlarından oluşan kuruldan rapor alınarak yazılı şekilde hüküm kurulması bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 25/01/2018 gününde oybirliğiyle karar verildi.
