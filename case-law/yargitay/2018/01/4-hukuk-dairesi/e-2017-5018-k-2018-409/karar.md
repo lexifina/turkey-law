@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/5018 E. , 2018/409 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 25/12/2015 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalı şirket yönünden davanın dava şartı yokluğundan reddine, davalı gerçek kişiler yönünden davanın kısmen kabulüne dair verilen 27/12/2016 günlü kararın davacı tarafından davalı gerçek kişilere yönelik tazminat miktarının düşük olduğu konusunda yapılan istinaf başvurusu sonucunda; istinaf başvurusunun reddine dair verilen 29/09/2017 Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 25/01/2018 gününde oybirliğiyle karar verildi.
