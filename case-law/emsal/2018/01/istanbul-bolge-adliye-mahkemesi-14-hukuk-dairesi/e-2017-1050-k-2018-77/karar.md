@@ -1,0 +1,50 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+14. HUKUK DAİRESİ
+DOSYA NO: 2017/1050
+KARAR NO : 2018/77
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ : BAKIRKÖY 3. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 19/09/2017
+NUMARASI : 2016/347- 2017/708 E.K
+DAVANIN KONUSU : Alacak
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekili tarafından istinaf kanun yoluna başvurulması üzerine dosya içerisindeki tüm belgeler okunup incelendi, gereği konuşulup düşünüldü.
+TARAFLARIN İDDİA VE SAVUNMALARI
+Davacı vekili, Küçükçekmece .. İcra Müdürlüğünün ... talimat sayılı dosyasında haczedilen menkullerin 17/07/2009 tarihli yediemin teslim zaptı uyarınca günlük 5,50 TL yediemin ücreti karşılığında müvekkiline teslim edildiğini, 17.07.2009 ile 12.04.2016 tarihleri arasında tahakkuk eden 2.460 günlük yediemin ücreti olan 13.530,00 TL alacağın ödenmediğini ileri sürerek 13.530,00 TL’nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının tacir olmadığını ve uyuşmazlığın her iki tarafın ticari işletmesi ile ilgili olmadığından mahkemenin görevli olmadığını, müvekkilinin ikametgahı itibariyle davanın yetkisiz yerde açıldığını, alacağın zamanaşımına uğradığını, davacının hak ettiği yedieminlik ücretinin tamamını aldığını, depo ücretinin Bakanlığın tarifesine göre belirlenmesi ve ücretten hakkaniyet uygun indirim yapılması gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
+İLK DERECE MAHKEMESİ KARAR ÖZETİ
+İlk derece mahkemesince yapılan yargılama sonucunda; dava konusu alacakla ilgili olarak; 17/07/2009 tarihinde yeddiemintik zaptı ve sözleşmesinin akdedilmiş olduğu, yedieminlik zaptında yedieminlik ücretinin günlük 5,50 TL olarak belirlendiği, davacı tarafın sözleşme tarihinden dava tarihine kadar geçen süre için 13.535,50 TL yedieminlik ücretine hak kazandığı, ancak taleple bağlı kalındığı gerekçesiyle davanın kabulüne, 13.530,00 TL alacağının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
+Bu karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
+İSTİNAF SEBEPLERİ
+Davalı vekilinin istinaf dilekçesinde özetle; zamanaşımı itirazı konusunda olumlu yada olumsuz bir karar verilmediğini, görev ve yetkiye yönelik itirazların reddinin de doğru olmadığını, yedieminlik ücretinin takip masraflarından olduğundan satış tutarından tahsil edilmesinin gerektiğinden işbu davada davacının hukuki yararının bulunmadığını, müvekkilinin alacağın tahsil edip haczi kaldırdığından bu aşamadan sonra malların muhafazası için talebinin olmadığını, bu nedenle yedieminlik ücretinden sorumlu tutulamayacağını, tutanağı imzalayan vekilin müvekkili şirket adına sözleşme imzalamak için vekil tayin edilip edilmediğinin araştırılmadığını, hacizli menkulün değeri ve talep edilen alacağın miktarı göz önüne alındığında ücretten hakkaniyete uygun bir indirim yapılması gerektiğini, rapora itirazlarının karşılanmadığını belirterek ilk derece mahkemesinin kararının kaldırılmasını, davanın reddine karar verilmesini istemiştir.
+İNCELEME VE GEREKÇE
+Dava, TBK 561 vd maddelerine dayalı olarak istenen yediemin ücreti (saklama ücreti) alacağının tahsili istemiyle açılmış bir alacak davasıdır.
+Davalı şirket tacir olduğundan 6102 sayılı Türk Ticaret Kanunu (TTK)’nun 4. maddesi uyarınca uyuşmazlığın çözümünde görevli mahkeme asliye ticaret mahkemesidir.
+TBK md. 89/1 ve HMK md.10 uyarınca, davanın para alacağına ilişkin bulunması nedeniyle alacaklının ödeme zamanındaki yerleşim yeri de yetkili olduğu gözetildiğinde yetki itirazının reddinde usul ve yasaya aykırı bir yön görülmediği gibi saklama sözleşmelerinde zamanaşımı süresi TBK 146. madde uyarınca 10 yıl olduğundan bu yöndeki istinaf sebebi yerinde değildir.
+Somut olayda; icra takibi nedeniyle Küçükcekmece .. İcra Müdürlüğünün.... Talimat dosyasında haciz uygulaması yapıldığı ve haczedilen malların 17/07/2009 tarihli teslim zaptı ile davacının deposuna bırakıldığı, teslim zaptında yediemin ücreti olarak günlük 5,50 -TL olarak belirlendiği, zaptın davalının vekili olarak Av. ... tarafından vekaleten imzalandığı görülmüştür. Bu durumda, davalı vekili Av. ... tarafından imzalanan sözleşme geçerli olup, hüküm ve sonuçları itibariyle davalıyı bağlamaktadır. Bu sözleşmede davalı yanın takip alacaklısı olduğu dosyada haczedilen bir kısım malların davacıya ait özel depoda muhafaza edilmesi kararlaştırılmış ve günlük 5,50 TL yedieminlik ve depo ücreti öngörülmüştür. Sözleşme yapma özgürlüğü Türkiye Cumhuriyeti Anayasası’nın 48. maddesi ile güvence altına alınmış olup, bu özgürlük ancak kanunla sınırlanabilmektedir. Açıklanan sebeplerle, mahkemece taraflar arasındaki sözleşme hükümlerine geçerlilik tanınmasında isabetsizlik bulunmamaktadır ( Bu konuda emsal karar için Bkz. Yargıtay 19. HD, 24.11.2016 tarih, 2016/8016 Esas-2016/15109 Karar sayılı ilamı).
+İlk Derece mahkemesince, taraflar arasındaki yedieminlik sözleşmesi hükümleri gereğince hesaplama yapılarak, günlüğü 5,50 TL den 2461 gün için 13.535,50 TL yedieminlik ücretinin belirlendiği, davacının talebi ile bağlı kalınarak 13.530,00 TL'sına hükmedilmiştir.
+Dosya kapsamına göre, esasen tarafların serbest iradeleri ile imzaladıkları yedieminlik sözleşmesi hükümlerini geçerli saymak ve bu doğrultudaki bilirkişi raporundaki hesaplamalar gereğince, davanın tamamen kabulüne dair karar vermek doğru gibi görünse de, borçlunun mağduriyeti, hacze konu hurda niteliğindeki gaz altı kaynak makinesi ve demir testerenin, 2461 gün gibi çok uzun bir süre davacı- yedieminde kalmış olması, hakkaniyet kuralları, haczedilen eşyanın fazladan özen yükümlülüğü gerektirmemesi, emtianın haczedildiği tarih ve dava tarihi itibariyle cüzi bir ekonomik değere sahip olması vs. gibi nedenlerle, Borçlar Kanunu 51/1. maddesi kıyasen uygulanarak takdiri indirim yapılarak, yedieminlik ücretinde hakkaniyet indirimi yapılması, olayı çevreleyen hal ve şartlara daha uygun bulunmuştur. Yargıtay 13. Hukuk Dairesinin konuya ilişkin emsal içtihadı da bu yöndedir ( Yargıtay 13. HD nin 21.01.2014 tarih 2013/19629 E. ve 2014/1362 K. Nolu kararı).
+Yargıtay 13.HD'nin emsal nitelikteki kararlarına göre, hukuki ilişki Adalet Bakanlığı tarifesine bağlı olmasa bile hakkaniyet indirimi yapılmalıdır. Hakkaniyet indirimi konusunda Bakanlık tarifesinin aynen uygulanması söz konusu değilir. Mahkemenin, saklama sözleşmesine konu emtianın değerini kriter olarak alması yerinde bulunmuştur. Bu değerlendirmeler ışığında, davacının yedieminlik ücretinden takdiren %50 oranında hakkaniyet indirimi yapılarak 6.765,00 TL'sına hükmedilmiştir. Yargıtay 17.Hukuk Dairesinin, hakkaniyet indirimi yapılması halinde, indirimden dolayı reddedilen kısım için vekalet ücreti takdir edilemeyeceğine ilişkin içtihatları gözetilerek reddedilen kısım için, davalı lehine vekalet ücretine hükmedilmemelidir (Yargıtay 17.HD nin 26.12.2016 tarih 2014/14866 E. Ve 2016/11906 K. Nolu kararı).
+Davalı, haczin daha önce düştüğünü, bu tarihten sonra işleyen ücretlerden sorumlu olmayacaklarını savunmuşsa da, İİK 88/6. maddesi uyarınca haczin düştüğüne dair bir icra müdürlüğü işleminin davacı yediemine tebliğ edildiğine dair bir belge sunulmamıştır. Davalı, sözleşme muhatabı olan davacıya haczin düştüğünü bildirene kadar sözleşme ile bağlıdır. Bu konudaki istinaf sebebi de yerinde bulunmamıştır.
+Açıklanan bu gerekçelerle, davalı vekilinin istinaf başvurusunun kısmen kabulü ile HMK 353/1.b.2.maddesi uyarınca, ilk derece mahkemesi kararının düzeltilerek davanın esası hakkında yeniden hüküm verilmesine, davanın kısmen kabulüne dair aşağıdaki karar verilmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+Davalı vekilinin istinaf başvurusunun kısmen kabulü ile HMK 353/1.b.2.maddesi uyarınca istinafa konu ilk derece mahkemesi kararının düzeltilerek esas hakkında dairemizce yeniden hüküm kurulmasına, bu doğrultuda;
+1-Davanın kısmen KABUL kısmen REDDİ ile 6.765,00 TL saklama ücretinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya VERİLMESİNE,
+2-Davacının fazlaya ilişkin talebin REDDİNE
+3-Alınması gerekli 462,11 TL karar ve ilam harcından, peşin alınan 231,06 TL harcın mahsubu ile bakiye 231,05 TL harcın davalıdan tahsiline, Hazineye irad kaydına,
+4-Davacı tarafından ödenen 29,20 TL Başvurma Harcı ile 231,06 TL Peşin Harç giderinin davalıdan alınarak davacıya verilmesine,
+5-Davacı tarafından sarf olunan bilirkişi ücreti, posta/tebligat ve müzekkere masrafları olmak üzere toplam 481,40 TL yargılama giderinin, davanın kabul ve red oranına göre hesaplanan 240,17 TL'lik bölümünün davalıdan alınarak davacıya verilmesine, kalan kısmın davacı üzerinde bırakılmasına,
+6-Davacı kendisini bir vekil ile temsil ettirdiği anlaşıldığından karar tarihinde yürürlükte bulunan AAÜT'ne göre kabul edilen miktar üzerinden hesap edilen 1.980,00 TL ücreti vekaletin davalıdan tahsili ile davacıya verilmesine,
+7-Davanın reddedilen bölümü için davalı yararına avukatlık ücreti tayinine yer olmadığına,
+8-Kararın kesinleşmesine kadar yapılan yargılama giderlerinin davacı tarafça peşin olarak yatırılan yargılama gider avansından mahsubu ile bakiye kısmın karar kesinleştiğinde davacıya iadesine,
+9-Sarf olunmayan gider avansının karar kesinleştikten sonra ilgilisine iadesine,
+10-a)Kararın mahiyetine göre, davalı tarafça yatırılan istinaf harçlarının Hazineye gelir kaydına,
+b)Bakiye 230,11 TL nispi istinaf harcının davalıdan tahsiline, Hazineye gelir kaydına,
+11-Kararın mahiyetine göre, davalı tarafından yapılan istinaf kanun yolu giderlerinin kendi üzerlerinde bırakılmasına,
+12-Gerekçeli kararın bir örneğinin İlk Derece Mahkemesince taraflara tebliğine,
+13 -Dosyanın kararı veren ilk derece mahkemesine gönderilmesine dair;
+HMK 353/1.b.2 maddesi uyarınca, dosya üzerinde yapılan inceleme sonucunda, 25/01/2018 tarihinde oybirliğiyle ve kesin olarak karar verildi.
+KANUN YOLU : HMK. 362/1.a maddeleri uyarınca, dava değeri itibariyle karar kesindir.
