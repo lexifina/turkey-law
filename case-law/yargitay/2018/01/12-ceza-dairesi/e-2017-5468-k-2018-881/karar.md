@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/5468 E. , 2018/881 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3 delaletiyle 179/2, 50/1-a, 52/2-4.maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü sanığın yönetimindeki araç ile kırmızı ışık ihlali yaparak trafikte tehlikeli şekilde ilerlediği, bunun üzerine görevli trafik ekibinin aracın peşine düşerek durması için sanığa ikazda bulunduğu, fakat aracın trafikte zig zaglar yaparak süratli şekilde ilerlemeye devam ettiği, ...Park Evler Kavşağı'na geldiğinde direksiyon hakimiyetini kaybederek refüje çıktığı, kazanın akabinde kolluk görevlilerinin alkol testi yapmak istemesi üzerine alkolmetreyi üflemeyi reddettiği, kollukça işlem yapıldığı sırada kaza mahallinden uzaklaştığı, yapılan arama sonucu gizlenmeye çalıştığı yerden çıkarıldığı, ancak bu sırada görevlilere agrefif davranışlarda bulunduğu, zorluk çıkarması sebebiyle çağrılan önleyici ekibe teslim edildiği, devamında ilgili Savcılığın talimatı ile kan alınmak suretiyle hastanede yapılan alkol ölçümünde 311 promil alkollü olduğunun tespit edildiği, ayrıca sanığın daha önce de alkollü araç kullanırken yakalandığı gözetilmeksizin, hapis cezası yerine hapis cezasının adli para cezasına çevrilmesi suretiyle sanık hakkında 3000TL adli para cezasına hükmedilmesi, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın beraatine karar verilmesi ve hükmün açıklanmasının geri bıarkılması kararı verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 25/01/2018 tarihinde oybirliğiyle karar verildi.
