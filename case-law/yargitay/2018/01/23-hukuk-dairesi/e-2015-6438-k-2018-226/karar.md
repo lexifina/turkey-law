@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2015/6438 E. , 2018/226 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde şikayet olunan vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Şikayetçi vekili, borçluya ait taşınmazların satışı sonrası ... 6. İcra Müdürlüğü'nün 1999/25622 E. sayılı dosyasından düzenlenen 16.03.2009 tarihli sıra cetvelinde, şikayet olunana ilk sırada pay ayrılıp müvekkiline pay ayrılmamasının usulsüz olduğunu, müvekkilinin haczinin ilk haciz olmakla sıra cetvelinin müvekkilinin alacaklı olduğu dosyadan düzenlenmesini ve müvekkiline ilk sırada pay ayrılması gerektiğini ileri sürerek, anılan sıra cetvelinin iptalini talep ve şikayet etmiştir.
+Şikayet olunan vekili, şikayetin reddini savunmuştur.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; şikayetçinin taşınmazlar üzerinde bulunan 17.06.1999 tarihli haczinin iki yıllık süresi içerisinde satış talep edilmediğinden düştüğünü, 02.09.1999 tarihli haczinin ise şikayet olunanın 26.08.1999 tarihli haczinden sonra olmakla sıra cetvelinin ilk kesin haciz olan şikayet olunanın dosyasından düzenlenmesinde ve şikayet olunana ilk sırada pay ayrılmasında bir usulsüzlük bulunmadığı gerekçesiyle, şikayetin reddine dair verilen karar şikayetçi vekilinin temyizi üzerine, Dairemizin 2013/2680 esas, 2013/3475 karar sayılı ilamında belirtilen “ ilk haczin şikayetçinin alacaklı olduğu dosyadan konulduğu anlaşılmakla mahkemece, şikayetin kabulüne karar verilmesi gerekirken, şikayet olunanın 26.08.1999 tarihli ihtiyati haczi kesin haciz kabul edilerek, yanılgılı gerekçe ile yazılı şekilde hüküm kurulması doğru olmamıştır.” gerekçesiyle 24.05.2013 tarihinde bozulmuştur.
+Bozma ilamı doğrultusunda mahkemece yapılan yargılamada iddia, savunma ve tüm dosya kapsamına göre şikayetçinin süresinde satış talep edip, satış avansını yatırdığı, şikayetçi haczinin şikayet olunanın 04.09.1999 tarihli haczinden daha önce olduğu, şikayet olunanın süresinde satış talebinde bulunarak satış avansını yatırmadığı gerekçesiyle, şikayetin kabulü ile, ... 6.İcra Müdürlüğü'nün 1999/25622 esas sayılı dosyasından düzenlenen 26.03.2009 tarihli sıra cetvelinin iptaline karar verilmiştir.
+Kararı, şikayet olunan vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, şikayet olunan vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 25.01.2018 tarihinde oybirliğiyle karar verildi.
