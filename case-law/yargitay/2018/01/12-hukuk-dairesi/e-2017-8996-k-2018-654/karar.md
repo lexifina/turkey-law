@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2017/8996 E. , 2018/654 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- 6100 sayılı HMK’nun 334/1. maddesi; “Kendisi ve ailesinin geçimini önemli ölçüde zor duruma düşürmeksizin, gereken yargılama veya takip giderlerini kısmen veya tamamen ödeme gücünden yoksun olan kimseler, iddia ve savunmalarında, geçici hukuki korunma taleplerinde ve icra takibinde, taleplerinin açıkça dayanaktan yoksun olmaması kaydıyla adli yardımdan yararlanabilirler”, aynı Kanunun 336/2. maddesi ise; “Talepte bulunan kişi, iddiasının özeti ile birlikte, iddiasını dayandıracağı delilleri ve yargılama giderlerini karşılayabilecek durumda olmadığını gösteren mali durumuna ilişkin belgeleri mahkemeye sunmak zorundadır” şeklinde düzenlenmiştir.
+Yukarıda anılan yasal düzenlemelere göre, şikayetçi, adli yardım talebini belgeye dayandırmadığından, adli yardım talebinin (REDDİNE);
+2- Temyiz harç ve masraflarının yatırılması için şikayetçi tarafa HUMK'nun 434/3. maddesi uyarınca, yöntemine uygun kesin süre içeren meşruhatlı muhtıra gönderilerek, muhtırada belirtilecek süre beklendikten sonra, anılan madde uyarınca işlem yapılması, temyiz harç ve masraflarının süresi içinde yatırılması halinde, tebligat mazbatası ile birlikte Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 26/01/2018 gününde oybirliğiyle karar verildi.
