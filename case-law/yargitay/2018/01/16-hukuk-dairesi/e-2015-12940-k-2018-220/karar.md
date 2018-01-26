@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/12940 E. , 2018/220 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Dava konusu taşınmazın 606 sayılı belirtmelik tutanağı ile ... adına tespit edilen kısmı yönünden davacı lehine zilyetlikle kazanma koşullarının gerçekleştiği ancak belirtmelik tutanağından gelen miktar dışında kalan ve imar sonucunda dava konusu 387 ada 1 parsel kapsamında kalan kısmın nereden geldiği ve bu yere ilişkin davacı lehine kazanma koşullarının bulunup bulunmadığının araştırılması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, çekişmeli 387 ada 1 parsel sayılı taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 3.321,97 metrekarelik bölümünün davacı ...’ye ait olduğunun tespitine karar verilmiş; hüküm, davalı ... vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 26.01.2018 gününde oybirliği ile karar verildi.
