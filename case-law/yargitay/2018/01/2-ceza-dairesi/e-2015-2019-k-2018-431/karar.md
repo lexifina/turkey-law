@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2015/2019 E. , 2018/431 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK’nın 324/4. maddesinde atıfta bulunan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL’den az olduğu halde (8,00 TL) yargılama giderinin sanıklardan eşit olarak tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerininde toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıklardan tahsili gereken yargılama giderinin yukarıda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının ve 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin ONANMASINA, 29/01/2018 gününde oybirliğiyle karar verildi.
