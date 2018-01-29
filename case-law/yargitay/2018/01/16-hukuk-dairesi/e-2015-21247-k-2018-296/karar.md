@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/21247 E. , 2018/296 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda, ... Mahallesi çalışma alanında bulunan 239 ada 21 ve 56 parsel sayılı sırasıyla 1.442.45 ve 374,69 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği, miras yoluyla gelen hak, taksim ve satın almaya dayanılarak davalı ... adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazların babası ...’ye ait olduğunu ve ölümünden sonra mirasçılar arasında yapılan taksim sonucunda kendisine düştüğünü ileri sürerek tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu 239 ada 21 ve 56 parsel sayılı taşınmazların fen bilirkişi raporunda (21B) ve (56B) harfleriyle gösterilen temyize konu kısımlarının tapu kayıtlarının iptali ile davacı adına tapuya tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalıdan alınmasına, 29.01.2018 gününde oybirliği ile karar verildi.
