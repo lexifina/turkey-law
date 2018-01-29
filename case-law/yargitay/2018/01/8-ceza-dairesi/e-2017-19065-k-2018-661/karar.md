@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/19065 E. , 2018/661 K.
+
+"İçtihat Metni" Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında 29.11.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 292/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ANTALYA 3. Asliye Ceza Mahkemesinin 20.04.2017 gün ve 2017/120 esas, 2017/328 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 29.01.2018 gününde oybirliğiyle karar verildi.
