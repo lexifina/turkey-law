@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/320 E. , 2018/329 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davalıların dayandığı ve tespite esas alınan 21.09.1937 tarih ve 7 sıra numaralı tapu kaydının kapsamı olarak belirlenen 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 161, 162, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 179, 193, 194, 204, 205, 206, 208, 210, 211, 212, 214, 215, 216, 217, 230, 231, 232, 290, 294, 295 parsel sayılı taşınmazların kadastro tutanaklarının onaylı suretleri ile varsa dayanağını oluşturan kayıtlar ile kadastro sonucu oluşan tapu kayıtlarının, tespitleri hükmen kesinleşmiş ise ilgili dosyaların mahkeme ilamları ile Yargıtay ilamlarının onaylı örneklerinin,
+2- Davalı ... ve mirasçıları adına senetsizden zilyetliğe dayalı olarak tescil edilen taşınmaz bulunup bulunmadığının Adliye Yazı İşleri Müdürlüğü, Kadastro ve Tapu Müdürlüklerinden ayrı ayrı sorularak varsa, bu şekilde tespit edilen taşınmazların kadastro tespitlerinin kesinleşme durumlarını da gösterir biçimde tespit tutanaklarının onaylı örneklerinin, kesinleşmiş olanların kadastro sonucu oluşan tapu kayıtlarının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 29.01.2018 gününde oybirliğiyle karar verildi.
