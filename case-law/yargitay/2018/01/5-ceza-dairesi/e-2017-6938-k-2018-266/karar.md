@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2017/6938 E. , 2018/266 K.
+
+"İçtihat Metni"Haksız koruma tedbiri nedeniyle tazminat istemi üzerine yapılan yargılama sırasında; ... 10. Ağır Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, iddianamede olayın anlatılış biçimine ve ... 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 25/05/2017 gün ve 2017/286 E. 2017/277 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/01/2018 tarihinde oybirliğiyle karar verildi.
