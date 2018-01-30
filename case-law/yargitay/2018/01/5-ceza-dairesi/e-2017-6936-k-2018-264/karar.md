@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2017/6936 E. , 2018/264 K.
+
+"İçtihat Metni"
+5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ... 1. Asliye Ceza Mahkemesiyle ... 32. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanığı ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, ... 1. Asliye Ceza Mahkemesinin 2016/1033 Esas sayılı dava dosyası ile ... 32. Asliye Ceza Mahkemesinin 2017/189 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, ... 1. Asliye Ceza Mahkemesinin 2016/1033 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın ... 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 30/01//2018 tarihinde oybirliğiyle karar verildi.
