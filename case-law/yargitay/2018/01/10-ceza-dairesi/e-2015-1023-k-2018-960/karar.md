@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2015/1023 E. , 2018/960 K.
+
+"İçtihat Metni"Mahkeme :Çocuk Mahkemesiesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Tedavi ve denetimli serbestlik tedbirinin kesinleşmesini müteakip, infazı ile ilgili geçen 1 yıl 5 ay 7 günlük sürede zamanaşımının durması nedeniyle 5237 sayılı TCK’nın 66. maddesinin 1. fıkrasının (e) bendi ile 2. fıkrası ve 67. maddenin 4. fıkrasında öngörülen sürelerin dolmadığı dikkate alınarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 30/01/2018 tarihinde oybirliğiyle karar verildi.
