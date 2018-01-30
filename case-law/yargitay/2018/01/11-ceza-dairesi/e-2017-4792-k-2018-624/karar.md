@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/4792 E. , 2018/624 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık hakkında TCK'nın 58. maddesinin uygulanmaması isabetsizliği aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre Cumhuriyet savcısının yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- Hüküm tarihinden sonra, 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de gözetilip, sanığa önödeme önerisinde bulunulması, sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+2-Kabule göre de;
+a) 5237 sayılı TCK'nın 43. maddesinde, "değişik zamanlarda" denildiğinden, aynı kişiye karşı aynı anda işlenen eylemlerde zincirleme suça ilişkin hükümlerin uygulanma olanağının bulunmaması, dosya kapsamından, suça konu abonelik sözleşmelerinin aynı tarihte düzenlendiğinin anlaşılması karşısında, 5237 sayılı TCK'nın 43. maddesi uyarınca zincirleme suç koşullarının oluşmadığı, eylemin bir bütün olarak tek bir özel belgede sahtecilik suçunu oluşturduğu ancak belge sayısının TCK'nın 61. maddesi uyarınca temel cezanın tayininde nazara alınması gerektiğinin gözetilmemesi,
+b) 5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesi gerekliliği,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi gereğince istem gibi BOZULMASINA, 30.01.2018 tarihinde oybirliği ile karar verildi.
