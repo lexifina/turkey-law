@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/11921 E. , 2018/367 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli taşınmazların tespitine esas 11.02.1970 tarih 235 nolu tapu kaydının tüm tedavüllerinin, özellikle kök kayıt olan 01.03.1945 tarih ve 1 sıra numaralı tapu kaydı ile kök kaydın ifrazına ilişkin kayıt ve belgelerin, ifraz sonucu oluşan tüm tapu kayıtlarının malik ve iktisap sebebini de gösterecek şekilde bilgisayar ortamında hazırlanmış onaylı örneklerinin,
+2- Tespite esas alınan kayıtların geldisi olan 01.03.1945 tarih ve 1 sıra numaralı tapu kaydının oluşumuna esas ... Asliye Hukuk Mahkemesi'nin 17.02.1943 gün ve 1943/150 Esas, 1943/261 Karar sayılı tescil dosyası ile aynı tapu kaydının mesaha tezyidine ilişkin ... Asliye Hukuk Mahkemesi'nin 10.11.1964 gün ve 1961/29 Esas, 1964/98 Karar ile 16.05.1966 gün ve 1965/51 Esas, 1966/62 Karar sayılı dosyalarının mahkemelerinden ve Tapu Müdürlüğünden yeniden titizlikle araştırılarak bulunması halinde dosyaların, bulunamaması halinde tescil ve mesaha tahsisine ilişkin krokiler ile ilamların onaylı örneklerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 30.01.2018 gününde oybirliği ile karar verildi.
