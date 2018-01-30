@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2016/6070 E. , 2018/295 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma, zimmet
+HÜKÜM : Mahkumiyet (sanık ... hakkında), beraat (diğer sanıklar hakkında)
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+14/11/2013 havale tarihli dilekçesinde "... Ağır Ceza Mahkemesinin 2011/200 esas ve 2013/208 karar sayılı kararına karşı temyiz yoluna müracaat edilmesi düşünülmekle" ibaresiyle süre tutum talebinde bulunan... sicil nolu Cumhuriyet Savcıs...'ın, mahkemenin gerekçeli kararı üzerine yazdığı “kararın gerekçesi nazara alınarak temyiz yoluna müracaat edilmekten vazgeçilmiştir” şeklinde 16/12/2013 tarihli yazısıyla temyizden feragat ettiği anlaşılmakla; süre tutum dilekçesi veren Cumhuriyet Savcısının sanıklar yönünden lehe mi yoksa aleyhe mi temyiz isteminde bulunduğunun belli olmadığı ve 5271 sayılı CMK'nın 266. maddesinde yer alan “Kanun yoluna başvurulduktan sonra bundan vazgeçilmesi, mercii tarafından karar verilinceye kadar geçerlidir. Ancak, Cumhuriyet savcısı tarafından sanık lehine yapılan başvurudan onun rızası olmaksızın vazgeçilemez” hükmü dikkate alındığında, bu hususun (...) sicil nolu Cumhuriyet Savcısı... açıklattırılarak, aleyhe temyiz isteminde bulunmuş ve temyizden feragat etmiş ise feragata ilişkin dilekçenin gönderilmesi, aksi halde dosyanın bu Cumhuriyet Savcısının halen görevli olduğu mahalle gönderilerek gerekçeli temyiz dilekçesi düzenlenmesi sağlandıktan sonra iade edilmek üzere esası incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 30/01/2018 tarihinde oybirliğiyle karar verildi.
