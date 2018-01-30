@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/20043 E. , 2018/247 K.
+
+"İçtihat Metni"Davacı ...AŞ. vek. Av. ... ile davalılar 1-... 2-... 3...Taah. Nak. İmal. İç ve Dış Tic. Ltd. Şti. vek. Av. ... 4-... 5-... 6-... arasındaki itirazın iptali davası hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 20/06/2014 gün ve 2013/230 E.- 2014/223 K. sayılı hükmün davalılar ..., ...,Taah. Nak. İmal. İç ve Dış Tic. Ltd. Şti. vekili ile diğer davalılar tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- K A R A R -
+
+Dairemizce 2016/220 E. - 2016/13889 K. sayılı 24.10.2016 tarihli karar ile dosyadaki eksikliklerin giderilmesi için dosya geri çevrilmiş ise de; geri çevirme kararındaki 2 nolu bentteki husus eksik şekilde yerine getirilmiş, 1 nolu bent ise yerine getirilmeden dosya gönderilmiştir. Dairemiz kararı uyarınca;
+1-Hükmü temyiz eden davalılar ve davalılar vekili tarafından Harçlar Kanununa göre hüküm altına alınan değer üzerinden hesaplanan olan 22.800,39 TL karar ve ilam harcının 1/4'ü olan 5.700,09 TL tutarında nispi temyiz harcının yatırılması gerekirken bir adet maktu ve 4.660,30 TL nispi temyiz harcı yatırıldığı görülmüş olup, eksik yatan kısmın ikmali için temyiz eden davalılara ve davalılar vekiline muhtıra çıkarılarak HUMK'nun 434/3. maddesi uyarınca işlem yapılması,
+2-Dairemize gönderilen dava konusu ... 3. İcra Müdürlüğü'nün 2013/706 sayılı UYAP çıktısı şeklindeki takip dosyasının incelemesinde, bir kısım ödeme emirleri ile itiraz dilekçelerinin bulunmadığı görülmekle; söz konusu icra dosyasının takip talebi, ödeme emirleri, ödeme emirlerinin borçlulara tebliğ şerhini içeren okunaklı tebligat belgeleri ile borçluların ödeme emirlerine itiraz dilekçelerini içeren aslının eklenerek birlikte gönderilmesi,
+SONUÇ: Yukarıda açıklanan nedenlerle, (1) ve (2) nolu bentlerde belirtilen eksiklikler tamamlanarak işlem yapıldıktan sonra yeniden gönderilmek üzere dosyanın mahkemesine tekrar GERİ ÇEVRİLMESİNE, gereksiz gecikmelere meydan verilmemesi yönünden geri çevirme kararının yerine getirilmesinde titizlik gösterilmesi hususunda ilgililerin uyarılmasına, 30/01/2018 gününde oybirliğiyle karar verildi.
