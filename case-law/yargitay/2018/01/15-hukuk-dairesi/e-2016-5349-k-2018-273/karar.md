@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2016/5349 E. , 2018/273 K.
+
+"İçtihat Metni"
+Davacı ... İnş. Taah. Nak.San. ve Tic. Ltd. Şti. ile davalılar .... vs. arasındaki davadan dolayı ... . Asliye Ticaret Mahkemesince verilen 03.12.2015 gün ve 2014/2430-2015/1661 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Bilindiği üzere, 492 sayılı Harçlar Kanunu'nun 16, 30 ve 32. maddeleri uyarınca davacının temyiz itirazlarının incelemesinin yapılabilmesi için her bir dava açısından maktu temyiz karar harcı ile 143,50 TL temyiz başvuru harcının yatırılması zorunludur. Davacı tarafından ise sadece ana davaya dair harç yatırılmış olup, birleşen davalar açısında harç yatırılmamıştır. Harçlar Kanunu'nun 32. maddesi uyarınca eksik harçlar ikmâl edilmeden temyiz incelemesi yapılamayacağından, davacının temyiz itirazlarının incelemesinin yapılabilmesi için birleşen diğer iki dava için 143,50’şer TL temyiz başvuru harcı ile 29,20’şer TL maktu temyiz karar harcının 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 434/III. maddesinde gösterilen prosedürün uygulanması suretiyle ikmâlinin sağlanması, ondan sonra dosyanın Dairemize gönderilmesi için mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahalline GERİ ÇEVRİLMESİNE, 30.01.2018 gününde oybirliğiyle karar verildi.
