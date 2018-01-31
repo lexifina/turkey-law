@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2015/6220 E. , 2018/609 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 7.Asliye Hukuk Mahkemesinden verilen 06.05.2014 gün ve 2013/407 Esas 2014/121 Karar sayılı kararın Yargıtayca incelenmesi taraflar vekillerince istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+
+-KARAR-
+
+492 sayılı Harçlar Kanununa bağlı I sayılı tarifenin "Yargı Harçları" başlığını taşıyan bölümünün karar ve ilam harcı başlıklı III.kısmının 1.fıkrasında, konusu belli bir değerle ilgili bulunan davalarda esas hakkında karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden tarifede gösterilen oranda nispi karar ve ilam harcı 2-a fıkrasında ise, 1.fıkra dışında kalan davalarla, taraf teşkiline imkan bulunmayan davalarda verilen esas hakkındaki karar ve davanın reddi kararlarında maktu karar ve ilam harcı; IV.kısmında da, temyiz başvuru harcı alınacağı hükme bağlanmıştır.
+Öte yandan, 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK nın geçici 3.maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun HMK:' nın 434.maddesinde temyiz dilekçesi verilirken gerekli harcın tamamının ödenmesi gerektiği belirtilmiş; harcın tamamının ödenmemesi halinde yapılacak işlemin usul ve esasları gösterilmiş; 10.05.1965 tarih 1/1 sayılı İçtihadı Birleştirme Kararıyla da peşin ödenmesi gerekli temyiz harcının; karar altına alınan karar ve ilam harcının dörtte biri olacağı kabul edilmiştir.
+Somut olayda, asıl davada 5.000 TL tazminatın davalı-karşı davacıdan alınmasına, karşı dava yönünden ise 9.204.-TL bedelin davacılar-karşı davalılardan tahsiline karar verildiği, kabul edilen miktarlar üzerinden hesaplanan asıl davada 341.55-TL ve karşı davada 628.72-TL karar ve ilam harcının alınmasının hükme bağlandığı, hükmü temyiz eden taraflardan mahkemece hükmedilen karar ve ilam harcının dörtte biri oranında davacılar-karşı davalılardan 157,18-TL ve davalı karşı davacıdan 85.38-TL nisbi temyiz karar harcı alınması gerekirken her iki taraftan maktu temyiz karar harcı alınmak suretiyle dosyanın temyiz incelemesi için gönderildiği anlaşılmaktadır.
+Bu durumda, HUMK'nun 434. (HMK. 366 yollamasıyla 344.) maddesi hükmü gözetilmek suretiyle temyiz eden taraflardan temyiz harcının tamamının tahsil edilmesi, ondan sonra dosyanın gönderilmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 31.01.2018 tarihinde oybirliğiyle karar verildi.
