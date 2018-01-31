@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/5030 E. , 2018/678 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dağcılar Dayanıklı Tüketim Malları isimli GSM hat satışı bayisi işleten sanığın, şikayetçi adına sahte abonelik sözleşmesi ile telefon hattı çıkartarak özel belgede sahtecilik suçunu işlediğinin iddia ve kabul edildiği olayda; GSM yazı cevabı ve sanığın ikrarına göre sanığa ait işyerinde düzenlendiği sabit olan sözleşmedeki imzanın, müştekiye ait olmadığının tespit edildiği ve menfaatin sanığa ait olduğu cihetle, suçun subut bulduğu anlaşıldığından, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+1- Gerekçeli karar başlığında; suç tarihinin abonelik sözleşmesinin tarihi olan “09/04/2011" yerine "27.04.2011" olarak yanlış yazılması,
+2- Hükümden sonra, 19.02.2014 tarih ve 28918 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan aynı Kanunun 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükümleri ve TCK'nun 7. maddesi karşısında; özel hüküm niteliğinde bulunup lehe olan ve ön ödeme önerisi gerektiren sanığın eyleminin yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 31.01.2018 tarihinde oybirliğiyle karar verildi.
