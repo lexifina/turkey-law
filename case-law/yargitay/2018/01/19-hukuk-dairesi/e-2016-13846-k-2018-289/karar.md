@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2016/13846 E. , 2018/289 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, davalı tarafından davacı hakkında kefil sıfatıyla icra takibi başlatıldığını, davacının 12.07.2013 tarihli kredi sözleşmesinde kefil sıfatıyla imzasının bulunduğunu, kredi sözleşmesine ekli kefalet sözleşmesinin kefalet miktarı ve tarihe ilişkin bölümlerinde yer alan "375.000" TL ve "12.07.2013" yazılarının müvekkilinin eli ürünü olmadığını, bu kısımların davalı banka çalışanlarınca sonradan yazıldığını belirterek, dava konusu genel kredi sözleşmesinin müteselsil kefil sıfatı ile müvekkili açısından kesin geçersiz ve hükümsüz olduğunun ve geçersiz sözleşmeye dayalı olarak başlatılan takip dosyasında müvekkilinin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davalının çekilen ihtarnameye ve açılan icra takibine itiraz etmediğini, bu şekilde dava açmasının Medeni Kanunun 2. maddesi kapsamında dürüstlük kuralına aykırı olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, yapılan yargılama ve benimsenen bilirkişi raporuna göre, taraflar arasında akdedilen genel kredi sözleşmesinin kefil imza sayfasında yer alan kefalet tarihi ile kefalet tutarına ilişkin kısımların davacı tarafından doldurulmadığı, dava konusu kefalet sözleşmesinin, TBK'nın 583. maddesinde düzenlenen şekil şartlarının eksik olması ve davacının el yazısı ile doldurulmaması nedeniyle kesin hükümsüz olduğu, bu sözleşmeye dayalı olarak davacı hakkında başlatılan takip dosyasında borçlu olamayacağı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davalıdan alınmasına, 31/01/2018 gününde oybirliğiyle karar verildi.
