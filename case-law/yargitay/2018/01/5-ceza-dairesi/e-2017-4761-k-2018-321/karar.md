@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2017/4761 E. , 2018/321 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Rüşvet alma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Katılan ... tarafından kaydedilen CD görüntülerinin Kanunla düzenlenen usul ve esaslara uyulmadan elde edildiği, Anayasa'nın 38. maddesindeki “kanuna aykırı olarak elde edilmiş bulgular delil olarak kabul edilemez”, CMK'nın 206/2-a bendindeki “delil kanuna aykırı olarak elde edilmişse reddolunur” ve aynı Kanunun 217/2. maddesindeki “yüklenen suç hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilir” hükümleri nazara alındığında hukuka aykırı olarak elde edilmiş kayıtların soruşturma veya kovuşturma sırasında kullanılamayacağı, mahkumiyet hükmüne ispat aracı olamayacağı, kaldı ki bahse konu görüntü kaydının ani gelişen ve bir daha elde edilme imkanı bulunmayan kanıt niteliğinde de sayılamayacağı anlaşılmakta ise de, hukuka aykırı olarak elde edilmiş bu deliller dışlandığında dosya kapsamındaki diğer delillerin hüküm kurmaya yeterli olduğu değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Rüşvet suçuna konu olan menfaatin kamu görevlisi kişiye görevinin gereklerine uygun ya da aykırı olan bir işi yapması veyahut da yapmaması için verilip verilmediği hususunun hiçbir duraksamaya yer vermeyecek şekilde belirlenmesi ve buna bağlı olarak suç niteliğinin tayini bakımından, katılan hakkında suç tarihi ve öncesinde 5607 sayılı Kaçakçılık Yasasına muhalefet suçuna ilişkin olarak açılmış bir soruşturma ve dava olup olmadığının tespitiyle varsa bu evrakların dosya arasına alınmasından, emanete alınan ve rüşvete konu olduğu iddia edilen cep telefonlarının kaçak telefonlardan olup olmadığının belirlenmesinden sonra, telefonların kaçak olmadığının tespit edilmesi halinde, sanığın eyleminin “icbar suretiyle irtikap”, kaçak olduğunun belirlenmesi durumunda ise “rüşvet alma” suçunu oluşturacağı gözetilmeden eksik inceleme ile suç vasfının tayini suretiyle yazılı şekilde hüküm kurulması,
+Kabule göre de;
+Anayasa Mahkemesinin 08/10/2015 tarih ve E. 2014/140; K. 2015/85 sayılı Kararının Resmi Gazetenin 24/11/2015 tarih ve 29542 sayısında yayımlanarak yürürlüğe girmiş olması nedeniyle sanık hakkında TCK'nın 53/1. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca hükmün BOZULMASINA, 31/01/2018 tarihinde oybirliğiyle karar verildi.
