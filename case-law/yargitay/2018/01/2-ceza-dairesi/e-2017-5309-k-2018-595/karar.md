@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2017/5309 E. , 2018/595 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin temyiz isteminin sanık hakkında mahkemece eksik inceleme sonucu mahkumiyet hükmü tesis edildiğine, ikrarı bulunan sanık hakkında etkin pişmanlık hükümleri ile lehe kanun hükümlerinin uygulanmadığına, hükmen tutuklamanın cezanın infazına yönelik olduğuna; sanık ... müdafiinin temyiz isteminin ise sanığın olay tarihinde sadece gözcülük yaptığına, aracın camının kırılması ile ilgisinin olmadığına, zararı karşılamak istemesine rağmen cezaevinde olması nedeni ile karşılayamadığına, samimi ikrarı bulunan ve olayın aydınlatılmasına yardımcı olan sanık hakkında alt sınırdan uzaklaşılarak hüküm kurulduğuna, hükmen tutuklamanın cezanın infazına yönelik bir karar olduğuna yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanıklar hakkında katılana yönelik eylemleri sebebiyle hırsızlık suçundan kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanıklar müdafiilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye mahkemesi, 7. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, 31/01/2018 gününde oybirliğiyle karar verildi.
