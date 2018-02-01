@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2017/26436 E. , 2018/679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 27/02/2017 gün ve 2016/5278 Esas - 2017/6797 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davanın kabulüne dair mahkemece verilen karar, davalı idare vekilinin temyizi üzerine Dairemizce düzeltilerek onanmış; bu karara karşı, davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dava konusu taşınmaza, dairemiz denetiminden geçip onanarak kesinleşen ... Köyü 31 parsel sayılı taşınmazın emsal taşınmaz olarak kabul edilerek dava tarihine uyarlanıp m2 birim fiyatı tespit edilerek bu miktar üzerinden el atılan bölümünün bedelinin hesaplandığı,
+Dairemizin 27.02.2017 gün ve 2016/5278 Esas - 2017/6797 Karar sayılı düzeltilerek onama kararının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Arsa niteliğindeki taşınmazlara emsal karşılaştırması yapılarak değer biçilmesi yöntem itibariyle doğru olmakla birlikte, alınan rapor hüküm kurmaya elverişli değildir.Şöyle ki;
+1)Dava konusu taşınmaza, emsal taşınmaz olarak kabul edilen ... Köyü 31 parsel, dosya içerisine alınan 2012/157 Esas sayılı dosyada kabul edilen emsal olup, dava tarihine uyarlanarak m2 birim fiyatı tespit edilmiş ve bu miktar üzerinden el atılan bölümünün bedeli hesaplanmıştır. Bir başka dosyada emsal olarak incelenen taşınmaz esas alınarak, emsal incelenmesine dayanmadan, yazılı şekilde yapılan inceleme kabul edilmemiştir.
+Bu itibarla; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde resen emsal celbi yoluna gidilmesi, dava konusu taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2)Dosyada bulunan kanıt ve belgelere göre, dava konusu taşınmaza davalı idarece 04/11/1983 tarihinden önce el atıldığından kamulaştırmasız el atma nedeniyle tazminata ilişkin davada maktu harç ve maktu vekalet ücretine hükmedilmesi gerekirken nisbi harç ve vekalet ücretine hükmedilmesi,
+Doğru görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, 01/02/2018 gününde oybirliğiyle karar verildi.
