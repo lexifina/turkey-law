@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2014/7294 E. , 2018/325 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik, 6136 sayılı Yasaya muhalefet
+HÜKÜM : ...'ın tefecilik suçundan beraatine, ..., ..., ..., ..., ...'un tefecilik suçundan mahkumiyetine, İsmek Keklik'in 6136 sayılı Kanuna muhalefet suçundan mahkumiyetine
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Birleşen dava dosyalarındaki sanık ... ve ... hakkında tehdit suçundan, müşteki sanık ... hakkında iftira suçundan kamu davası açıldığı halde hüküm kurulmadığı anlaşılmakla zamanaşımı süresi içinde bu hususlarda karar verilmesi mümkün görülmüştür.
+1-Sanık ... hakkında 6136 sayılı Kanuna muhalefet suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+01/09/2010 tarihli İş yeri arama ve el koyma tutanak içeriğine göre sanığın eylemine uyan 6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanunun 13/1. madde ve fıkrası uyarınca cezalandırılması gerektiği gözetilmeden suç vasfında yanılgıya düşülerek aynı Yasanın 13/3. maddesinden hüküm kurulması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesinin 08/10/2015 tarih ve E. 2014/140; K. 2015/85 sayılı kararının infaz aşamasında gözetilmesi mümkün bulunmuş, delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık ... müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA,
+2-Sanık ... hakkında tefecilik suçundan verilen beraat hükmü ile sanıklar ..., ..., ..., ... ve ... hakkında tefecilik suçundan kurulan mahkumiyet hükümlerinin temyiz incelemesinde ise ;
+Sanıklar hakkında tefecilik suçundan kamu davası açıldığı, Hazinenin bu suçun zarar göreni olduğu, bu sıfatının gereği olarak CMK'nın 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve diğer haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanununun mağdur ve katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı biçimde hükümler kurulması,
+Kanuna aykırı, sanıklar müdafiileri ile müşteki Hazine vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, tefecilik suçu yönünden esası incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 01/02/2018 tarihinde oybirliğiyle karar verildi.
