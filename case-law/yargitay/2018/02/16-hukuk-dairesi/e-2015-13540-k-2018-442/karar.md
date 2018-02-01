@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/13540 E. , 2018/442 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- ... Köyü çalışma alanında bulunan temyize konu 121 parsel sayılı taşınmazın 56 sayılı, 241 parsel sayılı taşınmazın 139 ve 172 sayılı, 266 parsel sayılı taşınmazın 168 sayılı tevzi parsellerine isabet ettiği öne sürüldüğünden, Toprak Tevzi Komisyonu tarafından tanzim edilen belgelerin hangi kurumda olduğu belirlendikten sonra 41 nolu Toprak Tevzi Komisyonunun 56, 139, 172 ve 168 sayılı toprak tevzi parsellerine ait belirtmelik paftası, belirtmelik tutanağı, tablendikatif listesi ve varsa toprak tevzi sırasında uygulanan tapu kayıtları ile tevzi sonucu oluşan tapu kayıtlarının ve varsa toprak tevzi haritasının onaylı örneklerinin,
+2- Davacı Hazinenin tutunduğu 09.05.1967 tarih 133 sıra numaralı tapu kaydının tesisinden itibaren tüm tedavüllerinin Tapu Müdürlüğü ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığın'dan sorularak getirtilmesi, tapu kayıtları revizyon görmüş ise revizyon gördüğü taşınmazların da tutanak örnekleri ile tapu kayıtlarının getirtilerek dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 01.02.2018 gününde oybirliğiyle karar verildi.
