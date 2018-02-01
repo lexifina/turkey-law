@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2017/3973 E. , 2018/1117 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki menfi tesbit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ile 07.03.2014 tarih ve TRML 0079 nolu, 17.100,00 TL bedelli devre mülk satış sözleşmesi imzaladığını, sözleşme nedeniyle toplam değeri sözleşme bedeli tutarında 60 adet senet imzalayarak davalıya verdiğini, tapuda devir işleminin gerçekleşmediğini belirterek 07.03.2014 tarihli 17.100,00 TL. bedelli devremülk sözleşmesinin iptalini ve sözleşme nedeniyle imzalanan senetlerden dolayı borçlu olmadığının tespitini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, Davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacı, 07.03.2014 tarihli devre mülk satış sözleşmesinin iptali ve sözleşme nedeniyle imzalanan senetlerden dolayı borçlu olmadığının tespiti istemiyle eldeki davayı açmıştır. Mahkemece, taraflar arasında imzalanan devre mülke ilişkin dava konusu sözleşmede cayma hakkının bulunmadığı, taraflar arasındaki sözleşme ilişkisinin 4077 sayılı yasa kapsamında kaldığı, dava tarihinde yürürlükte olan 4077 sayılı yasada devre mülke ilişkin sözleşmelerden cayılması ile ilgili bir düzenleme bulunmadığı gerekçesiyle davanın reddine karar verilmiştir. Oysa ki taraflar arasında imzalanan devremülk satış sözleşmesinin “SÖZLEŞME KONUSU” başlıklı 2. maddesinde 'İş bu sözleşmenin konusu ... OTEL İŞLETMELERİ TURİZM İNŞAAT TİCARET ANONİM ŞİRKETİ’ne ait ... İli, ... İlçesi, ... Orman Mevkii, G22D14C2D pafta 3015 ada 1,4,5,6 v3 7 parsellerinin 7/3650 hissesinin satışı, satış bedeli, teslimi, site aidatı, resim, harç ve vergilerin ödeme koşulları ile ilgili alıcı ve satıcı arasındaki karşılıklı taahhütleri kapsar.' şeklinde ifade edilen hükümle taraflar arasında devremülk satış sözleşmesi yapıldığı ve söz konusu sözleşmenin resmi şekil şartına tabi olduğu ve taraflar arasında imzalanan sözleşmenin resmi şekilde yapılmadığından geçersiz sözleşmeye dayalı olarak tarafların verdiklerini iade edecekleri değerlendirilerek davanın kabulüne karar verilmesi gerekirken az yukarıda belirtilen hatalı gerekçe ile davanın reddine karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 01/02/2018 gününde oybirliğiyle karar verildi.
