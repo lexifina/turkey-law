@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2017/4691 E. , 2018/1132 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki sözleşmenin iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı şirket ile devremülk satış sözleşmesi imzaladığını, satış bedeli olarak 45.000,00.-TL'yi ödediğini, sözleşme konusu taşınmazın inşasının sözleşmede belirtilen tarihler içerisinde tamamlanmadığını, devremülk devrinin yapılmadığını belirterek, sözleşmenin feshi ile ödediği 45.000,00 TL'nin iadesine karar verilmesini istemiştir.
+Davalı, tapuda devir işleminin yapıldığını belirterek davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne, taraflar arasında imzalanan 05/12/2011 tarih, 17997 sayılı hisseli gayrimenkul satış sözleşmesi, 25/02/2012 tarih, 18759, 18760, 18758, 18761 ve 18757 sayılı hisseli gayrimenkul satış sözleşmelerinin feshine, ... ili ... İlçesi ... köyü B Blok 3. Kat 26 numaralı bağımsız bölümde davacı adına bulunan 1/36 hisse, aynı yer G blok 2. Kat 21 numaralı bağımsız bölümde davacı adına bulunan 1/12 hisse, aynı yer G Blok 1. Kat 13 numaralı bağımsız bölümde davacı adına bulunan 1/18 hisseye ait tapuların davacı adına olan hisselerin iptaline, Davacı tarafından davalıya ödenmiş olan 45.000,00 TL bedelin dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının sair temyiz itirazlarının reddi gerekir.
+2-Dava, davacı tarafından imzalanan devremülk satış sözleşmesinin feshi ile ödenen bedelin iadesine ilişkindir. Taraflar arasında devremülk satış sözleşmesi imzalanmıştır. Söz konusu sözleşme incelendiğinde tapuda pay devrini içeren bir sözleşme olduğu anlaşılmaktadır. Söz konusu tapunun davacıya verildiği anlaşılmaktadır. Dosya kapsamında dava konusu taşınmazın tapuda arsa vasfının olduğu ve henüz kullanıma hazır olarak devrinin gerçekleşmediği görülmektedir. Mahkemece, davacıya devri gerçekleştirilen tapunun, davalı tarafa iade edilmesine karar verilmesi gerekirken, davanın kabulüne, davacı adına olan tapuların iptaline karar verilip aynı zamanda tapunun davalıya tesciline karar verilmemesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA,, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 01/02/2018 gününde oybirliğiyle karar verildi.
