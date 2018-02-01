@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/22399 E. , 2018/910 K.
+
+"İçtihat Metni" Kumar oynanması için yer ve imkan sağlama suçundan sanık ... hakkında 18.12.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 228/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ERMENEK Asliye Ceza Mahkemesinin 22.02.2017 gün ve 2016/333 esas, 2017/47 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suç kastının bulunmadığına, eksik inceleme ile karar verildiğine yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 01.02.2018 gününde oybirliğiyle karar verildi.
