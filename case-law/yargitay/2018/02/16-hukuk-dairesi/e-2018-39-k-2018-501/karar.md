@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/39 E. , 2018/501 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 27/10/2017 tarihli geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir. Bu nedenle;
+...Mahallesi’nde bulunan çekişmeli eski 105 ada 1, 2, 3, 4, 5; 107 ada 3, 5, 6 ve 11 (yeni 152 ada 1, 3, 4, 5, 6; 154 ada 6, 7, 8 ve 11) parsel sayılı taşınmazların tapu kayıtlarından son olarak imar ya da ifraz işlemi neticesinde tescillerinin yapıldığı anlaşılmakta olup söz konusu taşınmazların öncesinde bir kadastro parselinden imar ya da ifraz işlemi neticesinde elde edilip edilmediklerinin Tapu ve Kadastro Müdürlüklerinden ayrı ayrı araştırılarak kadastro parselinden ayrıldıklarının anlaşılması halinde söz konusu kadastro parsellerine ait kadastro tutanakları, kadastro sonucu oluşan tapu kayıtları ve tüm gitti kayıtlarının bir birini takip eder şekilde eksiksiz olarak onaylı örneklerinin getirtilerek dosyasına konulması, geri çevirme kararında sözü edilen eksikliklerin titizlikle takip edilmesi, geri çevirme kararının tam olarak yerine getirilmemesinde ihmali ya da kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun unutulmaması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.02.2018 gününde oybirliğiyle karar verildi.
