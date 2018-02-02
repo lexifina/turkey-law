@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/20880 E. , 2018/514 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... Köyü çalışma alanında bulunan ve 1958 yılında yapılan kadastro çalışmaları sırasında tespit harici bırakılan taşınmazlar hakkında, miras yoluyla gelen hak ve kazandırıcı zamanaşımı zilyetliğine dayanarak adına tescili istemiyle dava açmıştır. Mahkemece, usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, 13.12.2013 tarihli fen bilirkişi raporunda (A) harfi ile gösterilen 1.893,08 metrekare ve (B) harfi ile gösterilen 255,46 metrekare yüzölçümündeki taşınmazların davacı ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... temscilcisi ve davalı ... Belediye Başkanlığı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalı belediyeden alınmasına, 02.02.2018 gününde oybirliği ile karar verildi.
