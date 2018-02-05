@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2016/10471 E. , 2018/1182 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye, takdire, iddiaya dayanak alınan tespit tutanağında kayıtsız sayaçtan elektrik kullanılması dışında sayaca, yapılan tüketimi kaydetmesine engel olacak bir müdahalede bulunulduğuna, eksik kayda, tüketimin düşürülmesine veya sayacın kullanıcı tarafından sıklıkla değiştirilerek kullanıldığına dair hiçbir tespit yer almaması, 08/09/2014 tarihli bilirkişi raporunda zati sayaç üzerinde tespit edilen tüketimin kurulu güce uygun ve kayıtlı dönem tüketimi ile uyumlu olduğunun belirtilmesi, soruşturma evresinde de karşılıksız yararlanmayı ortaya koyan delil toplanmadığının anlaşılması karşısında; sanığın atılı suçtan beraati yerine sanık hakkında ceza verilmesine yer olmadığına dair karar verilmesi,
+Kabüle göre de,
+2- Karşılıksız yararlanma suçu bakımından özel bir etkin pişmanlık düzenlemesi olan 5237 sayılı TCK' nın 168/5. maddesi gereğince ve kanun koyucunun amacı doğrultusunda katılan kurumun uğradığı zararı, suç tutanağı ile belirlenmiş veya belirlenecek olan vergili ve cezasız tutarı, ödemesi halinde hakkında kamu davası açılamayacağı hususu, ödeme süresi ve yeri soruşturma merciince sanığa bildirilmeden, bildirime ilişkin belge denetime esas şekilde dosyaya konmadan, sanığa dava açılmasını engelleme imkanı tanınmadan kamu davası açılması karşısında; bunun iddianamenin iadesi sebebi olduğu gözetilmeden kabul edilip yapılan yargılamada, dosya içerisinde bulunan dekonta göre sanığın kaçak kullanım bedelini 07/04/2015 tarihinde ödediğinin anlaşılması karşısında, kovuşturma koşulu gerçekleşmediğinden sanık hakkında 5271 sayılı CMK' nın 223/8. maddesi uyarınca düşme kararı verilmesi gerekirken yazılı şekilde ceza verilmesine yer olmadığına dair karar verilmesi,
+3- 5237 sayılı TCK' nın 168/5.maddesi ve 6352 sayılı yasanın 103. maddesi ile 5352 sayılı Adli Sicil Kanununun 6. maddesine eklenen 2. fıkrası uyarınca adli sicilde bunlara mahsus sisteme kaydı işlemlerinin mahkemesince yerine getirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 05/02/2018 tarihinde oybirliği ile karar verildi.
