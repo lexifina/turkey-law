@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2016/4295 E. , 2018/495 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı Maliye Hazinesi aleyhine 10/12/2014 gününde verilen dilekçe ile haksız el koymadan kaynaklanan tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 08/10/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dosyadaki bilgi ve belgelerden; talebe esas ceza dosyası aslının dosya içerisine alınmadığı anlaşılmaktadır. Davanın niteliği gereği ... Asliye Ceza Mahkemesi'nin 2004/178 esas ve 2006/1 karar sayılı dosya aslı dosya içine alınmak üzere geri çevrilmesi gerekmiştir.SONUÇ: Temyiz olunan kararın yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 05/02/2018 gününde oybirliğiyle karar verildi.
