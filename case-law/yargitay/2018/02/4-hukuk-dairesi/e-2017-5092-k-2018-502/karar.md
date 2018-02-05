@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2017/5092 E. , 2018/502 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı .... vekili Avukat ... tarafından, davalı ... aleyhine 07/04/2009 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 11/12/2014 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Mahkeme gerekçeli kararında dava tarihinin 07/04/2009 olması gerekirken Yargıtay bozması sonrasında dosyanın UYAP sistemine kayıt tarihi olan 11/06/2013 olarak yazılması mahalde düzeltilebilir maddi hata olarak görülmekle bozma sebebi yapılmamıştır.Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 05/02/2018 gününde oybirliğiyle karar verildi.
