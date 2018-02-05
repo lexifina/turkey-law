@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/24300 E. , 2018/586 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-...Yapı Dış Cephe Mermer ve Granit İnş. Tic. San. Ltd. Şti. adına Av. ... 2- ... mirasçıları a-... b-... c-... d-... e-... f-... g-... h-... ı-... adlarına Av. ... arasındaki dava hakkında Batman İş Mahkemesinden verilen 26.05.2015 günlü 2012/281 E. - 2015/486 K. sayılı hükmün, davacı Kurum ile davalı şirket vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyanın incelenmesinde; bir kısım davalıların muris ...'un mirasçıları oldukları, dosyaya sunulan cevap dilekçesinde ...'ın da mirasçı olarak gösterildiği, vekaletnamede adı geçenin de ismi olduğu anlaşılmakla; dosyada murisin mirasçılarını gösteren mirasçılık belgesi ile nüfus kayıt örnekleri bulunmadığından, bu evrakların da temin edildikten ve işbu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum ile davalı şirket vekillerinin temyiz itirazlarının bu noksanlık giderilip dosyanın gönderilmesinden sonra incelenmesine, 05.02.2018 gününde oybirliğiyle karar verildi.
