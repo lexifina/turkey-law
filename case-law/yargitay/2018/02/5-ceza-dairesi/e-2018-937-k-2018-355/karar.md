@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/937 E. , 2018/355 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Nevşehir 1. Ağır Ceza Mahkemesiyle Şanlıurfa 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nevşehir 1. Ağır Ceza Mahkemesinin 27/12/2017 gün ve 2017/290 E. 2017/282 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/02/2018 tarihinde oybirliğiyle karar verildi.
