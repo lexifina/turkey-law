@@ -1,0 +1,16 @@
+23. Hukuk Dairesi 2015/8124 E. , 2018/240 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın görevsizliğine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, müvekkili idarenin dava dışı borçludan olan alcağı nedeniyle araçlarına haciz konulduğunu ve satış sonrası düzenlenen sıra cetvelinde paranın davalı ile garameten paylaştırılmasına karar verildiğini, müvekkil idarece genel bütçeye gelir kaydedilen vergi, resim, harç ile vergi cezaları ve bunlara bağlı zam ve faizleri tahsile yetkili olduğunu, müvekkil idarece konulan hacizlerde 1. sırada olması halinde satışa konu menkul ve gayri menkullerde takip ve eşyanın aynından doğan borçlar hariç olmak üzere kalan tüm tutarın müvekkil hesaplarına gönderilmesi gerektiğini ileri sürerek sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, mahkemenin görevsiz olduğunu, itirazın süresinde olmadığını, sıra cetvelinin usul ve yasaya uygun olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre davacının itirazının sıraya ilişkin olduğu ve bu durumda görevli mahkemenin icra hukuk mahkemeleri olduğu gerekçesi ile mahkemenin görevsizliğine karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddi gerekmiştir.
+2-Karar tarihinde yürürlükte olan HMK'nın 115/2. maddesi uyarınca, mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Bu durumda mahkemece, HMK'nın 114/1-c madde hükmü gereğince anılan yasal düzenleme gözönünde bulundurularak, göreve ilişkin dava şartı noksanlığı bulunduğu gerekçesiyle, davanın usulden reddine karar verilmesi ile yetinilmesi gerekirken, karar tarihinde yürürlükte olmayan ve göreve ilişkin dava şartı öngörmeyen HUMK'nın göreve ilişkin 7 ve 27. madde hükümlerine uygun olarak gerekçede ve hüküm fıkrasında "mahkememizin görevsizliğine" ibarelerine yer verilmesi de hatalı olmuştur.
+Ne var ki, karar sonucu itibariyle doğru olduğundan, HUMK'nın 438/son maddesi uyarınca gerekçesi kısmen değiştirilerek ve hüküm fıkrasında yapılan yanlışlığın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, HUMK'nın 438/7. maddesi uyarınca hüküm fıkrasının aşağıda yazılı olduğu şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenle, davalı vekilinin temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenle, kararın gerekçesinin kısmen değiştirilmesine, “HÜKÜM” bölümünün 1. paragrafında yer alan "Mahkememizin görevsizliğine” ibaresinin çıkarılmasına ve 1. paragrafına "Mahkemenin görevine ilişkin dava şartı noksanlığı bulunduğundan HMK'nın 114/1-c ve 115/2. maddeleri uyarınca davanın usulden reddine" ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, karar düzeltme yolu kapalı olmak üzere, 05.02.2018 tarihinde oybirliğiyle karar verildi.
