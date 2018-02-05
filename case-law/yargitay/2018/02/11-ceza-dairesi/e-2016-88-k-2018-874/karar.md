@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/88 E. , 2018/874 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1)Ayrıntıları Yargıtay Ceza Genel Kurulunun 12.02.2012 gün, 2012/1445-2013/54 ve 24.09.2013 gün, 2012/1506-2013/391 sayılı ve benzer kararlarında açıklandığı üzere; Resmi belgede sahtecilik suçu seçimlik hareketli bir suç olarak tanımlanmıştır. Birinci seçimlik hareket, resmi belgeyi sahte olarak düzenlemektir. Bu seçimlik hareketle, resmi belge esasında mevcut olmadığı halde, mevcutmuş gibi sahte olarak üretilmektedir. İkinci seçimlik hareket, gerçek bir resmi belgeyi başkalarını aldatacak şekilde değiştirmektir. Bu seçimlik hareketle, esasında mevcut olan resmi belge üzerinde silmek veya ilaveler yapmak suretiyle değişiklik yapılmaktadır. Üçüncü seçimlik hareket ise, sahte resmi belgeyi bilerek kullanmaktır. Bu seçimlik hareketlerden herhangi birisinin gerçekleştirilmesiyle suçun oluşacağı gözetilerek; sanığın idari para cezası yaptırımı gerektiren kabahat niteliğinde olan eylemi nedeniyle 19.05.2010 tarihli "Trafik İdari Para Cezası Karar Tutanağı" nın düzenlemesi sırasında kimliği hakkında yalan beyanda bulunup belirtilen tutanağı imzalamaktan ibaret eyleminin, 5237 sayılı TCK'nın 206. maddesinde düzenlenen "resmi belgenin düzenlenmesinde yalan beyan" suçunu oluşturduğu gözetilmeden, suç niteliğinin tayininde hataya düşülerek, yazılı şekilde "resmi belgede sahtecilik" suçundan hüküm kurulması,
+2)Kabule göre de, 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 Tarih 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05.02.2018 tarihinde oybirliği ile karar verildi.
