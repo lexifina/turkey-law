@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2013/11295 E. , 2018/1041 K.
+
+"İçtihat Metni"Mahkeme : Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanığın savunmasını ve olay tutanağını da içeren soruşturma evrakının aslı ya da onaylı örneklerinin denetime olanak verecek şekilde dosyada bulundurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, diğer yönleri incelenmeksizin hükmün BOZULMASINA, 05/02/2018 tarihinde oybirliğiyle karar verildi.
