@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2015/26031 E. , 2018/1061 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararı kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Sanık ...'ın tekerrüre esas alınan İzmir 6. Asliye Ceza Mahkemesi'nin 2009/990 Esas ve 2011/774 Karar sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 141/1. maddesinde yazılı hırsızlık suçuna ilişkin olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığı anlaşılmış ise de; sanığın yine tekerrüre esas alınabilecek İzmir 2. Asliye Ceza Mahkemesi'nin 2010/229 Esas, 2011/619 Karar sayılı ilamın da TCK'nın 152/1-(a) maddesinde düzenlenen kamu malına zarar verme suçundan 10 ay hapis cezasına ait erteli ilamın olduğu, ilamın kesinleşme tarihinin 31/01/2012 tarihi olduğu, denetim süresinin de 10 ay olarak belirlendiğinin anlaşılması karşısında bu husus bozma nedeni yapılmamış, infaz aşamasında ele alınabileceği değerlendirilmiştir.
+6352 sayılı Yasa'nın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, sanıklara yüklenen yargılama giderinin 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan az olması nedeniyle Devlet Hazinesi üzerinde bırakılması hususu infaz aşamasında resen dikkate alınabileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle diğer yönleri usul ve kanuna uygun bulunan hükümlerin tebliğnameye aykırı olarak ONANMASINA, 05/02/2018 tarihinde oybirliğiyle karar verildi.
