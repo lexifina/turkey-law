@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/147 E. , 2018/402 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 6. Ağır Ceza Mahkemesiyle Çorum 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18. maddesi hükmüne ve İstanbul Anadolu 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çorum 1. Ağır Ceza Mahkemesinin 11/09/2017 gün ve 2017/234 E. 2017/133 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/02/2018 tarihinde oybirliğiyle karar verildi.
