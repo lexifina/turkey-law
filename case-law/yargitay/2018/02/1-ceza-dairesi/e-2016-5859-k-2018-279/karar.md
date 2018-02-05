@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2016/5859 E. , 2018/279 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK'nun 81, 29, 62, 53. maddeleri uyarınca 3 yıl 9 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ...’ın, mağdur ...’ı bıçakla sol aksiller altta hemotoraks ve hayati tehlikeye neden olacak şekilde öldürmeye teşebbüs ettiği olayda; 9 yıldan 15 yıla kadar hapis cezası öngören TCK'nun 35. maddesi uyarınca meydana gelen zarar ve tehlikenin ağırlığı gözönünde tutularak alt sınırdan uzaklaşılarak ceza tayini gerekir iken yazılı şekilde 9 yıl hapis cezasına hükmolunarak eksik ceza tayini,
+Oluşa ve dosya kapsamına göre de; mağdurdan sanığa ulaşan ve hakaretten ibaret eylemi nedeniyle sanığın tahrik altında atılı suçu işlediği gerekçe gösterilerek sanık hakkında nitelikli kasten öldürmeye teşebbüs suçundan verilen cezadan TCK'nun 29. maddesi uyarınca asgari oranda indirim yapılması yerine 1/2 oranında indirim yapılarak eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedenleri yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...’ın, mağdur ...’a yönelik olan kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, eleştiri nedeni saklı kalmak üzere haksız tahrik ve cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama ve sanık hakkında teşebbüs nedeniyle indirim yapılırken uygulama maddesinin gösterilmemesi yasaya aykırı ise de, bu hususlar yeniden yargılamayı gerektirmediğinden. CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine, hükmün mahsus yerinde "9 yıl hapis cezası" ibaresinden önce gelmek üzere "TCK’nun 35. maddesi uyarınca" ibaresinin eklenmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 05/02/2018 gününde oybirliği ile karar verildi.
