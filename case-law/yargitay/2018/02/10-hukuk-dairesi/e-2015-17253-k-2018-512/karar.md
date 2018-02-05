@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/17253 E. , 2018/512 K.
+
+"İçtihat Metni"
+Anadolu Restoran İşletmeleri Ltd.Şti. adına Av. ... ile SGK Başkanlığı adına Av. ... aralarındaki dava hakkında ... 2. İş Mahkemesinden verilen 26.05.2015 günlü ve 2015/111-2015/281 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı prim borcu nedeniyle tebliğ edilen ödeme emrinin iptali talebiyle dava açmıştır. Dosya içeriğinden prim borcunun iptali talebiyle idari yargıda dava açıldığı ve .... İdare Mahkemesinin 2014/1786 Esas, 2014/1737 Karar sayılı, 23.12.2014 tarihli kararı ile adli yargının görevli olduğundan bahisle görevsizlik kararı verildiği anlaşılmakla birlikte idari yargıda dava açılma tarihi ile kararın kesinleşme tarihi tespit edilemediğinden Trabzon İdare Mahkemesinin 2014/1786 Esas sayılı dosyasının aslı veya onaylı örneğinin (dava tarihi ve kesinleşme tarihini içerir belgeler) dosya içerisine alındıktan sonra iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 05.02.2018 gününde oybirliğiyle karar verildi.
