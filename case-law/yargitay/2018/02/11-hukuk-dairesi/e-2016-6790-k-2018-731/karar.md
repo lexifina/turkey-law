@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2016/6790 E. , 2018/731 K.
+
+"İçtihat Metni"...
+Taraflar arasında görülen davada .... 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 26/02/2013 tarih ve 2012/12-2013/33 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin “....” ibareli markaların sahibi olduğunu, davalının müvekkilinin izni olmadığı halde “... .... konutları” ibaresini markasal olarak işyerinde ve internet sitesinde kullandığını, bu durumun müvekkilinin marka hakkına tecavüz oluşturduğunu ileri sürerek markaya tecavüzün önlenmesini, tecavüz fiillerinin durdurulmasını, fazlaya ilişkin haklarını saklı tutarak şimdilik 8.000,00 TL maddi tazminat ile 2.000,00 TL manevi tazminatın davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili; müvekkili adına tescilli 2010/34161 sayılı “... ...+Şekil” ibareli markanın bulunduğunu, müvekkili kullanımının marka hakkına dayandığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; davalının “... ....+Şekil” ibareli markasının bulunduğu, davalının kullanımının markanın tescilli olduğu sınıflarda olduğu, bu nedenle tescile uygun kullanımın yasal olması nedeniyle marka haklarına tecavüzün söz konusu olamayacağı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz edenden alınmasına, 05/02/2018 tarihinde oybirliğiyle karar verildi.....
