@@ -1,0 +1,35 @@
+22. Hukuk Dairesi 2017/46405 E. , 2018/1678 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı ve davalı ... AŞ. vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkilinin iş sözleşmesinin davalılar tarafından haklı sebep olmadan feshedildiğini belirterek kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarının davalılardan müştereken tahsiline karar verilmesini talep etmiştir.
+Davalı ... Üretim A.Ş. vekili, ihale makamı konumunda bulunduklarını, faaliyet konuları arasında inşaat yapma işi olmadığını, eser sözleşmesi ile diğer davalı şirketlere bırakılan bir inşaat işi bulunduğunu belirterek davanın husumet ve esas yönünden reddi gerektiğini savunmuştur.
+Diğer davalı davaya cevap vermemiştir.
+Mahkemece, toplanan deliller ve bilirkişi raporu doğrultusunda, davalılar arasında asıl-alt işveren ilişkisi bulunduğu belirtilerek alacaklardan müştereken sorumlu tutulmalarına ve davanın kısmen kabulüne karar verilmiştir.
+Karar, süresi içerisinde davacı ve davalı ... Üretim A.Ş. tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davacının tüm, davalı ... nın aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasındaki ilk uyuşmazlık davalı ... Üretim A.Ş. ile diğer davalı arasında asıl-alt işveren ilişkisi kurulup kurulmadığı, anahtar teslimi ile iş verilip vermediği konusundadır.
+4857 sayılı İş Kanunu'nun 2/6 maddesi uyarınca, “Bir işverenden, işyerinde yürüttüğü mal veya hizmet üretimine ilişkin yardımcı işlerinde veya asıl işin bir bölümünde işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren işlerde iş alan ve bu iş için görevlendirdiği işçilerini sadece bu işyerinde aldığı işte çalıştıran diğer işveren ile iş aldığı işveren arasında kurulan ilişkiye asıl işveren-alt işveren ilişkisi denir.
+Alt işverene verilen iş, işyerinde mal veya hizmet üretiminin yardımcı işlerinden olmalıdır. Asıl işin bölünerek alt işverene verilmesi durumunda ise, verilen iş işletmenin ve işin gereği ile teknolojik nedenlerle uzmanlık gerektiren bir iş olmalıdır.
+Asıl alt işveren ilişkisinin gerçekleşmesi için, asıl işverenin mal veya hizmet üretimine ilişkin yardımcı işi yada asıl işin bir bölümünü alt işverene vermesi gerekir. Verilen iş, mal veya hizmet üretimine ilişkin olmayan bir iş ise, bu tür bir ilişki doğmaz.
+Alt-asıl işveren arasındaki ilişki, niteliğine göre, eser, taşıma, kira gibi sözleşmelere dayanır. Alt işveren üstlendiği işi sözleşme koşulları doğrultusunda, ama kendi adına ve bağımsız bir biçimde yürütür. Çalıştırdığı işçilerle kendi adına iş sözleşmesi yapar; gerekli talimatları verir; işçilere ücretlerini kendisi öder; ücret bordrolarını düzenler; SGK primlerini yatırır.
+Öncelikle asıl iş, yardımcı iş ve anahtar teslimi iş kavramları üzerinde durmak gerekir.
+Asıl iş, mal ve hizmet üretiminin esasını oluşturan iştir ve bu iş doğrudan üretim organizasyonu içinde yer alır ve üretimin zorunlu unsurdur. Asıl işverenin faaliyet alanına göre belirlenir.
+Yardımcı iş, işyerinde yürütülen mal veya hizmet üretimine ilişkin olmakla beraber, doğrudan üretim organizasyonu içerisinde yer almayan, üretimin zorunlu bir unsuru olmayan, ancak asıl iş devam ettikçe devam eden ve asıl işe bağımlı olan iştir. Anahtar teslimi işten bahsedilmesi için;
+Alt işverenin asıl işverenden aldığı işin, Asıl işverenin sigortalı çalıştırdığı işe göre ayrı ve bağımsız bir nitelik taşıması, İşyerindeki üretimle ilgisinin olmaması veya asıl işin tamamlayıcısı niteliğinde bulunmaması, verilen işin asıl iş yada yardımcı iş niteliğinde olmayıp, başkaca bağımsız bir iş olması gerekir.
+Burada önemli olan asıl işverene ait “iş” kavramının hangi iş olduğudur. Asıl işverene ait olan ve alt işverenin yapacağı iş, asıl işverenin ürettiği mal ve hizmet süreci içinde veya tamamlayıcı olmalıdır.
+İşin bir bölümünde işçi çalıştırmayan, işin tamamını anahtar teslimi ve ihale yolu ile başkasına devreden ve işten elini çeken kişi asıl işveren olarak nitelendirilemez.
+Görüldüğü gibi anahtar teslimi işte, işverenin asıl faaliyet alanı olan mal ve üretim alanı dışında bir yapım işi söz konusudur.
+Bu anlamda asıl işverenin faaliyet alanı olmadığı ve devamlılık göstermediği sürece anahtar teslimi sureti ile verilen yapım ve inşaat işleri, mal ve hizmet üretimine ilişkin işler olarak kabul edilemez. Zira bir kişinin faaliyet alanı yapım ve inşaat işi ise bu zaten asıl iş kapsamında değerlendirilir. Asıl iş için ise mal ve hizmet üretim unsuru aranmaz.
+Temin edilen ticaret sicil kayıtlarına göre, ... Sa Enerji Üretim A.Ş.'nin temel amacı, üretim tesis ve entegre tesisleri kurarak şirket ortakları olan otoprodüktör grubu şirketlerin ihtiyacı olan elektrik ve ısıyı üretmektir.
+28/03/2008 tarihli tadil metninde çalışma konusu, şirket elektrik enerjisi üretim tesisi kurulması, işletmeye alınması, kiralanması, elektrik enerjisi üretimi üretilen elektrik enerjisinin ve/veya kapasitesinin müşteriler arası satışı olarak belirtilmiştir.
+İnsitu Jeoloji Jeoteknik Sondajcılık Ltd,Şti. nin faaliyet konusu temel jeolojik hizmetler jeoloji uygulamalı jeoloji topografik haritaların yapımı, jeoteknik ve mühendislik jeolojisi kaya ve zemin mekaniği temel mühendisliği, temil sondajları bununla ilgili arazi yerinde deneyler, yer altı suları ve maden sondajları vs olarak belirtilmiştir.
+... Sa Enerji Üretim A.Ş. ile ...arasında imzalanan , Doğançay Regülatörü ve HES Projesi jelojik ve jeoteknik araştırmaların yapımına ait sözleşme, Sarı Güzel Barajı ve HES Projesi Kaya Ocağı Rezerv Araştırmaları yapımına ait sözleşme, Sarı Güzel Barajı ve HES Projesi Baraj Yeri Ek Jeoloji Ve Jeoteknik araştırmaların yapımına ait sözleşme, şartname ve ekleri dosyaya sunulmuştur.
+Dosya içeriğine göre, davacının sondajcı çalıştığı anlaşılmaktadır. Mahkemece, davalılar arasında asıl-alt işveren ilişkisi bulunduğu belirtilerek davalıların alacaklardan müştereken sorumlu tutulmalarına karar verilmiştir. Ancak davalılar arasındaki ilişkinin ortaya koyulması konusunda yapılan araştırma ve inceleme hüküm kurmaya yeterli bulunmamaktadır.
+Dosya içerisine ... Sa Enerji Üretim A.Ş tarafından sunulan sözleşmeler kapsamında davacının hangi ihale veya ihaleler kapsamında çalıştığının tam olarak tespiti ile bu İhale konusu işin, ... Sa Enerji Üretim AŞ nin faaliyet alanına ilişkin asıl veya yardımcı iş kapsamında değerlendirilip değerlendirilmeyeceği ve işin tamamının anahtar teslimi ile verilip verilmediği açıklığa kavuşturularak sonucuna göre bir karar verilmesi gerekirken taraflar arasındaki ilişkinin niteliğine yönelik yeterli gerekçe oluşturulmadan sonuca gidilmesi hatalıdır.
+SONUÇ: Hükmün yukarıda açıklanan sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 05/02/2018 gününde oybirliği ile karar verildi.
