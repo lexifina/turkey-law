@@ -1,0 +1,21 @@
+5. Hukuk Dairesi 2017/6534 E. , 2018/758 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında 18. Hukuk Dairesinden çıkan kararı kapsayan 02/06/2016 gün ve 2015/10921 Esas - 2016/8880 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R –
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davanın kabulüne dair mahkemece verilen karar, taraf vekillerinin temyizi üzerine bozulmuş; bu karara karşı, davalı ... vekilince karar düzeltme isteminde bulunulmuştur.
+Yapılan incelemede davalı idarenin yargı harçlarından muaf olduğu gözetildiğinde Yargıtay ilamındaki nisbi harç alınması yönünde yapılan bozma yerinde olmadığı gibi mahkemece davalı ...'na harç yüklenmesinin de doğru olmadığı ve bu yönden de bozulması gerektiği anlaşılmakla,
+Davalı ... vekilinin karar düzeltme isteminin kabulüne, (Kapatılan) 18. Hukuk Dairesinin 02.06.2016 gün ve 2015/10921 E. 2016/8880 K. sayılı bozma ilamının kaldırılmasına karar verildikten sonra, işin esasının incelenmesinde;
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu ... Mahallesi, 6106 ada 1 ve 2 parsel sayılı taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle taraf vekillerinin aşağıdaki bentlerin kapsamı dışında kalan sair temyiz itirazları yerinde değildir. Şöyle ki;
+1-2942 sayılı Kamulaştırma Yasası'nın 4650 sayılı Yasayla değişik 11. maddesinin birinci fıkrasının (g) bendi gereğince arsalarda kamulaştırma gününden önceki özel amacı olmayan emsal satışlara göre değer tespiti gerekir. Emsalin kamulaştırılan taşınmazla aynı konumda olması, taşınmaza yakın mesafede bulunması, aynı nitelik ve özellikleri taşıması, benzer yüzölçümünde olması veya kamulaştırmaya yakın günlerde satılmış olması zorunlu değildir. Aynı özellik ve nitelikleri taşıyan başka yerlerde bulunan ve kamulaştırma gününden önce satılmış olan taşınmazlar da emsal alınabilir.
+Dosyadaki bilgi ve belgelerin incelenmesinde, dava konusu taşınmazın dava tarihi itibariyle imar parseli olduğu, emsal olarak alınan ... Mahallesi 5515 ada 338 parsel sayılı taşınmazın ise satış tarihi itibariyle kadastro parseli olduğu anlaşılmaktadır. ... gibi büyük bir yerleşim yerinde yukarıda açıklanan bu özellikler itibarıyla dava konusu taşınmaza daha yakın konumda ve değerlendirme tarihine yakın satış tarihli taşınmaz satışlarının bulunması mümkün olduğu halde hükme esas alınan bilirkişi raporunda dava konusu taşınmaz ile yukarıda açıklanan özellikler itibarıyla benzer özellikler taşımayan ... Mahallesi 5515 ada 338 parsel satışının somut emsal alınmış olması ve dava konusu taşınmazın belirlenen m² değerine düzenleme ortaklık payı ilave edilmesi,
+2-Değerlendirme dava tarihine göre yapıldığından ıslah edilen miktara da dava tarihinden itibaren faiz verilmesi gerekirken bu kısım için ıslah tarihinden faize hükmedilmesi,
+3-6487 sayılı Yasanın 21. maddesi ile 2942 sayılı Kamulaştırma Kanununun başlığı ile birlikte değiştirilen geçici 6. maddesinin on üçüncü fıkrası “09.10.1956 ile 04.11.1983 tarihlerini kapsayan dönemde oluşan mağduriyetlerin giderilmesi amacıyla getirilen ve malikler aleyhine bir takım hükümler içeren bu istisnai düzenlemenin 04.11.1983 tarihinden sonraki dönem içinde uygulanmasının hukuk güvenliğini zedeleyeceği” gerekçesiyle Anayasanın 2. ve 35. maddelerine aykırı bulunarak iptal edilmiştir.
+Dava konusu taşınmaza 04.11.1983 tarihinden sonra el atıldığı anlaşıldığından nisbi vekalet ücretine hükmedilmemesi,
+4-Davalı idare harçtan muaf olmasına rağmen aleyhine harca hükmedilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 05/02/2018 gününde oybirliğiyle karar verildi.
