@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/69 E. , 2018/376 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; İstanbul 5. Ağır Ceza Mahkemesiyle Samsun 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 5. Ağır Ceza Mahkemesinin 26/09/2017 gün ve 2017/250 E. 2017/294 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/02/2018 tarihinde oybirliğiyle karar verildi.
