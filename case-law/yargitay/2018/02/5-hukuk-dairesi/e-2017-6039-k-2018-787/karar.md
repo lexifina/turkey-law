@@ -1,0 +1,21 @@
+5. Hukuk Dairesi 2017/6039 E. , 2018/787 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında 18. Hukuk Dairesinden çıkan kararı kapsayan 18/01/2016 gün ve 2015/6079 Esas - 2016/611 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R –
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davanın kabulüne dair mahkemece verilen karar, taraf vekillerinin temyizi üzerine Yargıtay 18. Hukuk Dairesi'nin 2015/6079 esas, 2016/611 Karar sayılı ilamı ile bozulmuş, bu karara karşı davacı idare vekilince karar düzeltme isteminde bulunulmuştur.
+1)Zeytinlik bedeli olan 39.592,80 TL'nin hükmedilen 198.826,05 TL kamulaştırma bedeli içinde hesaplanmasına rağmen Yargıtay bozma ilamında sehven, maddi hata sonucu hesaba katılmadığının belirtildiği,
+2)Dava konusu taşınmaza sulu arazi olarak değer biçildiğine göre, sulama amaçlı kullanılan kuyular için ayrıca değer tespit edildiği de bu kez yapılan incelemede anlaşıldığından,
+Yargıtay 18. Hukuk Dairesi'nin 2015/6079 esas, 2016/611 Karar sayılı bozma ilamının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arazi niteliğindeki Yeşilbağcılar köyü, 75 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Hükme esas alınan bilirkişi raporunda ve keşifte dava konusu taşınmazın kuyudan borular vasıtası ile sulandığı belirlendiğine göre sulama masraflarının üretim masraflarına ilave edilmesi gerektiği düşünülmeden düzenlenen bilirkişi kurulu raporu esas alınarak karar verilmesi,
+2-Bilirkişi raporunda cinsi, yaşı ve sayısı belirtilen ağaçların denetlemeye elverişli olacak şekilde ilçe gıda, tarım ve hayvancılık müdürlüğünden resmi birim fiyatları getirtilmeden 135 adet ağaca 22.926,00 TL değer belirleyen bilirkişi raporuna göre hüküm kurulması,
+3-Kamulaştırılan taşınmazda bulunan enkazın alınması mal sahibinden istenemez. Başka bir ifade ile taşınmaz maliki enkazı almaya zorlanamaz.Takdir komisyonu, enkazın mal sahibine ait olduğunu belirtmiş mal sahibi de buna itiraz etmemiş ve dava konusu yapmamış ise enkaz değeri tespit edilerek bu bedelin kamulaştırma bedelinden düşülmesi gerekir. Böyle bir durum yoksa enkaz, belirlenen bedelden düşülemez. Mahkemece enkazın akibetinin araştırılması kim tarafından alındığının saptanması ve sonucuna göre karar verilmesi gerekirken bu konuda hiçbir inceleme yapılmadan karar verilmesi,
+4-Kıymet taktir raporunun eki olan krokide harçlı duvar olarak gözüken yapı bedeline hükmedilmemiş olması,
+5-6459 sayılı Kanunun 6.maddesi ile 2942 sayılı Kanunun 10.maddesine eklenen 9.fıkra gereğince; tespit edilen kamulaştırma bedeline dava tarihinden itibaren dört aylık sürenin bittiği tarihten karar tarihine kadar yasal faiz uygulanması ile yetinilmesi gerekirken ayrıca varsa bankadan çekilmesine kadar işleyecek mevduat faiziyle birlikte ödenmesine karar verilmesi,
+6-Dava konusu taşınmaza sulu arazi olarak değer biçildiğine göre, sulama amaçlı kullanılan kuyular için ayrıca değer tespit edilmesi
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davacı idareden peşin alınan karar düzeltme harcının istenildiğinde iadesine, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 05/02/2018 gününde oybirliğiyle karar verildi.
