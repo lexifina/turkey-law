@@ -1,0 +1,22 @@
+15. Hukuk Dairesi 2017/2756 E. , 2018/379 K.
+
+"İçtihat Metni"....
+
+Yukarıda tarih ve numarası yazılı hükmün temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Davacı aleyhinde başlatılan icra takibi nedeniyle borçlu olmadığının tespitini talep etmiş olup, davanın kabulüne dair verilen karar, davalı vekilince yasal süresi içerisinde temyiz edilmiştir.
+Eldeki dava, 6102 sayılı Türk Ticaret Kanunu'nun yürürlüğe girdiği 01.07.2012 tarihinden sonra, 20.01.2015 tarihinde açılmıştır. Burada öncelikli olarak asliye ticaret mahkemesinin davaya bakmakla görevli olup olmadığının belirlenebilmesi için, davanın ticari niteliğinin ve görevli mahkemenin 6102 sayılı Türk Ticaret Kanunu ile getirilen düzenlemeler çerçevesinde değerlendirilmesi gerekir.
+6102 sayılı Türk Ticaret Kanunu'nun 4. maddesine göre, bir davanın ticari dava sayılması için uyuşmazlık konusu işin taraflarının her ikisinin birden ticari işletmesiyle ilgili olması ya da tarafların tacir olup olmadıklarına veya işin tarafların ticari işletmesiyle ilgili olup olmamasına bakılmaksızın Türk Ticaret Kanunu veya diğer Kanun'larda o davaya asliye ticaret mahkemesinin bakacağı yönünde düzenleme olmalıdır. Örneğin, ödünç para verme işlemlerine ilişkin uyuşmazlıklar Türk Ticaret Kanunu'nun 4. maddesi uyarınca, iflas davaları ise 2004 sayılı İcra ve İflas Kanunu'nun 154 ve devamı maddeleri hükmünce ticari dava sayılır. Buna karşılık Türk Ticaret Kanunu'nun 4. maddesi uyarınca, tarafların tacir olup olmamasına bakılmaksızın ticari dava sayılan havale, vedia, fikir ve sanat eserlerine ilişkin uyuşmazlıklardan doğan davalar herhangi bir ticari işletmeyi ilgilendirmiyorsa, ticari dava vasfını kaybedecektir.
+Diğer taraftan 6102 sayılı Türk Ticaret Kanunu'nun 19/II. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmeyecektir. Zira, Türk Ticaret Kanunu, Kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hâl böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez.
+6335 sayılı Kanun'un 2. maddesi ile değişik 6102 sayılı Türk Ticaret Kanunu'nun 5. maddesi uyarınca ticari davalar asliye ticaret mahkemelerince görülerek karara bağlanır. Öte
+....
+
+yandan aynı düzenleme gereğince, asliye ticaret mahkemeleri ile diğer hukuk mahkemeleri arasındaki ilişki, 6762 sayılı Türk Ticaret Kanunu'ndan ve 6102 sayılı Türk Ticaret Kanunu'nun 6335 sayılı Kanun'la yapılan değişiklikten önceki halinden farklı olarak iş bölümü ilişkisi değil, görev ilişkisidir. Göreve ilişkin düzenlemeler, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 1. maddesi uyarınca kamu düzenine ilişkin olduğundan mahkemelerce ve temyiz incelemesi aşamasında Yargıtay'ca re'sen incelenir.
+Somut olayda; uyuşmazlık eser sözleşmesinden kaynaklanmakta olup, bu nev'i davaların ticari dava olduğuna ya da asliye ticaret mahkemelerinde görüleceğine ilişkin yasal bir düzenleme bulunmamaktadır. O halde, eldeki davanın ticari dava olarak kabulü ve asliye ticaret mahkemesinin görevli olması için; her iki tarafın tacir ve uyuşmazlık konusu işin her iki tarafın birden ticari işletmesi ile ilgili olması zorunludur.
+Davalının, sözleşme konusu işleri ticari işletmesiyle ilgili olarak yaptığında tereddüt bulunmamaktadır. Buna karşılık davacı gerçek kişinin, uyuşmazlık konusu sözleşmeyi ticari bir işletmeyle ilgili olarak değil, hususi aracının tadilatı amacıyla gerçekleştirdiği iddia edilmektedir.
+Yapılan açıklamalara göre, eldeki davaya bakma görevi 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 2. maddesi uyarınca asliye hukuk mahkemesine aittir. Bu durumda mahkemece davanın görev yönünden, dava şartı yokluğundan reddi ile kararın kesinleşmesine müteakip, dosyanın talep halinde .... Asliye Hukuk Mahkemesi'ne gönderilmesine karar verilmesi gerekirken, görevli olmayan mahkemece işin esasının incelenerek davanın kabulüne karar verilmiş olması doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karar düzeltme yolu kapalı olmak üzere 05.02.2018 gününde oybirliğiyle karar verildi.
+
+....
