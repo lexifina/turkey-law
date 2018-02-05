@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/10868 E. , 2018/1073 K.
+
+"İçtihat Metni" Suç uydurma suçundan sanık ... hakkında 24.04.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 271/1. madde ve fıkrası uyarınca hükümlülüğüne dair; KONYA 4. Asliye Ceza Mahkemesinin 03.06.2014 gün ve 2014/195 esas, 2014/337 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 05.02.2018 gününde oybirliğiyle karar verildi.
