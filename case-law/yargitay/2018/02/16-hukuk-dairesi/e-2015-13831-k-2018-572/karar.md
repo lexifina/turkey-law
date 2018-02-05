@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/13831 E. , 2018/572 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 351 ada 294 parsel sayılı 12600 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle tarla vasfıyla ... adına tespit ve tescil edilmiş; daha sonra 17.08.2004 tarihinde satış nedeniyle davalı ... adına tapuya kaydedilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak ....'a karşı; satışın muvazaalı olduğu iddiasına dayanarak da tapu maliki ... aleyhine tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli 351 ada 294 parsel sayılı taşınmazın tapu kaydının iptaline, taşınmazın muris... mirasçıları adına veraset belgesindeki hisseleri oranında tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalıdan alınmasına, 05.02.2018 gününde oybirliği ile karar verildi.
