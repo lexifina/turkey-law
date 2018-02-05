@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/72 E. , 2018/869 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanık ...'un, ... adına düzenlenmiş, üzerinde herhangi bir tahrifat yapılmayan sınav giriş belgesi ve nüfus cüzdanını kullanmak suretiyle motorlu taşıtlar sürücü adaylığı sınavına girdiği, suça konu cevap kağıdı üzerinde işaretlemelerde bulunduğu, ancak sınav devam ederken yapılan kontrollerde görevlilerce durumun fark edildiği ve kolluğa bildirildiği olayda; suça konu sınav cevap kağıdının tamamlanıp görevlilerce imzalanmamış olması nedeniyle belge niteliği kazanmadığı; ancak sanıkların fiilinin 5236 sayılı Kabahatler Kanunu 40. maddesi kapsamında kaldığı gözetilmeden sanıkların beraatlerine hükmolunması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak sanıkların fiiline uyan 5326 sayılı Kanunun 40/1. maddesinde öngörülen idari para cezasının miktarına göre aynı Kanunun 20/2-c maddesinde yazılı soruşturma zamanaşımının fiilin gerçekleştiği 29.06.2013 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından yeniden yargılama yapılmasını gerektirmeyen bu hususta 1412 sayılı CMUK’nın 322 ve Kabahatler Kanununun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan Kabahatler Kanununun 20/1. maddesi uyarınca sanıklar hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 05.02.2018 tarihinde oybirliği ile karar verildi.
