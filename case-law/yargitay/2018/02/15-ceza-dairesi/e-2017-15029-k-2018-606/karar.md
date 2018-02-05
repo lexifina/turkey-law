@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/15029 E. , 2018/606 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ :Bedelsiz senedi kullanma
+HÜKÜM :Beraat
+
+Bedelsiz senedi kullanma suçundan sanıkların beraatlarına ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+Sanıkların, şikâyetçiden almış oldukları ve bedelini tahsil ettikleri senedi icraya koymak suretiyle bedelsiz senedi kullanma suçunu işlediklerinin iddia edildiği olayda; sanık ...’ın aşamalardaki savunmalarında, suça konu senedi 2005 yılında alacağına karşılık olarak katılandan aldığını, sonrasında ise, alacağını haricen tahsil edemediğinden, suça konu senet ile ilgili icra takibi başlattığını belirterek suçlamaları kabul etmemesi ile diğer sanık ...’nın kendisinde bulunan senetlerle suça konu senedin bir ilgisinin bulunmadığını söylemesi ve Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu’nun 24.03.1989 tarih ve 1988/1-1989/2 sayılı içtihadında da açıklandığı üzere, senedin bedelsiz kaldığının ya da anlaşmaya aykırı kullanıldığının HUMK’un belirttiği istisnalar dışında, tanıkla ispat olunamayacağı da dikkate alındığında, takibe konulan miktarın yazılı delille ispatlanmasının zorunlu olmasına rağmen, katılanın borcunun olmadığına veya borcu ödediğine dair herhangi bir belge ibraz edememesi ve tanık beyanlarının alacağın ispatı için yeterli olmaması hususları birlikte değerlendirildiğinde, sanıkların cezalandırılmasına yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gerekçesiyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 05.02.2018 tarihinde oybirliğiyle karar verildi.
