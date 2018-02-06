@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/3091 E. , 2018/566 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ...Ş. aleyhine 03/07/2015 gününde verilen dilekçe ile haksız fiil nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/12/2015 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dava, haksız fiil nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir. Dosya kapsamında dava dışı takip borçlusu ...’nın, davalı banka nezdinde bulunan hesabına ilişkin hesap hareketlerinin bulunmadığı anlaşılmaktadır. Şu durumda, temyiz incelemesi için gerekli görülen, adı geçen takip borçlusunun geriye yönelik hesap hareketlerini gösterir dökümün eklenerek gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda belirtilen şekilde işlem yapılmak üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 06/02/2018 gününde oybirliğiyle karar verildi.
