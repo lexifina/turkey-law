@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2017/12498 E. , 2018/1098 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan ... İdaresi vekili 22.05.2014 tarihli hakim havaleli dilekçeyle temyizden vazgeçmekle, sanıklar ... ve ... müdafiilerinin temyiz istemiyle sınırlı olarak yapılan incelemede;
+I-Sanık ... hakkında kurulan hükmün incelenmesinde;
+Sanığın savunmalarında ele geçirilen eşyaya ilişkin faturalar ibraz ettiğinden dava konusu eşyaya ilişkin ibraz edilen faturalarla ile ilgili olarak alıcı olarak görünen ... ve ... adlı şahısların dinlenmesi, faturaların firma defterlerinde kayıtlı olup olmadığının tespiti ile ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanması, ilgili ... idaresinden ... giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşei ve sair özellikleri itibariyle ayniyet tespiti yaptırılması ve sonucuna göre karar verilmesi, ayrıca kargo kolileri üzerinde alıcı olarak görünen ..., ... , ... adlı şahısların dinlenilmesi gerekirken eksik inceleme ile hüküm kurulması,
+Kabule göre de;
+CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan ve hükmün açıklanmasının geri bırakılmasını isteyen sanık ... yönüyle; talimat ekinde KEMT varakasının olmadığı nazara alınarak kamu zararından haberdar olmadığı anlaşılmakla; sanığa, dava konusu eşyaların ... idaresince hesaplanan "eşyanın ithalinde öngörülen ... vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı" olan miktarın kamu zararı olduğunun bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken, kamu zararının giderilmediği gerekçesi ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+II- Sanık ... hakkında kurulan hükmün incelenmesinde;
+Sanığın aşamalarda suçlamayı kabul etmediği ve yalnızca dava konusu eşyalardan 60 adet portatif el fenerinin kendisine ait olabileceğini savunarak buna ilişkin ibraz ettiği faturanın alıcısı olarak görünen aynı zamanda kargo alıcısı olan ... 'ın dinlenmesi,faturanın firma defterlerinde kayıtlı olup olmadığının tespiti ile ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanması, ilgili ... idaresinden ... giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşei ve sair özellikleri itibariyle ayniyet tespiti yaptırılması ve sonucuna göre karar verilmesi gerekirken yazılı şekilde eksik inceleme ile hüküm tesisi,
+Yasaya aykırı, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 06.02.2018 tarihinde oybirliğiyle karar verildi.
