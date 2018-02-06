@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2017/5200 E. , 2018/652 K.
+
+"İçtihat Metni"
+Zekin Şenkaya adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... 3-... Kargo Taş. Trz. Teks. İnş. Petrol San. ve Tic. Ltd. Şti arasındaki dava hakkında ... İş Mahkemesi'nden verilen 13.06.2017 günlü ve 2016/792 E. 2017/260 K. sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+1-Davacının 16/7/2010 tarihinden itibaren bildiriminin yapıldığı 1036461 (Denizli ili) nolu işyerine ait varsa 01.01.2009-16.07.2010 tarihleri arasına ilişkin dönem bordroları ile yine bu işyerine ait ticaret sicil kayıtlarının ilgili Sosyal Güvenlik Kurumu ve Ticaret Sicil Müdürlüğünden ikmal edilerek gönderilmesi,
+2-Gıyabi hükmün, davalı Denizlik Birlik Kargo Taş. Trz. Teks. İnş. Petrol San. ve Tic. Ltd. Şti'nin ticaret sicil adresi olan Akçeşme Mah. 2604 Sok. No:35 Merkezefendi Denizli adresine Tebligat Kanunu ilgili maddeleri uyarınca yöntemince tebliği ile temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.02.2018 gününde oybirliğiyle karar verildi.
