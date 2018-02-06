@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2016/4704 E. , 2018/576 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 26/11/2013 gününde verilen dilekçe ile 5233 sayılı Kanun kapsamında rücuen tazminat istenmesi istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın esastan reddine dair verilen 21/01/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dosya kapsamından, dava konusu olay ile ilgili davalı hakkında...8. Ağır Ceza Mahkemesinin 2011/51 esas sayılı dosyasında ceza yargılamasının devam ettiği anlaşılmakla, ceza dosyası içerisinde yer alan iddianamenin tamamının onanmış bir örneğinin incelenmek üzere eklenerek gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.SONUÇ: Dosyanın yukarıda gösterilen şekilde işlem yapılmak üzere mahal mahkemesine GERİ ÇEVRİLMESİNE 06/02/2018 gününde oybirliğiyle karar verildi.
