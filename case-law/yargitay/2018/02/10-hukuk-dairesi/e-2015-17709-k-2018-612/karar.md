@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/17709 E. , 2018/612 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, ödeme emrinin iptali istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle; davalı Kurum’un prim alacaklarının 506 sayılı Kanun’un 80’inci maddesi uyarınca 6183 sayılı Kanun’a göre tahsiline ilişkin uyuşmazlıklarda; Prim ve gecikme zammı yönünden Sosyal Güvenlik Kurumu’nun alacak hakkı, Borçlar Kanunu’nun 125’inci maddesinde öngörülen 10 yıllık zamanaşımına tabi iken, 506 sayılı Kanun’un 80’inci maddesinde 3917 sayılı Kanun ile yapılan ve 08.12.1993 tarihinde yürürlüğe giren; “Kurumun, süresi içinde ödenmeyen prim ve diğer alacaklarının tahsilinde, 6183 sayılı Amme Alacaklarının Tahsili Hakkında Kanun hükümleri uygulanır...” hükmü uyarınca Kurum alacakları yönünden 6183 sayılı Kanun’un zamanaşımına ilişkin 102 ve devamı maddeleri geçerli olmuş ve anılan 102’nci madde kapsamında sözü edilen alacaklar 5 yıllık zamanaşımına tabi olmuştur.
+Ne var ki, 06.07.2004 tarihinde yürürlüğe giren 5198 sayılı Kanunla, 506 sayılı Kanun’un 80’inci maddesi tekrar değiştirilerek, 6183 sayılı Kanun’un 102’nci maddesinin, Kurumun süresinde ödenmeyen prim ve diğer alacaklarının tahsilinde uygulanmayacağı hükme bağlanmıştır. Bu düzenleme karşısında Kurumun sigorta priminden doğan alacakları 3917 sayılı Kanun değişikliğinden önce olduğu gibi Borçlar Kanunu’nda belirtilen 10 yıllık zamanaşımı süresine tabi olacaktır.
+06.07.2004 tarihinden önce tahakkuk eden prim alacakları yönünden anılan 5 yıllık zamanaşımı süresi dolduğundan ve 6183 sayılı Kanunun 103’üncü maddesinde sayılan ve zamanaşımı kesen herhangi bir işlem de bulunmadığından, giderek, mahkemece, zamanaşımı iddiasının öncelikle değerlendirilmesi gerektiği anlaşıldığından; ödeme emirlerine konu primlerin iptaline yönelik mahkeme kararı usul ve yasaya uygun olup, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, 06.02.2018 gününde oybirliğiyle karar verildi.
