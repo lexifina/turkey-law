@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2016/5756 E. , 2018/317 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma, silahla kasten yaralama
+HÜKÜM : 1)Sanıkların TCK'nun 86/1, 86/3-e, 87/1-d, 29/1, 62/1, 53, 63. maddeleri uyarınca ayrı ayrı 3'er yıl 9'ar ay hapis cezası,
+2)Sanıkların TCK'nun 109/2, 109/3-a-b, 29/1, 62/1, 53, 63. maddeleri uyarınca ayrı ayrı 3'er yıl 9'ar ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanıklar ... ve ...’un mağdur ...’a yönelik olan nitelikli kasten yaralama ve kişi hürriyetinden yoksun bırakma suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin edilmiş, haksız tahrik ve cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, Sanık ... müdafiinin sübuta ve kişi hürriyetinden yoksun bırakma suçunun unsurlarının oluşmadığına, sanık ... müdafiinin sanığın suç işleme kastının bulunmadığına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+a) 24.11.2015 tarihli Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri doğrultusunda sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+b) Türkiye Cumhuriyeti Anayasası'nın 90. maddesinin delaleti ile Ülkemizin de taraf olduğu Avrupa İnsan Hakları Sözleşmesinin 6/3-c. maddesi gereğince, ayrıca Avrupa İnsan Hakları Mahkemesinin, anılan maddede yer alan ücretsiz müdafii yardımından yararlanma koşullarından "adaletin selametinin gerektirmesi" kıstası ile ilgili yerleşmiş içtihatları dikkate alınarak; sanıkların 5271 sayılı CMK'nun 150/3. maddesi gereğince kendilerine atanan zorunlu müdafii yardımından ücretsiz olarak faydalanma hakkı bulunduğu halde, yargılama giderleri arasında gösterilmesi,
+Yasaya aykırı ise de, bu hususlar yeniden yargılamayı gerektirmediğinden. CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" ve hüküm fıkrasında yer alan zorunlu müdafii ve vekil ücretlerinin çıkartılması suretiyle yargılama giderleri toplamının “220,45 TL” olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 06/02/2018 gününde oybirliği ile karar verildi.
