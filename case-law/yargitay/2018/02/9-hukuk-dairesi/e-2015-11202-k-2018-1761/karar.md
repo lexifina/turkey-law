@@ -1,0 +1,15 @@
+9. Hukuk Dairesi 2015/11202 E. , 2018/1761 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Taraflar arasındaki, kıdem tazminatı, ihbar tazminatı ile fazla mesai ücreti, genel tatil ücreti, hafta tatili ücreti, yıllık izin ücreti alacaklarının ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hüküm süresi içinde temyizen incelenmesi davalılar avukatlarınca istenilmesi, davalılardan ... Atık Yönetim ve Taşımacılık A.Ş., ... Atık Yönetimi ve Taşımacılık A.Ş. ile ... Turizm Seyahat İnş. Tic. A.Ş. avukatınca duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 21/02/2017 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılar adına kimse gelmedi. Karşı taraf adına Avukat.... geldi. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek bırakılan günde dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1- Dosyadaki yazılara, delillerin taktirinde bir isabetsizlik bulunmamasına göre davalılar vekillerinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2-Somut uyuşmazlıkta; dava niteliği itibariyle kısmi eda külli tespit talepli belirsiz alacak davası olup davacı, davalıları davadan önce temerrüde düşürmediğinden, kıdem tazminatı dışındaki alacaklarda faiz başlangıcı dava dilekçesinde istenen miktarlara dava tarihi, talep artırım dilekçesinde istenen miktarlara ise talep artırım tarihi esas alınarak belirlenmesi gerekirken, hükmedilen alacakların tamamına dava tarihinden itibaren faiz yürütülmesi hatalı olup bozma sebebi ise de; bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden, hükmün HMK'nun geçici 3/2. maddesi yollaması ile HUMK 438/7. maddesi uyarınca düzeltilerek onanmasına karar verilmiştir.
+F)SONUÇ:
+Temyiz olunan kararın, hüküm sonucundan 2, 3 ve 4 numaralı bentlerin çıkarılarak yerlerine;
+“2-) 4.053,27 TL net ihbar tazminatının, 100,00 TL'sının dava tarih olan 07.10.2013 tarihinden itibaren, kalanının ise talep arttırım tarihi olan 24.12.2014 tarihinden itibaren yasal faizi geçmemek üzere en yüksek banka mevduat faizi ile davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,
+3-) 11.255,84 TL net fazla mesai alacağının, 100,00 TL'sının dava tarihi olan 07.10.2013 tarihinden, kalanının ise talep arttırım tarihi olan 24.12.2014 tarihinden itibaren en yüksek banka mevduat faizi ile davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine,
+4-) 5.449,91 TL net izin alacağının, 100,00 TL'sının dava tarihi olan 07.10.2013 tarihinden, kalanının ise talep arttırım tarihi olan 24.12.2014 tarihinden itiaren yasal faizi geçmemek üzere en yüksek banka mevduat faizi ile davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, ” bentlerinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz giderlerinin temyiz edenlere yükletilmesine, 06/02/2018 gününde oybirliği ile karar verildi.
