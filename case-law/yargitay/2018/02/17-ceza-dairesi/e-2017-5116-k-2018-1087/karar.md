@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2017/5116 E. , 2018/1087 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak,
+1-Sanık hakkında 19.10.2006 tarihinde verilen 7 ay 25 gün hapis cezasının 647 sayılı Kanun'un 4. maddesi uyarınca 2.700,00 TL adli para cezasına çevrildikten sonra sanık tarafından temyizi üzerine Yargıtay 6. Ceza Dairesi’nin ilamı ile sair yönleri incelenmeksizin hükmün açıklanmasının geri bırakılması hükümlerinin uygulanma ihtimalinin değerlendirilmesi için bozulduğu anlaşılmakla, aleyhe temyiz bulunmaması nedeniyle sanık hakkında tayin edilen 2.700,00 TL adli para cezasının kazanılmış hak oluşturduğu gözetilmeden sonuç cezanın 7 ay 15 gün hapis cezası olarak tayin edilmesi,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasına "Sanığın 1412 sayılı CMUK'nun 326/son maddesi uyarınca kazanılmış hak sebebiyle sonuç cezasının 2.700,00 TL adli para cezası" olarak düzeltilmesi suretiyle ve hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerin çıkarılarak yerine "T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının uygulanmasına" cümlesinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.02.2018 tarihinde oybirliğiyle karar verildi.
