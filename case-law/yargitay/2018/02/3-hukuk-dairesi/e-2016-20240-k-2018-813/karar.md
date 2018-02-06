@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2016/20240 E. , 2018/813 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda; davalı ... hakkındaki davanın reddine, davalılar ... ve diğerleri hakkındaki davanın kabulüne yönelik olarak verilen hüküm, davalılar ... ve diğerleri vekili tarafından duruşma istemli olarak temyiz edilmekle; duruşma günü olarak belirlenen 06.02.2018 tarihinde davalı asil ve diğer davalılar vekili Av. ... ile davacı vekili Av. ... geldi. Açık duruşmaya başlandı ve hazır bulunan vekillerin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle geçersiz sözleşmeden kaynaklansa dahi, 07.06.1939 tarihli ve 1936/31 Esas 1939/47 Karar sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca; zamanaşımı süresinin BK’nun 125. (TBK’nun 146.) maddesi uyarınca 10 yıl olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 1.630 TL Yargıtay duruşması vekalet ücretinin davalılar ..., ... ve ...’tan alınıp davacıya verilmesine, 12.958.15 TL bakiye temyiz harcının temyiz edene yükletilmesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 06.02.2018 gününde oybirliğiyle karar verildi.Başkan V.
