@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/4502 E. , 2018/633 K.
+
+"İçtihat Metni"Davacılar ...,...,..., ..., ... ile davalılar ..., ... Sigorta A.Ş., ... Petrol Ürünleri Otomotiv San. Tic. A.Ş. ve ... arasındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 23/10/2014 gün ve 2013/279 E. 2014/502 K. sayılı hükmün Dairenin 15.05.2017 gün ve 2015/2184 E 2017/5493 K. sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalılar ... Pet.Ürünleri Otomotiv San.Tic.A.Ş. ve ... mirasçıları vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosyanın incelenmesinde, davalı ...'ın 29/11/2014 tarihinde (karar tarihinden sonra) vefat etmiş olduğu anlaşılmış olmakla,gerekçeli karar her ne kadar davalı ... vekiline tebliğ edilmiş ise de ölüm ile vekalet ilişkisi son bulacağından, gerekçeli kararın davalı ... mirasçılarına usulüne uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, temyiz süresi geçtikten sonra inceleme yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 06/02/2018 tarihinde oybirliğiyle karar verildi.
