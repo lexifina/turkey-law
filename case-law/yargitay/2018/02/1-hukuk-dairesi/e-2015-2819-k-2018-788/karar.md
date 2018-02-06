@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2015/2819 E. , 2018/788 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, kayden maliki olduğu 680 ada 1 parsel sayılı taşınmazın 13 yıl kadar önce vekil tayin ettiği davalı ... tarafından diğer davalı belediyeye satış suretiyle temlik edildiğini, devrin bilgi ve rızası dışında yapıldığı gibi kendisine herhangi bir bedel de ödenmediğini ileri sürerek, tapu kaydının iptali ile adına tesciline karar verilmesini istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Davanın reddine ilişkin olarak verilen karar Dairece; “... temlikin vekil tarafından vekalet görevi kötüye kullanılmak suretiyle gerçekleştirildiği, vekil ile davalı ...'nin el ve işbirliği içinde davacıyı zararlandırma kastıyla hareket ettikleri sonucuna varılmakla tapu iptal ve tescil isteği yönünden davanın kabulüne karar verilmesi gerekirken, delillerin takdirinde yanılgıya düşülerek yazılı olduğu üzere karar verilmiş olması doğru değildir...” gerekçesiyle bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
+Karar, davalılar vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 06.02.2018 Salı günü için yapılan tebligat üzerine temyiz eden davalı ... vekili Avukat ..., davalı ... vekili Avukat ... ile temyiz edilen davacı vekili Avukat ... geldiler duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü: -KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davalıların temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, 30.12.2017 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesi gereğince gelen temyiz edilen vekili için 1.630.00.-TL. duruşma vekâlet ücretinin ve aşağıda yazılı 8.003.60.-TL bakiye onama harcının temyiz eden davalılardan alınmasına, 06.02.2018 tarihinde oybirliğiyle karar verildi.
