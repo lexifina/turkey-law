@@ -1,0 +1,33 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+3. HUKUK DAİRESİ
+ESAS NO : 2017/1361
+KARAR NO : 2018/14
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+İNCELENEN KARARIN
+MAHKEMESİ : BAKIRKÖY 6. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 07/07/2017
+NUMARASI : 2016/763 E- 2017/647K
+DAVANIN KONUSU : İstirdat
+KARAR TARİHİ : 06/02/2018
+Yukarıda tarafları ve konusu yazılı bulunan dava ile ilgili olarak, ilk derece mahkemesince verilen kararın istinaf edilmesi sebebiyle , dava dosyası üzerinde yapılan inceleme sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; davacının 5347034 nolu tesisatın kurulu bulunduğu yerde yemek fabrikasını işlettiğini, davalı tarafça, davacı hakkında 2 adet kaçak elektrik tespit tutanağının tanzim edildiğini, faturaların haksız ve hatalı tahakkuk ettirildiğini, söz konusu sayacın eksik tüketim yaptığına ilişkin herhangi bir tespit bulunmadığını, davalı tarafından düzenlenen kaçak tespit tutanağının kurumun tek taraflı olarak düzenlediği belge olduğunu, davacı aleyhine delil olarak kullanılamayacağını belirterek, davacının iş yerinde kurulu bulunan tesisatla ilgili olarak davalı şirketçe tahakkuk ettirilen ve tahsil edilen 38.568,00 TL'nin şimdilik 30.000,00 TL'sinin ödeme tarihinden itibaren avans faiziyle birlikte iadesine karar verilmesini talep etmiştir.
+Davalı vekili cevap dilekçesinde özetle; davacı tarafın 5347034 nolu tesisata ait mahalde 17.12.2014 tarihinde 30368164 numaralı sayacın yapılan kontrolünde R ve S fazlarının kablo marifetiyle sayaç arkasına gizlenerek, şönt yapıldığının tespit edildiğini, bu kapsamda 2.346,20 TL kaçak ve 17.720,20-TL ek kaçak tahakkuku yapıldığını, hesaplamanın yürürlükte bulunan mevzuat hükümlerine uygun olduğunu belirterek, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, yapılan yargılamada elektrik mühendisi bilirkişiden alınan kök ve ek rapor doğrultusunda davacının dava konusu yapılan dönemde sayacın doğru olarak yazmasını engelleyerek ve sayaca harici hat çekerek kullandığı elektriğin toplam bedelinin 25.551,18 TL olduğu ve davalı şirkete borçlu olduğunun tesbit edildiği, davalı tarafından davacıya kaçak elektrik sebebiyle toplam kesebileceği fatura miktarının 25.551,18 TL olduğu, bu miktardan fazla tahakkuk ettirilerek tahsil edilen 13.016,82 TL'nin davacıya iadesine karar verilmesi gerektiği gerekçesi ile davanın 13.016,82 TL lik kısmının kabulüne, ödeme tarihinde itibaren işleyecek ticari avansla birlikte davalıdan alınarak davacı tarafa verilmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
+Sözkonusu kararı davalı vekili istinaf etmiş olup, istinaf sebepleri olarak özetle, davanın yetkisiz mahkemede görüldüğünü, esas yönünden ise, davalı şirketçe yapılan hesaplamanın doğru olduğunu, davacının öncelikle ihtirazi kayıtla ödeme yaptığını da ispatlaması gerektiğini, zira TBK’nun 78. maddesinde ihtiyariyle yapılan ödemenin geri istenemeyeceğinin düzenlendiğini, davacının da bu sebeple serbest iradesi ile ve ihtirazi kayıt konulmadan ödediği bedeli geri isteyemeyeceğini ileri sürerek, bilirkişi raporuna vaki itirazları da karşılanmadan hatalı hesaplama sonucu tanzim edilen rapora göre kurulan hükmün kaldırılması talep edilmiştir.
+HMKnun 355. maddesi uyarınca davalı vekilinin istinaf sebeplerine göre yapılan inceleme sonucunda, davalı şirket yetkili elemanlarınca 5347034 nolu tesisata ait mahalde 17.12.2014 tarihinde F/786439 seri nolu zabıt varakası tanzim edildiği, 2.346,20 TL kaçak bedeli, 17.720,20 TL kaçak ek tahakkuk olmak üzere toplam 20.066,40 TL bedel tahakkuk ettirildiği,yine aynı mahalde 09.02.2015 tarihinde yapılan kontrolde ise F/762291 seri numaralı zabıt varakası tanzim edildiği,bu zabıt için ise 13.889,00 TL kaçak, 4.612,60 TL kaçak ek tahakkuku yapıldığı görülmüştür.Davacı taraf, davalı şirket tarafından yapılan bu tahakkuklar sebebiyle tahsil edildiği beyan edilen 38.568,00 TL'nin şimdilik 30.000,00 TL'sinin ödeme tarihinden itibaren avans faiziyle birlikte iadesine karar verilmesini talep etmiştir. Ancak , davacı tarafça ödemenin ihtirazi kayıtla yapıldığı ileri sürülmemiştir. Dosyada bu hususta iddia, beyan ve belge yoktur. Dosya kapsamı ve Yargıtay 3. Hukuk Dairesinin konu ile ilgili (06.06.2016 tarihli, 2015/17623 esas, 2016/9030 karar sayılı 05.03.2014 tarihli, 2013/18750 esas ve 2014/3359 karar sayılı) emsal kararlarında açıklandığı üzere, elektrik kesintisi tehdidi altında veya elektriğin kesilmesi halleri dışında, ihtirazi kayıtla ödeme yapılmaması halinde, davacının yaptığı ödemeyi geri isteme hakkı bulunmamaktadır. Yine Yargıtay 3. Hukuk Dairesinin yerleşik içtihatlarına göre, davalının davacıya "Borcun ödenmemesi halinde kanuni yollara başvurulacağı" uyarısı dahi ,davacının elektriğinin kesileceğine ilişkin baskı altında olduğunun kabulü için yeterli sayılmamaktadır. Dosyadaki belgelerden, davacının yaptığı ödemenin elektriğin kesileceği baskısı altında yapılmadığı, taksit ödemelerinin ihtirazı kayıtla yapılmadığı, bu nedenle davacının ödediğini geri isteme hakkı bulunmadığı kabul edilerek, davalı vekilinin istinaf talebinin yerinde olduğu kanaati ile HMK.nun 353/1-b-2 maddesi uyarınca istinaf konusu kararın kaldırılması ve "davanın reddine" dair yeniden esas hakkında aşağıda yazılı olduğu şekilde karar verilmesi gerekmiştir.
+K A R A R : Yukarıda açıklanan nedenlerle;
+Davalı tarafın istinaf talebinin kabulü ile, HMK 353/1-b-2 maddesi uyarınca istinaf konusu karar düzeltilerek, yeniden esas hakkında;
+1) Davacı tarafça açılan davanın REDDİNE,
+2)Alınması gereken 35,90 TL maktu karar ve ilam harcının, davacı tarafça peşin olarak yatırılan 512,33 TL harçtan mahsubu ile bakiye-fazla 476,43 TL harcın talebi halinde davacıya iadesine,
+3) Davalı vekille temsil edildiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret tarifesi gereğince takdir edilen 3.600,-TL nisbi avukatlık ücretinin davacıdan alınarak davalıya verilmesine,
+4) Davacı tarafça yapılan yargılama giderinin üzerinde bırakılmasına,
+5) Davalı tarafça yapılan toplam 121,20 TL yargılama giderinin davacıdan alınarak davalıya verilmesine,
+6) Taraflarca yatırılan gider avansı/delil avansı bakiyeleri varsa karar kesinleştiğinde taraflara iadesine ,
+Davalı tarafça peşin olarak yatırılan istinaf karar harcının, karar kesin olmakla davalı tarafa ilk derece mahkemesince iadesine,
+Davalı tarafça istinaf sebebiyle yapılan 27,70 TL masrafın davacıdan alınarak, davalıya verilmesine,
+İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa, karar kesin olduğundan davalı tarafa ilk derece mahkemesince iadesine,
+Dair dosya üzerinden yapılan inceleme sonunda HMK 362/1-a maddesi gereğince kesin olmak üzere oybirliği ile karar verildi. 06/02/2018
