@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/19255 E. , 2018/599 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1995 tarihinde yapılan kadastro sonucu ... Köyü çalışma alanında bulunan 591 ada 2 parsel sayılı 937,86 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ahşap iki katlı ev, bahçe ve ahşap ahır vasfıyla ölü olduğu beyanlar hanesinde gösterilmek suretiyle ... adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmaz içerisinde bulunan ahırın babası ...'a ait olduğu halde davalılar adına tespit ve tescil edilmesinin hatalı olduğu iddiasına dayanarak, çekişmeli taşınmaz içerisinde bulunan ahır yerinin tapusunun iptali ile murisi ... adına tescili istemiyle 06.08.2014 tarihinde dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere ve kadastro tespitinin kesinleştiği tarih ile dava tarihi arasında 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde yazılı 10 yıllık hak düşürücü süre geçmiş bulunduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 06.02.2018 gününde oybirliği ile karar verildi.
