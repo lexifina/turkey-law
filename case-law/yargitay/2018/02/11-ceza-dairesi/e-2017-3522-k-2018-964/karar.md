@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/3522 E. , 2018/964 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+1- 2006 ve 2007 takvim yıllarında sahte fatura kullanmak suçlarından açılan kamu davasında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından; her takvim yılı için sahte fatura asılları ya da onaylı örneklerinden kanaat oluşturacak sayıda temin edilip, dosya arasına konulmasından sonra incelenerek, 213 sayılı Yasanın 227. maddesinin 3. fıkrasındaki düzenleme de gözetilip, aynı yasanın 230. maddesinde öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesi; sahte olduğu iddia olunan faturaları düzenleyen şirket veya kişiler hakkında düzenlenen vergi inceleme raporları ve şirket yetkilileri veya kişiler hakkında açılan dava dosyaları getirtilip incelenerek, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi; faturaları düzenleyen şirket yetkilileri veya kişiler de tanık sıfatıyla dinlenerek, suça konu faturaları hangi hukuki ilişkiye dayanarak düzenlediklerinin, sanığı tanıyıp tanımadıklarının sorulması, toplanan tüm deliller birlikte değerlendirilip, sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde hükümler kurulması,
+2- Kabule göre de; 5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08/10/2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aleyhe temyiz bulunmadığından CMUK’nın 326/son maddesi gereğince kazanılmış hakkın saklı tutulmasına, 07.02.2018 tarihinde oybirliğiyle karar verildi.
