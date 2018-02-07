@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/3255 E. , 2018/727 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK'nun 158/1-f, 62/1, 52/2, 53/1-2-3 ve TCK’nın 204/1, 62/1, 53/1-2-3 maddeleri gereğince mahkumiyet
+
+Sanık hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen mahkumiyet hükümleri sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanık ...’un yanında kendisini ... olarak tanıtan ancak ... olarak bildiği şahıs olduğu halde katılan ...’nın işyerine geldikleri,ondan iki adet İş makinası satın aldıkları ve karşılığında tamamen sahte olan Denizbank ... Şubesine ait 12.400 TL miktarlı 15.05.2010 keşide tarihli çeki verdikleri, katılan ...’nın ise bu çeki kira borcuna karşı şikayetçi ...’ye verdiği, çekin bankaya ibrazında sahte olduğunun ortaya çıktığı iddia edildiği olayda, Sanık savunması, katılan beyanları ve dosya kapsamından sanığın atılı suçları işlediğinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet yönünde kabulünde bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin yazılı şekilde haksız menfaatin iki katı kadar doğduran verilen adli para cezası üzerinden takdiri indirim sebepleri uygulanarak hüküm kurulması sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir sebebe dayanmayan sair temyiz itirazlarının reddiyle mahkumiyet hükümlerinin ONANMASINA, 07/02/2018 tarihinde oybirliği ile karar verildi.
