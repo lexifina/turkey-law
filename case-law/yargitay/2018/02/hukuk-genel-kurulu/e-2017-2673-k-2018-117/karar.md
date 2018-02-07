@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2673 E. , 2018/117 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “tazminat” davasından dolayı, bozma kararı üzerine direnme yoluyla Ankara 2. Asliye Hukuk Mahkemesinden verilen 27.03.2013 gün ve 2013/88 E., 2013/184 K. sayılı direnme kararının uygun bulunarak Özel Daireye gönderilmesini kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 13.05.2015 gün ve 2013/4-2220 Esas, 2015/1336 Karar sayılı kararın, karar düzeltme yoluyla incelenmesi taraf vekilleri tarafından verilen dilekçeler ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçeler, düzeltilmesi istenen karar ve dosyadaki ilgili bütün bilgi ve belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu kararında yer alan açıklamalara göre, 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteklerinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyen davalılardan alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 9,40 TL harcın karar düzeltme talep eden davalılardan alınmasına, 07.02.2018 gününde oy çokluğu ile karar verildi.
