@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2013/13735 E. , 2018/1282 K.
+
+"İçtihat Metni"Mahkeme : Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenin dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak;
+5237 sayılı TCK’nın 58. maddesi ile 5275 sayılı Kanun'un 108. maddesinin 2. fıkrasına göre, birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması durumunda bunlardan en ağırının esas alınması gerektiği gözetilmeden, sanığın adli sicil kaydında yer alan mahkûmiyetlerden en ağır cezayı içeren Konya 2. Asliye Ceza Mahkemesi'nin 2005/137 esas ve 2005/667 karar sayılı 1 yıl 3 ay hapis cezasına ilişkin ilamı yerine, Manisa 2. Asliye Ceza Mahkemesi'nin 2004/325 esas ve 2007/49 karar sayılı 3 ay hapis cezasına ilişkin ilamının tekerrüre esas alınması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, CMUK'nın 321. maddesi gereğince hükmün BOZULMASINA; ancak bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından tekerrürle ilgili paragrafların çıkarılması ve yerine “Konya 2. Asliye Ceza Mahkemesi'nin 2005/137 esas ve 2005/667 karar sayılı ilamı ile verilen 1 yıl 3 ay hapis cezası nedeniyle, hükmolunan cezanın TCK’nın 58. maddesinin 6 ve 7. fıkraları uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına; ancak sanığın kazanılmış hakkı nedeniyle infaz sırasında tekerrüre esas alınan hapis cezası miktarının 3 ay olarak dikkate alınmasına” ibaresinin yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 07.02.2018 tarihinde oybirliğiyle karar verildi.
