@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2017/3562 E. , 2018/1182 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+7201 sayılı Tebligat Kanunu'nun 10/1-2. maddesi "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır" ve aynı Kanun'un 21/2. maddesi "Gösterilen adres muhatabın adres kayıt sistemindeki adres olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." hükümlerini içermektedir.
+Somut olayda, katılanın yokluğunda verilen hükmün, duruşmada en son bildirdiği adresi yerine doğrudan mernis adresine tebliğe çıkarıldığı ve Tebligat Kanunu'nun 21. maddesine göre tebliğ edildiğinin anlaşılması karşısında; katılanın yokluğunda verilen hükmün tebliği için doğrudan mernis adresine çıkarılan ve Tebligat Kanunu'nun 21. maddesine göre tebliğ edilen tebligatın usülüne uygun olmadığı gözetilerek, katılanın duruşmada bildirdiği adresine usulüne uygun olarak tebliğin yapılması ile buna ilişkin tebliğ evrakı ile birlikte vermesi halinde temyiz dilekçesi de eklendikten ve gerekli görülürse ek tebliğname de düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 07.02.2018 tarihinde oybirliğiyle karar verildi.
