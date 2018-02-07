@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/16586 E. , 2018/705 K.
+
+"İçtihat Metni" Davacı ... ile davalılar ..., ... Toprak San. ve Tic.Ltd.Şti., ... Sigorta A.Ş., ... Sigorta A.Ş. arasındaki dava hakkında, ... 2. Asliye Hukuk Mahkemesi’nce verilen 18.09.20102 gün ve 2008/137 Esas 2012/231 Karar sayılı hükmün, Dairemizin 11.02.2014 gün ve 2013/1705 Esas, 2014/1569 Karar sayılı kararı ile onanmasına karar verilmişti. Süresi içinde davacı vekilince kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosyadaki yazılarda, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, 6100 sayılı HMK.’nun geçici 3/2. maddesi delaletiyle, 1086 sayılı HUMK.’nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,20 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 07/02/2018 tarihinde oybirliğiyle karar verildi.
