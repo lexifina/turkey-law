@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/7214 E. , 2018/1557 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazların reddine, ancak;
+Sanığın adli sicil kaydında yer alan, İstanbul 7. Ağır Ceza Mahkemesi'nin 20.04.2005 tarih, 2004/166 Esas - 2005/67 Karar sayılı "8 yıl 4 ay" hapis cezasına ilişkin 20.01.2010 tarihinde kesinleşen ilamının, tekerrüre esas alınan ilamdan daha ağır ceza içerdiği gözetilmeden, daha az cezayı içeren ilamın tekerrüre esas alınması ve TCK'nin 58/7. maddesine aykırı olarak 3 ay 10 gün denetim süresi belirlenmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, hükmün TCK'nin 58. maddesinin uygulanmasına ilişkin fıkrasından "İstanbul 30. Asliye Ceza Mahkemesi'nin 2010/901 Esas - 2012/253 Karar sayılı 3 yıl hapis cezası içeren kararının 04.09.2012 tarihinde kesinleştiği anlaşılmakla" ibaresi ile yine aynı fıkrada yer alan "denetimli serbestlik tedbirinin uygulanmasında sürelerdeki artışın işbu mahkumiyete ilişkin 3 ay 10 gün hapis cezasından fazla olamayacağına," ibaresi çıkartılarak yerine "İstanbul 7. Ağır Ceza Mahkemesi'nin 20.04.2015 tarih, 2005/67 Esas - 2005/67 Karar sayılı, erteli 8 yıl 4 ay hapis cezası içeren kararının 20.01.2010 tarihinde kesinleştiği anlaşılmakla" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, tekerrüre esas alınan ceza miktarı yönünden CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 07.02.2018 gününde oy birliğiyle karar verildi.
