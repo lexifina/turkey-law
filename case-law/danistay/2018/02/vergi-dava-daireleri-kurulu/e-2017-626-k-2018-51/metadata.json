@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "VERGİ DAVA DAİRELERİ KURULU",
+  "chamber_as_listed": "DANIŞTAY VERGİ DAVA DAİRELERİ KURULU",
+  "esas_no": "2017/626",
+  "karar_no": "2018/51",
+  "decision_date": "2018-02-07",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=407012300",
+  "source_id": "407012300",
+  "source_sha256": "9a63c1dd9e8bb96af42a0e7947e97d5834141dc7a6a2c6c2d47e90b55ce09c65",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:407012300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
