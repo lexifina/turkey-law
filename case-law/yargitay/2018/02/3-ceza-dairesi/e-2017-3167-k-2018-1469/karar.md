@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2017/3167 E. , 2018/1469 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yüksek Yargıtay 16. Ceza Dairesi'nin 07.02.2017 tarih, 2016/4609 esas- 2017/1006 karar sayılı ilamı ile dosya Dairemize gönderilmiş ise de; dava konusu sanık ... hakkında mahkeme kararındaki yasal nitelendirmenin Toplantı ve Gösteri Yürüyüşleri Yasasına Muhalefet,görevi yaptırmamak için direnme, kamu görevlisine karşı görevinden dolayı hakaret ve nitelikli mala zarar verme, uygulanan yasa maddelerinin TCK'nin 125/3-a,125/4,265/1,265/3,152/1-a ve 2911 sayılı yasanın 28/1; diğer sanıklar hakkında mahkeme kararındaki yasal nitelendirmenin ise zor kullanma yetkisi aşılarak kasten yaralama, uygulanan yasa maddelerinin TCK'nin 37/ ve 256/1 yollaması ile 86/1,86/3-e,87/1-d,87/2-a olduğu,zor kullanma yetkisi aşılarak kasten yaralama suçunun yasada öngörülen ceza miktarının diğer suçlara nazaran daha ağır olmasına, temyizin kapsamına ve tebliğname tarihine göre; mahkemece kurulan hükümlere yönelik temyiz itirazlarının incelenmesi 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 31. maddesi ile değişik Yargıtay Kanununun 14. maddesi ve 26.02.2016 tarihli ve 29636 sayılı Resmi Gazete'de yayınlanan Yargıtay Büyük Genel Kurulunun 12.02.2016 gün ve 2016/1 sayılı kararının “Yargıtay Ceza Daireleri İş Bölümüne İlişkin Ortak Hükümler” kısmı uyarınca Yüksek Yargıtay 5. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE ve dosyanın ilgili Daireye GÖNDERİLMESİNE, 07/02/2018 gününde oybirliğiyle karar verildi.
