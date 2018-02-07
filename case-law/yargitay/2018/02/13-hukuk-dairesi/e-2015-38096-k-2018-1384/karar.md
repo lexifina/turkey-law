@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/38096 E. , 2018/1384 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki muarazanın önlenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı eczacı, davalı kurumca yapılan denetimler sonucunda 2012 yılı protokolünün ilgili maddelerini ihlal ettiği gerekçeleri ile sözleşmesinin feshedilerek para cezası işlemi ve uyarı cezası işlemi uygulandığını, yapılan işlemlerin hukuka aykırı olduğunu ileri sürerek, davalı kurum tarafından uygulanan işlemlerin iptali ile muarazanın giderilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Davacı, eldeki dava ile davalı kurum tarafından 2012 yılı protokolündeki 5.3.14 maddesine göre kendisine ceza-i işlem uygulandığını, davalı kurum tarafından verilen ceza-i işlemlerin iptaline karar verilmesini istemiş ve yapılan yargılama sonucunda davanın reddine karar verilmiş ise de; 01.01.2016 tarihinde yürürlüğe giren 2016 protokolünün, davaya konu 5.3.14 maddesinin protokolün yürürlüğe girdiği 01.01.2016 tarihinden itibaren yürürlükten kaldırıldığı sabit olmakla beraber 6.12 maddesinde" Bu protokolün yürürlük tarihinden önce herhangi bir nedenle Kurumca veya Kuruma devredilen kurumlarca sözleşmesi feshedilen eczacının yazılı talebi halinde; Kurumca tespit edilen ve sözleşmesinin feshedilmesine neden olan fiil/fiiler için bu protokolün (5) ve (6) numaralı maddelerinde yer alan hükümler uygulanır. 1.02.2012 tarihinde imzalanan protokolden önceki protokollerde sözleşmenin feshi ve cezai şart gerektiren maddelerden bu protokolde kaldırılmış olanlar nedeniyle sözleşme feshi ve/veya cesai şart uygulanmış olan işlemler, konusu kalmadığından durdurulur ve işlem yapılmaz. Bu protokolün yürürlük tarihinden önce (5.3) numaralı maddede sayılan fiilerden dolayı sözleşmesi feshedilen eczanelerin yazılı talebi üzerine bu protokoldeki cezai şart ve fesih hükümleri uygulanır." hükmünün düzenlendiği yazılıdır. Hal böyle olunca, 2016 yılı protokolü mahkemece değerlendirilip sonucuna uygun karar verilmesi gerektiği halde bu hususlar gözden kaçırılarak yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre davacının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına,
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen hükmün davacı yararına BOZULMASINA, 2. bentte açıklanan nedenlerle davacının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 07/02/2018 gününde oybirliğiyle karar verildi.
