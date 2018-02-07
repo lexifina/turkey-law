@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/17821 E. , 2018/920 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya kapsamına ve özellikle müşteki ...’nun soruşturma aşamasındaki 25/02/2006 tarihli beyanına göre, tel çit ile çevrili olmakla birlikte inşaatı devam eden...fabrikası inşaat alanına tel örgüleri keserek girip rulo halinde makaralarda sarılı halde bulunan elektrik kablolarını kesmek suretiyle 547 m. kabloyu çalmak şeklindeki eylemin TCK'nın 142/1-b maddesinde tanımlanan suçu oluşturduğu gözetilmeden suç vasfının nitelendirilmesinde yanılgıya düşülerek aynı Kanun'un 141/1. maddesi uygulanmak suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamış, dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Dosya kapsamına göre müştekiye ait kabloların bulunduğu aracın, gece saat 23.00 sıralarında güvenlik görevlilerince durdurulmak istenmesi üzerine, aracı kontak anahtarı üzerinde çalışır vaziyette bırakarak içerisinden çıkan 4 şahsın kaçarak uzaklaştığının, aracın kayıt sahibi sanık ...'ın soruşturma aşamasındaki 25/02/2006 tarihli beyanında suça konu aracın üvey oğlu ... ... kullanımında olduğunu, ... yaklaşık 3 gün kadar önce annesi ile Konya'ya gittiğini, aracın kontak anahtarının üzerinde olup olmadığından haberinin olmadığını, 26/02/2006 tarihli beyanında ise, ... ... ... anahtarını Konya'ya giderken üzerinde unutuğunu kendisine söylediğini beyan ettiğinin anlaşılması karşısında, suça konu aracın sürekli kullanıcısı durumunda bulunan ve sanık ...'ın da öz kardeşi olan ... ... olay tarihinde nerede bulunduğu araştırılıp, aracın anahtarını sanık ...'a verip vermediğinin, vermemiş ise ne şekilde suç anında araç üzerinde bulunduğunun araştırılarak sonucuna göre sanıkların hukuki durumunun değerlendirilmesi gerekirken eksik kovuşturma ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme aykırı BOZULMASINA, 07.02.2018 gününde oybirliğiyle karar verildi.
