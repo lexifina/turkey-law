@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2016/13658 E. , 2018/1087 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İncelenen dosyada suç tarihinin 05.08.2010 iddianame düzenleme tarihinin ise 13.09.2010 olduğu,
+Sanığa ilişkin Dairemizde aynı gün incelenen 2016/15053 Esas sayılı dosyada ... 1. Asliye Ceza Mahkemesi'nin 2014/1029 Esas, 2014/1242 Karar sayılı dosyasında suç tarihlerinin 28.08.2010, 30.08.2010 ve 31.08.2010, iddianame düzenleme tarihlerinin sırasıyla 29.09.2010, 25.10.2010 ve 29.09.2010 olduğu, Dairemizin 2016/16858 Esas sayılı dosyada ... 1. Asliye Ceza Mahkemesi'nin 2014/1031 Esas, 2014/1243 Karar sayılı dosyasında suç tarihinin 15.08.2010, iddianame düzenleme tarihinin ise 03.11.2010 olduğu, Dairemizin 2016/15441 Esas sayılı dosyada ... 1. Asliye Ceza Mahkemesi'nin 2014/987 Esas, 2014/1237 Karar sayılı dosyasında suç tarihlerinin 10.09.2010 ve 11.09.2010 iddianame düzenleme tarihlerinin ise 29.09.2010 ve 27.12.2010 olduğu gözetilerek,
+Anılan dosyalar ile temyiz incelemesine konu dava dosyasında sanık hakkında aynı neviden suç nedeniyle kamu davalarının açılmış olduğu anlaşıldığından, bu suçlar arasında iddianame ile kesinti bulunmadığı gibi Yargıtay Ceza Genel Kurulu'nun 08.04.2014 gün ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme tarih aralıkları, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirildiğinde sanığa ait dava dosyaları birleştirilerek sanık hakkında TCK.nun 43. maddesinin uygulanmasının gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 07.02.2018 tarihinde oybirliğiyle karar verildi.
