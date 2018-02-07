@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2017/5150 E. , 2018/1479 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Katılan sanıklar ..... ve....'nin temyiz dilekçelerinden temyiz istemlerinin "sanık" sıfatıyla haklarında kurulan mahkumiyet hükümlerine yönelik olduğu, katılan sıfatıyla temyiz istemlerinin bulunmadığı anlaşılarak yapılan incelemede;
+1)Sanıklar ......ve ... hakkında katılan ...'ya karşı mala zarar verme ve kasten yaralama suçlarından kurulan mahkumiyet hükümlerine yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Katılan sanık ... müdafiinin yüzüne karşı verilen hükümleri 09/12/2014 ve 11/12/2014 tarihli süre tutum dilekçesi ile “sanık müdafii ” sıfatıyla temyiz ettiği, 24/12/2014 tarihli gerekçeli temyiz dilekçesini ise “katılan sanık müdafii ” sıfatıyla verdiği ve diğer sanıklar hakkında kurulan hükümleri de katılan sıfatıyla temyiz ettiği,katılan sıfatıyla verdiği dilekçenin 1412 sayılı CMUK'un 310. maddesinde öngörülen bir haftalık yasal temyiz süresi geçirildikten sonra verildiği anlaşılmakla, “katılan vekili” sıfatıyla yapmış olduğu temyiz isteminin 5320 Sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi gereğince isteme aykırı olarak REDDİNE,
+2)Sanıklar ......... ve ... hakkında katılan ...'ya karşı mala zarar verme ve kasten yaralama suçlarından kurulan mahkumiyet hükümlerine yönelik sanıkların temyiz itirazlarının incelenmesinde;
+Hükmolunan adli para cezalarının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanunun 26. maddesi ile 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna eklenen geçici 2. maddesi uyarınca kesin nitelikte olup temyiz kabiliyetleri bulunmadığından sanıkların temyiz istemlerinin 5320 Sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca isteme aykırı olarak REDDİNE,
+3)Sanık ... hakkında katılanlar Murat ve Ünal'a karşı kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Sanık hakkında haksız tahrik indiriminin oluşa ve dosya kapsamına uygun düşmeyecek şekilde (1/2) oranında uygulanması suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas-2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu hususun da infaz aşamasında dikkate alınması mümkün görüldüğünden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiinin temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+4)Sanık ... hakkında 6136 sayılı yasaya muhalefet,katılan ...'ya karşı kasten yaralama ve mala zarar verme suçlarından kurulan mahkumiyet hükümlerine yönelik sanığın temyiz itirazlarının incelenmesinde;
+UYAP sisteminden alınan güncel nüfus kayıt örneğine göre, sanığın mahkemenin hüküm tarihinden sonra, temyiz inceleme tarihinden önce “26/09/2015” tarihinde öldüğünün anlaşılması karşısında, bu durumun mahkemesince araştırılarak, kamu davasının 5237 sayılı TCK'nin 64. maddesi uyarınca düşürülüp düşürülmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 07/02/2018 gününde oybirliğiyle karar verildi.
