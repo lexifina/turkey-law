@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/184 E. , 2018/454 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 7. Ağır Ceza Mahkemesiyle Silifke Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silifke Ağır Ceza Mahkemesinin 08/09/2017 gün ve 2017/301 E. 2017/265 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/02/2018 tarihinde oybirliğiyle karar verildi.
