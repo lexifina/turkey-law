@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2017/3219 E. , 2018/407 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : 3713 sayılı Kanunun 7, TCK’nın 314/2, 3713 sayılı Kanunun 5, TCK’nın 62, 53, 58/9 maddeleri uyarınca mahkumiyet.
+
+Dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-TCK’nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesi’nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararının gözetilmesi lüzumu,
+2-Silahlı terör örgütüne üye olma suçu mütemadi suçlardan olup temadi yakalanma ile kesileceğinden, “16.09.2014” olması gereken suç tarihinin, gerekçeli karar başlığında "2014" olarak gösterilmesi,
+3-Temel cezanın belirlenmesi sırasında uygulanan kanunun karar yerinde gösterilmemesi suretiyle CMK'nın 232/6. maddesine muhalefet edilmesi,
+4-Silahlı terör örgütlerine uygulama imkanı bulunmayan 3713 sayılı Kanunun 7. maddesi yollamasıyla sanığın cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususların yeniden yargılama yapılmaksızın CMUK’nın 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün TCK’nın 53. maddesinin uygulanmasına ilişkin kısmının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresinin eklenmesi; gerekçeli karar başlığında "2014" olarak yazılı olan suç tarihinin “16.09.2014” olarak değiştirilmesi; hükmün birinci fıkrasında yazılı olan “3713 sayılı yasa 7. maddesi yollaması ile” ibaresinin hüküm fıkrasından çıkartılması ve “314/2” ibaresinden önce “TCK’nın” ibaresinin eklenmesi suretiyle, diğer yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 07.02.2018 tarihinde oybirliğiyle karar verildi.
