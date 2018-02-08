@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2018/70",
+  "karar_no": "2018/30",
+  "decision_date": "2018-02-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=387544300",
+  "source_id": "387544300",
+  "source_sha256": "7762981d4173098a5e26cda69de75396d1bb1ee79ef8600f805cf1b0e63006be",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:387544300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
