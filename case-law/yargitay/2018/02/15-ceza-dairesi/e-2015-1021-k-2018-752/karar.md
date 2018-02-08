@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2015/1021 E. , 2018/752 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2, 51/1-3, 53 maddeleri gereğince ayrı ayrı mahkumiyet
+
+Güveni kötüye kullanma suçundan sanıkların mahkumiyetlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıkların, katılan şirketten finansal kiralama sözleşmesi ile kiraladığı ... marka paletli ekskavatör, lastik tekerlekli ekskavatör ve hidrolik kırcının aylık taksitlerini ödememesi üzerine, katılan şirket tarafından sanığa 60 gün içerisinde borçlarını ödemesi, aksi takdirde finansal kiralama sözleşmesinin feshedileceği, sürenin sona ermesinden itibaren 5 gün içerisinde finansal kiralamaya konu makinenin şirket adresine teslim edilmesi hususlarında gönderilen ihtarnamenin usulüne uygun bir şekilde tebliğ edilmesine rağmen, sanıkların kiralanan makineleri katılan şirkete teslim etmediği iddia edilen olayda;
+1-Sanık ... hakkındaki hükme yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında temel hapis cezası alt sınırdan takdir ve tayin olunduğu halde, adli para cezasının belirlenmesine esas alınan temel tam gün birim sayısının aynı gerekçelere dayanılarak asgari hadden uzaklaşılarak tayini suretiyle çelişkiye neden olunması ve TCK'nın 51 maddesi gereğince sadece hapis cezalarının ertelenmesi mümkün iken sanık hakkında verilen adli para cezasının da ertelenmesine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8. maddesi uyarınca uygulanması gereken CMUK'un 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla "365 gün", “304 gün” ve "6080 TL" adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 gün", “4 gün” ve "80 TL" adli para cezası ibaresinin eklenmesi, hükmün ertelemeye ilişkin bendine "sanıklara verilen" ibaresinden sonra gelmek üzere "hapis" ibaresinin eklenmesi suretiyle DÜZELTİLEREK ONANMASINA,
+2-Sanık ... hakkındaki hükme yönelik temyiz itirazlarının incelenmesinde;
+Sanığın hüküm tarihinden sonra 24/08/2014 tarihinde vefat ettiğinin UYAP'tan temin edilen 01/02/2018 tarihli nüfus kaydından anlaşılması karşısında; hakkında açılan kamu davasının 5237 sayılı TCK’nın 64/1. maddesi uyarınca düşürülmesine karar verilip verilmeyeceğinin mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, sair yönleri incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 08/02/2018 tarihinde oybirliği ile karar verildi.
