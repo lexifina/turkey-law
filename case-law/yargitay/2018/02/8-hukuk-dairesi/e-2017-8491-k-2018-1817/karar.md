@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2017/8491 E. , 2018/1817 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Dernek Genel Kurul Kararının İptali
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Dava dilekçesinde, davalı derneğin 19.04.2014 tarihli genel kurulu ile bu kurulda yapılan seçimlerin iptali istenmiş; mahkemece davanın reddine dair verilen karar davacı vekili tarafından temyiz edilmiştir.
+Dava, derneğin genel kurul toplantısı ile iş bu toplantıda alınan kararların iptali istemine ilişkindir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 6. maddesinde, genel yetkili mahkemenin davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğu, yerleşim yerinin, Türk Medenî Kanunu hükümlerine göre belirleneceği; 14/2. maddesinde ise, dernek ile üyeler arasındaki davaların dernek merkezinin bulunduğu yerdeki mahkemede bakılacağı; 4721 sayılı Türk Medenî Kanunu'nun 51. maddesinde de, tüzel kişinin yerleşim yerinin, kuruluş belgesinde başka bir hüküm bulunmadıkça işlerinin yönetildiği yer olduğu; 5253 sayılı Dernekler Kanunu'nun 2. maddesinde ise, bu Kanunun uygulanmasında, derneğin yerleşim yerinin, yönetim faaliyetlerinin yürütüldüğü yeri, dernek merkezinin ise derneğin yerleşim yerinin bulunduğu il veya ilçeyi ifade ettiği hükme bağlanmıştır.
+Somut olayda, derneğin genel kurul toplantısı ile alınan kararların iptali için ... 10. Asliye Hukuk Mahkemesi'nde dava açıldığı, iptali istenilen genel kurul tarihi itibari ile derneğin tüzüğünde merkezinin ... (... Adliyesi yargı çevresinde) olarak belirtildiği anlaşılmaktadır. Derneklerle ilgili mevzuatta düzenlenen dernek ile üyeler arasındaki davaların dernek merkezinin bulunduğu yerdeki mahkemede bakılacağına dair yetki kuralı kesin nitelikte olup kamu düzenine ilişkin olduğundan mahkemece re'sen gözönüne alınması gerekir. Bu durumda mahkemece kesin yetki kuralı gereği derneğin merkezinin bulunduğu ... Asliye Hukuk Mahkemesinin yetkili olduğu gözetilerek dava dilekçesinin yetkisizlik nedeniyle reddine karar verilmesi gerekirken işin esasına girilerek davanın reddine karar verilmesi doğru görülmemiştir.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın Geçici 3. maddesi ve 1086 sayılı HUMK'nun 428. maddesi gereğince BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, istek halinde peşin harcın temyiz eden davacıya iadesine, 08.02.2018 gününde oybirliğiyle karar verildi.
