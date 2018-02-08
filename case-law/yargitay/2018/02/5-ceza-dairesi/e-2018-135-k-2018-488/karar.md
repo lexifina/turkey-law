@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/135 E. , 2018/488 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; İstanbul Anadolu 37. Asliye Ceza Mahkemesiyle Ayvacık Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 37. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ayvacık Asliye Ceza Mahkemesinin 30/01/2017 gün ve 2017/50 E. 2017/26 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/02/2018 tarihinde oybirliğiyle karar verildi.
