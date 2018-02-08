@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2016/2447 E. , 2018/712 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 13/09/2013 gününde verilen dilekçe ile haksız fiil nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; maddi tazminat yönünden davanın kısmen kabulüne, manevi tazminat yönünden reddine dair verilen 26/10/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı ... tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 35,90 TL'sinin davacıya, 35,90 TL'sinin de davalı ...'e yükletilmesine, peşin alınan harçların bundan mahsubuna 08/02/2018 temyiz edene yükletilmesine 08/02/2018 gününde oybirliğiyle karar verildi.
