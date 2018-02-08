@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/217 E. , 2018/707 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 17/02/2012 gününde verilen dilekçe ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 04/10/2017 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm taraflar vekilince temyiz edilmiştir. Hukuk Usulü Muhakemeleri Kanunu'na 5236 sayılı yasa ile eklenen ek 4. madde gereğince HUMK'nun 427. maddesi uyarınca, davanın ya da mahkemece kabul ve red edilen bölümünün 2.270,00 TL'yi geçmemesi durumunda karar kesindir. Somut olayda temyize konu olan tutar, bu düzeye ulaşmadığından taraflar vekilinin temyiz inceleme istekleri reddedilmelidir.SONUÇ: Yukarıda açıklanan nedenle taraflar vekillerinin temyiz istem ve dilekçelerinin ayrı ayrı reddine ve taraflardan peşin alınan harçların istekleri halinde geri verilmesine 08/02/2018 gününde oybirliğiyle karar verildi.
