@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/6477 E. , 2018/730 K.
+
+"İçtihat Metni"
+... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 03.02.2015 tarih ve 2014/44 E. 2015/42 K. sayılı hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamında dava konusu kesintilere dayanak tüm Kurum işlem belgelerinin kurumdan temin edildikten sonra gönderilmesi için, dosyanın mahalline geri çevrilmesine karar verildiği, geri çevirme kararından sonra kurumdan gelen belgeler içerisinde, davacıya borç bildirimi yapıldığına dair belgelerin bulunmadığı, davacının maaşından kesintiye gidilen kurum alacağının kurum tarafından iptal edilen yersiz sigortalılığa dayandığı belirgin ise de bu yersiz ödemelerin kimlere hangi ödeme kolundan yapıldığına dair belgelerin bulunmadığı görülmekle, mükerrer geri çevirmeye mahal vermemek üzere anılan belgelerin eksiksiz olarak temini ile dosyanın temyiz incelmesi için gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.02.2018 gününde oybirliğiyle karar verildi.
