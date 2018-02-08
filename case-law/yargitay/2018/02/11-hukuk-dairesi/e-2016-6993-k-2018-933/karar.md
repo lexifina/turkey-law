@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2016/6993 E. , 2018/933 K.
+
+"İçtihat Metni".....
+Taraflar arasında görülen davada ..... 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 10/03/2016 tarih ve 2015/123-2016/40 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava, 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK'nın 3156 sayılı Kanun ile değişik 438/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, davacılardan ...'nun iş yerinde 2873 kodlu 37 çift "...." markalı orjinal ayakkabılara 28/08/2012 tarihinde el konulduğunu, söz konusu marka tescil belgeleri ile markaların hiçbir şekil ve suretle hiç bir yönden birbirine benzemediğini, markaların tescilli olup kaybolacak bir delil mahiyetinde olmadığını, davalıların hukuka ve hakkaniyete aykırı bir şekilde arama ve el koyma işlemlerinin müvekkillerini büyük zarara uğrattığını iddia ederek ..... kod nolu "...." markalı .... ve .... kod nolu "...." markalı ürünlere ihtiyati tedbir kararı verilmesini, "...." markalı ....kod nolu spor ayakkabılarının, davalıların işbu dava konusu "....." markalı spor ayakkabılarına, markasına ve markalı ürünlerine herhangi bir tecavüz ve iltibas oluşturmadığının ve haksız rekabette bulunulmadığının tespitini talep ve dava etmiştir.
+Davalılar vekili, ürünlerin piyasada yasallık ve haklılık yönünden müşterileri ve perakende satıcıları dahi tereddüte düşürdüğünü, bu halin müvekkilinin ticari itibarı ve ticari kazancı yönünden zarar oluşturduğunu, bu sebeplerle müvekkili markasına ve marka ürünlerine tecavüz iltibas oluşturduğunun tespitiyle davanın reddini istemiştir.
+Mahkemece Dairemizce verilen bozma kararına uyularak tarafa ait 2873 ve 2874 kodlu ürünleri davalı tarafa ait 156822 şekil numaralı markasına benzer olduğu, marka hakkına tecavüz ve haksız rekabet hususlarının oluştuğu gerekçesiyle davanın reddine karar verilmiştir.
+Kararı davacılar vekili temyiz etmiştir.
+
+.../...
+
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz edenlerden alınmasına, 08/02/2018 tarihinde oybirliğiyle karar verildi.
+....
