@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/13399 E. , 2018/722 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... arasındaki dava hakkında ... İş Mahkemesinden verilen 10.03.2015 günlü ve 2014/489 E. - 2015/157 K. sayılı hükmün, davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+... tarafından 11.03.2015 tarihli temyiz dilekçesi verilirken nisbi temyiz karar harcı yatırılması gerekirken maktu temyiz harcı yatırılmıştır. Temyiz harcı eksik tahsil edildiğinden, temyiz harcının yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilmesi ve çıkartılan muhtıraya rağmen temyiz harcının tamamlanmaması halinde temyiz isteğinin reddi hususunda bir karar verilerek yöntemince tebliğ edildikten sonra, bu karar yönünden temyiz süresi geçtikten ve harcın hangi davalı için yatırıldığı da tespit edildikten sonra dosyanın gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 08.02.2018 gününde oybirliğiyle karar verildi.
