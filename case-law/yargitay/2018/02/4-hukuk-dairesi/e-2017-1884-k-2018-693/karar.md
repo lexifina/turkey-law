@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/1884 E. , 2018/693 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve ... Gazetecilik ve Yayıncılık A.Ş. aleyhine 12/01/2015 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 03/11/2016 günlü kararın istinaf incelemesinde; davacının istinaf başvurusunun esastan reddine dair verilen 31/01/2017 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü. Dava, basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı taraf, 25/12/2017 tarihli dilekçesi ile davadan feragat ettiğini bildirmiştir.6100 sayılı Hukuk Muhakemeleri Kanunu'nun 307. ve devamı maddeleri uyarınca davadan feragat, hüküm kesinleşinceye kadar her zaman yapılabilecek olup; kesin hükmün sonuçlarını doğurmaktadır. Mahkemece bu yönler gözetilerek feragat doğrultusunda yeni bir karar vermek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 08/02/2018 gününde oybirliğiyle karar verildi.
