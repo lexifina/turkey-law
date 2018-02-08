@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/22931 E. , 2018/1295 K.
+
+"İçtihat Metni"
+Kumar oynanması için yer ve imkan sağlama suçundan sanık ... hakkında 20.01.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 228/1. madde ve fıkrası uyarınca hükümlülüğüne dair; KÜÇÜKÇEKMECE 14. Asliye Ceza Mahkemesinin 11.03.2015 gün ve 2014/1211 esas, 2015/426 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezasının adli para cezasına çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mahkemenin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre sanığın, sair itirazlarının reddine, ancak;
+5326 sayılı Kabahatler Kanunu'nun 34. maddesine göre, adli emanete alınan 100,00...TL parayla ilgili karar verme yetkisinin mülki amirliğe ait olduğu gözetilmeksizin, yasal olmayan gerekçeyle müsaderesine karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden suçtan elde edilen paranın müsaderesine ilişkin bölümün çıkarılarak, "suçtan elde edilen toplam 100,00...TL paranın 5326 sayılı Kabahatler Kanunu'nun 34. maddesine göre mülkiyeti kamuya geçirilmek üzere mülki amirliğe gönderilmesine" ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 08.02.2018 gününde oybirliğiyle karar verildi.
