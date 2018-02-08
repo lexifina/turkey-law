@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/95 E. , 2018/483 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; İzmir 12. Ağır Ceza Mahkemesiyle Bingöl Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, İzmir 12. Ağır Ceza Mahkemesinin yetkisizlik kararı ile Bingöl Ağır Ceza Mahkemesinin yetkili olduğunun belirtildiği ancak dava dosyasının bu mahkeme yerine dairemize gönderildiği, Bingöl Ağır Ceza Mahkemesi tarafından verilmiş bir karşı yetkisizlik kararı bulunmadığından ortada çözümü gereken yetki uyuşmazlığının doğmadığı anlaşılmakla incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/02/2018 tarihinde oybirliğiyle karar verildi.
