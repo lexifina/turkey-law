@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2017/3791 E. , 2018/719 K.
+
+"İçtihat Metni"MAHKEMESİ:...Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 30/06/2015 gününde verilen dilekçe ile kurum zararı nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 15/02/2017 günlü kararın istinaf incelenmesnde; davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b(2) maddesi gereğince kabulüne ve ilk derece mahkemesi olan ... Asliye Hukuk Mahkemesinin 2015/106-2017/25 sayılı 15/02/2017 tarihli kararının ortadan kaldırılmasına, açılan davanın reddine dair verilen 16/05/2017 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 08/02/2018 gününde oybirliğiyle karar verildi.
