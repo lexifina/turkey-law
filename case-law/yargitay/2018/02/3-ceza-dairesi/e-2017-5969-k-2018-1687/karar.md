@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2017/5969 E. , 2018/1687 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Soruşturma aşamasında yapılan uzlaştırma teklifinin katılan tarafından kabul edilmediği, 02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 35. maddesi ile değişik 5271 sayılı Kanun'un 254.maddesi ....uzlaştırma işlemlerinin yerine getirilmesi için uzlaştırma bürosuna gönderilir şeklinde değiştirilmiş ise de, 5237 Sayılı TCK'nin 86/1 maddesinde yazılı yaralama suçunun değişiklikten önce de uzlaştırma kapsamında olduğu, 5271 Sayılı CMK'nin 253/18 maddesi gereği uzlaştırmanın sonuçsuz kalması halinde tekrar uzlaştırma yoluna gidilmez hükmü karşısında tekrar uzlaştırma yoluna gidilemeyeceğinden tebliğnamenin görüşüne iştirak edilmemiştir.
+1) Sanık ... hakkında mala zarar verme suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Hükmolunan adli para cezasının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan, sanık müdafii ve katılan vekilinin temyiz isteminin 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca isteme aykırı REDDİNE,
+2) Sanık ... hakkında kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Katılan ...'nin kendisini vekil ile temsil ettirdiği, dosya içerisinde buna ilişkin vekaletname bulunduğu ve yine duruşma tutanaklarında katılan vekilinin duruşmalara katıldığı anlaşılmakla, kendisini vekil ile temsil ettiren katılan lehine Avukatlık Asgari Ücret Tarifesine göre maktu vekalet ücreti tayin edilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekili ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince "Katılan ... kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 1.500 TL maktu vekalet ücretinin sanık ...'dan alınarak katılana ödenmesine" cümlesinin ilave edilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 08.02.2018 gününde oybirliğiyle karar verildi.
