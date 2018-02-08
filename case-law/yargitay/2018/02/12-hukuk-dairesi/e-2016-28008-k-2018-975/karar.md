@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2016/28008 E. , 2018/975 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Hazine, şikayette hasım olarak gösterilmediği halde, mahkemece, hazine aleyhine vekalet ücretine hükmedilmesi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, söz konusu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Maliye Hazinesinin temyiz isteminin kabulü ile ...4. İcra Hukuk Mahkemesi'nin 26.02.2016 tarih ve 2016/197 E., 2016/190 K. sayılı kararının hüküm bölümünün dördüncü bendinde yer alan; "dava memur muamelesinin iptali olduğundan ve davacı kendisini vekille temsil ettirdiğinden, avukatlık asgari tarifesi uyarınca takdir edilen 600,00 TL vekalet ücretinin hazineden alınarak davacıya verilmesine" şeklindeki cümlenin karar metninden tamamen çıkartılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08.02.2018 gününde oybirliğiyle karar verildi.
