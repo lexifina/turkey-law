@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/14023 E. , 2018/1395 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi Belgede Sahtecilik, Kaçakçılık
+HÜKÜM : Sanık ... hakkında beraat, sanık ... hakkında hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan ... İdaresi vekilinin temyizin, sanık ... hakkındaki kaçakçılık ve sahtecilik suçlarından kurulan beraat hükmüne yönelik olduğu gözetilerek yapılan incelemede;
+Suça konu ... şasi nolu aracın sanık ... adına onaylı 10.02.2011 tarih ve IM001004 sayılı serbest dolaşıma giriş beyannamesiyle bedelsiz ithalat yoluyla yurda ithal edildiği, Emniyet Genel Müdürlüğü'nün 02.01.2012 tarihli yazılarından Almanya interpolünden alınan cevabi yazıda aynı şasi nolu aracın ihraç malı olarak ... plakasıyla Almanya'da 30.09.2009 tarihinde tescil edildiği, 14.10.2009 tarihinde kayıtlardan düşürüldüğünün belirtildiği, ithalat beyannamesine ekli Çin Halk Cumhuriyeti motorlu araç tescil belgesinde ise aracın 25.08.2000 tarihinde ... adına tescil edilmiş olarak görüldüğü, sanık ...'ın aşamalardaki savunmalarında diğer sanık ...'nin yurt dışından 6 ... içerisinde araç getirebileceğini, bu yönde hakkı olduğunu söylemesi üzerine kabul ederek sanık ...'... vekalet verdiğini ve getirdiği evrakları imzaladığını, sanıkla birlikte Yeşilköy gümrüğüne gittiklerini, evrakları müdüre imzalattığını, yurt dışında kendisine ait bir aracının olmadığını beyan ettiği anlaşılmakla, sanıkların birlikte haraket ederek atılı suçları işledikleri gözetilmeksizin sanığın mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA,
+II-Sanık ...'nin temyizinin incelenmesinde ise;
+Temyiz incelemesine konu bu dosyaya ilişkin suç tarihinin 10.02.2011, iddianame düzenleme tarihinin 28.02.2012 olduğu,
+Dairemizce aynı gün incelenen;
+-2015/2952 Esas sayılı dosyada: Bakırköy 1. Ağır Ceza Mahkemesi'nin 2012/78 E. - 2013/76 K. sayılı dosyasında sanığa atılı eylem ile ilgili olarak suç tarihinin 05.04.2011, iddianame düzenleme tarihinin ise 28.02.2012 olduğu anlaşılmakla, sanığın üzerine atılı eylemlerin benzer mahiyette olduğu dikkate alınarak, suç tarihine ve işlenen suçun niteliğine göre sanığın eyleminin TCK.nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık ve sahtecilik suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi, gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca sair yönü incelenmeksizin BOZULMASINA, 08.02.2018 tarihinde oybirliğiyle karar verildi.
