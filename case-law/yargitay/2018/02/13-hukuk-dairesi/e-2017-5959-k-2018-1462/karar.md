@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2017/5959 E. , 2018/1462 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın dava şartı yokluğu nedeniyle usulden reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ile imzaladığı 10.07.1990 tarihli devre tatil sözleşmesi gereğince, ... İlçesi, ... mevkii ... Bölgesinde bulunan Tip 2, 289 nolu evin 11. dönem devre tatil hakkına sahip olduğunu, davalının 2014 yılı devre servis bedelinin fahiş şekilde 2.875,00 TL olarak talep ettiğini belirterek öncelikle devre tatil hakkından faydalanması için teminatlı veya teminatsız ihtiyati tedbir kararı verilmesini, 10.07.1990 tarihli sözleşmeye müdahale edilerek 2014 yılı devre servis bedelinin 550,00 TL. olarak tesbitine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, Davanın dava şartı yokluğu sebebiyle usulden reddine, karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Davacının, öncelikle devre tatil hakkından yararlanması için tedbir talebinde bulunarak taraflar arasında imzalanan 10.07.1990 tarihli sözleşmeye müdahale edilerek davalı şirket tarafından belirlenen 2014 yılı devre servis bedelinin fahiş olduğundan bahisle eldeki davayı açmıştır. Mahkemece, “Davacı tarafın tespitini talep ettiği toplam bedel 550,00 TL olup davalının davacıdan talep ettiği uyuşmazlık konusu miktar ise toplam 2.325,00 TL'dir. 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 68. maddesine göre; 2014 yılında açılan davalarda değeri 3.000,00 TL'nin altında bulunan uyuşmazlıklarda tüketici hakem heyetlerine başvuru zorunludur. Bu uyuşmazlıklarda heyetin vereceği kararlar tarafları bağlar. Taraflar bu kararlara karşı 15 gün içinde Tüketici Mahkemesine itiraz edebilirler. Tüketici hakem heyeti kararlarına karşı yapılan itiraz üzerine tüketici mahkemesinin vereceği karar kesindir. Bu hüküm uyarınca, 2014 yılında değeri 3.000,00 TL'den az olan uyuşmazlıklarda tüketici sorunları hakem heyetine başvurulmadan mahkemede dava açılamaz.” gerekçesiyle dava şartı yokluğu nedeniyle dava usulden reddedilmiştir. Davacının talebi sadece paraya ilişkin olmayıp muarazanın giderilmesi niteliğinde olduğu ihtilafın hukuki niteliği gereği yargılamaya tabi olduğu anlaşıldığından mahkemece işin esasına girilip karar verilmesi gerekirken yazılı gerekçe ile davanın usulden reddi usul ve yasaya aykırı olup bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 08/02/2018 gününde oybirliğiyle karar verildi.
