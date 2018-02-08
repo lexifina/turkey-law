@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2017/415 E. , 2018/782 K.
+
+"İçtihat Metni"
+
+Sanıklar ..., ..., ... haklarında kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılama sonunda atılı suçtan mahkumiyetlerine dair Bakırköy 8. Ağır Ceza Mahkemesinden verilen 21.12.2012 gün ve 2011/214 Esas, 2012/546 Karar sayılı hükümlerin sanık ... ile sanıklar müdafii tarafından temyiz edilmesi üzerine, Dairemizin 30.04.2015 gün ve 2014/10806 Esas, 2015/6012 Karar sayılı ilamı ile hükümlerin bozulması yönündeki kararı ile ilgili olarak ilk derece mahkemesince direnme kararı verilerek kurulan 01.10.2015 gün ve 2015/266 Esas, 2015/263 Karar sayılı ilamın sanıklar Davut ve Üzeyir ile sanıklar müdafilerince temyiz edilmesinin ardından Yargıtay Ceza Genel Kurulunda inceleme sırası bekleyen dosyanın 02.12.2016 günlü, 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 24.11.2016 günlü, 6763 sayılı Kanunun 38. maddesi ile 5320 sayılı Kanuna eklenen geçici 10. maddenin iki ve üçüncü bentlerine istinaden direnme kararıyla ilgili değerlendirme yapılmak üzere Dairemize gönderildiği anlaşılmakla yapılan incelemede gereği düşünüldü:
+İlk derece mahkemesince kurulan 01.10.2015 gün ve 2015/266 Esas, 2015/263 sayılı direnme ilamında belirtilen gerekçeler yerinde görüldüğünden, usul ve kanuna uygun olan direnme hükmünün ONANMASINA, 08.02.2018 tarihinde oybirliğiyle karar verildi.
