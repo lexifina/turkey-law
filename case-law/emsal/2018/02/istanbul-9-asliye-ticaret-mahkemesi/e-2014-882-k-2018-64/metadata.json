@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 9. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 9. Asliye Ticaret Mahkemesi",
+  "esas_no": "2014/882",
+  "karar_no": "2018/64",
+  "decision_date": "2018-02-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=393279600",
+  "source_id": "393279600",
+  "source_sha256": "00193d501181ec9772f92c25d6397805793400a84a9f8f2f79ea1f211efe07d4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:393279600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
