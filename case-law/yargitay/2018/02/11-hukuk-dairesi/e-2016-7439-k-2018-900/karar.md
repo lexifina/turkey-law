@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/7439 E. , 2018/900 K.
+
+"İçtihat Metni"....
+
+Taraflar arasında görülen davada ..... 1. Asliye Hukuk Mahkemesi’nce verilen 15/10/2015 gün ve 2014/673-2015/729 sayılı kararı bozan Daire’nin 16/03/2016 gün ve 2015/15340-2016/2883 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalıların, müvekkilinden yatırılan paranın tamamının geri alınabileceği ve karşılığında yüksek oranda faiz verileceği garantileri ile "... Group AG Taahütname" ve ...paş Group AG'ye ait bir adet tahsilat makbuzu karşılığı 96.000,00 ..... tahsil ettiğini, davalı ...'ın ..... Grubu tüm şirketlerin ve ..... kurulu Yimpaş Group AG'nin yönetim kurulu başkanı olduğunu, ... Grubu şirketlerin genel olarak birbirine ortak olup yönetim kurulu üyelerinin aynı olduğunu, malvarlıklarının birbirine karıştırıldığını, hukuka aykırı faaliyetlerini bu grift şirketler topluluğu yapısında gizlediğini, yurt dışında kurulan şirketlerin Türkiye'deki ... Grubu şirketlerin uzantısı olduğunu, yurt dışında sermaye toplayarak grubun diğer şirketlerine kredi sağlamak amacıyla kurulduğunu, davalı ...'ın kurduğu bu sistemle binlerce yatırımcıyı dolandırarak haksız çıkar sağladığını, tüzel kişilik perdesinin aralandığını ileri sürerek, 96.000,00 .... faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davanın reddine dair verilen kararın davacı vekili tarafından temyizi üzerine karar Dairemizce bozulmuştur.
+Davalılar vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyen davalılardan alınarak .... gelir kaydedilmesine, 08/02/2018 tarihinde oybirliğiyle karar verildi.
+....
