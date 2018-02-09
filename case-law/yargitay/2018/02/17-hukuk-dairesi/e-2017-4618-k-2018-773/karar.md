@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/4618 E. , 2018/773 K.
+
+"İçtihat Metni"Davacılar ..., ... ile davalılar ..., ..., ..., ... A.Ş aralarındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinden verilen 20.3.2014 gün ve 2010/934 2014/199 sayılı hükmün Dairenin 16.5.2017 gün ve 2015/22 2017/5532 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... Sigorta A.Ş vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davalı ... Sigorta A.Ş'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 9,40 TL kalan red harcının karar düzeltme isteyen davalı ... Sigorta A.Ş'den alınmasına 9.2.2018 tarihinde oybirliğiyle karar verildi.
