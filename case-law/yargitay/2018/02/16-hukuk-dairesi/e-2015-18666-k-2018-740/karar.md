@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/18666 E. , 2018/740 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 310 ada 6 parsel sayılı 3.910,30 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın bir bölümünün adına tescili istemi ile dava açmıştır. Yargılama sırasında ..., tapu kaydına dayanarak dava konusu taşınmazın murisine ait olduğu iddiası ile davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 310 ada 6 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... ile müdahil ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 09.02.2018 gününde oybirliği ile karar verildi.
