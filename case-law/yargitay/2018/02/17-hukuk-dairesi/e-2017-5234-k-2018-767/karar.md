@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/5234 E. , 2018/767 K.
+
+"İçtihat Metni"Davacılar ..., ... ile davalılar ..., ... İnşaat Temizlik Yem Nak. Turz. San ve Tic. Ltd. Şti ile birleşen dava davalıları ..., ..., aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden (Birleşen ...Asliye Hukuk Mahkemesi 2011/158-2012/113) verilen 19/02/2014 gün ve 2009/182-2014/40 sayılı hükmün Dairenin 18.05.2017 gün ve 2014/17468-2017/5643 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde birleşen dava davalısı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davalı ...'ndan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 9,40 TL kalan red harcının karar düzeltme isteyen ...'nden alınmasına 09/02/2018 tarihinde oybirliğiyle karar verildi.
