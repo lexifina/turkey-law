@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2016/3564 E. , 2018/765 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... Müdürlüğüne izafeten ... Orman İşletme Müdürlüğü vekili Avukat ... tarafından, davalı ... aleyhine 05/06/2008 gününde verilen dilekçe ile 6831 sayılı Kanun'a muhalefet nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 10/11/2015 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü. Dosya kapsamından, uyuşmazlığın çözümünde incelenmesi gerekli görülen ... 2. Sulh Ceza Mahkemesinin 2008/297 esas 2009/902 karar sayılı (bozmadan sonra aldığı esas numarası 2013/20) dosyasının Mahkemesinden istenerek aslının ya da onaylı örneğinin gönderilmesi için geri çevirme kararı verilmesi gerekmiştir.SONUÇ: Dosyanın yukarıda gösterilen şekilde işlem yapılmak üzere GERİ ÇEVRİLMESİNE 12/02/2018 gününde oybirliğiyle karar verildi.
