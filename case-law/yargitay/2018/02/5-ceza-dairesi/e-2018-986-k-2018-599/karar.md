@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2018/986 E. , 2018/599 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 6. Ağır Ceza Mahkemesiyle Tokat 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Tokat 1. Ağır Ceza Mahkemesinin kısa kararda Adana 6. Ağır Ceza Mahkemesinin yetkili olduğu gerekçesiyle yetkisizlik kararı vermiş olması karşısında 2017/298 E. 2017/179 K. sayılı gerekçeli kararda "Adana" yerine "Ankara" yazılmasının mahallinde düzeltilmesi mümkün yazım hatası olduğu değerlendirilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Tokat 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 6. Ağır Ceza Mahkemesinin 09/10/2017 gün ve 2017/448 E. 2017/275 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/02/2018 tarihinde oybirliğiyle karar verildi.
