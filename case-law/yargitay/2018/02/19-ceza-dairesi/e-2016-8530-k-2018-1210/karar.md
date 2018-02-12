@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2016/8530 E. , 2018/1210 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Davanın reddi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sermaye şirketlerinin iflasını istememek suçu aynı işyeri ile ilgili olarak ancak bir defa işlenebilen bir suç olup, 5237 sayılı Türk Ceza Kanunu'nun 43. maddesinin ikinci fıkrasında aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda bir cezaya hükmedileceğinin ancak bu cezanın dörtte birinden dörtte üçüne kadar arttırılacağının öngörülmesi cihetle, sermaye şirketlerinin iflasını istememek suçunda sanık hakkında birden fazla şikayetin bulunması halinde tayin olunacak cezanın TCK'nın 43/2. maddesi uyarınca arttırılması gerekecektir.
+UYAP ortamında yapılan araştırmada gerekçeli kararda belirtilen Bursa 1. İcra Ceza Mahkemesi’nin 2013/959 Esas, 2017/126 Esas sayılı dosyasında verilen 24/01/2017 tarihli beraat kararının İstanbul Bölge Adliye Mahkemesi 15. Ceza Dairesi’nin 15/09/2017 tarih, 2017/1920 Esas, 2017/2173 Karar sayılı kararı ile istinaf başvurusu esastan reddedilerek kesinleşmiş olması karşısında benzer eylem nedeniyle dosyaların birleştirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi imkan ve zorunluluğu kalmamıştır.
+Bu nedenlerle, İİK'nın 345/a maddesindeki suçun oluşabilmesi için, aynı Kanun'un 179 ve 6102 sayılı Türk Ticaret Kanunu'nun 376. (6762 sayılı TTK'nın 324.) maddesinde öngörülen koşullarda şikayet tarihi itibariyle şirketin aktif ve pasif durumu belirlenerek, sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle, öncelikle borçlu şirkete ait ticari defterler, kayıtlar ve banka hesapları bulunduğu yerden temin edilerek, bunlar üzerinde bilirkişi incelemesi yaptırılıp, kesinleşmiş icra takip dosyalarının borçları da pasife dahil edilerek, sonucuna göre sanığın hukuki durumunun takdiri gerekirken eksik kovuşturma ile yazılı şekilde davanın reddine karar verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye aykırı olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 12/02/2018 tarihinde oybirliğiyle karar verildi.
