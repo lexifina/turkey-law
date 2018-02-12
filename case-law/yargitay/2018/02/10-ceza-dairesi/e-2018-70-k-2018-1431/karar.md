@@ -1,0 +1,15 @@
+10. Ceza Dairesi 2018/70 E. , 2018/1431 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanık hakkında verilen tedavi ve denetimli serbestlik tedbirinin infazına başlamak amacıyla, Denetimli Serbestlik Şube Müdürlüğü tarafından, usulüne uygun şekilde tebliğ edilen uyarılı davetiyeye rağmen; sanık, başvuruda bulunmadığı ve infaza hiç başlamadığı için, tebliğnamede bahsedilen ve infaz edilememe işlemleri bittikten sonra 28/06/2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile değişik TCK'nın 191/4 (a) maddesindeki "ısrar" koşulunun olayda uygulama yeri bulunmadığı, sonradan yürürlüğe giren bu kuralın infaza başlandıktan sonraki dönemle ilgili olduğu ve 28/06/2014 tarihinden sonra başlanacak infaz işlemlerinde uygulanabileceği, ayrıca infaz ile ilgili usulü değişikliklerin geriye doğru yürütülemeyeceği,
+6545 sayılı Kanunla TCK'nın 191. maddesinde yapılan değişikliklerin yürürlüğe girdiği, 28.06.2014 tarihinden sonra yapılan infaz işlemlerinde, ilk uyarılı başvuru davetiyesinin tebliği üzerine, müracaatta bulunmayanlar için 2. kez uyarılı başvuru davetiyesi gönderilebileceği,
+28.06.2014 tarihinden önce ise, ne ilgili yönetmeliklerde, ne de TCK'nın 191. maddesinde ilk uyarılı başvuru davetiyesini aldıktan sonra 10 gün içerisinde kuruma başvurmayanların 2. kez davetiye gönderilerek uyarılacaklarına dair bir hüküm bulunmadığı,
+Tedavi ve denetimli serbestlik tedbirinin infaz işlemleri, infazın yapıldığı tarihteki kurallara göre yapılacağından, sanığın 10 gün içerisinde infaz için başvurada bulunmaması nedeniyle yapılan kaydının kapatılması işleminin, tebligatın yapıldığı 24/01/2012 tarihinde uygulanan ve 03/07/2005 tarihli - 5402 sayılı Denetimli Serbestlik ve Yardım Merkezleri ile Koruma Kurulları Kanunu'nun 27. maddesi uyarınca hazırlanıp 18.04.2007 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren, Denetimli Serbestlik ve Yardım Merkezleri ile Koruma Kurulları Yönetmeliği'nin 83/1 - 2 ve 121. maddelerine uygun olduğu,
+Ayrıca sanığın ailesiyle tartıştığı için bu tedbire uyamadığını duruşmada belirtmesi karşısında, 6545 sayılı Yasa'nın yürürlük tarihi olan 28.06.2014 tarihinden önce tedavi ve denetimli serbestlik tedbirinin infaz edilememesiyle ilgili işlemlerin usulüne uygun şekilde tamamlandığı,
+Dikkate alınarak, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdani kanının dosya içindeki bege ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 12.02.2018 tarihinde oybirliğiyle karar verildi.
