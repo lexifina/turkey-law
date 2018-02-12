@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2017/5459 E. , 2018/1975 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması ve Tahliye
+
+KARAR
+
+Elektronik olarak dairemize gönderilen icra ve dava dosyası evraklarının UYAP ortamında incelenmesinde; bir kısım evrakların taranarak elektronik ortama aktarılmadığı görülmüştür. Temyiz incelemesine konu olan dava dosyası ile şikayete konu icra dosyasının temyiz incelemesinin sağlıklı yapılabilmesi amacıyla, UYAP ekranından fiziki gönderilmesi seçeneği seçilerek dosyanın fiziki olarak gönderilmesi için dosyanın Yerel Mahkemesi'ne GERİ ÇEVRİLMESİNE, 12/02/2018 tarihinde oybirliğiyle karar verildi.
