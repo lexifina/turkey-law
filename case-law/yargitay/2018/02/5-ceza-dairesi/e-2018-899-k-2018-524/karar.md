@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/899 E. , 2018/524 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Konya 9. Asliye Ceza Mahkemesiyle İstanbul Anadolu 41. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 41. Asliye Ceza Mahkemesinin 18/07/2017 gün ve 2017/394 E. 2017/375 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/02/2018 tarihinde oybirliğiyle karar verildi.
