@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2017/4696 E. , 2018/1970 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Dava itirazın kaldırılması talebine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş, karar davalı vekilince temyiz edilmiştir.
+Davacı vekili 12.11.2015 tarihinde başlatığı icra takibi ile 01.01.2011 başlangıç tarihli kira sözleşmesine dayanarak 2015 yılı Nisan, Mayıs, Haziran, Temmuz, Ağustos, Eylül, Ekim ve Kasım ayları kira bedelleri toplamı olan 50.310,22 TL asıl alacak ile işlemiş faizini talep etmiştir. Ödeme emrinin borçluya tebliği üzerine borçlu vekili 14.12.2015 tarihli dilekçe ile itiraz etmiş ve takip durmuştur. İtirazın kaldırılması davasının yargılamasında mahkemece, itiraz dilekçesinde istenilmesi gereken aylık kira bedelinin ne kadar olduğu davalı tarafça açıkca belirtilmediğinden kira miktarına itiraz açısından, itirazın hukuken geçersiz olduğu kabul edilerek takipte talep edilen 50.310,22 TL asıl alacak ve bilirkişi incelemesi sonucu hesaplanan faiz miktarı bakımından itirazın kaldırılması ile takibin devamına karar verilmiştir. Takibe dayanak yapılan 01.01.2011 başlangıç tarihli kira sözleşmesinin Kira Bedeli başlıklı 6.2 maddesinde kira bedeli 1.453,33 USD olarak kararlaştırılmıştır. Borçlu vekili 14.12.2015 tarihli dilekçe ile “Aylık kira bedeli ödeme emrinde gösterildiği miktarda değildir. Bu nedenle istenen kira bedellerini kabul etmiyoruz. Aylık kira bedeline, borca ve ferilerine itiraz ediyoruz” ifadeleri ile kira bedeline açıkça itiraz etmiştir. Bu durumda sözleşmeye göre aylık kira miktarı açısından talep edilen asıl alacak miktarı denetlenerek, talep edilebilecek kira miktarı belirlenmesi gerekirken yazılı gerekçe ile eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, istek halinde peşin harcın temyiz edene iadesine, 12.02.2018 tarihinde oybirliğiyle karar verildi.
