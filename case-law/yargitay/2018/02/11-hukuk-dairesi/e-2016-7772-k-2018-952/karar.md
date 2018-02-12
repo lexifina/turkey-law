@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2016/7772 E. , 2018/952 K.
+
+"İçtihat Metni"....
+Taraflar arasında görülen davada .... 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 09/03/2016 tarih ve 2015/167-2016/77 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkili şirketin “...” ibaresini içeren çok sayıda markanın sahibi olduğunu, bu markalardan birisinin 2011/..... sayılı “....” ibareli 11. sınıf ürünleri içeren marka olduğunu, müvekkilinin eski çalışanı olan davalı ...’nun kötüniyetli olarak müvekkilinin markalarıyla iltibas yaratacak biçimde 2012/.... sayılı "...." ibareli 11 ve 35. sınıf mal ve hizmetleri içeren marka tescil başvurusunda bulunduğunu, başvurunun ilanı üzerine iltibas ve kötüniyet vakıasına dayalı olarak yapılan müvekkili itirazlarının önce Markalar Dairesi tarafından kısmen kabul edildiğini, fakat davalının anılan karara yönelik itirazını inceleyen ... tarafından markaların benzer olmadığından bahisle kararın kaldırıldığını, ... kararının haksız ve hukuka aykırı olduğunu ileri sürerek .... kararının iptaline ve davalı adına tescil olunan markanın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı .... vekili; ... kararının hukuka uygun olduğunu savunarak davanın reddini istemiştir.
+Davalı ... vekili; müvekkili markası ile davacı markalarının benzemediğini ve iltibas tehlikesinin bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davacının “.....” ibareli markasıyla davalının "termohot" ibareli başvurusu arasında biçim, düzenleme ve tertip tarzı itibariyle görsel, sescil ve anlamsal olarak ortalama tüketicileri iltibasa düşürecek derecede bir benzerlik bulunmadığı, özellikle 11. ve 35. sınıf ürün ve hizmetlerin hitap ettiği tüketici kesiminin sahip olduğu nitelik ve bu hizmetlerin satın alınması için ayrılacak zaman ile dikkat ve özen gözetildiğinde bu iki işareti karıştıracak olan kişilerin ortalama tüketici olarak nazara alınmasının olanaksız olduğu, gerek bütünsel ve gerekse içerisinde bulunan unsurlar itibariyle başvuru konusu işaretin davacı markalarını sunan işletmeyle idari ve ekonomik anlamda bağlantılı bir işletme tarafından piyasaya sunulduğu biçimde bir algılama oluşturmasının mümkün olmadığı, ayrıca tescilli bir marka ile iltibas yaratmayan işaretin marka tescil başvurusunda bulunmanın kötüniyetli bir yaklaşım olarak değerlendirilemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
+
+.../...
+
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz edenden alınmasına, 12/02/2018 tarihinde oybirliğiyle karar verildi.
+
+......
