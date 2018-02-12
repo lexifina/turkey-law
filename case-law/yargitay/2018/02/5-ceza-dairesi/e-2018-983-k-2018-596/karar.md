@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/983 E. , 2018/596 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Tokat 1. Ağır Ceza Mahkemesiyle Adana 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tokat 1. Ağır Ceza Mahkemesinin 28/11/2017 gün ve 2017/297 E. 2017/178 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/02/2018 tarihinde oybirliğiyle karar verildi.
