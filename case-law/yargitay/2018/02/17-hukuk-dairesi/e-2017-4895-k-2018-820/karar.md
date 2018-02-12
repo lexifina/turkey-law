@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/4895 E. , 2018/820 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı ... ile asıl ve birleşen dava davalıları ... Sigorta A.Ş, ... Sigorta A.Ş, ... Nak. Ve Turz. Tem. Güv. Tic. Ltd. Şti, ... Holding A.Ş, ...Gayrimenkul Yatırım ve İşletmecilik A.Ş, ... A.Ş, ..., ..., vasi ... aralarındaki dava hakkında ... 4. Asliye Hukuk Mahkemesi'nden verilen 5.6.2014 gün ve 2007/331 2014/402 sayılı hükmün Dairenin 8.5.2017 gün ve 2014/22747 2017/5124 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davalı ...vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davalı ...den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 9,40 TL kalan red harcının karar düzeltme isteyen davalı ...den alınmasına 12.2.2018 tarihinde oybirliğiyle karar verildi.
