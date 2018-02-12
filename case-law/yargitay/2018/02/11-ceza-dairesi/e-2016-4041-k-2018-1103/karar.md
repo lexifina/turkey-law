@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/4041 E. , 2018/1103 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığına “2006” olarak eksik yazılan suç tarihinin, dosyada mevcut en son faturanın düzenlendiği tarih olan 27.12.2006 olarak mahallinde düzeltilmesi, uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nın 53. maddesinin 3. fıkrası nazara alınarak 53/1-c maddesinde yazılı hak yoksunluklarına hükmedilmemesi isabetsizliğinin Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı da dikkate alınarak infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 51/3. maddesi uyarınca cezası ertelenen sanık hakkında bir yıldan az üç yıldan fazla olmamak üzere bir denetim süresi belirlenmesi gerektiği ve denetim süresi belirlenmemesinin kazanılmış hakka konu olmayacağı cihetle, hapis cezası ertelenen sanık hakkında denetim süresi belirlenmeden, verilen cezanın "2 yıl süre ile ertelenmesine" karar verilmesi,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun aynı Yasa'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının TCK'nın 51. maddesinin uygulanmasına ilişkin bölümünde yer alan “..2 yıl süre ile..” ibraresinin çıkarılması ve "ertelenmesine" ibaresinden sonra gelmek üzere cümlenin devamına “sanık hakkında 2 yıl denetim süresi belirlenmesine” ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.02.2018 tarihinde oybirliği ile karar verildi.
