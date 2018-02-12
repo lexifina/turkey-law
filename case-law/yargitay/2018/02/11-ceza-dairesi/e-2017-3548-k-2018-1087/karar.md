@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/3548 E. , 2018/1087 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi usul kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1-)Sanık hakkında “2006 takvim yılında sahte fatura düzenlemek” suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Aynı takvim yılında birden fazla sahte fatura düzenleyen sanığın eyleminin zincirleme şekilde işlenen sahte fatura düzenleme suçunu oluşturduğunun ve TCK.nın 43/1. maddesi gereğince cezasında artırım yapılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma sebebi yapılmamış, 5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip sanığa yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin ise nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-)Sanık hakkında “2007 takvim yılında sahte fatura düzenlemek” suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde ise;
+a-)Sahte fatura düzenleme suçunda suçun maddi konusunun fatura olması ve 213 sayılı Vergi Usul Kanunu’nun 227. maddesinin 3. fıkrasındaki "Bu Kanuna göre kullanılan veya bu Kanun’un Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır" şeklindeki düzenlemeye göre de faturaların Vergi Usul Kanunu’nun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi ve dosya arasında suça konu faturaların bulunmadığının anlaşılması karşısında, 2007 takvim yılına ait kanaat oluşturacak sayıda fatura aslı ya da onaylı sureti temin edilip, zorunlu unsurları taşıyıp taşımadığı tespit edilerek, dosya arasında bulundurulması gerektiği gözetilmeden eksik inceleme ile yazılı şekilde mahkumiyet hükmü kurulması,
+b-)5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca istem gibi BOZULMASINA, 12.02.2018 tarihinde oybirliği ile karar verildi.
