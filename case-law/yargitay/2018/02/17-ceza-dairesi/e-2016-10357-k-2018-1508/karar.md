@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2016/10357 E. , 2018/1508 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, Atatürk'ün hatırasına alenen hakaret, Devletin egemenlik alametlerini aşağılama
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Hırsızlık suçu hakkında kurulan hükmün temyiz incelemesinde; sanığın aşamalarda yaptığı savunmalarında suçlamayı kabul etmediği, savunmalarının aksine sanığın yüklenen suçu işlediğine ilişkin, mahkumiyetine yeterli, kesin, inandırıcı ve hukuka uygun kanıt bulunmadığı gözetilmeden beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+2-Atatürk'ün hatırasına alenen hakaret ve Devletin egemenlik alametlerini aşağılama suçları hakkında kurulan hükümlerin temyiz incelemesinde; 5816 sayılı Atatürk Aleyhine İşlenen Suçlar Hakkındaki Kanun'un 1. maddesinde; Atatürk'ün hatırasına alenen hakaret eden veya söven kimsenin cezalandırılacağının hükme bağlandığı gibi, 5237 sayılı TCK'nın 300/1. maddesi ile Türk Bayrağını yırtarak, yakarak veya sair surette ve alenen aşağılayan kişinin cezalandırılacağına ilişkin düzenleme getirilmiş olup, her iki suç bakımından aleniyet suçun kurucu unsuru olarak öngörülmüştür. Somut olayda; aleniyet unsurunun ne şekilde gerçekleştiği açıklanmadan yetersiz gerekçe ile yazılı şekilde mahkumiyet kararı verilmesi,
+3-Kabul ve uygulamaya göre de;
+a-Sanık ...'nın Atatürk'ün manevi şahsına ve Türk Bayrağına hakaret içeren sözlerini değişik yer ve zamanlarda birden fazla kez söylediğine ilişkin olarak dava dosyasına yansıyan herhangi bir delil bulunmaması nedeniyle teselsül hükümlerinin uygulanmasına yasal açıdan olanak bulunmadığı ve bunun gerekçelerinin kararda açıkça gösterilmediği halde, sanığın üzerine atılı bu suçları teselsül halinde işlediğinin kabul edilmek suretiyle tatbik edilen yasa maddeleri yanında TCK'nın 43. maddesinin de uygulanmak suretiyle sanık hakkında fazla ceza tayin edilmesi,
+b-Tekerrüre esas alınan ilamın hüküm yerine gerekçede gösterilmiş olması ve esas alınan ilamda yer alan hapis cezası yerine adli para cezasının tekerrüre esas alınması,
+c-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, üst Cumhuriyet Savcısının temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 326/son maddesi uyarınca ceza süresi ve tekerrür bakımından sanığın kazanılmış hakkının gözetilmesine, 12.02.2018 tarihinde oybirliğiyle karar verildi.
