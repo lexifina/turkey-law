@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/17544 E. , 2018/784 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "çekişmeli taşınmaz bölümünün davalı tarafın dayandığı tapu kaydının kapsamında kalmayıp, davacı tarafın tutunduğu kayıt kapsamında kaldığı açıklanarak davacının davasının kabulü ile 508 ada 5 parsel sayılı taşınmazın tamamının mirasçıların adları ve miras payları belirlenmek suretiyle davacı ... mirasçıları adına miras payları oranında tesciline karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 508 ada 5 parsel sayılı taşınmazın hükümde gösterilen payları oranında davacı... mirasçıları adına tapuya kayıt ve tesciline karar verilmiş; hüküm, bir kısım davalılar ... ve müşterekleri vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalılardan alınmasına, 12.02.2018 gününde oybirliği ile karar verildi.
