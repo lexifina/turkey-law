@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1000 E. , 2018/611 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama, kişisel verileri, hukuka aykırı olarak ele geçirmek veya yaymak suçundan sanık ... hakkında yapılan yargılama sırasında; Bursa 3. Çocuk Mahkemesiyle İstanbul 4. Çocuk Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve İstanbul 4. Çocuk Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 3. Çocuk Mahkemesinin 16/03/2017 gün ve 2017/9 E. 2017/223 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/02/2018 tarihinde oybirliğiyle karar verildi.
