@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2017/12474 E. , 2018/1812 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Hükmün açıklanmasına neden olan kasıtlı suçların, 5237 sayılı TCK'nin 106/1-1. cümlesinde düzenlenen tehdit ve TCK'nin 125/1. maddesinde düzenlenen hakaret suçları olduğu, 5271 sayılı CMK'nin 253/3. maddesinin 2. cümlesine göre; “Uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte işlenmiş olması halinde uzlaşma hükümleri uygulanmaz” hükmü dikkate alındığında, suç tarihinde 5237 sayılı TCK’nin 106/1-1. cümlesinde düzenlenen tehdit suçunun uzlaştırma kapsamında olmadığı, bu suçla birlikte işlenen TCK'nin 125/1. maddesinde düzenlenen hakaret suçunun da bu nedenle uzlaştırma kapsamında olmadığı, ancak 6763 sayılı Kanun ile yapılan değişiklikle tehdit suçunun uzlaştırma kapsamına alındığı gözetildiğinde, uzlaştırma işlemi uygulanarak sonucuna göre, sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması karşısında; TCK'nin 7. maddesi uyarınca uyarlama yargılaması yapılıp yapılmadığı araştırılarak, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre,açıklanmasıgeri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 12.02.2018 gününde oybirliğiyle karar verildi.
