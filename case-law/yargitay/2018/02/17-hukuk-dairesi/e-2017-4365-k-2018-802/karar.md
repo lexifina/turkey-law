@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2017/4365 E. , 2018/802 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+
+-K A R A R-
+Dosyanın ve davalı vekilinin karar düzeltme dilekçesinin incelenmesinden; davacı tarafından, davalı ... şirketi aleyhine Sigorta Tahkim Komisyonu Hakem Heyeti nezdinde tazminat başvurusunda bulunulduğu, Hakem Heyeti'nin 2013/2281 Karar sayılı ve 11.11.2013 tarihli kararı ile davacı için tazminata karar verildiği; Hakem Heyeti dosyasından verilen karar örneği bulunmakla birlikte, anılan dosyada verilen kararın kesinleşip kesinleşmediğine ilişkin herhangi bir bilgi ve belgenin dosya kapsamında bulunmadığı görülmüş ve Dairemizce, karar düzeltme talebinin değerlendirilebilmesi bakımından, anılan dava dosyasının incelenmesi gerekli görülmüştür.Bu nedenle, davanın tarafları arasında daha önce görülen, Sigorta Tahkim Komisyonu Hakem Heyeti'nin 2013/2281 Karar sayılı ve 11.11.2013 tarihli kararının verildiği dosya örneğinin merciinden getirtilmesi, bu kararın kesinleşip kesinleşmediği ve davacı tarafından iptal davasına konu edilip edilmediğinin de merciinden sorulması, dosyanın ve alınacak yazı cevaplarının dosya arasına konulması, ondan sonra karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 12.2.2018 tarihinde oybirliğiyle karar verildi.
