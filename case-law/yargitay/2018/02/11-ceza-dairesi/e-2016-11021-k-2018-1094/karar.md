@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2016/11021 E. , 2018/1094 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesinin 11. fıkrasına göre; "Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir."
+Buna göre, sanık denetim süresi içinde kasıtlı bir suç işlediğinde mahkeme daha önce açıklanmasını geri bıraktığı mahkûmiyet hükmünü açıklayacak, bu hükümde hukuka aykırılık olsa bile hükmü değiştiremeyecektir.
+Ancak, hükmün açıklanmasının geri bırakılması kararından sonra; sanığın ölmesi, dava zamanaşımı süresinin dolması, şikâyete tabi suçlarda şikâyetten vazgeçilmesi, yürürlüğe giren yeni kanunla fiilin suç olmaktan çıkarılması veya daha az cezayı gerektiren ya da önödemeye tabi bir suç olarak düzenlenmesi gibi durumlarda, mahkemenin bunları dikkate alarak yeni bir hüküm kurması adil yargılama, maddi gerçeğe ulaşma ve çabukluk ilkeleri gereğince zorunludur.
+Somut olayda, 5271 sayılı CMK’nın 231. maddesinin 8. fıkrasının son cümlesine göre, sanık hakkındaki hükmün açıklanmasının geri bırakılması kararının kesinleştiği 27.04.2010 tarihi ile denetim süresi içinde sanığın işlediği ikinci suçun suç tarihi olan 20.07.2013 arasında dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+5271 sayılı CMK'nın 231. maddesi gereğince, hakkında verilen hükümlerin açıklanması geri bırakılan sanığın, denetim süresi içerisinde yeni bir suç işlemesi nedeniyle tekrar ele alınan dosyada, önceki hükümlerin aynen açıklanması ile yetinilmesi gerekirken, hangi suçla ilgili olduğu da belirtilmeden sanığın bir kez resmi belgede sahtecilik suçundan cezalandırılmasına karar verilerek yeni bir hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 12.02.2018 tarihinde oybirliğiyle karar verildi.
