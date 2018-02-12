@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2017/5703 E. , 2018/1218 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Sanığın muhtemel terhis tarihinin 04/05/2014 olduğunun TC Milli Savunma Bakanlığı Karaman Askerlik Şubesi Başkanlığı’nın 22/05/2013 tarihli yazısından anlaşılması karşısında sanığın Mernis adresine 7201 sayılı Tebligat Kanunu’nun 21/2 maddesi uyarınca yapılan tebligatın usulsüz olması nedeniyle 01/04/2014 tarihli ek kararın kaldırılmasına oybirliği ile karar verildi.
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Birleşen dosyalarda birden fazla şikayetçi bulunması karşısında 5237 sayılı TCK’nın 43/2. maddesinin uygulanması gerekiğinin düşünülmemesi.
+2-Birleşen dosyanın şikayetçisi ... Harita İnşaat İnşaat Malzemeleri Taahhüt Mühendislik Tekstil San. Tic. Ltd. Şti.'nin gerekçeli karar başlığında belirtilmemesi,
+Kabule göre de;
+1- Anayasanın 141, CMK’nın 34 ve 230. maddeleri uyarınca mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet savcısını ve herkesi inandıracak ve Yargıtay denetimine imkan verecek biçimde olması gerekir. Yargıtay’ın gerekçelerde tutarlılık denetimini yapabilmesi için; kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların açık olarak hükmün gerekçesine yansıtılması, sanık hakkında 5237 sayılı TCK’nın 50. ile 51. maddelerinde düzenlenen seçenek yaptırımlara çevirmeme ve ertelememe nedenlerinin kanuni bağlamda tartışılması gerekirken tartışılmaması,
+2- 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu'nun 253. maddesinde değişiklik yapılarak madde içeriğinden "etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan 2004 sayılı İcra ve İflas Kanunu'nun 354. maddesinin aynı Kanun'un 337/a maddesinde düzenlenen suç yönünden uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, suçun işlenmesinden sonra fail ile mağdur arasındaki çekişmeyi bir uzlaştırmacının girişimiyle kısa zamanda tarafların özgür iradeleriyle ve adli merciler daha fazla meşgul edilmeden sonuçlandırmayı amaçlayan uzlaştırmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza ve ceza muhakemesi hukuku kurumu olması ve İcra ve İflas Kanunu'nun 354. maddesinin yerine geçip anılan maddenin uygulanmasını ortadan kaldırmaması karşısında, sanık hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK'nın 253, 254. maddelerinin uygulanması zorunluluğu,
+Bozmayı gerektirmiş ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, CMUK 326 son maddesi gereğince sanığın cezada kazanılmış hakkının saklı tutulmasına, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 12/02/2018 tarihinde oybirliğiyle karar verildi.
