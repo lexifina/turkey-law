@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2017/5431 E. , 2018/1513 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Gerekçeli karar hükümlüye tefhim edilmiş ise de, hükmün sonuç kısmında bilgi mahiyetinde hükmün tebliğ edileceğinin de belirtilmesi suretiyle çelişkiye neden olunduğundan hükümlünün temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye, hakimin takdirine göre; suçun hükümlü tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Uyulmasına karar verilen bozma ilamında da belirtildiği gibi, 5237 sayılı TCK'nın 7/2. ve 5252 sayılı Yasa'nın 9/3. maddeleri uyarınca hükümlü yararına olan hükmün önceki ve sonraki kanunların ilgili bütün hükümlerinin olaya uygulanarak ortaya çıkacak sonuçların birbiriyle karşılaştırılması suretiyle bulunacağı ve 5237 sayılı TCK'nın 141 ve 142. maddelerinde tanımlanan hırsızlık suçu ile 765 sayılı TCK'nın 493/1. maddesinde yer alan suçun öğelerinin farklı olduğu; şikayetinden vazgeçen müştekinin işyerine açık olan havalandırma penceresinden şahsi çeviklik sureti ile girerek müzik seti, bozuk para gibi eşyaları suç arkadaşı ile birlikte çalan hükümlünün eylemine uyan 765 sayılı TCK’nın 493/1, 81/2-3. maddeleri ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın 142/1-b,53. maddeleri ile 116/2,119/1-c ve 53. maddelerindeki suçları oluşturduğu ve infazda kazanılmış hakkın sözkonusu olmadığı gözetilerek; her iki yasanın ayrı ayrı ve bir bütün olarak uygulanması suretiyle lehe yasanın saptanması gerekirken, işyeri dokunulmazlığının ihlali suçundan değerlendirme yapılmadan yazılı biçimde uygulama yapılması,
+2-Uyarlama yargılaması niteliği itibarıyla hükümlünün lehine olan yasanın belirlenmesine yönelik olup hükümlü aleyhine yargılama giderine hükmedilemeyeceği gözetilmeksizin yargılama giderinin hükümlüden tahsiline karar verilmesi,
+3-Hükümlü hakkında 5237 sayılı TCK'nın uygulanması bakımından, Yargıtay Ceza Genel Kurulu'nun Dairemizce de benimsenen 08.04.2008 gün, 2008/1-157 Esas ve 2008/74 Karar sayılı ilamında açıklandığı üzere; tekerrür uygulamasına esas alınacak hükümlülüklerin ve sonraki suç tarihinin 01.06.2005 tarihinden önce olması halinde; 5237 sayılı TCK'nın lehe kabulü ile yapılan uygulamalarda aynı Kanunun 58. maddesinde yer alan tekerrür hükümlerinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, hükümlü ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 12.02.2018 tarihinde oybirliğiyle karar verildi.
