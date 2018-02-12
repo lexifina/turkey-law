@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/4605 E. , 2018/771 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki yargı kararının uygulanmaması nedeniyle manevi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 05/07/2017 gün ve 2015/11595 - 2017/4512 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davalılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Yargıtay onama kararında, dosyadaki yazılara, delillere ve gerektirici nedenlere göre yerel mahkeme kararının doğru olduğu, bu açıdan temyiz itirazlarının yerinde bulunmadığı vurgulanmıştır. Mahkeme gerekçesinin benimsendiği açıklandığına göre onun yinelenerek yazılmasına gerek görülmemiştir. Belirtilen nedenler karşısında HUMK’nun değişik 440. maddesinde sayılanlardan hiçbirine uygun olmayan karar düzeltme isteğinin reddine ve aynı Kanun'un 442/3. ve 4421 sayılı Kanun'un 4/b-1 maddeleri gereğince takdiren 310,00 TL para cezasının karar düzeltme isteyenden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının karar düzeltme isteyene yükletilmesine 12/02/2018 gününde oyçokluğuyla karar verildi.
+KARŞI OY YAZISI
+Temyiz aşamasında yazdığımız karşı oy yazısındaki gerekçelerle kararın düzeltilmesi isteminin kabulüne karar verilmesi gerektiğini düşündüğümüzden sayın çoğunluğun karar düzeltme isteminin reddi kararına katılmıyoruz.12/02/2018
