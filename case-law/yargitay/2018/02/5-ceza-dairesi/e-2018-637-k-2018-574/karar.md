@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/637 E. , 2018/574 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 1. Asliye Ceza Mahkemesiyle İzmir 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 1. Asliye Ceza Mahkemesinin 12/06/2017 gün ve 2017/674 E. 2017/424 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/02/2018 tarihinde oybirliğiyle karar verildi.
