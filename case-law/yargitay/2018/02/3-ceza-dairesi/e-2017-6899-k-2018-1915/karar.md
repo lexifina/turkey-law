@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2017/6899 E. , 2018/1915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sakkında kurulan hükme yönelik yapılan temyiz incelemesinde;
+a) Aynı yer çevresinde başka bir suçtan cezaevinde hükümlü olduğu anlaşılan ve duruşmalardan bağışık tutulması konusunda istemi olmayan sanık ...'ın 24/11/2014 tarihli son celsede duruşmaya getirilmeden, yokluğunda duruşma yapılarak karar verilmesi suretiyle, 5271 sayılı CMK’nin 194 ve 196/1 maddelerine aykırı olarak savunma hakkının kısıtlanması,
+b) Karşılıklı kavga şeklinde gerçekleşen olayda ilk haksız hareketin hangi taraftan geldiği hususunda taraflar arasında farklı beyanlar bulunduğu, Yargıtay Ceza Genel Kurulu'nun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı uyarınca ve bu kararla uyumlu ceza dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere,ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde şüpheli kalan bu hal nedeniyle sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılmaması,
+c) Sanık hakkında 5237 sayılı TCK'nin 86/2. maddesi uyarınca tayin edilen 6 ay hapis cezasından TCK'nin 86/3-e maddesi gereğince (1/2) oranında artırım yapılırken hesaplama hatası yapılarak '9 ay cezası' yerine '12 ay hapis/ cezasına hükmedilmesi ve TCK'nin 62. maddesi uyarınca indirim yapılırken bu miktar üzerinden indirim yapılarak '7 ay 15 gün' hapis cezası yerine sonuç "10" hapis cezasına hükmedilmesi suretiyle fazla ceza tayini,
+d) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanık ...'ın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+2) Sanık ... hakkında kurulan hükme yönelik yapılan temyiz incelemesinde;
+Karşılıklı kavga şeklinde gerçekleşen olayda ilk haksız hareketin hangi taraftan geldiği hususunda taraflar arasında farklı beyanlar bulunduğu, Yargıtay Ceza Genel Kurulu'nun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı uyarınca ve bu kararla uyumlu ceza dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere,ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde şüpheli kalan bu hal nedeniyle sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılmaması,
+Bozmayı gerektirmiş, sanık ...'in ve sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 12.02.2018 gününde oybirliğiyle karar verildi.
