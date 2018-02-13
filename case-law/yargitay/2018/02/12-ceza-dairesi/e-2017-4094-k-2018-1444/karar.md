@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/4094 E. , 2018/1444 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma kararına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ceza miktarına ve lehe hükümlerin uygulanması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan 5 ay süreli hapis cezasının TCK'nın 50/1. maddesi uyarınca adli para cezasına çevrilmesi esnasında adli para cezasına esas alınan gün sayısının ve uygulanan kanun maddelerinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak; yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının hapis cezasının adli para cezasına çevrilmesine ilişkin dördüncü paragrafının hükümden çıkarılarak yerine "Sanığın sabıka kaydındaki suç tarihine göre henüz denetim süresi geçmemiş HAGB kaydı nedeni ile CMK'nın 231. maddesine göre hükmün açıklanmasının geri bırakılmasına yer olmadığına, ancak hükmolunan hapis cezasının süresi, sanığın sosyo ekonomik durumu ve dosya içeriğine göre kısa süreli hapis cezasının TCK'nın 52/3. maddesi gereğince 150 gün karşılığı adli para cezasına çevrilmesine, TCK'nın 50/1-a ve 52/2. maddesi gereğince bir günlüğü taktiren 20,00 TL üzerinden paraya çevrilerek sanığın 3.000,00 TL adli para cezası ile cezalandırılmasına" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 13/02/2018 tarihinde oybirliğiyle karar verildi.
