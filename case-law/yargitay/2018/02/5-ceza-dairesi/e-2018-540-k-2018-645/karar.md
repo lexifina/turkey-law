@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/540 E. , 2018/645 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Bursa 22. Asliye Ceza Mahkemesi, Eskişehir 9. Asliye Ceza Mahkemesi, Malatya 4. Asliye Ceza Mahkemesiyle Bursa 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Eskişehir 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 16. Asliye Ceza Mahkemesinin 22/06/2016 gün ve 2016/1098 E. 2016/1057 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/02/2018 tarihinde oybirliğiyle karar verildi.
