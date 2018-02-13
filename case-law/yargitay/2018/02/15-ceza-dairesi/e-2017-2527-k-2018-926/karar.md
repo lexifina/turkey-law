@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2017/2527 E. , 2018/926 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK'nın 158/1-d, 35, 52/2-4, 53/1-3 ile 204/1, 53/1-3 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 07/07/2009 keşide ve 01/06/2010 vade tarihli, 45.000 TL bedelli, borçlusu şikayetçi ... olan sahte bonoyu düzenleyerek şikayetçi aleyhine icra takibinde bulunduğu, imzaya ve borca itiraz edilmesi üzerine takibin durdurulduğu, bu suretle sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda,
+1-Sanık hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Şikayetçi, sanık ve bonoda alacaklı olarak görünen tanık ... arasında herhangi bir ticari alışveriş olduğuna dair delil bulunmaması, bonoda yer alan imzanın şikayetçiye ait olmadığının bilirkişi raporu ile belirlenmesi karşısında, mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2-Sanık hakkında nitelikli dolandırıcılık suçundan kurulan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+a) 5271 sayılı CMK'nın 225. maddesi uyarınca hükmün konusu, duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, Çarşamba Cumhuriyet Başsavcılığının 12.06.2012 tarih ve 2012/290 sayılı iddianamesinde, TCK'nın 204/1 maddesi gereğince resmi belgede sahtecilik suçundan kamu davası açıldığı, iddianamedeki sevk ve tavsife göre "nitelikli dolandırıcılık" suçundan açılmış bir dava bulunmadığı, Yargıtay Ceza Genel Kurulunun 08.06.1997 gün ve 88/147 sayılı, 15.11.2016 tarih ve 2016/14-335-419 sayılı kararları ile benzer nitelikteki birçok kararında da belirtildiği üzere; bir olayın açıklanması sırasında başka bir olaydan söz edilmesi o olaydan da dava açıldığını göstermeyeceği, bu nedenle nitelikli dolandırıcılık suçundan açılan bir davanın bulunmadığı gözetilmeden, iddianame anlatımından davanın nitelikli dolandırıcılık suçunu da oluşturacağından bahisle verilen görevsizlik kararı esas alınarak nitelikli dolandırıcılık suçundan yazılı şekilde hüküm kurulması,
+b) Kabule göre de, hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 13/02/2018 tarihinde oybirliğiyle karar verildi.
