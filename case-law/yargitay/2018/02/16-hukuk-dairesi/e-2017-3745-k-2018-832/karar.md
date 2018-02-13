@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2017/3745 E. , 2018/832 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki tarihli geri çevirme kararı tam olarak yerine getirilmemiştir. Mahkemece geri çevirme kararı doğrultusunda Tapu Müdürlüğüne yazılan müzekkereye verilen cevabi yazıda sorulan hususa dair bilgi verilmediği halde yeniden Tapu Müdürlüğünden davacı murisi ... ve tüm mirasçıları adına aynı çalışma alanı içerisinde kadastro sırasında belgesiz zilyetlik nedeniyle tespit edilen taşınmaz bulunup bulunmadığı sorulmamıştır. Bu nedenle; davacı murisi ... ve tüm mirasçıları adına aynı çalışma alanı içerisinde kadastro sırasında belgesiz zilyetlik nedeniyle tespit edilen taşınmaz bulunup bulunmadığının Tapu Müdürlüğünden (senetsiz defteri) sorularak varsa bu taşınmazlara ait kadastro tutanaklarının kesinleşip kesinleşmediklerini gösterir şekilde onaylı örneklerinin getirtilerek dosya içine konulması, geri çevirme kararı gereklerinin ilgili hakim tarafından titizlikle kontrol edilerek geri çevirme kararının gerekleri tam olarak yerine getirildikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 13.02.2018 gününde oybirliğiyle karar verildi.
