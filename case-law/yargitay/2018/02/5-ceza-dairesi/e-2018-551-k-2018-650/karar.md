@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/551 E. , 2018/650 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Gölcük 3. Asliye Ceza Mahkemesiyle Iğdır 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Iğdır 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gölcük 3. Asliye Ceza Mahkemesinin 26/10/2017 gün ve 2017/634 E. 2017/517 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/02/2018 tarihinde oybirliğiyle karar verildi.
