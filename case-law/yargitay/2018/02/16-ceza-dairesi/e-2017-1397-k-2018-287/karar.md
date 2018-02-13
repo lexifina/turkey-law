@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2017/1397 E. , 2018/287 K.
+
+"İçtihat Metni" Mahkeme Kararı : Ağır Ceza Mahkemesi 28.09.2007
+Hüküm : Mahkumiyet
+Suç : Silahlı terör örgütü üyesi olma
+
+Dosya incelenerek gereği düşünüldü:
+Tüm dosya kapsamına göre silahlı terör örgütü üyeliği suçundan yedi yıldan beri aranmakta olan sanığın 2007 yılında İstanbul'da yakalandığı, hakkında ele geçirilen dokümanlara göre 1992 yılında örgüte girip, ders alıp verdiği, faaliyet raporlarında isminin geçtiği, örgüte üyelik anlamına gelen el yazması özgeçmiş raporu verdiği, bu rapor içeriğine göre ..., ..., ..., Kardeşler ve Tuba Camilerine sorumlu olarak gittiği, .... özgeçmiş raporunda sanığın adının geçtiği, buna göre "... ile cami çalışmalarında dönerli sorumluluk yaptığı"nın belirtildiği, örgüte vermiş olduğu el yazılı özgeçmiş raporunun İstanbul Kriminal Polis Ekspertiz Raporuna göre sanığın eli ürünü olduğunun anlaşıldığı, faaliyet raporlarında adının geçtiği ve bizzat faaliyet raporu verdiğinin anlaşıldığı, bu faaliyet raporu içeriğine göre, "...şehit şehmus camii (bayan) Diyarbakır Şubat 1998, öğrencileri altı gruba ayırdık. ... (Vasfiye)" yazılı olduğu, sanığın aşamalardaki savunmalarında da özgeçmiş raporundaki bilgilerin doğru ve kendisine ait olduğunu, Diyarbakır'da tecvit öğrenmek için gittiği bir camide kendinden istenilmesi üzerine özgeçmiş raporunu yazıp verdiğini bildirdiği anlaşılmıştır.
+Yukarıdaki açıklamalar ışığında 02.07.2012 gün ve 6352 sayılı Kanunun 99. maddesi ile 5271 sayılı CMK'nın 308. maddesine eklenen (2) ve (3). fıkra hükümleri uyarınca itiraz konusu değerlendirilip, önceki kararda değişiklik yapılmasını gerektiren herhangi bir nedenin bulunmadığı, konunun Yargıtay Ceza Genel Kurulunca sonuca bağlanmasının daha uygun olacağı anlaşıldığından, dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13.02.2018 tarihinde oybirliğiyle karar verildi.
