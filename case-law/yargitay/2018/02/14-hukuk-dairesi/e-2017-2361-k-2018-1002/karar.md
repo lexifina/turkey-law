@@ -1,0 +1,9 @@
+14. Hukuk Dairesi 2017/2361 E. , 2018/1002 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi . Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : . Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 16.06.2014 gününde verilen dilekçe ile taşınmaz satış vaadi sözleşmesine dayalı tapu iptali ve tescil, birleştirilen davada kamulaştırma bedelinin tahsili talebi üzerine yapılan muhakeme sonunda; davanın ve birleştirilen davanın kabulüne dair verilen 20.09.2016 tarihli hükmün ... Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davalı ... vekili tarafından talep edilmiştir. Bölge adliye mahkemesince istinaf talebinin reddine dair verilen 26.01.2017 taihli kararın Yargıtayca, duruşmalı olarak incelenmesi davalı ... vekili ve katılma yoluyla davacı ... vekili tarafından istenilmekle, tayin olunan 13.02.2018 günü için yapılan tebligat üzerine temyiz eden davalı-birleştirilen dosya davalısı vekili Av. ... geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle dava konusu 690 parsel sayılı taşınmazın yargılama sırasında yenileme sonucu 175 ada 8 sayılı parsel olduğu halde bu hususun hüküm fıkrasında gösterilmemiş olması HMK 183. maddesi gereğince mahallinde düzeltilebilecek maddi hata olduğunun anlaşılmasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 13.02.2018 tarihinde oybirliği ile karar verildi.
