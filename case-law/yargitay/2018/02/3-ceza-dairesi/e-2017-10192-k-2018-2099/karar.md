@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2017/10192 E. , 2018/2099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Aladağ Asliye Ceza Mahkemesi'nin 2012/41 esas, 2012/63 karar sayılı kararı ile, sanık hakkında 5237 sayılı TCK'nin 86/2, 86/3-a, 62 maddeleri uyarınca 5 ay hapis cezası ile cezalandırılmasına ve hükmün açıklanmasının geri bırakılmasına karar verildiği, sanığın denetim süresi içerisinde suç işlediğini bildirir, Aladağ Asliye Ceza Mahkemesi'nin 2014/83 Esas sayılı ihbar yazısı üzerine dosyanın yeniden ele alınarak, hükmün açıklanmasına karar verildiği, bu karara karşı sanığın temyiz isteminde bulunması üzerine dosyanın temyiz incelemesi yapılmak üzere dairemize gönderildiği, ancak Aladağ Asliye Ceza Mahkemesi'nin 2012/41 esas, 2012/63 karar sayılı ilamı ile verilen hükmün açıklanmasının geri bırakılmasına ilişkin soruşturma ve kovuşturmaya ilişkin tüm dosya kapsamının (kolluk ifadeleri, raporlar, tebligatlar, müzekkere cevapları, tanık ifadeleri, tutanaklar vs.) fiziken gönderilmemiş olduğu gibi, Uyap üzerinden yapılan incelemede de tüm soruşturma ve kovuşturma evrakının Uyap ortamına da aktarılmamış olduğu anlaşılmakla, Yargıtay denetimine elverişli olacak şekilde soruşturma ve kovuşturma safhasındaki tüm belgeleri içerir Aladağ Asliye Ceza Mahkemesi'nin 2012/41 esas, 2012/63 karar sayılı dosyasının tamamının dairemize gönderilmek üzere mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 13.02.2018 gününde oy birliğiyle karar verildi.
