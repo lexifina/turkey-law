@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2016/20044 E. , 2018/584 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, davacının dava dışı Nazmi Siper isimli kişiye davaya konu çek sebebiyle borcunun bulunduğunu, davacının da anılan kişiden borç ikrar belgesi başlıklı belge uyarınca çek bedelini de aşacak şekilde 87.000 TL alacaklı olduğunu, Nazmi Siper'in davaya konu çeki bankaya ibrazdan sonra davalıya temlikname ile devrettiğini ve davalının da davaya konu çeke dayalı olarak davacıya karşı icra takibi yaptığını, davacının alacağı temlik alan davalıya karşı anılan borç belgesi uyarınca takas hakkını kullanma hakkı olduğunu ileri sürerek, takas hakkı sebebiyle davacının davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının yapılan takibe itiraz etmediğini, icra dairesinde borcu için taahhütname imzaladığını yani borcu kabul ettiğini savunarak, davanın reddini talep etmiştir.
+Mahkemece, toplanan deliller ve yapılan yargılama uyarınca, borç ikrar belgesinde tanık olarak isimleri geçen şahısların ceza dava dosyası ve uyuşmazlığa konu dava dosyasındaki benzer beyanlarında, dava dışı Nazmi Siper hakkında savcılığa suç duyurusunda bulunulacağı iddiasıyla boş olan yerlere isim ve imzalarını atmaları için getirilen belgeyi bu amaçla imzaladıklarını belirtmeleri karşısında artık borç ikrar belgesine itibar edilemeyeceği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı menfi tespit davasını, davalının dava konusu alacağı temlik aldığı dava dışı Nazmi Siper'den olan alacağına dayalı olarak takas istemine göre açmıştır. Borçlunun alacaklıya karşı ileri sürebileceği şahsi defileri temlik alana karşı da aynen ileri sürebilmesi mümkündür. TBK'nun 139. maddesi gereğince ( BK'nun 118 m.) takas, borcu söndüren sebeplerden olduğu için davacının takasa dayalı menfi tespit davası açması mümkündür. Mahkemece, davacının takas iddiasına dayanak yaptığı "borç ikrar belgesi" başlıklı belgede borçlu olarak yer alan Nazmi Siper imzasını ikrar ve kabul ettiğine göre bu ikrara değer verilerek sonucuna göre bir karar verilmesi gerekirken anılan belge üzerinde imzaları bulunan tanıkların anlatımına dayanarak belgenin geçersiz sayılıp yazılı şekilde davanın reddine karar verilmesi doğru olmamış, hükmün bozulması gerekmiştir.
+SONUÇ : Yukarıda açıklanan sebeplerle hükmün BOZULMASINA, peşin harcın istek halinde davacıya iadesine, 13/02/2018 gününde oybirliğiyle karar verildi.
