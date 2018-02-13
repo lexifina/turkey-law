@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2015/7439 E. , 2018/908 K.
+
+"İçtihat Metni"Davacı ... Sigorta A.Ş. ile davalılar ... İl Özel İdare Müdürlüğü, ... Elektrik Dağıtım A.Ş., ihbar olunanlar ... ve ... Dağıtım AŞ aralarındaki dava hakkında ... 6. Asliye Ticaret Mahkemesi’nden verilen 07/03/2013 gün ve 2004/694-2013/119 sayılı hükmün Dairemiz’in 1.12.2014 gün ve 2013/12134-2014/17256 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde ihbar olunan ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+K A R A R-
+Dava dilekçesi ile ihbar olunan ... aleyhine bir dava ikame edilmemiş, ...'na talep üzerine dava ihbar edilmiş, davada taraf sıfatı bulunmayan ihbar olunan sıfatını haiz ... aleyhine usul hükümlerine uygun olarak hüküm tesis edilmemiştir. Davada taraf sıfatı bulunmayan ve aleyhine hüküm de tesis edilmeyen ihbar olunanın, hükme karşı karar düzeltme yetkisi de bulunmamaktadır. Bu nedenle ihbar olunan ... vekilinin karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle ihbar olunan ... vekilinin karar düzeltme dilekçesinin REDDİNE, tashihi karar harcın ihbar olunan ...'na geri verilmesine 13.2.2018 tarihinde oybirliğiyle karar verildi.
