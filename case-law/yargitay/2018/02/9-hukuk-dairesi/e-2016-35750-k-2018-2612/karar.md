@@ -1,0 +1,8 @@
+9. Hukuk Dairesi 2016/35750 E. , 2018/2612 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Taraflar arasındaki, kıdem tazminatı, ihbar tazminatı ile hafta tatili ücreti, fazla mesai ücreti, ikramiye, ücret alacağı, ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesi davasının bozmaya uyularak yapılan yargılaması sonunda; ilamda yazılı nedenlerle gerçekleşen miktarın faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hüküm süresi içinde temyizen incelenmesi taraflar avukatlarınca istenilmesi, davacı avukatınca duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 13/02/2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına Avukat ... geldi. Karşı taraf adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, delillerin takdirinde bir isabetsizlik bulunmamasına, kararın bozmaya uygun olmasına ve özellikle davacının reddedilen taleplerine yönelik temyiz incelemesinin bozmaya konu ilk karara yönelik temyiz incelemesinde Heyetçe değerlendirildiğinden ve bu değerlendirmede maddi bir hata olmadığından davacının reddedilen taleplerinin bozma dışı kalarak davalı lehine usulü kazanılmış hak oluşturduğunun anlaşılmasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün bu açıklama ile ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edenlerden davalıya yükletilmesine, 13.02.2018 gününde oybirliği ile karar verildi.
