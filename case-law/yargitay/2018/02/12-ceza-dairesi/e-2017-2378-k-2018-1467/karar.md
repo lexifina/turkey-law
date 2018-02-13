@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/2378 E. , 2018/1467 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11 maddesi gereğince hükmün açıklanması ile
+TCK'nın 179/3-2, 62/1, 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 23.11.2010 tarihinde işlediği sabit görülen trafik güvenliğini tehlikeye sokma suçundan dolayı TCK'nın 179/3-2, 62, 53/1. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına ve CMK’nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair Finike (kapatılan) Sulh Ceza Mahkemesinin 23.03.2012 tarihli, 2011/133 esas, 2012/461 sayılı kararının itiraz edilmeden 25.04.2012 tarihinde kesinleşmesinin ve kesinleşme tarihinden itibaren 5 yıllık denetim süresinin başlamasının ardından, Finike (kapatılan) Sulh Ceza Mahkemesinin 14.02.2013 tarihli, 2012/512 esas, 2013/80 sayılı kararı ile 16.08.2012 tarihinde işlediği sabit görülen trafik güvenliğini tehlikeye sokma suçundan dolayı TCK'nın 179/3-2, 62/1, 50/1-a, 52/2-4. maddeleri gereğince 1000 TL adli para cezası ile cezalandırılmasına ilişkin mahkumiyet hükmü 20.05.2014 tarihinde kesinleşen sanık hakkında, denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, duruşma açılarak, sanığın savunması alınıp, 23.03.2012 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Finike Asliye Ceza Mahkemesinin kararını kapsayan dosya incelendi.
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye ve cezanın çok olduğuna ilişkin sair temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13/02/2018 tarihinde oybirliğiyle karar verildi.
