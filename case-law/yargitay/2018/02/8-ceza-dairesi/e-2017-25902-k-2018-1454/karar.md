@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/25902 E. , 2018/1454 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 06.12.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; İSKENDERUN 7. Asliye Ceza Mahkemesinin 19.10.2017 gün ve 2017/94 esas, 2017/518 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+5271 sayılı CMK.nun 34/2 ve 232/6. madde ve fıkraları uyarınca kanun yoluna başvurma şeklinin usulüne uygun bildirilmediği anlaşılmakla, sanığın temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın bir sebebe dayanmayan temyiz itirazının reddiyle hükmün ONANMASINA, 13.02.2018 gününde oybirliğiyle karar verildi.
