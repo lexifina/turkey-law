@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/2505 E. , 2018/1465 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK 231/11 maddesi gereğince açıklanması ile TCK'nın 179/3-2, 62/1, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 12.06.2013 tarihinde işlediği sabit görülen trafik güvenliğini tehlikeye sokma suçundan dolayı TCK'nın 179/3-2, 62, 53/1. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına ve CMK’nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair Akhisar (Kapatılan) 1. Sulh Ceza Mahkemesinin 13.03.2014 tarihli, 2013/891 esas, 2014/334 sayılı kararının itiraz edilmeden 09.04.2014 tarihinde kesinleşmesinin ve kesinleşme tarihinden itibaren 5 yıllık denetim süresinin başlamasının ardından, Akhisar 3. Asliye Ceza Mahkemesinin 29.01.2015 tarihli, 2014/851 esas, 2015/99 sayılı kararı ile 22.05.2014 tarihinde işlediği sabit görülen kasten yaralama suçundan dolayı TCK'nın 86/2-3-a, 29, 62, 52/2-4. maddeleri gereğince 2.800 TL adli para cezası ile cezalandırılmasına ilişkin kesin niteliğinde mahkumiyet hükmü bulunan sanık hakkında, denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, duruşma açılarak, savunması alınıp 13.03.2014 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Akhisar 3. Asliye Ceza Mahkemesinin kararını kapsayan dosya incelendi.
+Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinin ihbarı üzerine yapılan yargılama sırasında, sanığın kimlik tespiti yapılmadan ihbara konu belgeler okunmadan ve 5271 sayılı CMK'nın 147. maddesinde düzenlenen hakları hatırlatılmadan, savunma hakkı kısıtlanarak yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün isteme aykırı olarak sair yönler incelenmeksizin BOZULMASINA, 13/02/2018 tarihinde oybirliğiyle karar verildi.
