@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/128 E. , 2018/710 K.
+
+"İçtihat Metni"Tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 38. Asliye Ceza Mahkemesi, Ankara 21. Asliye Ceza Mahkemesi, Küçükçekmece 14. Asliye Ceza Mahkemesiyle Tavşanlı 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Tavşanlı 1. Asliye Ceza Mahkemesinin 26/02/2016 gün ve 2016/75 E. 2016/148 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/02/2018 tarihinde oybirliğiyle karar verildi.
