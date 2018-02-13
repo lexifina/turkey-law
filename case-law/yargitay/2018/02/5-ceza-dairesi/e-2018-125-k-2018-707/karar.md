@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/125 E. , 2018/707 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Yüksekova 2. Asliye Ceza Mahkemesiyle Sivas 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yüksekova 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 3. Asliye Ceza Mahkemesinin 23/10/2015 gün ve 2015/337 E. 2015/476 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/02/2018 tarihinde oybirliğiyle karar verildi.
