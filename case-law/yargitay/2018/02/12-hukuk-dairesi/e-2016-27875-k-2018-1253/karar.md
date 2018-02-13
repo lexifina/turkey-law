@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2016/27875 E. , 2018/1253 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine çeke dayalı olarak genel haciz yoluyla ilamsız takip başlatıldığı, örnek 7 ödeme emrinin tebliği üzerine borçlunun icra dairesine yaptığı itirazda yetkiye ve borca itirazda bulunduğu, icra müdürlüğünce İİK'nun 66. maddesi uyarınca takibin durdurulması üzerine, alacaklının itirazın kaldırılması istemi ile icra mahkemesine başvurduğu, mahkemece alacaklının yetki itirazının kaldırılması isteminin reddine hükmedildiği görülmektedir.
+HMK'nun 19/2. maddesi uyarınca; borçlu, yetki itirazında seçtiği icra dairesini bildirmelidir. Aksi takdirde yetki itirazı dikkate alınmaz.
+İİK'nun 68/1. maddesi gereğince; talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenit ise, alacaklı itirazın kaldırılmasını isteyebilir.
+Somut olayda; icra takibinin Gölhisar İcra Müdürlüğünde başlatıldığı, muteriz borçlular vekilinin icra müdürlüğüne sunduğu itiraz dilekçesinde, borca, takibe, faize ve yetkiye itirazda bulunulduğu, ancak, yetkili icra dairesinin HMK'nun 19/2 maddesi gereğince itiraz dilekçesinde açıkça belirtilmediği görülmekle, icra müdürlüğünce borçluların yetki itirazlarının dikkate alınmaması gerekmektedir.
+O halde, mahkemece, borçluların itiraz dilekçesinde ileri sürdükleri diğer itirazlarının alacaklı tarafça kaldırılması isteminin esasının incelenmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13/02/2018 gününde oybirliğiyle karar verildi.
