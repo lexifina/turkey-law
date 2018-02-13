@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2017/1019 E. , 2018/522 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, olası kastla yaralama, 6136 sayılı Yasaya aykırılık
+HÜKÜM : 1-) TCK'nun 81/1, 62 ve 53. maddeleri uyarınca 25 yıl hapis cezası,
+2-) TCK'nun 86/1, 86/3-e, 87/3, 21/1, 62 ve 53. maddeleri uyarınca 2 yıl 6 ay hapis cezası,
+3-) 6136 sayılı Yasanın 13/1, TCK'nun 62, 52. ve 53. maddeleri uyarınca 1 yıl 3 ay hapis cezası, 1000 TL adli para cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’un, maktul ...’u kasten öldürme, mağdur ...’ı olası kastla yaralama ve 6136 sayılı Yasaya aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin ve takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin, eksik incelemeye, vasfa, haksız tahrikin varlığına vesaireye yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle,
+Sanık ...’a mağdur ...’ı olası kastla yaralama suçundan kurulan hükümde TCK.nun 21/2. maddesi uyarınca 1/3 oranında indirim yapılırken "2 yıl 12 ay hapis cezası" yerine hesap hatası sonucu "3 yıl hapis cezası" şeklinde ve TCK.nun 62. maddesi uyarınca 1/6 oranında indirim yapılırken "1 yıl 18 ay hapis cezası" yerine hesap hatası sonucu "2 yıl 6 ay hapis cezası" şeklinde fazla ceza tayin edilmesi ve 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de bu hususlar yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesindeki yetkiye dayanılarak; hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde, ayrıca mağdur ...’ı olası kastla yaralama suçundan kurulan hükümde belirlenen sonuç cezanın "1 yıl 18 ay hapis cezası" olarak değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, kasten öldürme suçu açısından re’sen de temyize tabi hükümlerin tebliğnamedeki düşünceye uygun olarak ONANMASINA, 13/02/2018 tarihinde oybirliğiyle karar verildi.
