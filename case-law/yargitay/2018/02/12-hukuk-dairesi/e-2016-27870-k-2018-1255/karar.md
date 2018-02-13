@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/27870 E. , 2018/1255 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Borçlular vekilinin icra mahkemesine başvurusunda, yetki itirazının yanı sıra, alacaklı bankanın, rehinle temin edilmiş alacağı için müvekkilleri hakkında genel haciz yolu ile ilamsız icra takibi başlatmasının yasaya aykırı olduğunu ileri sürerek takibin iptalini talep ettiği, mahkemece, İİK'nun 62. maddesi gereğince itirazların icra müdürlüğüne yapılması gerektiği gerekçesiyle istemin reddine karar verildiği anlaşılmıştır.
+İİK'nun 45. maddesi gereğince; alacağı rehinle temin edilmiş olan alacaklı, öncelikle rehnin paraya çevrilmesi yolu ile takip yapmak zorundadır. Rehnin paraya çevrilmesi yolu ile takip yapmadan, ilamlı veya ilamsız icra takibi ya da borçlu iflasa tâbi kimselerden ise, iflas yolu ile takip yapamaz. Rehnin paraya çevrilmesi yolu ile yapılan takip sonunda, alacaklı, alacağın karşılanmayan kısmı için koşulları var ise ilamlı veya ilamsız takip yapabilir. Bu maddede yer alan rehin ibaresi, hem taşınır hem de taşınmaz rehinlerini kapsar (İİK m. 23/1-3). Öte yandan bu madde kapsamındaki şikayetler, İİK'nun 16/2. maddesi uyarınca süresiz olarak yapılabilir.
+O halde, mahkemece şikayetin esasının incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13/02/2018 gününde oybirliğiyle karar verildi.
