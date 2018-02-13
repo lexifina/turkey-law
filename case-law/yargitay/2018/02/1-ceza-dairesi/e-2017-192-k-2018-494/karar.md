@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2017/192 E. , 2018/494 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Öldürmeye azmettirmek, 6136 sayılı Yasaya muhalefet.
+HÜKÜM : TCK.nun 81/1, 35/2, 38/2, 53, 63. maddeleri uyarınca 13 yıl 4 ay hapis cezası,
+TCK.nun 38/1, 6136 sayılı Kanunun 13/1, TCK.nun 38/2, 52/2-4, 53, 63. maddeleri uyarınca 2 yıl 2 ay 20 gün hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında; katılan ...'ya karşı kasten öldürmeye teşebbüs ve 6136 sayılı Yasaya muhalefet suçlarına azmettirme dolayısıyla yapılan yargılama sonunda; Salihli Ağır Ceza Mahkemesinden verilen 06.12.2012 gün ve 2011/242 esas, 2012/336 karar sayılı hükmün o yer Cumhuriyet savcısı ve sanık müdafiinin temyizi üzerine, Dairemizin 18/03/2014 gün ve 2013/6155 esas, 2014/1641 sayılı Kararı ile sanık ... hakkındaki hükümlerin "Yapılan araştırmalara rağmen sanık Gökhan ile Halil Hulusi arasında her ikisinin de Uşak'ta ikamet etmesi dışında, bir tanışıklık ve irtibat bulunduğuna ilişkin herhangi bir delil bulunmadığı, her iki sanığın da azmettirme iddiasını reddettikleri, aralarında telefon görüşmesi, akrabalık ilişkisi, iş ilişkisi gibi hiçbir irtibat bulunmadığı dolayısıyla sanık ...'nin sanık ...'ı mağduru öldürmesi ve 6136 sayılı Yasaya aykırı silah taşıması için azmettirdiğine dair her türlü kuşkudan uzak kesin ve inandırıcı delil bulunmadığı gözetilerek atılı suçlardan beraatine karar verilmesi gerektiği" gerekçeleriyle hükümlerin bozulduğu, bozma kararı üzerine yerel mahkemece sanık ... hakkında mahkumiyet kararı verilmesi gerektiğinden bahisle eski hükümde direnilmesine karar verildiği görülmekle, 6763 sayılı Ceza Muhakemesi Kanununun 36. maddesiyle değişik 5271 sayılı CMK’nun 307. maddesi ve aynı Kanunun 38. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna eklenen geçici 10. maddesi uyarınca yapılan incelemede,
+Dairemizce UYAP-mernis kapsamındaki yetkiye dayanılarak temin edilen 10/02/2018 günlü nüfus kayıt örneğinden, sanığın hükümden sonra 10/04/2015 tarihinde öldüğü anlaşılmakla, 5237 sayılı TCK.nun 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması nedeniyle BOZULMASINA, 13/02/2018 gününde oybirliğiyle karar verildi.
