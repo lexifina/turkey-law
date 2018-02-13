@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2017/5595 E. , 2018/883 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R-
+Davacı vekili, davalı borçlular ... ve ... hakkında takip başlatıldığını, takibin semeresiz kaldığını, davalı ... 10 nolu parselini 07.06.2013 tarihinde davalılardan...'e, davalı ... ise dava konusu araçlarını diğer davalılara sattığını, bu tasarrufların iptalini istemiştir.Davalılar vekilleri, haksız açılan davanın reddi gerektiğini savunmuştur.Mahkemece, davanın kabulüne dair kararı dairemizin 28.12.2016 tarih 2015/7253 Esas 2016/12054 karar sayılı ilamı ile, davalılar ... ve ... arasındaki tasarruf ile ilgili olarak bedel farkı olmadığı, borçlu ... yönünden ise aciz belgesi bulunmadığından bahisle bozulmuş, mahkemece bozmaya uyularak davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve bozmaya uygun olarak karar verilmiş bulunmasına göre davacı vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA ve aşağıda dökümü yazılı 4,50 TL kalan onama harcının temyiz eden davacıdan alınmasına 13.2.2018 gününde oybirliğiyle karar verildi.
