@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/2614 E. , 2018/845 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ :Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM :Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan şirketten finansal kiralama sözleşmesi ile traktör kiraladığı ancak borçlarını ödememesi nedeniyle katılan şirket tarafından 60 gün içerisinde borcun ödenmesi aksi takdirde traktörün teslim edilmesi gerektiğine dair usulüne uygun ihtarname gönderilmesine rağmen, sanık tarafından borçlarının ödenmediği ve traktörün teslim edilmediği, bu suretle sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Suç tarihinde yürürlükte bulunan mülga 3226 sayılı Finansal Kiralama Kanunundaki sözleşmeden ... davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın kira konusu aracı ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında; sanığın eyleminin 5237 sayılı TCK'nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu anlaşılmakla, hükümden sonra ve 02.12.2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması gerektiği gözetilmeksizin, yazılı gerekçeyle sanık hakkında beraat hükmü kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 13/02/2018 tarihinde oybirliğiyle karar verildi.
