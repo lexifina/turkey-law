@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2017/3769 E. , 2018/1022 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 14.12.2012 gününde verilen dilekçe ile tapu iptali ve tescil talebi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 12.07.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı ... mirasçıları vekili tarafından, duruşmasız olarak temyizi ise davacı ... vekili tarafından istenilmekle, tayin olunan 13.02.2018 günü için yapılan tebligat üzerine temyiz eden bir kısım davacılar ... vd. Vekili Av. ... ile karşı taraftan duruşmasız temyiz eden davacı ... vekili Av. ... ve davalı vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 1.630 TL Yargıtay duruşma vekalet ücretinin davacılardan alınarak davalıya verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 13.02.2018 tarihinde oybirliği ile karar verildi.
