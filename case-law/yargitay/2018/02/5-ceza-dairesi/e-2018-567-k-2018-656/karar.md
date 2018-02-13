@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/567 E. , 2018/656 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Karapınar Asliye Ceza Mahkemesiyle Adana 12. Asliye Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Karapınar Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 12. Asliye Ceza Mahkemesinin 13/07/2017 gün ve 2017/461 E. 2017/717 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/02/2018 tarihinde oybirliğiyle karar verildi.
