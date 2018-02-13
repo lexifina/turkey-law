@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2017/3747 E. , 2018/926 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, kasten yaralama
+HÜKÜM : Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesi'nin 17/07/2017 tarih ve 2017/1791 Esas, 2017/1631 Karar sayılı ilamı: İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
+Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesi'nin 07/09/2017 tarih ve 2017/1791 Esas, 2017/1631 Karar sayılı ek kararı: 17/07/2017 tarih, 2017/1791 Esas ve 2017/1631 Karar sayılı kararı ile kasten yaralama suçundan verilen istinaf başvurusunun esastan reddi kararlarına yönelik temyiz talebinin CMK'nun 286/2-a ve 296/1 maddesi gereğince temyiz edilemeyecek kararların temyiz edilmiş olması nedenleriyle REDDİNE
+
+Osmaniye 2. Ağır Ceza Mahkemesinin 11/05/2017 tarih, 2015/185 Esas ve 2017/132 Karar sayılı ilamı ile nitelikli yağma ve kasten yaralama suçlarından verilen mahkumiyet hükümlerine karşı, sanık ... savunmanının, CMK 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 17/07/2017 gün, 2017/1791 Esas ve 2017/1631 Karar sayılı "esastan red" ve 07/09/2017 tarihli ek kararına karşı, sanık savunmanınca açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık hakkında kurulan hükmün, usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen 17/07/2017 tarihli kararda ve kesin olarak verilen kasten yaralama suçuna yönelik yapılan temyiz itirazının reddine dair 07/09/2017 tarihli ek kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nın 302/1 maddesi gereğince reddiyle, Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesinin 17/07/2017 gün, 2017/1791 Esas ve 2017/1631 Karar sayılı esastan red kararı ile 07/09/2017 tarihli ek kararının ONANMASINA, 13/02/2018 tarihinde oybirliğiyle karar verildi.
