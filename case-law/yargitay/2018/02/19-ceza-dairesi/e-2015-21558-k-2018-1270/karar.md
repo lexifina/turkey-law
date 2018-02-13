@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2015/21558 E. , 2018/1270 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre,
+İcra ve İflas Kanunu’nun 333/a maddesinde; “Ticaret şirketlerinde hukuken veya fiilen yönetim yetkisine sahip olanların; ticari işletmenin borcu ödeyebilecek ekonomik güce sahip olmasına karşın kasıtlı olarak ticari işletmenin borçlarını kısmen veya tamamen ödemeyerek alacaklıları zarara sokmaları ve ayrıca bu eylemlerinin başka bir suçu oluşturmaması halinde cezalandırılacaklarının” hükme bağlanmış olması karşısında, atılı suçun oluşabilmesi için usulüne uygun olarak tebliğ edilen ödeme emrinde ödeme için gösterilen sürenin son günü (takibin kesinleştiği tarih) itibarıyle ticari işletmenin borcu ödeyebilecek ekonomik güce sahip olması ve suç tarihi olan takibin kesinleştiği tarihte şirketi hukuken ya da fiilen yönetim yetkisine sahip olan şirket yetkilisi sanığın cezalandırılacağı belirtilmiş olduğundan, takibin kesinleştiği tarih itibarıyle sanığın şirket yetkilisi olup olmadığı, borçlu şirketin kayıtlı bulunduğu Ticaret Sicil Müdürlüğünden sorularak, yetkili olduğunun anlaşılması halinde de; Mahkemece sanığın kastının tayini açısından yetkilisi olduğu şirkete ait defter ve belgeler üzerinde bilirkişi incelemesi yaptırılarak, takibin kesinleştiği tarihte aktif ve pasifinin borçlarını karşılamaya yeterli olup olmadığı ile şirket aleyhine başka icra takipleri bulunup bulunmadığı araştırılıp, toplanan delillerin bir bütün halinde değerlendirilerek sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik kovuşturmayla yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı ve şikayetçiler vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak HÜKÜMLERİN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 13.02.2018 tarihinde oybirliğiyle karar verildi.
