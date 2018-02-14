@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2017/17198 E. , 2018/1097 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki menfi tespit davasının mahkemece yapılan yargılaması sonucunda, davanın konusuz kaldığından esas hakkında karar verilmesine yer olmadığına yönelik olarak verilen hükmün, süresi içinde taraflarca temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı; elektrik borcunun tahsili amacıyla başlatılan ... İcra Müdürlüğünün 2013/1178 sayılı takip dosyası kapsamında borçlu olmadığının tespitini, davalının kötü niyet tazminatına hükmedilmesini talep ve dava etmiş, davalı davanın reddini dilemiştir.
+Mahkemece; davanın konusuz kaldığı anlaşıldığından esas hakkında karar verilmesine yer olmadığına, ... İcra Müdürlüğü'nün 2013/1178 sayılı takip dosyasında asıl alacak miktarı olarak gösterilen 137.347,07 TL'nin %20'sine tekabül eden 27.469,41 TL'nin kötü niyet tazminatı olarak davalıdan alınarak davacıya ödenmesine karar verilmiş, hüküm taraflarca temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının tüm, davalının sair temyiz itirazlarının reddi gerekir.
+2- İİK’nun 67. maddesinin ikinci fıkrası gereğince davalı/alacaklının inkar tazminatına mahkum edilebilmesi için, icra takibinde haksız olmasının yanında kötüniyetli olması da gereklidir. Somut olayda davalının kötüniyetli olduğunun ispat edilemediği anlaşılmaktadır. Hal böyle olunca davalı aleyhine kötüniyet tazminatına hükmedilemez. Mahkemece değinilen bu yön göz ardı edilerek davalı aleyhine yazılı şekilde tazminata hükmedilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, yapılan bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın düzeltilerek onanması HMUK’un 438/7 maddesi gereğidir.
+SONUÇ : Yukarıda 1.bentte belirtilen nedenlerle, davacının tüm, davalının sair temyiz itirazlarının reddine, 2.bentte belirtilen nedenle temyiz olunan hükmün ikinci fıkrasında yer alan ''... İcra Müdürlüğü'nün 2013/1178 sayılı takip dosyasında asıl alacak miktarı olarak gösterilen 137.347,07 TL'nin %20'sine tekabül eden 27.469,41 TL'nin kötü niyet tazminatı olarak davalıdan alınarak davacıya ödenmesine'' ifadesinin hükümden çıkarılarak yerine "Davacının kötüniyet tazminatı talebinin reddine,'' ifadesinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 14.02.2018 tarihinde oybirliğiyle karar verildi.
