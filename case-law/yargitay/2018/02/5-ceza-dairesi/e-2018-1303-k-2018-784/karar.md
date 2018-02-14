@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1303 E. , 2018/784 K.
+
+"İçtihat Metni"Firar suçundan sanık ... hakkında yapılan yargılama sırasında; Erdek Asliye Ceza Mahkemesiyle Bakırköy 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erdek Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 3. Asliye Ceza Mahkemesinin 10/01/2018 gün ve 2018/8 E. 2018/9 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2018 tarihinde oybirliğiyle karar verildi.
