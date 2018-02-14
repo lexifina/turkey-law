@@ -1,0 +1,13 @@
+19. Hukuk Dairesi 2016/14339 E. , 2018/595 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı taraf, davalının kambiyo senetlerine dayalı takip yaptığını, takip dayanağı bononun kendisi tarafından bilinçli olarak verilmediğini, davalıdan oğlu için traktör satın alınması sırasında belgelerin arasında kendisine imzalatılmış olabileceğini, bonodaki imzanın kendisine ait olmadığını , satım konusu traktörün davalıya iade edildiğini ileri sürerek, senedin iptalini, davalıya borçlu olmadığının tespitini, dava konusu senedin iptalini talep ve dava etmiştir.
+Davalı vekili, taraflar arasında traktör satım sözleşmesi yapıldığını, takip dayanağı senedin bu nedenle davalıya verildiğini, iddiaların yazılı olarak ispatlanması gerektiğini savunarak davanın reddini ve icra inkar tazminatının davacıdan tahsilini istemiştir.
+Mahkemece, takip dayanağı bononun keşidecisinin davacı olduğu, davacının bonodaki imzanın aidiyetine ilişkin çelişkili beyanları dikkate alınarak davacının imza inkarı ve imza incelemesi talebine itibar edilmediği, diğer iddialar yönünden ispata yeterli ve elverişli delil bulunmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava İİK’nın 72. maddesine göre açılan icra takibine konu bonodan dolayı borçlu bulunulmadığının tespiti istemine ilişkindir. Davacı dava dilekçesinde dava konusu bonodaki imzanın kendisine ait olmadığını belirttiği gibi bono nedeniyle herhangi bir borcunun bulunmadığını ileri sürmüştür. Mahkemece öncelikle davaya konu bonodaki keşideci imzasının davacıya ait olup olmadığı yönünde deliller toplanıp bilirkişi incelemesi yaptırılarak tespit edilmeli, imza davacıya ait çıktığı takdirde ise davalının uyuşmazlık konusu bononun traktör alım satım nedeniyle verildiğini iddia etmiş olduğu, bonodaki düzenleniş sebebinde ise nakten ibaresinin bulunduğu anlaşılmakla bono düzenleniş sebebinin davalı tarafından talil edilmiş olması nedeniyle ispat yükümlülüğü davalıya geçmiş olup, davalı sözkonusu bononun traktör alım satımından kaynaklanan borç nedeniyle verildiğini yazılı delillerle ispatla yükümlüdür. Mahkemece tüm bu hususlara değinilmeksizin eksik inceleme ve yanılgılı gerekçeyle yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme hükmünün bozulmasına, peşin harcın istek halinde davacıya iadesine, 14/02/2018 gününde oybirliğiyle karar verildi.
