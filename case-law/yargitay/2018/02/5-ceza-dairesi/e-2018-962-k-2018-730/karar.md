@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/962 E. , 2018/730 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve suç ortakları hakkında yapılan yargılama sırasında; Bergama Ağır Ceza Mahkemesiyle Şanlıurfa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18. maddesine göre, yerinde görülmeyen Bergama Ağır Ceza Mahkemesinin 28/09/2017 gün ve 2017/151 E. 2017/214 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2018 tarihinde oybirliğiyle karar verildi.
