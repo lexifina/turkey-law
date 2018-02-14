@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2017/93 E. , 2018/961 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davalıların işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu araç ile davacı kasko sigorta sözleşmesi ile sigortalı aracın kazaya karışması sonucu meydana gelen maddi zararların giderilmesi maksadıyla ... 27.İcra Müdürlüğünün 2013/15189 esas sayılı dosyası ile başlattıkları icra takibine davalıların itirazı üzerine takibin durduğunu, itirazın iptali ile takibin devamına, icra inkar tazminatına hükmedilmesine karar verilmesini dava ve talep etmiştir.Davalılar vekilleri davanın reddini savunmuştur.Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranına ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 6,70 TL kalan onama harcının temyiz eden davacıdan alınmasına 14.2.2018 gününde oybirliğiyle karar verildi.
