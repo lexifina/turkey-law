@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2017/3658 E. , 2018/301 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK’nın 314/2, 3713 sayılı Kanunun 5, TCK’nın 62,
+58/9, 53 ve 63. maddeleri uyarınca verilen mahkumiyet
+hükmüne ilişkin istinaf başvurusunun esastan reddi
+
+Dosya incelenerek gereği düşünüldü:
+1-Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin İlk Derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 karar sayılı kararında bylock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle; örgüt talimatı ile bu ağa dahil olduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde, kişinin örgütle bağlantısını gösteren delil olduğunun kabul edildiği dikkate alınarak, somut dosyada sanığın bylock kullanıcısı olup olmadığının atılı suçun sübutu açısından belirleyici nitelikte olması karşısında; hüküm tarihinden sonra dosya içerisine konulduğu anlaşılan ve sanığın bylock kullanıcısı olduğunu bildiren bylock tespit ve değerlendirme tutanağının CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunup savunmalarının tespit edilmesi; anılan belgede belirtilen telefon numarasına ait hat ile ByLock uygulamasına ait IP adreslerine kaç defa bağlanıldığının Bilgi Teknolojileri İletişim Kurumundan sorulması ve ayrıca söz konusu cep telefonunun baz istasyonlarını gösterir HTS kaydı getirtilip karşılaştırılması suretiyle sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırma ile yazılı şekilde karar verilmesi,
+2-CMK'nın 219. maddesi uyarınca düzenlenen ve anılan madde hükümleri uyarınca düzenlenmesi gereken 03.03.2017 tarihli oturuma dair duruşmada tutanağına göre sanığın SEGBİS aracılığıyla sorgusu yapılmış olmasına rağmen, ses ve görüntü kayıtlarının dönüştürülmesine ilişkin bir tutanağın ya da ses ve görüntü kaydının bulunduğu CD veya başka bir materyalin dosya içerisinde bulunmadığı anlaşıldığından, 03.03.2017 tarihli oturumda SEGBİS ortamına alman kayıtlarının dosya içerisinde olmaması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı BOZULMASINA, ceza miktarı ve tutuklulukta geçirilen süre dikkate alınarak sanık müdafiinin tahliye talebinin reddine, 14.02.2018 tarihinde oybirliğiyle karar verildi.
