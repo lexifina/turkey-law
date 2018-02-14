@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/967 E. , 2018/735 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 3. Asliye Ceza Mahkemesiyle Genç Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Genç Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 3. Asliye Ceza Mahkemesinin 26/12/2017 gün ve 2017/2206 E. 2017/881 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2018 tarihinde oybirliğiyle karar verildi.
