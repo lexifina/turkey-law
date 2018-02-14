@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2015/4047 E. , 2018/921 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL - TENKİS
+
+Taraflar arasında birleştirilerek görülen davada;
+Asıl ve birleştirilen davanın davacıları, davalı ile ortak mirasbırakanları Veli'nin çekişme konusu 165 ve 188 parsel sayılı taşınmazların satış bedellerini ödemek suretiyle satın alıp davalı oğlu ... adına tescilini sağladığını ileri sürerek, tapu iptali ve tescil, olmadığı takdirde tenkise karar verilmesini istemişler, aşamada yargılamaya tenkis davası olarak devam edilmesini istemişlerdir.
+Davalı, dava konusu taşınmazların satış bedelinin muris değil tarafından ödendiğini eldeki davanın hakdüşürücü süre içinde açılmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, davacıların iddiasının kanıtlanamadığı ve davanın 1 yıllık hak düşürücü süre içinde açılmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, asıl ve birleştirilen davanın davacıları vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 14.02.2018 Çarşamba günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... ile temyiz edilen davalı vekili Avukat ... geldiler duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekillerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle; dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil olmazsa tenkis talebine ilişkin olarak açılmış, 26.12.2014 tarihli celsede ise tenkis isteğine hasredilmiş olup, asıl ve birleştirilen dava tarihleri itibariyle hak düşürücü sürenin geçtiği gözetilerek davanın reddine karar verilmiş olması doğru olduğuna göre; asıl ve birleştirilen davanın davacılarının yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 30.12.2017 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesi gereğince gelen temyiz edilen vekili için 1.630.00.-TL. duruşma vekâlet ücretinin ve aşağıda yazılı 8.20.-TL bakiye onama harcının temyiz eden asıl ve birleştirilen davanın davacılarından alınmasına, 14.02.2018 tarihinde oybirliğiyle karar verildi.
