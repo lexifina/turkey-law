@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1048 E. , 2018/757 K.
+
+"İçtihat Metni"Başkalarına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 14. Asliye Ceza Mahkemesiyle Nazilli 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli 4. Asliye Ceza Mahkemesinin 02/11/2017 gün ve 2015/947 E. 2017/442 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2018 tarihinde oybirliğiyle karar verildi.
