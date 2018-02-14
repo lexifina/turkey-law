@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1034 E. , 2018/749 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 1. Ağır Ceza Mahkemesiyle İzmir 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 9. Ağır Ceza Mahkemesinin 18/12/2017 gün ve 2017/493 E. 2017/420 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2018 tarihinde oybirliğiyle karar verildi.
