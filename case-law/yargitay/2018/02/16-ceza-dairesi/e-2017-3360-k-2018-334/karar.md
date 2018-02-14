@@ -1,0 +1,18 @@
+16. Ceza Dairesi 2017/3360 E. , 2018/334 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olmak
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 62,
+53, 58/9, 63. maddeleri uyarınca mahkumiyet kararına
+ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Ayrıntıları Dairemizin 29.11.2017 tarih ve 2017/2257 esas, 2017/5509 karar sayılı ilamında belirtildiği üzere;
+5271 sayılı CMK'nın 101/3. maddesi gereğince tutuklanması istenen ve seçtiği bir müdafii de bulunmayan sanığa müsnet suçun niteliği ve ön görülen ceza miktarı gözetilmeksizin müdafii görevlendirilmesinin yasal zorunluluk olması karşısında; görevlendirilen müdafii refakatinde tutuklanması nedeniyle, delillere erişme ve savunma hazırlama imkanları itibariyle (AİHM Gregaceviç/Hırvatistan) çelişmeli yargılamanın gereği olan "silahların eşitliği" ilkesinin ve Anayasanın 36, Avrupa İnsan Hakları Sözleşmesinin 6. maddeleri ile teminat altına alınan adil yargılanma hakkının ihlali sonucunu doğuracak biçimde (AİHM Salduz/Türkiye), adaletin selameti açısından gerekli olan müdafii görevlendirilmeden yargılama yapılıp savunması tespit edilmek suretiyle savunma hakkının kısıtlanması,
+2-Dairemizin 19.09.2017 tarih ve 2017/1798 esas, 2017/5219 karar sayılı kararında da belirtildiği üzere; sanığın bylock kullanıcısı olduğuna dair delilin, suçun sübutu açısından belirleyici olması karşısında, örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak, kesin kanaata ulaştıracak teknik verilerle tespit edilmesi halinde sanığın örgütle bağlantısını gösteren bir delil olarak kabul edilmesi mümkündür.
+Sanığın, bylock kullanıcısı olduğunu kabul etmemesi karşısında; Çanakkale KOM Şube Müdürlüğünün "Yeni Bylock CBS Sorgu Sonucu" belgesinin yetersiz olması karşısında belirtilen ... nolu hat ile ByLock uygulamasına ait IP adreslerine (46.166.160.137, 46.166.164.176, 46.166.164.177, 46.166.164.178, 46.166.164.179, 46.166.164.180, 46.166.164.181, 46.166.164.182, 46.166.164.183) kaç defa bağlanıldığının Bilgi Teknolojileri İletişim Kurumundan ve Emniyet Genel Müdürlüğü KOM Şube Müdürlüğünden ayrıntılı bylock tespit ve değerlendirme raporunun sorulması ve ayrıca söz konusu cep telefonunun baz istasyonlarını gösterir HTS kaydı getirtilip karşılaştırılması suretiyle sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+3-Sanığın savunmalarında Bankasya'da hesabının bulunduğu beyan etmesi karşısında, anılan bankadan sanığın hesap dökümünün getirtilerek örgüt liderinin talimatından sonra bir hesap hareketi bulunup bulunmadığının, sanığın çalıştığı ve KHK ile kapatılmasına karar verilen öğrenci yurdunda çalışan veya yöneticilik yapan diğer şahıslar hakkındaki soruşturma ve kovuşturmaların akıbeti araştırılarak sanık hakkında bir beyanları olup olmadığının tespit edilmesi ve sanığın üst aramasında ele geçen cep telefonundaki dijital verilerin incelemesine ilişkin rapor geldikten sonra tüm deliller birlikte değerlendirilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan bu sebeplerden dolayı hükmün BOZULMASINA, verilen ceza miktarı ve tutuklulukta geçirilen süre dikkate alındığında sanığın tahliye talebinin reddine, 14.02.2018 tarihinde oybirliğiyle karar verildi.
