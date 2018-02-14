@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/978 E. , 2018/744 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Çorlu 1. Ağır Ceza Mahkemesi, Tekirdağ 1. Ağır Ceza Mahkemesiyle Afyonkarahisar 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen Afyonkarahisar 1. Ağır Ceza Mahkemesinin 14/06/2017 gün ve 2017/364 E. 2017/249 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2018 tarihinde oybirliğiyle karar verildi.
