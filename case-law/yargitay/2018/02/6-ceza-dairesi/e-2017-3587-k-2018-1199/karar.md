@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2017/3587 E. , 2018/1199 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Yağma, Kişiyi hürriyetinden yoksun bırakma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Kırıkhan Ağır Ceza Mahkemesinin 2016/196 Esas ve 2016/304 Karar sayılı ilamı ile nitelikli yağma ve kişiyi hürriyetinden yoksun bırakma suçlarından verilen mahkumiyet hükmüne karşı, sanık ... savunmanının, CMK'nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Gaziantep Bölge Adliye Mahkemesi 6. Ceza dairesince dosya üzerinden yapılan inceleme sonucu verilen 09.02.2017 gün, 2017/191 Esas ve 2017/166 Karar sayılı "istinaf başvurusunun esastan reddine'' dair kararına karşı, sanık savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesince, 5237 sayılı TCK‘nın 109/2-3-a-b maddesinde düzenlenen cebir, tehdit veya hile kullanarak kişiyi hürriyetinden yoksun kılma suçunun mağdur sayısınca oluşacağı gözetilmeden TCK’nun 43.maddesi uyarınca uygulama yapılması eleştirisi ile gelen kararda, sanığın mağdurları cebir tehdit kullanarak yağmalamasının ardından kapı üzerindeki anahtarı alarak evin dış kapısını kilitleyerek mağdurların evden çıkmasını engelledikleri olayda mağdurların tamamına karşı tek eylemle kişiyi hürriyetinden yoksun bırakma suçunun oluştuğu anlaşılmakla ilk derece mahkemesinin TCK'nın 43. madde uygulaması yerinde olup, Gaziantep Bölge Adliye Mahkemesi 6. Ceza dairesince yapılan eleştiri yerinde görülmeyerek yapılan incelemede;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nın 302/1. maddesi gereğince reddiyle, Gaziantep Bölge Adliye Mahkemesi 6. Ceza dairesinin 2017/191 Esas ve 2017/166 Karar sayılı esastan red hükmünün eleştiri bölümü çıkarılarak tebliğnameye uygun olarak ONANMASINA,14.02.2018 tarihinde oybirliğiyle karar verildi.
