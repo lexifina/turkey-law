@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2015/32906 E. , 2018/1370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak,
+5237 sayılı TCK'nın 44. maddesinde “işlediği bir fiil ile birden fazla farklı suçun oluşmasına sebebiyet veren kişi, bunlardan en ağır cezayı gerektiren suçtan cezalandırılır” hükmüne yer verilmesi, bir fiilden kastedilenin sanığın hareket veya hareketlerinin bir sonucu elde etmeye (bir suçu işlemeye) yönelik olması, bu nedenle de fiilde birden fazla hareketin bulunabilmesi karşısında; sanığa ait iş yerlerinde ve depolarda suç tarihinde yapılan aramada 516 adet sahte bandrollü, 2185 adet bandrolsüz ve 462 adet başka bir esere ait bandrol yapıştırılmış kitap bulundurduğu tespit edilen sanığın eyleminin TCK'nın 44. maddesi aracılığıyla 5846 sayılı Kanun'un 81/9. maddesine uyduğu gözetilmeden, aynı Kanun’un 71/1, 81/13 maddelerinden 2 kez ayrı ayrı cezaya hükmolunması,
+Kabule göre;
+1-Dava konusu materyaller üzerinde hak sahibi olan meslek birliğinin sanıktan şikayetçi olup hak sahibi olduğunu ispatlaması karşısında, eylemin 5728 sayılı Kanun ile değişik 5846 sayılı Kanun'un 71/1 ve 81/13. maddelerine uyduğu anlaşılarak kurulan hükümde, 5846 sayılı Kanun'un 71/1 maddesi uyarınca temel ceza belirlendikten sonra aynı kanunun 81/13 maddesi uyarınca temel cezada artırım yapılması gerekirken, doğrudan artırım yapılmış şekilde temel cezanın belirlenmesi,
+2-Sanık ...'in 516 adet sahte bandrollü, 2185 adet bandrolsüz ve 462 adet başka bir esere ait bandrol yapıştırılmış kitapları iki ayrı iş yeri ve iki ayrı depoda satışa hazır vaziyette bulundurduğunun yapılan arama sonucu anlaşılması karşısında; ele geçirilen kitapların miktarı, birden fazla ve farklı yerlerde ele geçirilmesi, hukuka uygun olmayan yollarla çoğaltılmış olması, kitapların bandrolsüz, sahte ve başka bir esere ait bandrol yapıştırılmış şekilde birden fazla usulsüz mahiyette satışa arz edilmesi hususları gözetildiğinde, TCK'nın 3. ve 61. Maddelerindeki ölçütler çerçevesinde suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunacağı gözönünde bulundurularak alt sınırdan uzaklaşılarak ceza tayini gerektiğinin gözetilmemesi,
+Kanuna aykırı ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, BOZULMASINA, yeniden yapılacak yargılamada CMUK'nın 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 14/02/2018 tarihinde oybirliğiyle karar verildi.
