@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1035 E. , 2018/750 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Karabük 3. Asliye Ceza Mahkemesiyle Edirne 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Edirne 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karabük 3. Asliye Ceza Mahkemesinin 01/12/2017 gün ve 2017/586 E. 2017/610 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2018 tarihinde oybirliğiyle karar verildi.
