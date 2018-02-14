@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1284 E. , 2018/759 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Adana 10. Ağır Ceza Mahkemesiyle Şanlıurfa 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 10. Ağır Ceza Mahkemesinin 03/11/2017 gün ve 2017/401 E. 2017/377 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/02/2018 tarihinde oybirliğiyle karar verildi.
