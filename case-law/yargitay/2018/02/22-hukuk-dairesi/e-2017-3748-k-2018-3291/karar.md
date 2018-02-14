@@ -1,0 +1,28 @@
+22. Hukuk Dairesi 2017/3748 E. , 2018/3291 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davacının fazla çalışma, ulusal bayram ve genel tatil ile hafta tatili ücreti alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı, işyerinde 2011 yılı Kasım ayından sonra üç vardiyalı sisteme geçildiğini , fazla mesailer yapılmadığını, hafta tatillerinde ve ulusal bayram genel tatil günlerinde çalışma olmuşsa dahi bunların karşılığının ödendiğini veya serbest zamanlı izin olarak kullandırıldığını, önceki dönemlere ilişkin fazla mesai, ulusal bayram ve genel tatil ücreti ve hafta tatili alacak taleplerinin yerinde olmadığını, en son davacıya ibraname imzalatıldığını, ödemelerin yapıldığını ve alacağının kalmadığını varsa dahi zamanaşımına uğramış olduğunu savunarak davanın reddine karar verilmesini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere göre ve bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı taraf vekilleri temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, tarafların aşağıdaki bentlerin kapsamı dışındaki tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Davalının temyiz isteminin değerlendirilmesinde; davacı işçinin fazla çalışma yapıp yapmadığı, hafta tatillerinde ve ulusal bayram ve genel tatil günlerinde çalışıp çalışmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir.
+Aynı ispat kuralları hafta tatili ve ulusal bayram ve genel tatil ücret alacağı için de sözkonusudur.
+Somut uyuşmazlıkta, Mahkemece hükme esas alınan bilirkişi raporunda hesaplama yapılan dönem davacı tanık anlatımlarına dayalıdır. Ne var ki, davacı tanıklarının davalı aleyhine davaları bulunmakta olup yan delillerle desteklenmeden tek başına husumetli tanık anlatımına itibar edilmesi mümkün değildir. Dairemizce aynı gün temyiz incelemesine tabi tutulan 2017/3748 esas ila 3759 esas arası dava dosyaları birlikte değerlendirildiğinde; hükme esas alınan raporda hesaplama yapılan dönem yönünden davacının 08.00-20.00, 20.00-08.00 arası iki vardiya halinde çalıştığı, ayda 2 hafta tatili gününde aynı şekilde çalışmasına devam ettiği ve dini bayramların ilk günü dışında ulusal bayram ve genel tatil günlerinde çalıştığı kabulüne göre hesaplama yapılması gerektiği sonucuna varılmaktadır. Mahkemece, açıklanan çalışma düzenine göre fazla çalışma, hafta tatili ve ulusal bayram ve genel tatil ücreti alacakları yeniden hesaplatılmalı ve sonucuna göre karar verilmelidir. Mahkemece davacı tanıklarının husumetli olduğu gözetilmeden açıklanandan daha fazla, fazla çalışma, hafta tatili ve ulusal bayram ve genel tatil ücret alacağının hesaplanmış olması hatalı olup bozmayı gerektirmiştir.
+3-Davacının temyizine gelince, taraflar arasındaki diğer bir uyuşmazlık, fazla çalışma ücret alacağından yapılan takdiri indirimin işverence yapılan bir miktar toplu ödemenin mahsubundan önce mi yoksa sonra mı yapılması gerektiği noktasında toplanmaktadır.
+Mahkemece, fazla çalışma ücreti alacağından önce takdiri indirim yapılmış, daha sonra işverence yapılan bir miktar toplu ödeme mahsup edilmek suretiyle fazla çalışma ücret alacağı hüküm altına alınmıştır. Ne var ki, bu hesaplama yöntemine göre sonuca gidilmesi doğru bulunmamıştır. Mahkemece, fazla çalışma ücret alacağından önce yapılan ödeme mahsup edilmeli sonra bakiye fazla çalışma alacağından takdiri indirim yapılarak sonuca gidilmelidir. Bu husus gözetilmeden yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+Sonuç: Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde taraflara iadesine 14.02.2018 tarihinde oybirliğiyle karar verildi.
