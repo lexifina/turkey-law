@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1348 E. , 2018/839 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Adana 10. Ağır Ceza Mahkemesiyle Ankara 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Ankara 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 10. Ağır Ceza Mahkemesinin 01/11/2017 gün ve 2017/386 E. 2017/370 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/02/2018 tarihinde oybirliğiyle karar verildi.
