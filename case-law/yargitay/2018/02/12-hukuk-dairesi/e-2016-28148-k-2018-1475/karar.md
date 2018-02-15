@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/28148 E. , 2018/1475 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından, borçlu aleyhine işçilik bedeline dayalı olarak genel haciz yoluyla başlatılan takipte, borçlu icra mahkemesine başvurusunda, sair itirazları ile birlikte, tebligatın usulsüz olduğunu da ileri sürerek, tebliğ tarihinin öğrenme tarihi olan 14.12.2015 tarihi olarak düzeltilmesini talep etmiş, mahkemece; usulsüz tebligat şikayetinin kabulü ile tebligatın usulsüzlüğüne hükmedilerek, tebliğ tarihinin 21.07.2016 olarak düzeltilmesine karar verildiği görülmektedir.
+Ödeme emri tebliğ işleminin usulsüz olduğunun ileri sürülmesi "şikayet" niteliğinde olup, İİK'nun 16/l. maddesi gereğince şikayetin, işlemi öğrenme tarihinden itibaren yedi günlük sürede yapılması zorunludur.
+Somut olayda; borçluya örnek 7 ödeme emrinin 08.12.2015 tarihinde tebliğ edildiği, borçlu vekilinin 16.12.2015 tarihinde takip dosyasına vekalet sunduğu, aynı tarihte de icra müdürlüğüne sunulan itiraz dilekçesi ile takipten 14.12.2015 tarihinde haberdar olunduğunun bildirildiği, ancak icra mahkemesine başvurunun 21.07.2016 tarihinde yapıldığı görülmektedir. Bu durumda, usulsüz tebligat şikayetinin İİK'nun 16/l. maddesi gereğince öğrenme tarihinden itibaren yedi günlük sürede yapılmadığı anlaşılmaktadır.
+O halde, mahkemece; şikayetin süre aşımından reddi gerekirken, istemin kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 15/02/2018 gününde oybirliğiyle karar verildi.
