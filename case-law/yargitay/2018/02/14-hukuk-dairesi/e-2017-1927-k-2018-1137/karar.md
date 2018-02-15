@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2017/1927 E. , 2018/1137 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki önalım hakkına dayalı tapu iptali ve tescil davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 09.01.2017 gün ve 2015/6891 Esas 2017/55 karar sayılı ilamı ile onanmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Dava, önalım hakkına dayalı tapu iptali ve tescil istemine ilişkindir.
+Davacı vekili, müvekkilinin paydaşı olduğu 744 parsel sayılı taşınmazın dava dışı paydaşı ...'ın adına kayıtlı 9/80 paydan bir kısmını kendi uhdesinde bırakarak 3460/50223 oranındaki payını 26.12.2012 tarihinde davalıya sattığını, satış bedelinin muvazaalı olarak tapuda yüksek gösterildiğini, müvekkiline noter bildirimi yapılmadığını ileri sürerek davalı adına kayıtlı payın iptali ile müvekkili adına tescilini talep etmiştir.
+Davalı vekili, tapuda gösterilen değerin gerçek satış bedeli olduğunu ve bu bedelin ödenmesi halinde önalım hakkının kullanılabileceğini belirterek davanın reddini savunmuştur.
+Mahkemece, önalım bedelinin verilen kesin süre içerisinde yatırılmadığı gerekçesiyle davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine Dairemizin 09.01.2017 tarihli ve 2015/6891 Esas 2017/55 Karar sayılı ilamıyla hükmün onanmasına karar verilmiştir.
+Onama kararına karşı davacı vekili, onama harcı yönünden karar düzeltme isteminde bulunmuştur.
+Somut olayda dava, önalım hakkına dayalı tapu iptali ve tescil istemine ilişkin olup Dairemizin 09.01.2017 tarihli ve 2015/6891 Esas 2017/55 Karar sayılı onama kararının başlığında ise maddi hata sonucu ortaklığın giderilmesi olarak gösterilmiş ve buna bağlı olarak alınması gereken onama harcı miktarı da hatalı hesaplanmıştır. Bu nedenle, davacı vekilinin karar düzeltme isteminin kabulü ile onama ilamındaki maddi hatanın aşağıdaki şekilde düzeltilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 09.01.2017 tarihli ve 2015/6891 Esas 2017/55 Karar sayılı onama ilamının harçla ilgili kısmında yer alan "taşınmaz malın satış bedelinden payına düşecek paranın % 011,38 oranında hesaplanacak onama harcından peşin alınan 27,70 TL'nin mahsubu ile bakiyesinin" sözcüklerinin ilamdan çıkarılarak yerine "Alınması gereken 31,40 TL onama harcından peşin yatırılan 27,70 TL'nin mahsubu ile kalan 3,70 TL'nin" sözcüklerinin yazılmasına, onama ilamındaki maddi hatanın bu şekilde DÜZELTİLMESİNE, peşin yatırılan harcın istek halinde yatırana iadesine, 15.02.2018 tarihinde oybirliğiyle karar verildi.
