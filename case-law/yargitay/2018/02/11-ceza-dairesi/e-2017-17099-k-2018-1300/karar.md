@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/17099 E. , 2018/1300 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Mühür bozma suçundan 04.05.2010 tarihli mahkumiyet hükmüne yönelik Cumhuriyet savcısının 30.07.2010 tarihli temyiz istemi nedeniyle yapılan incelemede;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre Cumhuriyet savcısının yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK'nun 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de, bu koşulun aranabilmesi için suçun niteliği veya işleniş biçimine ve doğurduğu sonuçlarına göre ortada maddi bir zararın bulunması zorunludur. Mühür bozma suçu kamu güvenine karşı suçlar arasında yer alıp, kamu idaresinin mühür koymaya yönelik iradesine karşı işlenmesi nedeniyle, mühür bozma eyleminin meydana getirdiği bir zarardan söz edilemeyeceği, mühür bozma eylemi sonucu kullanılan su nedeniyle doğan borcun ise, eylemden kaynaklanmış bir zarar olarak kabul edilemeyeceği gözetilerek; daha önce işlediği kasıtlı bir suç bulunmayan sanığın kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyeceği hususunda ulaşılacak kanaate göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, aynı Yasanın 231/6. madde ve fıkrasında gösterilen objektif ve subjektif koşullar değerlendirilmeksizin, kurum zararının giderilmediği ve yasal koşulların oluşmadığı gerekçesiyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15.02.2018 tarihinde oybirliğiyle karar verildi.
