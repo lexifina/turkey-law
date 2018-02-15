@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/4823 E. , 2018/1609 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 51/1-3-6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafi ve katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin sanığın kasıtlı veya taksirle hareket etmediğine, sanığın beraatine karar verilmesi ve lehe hükümlerin uygulanması gerektiğine, katılan vekilinin ise sanık hakkında olası kast hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında 5237 sayılı TCK'nın 51/7. maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi halinde cezanın kısmen veya tamamen infazına karar verilirken uygulama maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+2-Cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 51/8. maddesi uyarınca denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılacağının kararda belirtilmemesi,
+3- Kendisini vekille temsil ettiren katılan lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 9. bendinin başına "TCK'nın 51/7. maddesi gereğince" ibaresinin eklenmesi, aynı bendin sonuna “TCK'nın 51/8. maddesi gereğince sanık denetim süresini iyi halli olarak geçirdiği taktirde cezanın infaz edilmiş sayılmasına” ibaresinin eklenmesi, hüküm fıkrasına son bent olarak "Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen 3.960 TL vekalet ücretinin sanıktan alınarak katılana verilmesine" cümlesinin hükme ilave edilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15/02/2018 tarihinde oybirliğiyle karar verildi.
