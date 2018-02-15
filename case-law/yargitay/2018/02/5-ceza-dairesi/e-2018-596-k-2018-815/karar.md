@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/596 E. , 2018/815 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Sinop Ağır Ceza Mahkemesiyle Şanlıurfa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sinop Ağır Ceza Mahkemesinin 23/10/2017 gün ve 2017/171 E. 2017/141 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/02/2018 tarihinde oybirliğiyle karar verildi.
