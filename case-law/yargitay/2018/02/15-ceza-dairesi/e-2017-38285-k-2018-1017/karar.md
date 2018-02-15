@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/38285 E. , 2018/1017 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanık ... hakkında; Resmi belgede sahtecilik suçundan TCK.nın 204/1, 62/1, 53. maddeleri gereğince mahkumiyet
+Sanık ... hakkında; Resmi belgede sahtecilik suçundan TCK.nın 204/1, 62/1, 53. maddeleri gereğince mahkumiyet
+Nitelikli dolandırıcılık suçundan TCK.nın 158/1-f, 168/1, 62/1, 53 maddeleri gereğince mahkumiyet
+
+Sanık ...'in resmi belgede sahtecilik suçundan, sanık ...'nin nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından mahkumiyetlerine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'nin yokluğunda kurulan hükmün, vasisine tebliğ edildiği ancak vasinin hükmü temyiz etmediği, sanık hakkında kurulan mahkumiyet hükmünün 7201 Sayılı Tebligat Kanunun 11. maddesinin 3. fıkrasında belirtilen bizzat sanığa yapılması icabeden bir tebligat niteliğinde olduğu, bu nedenle adı geçen sanığın öğrenme üzerine 09.05.2013 tarihli temyiz dilekçesi ile hükmü süresinde temyiz ettiği belirlenerek, her iki sanık yönünden kurulan hükümlerin yapılan temyiz incelenmesinde;
+Sanık ... ve temyiz dışı sanık ...'ın katılandan satın aldıkları yalıtım malzemesi karşılığında daha önceden sanık ...'den aldıkları 25/01/2011 keşide tarihli ve 16.000 TL bedelli sahte çeki verdikleri, malların bir kısmını teslim alıp geri kalanını da daha sonra götürmek üzere ayrıldıkları, katılanın bu süreçte suça konu çeki bankaya sorup sahte olduğunu öğrenmesi nedeniyle sanıkların geri kalan malı teslim almaya geldiklerinde alışverişten vazgeçtiğini bildirerek polis çağırması üzerine sanıkların daha önce teslim aldıkları malları katılana iade ettiklerinin iddia edildiği somut olayda, dosya kapsamında alınan ifadeler ve raporlara göre sanıkların fikir ve eylem birliği içerisinde hareket ederek üzerlerine atılı suçlar işlediklerine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ...'in suça konu çeki el yazısının güzel olması nedeniyle diğer sanıkların kendisine doldurttuklarına ilişkin temyiz itirazları ile sanık ...'nin bir nedene dayanmayan temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 15/02/2018 tarihinde oybirliğiyle karar verildi.
