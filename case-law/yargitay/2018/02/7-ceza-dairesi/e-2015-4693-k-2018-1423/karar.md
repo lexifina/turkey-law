@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/4693 E. , 2018/1423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya aykırılık
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağı ve dosya kapsamına göre, sanığın elinde bulunan çanta içerisinde 24 karton kaçak ve bandrolsüz sigaranın ele geçmesi karşısında, sigaraların miktar itibariyle ticari miktar ve mahiyette olduğu gözetilmeksizin sanığın mahkumiyeti yerine ticari kastının bulunmadığı şeklindeki yerinde olmayan gerekçeyle beraatine karar verilmesi,
+Yasaya aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 15/02/2018 tarihinde oybirliğiyle karar verildi.
