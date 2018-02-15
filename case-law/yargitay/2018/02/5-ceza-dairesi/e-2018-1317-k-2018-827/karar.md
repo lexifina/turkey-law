@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1317 E. , 2018/827 K.
+
+"İçtihat Metni"Cumhurbaşkanına hakaret suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 2. Asliye Ceza Mahkemesiyle İstanbul 35. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 35. Asliye Ceza Mahkemesinin 17/10/2017 gün ve 2017/416 E. 2017/493 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/02/2018 tarihinde oybirliğiyle karar verildi.
