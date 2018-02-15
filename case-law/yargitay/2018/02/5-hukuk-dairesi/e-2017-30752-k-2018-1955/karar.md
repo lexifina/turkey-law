@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2017/30752 E. , 2018/1955 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 01/11/2016 gün ve 2016/2154 Esas - 2016/15086 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davada mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak davanın reddine dair verilen hüküm davacı idare ve bir kısım davalı vekillerinin temyizi üzerine Dairemizce bozulmuş, bu karara karşı davacı idare vekilince karar düzeltme isteminde bulunulmuştur.
+İlk kararı temyiz etmeyen davalılar ..., ... ve...yönünden mahkemece verilen ilk hüküm Dairemiz bozma kararı ile ortadan kalktığından adı geçenlerin payları ilgili olarak yeniden karar verilmesi gerektiğinin gözetilmediği, hükmün bu husustan da bozulması gerektiği bu kez yapılan incelemede anlaşıldığından;
+Davacı idare vekilinin karar düzeltme isteminin kabulü ile; Dairemizin 01.11.2016 günlü 2016/2154E.-2016/15086K. sayılı bozma ilamının kaldırılmasına karar verildikten sonra yapılan değerlendirmede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare ve bir kısım davalı vekillerince temyiz edilmiştir.
+1)Mahkemenin ilk kararı davacı idare ile davalılardan ..., ... ve ... vekillerince temyiz edildiğinden ve kararı temyiz etmeyen diğer davalılar yönünden mahkemece tespit edilen ilk bedel kesinleştiğinden, bozma sonrası alınan rapor doğrultusunda yalnızca ilk kararı temyiz eden davalıların paylarına göre bulunan fark bedelin bloke edilmesi için davalı idareye süre verilmesi gerekirken, tüm paydaşlar yönünden belirlenen fazla fark bedelin bloke ettirilmesinin istenmesi sonucunda bedel bloke edilmediğinden bahisle davanın reddine karar verilmesi,
+2)İlk kararı temyiz etmeyen davalılar ..., ... ve ... yönünden mahkemece verilen ilk hüküm Dairemiz bozma kararı ile ortadan kalktığından adı geçenlerin payları ilgili olarak yeniden karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Doğru görülmemiştir.
+Davacı idare ve bir kısım davalı vekilinin temyiz itirazları yerinde olduğundan sair hususlar incelenmeksizin hükmün açıklanan nedenlerle H.U.M.K’nun 428. maddesi gereğince BOZULMASINA, davacı idareden peşin alınan karar düzeltme harcı ile temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 15/02/2018 gününde oybirliğiyle karar verildi.
