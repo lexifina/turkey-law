@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/2333 E. , 2018/1047 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... Kağıt Metal Atık Yönetimi Geri Dönüşüm Nak. San. ve Tic. Ltd. Şti. (Eski Unvanı: Cumhur Erol Kılıçlar Kağıt Metal San. Tic. Ltd. Şti.) arasındaki dava hakkında ... İş Mahkemesinden verilen 15.12.2015 günlü ve 2015/3-2015/647 sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalı... Kağıt Metal Atık Yönetimi Geri Dönüşüm Nak. San. ve Tic. Ltd. Şti.'ne yokluğunda verilen kararın geri çevirme sonrası dogrudan Tebligat Kanunu 35 göre usulüne uygun tebliğ edilemediği anlaşıldığından, davalı ... Kağıt Metal Atık Yönetimi Geri Dönüşüm Nak. San. ve Tic. Ltd. Şti.'nin öncelikle ticaret sicil kaydındaki adrese normal tebliğat yapılmasına, tebliğat iade gelmesi, tebliğat yapılamaması, iade zarfında yeni bir adres tesbit edilememesi durumunda, Ticaret Sicil Memurluğundan gelen ticari sicil adresine usulüne uygun tebliğinin sağlanmasına (Tebliğat Kanunu 35. maddesine göre) takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 15/02/2018 gününde oybirliğiyle karar verildi.
