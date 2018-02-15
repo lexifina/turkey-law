@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/601 E. , 2018/817 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Şuhut Asliye Ceza Mahkemesiyle Polatlı 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Polatlı 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şuhut Asliye Ceza Mahkemesinin 02/05/2017 gün ve 2017/55 E. 2017/275 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/02/2018 tarihinde oybirliğiyle karar verildi.
