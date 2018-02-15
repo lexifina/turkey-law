@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/6507 E. , 2018/1065 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1- ... adına Av. ... 2- Hazine adına Av. ... aralarındaki dava hakkında .... İş Mahkemesi'nden verilen 05.10.2017 günlü ve 2016/466 E - 2017/267 K sayılı hükmün, davacı Kurum ve davalılardan ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+... vekili tarafından 21.11.2017 tarihli temyiz dilekçesi vermiş ancak yatırması gereken nisbi temyiz harcını maktu yatırdığı, temyiz harcının yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlatılmasına, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilmesi ve çıkartılan muhtıraya rağmen temyiz harcının tamamlanmaması halinde temyiz isteğinin reddi hususunda bir karar verilerek yöntemince tebliğ edildikten sonra, bu karar yönünden temyiz süresi geçtikten ve harcın hangi davalı için yatırıldığı da tespit edildikten sonra dosyanın gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 15.02.2018 gününde oybirliğiyle karar verildi.
