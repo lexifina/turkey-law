@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2015/22445 E. , 2018/1021 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti ve iş kazası tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Kurum ve ... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 5510 sayılı Kanun’un geçici 7/1’inci maddesi uyarınca uygulama alanı bulan, mülga 506 sayılı Kanun’un 79/10 hükmü uyarınca açılmış hizmet tespiti davasıdır. Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+İncelenen dava dosyasında davacı, 01.10.2009 - 10.04.2010 tarihleri arasında çalıştığı halde bildirilmeyen hizmetlerinin tespitiyle 28.12.2009 tarihinde geçirdiği kazanın iş kazası olduğunun tespitini talep etmiştir. Mahkemece verilen hüküm uyarınca davacının 28.12.2009 tarihinde geçirdiği kazanın iş kazası olduğunun tespitiyle bu tarihe dair bir günlük çalışmasının bulunduğuna dair kabul yerindeyse de, geri kalan sürelerin kabulüne dair verilen hüküm, dosyada yer alan bilgi ve belgelere göre elverişli görünmemektedir. Bu sebeple mahkemece, öncelikle davacı ile birlikte çalışan bordro tanıkları başta olmak üzere re'sen belirlenecek kamu tanıkları da dinlenilerek, varsa tarafların göstereceği tüm deliller toplanmalı, komşu işyerlerinin işverenleri ile hizmetleri bildirilen çalışanları tespit edilerek dinlenilmeli, tanık beyanları arasında çelişki oluşursa, giderilmeli, böylelikle, kayıtlarda görünmeyen davacı çalışmalarının, hangi nedenlerle kayıtlara geçmediği, ya da bildirim dışı kaldığı hususu, çalışmanın
+varlığı ve süresi yöntemince araştırılmalı, uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip; deliller hep birlikte değerlendirilip takdir edilerek, varılacak sonuç uyarınca bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular dikkate alınmadan eksik değerlendirme ile yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Kurum ve ... vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı ...'e iadesine, 15.02.2018 gününde oybirliğiyle karar verildi.
