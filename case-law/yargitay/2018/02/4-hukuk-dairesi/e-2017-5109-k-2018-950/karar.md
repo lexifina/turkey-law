@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2017/5109 E. , 2018/950 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 19/04/2013 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedenine dayalı manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 31/05/2017 günlü kararın Yargıtay’ca incelenmesi davalı tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Mahkemenin gerekçeli kararı, temyiz eden tarafa 14/07/2017 gününde tebliğ edilmiş, temyiz dilekçesi ise 21/11/2017 tarihinde verilmiştir. Davalıya yapılan gerekçeli karar tebliği, Tebligat Kanunu'nun 16. ve 22. maddesine uygundur. HUMK’nun 432/1. maddesi uyarınca temyiz süresi onbeş gün olup kararın tebliğ tarihi ile temyiz edildiği gün gözetildiğinde onbeş günlük yasal süresinin geçtiği anlaşılmaktadır. Bu nedenle temyiz dilekçesinin REDDİNE ve peşin alınan harcın istek halinde geri verilmesine 15/02/2018 gününde oybirliğiyle karar verildi.
