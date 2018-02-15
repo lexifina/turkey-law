@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/15017 E. , 2018/908 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 159 ada 68 parsel sayılı 5.683,89 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve arkadaşları adlarına tespit edilmiştir. Davacı ..., miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Yargılama sırasında Mehmet Arslan ve arkadaşları aynı nedene dayanarak davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 159 ada 68 parsel sayılı taşınmazın fen bilirkişi tarafından hazırlanan 03.7.2014 tarihli rapor ve eki haritada (B) harfiyle gösterilen 418,31 metrekare yüzölçümündeki bölümün tamamı 4 pay kabul edilmek suretiyle 1/4'er pay ile davacı ... ile katılanlar Mehmet Arslan, Kenan Arslan ve Ahmet Arslan adlarına tapuya tesciline, taşınmazın geriye kalan bölümünün tespit gbi tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 15.02.2018 gününde oybirliği ile karar verildi.
