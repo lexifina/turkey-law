@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1308 E. , 2018/823 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Erzurum 4. Asliye Ceza Mahkemesiyle Samsun 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18. maddesi hükmüne ve Erzurum 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Samsun 9. Asliye Ceza Mahkemesinin 10/05/2017 gün ve 2015/638 E. 2017/312 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/02/2018 tarihinde oybirliğiyle karar verildi.
