@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/18202 E. , 2018/973 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 109 ada 106 parsel sayılı 606.400,00 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki yerlerden olduğu gerekçesiyle davalı ... adına tespit ve tescil edilmiştir. Davacı ... Köyü Tüzel Kişiliği, çekişmeli taşınmazın kamu orta malı niteliğinde mera olarak sınırlandırılması istemi ile dava açmıştır. Yargılama sırasında yürürlüğe giren 6360 sayılı Yasa uyarınca davacı köyün tüzel kişiliğinin kaldırılmış olması nedeniyle ... davacı olarak davayı takip etmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tapu kaydının iptali ile mera olarak sınırlandırıldıktan sonra mera özel siciline kaydedilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 16.02.2018 gününde oybirliği ile karar verildi.
