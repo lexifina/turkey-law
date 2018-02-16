@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/652 E. , 2018/1011 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+01/07/2016 tarihinde kabul edilip 23/07/2016 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6723 sayılı Yasa'nın 21. maddesi ile 2797 sayılı Yargıtay Kanunu'nun 60. maddesinin 3. fıkrası değiştirilmiştir. Bu düzenlemeye göre, dosya kendisine gönderilen ilgili hukuk dairesi bir ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçeleri ile birlikte dosyayı bir ay içinde görevli Daireye gönderecektir.
+Bu durumda dosya içeriğine, temyizin kapsamına, uyuşmazlığın yerel mahkemece verilen disiplin hapsi istemine ilişkin bu kararın temyiz incelemesi görevi Dairemize ait olmayıp, Yargıtay Büyük Genel Kurulunun 20/01/2017 gün ve 1. sayılı kararı gereğince 19. Ceza Dairesine ait olduğu, temyiz dilekçesinin ve ekleriyle dosya örneklerinin Yargıtay 19. Ceza Dairesince incelenmek üzere Yargıtay Cumhuriyet Başsavcılığına gönderilmesi gerekmiştir.SONUÇ: Yukarıda açıklanan nedenlerle mahkemece verilen disiplin hapsi istemine ilişkin kararın tenzilen incelenmesini isteyenin temyiz dilekçesinin ve ekleriyle birlikte Yargıtay 19. Ceza Dairesince incelenmek üzere Yargıtay Cumhuriyet Başsavcılığına gönderilmesine 16/02/2018 gününde oybirliğiyle karar verildi.
