@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/19465 E. , 2018/984 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan temyize konu 102 ada 107 parsel sayılı 3.498,22 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiş, ... kızı ...'ın kadastro komisyonuna itirazı üzerine komisyonca, terekenin mirasçılar arasında taksim edilmediğinden bahisle taşınmazın ... mirasçıları adına tespitine karar verilmiştir. Komisyon kararına karşı .... ve ...'ın açtığı dava üzerine davanın reddine, taşınmazın tespit gibi tesciline karar verilmiş, kararın kesinleşmesi üzerine taşınmaz .... mirasçıları adına hükmen tescil edilmiştir. Davacı ..., çekişmeli taşınmazın müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edildiği iddiasına dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 16.02.2018 gününde oybirliği ile karar verildi.
