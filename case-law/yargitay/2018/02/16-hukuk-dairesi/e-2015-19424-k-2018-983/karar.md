@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/19424 E. , 2018/983 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 125 ada 37, 127 ada 5 ve 151 ada 44 parsel sayılı 1.617.11, 1.180.71 ve 3.967,75 metrekare yüzölçümündeki taşınmazlar, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle, ölü olduğu tutanağın beyanlar hanesinde belirtilen davacı ve davalıların kök murisi ... adına tespit ve tescil edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak mirasçılara karşı tapu iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 125 ada 37, 127 ada 5 ve 151 ada 44 parsel sayılı taşınmazların tapu kayıtlarının iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 16.02.2018 gününde oybirliği ile karar verildi.
