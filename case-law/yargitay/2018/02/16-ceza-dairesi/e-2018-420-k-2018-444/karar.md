@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2018/420 E. , 2018/444 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : TCK'nın 220/7 ve 314/3 yollamasıyla 314/2, 220/7, 3713 sayılı Kanunun 5/1, TCK'nın 62/1, 53 maddeleri gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılama sonucunda; yargılamaya konu, cezaevinde hükümlü olduğu bildirilen Hüseyin Yıldırım adına gönderilen ve içerisinde silahlı terör örgütünün stratejisini, siyasal hareketlerini ve örgüt liderinin mesajlarını içerir özel nitelikte hazırlanmış üç adet ancak A-4 kağıdına dökümü halinde 39 sayfa haline gelen örgüt içi haberleşmede kullanılan dokümanın ayakkabı içerisine saklanmış halde gönderildiği koli üzerindeki APS adres etiketinin aslının yargılama aşamasında PTT’den temin edilmesinin mümkün olmadığının anlaşılması karşısında, Adli Emanetin 2007/149 sırasında kayıtlı eşyaların getirtilerek posta ile gönderilen ayakkabı kutusu üzerindeki APS adres etiketinin aslının ve varsa koli üzerindeki başka yazılı kısmın teminine çalışılması, temini halinde gerekli yazı incelemesi yaptırılarak yazıların sanığın eli ürünü olup olmadığı hususunda uzman bilirkişi raporu aldırıldıktan sonra hukuki durumun tayin ve tespiti gerekirken, 26.01.2017 tarihli İstanbul Kriminal Polis Laboratuvarı Müdürlüğü tarafından hazırlanan uzmanlık raporu ile ekli Zarf Kapama Tutanağından açıkça anlaşıldığı ve gerekçeli kararda da belirtildiği üzere, posta ile gelen paket üzerindeki APS etiketi yerine sanıktan mukayese için örnek olarak alınan iki adet APS adres etiketi ve alındı belgesi ile sanığın imza ve yazı örneklerinin karşılaştırılması suretiyle düzenlenen 26.01.2017 tarihli uzmanlık raporuna dayanılarak yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 19.02.2018 tarihinde oybirliğiyle karar verildi.
