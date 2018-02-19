@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/21849 E. , 2018/1647 K.
+
+"İçtihat Metni"
+Güveni kötüye kullanma ve mala zarar verme suçlarından sanık ... hakkında 17.04.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 155/1 ile 151/1. madde ve fıkraları uyarınca hükümlülüğüne dair; ORDU 1. Asliye Ceza Mahkemesinin 17.03.2017 gün ve 2016/698 esas, 2017/159 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK.nun 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan 5237 sayılı TCK.nun 151/1, 155/1. maddelerinde düzenlenen suçların uzlaştırma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde mahkumiyet hükmü kurulması,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükümlerin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 19.02.2018 gününde oybirliğiyle karar verildi.
