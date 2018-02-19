@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/8075 E. , 2018/1709 K.
+
+"İçtihat Metni"hbarname No : KYB - 2017/14387
+
+6136 sayılı Ateşli Silahlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun’a aykırılık suçundan sanık ...'in beraatine ve adli emanetin 2016/178 sırasına kayıtlı suç eşyasının sahibine iadesine dair NİĞDE 4. Asliye Ceza Mahkemesinin 17.11.2016 tarihli ve 2016/200 esas, 2016/527 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, sanıktan elde geçirilen ancak suçta kullanılmadığı mahkemece kabul edilen Güvensan marka 12 cal. TS 870 mod. 450 seri nolu av tüfeği ve 4 adet boş kartuşun, 2521 sayılı Kanun hükümleri gereğince gerekli idari işlemlerin yapılması için ilgili idareye teslimine karar verilmesi yerine yazılı şekilde sanığa iadesine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 28.02.2017 gün ve 250 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 09.03.2017 gün ve KYB/2017...14387 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+TÜRK MİLLETİ ADINA
+Gereği görüşülüp düşünüldü:
+Kanun yararına bozma isteminin, sanığın silahla tehdit suçundan beraatine ve suçta kullanılan av tüfeğinin sanığa iadesine yönelik karara ilişkin olması karşısında, 27.01.2017 tarihli ve 29961 sayılı Resmi Gazete'de yayınlanan Yargıtay Büyük Genel Kurulu'nun 20.01.2017 gün ve 2017/1 sayılı kararının “Yargıtay Ceza Daireleri İş Bölümüne İlişkin Ortak Hükümler" kısmı ve 6545 sayılı Kanunun 31. maddesi ile değişik Yargıtay Yasasının 14. maddesi uyarınca kanun yararına bozma istemini inceleme görevi Yargıtay Yüksek (4.) Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 19.02.2018 gününde oybirliğiyle karar verildi.
