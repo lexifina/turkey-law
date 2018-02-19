@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/9771 E. , 2018/1345 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Beraat
+
+1-)Sanıkların 1990 model trafikten men edilmiş Opel Movano marka araca kazalı olan 2005 model Renault Mastervan marka aracın... numaralı şasi numarasını monte ederek katılana bu aracı satmak suretiyle üzerilerine atılı resmi belgede sahtecilik ve dolandırıcılık suçlarını işlediklerinin iddia olunduğu somut olayda; sanıklar yaptıkları savunmalarında üzerilerine atılı suçlamayı kabul etmemiş iseler de, sanıklardan ...’ın suça konu aracı 13.10.2006 tarihinde bu şasi numarasıyla katılana sattığının anlaşılması karşısında; sanıkların savunmalarının suç ve cezadan kurtulmaya yönelik olduğu anlaşılmakla, öncelikle 12.07.2010 tarihli bilirkişi raporunda araç üzerinde iki farklı şasi numarasının tespit edilmesi de gözönünde bulundurulup belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu aracın şasi numarasında yapılan sahteciliğin aldatıcılık niteliğini taşıyıp taşımadığının bir bilirkişi katılımı ile yapılacak keşif sonucunda özellikleri tutanağa yazılarak belirlenmesi ve gerekçeli kararda tartışılarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde beraat kararları verilmiş olması,
+2-)Sanık ...’ın UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydında hükümden sonra 25.01.2016 tarihinde öldüğü belirtildiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nın 64/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca hakkındaki kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca istem gibi BOZULMASINA, 19.02.2018 tarihinde oybirliğiyle karar verildi.
