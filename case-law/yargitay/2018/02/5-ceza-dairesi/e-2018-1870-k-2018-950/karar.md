@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1870 E. , 2018/950 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Muğla 1. Ağır Ceza Mahkemesiyle Şanlıurfa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 1. Ağır Ceza Mahkemesinin 17/08/2017 gün ve 2017/297 E. 2017/242 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/02/2018 tarihinde oybirliğiyle karar verildi.
