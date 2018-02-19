@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2015/7487 E. , 2018/999 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, davalı ...’in ... . İcra Müdürlüğü'nün 2010/4340 Esas sayılı dosyası üzerinden hakkında başlatmış olduğu ilamsız takip neticesinde ödeme emrinin ikamet etmediği ve ilgisinin bulunmadığı bir adrese tebliğ edilerek usulsüz tebligatla takibin kesinleştirildiğini ve yine usulsüz tebligatlarla kayden maliki olduğu 6 parsel sayılı taşınmazın haczedilerek 27.08.2012 tarihinde davalı ...'e ihale edildiğini, ihale tarihinden kısa bir süre sonra da diğer davalı ...'e satış suretiyle temlik edildiğini, hile ve usulsüz işlemlerle yapılan ihale ve tescilin yolsuz olduğunu ileri sürerek, tapu kaydının iptali ile adına tesciline, olmadığı taktirde cebri icra satış bedeli ile gerçek değeri arasındaki bedel farkının faizi ile birlikte davalı ...’den tahsiline karar verilmesini istemiştir.
+Davalı ..., davacı hakkında başlatılan icra takibi neticesinde çekişme konusu taşınmazın usulüne uygun olarak kendisine ihale edildiğini, davalı ..., dava konusu taşınmazı iyiniyetli üçüncü kişi olarak davalı ...’den bedeli karşılığından satın aldığını belirterek davanın reddini savunmuştur.
+Mahkemece, ihale iptal edilmeden davanın dinlenemeyeceği gerekçesi ile dava şartı yokluğundan davanın reddine dair verilen karar, Dairece;"...Türk hukuk sisteminde, tapu kayıtlarının oluşumunda illilik prensibi esastır. İhalenin ayakta bulunması ya da feshi isteğinin reddedilmiş olması keyfiyeti, temelde yolsuz tescil nedenini ortadan kaldırmaz. Eldeki davada, dilekçe içeriği ve iddianın ileri sürülüş biçiminden, çekişme konusu taşınmaz kaydının davalı taraf adına oluşumunun illetten yoksun bulunduğu, bu nedenle yolsuz tescil niteliğinde olduğu iddiasına dayanıldığı anlaşılmaktadır. Hal böyle olunca, işin esasının incelenmesi ve sonucuna göre bir karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı biçimde hüküm kurulması isabetsizdir." gerekçesiyle bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama neticesinde davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla Tetkik Hâkimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 8.20.-TL. bakiye onama harcının temyiz eden davacıdan alınmasına, 19.02.2018 tarihinde oybirliğiyle karar verildi.
