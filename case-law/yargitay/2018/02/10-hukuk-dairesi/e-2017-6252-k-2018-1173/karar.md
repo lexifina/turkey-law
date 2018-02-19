@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2017/6252 E. , 2018/1173 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1-.... Sigorta A.Ş. adına Av. ... 2-... adına Av. ... 3-... Tarım Satış Kooperatifi 4-... aralarındaki dava hakkında.... Asliye Hukuk (İş) Mahkemesi'nden verilen 13/07/2010 günlü ve 2008/162-2010/494 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Tebligat Kanununun 12. maddesine göre, hükmi şahıslara tebliğin selahiyetli mümessillerine, bunlar birden ziyade ise yalnız birine yapılır. Aynı kanunun 13. maddesine göre de; tebliğ yapılacak bu kişiler her hangi sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacakları bir halde oldukları takdirde tebliği orada hazır bulunan memur veya müstahdemlerinden birine yapılır. Tebligat Nizamnamesinin 18. maddesinde de; selahiyetli kişilerin bulunmadığının tebliğ mazbatasında gösterilmesi lüzumu hüküm altına alınmıştır.
+Tebligat Kanunu'nun 35. maddesinde; "Kendisine veya adresine Kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır.
+(Değişik fıkra: 11/1/2011-6099/9 md.) Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.
+(Değişik: 19/3/2003-4829/11 md.) Bundan sonra eski adrese çıkarılan tebliğler muhataba yapılmış sayılır.
+(Ek: 6/6/1985 - 3220/12 md.; Değişik fıkra: 11/1/2011-6099/9 md.) Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır..." hükmü öngörülmüştür.
+Gıyabi hükmün,davalı ... Güneydoğu Tarım Satış Kooperatifi adına tebligatın yönetim kurulu başkanı ...’in mernis adresine yapıldığı görülmektedir.
+Hal böyle iken, gerekçeli kararın davalı kooperatifin ... Ticaret Sicil Müdürlüğünden bildirilen adresine, Tebligat Kanununun 35. maddesine göre tebligat yapılarak, temyiz süresinin geçmesi beklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 19.02.2018 gününde oybirliğiyle karar verildi.
