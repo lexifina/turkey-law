@@ -1,0 +1,16 @@
+13. Ceza Dairesi 2016/13894 E. , 2018/2293 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığını ihlal, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık hakkında işyeri dokunulmazlığını ihlal suçundan kurulan hükmün incelenmesinde;
+Sanık hakkında TCK’nın 116/2 ve 119/1-c maddelerince belirlenen temel cezadan aynı kanunun 43.maddesince ¼ oranında artırım yapıldığında 450 gün karşılığı adli para cezası yerine hesap hatası sonucu 1 yıl 3 ay adli para cezası (455 gün karşılığı )kabul edilerek, TCK’nın 52/2. maddesi gereğince belirlenen 1 gün karşılığı adli para cezasının 20-TL’den hesap hatası sonucu 9000 TL adli para cezası yerine 7.360 TL adli para cezası verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...’un temyiz itirazı yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA,
+II-Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlerin İncelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1- Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53.madde 1.fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+2- Sanık hakkında kurulan hükümlerde, TCK 'nın 58. Maddesi tatbik olunurken tekerrüre esas kayıtlardan sadece en ağır olanının esas alınması gerekirken infazda karışıklığa yol açacak şekilde birden fazla ilamın tekerrüre esas gösterilmesi gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...’un temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hüküm fıkralarından “TCK'nın 53. maddesinin uygulanmasına ilişkin bölümden “b” bendinin çıkartılması ile sanık hakkında kurulan hüküm fıkralarından TCK’nın 58. maddesinin uygulanması ile ilgili bölümün çıkartılarak yerine “ Kırklareli 2. Asliye Ceza Mahkemesinin 2008/66 E 2009/408 K .sayılı ilamı ile verilen 1 yıl 1 ay 10 gün hapis cezası esas alınarak TCK.'nın 58/6-7 maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 19.02.2018 tarihinde oybirliği ile karar verildi.
