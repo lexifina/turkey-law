@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2016/12955 E. , 2018/1455 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde 10.10.2005-17.11.2006 tarihleri arasında geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, davacının 10/10/2005-17/11/2006 tarihleri arasındaki geçici işçi olarak ... Belediyesine devredilen ... Belediyesinde geçen ve davalı Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne hükümde yazılı şekilde karar verilmiş ise de bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olgusu her türlü delille ispat edilebilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Dosyadaki kayıt ve belgelerden; davacı adına 17.11.2006-30.03.2014 tarihleri arası bildirilen hizmetinin bulunduğu, uyuşmazlık konusu dönem bordrolarının bulunduğu, ... Belediye Başkanı ...'ın imzasını taşıyan " 06.01.2006 Tarihli Nöbet Çizelgesi" nde temizlik işçisi olarak davacının isminin bulunduğu anlaşılmaktadır.
+Davacının çalışmalarının geçtiğini ileri sürdüğü işyeri bir kamu kuruluşudur. Bu nedenle, davalı işyerinde resmi kayıtlara dayanılması ve ücretin yazılı belge ile ödenmesi esastır. Kuruma bildirilmeyen dönemlerdeki ücret belgeleri ve bu dönemde davacıya ücret ödenip ödenmediği, ödeme yapılmışsa kim tarafından ödendiğinin araştırılması gerekir.
+Yapılacak iş, söz konusu belediyede, davacıya ihtilaflı dönemde ücretini nasıl aldığını, kim tarafından nasıl ödendiğini sormak, açıklamasını istemek, beyanına başvurulan tanıklara davacının ücretinin nasıl ödendiğini sormak, çalışmanın geçtiği beyan edilen belediyede davacıya ücret ödemesi yapılıp yapılmadığını sormak, ücret ödemesine ilişkin evrakları istemek, bu tür belgelerde noksanlık varsa, bunun açıklanabilir nedeni bulunup bulunmadığını, ücretin nasıl ödendiğini araştırmak, bu konuda işyeri yetkililerini tespit edilerek tanık olarak dinlemek ve tüm deliller birlikte değerlendirilerek ve ilgili belediyenin başkanının imzalı davacının adının olduğu nöbet çizelgesi de göz önünde bulundurularak sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden davalılardan ...'na iadesine,19/02/2018 gününde oybirliğiyle karar verildi.
