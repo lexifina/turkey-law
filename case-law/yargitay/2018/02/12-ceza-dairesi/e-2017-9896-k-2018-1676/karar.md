@@ -1,0 +1,18 @@
+12. Ceza Dairesi 2017/9896 E. , 2018/1676 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeni ile tazminat
+Hüküm : Maddi tazminat talebinin reddi, manevi tazminat talebine ilişkin davanın kısmen kabulü ile 30.000,00 TL manevi
+tazminatın davalı hazineden alınarak davacıya verilmesine
+
+Davacının maddi tazminat talebinin reddine, manevi tazminat talebinin ise kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında, dava türü olarak "koruma tedbirleri nedeni ile tazminat'' yerine "yakalama veya tutuklama sonrası kyo veya beraat kararı verilmesi halinde tazminat", "suç, suç tarihi/saati, suç yeri" ibarelerine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı, "27/11/2014" olan dava tarihi ile hüküm duruşmasında hazır bulunan Cumhuriyet savcısının ad - soyad ve sicilinin gösterilmemesi mahallinde ilavesi mümkün yazım eksikliği olarak kabul edilmiştir.
+Davacı lehine tayin olunan maddi ve manevi tazminat miktarlarının toplamı üzerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin üçüncü kısmında yer verilen oranlar üzerinden nispi vekalet ücretine hükmedilmesi gerektiği gözetilmeden, bu miktarın altında kalacak şekilde maktu vekalet ücretine hükmolunması ve davanın kısmen kabul edilmesi karşısında, davalı Hazine lehine vekalet ücretine hükmolunamayacağının gözetilmemesi temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda çok fazla manevi tazminata hükmolunması,
+2- Tazminat davasının dayanağı olan davacı ile ilgili yakalama, gözaltına alma, tutuklama ve tahliyeye ilişkin tüm müzekkere ve belgelerin Yargıtay denetimine olanak verecek şekilde aslı ya da onaylı örnekleri de dosya içine alınarak, tutuklama müzekkeresinin infaz edilip edilmediği, infaz edilmiş olması halinde, infaz tarihlerinin belirlenmesi suretiyle davacının yakalama, gözaltına alma, tutuklama ve tahliye tarihleri ile infaz edilen sürenin tereddüde mahal vermeyecek şekilde belirlenmesi gerektiği gözetilmeden eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+3- Dairemizce yapılan temyiz incelemeleri sırasında aynı konu ve haksız tutuklama nedenine dayalı olarak birden fazla davanın açıldığının tespit edildiğinin anlaşılması karşısında; hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, aynı konu ve haksız tutuklama nedenine dayalı açılmış dava olup olmadığının ilgili birimlerden sorulup, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden de araştırılarak tespit edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi gereğince, isteme aykırı olarak, BOZULMASINA, 19/02/2018 tarihinde oybirliğiyle karar verildi.
+
+Kararına Uygundur M-O
+Yazı İşl. Md.
