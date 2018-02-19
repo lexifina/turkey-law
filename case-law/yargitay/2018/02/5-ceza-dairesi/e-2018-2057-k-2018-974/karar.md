@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2057 E. , 2018/974 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Hatay 1. Ağır Ceza Mahkemesiyle Şanlıurfa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Şanlıurfa 3. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Hatay 1. Ağır Ceza Mahkemesince verilen yetkisizlik kararı üzerine dosyanın Samsun Nöbetçi Ağır Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, Samsun Nöbetçi Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 19/02/2018 tarihinde oybirliğiyle karar verildi.
