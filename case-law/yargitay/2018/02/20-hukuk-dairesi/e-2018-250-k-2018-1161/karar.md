@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2018/250 E. , 2018/1161 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada Bursa 1. Asliye Ticaret ile Yalova 3. Asliye Hukuk Mahkemesi Mahkemesince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+
+K A R A R
+
+Dava, davacı kooperatife yönelik olarak; ihraç kararının iptali ile davacı terekeye düşecek daire ve arsanın adlarına tescilini talep etmiştir.
+Bursa 1. Asliye Ticaret Mahkemesince hakkında genel kurul kararının iptali davası açılan davalı kooperatifin Yalova Ticaret Sicil Müdürlüğüne bağlı olduğu anlaşıldığından; bu nedenle davada; Yalova Asliye Hukuk (Ticaret) Mahkemesinin yetkili olduğu gerekçesiyle dosyanın yetkili Yalova Asliye Hukuk Mahkemesine (Ticaret Mahkemesi) gönderilmesine kararı verilmiştir.
+Yalova 3. Asliye Hukuk Mahkemesince Armutlu ilçesinin Gemlik Asliye Hukuk Mahkemesi (Ticaret Mahkemesi) yargı alanı içerisinde olduğu gerekçesiyle yetkisizlik ve dosyanın yetkili Gemlik Asliye Hukuk Mahkemesine (Ticaret Mahkemesi) gönderilmesine kararı verilmiştir.
+Gemlik 2. Asliye Hukuk Mahkemesince de Gemlik ilçesinin Bursa Büyükşehir sınırının içerisinde olması nedeni ile HSYK'nın 26/03/2014 tarih, 141 nolu kararı ile Bursa Ticari Mahkemesinin yargı alanı içerisinde kaldığı, Gemlik Asliye Hukuk Mahkemesinin ticaret mahkemesi sıfatı bulunmadığı nedeni ile Bursa Ticaret Mahkemesinin görevli olduğu belirterek görevsizlik kararı verilmiştir.
+Somut olayda, Bursa 1. Asliye Ticaret Mahkemesince hakkında genel kurul kararının iptali davası açılan davalı kooperatifin Yalova Ticaret Sicil Müdürlüğüne bağlı olduğu gerekçesiyle yetkisizlik kararı verilmiş, Yalova 3. Asliye Hukuk Mahkemesince de Armutlu ilçesinin Gemlik Asliye Hukuk Mahkemesi ( Tİcaret Mahkemesi) yargı alanı içerisinde olduğu gerekçesiyle yetkisizlik kararı vermiştir. Gemlik 2. Asliye Hukuk Mahkemesince de Gemlik ilçesinin Bursa Büyükşehir sınırının içerisinde olması nedeni ile HSYK'nın 26/03/2014 tarih, 141 nolu kararı ile Bursa Ticari Mahkemesinin yargı alanı içerisinde kaldığı, Gemlik Asliye Hukuk Mahkemesinin ticaret mahkemesi sıfatı bulunmadığı nedeni ile Bursa Ticaret Mahkemesinin görevli olduğu belirterek görevsizlik kararı verilmiştir. Buna göre mahkemeler arasında karşılıklı olarak verilmiş yetkisizlik kararı bulunmamakta olup, olumsuz yetki uyuşmazlığından bahsedilebilmesi için dosyanın gönderilmesine karar verildiği Bursa Asliye Ticaret Mahkemesince de karşı yetkisizlik kararı verilmesi ve bu kararın kesinleşmesi halinde merci tayini gerekeceğinden dosyanın mahalline iadesine karar vermek gerekmiştir.
+SONUÇ: Bu aşamada yargı yeri belirleme koşulları bulunmayan dosyanın MAHALLİNE İADESİNE 19/02/2018 gününde oy birliği ile karar verildi.
