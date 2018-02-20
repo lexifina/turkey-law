@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/7082 E. , 2018/1232 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Kadastro sırasında, ... köyü 117 ada 12 parsel sayılı 7983,02 m2 yüzölçümündeki taşınmaz, belgesizden tarla niteliği ile kazandırıcı zamanaşımı zilyetliği nedeniyle muris Zahide Bilgin adına tespit edilmiştir.
+Davacı ..., taşınmazın Devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasıyla dava açmıştır.
+Mahkemece dava konusu 117 ada 12 parsel sayılı taşınmazın kadastro tespitinin iptali ile fen bilirkişisinin 22.06.2015 tarihli raporu ve eki krokisinde (A) rumuzu ile işaretli 5667.73 m2'lik kısmın aynı ada ve parsel numarası altında tarla vasfı ile ... adına tapuya kayıt ve tesciline, (B) ruzumuzu ile işaretli 2315.29 m2'lik kısmın aynı ada içerisinde son parsel numarası verilerek orman vasfı ile ... adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı ... tarafından harç ve yargılama giderleri yönünden temyiz edilmiştir.
+Dava, kadastro tespitine itiraza ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 22/12/1998 tarihinde ilan edilerek kesinleşen orman kadastrosu vardır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, davacı Hazinenin davasının kabulü yolunda hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Ancak, 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 16. maddesiyle 3402 sayılı Kanuna eklenen "Kadastro işlemi ile oluşan tesbit ve kayıtların iptali için Devlet veya diğer kamu kurum ve kuruluşları tarafından kayıt lehtarına karşı kadastro mahkemeleri ile genel mahkemelerde açılan davalarda davalı aleyhine vekâlet ücreti dahil, yargılama giderine hükmolunmaz” şeklindeki 36/A maddesi ve 17. maddesi ile eklenen "Bu Kanunun 36/A maddesi hükmü, henüz infaz edilmemiş yargı kararlarındaki vekâlet ücreti dâhil yargılama giderleri için de uygulanır” şeklindeki geçici 11. maddesi hükümleri gereğince Hazinenin açtığı davalar nedeniyle davalılar aleyhine yargılama giderlerine hükmedilmesi doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür.
+Bu sebeple, hükmün yargılama giderlerine ilişkin iki kez 3 nolu bent numarası ile gösterilen bendlerin ayrı ayrı kaldırılarak, yerine “6099 sayılı Kanun ile 3402 sayılı Kanuna eklenen 36/A maddesi gereğince yargılama giderlerinin davacı ... üzerinde bırakılmasına” ibaresinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA, temyiz harcının istek halinde iadesine 20/02/2018 tarihinde oy birliği ile karar verildi.
