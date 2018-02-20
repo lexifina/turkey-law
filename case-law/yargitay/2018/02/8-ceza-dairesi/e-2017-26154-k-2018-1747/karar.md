@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/26154 E. , 2018/1747 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 15.09.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca hükümlülüğüne dair; KAYSERİ 11. Asliye Ceza Mahkemesinin 04.07.2017 gün ve 2017/92 esas, 2017/570 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanığın suça konu tabancayı satın aldığının anlaşılması karşısında; eyleminin, 6136 sayılı Yasanın 13/1. madde ve fıkrasında tanımlanan suçu oluşturduğu gözetilmeden, aynı Yasanın 13/3. madde ve fıkrası kapsamında kaldığından bahisle yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. ve 326/son maddeleri gereğince ceza miktarı yönünden kazanılmış hakları saklı kalmak kaydıyla BOZULMASINA, 20.02.2018 gününde oybirliğiyle karar verildi.
