@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/40",
+  "karar_no": "2018/175",
+  "decision_date": "2018-02-20",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=390307100",
+  "source_id": "390307100",
+  "source_sha256": "99390d029c16d289f74c2b95cf7d0c7a81092206ae9e3b85f075f2f946c3de93",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:390307100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
