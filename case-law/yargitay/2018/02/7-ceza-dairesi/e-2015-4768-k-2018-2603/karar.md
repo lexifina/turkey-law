@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/4768 E. , 2018/2603 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 ve 4733 sayılı Yasalara aykırılık
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıkların bulunduğu araçta, sanıklardan...'ye ait 1 adet gümrük kaçağı rakı, ...e ait gümrük kaçağı 2 karton sigara ile 5 adet votka ele geçirilmesi şeklinde gelişen olayda, sanıkların aşamalarda değişmeyen savunmalarında, Batum'dan gelirken, sigarayı, rakıyı ve votkaları içmek için aldıklarını beyan etmeleri karşısında suç tarihinde sanıkların Batum'a giriş- çıkış kayıtları araştırılıp, giriş- çıkış kayıtlarının var olduğunun belirlenmesi halinde, gele geçen kaçak eşyaların 07.10.2009 tarih ve 27369 sayılı Resmi Gazete'de yayımlanan 4458 sayılı Gümrük Kanunu'nun bazı maddelerinin uygulanması hakkındaki 2009/15481 sayılı Bakanlar Kurulu kararının 58. maddesi ve bu maddeye ek 9 nolu listeye göre sanık ...'de ele geçen 1 litre rakının, sanık ...'de ele geçen 2 korton sigara ile 1 litre votkanın kişisel eşya muafiyeti kapsamında kaldığından ve bu nedenle sanıkların üzerine atılı suç oluşturmadığından beraatleri ve muafiyet kapsımında kalan eşyaların iadesine, geri kalan votkanın Gümrük Kanunu'nun 235. maddesine göre işlem yapılmasına, giriş- çıkış kayıtlarının olmadığının belirlenmesi halinde ise miktar itibariyle kişisel kullanım sınırları içerisinde kaldığından sanıkların beraatine ve ele geçen eşyaların müsaderesine karar verilmesi gerekirken yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 20/02/2018 tarihinde oybirliğiyle karar verildi.
