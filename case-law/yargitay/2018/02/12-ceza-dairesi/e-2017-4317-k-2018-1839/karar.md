@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/4317 E. , 2018/1839 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62, 52/4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hüküm tarihi itibariyle yargılama gideri 9.00 TL olarak hesaplanmış ise de, hükmün kesinleşmesine kadar yapılan harcamaların tamamının yargılama gideri kapsamında olması, dosyanın Yargıtay'a gönderilmesi için yapılan giderin henüz hesaplanmamış olması ve bu giderin hesaplanmasından sonra ortaya çıkan bakiyenin, 6183 sayılı Amme Alacaklarının Tahsili Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutarlardan az olması halinde hazine üzerinde bırakılabilmesi hususunun infaz aşamasında değerlendirilmesinin mümkün görülmüştür.
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. maddesinde yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken,164 promil alkollü olarak araç kullanan sanığın kastının yoğunluğu ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınırdan uzaklaşılarak hak ve nesafete uygun bir ceza yerine, alt sınırdan ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin edilen hapis cezasının adli para cezasına çevrilmesi sırasında 5237 sayılı TCK'nın 52/2. maddesi ile TCK'nın 50/1-a . maddesinin gösterilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının (4) numaralı bendindeki " takdiren" ibaresinden önce gelmek üzere "TCK'nın 50/1-a maddesi ve TCK'nın 52/2. maddesi gereği ” ibaresinin eklenmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 20.02.2018 tarihinde oybirliğiyle karar verildi.
