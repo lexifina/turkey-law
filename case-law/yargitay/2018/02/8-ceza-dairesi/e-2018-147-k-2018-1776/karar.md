@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/147 E. , 2018/1776 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 08.04.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; GÖLCÜK 3. Asliye Ceza Mahkemesinin 21.11.2017 gün ve 2017/650 esas, 2017/579 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi Cumhuriyet Savcısı tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hükmün açıklanmasının geri bırakılması kararında suça konu muştanın müsadere edilmiş olduğunun anlaşılması karşısında Cumhuriyet Savcısının müsadereye yönelik temyiz talebi yerinde görülmeyerek yapılan incelemede;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre Cumhuriyet Savcısının, yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 20.02.2018 gününde oybirliğiyle karar verildi.
