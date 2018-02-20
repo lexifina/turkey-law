@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/21216 E. , 2018/1112 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Ayrı ayrı; TCK'nın 157/1, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Sanık ... hakkında kurulan hükme yönelik temyiz talebinin incelenmesinde; sanığın, hükümden sonra 31/01/2016 tarihinde öldüğünün UYAP sistemi aracılığıyla Mernis'ten temin edilen nüfus kaydından anlaşılması karşısında, hakkında açılan kamu davasının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesine karar verilip verilmeyeceğinin mahkemesince değerlendirilmesinde zorunluluk bulunması,
+2- Sanık ... hakkında kurulan hükme yönelik temyiz talebinin incelenmesinde; olay tarihinde sanığın katılan ...'i arayarak kendisini Cumhuriyet Savcısı olarak tanıtıp, katılanın hesabından terör örgütüne büyük miktarda para transferi yapıldığını, bu olayı çözebilmek için yardımına ihtiyaç olduğunu belirterek para yatırtmak suretiyle dolandırıcılık suçunu işlediğinin iddia edilmesi karşısında; eylemin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 14. maddesi ile 5237 sayılı TCK'nın 158/1.maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık fiiline ilişkin delillerin takdiri ve değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerektiği zorunluluğu,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, sanık ... hakkında kurulacak hükümde aynı kanunun 326/son maddesi uyarınca ceza miktarı yönünden kazanılmış hakkın saklı tutulmasına, 20/02/2018 tarihinde oybirliği ile karar verildi.
