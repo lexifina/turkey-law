@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2016/10729 E. , 2018/1446 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç işlemek amacıyla örgüt kurmak, sahte fatura kullanmak
+HÜKÜM : 1- Sanıklar ..., ve ... haklarında suç işlemek amacı ile örgüt kurmak suçundan ayrı ayrı beraatlerine,
+2- Sanıklar ..., ve ... haklarında sahte fatura düzenlemek ve kullanmak suçundan; beraatlerine,
+3-Sanıklar ... haklarında sahte fatura düzenlemek ve kullanmak suçundan; düşme
+
+I-Sanıklar ..., ve...' ın suç işlemek amacı ile örgüt kurmak suçundan ayrı ayrı beraatlerine ilişkin kurulan hükümlerin yapılan temyiz incelemesinde;
+Sanıklara yüklenen “suç işlemek amacıyla örgüt kurmak, bu örgütün üyesi olmak" suçlarından şikayetçi kurumun doğrudan zarar görmediği ve kamu davasına katılma hakkı bulunmadığı, usulsüz verilmesinden dolayı hukuken geçersiz olan katılma kararının hükmü temyiz etme yetkisi vermeyeceği cihetle; şikayetçi vekilinin temyiz isteminin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca istem gibi REDDİNE,
+II-Sanıklar ... ve ... hakkında sahte fatura düzenlemek suçundan verilen hükümlere ilişkin katılan vekilinin temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükümleri uyarınca; sanıklara yüklenen “2006 takvim yılında sahte fatura kullanmak” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 Sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle ortadan kaldırıldığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+III-Sanıklar ..., ve ...hakkında sahte fatura düzenlemek suçundan verilen beraat hükümlerine ilişkin katılan vekilinin temyiz itirazlarının incelenmesinde;
+Sanıklara yüklenen “sahte fatura düzenlemek" suçlarının V.U.K.'nın 359/b-1 maddesindeki cezasının üst sınırına göre, aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 22/01/2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılara karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 20.02.2018 tarihinde oybirliği ile karar verildi.
