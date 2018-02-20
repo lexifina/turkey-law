@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1866 E. , 2018/1021 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Silivri 3. Asliye Ceza Mahkemesiyle Gelibolu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gelibolu 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silivri 3. Asliye Ceza Mahkemesinin 15/11/2017 gün ve 2017/691 E. 2017/545 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/02/2018 tarihinde oybirliğiyle karar verildi.
