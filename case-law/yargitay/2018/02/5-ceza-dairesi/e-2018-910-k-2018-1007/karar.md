@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/910 E. , 2018/1007 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 9. Asliye Ceza Mahkemesiyle Bursa 13. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 9. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 13. Asliye Ceza Mahkemesinin 05/06/2017 gün ve 2017/440 E. 2017/392 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/02/2018 tarihinde oybirliğiyle karar verildi.
