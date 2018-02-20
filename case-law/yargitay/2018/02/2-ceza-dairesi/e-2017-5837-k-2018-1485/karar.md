@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2017/5837 E. , 2018/1485 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız Yararlanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Karşılıksız yararlanma suçu bakımından özel bir etkin pişmanlık düzenlemesi olan TCK'nın 168/5. maddesi gereğince ve kanun koyucunun amacı doğrultusunda şikayetçi kurumun uğradığı zararın, vergisi dahil suç tutanağı ile belirlenmiş veya belirlenecek olan cezasız tutarın ödenmesi halinde şüpheli hakkında kamu davası açılamaz. Şüphelinin TCK'nın 168/5. fıkrasında düzenlenen yasal imkandan faydalanabilmesi, bu hususun bir dava şartı olduğu ve CMK'nın 174 ve 223/8. maddeleri gereğince işlem yapılmasına da yol açabileceği değerlendirilerek şüpheliye belirlenen vergisiz ve cezasız zarar miktarını kamu davası açılmadan önce tamamen tazmin etmesi halinde hakkında dava açılmayacağı da hatırlatılarak usulünce bildirilip, makul bir süre tanınması, soruşturma aşamasında zararın tamamen tazmini halinde kovuşturmaya yer olmadığına karar verilmesi, tamamen tazmin edilmemesi halinde dava açılması gerektiği gözetilmelidir.
+İnceleme konusu somut olayda; Cumhuriyet savcısının, bilirkişi aracılığı ile gerçek zarar miktarını tespit ederek, belirlenen zarar miktarını gidermesi halinde hakkında kamu davası açılmayacağı hususunda sanığa ihtar yapmaması nedeniyle, kovuşturma aşamasında kurumun uğradığı tüm zararı gideren sanık hakkındaki kamu davasının 5237 sayılı TCK'nın 168/5 ve 5271 sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle düşürülmesine karar verilmesi gerekirken yazılı şekilde mahkumiyetine karar verilmesi,
+
+Bozmayı gerektirmiş, sanığın temyiz itirazları ile bu bakımdan yerinde görüldüğünden, hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının 5237 sayılı TCK'nın 168/5. ve 5271 sayılı CMK'nın 223/8. maddesi gereğince DÜŞÜRÜLMESİNE, karardan bir suretinin Adli Sicil Kanunu'nun 6/2. maddesi uyarınca mahsus siciline kaydı için Adalet Bakanlığı Adlî Sicil ve İstatistik Genel Müdürlüğüne mahkemesi tarafından gönderilmesine, 20/02/2018 gününde oybirliğiyle karar verildi.
