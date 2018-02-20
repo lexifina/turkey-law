@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/917 E. , 2018/1013 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Fethiye Ağır Ceza Mahkemesiyle Ankara 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Fethiye Ağır Ceza Mahkemesinin 18/12/2017 gün ve 2017/316 E. 2017/351 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/02/2018 tarihinde oybirliğiyle karar verildi.
