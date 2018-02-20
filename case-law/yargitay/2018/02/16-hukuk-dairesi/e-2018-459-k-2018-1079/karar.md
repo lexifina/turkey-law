@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2018/459 E. , 2018/1079 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın reddine ve bozulmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... ve ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Önceki geri çevirme kararımızda; davalı ... vekili ve davalı ... vekilince verilen karar düzeltme dilekçeleri içeriğinde taşınmazın kayden davalı ... tarafından satın alındığının belirtilmesi nedeniyle çekişmeli 58 parsel sayılı taşınmazın tesis tarihinden itibaren tedavülleriyle gösterir şekilde tapu kaydının getirtilmesi istendiği halde Tapu Müdürlüğünden gelen cevap ekinde yalnızca tesis ve uygulama kadastrosu tutanak örneklerinin gönderilmekle yetinildiği, güncel tapu kaydının ise bulunmadığı anlaşılmaktadır. Hal böyle olunca; çekişmeli 58 parsel sayılı taşınmazın güncel tapu kaydının getirtilmesi gelen cevabın ilgili hakim tarafından denetlenmesi, yeniden geri çevirmeye sebebiyet verilmemesi bundan sonra karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.02.2018 gününde oybirliğiyle karar verildi.
