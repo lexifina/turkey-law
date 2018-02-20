@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/1862 E. , 2018/1478 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanığa yüklenen sahte fatura kullanma suçunda suç tarihinin, son faturanın kullanıldığı KDV beyannamesi tarihi olduğu, buna göre en aleyhe kabul ile 2005 takvim yılında kullanılan en son fatura tarihinin 31.12.2005 olması halinde suç tarihinin bir sonraki KDV beyanname tarihi olan 21.01.2006 olduğu kabul edilerek yapılan incelemede;
+Sanığa yüklenen “2005 takvim yılında sahte fatura kullanma” suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre 5237 sayılı TCK'nın 66/1e, 67/4 maddelerinde öngörülen dava zamanaşımının, 2005 takvim yılı hesabının sadece katma değer vergisi yönünden incelenmesi, kullanılan son faturanın 31.12.2005 tarihli olması halinde dahi 3065 sayılı KDV Kanununun 5035 sayılı Kanunun 48. maddesi ile değişik 41 ve 45. maddeleri uyarınca suç tarihi olan 21.01.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesindeki yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e, 67/4 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 20.02.2018 tarihinde oybirliği ile karar verildi.
