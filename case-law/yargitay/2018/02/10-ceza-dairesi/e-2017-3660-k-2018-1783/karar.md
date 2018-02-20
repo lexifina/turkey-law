@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2017/3660 E. , 2018/1783 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Uyarlama üzerine mahkûmiyetle birlikte tedavi ve denetimli serbestlik tedbiri
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Hükümlünün, 765 sayılı TCK’nın 404/2, 55/3 ve 647 sayılı Yasa'nın 4. maddeleri uyarınca 1.138.800.000 TL para cezası ile cezalandırılmasına dair 27/06/2003 tarihli ilk hükmün temyiz edilmeksizin 11.09.2003 tarihinde kesinleştiği, 5237 sayılı TCK’nın, 01.06.2005 tarihinde yürürlüğe girmesiyle verilen 22/12/2005 tarihli uyarlama kararının da Dairemizin 05.02.2008 tarihli ve 2006/12374 esas 2008/1784 karar sayılı ilamı ile bozulmasından sonra, incelemeye konu 09.06.2009 tarihli mahkûmiyet hükmünün kurulduğu anlaşıldığından, uyarlama üzerine verilen kararın henüz kesinleşmemesi ve uyarlama yargılamasında zamanaşımı sürelerinin işlememesi nedeniyle tebliğnamedeki bu yöne ilişkin düşünceye iştirak edilmemiştir.
+Bozmaya uyularak yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre diğer temyiz itirazlarının reddine, ancak;
+Hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesi hükümlü lehine hükümler içermekte olup, tedavi ve denetimli serbestlik tedbiri uygulaması ilk olarak 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanunu'nun 191. maddesinde düzenlendiği için, suç tarihi itibarıyla hükümlünün bu suçu herhangi bir tedavi ve denetimli serbestlik tedbirinin infazı sırasında işlemiş olması mümkün olmadığından; olayda 6545 sayılı Kanun'un 68. maddesi ile değişik TCK'nın 191. maddesinin 5. fıkrasının uygulanma şartları bulunmamakla birlikte, bu suç nedeniyle doğrudan tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan hükümlü hakkında, 6545 sayılı Kanun'un 68. maddesi ile değişik TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesinin 2. fıkrası uyarınca,TCK'nın 191. maddesi hükümleri çerçevesinde “hükmün açıklanmasının geri bırakılmasına” karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, hükümlünün temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 20.02.2018 tarihinde oybirliğiyle karar verildi.
