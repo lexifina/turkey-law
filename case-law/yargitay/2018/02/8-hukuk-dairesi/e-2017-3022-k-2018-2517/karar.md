@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2017/3022 E. , 2018/2517 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+DAVA TÜRÜ : Tanımanın İptali
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup, hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davacılar vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 20.02.2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davacılar ... ve ... ile vekilleri Av. Mustafa Başaran ve karşı taraftan davalı vekili Av. ...geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, özellikle DNA incelemesinde dava dışı küçük ...'nın biyolojik babasının tespiti amacıyla Adli Tıp Kurumu Biyoloji İhtisas Dairesi'nin 25.07.2012 tarihli raporunda belirtildiği üzere, müteveffa ...i ve diğerlerinden numunelerin bizzat kurumca alındığı ve Biyoloji İhtisas Dairesinde sonuçların muhafaza edildiği, eldeki dava ise bu muhafaza edilen sonuçlar üzerinden küçük...'dan alınan örneklerden elde edilen sonuçların karşılaştırılarak rapor sunulduğu da dikkate alınıp mevcut deliller mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 1.630,00 TL Avukatlık Ücreti'nin davacılardan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davalı ...'ya verilmesine, taraflarca HUMK'nın 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 29,20 TL peşin harcın onama harcına mahsubu ile kalan 6,70 TL'nin temyiz eden davacılardan alınmasına, 20.02.2018 gününde oybirliğiyle karar verildi.
