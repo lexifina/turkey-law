@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2017/10858 E. , 2018/1233 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : Hazine-Orman Yönetimi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılar Hazine ve Orman Yönetimi vekilleri tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili 06.01.2014 havale tarihli dava dilekçesinde özetle; ... mahallesi ...mevkii 231 ada 79, 231 ada 116 ve 231 ada 118 parsel sayılı taşınmazların tapu kaydındaki beyanlar hanesinde davalı Kandıra Orman İşletme Şefliğinin 28/05/2007 gün ve 1626 yevmiye numarası yazısı ile taşınmazın tamamı orman alanı içinde kaldığına ilişkin orman takyit şerhinin iptalini, bu taleplerinin mahkemece kabul edilmediği takdirde dava konusu taşınmazların mülkiyetinin orman niteliği ile Hazineye ait kabul edileceğinden davacının uğramış olduğu zarar nedeni ile Türk Medeni Kanununun 1007. maddesi uyarınca taşınmazların dava tarihi itibariyle hesaplanacak değerinin tazminat olarak davalı Hazineden alınarak davacıya ödenmesini dava etmiştir.
+Mahkemece yapılan yargılama sonunda; davanın kabulü ile ... mahallesinde kain 231 ada 118, 116, 79 numaralı parsellerin tapu kaydının beyanlar hanesindeki Orman Genel Müdürlüğü tarafından konulan 28/05/2007 tarih, 1626 yevmiye numaralı şerhlerin kaldırılmasına karar verilmiş hüküm davalılar Hazine vekili ve Orman Yönetimi vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, 6831 sayılı Kanunun 11. maddesine göre genel mahkemede 10 yıllık süre içinde tapuya dayalı olarak açılan orman kadastrosuna itiraz takyit şerhlerinin iptali ile olmadığı taktirde tazminat istemine ilişkindir.
+Çekişmeli taşınmazın bulunduğu yerde 03.05.2005 tarihinde ilan edilen orman kadastrosu bulunmaktadır. Genel arazi kadastrosu işlemi ise 14.09.1977 tarihinde kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırmada; çekişmeli taşınmazların orman sayılmayan yerlerden olduğu anlaşılmakla üzerlerindeki orman şerhlerinin silinmesi yönünde hüküm kurulmasında bir isabetsizlik yoktur; ancak çekişmeli taşınmazların orman sınırları dışına çıkarılmamış olması doğru değil ise de bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür.
+Bu sebeple hükmün, bir nolu bendinin sonuna '... mahallesinde kain 231 ada 118, 116 ve 79 numaralı parsellerin tahdit haritası dışına çıkarılmasına'' cümlesinin eklenmesi suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA, temyiz harcının istek halinde iadesine 20/02/2018 tarihinde oy birliği ile karar verildi.
