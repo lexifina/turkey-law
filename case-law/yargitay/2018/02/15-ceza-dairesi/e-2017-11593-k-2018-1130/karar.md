@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/11593 E. , 2018/1130 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+KATILANLAR : Namsal Gıda San. Tic. Ltd. Şti., Topkapı Soğuk Hava Depoculuk A.Ş
+SUÇ : Nitelikli dolandırıcılık, hizmet nedeniyle güveni kötüye kullanma, resmi belgede sahtecilik
+HÜKÜM : a) Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... hakkında nitelikli dolandırıcılık ve hizmet nedeniyle güveni kötüye kullanma suçlarından ayrı ayrı beraat
+b) Sanık ... hakkında nitelikli dolandırıcılık suçundan beraat
+c) Sanık ... hakkında TCK'nın 155/2, 43, 62/1, 53/1-3, 63 ve 204/1, 43, 62/1, 53/1-3, 63 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ...'in beraatlerine ve nitelikli dolandırıcılık suçundan sanık ...'ın beraatine ilişkin hükümler katılanlar vekili tarafından; sanık ...'ın hizmet nedeniyle güveni kötüye kullanma ve resmi belgede sahtecilik suçlarından mahkumiyetine ilişkin hükümler sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan şirket Topkapı Soğuk Hava Depoculuk A.Ş'de depo sorumlusu olarak çalışan sanık ...'ın, aynı şirkette çeşitli görevlerde bulunan sanıklar ..., ..., ..., ..., ..., ... ve aynı işyerinde çalışmamakla birlikte sanık ...'ın eşi sanık ..., arkadaşı sanık ... ve şirket müşterisi sanık ... ile birlikte iştirak halinde, katılan şirketin müşterileri tarafından depoya bırakılan malları uhdesine geçirip, şirket müşterileri tarafından depoda muhafaza edilmesi amacıyla bırakılan peynirleri şirketin başka müşterilerine sattığı, çek ve senet düzenlemeye yetkisi olmadığı halde sahte imza ve kaşeler kullanarak katılan şirket yetkililerinin bilgisi ve rızası dışında katılan şirketlere ait sahte çek ve senet düzenlediği, bu suretle sanıkların hizmet nedeniyle güveni kötüye kullanma, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda, sanık, tanık ve katılan beyanları, bilirkişi raporları ile tüm dosya kapsamına göre mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekili ve sanık ... müdafiinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 20/02/2018 tarihinde oybirliğiyle karar verildi.
