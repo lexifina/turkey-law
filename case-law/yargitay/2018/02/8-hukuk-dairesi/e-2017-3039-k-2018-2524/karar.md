@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2017/3039 E. , 2018/2524 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Vesayet
+
+Hasımsız görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, vasinin taleplerinin kısmen kabulüne karar verilmiş olup, hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi vasi ... vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 20.02.2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden kısıtlı ... vasisi ... vekili Avukat ... geldi. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Kısıtlı ... adına vasi ... tarafından verilen vekaletname ile kısıtlı adına dava açılması ve bir kısım işlemlerin yapılması sebebi ile yapılan masrafların ödenmesi istenmiş, vesayet makamınca talebin kısmen kabulüne karar verilmesi üzerine hüküm vasi vekili tarafından temyiz edilmiştir.
+Türk Medeni Kanununun 396. maddesinde, vesayet organlarının vesayet daireleri ile vasi ve kayyımlar, 397. maddesinde de kamu vesayetinin vesayet makamı ve denetim makamından oluşan vesayet daireleri tarafından yürütüleceği, vesayet makamının sulh hukuk mahkemesi, denetim makamı ise asliye hukuk mahkemesi olduğu hükme bağlanmış olup; kanun koyucu kamu vesayetinde vesayet organı vasiler ile vesayet daireleri sulh ve asliye mahkemesi arasında 461. maddede bir hiyerarşi kurarak, vesayet makamı sulh hukuk mahkemesinin vasinin eylem ve işlemlerine karşı, denetim makamı asliye hukuk mahkemesinin de sulh hukuk mahkemesinin kararlarına karşı şikayet ve itiraz merci olduğu belirlenmiş; 488. maddesinde ise, ilgililerin vesayet makamının vesayetin idaresiyle ilgili olarak aldığı kararlara karşı tebliğinden itibaren on gün içinde itiraz edebileceği, denetim makamının gerektiğinde duruşma da yaparak bu itirazı kesin olarak karara bağlayacağı, bu bakımdan vesayet makamının vesayetin idaresiyle ilgili olarak aldığı kararların temyizi kabil kararlardan olmadığı anlaşıldığından, istem konusunda denetim makamınca bir karar verilmek üzere dosyanın MAHKEMESİNE İADESİNE, 20.02.2018 gününde oybirliğiyle karar verildi.
