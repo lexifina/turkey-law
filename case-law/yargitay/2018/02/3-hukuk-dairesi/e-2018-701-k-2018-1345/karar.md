@@ -1,0 +1,12 @@
+3. Hukuk Dairesi 2018/701 E. , 2018/1345 K.
+
+"İçtihat Metni"MAHKEMESİ : BÖLGE ADLİYE MAHKEMESİ 35. HUKUK DAİRESİ
+
+Taraflar arasındaki kiralananın tahliyesi ve alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından istinaf başvurusunda bulunulması üzerine, bölge adliye mahkemesinin istinaf başvurusunun esastan reddine yönelik kararının, davalı vekili tarafından duruşmalı olarak temyiz edilmesi üzerine; dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+6100 sayılı HMK’nın 336/3. maddesi uyarınca davalının kanun yoluna ilişkin adli yardım talebi ile ilgili karar vermeye yetkili mercii temyiz incelemesi yapmakla görevli Dairemiz olduğundan, davalının adli yardım talebi ile ilgili olarak yapılan incelemede; aynı Yasanın 334. maddesinin birinci fıkrası uyarınca adli yardım talebinde bulunan kimse, kendisi ve ailesinin geçimini önemli ölçüde zor duruma düşürmeksizin gereken yargılama giderlerini kısmen veya tamamen ödeme gücünden yoksun olduğunu ispat etmek (yoksulluk şartı) ve davada veya talepte haklı olduğu yolunda kanaat uyandırmak zorundadır (haklı olma şartı).
+Aynı Yasanın 334. maddesinin ikinci fıkrasına göre ise; tüzel kişilerin adli yardımdan yararlanabilmesi sadece kamuya yararlı dernek ve vakıflarla sınırlıdır. Kanunda adli yardımdan yararlanacak kişiler arasında sayılmadığı için sermaye şirketleri adli yardımdan yararlanamaz.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde; adli yardım talebinde bulunan davalı şirketin ticari şirket olması nedeniyle yukarıda anılan kanun hükmü gereği adli yardımdan yararlanma hakkı bulunmadığından davalının kanun yoluna ilişkin harç ve giderler bakımından adli yardım talebinin HMK’nın 337/2. maddesi uyarınca reddine karar verilmiştir.
+Bu itibarla; davalının adli yardım talebinin tebliğden itibaren bir haftalık süre içinde itirazı kabil olarak reddine karar verildiğinden, temyiz yoluna başvurma ve maktu temyiz harcının kanunda öngörülen bir haftalık kesin süre içinde davalı tarafından tamamlanması, aksi halde temyiz başvurusundan vazgeçilmiş sayılacağı konusunda 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 366. maddesi delaletiyle 344. maddesi gereğince davalı tarafa muhtıra çıkartılarak kanuni süre beklendikten sonra tekrar Dairemize gönderilmesi için dosyanın ... Bölge Adliyesi Mahkemesi 35. Hukuk Dairesine GERİ ÇEVRİLMESİNE, 20/02/2018 gününde oybirliğiyle karar verildi.
