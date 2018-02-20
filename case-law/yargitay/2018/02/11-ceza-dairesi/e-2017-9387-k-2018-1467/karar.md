@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/9387 E. , 2018/1467 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında sahte fatura kullandığı iddiasıyla açılan kamu davasında; Sahte fatura düzenlemek ve kullanmak suçlarında suçun maddi konusunun fatura olması, 213 sayılı Vergi Usul Kanununun 227. maddesinin 3. fıkrasındaki ''Bu Kanuna göre kullanılan veya bu Kanunun Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır'' şeklindeki düzenlemeye göre de faturaların Vergi Usul Kanununun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi, 2006-2007 takvim yıllarında kullanıldığı iddia olunan faturaların dosya içine konulmadığının anlaşılması karşısında;gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından, suça konu fatura asıllarından kanaat oluşturacak sayıda temin edilip dosya arasına konulması, incelenerek kanunda öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesi, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma ve inceleme ile yetinilerek mahkumiyet hükümleri kurulması,
+2-Kabule göre ise; uzun süreli hapis cezası ertelenen sanık hakkında, kasten işlenmiş suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olan 5237 sayılı TCK’nun 53. maddesinin, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 20.02.2018 tarihinde oybirliğiyle karar verildi.
