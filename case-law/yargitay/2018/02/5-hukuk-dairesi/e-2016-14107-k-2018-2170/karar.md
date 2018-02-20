@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2016/14107 E. , 2018/2170 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Davacı tarafça davalı idareye uzlaşma için başvuru yapılıp yapılmadığı, yapılmış ise; sonucunun ve buna dair tutanağın taraflardan sorulduktan sonra,
+Alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 20/02/2018 gününde oybirliğiyle karar verildi.
