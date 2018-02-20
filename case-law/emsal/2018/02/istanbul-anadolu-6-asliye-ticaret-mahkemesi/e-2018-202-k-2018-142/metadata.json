@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/202",
+  "karar_no": "2018/142",
+  "decision_date": "2018-02-20",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=391486300",
+  "source_id": "391486300",
+  "source_sha256": "9607d1f95df94b9f8936d898499c60d7be79128baad1c27100ee011c65e4098b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:391486300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
