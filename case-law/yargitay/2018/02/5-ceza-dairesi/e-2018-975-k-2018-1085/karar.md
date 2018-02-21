@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/975 E. , 2018/1085 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 3. Asliye Ceza Mahkemesiyle Muş 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muş 3. Asliye Ceza Mahkemesinin 02/10/2017 gün ve 2017/252 E. 2017/226 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/02/2018 tarihinde oybirliğiyle karar verildi.
