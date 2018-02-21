@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/943 E. , 2018/1075 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Vakfıkebir Asliye Ceza Mahkemesi, Trabzon 3. Asliye Ceza Mahkemesiyle Şanlıurfa 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Vakfıkebir Asliye Ceza Mahkemesinin 19/10/2017 gün ve 2017/410 E. 2017/403 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/02/2018 tarihinde oybirliğiyle karar verildi.
