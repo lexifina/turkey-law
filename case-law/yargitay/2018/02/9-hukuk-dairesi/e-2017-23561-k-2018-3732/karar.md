@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2017/23561 E. , 2018/3732 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, derece kademe tespitine, yolluk ve seyyar görev tazminatı ile ücret, ilave tediye, ikramiye, fazla mesai ücreti, hafta tatili ücreti, yemek bedeli, sosyal yardım, tehlike sorumluluk primi, yıpranma ödeneği, yıllık izin ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+Karar başlığında dava tarihinin 10.12.2013 yerine 26.02.2016 olarak yazılması mahallinde düzeltilebilecek maddi hata niteliğinde olduğundan bozma sebebi yapılmamıştır.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 21/02/2018 gününde oybirliği ile karar verildi.
