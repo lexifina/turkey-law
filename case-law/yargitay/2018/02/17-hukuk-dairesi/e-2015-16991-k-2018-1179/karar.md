@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/16991 E. , 2018/1179 K.
+
+"İçtihat Metni"Asıl davada davacılar ..., ..., ..., ..., ..., ..., ..., birleşen davada davacı ... ile asıl ve birleşen davada davalılar ..., ..., birleşen davada davalı ... arasındaki dava hakkında, ...Asliye Hukuk Mahkemesi’nce verilen 01.06.2011 gün ve 2009/60 Esas 2011/210 Karar sayılı hükmün, Dairemizin 01.11.2013 gün ve 2013/12464 Esas, 2013/14938 Karar sayılı kararı ile bozulmasına karar verilmişti. Süresi içinde birleşen davada davacı ... vekilince kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının birleşen dava davacısı Güvence Heasabı'ndan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 22,40 TL kalan red harcının karar düzeltme isteyen birleşen davada davacı ...'ndan alınmasına 21/02/2018 tarihinde oybirliğiyle karar verildi.
