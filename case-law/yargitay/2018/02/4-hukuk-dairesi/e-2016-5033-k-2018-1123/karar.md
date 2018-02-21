@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/5033 E. , 2018/1123 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 27/02/2015 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırıdan kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/12/2015 günlü kararın Yargıtay’ca incelenmesi davalılar ... ve ... Yayın Hizmetleri A.Ş. vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dosya kapsamından; dava dilekçesine göre davalılar ... ve ... Yayın Hizmetleri A.Ş. dışında ... isimli bir davalı daha olduğu, ancak davalı ...’nun gerekçeli karar başlığında gösterilmediği gibi gerekçeli kararın da bu davalıya tebliğ edilmediği görülmektedir. Şu halde gerekçeli kararın davalı ...’na usulüne uygun tebliğinin yapılması ve yasal temyiz süresi beklenildikten sonra dosyanın temyiz incelemesi yapılması için dairemize gönderilmek üzere geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklik tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 21/02/2018 gününde oybirliğiyle karar verildi.
