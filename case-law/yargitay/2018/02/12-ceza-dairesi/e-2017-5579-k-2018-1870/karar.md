@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/5579 E. , 2018/1870 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 180 promil alkollü olarak araç kullandığı gözetilerek, alt sınırdan biraz daha fazla uzaklaşılarak ceza tayin edilmesi gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+TCK'nın 52/4. maddesi gereğince, taksitlerden birinin ödenmemesi halinde, geri ,kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceğinin ihtar edilmesi ile yetinilmesi yerine, infaz aşamasında nazara alınması gereken 5275 sayılı Kanunun 106 maddesi gereğince de ihtarına karar verilmesi,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 5. bendinin hükümden çıkartılarak, 4. bendinin sonuna '' TCK'nın 52/4 maddesi gereğince sanık hakkında hükmedilen adli para cezasının ödenmemesi halinde cezanın hapse çevrileceğinin ihtarına '' ibaresinin ilave edilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.02.2018 tarihinde oybirliğiyle karar verildi.
