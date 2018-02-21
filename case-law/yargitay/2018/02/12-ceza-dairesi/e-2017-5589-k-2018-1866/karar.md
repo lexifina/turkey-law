@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/5589 E. , 2018/1866 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2,62/1,53, 58 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığa ait adli sicil kaydının incelenmesinde, İzmir 3. Asliye Ceza Mahkemesi'nin 2012/1065 -2013/648 karar sayılı TCK'nın 86/1 maddesi gereğince 1 yıl 3 ay hapis cezasına sanığın mahkum edildiği, hükmün 13.05.2014 tarihinde kesinleştiği ve 30.03.2016 tarihinde infaz edildiği görülmekle, sanık hakkında anılan ilam tekerrüre esas alınmadan yazılı şekilde hüküm kurulması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, cezanın fazla olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında, tekerrüre esas alınan İzmir 12. Sulh Ceza Mahkemesi'nin 2011/314 esas 2011/1359 karar sayılı ilamında, sanık hakkında TCK'nın 179/2 . maddesi gereğince 1800-tl adli para cezasına hükmedildiği ancak kararın 07.10.2011 tarihinde kesinleşerek 08.02.2012 tarihinde de infazının gerçekleştiği görülmekle, tekerrüre esas alınan ilamın infazından, TCK'nın 58/2-b maddesinde belirtilen 3 yıllık sürenin geçmesinden sonra sanığın atılı suçu işlediği anlaşılmakla, sanık hakkında anılan mahkeme ilamının tekerrüre esas alınamayacağı gözetilmeksizin, yazılı şekilde sanık hakkında tekerrür hükümlerinin uygulanması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükümde, tekerrür hükümlerinin uygulanmasına ilişkin paragrafın hükümden çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 21.02.2018 tarihinde oybirliğiyle karar verildi.
