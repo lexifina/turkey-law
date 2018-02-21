@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1940 E. , 2018/1096 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Tokat 1. Ağır Ceza Mahkemesiyle İstanbul Anadolu 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen İstanbul Anadolu 8. Ağır Ceza Mahkemesinin 20/10/2017 gün ve 2017/368 E. 2017/384 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/02/2018 tarihinde oybirliğiyle karar verildi.
