@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2018/877 E. , 2018/1124 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava, kadastro tespitinden sonra yapılan imar uygulaması sonucunda oluşan ve 3. şahıslara devredilen taşınmazlar için, davacı Hazinenin davalıdan 3. kişilere devrettiği taşınmazların bedelinin tahsili istemine ilişkin olup, esasen iş bu dava evvelce 3. Hukuk Dairesi'nce temyiz incelemesine konu edilmiş bulunmakla, taşınmazın aynına ilişkin olmayıp 3. Hukuk Dairesi'nce de doğru şekilde tazminat davası olarak nitelendirilmiş olan davanın, 2797 sayılı Yargıtay Kanunu'nun Geçici 14. maddesi ve Yargıtay Büyük Genel Kurulunun 2017/1 sayılı iş bölümü kararı uyarınca temyiz inceleme görevi Yargıtay 3. Hukuk Dairesine ait ise de daha önce Yargıtay 3. Hukuk Dairesi Başkanlığının görevsizlik kararı ile Dairemize gönderilmiş olmakla, görevli Dairenin belirlenmesi bakımından dosyanın, 6723 sayılı Kanunla değişik 2797 sayılı Yargıtay Kanunu'nun 60/2 maddesi uyarınca Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 21.02.2018 gününde oybirliğiyle karar verildi.
