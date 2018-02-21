@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2015/11802 E. , 2018/1157 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+-K A R A R-
+1-Nisbi harca tabi davalarda, hükmü temyiz eden davalı ... şirketi vekilinin temyiz ilam harcının 1/4'nü peşin olarak yatırması gerekir (10.5.1965 gün ve 1/1 sayılı İçtihadı Birleştirme Kararı). Temyiz eden davalının temyiz dilekçesinin süresinde temyiz defterine kaydının yapılmış bulunmasına rağmen, peşin temyiz harcını eksik yatırdığı anlaşılmaktadır. Bu durumda 25.1.1985 gün ve 5/1 sayılı İ.B.K göz önünde tutularak, davalı vekiline harcı ikmal etmesi için HUMK'nun 434/3. maddesi uyarınca önel verilmesi, süresi içinde harç yatırıldığı takdirde, dosyanın temyiz incelemesi yapılmak üzere gönderilmesi, süresi içinde harç yatırılmadığı takdirde davalı ... AŞ yönünden kararın temyiz edilmemiş sayılmasına karar verilmesi, temyiz harcının yatırılması halinde;
+2-İncelenmesine ihtiyaç duyulan dava konusu gayrimenkule ilişkin kat mülkiyeti olup olmadığının tespitini teminen ilgili tapu müdürlüğünden tapu resmi senetlerinin ve davalıların kiracısı konumunda olan dava dışı 3. şahıs ile davacı arasındaki ... 9 Sulh Hukuk Mahkemesi'nin 2011/504 E- 2011/837 K sayılı dava dosyasının aslı veya onaylı sıralı örneğinin dosya arasına konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 21.02.2018 tarihinde oybirliğiyle karar verildi.
