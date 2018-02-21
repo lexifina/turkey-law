@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2018/458 E. , 2018/1592 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıclık
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK’nın 231/8-son cümlesi hükmü uyarınca, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 29.04.2010 tarihinden, deneme süresi içinde işlenen ikinci suç tarihi olan 29.06.2011 tarihine kadar dava zamanaşımının durduğu kabul edilerek yapılan incelemede;
+1-Sanığın, resmi belgede sahtecilik suçundan açıklanan hükme yönelik temyiz itirazlarının incelenmesinde;
+Bozmaya uyularak yapılan yargılamada, toplanan deliller karar yerinde incelenip sanığa yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin nitelik ve dereceleri takdir kılınmış, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanununun 7 ve 5349 sayılı Kanunla değişik 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri uyarınca mahkemece 765 ve 5237 sayılı Yasa hükümleri olaya uygulanarak ortaya çıkan sonuçların denetime imkân verecek şekilde gösterilip birbiriyle karşılaştırılması suretiyle lehe hüküm belirlenerek sonucuna göre karar verilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanığın, dolandırıcılık suçundan açıklanan hükme yönelik temyiz itirazlarına gelince;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen "dolandırıcılık" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, 27.04.2005 suç tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkındaki kamu davasının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK'nın 102/4, 104/2 ve 5271 sayılı Yasa'nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 21.02.2018 tarihinde oybirliği ile karar verildi.
