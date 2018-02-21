@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/16310 E. , 2018/1191 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... ile ... ve ... (...) mirasçıları ..., ..., ..., ..., ..., ..., ... arasındaki dava hakkında,... Asliye Hukuk Mahkemesi’nce verilen 30.11.2006 gün ve 2001/143 Esas 2006/230 Karar sayılı hükmün, Dairemizin 30.09.2013 gün ve 2013/10832 Esas, 2013/13004 Karar sayılı kararı ile bozulmasına karar verilmişti. Süresi içinde davacı vekilince kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Dosyadaki yazılara, Yargıtay İlâmında belirtilen gerektirici sebeplere göre, 6100 sayılı HMK.’nun geçici 3/2. maddesi delaletiyle, 1086 sayılı HUMK.’nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 22,40 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 28.2.2018 tarihinde oybirliğiyle karar verildi.
