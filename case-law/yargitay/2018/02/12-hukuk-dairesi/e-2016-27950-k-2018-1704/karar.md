@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/27950 E. , 2018/1704 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe karşı, borçlunun, borcun ödendiğini belirterek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece, davanın ve alacaklının tazminat talebinin reddine karar verildiği görülmüştür.
+Borçlunun iddiası, İİK'nun 168/5. maddesine dayalı borca itiraz niteliğindedir. Bu durumda, itiraz hakkında İİK'nun 169/a maddesinin uygulanması gerekmekte olup; anılan maddenin 6. fıkrasında borçlunun itirazının icra mahkemesince esasa ilişkin nedenlerle reddi halinde takibin muvakkaten durdurulmuş olması koşuluyla alacaklının isteği üzerine borçlunun takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata mahkum edileceği hükme bağlanmıştır.
+Somut olayda; 04.04.2016 tarihli ara kararında %15 teminat karşılığında takibin tedbiren durdurulmasına karar verildiği, belirlenen teminatın 05.4.2016 tarihinde yatırılması üzerine, mahkemece icra dairesine takibin geçici olarak durdurulması için müzekkere yazıldığı görülmektedir.
+Bu durumda, borçlunun borca itirazı esasa ilişkin nedenlerden reddedilmiş olup icra takibi muvakkaten durdurulduğuna göre; alacaklının isteği bulunduğu da gözetilmek suretiyle İİK'nun 169/a-6.maddesindeki açık düzenleme gereğince borçlu aleyhine tazminata hükmedilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/02/2018 gününde oybirliğiyle karar verildi.
