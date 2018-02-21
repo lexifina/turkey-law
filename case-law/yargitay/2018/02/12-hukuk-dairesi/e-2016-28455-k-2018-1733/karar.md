@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2016/28455 E. , 2018/1733 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Hesap özetinin, borçlulardan ...'ne 08/10/2015 tarihinde, diğer borçlular ... ile ...'e ise 07/10/2015 tarihinde tebliğ edildiğinin, İİK'nun 68b/2. maddesi uyarınca alacaklı banka tarafından bu tarihlerden itibaren 1 aylık süre geçmeden 14.10.2015 tarihinde takibe başlandığının da anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/02/2018 gününde oybirliğiyle karar verildi.
