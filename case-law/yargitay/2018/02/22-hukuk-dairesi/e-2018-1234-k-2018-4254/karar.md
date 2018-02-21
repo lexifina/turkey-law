@@ -1,0 +1,9 @@
+22. Hukuk Dairesi 2018/1234 E. , 2018/4254 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+
+Dairemizin 16.10.2017 tarihli geri çevirme kararı ile diğer hususların yanısıra “Öncelikle Av. ...’nın davalı ... İnş. Petrol Ürünleri ve Turizm San. ve Tic. A.Ş. adına düzenlenmiş usulüne uygun vekaletnamesinin dosyaya eklenmesini, eklenmediği takdirde davalı asile gerekçeli kararın tebliğ edilmesini ve temyize muvafakat verip vermediği hususunda gerekli işlemlerin yapılmasını müteakip neticesine göre davalı ... İnş. Petrol Ürünleri ve Turizm San. ve Tic. A.Ş.’nin dava ve harç türlerine de dikkat edilerek temyiz yoluna ilişkin harçları usulünce yatırması için 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi gereğince uygulanmasına devam olunan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 434. maddesi uyarınca gerekli işlemler yerine getirilerek eksiklik giderildikten sonra tekrar Dairemize gönderilmesi” hususu istenilmiş ise de temyiz harçlarına ilişkin bölümden önceki geri çevirme sebebinin gereğinin yerine getirildiği görülmekle birlikte dosya içeriğinden temyiz harçlarına ilişkin geri çevirme sebebinin gereğinin yerine getirilmediği anlaşılmaktadır.
+Dosya ile ilgili olarak, eksiklikler sebebiyle ikinci kez geri çevirme kararı verildiğinden, gerekli özen ve ihtimam gösterilerek yeni bir gecikmeye sebebiyet verilmeksizin, davalı ... İnş. Petrol Ürünleri ve Turizm San. ve Tic. A.Ş.’nin dava ve harç türlerine de dikkat edilerek temyiz yoluna ilişkin harçları usulünce yatırması için 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi gereğince uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 434. maddesi uyarınca gerekli işlemler yerine getirilerek eksiklik giderildikten sonra tekrar Dairemize gönderilmesi için dosyanın mahkemesine İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 21/02/2018 gününde oybirliği ile karar verildi.
