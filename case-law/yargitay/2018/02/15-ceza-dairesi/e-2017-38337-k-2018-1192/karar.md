@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/38337 E. , 2018/1192 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK'nın 207/1, 62, 50/1-a, 52 maddeleri gereğince mahkumiyet
+
+Resmi belgede sahtecilik suçundan sanıkların mahkumiyetlerine dair hükümler sanıkların müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Birinci Başkanlık Kurulu'nun 20/01/2017 tarih ve 2017/1 sayılı kararının Yargıtay Ceza Daireleri işbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 4. bendinin 2. fıkrasında, "Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut halleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay'a gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır" hükmüne yer verilmiştir.
+İncelenen dosya içeriğine ve temyizin kapsamına göre;
+17/02/2010 tarihli iddianamede sanıklar hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından cezalandırılması talebi ile kamu davası açıldığı ve Ankara 7.Ağır Ceza Mahkemesi 13.12.2010 tarih 2010/93E., 2010/396K. Sayılı ilamı ile her iki sanık hakkında ayrı ayrı müsned suçlardan beraat hükmü verildiği, yapılan temyiz incelemesi üzerine Yargıtay 15.CD 21.04.2015 tarih ve 2013/10979E., 2015/24089 K. sayıl ilamı ile sanıklar hakkında dolandırıcılıktan kurulan beraat hükümlerinin onanmasına, belgede sahtecilikten kurulan beraat hükümlerinin ise bozularak mahallerine gönderildiği, bozma üzerine yapılan yargılama neticesinde sanıklar hakkında tek ve sadece resmi belgede sahtecilikten mahkumiyet hükümleri kurulduğu ve bu mahkumiyet hükümlerinin temyiz edildiği anlaşılmakla,
+Mahkumiyet kararındaki nitelendirme tebliğname tarihine göre 2017 yılına ait işbölümü ve temyizlerin kapsamına göre; temyiz kapsamı ve Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesi Yüksek (11.) Ceza Dairesi'nin görevi dahilinde olduğundan dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye TEVDİİNE, 21.02.2018 tarihinde oybirliği ile karar verildi.
