@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2017/311 E. , 2018/699 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten yaralama sonucu ölüme sebebiyet verme
+HÜKÜM : ...'ı öldürmekten 5237 sayılı TCK'nun 86/1-3-e yollamasıyla 5237 sayılı TCK'nun 87/4, 29, 62, 53. maddeleri uyarınca 5 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın, maktul ...'e yönelik kasten yaralama sonucu ölüme neden olma suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, kusurluluğu etkileyen nedenlerden haksız tahrikin nitelik ve derecesi ile cezayı azaltıcı takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yasal savunma şartlarının oluştuğuna, illiyet bağı bulunmadığına, vesaireye yönelen, katılan vekilinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanığın bıçakla maktulü basit tıbbi müdahale ile giderilemeyecek düzeyde yaralaması sonucu öldüğünün anlaşılması karşısında, "TCK'nun 87/4" ibaresi yerine " TCK'nun 87/4-2. cümlesi" ibaresinin gösterilmemesi ve ayrıca Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında, mahkemenin sanık hakkında bu maddeyle yaptığı uygulamanın kanuna aykırı olduğu anlaşılmakta ise de; Bu hususlar yeniden yargılamayı gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, "TCK'nun 87/4" ibaresinin "TCK'nun 87/4-2. cümle" olarak, hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün ise, “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine” şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN ve hükmün tebliğnamedeki düşünce gibi ONANMASINA, 21/02/2018 gününde oybirliği ile karar verildi.
