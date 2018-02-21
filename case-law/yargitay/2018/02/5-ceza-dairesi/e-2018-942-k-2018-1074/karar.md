@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/942 E. , 2018/1074 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bergama Ağır Ceza Mahkemesiyle İstanbul 31. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 31. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bergama Ağır Ceza Mahkemesinin 18/12/2017 gün ve 2017/225 E. 2017/248 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/02/2018 tarihinde oybirliğiyle karar verildi.
