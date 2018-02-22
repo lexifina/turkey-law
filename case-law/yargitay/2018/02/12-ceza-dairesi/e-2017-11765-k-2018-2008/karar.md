@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/11765 E. , 2018/2008 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Tüm sanıklar hakkında ayrı ayrı ; TCK'nın 89/4, 22/3, 62, 51/1-3-6-7-8. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanıkların mahkumiyetine ilişkin hükümler, sanık ... müdafii ve diğer sanıklar tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında taksirle yaralama suçundan hükmedilen 3.000TL adli para cezasına ilişkin mahkumiyetin karar tarihi olan 28.04.2015 tarihinde kesin olarak verildiği ve sanığın bahse konu karar yönünden temyiz talebinin bulunmadığı görülmekle, diğer sanıklar yönünden yapılan temyiz incelemesinde;
+Sanıklara isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem TCK'nın 89/4. maddesinde yaptırıma bağlanmış olup, anılan suç 5237 sayılı TCK'nın 66/1-e maddesi uyarınca 8 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre TCK'nın 67/4. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 07/11/2005 tarihinden itibaren 5237 sayılı TCK’nın 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık zamanaşımı süresi inceleme tarihinden önce gerçekleşmiş olmakla, dosya içeriği itibariyle de 5271 sayılı CMK'nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar da bulunmadığından, sanık müdafii ve sanıkların temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanun'un 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak. 5237 sayılı TCK'nın 66/1-e ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince sanık hakkındaki kamu davasının DÜŞMESİNE, 22/02/2018 tarihinde oybirliğiyle karar verildi.
