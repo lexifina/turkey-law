@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2016/19606 E. , 2018/1771 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I- Müşteki vekilinin karşılıksız yararlanma suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde,
+Yöntemine uygun biçimde davetiye tebliğ olunmak suretiyle duruşmadan haberdar edilmesine karşın, 5271 sayılı CMK'nın 238. maddesi uyarınca davaya katılma isteminde bulunmayan ve katılan vekili sıfatını almayan müşteki kurum vekilinin hükmü temyiz yetkisi bulunmadığından müşteki kurum vekilinin temyiz talebinin 1412 sayılı CMUK'nın 317.maddesi gereğince istem gibi REDDİNE,
+II- Mahkemece elektrik enerjisi hırsızlığı ve mühür bozma suçlarından verilen 07/06/2010 tarih ve 2009/515 Esas - 2010/297 Karar sayılı mahkumiyet kararının sanık tarafından süresinde temyiz edilmesi üzerine Dairemizce 6352 sayılı Kanun'un geçici 2. maddesi uyarınca işlem yapılmak üzere dosyanın mahkemesine iadesine karar verildiği, iade kararının yalnızca elektrik enerjisi hırsızlığı suçundan kurulan hükümle ilgili olduğu, daha önce mühür bozma suçundan kurulan hüküm ile bu hükme karşı yapılan temyiz başvurularının geçerli olduğu, Dairemizin iade kararından sonra mühür bozma suçundan yeniden hüküm kurulmamış ise de, sanığın mühür bozma suçundan 07/06/2010 tarihinde verilen karara yönelik temyiz başvurusu ile karşılıksız yararlanma suçundan verilen 03/11/2014 tarihli mahkumiyet kararına karşı yaptığı temyiz itirazlarının birlikte incelenmesinde;
+1- Sanık hakkında mühür bozma suçundan kurulan hükümle ilgili olarak;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+2- Sanık hakkında karşılıksız yararlanma suçundan kurulan hükümle ilgili olarak;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+02/07/2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin 1. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, suça konu elektrik sayacının tarımsal sulamada kullanılması nedeniyle bilirkişi ziraat mühendisi atanarak, sulama mevsimi, sulanan alan, sulama süresi, yetiştirilen ürün gibi özellikler tespit edilip buna göre tüketilebilecek su miktarı, bu miktara göre de elektrik mühendisinden ek rapor alınıp tüketilebilecek elektrik miktarı vergi ve ceza hesaba katılmadan hesaplattırılıp bu tutar açıkça belirtilmek suretiyle sanığa, "şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Kanun'un geçici 2/2. maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine" dair bildirimde bulunularak sonucuna göre hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik kovuşturma ile yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, 22.02.2018 gününde oybirliğiyle karar verildi.
