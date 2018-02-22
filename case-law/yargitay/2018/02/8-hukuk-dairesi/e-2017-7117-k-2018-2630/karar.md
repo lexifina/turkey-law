@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2017/7117 E. , 2018/2630 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Soyadı Değiştirilmesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı, ... olan soyadının ... olarak değiştirilmesini istemiş; mahkemece, 5490 sayılı Nüfus Hizmetleri Kanunu'nun Nüfus davaları kenar başlığını taşıyan 36. maddesinin 1. fıkrasının (b) bendinde "aynı konuya ilişkin olarak nüfus kaydının düzeltilmesi davası ancak bir kere açılabilir" hükmüne yer verildiği, buna göre bir kişinin soyadına ilişkin kaydın ancak bir kez düzeltilebileceği, daha önce soyadı mahkeme kararı ile düzeltilmiş olan davacının soyadının ikinci kez düzeltilmesine karar verilmesi kanunen mümkün olmadığı gerekçesi ile davanın reddine dair verilen karar davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki nüfus kaydına göre;... kızı 20.05.1985 doğumlu davacının, ... 2. AHM'nin 2011/671 – 2011/753 sayılı kararı ile soyadı ... iken ... olarak değiştirildiği anlaşılmaktadır. Mahkemece, soyadı değiştirme talebinin haklı sebebe dayanıp dayanmadığı incelenmeksizin, "birden fazla soyisim tashihi yapılamayacağı" gerekçesiyle istek reddedilmiştir. Mahkemenin ret kararı, 5490 sayılı Nüfus Hizmetleri Kanunun 36. maddesinin (1.) fıkrasının (b) bendinde yer alan "Aynı konuya ilişkin olarak nüfus kaydının düzeltilmesi davası ancak bir kere açılabilir" şeklindeki hükme dayanmakta ise de, Anayasa Mahkemesi'nin 30.03.2012 tarih ve 2011/34-48 sayılı kararıyla bu fıkra iptal edilmiş ve iptal kararı 06.10.2012 tarih 28433 sayılı Resmi Gazete'de yayımlanmasıyla, yürürlükten kalktığından; mahkemece, işin esasıyla ilgili deliller toplanıp, incelenmesi ve sonucuna göre bir karar verilmesi gerekirken, davanın reddi doğru görülmemiştir.
+SONUÇ: Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK'nın 428. maddesi gereğince BOZULMASINA, taraflarca HUMK'nın 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, istek halinde peşin harcın temyiz edene iadesine, 22.02.2018 tarihinde oybirliğiyle karar verildi.
