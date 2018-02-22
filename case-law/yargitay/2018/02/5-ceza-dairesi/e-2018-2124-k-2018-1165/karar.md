@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2124 E. , 2018/1165 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Büyükçekmece 10. Asliye Ceza Mahkemesiyle İstanbul 9. Asliye Ceza Mahkemesi ve Adana 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 10. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 11. Asliye Ceza Mahkemesinin 16/03/2017 gün ve 2016/847 E. 2017/234 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/02/2018 tarihinde oybirliğiyle karar verildi.
