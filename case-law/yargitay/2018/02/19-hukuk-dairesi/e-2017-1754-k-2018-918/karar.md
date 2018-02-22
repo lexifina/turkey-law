@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2017/1754 E. , 2018/918 K.
+
+"İçtihat Metni"Davacı ... Uluslararası Dış Tic. Ltd. Şti. vek. Av. ... ile davalılar 1-... 2-... 3-... vek. Av. ... ihbar olunan ... Finansal Kiralama A.Ş. arasında görülen dava hakkında ... 24. Asliye Ticaret Mahkemesi'nden verilen 19/02/2014 gün ve 2011/335 E. - 2014/32 K. sayılı hükmün onanmasına ilişkin Dairemizin 22/12/2016 gün ve 2016/2956 E. - 2016/16105 K. sayılı ilamına karşı davalılar vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+-K A R A R-
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve özellikle uyuşmazlık konusu finansal kiralama sözleşmelerinin düzenlenme tarihi ve uyuşmazlığın çıktığı tarih itibariyle yürürlükte bulunan 3226 sayılı Finansal Kiralama Kanunu hükümlerinin uygulanması gerektiğinden aynı Yasanın 25.md'si hükmü gereğince sözleşmenin kiralayan tarafından feshi halinde kiracı malı iadeyle birlikte vadesi gelmemiş finansal kiralama bedellerini ödemek yükümlülüğü altında olmasına göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalılar vekilinin karar düzeltme isteminin REDDİNE, 9,40-TL harç ve takdiren 315,00-TL para cezasının karar düzeltme isteyen davalılardan alınarak Hazineye gelir kaydedilmesine, 22/02/2018 gününde oybirliğiyle karar verildi.
