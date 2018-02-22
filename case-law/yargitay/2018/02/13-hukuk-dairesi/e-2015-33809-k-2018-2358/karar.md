@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2015/33809 E. , 2018/2358 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi-manevi tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacılar, davalıdan gübre alarak tarlalarında kullandıklarını, ürünün gelişmesini beklerken mısır tarlasının zarar gördüğünü, mahkeme aracılığı ile tespit yaptırdıklarını, tespit raporunda gübrenin içinde olması gereken elementlerin yeterli miktarda olmadığının belirlendiğini, bu nedenle mısırların büyümediği gibi gelişim geriliği de gösterdiğini ileri sürerek, 30.601,14 TL maddi, 50.000,00 TL manevi zararın davalılardan tahsiline karar verilmesini istemişlerdir.
+Davalılar, davacıların iddia ettikleri gübreyi kendilerinin satmadığını, davacıların satımı gösterir ellerinde herhangi bir belge bulunmadığını, tespit raporunda alınan analizin doğru yöntemle alınmadığını savunarak, davanın reddini dilemişlerdir.
+Mahkemece, manevi tazminat talebinin reddine, maddi tazminat talebinin ise kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Davacılar, davalıdan satın aldıkları gübrenin ürünlerine zarar verdiği iddiası ile maddi ve manevi zararlarının tazmini istemi ile eldeki davayı açmıştır.
+Mahkemece, dinlenen tanık beyanları doğrultusunda dava konusu tarlalarda kullanılan gübrenin davalılardan satın alındığı kabul edilerek şartları oluşmayan manevi tazminat talebinin reddine, maddi tazminat talebinin ise kısmen kabulüne karar verilmiştir. Somut olayda, davacıların elinde tarlada kullandıkları gübreleri davalılardan satın aldıklarına dair teslim fişi, fatura gibi herhangi bir belge bulunmamaktadır. Dosya kapsamında dinlenen tanıklardan ...’de gübrenin davalılardan alındığını beyan etmesine rağmen, gübrenin içinde bulunduğu çuvalın sarı renkli olduğunu söylemiştir. Oysa ki, analiz yapılan tespit dosyasında numune alınan gübrenin çuvalının beyaz renkli olduğu gözükmektedir. Bu bakımdan, dava konusu olay ile ilgili davalılar hakkında dolandırıcılık suçundan açılan ceza dava dosyası ve bu dosyada verilecek karar ve yapılacak tespitler eldeki dava dosyası açısından önem arz etmektedir. O halde, mahkemece, ... Ağır Ceza Mahkemesinin 2014\41 E. ve 2014\75 K. dosyasının kesinleşmesi beklenerek bir karar verilmesi gerekirken, yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenlerine göre tarafların sair temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davanın davalı yararına BOZULMASINA, ikinci bentte açıklanan nedenlerle tarafların sair temyiz itirazlarının incelenmesine bu aşamada yer olmadığına, peşin alınan 27,70 TL harcın istek halinde davacılara, 472,00 TL harcın davalılara, 444,30 TL harcın davacı ...'a iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 22/02/2018 gününde oybirliğiyle karar verildi.
