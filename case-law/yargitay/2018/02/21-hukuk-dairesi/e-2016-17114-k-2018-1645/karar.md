@@ -1,0 +1,23 @@
+21. Hukuk Dairesi 2016/17114 E. , 2018/1645 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, sigorta başlangıç tarihinin 20.05.1989 olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde hak düşürücü süre nedeniyle reddine karar vermiştir.
+Hükmün davacı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+Dava, sigorta başlangıcının 20/05/1989 tarihi olduğunun tespitine karar verilmesi istemine ilişkindir.
+Mahkemece, davanın hak düşürücü süre nedeniyle reddine karar verilmiştir.
+Karar, davacı tarafından temyiz edilmiştir.
+Dosyadaki kayıt ve belgelerden; davacıya ait 20/05/1989 tarihli işe giriş bildirgesinin ...adresindeki ... sicil numaralı, ... unvanlı işyerinden 12/06/1989 tarih ve ... varide numarasıyla Kuruma verilmiş olduğu anlaşılmaktadır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/8. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/8. maddelerine göre Yönetmelikle tespit edilen belgeleri işveren tarafından verilmeyen veya çalıştıkları Kurumca tespit edilemeyen sigortalılar, çalıştıklarını hizmetlerinin geçtiği yılın sonundan başlayarak 5 yıl içerisinde mahkemeye başvurarak alacakları ilam ile ispatlayabilirlerse, bunların mahkeme kararında belirtilen aylık kazanç toplamları ile prim ödeme gün sayıları nazara alınır. Yasada yer alan 5 yıllık süre hak düşürücü olup mahkeme tarafından kendiliğinden nazara alınması gerektiği gibi davacının aynı işyerinde çalışmasını sürdürmesinin veya 5 yıllık hak düşürücü süre içerisinde tekrar aynı işyerine girerek çalışmasının hak düşürücü sürenin işlemesine engel olmayacağı ve hak düşürücü sürenin, kesilmesi ve durmasının mümkün bulunmadığı hukuksal gerçeği de ortadadır.
+İşverenin çalıştırmış olduğu sigortalılara ait hangi belgeleri Kuruma vermesi gerektiği Kanun'un 79/1 .maddesinde açıkça ifade edildiği üzere yönetmeliğe bırakılmıştır. Atıf yapılan Sosyal Sigorta işlemleri Yönetmeliği'nin dördüncü kısmında işverence verilecek belgeler düzenlenmiştir. Bunlar, aylık sigorta primleri bildirgesi (SSİ Yön. Madde l6) , dört aylık sigorta primleri bordrosu (SSİ Yön. Madde 17), sigortalı hesap fişi (SSİ Yön. Madde 18) vs.dir. Yönetmelikte sayılan bu belgelerden birisinin dahi verilmiş olması halinde artık Kanun'un 79/10 (eski 8) maddesinde yer alan hak düşürücü süreden söz edilemez. Yargıtay uygulamasında anılan maddenin yorumu geniş tutulmakta; eğer sayılan belgelerden birisi işveren tarafından verilmişse burada Kurumun işçinin çalışmasından haberdar olduğu ve artık hizmet tespiti davası için hak düşürücü sürenin varlığından söz edilemeyeceği kabul edilmektedir.
+Maddede belirtildiği üzere yönetmelikle tespit edilen belgelerin (işe giriş bildirgesi) verilmesi durumunda hak düşürücü süreden bahsedilemeyeceği gibi çalışmaların sigorta müfettiş raporu ile saptanması durumunda da hak düşürücü sürenin geçtiğinden söz edilemeyeceği açıktır. Bir sigortalının askere gitmeden önce çalıştığı işyerini askerliğe müteakip girmesi durumunda hizmet akdi mecburi hizmet nedeniyle kesilmiş olduğundan artık hak düşürücü sürenin oluştuğundan bahsedilemez. Davacıya ödenen ücretten sigorta primi kesilen hallerde, davacının iş ve sosyal sigorta mevzuatının öngördüğü sigorta hak ve yükümlülüklerini yerine getirmesi nedeniyle Kurumun Yasa'dan kaynaklanan denetim ve inceleme görevini yapmaması karşısında hak düşürücü sürenin işlemeyeceği kabul edilmelidir.
+Somut olayda, davacının dava konusu dönemde davalı işyerinden işe giriş bildirgesinin verildiği anlaşıldığından hak düşürücü sürenin söz konusu olması mümkün değildir.
+Bu durumda Mahkemece yapılacak iş, davanın esasına girip, fiili çalışma olgusunun somut olup olmadığına ilişkin Yargıtay’ın yerleşmiş içtihatlarında belirtilen araştırmaları yapıp sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine,
+22/02/2018 gününde oy birliğiyle karar verildi.
