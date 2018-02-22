@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2016/250 E. , 2018/1324 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava; 30.05.2005 tarihli iş kazası sonucu sürekli iş göremez durumuna giren sigortalıya bağlanan gelir, sosyal yardım zammı, ödenen geçici iş göremezlik ödeneği ve tedavi masraflarının rücuan tahsili istemine ilişkin olup, davanın yasal dayanağı 506 sayılı Kanunun 26. maddesidir.
+1-Sigortalı sayılanlar ve bunların bakmakla yükümlü oldukları veya hak sahibi çocuklarının çalışma gücü veya meslekte kazanma gücü kayıp oranlarının tespitine ilişkin, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği 01.10.2008 tarihinden itibaren geçerli olmak üzere 11.10.2008 tarihli Resmi Gazete'de yayımlanarak; Maluliyet Tespiti İşlemleri Yönetmeliği 01.09.2013 tarihinden itibaren geçerli olmak üzere 03.08.2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girmiştir.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun 58'inci ve 95’inci maddesinde malûl sayılmayı gerektirecek hastalık veya arızanın bulunup bulunmadığının tespitinde izlenecek yol açıklanmıştır. Buna göre kurum sağlık tesislerince düzenlenen raporlara dayanılarak verilen kararlara karşı Sosyal Sigorta Yüksek Sağlık Kurulundan rapor alınmalı, söz konusu kurul raporlarının Kurumu bağlayacağı, ancak, diğer ilgilileri bağlamayacağı dikkate alınarak, itiraz halinde, Adli Tıp Kurumundan alınacak rapora göre karar verilmeli; Yüksek Sağlık Kurulu Raporu ile Adli Tıp Kurumu raporu arasında çelişki bulunması halinde ise, Adli Tıp Genel Kurulundan alınacak raporla, bu çelişki giderilip, varılacak sonuca göre karar verilmelidir.
+Mahkeme yukarıda belirtilen sürekili iş görmezlik derecesine itiraz prosedürü ve sigortalın açmış olduğu tazminat dosyası da gözetilerek irdelenmelidir.
+2- Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12. maddesinin (1) Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) tarifenin üçüncü kısmına göre belirlenir.
+Mahkemece, davanın kabulüne kısmen kabul ve reddine karar verilmiş olup kabul ve red edilen kısımlar yönünden taraflar lehine hükmedilen vekalet ücretlerinin Avukatlık Asgari Ücret Tarifesine göre maktu ücretlerin altında kalmaması gerektiği gözetilmeden vekalet ücretine hükmedilmesi.
+Yukarıda açıklanan maddi ve hukuki esaslar doğrultusunda yargılama yaparak, elde edilecek sonuca göre karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurulması, usûl ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, taraf vekillerinin bu yönleri amaçlayan ve davalıların hükmü temyiz etmediği hususu da gözetilerek temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 22.02.2018 gününde oybirliğiyle karar verildi.
