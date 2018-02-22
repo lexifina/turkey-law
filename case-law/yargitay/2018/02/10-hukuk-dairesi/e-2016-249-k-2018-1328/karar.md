@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2016/249 E. , 2018/1328 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum avukatı ve davalılardan Ölçer İnş. Elek. ve Tic. Ltd. Şti. tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava; 05.03.2006 tarihli iş kazası sonucu % 20 malul kalan sigortalıya bağlanan gelir, geçici işgöremezlik ödeneği ve hastane masraflarının, 506 sayılı Yasanın 26. maddesi uyarınca tahsili istemine ilişkin açıldığı anlaşılmaktadır.
+1-506 sayılı Kanunun 87. maddesi hükmünde tanımlandığı üzere taşeron; bir işte ya da bir işin bölüm veya eklentilerinde asıl işverenden iş alan ve kendi adına sigortalı çalıştıran 3. kişidir.
+Asıl işveren taşeron ilişkisinin varlığı için öncelikle işin başka bir işverenden alınmış olması, bir başka ifade ile asıl işverenin işverenlik sıfatına devredilen iş dolayısıyla sahip olması, asıl işyeri ya da işyerinden sayılan yerlerde kendi adına işçi çalıştırıyor olması gerekir.
+İşin belirli bir bölümünde değil de tamamının bir bütün halinde ya da bölümlere ayrılarak başkalarına devredildiği, işten bu yolla tamamen el çekildiği, sigortalı çalıştırılmadığı için işveren sıfatının haiz olunmadığı durumda ise, bunları devralan kişiler alt işveren, devredenlerde asıl işveren olarak nitelendirilemeyecektir.
+Aracı sıfatının kazanılmasında diğer koşullar ise, asıl işverenden istenilen işin, asıl iş yada işyeriyle ilgili işin bir bölümünde veya işyeri eklentilerinde alınmış olması ve bu işte işi alanın kendi işçilerinin çalıştırılması ve bu nedenle de işveren sıfatına sahip olunmasıdır.
+2-Bu tür rücu davalarında kusurun belirlenmesinde, öncelikle zararlandırıcı sigorta olayının ne şekilde oluştuğu, ilgili ceza dosyası ile varsa hak sahipleri tarafından açılmış tazminat dosyaları celbedilip incelenip, dosya içeriğindeki tüm deliller birlikte takdir olunarak ve özellikle derdest ceza dosyasındaki kusur ile bu davadaki kusur raporları arasındaki çelişkiler de giderilerek belirlenmeli; kabul edilen maddi olgular doğrultusunda, tarafların kusur oran ve aidiyetleri işçi sağlığı ve iş güvenliği konularında uzman bilirkişilerden alınacak bilirkişi raporu uyarınca saptanmalıdır. Kusur durumu saptanırken, iş güvenliği mevzuatına göre hangi önlemlerin alınması gerektiğinin, bu önlemlerin işverence alınıp alınmadığının ve alınmış önlemlere sigortalı işçinin uyup uymadığının, 5510 sayılı Kanunun 21., 4857 sayılı Kanunun 77., İşçi Sağlığı ve İş Güvenliği Tüzüğü hükümleri çerçevesinde değerlendirilerek belirlenmesi gerekir.
+Somut olayımızda ceza dosyasındaki maddi olgu, tazminat dosyasından farklı olup, tedavi ve soruşturma evrakları mahkemece tedarik edilip maddi olgu belirlendikten sonra Göksu Elektik Dağıtım A.Ş.'nin asıl işverenliği de göz önünde bulundurularak kusur incelemesi yapılmadan karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+Mahkemece, açıklanan maddi ve hukuki ilkeler gözetilmeksizin eksik araştırma ve inceleme ile yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum vekili ve davalılardan Ölçer İnş. Elek. ve Tic. Ltd. Şti.'nin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan Ölçer İnş. Elek. ve Tic. Ltd. Şti.'ne iadesine, 22/02/2018 gününde oybirliğiyle karar verildi.
