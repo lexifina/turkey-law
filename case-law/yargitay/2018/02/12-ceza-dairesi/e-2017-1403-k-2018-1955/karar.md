@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/1403 E. , 2018/1955 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62, 50/1-a, 52. maddeleri ile CMK'nın 231/11. maddeleri gereğince mahkumiyet hükmünün açıklanması
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Mahkemece, 04.05.2011 tarihli ilk hüküm ile sanık hakkında TCK'nın 179/3-2, 62. maddeleri gereğince 25 gün hapis cezasının ertelenmesine karar verildiği, Dairemiz'in 28.06.2013 tarihli bozma kararı akabinde mahkemece bozma ilamına uyularak yapılan yargılama sonucu, 18.02.2014 tarihinde sanık hakkında TCK'nın 179/3, 62, 50, 52. maddeleri gereğince 500 TL adli para cezasından ibaret mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verildiği, söz konusu kararın 18.03.2014 tarihinde kesinleştiği, denetim süresi içinde sanığın yeniden kasıtlı bir suç işlemesi nedeniyle Kayseri 16. Asliye Ceza Mahkemesi tarafından sanık hakkında TCK'nın 86/2. maddesi gereğince 2000 TL adli para cezasına hükmolunduğu, bu ikinci suçtan kurulan mahkumiyet hükmünün suç tarihinin 18.03.2014 olduğunun anlaşıldığı, bunun üzerine mahkemece ilk hükme yönelik dosya yeniden ele alınarak, hükmün açıklanmasına dair kararını kapsayan dosyanın incelenmesinde;
+2.37 promil alkollü vaziyette araç kullanmak suretiyle trafik güvenliğini tehlikeye sokma suçunu işlediği anlaşılan sanık hakkında, tespit edilen alkol promil miktarı itibariyle kastın yoğunluğu, tehlikenin ağırlığı, suçun işleniş biçimi nazara alınarak TCK'nın 61/1. maddesi uyarınca, temel cezanın alt sınırdan uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, eksik incelemeye ve lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 22.02.2018 tarihinde oybirliğiyle karar verildi.
