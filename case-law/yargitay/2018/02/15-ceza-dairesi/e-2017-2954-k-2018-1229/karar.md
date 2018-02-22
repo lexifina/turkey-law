@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/2954 E. , 2018/1229 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+Sanıklardan ... ve ...'in ... Motorlu Araçlar Petrol Turizm Nakliyat San. Tic. Ltd. Şti.'nin ortakları ve 26.04.2008 tarihinden beri şirketi müştereken temsile ve imza atmaya yetkili oldukları, suça konu Türkiye İş Bankası Gaziantep Şubesi'ne ait 07.07.2009 keşide tarihli, 60.000,00 TL bedelli keşidecisi ... Motorlu Araçlar Petrol Turizm Nakliyat San. Tic. Ltd. Şti. olan çeki aralarında ticari ilişki bulanan katılan ...'ye verdiği, çekin bakaya ibrazında karşılığının olmadığı gerekçesi ile sanık ... ... hakkında karşılıksız çek keşide etme suçundan kamu davası açıldığı, şirket ortağı olan her iki sanık ... ve ...'in çekte imza ve yazıları inkar ettikleri, alınan bilirkişi raporuna göre de çekteki imzanın sanık ... ...'e ait olmadığı anlaşılmakla beraat kararı verilip, sanıklar hakkında suç duyurusunda bulunulduğu, yapılan yargılamada sanıkların savunmalarından diğer sanık ...'in şirketin muhasebecisi olarak suça konu çeki imzaladığı ve ibraz ettiği 17.07.2008 tarihli Cizre ... Noterliği tarafından düzenlenen vekaletnameye göre çek keşide etme yetkisinin bulunduğunun anlaşıldığı olayda; suçun unsurlarının oluşmadığı gerekçesi yerine, yüklenen suçların sanıklar tarafından işlenmediği gerekçesine dayanın beraat kararının sonuca etkili olmadığı,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin bu değişik gerekçe ile ONANMASINA, 22/02/2018 tarihinde oybirliğiyle karar verildi.
