@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/13396 E. , 2018/1140 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğü'nce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca ...'ın talebi üzerine yapılan düzeltme işlemi sırasında ... Köyü çalışma alanında bulunan ve tapuda ... adına kayıtlı olan 3707 parsel sayılı 3148 metrekare yüzölçümündeki taşınmaz, 2704 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı ..., düzeltme işlemi sırasında kendisine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin davalılara ait 3706 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davalı ... yönünden davanın husumet yokluğundan reddine, diğer davalılar yönünden esastan reddine, Kadastro Müdürlüğünün 08.08.2014 tarihli kararı gibi 3707 sayılı parselin düzeltilmiş yüzölçümüyle tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 22.02.2018 gününde oybirliği ile karar verildi.
