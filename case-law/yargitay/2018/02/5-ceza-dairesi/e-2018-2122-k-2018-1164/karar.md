@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2122 E. , 2018/1164 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 9. Ağır Ceza Mahkemesiyle Sinop Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 9. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sinop Ağır Ceza Mahkemesinin 04/12/2017 gün ve 2017/211 E. 2017/175 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/02/2018 tarihinde oybirliğiyle karar verildi.
