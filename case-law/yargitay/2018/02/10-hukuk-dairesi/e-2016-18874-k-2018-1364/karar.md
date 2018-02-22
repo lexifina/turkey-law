@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2016/18874 E. , 2018/1364 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, murisi ...'ın 13.9.1983-19.1.1989 tarihleri arası bağkur sigortalı olduğunun, 0388790735 sicil numarasına yatırılan primlerin murise ait olduğunun ve ölüm aylığı bağlanması gerektiğinin tespiti istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama neticesinde hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı; 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesindeki; “Bu Kanunun yürürlük tarihine kadar 17.07.1964 tarihli ve 506 sayılı, 02.09.1971 tarihli ve 1479 sayılı, 17.10.1983 tarihli ve 2925 sayılı, bu Kanunla mülga 17.10.1983 tarihli ve 2926 sayılı, 08.06.1949 tarihli ve 5434 sayılı kanunlar ile 17.07.1964 tarihli ve 506 sayılı Kanunun geçici 20. maddesine göre sandıklara tâbi sigortalılık başlangıçları ile hizmet süreleri, fiilî hizmet süresi zammı, itibarî hizmet süreleri, borçlandırılan ve ihya edilen süreler ve sigortalılık süreleri tabi oldukları Kanun hükümlerine göre değerlendirilirler.” düzenlemesi ve genel olarak Kanunların geriye yürümemesi (geçmişe etkili olmaması) kuralı gereği 1479 sayılı Kanunun 24 ve 25 maddeleridir.
+Somut olayda, davacı kurumda tescili bulunmayan, (13.9.1983-19.1.1989) tarihleri arası vergi kaydı, (30.10.1985-1.2.1990) tarihleri arası oda kaydı olan murisin, davalı Kurumda kayıtlı sigortalısı bulunmayan 0388790735 sicil numarasına 27.12.1984-30.9.1987 tarihleri arası 33 adet prim ödemesinin davacının murisine ait olduğu yönünde mahkemenin kabulü isabetli ise de, murisin 13.9.1983-19.1.1989 tarihleri arası bağkur sigortalı olduğunun tespiti ile yapılan prim ödemelerinin sigortalılık süresini karşılayıp karşılamadığı hususu tespit edilmeksizin ölüm aylığına karar verilmesi hatalı olup bozma nedenidir.
+Mahkemece yapılacak iş, murisin 13.9.1983-19.1.1989 tarihleri arası bağkur sigortalı olduğunun tespiti yönünde hüküm kurularak, 0388790735 sicil numarasına
+27.12.1984-30.9.1987 tarihleri arası yatırılan 33 adet prim ödemesinin tespite karar verilen 13.9.1983-19.1.1989 tarihleri arası sigortalılık süresine ilişkin primleri karşılayıp karşılamadığının davalı kurumdan sorularak karşılamıyor ve prim borcu varsa prim borcunu ödemesini takip eden aybaşından itibaren, prim borcu yoksa taleple bağlı kalınarak ölüm aylığı koşulları irdelenerek sonucuna göre karar verilmelidir.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin, eksik araştırma ve inceleme sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 22.02.2018 gününde oybirliğiyle karar verildi.
