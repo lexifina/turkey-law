@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/20538 E. , 2018/1176 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "kadastro tespitinin yapıldığı ve dava konusu yerin tespit harici bırakıldığı 12.12.2000 tarihinden davanın açıldığı 15.09.2008 tarihine kadar davacının kazanmayı sağlayan 20 yıllık zilyetlik süresinin henüz dolmadığı, tespit harici bırakılma tarihinden davanın açıldığı tarihe kadar geçen uzun süre gözetildiğinde, davanın kabul edilebilir makul süre içinde açıldığının kabulüne de olanak bulunmadığı, açıklanan nedenlerle 20 yıllık kazanma süresinin dolmadığı gerekçesiyle davanın reddine karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozma ilamına uyulmakla oluşan usuli kazanılmış hakkın ihlali mümkün olmadığına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 22.02.2018 gününde oybirliği ile karar verildi.
