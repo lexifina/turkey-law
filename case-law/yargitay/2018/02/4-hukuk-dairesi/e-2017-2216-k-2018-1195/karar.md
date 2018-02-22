@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2017/2216 E. , 2018/1195 K.
+
+"İçtihat Metni"MAHKEMESİ: ... Bölge Adliye Mahkemesi 25. Hukuk Dairesi
+
+Davacı ... Genel Müdürlüğüne izafeten Orman İşletme Müdürlüğü vekili Avukat ... tarafından, davalı ... aleyhine 11/03/2014 gününde verilen dilekçe ile kurum zararı nedeniyle tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 08/12/2016 günlü kararın istinaf incelemesinde; davacının istinaf başvurusunun esastan reddine dair verilen 10/02/2017 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 22/02/2018 gününde oybirliğiyle karar verildi.
