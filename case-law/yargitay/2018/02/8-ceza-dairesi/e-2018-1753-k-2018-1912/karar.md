@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2018/1753 E. , 2018/1912 K.
+
+"İçtihat Metni"
+Nitelikli mala zarar verme suçundan sanık ... hakkında 09.11.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1...a madde ve fıkrası uyarınca hükümlülüğüne dair; BAYRAMİÇ Asliye Ceza Mahkemesinin 26.03.2014 gün ve 2013/154 esas, 2014/52 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+5271 sayılı Ceza Muhakemesi Kanunu’nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair Bayramiç Asliye Ceza Mahkemesinin 09.01.2009 tarihli ve 2009/26 esas, 2009/68 sayılı kararının kesinleşmesini müteakip, sanığın deneme süresi içerisinde yeniden suç işlemesi üzerine, Mahkemece kısa kararda ve gerekçeli kararın hüküm kısmında, 5271 sayılı Kanun’un 231/11. maddesi uyarınca hükmün açıklanmasına karar verildiği halde hükmün gerekçe bölümüne 09.01.2009 tarihli karar gerekçesinin aynen yazılıp hükmün açıklanmasının geri bırakılmasına karar verildiğinden söz edilerek, hükümde çelişki oluşturulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 22.02.2018 gününde oybirliğiyle karar verildi.
