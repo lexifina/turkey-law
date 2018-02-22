@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/993 E. , 2018/1132 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Muğla 3. Ağır Ceza Mahkemesiyle Kastamonu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kastamonu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 3. Ağır Ceza Mahkemesinin 04/12/2017 gün ve 2017/345 E. 2017/69 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/02/2018 tarihinde oybirliğiyle karar verildi.
