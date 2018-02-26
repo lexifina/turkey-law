@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2018/465 E. , 2018/2028 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçlarından sanık ... hakkında 11.02.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nun 170/1...c madde ve fıkraları uyarınca hükümlülüğüne dair; İSTANBUL 50. Asliye Ceza Mahkemesinin 15.06.2017 gün ve 2017/123 esas, 2017/421 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+I- Sanık hakkında 6136 sayılı Yasaya muhalefet suçundan kurulan hükme yönelik yapılan temyiz incelemesinde;
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, sübuta, lehe hükümlerin uygulanmadığına ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II- Sanık hakkında genel güvenliğin kasten tehlikeye sokulması suçundan kurulan hükme yönelik yapılan temyiz incelemesinde ise;
+Oluşa ve tüm dosya kapsamına göre; sanığın kavga esnasında korkutmak amacıyla silahla ateş etmesi şeklinde gerçekleştirdiği eyleminin TCK.nun 106/2...a maddesinde düzenlenen silahla tehdit suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde TCK.nun 170/1...c maddesi uyarınca cezalandırılmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. ve 326/son maddeleri uyarınca ceza miktarı bakımından kazanılmış hakları saklı kalmak kaydıyla BOZULMASINA, 26.02.2018 gününde oybirliğiyle karar verildi.
