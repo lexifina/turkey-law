@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2017/1818 E. , 2018/1247 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Davacı ... ile ... vekilleri Avukat ... tarafından, davalı ... aleyhine 05/05/2016 gününde verilen dilekçe ile haksız ihtiyati haciz nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; hukuki yarar yokluğundan davanın usulden reddine dair verilen 30/09/2016 günlü kararın istinaf incelemesinde; davacıların istinaf başvurusunun esastan reddine dair verilen 04/01/2017 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 26/02/2018 gününde oybirliğiyle karar verildi.
