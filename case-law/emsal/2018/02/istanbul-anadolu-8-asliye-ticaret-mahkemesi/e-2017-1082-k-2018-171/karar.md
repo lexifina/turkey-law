@@ -1,0 +1,39 @@
+T.C. İstanbul Anadolu 8. ASLİYE TİCARET MAHKEMESİ
+.
+
+ESAS NO : 2017/1082 Esas
+KARAR NO : 2018/171
+.
+
+DAVA : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+KARAR TARİHİ : 26/02/2018
+
+Mahkememizde görülmekte olan Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA:
+Davacı vekili dava dilekçesinde özetle; 30.10.2016 tarihinde....... idaresinde bulunan .......plakalı araç seyir halinde iken aracın direksiyon hakimiyetini kaybetmesi nedeniyle aracın ön kısmının refüj, demir çitler ve ağaca çarpması sonucu tek taraflı yaralamalı ve maddi hasarlı trafik kazası meydana geldiğini, meydana gelen kaza sonucunda müvekkilinin ağır yaralandığını, sigorta şirketine bu kaza sonucu zararın tazmini için talep açtıklarını, sigorta şirketinin Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının ...... maddesi "hak sahibinin kendi kusuruna denk gelen tazminat talepleri" uyarınca tazminat ödemesi yapılmayacağını tarafına bildirdiklerini, müvekkilinin yolcu olduğunu, kazanın meydana gelmesinde kusursuz olduğunu, Antalya ......Asliye Ceza Mahkemesi ....... esas 2017/1095 karar nolu mahkeme ilamı ve kesinleşme şerhi incelendiğinde müvekkilinin yolcu olduğunun tespit edildiğini, fazlaya ilişkin hakları saklı kalmak kaydıyla, müvekkilinin maluliyet nedeniyle sürekli ve geçici iş göremezliğinden kaynaklanan zararın tazmini için dava değeri belirli hale geldiğinde HMK 107/2 gereği arttırmak kaydıyla şimdilik 100,00 TL maddi tazminata hükmedilmesini, bu miktarın davalıdan temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini, yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
+SAVUNMA:
+Davalı tarafa dava dilekçesinin tebliğ edilmediği anlaşıldı.
+İNCELEME ve GEREKÇE:
+Dava yaralanmalı tazminat davasıdır.
+01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı HMK) 114/g maddesinde gider avansı dava şartı olarak düzenlenmiştir.
+6100 sayılı HMK’nın harç ve avans ödenmesi başlıklı 120. maddesinde;
+“(1) Davacı, yargılama harçları ile her yıl Adalet Bakanlığınca çıkarılacak gider avansı tarifesinde belirlenecek olan tutarı, dava açarken mahkeme veznesine yatırmak zorundadır.
+(2) Avansın yeterli olmadığının dava sırasında anlaşılması hâlinde, mahkemece, bu eksikliğin tamamlanması için davacıya iki haftalık kesin süre verilir.” hükmü getirilmiştir.
+Anılan maddenin gerekçesinde ise: “Madde ile, dava açılırken yargılama harçlarının mahkeme veznesine yatırılması zorunluluğu düzenlenmiştir.
+Maddede ayrıca, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunun’da (1086 sayılı HUMK) yer almayan, yeni bir düzenleme yapılarak, her türlü tebligat ücretleri, keşif giderleri, bilirkişi ve tanık ücretleri gibi giderleri karşılayacak tutarın, avans olarak davacı tarafından dava açarken yatırılması zorunluluğu getirilmiştir. Bu avansın yetmemesi durumunda ise tamamlanması için davacıya kesin süre verileceği hususu hüküm altına alınmıştır.
+Avans miktarının, davanın türü ve özelliklerine göre her yıl Adalet Bakanlığınca ilân edilecek tarifeye göre belirleneceği, maddede yer almıştır.
+Maddede yapılan bu düzenlemeyle, gerekli masrafların zamanında yatırılmamasından dolayı davaların gecikmesinin önüne geçilmesi amaçlanmıştır” ifadelerine yer verilmek suretiyle, her türlü tebligat ücretleri, keşif giderleri, bilirkişi ve tanık ücretleri gibi giderleri karşılayacak tutarın, avans olarak davacı tarafından dava açarken yatırılması zorunluluğu getirildiği vurgulanmıştır.
+03.04.2012 tarihli Resmi Gazete’de yayınlanan Hukuk Muhakemeleri Kanunu Yönetmeliğinin 45. maddesinde:
+“(1) Davacı, yargılama harçları ile her yıl Bakanlıkça çıkarılacak gider avansı tarifesinde belirlenecek olan tutarı dava açarken mahkeme veznesine yatırmak zorundadır. Gider avansı, her türlü tebligat ve posta ücretleri, keşif giderleri, bilirkişi ve tanık ücretleri gibi giderler için davacıdan alınan meblağı ifade eder.
+(2) Adli yardım talebiyle açılan dava ve işlerde adli yardım konusunda bir karar verilinceye kadar harç, gider ve delil avansı alınmaz. Kanunlardaki özel hükümler saklıdır.
+(3) Gider avansının yeterli olmadığının dava sırasında anlaşılması halinde, mahkemece bu eksikliğin tamamlanması için davacıya iki haftalık kesin süre verilir. Dava şartı olan gider avansının yatırılmaması veya tamamlanmaması halinde, dava, dava şartı yokluğundan reddedilir.
+(4) Taraflardan her biri ikamesini talep ettiği delil için mahkemece belirlenen avansı, verilen kesin süre içinde yatırmak zorundadır. Delil avansı, tarafların dayandıkları delillerin giderlerini karşılamak üzere mahkemece belirlenen kesin süre içinde ödemeleri gereken meblağı ifade eder. Taraflar birlikte aynı delilin ikamesini talep etmişlerse, gereken gideri yarı yarıya avans olarak öderler. Taraflardan biri avans yükümlülüğünü yerine getirmediğinde, diğer taraf bu avansı da yatırabilir. Delil avansını yatırmayan taraf, o delilin ikamesinden vazgeçmiş sayılır. Tarafların üzerinde tasarruf edemeyecekleri dava ve işlerle, kanunlardaki özel hükümler saklıdır…” düzenlemesine yer verilmiştir.
+Yönetmeliğin 45. maddesinde gider avansı ve delil avansı birlikte düzenlenmiş olup, gider avansının, her türlü tebligat ve posta ücretleri, keşif giderleri, bilirkişi ve tanık ücretleri gibi giderler için davacıdan alınan meblağı ifade ettiği, davacının, her yıl Bakanlıkça çıkarılacak gider avansı tarifesinde belirlenecek olan tutarı dava açarken mahkeme veznesine yatırmak zorunda olduğu, delil avansının ise tarafların dayandıkları delillerin giderlerini karşılamak üzere mahkemece belirlenen kesin süre içinde ödemeleri gereken meblağı ifade ettiği vurgulanmıştır.
+30.09.2011 tarihli Resmi Gazete’de yayımlanan Hukuk Muhakemeleri Kanunu Gider Avansı Tarifesinin 1. maddesinde tarifenin amacının; dava açılırken mahkeme veznesine yatırılacak olan gider avansının miktarı ile avansın ödenmesine ilişkin usul ve esasları belirlemek olduğu açıklanmıştır. Tarifenin 4. maddesinde gider avansı olarak, taraf sayısının beş katı tutarında tebligat gideri, dava dilekçesinde tanık deliline dayanılmış ve tanık sayısı belirlenmiş ise tanık sayısınca tanık asgari ücreti ve tebligat gideri, tanık sayısı belirtilmemiş ise en az üç tanık asgari ücreti ve tebligat gideri, dava dilekçesinde keşif deliline dayanılmış ise keşif harcı avansı ile birlikte 75 TL ulaşım gideri, dava dilekçesinde bilirkişi deliline dayanılmış ise Bilirkişi Ücret Tarifesinde davanın açıldığı mahkeme için öngörülen bilirkişi ücreti, diğer iş ve işlemler için 50 TL’nin davacı tarafından ödeneceği belirtilmiştir. Tarifenin 6. maddesinde tarifenin yürürlüğe girmesinden önce açılmış olan davalarda, tamamlanmış işlemleri etkilememek kaydıyla, Hukuk Muhakemeleri Kanunu'nun 120. maddesinin ikinci fıkrasına göre gider avansı ikmal ettirileceği açıklanmıştır.
+Tüm dosya kapsamından, davacının trafik kazası nedeniyle araç hasarından dolayı dava açtığı, ancak dava açarken yalnızca harç yatırdığı, herhangi bir gider avansı yatırmadığı, davacıya gider avansını tamamlaması için süre verilmesine ilişkin muhtıranın tebliğ için dahi dosyada ücret bulunmadığı, davacı tarafın dava açarken hiç gider avansı yatırmadığı anlaşıldığından davanın
+HMK.'nın 114/2. maddesi yollamasıyla, HMK.'nın 115/2. maddesi uyarınca davanın usulden reddine ilişkin aşağıdaki şekilde karar verilmiştir.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Davacı tarafça gider avansı yatırılmadığı anlaşıldığından DAVA ŞARTI YOKLUĞUNDAN DAVANIN REDDİNE,
+2-Alınması gerekli harç peşin alındığından yeniden alınmasına yer olmadığına,
+Dair, davacı vekilinin ve davalı tarafın yokluğunda kararın tebliğinden itibaren 2 haftalık süre içinde istinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.
