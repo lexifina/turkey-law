@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2018/479 E. , 2018/1430 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada Bursa 1. İş ve Bursa 3. Asliye Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, kurum işleminin iptali istemine ilişkindir.
+Bursa 1. İş Mahkemesince Yargıtay 7. Hukuk Dairesinin 11.10.2016 tarih, 2016/33288 - 2016/16246 E. K. sayılı olan bozma ilamına uyulmuş, B taraflar arasında işçi ve işveren ilişkisi bulunmadığı gibi uyuşmazlık da iş sözleşmesinden kaynaklanmamaktadır. 4904 sayılı Türkiye İş Kurumu Kanununun 20/son maddesinde idari para cezalarının genel esaslara göre tahsil edileceği düzenlenmiştir. Buna göre uyuşmazlığın çözümünde genel hukuk mahkemeleri görevli olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+Bursa 3. Asliye Hukuk Mahkemesi tarafından, davada 4857 sayılı Kanunun 92/3 fıkrasında ön görülen bütün koşulların mevcut olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+6100 sayılı HMK'nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.”
+6100 sayılı HMK'nın 23/2. maddesinde, “Yargıtayca verilen merci tayini kararları ile temyiz incelemesi sonucu kesinleşen göreve ve yetkiye ilişkin kararlar davaya ondan sonra bakacak mahkemeyi bağlar” hükümlerine yer verilmiştir.
+Somut olayda Bursa 1. İş Mahkemesince verilen uyuşmazlığın idari işleme dayandığı, davalı kurum tarafından tahakkuk ettirilen idari para cezalarına karşı yargı yolunun idari yargı olduğu gerekçesiyle idare mahkemesi görevli olduğundan davanın reddine dair verilen karar Yargıtay 7. Hukuk Dairesince somut olayda taraflar arasında işçi ve işveren ilişkisi bulunmadığı gibi uyuşmazlık iş sözleşmesinden de kaynaklanmamaktadır. 4904 sayılı Türkiye İş Kurumu Kanununun 20/son maddesi idari para cezalarının genel esaslara göre tahsil edileceğini düzenlemiştir. Buna göre uyuşmazlığın çözümünde genel hukuk mahkemeleri görevlidir. Mahkemece genel hukuk mahkemelerinin görevli olduğu yönünde görevsizlik kararı verilmesi gerekirken idare mahkemesinin görevli olduğu " denilerek bozulmuştur. Bu durumda davaya bakma görevinin Asliye Hukuk Mahkemesine ait olduğu özel dairenin kabulündedir. Özel Dairenin bozma kararının mahkemeleri bağlayıcılığı özelliği vardır.
+O halde uyuşmazlığın Bursa 3. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince Bursa 3. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 26/02/2018 gününde oy birliği ile karar verildi.
