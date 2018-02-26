@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/28900 E. , 2018/1956 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlunun iddiası, 2004 sayılı İcra ve İflas Kanunu'nun 168/5. maddesine dayalı borca itiraz niteliğindedir. Bu halde, itiraz hakkında İİK'nun 169/a maddesinin uygulanması gerekmekte olup; anılan maddenin 6. fıkrasında borçlunun itirazının icra mahkemesince esasa ilişkin nedenlerle reddi halinde takibin muvakkaten durdurulmuş olması koşuluyla alacaklının isteği üzerine borçlunun takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata mahkum edileceği hükme bağlanmıştır.
+Somut olayda; 01.04.2016 tarihli ara kararı ile alacak miktarının %15’i teminat karşılığında takibin tedbiren durdurulmasına karar verildiği, belirlenen teminatın 01.04.2016 tarihinde yatırılması üzerine, mahkemece icra dairesine takibin geçici olarak durdurulduğuna ilişkin müzekkere yazıldığı görülmektedir.
+Bu durumda; borçlunun borca itirazı esasa ilişkin nedenlerden reddedilmiş olup icra takibi muvakkaten durdurulduğuna göre, alacaklının isteği bulunduğu da gözetilmek suretiyle İİK'nun 169/a-6.maddesindeki açık düzenleme gereğince borçlu aleyhine tazminata hükmedilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.02.2018 gününde oybirliğiyle karar verildi.
