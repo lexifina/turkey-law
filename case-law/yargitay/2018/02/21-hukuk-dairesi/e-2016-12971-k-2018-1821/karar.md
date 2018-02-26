@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2016/12971 E. , 2018/1821 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, eşinden almakta olduğu dul aylığının yanı sıra babasından dolayı da ölüm aylığı bağlanması gerektiğinin tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+
+Dava; davacının eşinden aldığı aylık yanında babasından da ölüm aylığına hak kazandığının tespiti istemine ilişkindir.
+Mahkemece davanın kabulüne ve davacının eşinden aldığı ölüm aylığına ek olarak babası ...'dan dolayı da 01/03/2010 tarihinden itibaren ölüm aylığı bağlanması gerektiğinin tespitine karar verilmiştir.
+Dosyadaki kayıt ve belgelerden; davacının eşinin 30/10/1996 tarihinde, babasının ise 15/03/1996 tarihinde vefat ettikleri, her ikisinin de 506 sayılı Yasa kapsamında sigortalı oldukları, davacının eşinden dolayı ölüm aylığı aldığı, 06.02.2015 tarihinde ise babasından da aylık almak için tahsis talebinde bulunduğu, davalı Kurum tarafından ise yüksek olan aylığın bağlanacağının bildirildiği anlaşılmaktadır.
+Uyuşmazlık; ölen koca ve babadan dolayı, 506 sayılı Yasa gereğince ayrı ayrı ölüm aylığı bağlanıp bağlanamayacağı noktasında toplanmaktadır.
+Davanın yasal dayanağını oluşturan 21.06.1973 tarihli 1753 sayılı Kanunun 2. maddesi ile değişik, 506 sayılı Yasa'nın 68/VI. maddesi hükmüne göre; babasından dolayı hak sahibi olarak ölüm aylığı almaya hak kazanan kız çocuğunun, evliliğin son bulması ile kocasından da aylık almaya hak kazanması halinde bu aylıklardan fazla olanı ödenecektir. Buna göre 21.06.1973 tarihinden sonra ilk defa hem babasından hem de kocasından dolayı ölüm aylığına hak kazanan kişiye bu aylıklardan fazla olanı ödenecektir. Ancak 21.06.1973 tarihinden önce yasal engel olmadığından dolayı hem babasından hem de kocasından dolayı ölüm aylığına hak kazanan kişiye her iki aylığında bağlanması mümkündür.
+506 sayılı Yasa'ya 02.07.2005 tarih ve 5386 sayılı Yasa'yla eklenen geçici 91. madde hükmü ise; kız çocuklarına 06.08.2003 tarihinden önce bağlanan gelir ve aylıkların kendi çalışmaları dışında ... kuruluşlarından gelir veya aylık almaları halinde kesilmeyeceği yönündedir. 506 sayılı Yasa'nın geçici 91. maddesi 506 sayılı Yasa'nın 68. maddesini yürürlükten kaldırmamıştır. 06.08.2003 tarihinden önce de yasal engel nedeniyle kız çocuklarına her iki aylığın bağlanmasının mümkün olmadığı haller varlığını devam ettirecektir. İşte 506 sayılı Yasa'nın 21.06.1973 tarihli 1753 sayılı Kanun'un 2. maddesi ile değişik, 68/VI. maddesi bu hallerden birisidir. Geçici 91. maddede sözü edilen gelir ve aylıklar daha önce yasal engel bulunmaması nedeniyle iki ayrı ... yasası kapsamında bağlanan aylıklardır.
+Somut olayda, davacının; babasının öldüğü 15/03/1996 tarihinde, -hem babasından hem de kocasından dolayı ölüm aylığı almaya hak kazanan kişiye bu aylıklardan yüksek olanın ödeneceğini- belirten 506 sayılı Kanunun 68/VI. maddesinin 21.06.1973 tarihli 1753 sayılı Kanunun 2. maddesi ile değişik halinin yürürlükte olduğu, sonradan buna imkân tanıyan herhangi bir yasal düzenlemenin de yapılmadığı, davacının eşinden ölüm aylığı aldığı, buna göre 15/03/1996 tarihinde vefat eden babasından dolayı ölüm aylığına hak kazanamadığı anlaşılmasına rağmen davanın reddi yerine yazılı şekilde hüküm kurması isabetsiz olup bozma nedenidir.
+O halde davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 26.02.2018 gününde oybirliğiyle karar verildi.
