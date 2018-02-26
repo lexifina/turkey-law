@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1613 E. , 2018/1222 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Bakırköy 15. Ağır Ceza Mahkemesiyle Adana 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 9. Ağır Ceza Mahkemesinin 15/06/2017 gün ve 2017/279 E. 2017/229 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/02/2018 tarihinde oybirliğiyle karar verildi.
