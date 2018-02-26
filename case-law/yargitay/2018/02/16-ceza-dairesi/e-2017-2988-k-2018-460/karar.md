@@ -1,0 +1,33 @@
+16. Ceza Dairesi 2017/2988 E. , 2018/460 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Devletin birliğini ve ülke bütünlüğünü bozma
+Hüküm : İstanbul 1 nolu DGM'nin 31.10.2000 tarih ve 1994/166
+esas, 2000/214 karar sayılı ilamı ile verilen ve Yargıtay
+9. CD'nin 21.05.2001 tarih ve 2001/935 esas,
+2001/1690 karar sayılı ilamı ile onanarak kesinleşen
+kararın CMK'nın 323/1. maddesi uyarınca onanması
+
+Duruşmalı olarak yapılan inceleme sonunda gereği düşünüldü:
+Sanık müdafilerinin istinaf incelemesi talebinin, CMK'nın 264. maddesi gözetilerek, temyiz mahiyetinde olduğu kabul edilmek suretiyle yapılan incelemede;
+Kesin hükümde yer alan adli hataların düzeltilmesine ve hükümlü hakkında aynı fiil nedeniyle tekrar muhakeme yapılmasına imkan tanıyan yargılamanın yenilenmesi, olağanüstü kanun yollarının bir çeşidini oluşturmaktadır.
+Kesin hüküm, doğruluğu hukuken kabul edilen ve artık tartışılmayan bir mahkeme kararıdır. İstisnai olsa da uyuşmazlığın çözümünde “adli hata” denilen yanlışlıklar yapılmış olduğu sonradan öğrenilebilir. Bu durumda bazı önemli hataların giderilebilmesi ve hakikatin araştırılması suretiyle maddi gerçeğe ulaşılabilmesi "olağanüstü kanun yolu" ile mümkün olabilecektir.
+"Bu yolun istisnai olarak kabul edilmesinin nedeni, doğruluğu hukuken tartışılmayan “kesin hükmün" temellerinin bazı hallerde sarsılmış olması hükmün artık bu temel üzerinde oturmasının mümkün olmamasına dayanmaktadır. Hukuk barışının ve güvenliğinin sağlanması ne kadar önemli ise de, hukuka olan güvenin sağlanması da en az bu kadar önemlidir. Temelleri olmayan bir hüküm hukuk düzeni tarafından kabul edilemez. Bu nedenle yargılamanın yenilenmesi yolu, sadece çok istisnai hallerde mahkeme kararı ile açılabilmektedir." (Yenisey-Nuhoğlu, CMK 4. baskı 962. syf.).
+"Maddi gerçeğe ulaşmayı hedefleyen ceza muhakemesinde verilen ve kesinleşen hükmün sonradan maddi gerçeğe uyumlu olmadığı anlaşıldığı halde, kararın infazının aynı şekilde sürdürülebilmesi adli hatadan vazgeçilmemesi diğer bir anlatımla yeni ortaya çıkan bu durumların görmemezlikten gelinmesi, bir hukuk devletinde kabul edilemez. Her şeyden önce kesinleşmiş bir hükmün, doğru ve maddi bir gerçeğe uygun olduğu, yargılamanın hukuka uygun yürütüldüğü, meşru olduğu, adaletin tecelli ettiği varsayımının bu konudaki inancın kamu vicdanında tahribata uğraması, bozulan hukuk düzeninin yeniden tesis edilmesi ve hukuk barışının yeniden sağlanmasını zorunlu kılar" (Yenidünya-İçer, CMK 2016 baskı 835. syf.).
+Yargılamanın yenilenmesinin istisnai kanun yolu olduğu Yargıtay CGK’nın 11.03.2014 tarih, 2012/3-909 esas, 2014/121 sayılı kararında, "yargılamanın yenilenmesindeki amaç kanunda istisnai ve sınırlı olarak sayılan hallerin gerçekleşmesi halinde, gerçeğin araştırılması böylece toplumun ve sanığın menfaatinin korunması olduğundan, kesin hükme yönelik olarak ileri sürülen ve gerekli şartları taşımayan her türlü yenileme talebininin dikkate alınması söz konusu olmayacaktır" şeklinde vurgulanmıştır.
+Yargılamanın yenilenmesi talebini alan mahkemenin takip edeceği usul ve vereceği kararlar, 5271 sayılı CMK’da şu şekilde gösterilmiştir:
+Yargılamanın yenilenmesi istemi, hükmü veren mahkemeye sunulur. Bu mahkeme, duruşma yapmaksızın istemin kabule değer olup olmadığına karar verir (Madde 318/1-3).
+Yargılamanın yenilenmesi istemi, kanunda belirlenen şekilde yapılmamış veya yargılamanın yenilenmesini gerektirecek yasal hiçbir neden gösterilmemiş veya bunu doğrulayacak deliller açıklanmamış ise, bu istem kabule değer görülmeyerek reddedilir (Madde 319/1).
+Aksi hâlde yargılamanın yenilenmesi istemi, bir diyeceği varsa yedi gün içinde bildirmek üzere Cumhuriyet savcısı ve ilgili tarafa tebliğ olunur (Madde 319/2).
+Mahkeme, yargılamanın yenilenmesi istemini yerinde bulursa delillerin toplanması için bir naip hâkimi veya istinabe olunan mahkemeyi görevlendirebileceği gibi; kendisi de bu hususları yerine getirebilir (Madde 320/1).
+Delillerin toplanması bittikten sonra Cumhuriyet savcısı ve hakkında hüküm kurulmuş olan kişiden yedi günlük süre içinde görüş ve düşüncelerini bildirmeleri istenir (Madde 320/3).
+Yargılamanın yenilenmesi isteminde ileri sürülen iddialar, yeterli derecede doğrulanmaz veya 311'inci maddenin birinci fıkrasının (a) ve (b) bentleri ile 314'üncü maddesinin birinci fıkrasının (a) bendinde yazılı hâllerde işin durumuna göre bunların önce verilmiş olan hükme hiçbir etkisi olmadığı anlaşılırsa, yargılamanın yenilenmesi istemi esassız olması nedeniyle duruşma yapılmaksızın reddedilir (Madde 321/1).
+Aksi hâlde mahkeme, yargılamanın yenilenmesine ve duruşmanın açılmasına karar verir (Madde 321/2).
+Yeniden yapılacak duruşma sonucunda mahkeme, önceki hükmü onaylar veya hükmün iptali ile dava hakkında yeniden hüküm verir (Madde 323/1).
+Bu yasal düzenlemelere göre, yargılamanın yenilenmesi talebini alan mahkemenin öncelikle davanın kabule değer olup olmadığını duruşmasız olarak incelemesi, kabule değer bulmazsa reddetmesi (Madde 319/1), kabule şayan bulursa dayanılan delilleri toplaması, tarafların görüşlerini de alarak ya yargılamanın yenilenmesi istemini esassız olması nedeniyle duruşma yapılmaksızın reddetmesi (Madde 321/1) ya da yargılamanın yenilenmesine ve duruşmanın açılmasına karar vermesi (Madde 321/2) gerekir.
+Yargılamanın yenilenmesine karar vermişse bu kez serbestlik kuralı gereğince yeni bir yargılama yapacak, toplanan delilleri mevcut delillerle birlikte tartışıp değerlendirerek maddi gerçeğe ulaşmaya çalışacak ve sonuçta, önceki hükmü onaylayacak veya hükmün iptali ile dava hakkında yeniden hüküm verecektir (Madde 323/1).
+Bu açıklamalar ışığında somut yargılama değerlendirildiğinde; sanığın savunmasının alındığı, tanıkların duruşmada dinlendiği, toplanan delillerin tartışılıp değerlendirildiği anlaşılmakla;
+Yargılamanın yenilenmesi talebi üzerine Avrupa İnsan Hakları Mahkemesi kararında gösterilen ve sözleşmenin 6/1. maddesi kapsamında kalan ihlal nedenleri de nazara alınarak yapılan yargılama sonunda, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafilerinin temyiz dilekçeleriyle duruşmalı inceleme sırasında sanık müdafii Av. ... ’nın ileri sürdüğü yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.02.2018 tarihinde oybirliğiyle karar verildi.
+
+TEFHİM ŞERHİ:
+26.02.2018 tarihinde verilen iş bu karar, Yargıtay Cumhuriyet savcısı ...'nın huzurunda, duruşmada hükümlü ...’ın savunmasını yapmış bulunan Av. ...'nın yokluğunda, 04.04.2018 tarihinde usulen ve açık olarak tefhim olundu.
