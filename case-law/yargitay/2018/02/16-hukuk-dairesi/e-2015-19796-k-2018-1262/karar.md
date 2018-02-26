@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/19796 E. , 2018/1262 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ... Köyü çalışma alanında bulunan 117 ada 15 parsel sayılı 70,72 metrekare yüzölçümündeki taşınmaz malikinin kim olduğu tespit edilemediğinden beyanlar hanesinde parsel üzerindeki kargir evin ...’a ait olduğu şerhi yazılarak ... adına tespit edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davacının taşınmazın adına tescili istemine yönelik davasının reddine, muhdesat şerhinin iptaline yönelik davasının ise kabulüne, çekişmeli taşınmazın beyanlar hanesindeki şerhin kaldırılarak; "bu parsel üzerindeki kargir ev ... oğlu ...’a aittir" şerhinin yazılarak taşınmazın ... adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 26.02.2018 gününde oybirliği ile karar verildi.
