@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2017/6398 E. , 2018/1908 K.
+
+"İçtihat Metni"MAHKEMESİ :... Bölge Adliye Mahkemesi 21. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+26.9.2004 tarih ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanuna paralel olarak, 2004 sayılı İcra ve İflas Kanunu'nun temyiz ve karar düzeltmeye ilişkin hükümlerinde değişiklik yaparak istinaf ve temyiz ile ilgili hükümleri yeniden düzenleyen 18.3.2005 tarih ve 5311 sayılı Kanun ile İcra İflas Kanunu'na eklenen geçici 7. maddeye göre, 5311 sayılı Kanun hükümleri Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilen kararlar hakkında uygulanır.
+02/03/2005 tarih ve 5311 sayılı Kanun'un 24. maddesi ile değişik 2004 sayılı İİK'nun 363/1. maddesi ile aynı Kanunun bazı maddelerinde (m. 134/4, m. 97/5, m. 36/5 gibi), istinaf yoluna başvurulamayacak icra mahkemesi kararları sayılmıştır.
+Davacının icra mahkemesine başvurusu; ortaklığın giderilmesi davası akabinde yapılan ihalenin feshi istemine ilişkin olup, mahkemece, sulh hukuk mahkemesinin görevli olduğundan bahisle verilen görevsizlik kararı İİK.nun 134/4 maddesi gereği kesindir.
+Bu durumda Bölge Adliye Mahkemesince, İİK'nun 365/3. maddesi gereğince istinaf isteminin reddine karar verilmesi gerekirken, işin esasının incelenmesi doğru değil ise de, sonuçta istem reddedildiğinden bu husus bozma nedeni yapılamamıştır.
+Yargıtay’ca incelenmesi istenen Bölge Adliye Mahkemesi kararı, İİK’nın 365/3. maddesinde belirtildiği üzere kesin nitelikte olduğundan, 5311 sayılı Kanunla değişik İİK'nun 364. maddesi ve 6100 sayılı HMK'nın 366. maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352.maddesi uyarınca temyiz başvuru talebinin (REDDİNE), 26/02/2018 tarihinde oy birliğiyle karar verildi.
