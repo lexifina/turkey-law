@@ -1,0 +1,13 @@
+3. Hukuk Dairesi 2017/9100 E. , 2018/1611 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kiralananın tahliyesi davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacılar, murisleri ...ile davalı arasında 01.05.2008 başlangıç tarihli yedi yıl süreli kira sözleşmesi bulunduğunu, sözleşmenin süresinin uzatılmayacağını ve süre sonunda kiralananın tahliye edilmesi hususunu 06.02.2015 tarihli ihtarname ile davalıya bildirdikleri halde davalının tahliyeye yanaşmadığını belirterek davalının kiralanandan tahliyesine karar verilmesini istemişlerdir.
+Davalı cevap dilekçesi sunmamış, yargılamaya katılmamıştır.
+Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Davada dayanılan 01.05.2008 başlangıç tarihli yedi yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacılar tarafından sözleşmede kararlaştırılan sürenin dolmuş olması nedeniyle kiralananın tahliyesi talep edilmiş ise de; taşınmazın dükkan olarak kiralandığı, 6098 Sayılı Türk Borçlar Kanunu'ndaki düzenlemeye göre çatılı işyeri olduğu anlaşılmaktadır. 6098 Sayılı Türk Borçlar Kanunu'nun 347. maddesinde de konut ve çatılı işyeri kiralarında kiraya verenin ancak on yıllık uzama süresi sonunda bildirim yoluyla kira sözleşmesine son verebileceği belirlenmiştir. Aynı Kanun'un 350. ve müteakip maddelerinde ise, kira sözleşmesinin hangi hallerde dava yoluyla sonlandırılacağı; TBK'nun 354. Maddesinde de dava yoluyla kira sözleşmesinin sona erdirilmesine ilişkin hükümlerin kiracı aleyhine değiştirilemeyeceği düzenlenmiştir. Kiralananın niteliği ve tabi olduğu Yasa itibariyle fesih ve tahliye sebepleri sınırlı olup, kanunda yazılı olmayan bir nedenle davacılara tek taraflı bildirimle sözleşmeyi fesih hakkı vermediğinden, Mahkemece davanın reddine karar verilmesi gerekirken yazılı şekilde davanın kabulüne karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 26.02.2018 tarihinde oybirliğiyle karar verildi.
