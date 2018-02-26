@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2017/3936 E. , 2018/573 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca mahkumiyet
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+A-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK'nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+B- Sanık ... yönünden kurulan mahkumiyet hükmüne yönelik temyize gelince;
+1-Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden, suç tarihinin gerekçeli karar başlığında "16.02.2016" yerine "16.02.2015-06.05.2014" olarak yazılması;
+2-Uyap üzerinden yapılan incelemede sanık ... hakkında silahlı terör örgütüne üye olma suçundan açılan Bakırköy 1. Çocuk Ağır Ceza Mahkemesinin 2014/194 E. sayılı dava dosyasının derdest olduğu anlaşılmış ise de 02.12.2009 tarihli yakalama ile temadinin kesildiği tespit edilmiş; Dairemizin 2017/2100 E. sayılı dosyasının incelenmesinde ise sanık henüz yakalanmadan hakkında silahlı terör örgütüne üye olma suçundan Mardin Cumhuriyet Başsavcılığının 18.01.2015 tarih ve 2015/135 E. sayılı iddianamesi ile açılan davada sanığın yakalama tarihinin 16.02.2016 olduğu anlaşılmakla; Mardin Cumhuriyet Başsavcılığının iddianamesi ile hukuki kesintinin gerçekleştiği ancak temadinin kesilmesi için hukuki kesinti ile birlikte fiili kesintinin de gerçekleşmesi gerektiği, silahlı terör örgütüne üye olma suçunun temadi eden suçlardan olması ve temadinin yakalanma ile kesileceği dikkate alınarak; mükerrer yargılamanın ve cezalandırılmanın önlenmesi bakımından dairemizin 2017/2100 Esas sayılı dosyasında kayıtlı olan Mardin 1. Ağır Ceza Mahkemesinin 01.11.2016 tarih ve 2015/241 E – 2016/330 K sayılı dosyası ile iş bu dava dosyası birleştirilip deliller bir bütün halinde değerlendirildikten sonra hukuki durumun buna göre tayin ve takdiri gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, atılı suç için yasa maddesinde öngörülen ceza miktarı ve sanığın tutuklulukta geçirdiği süre dikkate alınarak tutukluluk halinin devamına, 26.02.2018 tarihinde oybirliğiyle karar verildi.
