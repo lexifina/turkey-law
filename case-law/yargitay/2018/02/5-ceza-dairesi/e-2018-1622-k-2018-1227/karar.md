@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1622 E. , 2018/1227 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; Sivas 4. Asliye Ceza Mahkemesiyle Karşıyaka 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Sivas 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karşıyaka 4. Asliye Ceza Mahkemesinin 21/09/2017 gün ve 2017/658 E. 2017/797 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/02/2018 tarihinde oybirliğiyle karar verildi.
