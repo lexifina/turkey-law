@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1399 E. , 2018/1186 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Ermenek Ağır Ceza Mahkemesiyle Karaman Ağır Ceza Mahkemesi ve Şanlıurfa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre yerinde görülmeyen Şanlıurfa 1. Ağır Ceza Mahkemesinin 27/07/2017 gün ve 2017/516 E. 2017/191 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/02/2018 tarihinde oybirliğiyle karar verildi.
