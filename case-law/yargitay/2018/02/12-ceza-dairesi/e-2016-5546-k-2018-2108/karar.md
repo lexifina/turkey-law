@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/5546 E. , 2018/2108 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 51/1-3 madderi gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanık müdafiinin sanığın kusurunun olmadığına, katılanlar vekilinin ise olayda sanık hakkında bilinçli taksir hükümlerinin uygulanması gerektiğine, az ceza tayin edildiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanığın dört şeritli yolda otomobiliyle seyir halindeyken karşıdan karşıya geçmek için sol taraftan yaya olarak yola giren ...’ı görmesi üzerine frene bastığı, yolun 3.şeridi üzerinde yayaya aracının ön kısımları ile çarptığı, sağa manevra yaparak çarpma yerine göre 53 metre lastik savurma izi ile yolun sağ tarafındaki kaldırıma çıktığı, kaldırımda bulunan tali yol levhasını yerinden sökerek 12 metre seyirle sağ taraftaki ağaçlık alana girdiği, burada bulunan ağaçlara zarar vererek 41 metre seyrettikten sonra durabildiği, yayanın trafik kazasına bağlı travma ve ileri düzeyde vücut bütünlüğünün bozulması sonucu öldüğü olayda; çarpma eyleminin yayanın orta refrüjden 5.30 metre içeri girdikten sonra gerçekleşmesi, kaza sonrasındaki fren izi mesafesi ve kaza yerinden durma anına kadarki seyir mesafesine göre; sanığın olay anındaki hızının teknik bilirkişi raporu ile tespiti yapılıp eyleminin bilinçli taksir kapsamında kalıp kalmadığı belirlendikten sonra sanığın hukuki durumunun takdir ve tayini gerekirken, eksik incelemeye dayalı olarak yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 26.02.2018 tarihinde oybirliğiyle karar verildi.
