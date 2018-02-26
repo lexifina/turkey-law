@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2015/1709 E. , 2018/1841 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanık hakkında tekerrüre esas alınan Sakarya 3. Asliye Ceza Mahkemesi'nin 23.12.2011 gün ve 2007/859 E., 2011/873 K. sayılı mahkumiyete konu ilamlarda da TCK’nın 58. maddesinin uygulanmış olması nedeniyle sanığın ikinci kez mükerrir sayılması gerekirken, mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi ile yetinilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrür esas alınan Sakarya 3. Asliye Ceza Mahkemesi'nin 23.12.2011 gün ve 2007/859 E., 2011/873 K. sayılı ilamında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları, bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince isteme aykırı olarak BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanık hakkında Sakarya 3. Asliye Ceza Mahkemesi'nin 23.12.2011 gün ve 2007/859 E., 2011/873 K. sayılı ilamındaki hakaret suçundan verilen cezanın tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA,
+2- Sanık hakkında işyeri dokunulmazlığını bozma suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür. Ancak;
+I- İddianamede, sanık hakkında 5237 sayılı TCK'nın 119/1-c maddesinin uygulanması talep edilmediği halde, ek savunma hakkı verilmeden uygulanmak suretiyle 5271 sayılı CMK’nın 226. maddesine aykırı davranılması,
+II- Sanığın adli sicil kaydında yer alan ve tekerrür esas alınan Sakarya 3. Asliye Ceza Mahkemesi'nin 23.12.2011 gün ve 2007/859 E., 2011/873 K. sayılı ilamında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 26.02.2018 tarihinde oybirliğiyle karar verildi.
