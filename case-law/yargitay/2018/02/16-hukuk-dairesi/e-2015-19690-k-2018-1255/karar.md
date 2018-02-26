@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2015/19690 E. , 2018/1255 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı ... İdaresi, dava konusu taşınmazların ... olduğunu ileri sürerek mera komisyon kararının iptalini ve taşınmazların ... adına ... vasfıyla tescilini talep etmiş olup, ... yönünden değerlendirme yapılması zorunludur. Davanın belirtilen niteliğine göre, temyiz inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun İş Bölümüne İlişkin 20.01.2017 tarih ve 2017/1 sayılı kararı uyarınca 20. Hukuk Dairesi'nin görev alanına girdiği halde Yargıtay Hukuk İş Bölümü İnceleme Kurulu'nun 01.12.2015 tarih ve 2015/22652-22560 Esas, Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 20. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken maddi hata sonucu Dairemize gönderildiği ve esas defterine kaydedildiği anlaşılmakla, dosyanın Yargıtay 20. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Yargıtay Hukuk İş Bölümü İnceleme Kurulu’na GÖNDERİLMESİNE, 26.02.2018 gününde oybirliğiyle karar verildi.
