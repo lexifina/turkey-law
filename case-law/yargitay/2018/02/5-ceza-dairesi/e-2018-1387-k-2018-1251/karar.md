@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1387 E. , 2018/1251 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara Batı 1. Ağır Ceza Mahkemesiyle Bakırköy 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 16. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara Batı 1. Ağır Ceza Mahkemesinin 29/11/2017 gün ve 2017/423 E. 2017/453 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/02/2018 tarihinde oybirliğiyle karar verildi.
