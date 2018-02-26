@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2016/18823 E. , 2018/936 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, davacı şirket tarafından davalı şirkete mermer siparişi verildiğini, bu kapsamda davalı emrine müvekkilinin keşideci olduğu 28/07/2014 keşide tarihli 5.000.TL meblağlı Şekerbank ... Şubesi'nin ... nolu çekin davalıya teslim edildiğini, çek bedelinin vade tarihinde banka hesabından tahsil edildiğini, sipariş edilen mermerlerin davacıya teslim edilmediğini ileri sürerek çek bedeli 5.000,00 TL nin dava tarihinden itibaren işleyecek ticari faiziyle tahsilini talep ve dava etmiştir.
+Davalı vekili, davacı tarafından davalı şirkete verilmiş herhangi bir sipariş bulunmadığını,dava konusu çek üzerinde avali bulunan ... tarafından sipariş verildiğini,sipariş fişine malların kendisine teslim edilmesini ve faturanın davacı adına düzenlenmesini talep ettiğini,sipariş ile birlikte davacıya ait dava konusu çekin avalisti tarafından davalıya teslim edildiğini, çek karşılığı malların da siparişi veren ...'e teslim edildiğini savunarak davanın reddini istemiştir.
+Mahkemece yapılan yargılama sonucunda,dava konusu çekin davacı firma tarafından davalı firmadan sipariş ettiği bir kısım mermer siparişi için düzenlendiği ve dava dışı ...'e teslim edildiği, ...'in de aval şerhi düşerek çeki davalı firmaya teslim ettiği, davalı firmanın da sipariş konusu mermerleri ...'e teslim ettiği, hayatın olağan akışı içerisinde çeki getiren kişiye malların teslim edilmesinin, aksine bir talimat yoksa hayatın olağan akışına uygun olduğu, çek bedeli karşılığı malların davalı şirket tarafından teslim edildiği ve bu bağlamda davalının edimini ifa ettiğinin aksine dosyada bir delil bulunmadığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davacıdan alınmasına, 26/02/2018 gününde oybirliğiyle karar verildi.
