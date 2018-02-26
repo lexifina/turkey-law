@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1386 E. , 2018/1250 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 55. Asliye Ceza Mahkemesiyle Kula Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 55. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kula Asliye Ceza Mahkemesinin 12/10/2017 gün ve 2017/345 E. 2017/614 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/02/2018 tarihinde oybirliğiyle karar verildi.
