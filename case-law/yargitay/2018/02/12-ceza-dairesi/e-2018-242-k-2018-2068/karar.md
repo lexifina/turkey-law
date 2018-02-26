@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/242 E. , 2018/2068 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun ESASTAN REDDİNE
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 21/02/2017 tarih, 2017/560 - 2017/588 sayılı "istinaf başvurusunun esastan reddine" ilişkin kararı davacı vekili ve davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin, davacının maddi ve manevi zararının daha fazla olduğuna, davalı vekilinin ise davanın yetkili mahkemede, süresi içerisinde açılmadığına, hükmedilen manevi tazminat miktarının fazla olduğuna ve lehlerine vekalet ücreti takdir edilmesi gerektiğine ilişkin sair itirazlarının reddine, ancak
+Maddi tazminatın, davacının tutuklu kaldığı döneme ilişkin net asgari ücret üzerinden hesaplanan ‘’21.686,85’’ TL yerine, bu miktara, genel sağlık ve malullük, yaşlılık, ölüm sigorta payı eklemek suretiyle hesaplanan hatalı bilirkişi raporuna dayanılarak ‘’31,453,71’’ TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5271 sayılı CMK'nın 303/1. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı madde uyarınca düzeltilmesi mümkün bulunduğundan, davacı lehine hükmolunan maddi tazminat miktarının “21.686,85” TL ye, indirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesinin 21/02/2017 tarih, 2017/560 - 2017/588 sayılı kararına karşı yapılan temyiz isteminin isteme uygun olarak CMK.nın 302/1. maddesi uyarınca ESASTAN REDDİNE, 26/02/2018 tarihinde oybirliğiyle karar verildi.
