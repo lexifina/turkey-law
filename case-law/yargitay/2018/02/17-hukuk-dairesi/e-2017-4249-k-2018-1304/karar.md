@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2017/4249 E. , 2018/1304 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+-K A R A R-
+6100 sayılı HMK'nın geçici 3/2. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 434/2 ve son maddeleri gereğince, temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödeneceği, eksik ödenmesi halinde verilecek 7 günlük kesin süre içinde tamamlanacağı, eksikliğin giderilmemesi halinde kararın temyiz edilmemiş sayılmasına karar verileceği hükme bağlanmıştır.Nisbi temyiz harcının yatırılması için mahkemece düzenlenen muhtıralar, temyiz eden dahili davalılara tebliğ edildiği halde, muhtırada belirtilen nispi temyiz karar harcının temyiz eden dahili davalılar tarafından verilen kesin süre içinde yatırılmadığı görülmüştür. Temyiz eden dahili davalılar ...ve ...'un temyiz dilekçeleri hakkında harcı tamamlamamaları nedeniyle ek karar verilip ilgililerine tebliğ edilmişse de diğer temyiz eden dahili davalılar ..., ... ve ... temyiz dilekçeleri hakkında herhangi bir karar verilmediğinden, 1086 sayılı HUMK'nun 434. maddesi gereğince ek karar verilmek ve bu kararların dahili davalılar ..., ... ve ...'a tebliğ edilip temyiz süreleri beklenilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 26/02/2018 tarihinde oybirliğiyle karar verildi.
