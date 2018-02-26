@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1388 E. , 2018/1252 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Konya 4. Ağır Ceza Mahkemesiyle İstanbul 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 4. Ağır Ceza Mahkemesinin 10/11/2017 gün ve 2017/455 E. 2017/364 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/02/2018 tarihinde oybirliğiyle karar verildi.
