@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2016/15588 E. , 2018/1316 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkili şirkete kasko sigortalı araca, davalıların işleteni ve sürücüsü olduğu aracın çarpması sonucu hasarlandığını, sigortalı araçta meydana gelen hasar bedelinin müvekkili şirket tarafından sigortalısına ödendiğini belirterek, 13.900,00 TL'nin ödeme tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.Davalı ...; davanın reddini savunmuştur.Davalı ...; usulüne uygun tebliğe rağmen davaya cevap vermemiştir.Mahkemece, iddia, savunma, toplanan delillere göre; açılan davanın kabulüne, 13.900,00 TL alacağın ödeme tarihi olan 11/11/2013 tarihiden itibaren işleyecek ticari avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, karar verilmiş; hüküm, davalı ... tarafından süresi içerisinde temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı ...’in yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 712,10 TL kalan onama harcının temyiz eden davalı ...'den alınmasına, 26/02/2018 gününde oybirliğiyle karar verildi.
