@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/5039 E. , 2018/2062 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık müdafii ve katılan vekilinin temyizine göre yapılan incelenmede;
+Dosya kapsamına göre, sanığın gümrük işlemlerine tabi tutulmaksızın kaçak olarak ülkeye sokan 1060 karton bandrolsüz sigarayı ticari maksatla bulundurmak eyleminden ibaret somut olayda, sanığın 5607 sayılı Kanunun 3/18. maddesi uyarınca teşdiden cezalandırılmasına karar verilmiş olmakla; Hükümden sonra 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile 5607 sayılı Kanunun 3/18. maddesinde değişiklik yapıldığı, sanığın eyleminin kaçakçılık fiiline iştirak etmeksizin kaçak olarak ülkeye sokulan suça konu eşyayı ticari maksatla bulundurmak eyleminden dolayı 5607 sayılı Kanunun 3/10. maddesindeki "Kaçakçılık suçunun konusunu oluşturan eşyanın akaryakıt ile tütün, tütün mamulleri, etil alkol, metanol ve alkollü içkiler olması halinde, yukarıdaki fıkralara göre verilecek cezalar yarısından iki katına kadar artırılır, ancak bu fıkranın uygulanması suretiyle verilecek ceza üç yıldan az olamaz." şeklindeki düzenlemeye nazaran; 6545 sayılı Yasa ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanununun 3/1-10. maddeleri ile 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddelerinin ilgili tüm hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe yasanın belirlenmesinin gerekmesi,
+Dava konusu kaçak eşyanın miktarı itibariyle nakil aracı ile taşınmasının zorunlu olması yine araç ve eşyanın değeri itibariyle aracın müsaderesinin 5237 sayılı TCK.nun 54/3. maddesi gereğince işlenen suça nazaran daha ağır sonuçlar doğurmayacağı gibi hakkaniyete de aykırılık oluşturmayacağı gözetilmeden suça konu nakil aracının müsaderesi yerine yazılı şekilde iadesine karar verilmesi,
+Yasaya aykırı, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 26.02.2018 günü oybirliğiyle karar verildi.
