@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/25829 E. , 2018/2119 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 12.12.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ANKARA 3. Asliye Ceza Mahkemesinin 08.11.2017 gün ve 2017/327 esas, 2017/629 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Dosya içerisinde mevcut 13.01.2012 tarihli ekspertiz raporuna göre sanıktan ele geçen tabanca üzerinde sonradan değişiklik yapılarak 6136 sayılı Yasa kapsamında yasak bir silah haline getirildiğinin belirtilmesi karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Bozma üzerine; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 27.02.2018 gününde oybirliğiyle karar verildi.
