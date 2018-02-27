@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2015/15536 E. , 2018/1328 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili ... tarafından, davalı ... aleyhine 22/01/2014 gününde verilen dilekçe ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 10/03/2015 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili tarafından istenilmekle daha önceden belirlenen 27/02/2018 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacılar adına gelen olmadı, karşı taraftan davalı vekili Avukat ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Davaya konu olaya ilişkin...Cumhuriyet Başsavcılığının 2014/10898 Soruşturma nolu dosyasının dava dosyası arasında olmadığı anlaşılmaktadır. Şu halde anılan soruşturma dosyasının dosyaya alınması sağlanmalıdır.
+SONUÇ: Yukarıda bildirilen şekilde işlem yapılmak üzere dava dosyasının mahal mahkemesine GERİ ÇEVİRİLMESİNE 27/02/2018 gününde oybirliğiyle karar verildi.
