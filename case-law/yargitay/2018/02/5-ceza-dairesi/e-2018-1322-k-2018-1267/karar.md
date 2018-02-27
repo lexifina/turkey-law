@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1322 E. , 2018/1267 K.
+
+"İçtihat Metni"Kişilerin huzur ve sükununu bozma suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 10. Ağır Ceza Mahkemesiyle Diyarbakır 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 10. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 1. Ağır Ceza Mahkemesinin 15/11/2017 gün ve 2017/444 E. 2017/435 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/02/2018 tarihinde oybirliğiyle karar verildi.
