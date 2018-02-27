@@ -1,0 +1,17 @@
+8. Hukuk Dairesi 2017/5413 E. , 2018/2833 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İcra Takibine İtirazın Kaldırılması
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup, hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı alacaklı tarafından davalı borçlu aleyhine kira alacağı istemli olarak başlatılan icra takibine davalı borçlunun itirazı üzerine davacı icra mahkemesinden itirazın kaldırılması isteminde bulunmuş mahkemece davanın kabulüne karar verilmiş karar davalı borçlu tarafından temyiz edilmiştir.
+1- Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+2- Davalı borçlu vekilinin bir kısım alacağa ilişkin temyiz itirazlarına gelince;
+Davacı alacaklı, 01/12/2014 başlangıç tarihli ve üç yıl süreli yazılı kira sözleşmesine dayanarak 21/07/2015 tarihinde başlattığı icra takibi ile ödenmeyen sekiz aylık ve muaccel hale gelen altı aylık kira bedeli olmak üzere toplam 140.000,00 TL kira alacağının tahsilini talep etmiş, davalı borçlu süresinde verdiği itiraz dilekçesi ile borca itiraz etmiştir.
+Kiracı aleyhine düzenleme yasağı başlıklı 6098 Sayılı Türk Borçlar Kanununun 346. Maddesinde; kiracıya kira bedeli ve yan giderler dışında başka bir ödeme yükümlülüğü getirilemeyeceği, özellikle kira bedelinin zamanında ödenmemesi halinde ceza koşulu ödeneceğine veya sonraki kira bedellerinin muaccel olacağına ilişkin anlaşmaların geçersiz olduğu hüküm altına alınmıştır.
+Kiracıyı koruma amacıyla getirilen TBK.nun 346. maddesindeki bu yasal düzenlemenin kamu düzenine ilişkin olduğu kuşkusuzdur. Bununla birlikte 6217 Sayılı Yasanın geçici 2.maddesinde değişiklik yapan 6353 Sayılı Yasanın 53.maddesine göre; kiracının Türk Ticaret Kanunun'da tacir olarak sayılan kişiler ile özel hukuk ve kamu hukuku tüzel kişileri olduğu işyeri kiralarında 6098 Sayılı Türk Borçlar Kanununun 323, 325, 331, 340, 343, 344, 346 ve 354'ncü maddelerinin 01.07.2012 tarihinden itibaren 8 yıl süreyle uygulanamayacağı, bu halde kira sözleşmelerinde bu maddelerde belirtilmiş olan konulara ilişkin olarak sözleşme serbestisi gereği kira sözleşmesi hükümlerinin tatbik olunacağı da öngörülmektedir.
+Takip dayanağı kira sözleşmesinde kira bedelinin zamanında ödenmemesi halinde sonraki kira bedellerinin muaccel olacağına dair düzenleme yer almamaktadır. Bu durumda somut olayda muaccel aylar kira alacağının takip konusu yapılması mümkün değildir. Mahkemece muaccel hale gelen altı aylık kira alacağı yönünden itirazın kaldırılması talebinin reddine karar verilmesi gerekirken yazılı gerekçe ile davanın tümden kabulüne karar verilmesi doğru değildir.
+SONUÇ: Yukarıda (2) numaralı bentte açıklanan nedenle,davalı vekilinin temyiz itirazlarının kabulü ile hükmün İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, (1) numaralı bentte yazılı nedenlerle sair temyiz itirazlarının reddine, taraflarca İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine, 27.02.2018 tarihinde oybirliğiyle karar verildi.
