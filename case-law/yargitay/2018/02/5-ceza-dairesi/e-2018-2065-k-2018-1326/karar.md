@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2065 E. , 2018/1326 K.
+
+"İçtihat Metni"Kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf suçundan sanık ... hakkında yapılan yargılama sırasında; Başkale 1. Asliye Ceza Mahkemesiyle Söke 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen Söke 2. Asliye Ceza Mahkemesinin 21/02/2017 gün ve 2016/540 E. 2017/122 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/02/2018 tarihinde oybirliğiyle karar verildi.
