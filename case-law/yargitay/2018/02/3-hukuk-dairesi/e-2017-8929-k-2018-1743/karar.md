@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2017/8929 E. , 2018/1743 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kiralananın tahliyesi davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davacı; davaya konu taşınmazın 01.05.1997 başlangıç tarihli bir yıl süreli kira sözleşmesi ile davalının babasına kiraya verildiğini, 10 yıllık uzama süresinin dolduğunu ileri sürerek, davalının tahliyesini istemiştir.
+Davalı; ihtarın süresinde olmadığı, ihtar gönderilen babasının 12.07.2010 tarihinde öldüğünü savunarak, davanın reddini dilemiştir.
+Mahkemece, fesih bildiriminin kiracının bütün mirasçılarına gönderilmesi gerektiği gerekçesiyle davanın reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Davalının vekalet ücretine ilişkin temyiz itirazlarına gelince; Avukatlık Asgari Ücret Tarifesinin 9.maddesi gereğince "tahliye davalarında 1 yıllık kira bedeli tutarı üzerinden tarifenin 3. kısmı gereğince hesaplanacak miktarın tamamı vekalet ücreti olarak hükmedilir." Mahkemece davacı tarafından açılan tahliye davası esastan reddedildiğinden kendisini vekille temsil ettiren davalı yararına nispi vekalet ücretine hükmedilmesi gerekirken davalı lehine 900 TL maktu vekalet ücretine hükmedilmesi doğru değil ise de bu yanlışlığın düzeltilmesi için hükmün bozularak yeniden yargılama yapılmasında fayda
+görülmediğinden hüküm fıkrasında davalı lehine takdir edilen vekalet ücretine ilişkin " ...900 TL ücreti vekaletin davacıdan alınarak davalıya verilmesine" yönündeki bendin hükümden çıkartılarak, yerine “1.224 TL nisbi vekalet ücretinin davacıdan alınarak davalıya verilmesine” ibaresi eklenmek sureti ile hükmün 6100 sayılı HMK'ya 6217 Sayılı Kanunla eklenen geçici 3. madde hükmü gözetilerek HUMK.nın 438.maddesi uyarınca düzeltilmesine ve bu düzeltilmiş şekli ile onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz olunan kararın 6100 sayılı HMK'ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK'nın 428.maddesi uyarınca davalı yararına DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde temyiz eden davalıya iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 27.02.2018 tarihinde oybirliği ile karar verildi.
