@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/1033 E. , 2018/1509 K.
+
+"İçtihat Metni"
+... adına Av. ... ile SGK Başkanlığı adına Av. ... Kandemir arasındaki dava hakkında ... İş Mahkemesinden verilen 23.02.2017 günlü ve 2016/348-2017/72 sayılı karara karşı davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine .... Bölge Adliye Mahkemesi 33. Hukuk Dairesinin 15.12.2017 gün ve 2017/905-2017/1166 sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava konusu ödeme emrinde belirtilen 1197058 nolu işyeri sicil dosyasının ve varsa bu işyeri için davacı yönünden zamanaşımını kesen veya durduran (söz konusu ödeme emrini etkileyecek düzeyde) herhangi bir işlemin bulunup bulunmadığı ile buna dayanak evrakların ikmali için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 27.02.2018 gününde oybirliğiyle karar verildi.
