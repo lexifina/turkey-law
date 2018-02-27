@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1186 E. , 2018/1290 K.
+
+"İçtihat Metni"Sistemi engelleme, bozma, verileri yok etme veya değiştirme suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 7. Asliye Ceza Mahkemesiyle İzmir 15. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 15. Asliye Ceza Mahkemesinin 09/06/2017 gün ve 2017/487 E. 2017/548 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/02/2018 tarihinde oybirliğiyle karar verildi.
