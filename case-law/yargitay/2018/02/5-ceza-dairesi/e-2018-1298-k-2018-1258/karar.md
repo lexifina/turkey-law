@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1298 E. , 2018/1258 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 15. Asliye Ceza Mahkemesiyle İstanbul 40. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve İzmir 15. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 40. Asliye Ceza Mahkemesinin 05/07/2017 gün ve 2016/491 E. 2017/405 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/02/2018 tarihinde oybirliğiyle karar verildi.
