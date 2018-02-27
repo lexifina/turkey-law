@@ -1,0 +1,23 @@
+9. Hukuk Dairesi 2017/2403 E. , 2018/4312 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK (İŞ) MAHKEMESİ
+
+DAVA : Davacı, kıdem tazminatı, ihbar tazminatı ile yıllık izin ücreti, fazla mesai ücreti, hafta tatili ücreti, ulusal bayram ve genel tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kabulüne karar verilmiştir.
+Hüküm süresi içinde davalı avukatı temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+YARGITAY KARARI
+
+A) Davacı İsteminin Özeti:
+Davacı vekili dava dilekçesinde özetle; davacının davalı ... Belediyesinde 08/04/2008-13/05/2014 tarihleri arasında çalıştığını, davalı Belediyenin davacı işçiyi alt işverenler vasıtasıyla çalıştırdığını, davalı ... bünyesindeki dönemde park ve bahçelerde bahçıvan olarak çalıştığını, davalı Belediyenin asıl işveren olduğunu, iş sözleşmesinin belirsiz süreli olup en az 5 yıl sürdüğü, müvekkilinin yıllık izinleri kullandırılmadığını, hafta tatillerinde ve ulusal bayram ve genel tatillerde dahi çalıştırıldığını, davalı ... Belediyesinin müvekkilinin iş akdini haksız ve bildirimsiz olarak feshettiğini ileri sürerek; kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti, fazla çalışma ücreti, hafta tatili ücreti, ulusal bayram ve genel tatil ücreti alacaklarını istemiştir.
+B) Davalı Cevabının Özeti:
+Davalı ... Başkanlığının vekili cevap dilekçesinde özetle; davacının talep etmiş olduğu tüm işçilik alacakları yönünden zamanaşımı itirazında bulunduklarını, davacının taşeron firmaların nezdinde Belediye Fen işleri Müdürlüğü bünyesinde çalıştığını, belirli süreli iş sözleşmesi ile çalıştığı için süresi sona erdiğinde ihaleyi alan yeni taşeronun davacıyı işe alıp almamakta serbest olduğunu, uygun görüldüğü sürece yıllık izin kullandırıldığını, hafta içi günlerde 08:00-17:00 saatleri arası, Cumartesi günleri ise 08:00-13:00 saatleri arasında çalıştırıldığını, davacının her hafta tatilinde ulusal bayram ve genel tatillerde çalıştığı iddiasının gerçeği yansıtmadığını savunarak davanın husumetten reddini istemiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece özetle; SGK kayıtları,toplanan delillerin değerlendirilmesinde; davacıya ait sigorta hizmet cetveli çerçevesinde davalının süresinde zamanaşımı definde bulunduğu, dolayısıyla hesaplamaların buna göre yapıldığı, iş akdinin haklı nedenle feshedildiğinin ispat külfeti davalı işveren üzerinde olup iş akdinin feshine dair dosya kapsamında bilgi ve belge bulunmadığı, davacının iş akdinin haksız ve bildirimsiz feshedildiği, tüm bilgiler dikkate alındığında davacının 6.483,27-TL. Kıdem tazminatı, 1.684,15-TL ihbar tazminatı, 2.297,01-TL yıllık izin ücreti, 3.720,03-TL fazla çalışma ücreti, 636,10-TL genel tatil ücreti, 2.459,36-TL hafta tatili ücreti olmak üzere hak edebileceği net tazminat ve alacakları toplamının 17.279,91-TL. olduğu bilirkişi raporuyla belirlenmiş olup, alınan bilirkişi raporunun denetime açık, hükme esas alınabilir nitelik ve yeterlikte olduğu anlaşılmakla, davanın kabulüne karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+D) Temyiz:
+Kararı davalı temyiz etmiştir.
+E) Gerekçe:
+1- Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Somut uyuşmazlıkta; davacı tarafından açılan dava, belirsiz alacak davası türlerinden kısmi eda, külli tespit davası niteliğinde olduğundan, kıdem tazminatı dışındaki alacakların ıslahla arttırılan miktarlarına ıslah tarihinden itibaren faiz yürütülmesi gerekirken, bu alacakların tamamına dava tarihinden itibaren faiz yürütülmesi hatalı olup bozma sebebi ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı HMK'nun geçici 3/2. maddesi yollaması ile 1086 sayılı HUMK.nun 438/7. maddesi uyarınca düzeltilerek onanmasına karar verilmiştir.
+F)Sonuç:
+Hüküm fıkrasının fazla mesai,hafta tatili, genel tatil ücretlerine ilişkin bentlerinin çıkartılarak yerine;
+“Davanın KISMEN KABULÜ ile, net 3.720,03 TL fazla mesai ,net 2.459,36 TL hafta tatili ve net 636,10 TL genel tatil ücreti alacaklarının 500 er TL’ sinin dava tarihi olan 30.12.2014 tarihinden itibaren, bakiye miktarlarının ıslah tarihi olan 17.05.2016 tarihinden itibaren bankalarca mevduata uygulanan en yüksek faizleri ile birlikte davalıdan tahsili ile davacıya ödenmesine” bendinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edenlerden davalıya yükletilmesine, 27.02.2018 tarihinde oy birliğiyle karar verildi.
