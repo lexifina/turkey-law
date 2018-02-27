@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2016/18738 E. , 2018/2498 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davacı avukatınca duruşmalı, davalı avukatınca duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vekili avukat ... ile davalı vekili avukat ...'nün gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, mülkiyeti davalıya ait taşınmazı 14/11/2014 tarihinde satın aldığını, evin davacıya gösterilmeden önce iç kısımdaki çatlakların sıva ile doldurulduğunu, üstünün ise duvar kağıdı ile kaplandığını, dış kısmındaki çatlakların ise emlakçı tarafından reklam broşürü ile kapatıldığını, davacının evi gezerken bu çatlakları görmediğini, taşındıktan sonra bu durumu fark ettiğini ileri sürerek, gizli ayıplı taşınmazın satıcıya iadesine, davacının yapmış olduğu masraflar ile birlikte satış bedeli olan 77.500,00 TL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile taşınmazın onarım bedeli olarak hesaplanan 13.723,00 TL'nin davalıdan tahsiline karar verilmiş; hüküm, davacı ve davalı tarafından temyiz edilmiştir.
+1-Dava, gizli ayıp nedeniyle taşınmaz satış sözleşmesinin feshi ile bedel iadesi istemine ilişkindir. Mahkemece, yargılama aşamasında keşif yapılmış ve uzman bilirkişiden rapor alınarak, dava konusu taşınmazdaki gizli ayıp niteliğinde olan hususların onarımı için yapılması gereken masraf hesaplattırılarak bu bedel üzerinden davanın kısmen kabulüne karar verilmiştir. Davacı, seçimlik haklarından sözleşmeden dönme hakkını seçmiş olduğuna ve mahkemece dava konusu taşınmazdaki ayıpların gizli ayıp olarak kabul edilmesine göre ayıpların niteliği dikkate alındığında davacının sözleşmeden dönme seçimlik hakkının kabulüne karar verilmesi gerekirken, yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: yukarıda birinci bentte açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA, ikinci bentte açıklanan nedenlerle davalının temyiz itirazlarının incelenmesine yer olmadığına, 1.630,00 TL duruşma avukatlık parasının karşılıklı alınarak birbirlerine ödenmesine, peşin alınan 234,35 TL harcın istek halinde taraflara iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 27/02/2018 gününde oybirliğiyle karar verildi.
