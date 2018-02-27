@@ -1,0 +1,5 @@
+4. Hukuk Dairesi 2016/2287 E. , 2018/1309 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ... tarafından, davalı ... aleyhine 06/05/2011 gününde verilen dilekçeler ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; maddi ve manevi tazminat yönünden davanın reddine dair verilen 08/12/2015 günlü kararın Yargıtay’ca incelenmesi davacılar tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.Dosyadaki bilgi ve belgelere göre; temyiz incelemesi için gerekli görülen ... 1. İcra Müdürlüğü’nün 2009/5047 esas sayılı icra dosyasının tamamının dosyaya eklenmediği anlaşılmaktadır. Şu durumda anılan icra dosyasının aslının ya da onaylı örneğinin eklenerek gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.SONUÇ:Yukarıda açıklandığı şekilde işlem yapılıp, eksiklik tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 27/02/2018 gününde oybirliğiyle karar verildi.
