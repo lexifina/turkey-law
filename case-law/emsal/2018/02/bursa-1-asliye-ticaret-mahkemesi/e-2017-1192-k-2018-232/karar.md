@@ -1,0 +1,38 @@
+TÜRK MİLLETİ ADINA
+T.C.
+BURSA
+1. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+
+ESAS NO : 2017/
+KARAR NO : 2018/
+
+HAKİM :
+KATİP :
+
+DAVACI :
+VEKİLİ : Av.
+DAVALI :
+
+DAVA : Kıymetli Evrak İptali (Çek İptali)
+DAVA TARİHİ : 21/09/2017
+KARAR TARİHİ : 27/02/2018
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 28/02/2018
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili beyanlarında özetle ; Keşidecisi ... Tekstil Dekorasyon- ... olan ... Tekstil Tic. San. A.Ş emrine düzenlenmiş ... Bankası A.Ş ... Şube kodlu ... ... ... Şubesinin 25/09/2017 tarihli ... numaralı 5.000,00 TL bedelli çekin 02/06/2017 tarihinde ... Tekstil A.Ş tarafından ... Teksitl Tic. San. Ltd. Şti'ne ciro edildiğini, dava konusu çekin ciro edildikten sonra kargo yoluyla gönderilmek istendiğini ancak kaybolduğunu dava konusu çekin ödemeden men kararı verilmesini ve çekin iptaline karar verilmesini talep etmiştir.İlgili bankadan çekin akıbeti ve çek sebebiyle müracaat olup olmadığı araştırılmış, karar gününe kadar zayi olan çek ortaya çıkmamış, Ticaret Sicil Gazetesinde gerekli ilanlar yapılmış olmasına rağmen ilan ve bekleme süreleri içinde çek ile ilgili olarak müracaat da vaki olmamıştır. Tüm dosya kapsamından davacının talebinde haklı olduğu sonucuna varılmış, çekin keşide tarihleri de nazara alınarak davanın kabulüne karar verilmiştir.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere ;
+1-Davanın kabulü ile dava konusu ... Bankası A.Ş ... ... ... ... Şubesine ait 25/09/2017 tarihli ... numaralı keşidecisi ... olan 5.000,00 TL bedelli çekin iptaline,
+2-Harçlar Yasası gereğince alınması gerekli 35,90 TL harcın başlangıçta alınan 31,40 TL'den mahsubu ile bakiye 4,50 TL'nin davacı taraftan tahsili ile hazineye irat kaydına,
+3-Davacı tarafça yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Kesinleşme süreci tamamlana kadar masraf avanslarının kullanılabileceği nazara alınarak kararın kesinleşmesinden sonra yazı işlerince yapılacak hesaba göre artan avansların davacı tarafa iadesine,
+Dair davacı vekilinin yüzüne karşı gerekçeli kararın tebliğinden itibaren iki haftalık yasal sürede İstinaf yargı yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 27/02/2018
+
+Katip ...
+e-imzalı
+
+Hakim ...
+e-imzalı
