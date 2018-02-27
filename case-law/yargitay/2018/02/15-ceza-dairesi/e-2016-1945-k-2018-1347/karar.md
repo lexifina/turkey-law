@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/1945 E. , 2018/1347 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ :Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM :Ceza tertibine yer olmadığına dair
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık hakkında ceza tertibine yer olmadığına dair hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Herhangi bir sosyal güvencesi bulunmayan sanığın, evlerinde kalan ...'ın sağlık kartını kullanarak Bakırköy Kadın Doğum Hastanesine müracaat edip doğum yaparak nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda, Dairemizin daha önceki emsal olan 28.05.2012 tarih ve 2011/13670 esas, 2012/37931 sayılı kararında da belirlenip kabul edildiği üzere, sanığın hiçbir sosyal güvencesinin olmaması ve ödeme gücünün bulunmaması nedeniyle kendisinden acil sağlık hizmet bedellerinin alınamayacağı ve bu nedenle herhangi bir zararın söz konusu olmayacağı anlaşılmakla, sanığa atılı suçun unsurları bakımından oluşmadığı nazara alınarak beraatine karar verilmesi gerekirken yazılı şekilde ceza verilmesine yer olmadığına hükmedilmesi,
+Kanuna aykırı olup, hükümlerin bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olap 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasından, “CMK'nın 223/3-b maddesi gereğince sanık hakkında ceza tertibine yer olmadığına” dair ibarenin çıkarılarak yerine “sanığın yasal unsurları itibariyle oluşmayan dolandırıcılık suçundan beraatine” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 27/02/2018 tarihinde oybirliğiyle karar verildi.
