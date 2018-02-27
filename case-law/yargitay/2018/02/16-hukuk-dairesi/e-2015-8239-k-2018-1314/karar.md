@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/8239 E. , 2018/1314 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca ...'ün talebi üzerine yapılan düzeltme işlemi sırasında Karacaömer Köyü çalışma alanında bulunan ve tapuda ... adına kayıtlı olan 167 ada 2 parsel sayılı 3.852,59 metrekare yüzölçümündeki taşınmaz, 5.072,73 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı Karayolları Genel Müdürlüğü vekili, düzeltme işlemi sırasında Karayolları Genel Müdürlüğü lehine kamulaştırılan taşınmazın yüzölçümünün eksildiği ve eksikliğin davalıya ait 167 ada 2 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Yargılama sırasında tapu kayıt maliki ..., çekişmeli taşınmazın yüzölçümünün 5.260,00 metrekare olarak tescil edilmesi istemiyle davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Karayolları Genel Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına, 27.02.2018 gününde oybirliği ile karar verildi.
