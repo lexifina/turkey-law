@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2017/2266 E. , 2018/854 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yakın akrabayı öldürme
+HÜKÜM : TCK'nun 82/1-d, 29/1, 62/1, 53/1, 63. maddeleri gereğince 15 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...’in eşi olan maktul ...’yi nitelikli kasten öldürme suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sebebe dayanmayan, katılan ... vekilinin eksik incelemeye, TCK’nun 29. maddesinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 E-2015/85 K sayılı kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alınarak yeniden değerlendirme yapılmasında zorunluluk bulunması ile suçta kullanıldığı anlaşılan ekmek bıçağının müsaderesi yerine sahibine iadesine karar verilmesi hususları bozmayı gerektirmiş, ancak; bu hususlar yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, "Adli Emanetin 2013/876 sırasına kayıtlı bir adet siyah saplı büyük bıçağın iadesine" ibaresinin "Adli Emanetin 2013/876 sırasına kayıtlı bir adet siyah saplı büyük bıçağın TCK'nun 54. maddesi uyarınca müsaderesine" olarak, TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün ise "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, re’sen de temyize tabi bulunan hükmün tebliğnamedeki düşünce gibi ONANMASINA, 27/02/2018 gününde oybirliği ile karar verildi.
