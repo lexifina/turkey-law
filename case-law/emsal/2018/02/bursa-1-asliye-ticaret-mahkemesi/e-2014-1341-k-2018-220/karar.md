@@ -1,0 +1,57 @@
+TÜRK MİLLETİ ADINA
+T.C.
+BURSA
+1. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO :
+KARAR NO :
+
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI : ...
+VEKİLİ : Av. ...
+DAVALI : ...
+VEKİLİ : Av. ...
+DAVA : İtirazın İptali
+DAVA TARİHİ : 16/09/2014
+KARAR TARİHİ : 27/02/2018
+GEREKÇELİ KARARIN
+YAZILDIĞI TARİH : 23/03/2018
+Mahkememizde görülmekte olan İtirazın İptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle ;davalının vekil edeni kooperatifin ortağı olduğunu, D Blok 61 nolu teras daireye ilişkin genel kurullarda alınan kararlar gereği 2005-2006-2007 yıllarına ilişkin bir kısım kooperatif site aylık aidat, yakıt-sıcak su giderleri ile aylık %5 gecikme cezası borçlarını ödemediğini, bu nedenle davalı hakkında Bursa 2.İcra Müdürlüğünün ... esas sayılı icra dosyasında 39.049,47.-TL asıl alacak, 5.930,82.-TL işlemiş faiz, 40.094,04.-TL aylık %5 gecikme cezası olmak üzere toplam 85.074,33.-TL alacağın tahsili istemi ile icra takibi başlatıldığını, davalının takibe yersiz olarak itiraz ettiğini, itirazın haksız ve yersiz olduğunu belirterek davalının Bursa 2.İcra Müdürlüğünün ... esas saylı dosyasına yaptığı itirazın iptaline, davalıya ait .............. Bölgesi ............. D Blok d:64 Nilüfer/Bursa adresinde bulunan tapuda Bursa ili Nilüfer İlçesi Özlüce mahallesi............. ada,........ parsel, .... Blok 61 numara ile davalı adına kayıtlı taşınmaz üzerine ihtiyati tedbir mahiyetinde ihtiyati haciz konulmasına, %40 oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmişlerdir.
+Davalı vekili cevap dilekçesinde özetle ; davalının davacı kooperatiften genel kurul kararı ile satış şartları belirlenmiş D Blok Teras kattaki 61 nolu konutun anahtar teslimi suretiyle satın aldığını, vekil edeninin eşi ... tarafından yürütülen görüşme ve işlemlerle konutun kooperatif aidatları ikmal edilerek her türlü noksan imalat bedelleri dahil olmak üzere toplam satış bedelinin 130.000,00.-TL olarak kabul edildiğini, bu bedelden 123.261,00.-TL'sinin 18.02.2004-27.09.2006 tarihleri arasında davacı kooperatife ödendiğini, davacı kooperatifin ödemeler sırasında yapmayı taahhüt ettiği dolap-mutfak-çeşmeler-lavabolar ikmal edilmediğinden bu imalatlar karşılığı 7.000,00.-TL'nin satış bedelinden düşüldüğünü, konutun 25.01.2005 tarihinde teslim alındığını, vekil edeninin site ortak giderlerini ödediğini, aidat bedellerini anahtar teslimi olarak teslim almak suretiyle ödediğini, bu nedenle kooperatife hiçbir borcu kalmadığını bu nedenle davanın reddini talep etmişlerdir.
+
+Birleşen Bursa 2.Asliye Ticaret Mahkemesi ...................... esas sayılı dosyasında;
+Davacı vekili beyanlarında özetle ;davacı kooperatifin 59/06/2003 tarihli olağan genel kurulunda alınan karar gereği davalının 90.000,00 TL bedel ve aylık aidat ödemesi nedeniyle davacı kooperatife üye yapıldığını ancak davalının borçlarını ödemediğini, alacağın tahsili için Bursa 2.İcra Müdürlüğünün ... esas sayılı dosyasında icra takibi yapıldığını, davalının itirazı üzerine Bursa 2.Asliye Ticaret Mahkemesinin ................ esas sayılı dosyasında dava açıldığını, yapılan yargılamalar neticesinde kararın en son Yargıtay 23.Hukuk Dairesi tarafından bozulduğunu, bozma ilamında davalının peşin ödemeli ortak alındığını, buna göre finansman giderlerinden sorumlu olmadığının belirlendiğini, bu dosyada alınan bilirkişi raporlarında davalıya 130.000,00 TL karşılığında satış yapıldığını ancak davalı tarafından 100.422,42 TL ödeme yapıldığını, bunun da bir kısmanın peyder pey ödendiğini, buna göre bakiye kalan 29.577,58 TL satış bedeli ile peyder pey yapılan ödemeler yönünden işlemiş %5 faizin tespiti ile davalıda tahsilini talep etmişlerdir.
+Davalı vekili beyanlarında özetle ; davalının davacı kooperatifin genel kurul kararı gereği davalıdan daire satın aldığını, satışın anahtar teslimi olduğunu bu sebeple davacı kooperatife üye olunmadığını, davacının bu husustaki iddiasının doğru olmadığını, satış bedeli olan 130.000,00 TL bedelin ödendiğini, bu bedelin 7.000,00 TL'sinin davalı tarafından satılan daireye yapılan giderler olduğunu ve mahsuplaşma yapıldığını, davacının defterlerinin doğruyu yansıtmadığını, kendi iddiaları doğrultusunda kayıtlar yapıldığını belirterek davanın reddine karar verilmesini talep etmişlerdir.
+Delillerin değerlendirilmesi ve gerekçe:
+Mahkememizin ........................ esas sayılı ( ..................... ilk esas ) ana dosyasında dava Bursa 2.İcra Müdürlüğünün ... sayılı icra dosyasında ödeme emrine itirazın iptali davasıdır. İcra takibine konu alacağın kooperatife ait davalının aidat alacakları olduğu anlaşılmaktadır. Mahkememizin dosyasında 12/09/2013 tarih ............ esas .................. karar sayılı ilamı Yargıtay 23.Hukuk Dairesinin 01/04/2014 tarih 2014/57 esas 2014/2466 karar sayılı ilamıyla bozulmuştur. Bozma ilamında davalının peşin ödemeli ortak olduğu, 1163 sayılı kooperatifler Kanunun 23.maddesi uyarınca böyle bir ortağın devam eden inşaatların finansmanına katılım giderlerinden sorumlu olmayıp sadece kooperatifin amacına ulaşıncaya kadar yapılan genel yönetim ve alt yapı giderlerinden sorumlu olacağı, alınan bilirkişi raporlarının yetersiz olduğu, temerrüt tarihinden itibaren işlemiş faizin de hesaplanıp hüküm altına alınması gerektiği, takip tarihinden sonraki dönem için uygulanacak faizin de aynı şekilde gözönüne alınması gerektiği, kötü niyet tazminatı konusunda olumlu veya olumsuz karar verilmesinin doğru olmadığı gerekçesi ile bozulmuştur. Bozma ilamı sonrasında davacı kooperatif tarafından yapılan alt yapı niteliğindeki ortak yerlerin ve alt yapıların ve buna ilişkin harmacamalara ilişkin mahallinde keşif yapılmak suretiyle kooperatif kayıtları da incelenerek rapor alınmıştır.
+Buna göre; işlemiş faizlerle birlikte takip tarihi itibariyle davacının 17.917,92 TL asıl alacak, 6.769,95 TL'de takip tarihine kadar işlemiş faiz olmak üzere toplam 24.687,87 TL alacaklı olduğu anlaşılmıştır. Taraflar arasında uygulanması gereken temerrüt faiz oranın da Borçlar Kanunun 120.maddesi gereğince %18 olduğu ve takipte uygulanması gereken faiz oranın da %18 olması gerektiği sonucuna ulaşılmıştır. Söz konusu aidat ve gider borçları davalının defter ve kayıtlarında bulunan hesaplanabilir nitelikteki borçlardır. Bunun hesaplanabilir olması likit olmadığı anlamına gelmez zira kayıtlarla belirli olan alacak kalemleridir. Dolayısıyla davacı lehine kabul edilen miktar üzerinden icra inkar tazminatına dava tarihinde yürürlükte olan İİK hükümlerine göre de %40 tutarında oran uygulanmak suretiyle hüküm kurulmuştur. Davacının takipte açıkça kötü niyeti saptanmadığından aleyhine kötü niyet tazminatına hükmolunmamıştır. Bu yönüyle hüküm fıkrasında fazlaya ilişkin taleplerin reddine karar verilmiş ve sair hususların gerekçeli kararda açıklanmasına karar verilmiş olması dolayısıyla davalının kötü niyet tazminatına yönelik talebi yönünden gerekçeli kararın yazımı ile birlikte de aşağıdaki şekilde hüküm kurulmuştur.
+
+Mahkememiz dosyası ile birleşen Bursa 2.Asliye Ticaret Mahkemesi ... esas sayılı dosyasında ise dava davalının ödemekle yükümlü olduğu ancak henüz ödemediği satış bedeline ilişkin olarak alacak davasıdır. Davalının anahtar teslimi olmak ve inşaat bedeline ilişkin aidat ödememek kaydıyla D Blok 61 nolu teras daireyi davacı kooperatifin 29/06/2003 tarihli genel kurul kararı uyarınca belirlenen 130.000,00 TL satış bedeli üzerinden satın alarak kooperatife üye olduğu, davalının bu satış bedeline karşılık toplam 100.422,42 TL ödeme yaptığı, satış bedelinden bakiye 29.577,58 TL borcunun kaldığı ancak davalının iki adet 10.000,00 TL'lik senet karşılığı ödeme yaptığı bunun da alacağın hesabında dikkate alınması gerektiği kanaatine varılarak satış bedelinden dolayı davalının borcunun 9.577,58 TL olduğu sonucuna ulaşılmıştır ancak söz konusu satış bedeli borcuna ilişkin olarak davadan önce temmerüde düşürülme olgusu gerçekleşmediğinden birleşen dosya dava tarihi olan 01/02/2017 tarihinden itibaren alacağa yasal faiz işletilmek suretiyle tahsiline karar vermek gerekmiş ve aşağıdaki şekilde hüküm fıkrası tesis edilmiştir.
+HÜKÜM: Yukarıda açıklanan gerekçe ve nedenlerle;
+A-Asıl dava yönünden ;
+1-Davanın kısmen kabul kısmen reddi ile Bursa 2.İcra Müdürlüğünün ... sayılı icra dosyasında davalının ödeme emrine itirazının kısmen iptaline,
+2-Takibin 17.917,92 TL asıl alacak, 6.769,95 TL işlemiş faiz olmak üzere toplam 24.687,87 TL üzerinden asıl alacağa takip tarihinden itibaren %18 temerrüt faizi uygulanmak suretiyle devamına,
+3-17.917,92 TL alacağın %40'ı tutarında icra inkar tazminatının davalıdan tahsili ile davacıya ödenmesine,
+4-Fazlaya ilişkin talebin ve davalının kötü niyet tazminatı talebinin şartları oluşmadığından reddine,
+5-Harçlar Yasası gereğince alınması gereken 1.223,97 TL hartan başlangıçta alınan 1.148,50 TL peşin harcın mahsubu ile bakiye 75,47 TL harcın davalıdan tahsili ile hazineye irat kaydına,
+6-Davacı tarafa yapılan bozma öncesi 13,10 TL başvurma harcı, 104,00 TL davetiye gideri, 10,40 TL müzekkere gideri, 2.140,95 TL keşif ve bilirkişi gideri ile bozma sonrası yapılan 3.300,00 TL yargılama gideri olmak üzere toplam 5.568,45 TL yargılama giderinin kabul ret oranına göre 1.172,72 TL'sinin davalıdan tahsili ile davacıya ödenmesine, bakiyesinin davacı üzerinde bırakılmasına,
+7-Davalı tarafından yapılan 57,80 TL yargılama giderinin kabul ret oranına göre 45,62 TL'sinin davacıdan tahsili ile davalıya ödenmesine, bakiyesinin davalı üzerinde bırakılmasına,
+8-Davacı taraf kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 2.962,54 TL nispi vekalet ücretinin davalıdan tasili ile davacıya ödenmesine,
+9-Davalı taraf kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen7.737,21TL nispi vekalet ücretinin davacıdan tasili ile davalıya ödenmesine,
+B-Birleşen ... esas sayılı dosya yönünden ;
+1-Davanın kısmen kabul kısmen reddi ile 9.577,58 TL alacağın dava tarihi olan 01/02/2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine,
+2-Fazlaya ilişkin talebin reddine,
+3-Harçlar Yasası gereğince alınması gereken 654,24 TL harçtan başlangıçta alınan 505,12 TL peşin harcın mahsubu ile bakiye 149,12 TL harcın davalıdan tahsili ile hazineye irat kaydına,
+4-Davacı tarafça yapılan 536,52 TL harç, 58,00 TL yargılama gideri olmak üzere toplam 594,52 TL'nin kabul ret oranına göre 192,50 TL'sinin davalıdan tahsili ile davacıya ödenmesine, bakiyesinin davacı üzerinde bırakılmasına,
+5-Davacı taraf kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 2.180,00 TL maktu vekalet ücretinin davalıdan tasili ile davacıya ödenmesine,
+6-Davalı taraf kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 2.400,00 TL nispi vekalet ücretinin davacıdan tasili ile davalıya ödenmesine,
+C-Kesinleşme süreci tamamlana kadar masraf avanslarının kullanılabileceği nazara alınarak kararın kesinleşmesinden sonra yazı işlerince yapılacak hesaba göre artan avansların yatıran tarafa iadesine,
+Dair taraf vekillerinin yüzüne karşı gerekçeli kararın tebliğinden itibaren 15 gün içinde Yargıtay temyiz yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.27/02/2018
+
+Katip ...
+
+Hakim ...
