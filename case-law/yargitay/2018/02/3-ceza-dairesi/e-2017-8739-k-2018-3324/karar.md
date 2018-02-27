@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2017/8739 E. , 2018/3324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanmasının geri bırakılmasına, mahkumiyete dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü.
+1) Sanık ... hakkında verilen hükmün açıklanmasının geri bırakılması kararlarına yönelik temyiz talebinin incelenmesinde;
+Sanık hakkında kasten yaralama suçundan verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlara karşı 5271 sayılı CMK'nin 231/12. maddesi gereğince itiraz kanun yoluna gidilebilecek olup, bu kararlara yönelik temyiz talebinin itiraz olarak kabulü ile CMK'nin 231/12. maddesince gereğince Osmaniye 2. Ağır Ceza Mahkemesi'nce incelenip 23/03/2015 gün ve 2015/318 Değişik İş sayılı kararı ile sonuçlandırıldığı anlaşılmakla, dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE,
+2) Sanıklar ... ve ... hakkında verilen hükmün açıklanmasının geri bırakılması kararlarına yönelik temyiz talebinin incelenmesinde;
+Sanıklar hakkında verilen dava sonuçlandırıcı nitelikte olmayan hükmün açıklanmasının geri bırakılmasına dair kararlara karşı 5271 sayılı CMK'nin 231/12. maddesi gereğince itiraz kanun yoluna gidilebilecek olup, CMK'nin 264. maddesine göre de, kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından, sanıklar müdafiinin temyiz istemleri itiraz niteliğinde kabul edilerek, itiraz merciince karar verilmek üzere, dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE,
+3) Sanık ... hakkında katılan ...’i kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a) Adana Adli Tıp Şube Müdürlüğü’nün 04/02/2013 tarihli adli raporu içeriğine göre, katılan ...’in sol parietal çökme kırığı nedeniyle hayati tehlike geçirir ve ağır (4) derecede kemik kırığı oluşur şekilde yaralanması nedeniyle, birden fazla nitelikli hal ihlal ederek yaralama eylemini gerçekleştiren sanığın 5237 sayılı TCK’nin 86/1. maddesi uyarınca temel cezası belirlenirken, alt sınırdan uzaklaşmak gerektiği halde asgari hadden ceza verilmesi suretiyle sanığa eksik ceza tayini,
+b) Sanık hakkında TCK'nin 86/1 ve 86/3-e maddeleri uygulanarak verilen 1 yıl 6 ay hapis cezasının TCK'nin 87/1-d maddesi gereğince bir kat artırılması ile 2 yıl 12 ay hapis cezasını çıkartılması, ardından TCK'nin 87/1-son fıkrası uygulanarak 5 yıl hapis cezasına hükmedilmesi gerekirken, doğrudan 5 yıl hapis cezasına hükmedilmesi,
+c) Sanık hakkında TCK'nin 86/1, 86/3-e, 87/1-d,son ve 29. maddeleri uyarınca hükmolunan 3 yıl 9 ay hapis cezasından, TCK’nin 62. maddesi uyarınca (1/6) oranında indirim yapılırken hapis cezasının “3 yıl 1 ay 15 gün hapis cezası” yerine “2 yıl 13 ay 15 gün hapis cezası” olarak belirlenmesi suretiyle, sanığa eksik ceza tayini,
+d) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafii ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle, 6723 sayılı Yasanın 33. maddesiyle değişik 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı BOZULMASINA, 27.02.2018 gününde oybirliğiyle karar verildi.
