@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2017/1145 E. , 2018/1516 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı dava dilekçesi ile davalının müvekkilinin yöneticisi olduğu ...'de oturduğunu, aidatlarını ödemediğini ve sürekli olarak engel çıkardığını, davalının 2010, 2011, 2012 ve 2013 yılı Eylül ayı dahil olmak üzere 120,00.-TL'lik aidatlarını ödemediği için gecikme tazminatı ile birlikte 11.928,00.-TL ödemesi için ... 2. İcra Müdürlüğünün 2013/7963 Esas sayılı dosyasından icra takibinde bulunduklarını, davalının tebliği aldıktan sonra icra takibine itiraz ettiğini ve bunun üzerine icra takibinin durduğunu, bu nedenlerle 2010, 2011, 2012 ve 2013 yılı Eylül ayı dahil gecikme tazminatı ile birlikte 11.928,00.-TL aidat giderinin faizi ile birlikte alınmasını, masraflarla avukatlık ücretinin davalıya verilmesine karar verilmesini dava ve talep etmiştir.
+Mahkemece davalının yasa hükümleri uyarınca malikler kurulu kararlarına uymakla yükümlü olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava, ortak gider alacağına ilişkin icra takibine itirazın iptali istemine ilişkindir.
+Dosya içerisindeki bilgi ve belgelerin incelenmesinden, mahkemece davanın kısmen kabulüne karar verilmişse de yeterli inceleme ve araştırma yapılmadığı anlaşılmaktadır. Mahkemece 2010, 2011, 2012 ve 2013 yıllarına ait kat malikleri kurul kararlarının içinde bulunduğu karar defteri celbedilip incelenerek bu toplantıların kanunun öngördüğü şekillerde yapılıp yapılmadığı, davalının toplantılarda hazır bulunup bulunmadığı, aidatların belirlendiği toplantıda alınan kararların davalıya tebliğ edilip edilmediği, tebliğ edilmişse tebliğ tarihinden itibaren gecikme faizinin hesaplanması aksi takdirde ödeme emrinin tebliğinden itibaren faizden hükümlü olacağının dikkate alınması, davalının sorumlu olacağı aidat miktarının belirtilen genel kurul evrakları ve işletme projesi incelendikten sonra hesaplanması gerektiği, bu hususta taraflardan tüm defter, genel kurul tutanakları ve belgeler toplanıp birlikte incelenerek bilirkişiden hüküm kurmaya elverişli rapor alınması gerekirken eksik inceleme ve yetersiz araştırmaya dayanan bilirkişi raporu doğrultusunda karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 27/02/2018 günü oy birliği ile karar verildi.
