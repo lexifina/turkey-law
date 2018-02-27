@@ -1,0 +1,24 @@
+13. Ceza Dairesi 2016/13664 E. , 2018/2884 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanıklar hakkında katılan ...'a yönelik hırsızlık, işyeri dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Sanıklar hakkında hırsızlık suçunun gece vakti işlenmesi nedeniyle cezalarından artırım yapılırken TCK’nın 143. maddesinin yerine aynı Kanunun 142. maddesinin hüküm fıkrasında gösterilmesi, mahallinde düzeltilmesi mümkün yazım hatası olarak kabul edilmiştir.
+Hırsızlık suçuna ilişkin olarak; sanıklar hakkında TCK'nın 142/1-b maddesi gereğince 2 yıl 5 ay olarak tayin edilen temel cezadan TCK'nın 143. maddesi gereğince 1/4 oranında artırım yapıldığı sırada 2 yıl 12 ay 7 gün yerine hesap hatası sonucu 3 yıl 7 gün hapis cezasına, TCK'nın 62. maddesi gereğince 1/6 oranında indirim yapıldığı sırada 2 yıl 6 ay 5 gün yerine hesap hatası sonucu 2 yıl 6 ay 1 gün hapis cezasına hükmedilerek eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1. fıkra b bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ... ve ...'ın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerinden “b-seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan” ibarelerinin bulunduğu kısımların çıkarılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+II-Sanıklar hakkında müşteki ...'e yönelik hırsızlık suçundan kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Sanıkların, müştekiye ait aracın kontak anahtarının üzerinde olduğunu söyledikleri, müştekinin de aracın kontak anahtarını üzerinde bıraktığını ancak aracın kilitli olduğunu beyan ettiğinin anlaşılması karşısında, sanıkların kontak anahtarı üzerinde bulunan park halindeki kilitli aracı çalmak şeklindeki eylemlerinin TCK'nın 142/1-b maddesinde düzenlenen hırsızlık suçunu oluşturduğu gözetilmeksizin yazılı şekilde hüküm kurulması,
+2-Sanıklar hakkında hırsızlık suçunun gece vakti işlenmesi nedeniyle cezalarından artırım yapılırken TCK’nın 143. maddesinin yerine aynı Kanunun 142. maddesinin hüküm fıkrasında gösterilmesi,
+3-Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1. fıkra b bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ... ve ...'ın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA,
+III-Sanıklar hakkında müşteki ...'e yönelik mala zarar verme suçundan kurulan hükümlere yönelik temyiz istemlerinin incelenmesine gelince;
+Mala zarar verme suçunun konusunun hırsızlık suçunun konusu ile aynı olduğunun anlaşılması karşısında, mala zarar verme suçunun yasal unsurunun oluşmadığı gözetilmeden, sanıkların mala zarar verme suçundan beraatleri yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...'ın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 27.02.2018 gününde oybirliğiyle karar verildi.
