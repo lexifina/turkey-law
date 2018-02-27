@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2017/5087 E. , 2018/1456 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi Hukuk Dairesi
+MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 25.02.2015 tarihinde verilen dilekçeyle tapu iptali ve tescil talep edilmesi üzerine yapılan duruşma sonunda davanın kabulüne dair verilen 17.11.2016 tarihli hükmün ... Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davalı ... vekili tarafından talep edilmiştir. Bölge adliye mahkemesince istinaf talebinin kabulüne dair verilen 04.05.2017 tarihli kararın davacılar vekili tarafından temyizi üzerine Yargıtayca, HMK 369/2 maddesi gereğince resen duruşmaya alınarak, tayin olunan 27.02.2018 günü için yapılan tebligat üzerine temyiz eden davacılar vekili Av. ... ile karşı taraftan davalı ... vekili Av. ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenlerin sözlü açıklamaları dinlendi duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği görüşülüp düşünüldü:
+-K A R A R-
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi kararının ONANMASINA, 1630 TL Yargıtay duruşma vekalet ücretinin davacılardan alınarak davalı ...'a verilmesine, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 27.02.2018 tarihinde oybirliği ile karar verildi.
