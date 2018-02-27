@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1277 E. , 2018/1294 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması, resmi belgede sahtecilik ve özel belgede sahtecilik suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Büyükçekmece 14. Asliye Ceza Mahkemesiyle Ankara 16. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 14. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 16. Asliye Ceza Mahkemesinin 16/03/2017 gün ve 2016/701 E. 2017/211 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/02/2018 tarihinde oybirliğiyle karar verildi.
