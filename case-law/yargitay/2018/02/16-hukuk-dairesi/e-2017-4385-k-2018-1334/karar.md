@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/4385 E. , 2018/1334 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 101 ada 18 parsel sayılı 14.509,41 metrekare yüzölçümündeki taşınmaz irsen intikal, tapu kaydı ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... mirasçıları adına verasette iştiraken tespit edilmiştir. Davacı ..., çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiası ile dava açmıştır. Mahkemece verilen önceki tarihli hüküm 7. Hukuk Dairesi'nin 19.07.2005 tarih ve 2005/2447-2413 sayılı ilamıyla "çekişmeli taşınmazın sınırında mera olması nedeniyle yöntemine uygun şekilde mera araştırması yapılması" gereğine değinilerek bozulmuş; mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 101 ada 18 parsel sayılı taşınmazın tespit gibi ... mirasçıları adına miras payları oranında tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 27.02.2018 gününde oybirliği ile karar verildi.
