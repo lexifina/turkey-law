@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2017/4105 E. , 2018/498 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Cebir ve şiddet kullanarak Türkiye Cumhuriyeti Anayasasının öngördüğü düzeni ortadan kaldırmaya veya bu düzen yerine başka bir düzen getirmeye veya bu düzenin fiilen uygulanmasını önlemeye teşebbüs etmek
+Hüküm : TCK’nın 309/1, 62, 53, 63, CMUK'nın 326/son maddesi uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Anayasal düzeni ortadan kaldırmaya teşebbüs etme suçundan uygulama yapılırken 3713 sayılı Kanunun 5. maddesi uyarınca artırım yapılmaması, aleyhe temyiz olmadığından bozma nedeni yapılmamış; TCK'nın 58/9. maddesi bir ceza değil, cezaya bağlı olarak uygulanacak infaz rejimi ile ilgili olup, bu konunun gerek Yargıtay Ceza Genel Kurulunun, gerekse Dairemizin yerleşik uygulamaları karşısında kazanılmış hak oluşturmayacağı da gözetilerek; sanık hakkında anılan maddenin uygulanması infaz aşamasında dikkate alınabilir görülmüş; ayrıca el konulan ve adli emanete alınan eşyalar açısından zamanaşımı süresi içinde her zaman bir karar verilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın üyesi bulunduğu silahlı terör örgütünün Türkiye Cumhuriyeti Anayasasını cebir ve şiddet kullanarak değiştirme amacına yönelik olarak vahamet arz eden olayları gerçekleştirdiği, sanığın sübutu kabul olunan eylemlerinin amaç suçun işlenmesi doğrultusundaki örgütsel bağlılık ile ülke genelindeki organik bütünlüğe göre amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip kovuşturma sonuçlarına uygun şekilde suçun vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya nazaran verilen hükümde bir isabetsizlik görülmemiş olduğundan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.02.2018 tarihinde oybirliğiyle karar verildi.
