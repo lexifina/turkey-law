@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2018/1301 E. , 2018/1260 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında yapılan yargılama sırasında; Mersin 3. Asliye Ceza Mahkemesi, Afyonkarahisar 1. Ağır Ceza Mahkemesiyle Afyonkarahisar 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki ve görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Mersin 3. Asliye Ceza Mahkemesinin 29/11/2017 gün ve 2017/504 E. 2017/837 K. sayılı son kararının yok hükmünde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 1. Ağır Ceza Mahkemesinin 13/06/2017 gün ve 2017/365 E. 2017/244 K. sayılı YETKİSİZLİK ve GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/02/2018 tarihinde oybirliğiyle karar verildi.
