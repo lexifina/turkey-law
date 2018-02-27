@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2016/13240 E. , 2018/1713 K.
+
+"İçtihat Metni"MAHKEMESİ :TÜKETİCİ MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, duruşmalı olarak incelenmesi davalı .. .... Ve .... vekili ve ... Gayrimenkul Yatırım San. Ve Tic.Ltd.Şti. vekili tarafından istenilmekle; daha önceden belirlenen, 23.01.2018 tarihli duruşma günü için yapılan tebligat üzerine temyiz eden davalı ... İnş.San. Ve .... vekili Av...., davalı ... Gayrimenkul Yatırım San. Ve .... vekili ... ... ve davacı vekili ... geldiler. Açık duruşmaya başlandı ve hazır bulunan vekillerin sözlü açıklamaları dinlenildikten sonra işin daha derinlemesine incelenmesi ve bu konuda bir araştırma yapılması gerektiği heyetçe zorunlu görüldüğünden, Yargıtay Kanunu'nun 24/1 ve Yargıtay İç Yönetmeliği'nin 21/3 maddeleri uyarınca görüşmenin 27.02.2018 gününe bırakılmasına karar verilerek, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 1.630 TL Yargıtay duruşması vekalet ücretinin davalılardan alınıp davacı tarafa verilmesine, 3.103.20
+TL bakiye temyiz harcının temyiz edene yükletilmesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 27.02.2018 tarihinde oybirliğiyle karar verildi. Başkan
