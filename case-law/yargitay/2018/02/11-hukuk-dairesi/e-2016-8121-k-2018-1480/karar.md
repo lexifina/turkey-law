@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2016/8121 E. , 2018/1480 K.
+
+"İçtihat Metni"....
+
+Taraflar arasında görülen davada .... 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 07.04.2016 tarih ve 2015/83-2016/65 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava, 6100 sayılı Kanun'un geçici 3/2. maddesi delaletiyle uygulanması gereken HUMK 3156 sayılı Kanun ile değişik 438/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilin "...." markasına yönelik başvuruların .... tarafından davalı taraf markaları gerekçe gösterilerek reddedildiğini, redde mesnet markaların uzun süredir kullanılmadığını ileri sürerek davalıya ait markaların 556 sayılı KHK'nın 14. maddesi gereğince iptali ile sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacı tarafın müvekkilin etkin olduğu alanda müvekkile zarar vermek amacı ile bu davayı kötü niyetli açtığını savunarak davanın reddini istemiştir.
+Mahkemece tüm dosya kapsamına göre; davalı adına tescilli markaların uzun süredir kullanılmadıkları gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+1- Dava, kullanmama nedenine dayalı markanın hükümsüzlüğü istemine ilişkin olup, mahkemece yazılı şekilde 556 sayılı KHK’nın 14. maddesi gereğince markanın kullanmama nedeniyle iptaline karar verilmiştir. Ancak, 24.07.2014 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren ..... Mahkemesi’nin 09.04.2014 tarih 2013/147 esas ve 2014/75 karar sayılı kararı ile 556 sayılı KHK’nın 42/1-c maddesinin iptaline; karar tarihinden sonra 06.01.2017 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren ........ Mahkemesi’nin 14.12.2016 tarihli 2016/148 esas ve 2016/189 karar sayılı kararı ile 556 sayılı KHK’nın 14. maddesinin iptaline karar verilmiştir. Bu durumda, ..... Mahkemesi'nin anılan iptal kararı değerlendirilerek sonucuna göre bir karar verilmesi gerektiğinden kararın bozulması gerekmiştir.
+2- Bozma sebep ve şekline göre, davalı vekilinin temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle hükmün resen BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 27.02.2018 tarihinde oybirliğiyle karar verildi.
+
+....
