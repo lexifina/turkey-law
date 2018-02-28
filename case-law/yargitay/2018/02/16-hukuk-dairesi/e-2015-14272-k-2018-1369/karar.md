@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/14272 E. , 2018/1369 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ...Köyü çalışma alanında bulunan 118 ada 2, 119 ada 1 ve 6, 120 ada 2 parsel sayılı taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle ..., 118 ada 3, 119 ada 2, 120 ada 3 parsel sayılı taşınmazlar aynı sebeple ..., 119 ada 5 ve 120 ada 1 parsel sayılı taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ölü olduğu belirtilerek ... 119 ada 3 parsel sayılı taşınmaz aynı sebeple ..., 119 ada 4 parsel sayılı taşınmaz aynı sebeple ... adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tescillerine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 28.02.2018 gününde oybirliği ile karar verildi.
