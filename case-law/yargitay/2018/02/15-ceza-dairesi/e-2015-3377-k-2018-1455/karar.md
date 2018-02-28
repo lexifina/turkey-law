@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/3377 E. , 2018/1455 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık (Değişen suç vasfına göre hizmet nedeniyle güveni kötüye kullanma)
+HÜKÜM : TCK 155/2, 52/2, 53 maddeleri gereğince mahkumiyet
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü sanık, eşi ve müdafi tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın olay tarihinden 2 gün önce çalışmak için katılana iş başvurusunda bulunduğu ve fason takipçisi olarak işe alındığı, olay günü şirket tarafından Kağıthane Merkez Mahallesi, ... caddesi üzerinde faaliyet gösteren ... Tekstil adlı ütü ve paketleme firmasında bulunan işleri takiple görevlendirildiği ve şirkete ait ... plaka sayılı araç ile ... Tekstil adlı işyerine gittiği, ... Tekstil görevlilerine ... Tekstil'e ait 2.700 adet bayan elbisesi ve bayan t-shirtünde sorun bulunduğunu ve bu tekstil ürünlerini alarak ürünlerin dikildiği atölyeye götüreceğini, ürünleri tamir ettirdikten sonra ütülemek için tekrar geri getireceği yönünde hileli beyanda bulunup patronu ile telefonda görüşüyor izlenimi yaratarak 2.700 adet ürünü araca yükleyip götürdüğü olayda, sanığın hileli hareketi karşısında eylemin TCK 157/1. maddesinde düzenlenen ve 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34.maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamına alınan basit dolandırıcılık suçunu oluşturduğu gözardı edilerek, vasıfta hataya düşülmek sureti ile TCK 155/2 maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçundan hüküm kurulması,
+Kabule göre;
+Sanık hakkında TCK 142/1-b.1 maddesi sevki ile açılan davada TCK 155/2.maddesinin uygulanma ihtimaline binaen CMUK.nun 226/1-2 maddeleri uyarınca ek savunma hakkı verilmeksizin TCK 155/2.maddesi gereği hizmet nedeni ile güveni kötüye kullanma suçundan hüküm kurulması,
+Kanuna aykırı olup, sanık, eşi ve müdafinin sübuta dair temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28/02/2018 tarihinde oybirliğiyle karar verildi.
