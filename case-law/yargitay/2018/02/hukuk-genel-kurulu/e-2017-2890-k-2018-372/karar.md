@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2890 E. , 2018/372 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “alacak” davasından dolayı bozma üzerine direnme yoluyla Ankara 7. Asliye Hukuk Mahkemesine ait 09.04.2014 gün ve 2014/78 E., 2014/170 K. sayılı kararın ilave nedenlerle bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulu tarafından verilen 29.03.2017 gün ve 2017/13-772 E., 2017/564 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı ... vekili ve davalılardan ... mirasçıları vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre, 6217 sayılı Kanun’un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen geçici 3’üncü madde atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440’ıncı maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteklerinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 9,40 TL harcın karar düzeltme talep edenlerden alınmasına, 28.02.2018 gününde oy birliği ile kesin olarak karar verildi.
