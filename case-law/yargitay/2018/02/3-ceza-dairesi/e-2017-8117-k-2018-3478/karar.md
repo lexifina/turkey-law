@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2017/8117 E. , 2018/3478 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Mağdur ...'ün açık kimlik bilgilerine gerekçeli karar başlığında yer verilmeyerek 5271 sayılı CMK'nin 232/2-b maddesine aykırı davranılmış ise de; bu husus mahallinde giderilebilir eksiklik olarak kabul edildiğinden; yine....Adli Tıp Şube Müdürlüğü tarafından düzenlenen rapora göre; sanığın eylemi nedeniyle mağdurun, yaşamını tehlikeye sokan bir duruma ve hayat fonksiyonlarını orta (2.) derecede etkileyen kemik kırığına neden olacak şekilde yaralandığı olayda, birden fazla nitelikli halin ihlali ile atılı suçu işleyen sanık hakkında, meydana gelen zararın ağırlığı dikkate alınarak 5237 sayılı TCK'nin 86/1. maddesi gereğince temel cezaya hükmedilirken, hakkaniyete uygun şekilde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından; yine sanık hakkında hüküm kurulurken suçun silahtan sayılan sandalye ile işlenmesi nedeniyle TCK'nin 86/3-e maddesinin uygulama maddesi olarak gösterilmemesi ve mağdurun yüzünde sabit iz oluşmadığı halde TCK'nin 87/1-c maddesinin de uygulama maddesi olarak gösterilmesi, cezanın doğru şekilde TCK'nin 87/1-d-son maddesi gereğince 5 yıla çıkartılması ve kazanılmış hakkın gözetilmesi suretiyle cezanın önceki miktara indirilmiş olması nedeniyle sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 28.02.2018 gününde oybirliğiyle karar verildi.
