@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/158 E. , 2018/1351 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 18. Asliye Ceza Mahkemesiyle Antalya 17. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 18. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 17. Asliye Ceza Mahkemesinin 19/04/2017 gün ve 2017/327 E. 2017/312 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/02/2018 tarihinde oybirliğiyle karar verildi.
