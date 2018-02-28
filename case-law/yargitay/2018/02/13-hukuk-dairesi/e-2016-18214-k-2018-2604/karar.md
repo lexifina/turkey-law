@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2016/18214 E. , 2018/2604 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün davacı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı Asil ... ve vekilleri avukat ..., vekili avukat ... ile davalı ... Hav. Taş. Tic. A.Ş. vekili avukat ...'nun gelmiş olmalarıyla duruşmaya başlanılmış ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı ile aralarında 01.12.2012 tarihli danışmanlık sözleşmesi imzalandığını, kendisinin sözleşme gereği edimlerini yerine getirdiğini, ancak davalının sadece 2 aylık ücret ödemesi yaptığını kalan ücretleri ödemediği gibi, hizmet almayı da bıraktığını, bu şekilde sözleşmeyi feshettiğini, sözleşmenin 4. maddesine göre sözleşmenin 5 yıllık yapıldığını, aynı sözleşmenin 6. maddesine görede davalı sözleşmeyi gerekçesiz olarak feshettiğinden kalan ücretleri de ödemesi gerektiğini, ücret alacağının tahsili için başlattığı icra takibine itirazın iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Davanın açıldığı 06.05.2014 tarihi itibariyle ayrı ticaret mahkemesi bulunan yerlerde ticaret mahkemesi ile asliye hukuk mahkemesi arasındaki ilişki görev ilişkisidir. Mahkemenin görevli olup olmadığı hususu kamu düzenine ilişkin olduğundan, taraflarca ileri sürülmese dahi mahkemece yargılamanın her aşamasında re’sen gözetilmesi zorunludur. Dava konusu olay da hizmet alım sözleşmesinden kaynaklanan uyuşmazlık olduğundan, davacının tacir olmadığı,davanın Türk Ticaret Kanunu’nda düzenlenen mutlak ticari dava niteliğinde bulunmadığı gözetildiğinde Türk Ticaret Kanunun 5/3 gereği davanın görüm ve çözüm yerinin Asliye Hukuk Mahkemesi olduğunun kabulü zorunludur. Bu itibarla eldeki davada Asliye Ticaret Mahkemesi tarafından görevsizlik kararı verilmesi gerekirken, yazılı şekilde işin esasına girilerek davanın esastan reddine karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+2-Bozma nedenine göre davacının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına,
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün BOZULMASINA, 2. bentte açıklanan nedenlerle davacının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, 1630,00 TL duruşma avukatlık parasının davalıdan alınarak davacıya ödenmesine, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 28/02/2018 gününde oybirliğiyle karar verildi.
