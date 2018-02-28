@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2017/6611 E. , 2018/3361 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Katılan sanık ...'nın temyiz itirazlarının sanık sıfatıyla kendisi hakkında kurulan mahkumiyet hükümleri ile katılan sıfatıyla diğer sanık ... hakkındaki mahkumiyet hükmüne hasredildiği; yine katılan sanık ...'nin temyiz itirazının sanık sıfatıyla kendisi hakkında kurulan mahkumiyet hükümlerine hasredildiği, katılan sıfatıyla diğer sanık ... hakkındaki hükümlere yönelik temyiz isteminin bulunmadığı anlaşılmakla bu kapsamla sınırlı olarak yapılan incelemede;
+1)Sanık ... hakkında müşteki ...'a karşı kasten yaralama,sanık ... hakkında hakaret, tehdit ve kasten yaralama suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+Hükümden sonra 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34.maddesi ile değişik 5271 sayılı CMK'nin 253.maddesi ve maddeye eklenen fıkraya göre 5237 sayılı TCK'nin 106/1-1 maddesi kapsamındaki tehdit suçu uzlaşma kapsamına alınmış ise de, uzlaşma kapsamında olmayan silahla basit yaralama suçu ile birlikte işlenmesi sebebiyle, CMK'nin 253/3. maddesi gereği sanık hakkında uzlaşma hükümleri uygulanmayacağından tebliğnamenin tehdit suçundan bozma düşüncesine iştirak edilmemiştir.
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas-2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıkların temyiz itirazlarının reddiyle hükümlerin kısmen istem gibi ONANMASINA,
+2)Sanık ... hakkında katılan ...'ya karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+a)Katılanın hem yüzde sabit iz kalacak hem de orta (2.) derece kemik kırığı oluşacak şekilde yaralandığı olayda; birden fazla nitelikli halin bir arada bulunması nedeniyle 5237 sayılı TCK'nin 3. maddesindeki orantılılık ilkesi ve TCK’nin 61. maddesi dikkate alınarak, TCK'nin 86/1. maddesince temel ceza tayin edilirken alt sınırdan uzaklaşılması gerektiği gözetilmeyerek sanık hakkında eksik ceza tayini,
+b)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle 5237 sayılı TCK'nin 53. maddesinde belirtilen hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın ve katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 28/02/2018 gününde oybirliğiyle karar verildi.
