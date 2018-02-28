@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/36318 E. , 2018/1427 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, serbest meslek sahibi kişilerin dolandırıcılığı
+HÜKÜM : Sanık hakkında; TCK'nun 155/2, 62, 53, 52 maddeleri gereğince mahkumiyet (3 kez)
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken CMUK'nın 311. maddesi hükmüne göre, eski hale getirme talebi ile birlikte temyiz isteminde bulunulmuş olması halinde bu talebi inceleme merciinin Yargıtay'ın ilgili dairesi olması karşısında, mahkemenin sanık hakkında eski hale getirme talebinin reddine ilişkin verdiği 04/04/2017 tarih ve 2015/48 E, 2015/383 K sayılı ek kararın ve itirazın reddine ilişkin İstanbul 3. Ağır Ceza Mahkemesi’nin 24/04/2017 tarih ve 2017/348 D. iş sayılı kararın hukuki değerden yoksun bulunduğu kabul edilip bu kararlar kaldırılmak suretiyle ve sanığın yokluğunda verilen hükümlerin, sanığın MERNİS adresine Tebligat Kanunu'nun 35. maddesine göre yapılan tebliğin usulsuz olduğu anlaşılmakla, temyiz isteminin öğrenme üzerine ve süresinde olduğu belirlenerek yapılan incelemede;
+Sanığın 2. el bilgisayar satışı ve tamiri işi ile uğraştığı, farklı tarihlerde sanıktan bilgisayar alan müştekilerin bilgisayarların tamiri/değişimi için satın aldıkları bilgisayarı sanığa bıraktıkları, sanığın suça konu bilgisayarları tamir etmediği veya değiştirmediği gibi paralarını da iade etmediği olayda; sanık savunması, müşteki beyanları,i tanık ifadeleri ve dosya kapsamından; sanığın mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 28.02.2018 tarihinde oybirliğiyle karar verildi.
