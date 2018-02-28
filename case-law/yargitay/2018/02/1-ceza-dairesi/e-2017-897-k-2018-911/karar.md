@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2017/897 E. , 2018/911 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs ve bu suça yardım
+HÜKÜM : Sanık ... hakkında;
+TCK.nun 81/1, 35/1-2, 62, 53, 63. maddeleri uyarınca 10 yıl hapis cezası.
+Sanık ... hakkında;
+TCK.nun 81/1, 35/1-2, 39/2-a-c, 62, 53, 63. maddeleri uyarınca 5 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ... hakkında; mağdur ...’e yönelik kasten öldürmeye teşebbüs ve sanık ... hakkında; mağdur ...’e yönelik kasten öldürmeye teşebbüse yardım suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, takdire ilişen cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümlerde düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanıklar müdafiinin; eksik inceleme ve araştırma ile hüküm kurulduğuna, kavga anında Salih'in olay yerinde olmadığına, tahrik hükümlerinin tatbiki gerektiğine ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle;
+1) Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında, mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle,
+2) 28.10.2014 tarih ve 2014/7-2014/153 sayılı ilk hükümde, sanık ... hakkında; mağdur ...'i öldürmeye teşebbüs suçundan netice olarak 9 yıl 18 ay hapis cezası, sanık ... hakkında; mağdur ...'i öldürmeye teşebbüse yardım suçundan netice olarak 4 yıl 15 ay hapis cezası verildiği ve hükmün sadece sanıklar müdafii tarafından temyiz edildiği, hükümde, ceza tayin edilirken CMUK.nun 326. maddesi gereğince bu hususun değerlendirilmemesi yasaya aykırı ise de; CMUK.nun 322. maddesinin verdiği yetkiye istinaden; hüküm fıkrasının, takdiri indirim uygulandığı paragrafın sonuna, "CMUK.nun 326/son maddesi gereğince, ilk hükümde aleyhe temyiz olmadığından, sanıkların ceza miktarı itibariyle kazanılmış hakkı göz önüne alınarak, sanık ... hakkında; mağdur ...'i öldürmeye teşebbüs suçundan sonuç olarak 9 yıl 18 ay hapis cezası ile cezalandırılmasına, sanık ... hakkında; mağdur ...'i öldürmeye teşebbüse yardım suçundan netice olarak 4 yıl 15 ay hapis cezası ile cezalandırılmasına" ibarelerinin eklenmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünceye kısmen uygun olarak ONANMASINA, 28/02/2018 gününde oybirliği ile karar verildi.
