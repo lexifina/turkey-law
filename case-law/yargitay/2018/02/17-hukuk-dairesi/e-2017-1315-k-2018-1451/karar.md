@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2017/1315 E. , 2018/1451 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili dava dilekçesinde; davalı ...'ın işlettiği ... otoparkında, şirket nezdinde kasko sigorta poliçesi ile sigortalı ... plakalı vasıta 08.07.2012- 12.07.2012 tarihleri arasında kaportasının çizilmesi suretiyle hasara uğradığını, söz konusu aracı belirtilen tarihte otoparka bıraktığını otopark tesliminde aracın hasarlı bir biçimde teslim alındığını, hasarın kamera kayıtlarından anlaşıldığı bu konuda da tutanak tutulmadığını bildirmiş olup, davalıya karşı ... 20. İcra Müdürlüğünün 2013/10410 nolu dosyası ile icra takibi yapıldığı, itiraz nedeni ile takibin durdurulduğunu belirterek, davalının itirazın iptali ile takibin devamına karar verilmesini dava ve talep etmiştir.
+Davalı vekili cevap dilekçesinde; davacının sigortalısına ait aracın hasarlanması olayında davalı ya da çalışanlarının kusuru bulunmadığını, otoparkta araçların anahtarının alınmadığını, hasar ile ilgili tutanak bulunmadığını, otopark personeline herhangi bir başvuru yapılmadığını, hasar olgusundan ödeme emri ile haberdar olduklarını belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece yapılan yargılama neticesinde, iddia, savunma, dosya içeriği deliller, bilirkişi raporuna göre, davacının sigortalısına ait araçtaki hasarın otoparkta bulunduğu sırada meydana geldiği kanıtlanamadığından davanın reddine karar verilmiş; hüküm, davacı vekilince temyiz edilmiştir.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 4,50 TL kalan onama harcının temyiz eden davacıdan alınmasına 28.2.2018 gününde oybirliğiyle karar verildi.
