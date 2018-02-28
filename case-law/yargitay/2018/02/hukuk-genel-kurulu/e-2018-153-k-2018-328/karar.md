@@ -1,0 +1,17 @@
+Hukuk Genel Kurulu 2018/153 E. , 2018/328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “kamulaştırma bedelinin tespiti ve tescil” davasından dolayı yapılan yargılama sonunda Siirt 2. Asliye Hukuk Mahkemesince davanın kabulüne dair verilen 05.09.2014 gün ve 2014/434 E., 2014/792 K. sayılı kararın temyizen incelenmesinin davacı Devlet Su İşleri Genel Müdürlüğü vekili ile davalı vekili tarafından istenilmesi üzerine, Yargıtay 5. Hukuk Dairesinin 04.11.2015 gün ve 2015/6261 E.,2015/19442 K. sayılı kararı ile bozularak dosya yerine geri çevrilmekle, yeniden yapılan yargılama sonunda, mahkemece önceki kararda direnilmiş; direnme kararının davalı vekilince temyizi üzerine Hukuk Genel Kurulu’nun 15.11.2017 gün ve 2017/5-782 E., 2017/1373 K. sayılı ilamıyla birinci bent uyarınca direnme kararının bozulmasına ikinci bent uyarınca uyulan kısım yönünden yeni hükme yönelik temyiz itirazlarının incelenmek üzere dosyanın Özel Dairesine gönderilmesine karar verilmiş ve dosya takibi işlemlerin yapılması için mahalline gönderilmiş ise de mahkemece işlem yapılmaksızın tekrar Hukuk Genel Kuruluna gönderilmiştir.
+
+HUKUK GENEL KURULU KARARI
+
+Hukuk Genel Kurulunca incelenerek, dosyadaki belgeler okunduktan sonra gereği görüşüldü:
+Bilindiği üzere, direnme kararları üzerine verilen Hukuk Genel Kurulu kararlarına karşı karar düzeltme yolunun açık olup olmadığı hususu, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440 ve 442/A maddeleri çerçevesinde değerlendirilmesi gerekir.
+Hukuk Genel Kurulu kararına mahkemece uyulması zorunluluğu ise, karara karşı tüm yasal yolların tüketilmesinden sonra gözetilecek bir husustur.
+Hukuk Genel Kurulu kararına karşı karar düzeltme yolunun açık olması hâlinde mahkemece Yargıtay kararının taraflara tebliği ve karar düzeltme hakkının kullanılabilmesi için gerekli sürenin verilmesi sağlanır ve karar düzeltme talebinde bulunulması hâlinde buna ilişkin işlemler yerel mahkemece tamamlanarak dosya, Hukuk Genel Kuruluna karar düzeltme incelemesi yapılmak üzere gönderilir.
+Hukuk Genel Kurulunun kararına karşı karar düzeltme yolu açık olduğunda kararın taraflara tebliğ edilmeden ve bu yasal yol tanınmadan ne Hukuk Genel Kuruluna ne de Daireye gönderilmesi olanaklı değildir.
+O hâlde mahkeme: karar düzeltme yolu açık bulunan Hukuk Genel Kurulu kararının içeriği, " birinci bent uyarınca direnme kararının bozulmasına ikinci bent uyarınca uyulan kısım yönünden yeni hükme yönelik temyiz itirazlarının incelenmek üzere dosyanın Özel Dairesine gönderilmesine” şeklinde olsa dahi; kararı taraflara tebliğ edecek ve bozma kararına karşı karar düzeltme talebinde bulunulursa Hukuk Genel Kuruluna; karar düzeltme talep edilmezse de uyulan kısımlar yönünden yeni hükme yönelik temyiz itirazlarının incelenmesi için Özel daireye gönderilmesi yönünde işlem yapacaktır. Bu işlemler yapılmaksızın dosyanın Hukuk Genel Kuruluna gönderilmesi doğru değildir.
+Şu hâle göre mahkemece yapılacak iş; Hukuk Genel Kurulu kararının taraf vekillerine tebliği ile bozma kararına karşı karar düzeltme yoluna başvurma olanağı sağlamak ve bu yola başvurulursa dosyayı Hukuk Genel Kuruluna, başvurulmazsa da uyulan kısım yönünden yeni hükme yönelik temyiz itirazları incelenmek üzere Özel Daireye göndermek olmalıdır.
+Açıklanan eksikliğin giderilmesi için dosyanın mahalline geri çevrilmesi gerekir.
+S O N U Ç : Yukarıda açıklanan nedenlerle, dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.02.2018 gününde oy birliği ile karar verildi
