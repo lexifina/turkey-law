@@ -1,0 +1,27 @@
+9. Hukuk Dairesi 2018/411 E. , 2018/4572 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+DAVA : Davacı, ayrımcılık tazminatı ile ücret farkı alacağı, yıpranma prim farkı alacağı, yasal ilave tediye alacağı, akdi ilave tediye alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hüküm süresi içinde davalılardan ... avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin, mülga Köy Hizmetleri Genel Müdürlüğü'ne bağlı ... Köy Hizmetleri Genel Müdürlüğü'nde işe başladığı tarihten kadrolu işçi statüsüne geçirildiği 2001 yılına kadar geçici/mevsimlik işçi statüsünde çalıştırıldığını, bu dönemde her yıl yeni bir geçici/mevsimlik iş sözleşmesi ile işe başladığını ve yıl sonunda işten ayrıldığını, 2001 yılında aynı müdürlükte daimi/kadrolu işçi statüsüne geçirildiğini, ancak kadrolu işçi statüsüne alındığında geçici mevsimlik işçilikte geçen sürelerin kıdem hesabında dikkate alınmadığını, sanki işe yeni başlamış bir işçi gibi, başlangıç derece ve kademesinden işe başlatıldığını, kadrosu dışındaki işlerde çalıştırıldığını, 2005 yılında Köy Hizmetleri Müdürlüğünün lağvedilmesi ile tüm hak ve alacakları ile beraber İl Özel İdaresi'ne devredildiğini, aynı işverene bağlı hizmetlerinin kıdem süresinde birleştirilmediğini ileri sürerek, davacının mevsimlik işçilikte geçen hizmet süresinin dikkate alınması sureti ile yeni derece ve kademesinin tespitine, buna bağlı olarak fark ücret, akdi ikramiye, ilave tediye, yıpranma primi ve kadro dışındaki işlerde çalıştırılmasından kaynaklı fark ücret, eşit davranma ilkesine aykırılık nedeni ile tazminat alacaklarının davalıdan tahsilini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı İl Özel İdaresi vekili, davacının derece ve intibakının yasa ve ... hükümlerine göre usulüne uygun olarak yapıldığını, taleplerinin haksız olduğunu, zamanaşımına uğradığını, 2011/2013 dönemini kapsayan ... hükümlerine göre talepte bulunmasının mümkün olmadığını beyanla davanın reddini istemiştir.
+Dava devam ederken ... İl Özel İdaresi'nin tüzel kişiliğinin sona ermesi nedeni ile dava kendisine teşmil edilen ... Büyükşehir Belediyesi vekili, davada taraf sıfatlarının bulunmadığını, 6360 sayılı Yasa'nın 3/2.maddesine göre kapatılan il özel idaresinin taraf olduğu davaların il özel idaresinin yetki, görev, taşınmaz veya personelinin devredildiği kuruma ait olduğunu, zamanaşımı def’inde bulunduklarını savunarak davanın reddini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti ve Yargılama Süreci:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiştir. Karar, taraf vekillerinin temyizi üzerine Yargıtay 7. HD’nin 10.05.2016 tarih, 2016/10428 Esas, 2016/10448 Karar sayılı kararı ile diğer hususlarla birlikte“..davacının emekli olmadan önce hangi birimde ne iş yaptığı ve bu birimin veya birimin yaptığı görevlerin, yetki ve sorumluluğun hangi kuruma devredildiği belirlenmeli ve sonuca göre devir yapılan kurumun sorumluluğu yoluna gidilmelidir...Kabule göre de, dava, kısmi dava olarak açılmıştır. Davacı vekilinin sonradan davanın belirsiz alacak davası olduğunu beyan etmesi sonucu değiştirmez. Hal böyle olunca mahkemece davacı vekilinden her bir alacak için ne miktar talepte bulunduğu hususu açıklattırılarak alacakların ıslah ile istenen kısımlarına ıslah tarihinden itibaren faiz işletilmesi gerekirken, yazılı şekilde ıslah ile istenen alacaklara da dava tarihinden itibaren faiz yürütülmesi hatalı olmuştur.
+Ayrıca, ilave tediye alacağı kaynağını 6772 sayılı Yasa'dan alan bir alacak olup yasada açık bir düzenleme bulunmadığından, davacı vekilinin alacağın en yüksek banka mevduat faizi ile tahsilini talep etmesi nedeni ile, bu alacağın yasal faiz oranını geçmemek üzere en yüksek banka mevduat faizi ile tahsili yerine, yanılgılı değerlendirme ile en yüksek banka mevduat faizi ile tahsiline karar verilmesi isabetsiz olmuştur.”gerekçesi ile bozulmuş, Mahkemece bozmaya uyularak yapılan yargılama sonunda davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Bozmadan sonra verilen karar davalı ... Belediyesi vekili tarafından temyiz edilmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Karar başlığında dava tarihinin 03/05/2013 yerine 15/06/2016 olarak yazılması hatalıdır.
+3-Davalı ... Belediyesi, bozma sonrasında HMK 124. madde işletilerek davada taraf olmuş ancak bozma öncesinde davacı tarafından dosyaya ibraz edilen ıslah dilekçesi davalı ... Belediyesine tebliğ edilmemiştir. Davalı ... Belediyesi vekili de 17.02.2017 tarihli cevap dilekçesinde, ıslah dilekçesinin kendilerine tebliğ edilmediğini ve bu hususa ilişkin beyanda bulunma haklarını saklı tuttuklarını beyan etmiştir.
+Mahkemece yapılacak iş, davalı ... Belediyesine ıslah dilekçesini tebliğ edip, usuli eksikliği tamamladıktan sonra oluşacak duruma göre yeniden bir değerlendirme yaparak sonuca gitmektir. Davalı ... Belediyesine ıslah dilekçesi tebliğ edilmeksizin yazılı şekilde karar verilmesi hatalı olup, bozma nedenidir.
+F) SONUÇ:
+Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının isteği halinde ilgilisine iadesine, 28/02/2018 tarihinde oybirliği ile kabul edildi.
