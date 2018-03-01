@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2015/12499 E. , 2018/2118 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Sanıklar hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK'nın 231. maddesinde sayılan nesnel ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanıkların adli sicil kaydına göre daha önce kasıtlı suçtan mahkumiyetlerinin bulunmadığı, adli sicil kaydındaki ilamların hükmün açıklanmasının geri bırakılmasına ilişkin olduğu, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nın 231/6-a maddesinde gösterilen “kasıtlı suçtan mahkum olmama” nesnel koşulunun bulunduğu, hırsızlık suçunun işlenilmesinden sonra suça konu eşyaların kolluk tarafından ele geçirilerek mağdura teslim edilmesi nedeni ile de hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan mağdurun maddi bir zararının olmadığı da gözetilerek, sanıklar hakkında 5271 sayılı CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre hırsızlık suçundan dolayı sanıkların hukuki durumlarının belirlenmesi gerekirken sanıklar hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesinin koşullarının oluşup oluşmadığının tartışılmaması,
+2- TCK'nın 151/1. maddesinde hapis ve adli para cezası olarak öngörülen seçenekli yaptırımlardan neden hapis ya da adli para cezasına hükmedildiğinin yasal ve yeterli gerekçesi gösterilip, daha sonra hükmedilen hapis ya da adli para cezasının alt ve üst sınırı arasında temel cezanın belirlenmesinde yasal ve yeterli gerekçe gösterilmesi gerekirken yazılı şekilde hüküm kurulması,
+3- Sanıkların haklarında lehe hükümlerin uygulanmasını istemesi karşısında, sanıklar hakkında hırsızlık ve mala zarar verme suçlarından hükmedilen kısa süreli hapis cezalarının 5237 sayılı TCK'nın 50. maddesi gereğince seçenek yaptırımlara çevrilmesi gerekip gerekmediğinin tartışılmaması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı istem gibi BOZULMASINA, 01/03/2018 gününde oybirliğiyle karar verildi.
