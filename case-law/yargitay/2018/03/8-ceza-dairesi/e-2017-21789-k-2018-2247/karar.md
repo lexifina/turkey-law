@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/21789 E. , 2018/2247 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme suçlarından sanık ... hakkında 02.06.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nun 170/1-c madde ve fıkraları uyarınca hükümlülüğüne dair; ANKARA 14. Asliye Ceza Mahkemesinin 14.06.2017 gün ve 2017/188 esas, 2017/525 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozma kararından önce verilen 19.07.2007 tarihli hükümde sanık hakkında hükmolunan hapis cezalarının adli para cezasına çevrildiği anlaşılmakla; aleyhe temyiz de olmaması karşısında, CMK.nun 326/son maddesine aykırı olarak kazanılmış hak gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 01.03.2018 gününde oybirliğiyle karar verildi.
