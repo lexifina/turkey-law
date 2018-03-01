@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2151 E. , 2018/1397 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Şanlıurfa 4. Ağır Ceza Mahkemesiyle Alanya Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Şanlıurfa 4. Ağır Ceza Mahkemesinin yetkisizlik kararı ile Alanya Ağır Ceza Mahkemesinin yetkili olduğunun belirtildiği ancak dava dosyasının bu mahkeme yerine Dairemize gönderildiği, Alanya Ağır Ceza Mahkemesi tarafından verilmiş bir karşı yetkisizlik kararı bulunmadığından ortada çözümü gereken yetki uyuşmazlığının doğmadığı anlaşılmakla incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/03/2018 tarihinde oybirliğiyle karar verildi.
