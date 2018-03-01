@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/3493 E. , 2018/1481 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 52/1-2, 51. maddeleri gereğince mahkûmiyet
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanığın mahkûmiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+...Sfero ve Kalite Pik Döküm Sanayi ve Ticaret Limited Şirketi'nin yetkilisi olan katılanın iki adet kompresör ve bir adet hava tankını 23.02.2012 tarihinde tamir etmesi için sanığa teslim ettiği, aradan uzun bir süre geçmesine rağmen sanığın suça konu makineleri iade etmemesi üzerine katılanın işyerine gittiğinde sanığın iki adet kompresör ve ve bir adet hava tankını sattığını öğrendiği olayda; katılan ve tanığın birbirlerini doğrulayan beyanları, sanığın suça konu makineleri teslim aldığına dair kısmi ikrarı ile 23.02.2012 tarihli iki adet kompresör ve bir adet hava tankının sanığa tamir amaçlı olarak teslim edildiğine dair sevk irsaliyesi kapsamına göre hizmet nedeni ile güveni kötüye kullanma suçunun oluştuğuna dair kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazların reddine, ancak;
+Sanık hakkında verilen hapis cezasının ertelendiği, 5237 sayılı TCK’nın 51/8. maddesi uyarınca “denetim süresi iyi hâlli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağının" belirtilmemiş olması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların 1412 sayılı CMUK’nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "TCK'nın 51/8 maddesi uyarınca, denetim süresi iyi hâlli olarak geçirildiği takdirde, cezasını infaz edilmiş sayılacağının sanığa ihtarına” denilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 01/03/2018 tarihinde oybirliğiyle karar verildi.
