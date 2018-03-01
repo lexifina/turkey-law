@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2018/779 E. , 2018/2267 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVALILAR : ... Ticaret Ve San A.Ş., ..., ... Nak. Gıda San. Ve Tic. A.Ş.
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 22/12/2016 tarih, 2016/21198 Esas - 2016/25914 Karar sayılı daire ilamının tashihen tetkiki davalılar ... Akaryakıt Ticaret Ve San A.Ş., Alfa Petrol Ve Kimyevi Ürünleri Depoculuk Tic. A.Ş., ... Petrol Ürn. Nak. Gıda San. Ve Tic. A.Ş.
+, tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Borçlu müflis Alfa Petrol Ve Kimyevi Ürünleri Depoculuk Tic. A.Ş.'nin karar düzeltme isteminin incelenmesinde;
+Yargıtay ilamı, kararın düzeltilmesini isteyene 27.01.2017 tarihinde tebliğ edildiği halde, karar düzeltme dilekçesi belirli süre geçirildikten sonra, 07.02.2017 tarihinde verilip kaydettirilmiştir.
+Karar düzeltme dilekçesinin süre aşımı bakımından (REDDİNE),
+2- Borçlular ... Petrol Ürn. Nak. Gıda San. Ve Tic. A.Ş. ve müflis ... Akaryakıt Ticaret Ve San A.Ş.'nin karar düzeltme istemlerine gelince;Her ne kadar davalı borçlular ... Akaryakıt Ticaret Ve San A.Ş. ve ... Petrol Ürn. Nak. Gıda San. Ve Tic. A.Ş. vekili Av. Nilgün Dağgeçen tarafından yapılan 23.01.2017 tarihli karar düzeltme talebi süresinde ise de; Adı geçen vekilin dosyada mübrez 16.4.2017 havale tarihli dilekçesi ile; borçlu ... Petrol Ürn. Nak. Gıda San. Ve Tic. A.Ş. yönünden vekalet süresinin dolduğunu, müflis ... Akaryakıt Ticaret Ve San A.Ş. yönünden de Bakırköy 6. İcra Hukuk Mahkemesi'nin 2016/872 E. - 2016/695 K. sayılı ilamı ile azledildiğini bildirmiş olması nedeniyle vekillik görevinin sona erdiği anlaşılmıştır.Dosyada mübrez bila tarihli iflas idaresi üyeleri imzalı yazıdan, adı geçen vekilin 19.11.2016 tarihinde masa vekilliğinden istifa ettiğinin icra müdürlüğüne bildirildiği, bu nedenle de müflis Alfa Petrol Ve Kimyevi Ürünleri Depoculuk Tic. A.Ş. ve müflis ... Akaryakıt Ticaret Ve San A.Ş.'nin vekalet ilişkisinin sona erdiğinden haberdar oldukları, Beyoğlu 54. Noterliği'nce düzenlenen 4306 yevmiye nolu ve 16.9.2015 tarihli vekaletnamenin incelenmesinde ise, ... Petrol Ürn. Nak. Gıda San. ve Tic. A.Ş.'ye ilişkin vekaletin 31.12.2016'ya kadar süreli olduğu anlaşılmıştır.
+Bu durumda; karar düzeltme dilekçesinin verildiği 23.01.2017 tarihi itibariyle dilekçeyi anılan davalılar adına veren avukatın vekalet görevi azil ve vekalet süresinin dolması nedeniyle sonlanmış olduğundan ve yargıtay ilamının davalı borçlu ... Petrol Ürn. Nak. Gıda San. Ve Tic. A.Ş.'ne 28.12.2017'de, müflis ... Akaryakıt Ticaret Ve San A.Ş. iflas idare memuruna ise 31.01.2017 tarihinde tebliğ edilmesine rağmen anılan şirketlerin usulüne uygun bir karar düzeltme dilekçesi de sunmadıkları anlaşıldığından, davalı borçlular ... Petrol Ürn. Nak. Gıda San. Ve Tic. A.Ş.
+ve müflis ... Akaryakıt Ticaret Ve San A.Ş.'nin 23.01.2017 tarihli karar düzeltme dilekçelerinin (REDDİNE), 01/03/2018 gününde oybirliğiyle karar verildi.
