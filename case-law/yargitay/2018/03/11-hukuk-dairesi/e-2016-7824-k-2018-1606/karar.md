@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/7824 E. , 2018/1606 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 02/03/2016 tarih ve 2015/80-2016/67 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı Kadesan Karadeniz ... ... San. Ve Tic. Ltd. Şti.'ye ait 27.01.2014 gün ve 2014/906 sayılı faydalı model belgesinin müvekkili adına tescilli 2013/13580 sayılı faydalı model belgesi karşısında yenilik koşulunun bulunmadığını, anılan buluşu müvekkilinin daha önce fuarlarda ve internet ortamında kamuya sunduğunu ifade ederek, anılan faydalı model belgesinin hükümsüzlüğü ile sicilden terkinine, davalı eyleminin haksız rekabet oluşturduğunun tespiti ile hükmün ilanına karar verilmesini talep etmiştir.
+Davalı vekili, müvekkilinin tescilini gerçekleştirdiği faydalı model belgesine konu buluşun yeni olduğunu, davacının tescilinden farklı olduğunu, gösterilen kanıtlardaki sektörlerden tamamen farklı bir alana ilişkin bulunduğunu, yeniliğin tarifname ile çizimlerde açıklandığını savunarak davanın reddini istemiştir.
+Mahkemece tüm dosya kapsamına göre, davalı tasarımının yenilik unsurunu taşımadığı gerekçesiyle davanın hükümsüzlük talebi yönünden kabulüne, davalının buluşunun davacı buluşunu içermemesi, mücerret faydalı model belgesi başvurusunda bulunulmasının haksız rekabet oluşturmayacağı gerekçesiyle bu yönden davanın reddine karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz edenden alınmasına, 01/03/2018 tarihinde oybirliğiyle karar verildi.
