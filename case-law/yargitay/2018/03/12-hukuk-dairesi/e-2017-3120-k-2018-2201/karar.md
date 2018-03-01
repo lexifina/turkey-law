@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2017/3120 E. , 2018/2201 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 22. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen karar Dairemize gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- 6100 sayılı HMK’nun 334/1. maddesi; “Kendisi ve ailesinin geçimini önemli ölçüde zor duruma düşürmeksizin, gereken yargılama veya takip giderlerini kısmen veya tamamen ödeme gücünden yoksun olan kimseler, iddia ve savunmalarında, geçici hukuki korunma taleplerinde ve icra takibinde, taleplerinin açıkça dayanaktan yoksun olmaması kaydıyla adli yardımdan yararlanabilirler” hükmünü, aynı Kanunun 336/2. maddesi ise; “Talepte bulunan kişi, iddiasının özeti ile birlikte, iddiasını dayandıracağı delilleri ve yargılama giderlerini karşılayabilecek durumda olmadığını gösteren mali durumuna ilişkin belgeleri mahkemeye sunmak zorundadır” hükmünü içermektedir.
+Yukarıda anılan yasal düzenlemelere göre borçlu, adli yardım talebini belgeye dayandırmadığından, adli yardım talebinin (REDDİNE);
+2- Temyiz harç ve masraflarının yatırılması için şikayetçi tarafa İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 366. maddesine göre kıyas yolu ile uygulanacak olan HMK’nun 344. maddesi uyarınca, borçluya yöntemine uygun kesin süre içeren meşruhatlı muhtıra gönderilerek, muhtırada belirtilecek süre beklendikten sonra, anılan madde uyarınca işlem yapılması, temyiz harç ve masraflarının süresi içinde yatırılması halinde, tebligat mazbatası ile birlikte Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 01/03/2018 gününde oybirliğiyle karar verildi.
