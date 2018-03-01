@@ -1,0 +1,21 @@
+11. Ceza Dairesi 2017/1131 E. , 2018/1883 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+A-Sanık ... hakkında 2008 ve 2009 takvim yıllarında, sanık ... hakkında 2006 yılında sahte fatura düzenlemek suçundan kurulan mahkumiyet hükümlerine ilişkin sanık ... ile ... müdafinin temyiz itirazlarının incelenmesinde;
+Konya Cumhuriyet Başsavcılığının 21.07.2010 tarih ve 2010/13312 esas sayılı iddianamesi ile sanıklar hakkında “2006-2007-2008-2009 yılarında sahte fatura düzenlemek” suçundan kamu davası açılmış ise de sanık ... hakkında 2008 ve 2009 takvim yıllarında, sanık ... hakkında 2006 yılında sahte fatura düzenlemek suçundan verilmiş bir mütalaa bulunmadığı anlaşıldığından; öncelikle durma kararı verilip, 213 sayılı VUK'nın 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceği Vergi Dairesi Başkanlığından sorularak, sonucuna göre sanıkların hukuki durumunun takdir ve tayini gerekirken, yargılamaya devamla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanık ... ile ... müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA,
+B-Sanık ... hakkında 2006 ve 2007 yıllarında, sanık ... hakkında 2007-2008-2009 yıllarında sahte fatura düzenlemek suçundan kurulan mahkumiyet hükümlerine ilişkin sanık ...’nun ile ... müdafinin temyiz itirazlarının incelenmesinde;
+1)Sanıklar hakkında sahte fatura düzenlemek suçundan açılan kamu davasında; sahte fatura düzenleme suçunda suçun maddi konusunun fatura olması ve 213 sayılı Vergi Usul Kanunu'nun 227. maddesinin 3. fıkrasındaki ''Bu Kanuna göre kullanılan veya bu Kanun'un Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından, hiç düzenlenmemiş sayılır'' şeklindeki düzenlemeye göre de faturaların Vergi Usul Kanunu'nun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi karşısında;
+a)Gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından her takvim yılına ait suça konu fatura asılları ya da onaylı örneklerinden kanaat oluşturacak sayıda temin edilip dosya arasına konulmasından sonra incelenerek, kanunda öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesi,
+b)Faturaları kullanan şirketler hakkında karşıt inceleme yapılıp yapılmadığı araştırılıp, yapılmış ise düzenlenen vergi inceleme ve sair raporların onaylı suretleri getirtilerek incelenmesi,
+c)Kamu davası açılıp açılmadığının sorulması, açıldığının tespiti halinde dava dosyalarının intikalinin sağlanarak ayrıntılı özetinin tutanağa geçirilmesi, bu davayı ilgilendiren bilgi ve belgelerin onaylı örneklerinin alınarak dosyaya konulması,
+d)Gerektiğinde faturaları kullanan şirket yetkilileri veya kişiler de dinlenerek sözü edilen faturaları hangi hukuki ilişkiye dayanarak aldıkları ve sanıkları tanıyıp tanımadıklarının sorulması,
+e)Faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgelerin getirtilip dosya arasına konulması, sonucuna göre sanıkların hukuki durumunun takdir ve tayini gerekirken, eksik araştırma ile yazılı şekilde hükümler kurulması,
+2- Kabule göre de;
+a)Her takvim yılı içinde birden fazla sahte fatura düzenleme eyleminin zincirleme suç oluşturduğu ve sanıklar hakkında TCK'nın 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+b)5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanık ... ile ... müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibarıyla kazanılmış haklarının saklı tutulmasına, 01/03/2018 tarihinde oybirliğiyle karar verildi.
