@@ -1,0 +1,22 @@
+21. Hukuk Dairesi 2016/12123 E. , 2018/2043 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, davacının davalı işyeri nezdinde 01.08.2010-22.06.2015 tarihleri arasında aralıksız olarak geçen hizmetinin tespiti istemine ilişkindir.
+Mahkemece davanın reddine karar verilmiştir.
+Uyuşmazlık, somut olayda davacının sigortalı hizmet süresinin tespitine yönelik Mahkemece yapılan inceleme ve araştırmanın hükmün kurulmasında yeterli olup olmadığı noktasında toplanmaktadır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır.
+Çalışma olgusu her türlü delille ispat edilebilirse de çalışmanın konusu, niteliği, başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir.Yargıtay Hukuk Genel Kurulu'nun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Dosyadaki kayıt ve belgelerin incelenmesinden; davacının 22.08.2014-13.10.2014 tarihleri arasında geçen hizmetinin 1103655 s.s. no lu davalı işyerince Kurum’a bildirildiği, davalı işyerinin 06.01.2010 tarihinden itibaren deri mamülleri imalatı ve ticareti faaliyetinden dolayı Kanun kapsamında olduğu, dosyada sadece 2010/8 ayına ait dönem bordrosunun bulunduğu, yapılan zabıta araştırması neticesi komşu işyeri çalışanlarının tespit edilemediğinin özet olarak Mahkeme’ye bildirildiği, duruşmalarda davacı ve davalı tanıklarının dinlenildiği anlaşılmaktadır.
+Somut olayda, dinlenilen tanıklar kısmen çalışmayı doğrulamakla birlikte dinlenilen tanıkların Yargıtay'ın aradığı nitelikte tanıklardan olmadığı ve Mahkemece davacının çalışma olgusunu yeterli ve gerekli bir araştırmayla hiç bir kuşku ve duraksamaya yer bırakmayacak biçimde tespit edilemediği anlaşılmaktadır.
+Yapılacak iş; duruşmalarda dinlenen tanıklara ait hizmet cetvellerini getirterek dava konusu tüm dönemde işyeri çalışanı olup olmadıklarını denetlemek, ayrıca uyuşmazlık konusu tüm dönemde çalışma kaydı bulunan davalı işyeri çalışanlarının re’sen tespit edilerek tanık olarak beyanlarına başvurmak, tanıkların beyanları ile yetinilmemesi, adreslerine ulaşılamaması halinde ..., zabıta, maliye, meslek odası aracılığı ve muhtarlık marifetiyle işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı komşu işyeri çalışanları; yoksa işyeri sahipleri araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarına başvurmak ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde ortaya koyduktan sonra sonucuna göre Mahkemece bir karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine 01.03.2018 gününde oybirliği ile karar verildi.
