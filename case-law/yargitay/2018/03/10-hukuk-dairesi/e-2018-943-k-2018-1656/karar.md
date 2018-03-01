@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2018/943 E. , 2018/1656 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1. ... İnşaat ve Tüketim Malları Tic. Ltd. Şti. adına Av. ..., 2. ... İnş. Taah. Dekorasyon ve Turizm Tic. Ltd. Şti., 3.... ve 4. ... aralarındaki dava hakkında ... İş Mahkemesince verilen 02.06.2015 gün ve 2014/50 E. - 2015/357 K. sayılı hükmün, Dairemizin 09.11.2017 tarih ve 2015/21499 E. 2017/7727 K. sayılı ilamı ile onanmasına karar verilmiştir. Davalı ... İnşaat ve Tüketim Malları Tic. Ltd. Şti. adına Av. ... tarafından bu kez Dairemizin anılan kararının düzeltilmesi istenilmiş bulunmakla, dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanunu'nun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup, özellikle ilamda herhangi bir maddi hata da bulunmadığından, davalılardan ... İnşaat ve Tüketim Malları Tic. Ltd. Şti. vekilinin karar düzeltme istemi niteliğini taşıyan başvurusunun reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 01.03.2018 gününde oybirliğiyle karar verildi.
