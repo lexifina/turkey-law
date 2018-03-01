@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/619 E. , 2018/1371 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kırıkkale 2. Ağır Ceza Mahkemesiyle Antalya 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkkale 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 5. Ağır Ceza Mahkemesinin 08/06/2017 gün ve 2017/195 E. 2017/170 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/03/2018 tarihinde oybirliğiyle karar verildi.
