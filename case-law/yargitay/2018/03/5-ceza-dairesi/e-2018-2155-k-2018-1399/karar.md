@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2155 E. , 2018/1399 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Kırıkhan 3. Asliye Ceza Mahkemesiyle Afyonkarahisar 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkhan 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 6. Asliye Ceza Mahkemesinin 11/09/2017 gün ve 2017/446 E. 2017/686 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/03/2018 tarihinde oybirliğiyle karar verildi.
