@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/3926 E. , 2018/2320 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 223/2-c maddesi uyarınca beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm, katılan ... ve katılan ... vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+31/01/2012 günü saat 05:40 sıralarında sanık sürücü ...’nin yönetimindeki İ.E.T.T otobüsü ile yerleşim yeri içinde, tek yönlü, aydınlatması olan, karlı ve asfalt kaplama yolda, karlı havada Cendere caddesini takiben Ayazağa istikametinden Kağıthane istikametine seyrederken, trafik ışıklarının bulunduğu kavşağa geldiğinde, otobüsün ön kısmıyla, yolun sağından fasılalı yanan kırmızı ışıkta yola girip sol tarafa dönmek isteyen 247 promil alkollü sürücü Hakkı Üzüm idaresindeki otomobilin sol ön kapı ile orta direk kısmına çarpması neticesinde Hakkı Üzüm’ün vefatı ile sonuçlanan olayda, sanığın yönetimindeki otobüs ile seyri sırasında hızını mahal şartları, yol durumu, gün durumu, kullandığı aracın teknik özelliklerine göre ayarlamamakla, trafik ışıklarının fasılalı sarı şeklinde olduğunu gözetmemekle, yol yüzeyinin karlı olduğu göz önünde bulundurularak aracını görüş mesafesi içinde durdurabileceği şekilde kavşakta seyretmesi gerekirken bütün bunlara dikkat etmemiş olmakla, olayda dikkatsiz ve özensiz davrandığından tali oranda kusurlu olduğuna ilişkin bilirkişi raporları dosya kapsamına ve oluşa uygun düştüğü halde, sanığın mahkumiyeti yerine beraatine karar verilmesi,
+Kanuna aykırı olup, katılan ... ve katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 01/03/2018 tarihinde oybirliğiyle karar verildi.
