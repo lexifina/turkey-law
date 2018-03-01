@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/607 E. , 2018/1365 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Beykoz Sulh Ceza Hakimliğiyle Sakarya 3. Sulh Ceza Hakimliği ve Gerede Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, Beykoz Sulh Ceza Hakimliği ve Gerede Sulh Ceza Hakimliği kararlarındaki gerekçeye göre, yerinde görülmeyen Sakarya 3. Sulh Ceza Hakimliğinin 02/11/2017 gün ve 2017/735 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/03/2018 tarihinde oybirliğiyle karar verildi.
