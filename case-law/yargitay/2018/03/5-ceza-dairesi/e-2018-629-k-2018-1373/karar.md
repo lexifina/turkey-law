@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/629 E. , 2018/1373 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Muş 1. Ağır Ceza Mahkemesiyle İstanbul Anadolu 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muş 1. Ağır Ceza Mahkemesinin 31/10/2017 gün ve 2017/489 E. 2017/432 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/03/2018 tarihinde oybirliğiyle karar verildi.
