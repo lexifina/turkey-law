@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2018/77 E. , 2018/2025 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+
+Taraflar arasında görülen alacak davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 21.09.2017 gün ve 2015/4765 Esas, 2017/2299 Karar sayılı ilamının karar düzeltme yoluyla maddi hatanın düzeltilmesini davalı vekilince istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Mahkemece, kararın hüküm kısmının 5 no'lu bendinde davalı lehine takdir edilen vekalet ücretinin miktarında usul ve yasaya aykırı bir husus bulunmamasına rağmen, Dairemizin 21.09.2017 tarihli karar düzeltme ilamında yapılan hesap hatası nedeniyle hükmün bu yönüyle düzeltilerek onanması doğru olmadığı anlaşıldığından ve maddi hatanın düzeltilmesi, talep halinde, her zaman mümkün olduğundan, maddi hatanın düzeltilmesi isteminin kabulü ile, Dairemizin 21.09.2017 tarih, 2015/4765 Esas, 2017/2299 Karar sayılı ilamının davalı lehine takdir edilen vekalet ücretinin düzeltilmesine ilişkin kısmının kaldırılmasına karar verilmiştir. SONUÇ: Yukarıda açıklanan nedenle, davalı vekilinin maddi hatanın düzeltilmesi isteminin kabulüne, Dairemizin 21.09.2017 tarih, 2015/4765 Esas, 2017/2299 Karar sayılı karar düzeltme ilamında, davalı lehine takdir edilen vekalet ücretinin düzeltilmesine ilişkin kısmın kaldırılmasına, ilamın bu şekilde DÜZELTİLMESİNE, dosya esasının bu şekilde kapatılmasına, tashihi karar ve peşin harcın istek halinde iadesine, 01.03.2018 tarihinde oybirliğiyle karar verildi.
