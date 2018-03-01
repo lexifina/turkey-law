@@ -1,0 +1,10 @@
+13. Hukuk Dairesi 2015/39856 E. , 2018/2667 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile ... vekili avukat ... Sacit Tekin aralarındaki dava hakkında ... Sulh Hukuk Mahkemesinden verilen 02/12/2014 gün ve 2011/1043-2014/1260 sayılı hükmün davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+KARAR
+Davacı, davalı aleyhine 1.368,80 TL ve 3.870,40 TL'lik iki adet faturaya dayalı olarak icra takibi başlattığını, davalının 3.870,40 TL'lik faturayı kabul edip, 1.368,80 TL'lik faturaya ve işlemiş faize itiraz ettiğini ileri sürerek itirazın iptaline ve inkar tazminatına karar verilmesini istemiş, Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2014 tarihinden itibaren 1.890,00 YTL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davacı tarafından temyiz edilen bölüm karar tarihi itibariyle 1.890,00 YTL.yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427. maddesinin 2. fıkrası gereğince davacının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, peşin alınan harcın istek halinde iadesine, 01/03/2018 gününde oybirliğiyle karar verildi.
+
+27,70 TL PH İade
