@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/5056 E. , 2018/1517 K.
+
+"İçtihat Metni"Asıl ve birleşen dava davacıları ..., ..., ... ile asıl dava davalıları ... mirasçıları ..., ..., ..., ..., ... ve birleşen dava davalısı ... Sigorta A.Ş. aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 06/09/2013 gün ve 2007/15-2013/240 sayılı hükmün Dairenin 06.09.2013 gün ve 2016/13214-2017/5583 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde asıl dava davalısı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davalı ...'ın mernis adresine usulüne uygun olarak mahkeme kararının tebliğine rağmen HUMK'nun 432.maddesinde öngörülen 15 günlük yasal sürede temyiz etmediğinden temyiz talebinin reddine karar verilmiş olup, bundan sonra HUMK 440 ve devamı madde uyarınca karar düzeltme talebinde bulunamayacağından davalı vekilinin karar düzeltme isteğinin REDDİNE, tashihi karar peşin harcın asıl dava davalısı ...'a geri verilmesine 02/03/2018 tarihinde oybirliğiyle karar verildi.
