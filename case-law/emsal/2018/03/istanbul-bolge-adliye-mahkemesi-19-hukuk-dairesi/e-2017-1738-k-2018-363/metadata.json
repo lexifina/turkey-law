@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 19. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 19. Hukuk Dairesi",
+  "esas_no": "2017/1738",
+  "karar_no": "2018/363",
+  "decision_date": "2018-03-02",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=397178700",
+  "source_id": "397178700",
+  "source_sha256": "8b34ddced492e03943ae25b79a7464a9c62bd373bc8cf4dd71a1978d2530c3f7",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:397178700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
