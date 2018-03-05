@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2015/24219 E. , 2018/2304 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Şikayet Hakkının Düşürülmesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- İİK'nın 345/a maddesindeki suçun oluşabilmesi için, aynı Kanun'un 179 ve 6102 sayılı Türk Ticaret Kanunu'nun 376. (6762 sayılı TTK'nın 324.) maddesinde öngörülen koşullarda şikayet tarihi itibariyle şirketin aktif ve pasif durumu belirlenerek, sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle, öncelikle borçlu şirkete ait ticari defterler, kayıtlar ve banka hesapları bulunduğu yerden temin edilerek, bunlar üzerinde bilirkişi incelemesi yaptırılıp, kesinleşmiş icra takip dosyalarının borçları da pasife dahil edilerek, şirketin iflasının istenmesinin gerekip gerekmediği, şikayetin süresinde olup olmadığı hususları belirlenip, tasfiye memurlarının da bu suçun faili olabilecekleri gözetilerek, sonucuna göre hukuki durumunun takdiri gerekirken yazılı şekilde şikayet hakkının düşürülmesi kararı verilmesi,
+2- Sermaye şirketlerinin iflasını istememek suçu aynı işyeri ile ilgili olarak ancak bir defa işlenebilen bir suç olup, 5237 sayılı Türk Ceza Kanunu'nun 43. maddesinin ikinci fıkrasında aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda bir cezaya hükmedileceğinin ancak bu cezanın dörtte birinden dörtte üçüne kadar arttırılacağının öngörülmesi cihetle, sermaye şirketlerinin iflasını istememek suçunda sanık hakkında birden fazla şikayetin bulunması halinde tayin olunacak cezanın TCK'nın 43/2. maddesi uyarınca arttırılması gerekecektir.
+UYAP ortamında yapılan araştırmada benzer eylemler nedenlerle sanık hakkında sermaye şirketlerinin iflasını istememek suçundan verilip Dairemizin 2015/28102 Esas numarasında kayıtlı olan ve aynı gün incelenerek bozulmasına karar verilen dosyanın bulunması karşısında; dosyaların birleştirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi zorunluluğu,
+Bozmayı gerektirmiş ve şikayetçi vekilinin şikayet hakkının düşürülmesine yönelik temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye kısmen uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 05/03/2018 tarihinde oybirliğiyle karar verildi.
