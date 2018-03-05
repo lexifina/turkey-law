@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/5377 E. , 2018/2391 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- ... vekilinin temyizine göre yapılan incelemede;
+Açılan kamu davasının niteliğine göre suçtan doğrudan zarar görmeyen ...'nin davaya katılmasına karar verilmesi hukuken geçersiz olup, hükmü temyize hak vermeyeceğinden, ... vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK.nun 317. maddesi uyarınca REDDİNE,
+II- Sanığın temyizine göre yapılan incelemede ise;
+1- İncelemeye konu Erdemli 1. Asliye Ceza Mahkemesi'nin 2013/58 Esas ve 2013/463 Karar sayılı ana dosyasında suç tarihinin 19.06.2012, iddianame ... tarihinin 21.02.2013 olduğu ve bu dosya ile birleşen aynı mahkemenin 2013/59 Esas sayılı dosyasında suç tarihinin 21.07.2012, iddianame tanzim tarihinin 21.02.2013 olduğu cihetle birleşen her iki dosyanın tutanak ve iddianame düzenlenme tarihleri nazara alınarak sanığın eylemlerinin zincirleme suç kabul edilip 5237 sayılı TCK.nun 43. maddesinin uygulanması gerekirken yazılı şekilde ayrı ayrı hüküm kurulmak suretiyle sanık hakkında fazla ceza tayini,
+2- 5237 sayılı TCK.nun 3/1. madde fıkrasındaki “Suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur.” düzenlemesi ile aynı Yasanın 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup, dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında fiili, eylem ile ceza arasındaki dengeyi bozacak şekilde alt sınırdan uzaklaşarak teşdit uygulanmasını gerektirmediği halde, yasada belirtilen artırım gerekçeleri tekrarlanarak hakkaniyet ölçüleri ile bağdaşmayacak biçimde sanık hakkında fazla ceza tayini,
+3- TCK.nun 53. maddesinin 2 ve 3. fıkralarındaki koşullara uygun olarak, sanık hakkında anılan yasa maddesinin 1. fıkrasının (a), (b), (c), (d) ve (e) bentlerinin uygulanması açısından, 24.11.2015 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 E. - 2015/85 K. sayılı kararı gözönünde bulundurularak hüküm oluşturulmasının gerekmesi,
+4- Suçta ele geçen eşyanın 5607 sayılı Kanunun 13/1. maddesi yollaması ile TCK.nun 54. maddesi gereğince müsaderesine karar verilirken, hüküm fıkrasında 4733 sayılı Yasanın 8/4. maddesinin de gösterilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 05.03.2018 günü oybirliği ile karar verildi.
