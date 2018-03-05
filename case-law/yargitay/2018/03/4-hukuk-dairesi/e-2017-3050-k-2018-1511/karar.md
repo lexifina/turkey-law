@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2017/3050 E. , 2018/1511 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ....Bölge Adliye Mahkemesi Hukuk Dairesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ile ... Gazetecilik ve Matbaacılık A.Ş. aleyhine 22/10/2015 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 10/11/2016 günlü kararın istinaf incelemesinde; istinaf başvurusunun reddine dair verilen 10/04/2017 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine dair verilen hüküm hakkında Bölge Adliye Mahkemesi tarafından yapılan istinaf incelemesi sonucunda istinaf başvurusunun reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Bölge Adliye Mahkemesince, 10/04/2017 tarihinde istinaf başvurusunun reddine dair verilen karar, davacı vekili tarafından temyiz edilmiş, ancak davacı vekili 25/12/2017 tarihli dilekçe ile davadan feragat ettiklerini bildirmiştir. Feragat, davacının talep sonucundan kısmen veya tamamen vazgeçmesidir (HMK m. 307) ve davanın her aşamasında nazara alınabilir. Niteliği gereği karşı tarafın kabulüne bağlı olmayan tek taraflı irade beyanı ile davayı sonuçlandıran ve kesin hükmün sonuçlarını doğuran bir usul işlemi olduğundan feragat beyanı doğrultusunda işlem yapılmak üzere kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 05/03/2018 gününde oybirliğiyle karar verildi.
