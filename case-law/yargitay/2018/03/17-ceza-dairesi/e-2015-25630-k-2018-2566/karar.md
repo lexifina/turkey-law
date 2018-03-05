@@ -1,0 +1,19 @@
+17. Ceza Dairesi 2015/25630 E. , 2018/2566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+A-Sanık ... hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesi neticesinde;
+14/04/2011 tarihinde yayınlanarak yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanun'a eklenen ek 2. madde uyarınca doğrudan verilen 3.000,00 TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, mala zarar verme suçundan dolayı tayin edilen 2.000,00 TL adli para cezasına ilişkin hükmün, cezanın türü ve miktarı itibarıyla temyizi mümkün bulunmadığından, 5320 sayılı Yasa'nın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'nun 317. maddesi gereğince sanık ...’ın temyiz talebinin tebliğnameye uygun olarak REDDİNE,
+B-Sanıklar hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlerin temyiz incelemesi neticesinde;
+Sanıkların konut dokunulmazlığının ihlali suçunu birden fazla kişi ile birlikte işlemiş olmalarına rağmen TCK’nın 119/1-c maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ...’ın temyiz nedeni yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+C-Sanık ... hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesi neticesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Temel ceza olarak belirlenen 4 ay hapis cezasından TCK’nın 62. maddesi uyarınca 1/6. oranında indirim yapılırken 3 ay 10 gün hapis cezası yerine sehven 5 ay hapis cezası denilmek suretiyle fazla ceza tayin edilmesi,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerin çıkarılarak yerine " T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının uygulanmasına" cümlesinin eklenmesi ve hüküm fıkrasında mala zarar verme suçu yönünden sonuç cezanın "3 ay 10 gün hapis cezası” olarak düzeltilmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.03.2018 tarihinde oybirliğiyle karar verildi.
