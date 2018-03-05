@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2015/7309 E. , 2018/2261 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde (14,00 TL), yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+5237 sayılı Kanun’un 167/2. maddesindeki "Bu suçların, haklarında ayrılık kararı verilmiş olan eşlerden birinin, aynı konutta beraber yaşamayan kardeşlerden birinin, aynı konutta beraber yaşamakta olan amca, dayı, hala, teyze, yeğen veya ikinci derecede kayın hısımlarının zararına olarak işlenmesi hâlinde; ilgili akraba hakkında şikâyet üzerine verilecek ceza, yarısı oranında indirilir." şeklindeki düzenleme gereğince, sanığın ablasının evinde misafir olarak kalırken eniştesi ...’ın aldığı ancak ablasının kullandığı cep telefonunu çalması şeklindeki olayda hırsızlık suçunun mağduru ... değil, cep telefonunun zilyedi durumunda olan ... ... olduğunun anlaşılması karşısında ...’nin mağdur sıfatı ile dinlenilmesi ve sanık hakkında şikayetçi olup olmadığı sorularak sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden eksik inceleme ile sanığın mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı istem gibi BOZULMASINA, 05.03.2018 gününde oybirliğiyle karar verildi.
