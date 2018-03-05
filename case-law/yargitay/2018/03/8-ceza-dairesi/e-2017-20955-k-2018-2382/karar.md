@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/20955 E. , 2018/2382 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 19.11.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın bozulması üzerine 5237 sayılı Yasanın 197/2. madde ve fıkrası uyarınca hükümlülüğüne dair; BURDUR 1. Asliye Ceza Mahkemesinin 11.05.2017 gün ve 2017/52 esas, 2017/257 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+İddianamedeki anlatıma göre; sanığın eyleminin 5237 sayılı TCK.nun 197/1. madde ve fıkrasında tanımlanan suçu oluşturup oluşturmayacağına ilişkin delilleri takdir, tartışma ve davaya bakma görevinin, anılan maddedeki hapis cezasının üst sınırına göre 5235 sayılı Yasanın 12. maddesi uyarınca Ağır Ceza Mahkemesine ait bulunduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. ve 326/son maddeleri uyarınca ceza süresi bakımından kazanılmış hakkı saklı kalmak kaydıyla BOZULMASINA, 05.03.2018 gününde oybirliğiyle karar verildi.
