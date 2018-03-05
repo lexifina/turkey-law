@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2017/8712 E. , 2018/3489 K.
+
+"İçtihat Metni"
+MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı kayyım vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece dava konusu taşınmaza fiili el atmanın 05.10.1956 tarihinden önce gerçekleşmiş olduğu kabul edilerek, 221 sayılı Kanuna göre davanın hak düşürücü süre nedeniyle reddine karar verilmiş; karar, davacı ... Kayyımı vekilince temyiz edilmiştir.
+Yapılan incelemede; dava konusu taşınmaza ... Caddesi kapsamında fiilen el atıldığı, davalı idarece ... Caddesi’nin 1940’lı yıllarda hizmete açıldığının belirtildiği anlaşılmaktadır.Dava konusu taşınmaza 09.10.1956 tarihinden önce el atıldığı ileri sürüldüğünden ve mahkemece aynı gerekçeyle dava reddedildiğinden, dava konusu taşınmaza yol olarak ne zaman el atıldığı, daha sonra yolda genişleme olup olmadığı olgusunun kesin olarak belirlenmesi gerekir. Bu itibarla ilgili resmi kuruluşlardan dava konusu taşınmazın 1956 öncesi hava fotoğrafları temin edilerek, refakate re'sen alınacak hava fotogrometri uzmanı bilirkişiler eşliğinde mahallinde keşif yapılarak, hava fotoğrafları üzerinde dava konusu taşınmazın konumu da işaretlettirilmek suretiyle ve tarafların dava konusu taşınmaza el atma ile ilgili her türlü delili de sorulup, taşınmaza fiilen hangi tarihte el atıldığı kesin olarak saptanıp, sonucuna göre karar verilmesi gerekirken, eksik araştırma ile yazılı şekilde karar verilmesi,
+Doğru görülmemiştir.Davacı kayyım vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 05/03/2018 gününde oybirliğiyle karar verildi.
