@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/9852 E. , 2018/1501 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "çekişmeli taşınmazın tesis kadastrosu sırasında belirlenen yüzölçümü ile uygulama kadastrosu sonucu belirlenen yüzölçümü arasında farklılık bulunduğu, alınan bilirkişi raporu, çekişmeli taşınmazın eski ve yeni yüzölçümleri arasındaki bu farkın nedenlerini açıklamak için yeterli olmadığı, mahkemece, tesis kadastrosuna ait denetime elverişli netlikteki ölçü krokisi, hesap çizelgesi, eski tarihli hava fotoğrafları, uydu fotoğrafları ve ortofoto getirtilerek tesis kadastro paftası ile uygulama kadastro paftasının çakıştırılmadığı, bilimsel verilerle desteklenmeyen ve denetime imkan vermeyen soyut içerikli, gerekçesiz ve yetersiz fen bilirkişi rapor ve haritasına itibar edilerek hüküm kurulduğu, açıklandıktan sonra dosyanın keşfe hazır hale getirilmesi, mahallinde yöntemine uygun keşif yapılması, uzman fen bilirkişiden yukarıda açıklanan yönteme uygun harita ve rapor düzenlemesinin istenmesi ve sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 107 ada 12 parsel sayılı taşınmazın uygulama tespiti gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 05.03.2018 gününde oybirliği ile karar verildi.
