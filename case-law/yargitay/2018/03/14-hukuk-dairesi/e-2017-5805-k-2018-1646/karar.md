@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2017/5805 E. , 2018/1646 K.
+
+"İçtihat Metni".....
+Davacı vekili tarafından, davalılar aleyhine 04.03.2014 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 19.03.2014 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, İİK'nın 121. maddesi gereğince alınan yetki belgesine dayalı olarak açılan ortaklığın giderilmesi isteğine ilişkindir.
+Davacı vekili, davalılardan ...'nın davacıya olan borcundan dolayı .....2013/9917 Esas sayılı dosyası ile takip başlatıldığını, borçluya miras bırakanı .....32259 ada, 32 parsel, 8 numaralı bağımsız bölüm üzerindeki elbirliği halindeki miras hissesine alacak nedeniyle haciz konulduğunu ve Karşıyaka 2. İcra Hukuk Mahkemesinden iş bu davayı açmak üzere yetki verildiğini ileri sürerek, dava konusu taşınmaz üzerindeki ortaklığın giderilmesine karar verilmesini talep etmiştir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Borçlunun elbirliği halinde ortak olduğu taşınmazlarda, borçlu ortağın alacaklısı İİK'nın 121. maddesine göre icra mahkemesinden alacağı yetki belgesine dayanılarak borçlunun ortağı olduğu taşınmaz için ortaklığın giderilmesi davası açabilir.
+İcra mahkemesinden alınan yetkiye dayanarak açılan davalarda kural olarak borçlu ortağın mülkiyet hakkının elbirliği mülkiyetine konu olması gerekir.
+Somut olayda; davalı ... vekili, temyiz dilekçesiyle mirasçılar arasında ..... 2. Noterliğinde 27.10.2004 tarihli miras taksim sözleşmesi düzenlendiğini bildirmiştir. Miras taksim sözleşmesinin yapılması halinde ortaklığın giderilmesi istenemez. Bahsi geçen sözleşmeye dayalı olarak tarafların birbirlerine tapuda rızai ferağ vermediği ve miras taksim sözleşmesine dayalı tescil davası da açılmadığı ancak, miras taksim sözleşmesine dayanarak davaya itiraz edilmiş olduğu anlaşıldığından, mahkemece davalılara bu sözleşme nedeniyle tescil davası açmak üzere usulüne uygun olarak süre verilmesi, dava açıldığı takdirde bu dava bekletici mesele sayılarak sonucunun beklenmesi, dava açılmaz ise şimdiki gibi ortaklığın giderilmesine karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru görülmemiş, bu nedenle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 05.03.2018 tarihinde oybirliği ile karar verildi.
