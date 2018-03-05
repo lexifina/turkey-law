@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2015/18246 E. , 2018/1540 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle, "karar tarihinden sonra yürürlüğe giren 6360 sayılı Yasa hükümleri uyarınca ... Belediye Başkanlığı ile ... Büyükşehir Belediye Başkanlığı’nın yöntemine uygun şekilde davaya dahil edilerek taraf teşkilinin sağlanması, dava konusu taşınmaz davacıların murisi Hasan Kılıç’tan kaldığına ve mirasçılar arasında taksim edilmediğine göre davacının tek başına üçüncü kişi durumundaki Hazineye karşı aktif dava ehliyetinin bulunmadığının dikkate alınması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın dava şartı yokluğundan reddine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Mahkemece, davanın dava şartı yokluğundan reddine karar verilmiş ise de, varılan sonuç dosya kapsamına uygun değildir. Hükmüne uyulmasına karar verilen bozma ilamında, karar tarihinden sonra yürürlüğe giren 6360 sayılı Yasa hükümleri uyarınca ... Belediye Başkanlığı ile ... Büyükşehir Belediye Başkanlığı’nın yöntemine uygun şekilde davaya dahil edilerek taraf teşkilinin sağlanması gereğine değinilmiştir. Mahkemece bozma ilamına uyulduğu halde bozma gerekleri tam olarak yerine getirilmemiştir. Bozmaya uyulmakla taraflar yararına usuli müktesep hak oluşur. Bu hakkın zedelenmemesi için bozmada işaret edilen hususların eksiksiz olarak yerine getirilmesi gerekir. Hal böyle olmasına rağmen Mahkemece, yasal hasım konumunda bulunan ... Belediye Başkanlığı ile ... Büyükşehir Belediye Başkanlığı davaya dahil edilmeden ve yöntemine uygun şekilde taraf teşkili sağlanmadan karar verilmesi isabetsiz olduğu gibi, yargılama sırasında davalı Hazine vekili dava konusu taşınmazın 4721 sayılı Türk Medeni Kanunu'nun 713/6. maddesi uyarınca Hazine adına tapuya tescilini talep etmiş olmasına rağmen, Hazine'nin bu talebi hakkında olumlu ya da olumsuz herhangi bir hüküm kurulmamış olması da isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, 05.03.2018 gününde oybirliğiyle karar verildi.
+
+G/K
