@@ -1,0 +1,22 @@
+T.C.
+İSTANBUL
+8. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2018/194
+KARAR NO : 2018/151
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 14/09/2017
+KARAR TARİHİ : 05/03/2018
+Mahkememizde görülmekte olan Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; davacının Fransa’da ikamet ettiğini, 10.07.2015 tarihinde.... tarafından, ... aracılığıyla, kendisine ödenmek üzere 5000 Euro gönderildiğini, müvekkilinin 15.07.2015 tarihinde Kapıkule sınır kapısından Türkiye’ye giriş yaptığı, 20.07.2015 tarihinde yatırdıkları parayı çekmek üzere ... şubesine gittiği, müvekkiline söz konusu paranın 13.07.2015 tarihinde, Türkiye’ye giriş yapmadan iki gün önce; ... Bankası ... Şubesinden çekildiği gerekçe gösterilerek ödeme yapılmadığı, söz konusu olayda bankanın davacının kişisel bilgilerini koruyamadığı, çok dikkat edilmesi gereken “objektif özen yükümlülüğünü” ihlal ettiğini, tüm bu ihlallerin bankanın ağır kusurunu gösterdiği, bu nedenlerle, 10.07.2015 tarihinde... tarafından, ... aracılığıyla, müvekkil ...’in kendisine ödenmek üzere gönderilen fakat kimliği belirsiz kişiler tarafından çekilen 5000 Euro’nun müvekkilin haksız fiili öğrendiği tarih olan 20.07.2015 itibaren işleyecek yasal faizleriyle birlikte tazminine, yargılama giderleri ile vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
+Davalı vekili cevap dilekçesinde özetle; davaya konu işlem, ... Şirketi kanalı ile yapılmış bir ödeme işlemi olup, müvekkil Banka aracılığı ile gerçekleştirilen işlem usulü tüm kurallara ve ... Uygulama Talimatı'na uygun olacak şekilde gerçekleştirildiği, müvekkil bankanın ödeme işlemi sırasında gerekli özen yükümlülüğünü yerine getirdiğini, olup, davacının kişiye özel ve saklamakla yükümlü olduğu bilgilerini saklamaması sebebi ile oluştuğunu iddia ettiği durumdan her hangi bir sorumluluğu bulunmadığını, davanın müvekkil Bankanın haksız fiil sorumluluğuna dayanılarak açılmış bir dava olup Borçlar Kanununun zamanaşımına ilişkin hükümlerine tabi olduğu, Türk Borçlar Kanunu’nun 72. maddesi uyarınca, haksız bir fiil nedeniyle tazminat davası açma hakkı zarar görenin, zararını ve faili öğrenmesinden itibaren başlayarak 2 yıl sonra ve her halükarda fiilin vukuundan itibaren 10 yıl geçmekle zamanaşımına uğrayacağı, bu nedenlerle; fazlaya ilişkin haklarımız ile tüm talep ve dava haklarımız saklı kalmak kaydı ile; dava açma ehliyeti olmayan davacı ... atrafından açılan davanın Dava Şartı Yokluğundan reddine, Husumet itirazımızın kabulü ile davanın usulden zamanaşımı nedeniyle davanın reddine, husumet itirazımızın kabul edilmemesi halinde suçun failleri hakkında suç duyurusunda bulunulduğundan ceza dosyasının bekletici mesela yapılmasına, haksız ve hukuki mesnetten yoksun davanın esastan reddine, yargılama gideri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
+Her ne kadar Asliye Hukuk mahkemesi tarafından davalı bankanın tacir oluşu ve işlemin de ticari oluşu nedeni ile görevsizlik kararı verilerek dosya mahkememize tevzii edilmiş ise de; havala işleminin şirket veya tacir sayılardan kişiler arasında gerçekleşmemesi, işlemin tüketici sıfatındaki davacı ile banka arasında gerçekleşen bankacılık işleminden kaynaklandığı anlaşılmakla görev yönünden davanın usulden reddine karar vermek gerekmiştir.
+HÜKÜM:Yukarıda açıklanan nedenlerle ve dosya içeriğine göre;
+1-Mahkememizin görevine ilişkin dava şartı noksanlığı bulunduğundan HMK’nun 114/1-c ve 115/2. maddeleri uyarınca davanın görev yönünden usulden Reddine,
+2-Kararın kesinleşmesini müteakip HMK 20. maddesi uyarınca yasal süresi içinde başvuru olduğunda dosyanın görevli İstanbul Tüketici Mahkemesi’ne gönderilmesine,
+3-HMK 331. maddesi gereğince harç, yargılama gideri ve gider avansının görevli mahkemece değerlendirilmesine, davaya başka bir mahkemede devam edilmediği taktirde talep üzerine harç, yargılama gideri ve gider avansı hususunda mahkememizce karar altına alınmasına,
+4-Karar tarafların yokluğunda verilmekle re'sen tebliğine,
+Dair; tarafların yokluğunda HMK'nun 341/1 vd. maddeleri uyarınca gerekçeli kararın tebliğinden itibaren iki hafta içerisinde mahkememize ya da mahkememize gönderilmek üzere başka yer mahkemesine istinaf dilekçesi sunulmak suretiyle, İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere karar verildi.
+Katip
+Hakim
