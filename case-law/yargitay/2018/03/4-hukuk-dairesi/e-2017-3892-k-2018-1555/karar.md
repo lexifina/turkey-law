@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2017/3892 E. , 2018/1555 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 25/03/2011 gününde verilen dilekçe ile haksız el koymadan kaynaklanan tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 26/04/2017 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili, duruşmasız olarak incelenmesi de davalı vekili tarafından süresinde istenilmekle, daha önceden belirlenen 06/03/2018 duruşma günü için yapılan tebligat üzerine temyiz eden davacı asil ... ile vekili Avukat ... Kormaz ve karşı taraftan davalı Hazine vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Mahkeme gerekçeli kararında dava tarihinin 25/03/2011 olması gerekirken Yargıtay bozması sonrasında dosyanın UYAP sistemine kayıt tarihi olan 14/07/2016 tarihi olarak yazılması mahalde düzeltilebilir maddi hata olarak görülmekle bozma sebebi yapılmamıştır.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davalı yararına takdir olunan 1.630,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davacıya yükletilmesine 06/03/2018 gününde oybirliğiyle karar verildi.
