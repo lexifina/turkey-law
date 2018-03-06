@@ -1,0 +1,14 @@
+{
+  "court": "Ankara Batı Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Ankara Batı Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/640",
+  "karar_no": "2018/133",
+  "decision_date": "2018-03-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=636502700",
+  "source_id": "636502700",
+  "source_sha256": "ef891c75d0830fdbc6d46bd49edb2f0114c0a9e483dff1a12ca75bbcb00af1ac",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:636502700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
