@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2017/7646 E. , 2018/3842 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanıklar ... ve ... hakkında katılana yönelik yaralama suçundan kurulan beraat hükümlerine ilişkin katılan vekilinin temyiz itirazlarının incelenmesinde:
+Anayasa'nın 141, 5271 sayılı CMK’nin 34, 230, 232 ve 289. maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtay'ın bu işlevini yerine getirebilmesi için kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin, sanıkların eylemlerinin ne olduğunun açık olarak gerekçeye yansıtılması, sanıklar hakkında açılan kamu davası ile ilgili kurulan beraat hükmünün dayanaklarının gerekçeleriyle kararda açıklanıp gösterilmesi gerekirken somut olayda sanıklar ... ve ...'e atılı eylem için olay tanığı ...'nın adı geçen sanıkların sanık ... ile birlikte hareket ettiklerine ilişkin anlatımlarına dahi hangi gerekçelerle itibar edilmediği denetime olanak verecek biçimde gösterilmeden, soyut ifadelerle sanıklar ... ve ... hakkında beraat kararı verilmesi,
+2) Sanık ... hakkında katılana yönelik yaralama suçundan kurulan mahkumiyet hükmüne ilişkin sanığın ve katılan vekilinin temyiz itirazlarının incelenmesinde:
+a) Sanığın, katılanı hayati tehlike geçirecek ve organlarından birinin işlevinin sürekli zayıflamasına neden olacak şekilde yaralaması karşısında, birden fazla nitelikli hal ihlal ederek eylemini gerçekleştiren sanık hakkında 5237 sayılı TCK'nin 86/1. maddesi uyarınca temel ceza belirlenirken alt sınırdan uzaklaşılması gerekirken, yazılı şekilde cezanın alt sınırdan belirlenmesi suretiyle sanık hakkında eksik cezaya hükmedilmesi,
+b) Sanık hakkında 5237 sayılı TCK'nin 86/1, 86/3-e, 87/1-a-d-son ve 29. maddeleri gereği hükmolunan 3 yıl 9 ay hapis cezasından TCK'nin 62. maddesine göre 1/6 oranında indirim yapılırken ''3 yıl 1 ay 15 gün'' yerine hesap hatası yapılarak ''2 yıl 13 ay 15 gün'' hapis cezasına hükmedilmesi suretiyle eksik ceza tayin edilmesi,
+c) Anayasa Mahkemesi'nin 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarihli ve E.2014/140 - K.2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 07/03/2018 gününde oybirliğiyle karar verildi.
