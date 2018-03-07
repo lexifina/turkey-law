@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/17148 E. , 2018/1924 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Ortadan kaldırma
+
+Hükmün açıklanmasının geri bırakılması kararının kesinleştiği 21.10.2011 tarihinden itibaren deneme süresi içinde ikinci suçun işlendiği 21.01.2012 tarihine kadar dava zamanaşımının durduğu kabul edilerek yapılan incelemede;
+5237 sayılı Türk Ceza Kanunu’nun 7 ve 5252 sayılı Türk Ceza Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri hükmü karşısında; sanığa yüklenen “2004 yılında yasal defterlere kaydı gereken hesap ve işlemleri vergi matrahının azalması sonucunu doğuracak şekilde tamamen veya kısmen başka defter, belge veya diğer kayıt ortamlarına kaydetmek” suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nın 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı, suç tarihinden hüküm tarihine kadar gerçekleştiğinden, kamu davasının 765 sayılı TCK'nın 102/4, 104/2 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca düşmesine karar verilmesi yerine, 765 sayılı TCK'nın 102/3 ve 104/2. maddeleri gereğince ortadan kaldırılmasına hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan “ortadan kaldırılmasına” ibaresi çıkarılıp yerine “5271 sayılı CMK'nın 223/8. maddeleri uyarınca düşmesine" ibaresi yazılmak suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07.03.2018 tarihinde oybirliğiyle karar verildi.
