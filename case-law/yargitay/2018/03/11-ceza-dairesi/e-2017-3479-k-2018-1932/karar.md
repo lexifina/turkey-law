@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/3479 E. , 2018/1932 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+21.03.2012 tarihli Rapor Değerlendirme Komisyonu Mütalaası ve ekindeki vergi suçu raporunda, ... ... Denetim Ltd.Şti. yetkilileri olan sanıklar hakkında, 2009 ve 2010 takvim yıllarına ait defter ve belgelerin ibrazına yönelik 16.09.2011 tarihli isteme yazısının, 26.09.2011 tarihinde tebliğ edildiği halde, sanıkların defter ve belgeleri süresinde ibraz etmediklerinin belirtilmesine rağmen, Pendik Cumhuriyet Başsavcılığı‘nın 03.05.2012 tarihli iddianamesi ile, dosyada örneği bulunan ve Kartal Cumhuriyet Başsavcılığı tarafından ... ... Kimya ve Madencilik San.Tic.Ltd.Şti. yetkilisi ... ... hakkında, “2006, 2007 ve 2008 takvim yıllarında sahte fatura düzenlemek“ ve “29.09.2011 tarihinde yapılan tebligata rağmen defter ve belgeleri ibraz etmemek“ suçlarından düzenlenen 06.01.2012 tarihli iddianamenin kopyalanarak sanıklar hakkında dava açıldığı anlaşıldığından; sanıklar hakkında 21.03.2012 tarihli Rapor Değerlendirme Komisyonu Mütalaasına uygun olarak ayrıca dava açılması mümkün görülmüştür.
+Yüklenen suçun sanıklar tarafından işlendiğinin sabit olmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 07.03.2018 tarihinde oybirliğiyle karar verildi.
