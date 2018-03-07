@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2016/3615 E. , 2018/2855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Yargılama aşamasında alınan 18/10/2010 tarihli bilirkişi raporunda; kayıtsız sayacın günlük ortalama 12,25 kw tüketim kaydettiğinin, kaçak kayıt dökümündeki kurulu güce göre ise olması gereken günlük tüketim miktarının 30,02 kw olması gerektiğinin tespit edildiği, aradaki tüketim farkının normal sayılmayacak düzeyde olduğu, tüketim miktarının belirlenmesini engelleyecek şekilde kullanım olduğunun kabulü gerektiği ve karşılıksız yararlanma suçunun unsurları itibarıyla oluştuğu gözetilmeden, yasal ve yeterli olmayan gerekçe ile yazılı şekilde beraatine karar verilmesi,
+Kabule göre de;
+2-28/03/2009 tarihli kaçak elektrik tespit tutanağına istinaden açılan kamu davasında mahkeme tarafından usulüne uygun olarak alınan bilirkişi raporunda; kaçak tüketim miktarı konusunda bir tespite yer verilmemesi karşısında; normal tarifeye göre vergili, cezasız kurum zararının tespiti konusunda bilirkişiden ek rapor alınarak;
+02/07/2012 tarihli 28344 sayılı Resmi Gazete'de yayımlanıp 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanun’un geçici 2/1 ve 2. fıkraları gereğince kurum zararının yürürlük tarihinden itibaren 6 aylık sürede ödenmemesinin, dosyaların mahkemelerin elinde olmaması, gerçek zararın usulünce belirlenememiş olması vb sebeplere de dayanması, hak kaybına yol açmamak amacıyla 15/03/2016 tarih, 2014/13-409 Esas ve 2016/124 Karar sayılı Ceza Genel Kurulu kararı ile de kabul edildiği üzere bilirkişi tarafından normal tarifeye göre hesaplanan vergili ve cezasız kurum zararının, varsa daha önce yapılan ödemeler kurumdan sorulup mahsup edildikten sonra kalan miktar belirlenip verilecek makul sürede ödenmesi halinde ceza verilmesine yer olmadığına karar verileceği, ödenmediği takdirde yargılamaya devamla dosyadaki delillere göre hüküm kurulacağı tebliğ ve ihtar edilip yüze karşı ise talep etmesi halinde, tebligat yapılıyor ise makul bir süre verilerek sonucuna göre hüküm kurulması gerektiği halde eksik kovuşturma ile beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 07.03.2018 tarihinde oybirliği ile karar verildi.
