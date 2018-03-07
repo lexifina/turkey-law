@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/18365 E. , 2018/1627 K.
+
+"İçtihat Metni"DavacıLAR ..., ..., ..., ..., ... ile davalılar ... ve ..., Alıcı (Temlik Alan) ... arasındaki dava hakkında ... 3.Asliye Hukuk Mahkemesi'nin 2008/386 E- 2013/885 K sayılı hükmün Dairenin 22.03.2016 gün ve 2014/8976 E. 2016/3612 K. kararı ile bozulmasına karar verilmiş olup, süresi içinde davacı ... vekili, davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davacı ... ve davalı ...'dan ayrı ayrı alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 14,00 TL kalan red harcının karar düzeltme isteyen davacı ... ve davalı ...'dan ayrı ayrı alınmasına 07/03/2018 tarihinde oybirliğiyle karar verildi.
