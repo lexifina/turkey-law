@@ -1,0 +1,17 @@
+2. Ceza Dairesi 2015/7435 E. , 2018/2417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I- Sanıklar hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz isteminin incelemesinde;
+14.04.2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Yasa'nın 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000 TL dahil adli para cezasına ilişkin mahkumiyet hükmünün temyizi mümkün olmadığından, sanık ... ve katılan vekilinin temyiz isteğinin 1412 sayılı CMUK'nın 317. maddesi gereğince istem gibi REDDİNE,
+II- Sanık ... ve ... hakkında hırsızlık suçundan kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+III- Sanık ... ve ... hakkında konut dokunulmazlığını bozma suçundan kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Dosya içeriğine göre sanık ...'in temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Katılan ve tanık beyanlarına göre konut dokunulmazlığını bozma suçunun birden fazla kişi tarafından birlikte işlendiğinin anlaşılması karşısında, sanıklar hakkında konut dokunulmazlığını bozma suçundan hüküm kurulurken TCK'nın 119/1-c maddesinin uygulanmayarak sanık hakkında eksik ceza tayini,
+2- Sanık ... hakkında, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, CMK'nın 231. maddesinde sayılan nesnel ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanık ...’ın adli sicil kaydına göre daha önce kasıtlı suçtan mahkumiyetinin bulunmadığı, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan CMK'nın 231/6-a maddesinde gösterilen “kasıtlı suçtan mahkum olmama” nesnel koşulunun bulunduğu ve konut dokunulmazlığını bozma suçunun da zarar doğurmayan suçlardan olması nedeni ile de hükmün açıklanmasının geri bırakılmasına ilişkin nesnel (objektif) koşullardan bir diğeri olan mağdurun maddi bir zararının olmadığı da gözetilerek, CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel (sübjektif) koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanık ...’ın hukuki durumunun belirlenmesi gerekirken “CMK’nın 231 maddenin koşullarından olan katılan tarafın zararının giderilmediği” biçimindeki yeterli olmayan gerekçe ile sanık ... hakkında konut dokunulmazlığını bozma suçundan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı isteme aykırı olarak BOZULMASINA, 07/03/2018 gününde oybirliğiyle karar verildi.
