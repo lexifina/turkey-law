@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/136 E. , 2018/1967 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Cumhuriyet savcısının temyiz itirazlarının sanık ... ile ilgili beraat kararına yönelik olduğu kabul edilerek yapılan incelemede;
+Cep telefonu bayii işleten sanığın, katılan adına sahte abonelik sözleşmesi ve taşıma talep formu ile GSM hattı çıkarttığı ve başka bir GSM operatörüne taşıdığı iddiası ile açılan kamu davasında; suça konu abonelik sözleşmesi ve taşıma talep formunun sanığa ait işyerinde düzenlenmesi ve bundan doğan menfaatin sanığa ait olması karşısında, suçun sübut bulduğunun kabulü gerekeceği cihetle, hükümden önce 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de gözetilerek, sanığa ön ödeme önerisinde bulunulmasından sonra sonucuna göre hukuki durumunun takdiri gerektiğinin gözetilmemesi,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 07.03.2018 tarihinde oybirliği ile karar verildi.
