@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/5168 E. , 2018/2374 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+28.04.2008 tarihli olay tutanağına göre; ... plakalı araç ile kaçak sigara getirileceği ihbarı üzerine aynı gün önleyici hizmet devriyesi tertip edilerek önlem alındığı, bilahere söz konusu aracın geldiği, ikaza rağmen aracın durmayarak kaçtığı, takip sonucu kimliği tespit edilemeyen bir şahısın aracın kontak anahtarını alarak kaçtığının anlaşıldığı, yapılan aramada araçta toplam: 855 karton kaçak sigara ele geçtiği olayda; yapılan araştırmada kayıt maliki Şerif Pehlivan'ın aracı 25.06.2007 tarihinde sanık ...'ya satışını yaptığı buna ilişkin noter satış sözleşmesi ve ekine ait fotokopilerin dosya arasında bulunduğu, sanığın savunmasında, suçlamayı kabul etmediğini noter ile araç alım satımı yapmadığını, nüfus cüzdanını 2007 yılında kaybettiğini söylediği, 01.05.2008 tarihli tutanakta; noter satışının yapıldığı nüfus cüzdanındaki fotoğrafın her iki belgede aynı yıl içerisinde alındığı halde birbirine benzemediğinin değerlendirildiği anlaşılmakla; Van 1. noterliği tarafından 25.06.2007 ... tarihli araç kati sözleşmesi ve tüm eklerinin asılları getirtilerek gelen belgeler üzerinde imza incelemesi yaptırılması ve sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken yazılı şekilde eksik inceleme ile hüküm tesisi,
+Uygulamaya göre de;
+Sanık hakkında beraat kararı verildiği ve olayın gerçek failleri için Cumhuriyet Başsavcılığına suç duyurusunda bulunulduğu cihetle, soruşturma sonucu failler hakkında dava açılması halinde dava dosyalarının birleştirilmesi, dava açılmaması halinde soruşturma evrakının dosya içine alınmak suretiyle sonucuna göre karar verilmesi gerekirken, eksik soruşturma ve inceleme ile yazılı şekilde nakil aracının müsaderesine dair hüküm kurulması,
+Yasaya aykırı, katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 07.03.2018 tarihinde oybirliğiyle karar verildi.
