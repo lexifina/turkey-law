@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/168 E. , 2018/443 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki “maddi ve manevi tazminat” davasından dolayı, bozma kararı üzerine direnme yoluyla Bakırköy (Kapatılan) 12. Asliye Ticaret Mahkemesinden verilen 27.03.2014 gün ve 2014/22 E., 2014/81 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 29.06.2016 gün ve 2014/11-1146 E., 2016/906 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı şirket vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 14 TL harcın karar düzeltme talep edenden alınmasına, 07.03.2018 gününde oy çokluğu ile kesin olarak karar verildi.
