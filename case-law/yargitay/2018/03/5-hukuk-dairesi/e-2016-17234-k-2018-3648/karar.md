@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2016/17234 E. , 2018/3648 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile davalı ... ve ... vekillerince verilen dilekçeler ile istenilmiş ise de, dosyada davetiye gideri bulunmadığından, duruşma isteminin reddi ile incelemenin evrak üzerinden yapılmasına karar verilerek, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.Mahkemece, davanın kabulüne karar verilmiş; hüküm, davacı idare ile davalı ... ve ... vekillerince temyiz edilmiştir.Arazi niteliğindeki ... Köyü 101 ada 22 parsel sayılı taşınmaza net geliri esas alınarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;
+1-Gerekçeli kararın hüküm fıkrasında toplam kamulaştırma bedeli gösterilmeden acele elkoyma bedelinin mahsubu ile aradaki fark bedelin yazılması,
+2-2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dört ay içerisinde sonuçlandırılamayan davada, acele el koyma bedelinin, tespit edilen bedelden mahsubundan sonra kalan fark bedele dava tarihinden 4 ay sonrası için yasal faiz yürütülmesi gerekirken, infazda tereddüt yaratacak şekilde tüm bedele faiz yürütülmesi,Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a-1 nolu bendinde yer alan (50.793,89TL) ibaresinin çıkartılmasına, yerine (130.009,45-TL) ibaresinin yazılmasına,
+b-2 nolu bendinden (Kamulaştırma bedeli olarak belirlenen) kelimelerinin çıkartılmasına, yerine (Tespit edilen bedelden acele el koyma dosyasında ödenen 79.215,56-TL’nin mahsubuyla bakiye) kelimelerinin yazılmasına,
+c-4 nolu bendinden (belirlenen kamulaştırma bedeline) ibaresinin çıkartılmasına, yerine (Acele el koyma dosyası ile tespit edilen bedelin mahsubu ile kalan fark bedel olan 50.793,89-TL'ye) ibaresinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idare ile davalı... ve ...'tan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 07/03/2018 gününde oybirliğiyle karar verildi.
