@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2013 E. , 2018/1664 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık, resmi belgede sahtecilik ve iftira suçlarından sanık ... hakkında yapılan yargılama sırasında; Malatya 3. Ağır Ceza Mahkemesiyle Kayseri 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Malatya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 3. Ağır Ceza Mahkemesinin 13/11/2017 gün ve 2017/661 E. 2017/520 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2018 tarihinde oybirliğiyle karar verildi.
