@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/3889 E. , 2018/2493 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, sevk ve idaresindeki araç ile yanında soruşturma aşamasında tanık olarak dinlenen ... olduğu halde seyir halinde iken, tek taraflı kaza yaptığı ve olay yerinden çekici getirmek gerekçesi ile ayrıldığı, trafik kazası tespit tutanağına göre “araçta yolcu olarak bulunan ... ile görüşüldüğünde sürücünün alkollü olduğunun beyan edildiği....”, tanık ...’nin kolluk ifadesinde sanık ile birlikte barda eğlendikleri ve bir miktar alkol aldıklarını beyan ettiği, sanığın mahkemede verdiği ifadesinde ise kazanın uykusuz olmasından meydana geldiği ve hafif alkollü olduğu şeklindeki beyanları karşısında;
+Kazanın meydana gelmesine, sanığın alkollü vaziyette araç kullanmasının sebebiyet verip vermediği hususunun, atılı suçun oluşumu bakımından önem arz etmediği, alkolün etkisiyle emniyetli bir şekilde araç sevk ve idare edemeyecek halde olmasına rağmen trafiğe çıkarak araç kullanmasının yeterli olduğu, olay günü sanığın alkol aldığı konusunda tereddüt bulunmamakla birlikte, alkol miktarının sanığa güvenli sürüş yeteneğini kaybettirecek düzeyde olup olmadığının şüpheden uzak şekilde tespit edilemediği, dolayısıyla, sanığın atılı suçu işlediği kesin biçimde ortaya konulamadığından beraatine karar verilmesinde isabetsizlik olmadığı anlaşılmakla, tebliğnamedeki bozma görüşüne iştirak edilmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı, sanığın üzerine atılı suçu işlediği iddiasının kesinleşmediği, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet savcısının, sanığın alkolün etkisiyle güvenli sürüş yeteneğinin azaldığına, bu durumun da kazaya sebebiyet verdiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme aykırı olarak ONANMASINA, 07.03.2018 tarihinde oybirliğiyle karar verildi.
