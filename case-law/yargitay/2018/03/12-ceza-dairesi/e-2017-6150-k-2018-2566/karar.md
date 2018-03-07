@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/6150 E. , 2018/2566 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5271 sayılı CMK'nın 231. maddesinin 11. fıkrası uyarınca ancak, kendisine yüklenen yükümlülükleri yerine getiremeyen sanık hakkında durumunun değerlendirilerek, kısmi infaz veya koşulların varlığı halinde TCK'nın 50. ve 51. maddelerinin uygulanması suretiyle yeni bir mahkumiyet hükmü kurulabileceği gözetilmeksizin yeniden suç işleyen sanık hakkında önceki hükmün aynen açıklanması ile yetinilmesi yerine, yükümlülük belirlenmeyen sanık hakkında zorunluluk hali de bulunmadığı halde hapis cezasının adli para cezasına çevrilmesi ve kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kasta dayalı kusurunun ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanun'un 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerektiği halde 2,00 promil alkollü olarak araç kullandığı ve tek taraflı maddi hasarlı kazaya sebebiyet verdiği tespit edilen sanık hakkında tehlikenin ağırlığı gözetilerek temel cezanın asgari hadden daha fazla uzaklaşılarak tayini gerektiği gözetilmeden ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozma kararına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 07/03/2018 tarihinde oybirliği ile karar verildi.
