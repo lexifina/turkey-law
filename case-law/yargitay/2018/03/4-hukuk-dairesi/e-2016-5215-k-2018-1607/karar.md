@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2016/5215 E. , 2018/1607 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı Orman Genel Müdürlüğüne izafeten Orman İşletme Müdürlüğü vekili Avukat Hülya Öner tarafından, davalı ... aleyhine 15/02/2013 gününde verilen dilekçe ile Orman Kanunu'ndan kaynaklanan maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 23/02/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2- Davacının diğer temyiz itirazlarına gelince;
+Dava, 6831 sayılı Orman Kanunu'na aykırılık nedeni ile uğranılan maddi zararın tazmini istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+6831 sayılı Orman Kanunu 114. madde hükmüne göre ''Her türlü orman suçları ile tahrip olunan veya yakılan sahalar için, bu Kanun'da yazılı tazminattan başka ayrıca, ağaç cinsine göre cari yıl içindeki mahalli birim saha ağaçlandırma gideri esas tutularak ağaçlandırma masrafına da hükmolunur. 112. maddenin son fıkrası hükmü bu madde için de aynen uygulanır. (Ek fıkra: 23/1/2008-5728/221 md.) Bu Kanun'un 112 ve 113. maddeleri ile bu madde hükümleri uyarınca açılacak tazminata ve ağaçlandırma giderine ilişkin davalar hukuk mahkemesinde görülür. Bu davalarda orman idaresi harçtan muaftır.''
+Mahkemece bu husus göz önüne alınmaksızın, alınması gerekli maktu ret karar ve ilam harcının davacıdan alınmasına şeklinde karar verilmiş olması doğru görülmemiştir. Ne var ki, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden kararın HUMK'un 438/7 maddesi uyarınca düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle hüküm fıkrasının harca ilişkin olan 2. paragrafının çıkarılarak yerine ''Davacı kurum harçtan muaf olduğundan harç alınmasına yer olmadığına'' şeklindeki cümlenin yazılmasına, davacının diğer temyiz itirazlarının ilk bentte açıklanan nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 07/03/2018 gününde oybirliğiyle karar verildi.
