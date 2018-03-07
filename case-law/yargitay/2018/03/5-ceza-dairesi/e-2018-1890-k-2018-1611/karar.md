@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1890 E. , 2018/1611 K.
+
+"İçtihat Metni"Göçmen kaçakçılığı suçundan sanık ... hakkında yapılan yargılama sırasında; Edirne 4. Asliye Ceza Mahkemesiyle Mersin 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 13 ve 14. maddeleri hükümlerine ve Edirne 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 8. Asliye Ceza Mahkemesinin 09/05/2017 gün ve 2017/392 E. 2017/283 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2018 tarihinde oybirliğiyle karar verildi.
