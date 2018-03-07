@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2008 E. , 2018/1661 K.
+
+"İçtihat Metni"Sistemi engelleme, bozma, verileri yok etme veya değiştirme ve hakaret suçlarından sanık ... ve ... hakkında yapılan yargılama sırasında; Malatya 6. Asliye Ceza Mahkemesiyle Mersin 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Malatya 6. Asliye Ceza Mahkemesinin 09/11/2017 gün ve 2017/349 E. 2017/675 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2018 tarihinde oybirliğiyle karar verildi.
