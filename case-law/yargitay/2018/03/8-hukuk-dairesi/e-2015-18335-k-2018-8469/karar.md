@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2015/18335 E. , 2018/8469 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali ve Tescil
+
+KARAR
+
+1-Temyiz harcının kaynağı, 6100 sayılı HMK'nın Geçici 3. maddesi yollamasıyla uygulanması gereken HUMK'nın 434/2 maddesi ve 10.05.1965 tarih 1965/1-1 sayılı Yargıtay İçtihadı Birleştirme Kurulu kararıdır. Bu İçtihadı Birleştirme Kurulu kararına göre, temyiz yoluna başvurmada maktu ilam harcının tamamının ya da nispi ilam harcının 1/4'nün peşin olarak alınması gerekir. Davanın kabulüne ilişkin hükmü temyiz eden bir kısım davalılar vekilinin nispi temyiz karar harcı yerine maktu temyiz karar harcı yatırdığı anlaşıldığından, nispi harca tabi davalarda hükmü temyiz eden davalının, Mahkemece hüküm altına alınan karar ve ilam harcının dörtte birini peşin olarak yatırması gerektiğinden 25.01.1985 gün 5/1 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ve 6100 sayılı HMK'nın Geçici 3. maddesi yollamasıyla uygulanması gereken HUMK'nın 434/3. maddesi gereğince, temyiz karar harcını tamamlaması için adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcını tamamlaması aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde temyiz harcının tamamlanmaması halinde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenmesi, verilen kesin süre içinde harcın tamamlanması halinde dosyanın temyiz incelemesi için gönderilmesi, tamamlanmaması halinde ise, Mahkemece, kararın temyiz edilmemiş sayılmasına karar verilerek, yedi günlük temyiz süresinin beklenilmesi;
+2- Davalı ...’nun tüm mirasçılarını gösteren Nüfus kaydının Nüfus müdürlüğünden getirtilerek dosya arasına konulması,
+3- ... Sulh Hukuk Mahkemesi'nin 2013/17 Esas ( Yeni : 2014/129 Esas) ve 2013/20 Esas( Yeni : 2014/130 Esas) sayılı dava dosyalarının onaylı karar örneklerinin mahkemesinden getirtilerek dosyaya konulması
+4-Dava konusu edilen taşınmaza yönelik varsa kamulaştırmaya esas olan kamulaştırma haritası ve kamulaştırma evraklarının bulunduğu yerlerden getirtilerek dosya arasına konulmasından sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Yerel Mahkemesine GERİ ÇEVRİLMESİNE, 07.03.2018 tarihinde oybirliğiyle karar verildi.
