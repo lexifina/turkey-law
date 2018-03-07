@@ -1,0 +1,20 @@
+5. Ceza Dairesi 2017/3878 E. , 2018/1520 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : Sanık ...'ın beraatine, diğer sanıkların mahkumiyetlerine
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... müdafiin dilekçesinin içeriği itibariyle temyiz niteliğinde olduğu ve CMK’nın 264. maddesi uyarınca kanun yolunun belirlenmesindeki yanılmanın başvuranın haklarını ortadan kaldırmayacağı dikkate alınarak; incelemenin Sanık ... müdafiin temyiz talebinin vekalet ücretine hasren, sanıklar ..., ... ve ... müdafiileri ile diğer sanıkların mahkumiyet hükümlerine yönelik temyiz itirazlarıyla sınırlı yapılmasına karar verilerek yapılan incelemede;
+1-Sanık ... hakkında verilen mahkumiyet hükmünün yapılan temyiz incelemesinde;
+Yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında, 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanığın temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA,
+2-Sanık ... hakkında verilen beraat hükmünün yapılan temyiz incelemesinde;
+Avukatlık Asgari Ücret Tarifesinin 13/5. maddesinde yer alan "Beraat eden ve kendisini vekil ile temsil ettiren sanık yararına Hazine aleyhine maktu avukatlık ücretine hükmedilir." biçimindeki düzenleme nazara alınarak, kendisini vekille temsil ettiren ve beraatine karar verilen sanık ... lehine vekalet ücreti takdir edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden duruşma yapılmaksızın CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "kendisini vekille temsil ettiren sanık ... için karar tarihindeki Avukatlık Asgari Ücret Tarifesinin 13/5. maddesi uyarınca takdir edilen 1.500 TL'nin Hazineden alınarak sanığa verilmesine" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+3-Sanıklar ..., ..., ..., ... ve ... hakkında verilen mahkumiyet hükümlerinin yapılan temyiz incelemesinde ise;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+a-Belediye başkanı ve belediye meclis üyesi olan sanıkların 06/11/2006 ve 08/01/2007 tarihli belediye meclis kararlarıyla genelgelere ve yönetmeliğe aykırı olarak imar planı tadilatlarına onay verme şeklindeki eylemlerinin TCK'nın 257/1, 43/1. maddeleri kapsamında zincirleme suç olarak kabulü gerektiği gözetilmeden, suç kastının nasıl yenilendiği ve eylemlerin neden bağımsız suç teşkil ettiği gerekçeleriyle karar yerinde gösterilmeden iki ayrı mahkumiyet kararı verilmesi suretiyle fazla ceza tayini,
+b- Yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmasına karar verilen sanıklar hakkında, 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanıklar ve sanıklar ... ve ... müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326. maddeleri uyarınca BOZULMASINA, 07/03/2018 tarihinde oybirliğiyle karar verildi.
