@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/1691 E. , 2018/1922 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+Katılan idare tarafından 03.08.2010 tarihinde yapılan denetimde, sanığın borcu nedeniyle 22.10.2008 tarihinde mühürlenerek kesilen elektriğin, mührün bozulmak suretiyle kullanılmaya devam edildiğinin iddia olunması; tutanağa konu yerin 15.11.2008 tarihinden itibaren 2 yıllığına... isimli kişiye kiraya verildiğinin tespit edilmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, 22.10.2008 ve 15.11.2008 tarihleri dahil olmak üzere, bu iki tarih aralığında, sanığın yurt dışında olup olmadığının ve tutanağa konu yerin fiilen kim tarafından işletildiğinin araştırılması;...’ın CMK'nın 48. maddesi de gözetilerek tanık sıfatıyla dinlenmesi, gerekirse... hakkında mühür bozma suçundan Cumhuriyet Başsavcılığı'na suç duyurusunda bulunulması, dava açıldığı taktirde bu dava ile birleştirilmesi, toplanan deliller birlikte değerlendirilerek, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 07.03.2018 tarihinde oybirliği ile karar verildi.
