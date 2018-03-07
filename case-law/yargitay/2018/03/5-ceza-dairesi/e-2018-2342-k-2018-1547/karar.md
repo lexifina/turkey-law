@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2342 E. , 2018/1547 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bitlis 1. Ağır Ceza Mahkemesiyle Gebze 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bitlis 1. Ağır Ceza Mahkemesinin 02/10/2017 gün ve 2017/284 E. 2017/185 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2018 tarihinde oybirliğiyle karar verildi.
