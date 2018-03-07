@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1980 E. , 2018/1649 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Bakırköy 3. Asliye Ceza Mahkemesiyle Çankırı 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çankırı 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 3. Asliye Ceza Mahkemesinin 27/12/2017 gün ve 2017/1235 E. 2017/1176 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2018 tarihinde oybirliğiyle karar verildi.
