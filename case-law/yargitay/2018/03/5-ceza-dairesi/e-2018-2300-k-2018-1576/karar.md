@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2300 E. , 2018/1576 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Ünye Ağır Ceza Mahkemesiyle Ordu 1. Ağır Ceza Mahkemesi ve Adana 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Ünye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 7. Ağır Ceza Mahkemesinin 15/09/2017 gün ve 2017/370 E. 2017/275 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2018 tarihinde oybirliğiyle karar verildi.
