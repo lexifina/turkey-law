@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/3093 E. , 2018/1566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat (asıl karar), temyiz talebinin reddi (ek karar)
+
+Sanığın hizmet nedeniyle güveni kötüye kullanma suçundan beraatına ilişkin hüküm katılan vekili tarafından; vekalet ücretiyle sınırlı olarak yasal süresinden sonra yapılan temyiz isteminin reddine dair ek karar ise sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan şirkette tanker sürücüsü olarak çalışan sanığın, şirketten yüklediği motorini müşterilere eksik teslim etmek suretiyle atılı suçu işlediği iddia edilen olayda;
+Sanığın savunmalarında, kullandığı tankere rafineriden ve akaryakıt istasyonlarından akaryakıtın yüklenmesinden sonra kapakların mühürlendiğini, daha sonra teslimat yerinde müşteri tarafından bu mühürler görülerek malın teslim alındığını, bu nedenle herhangi bir suistimalin bulunmasının söz konusu olamayacağını, işten ayrılmasından sonra, işe girerken teminat olarak verdiği senedin aleyhine icra takibine konulması nedeniyle katılan şirketten şikayetçi olması üzerine bu suçlamaların kendisine yöneltildiğini savunması ve dinlenen tanık beyanlarının sanık savunmalarını doğrulaması karşısında, sanığın atılı suçu işlediğine dair mahkumiyetine yeterli her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçesiyle verilen beraat hükmünde ve sanık müdafiinin yüzüne karşı tefhim olunan 13/12/2012 tarihli mahkumiyet hükmüne yönelik, yasal süresi geçtikten sonra 28/01/2013 tarihinde temyiz inceleme başvurusunda bulunduğu anlaşılmakla; temyiz isteminin reddine dair 30/01/2013 tarih ve 2011/408 E, 2012/771 K sayılı ek kararda bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun işlendiğinin sabit olmadığı ve sanık müdafiinin temyiz isteminin yasal süresinden sonra olduğu gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin ve sanık müdafiinin temyiz itirazlarının reddiyle, beraate ilişkin hükmün ve temyiz isteminin reddine dair ek kararın ONANMASINA, 07/03/2018 tarihinde oy birliğiyle karar verildi.
