@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2162 E. , 2018/1570 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Ankara 5. Ağır Ceza Mahkemesiyle Iğdır 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Iğdır 2. Ağır Ceza Mahkemesinin 20/10/2017 gün 2017/189 E. 2017/65 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2018 tarihinde oybirliğiyle karar verildi.
