@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2518 E. , 2018/1477 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Gaziantep 7. Ağır Ceza Mahkemesiyle Hakkari 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hakkari 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 7. Ağır Ceza Mahkemesinin 08/01/2018 gün ve 2017/731 E. 2018/1 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2018 tarihinde oybirliğiyle karar verildi.
