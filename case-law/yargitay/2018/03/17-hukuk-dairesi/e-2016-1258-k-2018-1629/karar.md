@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/1258 E. , 2018/1629 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ..., ... Mirasçıları, ... Genel Müdürlüğü arasındaki dava hakkında ... 13. Asliye Hukuk Mahkmeinden verilen 11.03.2014 tarih, 2013/362 E ve 2014/ 105 sayılı hüküm Dairemizin 06.10.2015 gün, 2014/ 23658 Esas ve 2015/ 10210 sayılı Kararı ile onanmasına karar verilmiş olup bu kez süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,20 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 07/03/2018 tarihinde oybirliğiyle karar verildi.
