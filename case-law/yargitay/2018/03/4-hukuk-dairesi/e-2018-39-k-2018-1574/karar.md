@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2018/39 E. , 2018/1574 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 11/04/2014 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulü ile ... İcra Müdürlüğünün 2014/6312 esas sayılı icra takip dosyasında davalı borçlu tarafından yapılan itirazın iptali ile takibin devamına, asıl alacak üzerinden hesaplanacak %20 oranındaki icra inkar tazminatının davalıdan alınarak davacıya ödenmesine dair verilen 14/09/2017 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde;
+a- Yerel mahkeme kararını temyiz eden davalının temyiz harcını yatırmadığı anlaşılmıştır.
+Hukuk Usulü Muhakemeleri Kanunu’nun değişik 434. maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilir. 25/01/1985 günlü, Esas: 1984/5 ve Karar: 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararına göre, harca tabi olmasına rağmen mahkeme kalemince harç hesap edilip ilgilisinden istenilmeden ve dolayısıyla harç alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da sözü edilen fıkrada öngörülen eksik harç ödenmesi halinde yapılacak işlemle ilgili kuralın kıyasen uygulanması ve bu durumda dilekçenin temyiz defterine kaydedildiği tarihte temyizin yapılmış sayılması gerekir.
+Mahkeme kararı davalı tarafından 29/09/2017 tarihinde temyiz edilmiştir. Ancak dilekçe hakim tarafından havale edildikten sonra temyiz harcı alınmamıştır. Açıklanan nedenle ve yukarıda belirtilen şekilde işlem yapılmak üzere dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+b-29/11/2013 tarihli idari para cezasının davalıya 17/12/2013 tarihinde tebliğ edildiğinin tespit edildiği ancak bu tebligat parçasının fotokopi olduğu ve ön yüzünü içeren parçasının olmadığı anlaşılmaktadır.
+Bu durumda davalıya idari para cezasının tebliğ edildiğini belirtir tebligat parçasının dosya içerisine alınması için dosyanın mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Dosyanın yukarıda açıklanan nedenlerle ve belirtilen şekillerde işlem yapılıp iade edilmek üzere mahal mahkemesine GERİ ÇEVRİLMESİNE 07/03/2018 gününde oybirliğiyle karar verildi.
