@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1918 E. , 2018/1616 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Osmaniye 3. Asliye Ceza Mahkemesiyle Ankara 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Osmaniye 3. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyanın Ankara 3. Asliye Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, Ankara 3. Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2018 tarihinde oybirliğiyle karar verildi.
