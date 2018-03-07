@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/8527 E. , 2018/1732 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 29/11/2012 tarih ve 2011/133-2012/452 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkili şirketin "... ...+şekil" markasının 1977 yılında tescil edildiğini ve zaman içinde tanınmış marka haline geldiğini, davalının "...+Şekil" ibaresi ile marka başvurusunda bulunduğunu, markaların iltibas yaratacak düzeyde benzer olduğunu ileri sürerek her türlü maddi ve manevi tazminat talepleri saklı kalmak kaydıyla 2008/02771 kod numaralı "...+ Şekil" ibareli markanın iptaline, hükümsüz sayılmasına ve sicilden terkinine karar verilmesini talep ve dava etmiş etmiştir.
+Davalı vekili; müvekkiline ait "... Şekil" markasının usulüne uygun olarak tescil edildiğini, başvuru aşamasında itiraz edilmediğini, markaların yeterince ayırt edici unsurlar taşıdığını ve iltibas yaratmadığını savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davacının "... ...+şekil" ibareli markası ile davalının "...+Şekil" markasının tescilli olduğu 29. ve 30. sınıfta yer alan tüm emtialar açısından aynı tür olduğu ve marka işaretlerinin de benzerlik gösterdiği, 556 sayılı KHK'nin 8/1-b maddesi uyarınca markalar arasında iltibas tehlikesi bulunduğu gerekçesiyle davanın kabulü ile 2008/02771 kod numaralı "...+Şekil" ibareli markanın iptali ile sicilden terkinine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz edenden alınmasına, 07/03/2018 tarihinde oybirliğiyle karar verildi.
