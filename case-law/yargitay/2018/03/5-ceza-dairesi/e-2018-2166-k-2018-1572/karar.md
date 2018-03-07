@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2166 E. , 2018/1572 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 4. Ağır Ceza Mahkemesiyle Burdur Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burdur Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 4. Ağır Ceza Mahkemesinin 09/01/2018 gün ve 2018/9 E. 2018/9 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2018 tarihinde oybirliğiyle karar verildi.
