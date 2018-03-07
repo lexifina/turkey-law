@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2177 E. , 2018/1526 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Şanlıurfa 4. Ağır Ceza Mahkemesiyle İzmir Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Şanlıurfa 4. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyanın İzmir Nöbetçi Ağır Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, İzmir Nöbetçi Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2018 tarihinde oybirliğiyle karar verildi.
