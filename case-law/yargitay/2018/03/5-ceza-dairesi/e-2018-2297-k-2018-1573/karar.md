@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2297 E. , 2018/1573 K.
+
+"İçtihat Metni"Kişilerin huzur ve sükununu bozma suçundan sanık ... hakkında yapılan yargılama sırasında; Kilis 2. Asliye Ceza Mahkemesiyle Genç Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kilis 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Genç Asliye Ceza Mahkemesinin 26/10/2017 gün ve 2017/123 E. 2017/243 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/03/2018 tarihinde oybirliğiyle karar verildi.
