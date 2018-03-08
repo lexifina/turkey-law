@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2016/2736 E. , 2018/2120 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+
+Taraflar arasında görülen iflas davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 16.11.2015 gün ve 2014/10582 Esas, 2015/7312 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekilince istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Davacı vekili, davalı şirket hakkında başlatılan iflas yolu ile takibin itiraz edilmeksizin kesinleştiğini ve davalının süresinde takibe konu miktarı ödemediğini ileri sürerek, davalı şirketin iflasına karar verilmesini talep ve dava etmiştir.Davalı vekili, davanın reddini istemiştir.Mahkemece; davalı aleyhine başlatılan iflas yoluyla takibin kesinleştiği, borcun süresi içinde depo emri gereği ödenmediği gerekçesiyle, davalı şirketin iflasına dair verilen kararın davalı vekilince temyiz edilmesi üzerine Dairemiz'in 16.11.2015 tarih ve 2014/10582 E., 2015/7312 K. sayılı ilamıyla onanmasına karar verilmiştir. Davalı vekili, bu defa karar düzeltme isteminde bulunmuştur.Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir. SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, 14,00 TL harç ve takdiren 315,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 08.03.2018 tarihinde oybirliğiyle karar verildi.
