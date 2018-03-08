@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/6080 E. , 2018/1890 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 2-... Sitesi H Blok Kat Maliklerinin adına Yönetici ... aralarındaki hizmet tespiti davası hakkında ... . İş Mahkemesi'nden verilen 14.12.2016 günlü ve 2015/161-2016/543 sayılı hükmün, davalı SGK Başkanlığı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ... H Blok Kat Maliklerinin yöneticisinin yöntemince tespit edilip davaya dahil edilmediği gibi aleyhe gıyabi hükmün tebliği aşamasında davacı tarafından yötecinin değiştiği belirtildiğinden, yönetici olarak davacı ve davacı vekilinin bildirdiği kişiye gıyabi hükmün TBK'nun 21/1 maddesine göre muhtara teslim suretiyle yapıldığı, yöneticinin resmi kurumlardan sorularak ve kolluk vasıtası ile yapılacak araştırmaya göre tespit edildikten sonra yöntemince gıyabi hükmün tespit edilen yöneticiye tebliğinden sonra dosyanın temyiz incelemesi için gönderilmek üzere, mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 08.03.2018 gününde oybirliğiyle karar verildi.
