@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/350 E. , 2018/1645 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 6706 sayılı Kanun'un 11/5, 18/2 maddeleri gereğince iade talebinin kabul edilebilir olmadığı
+
+...'un 6706 sayılı Kanun'un 11/5,18/2 maddeleri gereğince iade talebinin kabul edilebilir olmadığına ilişkin karar o yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+İadesi talep edilen ...'a hakkında Azerbaycan Devleti tarafından yapılan iade başvurusuna ilişkin mahkûmiyet hükmü ile yüksek mahkemeye ait kararlar incelendiğinde, 04.10.2013 tarihli ilamın hüküm kısmında ilgilinin ev hapsinin kaldırılıp tutuklanmasına karar verildiği, buna karşın gerekçe kısmında Azerbaycan Cumhuriyet Meclisi'nin 07.05.2013 tarihli kararıyla ülkenin ulusal lideri Haydar Aliyev'in 90. doğum günü vesilesi ile serbest bırakıldığı ve iki olaydan dolayı yargılanmadığından bahsedilmesi çelişki olarak görülmüş, bu çelişkinin giderilmesi için müzekkere yazılmış, Adalet Bakanlığı'nın 15.03.2016 tarihli cevabı yazısının ekinde yer alan Azerbaycan Polis İrtibat Görevlisi'nin 14.03.2016 havale tarihli yazısında bu hususun aydınlatılmadığı görülmekle birlikte, 6706 sayılı Kanun'un 18/2 maddesi gereğince iade yargılaması için zorunlu olan çelişkinin giderilmesi, ayrıca iadeye engel olacak nitelikle hukuki bir durumun bulunup bulunmadığının açıkça tespit edilmesinin temini amacıyla gerekli belgelerin yeniden müzekkere yazılarak istenmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan kararın bu sebepten dolayı 5320 Sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 08/03/2018 tarihinde oybirliği ile karar verildi.
