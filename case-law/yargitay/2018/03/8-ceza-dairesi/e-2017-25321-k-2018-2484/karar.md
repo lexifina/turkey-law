@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/25321 E. , 2018/2484 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 02.06.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; İSTANBUL (Kapatılan) 82. Asliye Ceza Mahkemesinin 31.03.2015 gün ve 2014/898 esas, 2015/345 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozma öncesi verilen 03.04.2006 tarihli kararda sanık hakkında hükmolunan adli para cezasının 450 TL yerine 8 Ytl olarak belirlenmiş ve hapis cezasının ertelenmiş olması, 17.04.2006 tarihli Cumhuriyet Savcısı temyizinin aleyhe olması nedeniyle tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Hükmün açıklandığı 01.04.2015 tarihli oturumda sanığa açıklanması geri bırakılan hükmün, ihbar yazısı ve ekindeki karar ile haklarının hatırlatılmaması suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 08.03.2018 gününde oybirliğiyle karar verildi.
