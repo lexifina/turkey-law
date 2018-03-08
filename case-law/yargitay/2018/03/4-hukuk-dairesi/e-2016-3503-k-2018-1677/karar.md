@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2016/3503 E. , 2018/1677 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 19/06/2012 gününde verilen dilekçe ile haksız haciz nedeniyle yoksun kalınan gelir desteği sebebiyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 02/07/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm temyiz itirazları reddedilmelidir.
+2-Davalının temyiz itirazlarına gelince;
+Dava, haksız haciz nedeniyle yoksun kalınan gelir kaybının tazmini istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 12. maddesinde, "Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir. Ancak hükmedilen ücret kabul veya reddedilen miktarı geçemez" şeklinde düzenleme yapılmıştır. Bu durumda, açılan dava red ile sonuçlanmış olmakla; davalı lehine reddedilen kısım üzerinden Avukatlık Asgari Ücret Tarifesi gereğince nispi vekalet ücreti takdir edilmesi gerekirken, yerel mahkemece bu husus gözetilmeden davalı yararına maktu vekalet ücretine hükmedilmiş olması bozmayı gerektirmekte ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden karar HUMK’un 438/7. maddesi uyarınca düzeltilerek onanmalıdır.
+
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle; hüküm fıkrasının 4 numaralı bendinde yer alan “…1.500,00 TL…” rakamının silinerek yerine "...8.600,00 TL..." rakamının yazılmasına, davacının temyiz itirazlarının (1) numaralı bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve aşağıda yazılı onama harcının davacıya yükletilmesine, davalıdan peşin alınan harcın istek halinde geri verilmesine 08/03/2018 gününde oybirliğiyle karar verildi.
