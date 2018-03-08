@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/1560 E. , 2018/2607 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 765 sayılı TCK'nın 102/4, 104/2, 5271 sayılı CMK'nın 223/8. maddeleri uyarınca düşme
+
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında açılan davanın zamanaşımı nedeniyle düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, Gayrimenkul Eski Eserler ve Anıtlar Yüksek Kurulu Başkanlığının 13/07/1979 tarih ve A-1752 sayılı kararı ile tescilli Antik Edessa Kenti arkeolojik sit alanı içerisindeki taşınmaz üzerine, kapı numaraları 18, 21, 21/A ve 22 olan dört adet binayı izin almaksızın yaptırdığı iddiasına ilişkin olarak, öncelikle sanığın savunmasının alınması, daha sonra fen, inşaat ve arkeoloji alanlarında uzman bilirkişiler refakate alınarak olay yerinde keşif yapılması, bölgenin kısmen 1. derece kısmen de 3. derece arkeolojik sit alanı olduğu dikkate alınarak, suça konu binaların hangi taşınmaz ya da taşınmazlar üzerinde ve kaçıncı derece sit alanı içerisinde bulunduğunun, kullanılan malzemelerin cinsi, yıpranma durumu, renk solmaları, paslanma ve karbonlaşma gibi teknik veriler ile tüm dosya kapsamı birlikte değerlendirilerek her bir binanın yapılış zamanının, ayrıca, bina inşasının arkeolojik sit alanına etkilerinin tereddütsüz şekilde tespit edilmesi, böylece suçun unsurları bütünüyle ortaya konulduktan sonra ulaşılacak kanaate göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeksizin, eksik araştırma ile zamanaşımından dolayı düşme kararı verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince zamanaşımı nedeniyle davanın düşmesine ilişkin hükmün isteme aykırı olarak BOZULMASINA, 08/03/2018 tarihinde oybirliğiyle karar verildi.
