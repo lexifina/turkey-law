@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2015/6647 E. , 2018/2112 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen sıra cetveline itiraz davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 08.06.2015 gün ve 2014/7546 Esas, 2015/4376 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi şikayet olunan vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+- KARAR -
+Şikayetçi vekili, müvekkilinin alacaklı olduğu icra dosyasında daha önce koydukları haciz ayakta olduğu halde, sonraki haczin esas alındığını ileri sürerek, sıra cetvelinin iptalini istemiştir.Şikayet olunan vekili, şikayetin reddini istemiştir.Mahkemece, şikayetin reddine dair verilen karar, şikayetçi vekilinin temyiz istemi üzerine, Dairemizin 08.06.2015 tarihli 2014/7546 E., 2015/4376 K. sayılı ilamıyla; haczi 07.11.2012 tarihli olan şikayetçinin yasal süresi içerisinde masraflarını yatırarak satış talebinde bulunduğu, bu itibarla anılan haczin halen ayakta olduğu belirtilerek bozulmuştur.Bu kez, şikayet olunan vekili, karar düzeltme isteminde bulunmuştur.Yargıtay ilamında belirtilen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir. SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunan vekilinin karar düzeltme isteminin REDDİNE, 17,20 TL harç ve takdiren 315,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 08.03.2018 tarihinde oybirliğiyle karar verildi.
