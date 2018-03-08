@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/8031 E. , 2018/1827 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 14/10/2014 gün ve 2014/285-2014/430 sayılı kararı onayan Daire’nin 17/02/2016gün ve 2015/14970 - 2016/1667 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı bankanın müşterisi olduğunu, davalı bankanın personeli olan ... 'nun intihar etmesinden sonra yapılan incelemede banka müşterilerinin hesaplarından bu çalışan tarafından usulsüz para çekildiğinin ve bir çok müşteri adına da bilgileri olmadan kredi kullanıldığının ortaya çıktığını, müvekkili hesabından da bilgisi dışında değişik tarihlerde toplam 83.500,00 TL paranın çekildiğini, davalı bankanın personelinin verdiği bu zararı tazmin etmesinin gerektiğini ileri sürerek, anılan meblağın işlem tarihlerinden itibaren temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece uyulan bozma ilamı, iddia, savunma ve tüm dosya kapsamına göre, davanın kısmen kabulü ile toplam 65.000,00 TL'nın dava tarihinden itibaren mevduata uygulanan en yüksek faizi geçmemek üzere avans faiziyle davalıdan tahsiline, fazlaya ilişkin talebin reddine dair verilen kararın davalı vekili tarafından temyizi üzerine karar Dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 08/03/2018 tarihinde oybirliğiyle karar verildi.
