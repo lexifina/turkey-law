@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/8472 E. , 2018/1837 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 5. Asliye Ticaret Mahkemesi’nce verilen 31/03/2016 tarih ve 2015/800-2016/191 sayılı kararın Yargıtayca incelenmesi Ticaret Sicil Müdürlüğü tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin alacağının tahsili istemiyle ... ... . Asliye Hukuk Mahkemesinin 2013/247 Esas sayılı dosyası ile rücuen alacak davası açtığını, anılan davanın yargılaması sırasında davalı şirketin tasfiyesinin sona erdiğinin ve akabinde ilgili şirketin ticaret sicilindeki kaydının terkininin sağlandığının anlaşıldığını beyanla ... İnşaat Taahhüt Tic. ve Müh. Ltd. Şti'nin ihyasına karar verilmesini talep etmiştir.
+Davalı ... Müdürlüğü, anılan şirketin 6102 sayılı Yasanın geçici 7. maddesi gereğince sicilden kaydının silindiğini, müvekkilinin yasal hasım olması nedeniyle masraftan sorumlu tutulmayacağını savunmuştur.
+Mahkemece tüm dosya kapsamına göre, davalı ... Müdürlüğü tarafından sicilden terkin işleminin hukuka uygun bir şekilde yapılmadığı ve davacının açmış olduğu davanın devam edebilmesi için şirketin ihyasının zorunluğu olduğu gerekçesiyle sicilden terkin edilen şirketin ihyasına; davalı olarak gösterilen şirketin dava ehliyeti bulunmadığı gerekçesiyle davalı şirket hakkındaki davanın husumet yokluğu nedeniyle reddine karar verilmiştir.
+Kararı, Ticaret Sicil Müdürlüğü temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, Ticaret Sicil Müdürlüğünün tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, Ticaret Sicil Müdürlüğünün bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz edenden alınmasına, 08/03/2018 tarihinde oybirliğiyle karar verildi.
