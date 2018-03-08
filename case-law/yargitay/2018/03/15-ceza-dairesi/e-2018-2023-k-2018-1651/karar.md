@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2018/2023 E. , 2018/1651 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Beraat
+
+Mala zarar verme suçundan, sanığın beraatine dair hüküm, şikayetçiler tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Mahkeme kararındaki uygulamaya ve temyizin kapsamına göre, Yargıtay Kanununun Değişik 14. maddesi ve Yargıtay Büyük Genel Kurulunun 20/01/2017 tarih ve 1 sayılı işbölümü kararı gereğince temyiz incelemesi Yüksek (8.) Ceza Dairesinin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE ve dosyanın ilgili Daireye TEVDİİNE, 08/03/2018 tarihinde oybirliğiyle karar verildi.
