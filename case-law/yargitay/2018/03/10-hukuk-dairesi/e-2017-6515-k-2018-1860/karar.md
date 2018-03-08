@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/6515 E. , 2018/1860 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... Denizcilik A.Ş. adına Av. ... 2-... 3-... 4-... adına Av. ... 5-... Teknik Komp. San. Tic. A.Ş. 6-... arasındaki dava hakkında ... . İş Mahkemesince verilen 17.09.2014 günlü ve 2011/89E.- 2014/524 K. sayılı hükmün, davacı Kurum vekillince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ...'e gerekçeli kararın tebliğ edildiğine dair tebligat parçası dosya arasında bulunmamaktadır. Bu sebeple davalılardan ...'e gerekçeli karar tebliğ edilmiş ise tebligat parçasının bulunup dosya arasına konulması, tebliğ edilmemiş ise Mahkemece, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, gıyabi hükmün davalı ...'e usulüne uygun tebliğ yapılarak takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.03.2018 gününde oybirliğiyle karar verildi.
