@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2015/6764 E. , 2018/1702 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı ve davalı ... vekilleri tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili; davalıya ait araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada müvekkilinin yaralandığını ve malul kaldığını açıklayıp maddi-manevi tazminat talebinde bulunmuştur.Davalılar kusura ve tazminat miktarına itiraz ederek davanın reddini savunmuşlardır.Mahkemece yapılan yargılama neticesinde, alınan bilirkişi raporu ve tüm dosya kapsamına göre davanın kısmen kabulü ile 5.674,94 TL maddi, 2.000,00 TL manevi tazminatın tahsiline karar verilmiş; hüküm, davacı vekili ile davalı ... vekilince temyiz edilmiştir.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı ve davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 86,70 TL fazla alınan peşin harcın istek halinde temyiz eden davacıya geri verilmesine, aşağıda dökümü yazılı 490,00 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına 8.3.2018 gününde oybirliğiyle karar verildi.
