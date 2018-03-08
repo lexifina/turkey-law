@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/6583 E. , 2018/1865 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... .İş Mahkemesinden verilen 18.6.2015 günlü ve 2014/1421 E – 2015/756 K sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yeniden geri çevirmeye mahal bırakmaksızın, davalı Kurumdan davacının yurtdışı borçlanması yaptığı tarihlerinin sorularak davalı Kurum nezdinde bulunan davacıya ait şahsi sicil dosyasının (özellikle Türkiye'de sigortalılık kaydının bulunup bulunmadığı, bulunması halinde tarihlerinin açık ve net olarak görülecek şekilde hizmet döküm cetveli ile davacının yurtdışı borçlanma talep dilekçeleri, borçlanma tahakkuk cetvelinin davacıya tebliğine dair tebligat belgeleri ve borçlanma bedelinin ödenme tarihleri, tahsis talebi vs tüm belgeler) eksiksiz okunaklı bir suretinin davalı Kurumdan celbi ile, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 08.03.2018 günü oybirliği ile karar verildi.
