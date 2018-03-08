@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2016/14958 E. , 2018/3803 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.Mahallinde yapılan keşif sonucu ... İli ... İlçesi ... Mahallesi 266 ada 34 ve 36 parsel sayılı taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Dava konusu taşınmazların bedeline hükmedilen bölümlerinin davalı adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesi gerekirken, davalı adına tesciline karar verilmesi,Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının; 2.bendinden (davalı adına tapuya kayıt ve tesciline) ibaresinin çıkartılmasına, yerine (yol olarak terkinine) ibaresinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, 08/03/2018 gününde oybirliğiyle karar verildi.
