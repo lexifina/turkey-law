@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/1226 E. , 2018/1910 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... Sigorta A.Ş. adına Av. ... 2-... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 27/01/2015 günlü ve 2010/620 esas 2015/46 karar sayılı hükmün, davacı ... Güvenlik Kurumu Başkanlığı ve davalı ... Sigorta A.Ş. avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ...'a gıyabi hükmün tebliğ edilmediği anlaşıldığından gıyabi hükmün 7201 Sayılı Kanunda belirtilen şekilde tebliği yapılarak temyiz süresi geçtikten ve (6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesinde yer alan 1086 sayılı Yasa'nın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra; dosyanın aynen gönderilmek üzere, mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 08.03.2018 gününde oybirliğiyle karar verildi.
