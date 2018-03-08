@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/3178 E. , 2018/2628 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11 maddesi gereğince hükmün açıklanması ile
+TCK'nın 179/3-2, 62/1, 53/1-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 24.09.2009 tarihinde işlediği sabit görülen trafik güvenliğini tehlikeye sokma suçundan dolayı TCK'nın 179/3-2, 62, 53/1. maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına ve CMK’nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair Sarayköy (kapatılan) Sulh Ceza Mahkemesinin 24.12.2009 tarihli, 2009/272 esas, 2009/382 sayılı kararının itiraz edilmeden 01.02.2010 tarihinde kesinleşmesinin ve kesinleşme tarihinden itibaren 5 yıllık denetim süresinin başlamasının ardından, Sarayköy Asliye Ceza Mahkemesinin 13.11.2014 tarihli, 2014/311 esas, 2014/ sayılı kararı ile 13.03.2014 tarihinde işlediği sabit görülen trafik güvenliğini tehlikeye sokma suçundan dolayı TCK'nın 179/3-2. maddeleri gereğince 1 yıl hapis cezası ile cezalandırılmasına ilişkin mahkumiyet hükmü 17.12.2014 tarihinde kesinleşen sanık hakkında, denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, duruşma açılarak, sanığın savunması alınıp, 24.12.2009 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Sarayköy Asliye Ceza Mahkemesinin kararını kapsayan dosya incelendi:
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın verilen cezanın adli para cezasına çevrilmesi gerektiğine yönelik yerinde görülmeyen sair temyiz itirazlarının reddiyle hükmün ONANMASINA, 08/03/2018 tarihinde oybirliğiyle karar verildi.
