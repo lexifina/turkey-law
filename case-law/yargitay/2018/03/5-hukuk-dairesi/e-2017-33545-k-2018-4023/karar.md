@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2017/33545 E. , 2018/4023 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.Mahkemece bozmaya uyulmuş ise de bozma gerekleri yerine getirilmemiştir. Şöyle ki; Arsa niteliğindeki taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde yöntem itibariyle doğrudur. Ancak;Dairemizin aynı gün temyiz denetimi yapılan 2015/19058 Esas sayılı dosyasında dava konusu taşınmaz üzerinde tesis edilen enerji nakil hattı nedeniyle tazminat bedeli belirlendiği dikkate alınarak; eldeki dava dosyasındaki tazminat bedeli belirlenirken taşınmazdaki enerji nakil hattının yaratacağı değer düşüklüğü oran ve miktarı yönünden bilirkişiden ek rapor alınıp indirim yapılmak suretiyle yer bedeli tespit edilmesi gerekirken yetersiz bilirkişi raporuna dayalı olarak fazlaya hükmedilmesi,Doğru görülmemiştir.Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, 09/03/2018 gününde oybirliğiyle karar verildi.
