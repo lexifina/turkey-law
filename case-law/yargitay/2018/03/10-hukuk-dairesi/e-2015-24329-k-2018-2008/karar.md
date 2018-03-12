@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/24329 E. , 2018/2008 K.
+
+"İçtihat Metni"
+... mirascıları 1-... 2-... 3-... adlarına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... . İş Mahkemesinden verilen 21/05/2015 günlü ve 2010/278 E. - 2015/534 K. sayılı hükmün, davacı ... mirascıları avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı tarafından malulen emekli olmak için yaptığı başvurunun reddine dair kurum işleminin iptali talebiyle dava açılmıştır. Yargılama devam ederken davacının 12.03.2015 tarihinde vefat ettiği ve mahkemece davacı vefat ettiğinden davanın reddine karar verildiği, kararda davacının mirasçılarının da taraf olarak gösterildiği, davacı vekili tarafından kararın süresinde temyiz edildiği anlaşılmaktadır. Davacının vefat ettiği tarihte vekalet ilişkisi sona erdiğinden davacı ... mirasçıları tarafından avukat ... hakkında düzenlenmiş vekaletname var ise dosya içerisine alınmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 12/03/2018 gününde oybirliğiyle karar verildi.
