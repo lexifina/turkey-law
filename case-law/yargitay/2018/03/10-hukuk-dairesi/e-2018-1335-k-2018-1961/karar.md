@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/1335 E. , 2018/1961 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... Uluslararası Taşımacılık ve Tic. A.Ş. adına Av. ... 2-... .... Hiz. Teks. Gıda San. Tic. Ltd. Şti. arasındaki dava hakkında ... . İş Mahkemesinden verilen 22.10.2015 günlü ve 2013/299-2015/591 sayılı hükmün, davalı ... Uluslararası Taşımacılık ve Tic. A.Ş. vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... Hiz. Teks. Gıda San. Tic. Ltd. Şti.'nin, ilgili Ticaret Sicil Müdürlüğünden tüzel kişiliğinin devam edip etmediğinin,aktif ve pasifleriyle birlikte devir edilip edilmediğinin sorulması ile devir olması halinde devralan tüzel kişiliğe gerekçeli kararın tebliğinin sağlanmasını takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 12.03.2018 gününde oybirliğiyle karar verildi.
