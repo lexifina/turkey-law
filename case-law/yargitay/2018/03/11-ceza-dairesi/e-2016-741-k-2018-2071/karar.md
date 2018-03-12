@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2016/741 E. , 2018/2071 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi bozmak,yok etmek veya gizlemek
+HÜKÜM : Mahkumiyet
+5271 sayılı CMK'nın 225. maddesi uyarınca hükmün konusu iddianamede gösterilen fail ve fiilden ibaret olup, davaya esas teşkil eden Sinop Cumhuriyet Başsavcılığının 07.09.2012 tarih ve 2008/1664 Soruşturma- 2012/791 Esas sayılı iddianamesi ile sanık hakkında katılana ait olup, çalıntı kaydı bulunan ... plaka sayılı aracın şasi numarasının bulunduğu yerde delik açmak suretiyle zarar verdiği iddiasıyla, TCK‘nın 205. maddesinde düzenlenen “Resmi Belgeyi Bozmak, Yok etmek ve Gizlemek“ suçundan cezalandırılması talebiyle kamu davası açıldığı, "Suç Eşyasının Satın Alınması veya Kabul Edilmesi" suçundan açılan bir dava bulunmadığı ve resmi belgeyi bozmak, yok etmek ve gizlemek suçundan açılan davanın, iddianame anlatımı da dikkate alındığında, suç eşyasının satın alınması veya kabul edilmesi suçuna dönüşemeyeceği gözetilmeden, iddianame kapsamı dışına çıkılarak sanık hakkında dava açılmayan suçtan hüküm kurulması suretiyle 5271 sayılı CMK'nın 225. maddesine muhalefet edilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün, bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 12.03.2018 tarihinde oybirliğiyle karar verildi.
