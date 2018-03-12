@@ -1,0 +1,5 @@
+21. Hukuk Dairesi 2016/15856 E. , 2018/2102 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Gerekçeli karar, davalı ...Tekstil San. Tic. Ltd. Şti.'nin ticaret sicil adresine Tebligat Kanunu'nun 35. maddesine göre tebliğ edilmiş ise de UYAP sistemi üzerinde davalı şirketin ticaret sicil kaydının terkin olarak göründüğü anlaşılmakla; ilgili ticaret sicili müdürlüğünden davalı şirketin tasfiye süreci ile ilgili bilgi istemek, şirkete tasfiye memuru atanıp atanmadığını araştırmak, şirketin tasfiye süreci devam etmekte ve tasfiye memuru atanmış ise şirketi temsile yetkili tasfiye memuruna, ticaret sicilinden gelecek TC kimlik numarası ile birlikte belirtilen adresine veya mernis adresine gerekçeli kararı yöntemince tebliğ etmek, temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 12.03.2018 gününde oybirliğiyle karar verildi.
