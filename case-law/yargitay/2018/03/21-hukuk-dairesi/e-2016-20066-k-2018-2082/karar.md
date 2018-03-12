@@ -1,0 +1,22 @@
+21. Hukuk Dairesi 2016/20066 E. , 2018/2082 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+
+1-Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre; davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+2-Dava, zararlandırıcı sigorta olayı sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, 195.930,02 TL maddi, 70.000,00 TL manevi tazminatın davalıdan alınıp davacıya verilmesine karar verilmiştir.
+Dosya kapsamından davacının iş kazası sonucu %30,20 oranında sürekli iş göremezliğinin bulunduğu ve iş kazasının meydana gelişinde davacı sigortalının %40, davalının %60 oranında kusurlu oldukları anlaşılmaktadır.
+3-Usuli kazanılmış hak, davaların uzamasını önlemek, hukuki alanda istikrar sağlamak ve kararlara karşı genel güvenin sarsılmasını önlemek amacıyla Yargıtay uygulamaları ile geliştirilmiş, öğretide kabul görmüş ve usul hukukunun vazgeçilmez, ana ilkelerinden biri haline gelmiştir. Anlam itibariyle, bir davada, mahkemenin yada tarafların yapmış olduğu bir usul işlemi ile taraflardan biri lehine doğmuş ve kendisine uyulması zorunlu olan hakkı ifade etmektedir.
+Bu açıklamalardan olarak somut olayda, davacı vekilinin 30/12/2015 tarihli 8. celsede 14/12/2015 tarihli ek hesap raporuna karşı bir diyecekleri olmadığı yönünde beyanda bulunması üzerine, davalı taraf lehine usuli kazanılmış hak oluştuğundan, mahkemece bu 30/12/2015 tarihli ek hesap raporuna göre maddi tazminata hükmedilmesi gerekirken, usuli kazanılmış hak aşılarak fazlaya karar verilmesi doğru olmamıştır.
+4-Gerek mülga BK’nun 47 ve gerekse yürürlükteki 6098 sayılı TBK’nun 56. maddesinde hakimin bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, zarar görene uygun bir miktar paranın manevi zarar adı ile ödenmesine karar verebileceği öngörülmüştür. Hakimin manevi zarar adı ile zarar görene verilmesine karar vereceği para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 26.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı’nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Manevi tazminatın tutarını belirleme görevi hakimin takdirine bırakılmış ise de hükmedilen tutarın uğranılan manevi zararla orantılı, duyulan üzüntüyü hafifletici olması gerekir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları tarafların sosyal ve ekonomik durumları paranın satın alma gücü, tarafların kusur durumu olayın ağırlığı olay tarihi gibi özellikleri göz önünde tutması, bunun yanında olayın işverenin işçi sağlığı ve güvenliği önlemlerini yeterince alınmamasından kaynaklandığı da gözetilerek gelişen hukuktaki yaklaşıma da uygun olarak tatmin duygusu yanında caydırıcılık uyandıran oranda manevi tazminat takdir edilmesi gerektiği açıkça ortadadır. ( HGK 23.6.2004, 13/291-370)
+Bu ilkeler gözetildiğinde, davacı yararına hükmedilen 70.000,00 TL manevi tazminat fazladır.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 12/03/2018 gününde oybirliğiyle karar verildi.
