@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/21128 E. , 2018/2674 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme suçundan sanık ... hakkında 13.06.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 152/1-c. madde ve fıkrası uyarınca hükümlülüğüne dair; ÇAYIRALAN Asliye Ceza Mahkemesinin 22.12.2016 gün ve 2015/148 esas, 2016/29 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçelere göre sanığın, herhangi bir nedene dayalı olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 12.03.2018 tarihinde oybirliğiyle karar verildi.
