@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/3218 E. , 2018/1689 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın ... Gıda San. ve Tic. A.Ş. yönetim kurulu üyesi olduğu, o zamanki eşi olan diğer temyiz dışı sanık ...'nın da aynı şirketin denetim kurulu üyesi, katılanın da bu şirketin ortağı ve yönetim kurulu üyesi olduğu, sanık ...'ın yetkisi olmamasına rağmen şirkete ait ...... Köy ... pafta, ... ada,... parselde bulunan 3328 m² üzerinde kurulu fabrikayı içindeki tüm makine ve teçhizatlarla birlikte suç tarihinde ... Ltd. Şti. isimli şirkete sattığı, denetim ile görevli olan temyiz dışı sanık ...'ın da bu görevini gereği gibi yerine getirmeyerek satış işlemine sebebiyet verdiği, yönetim kurulu başkanı olarak münferit imza ile şirketi temsil ve ilzama yetkili kılınan sanığın, bahse konu taşınmazı satması konusunda yetkisi olmamasına rağmen satışını yaparak bu şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda; sanık savunması, katılan beyanı ve tüm dosya kapsamından, sanık ile katılan arasındaki uyuşmazlığın hukuki ihtilaf niteliğinde olduğu ve taraflar arasında Kınık Asliye Hukuk Mahkemesinde devam eden tapu iptal tescil ve alacak davasının bulunduğu, bu nedenle sanığın üzerine atılı suçun yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin verilen kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 12/03/2018 tarihinde oybirliğiyle karar verildi.
