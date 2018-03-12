@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2017/9588 E. , 2018/4138 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer itirazların reddine,ancak;
+1) Hükmün açıklanmasına neden olan TCK'nin 151/1. maddesine göre hükmedilen mala zarar verme suçunun, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma kapsamına alınmış olması gözetilerek, 6763 sayılı yasa ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması karşısında, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükümlerin açıklanıp açıklanmayacağının değerlendirilmesi lüzumu,
+2) Kabule göre de;
+a) Sanığın, mağdurun hayati tehlike geçirmesine ve parmağının işlevinin zayıflamasına neden olması karşısında; TCK'nin 86/1. maddesine göre temel hapis cezasının aynı olayda iki nitelikli halin TCK'nin 87/1-a ve 87/1-d maddelerinin birleşmesi nedeniyle alt sınırdan uzaklaşılarak tayin edilmesi gerekirken, yazılı şekilde cezanın alt sınırdan belirlenmesi suretiyle sanık hakkında eksik cezaya hükmedilmesi,
+b) Dosya kapsamına göre; sanığın başka kişilerle kavga ettikten sonra, halı sahada aralarında mağdurun da bulunduğu maç yapan kişilerin yanına sahaya girip kapıyı da kapatarak elindeki bıçağı sağa sola sallamaya başladığı ve nihayetinde mağduru yaraladığı olayda; mağdurdan kaynaklanan haksız bir eylem bulunmadığı halde sanık hakkında TCK’nin 29. maddesine göre haksız tahrik hükmünün üst sınıra yakın oranda uygulanması da suretiyle eksik cezaya hükmedilmesi,
+c) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, CMUK’un 326/son maddesine göre sanığın kazanılmış hakları saklı kalmak kaydıyla, hükmün bu nedenlerle 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 12.03.2018 gününde oybirliğiyle karar verildi.
