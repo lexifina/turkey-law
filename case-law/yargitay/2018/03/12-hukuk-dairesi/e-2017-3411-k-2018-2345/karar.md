@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2017/3411 E. , 2018/2345 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+DAVACILAR : BORÇLULAR : ...,...
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlular tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Somut olayda, icra mahkemesince, şikayet kısmen kabul edilerek, miktar belirtilmeksizin, borçluların sorumluluklarının ipotek limiti ile sınırlı tutulmasına hükmedilmiştir.
+İlk derece mahkemesi kararına karşı şikayetçi borçluların istinaf başvurusu neticesinde, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi 10.03.2017 tarih ve 2017/412 E. - 541 K. sayılı kararında, istinaf başvurusunun kısmen kabul ederek ilk derece mahkemesinin hükmünün “üçüncü paragrafın çıkarılarak yerine ‘... 11. İcra Müdürlüğü'nün 2015/18710 sayılı dosyası üzerinden başlatılan takibin 200.000 TL ipotek limiti üzerinde kalan miktar yönünde iptaline’ şeklinde yazılması” suretiyle düzeltilmesine karar vermiştir.
+Bölge adliye mahkemesince, ilk derece mahkemesi kararının yanlış olduğu kanısına varıldığı takdirde yeniden esas hakkında karar verilmesi gerekirken, ilk derece mahkemesince verilen hükmün bir kısmına ekleme yapmak suretiyle karar verilmesi doğru bulunmadığından bölge adliye mahkemesi kararının bozulması gerektiği sonucuna varılmıştır.
+SONUÇ : ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin 10.03.2017 tarih ve 2017/412 E. - 541 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçluların temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine, 12.03.2018 gününde oy birliğiyle karar verildi.
