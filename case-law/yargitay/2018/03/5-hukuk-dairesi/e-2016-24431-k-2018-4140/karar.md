@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2016/24431 E. , 2018/4140 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir.Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.Davaya konu teşkil eden arazi niteliğindeki Doluharman köyü 870 parsel sayılı taşınmaza gelir metoduna göre değer biçilmesinde ve pilon yeri bedeli ile irtifak hakkı karşılığının tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Davalı idarece dava konusu taşınmazın kamulaştırıldığı ileri sürüldüğünden, dava konusu taşınmaza ilişkin tüm kamulaştırma evrakları istenerek ve kesinleşmiş bir kamulaştırma olup olmadığı belirlenip, kesinleşmiş kamulaştırma var ise fen bilirkişisinden ek rapor aldırılarak kamulaştırma krokisi ile el atılan alan çakıştırılıp, sonucuna göre karar verilmesi gerekirken, eksik inceleme ile hüküm kurulması,
+2-Tapu kaydına göre davacının 1/2 hissedar olduğu gözetilmeden, tam pay bedeline hükmedilmesi,
+3-El atma tarihi itibariyle maktu harca ve maktu vekalet ücretine hükmedilmesi gerekirken, nispi harca ve nispi vekalet ücretine hükmedilmesi,Doğru görülmemiştir.Davalı idare vekilinin temyiz itirazları yerinde olduğundan, hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 12/03/2018 gününde oybirliğiyle karar verildi.
