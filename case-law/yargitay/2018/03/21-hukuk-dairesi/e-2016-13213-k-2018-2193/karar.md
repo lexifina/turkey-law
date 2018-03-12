@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2016/13213 E. , 2018/2193 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dosyadaki yazılara, kararın dayandığı delillere, kanuni gerektirici nedenlere, temyiz kapsamına ve sebeplerine, temyiz edenin sıfatına göre davalı vekilinin aşağıdaki bendin dışında kalan sair temyiz itirazlarının reddine karar verilmiştir.
+1- Dava, davacı sigortalının 07.07.2011 tarihinde yaşadığı ve %23,2 oranında sürekli iş göremez durumda kaldığı iş kazası nedeniyle maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, 30.976,32TL maddi, 15.000,00TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiz ile birlikte davalıdan tahsiline karar verilmiştir.
+Dosyadaki kayıt ve belgelerin incelenmesinden; davalıya ait iş yerinde çalışan davacının 07.07.2011 tarihinde yaşadığı iş kazası sonrasında %23,2 oranında sürekli iş göremez durumda kaldığı; davalı işverenin %50, davacı sigortalının %50 oranında kusurlu oldukları; SGK Başkanlığı'nın tahkikat evrakı üzerine olayın iş kazası mahiyetinde kabul edildiği ve Kurum tarafından davacıya 33.190,27TL tutarlı ilk peşin sermaye değerli gelirin bağlandığı; Kurum tarafından davacıya bağlanan bu gelirin hesap bilirkişisi raporunda, 6098 sayılı TBK m. 55 kapsamında tenzil konusu yapılmadığı; hesap bilirkişisi raporuna göre Mahkeme tarafından maddi tazminata hükmedildiği anlaşılmaktadır.
+01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanunu'nun 55. maddesinde, “Destekten yoksun kalma zararları ile bedensel zararlar, bu Kanun hükümlerine ve sorumluluk hukuku ilkelerine göre hesaplanır. Kısmen veya tamamen rücu edilemeyen sosyal güvenlik ödemeleri ile ifa amacını taşımayan ödemeler, bu tür zararların belirlenmesinde gözetilemez; zarar veya tazminattan indirilemez.” hükmüne yer verilmiştir.
+Adalet Komisyonu'nun 55. madde gerekçesine göre; “sosyal güvenlik ödemelerinin, denkleştirme (indirim) işlevi görebilmesi, onun sorumluluğu doğuran olaya sebebiyet verenlere rücu edilebilmesine bağlıdır. Bu kural gereği, rücu edilemeyen sosyal güvenlik ödemeleri; teknik arıza, tam kaçınılmazlık hallerindeki ödemeler, bu tazminatlardan indirilemez. Bağlanan gelirlerin, işçinin kusuru ve kaçınılmazlık gibi nedenlerle rücu edilemeyen kısmı da indirilemez. Bir kısmı rücu edilemeyen miktar dahi denkleştirilemeyeceği gibi, zarar görenin kusuruna (müterafik kusura) yansıyan sosyal güvenlik ödemeleri, tahsis tarihinden sonra meydana gelen sosyal güvenlik ödemelerindeki artışlar, kısmi kaçınılmazlık ve teknik arıza halindeki ödemeler ve benzerleri rücu edilemediğinden bu miktarlar dahi denkleştirilemez.”
+6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun 01.07.2012 tarihinde yürürlüğe girmiştir. Kanunun 2. maddesine göre “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları, gerçekleştirildikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanır.” Dairemizin ve giderek Yargıtay'ın yerleşmiş görüşleri, Kurumca bağlanan gelirlerin peşin sermaye değerinin ve geçici iş göremezlik ödeneklerinin hesaplanan zarardan indirilmesi, Kurumun rücu hakkının korunması ve mükerrer ödemeyi önleme ilkesine dayandığından, kamu düzenine ilişkin olarak kabul edilmiştir. Kaldı ki, 6098 sayılı Kanunun 55. maddesi de emredici bir hükme yer verdiğinden gerçekleştiği tarihe bakılmaksızın tüm fiil ve işlemlere uygulanmalıdır.
+Yukarıda açıklanan ilkeler doğrultusunda, Kurum tarafından bağlanan ilk peşin sermaye değerli gelirin rücua tabi %50 davalı kusuruna isabet eden kısmının maddi zarardan tenzil edilmemesi usule ve yasaya aykırı olup bozma nedenidir.
+Mahkemece bu açıklamalara aykırı olacak şekilde hüküm tesisi bozma sebebidir.
+O halde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmelidir ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 12.03.2018 gününde oybirliğiyle karar verildi.
