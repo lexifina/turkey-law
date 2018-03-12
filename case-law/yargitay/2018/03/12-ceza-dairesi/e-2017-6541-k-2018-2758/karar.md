@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/6541 E. , 2018/2758 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini taksirle tehlikeye sokma
+Hüküm : TCK’nın 180/1,62. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini taksirle tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini taksirle tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın180/1,62.maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Uşak 2. Asliye Ceza Mahkemesinin 13.04.2009 tarihli 2008/182 esas 2009/260 karar sayılı kararının 22.07.2009 tarihinde kesinleşmesini müteakip denetim süresi içerisinde 26.12.2011 tarihinde sanığın işlediği “kasten yaralama” suçu nedeniyle Uşak 3. Asliye Ceza Mahkemesi'nin 2012/81 esas, 2012/1033 karar sayılı ilamı ile 5240.00TL para cezasına ilişkin 13.12.2012 tarihli, kararının16.12.2014 tarihinde kesinleşmesi üzerine hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Uşak 2. Asliye Ceza Mahkemesi'nin 21.04.2015 tarih, 2015/82 esas– 2015/830 karar sayılı kararını kapsayan dosya incelendi.
+Kasten işlediği suçtan dolayı hapis cezasına mahkum edilen sanık hakkında TCK'nın 53/1. maddesi uyarınca hak yoksunluğuna hükmedilmemiş ise de, kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkûmiyetin kanuni sonucu olarak hükmedilmesi gereken hak yoksunluklarının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiin, lehe hükümlerin uygulanmadığının verilen kararın usul ve yasaya aykırı olduğuna dair temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 12/03/2018 tarihinde oy birliğiyle karar verildi.
