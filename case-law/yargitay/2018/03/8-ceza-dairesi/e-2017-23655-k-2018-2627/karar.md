@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/23655 E. , 2018/2627 K.
+
+"İçtihat Metni" Nitelikli hırsızlık suçundan sanık ... hakkında 04.03.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 142/2-e madde ve fıkrası uyarınca hükümlülüğüne dair; İSTANBUL ANADOLU 2. Ağır Ceza Mahkemesinin 12.09.2017 gün ve 2017/209 esas, 2017/328 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri uyarınca; mahkumiyet kararındaki nitelendirmeye, tebliğname tarihi ve temyizin kapsamına göre, Yargıtay Birinci Başkanlık Kurulu'nun 27.01.2017 günlü Resmi Gazete'de yayımlanan 20.01.2017 gün ve 2017/1 sayılı kararının Ceza Daireleri İşbölümüne ilişkin ortak hükümlerin, 5. fıkrası uyarınca ve Ceza Daireleri Başkanlar Kurulunun 26.12.2017 gün 2017/296-316 emsal kararına göre temyiz inceleme görevi Yargıtay Yüksek (17.) Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 12.03.2018 gününde oybirliğiyle karar verildi.
