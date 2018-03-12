@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "1. Hukuk Dairesi",
+  "chamber_as_listed": "1. Hukuk Dairesi",
+  "esas_no": "2016/16897",
+  "karar_no": "2018/5915",
+  "decision_date": "2018-03-12",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=891784500",
+  "source_id": "891784500",
+  "source_sha256": "4d533a7d8b52cb7e2e5051625476424c10bd787028f25ac2af928b4ae5bdd79e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:891784500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
