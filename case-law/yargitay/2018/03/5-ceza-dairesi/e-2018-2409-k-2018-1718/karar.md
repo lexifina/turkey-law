@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2409 E. , 2018/1718 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; Dörtyol 2. Asliye Ceza Mahkemesiyle Denizli 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Dörtyol 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 11. Asliye Ceza Mahkemesinin 05/04/2016 gün ve 2016/108 E. 2016/350 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/03/2018 tarihinde oybirliğiyle karar verildi.
