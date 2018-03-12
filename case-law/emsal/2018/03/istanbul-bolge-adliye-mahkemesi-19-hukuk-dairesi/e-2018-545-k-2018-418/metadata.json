@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 19. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 19. Hukuk Dairesi",
+  "esas_no": "2018/545",
+  "karar_no": "2018/418",
+  "decision_date": "2018-03-12",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=397182700",
+  "source_id": "397182700",
+  "source_sha256": "613f6750c2dd55599ffd0e2e51d7d27a20d3a395ff0168e67d21306a1e73ce10",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:397182700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
