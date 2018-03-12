@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/17530 E. , 2018/2059 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Sanıkların 2003 ve 2004 takvim yılları için davanın düşmesine,
+Sanıkların 2005 takvim yılı için beraatlerine
+
+1)Sanıklar hakkında “2003 ve 2004 takvim yıllarında sahte fatura düzenleme” suçlarından kurulan zamanaşımı nedeniyle düşme hükümlerine yönelik temyiz taleplerinin incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanıklara yüklenen “2003 ve 2004 takvim yıllarında sahte fatura düzenleme” suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre, suç tarihi itibarıyla yürürlükte bulunan ve lehe olan 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının suç tarihinden hüküm tarihine kadar gerçekleştiğinden, kamu davasının vaki zamanaşımı nedeniyle düşürüldüğü gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2)Sanıklardan ... ve ... haklarında "2005 takvim yılında sahte fatura düzenleme" suçundan kurulan beraat hükümlerine yönelik temyiz taleplerinin incelemesinde ise;
+
+Sahte fatura düzenleme suçunda suç tarihinin en son düzenlenen fatura tarihi olduğu, buna göre en aleyhe kabulle 2005 takvim yılında düzenlenen en son fatura tarihinin 31.12.2005 olduğu kabul edilerek yapılan incelemede; 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklara yüklenen “2005 takvim yılında sahte fatura düzenlemek” suçunun, suç tarihi itibarıyla yürürlükte bulunan yasa maddesinde öngörülen cezasının türü ve üst sınırına göre, 5237 sayılı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının suçun işlendiği 31.12.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e, 67/4 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞMESİNE, 12.03.2018 tarihinde oybirliği ile karar verildi.
