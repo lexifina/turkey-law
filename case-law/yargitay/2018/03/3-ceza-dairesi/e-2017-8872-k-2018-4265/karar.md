@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/8872 E. , 2018/4265 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34 ve 35 inci maddeleriyle, 5271 sayılı Ceza Muhakemesi Kanunun 253 ve 254 üncü maddelerinde yapılan değişiklik çerçevesinde, 6763 sayılı Kanun ile yapılan düzenlemenin yürürlüğe girdiği tarihten önce usulüne uygun olarak yapılan uzlaşma tekliflerinin geçerli olduğu ve bu nedenle uzlaşma teklifi yapılmış ve kabul edilmemiş olan dosyalarda yeniden uzlaşma teklifi yapılmasına gerek bulunmadığı cihetle, somut olayda 5237 sayılı Türk Ceza Kanunu’nun 86/2. maddesi kapsamında kalan basit yaralama eyleminin kanun değişikliği öncesinde de uzlaştırma kapsamında bulunduğu sanık ve katılanın uzlaşmak istemediklerini bildirmeleri, yapılan uzlaşma teklifinin de usulüne uygun olması karşısında, tebliğnamedeki bozma görüşüne iştirak edilmemiş ve yine Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Diğer temyiz itirazları yerinde görülmediğinden reddine, ancak;
+Sanık hakkında TCK’nin 58/7. maddesi gereğince tekerrür hükümleri uygulanırken, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, hüküm fıkrasının TCK’nin 58. maddesinin uygulanmasına ilişkin paragrafına “sanığın cezasının infazından sonra hakkında denetimli serbestlik tedbiri uygulanmasına” ibaresinin eklenmesi ve diğer kısımların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA; 13.03.2018 gününde oybirliğiyle karar verildi.
