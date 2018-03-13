@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2017/8379 E. , 2018/4382 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında katılanlar ...'a ve ...'e yönelik tehdit suçundan kurulan mahkumiyet hükmüne ilişkin sanığın temyiz itirazlarının incelenmesinde:
+02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen tehdit suçu uzlaştırma kapsamına alınmış ise de, 5271 sayılı CMK'nin 253/3 maddesine göre uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte işlenmiş olması hâlinde uzlaşma hükümlerinin uygulanamayacak olması karşısında, sanığın uzlaştırma kapsamına girmeyen 86/1, 86/3-e, 87/3 maddeleri gereği nitelikli yaralama suçu ile tehdit suçunu birlikte işlediği anlaşıldığından, tebliğnamenin bu yöndeki bozma görüşüne iştirak edilmemiştir.
+Anayasa Mahkemesi'nin 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarihli ve E.2014/140-K.2015/85 sayılı Kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2) Sanık hakkında katılan ...'a yönelik yaralama suçundan kurulan mahkumiyet hükmüne ilişkin sanığın temyiz itirazlarının incelenmesinde:
+a) Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ila ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında artırılmasının öngörülmüş olması karşısında, mağdur hakkında düzenlenen adli raporda vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin orta (2.) derece olduğunun belirtilmesine rağmen, TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak sanığın cezasında (1/3) oranında artırım yapılması suretiyle fazla ceza tayini,
+b) Anayasa Mahkemesi'nin 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarihli ve E.2014/140 - K.2015/85 sayılı Kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 13/03/2018 gününde oybirliğiyle karar verildi.
