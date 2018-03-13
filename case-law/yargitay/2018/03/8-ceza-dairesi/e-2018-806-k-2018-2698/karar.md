@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2018/806 E. , 2018/2698 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 20.03.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; UZUNKÖPRÜ 1. Asliye Ceza Mahkemesinin 02.11.2017 gün ve 2017/273 esas, 2017/454 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Suç tarihinde yürürlükte bulunan 6136 sayılı Yasanın 13/1. maddesi uyarınca temel adli para cezasının 450 TL olduğu gözetilmeden, 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasa ile değişik 6136 sayılı Kanunun 13/1. madde uyarınca gün para cezası belirlenerek fazla adli para cezası tayini,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün B-1 nolu bendinden ''30 gün adli para cezası'' ibaresi çıkartılarak yerine "450 TL adli para cezası" ibaresinin yazılması, TCK.nun 62. maddesinin uygulandığı B-2 nolu bendinden “25 gün adli para cezası” ibaresinin çıkarılarak yerine “375 TL adli para cezası" ibaresinin yazılması, TCK.nun 52/2. maddesi uygulanmasına ilişkin bölümün ise hükümden çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.03.2018 gününde oybirliğiyle karar verildi.
