@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/9396 E. , 2018/4413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Müşteki ...'ın yargılama aşamasında sanıktan şikayetçi olup katılma talebinde bulunduğu, ancak müştekinin soruşturma aşamasında sanıktan şikayetçi olmadığı gerekçesi katılma talebinin reddine karar verildiği anlaşılmış ise de, takibi şikayete bağlı olmayan kasten yaralama suçu yönünden soruşturma aşamasında şikayetçi olunmamasının yargılama sırasında davaya katılmaya engel teşkil etmeyeceği, bu itibarla katılma talebinde bulunan ve süresinde temyiz dilekçesi verip kararı temyiz ederek katılma iradesini gösteren müşteki ... vekilinin 5271 sayılı CMK'nin 260/1. ve 237/2. maddeleri uyarınca katılanlığına karar verilerek yapılan incelemede;
+1)Sanığın aşamalardaki savunmalarında, müştekinin, kendi yeğeninin kayınpederi olduğu ve olay günü yeğeni ile müştekinin kavga etmeleri nedeni ile karakola ifade vermeye gittiklerini öğrenmesi üzerine, kendisinin de bu konuyu konuşmak için müştekinin yanına gittiği ve aralarında tartışma çıktığı, tartışma esnasında müştekinin kendisine hakaret etmesi üzerine sinirlenerek müştekiyi yaraladığını beyan ettiği, yine sanığın bu beyanını destekler nitelikteki dosya içerisinde bulunan polis tutanağında müşteki ve sanığın yüksek sesle kavga etmeye başladıkları ve kavga esnasında sanığın müştekiyi kolundan yaraladığının belirtilmesine göre, sanık lehine TCK'nin 29. maddesinde yer alan haksız tahrik hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+2)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 13.03.2018 gününde oy birliğiyle karar verildi.
