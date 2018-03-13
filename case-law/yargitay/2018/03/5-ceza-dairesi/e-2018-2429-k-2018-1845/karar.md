@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2429 E. , 2018/1845 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İzmir 11. Ağır Ceza Mahkemesiyle İstanbul 17. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Dairemize gönderilen dosya ile ilgili olarak Yargıtay Cumhuriyet Başsavcılığının tebliğname içeriğinde fiziki dosyada ve UYAP sisteminde görüş açıklanmadığı anlaşılmakla; gereği için incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2018 tarihinde oybirliğiyle karar verildi.
