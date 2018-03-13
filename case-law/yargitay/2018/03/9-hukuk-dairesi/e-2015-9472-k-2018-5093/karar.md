@@ -1,0 +1,7 @@
+9. Hukuk Dairesi 2015/9472 E. , 2018/5093 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+YARGITAY KARARI
+
+5521 sayılı İş Mahkemeleri Kanunu'nun 5.maddesine göre iş mahkemesinden verilen kararlar tefhim ve tebliğ tarihinden itibaren 8 gün içinde temyiz olunabilir. Bu süre içinde temyiz dilekçesinin hakime havale edildikten sonra temyiz defterine kaydının yaptırılması ve harcının yatırılması gerekir. Temyiz süresi içinde temyiz dilekçesi temyiz defterine kaydedilmiş, ancak harç yatırılmamış ise, harç ve temyiz giderlerinin yatırılması için ilgili tarafa HUMK.’nun 434/3. Maddesi gereği 7 günlük kesin süre verilmesi gerekir. 8 günlük süre içinde temyiz edilmeyen(HUMK.432/4), temyiz defterine kaydı yapılmayan(HUMK. 434/2) veya verilen kesin süre içinde temyiz harç ve gideri yatırılmayan(HUMK. 434/3) kararlar kesinleşmiş olur.Dosyanın incelenmesinde, davalılar ... İnş. Şehircilik Turz. Oto. Yatırım San. ve Hub. Hay. Tic. A.Ş ile ... vekiline gerekçeli karar evrakı ile birlikte davacının temyiz dilekçesinin 30.12.2014 tarihinde tebliğ edildiği, davalılar vekilinin 08.01.2014 havale tarihli temyize cevap dilekçesi ile katılma yolu ile temyiz talebinde bulunduğu ancak uyap kaydı ve dosyanın fiziki incelenmesinde temyiz harcının yatırılması için davalılar vekiline usulüne uygun muhtıra çıkartılmadığı görülmekle, davalılar vekiline temyiz harcını yatırması için usulüne uygun muhtıra çıkartılması ve sonucuna göre eksik harcın tamamlanarak gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 13/03/2018 tarihinde oybirliği ile karar verildi.
