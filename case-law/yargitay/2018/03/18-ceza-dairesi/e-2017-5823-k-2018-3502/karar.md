@@ -1,0 +1,11 @@
+18. Ceza Dairesi 2017/5823 E. , 2018/3502 K.
+
+"İçtihat Metni"KARAR
+Hakaret suçundan sanık ...’ın, 5237 sayılı Türk Ceza Kanunu’nun 125/1(üç kez), 29 ve 52/2. maddeleri uyarınca üç defa 1.500,00 Türk Lirası adli para cezaları ile cezalandırılmasına dair Bakırköy 12. Sulh Ceza Mahkemesinin 16/02/2012 tarihli ve 2010/1988 esas, 2012/363 sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 30/06/2017 gün ve 39217 sayılı tebliğnamesiyle dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında: “Dosya kapsamına göre olay günü ... ve .... arasında tartışma çıktığı,...’ün kızları olan... ve...’nın da olaya müdahil olduğu, bilahare sözlü tartışmanın kavgaya dönüştüğü, bu sırada olay yerine gelen sanık ...’ın... ve kızları..... ve.....’ya karşı sinkaflı sözler söylemek sureti ile hakaret ettiğinin anlaşılması karşısında, sanığın hakaret suçunu birden fazla kişiye karşı hukuki anlamda tek bir fiil ile birden fazla kez işlenmesi nedeniyle, zincirleme suç hükümleri gereği bir kez ceza verilip, bu cezanın 5237 sayılı Kanun’un 43/2 ve 43/1. maddeleri ile arttırılması gerekirken, her bir mağdur için ayrı ceza tatbiki neticesinde fazla ceza tayininde isabet görülmemiştir.” denilmektedir.
+Hukuksal Değerlendirme:
+Uyuşmazlık konusunda bir karar vermeden önce, kanun yararına bozma istemine konu edilen hükümde belirlenen yeni bir hukuka aykırılık durumunun incelenmesi gerekmektedir.
+İnceleme konusu somut olayda; hakkında kanun yararına bozma istenen sanık ... hakkında hakaret suçundan hükümler kurulurken, hakaret suçuna ilişkin özel hüküm olan ve daha lehe düzenlemeler içeren TCK'nın 129. maddesi yerine, aynı kanunun genel tahrike dair 29. maddesinin uygulanması hukuka aykırıdır.
+Sonuç ve Karar:Yukarıda açıklanan nedenlerle;
+1) Kanun yararına bozma isteği hakkında bu aşamada bir KARAR VERMEYE YER OLMADIĞINA,
+2) Hükümlerde saptanan yeni hukuka aykırılık nedeni açısından, kanun yararına bozma yoluna başvurulup başvurulmayacağının takdiri için, dosyanın Yüksek Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, bu hususun değerlendirilmesinden sonra, diğer kanun yararına bozma isteminin incelenmesine, 13/03/2018 tarihinde oy birliğiyle karar verildi.
