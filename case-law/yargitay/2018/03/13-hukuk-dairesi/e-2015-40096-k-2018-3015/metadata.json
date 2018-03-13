@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "13. Hukuk Dairesi",
+  "chamber_as_listed": "13. Hukuk Dairesi",
+  "esas_no": "2015/40096",
+  "karar_no": "2018/3015",
+  "decision_date": "2018-03-13",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=412458100",
+  "source_id": "412458100",
+  "source_sha256": "03f0e0fd421426fce389f107c7cee1f6b511fa8cacbc13b0aa2dabbd7e333a0c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:412458100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
