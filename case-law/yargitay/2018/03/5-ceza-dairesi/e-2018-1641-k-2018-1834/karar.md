@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/1641 E. , 2018/1834 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak suçundan sanık ... hakkında yapılan yargılama sırasında; Kayseri 4. Asliye Ceza Mahkemesiyle Tarsus 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 5. Asliye Ceza Mahkemesinin 18/07/2017 gün ve 2017/282 E. 2017/769 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2018 tarihinde oybirliğiyle karar verildi.
