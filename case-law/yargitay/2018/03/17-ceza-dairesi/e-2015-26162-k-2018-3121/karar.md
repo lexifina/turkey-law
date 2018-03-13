@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/26162 E. , 2018/3121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+17/01/2012 tarihinde sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına dair kararın 07/02/2012 tarihinde kesinleştiği, denetim süresi içinde 26/08/2013 tarihinde kasten yeni bir suç işlemesi nedeniyle sanığın yargılanarak 27/11/2013 tarihinde mahkumiyetine karar verildiği ve mahkumiyet kararının 12/12/2013 tarihinde kesinleştiği belirlenerek yapılan incelemede;
+Hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4. maddesine atıfta bulunan 6183 sayılı Amme Alacaklarının Tahsil Usulü hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin miktarından az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görüldüğünden, Anayasa Mahkemesi'nin hükümlerden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanık ...'in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usûl ve kanuna uygun bulunan hükümlerin, tebliğnameye uygun olarak ONANMASINA, 13.03.2018 tarihinde oybirliğiyle karar verildi.
