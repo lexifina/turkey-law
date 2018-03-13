@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/2352 E. , 2018/2123 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Beraat
+
+Sanık hakkında 2008 takvim yılında sahte fatura düzenlemek suçunu işlediği iddiasıyla açılan kamu davasında, sanığın ‘‘suça konu faturaların gerçek satışlar sonucunda düzenlendiğini" savunması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından, sanığın düzenlemiş olduğu faturaları kullanan ...,..., ..., ..., ..., ... ..., ... ve ... ... hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin araştırılması, bu kişiler hakkında sahte fatura kullanmaktan dava açılmış olup olmadığı belirlenip, açıldığının tespiti halinde dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi; faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti, sonucuna göre toplanan tüm deliller değerlendirilip sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13.03.2018 tarihinde oybirliğiyle karar verildi.
