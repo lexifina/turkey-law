@@ -1,0 +1,6 @@
+21. Hukuk Dairesi 2016/13194 E. , 2018/2237 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+1- Davalılardan .... Ltd. Şti' nin tasfiye halinde olduğu anlaşıldığından, davalı şirketin tasfiye halinin devam edip etmediğinin Ticaret Sicil Memurluğundan sorulması, davalı şirketin tasfiye halinin sona erdiğinin anlaşılması halinde tüzel kişiliği sona ermiş bulunan davalı şirketin ihyasının sağlanması için davacıya uygun süre verilip ihya olunduktan sonra gerekçeli kararın adı geçen davalı şirkete yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra ,
+2-Davalı ...San. Ltd. Şti.'nin tasfiyesinin sona erdiğine karar verildiği 18/02/2015 tarihli Ticaret Sicil Gazetesinde tescil olunduğu anlaşıldığından tüzel kişiliği sona ermiş bulunan davalı şirketin ihyasının sağlanması için davacıya uygun süre verilip ihya olunduktan sonra gerekçeli kararın adı geçen davalı şirkete yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 13/03/2018 gününde oybirliğiyle karar verildi.
