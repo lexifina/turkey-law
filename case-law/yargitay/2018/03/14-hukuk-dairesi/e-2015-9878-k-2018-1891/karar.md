@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2015/9878 E. , 2018/1891 K.
+
+"İçtihat Metni"....
+Davacı vekili tarafından, davalılar aleyhine 26.02.2014 gününde verilen dilekçe ile yüklenicinin temlikine dayalı tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 19.03.2015 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, yükleniciden temlik alınan bağımsız bölüme ilişkin tapu iptali ve tescil talebine ilişkindir.
+Davacı vekili, dava konusu 407 ada 74 parselde kayıtlı, A blok, zemin kat, 6 numaralı bağımsız bölümün alımı konusunda davalı yüklenici ... ile 22.10.2013 tarih ve ..... yevmiye numaralı gayrimenkul satış vaadi sözleşmesi yapıldığını, müvekkilinin edimlerinin tamamını yerine getirmesine rağmen tapunun verilmediğini bu nedenle dava konusu bağımsız bölümün tapusunun iptali ile davacı adına tesciline karar verilmesini talep etmiştir.
+Davalılar ... ve ... kat karşılığı inşaat sözleşmesinin feshedildiğini beyan ederek davanın reddini savunmuşlardır. Diğer davalılar davaya cevap vermemiştir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanun her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsamaktadır.
+Konut satış sözleşmeleriyle devre tatil ve uzun süreli tatil hizmeti sözleşmeleri de kanun kapsamına alınmıştır. Söz konusu taşınmazın da bir konut satış sözleşmesiyle satın alındığı belirtilerek bu dava açılmıştır.
+Anılan kanunun 3. maddesinin (k) bendindeki tanıma göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, (l) bendindeki tanıma göre de tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı Tüketicinin Korunması Hakkındaki Kanunun 73. maddesinin (1) bendi gereğince de bu kanun uygulaması ile ilgili çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılması gerekir.
+Somut olayda da; davacı tüketici, yüklenicinin temlikine dayalı olarak tapu iptali ve tescil mümkün olmadığı takdirde tazminat isteğinde bulunduğundan o yerde ayrı bir tüketici mahkemesi varsa çekişmenin tüketici mahkemesinde görülmesi, aksi halde davaya tüketici mahkemesi sıfatıyla bakılması yasadan kaynaklanan bir zorunluluktur. Mahkemece kamu düzeninden olan görev hususu re’sen gözetilerek yukarıda yazılı olduğu şekilde işlem yapılması gerekirken çekişmenin esasının incelenip hükme bağlanması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 13.03.2018 tarihinde oybirliği ile karar verildi.
