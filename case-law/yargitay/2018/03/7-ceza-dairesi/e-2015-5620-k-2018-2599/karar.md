@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/5620 E. , 2018/2599 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanık hakkında 5607 sayılı Yasanın 3/10. maddesi uyarınca cezalandırılması istemi ile dava açıldığı halde, 5271 sayılı CMK.nun 226. maddesi uyarınca ek savunma hakkı tanınmadan 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/11. madde ve fıkrası uyarınca mahkumiyetine karar verilmesi,
+2-Kaçak eşyanın miktarı itibarıyla suç konusunun önem ve değerine göre, cezaların şahsiliği ve uygulamada birliğin sağlanması bakımından, benzer olaylarla mukayese edildiğinde, daha çok miktarda akaryakıt kaçakçılığı yapanlarla daha az miktarda kaçakçılık yapanlar arasında hakkaniyete uygun, adil bir ceza tayin edebilmek bakımından, 1620 lt akaryakıt kaçakçılığı yapan sanığın benzer olaylarla karşılaştırıldığında vehamet arz etmeyen fiilinin, eylem ile ceza arasındaki dengeyi bozacak şekilde teşdidi gerektirmediği halde, hakkaniyet ölçüleri ile bağdaşmayacak biçimde hapis ve adli para cezasının alt sınırından uzaklaşılarak sanık hakkında fazla ceza tayini,
+3-Gün adli para cezası paraya çevrilirken, dosya kapsamına uymayan yetersiz gerekçe ile alt sınırdan uzaklaşılarak 1 günün karşılığı 39,00 TL olarak belirlenmesi,
+4-Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle bir karar verilmesinin gerekmesi,
+5-Suçta kullanılan nakil aracının kayden maliki ... celbedilerek konu hakkında bilgisine başvurulup aracın iyi niyetli 3. kişiye ait olup olmadığı belirlendikten, ele geçen kaçak eşyanın tür ve miktarı ile nakil vasıtasının değerleri dikkate alındığında nakil vasıtasının müsaderesinin işlenen suça nazaran daha ağır sonuçlar doğurup doğurmayacağı ve bu nedenle TCK.nun 54/3. maddesi uyarınca hakkaniyete aykırı bir yanın bulunup bulunmadığı belirlendikten sonra müsaderesine ya da iadesine karar verilmesi gerekirken iddianamede müsaderesi talep edilmediği gibi ek savunma hakkı da verilmeden müsaderesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13/03/2018 tarihinde oybirliğiyle karar verildi.
