@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/12625 E. , 2018/1714 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında Kemaliye Köyü çalışma alanında bulunan ve tapuda ... ve ... adına kayıtlı bulunan eski 438 parsel sayılı 2.680,00 metrekare yüzölçümündeki taşınmaz, 140 ada 11 parsel numarasıyla ve 2.378,40 metrekare yüzölçümlü olarak tespit edildikten sonra komisyon kararı ile 2.411,56 metrekare yüzölçümlü olarak; ... ve müşterekleri adına tapuda kayıtlı bulunan eski 437 parsel sayılı 1.320,00 metrekare yüzölçümündeki taşınmaz, 140 ada 10 parsel numarasıyla ve 1.849,79 metrekare yüzölçümlü olarak tespit edilmiştir. Davacılar ... ve ..., uygulama kadastrosu sırasında kendilerine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin davalılara ait 140 ada 10 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Yargılama sırasında ... ve müşterekleri, davaya dahil edilmişlerdir. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazların uygulama tespiti gibi tapuya tescillerine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 13.03.2018 gününde oybirliği ile karar verildi.
