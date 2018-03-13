@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2461 E. , 2018/1797 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 15. Asliye Ceza Mahkemesiyle İstanbul 35. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 35. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 15. Asliye Ceza Mahkemesinin 14/12/2017 gün ve 2017/890 E. 2017/943 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2018 tarihinde oybirliğiyle karar verildi.
