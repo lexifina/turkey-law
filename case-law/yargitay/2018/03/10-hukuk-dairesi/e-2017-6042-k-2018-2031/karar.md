@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2017/6042 E. , 2018/2031 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ödeme emrinin iptali ile Kuruma karşı borçlu olmadığının tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak hükümde belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+HMK. nın 297'nci (HUMK. 388, 389) maddesine göre; hüküm, tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri ihtiva eder ve hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Eldeki davada ise, peşin harç hakkında iki kez karar verilmesi isabetsiz olduğu gibi, 5502 sayılı Sosyal Güvenlik Kurumu Kanununun 36. maddesi gereğince, ilgili kanunlarda yer verilmemiş olsa dahi, Kurumun taraf olduğu davalarda, icra kovuşturmaları ile ilâmların harçlardan bağışık olduğu dikkate alınmaksızın, yargılama giderleri ile birlikte harç tutarından sorumluluğu yönünde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hüküm fıkrasının yargılama giderleri kısmında yer alan “a” bendinin tamamen silinerek hükümden çıkartılmasına ve harçlar kısmında yer alan “a” bendinin tamamen silinmesi ile yerine “Alınması gereken 31,70 TL harcın davacılardan ...'dan tahsili ile hazineye irad kaydına,” ibaresinin yazılması ile hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 13.03.2018 gününde oybirliğiyle karar verildi.
