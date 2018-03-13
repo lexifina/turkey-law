@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2016/18293 E. , 2018/2221 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılar vekillerince temyiz edilmesi ve davalılardan ... A.Ş. vekilince de duruşma talep edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu ve temyiz konusu hükme ilişkin dava, Hukuk Muhakemeleri Kanununun 369. maddesinde sayılı ve sınırlı olarak gösterilen hallerden hiçbirine uymadığından Yargıtay incelemesinin duruşmalı olarak yapılmasına ilişkin isteğin reddine karar verildikten sonra işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici nedenlere, temyiz kapsam ve nedenlerine göre, davalılar vekillerinin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddine,
+2- Dava, 25.06.2009 tarihli iş kazası sonucu sigortalının sürekli iş göremezliği nedeniyle maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davacı lehine 355.406,70 TL maddi ve 45.000 TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
+Somut olayda davacının davalı asıl işveren ... A.Ş.’ne ait inşaat işinde diğer davalı ... işçisi olarak boya işinde çalışırken yüksekten düşmesi neticesinde %49,2 oranında malul kaldığı, davacının iş kazasının gerçekleşmesinde %20 oranında müterafik kusurunun bulunduğu, hesap raporunda sendika tarafından soğuk demir ustası emsal ücreti olarak bildirilen 2,80 kat üzerinden hesap yapıldığı, mahkemece bu hesap raporuna itibarla hüküm kurulduğu anlaşılmaktadır.
+Taraflar arasında uyuşmazlığın maddi zararın belirlenmesi noktasında toplandığı anlaşılmaktadır. İş kazası sonucu maluliyete dayalı maddi tazminatının hesaplanmasında, gerçek ücretin esas alınması koşuldur. Çalışma yaşamında daha az vergi ya da sigorta pirimi ödenmesi amacıyla zaman zaman iş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı görülmektedir. Öte yandan, gerçek ücretin ise; işçinin kıdemi ve yaptığı işin özelliği ve niteliğine göre işçiye ödenmesi gereken ücret olduğu, işyeri veya sigorta kayıtlarına geçmiş ücret olmadığı Yargıtay’ın yerleşmiş görüşlerindendir. Bu durumda gerçek ücretin tespiti önem kazanır.
+Somut olayda, hakkaniyete uygun maddi tazminatın tespiti açısından, sigortalının yaşı ve yaptığı iş dikkate alınarak Çevre ve Şehircilik Bakanlığı, TÜİK ve ilgili meslek odalarından ücret araştırması yapılması gerekirken; davacının sendika üyesi olup olmadığı açıklığa kavuşturulmadan ve kaza tarihinde çalıştığı iş kolu haricinde bildirilen ücret dikkate alınarak asgari ücretin 2,80 katı üzerinden yapılan hesaba itibarla maddi tazminata hükmedilmesi hatalı olmuştur.
+Mahkemece yapılacak iş, yukarıda açıklanan şekilde davacının yaptığı iş dikkate alınarak Çevre ve Şehircilik Bakanlığı, TÜİK ve ilgili meslek odalarından, sendika üyesi işçi olması halinde ise bağlı bulunduğu sendikadan yapmış olduğu iş ile ilgili alabileceği ücreti araştırmak ve taraflar lehine oluşan usuli kazanılmış hakları da gözeterek maddi tazminata hükmetmekten ibarettir.
+O halde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılara iadesine, 13.03.2018 gününde oybirliğiyle karar verildi.
