@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/145 E. , 2018/1893 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 26. Asliye Ceza Mahkemesiyle Manisa 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 26. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Manisa 4. Asliye Ceza Mahkemesinin 10/04/2017 gün ve 2017/244 E. 2017/271 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2018 tarihinde oybirliğiyle karar verildi.
