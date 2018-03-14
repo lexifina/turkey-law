@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2017/196 E. , 2018/2856 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak,
+İskenderun Ticaret Sicil Müdürlüğü'nden gelen yazı içeriklerinde borçlu .... Ticaret Ltd. Şti. isimli şirket yetkilisinin 14.09.2010-14.09.2015 tarihleri arasında sanıklardan ... olduğunun belirtildiği, yazı ekinde gönderilen 04.10.2010 tarihli Ticaret Sicil Gazetesi'nde sanıklardan ...'in 3 yıl süreyle şirket müdürü olarak atandığı, şirket idaresi ile ilgili bütün işlemlerde münferit imzası ile şirketi temsil ve ilzam edeceğinin karara bağlandığı, geri kalan 2 yıl için şirket yetkilisinin ... olup olmadığına ilişkin dosya içeriğinde herhangi bir belge olmadığı anlaşılmakla; resen terkin işleminin yapıldığı 29.04.2014 tarihi (suç tarihi) itibariyle şirket yetkilisinin kim olduğunun kesin olarak tespit edilerek sonucuna göre karar verilmesi gerektiği gözetilmeden eksik kovuşturmayla yetinilerek sanıkların ayrı ayrı mahkumiyetlerine karar verilmesi,
+Kabule göre;
+1-02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu'nun 253. maddesinde değişiklik yapılarak madde içeriğinden "etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan 2004 sayılı İcra ve İflas Kanunu'nun 354. maddesinin aynı Kanun'un 337/a maddesinde düzenlenen suç yönünden uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, suçun işlenmesinden sonra fail ile mağdur arasındaki çekişmeyi bir uzlaştırmacının girişimiyle kısa zamanda tarafların özgür iradeleriyle ve adli merciler daha fazla meşgul edilmeden sonuçlandırmayı amaçlayan uzlaştırmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza ve ceza muhakemesi hukuku kurumu olması ve İcra ve İflas Kanunu'nun 354. maddesinin yerine geçip anılan maddenin uygulanmasını ortadan kaldırmaması karşısında,sanıklar hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK'nın 253, 254. maddelerinin uygulanması zorunluluğu,
+2-Sanık ...'in, yasal hakları hatırlatılmadan, okunmuş ve hatırlatılmış ise de denetime olanak sağlayacak biçimde tutanağa geçirilmeden sorgusu yapılarak 5271 sayılı CMK'nın 147. ve 191/3-b maddelerine aykırı davranılmak suretiyle savunma hakkının kısıtlanması,
+3-Suç tarihinin karar başlığında gösterilmemesi,
+Bozmayı gerektirmiş ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye kısmen aykırı olarak HÜKÜMLERİN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 14/03/2018 tarihinde oybirliğiyle karar verildi.
