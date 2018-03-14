@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/3518 E. , 2018/1868 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 02/07/2013 gününde verilen dilekçe ile haksız fiilden kaynaklanan maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/11/2016 günlü karara karşı davalı tarafın istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun esastan reddine dair verilen 20/04/2017 günlü kararın davalı vekili tarafından temyizi üzerine Bölge Adliye Mahkemesince verilen kararın miktar itibariyle kesin olduğundan bahisle temyiz talebinin reddine dair verilen 25/05/2017 günlü ek kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafın temyiz istemi miktar itibariyle kesin olduğu gerekçesiyle reddedilmiştir. Bölge Adliye Mahkemesince bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddine ilişkin ek kararın 6100 sayılı HMK'nun 370/1. maddesi uyarınca ONANMASINA, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine GÖNDERİLMESİNE ve aşağıda yazılı onama harcının davalıya yükletilmesine, peşin alınan harcın bundan mahsubuna 14/03/2018 gününde kesin olarak oybirliğiyle karar verildi.
