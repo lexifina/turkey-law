@@ -1,0 +1,10 @@
+16. Ceza Dairesi 2018/585 E. , 2018/740 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Suç örgütüne üye olmak
+Hüküm : Sanığın TCK’nın 220/2-3, 62, 53, 58/6-9, 63. maddeleri gereğince mahkumiyetine
+
+Dosya incelenerek gereği düşünüldü:
+Örgüte üye olmak suçunda temadinin kesildiği tarih suç tarihi kabul edileceğinden sanığın gözaltına alındığı tarih olan 28.11.2005 tarihi suç tarihi olarak belirlenmekle, inceleme 5237 sayılı kanuna göre yapılmış, sanık müdafiine 28.05.2013 tarihli hükmün açıklanmasının geri bırakılmasına dair tebligat adli tatil içinde yapıldığından CMK’nın 231/8. maddesine göre zamanaşımının durduğu tarih 07.09.2013 tarihi olarak belirlenmiştir.
+Sanık ...’ya yüklenen örgüte üye olmak suçu için, suç tarihinde yürürlükte olan 5237 sayılı TCK'nın 220/2-3 maddesinde öngörülen cezanın süresi itibariyle anılan kanunun 66/1-e ve 67/2-a maddelerinde belirlenen 8 yıllık olağan dava zamanaşımının, zamanaşımı süresini kesen son işlem olan sanık hakkında ilk mahkumiyet hükmünün kurulduğu 18.10.2007 tarihinden, bozmadan sonra hakkında verilen hükmün açıklanmasının geri bırakılması kararının kesinleştiği 07.09.2013 tarihine kadar işleyen süre ile -CMK’nın 231/8-son maddesi dikkate alınarak- sanığın yeniden suç işlediği 22.02.2015 tarihinden hakkında ikinci mahkumiyet hükmünün kurulduğu 10.05.2017 tarihleri arasında geçen sürenin toplamından önce gerçekleştiği gözetilmeden, davanın olağan zamanaşımı süresinin dolmuş olması nedeniyle düşürülmesi yerine yazılı şekilde mahkumiyet hükmü kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK'nın 233/8. maddesi uyarınca sanık hakkında örgüte üye olmak suçundan açılan kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 14.03.2018 tarihinde oybirliğiyle karar verildi.
