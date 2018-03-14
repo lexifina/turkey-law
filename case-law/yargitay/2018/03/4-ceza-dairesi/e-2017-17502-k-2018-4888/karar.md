@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2017/17502 E. , 2018/4888 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İftira
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Zamanaşımının son kesme nedeni olan, sanığın savunmasının alındığı 21.01.2009 tarihine göre, temyiz süreci içinde 5237 sayılı TCK'nın 66/1-e maddesinde öngörülen 8 yıllık olağan dava zamanaşımının gerçekleştiğinin anlaşılması,
+Anlaşıldığından, katılan ... vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan hükmün açıklanan nedenle BOZULMASINA, ancak, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 14.03.2018 tarihinde oybirliğiyle karar verildi.
