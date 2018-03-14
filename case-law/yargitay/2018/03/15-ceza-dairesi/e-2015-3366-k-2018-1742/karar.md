@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/3366 E. , 2018/1742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nun 155/2, 43/1, 168/2, 62, 52/2 ve 50/1-f maddeleri gereğince mahkumiyet
+
+Sanığın hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Hakkında hükmün açıklanmasının geri bırakılmasına ilişkin karar verilen ...'nun ... Belediyesinin çöp kamyonunda şoför olarak çalıştığı, sanık ...'ın ise ...'in arkadaşı olduğu, suç tarihinde ...'in kendi aracında yakıt olmadığı için belediyenin kamyonundan mazot alarak kullanmak istediği ve sanık ...'i arayarak bu konuda yardım talep ettiği, bunun üzerine sanık ve ...'nun fikir ve eylem birliği içinde hareket etmek suretiyle belediyenin çöp dökme alanında buluştukları, çöp kamyonundan su hortumu aracılığıyla mazot çektikleri ve bidonlara doldurarak olay yerinden ayrıldıkları, yapılan ihbar üzerine sanık ...'in kolluk görevlileri tarafından yolda yakalandığı, sanıkların aynı şekilde bir gece önce de belediyeye ait aynı kamyondan mazot çektiklerinin tespit edildiği anlaşılmakla; mazotun çekildiği çöp kamyonunun zilyetliğinin, görevi gereği temyiz dışı ...'ya tevdi ve teslim edilmiş olması karşısında, ...'nun eylemine iştirak eden sanık ...'ın eyleminin de zincirleme şekilde hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğunu takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiş, açıklanan gerekçeyle tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, eylemin bir kez gerçekleşmesine rağmen kanuna aykırı şekilde TCK'nın 43. maddesinin uygulandığına ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 14/03/2018 tarihinde oy birliğiyle karar verildi.
