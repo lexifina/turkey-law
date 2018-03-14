@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2490 E. , 2018/1884 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Mersin 3. Asliye Ceza Mahkemesiyle Mardin 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Mersin 3. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine İstanbul Nöbetçi Asliye Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, İstanbul Nöbetçi Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2018 tarihinde oybirliğiyle karar verildi.
