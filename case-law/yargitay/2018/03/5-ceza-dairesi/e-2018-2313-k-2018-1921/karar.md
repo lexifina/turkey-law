@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2313 E. , 2018/1921 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Şanlıurfa 4. Ağır Ceza Mahkemesiyle Bakırköy Nöbetçi Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Şanlıurfa 4. Ağır Ceza Mahkemesi tarafından Bakırköy Nöbetçi Ağır Ceza Mahkemesine yetkisizlik kararı verildiği ancak bu mahkemeye dosya gönderilmeden Yargıtay'a gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık bulunmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2018 tarihinde oybirliğiyle karar verildi.
