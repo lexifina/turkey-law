@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2018/2133 E. , 2018/2556 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de; HMK'nun 297/2. maddesi gereğince, hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. Bu biçim, yargıda açıklık ve netlik prensibinin gereğidir. Aksi hal, yeni tereddüt ve ihtilaflar yaratır.
+Somut olayda, borçlunun icra mahkemesine yaptığı başvurusunda; mahkemece incelenip karar verilen diğer şikayetlerinin yanı sıra, takipte talep edilen işlemiş ve işleyecek faiz taleplerinin ilama aykırı olduğu şikayeti de bulunmaktadır. O halde, mahkemece, HMK'nun 297/2. maddesi gözetilmek suretiyle borçlunun işlemiş ve işleyecek faize yönelik şikayeti de incelenerek oluşacak sonuca göre karar verilmesi gerekirken, bu hususta olumlu veya olumsuz bir karar verilmeksizin eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/03/2018 gününde oybirliğiyle karar verildi.
