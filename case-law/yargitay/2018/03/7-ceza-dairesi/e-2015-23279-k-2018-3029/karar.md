@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/23279 E. , 2018/3029 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5015 sayılı Kanuna muhalefet
+HÜKÜM : Sanık ... hakkında beraat, diğer sanıklar hakkında hükümlülük, HAGB, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tüm dosya kapsamı ve 08.12.2012 tarihli yakalama tutanağının incelenmesinde kolluk ekiplerince yapılan devriye sırasında sanıklardan ...'e ait ... Petrol Madeni Ürünleri isimli işyeri önünde sanık ...'un kullandığı ...plakalı tırın deposuna huni takılmış vaziyette durduğu, tırın sağ kısmında park halinde duran... plakalı dolmuş minibüsün içerisinde işyerinde şoför olarak çalışan sanık ... tarafından üzerlerinde Doru ibaresi bulunan madeni yağ tenekelerinde bulunan yağın söz konusu tırın deposuna boşaltırken suçüstü yakalandıkları ve minibüs içerisinde bulunan her biri 12 kg ağırlığında 90 teneke yağa el konulması şeklinde gerçekleşen olayda, sanık ...'in aşamalarda ısrarla olay sırasında işyerinde bulunmadığını ve sanık ...'ın madeni yağları akaryakıt olarak kullanılmak üzere sanık ...'nun aracının deposuna koyduğunu bilmediğine dair savunması karşısında söz konusu yağlardan numune alınarak TÜBİTAK'a gönderilmesi ve madeni yağ numunesinin içindeki sıvının niteliğinin belirlenerek halk arasında 10 numara yağ olarak tabir edilen yağ türünde olup olmadığı, salt motorlu taşıtlarda akaryakıt olarak kullanılıp kullanılamayacağının belirlenmesi , neticesine göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte olan 1412 sayılı CMUK.nun 321. maddesi uyarınca hükmün BOZULMASINA, 14/03/2018 tarihinde oybirliğiyle karar verildi.
