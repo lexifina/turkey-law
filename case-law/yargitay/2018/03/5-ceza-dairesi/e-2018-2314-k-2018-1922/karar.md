@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2314 E. , 2018/1922 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Hatay 1. Ağır Ceza Mahkemesiyle İstanbul 31. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Hatay 1. Ağır Ceza Mahkemesi tarafından Kırıkhan Ağır Ceza Mahkemesine yetkisizlik kararı verildiği ancak bu mahkemeye dosya gönderilmeden Yargıtay'a gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık bulunmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2018 tarihinde oybirliğiyle karar verildi.
