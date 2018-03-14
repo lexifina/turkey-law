@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2017/28925 E. , 2018/4352 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu taşınmaz bedelinin ve irtifak hakkı bedelinin tespiti bu hakkın ve taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu taşınmaz bedelinin ve irtifak hakkı bedelinin tespiti bu hakkın ve taşınmazın davacı idare adına tescili istemine ilişkindir.Mahkemece davanın kabulüne karar verilmiş ,hüküm davacı idare vekilince temyiz edilmiştir.
+Arazi niteliğindeki ... Köyü, 139 ada 25 ve 26 parsel sayılı taşınmazlara net geliri esas alınarak değer biçilmesinde, taşınmazın niteliği, tamamının yüzölçümü, geometrik durumu ve enerji nakil hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle irtifak hakkı karşılığının ve taşınmazın bedelinin tespit edilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1)Dava konusu taşınmazların kullanım amacı, yüzölçümü ve geometrik şekli dikkate alındığında kamulaştırmadan arta kalan bölümünde herhangi bir değer kaybı olmayacağı gözetilmeden, 7053,47 m²'lik kalan alan için değer azalışı hesaplayan bilirkişi raporu hükme esas alınmak suretiyle fazlaya hükmedilmesi,
+2)Davalı ... tarafından yatırılan 370 TL eksik bilirkişi ücreti mükerrer yatırıldığından talebi halinde davalıya iadesine karar verilmesi gerekirken yazılı şekilde karar verilmesi Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 14/03/2018 gününde oybirliğiyle karar verildi.
