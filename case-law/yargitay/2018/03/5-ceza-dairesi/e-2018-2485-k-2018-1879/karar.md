@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2485 E. , 2018/1879 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; Devrek Asliye Ceza Mahkemesiyle Kırklareli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Devrek Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırklareli 2. Asliye Ceza Mahkemesinin 22/11/2017 gün ve 2017/368 E. 2017/530 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2018 tarihinde oybirliğiyle karar verildi.
