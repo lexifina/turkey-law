@@ -1,0 +1,16 @@
+20. Ceza Dairesi 2015/9613 E. , 2018/1388 K.
+
+"İçtihat Metni"Mahkeme : ..... Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Hükmolunan hapis cezalarının süresine göre ve sanıklar müdafiinin yasal süresi geçtikten sonra talepte bulunduğu anlaşılmakla, 5320 sayılı Kanun'un 8/1, 1412 sayılı CMUK’nın 318 ve CMK'nın 299. maddeleri uyarınca sanıklar müdafiinin duruşmalı inceleme isteminin reddine karar verilerek duruşmasız inceleme yapılmıştır.
+Olay tutanağı içerine göre 19.03.2011 tarihinde Diyarbakır ilinden Konya iline gitmekte olan .... Turizm’e ait .... plakalı otobüsün bagaj kısmında kolluk görevlileri tarafından yapılan kontrolde siyah renkli çanta içerisinde suça konu uyuşturucu maddenin bulunduğu, araç muavini tanık ...’nin bagajın 21-22 numaralı koltukta oturan sanıklar .... ve ....’ye ait olduğunu, sanıkların söz konusu çantayı 23 numaralı koltuğa ait olduğunu söyleyerek kendisine verdiklerini beyan etmesi üzerine belirlenen sanıkların tüm aşamalarda ısrarla suça konu uyuşturucu maddelerin kendilerine ait olmadığına yönelik savunmaları karşısında;
+1-Hazırlık aşamasında tanık olarak beyanı alınan otobüs muavini ....'nin tanık olarak ifadesinin alınması için Van 1. Ağır Ceza Mahkemesi'ne yazılan talimata verilen cevabın hüküm tarihinden sonra mahkemeye ulaştığı anlaşılmakla, tanığın ifadesi değerlendirilip duruşmada okunmadan CMK'nın 217. maddesine aykırı olarak hüküm kurulması,
+2-Olay tutanağında imzaları bulunan tutanak düzenleyicileri tanık olarak dinlenilerek; valizde uyuşturucu madde bulunduğunun nasıl belirlendiği, çanta üzerinde bagaj fişi ve çanta içerisinde uyuşturucu madde dışında giysi ya da kişisel kullanıma yönelik başka bir eşya bulunup bulunmadığı hususlarının sorulması, uyuşturucu dışında bulunan eşya ya da materyaller varsa bunların sanıklara ait olup olmadığının belirlenmesi ve gerektiğinde sanıklardan alınacak kan, doku ya da benzeri örneklerle mukayeseli olarak moleküler genetik inceleme yaptırılması,
+3-Nizip Cumhuriyet Başsavcılığı adli emanetinin 2011/136 adli emanet sırasında bulunan uyuşturucu maddelerin ele geçtiği mavi siyah renkli “Cisse” ibareli çantanın ve esrar'ın paketlenmesinde kullanılan bant ve naylon poşetler ile esrar maddesinin dışına sarılan naylon ve bantlar üzerinde parmak izi bulunup bulunmadığı, herhangi bir iz bulunması durumunda bu izlerin sanıklara ait olup olmadığının belirlenmesi amacıyla Adli Tıp Kurumu veya uzman bir kurum ya da kuruluşa inceleme yaptırılmasından sonra sanıkların hukuki durumları belirlenmesi gerekirken eksik araştırma ile hüküm kurulması,
+4-24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanıkların hukuki durumunun belirlenmesinde zorunluluk bulunması,
+5-Adana Kriminal Polis Laboratuvarınca suç konusu uyuşturucu maddelerden alınan şahit numunelerin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin BOZULMASINA, 14.03.2018 tarihinde oybirliği ile karar verildi.
