@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2018/2795 E. , 2018/2727 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Toplu Kaçakçılık
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Hükmü temyiz etmeyen sanıklar ..., ve...'ye gıyabi mahkumiyet hükmünün Resmi Gazete ile ilan edilmesi üzerine Dairemizin 28.05.2015 tarih 2014/29765 Esas, 2015/15899 Karar sayılı ilamıyla 7201 sayılı Tebligat Kanunu'nun 29. maddesine aykırı olarak kolayca ulaşma ve tebligatı öğrenme olanağını kısıtlayan Resmi Gazete yoluyla yapılan ilanen tebligatın geçerli sayılamayacağı cihetle tevdii kararı verildiği, Dairemizin tevdii kararından sonra gıyapta verilen kararın sanıklara 7201 sayılı Yasanın yabancı ülkede ikamet eden yabancı ülke vatandaşlarına tebligat usulünü düzenleyen hükümleri uyarınca uluslararası istinabe yolu ile tebliğe çıkarıldığı, ... Büyükelçiliği’nin 19.12.2017 tarihli yazısıyla gerekçeli kararın sanıklardan yalnızca ...’ye tebliğ edildiği, diğer sanıklar hakkında hiçbir bilgiye ulaşılamadığının bildirildiği anlaşılmakla,
+7201 sayılı Tebligat Kanunu'nun 29/1. maddesindeki "İlan alakalının ıttılaına en emin bir şekilde vasıl olacağı umulan ve varsa tebliği çıkaran merciin bulunduğu yerde intişar eden birer gazetede ve ayrıca elektronik ortamda yapılır." hükmü nazara alınarak gıyabi kararın sanıklar ..., ... ve...'ye 6099 sayılı Yasa ile değişik 7201 sayılı Yasa hükümlerine uygun olarak tebliğ edilmesi, hükmü temyiz etmeleri halinde temyiz dilekçeleri eklendikten ve bu temyize ilişkin ek tebliğname de düzenlendikten sonra Dairemize iadesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 14.03.2018 tarihinde oybirliğiyle karar verildi.
