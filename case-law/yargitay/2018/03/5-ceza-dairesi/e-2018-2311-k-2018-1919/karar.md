@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2311 E. , 2018/1919 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 7. Ağır Ceza Mahkemesiyle Ankara 31. Asliye Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Ankara 31. Asliye Ceza Mahkemesinin Ankara Ağır Ceza Mahkemesinin görevli olduğundan bahisle verdiği görevsizlik kararı üzerine Ankara 7. Ağır Ceza Mahkemesince verilen, karar verilmesine yer olmadığına ilişkin karar karşı görevsizlik niteliğinde bulunmadığından, ortada çözümü gereken görev uyuşmazlığının henüz doğmadığı anlaşılmakla, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2018 tarihinde oybirliğiyle karar verildi.
