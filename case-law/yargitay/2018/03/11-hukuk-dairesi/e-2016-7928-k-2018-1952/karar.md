@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2016/7928 E. , 2018/1952 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Hasımsız olarak görülen davada ... 4. Asliye Ticaret Mahkemesi’nce verilen .../04/2016 tarih ve 2016/257-2016/133 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketin yönetim kurulu karar defterinin kaybolduğunu, kaybolma gerekçesinin idare bölümünde gerçekleşen tadilat sırasında iradeleri dışında bilinmeyen bir nedenden kaynaklandığını ileri sürerek zayi belgesi verilmesini talep etmiştir.
+Mahkemece, tüm dosya kapsamına göre, her tacirin ticari defterlerini saklamakla yükümlü olduğu, yönetim kurulu karar defterinin ticari defter olarak tanımlandığı, ticari defterlerin bir afet veya hırsızlık nedeniyle kanuni saklama süresi içinde zayi olması halinde bu konuda mahkemeden belge verilmesinin istenebileceği, davacı tarafça zayi olduğu bildirilen deftere yönelik olarak afet ya da hırsızlık iddiasında bulunulmadığı, tadilat sırasında irade dışı halin gerekçe gösterildiği, davacı şirketin tacir olarak tacir olmanın hüküm ve sonuçları kapsamında basiretli davranma yükümlülüğü altında olduğu, davaya konu edilen defterin kasaya alınması, özenle korunması ve saklanması gerektiği, davacı şirketin bu yönden gerekli özeni göstermediği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz edenden alınmasına, 14/03/2018 tarihinde oybirliğiyle karar verildi.
