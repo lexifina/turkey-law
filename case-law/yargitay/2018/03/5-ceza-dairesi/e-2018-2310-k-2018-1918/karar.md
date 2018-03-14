@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2310 E. , 2018/1918 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 4. Ağır Ceza Mahkemesiyle Ardahan Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Şanlıurfa 4. Ağır Ceza Mahkemesi tarafından verilen yetkisizlik kararı üzerine dosyanın Ardahan Ağır Ceza Mahkemesi yerine Yargıtay'a gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık bulunmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2018 tarihinde oybirliğiyle karar verildi.
