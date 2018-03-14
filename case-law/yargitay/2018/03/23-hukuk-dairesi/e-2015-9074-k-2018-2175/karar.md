@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2015/9074 E. , 2018/2175 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+
+Taraflar arasındaki zayi belgesi verilmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkili olan kooperatifin bazı ortaklarının, kooperatif faaliyetleri ile ilgili bazı yıllarına ait yevmiye, kebir, envanter defterleri çalınmış olduğunu ileri sürerek, bu belgeler hakkında zayi ve kayıp olduklarına dair belge verilmesini talep ve dava etmiştir.Mahkemece iddia, savunma ve tüm dosya kapsamına göre; davacının kanunen saklamakla yükümlü olduğu ticari defter ve belgelerinin gerçekleşen yangın, su baskını, yer sarsıntısı gibi bir afet veya hırsızlık sonucunda zayi olduğunu ispat edemediğinden davanın reddine karar verilmiştir.Karar, davacı vekili tarafından temyiz edilmiştir.Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 14.03.2018 tarihinde oybirliğiyle karar verildi.
