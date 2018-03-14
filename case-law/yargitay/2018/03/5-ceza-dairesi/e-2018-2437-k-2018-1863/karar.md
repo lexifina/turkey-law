@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2437 E. , 2018/1863 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 3. Asliye Ceza Mahkemesiyle Bergama 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatış biçimine, CMK'nın 18/2. maddesi hükmüne ve Ankara 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bergama 3. Asliye Ceza Mahkemesinin 05/12/2017 gün ve 2017/457 E. 2017/611 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2018 tarihinde oybirliğiyle karar verildi.
