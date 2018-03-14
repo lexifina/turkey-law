@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/6115 E. , 2018/2935 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 63. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-5237 sayılı TCK'nın 50. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılması gerektiği, dosya içeriğine göre; 28/08/2013 tarihli vekaletname içeriğine göre feragat yetkisi bulunan katılanlar vekilinin hükümden sonra sunduğu 25/02/2015 tarihli dilekçe ile katılanların sanık hakkındaki şikayetlerinden vazgeçtiklerini de belirttiğinin anlaşılması karşısında; sabıkası bulunmayan, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın gelecekteki olası etkileri dikkate alınarak hakkında TCK'nın 62. maddesi uygulanan ve lehe hükümlerin uygulanması talebinde bulunan sanık hakkında, dosya kapsamına uygun olmayan ve yetersiz görülen gerekçeler ile TCK'nın 50/4. maddesinde belirtilen paraya çevirme hükümlerinin uygulanmamasına karar verilmesi,
+2- Ölen ...'nın anne ve babası olan katılan ... ve Hatun Kaya'nın 28/08/2013 tarihli vekaletname içeriğine göre feragate yetkili vekilerinin 25/02/2015 tarihli dilekçesiyle şikayetten vazgeçtiği anlaşılmakla, CMK'nın 243. maddesi gereğince katılma kararı hükümsüz kaldığından, katılanlar lehine vekalet ücretine hükmedilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 14/03/2018 tarihinde oybirliğiyle karar verildi.
