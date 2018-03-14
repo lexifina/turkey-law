@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2492 E. , 2018/1886 K.
+
+"İçtihat Metni"Hakaret ve iftira suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 23. Asliye Ceza Mahkemesiyle İstanbul 63. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 23. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 63. Asliye Ceza Mahkemesinin 05/06/2017 gün ve 2017/272 E. 2017/390 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2018 tarihinde oybirliğiyle karar verildi.
