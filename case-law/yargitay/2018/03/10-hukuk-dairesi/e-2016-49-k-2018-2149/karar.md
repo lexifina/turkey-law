@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2016/49 E. , 2018/2149 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında yazılı şekilde davanın kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağını oluşturan 506 sayılı Kanun’un 26’ncı maddesinin birinci fıkrasında işverenin sorumluluğu, ikinci fıkrasında ise üçüncü kişilerin sorumluluğu düzenlenmiştir. Zararlandırıcı sigorta olayında; devlet adına sosyal güvenlik kanunlarını uygulamakla görevli Sosyal Güvenlik Kurumu birinci kişi, risklerin gerçekleşmesi halinde sigortalının ya da hak sahiplerinin Kurumdan yardım görmesi için primleri ödeyen işveren ikinci kişi konumundadır. Bunun dışında kalanlar ise üçüncü kişi olarak tanımlanmaktadır.
+818 sayılı Borçlar Kanununun 332/1'inci maddesinde belirtilen işçi - işveren arasındaki akde aykırılık eylemleri ve bu çerçevede maddenin 2'nci fıkrası gereğince işverenin akde aykırı davranışları (işçi sağlığı ve iş güvenliğinin gerektirdiği önlemlerin alınmaması vs.) sonucu 26/1'inci maddeyle yapılan ilişkilendirme ile bir bakıma akde aykırı hareketten doğan tazminat davaları hakkındaki hükümlere tabii olmakla; zamanaşımının, işverenler ve işveren vekilleri açısından uygulanması gereken Borçlar Kanununun 125'inci maddesine göre on yıl olduğu belirtilmelidir.
+Eldeki dosya kapsamına göre; mahkemece sigortalının sürekli iş göremezlik derecesinde ki değişikliğin gelire etkisi araştırılmadığı ve davalının sigortalının sürekli iş göremezlik derecesine yaptığı itirazın, mevzuat hükümleri (506 sayılı Kanunun 109. maddesi ile 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Kanunun “Sağlık Raporlarının Usul ve Esasları”na dair 95. maddesi) çerçevesinde değerlendirilip sonuçlandırmadan karar verildiği anlaşılmaktadır. Belirtilen eksiklikliklerin yanında davalı tarafın ıslahla arttırılan miktar yönünden zamanaşımı definin değerlendirilmemesi ve davacı talebinin kabul edilmesine karşın kısmen kabule uygun olarak yazılı şekilde hüküm kurulması da usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 15.03.2018 gününde oybirliğiyle karar verildi.
