@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2017/18946 E. , 2018/4643 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir.Mahkemece davanın kabulüne karar verilmiş, hüküm davacı idare vekilince temyiz edilmiştir.Davaya konu teşkil eden arazi niteliğindeki ... Mahallesi 55 ada 19 parsel sayılı taşınmaza gelir metoduna göre değer biçilmesinde ve pilon yeri bedeli ile irtifak hakkı karşılığının tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Hüküm altına alınan kamulaştırma bedeli, bankaya bloke edilen bedelden az olduğu halde acele el koyma dosyasında yatırılan bedelin, tespit edilen kamulaştırma bedelinden mahsubu ile fazladan yatırılan fark bedelin davacı idareye iadesine hükmedilmemesi,Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının (1) numaralı bendindeki (TESPİTİNE) kelimesinden sonra (acele el koyma bedeli olan toplam 8.945,00 TL’nin mahsubu ile, davalıya fazladan ödenen bakiye bedel olan 787,52 TL'lik kısmın davacı idareye iadesine ) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idareden peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 15/03/2018 gününde oybirliğiyle karar verildi.
