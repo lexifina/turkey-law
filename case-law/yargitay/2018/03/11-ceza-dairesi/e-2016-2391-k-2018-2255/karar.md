@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/2391 E. , 2018/2255 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+1-Sanık hakkında 2006, 2007 ve 2008 takvim yıllarında sahte fatura kullanmak suçundan açılan kamu davasında, sanığın faturaların gerçek mal alışverişine dayandığını savunması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından, asılları dosyada bulunan sahte olduğu iddia olunan faturaları düzenleyen şirketler hakkında karşıt inceleme raporları düzenlenip düzenlenmediğinin ve dava açılıp açılmadığının araştırılması, açıldığının tespiti halinde dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi; faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler, faturaları düzenleyenlerin yeterli mal girişi veya üretimi olup olmadığı da dikkate alınarak faturaları düzenleyen şirketler ile sanığın ticari defter ve belgeleri üzerinde gerekli görülmesi halinde bilirkişi incelemesi yaptırılması; sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırma sonucu yazılı şekilde hüküm kurulması,
+2-)Sahte fatura kullanmak suçlarında her takvim yılında işlenen suçların birbirinden ayrı ve bağımsız suçları oluşturduğu gözetilmeden, sanık hakkında tek beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi aracılığıyla uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, 15.03.2018 tarihinde oybirliğiyle karar verildi.
