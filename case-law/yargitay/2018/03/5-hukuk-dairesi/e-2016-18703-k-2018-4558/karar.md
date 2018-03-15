@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2016/18703 E. , 2018/4558 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ve davalı ... ile ... vd. vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davacı idare ve davalı ... ile ... vd. vekillerince temyiz edilmiştir.HUMK'nun 432.maddesine göre verilecek nihai kararlara karşı tebliğden itibaren 15 gün içinde temyiz yoluna başvurulabilir. Yine HUMK'nun 433/2.maddesi uyarınca katılma yoluyla temyiz süresi 10 gün olup, yasal süreler geçtikten sonra verilen davalılardan ... vd. birkısım davalılar vekilinin temyiz dilekçesinin reddine karar verildikten sonra, davacı idare ve davalılardan ... vekillerinin temyiz itirazları yönünden yapılan incelemede;Arsa niteliğindeki ... ilçesi,... mahallesi, 1795 ada 23 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Dosyadaki bilgi ve belgelere 03.11.2015 tarihli tapu kaydına göre ...'nun malik olduğu anlaşılmasına rağmen, karar başlığında davalı olarak ...'nun yazılması,
+2-Taşınmazın tapu kaydında yer alan takyidatların hükmedilen bedele yansıtılması gerektiğinin düşünülmemesi,
+3-Davalılardan ... kendisini vekil ile temsil ettirdiği halde vekilinin karar başlığında gösterilmemesi,Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+a)Gerekçeli kararın karar başlığında davalı bölümünde yer alan ... ad ve soyadının çıkartılmasına, yerine (...)'nun ad ve soyadının yazılmasına,b)Gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak (Taşınmazın tapu kaydında yer alan takyidatların hükmedilen bedele yansıtılmasına) cümlesinin eklenmesine, c)Gerekçeli kararın karar başlığına davalı ... vekili olarak Avukat ...'in eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalı ...'den peşin alınan temyiz harcının istenildiğinde iadesine ve temyiz edenlerden peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 15/03/2018 gününde oybirliğiyle karar verildi.
