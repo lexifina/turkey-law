@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2016/18697 E. , 2018/4560 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile davalı ... vd. vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazların yol olarak tapudan terkini istemine ilişkindir.Mahkemece, davanın kabulüne karar verilmiş, hüküm davacı idare ve ... vd. vekillerince temyiz edilmiştir.Bilirkişi incelemesi yaptırılmıştır. Mahallinde yapılan keşif sonucu ... İlçesi, ... Mahallesi 2664 ada 2 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine, dava konusu taşınmazın davalılar adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Bu nedenle birkısım davalılar vekilinin tüm, davacı idare vekilinin ise aşağıda belirtilen bent haricindeki temyiz itirazları yerinde değildir. Şöyle ki;
+1-Belirlenen kamulaştırma bedelinden acele el koyma dosyasında bloke edilen bedel çıkarıldıktan sonra bankaya yatırılan ve davalılara ödenmesine karar verilen 2.021.222,33-TL bedele karar tarihine kadar yasal faiz uygulanmasına karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+2-Tapu kaydında davalılardan ... payı üzerindeki ipoteğin hükmedilen bedele yansıtılması gerektiğinin düşünülmemesi,Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının
+a)4. Bendinin tamamen çıkartılmasına, 2. bendin sonuna (ödenmesine karar verilen bu bedellere 14.05.2015 tarihinden karar tarihine kadar yasal faiz işletilmesine) cümlesinin eklenmesine,
+b) 3. bendinde yeralan (...) kelimesinden sonra (...) ad ve soyadının eklenmesine,Hükmün böylece DÜZELTİLEREK ONANMASINA, davalı ... vd. peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 15/03/2018 gününde oybirliğiyle karar verildi.
