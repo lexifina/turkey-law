@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/176 E. , 2018/2184 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- ... Mermer San. ve Tic. Ltd. Şti. adına Av. ... 2- ... Kardeşler İnş. Tic. ve San. Ltd. Şti. aralarındaki dava hakkında ... . İş Mahkemesi'nden verilen 19.10.2017 günlü ve 2016/371-2017/523 sayılı hükmün, davacı Kurum ve davalılardan ... Mermer San. ve Tic. Ltd. Şti. vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davalı ... Kardeşler İnş. Tic. ve San. Ltd. Şti.'ye mahkeme gerekçeli kararı ve temyiz dilekçesi usulüne uygun tebliğ edilmediği anlaşılmakla; temyiz dilekçesinin, bizzat mahkeme kaleminde yapılması halinde ise ilgili mevzuat hükümleri uyarınca usule uygun bir şekilde tebliğ edilerek temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 15.03.2018 gününde oybirliğiyle karar verildi.
