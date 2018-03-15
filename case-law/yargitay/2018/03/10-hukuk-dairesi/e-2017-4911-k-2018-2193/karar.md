@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/4911 E. , 2018/2193 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2-... adına Av. ..., 3-... Sosyal Yard. ve Dayanışma Vakfı 4-... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 22.12.2016 günlü ve 2016/138 E. - 2016/272 K. sayılı hükmün, davacı ... ve davalı Kurum vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+... vekili tarfından 02.02.2017 tarihli temyiz dilekçesi verilmiş ancak yatırılması gereken temyiz harcının yatırılmadığı anlaşıldığından; temyiz harcının yedi günlük kesin süre tanınarak, bu süre içerisinde yatırılması, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilmesi ve çıkartılan muhtıraya rağmen temyiz harcının tamamlanmaması halinde temyiz isteğinin reddi hususunda bir karar verilerek yöntemince tebliğ edildikten sonra, bu karar yönünden temyiz süresi geçtikten ve harcın yatırıldığı da tespit edildikten sonra dosyanın gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 15.03.2018 gününde oybirliğiyle karar verildi.
