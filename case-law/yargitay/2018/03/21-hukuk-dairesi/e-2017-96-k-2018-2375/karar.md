@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2017/96 E. , 2018/2375 K.
+
+"İçtihat Metni"Davacı , ...Ve San.Tic. A.Ş. vekili Av. ... ile davalı, ... vekili Av.... aralarındaki tespit davası hakkında Konya 4.İş Mahkemesince verilen 05/04/2016 gün ve 2016/55 Esas, 2016/180 Karar sayılı kararın Onanmasına ilişkin Dairemizin 31/10/2016 gün ve 2016/11249 Esas, 2016/13481 Karar sayılı ilamına karşı davacı vekili tarafından süresi içinde maddi hatanın düzeltilmesi yoluna başvurulmuş olmakla dosya incelendi. Gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+İstek, nitelikçe maddi hatanın düzeltilmesi istemine ilişkindir.
+İş mahkemelerinden verilen kararlar ve buna bağlı Yargıtay ilamına karşı karar düzeltme yolu bulunmamaktadır. Ne var ki, Yargıtay onama ve bozma kararlarında maddi yanılgı bulunması halinde usuli kazanılmış haktan söz edilemeyeceği, giderek maddi yanılgının düzeltilmesi gerektiği Yargıtay'ın oturmuş ve yerleşmiş içtihatlarındandır.
+Dava, geçmiş dönemlere ilişkin olarak sigorta prim teşviğinden geriye dönük olarak yararlanmak için yapılan başvurunun reddine ilişkin Kurum işleminin iptali ve reddedilen başvurunun işleme alınması istemidir.
+Mahkemece, pasif husumet dava şartı yokluğundan davanın usulden reddine karar verilmiştir.
+4447 sayılı İşsizlik Sigortası Kanunun geçici 10. maddesinde düzenlenen prim teşviği uygulaması 6111 s. Kanunun 74.maddesi ile eklenmiş olup 13/02/2011 tarihinde yürürlüğe girmiştir. 5510 s. Kanun'un 81/1-(ı) bendinde düzenlenen prim teşviği ise, 5763 s. Kanun'un 24.maddesi ile eklenmiş olup 01.10.2008 tarihinde yürürlüğe girmiştir.
+Temyize konu uyuşmazlık, davacı şirketin, 6111 sayılı Kanun ile 4447 s. İşsizlik Sigortası Kanunu’na eklenen Geçici 10. madde ve Sosyal Sigorta İşlemleri Yönetmeliği md. 103/4.f. hükümlerine dayanarak, geçmiş dönemlere ilişkin olarak hatalı şekilde seçmiş olduğu aylık prim uygulamasını düzelterek sigorta prim teşvikinden yararlanmak için yapılan başvurunun, Davalı Kurum tarafından 18.03.2015 tarih ve 2015/10 sayılı İç Genelgesi gerekçe gösterilerek red edilmesi nedeniyle, davalı Kurum kararının iptali ile davacı şirketin anılan yasa ve yönetmelik hükümleri çerçevesinde ilgili sigorta prim teşviki uygulamasından geçmiş dönemler bakımından yararlanma hakkı olup olmadığı noktasında toplanmaktadır.
+Somut olayda, her ne kadar özel bir yasa ile düzenleme getirilmişse de, bu yasadan yararlanma şartlarını belirleme ve bu hususta işlem tesis etme yetkisi Kuruma bırakılmış olup, teşvik başvurusunun reddi ile Kurum yeni bir muaraza çıkartmıştır.
+Hal böyle olunca mahkemece, işin esasına girilip bir karar verilmesi gerekirken, yanılgılı değerlendirme ile pasif husumet (davalı sıfatı) yokluğundan davanın reddi yönünde hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+Ne var ki, Konya 4. İş Mahkemesinin 05.04.2016 gün ve Esas:2016/55, K:2016/180 sayılı kararı, maddi hata sonucu Dairemizin 31.10.2016 gün ve E:2016/11249, K:2016/13481 sayılı kararı ile onanmıştır.
+O halde, davacının bu yönleri amaçlayan maddi hata istemi kabul edilmeli, Dairemizin 31.10.2016 gün ve E:2016/11249, K:2016/13481 sayılı onama ilamı kaldırılarak, mahkemenin 05.04.2016 gün ve Esas:2016/55, K:2016/180 sayılı kararı bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle davacıların maddi hata isteminin kabulüyle, Dairemizin 31.10.2016 gün ve E:2016/11249, K:2016/13481 onama ilamının kaldırılmasına, Konya 4. İş Mahkemesinin 05.04.2016 gün ve Esas:2016/55, K:2016/180 sayılı kararının yukarıdaki şekilde BOZULMASINA, temyiz harcının ve karar düzeltme harcının istek halinde davacıya iadesine, 15.03.2018 gününde oybirliğiyle karar verildi.
