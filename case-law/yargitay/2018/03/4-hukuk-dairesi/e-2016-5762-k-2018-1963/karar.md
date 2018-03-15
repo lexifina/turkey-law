@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2016/5762 E. , 2018/1963 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 16/08/2011 gününde verilen dilekçe ile haksız eylemden kaynaklı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 14/01/2016 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazına gelince;
+Dava, haksız eylem nedeniyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
+Mahkemece, maddi ve manevi tazminat istemlerinin kısmen kabulüne karar verilmiştir. Bu durumda gerek maddi, gerekse manevi tazminat istemlerinin reddedilen bölümleri için davalı yararına ayrı ayrı vekalet ücreti takdir edilmesi gerekir. (Avukatlık Asgari Ücret Tarifesi 10 ve 13. m). Mahkemece, yukarıda gösterilen ilkeye aykırı olarak davalı yararına tek ve maktu ücret tayini suretiyle eksik avukatlık ücretine hükmedilmesi doğru görülmemiştir. Ancak, bu yanılgının giderilmesi de yeniden yargılama yapılmasını gerektirmediğinden, kararın HUMK.'nun 438. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) numaralı bentte açıklanan nedenlerle hüküm fıkrasının 7. fıkrasının silinerek yerine "Davalı kendisini vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre hesaplanan reddedilen maddi tazminat yönünden 2.238,24 TL, manevi tazminat bakımından 1.800,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine" cümlesinin yazılmasına, diğer temyiz itirazlarının (1) sayılı bentteki nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 15/03/2018 gününde oybirliğiyle karar verildi.
