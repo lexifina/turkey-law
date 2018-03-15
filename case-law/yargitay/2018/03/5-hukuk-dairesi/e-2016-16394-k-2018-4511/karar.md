@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2016/16394 E. , 2018/4511 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.Arazi niteliğindeki ... ilçesi ... Mahallesi 1657 parsel sayılı taşınmaza gelir metodu esas alınarak, değer biçilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak;
+1-Karar tarihi itibariyle resmi verilerin oluştuğu gözetilerek dava konusu taşınmaza değerlendirme tarihi olan 2015 yılı resmi verilerine göre değer biçilmesi gerekirken 2014 yılı resmi verileri uygulanmak suretiyle yazılı şekilde karar verilmesi,
+2-Dava konusu taşınmazın özellikleri, bilirkişi raporunda belirtilen hususlar ve aynı bölgeden Dairemize intikal eden dava dosyaları göz önünde bulundurulduğunda; net gelir metoduna göre tespit edilen bedeline % 150 oranında objektif değer arttırıcı unsur uygulanmak suretiyle değer biçilmesi gerektiğinin düşünülmemesi,
+3-Dava konusu taşınmazın kamulaştırılan kısmından arta kalan (a) harfi ile gösterilen 334,93 m2'lik kısmının kullanılamaz hale geldiğinden bahisle bedeline hükmedildiği halde bu bölümün tapu kaydının iptali ile davacı idare adına tesciline karar verilmesi gerektiğinin gözetilmemesi,Doğru görülmemiştir.Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 15/03/2018 gününde oybirliğiyle karar verildi.
