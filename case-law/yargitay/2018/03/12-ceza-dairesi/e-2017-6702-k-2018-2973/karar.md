@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/6702 E. , 2018/2973 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 50/1-a, 52. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+Olay gecesi sanık ...'in sevk ve idaresindeki kamyonet ile orta refüjle bölünmüş üç şeritli cadde üzerinde ters yönde seyirle, soldaki sokak kavşağına geldiği ve sola dönüş yaptığı sırada, soldaki sokaktan gelip sağa manevra ile caddeye dönüş yapan ve temyize gelmeyen diğer sanık ... idaresindeki otomobil ile karşılıklı çarpıştıkları olayda, bölünmüş yolda ters yönden seyretmek suretiyle trafik güvenliğini tehlikeye düşürdüğü anlaşılan sanığın alkollü olduğuna dair dosya içerisinde herhangi bir tespitin bulunmadığı anlaşılmış, sanık ... hakkında 5237 sayılı TCK'nın 179/3. maddesi delaleti ile TCK'nın 179/2. maddesi gereğince hüküm kurulmuşsa da kamu davasının TCK'nın 179/2. maddesi uyarınca açıldığı ve sanığın alkollü olmaması sebebiyle bu madde kapsamındaki suç sübut bulduğundan sanığın TCK'nın 179/2. maddesi uyarınca cezalandırılması gerekirken TCK'nın 179/3. maddesi delaleti ile TCK'nın 179/2. maddesi uyarınca hüküm kurulması,
+Kanuna aykırı olup hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan,aynı maddenin verdiği yetkiye istinaden; sanık ... hakkındaki hükmün ilk paragrafındaki ''179/3. maddesi yollamasıyla'' ibaresinin hükümden çıkarılması ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 15.03.2018 tarihinde oybirliği ile karar verildi.
