@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2017/12430 E. , 2018/4663 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın hazine adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün duruşmalı olarak Yargıtay'ca incelenmesi, bir kısım davalılar vekillerince verilen dilekçeler ile istenilmiş ise de dava değerinin 22.400,00 TL'nin altında olduğundan duruşma isteminin reddi ile incelemenin evrak üzerinden yapılmasına karar verilerek dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın hazine adına tescili istemine ilişkindir.Mahkemece, davanın kabulüne karar verilmiş; hüküm, bir kısım davalılar vekilince temyiz edilmiştir.Arazi niteliğindeki ... mahallesi, 538 ada 4 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden, davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Taşınmazın sulu tarım arazisi niteliği, konumu ve yüzölçümü dikkate alındığında değeri belirlenirken kapitalizasyon faiz oranının % 4 uygulanması gerekirken, bu oranın % 5 kabulü ile az bedel tespiti,
+2-Davalılardan İbrahim kızı ... ile tapu maliki ...’ın aynı kişi olduğu anlaşılmakla bu kişinin acele el koyma dosyasında yer alan veraset ilamı ile esas dosyada yer alan veraset ilamı arasındaki çelişki giderilip mirasçılar davaya dahil edilmeden eksik inceleme ile hüküm tesisi,
+Doğru görülmemiştir.Bir kısım davalılar vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 15/03/2018 gününde oybirliğiyle karar verildi.
