@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2018/1661 E. , 2018/2586 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kiralananın tahliyesi davasının mahkemece yapılan yargılaması sonucunda, dava konusuz kaldığından karar verilmesine yer olmadığına yönelik olarak verilen hükmün, süresi içinde davalı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalı ile aralarında 01/12/2001 tarihli 1 yıl süreli kira sözleşmesi bulunduğunu , 01/12/2008 tarihinden itibaren aylık kira bedelinin 325 TL olduğunu ancak davalının kira bedellerini düzensiz ödediğini , davalıya kira ödemelerini zamanında yapması için iki haklı ihtar gönderildiğini ne var ki davalının halen birikmiş kira borcu bulunduğunu belirterek sözleşmenin feshine ve davalının kiralanan taşınmazdan tahliyesine karar verilmesini talep etmiştir.
+Davalı, dava şartlarının oluşmadığını, davaya dayanak her iki ihtarnamenin de tarafına tebliğ edilmemiş olup ihtarnameleri ancak dava dolayısıyla öğrendiğini, buna karşın kira borçlarını davacının hesabına daha önceden yatırdığını ayrıca kiralanan taşınmazı da tahliye ettiğini belirterek davanın reddini dilemiştir.
+Mahkemece, dava konusuz kaldığından karar verilmesine yer olmadığına karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dosya içerisinde davacı kiraya veren tarafından davaya dayanak yapılarak iki haklı ihtar oluşturduğu ileri sürülen ... 2. Noterliği'nin 08/10/2008 tarih ve 17792 yevmiye sayılı ihtarnamesi ile 20/10/2008 tarih ve 19033 yevmiye sayılı ihtarnamesinin davalıya tebliğ edilemeyip merciine iade edildiği bu itibarla da davada iki haklı ihtarın oluşmadığı anlaşılmaktadır. Bu nedenle mahkemece, iki haklı ihtar nedeniyle tahliye istemli açılan işbu davanın reddine karar verilmesi gerekiyorsa da yargılama aşamasında kiralanan taşınmazın tahliye edildiği göz önüne alındığında, karar verilmesine yer olmadığına hükmedilmesinde isabetsizlik bulunmamaktadır. 6100 sayılı H.M.K.'nun 331/1 maddesinde;davanın konusuz kalması sebebiyle davanın esası hakkında bir karar verilmesine
+gerek bulunmayan hâllerde, hâkim, davanın açıldığı tarihteki tarafların haklılık durumuna göre yargılama giderlerine takdir ve hükmedileceği düzenlemesi gereğince davanın açıldığı tarihteki haklılık durumu dikkate alınarak hüküm tesis edilmesi gerekir. Somut olayda, iki haklı ihtar şartı oluşmadığından davacının tahliye isteminde haksız olduğu açıktır. Bu itibarla, davacı dava açmakta haklı olmadığı halde, yargılama masraflarından davalının sorumlu tutulması ve davacı lehine vekalet ücretine hükmedilmesi doğru değildir.
+Hüküm bu nedenle bozulmalıdır.
+SONUÇ :Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün davalı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 15/03/2018 gününde oybirliğiyle karar verildi.
