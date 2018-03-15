@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2018/574 E. , 2018/988 K.
+
+"İçtihat Metni"
+Davacı ... Konut Yapı Kooperatifi ile davalılar ... vs. arasındaki davadan dolayı ... . Asliye Hukuk Hakimliğince verilen 24.06.2016 gün ve 2016/185-2016/231 sayılı hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Karar davalı ... ... mirasçıları vekili tarafından temyiz edilmiş, temyiz edilirken nispi harç yatırılmıştır. Mahkemece eksik temyiz harcının tamamlatılması için davalı vekiline muhtıra çıkartılmış, muhtıra 11.10.2016 tarihinde tebliğ edilmiş, davalı süresinde harcı yatırılmamış, 12.10.2016 tarihli dilekçesi ile muhtıranın iptâli içerikli dilekçe sunmuştur. Mahkemece harcın yatırılması için muhtıra tebliğine rağmen harcın yatırılmamasına karşın mahkemece bir karar verilmediği anlaşıldığından HUMK'nın 434/son maddesi uyarınca temyiz edilmemiş sayılmasına mahkemece karar verilmesi gerektiğinden yeniden geri çevrimeye mahal bırakmaksızın mahkemece karar verilip, verilen kararın davalı vekiline tebliği ile bu kararın temyiz edilmesi halinde dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 15.03.2018 gününde oybirliğiyle karar verildi.
