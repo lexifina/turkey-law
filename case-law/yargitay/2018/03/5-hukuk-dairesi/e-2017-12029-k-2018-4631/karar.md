@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2017/12029 E. , 2018/4631 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının reddine dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtayca incelenmesi davacılar vekili tarafından verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 15/03/2018 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek, dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece, davaya bakmanın idari yargının görevi dahilinde olduğundan bahisle, yargı yolunun caiz olmaması nedeniyle dava dilekçesinin usulden reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.
+16.05.1956 gün 1-6 esas ve karar sayılı İçtihadı Birleştirme Kararına göre, kamulaştırmasız olarak taşınmazına el konulan şahıs, ilgili kamu tüzel kişisi aleyhine el koymanın önlenmesi davası açabileceği gibi bu eylemli duruma razı olduğu takdirde taşınmazın değerinin tahsili davası da açabilir. Taşınmazın aynına ilişkin bu davanın görülme yeri Adliye Mahkemeleridir.
+Dosya içindeki bilgi ve belgelere göre; dava konusu taşınmaza davalı idare tarafından fiilen el atılıp atılmadığı konusu açık değildir. Mahkemece dava konusu taşınmaza fiilen el atılıp atılmadığı, mahallinde keşif yapılmak suretiyle belirlendikten sonra, sonucuna göre hüküm kurulması gerekirken, bu yönde herhangi bir araştırma yapmadan, eksik inceleme ile yazılı şekilde hüküm kurulması,Doğru görülmemiştir.Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HUMK’nun 428.maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine, 15/03/2018 gününde oybirliğiyle karar verildi.
