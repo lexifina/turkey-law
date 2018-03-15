@@ -1,0 +1,21 @@
+7. Ceza Dairesi 2015/5717 E. , 2018/2721 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Sanık ...'ın temyizi üzerine yapılan incelemede;
+1-Sanık hakkında takdiri indirim uygulama maddesinin 5237 sayılı TCK.nun 62/1. maddesi yerine TCK.nun 62/2. maddesinin yazılması suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+2- Sanık hakkında hükmolunan adli para cezasının taksitle tahsiline karar verilirken 5237 sayılı TCK.nun 52/4, 5275 sayılı Yasanın 109 ve bu maddeye dayanılarak çıkarılan Ceza Güvenlik Tedbirlerinin İnfazı Hakkındaki Tüzüğün 51. maddelerine aykırı olarak sanıklar aleyhine ve infaz yetkisini de kısıtlar şekilde ''Cumhuriyet Başsavcılığınca yapılacak ödeme emrinin tebliğinden itibaren itibaren'' karar verilmesi,
+3- Anayasa Mahkemesi'nin, TCK.nun 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gözönünde bulundurularak hüküm oluşturulmasının gerekmesi,
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca,
+1- Hükümden takdiri indirim nedeni uygulanmasına ilişkin fıkradan "md. 62/2 maddesi" ifadesinin çıkartılarak yerine " TCK.nun 62/1. maddesi" ifadesinin eklenmesi,
+2- Hükmün adli para cezasının taksitlendirilmesine ilişkin bendinde yer alan "Cumhuriyet Başsavcılığınca yapılacak ödeme emrinin tebliğinden itibaren" ifadesinin çıkarılmasına,
+3- Hükümden TCK.nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK.nun 53/1-2-3. madde fıkralarının (“e” bendi dışında) tatbikine" ifadesinin eklenmesi ve diğer yönlerinin aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+II- Sanık ...'ın temyizi üzerine yapılan incelemede ise,
+Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarih ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK.nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+İncelemeye konu bu dosyaya ilişkin suç tarihinin 21.02.2011, iddianame ... tarihinin ise 22.04.2011 olduğu,
+Dairemizin 2014/9596 Esası ile 27.04.2015 tarihinde bozulmasına karar verilen Erciş 1. Asliye Ceza Mahkemesi'nin 2011/325 esas ve 22012/304 karar sayılı dosyasına ilişkin suç tarihinin 29.03.2011, iddianame ... tarihinin ise 06.04.2011 olduğu gözetilerek,
+Sanığın üzerine atılı eylemlerin benzer mahiyette olduğu dikkate alınarak, suç tarihine ve işlenen suçun niteliğine göre sanığın eylemlerinin TCK.nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından bozulmasına karar verilen dosyanın derdest olması halinde birleştirilmesi, kesinleşmesi halinde ise dosyanın getirtilip incelenerek ilgili belgelerin örneklerinin dosya arasına konulması ve eylemlerinin TCK.nun 43. maddesi kapsamında değerlendirilmesi halinde kesinleşen cezaların mahsubuna karar verilmesinin düşünülmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 15.03.2018 günü oybirliği ile karar verildi
