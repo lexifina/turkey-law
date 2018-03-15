@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/3837 E. , 2018/2967 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62, 50/3, 50/1-a, 52. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Mahkemece, 15.09.2011 tarihli ilk hüküm ile sanık hakkında TCK'nın 179/3-2,62. maddeleri gereğince 25 gün hapis cezasından ibaret mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verildiği, söz konusu kararın 17.10.2011 tarihinde kesinleştiği, denetim süresi içinde sanığın yeniden kasıtlı bir suç işlemesi nedeniyle Tokat 1. Sulh Ceza Mahkemesi tarafından sanık hakkında TCK'nın 179/3-2,62/1,53/1 maddeleri gereğince 2 ay 15 gün hapis, TCK'nın 125/1-3-a-4,62/1,53/1 maddeleri gereğince 11 ay 20 gün hapis cezasına hükmolunduğu, bu ikinci suçtan kurulan mahkumiyet hükmünün suç tarihinin 28.05.2013 olduğunun anlaşıldığı, bunun üzerine mahkemece ilk hükme yönelik dosya yeniden ele alınarak, hükmün açıklanmasına ilişkin verilen kararın temyizi üzerine Dairemiz'in 29.09.2016 tarihli ilamı ile bozulduğu anlaşılmakla yapılan incelemede;
+Bozma ilamına uyulmasına karar verilmesine rağmen, 3.10 promil alkollü vaziyette araç kullanmak suretiyle trafik güvenliğini tehlikeye sokma suçunu işlediği anlaşılan sanık hakkında, tespit edilen alkol promil miktarı itibariyle kastın yoğunluğu, tehlikenin ağırlığı, suçun işleniş biçimi nazara alınarak TCK'nın 61/1. maddesi uyarınca, temel cezanın alt sınırdan uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, cezanın taksitlendirilmesine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 15.03.2018 tarihinde oybirliğiyle karar verildi.
