@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/747 E. , 2018/2186 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- ... 2- ... 3- ... 4- .... adlarına Av. ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesi'nden verilen 14.11.2014 günlü ve 2012/101-2014/204 sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davalılar vekillerinin 14.11.2014 tarihli temyiz dilekçesinde hangi davalı adına temyiz ettiği belirlenerek, .... adınaysa maktu temyiz harcını nispi yatırması gerektiği gözetilerek eksik harcın tamamlatılmasına eğer tüm davalılar adınaysa her davalı için ayrı ayrı nispi temyiz harcı yatırması gerektiği bu sebeplerden, temyiz harcının yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilmesi ve çıkartılan muhtıraya rağmen temyiz harcının tamamlanmaması halinde temyiz süresi geçtikten ve harcın hangi davalı için yatırıldığı da tespit edildikten sonra dosyanın gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 15.03.2018 gününde oybirliğiyle karar verildi.
