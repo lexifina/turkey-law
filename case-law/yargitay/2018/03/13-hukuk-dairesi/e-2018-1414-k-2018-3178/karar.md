@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2018/1414 E. , 2018/3178 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Tüketici Mahkemesi
+
+K A R A R
+
+Uyuşmazlık, bankacılık işlemlerinden kaynaklanmaktadır. Davanın açıklanan niteliğine göre hükmü temyizen inceleme görevi, yürürlükte bulunan işbölümü uyarınca Yargıtay ... Hukuk Dairesinindir.
+SONUÇ: Dosyanın görevli Yargıtay ... Hukuk Dairesi Başkanlığına GÖNDERİLMESİNE, 16/03/2018 gününde oybirliğiyle karar verildi.
