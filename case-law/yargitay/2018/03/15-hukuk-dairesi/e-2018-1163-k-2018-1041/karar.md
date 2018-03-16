@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2018/1163 E. , 2018/1041 K.
+
+"İçtihat Metni"
+Asıl ve birleşen dosya davacısı ... ile asıl ve birleşen dosya davalısı ... Konut Yapı Kooperatifi Başkanlığı arasındaki davadan dolayı ... . Asliye Hukuk Hakimliğince verilen 08.12.2015 gün ve 2015/220-671 sayılı hükmün Yargıtayca incelenmesi asıl ve birleşen dosya davacısı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Mahkeme kararı asıl ve birleşen dava davacısı vekili tarafından temyiz edilmiş ise de Avukat ...’in ... . Noterliği'nden düzenlenen, 26.04.2004 tarih ve 6048 yevmiye numaralı vekâletnamedeki tevkil yetkisine dayanarak verdiği yetki belgesi sonucu yetkili kılınan Avukat ...’in 06.03.2018 tarihinde UYAP üzerinden Dairemize gönderilen 01.03.2018 günlü dilekçesi ile temyiz istemlerinden feragat edildiğinin bildirildiği, davacı tarafından Avukat ...’a verilen yukarıda tarih ve numarası yazılı vekâletnamede temyizden vazgeçme yetkisinin bulunduğu, verilen yetki belgesinde de dayanak vekâletnamedeki tüm yetkilerin devredildiği anlaşıldığından, vazgeçme nedeniyle temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekili Avukat ...’in temyizden vazgeçmesi sebebiyle temyiz dilekçesinin REDDİNE, ödediği temyiz peşin ve Yargıtay başvurma harçlarının istek halinde temyiz eden asıl ve birleşen dosya davacısına geri verilmesine, 16.03.2018 gününde oybirliğiyle karar verildi.
