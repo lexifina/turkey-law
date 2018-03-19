@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2017/32559 E. , 2018/4719 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.Mahallinde yapılan keşif sonucu; ... mahallesi, 749 ada 145 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline ve ecrimisil talebinin kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.Bu nedenle; davalı idare vekilinin temyiz itirazları yerinde değildir.Davacılar vekilinin temyizine gelince;Belirlenen bedele dava tarihinden itibaren faize hükmedilmesi gerekirken, bedelin bir kısmına ıslah tarihinden itibaren faize hükmedilmesi,Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının; 2 nolu paragrafının hükümden çıkartılmasına, yerine (630.430,00 TL kamulaştırmasız el atma bedelinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı idareden alınarak davacılara verilmesine,) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 19/03/2018 gününde oybirliğiyle karar verildi.
