@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/13525 E. , 2018/2318 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+1-Sanıklar hakkında 2006 ve 2007 takvim yıllarında sahte fatura kullanmak suçundan açılan kamu davasında, sanıkların suçlamayı kabul etmemesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından, asılları dosyada bulunan sahte olduğu iddia olunan faturaları düzenleyen şirket hakkında karşıt inceleme raporu düzenlenip düzenlenmediği ve dava açılıp açılmadığının araştırılması, açıldığının tespiti halinde dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi; faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler, faturaları düzenleyenlerin yeterli mal girişi veya üretimi olup olmadığı da dikkate alınarak faturaları düzenleyen şirketler ile sanığın ticari defter ve belgeleri üzerinde gerekli görülmesi halinde bilirkişi incelemesi yaptırılması; sahte olduğu iddia edilen faturaları düzenleyen şirket yetkililerinin tanık sıfatıyla dinlenerek sanıkları tanıyıp tanımadıklarının ve şirket adına yapılan işlemlerde sanıklarla muhatap olup olmadıklarının sorulması, sonucuna göre sanıkların hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hükümler kurulması,
+
+2-Kabule göre de; suça konu faturaların kurumlar vergisinde kullanılması nedeniyle 26.04.2007 ve 26.04.2008 olan suç tarihlerinin, gerekçeli karar başlığında “2007” şeklinde yanlış yazılması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 19.03.2018 tarihinde oybirliğiyle karar verildi.
