@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2017/9171 E. , 2018/2618 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kiralananın tahliyesi davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, dava konusu kiralananı 02.12.2014 tarihinde kızının büfe ihtiyacı için satın alarak taşınmaza malik olduğunu, 10.12.2014 tarihli ihtarname ile işyeri ihtiyacının ve sözleşmenin süre sonunda yenilenmeyeceği hususunun davalıya bildirildiği halde tahliyeye yanaşmadığını belirterek davalının kiralanandan tahliyesine karar verilmesini istemiştir.
+Davalı, ihtiyaç iddiasının samimi olmadığı gibi kiralananın da yapılacak işe uygun olmadığını, davacının başka taşınmazları olduğunu belirterek davanın reddini dilemiştir.
+Mahkemece, ihtiyacın samimi olduğu hususu davacı tarafça ispatlanamadığından davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+İhtiyaç iddiasına dayalı davalarda tahliyeye karar verilebilmesi için ihtiyacın gerçek, samimi ve zorunlu olduğunun kanıtlanması gerekir. Devamlılık arzetmeyen geçici ihtiyaç tahliye nedeni yapılamayacağı gibi henüz doğmamış veya gerçekleşmesi uzun bir süreye bağlı olan ihtiyaç da tahliye sebebi olarak kabul edilemez. Davanın açıldığı tarihte ihtiyaç sebebinin varlığı yeterli olmayıp, bu ihtiyacın yargılama sırasında da devam etmesi gerekir.
+Somut olayda; Davacı kızının ev hanımı olduğunu, kiralanın kızı tarafından büfe olarak işletileceğini ve tecrübeli olduğunu belirtmiş, dinlenen tanıklar bu iddiayı doğrulamışlardır. Mahkemece açılacağı bildirilen büfe için herhangi bir işyeri ruhsat başvurusu yapılmamış olması gerekçesiyle davanın reddine karar verilmiş ise de, işyeri ruhsat başvurusu daha sonra da yapılabileceğinden, bu hususun başlı başına ihtiyacın samimi olmadığını kanıtlamaya yeterli olmadığı açıktır. Mahkemece yapılacak iş; dava konusu kiralananın yapılacak işe uygun olup olmadığına ilişkin bilirkişi kurulundan Yargıtay denetimine elverişli ve ayrıntılı rapor alınarak dinlenen tanık beyanları da değerlendirİlmek suretiyle ihtiyaç iddiası ile ilgili bir karar verilmesi gerekirken, hukuki olmayan sebebe dayanarak yazılı şekilde davanın reddine karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 19.03.2018 tarihinde oybirliğiyle karar verildi.
