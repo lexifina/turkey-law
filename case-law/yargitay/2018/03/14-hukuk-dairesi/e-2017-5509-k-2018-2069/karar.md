@@ -1,0 +1,9 @@
+14. Hukuk Dairesi 2017/5509 E. , 2018/2069 K.
+
+"İçtihat Metni"....
+
+Taraflar arasındaki tapu iptali ve tescil veya tazminat davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 03.05.2016 gün ve 2016/525 Esas, 2016/5407 Karar sayılı ilamı ile bozulmasına karar verilmişti. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+_ K A R A R _
+Dairemizin 19.09.2017 tarihli kararı ile, 377 ada 1 parsel iken 377 ada 10 sayılı parsel olan taşınmazın ifrazından oluşan 377 ada 17 parselin tapu kütük sayfasının onaylı sureti ile 376 ada 2 sayılı parselde davalı ... ....’a yapılan 144/535 payın satışı ile 377 ada 1 (sonradan 377 ada 10 parsel) parsel sayılı taşınmazda davacıya yapılan 1/2 payın satışına ilişkin 11.01.2010 tarih ve 191 yevmiye numaralı satışın resmi senet örneğinin ve dayanakları olan belgelerin (vekaletnameler vs.) ilgili tapu müdürlüğünden temin edilerek evraka eklendikten sonra Dairemize gönderilmesi için dosyanın mahkemesine geri çevrilmesine karar verilmiştir.
+Mahkemece, eklenmesi ve gönderilmesi talep edilen 11.01.2010 tarih ve 191 yevmiye numaralı ve 04.10.2014 tarih ve 17 yevmiye numaralı satışların resmi senet örnekleri ve 377 ada 17 parselin tapu kütük sayfasının eklenmediği geri çevirme gerekleri yerine getirilmeden Dairemize iade edildiği anlaşılmıştır.
+Bu itibarla; mahalline iade kararının gereğinin yerine getirilmemesinin yasal sorumluluk doğurabileceği nazara alınarak, bu defa, 377 ada 1 parsel iken 377 ada 10 sayılı parsel olan taşınmazın ifrazından oluşan parsellerin tapu kütük sayfaları ve dayanakları olan belgelerin ilgili tapu müdürlüğünden temin edilerek dosyaya eklendikten sonra temyiz incelemesi yapılarak Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE 19.03.2018 tarihinde oybirliğiyle karar verildi.
