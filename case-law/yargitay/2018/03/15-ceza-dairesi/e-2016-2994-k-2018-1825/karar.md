@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2016/2994 E. , 2018/1825 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : 1-TCK'nın 158/1-f, 62, 52/2, 53 maddeleri gereğince mahkumiyet
+2-TCK'nın 245/1, 62, 52/2, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve banka veya kredi kartlarının kötüye kullanılması suçundan sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın “...” adlı internet sitesine 1.000 TL fiyatla ... marka televizyonun satışına yönelik... adına satış ilanı verdiği, katılanın ilanda yer alan numara ile sanıkla irtibata geçtiği ve kendisine ait kredi kartının numarası ve diğer bilgilerini sanığa verdiği, sanığın katılana ait kredi kartı bilgilerini kullanarak telefon ile 169,00 TL ve 284,00 TL tutarlı olmak üzere aynı anda 2 adet uçak bileti satın aldığı, ayrıca sanığın; hakkında kovuşturmaya yer olmadığı kararı verilen ...'in adına kayıtlı hesap numarasına 500,00 TL ve 400,00 TL olmak üzere iki seferde toplam 900,00 TL para yatırılmasını talep etmesi üzerine, katılanın da söz konusu miktarları yatırdığı, paraların bu hesaptan sanık tarafından çekildiği, ancak ilan edilen televizyonun katılana teslim edilmediği; bu şekilde sanığın nitelikli dolandırıcılık ve banka veya kredi kartlarının kötüye kullanılması suçunu işlediği iddia edilen olayda; sanık savunmaları, katılan beyanları, banka yazıları ve dekontları ile dosya kapsamına göre; sanığın nitelikli dolandırıcılık ve banka veya kredi kartlarının kötüye kullanılması suçlarını işlediğinin sabit olduğu gerekçesine dayanan kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın uyuşmazlığın hukuki ihtilaf niteliğinde bulunduğu ve beraat hükümlerinin verilmesi gerektiği gerekçesine ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 19/03/2018 tarihinde oybirliğiyle karar verildi.
