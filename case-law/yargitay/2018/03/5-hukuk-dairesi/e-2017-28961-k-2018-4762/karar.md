@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2017/28961 E. , 2018/4762 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırma bedelinin arttırılması davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırma bedelinin arttırılması istemine ilişkindir.
+Mahkemece uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak hüküm kurulmuş, karar taraf vekillerince temyiz edilmiştir.Taraf vekillerinin sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;Davanın niteliği gereği nispi harç ve vekalet ücretine hükmedilmesi gerektiğinin düşünülmemesi,Doğru değilse de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;a) Harca ilişkin 4. paragrafının çıkartılmasına, yerine (Alınması gerekli 5.434,06TLnispi karar ve ilam harcından peşin alınan 1.197,30TL harcın mahsubuyla bakiye 4.236,76TLharcın davalı idareden alınarak Hazineye irat kaydına, davacı tarafça peşin yatırılan 1.197,30TL harcın davalı idareden alınarak davacı tarafa verilmesine, ) ibaresinin yazılmasına,b) Vekalet ücretine ilişkin 5. paragrafının çıkartılmasına, yerine (Davacı taraf kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereği hesaplanan 9.100,50TL nispi vekalet ücretinin davalı idareden alınarak davacı tarafa verilmesine,) ibaresinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 19/03/2018 gününde oybirliğiyle karar verildi.
