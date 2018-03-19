@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2018/397 E. , 2018/2632 K.
+
+"İçtihat Metni"MAHKEMESİ : ...SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali ve kiralananın ... davasının mahkemece yapılan yargılaması sonucunda, davanın açılmamış sayılmasına yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalı aleyhine ödenmeyen ... vergisi ve aidat bedellerine dayalı olarak ... 10. İcra Müdürlüğü'nün 2013/3088 Esas sayılı dosyası ile icra takibi başlattığını, davalının takibe haksız olarak itiraz ettiğini belirterek haksız itirazın iptali ile takibin devamına karar verilmesini istemiştir.
+Davalıya dava dilekçesi tebliğ edilemediğinden yargılamaya katılmamıştır.
+Mahkemece, verilen kesin sürelere ve ihtara rağmen davacı tarafından davalının tebligata yarar açık adresi bildirilmediğinden davanın açılmamış sayılmasına karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Her ne kadar Mahkemece, Hukuk Muhakemeleri Kanunu'nun 119. maddesinde belirtilen dava dilekçesinde bulunmaması halinde tamamlanması zorunlu unsurlardan olan davalının açık adresinin bildirilmemiş olduğu gerekçesi ile yazılı şekilde hüküm kurulmuş ise de, anılan Kanun'un 119. maddesinde belirtilen husus, dava dilekçesinde davalı tarafın adresinin hiç yazılmamış, bildirilmemiş olması durumunda davacı tarafa verilecek bir haftalık kesin süre içinde bu eksikliğin tamamlanmasının istenmesi, tamamlanmaması halinde uygulanacak yaptırımın davacıya ihtar edilmesidir. Aksine düşünce, gerek Tebligat Kanununun tebligata ilişkin ilgili hükümlerini ( Teb. K. m. 21- 25-28), gerekse Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin ilanen tebliğ ile ilgili 48 ve devamı maddelerini işlevsiz hale getirecektir.
+Somut olayda ise, davacı tarafın dava dilekçesinde davalının adresini gösterdiği, bu nedenle dava dilekçesinde bulunması zorunlu unsurun dilekçede belirtilmiş olduğu göz önüne alınarak davalının tebligata yarar açık adresinin, mahkemece titizlikle araştırılması, davalının adresinin tespit edilmesi durumunda tebligat yapılması, bulunamaması halinde ilanen tebliğ hususunun düşünülmesi ve sonucu uyarınca hüküm kurulması gerekirken, somut olayda uygulama yeri bulunmayan Hukuk Muhakemeleri Kanununun 119. maddesi uyarınca davanın açılmamış sayılmasına karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca davacı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 19.03.2018 tarihinde oybirliğiyle karar verildi.
