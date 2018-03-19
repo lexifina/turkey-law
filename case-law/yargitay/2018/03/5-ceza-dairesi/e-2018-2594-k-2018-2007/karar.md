@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2594 E. , 2018/2007 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Gölcük 3. Asliye Ceza Mahkemesiyle Keşan 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Keşan 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gölcük 3. Asliye Ceza Mahkemesinin 18/01/2018 gün ve 2018/24 E. 2018/14 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/03/2018 tarihinde oybirliğiyle karar verildi.
