@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/19500 E. , 2018/2273 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile ... aralarındaki dava hakkında ... . İş Mahkemesi'nden verilen 24/06/2015 günlü ve 2014/163-2015/148 sayılı hükmün, davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı kurumdan, davalının 01.01.1994 tarihli tahsis talep tarihinde 506 sayılı Kanun'a göre bağlanan aylığa esas sigortalılık süreleri ile prim ödeme gün sayılarının tek tek belirlenmesi, 5434 sayılı Kanun'a tabi çalışmaların dahil edilip edilmediğinin tespiti, bu tarihte 5434 sayılı Kanun'a göre de yaşlılık aylığı bağlanıp bağlanamayacağı, bu tarihte bağlanması mümkün değilse 5434 sayılı Kanun'a göre en erken hangi tarihte tahsis şartlarının oluştuğunun ve aylık miktarının ne kadar olacağının belirlenmesi ile dosyaya eklenmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, davalının temyiz itirazlarının bu noksanlık giderilip dosyanın gönderilmesinden sonra incelenmesine, 19.03.2018 gününde oybirliğiyle karar verildi.
