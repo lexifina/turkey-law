@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2016/1554 E. , 2018/2277 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ölümden sonra çekilen aylıkların istirdadına ilişkin icra takibine yapılan itirazın iptali ile icra inkar tazminatı istemine ilişkindir.
+Mahkemece, ilâmında belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ile davalılardan .... vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1479 sayılı Kanun hükümleri gereğince yaşlılık aylığı alan sigortalının 29.06.2000 tarihinde yaşamını yitirmesine karşın aylıkların maaş hesabından çekilmeye devam edildiğini saptayan davacı Kurumca borç tahakkuk ettirilerek yersiz ödenen aylıkların yasal faiziyle birlikte geri alınması için hak sahibinin mirasçısı konumundaki davalılar ile maaş hesabının bağlı bulunduğu davalı ....'ye yönelik icra takibi başlatıldığı, anılan takibe itiraz edilmesi üzerine de işbu davanın açıldığı belirgindir.
+Görev konusu, kamu düzeni ile ilgili olup, mahkemelerce, yargılamanın her aşamasında re’sen ele alınması gereken bir husustur.
+İş Mahkemeleri, 5521 sayılı Kanun ile kurulmuş istisnai nitelikte özel mahkemeler olup, 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu’nun 106. maddesi ile mülga 1479 sayılı Kanunun 70. maddesinde ve 506 sayılı Kanunun 134. maddesinde, bu Kanunların uygulamasından doğan uyuşmazlıkların yetkili iş mahkemelerinde görüleceği, 5510 sayılı Kanun’un 101. maddesinde de, aksine hüküm bulunmayan hallerde, 5510 sayılı Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıkların iş mahkemelerinde görüleceği düzenlenmiştir.
+Uyuşmazlığın çözümünde, ne 506 sayılı Kanun, ne 1479 sayılı Kanun ne de 5510 sayılı Kanun’un uygulama yeri bulunmamakta olup, davanın yasal dayanağı 818 sayılı Borçlar Kanunu'nun 41 ve devamı (6098 sayılı Kanunun 49 ve devamı) maddeleridir. Bu durumda, yukarıda sözü edilen kanun maddeleri hükümlerine göre, sınırlı yetki ile donatılmış iş mahkemesi görevli değildir. Bu çerçevede, uyuşmazlığın çözümünde genel mahkemelerin görevli olduğu gözetilmeksizin, yazılı şekilde hüküm tesisi, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı Kurum ile davalılardan .... vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ....'ye iadesine, 19/03/2018 gününde oybirliğiyle karar verildi.
