@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/8051 E. , 2018/2676 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+DAVALILAR : ...,...
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davacı vekili tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+26.9.2004 tarih ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanuna paralel olarak, 2004 sayılı İcra ve İflas Kanunu'nun temyiz ve karar düzeltmeye ilişkin hükümlerinde değişiklik yaparak istinaf ve temyiz ile ilgili hükümleri yeniden düzenleyen 18.3.2005 tarih ve 5311 sayılı Kanun ile İcra İflas Kanunu'na eklenen geçici 7.maddeye göre, 5311 sayılı Kanun hükümleri Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilen kararlar hakkında uygulanır.
+... 1. İcra Hukuk Mahkemesi'nin 19/10/2017 tarih ve 2017/682 E. 2017/1132 K. sayılı kararına karşı davacı vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi'nin 19/12/2017 tarih ve 2017/113 E. 2017/109 K. sayılı istinaf başvurusunun reddi kararına karşı davacı vekili tarafından temyiz yoluna başvurulduktan sonra, davacı yetkilisi Mehmet Gür'ün kimliği ekli 09/03/2018 tarihli dilekçesi ile temyizden feragat ettiği anlaşılmakla, temyiz istemin reddine karar vermek gerekmiştir.
+SONUÇ : Davacı vekilinin temyiz isteminin feragat nedeniyle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 366 ve 349/2. maddeleri uyarınca (REDDİNE), 19/03/2018 gününde oybirliğiyle karar verildi.
