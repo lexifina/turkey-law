@@ -1,0 +1,7 @@
+23. Hukuk Dairesi 2015/7138 E. , 2018/2235 K.
+
+"İçtihat Metni"MAHKEMESİ:İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen sıra cetveline şikayetin sonucunda verilen hükmün onanmasına ilişkin Dairemizin 24.06.2015 gün ve 2014/4615 Esas, 2015/4847 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi şikayetçi vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+KARAR -
+Şikayetçi vekili, dava dışı borçluya ait haczedilen paranın dağıtılmasına ilişkin hazırlanan sıra cetvelinin usulsüz olduğunu, şikayet olunana ait takip dosyasındaki haczin geçersiz olduğunu, bu nedenle müvekkiline pay ayrılmasını gerektiğini ileri sürerek, sıra cetvelinin iptalini talep etmiştir.Şikayet olunan vekili, müvekkilinin 2009 yılındaki hacizlerle değil 27.11.2011 tarihli hacizlerle sıra cetvelinde yer aldığını, şikayetçi haczinin bu tarihten sonra olduğunu savunarak, şikayetin reddini istemiştir.Mahkemece şikayetin reddine dair verilen karar, şikayetçi vekilinin temyizi üzerine Dairemizce onanmıştır. Bu kez, şikayetçi vekili karar düzeltme talebinde bulunmuştur.Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir. SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin karar düzeltme isteminin REDDİNE, 17,20 TL harç ve takdiren 315,00 TL para cezasının karar düzeltme isteyenden alınarak Hazine'ye gelir kaydedilmesine, 19.03.2018 tarihinde oybirliğiyle karar verildi.
