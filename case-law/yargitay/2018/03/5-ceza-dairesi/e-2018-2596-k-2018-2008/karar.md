@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2596 E. , 2018/2008 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Rize Ağır Ceza Mahkemesiyle Hakkari 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hakkari 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Rize Ağır Ceza Mahkemesinin 15/01/2018 gün ve 2018/16 E. 2018/10 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 19/03/2018 tarihinde oybirliğiyle karar verildi.
