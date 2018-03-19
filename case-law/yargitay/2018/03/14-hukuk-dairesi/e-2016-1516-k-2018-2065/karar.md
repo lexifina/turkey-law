@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2016/1516 E. , 2018/2065 K.
+
+"İçtihat Metni"....
+Davacı vekili tarafından, davalılar aleyhine 12.09.2008 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 04.04.2013 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, dava konusu.... 134 ada 1 ve 2, 135 ada 1 parsel sayılı taşınmazlar üzerindeki ortaklığın satış yolu ile giderilmesine karar verilmesini istemiştir.
+Mahkemece, davanın kabulü ile dava konusu ....134 ada 1 ve 2, 135 ada 1 parsel sayılı taşınmazlar üzerindeki ortaklığın satış yolu ile giderilmesine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. HMK'nın 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Somut olaya gelince, dava konusu 134 ada 1 ve 2, 135 ada 1 parsel sayılı taşınmazlardaki kayıt malikinin....... olduğu, dosyaya ibraz edilen mirasçılık belgesinde ise davacının tapu kayıt maliki olan mirasbırakanı .... . olduğu, yine dava konusu 134 ada 1 ve 2, 135 ada 1 parsel sayılı taşınmazlardaki kayıt maliki .... kızı ... olduğu, dosyaya ibraz edilen mirasçılık belgesinde ise tapu kayıt maliki olan mirasbırakanı...... olduğu anlaşılmakla beraber dosya içeriğinden kayıt maliki .... kızı ... ile mirasbırakan .....ve kayıt maliki .... kızı ... ile mirasbırakan ...) aynı kişi olup olmadığı anlaşılamadığından mahkemece taraf teşkilinin sağlanabilmesi için taraflara tapu kaydında idari yoldan düzeltme yapılması, mümkün olmadığı takdirde tapuda isim tashihi davası açmak üzere yetki ve uygun süre verilerek çelişki giderildikten sonra eğer aynı kişi değillerse taraf teşkili sağlanarak ortaklığın giderilmesi talebi hakkında karar verilmesi gerekir.
+Mahkemece, yukarıda belirtilen hususlar gözetilmeden yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenle hükmün BOZULMASINA, bozma nedenine göre davalı ... vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatırana iadesine, 19.03.2018 tarihinde oybirliği ile karar verildi.
