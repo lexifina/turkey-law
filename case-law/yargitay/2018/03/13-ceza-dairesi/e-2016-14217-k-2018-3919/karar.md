@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2016/14217 E. , 2018/3919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık ... hakkında müşteki ...'a yönelik suçtan kurulan hükümde; müştekinin köy yolu üzerinde park halinde bulunan Kartal marka otomobilini düz kontak yapmak suretiyle çaldığı anlaşılan olayda; hırsızlık suçuna konu eşyanın önem ve değeri, meydana gelen zararın ağırlığı dikkate alınarak atılı suçtan kurulan hükümde 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından ve sanığın düz kontak suretiyle aracı çaldığı gözetildiğinde; eyleminin uyduğu TCK'nın 142/1-b maddesi uyarınca hüküm kurulması gerekirken hatalı olarak aynı kanunun142/1-e maddesinden hüküm kurulması da sonuç ceza değişmediğinden bozma nedeni yapılmamıştır.
+Tüm sanıklar hakkında diğer müştekilere ait olan fındık çuvalları hırsızlığına dair eylemlerinden kurulan hükümlerde de; çalınan fındık çuvallarının miktarı gözetildiğinde; suça konu eşyanın önem ve değeri, meydana gelen zararın ağırlığı dikkate alınarak kurulan hükümlerde 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken alt sınırdan ceza tayin edilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1. fıkra b bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarından “TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerden “b” bendinin çıkartılması suretiyle, eleştiriler dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 19/03/2018 tarihinde oybirliği ile karar verildi.
