@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/37484 E. , 2018/1844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, tehdit
+HÜKÜM : 1-TCK’nın 157/1, 62, 52/2, 51. maddeleri gereğince mahkumiyet (4 kez)
+2-TCK’nın 106/1, 62, 51. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve tehdit suçlarından sanığın mahkumiyetine ilişkin hükümler sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+TCK'nın 158. maddenin ikinci fıkrasında yer alan düzenlemeyle failin, kamu görevlileriyle ilişkisi olduğunu, onlar nezdinde hatırı sayıldığını ileri sürerek ve belli bir işin gördürüleceği vaadiyle aldatarak, başkasından menfaat temin etmesi nitelikli dolandırıcılık kabul edilmektedir. Somut olayda, sanığın müşteki ve katılanlara ...'da çevresinin geniş olduğunu,...Büyükşehir Belediyesi Metrosunda işe koyacağını belirtip onlardan para aldığı daha sonra katılan ve müştekilerle ... Büyükşehir Belediyesi’nin önünde buluşarak onlara belediye binasının 7. katındaki belediye başkanının özel kalem müdürü olan...ile görüştüğünü 10-15 güne kadar işe başlayacaklarını beyan ettiği ancak işe yerleştiremeyince çıkan tartışmada katılan ...’a hitaben "bir sefer içeri girer çıkarım ama sizi yaşatmam" diyerek tehdit etmesi karşısında sanığa atılı dolandırıcılık eyleminin, 5237 sayılı TCK'nın 158/2. maddesinde düzenlenen kamu görevlileriyle ilişkisinin olduğundan, onlar nezdinde hatırı sayıldığından bahisle ve belli bir işin gördürüleceği vaadiyle aldatmak suretiyle nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 19/03/2018 tarihinde oybirliğiyle karar verildi.
