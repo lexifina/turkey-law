@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2016/17159 E. , 2018/5121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Silahla tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanığın yüzüne karşı verilen 31.10.2008 tarih ve 2007/773 E., 2008/906 K. sayılı hükümlerin açıklanmasının geri bırakılmasına dair kararlarda yasa yolu başvuru süresinin, kararın tefhiminden itibaren başlayacağının belirtilmesi gerekirken “tebliğ ve tefhiminden” başlayacağının belirtilmesi suretiyle yanıltıcı ifadenin kullanılması ve bu haliyle tefhimin Anayasa’nın 40/2, CMK’nın 34/2, 231/2 ve 232/6. maddelerinde öngörülen yöntemlere uygun olarak yapılmayıp, gerekçeli kararın da sanığa itiraz süresinin tebliğden itibaren başlayacağı şerhini ve diğer kanun yolu başvuru şeklini gösterir şerhi ihtiva eder şekilde tebliğ edilmemesi nedeniyle kesinleşmenin usulüne uygun olmadığı, bu suretle de denetim sürelerinin başlamadığı ve yeni suçun denetim süresi içerisinde işlendiğinden bahsedilemeyeceği gözetilmeden, hükmün açıklanmasına karar verilmesi,
+2-Uygulamaya göre ise;
+Sanığa ait mahkumiyet kararı, açıklandığı 03.07.2014 tarihinden itibaren hukuki sonuç doğurmaya başlayacağı için, açıklanması yönünden CMK'nın 231/1-4 maddesinde öngörülen yönteme bağlıdır. Deneme süresi içerisinde suç işlenmiş olması nedeniyle yeniden duruşma açılmasının amacı, oluşan yeni durum karşısında duruşma açıldığından ve yargılamaya devam olunduğundan sanığın bir şekilde haberdar edilmesini ve bu şekilde savunma hakkının kısıtlanmasını önlemektir. Bununla birlikte, duruşmanın usulüne uygun olarak sanığa bildirilmesine karşın duruşmaya katılmaması halinde, önceki savunması ile yetinilerek, hüküm kurulabilecektir. Bu itibarla, denetim süresi içerisinde suç işleyen sanığın, duruşmadan haberdar edilmesinin sağlanması ve sonucuna göre hüküm kurulması gerekirken, duruşma gününün sanığa bildirilmesi için çıkarılan tebligatın bila tebliğ iade edildiği gözetilmeden, ilk celsede hükmün açıklanmasına karar verilmesi suretiyle savunma hakkının kısıtlanması,
+Kanuna aykırı ve sanık ...'un temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine 19.03.2018 tarihinde oybirliğiyle karar verildi.
