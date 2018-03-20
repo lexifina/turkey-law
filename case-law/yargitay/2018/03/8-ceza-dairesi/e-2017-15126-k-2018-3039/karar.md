@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/15126 E. , 2018/3039 K.
+
+"İçtihat Metni" Muhafaza görevini kötüye kullanma suçundan sanık ... hakkında 26.06.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 289/1. madde ve fıkrası uyarınca hükümlülüğüne dair; KAHTA 1. Asliye Ceza Mahkemesinin 30.05.2014 gün ve 2014/520 esas, 2014/294 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık hakkında muhafaza görevini kötüye kullanma suçundan 26.06.2008 günü verilen hükmün açıklanmasının geri bırakılması kararının 04.07.2008 tarihinde kesinleştiği, yeni suçun da 17.01.2008 tarihinde işlendiğinin anlaşılması karşısında 5271 sayılı CMK.nun 231/11. maddesi uyarınca hükmü açıklama koşullarının oluşmadığı gözetilmeden, deneme süresi içinde kasıtlı bir suç işlendiğinden bahisle yazılı biçimde hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın eksik inceleme yapıldığına ilişkin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 20.03.2018 gününde oybirliğiyle karar verildi.
