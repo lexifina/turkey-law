@@ -1,0 +1,19 @@
+21. Hukuk Dairesi 2016/15547 E. , 2018/2540 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı, 01/05/1996-26/08/2015 tarihleri arasında Tarum Bağ-Kur sigortalısı olduğunun ve kesilen emekli aylığının yeniden bağlanması gerektiğinin tespitine, aksi yöndeki Kurum işleminin iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, davacının 01/05/1996-26/08/2015 tarihleri arasında 2926 sayılı Yasa'ya göre Tarım Bağ-Kur sigortalısı olduğunun tespiti ve davalı Kurumca iptal edilen yaşlılık alığının yeniden bağlanması istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Yargıtay'ın ve giderek Dairemizin yerleşmiş kararları; Kurumun prim alacaklarını Bakanlar Kurulu kararı ile ürün bedellerinden tevkifat suretiyle tahsil etmesi halinde, Bağ-Kur’un prim ödenmesine rağmen, sigortalıyı re’sen kayıt ve tescil etmemesi, yasanın kendisine yüklediği re’sen tescil yükümlülüğüne aykırılık teşkil ettiğinden, prim tevkifatının yapıldığı tarihi izleyen aybaşından itibaren sigortalı olarak kabulü gerektiği yönündedir.
+Tarım Bağ-Kur sigortalılığının temel koşulu 2926 sayılı Yasanın 2/1 ve 3/b maddelerinde belirtildiği gibi, tarımsal faaliyette bulunmaktır. Prim tevkifatına dayalı tespit davalarında, salt ziraat odası ve kooperatif kaydı gibi belgelerin bulunması ya da ürün tesliminin olması tek başına davanın kabulü için yeterli değildir. Tarım Bağ-Kur sigortalılığının tespiti için öncelikle bir prim kesintisinin (tevkifat) bulunması gerekir. Yine bu prim kesintisini (tevkifatı) takip eden yıllarda, tarımsal faaliyete ilişkin olarak, hangi tarımsal ürünlerin yetiştirildiği, nereye satıldığı veya teslim edildiği, bu ürünlerden prim kesintisinin yapılıp yapılmadığı gibi hususlar da somutlaştırılarak belirlenmelidir.
+Öte yandan ilk prim kesintisini izleyen yıllarda, prim kesintisi (tevkifat) veya ürün tesliminin iki yıla kadar olan süre dışında süreklilik arzettiği hallerde tarımsal faaliyetin sürekli olduğu kabul edilip, bu yıllar için de tespit kararı verilmesi gerekmektedir.
+Dosyadaki kayıt ve belgelerden, davacının ziraat odasına 09/04/2001 tarihinden itibaren kayıtlı olduğu ancak bu kaydın 01/10/2014 tarihli yönetim kurulu kararı ile oluşturulduğu, davalı Kurumda 20/10/2014 tarihli giriş bildirgesine istinaden önce 01.05.1996-31/12/1996, 01/09/1999-31/12/1999 tarihleri arasında ve 01/05/2001 tarihinden itibaren Tarım Bağ-Kur sigortalısı olarak tescil edildiği, 26/08/2015 tarihli tahsis talebine istinaden 01/07/2015 tarihinden itibaren yaşlılık aylığı bağlandığı, ancak ziraaat odası kaydının geriye dönük oluşturulduğunun anlaşılması üzerine davalı Kurumca davacının Tarım Bağ-Kur sigortalılık süresinin 01/05/1996-31/12/1996, 01/09/1999-31/12/1999, 01/05/2001-31/12/2001 tarihleri arasında ve 01/10/2014 tarihinden itibaren şeklinde düzenleyerek yaşlılık aylığının kesildiği, davacının teslim ettiği ürünlerden 1996/4. ay ve bunu takip eden 1997,1999 ve 2001 yıllarında prim kesintisi yapıldığı anlaşılmaktadır.
+Yapılacak iş, davacının prim kesintileri tarihleri değerlendirildiğinde 01/05/1996-31/12/2001 tarihleri arasında Tarım Bağ-Kur sigortalılığı yönünden verilen karar doğru olup, 31/12/2001 tarihinden sonrasına ilişkin sigortalılık şartları oluşmadığından davacının 01/05/1996-31/12/2001 tarihleri arasında Tarım Bağ-Kur sigortalısı olduğunu kabul etmek ve yaşlılık aylığı şartlarını buna göre değerlendirmekten ibarettir.
+O halde, davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA 20/03/2018 gününde oybirliğiyle karar verildi.
