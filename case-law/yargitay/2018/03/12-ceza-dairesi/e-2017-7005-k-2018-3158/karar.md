@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/7005 E. , 2018/3158 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62, 52/2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçun oluşmadığına ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen hapis cezasının adli para cezasına çevrilmesine karar verilirken, bir gün karşılığı olarak takdir edilen miktarın belirlenmesi sırasında uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+2-Sanık hakkında hükmolunan adli para cezasının taksitlendirilmesi akabinde taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği ihtarına hükümde yer vermemek suretiyle, TCK'nın 52/4.maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün (d) fıkrasının çıkarılarak yerine “Sanığa verilen hapis cezasının, TCK'nın 50/1-a ve 52/2. maddeleri ve 52/3.maddesi uyarınca 25 tam gün karşılığı adli para cezasına çevrilmesine, sanığın sosyal ve ekonomik durumu dikkate alınarak, bir gün karşılığı takdiren 20 TL'den paraya çevrilip, 500,00-TL adli para cezası ile cezalandırılmasına” şeklinde düzeltilmesi ve (e) fıkrasının devamına ''TCK'nın 52/4. maddesi gereğince taksitlerden birinin zamanında ödenmemesi halinde geri kalan kısmının tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına'' ibaresinin eklenmesi suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 20.03.2018 tarihinde oybirliğiyle karar verildi.
