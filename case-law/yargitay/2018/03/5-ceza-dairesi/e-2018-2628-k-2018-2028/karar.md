@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2628 E. , 2018/2028 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bakırköy 6. Ağır Ceza Mahkemesiyle Muş 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muş 1. Ağır Ceza Mahkemesinin 04/12/2017 gün ve 2017/534 E. 2017/474 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/03/2018 tarihinde oybirliğiyle karar verildi.
