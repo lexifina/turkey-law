@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/1279 E. , 2018/3177 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 231/11 maddesi gereğince hükmün açıklanması ile
+TCK'nın 85/1, 62 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 19.10.2005 tarihinde işlediği sabit görülen taksirle öldürme suçundan dolayı TCK'nın 85/1, 62 maddeleri gereğince 1 yıl 8 ay hapis cezası ile cezalandırılmasına ve CMK’nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair Elazığ 1. Asliye Ceza Mahkemesinin 01.07.2008 tarihli, 2008/408 esas, 2008/606 sayılı kararının itiraz edilmeden 24.07.2008 tarihinde kesinleşmesinin ve kesinleşme tarihinden itibaren 5 yıllık denetim süresinin başlamasının ardından, Elazığ 5. Asliye Ceza Mahkemesinin 17.03.2015 tarihli, 2014/272 esas, 2015/251 sayılı kararı ile 28.04.2013 tarihinde işlediği sabit görülen kişilerin huzur ve sükununu bozma, hakaret ve tehdit suçlarından dolayı TCK'nın 123/1, 29, 62, 51. maddeleri gereğince 1 ay 7 gün hapis cezası, TCK'nın 106/1-2-c, 29, 62, 52/2-4 maddeleri gereğince 240 tl adli para cezası, TCK'nın 125/2-1, 29, 52/2-4. maddeleri gereğince 740 tl adli para cezası ile cezalandırılmasına ilişkin mahkumiyet hükmü 28.04.2015 tarihinde kesinleşen sanık hakkında, denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, duruşma açılarak, kendisine gönderilen meşruhatlı davetiye tebliğine rağmen duruşmaya gelmeyen sanığın yokluğunda, 01.07.2008 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Elazığ 1. Asliye Ceza Mahkemesinin kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın herhangi bir nedene dayanmayan temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 20/03/2018 tarihinde oybirliğiyle karar verildi.
