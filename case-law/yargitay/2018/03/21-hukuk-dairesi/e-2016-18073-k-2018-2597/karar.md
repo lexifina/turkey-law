@@ -1,0 +1,23 @@
+21. Hukuk Dairesi 2016/18073 E. , 2018/2597 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere, temyiz kapsamına ve nedenlerine göre davalı ...’nin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+1-Dava 03/01/2011 tarihinde meydana gelen iş kazası sonucu % 5,1 oranında sürekli iş göremezliğe uğrayan davacının maddi ve manevi zararlarının karşılanması istemine ilişkindir.
+2-Mahkemece, davanın kısmen kabulü ile, 22.178,45 TL maddi tazminatın, 5.000,00 TL manevi tazminatın kaza tarihinden itibaren yasal faizi ile davalıdan alınarak davacıya verilmesine, karar verilmiştir.
+Uyuşmazlık, iş kazası nedeni ile zarara uğrayan sigortalının geçici iş göremezlik dönemine ait maddi zararlarının, hesaplanan maddi tazminat miktarından tenzil edilip edilmediği noktasında toplanmaktadır.
+Dosyadaki kayıt ve belgelerin incelenmesinden; iş kazası sonucu davacının % 5,1 oranında sürekli iş göremezliğe uğradığı, olayın meydana gelmesinde, kazalı işçinin % 30, davalı işveren şirketin %70 oranında kusurlu oldukları, bilirkişi hesap raporunda geçici iş göremezlik ödeneği tenzil edilmeden 22.178,45 TL karşılanmamış maddi zararının bulunduğunun belirtildiği anlaşılmaktadır.
+Davanın bu yönüyle yasal dayanağını, 01.07.2012 tarihinde yürürlüğe giren 6098 sayılı Türk Borçlar Kanununu oluşturmaktadır. Kanunun 55. maddesinde, “ Destekten yoksun kalma zararları ile bedensel zararlar, bu Kanun hükümlerine ve sorumluluk hukuku ilkelerine göre hesaplanır. Kısmen veya tamamen rücu edilemeyen sosyal güvenlik ödemeleri ile ifa amacını taşımayan ödemeler, bu tür zararların belirlenmesinde gözetilemez; zarar veya tazminattan indirilemez.” hükmüne yer verilmiştir.
+Adalet Komisyonu'nun 55. madde gerekçesine göre; “sosyal güvenlik ödemelerinin, denkleştirme (indirim) işlevi görebilmesi, onun sorumluluğu doğuran olaya sebebiyet verenlere rücu edilebilmesine bağlıdır. Bu kural gereği, rücu edilemeyen sosyal güvenlik ödemeleri; teknik arıza, tam kaçınılmazlık hallerindeki ödemeler, bu tazminatlardan indirilemez. Bağlanan gelirlerin, işçinin kusuru ve kaçınılmazlık gibi nedenlerle rücu edilemeyen kısmı da indirilemez. Bir kısmı rücu edilemeyen miktar dahi denkleştirilemeyeceği gibi, zarar görenin kusuruna (müterafik kusura) yansıyan sosyal güvenlik ödemeleri, tahsis tarihinden sonra meydana gelen sosyal güvenlik ödemelerindeki artışlar, kısmi kaçınılmazlık ve teknik arıza halindeki ödemeler ve benzerleri rücu edilemediğinden bu miktarlar dahi denkleştirilemez.”
+Öte yandan, 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun 01.07.2012 tarihinde yürürlüğe girmiştir. Kanunun 2. maddesine göre “Türk Borçlar Kanununun kamu düzenine ve genel ahlaka ilişkin kuralları, gerçekleştirildikleri tarihe bakılmaksızın bütün fiil ve işlemlere uygulanır” Dairemizin ve giderek Yargıtay'ın yerleşmiş görüşleri, Kurumca bağlanan gelirlerin peşin sermaye değerinin ve geçici iş göremezlik ödeneklerinin hesaplanan zarardan indirilmesi, Kurumun rücu hakkının korunması ve mükerrer ödemeyi önleme ilkesine dayandığından, kamu düzenine ilişkin olarak kabul edilmiştir. Kaldı ki, 6098 sayılı Kanunun 55. maddesi de emredici bir hükme yer verdiğinden gerçekleştiği tarihe bakılmaksızın tüm fiil ve işlemlere uygulanmalıdır.
+Somut olayda, mahkemece SGK tarafından davacıya geçici iş göremezlik dönemi için yapılan ödemenin araştırılarak, bu ödeneğin rücuya kabil kısmının tazminat alacağından tenzili yoluna gidilmesi gerekirken, kanunun emredici hükmüne aykırı olacak şekilde geçici iş göremezlik ödeneğinin rücuya kabil kısmı tazminat alacağından indirilmeksizin yapılan hesabın hükme esas alınması hatalı olmuştur.
+Bu açıklamalar ışığında Mahkemece yapılacak iş, maddi tazminat hesabında geçici iş göremezlik ödeneğinin SGK’dan öğrenilerek rücuya kabil kısmını tazminat alacağından tenzil etmekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular dikkate alınmadan hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalı ...’nin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden davalıya iadesine 20/03/2018 gününde oybirliğiyle karar verildi
