@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2016/17145 E. , 2018/4923 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının reddine dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtay’ca incelenmesi davacılar vekilince verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 20/03/2018 günü taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece davanın reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.Dosyada bulunan kanıt ve belgelere ve özellikle dava konusu taşınmazın kamulaştırma evrakları ve fen bilirkişi raporuna göre dava konusu taşınmazın tamamına 1953 yılında el atıldığı ve 221 sayılı Kanunun 4.maddesine göre taşınmaz malikinin dava hakkının, bu Kanunun yürürlüğe girdiği tarihten itibaren 2 yıl sonra düşeceği hükmü gözönünde bulundurularak süresinde açılmayan davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.Davacılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz harcının Hazineye irad kaydedilmesine, aleyhine temyiz olunan davalı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 1.630,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 20/03/2018 gününde oybirliğiyle karar verildi.
