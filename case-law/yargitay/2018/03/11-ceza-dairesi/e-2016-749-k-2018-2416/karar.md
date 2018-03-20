@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/749 E. , 2018/2416 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği ve nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+1- Sanıklardan ..., ... ve ... haklarında kamu görevlisinin resmi belgede sahteciliği ve nitelikli dolandırıcılık suçlarından verilen beraat kararlarına yönelik katılan vekilinin temyiz talebinin incelenmesinde;
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA
+2- Sanıklar ..., ..., ..., ... ve ... haklarında kamu görevlisinin resmi belgede sahteciliği ve nitelikli dolandırıcılık suçlarından verilen beraat kararlarına yönelik katılan vekilinin temyiz talebinin incelenmesinde;
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanıklar ..., ..., ..., ... ve ...’a yüklenen “kamu görevlisinin resmi belgede sahteciliği'' ve “nitelikli dolandırıcılık” suçlarının yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabii olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nın 102/3. ve 102/4 maddelerinde öngörülen asli zamanaşımı sürelerinin, son kesici işlem olan sanıkların sorgularının yapıldığı tarihlerden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı Yasanın 102/3 ve 102/4 ile 5271 sayılı CMK’nın 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 20.03.2018 tarihinde oybirliği ile karar verildi.
