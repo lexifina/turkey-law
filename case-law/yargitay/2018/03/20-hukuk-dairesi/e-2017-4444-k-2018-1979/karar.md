@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2017/4444 E. , 2018/1979 K.
+
+"İçtihat Metni".....
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı dava dilekçesi ile..... 19 pafta, 58 ada, 2 sayılı parselde kayıtlı kat mülkiyetli apartman üzerinde yapılan incelemede, yeni arsa paylarının düzeltilerek tapuya tescilini talep ve dava etmiştir.
+Mahkemece mevcut arsa paylarının da o tarihlerdeki değerleri ile doğru orantılı bir şekilde düzenlenmediği, bulundukları kat, kat içerisindeki konumları, alanları, piyes sayıları gibi etken faktörlerin dikkate alınmadan arsa paylarının belirlendiği gerekçesiyle davanın kabulüne.....mahallesi, 58 ada 2 sayılı parselde tapuda kayıtlı taşınmazdaki mevcut arsa paylarının iptali ile yeni arsa payları belirlenmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dava, arsa payının düzeltilmesi istemine ilişkindir.
+634 sayılı Kat Mülkiyeti Kanununun 3. maddesi hükmüne göre; "kat mülkiyeti, bu mülkiyete konu olan anayapının bağımsız bölümlerinden her birine kat irtifakının kurulduğu tarihteki, doğrudan doğruya kat mülkiyetine geçilme halinde ise, bu tarihteki değeri ile oranlı olarak tahsis edilen arsa payının ortak mülkiyet esaslarına göre açıkça gösterilmesi suretiyle kurulur. Arsa paylarının bağımsız bölümlerin değeri ile oranlı olarak tahsis edilmediği hallerde, her kat maliki veya kat irtifakı sahibi, arsa payının düzenlenmesi için mahkemeye başvurabilir." Kanun gereğince; arsa payı düzenlemesinin yeniden yapılabilmesinin ilk şartı, arsa paylarının bağımsız bölümlerin değerleriyle oransız olarak belirlenmiş olmasıdır. Bu hususa dayalı istemlerde mahkeme tüm kanıtları değerlendirerek bağımsız bölümün değeri ile bölüme özgülenen arsa payını karşılaştırıp denklik sağlamaya çalışmalıdır. Söz konusu işlem yapılırken de bağımsız bölümlerin cinsi, bulunduğu kat, alanı, ısınma sistemi, aydınlanması, mimari kullanımı ve konumu, cephesi ve manzarası gibi hususlar değerlendirme için esas alınır. Değerlendirmeye esas alınacak tarihten sonraki imar durumu ile cins ve manzara değişiklikleri, bakım ve onarım çalışmaları nedenleriyle meydana gelen değer artış ve eksilmeleri dikkate alınmaz.
+Somut olayda, dava konusu taşınmazda 14.06.2006 tarihinde kat irtifakı kurulduğu, bilirkişi raporunda kat irtifakına geçiş tarihi olan 14.06.2006 tarihinde arsa paylarının orantılı olarak dağıtılmadığı belirtilmişse de; bağımsız bölümlerin değerinde ve dolayısıyla arsa paylarının tespitinde dikkate alınmayan bu nedenle arsa payları arasında orantısızlığa yol açan somut ve haklı nedenler ortaya konulmamıştır.
+
+.....
+
+Dava konusu taşınmazda 2006 yılında kat irtifakı kurulduğu dikkate alındığında aradan geçen süre zarfında taşınmazda arsa paylarına herhangi bir itiraz olmadığı, bağımsız bölümlerin, kat mülkiyetinin kurulduğu tarihteki değerlerinin yukarıda açıklanan unsurları ve bu belirlemeye göre tapu sicilinde kayıtlı arsa paylarında düzeltilmesi gereken bir yanlışlık olduğu konusunda mahkemece herhangi bir değerlendirme ve gerekçe içermeyen soyut ve genel ifadeli bilirkişi raporu esas alınarak hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 20/03/2018 günü oy birliği ile karar verildi.
