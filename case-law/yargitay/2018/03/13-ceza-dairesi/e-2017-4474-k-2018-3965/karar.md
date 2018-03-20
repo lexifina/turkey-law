@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2017/4474 E. , 2018/3965 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme, işyeri dokunulmazlığını ihlal
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında Konya 2. Çocuk mahkemesince 22.11.2012 tarihli ve 2011/962 Esas-2012/872 Karar sayılı karar ile mala zarar verme suçundan verilen hükmün Dairemizin 08.12.2014 tarih, 2014/13978- 34868 E-K sayılı ilamı ile reddine hırsızlık ve işyeri dokunulmazlığını ihlal suçlarından kurulan hükümlerin ise onanmasına karar verilerek kesinleştiği, sanığın, 13.12.2016 tarihli dilekçesi ile uzlaşma hükümlerinden yararlanmayı talep etmesi üzerine Mahkemece 14.12.2016 tarihinde 2011/962 Esas-2012/872 Karar sayılı kararın aynen infaza karar verildiği, sanığın ise 24.04.2017 tarihinde bu karara itiraz etmesi üzerine Mahkemece Yargıtay yolu açık olmak üzere talebin süreden reddine karar verilmesi üzerine karar sanık tarafından temyiz edilmişse de, hükümlülüklerin aynen infazına ilişkin verilen kararlar infaza ilişkin olduğundan, bu karara karşı 5275 sayılı Yasanın 98-101. maddeleri uyarınca itiraz yolu açık olup temyiz olanağı bulunmadığından, sanığın bu konudaki temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 317. maddesi gereğince reddine, 5271 sayılı CMK'nın 264/1. maddesi uyarınca yasa yolu ile merciinde yanılma, haklarını ortadan kaldırmayacağından, aynı maddenin 2. fıkrasına göre itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 20.03.2018 tarihinde oybirliği ile karar verildi.
