@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 37. Hukuk Dairesi",
+  "esas_no": "2018/550",
+  "karar_no": "2018/325",
+  "decision_date": "2018-03-20",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=424380500",
+  "source_id": "424380500",
+  "source_sha256": "9d89f0be3ecdfa5b030c6f07f88e4a51634aaa89c19bc05ef0db5204c8093d61",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:424380500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
