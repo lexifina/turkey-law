@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2016/2565 E. , 2018/1906 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : CMK 223/8. maddesi uyarınca düşme
+
+Bedelsiz senedi kullanma suçundan sanık hakkında açılan kamu davasının düşmesine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Suç tarihinin, bedelsiz kalan senedin icraya verildiği “26/06/2009” olmasına rağmen, gerekçeli kararda şikayet tarihi olan “06/12/2012” tarihinin suç tarihi olarak yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Katılanın, sanıktan satın aldığı borç para karşılığında suça konu 9.250 TL bedelli senedi verdiği, katılanın bir süre sonra borcu ödemesine rağmen sanığın suça konu senedi katılana geri vermeyerek oyaladığı ve suça konu senedin ödenmediği gerekçesi ile katılan aleyhine icra takibine başlayarak, bedelsiz kalan suça konu senedi tahsil etmeye çalıştığı, sanığın bu surette bedelsiz senedi kullanma suçunu işlediği iddia olunan somut olayda,
+Sanığa yüklenen ve TCK 156. madde de düzenlenen “bedelsiz senedi kullanma” suçunun takibinin şikayete bağlı bulunduğu, TCK 73. maddesinde de şikayet süresinin “fiil ve failin öğrenildiği günden itibaren 6 ay” olduğu ve şikayetin süresi içerisinde yapılıp yapılmadığının yargılama şartı olarak kabul edildiği, bu açıklamalar ışığında somut olay değerlendirildiğinde, suça konu senet ile ilgili olarak sanık tarafından icra takibi başlatıldığı ve katılan tarafından da 24/09/2009 tarihinde icra dosyasına borca itiraz da bulunulduğu, dolayısıyla katılanın en geç bu tarihte bedelsiz kalan senedin aleyhine olarak icra takibine konulduğunu öğrenmiş sayılacağı, bu şekilde yapılan icra takibinden haberdar olan katılanın, altı aylık şikayet süresi geçtikten sonra 03/12/2010 tarihinde sanık hakkında şikayetçi olduğu anlaşıldığından, süresinde yapılmış bir şikâyetin bulunmaması nedeniyle verilen düşme hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin her hangi bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün ONANMASINA, 20/03/2018 tarihinde oy birliğiyle karar verildi.
