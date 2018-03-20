@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/24035 E. , 2018/2330 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, 6552 sayılı Yasa çerçevesinde yapılandırma başvurusunun reddine ilişkin kurum işleminin iptali istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosya kapsamı incelendiğinde, kesinleşen hizmet tespiti davası sonrası prim borçlarının ödenmesi yönünde 6552 sayılı Yasa’dan yararlanma talebinin, davalı kurum tarafından hizmet tespitine ilişkin kararın 25.12.2014 tarihinde ortaya çıktığı ve ilgili yapılandırma kanununun 30.04.2014 tarihine kadar olan borçlara ilişkin olduğundan bahisle reddedildiği, dosya içeriğinden davacının 02.02.2015 tarihinde bu talebini posta yoluyla gönderdiğini iddia ettiği, mahkemece, söz konusu mahkeme hükmünün ilgili yasa sonrasında ortaya çıkması nedeniyle davanın reddine karar verilmiş ise de, söz konusu hüküm eksik araştırmaya dayalıdır.
+6552 sayılı Kanununu 81. maddesi düzenlemesi ile 5510 sayılı Yasaya eklenen geçici 60. maddesinde kuruma başvuru yapılması için gerekli süre, 24/11/2014 tarihli ve 2014/7016 sayılı Bakanlar Kurulu Kararı Eki Kararın 1 inci maddesiyle (bu maddede yer alan başvuru süresi ile ilk taksit ödeme süresi, sözkonusu maddenin birinci fıkrasının (d) bendi hükümlerine ilişkin süreler hariç olmak üzere, aynı maddede belirtilen sürelerin bitiminden itibaren bir ay uzatılmıştır.) uzatılmış olup, öncelikle davacının bu kanun kapsamından yararlanabilmesi için başvurusunun süresinde olup olmadığı araştırılıp sonucuna göre hüküm kurulması gerekirken, yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm sair yönler incelenmeksizin bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle sair yönler incelenmeksizin BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 20.03.2018 tarihinde oybirliği ile karar verildi.
