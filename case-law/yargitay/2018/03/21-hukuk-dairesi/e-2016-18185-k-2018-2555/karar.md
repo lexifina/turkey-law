@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2016/18185 E. , 2018/2555 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, 77.734,99 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalılardan ...Tic.Ltd.Şti, ... Mirasçıları ... Vs. ve ... vekillerince istenilmesi ve de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 20/03/2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ...Tic.Ltd.Şti, ... Mirasçıları ... Vs. ve ... vekilleri Avukat ... geldi. Davacılar ile diğer davalı adına gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, davacı çocukların karar başlığında gösterilmemesi mahallinde her zaman düzeltilebilecek maddi hata olduğundan, davalılardan ...Tic.Ltd.Şti, ... Mirasçıları ... Vs. ve ... vekillerinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle sonucu itibariyle usul ve kanuna uygun olan hükmün temyiz edenlerin sıfatına, temyiz kapsam ve nedenlerine göre ONANMASINA, aşağıda yazılı temyiz harcının temyiz edenlere yükletilmesine, 20/03/2018 gününde oybirliğiyle karar verildi.
