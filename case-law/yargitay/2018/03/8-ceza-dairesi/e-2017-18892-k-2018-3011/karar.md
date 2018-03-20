@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/18892 E. , 2018/3011 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme suçundan sanık ... hakkında 11.02.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1-a madde ve fıkrası uyarınca hükümlülüğüne dair; IĞDIR 2. Asliye Ceza Mahkemesinin 09.09.2014 gün ve 2014/175 esas, 2014/279 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mahkemenin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre sanığın, eksik inceleme üzerine karar verildiğine yönelik sair itirazlarının reddine, ancak;
+Adli para cezasının yerine getirilmemesi halinde 6545 sayılı Kanunla değişik 5275 sayılı Kanunun 106/3. maddesi uyarınca infaz aşamasında resen uygulama yapılabileceği nazara alındığında hüküm fıkrasında TCK.nun 52/4. maddesi gereğince, infazı kısıtlar biçimde ihtarat yapılması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden “taksitlerden birinin süresinde ödenmemesi halinde geri kalan kısmın tamamının tahsiline, ödenmeyen adli para cezasının hapse çevrilmesine, bu hususun sanığa ihtarına, (ihtar edildi)” ibaresinin çıkartılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.03.2018 gününde oybirliğiyle karar verildi.
