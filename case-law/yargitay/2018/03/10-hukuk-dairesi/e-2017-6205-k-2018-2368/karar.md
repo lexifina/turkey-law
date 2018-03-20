@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2017/6205 E. , 2018/2368 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... San. Tic. Ltd. Şti. adına Av. ...
+aralarındaki dava hakkında ... . Asliye Hukuk (İş) Mahkemesinden verilen 25/01/2017 günlü ve 2015/417 E. - 2017/11 K. sayılı hükmün, taraf avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Rücuan tazminat istemli davada davacı ... vekili tarafından 28.12.2017 tarihli temyiz dilekçesi verilirken maktu temyiz karar harcı ve temyiz başvuru harcı yatırılması gerekirken, temyiz harçlarının tahsil edilmediği anlaşılmakla, temyiz harcının yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirimesi ve çıkartılan muhtıraya rağmen temyiz harcının tamamlanmaması halinde temyiz isteğinin reddi hususunda bir karar verilerek yöntemince tebliğ edildikten sonra, bu karar yönünden temyiz süresi geçtikten sonra, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan geri gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazın bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 20/03/2018 gününde oybirliğiyle karar verildi.
