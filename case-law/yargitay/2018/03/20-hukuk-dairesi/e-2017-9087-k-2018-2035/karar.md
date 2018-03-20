@@ -1,0 +1,7 @@
+20. Hukuk Dairesi 2017/9087 E. , 2018/2035 K.
+
+"İçtihat Metni".....
+Taraflar arasındaki arsa paylarının düzeltilmesi davasından dolayı yerel mahkemece verilen yukarıda gün ve sayısı yazılı hükmün; Dairenin 10/05/2017 gün ve 2017/2925 E- 2017/4199 K. sayılı kararıyla onanmasına karar verilmiş, davalılar vekili tarafından kararın düzeltilmesi istenilmiş, mahkemece kararın düzeltilmesi dilekçesinin süreden reddine karar verilmiş, ret kararı temyiz edilmiş olmakla dosya içindeki tüm belgeler incelenip gereği düşünüldü
+KARAR
+
+Tarafların kararın düzeltilmesi dilekçeleri hakkında: 6100 sayılı HMK'nın 6217 sayılı Kanunla eklenen geçici 3. madde uyarınca halen yürürlükte bulunan HUMK’nın 440. ve devamı maddelerinde; temyiz yoluna süresi geçtikten sonra yapılan başvurunun HUMK'nın 432. maddesi uyarınca mahkemece temyiz dilekçesinin reddine karar verileceğine ilişkin bir hüküm bulunmadığından yerel mahkemelerin, kararın düzeltilmesi dilekçelerinin süre yönünden reddine karar verme yetkisi yoktur. Açıklanan nedenlerle temyiz dilekçesinin kabulü ile mahkemenin 10.07.2017 tarih ve 2014/841 E-2016/269 K. sayılı EK KARARININ KALDIRILMASINA, karar verildikten sonra dosyanın incelenmesinde davacılar vekiline onama ilamının 09.06.2017 tarihinde tebliğ edildiği, kararın düzeltilmesi dilekçesinin ise 29.06.2017 tarihinde verildiği anlaşılmakla, HUMK'nın 440/I fıkrasına göre kararın düzeltilmesi süresi geçmiş olduğundan süre bakımından dilekçenin REDDİNE, karar düzeltme harcının istek halinde iadesine 20/03/2018 gününde oybirliği ile karar verildi.
