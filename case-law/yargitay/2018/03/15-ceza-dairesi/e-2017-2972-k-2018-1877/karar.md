@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/2972 E. , 2018/1877 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötütye kullanma
+HÜKÜM : 5237 sayılı TCK’nın 155/2, 62, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Katılan firma tarafından finansal kiralama sözleşmesi ile bir adet iş makinasının sanığa verildiği, ancak sanığın muaccel olan kiralama bedelini ödememesi nedeni ile kiralama sözleşmesinin feshi ve aracın iadesi için sanığa ihtarname çekildiği ayrıca aracın teslimi için ihtiyati tedbir kararı alındığı, kararın infazı için aracın bulunduğu adrese gidildiğinde aracın yerinde bulunmadığı, sanığın aracı katılan firmaya iade etmediği ve bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+Suç tarihinde yürürlükte bulunan mülga 3226 sayılı Finansal Kiralama Kanunundaki sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın kira konusu aracı ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında; 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesinin 3. fıkrasında yer alan düzenleme de nazara alınarak eylemin, 5237 sayılı TCK'nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu halde yazılı şekilde TCK'nın 155/2 maddesi gereğince mahkûmiyet hükmü kurulması,
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 20.03.2018 tarihinde oybirliği ile karar verildi.
