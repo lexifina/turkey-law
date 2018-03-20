@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/11624 E. , 2018/1855 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, bilişim sistemindeki verileri bozma, yok etme, erişilmez kılma, veri yerleştirme
+HÜKÜM : 2 kez TCK'nın 158/1-f, 35/1, 62, 52/2, 53 maddeleri gereğince mahkumiyet
+TCK'nın 244/2, 62, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve bilişim sistemindeki verileri bozma, yok etme, erişilmez kılma, veri yerleştirme suçlarından sanığın mahkumiyetine ilişkin hükümler, o yer Cumhuriyet Savcısı ve sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, olay tarihinde katılan ...'nın MSN şifresini kırarak, katılanın arkadaş listesinde bulunan şikayetçiler ... ve ... ile yazışarak şikayetçi ...'dan kendi T.C. kimlik numarasını vererek 250 TL para göndermesini, şikayetçi ...'dan ise kendi adına kayıtlı cep telefonu hattını vererek 10 TL ve 200 TL para yatırmasını istediği, şikayetçiler ...ve ...'nin durumdan şüphelenip katılan ...'u aradıklarında hesabın şifresinin kırıldığını öğrendikleri, bu suretle sanığın şikayetçiler ...ve ...'a karşı teşebbüs aşamasında kalan bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık suçunu ve katılan ...'ya yönelik ise bilişim sistemindeki verileri bozma, yok etme, erişilmez kılma, veri yerleştirme suçunu işlediği tüm dosya kapsamından anlaşıldığından mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Sanığın eylemlerinin ayrı suçları oluşturması karşısında; tebliğnamedeki eylemin sadece nitelikli dolandırıcılık suçunu oluşturduğu yönündeki düşüncesine ve yine her ne kadar dosya arasındaki adli sicil kaydında sanığın Çorlu 2.Asliye Ceza Mahkemesi'nin 2010/493 E. 2011/825 K sayılı ilamı ile sanığın basit dolandırıcılık suçundan almış olduğu cezasının tekerrüre esas olduğu anlaşılmış ise de, alınan güncel sabıka kaydında bu ilamın gözükmemesi ve başka da tekerürre esas sabıkası bulunmaması karşısında TCK'nın 58. maddesinin uygulanması gerekçesiyle bozma isteyen düşünceye de iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; o yer Cumhuriyet Savcısı ve sanığın temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 20/03/2018 tarihinde oybirliğiyle karar verildi.
