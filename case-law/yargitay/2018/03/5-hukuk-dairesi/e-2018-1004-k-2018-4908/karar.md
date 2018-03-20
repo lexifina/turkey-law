@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2018/1004 E. , 2018/4908 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ile taşınmazların davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ile taşınmazların davacı idare adına tescili istemine ilişkindir.Her ne kadar, mahkemenin kararına 16/03/2012 tarihinde kesinleşme şerhi verilmiş ise de; dosya içindeki bilgi ve belgelerden davalı ... 09/12/1993 tarihinde öldüğü anlaşıldığından, bu davada yapılan tebligatlar geçersiz olup, mirasçılarının temyiz talebinin süresinde olduğunun kabulü ile mahkemenin kesinleşme şerhinin kaldırılmasına karar verildikten sonra yapılan incelemede;Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki taşınmazlara emsal karşılaştırması yapılarak değer biçilmesi yöntem itibariyle yasa hükümlerine uygundur.
+Bu nedenle; davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalılar vekilinin temyizine gelince;Dava konusu taşınmazlar özel parselasyon sonucu yol vs kesintisi de yapılmak suretiyle oluşmuş parsellerdir. Bu nedenle, emsal karşılaştırması yapılmak suretiyle belirlenen miktardan düzenleme ortaklık payı düşülmemesi gerekirken, indirim yapılmak suretiyle az bedele hükmedilmesi,Doğru görülmemiştir.Davalılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davalılardan peşin alınan temyiz harcının istenildiğinde iadesine, davacı idareden peşin alınan temyiz ve taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 20/03/2018 gününde oybirliğiyle karar verildi.
