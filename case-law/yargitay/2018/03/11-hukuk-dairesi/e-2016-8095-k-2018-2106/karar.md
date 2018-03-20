@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/8095 E. , 2018/2106 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 19.03.2015 gün ve 2014/49-2015/47 sayılı kararı onayan Daire’nin 24.02.2016 gün ve 2015/7649-2016/1984 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalının 2002/00147 tasarımın tescili için 29.01.2002 tarihinde ...’ye başvurduğunu, davalının birinci 5 yıllık koruma süresinin bitiminde tasarımını yenilemediğini, 554 KHK uyarınca 31.01.2007 tarihine kadar normal ücretle 30.06.2007 tarihine kadar ek ücret ödemek sureti ile tasarımını yenileyebilme hakkının olduğunu, davalının 2002 00147 nolu tasarımının koruma süresinin 30.06.2007 tarihinde dolduğunu bu tasarıma karşı 5 yıllık hükümsüzlük dava açma süresinin 30.06.2012 tarihinde biteceğini, bu sebeple bu davanın süresinde açıldığını, davalının dava konusu tasarımının bilgilenmiş kullanıcı nezdinde yenilik ve ayırt edicilik özelliğinden yoksun olduğunu ileri sürerek, davalı adına tescilli tasarımın hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizin 24.02.2016 tarihli ilamı ile değişik gerekçeyle onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/.... maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, tarihinde oybirliğiyle karar verildi.
