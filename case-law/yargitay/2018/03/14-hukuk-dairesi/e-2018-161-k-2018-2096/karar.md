@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2018/161 E. , 2018/2096 K.
+
+"İçtihat Metni"....
+Davacı vekili tarafından, davalılar aleyhine 06.07.2012 gününde verilen dilekçe ile tapu iptali ve tescil talebi üzerine yapılan muhakeme sonunda; davanın kısmen kabulüne dair verilen 11.03.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davalı ... vekili tarafından istenilmekle, tayin olunan 20.03.2018 günü için yapılan tebligat üzerine temyiz eden gelmedi. Karşı taraftan davacı vekili Av. ... geldi. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra açık duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KA R A R
+Davacı vekili, davacı ve davalılar murisi....arasında 16.04.2004 tarihli gayrimenkul satış vaadi sözleşmesi gereğince .... 377, 479, 2753, 553, 573, 584, 592, 593 ve 599 parsel sayılı taşınmazların satışının vaadedildiğini, satış bedelinin ödendiğini ileri sürerek tapu iptali ve tescil isteminde bulunmuştur.
+Davalı ... vekili, davanın reddini savunmuştur.
+Davalı ... vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulüne,.... 377, 479, 553, 573, 584, 592, 593, 599 sayılı parsellerdeki davalılar adına olan payların iptaliyle davacı adına tesciline, 2753 no'lu parsel açısından açılan davanın feragat nedeniyle reddine karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+Kaynağını Borçlar Kanununun 22. maddesinden alan taşınmaz satış vaadi sözleşmeleri, Borçlar Kanununun 213. maddesi ile Türk Medeni Kanununun 706. ve Noterlik Kanununun 89. maddesi hükümleri uyarınca noter önünde re’sen düzenlenmesi gereken, bir başka anlatımla geçerliliği resmi şekil şartına bağlı kılınan, tam iki tarafa borç yükleyen ve kişisel hak sağlayan sözleşme türüdür. Vaat alacaklısı, taşınmaz satış vaadi sözleşmesi ile mülkiyet devir borcu yüklenen satıcıdan edim yerine getirilmediğinde Türk Medeni Kanununun 716. maddesi uyarınca açacağı tapu iptali ve tescil davasında borcun hükmen yerine getirilmesini isteyebilir.
+Somut olayda; davaya konu 16.04.2004 tarihli satış vaadi sözleşmesi davacı ile davalıların murisi.....arasında imzalanmış olup dava konusu taşınmazların tapu kayıtlarına göre.....n dava konusu taşınmazlarda ....n intikalen gelen 1/28 pay sahibi olduğu anlaşıldığından mahkemece davalıların dava konusu olmayan tüm payların iptaliyle davacı adına tesciline karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 20.03.2018 tarihinde oybirliği ile karar verildi.
