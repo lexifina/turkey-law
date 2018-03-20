@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/19827 E. , 2018/2883 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar ... ve ...'ın ortağı olduğu...Mahsulatçılık ... ve Limited Şirketi'nin vekaletnamesi ile ... müşaviri sanık ...'nın ...'ne beyanda bulunduğu, şirketin 05.05.2008 tarih ... numaralı EUR-1 sayılı serbest dolaşıma giriş beyannamesi ile Baso Doo firmasından ceviziçi ithal ettiği, belgelerin beyan sahibi olarak dosyada Türkiye ile Bosna Hersek arasında imzalanan Serbest ... Anlaşması gereğince Bosna Hersek Makamları'nca düzenlenen EUR-1 belgeleri gereği vergi indiriminden yararlandığı ancak ithal edilen ceviziçlerinin Bosna Hersek menşeli olmadığının tespit edildiğinin bildirilmesi karşısında, resmi makamlar aracılığıyla Bosna Hersek'te bulunan Baso Doo isimli firma yetkililerinin araştırılarak böyle bir satışı gerçekleştirip gerçekleştirmediklerine ilişkin beyanlarının alınması ile firmanın resmi belge ve defterleri incelenerek ihracata ekli faturaların defterlere işlenip işlenmediğinin tespit edilmesi, dosyaya celbedilen ... numaralı tır karnesinde eşyanın hareket yeri Sırbistan olarak belirtildiğinden Sırbistan Resmi Makamlarından anılan firmaların çıkış kayıtlarının istenilerek sonucuna göre sanıkların hukuki durumlarının ayrı ayrı tayin ve takdiri gerekirken eksik araştırmaya dayalı yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan ... vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 20.03.2018 tarihinde oybirliğiyle karar verildi.
