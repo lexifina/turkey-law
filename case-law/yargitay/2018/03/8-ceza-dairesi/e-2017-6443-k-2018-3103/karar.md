@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/6443 E. , 2018/3103 K.
+
+"İçtihat Metni" Muhafaza görevini kötüye kullanma suçundan sanık ... hakkında 29.12.2008 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Yargıtay 16. ceza dairesince bozulması üzerine, 5237 sayılı Yasanın 289/1, 62. madde ve fıkraları uyarınca hükümlülüğüne dair; ANKARA 44. Asliye Ceza Mahkemesinin 03.05.2016 gün ve 2016/82 esas, 2016/284 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 21.03.2018 gününde oybirliğiyle karar verildi.
