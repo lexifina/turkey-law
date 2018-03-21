@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/29722 E. , 2018/2895 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Genel haciz yoluyla başlatılan takipte borçlu, kendisine tebliğ edilen ödeme emrinin ekinde takibe dayanak faturaların eklenmediğini belirterek takibin durdurulmasını ve ödeme emrinin iptalini talep etmiş, mahkemece icra takip dosyasında borçlunun yasal süresi içerisinde ibraz edilen itiraz dilekçesine istinaden borçlu yönünden takibin durdurulmasına karar verildiğinden dolayı iş bu davayı açmasında hukuki bir yarar bulunmaması gerekçesiyle istemin reddine karar verilmiştir.
+Takibin bir belgeye dayanması halinde, belgenin tasdikli bir örneğinin ödeme emrine eklenerek gönderilmesi İİK.nun 61/1.maddesinin öngördüğü yasal zorunluluktur. Borçlunun bu yöne ilişkin başvurusu İİK.nun 16.maddesi kapsamında şikayet olup icra mahkemesince yapılmasında yasaya aykırılık yoktur.
+O halde mahkemece davanın esasının incelenerek sonucuna göre bir karar verilmesi gerekirken takibin borçlunun itirazı nedeni ile durduğu bu nedenle de ödeme emrinin iptalinin istenmesinde hukuki yarar bulunmadığı gerekçesi ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/03/2018 gününde oybirliğiyle karar verildi.
