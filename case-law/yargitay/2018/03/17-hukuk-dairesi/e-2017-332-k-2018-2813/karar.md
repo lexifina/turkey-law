@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/332 E. , 2018/2813 K.
+
+"İçtihat Metni"Davacı ... AŞ ile davalılar ... ve ... arasındaki dava hakkında ... 12 Asliye Hukuk Mahkemesinden verilen 29.05.2014 tarih, 2013/15 E- 2014/276 K sayılı hüküm Dairemizin 11/10/2016 gün, 2014/17157 Esas ve 2016/8802 sayılı Kararı ile onanmasına karar verilmiş olup bu kez süresi içinde davacı ... AŞ vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+K A R A R-
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK. nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 14,00 TL kalan red harcının karar düzeltme isteyen davacıdan alınmasına 21.3.2018 tarihinde oybirliğiyle karar verildi.
