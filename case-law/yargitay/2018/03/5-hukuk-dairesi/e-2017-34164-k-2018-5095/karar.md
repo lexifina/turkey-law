@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2017/34164 E. , 2018/5095 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacılar vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.Mahkemece davanın reddine karar verilmiş, hüküm davacılar vekilince temyiz edilmiştir.Dosyadaki bilgi ve belgelere göre; davacılar murisleri ... ve ...’ye kamulaştırma evraklarının usulüne uygun tebliğ edildiği ve ... tarafından ...Asliye Hukuk Mahkemesi’nin 1974/224E.-1976/51K. ve 1974/185E.-1976/50K sayılı dosyaları ile açılan tenkis-i bedel davalarının kabulüne karar verildiği anlaşılmakla, dava konusu taşınmaza ilişkin kesinleşmiş geçerli bir kamulaştırma işlemi bulunduğundan ve kamulaştırmasız el atmadan söz edilemeyeceğinden davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.Davacılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 21/03/2018 gününde oybirliğiyle karar verildi.
