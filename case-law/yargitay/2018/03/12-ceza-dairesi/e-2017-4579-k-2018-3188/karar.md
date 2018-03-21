@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/4579 E. , 2018/3188 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : TCK'nın 134/2, 62/1, 53/1-2-3, 51. maddeleri gereğince mahkumiyet
+
+Özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'in ikrarı içeren savunmasına, mağdur ...'nın tanık ...'ın anlatımıyla da doğrulanan beyanlarına, şikayete konu resimler ile dosya kapsamına göre; sanık ...'in, kendisinden ayrılıp tanık ... ile arkadaş olan mağdur ...'ya tepki olarak, mağdurla beraber oldukları dönemde elde ettiği mağdurun bilgisi dahilinde çekilmiş fiziksel mahremiyetine ilişkin görüntülerini, mağdurun rızası dışında, whatsapp adlı program üzerinden tanık ...'a göndermesi biçiminde sübut bulan ve iddianamede TCK'nın 136/1. madde ve fıkrasındaki verileri hukuka aykırı olarak verme veya ele geçirme suçunu oluşturduğu iddia edilen eyleminin, ek savunma hakkı verilen TCK'nın 134/2. madde ve fıkrasındaki özel hayatın gizliliğini ihlal suçunu oluşturduğuna, temel cezanın asgari hadden belirlenerek, sanık hakkında TCK'nın 62. maddesinin uygulanmasına ve sanığa hükmedilen hapis cezasının ertelenmesine dair yerel mahkemenin kabulünde bir isabetsizlik görülmemiş; Anayasa Mahkemesinin TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilmiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sübuta, katılan vekilinin erteleme hükümlerinin uygulanmasına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 21.03.2018 tarihinde oybirliğiyle karar verildi.
