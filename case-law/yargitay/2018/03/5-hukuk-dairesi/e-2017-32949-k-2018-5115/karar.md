@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2017/32949 E. , 2018/5115 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.Arsa niteliğindeki ... İli, ... İlçesi, ... Mahallesi 58 ada 2 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dört ay içerisinde sonuçlandırılamayan davada, bozmadan önce tespit edilen kamulaştırma bedelinden acele el koyma bedelinin mahsubundan sonra kalan fark bedele 11.05.2014 tarihinden ilk karar tarihine kadar yasal faiz işletilmesi gerektiğinin düşünülmemesi,Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 2 nolu bendinin sonuna (acele el koyma dosyasında yatırılan 131.000,00-TL'nin mahsubu ile bakiye 42.775,43-TL'ye 11.05.2014 tarihinden ilk karar tarihi olan 15.10.2014 gününe kadar geçen süre için yasal faiz yürütülmesine,) ibaresinin eklenmesine,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 21/03/2018 gününde oybirliğiyle karar verildi.
