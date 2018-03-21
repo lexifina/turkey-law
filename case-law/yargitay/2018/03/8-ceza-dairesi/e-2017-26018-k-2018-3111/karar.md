@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/26018 E. , 2018/3111 K.
+
+"İçtihat Metni" Bilişim suçu ve hakaret suçlarından sanık ... hakkında 06.02.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 244/1, 243/1, 125/2. maddeleri ve fıkraları uyarınca beraatine dair; HANİ Asliye Ceza Mahkemesinin 20.09.2017 gün ve 2015/62 esas, 2017/124 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi katılan vekili tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+1- Sanığa yüklenen bilişim suçunun mağduru... olup bu suçtan doğrudan zarar görmeyen şikayetçinin, açılan davaya katılma ve hükmü temyize hak ve yetkisi bulunmadığından şikayetçi adına vekilinin, kurulan hükme yönelik temyiz isteminin CMUK.nun 317. maddesi gereğince REDDİNE,
+2- Katılan vekilinin hakaret suçuna yönelik temyizine gelince:
+Bozmaya uyularak yapılan yargılama sonucunda, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK.nun 253. maddesi ile uzlaştırma hükümleri yeniden düzenlendiği ve sanığın eylemine uyan 5237 sayılı TCK.nun 125/1-2.maddelerinde düzenlenen suçun, hüküm tarihinde uzlaştırma kapsamında bulunduğunun dikkate alınmaması, usulüne uygun şekilde uzlaştırma işlemi yapılıp uzlaşmanın sağlanamaması halinde de şikayetçi...'e ait MSN adresinin şifresini ele geçirerek onun adına hakaret içeren yazılar yazdığı tüm dosya kapsamından anlaşılan sanığın mahkumiyeti yerine beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 21.03.2018 gününde oybirliğiyle karar verildi.
