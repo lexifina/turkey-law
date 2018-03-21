@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2017/4021 E. , 2018/3598 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın adli sicil kaydında yazılı olan ve tekerrüre esas alınan Ankara 13. Asliye Ceza Mahkemesi'nin 2008/75 Esas ve 2008/760 Karar sayılı ilamına konu suçun 5237 sayılı TCK'nın 141/1. maddesinde yazılı hırsızlık suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alınan bu suçtan dolayı uyarlama yargılaması yapılıp yapılmadığı araştırılarak, uzlaşma gerçekleştiği takdirde sanığın adli sicil kaydında yer alan ve daha az cezayı içeren Alanya 1. Asliye Ceza Mahkemesi'nin 10.04.2007 tarih, 2006/213 Esas ve 2007/248 Karar sayılı mahkumiyetinin tekerrür uygulamasına esas alınması gerektiği, uzlaşma gerçekleşmediği takdirde karar uyarınca Ankara 13. Asliye Ceza Mahkemesi'nin 2008/75 Esas ve 2008/760 Karar sayılı mahkumiyetinin tekerrür uygulamasına esas alınması gerektiğinin, infaz aşamasında mahallinde gözetilmesi mümkün görüldüğünden tebliğnamede bozma isteyen görüşe iştirak edilmemiş ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08.10.2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararları da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve Hakimin takdirine göre, sanık ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 21.03.2018 tarihinde oybirliğiyle karar verildi.
