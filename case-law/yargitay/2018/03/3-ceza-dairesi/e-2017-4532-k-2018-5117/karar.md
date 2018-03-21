@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2017/4532 E. , 2018/5117 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanıklar müdafiin temyiz dilekçesinin içeriğine göre, sanıklar hakkında kasten yaralama suçundan kurulan mahkumiyet hükümlerini temyiz ettiği; hakaret ve tehdit suçundan kurulan beraat hükümlerine yönelik temyiz isteminin bulunmadığı, yerel mahkemece beraat hükümlerinin kesinleştirildiği anlaşılmakla yapılan incelemede;
+1) Sanıklar ... ve ... hakkında katılan ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıklar müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+2) Sanık ... hakkında katılan ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a) Sanığın mükerrir olduğu gerekçesi ile TCK'nin 58/3. maddesi gereğince TCK'nin 86/2. maddesindeki seçimlik cezalardan hapis cezasının tercih edildiği ve adli sicil kaydında tekerrüre esas olabilecek başka sabıkasının bulunmadığı da gözetildiğinde, sanık hakkında tekerrüre esas alınan Akyaka Asliye Ceza Mahkemesi'nin 18.06.2008 tarih ve 2007/70 Esas - 2008/42 Karar sayılı ilamıyla sanığın 5237 sayılı TCK'nin 116/4. maddesi gereğince nitelikli olarak konut donulmazlığını ihlal ve TCK'nin 106/1-1. cümlesi gereğince tehdit suçundan cezalandırılmasına karar verildiği ancak; 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi gereğince uzlaşma hükümleri yeniden düzenlenerek, sanık hakkında tekerrüre esas alınan suçların da uzlaşma kapsamına alındığı anlaşılmakla; TCK'nin 2. ve 7. maddeleri de gözetilerek, sanık hakkında tekerrüre esas alınan hükme ilişkin uzlaştırma işlemi yapılıp yapılmadığı mahkemesinden sorularak, sonucuna göre sanık hakkında TCK'nin 58. maddesinde düzenlenen tekerrür hükümlerinin uygulanıp uygulanmayacağının belirlenmesinde zorunluluk bulunması,
+b) Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı Kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 21.03.2018 gününde oybirliğiyle karar verildi.
