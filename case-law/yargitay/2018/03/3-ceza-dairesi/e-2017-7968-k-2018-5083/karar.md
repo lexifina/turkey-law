@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2017/7968 E. , 2018/5083 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Müştekinin boşanmış olduğu eşinin kız kardeşi .... ile sanığın arkadaşlık ettiği, sanık boşanmış olduğundan bu ilişkiden ....’in ailesinin rahatsız olduğu ve kızlarından haber alamadıkları için yanlarında müşteki de olduğu halde bu konuda konuşmak üzere sanığa ait iş yerine gittikleri, müştekinin boşanmış olduğu eşi ....’nun cep telefonuna kız kardeşi tarafından suç tarihinde gönderilen "abla yolla fena olay olur. .... abi de geliyo öldürürler yemin ederim" ve "abla yolla bak kötü şeyler olacak" şeklindeki kısa mesajlar gönderdiği, suç yerinde taraflar arasında çıkan tartışmanın kavgaya dönüştüğü ve müştekinin Denizli Adli Tıp Şube Müdürlüğünün 19/09/2014 tarih ve 1886 no. lu raporuna göre “kalbin apeksinde LAD'nin 1 cm solunda 0,5 cm'lik çok yüzeyel epirkardiyal sıyrık şeklinde” delici-kesici alet yaralanması ile yaşamsal tehlike geçirecek şekilde yaralandığı olayda, sanığın eyleme bağlı olarak ortaya çıkan kastının öldürmeye yönelik olup olmadığı hususunda delilleri takdir etmenin Ağır Ceza Mahkemesinin görevine girdiği gözetilmeden yaralama suçundan yazılı şekilde hüküm kurulması,
+2) Kabul ve uygulamaya göre; Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 1412 sayılı CMUK'un 326/son maddesi gereğince kazanılmış hakları saklı kalmak kaydı ile 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 21.03.2018 gününde oybirliğiyle karar verildi.
