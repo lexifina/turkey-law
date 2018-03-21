@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2016/5362 E. , 2018/2119 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve...Basın ve Basım Sanayi Ticaret A.Ş. aleyhine 14/04/2014 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırıdan kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 02/06/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının davalı ...’a yönelik temyiz itirazları reddedilmelidir.
+2-Davacının davalılardan ... Basın ve Basım Sanayi Ticaret A.Ş.'ye yönelik temyiz itirazlarının incelenmesinde;
+Dava, basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili, ... Gazetesi'nin 23/03/2014 tarihli nüshasının Pazar ekinde ve internet sayfasında davacının murisleri hakkında yapılan haberin, kişilik haklarına saldırı oluşturduğunu belirterek, uğradığı manevi zararın giderilmesi isteminde bulunmuştur.
+Davalılar, davanın reddi gerektiğini savunmuştur.
+Mahkemece, dava konusu haberin kişilik haklarını zarara uğratacak nitelikte olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+03/10/2016 tarih ve 675 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler Hakkında Kanun Hükmünde Kararname’nin “Dava ve takip usulü” başlıklı 16/1. maddesinde 20/07/2016 tarihli ve 2016/9064 sayılı Bakanlar Kurulu Kararıyla ülke genelinde ilan edilen olağanüstü hal kapsamında yürürlüğe konulan kanun hükmünde kararnameler gereğince kapatılan kurum, kuruluş, özel radyo ve televizyonlar, gazete, dergi, yayınevi ve dağıtım kanalları ile bunların sahibi gerçek veya tüzel kişiler aleyhine 17/08/2016 tarihinde önce açılan davalar ile bu kapsamda Hazine ile ... Genel Müdürlüğüne husumet yöneltilen davalarda mahkemelerce, 15/08/2016 tarihli ve 670 sayılı Olağanüstü Hal Kapsamında Alınması Gereken Tedbirler Hakkında Kanun Hükmünde Kararname’nin 5. maddesi uyarınca dava şartı yokluğu nedeniyle ret kararı verileceği düzenlenmiştir.
+Davalı ... Basın ve Basım Sanayi Ticaret A.Ş.’nin 668 sayılı KHK’de yer aldığı ve kapatıldığı anlaşıldığından, dava hakkında 675 sayılı KHK’nın 16. maddesi kapsamında değerlendirme yapılabilmesi için kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenlerle davalı ... Basın ve Basım Sanayi Ticaret A.Ş. yönünden BOZULMASINA, davacının davalı ...’a yönelik temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 21/03/2018 gününde oybirliğiyle karar verildi.
