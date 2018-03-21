@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2016/2450 E. , 2018/1962 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ...Geri Dönüşüm... Nakliyatı Turizm. Petr.İnş. Taah. Onr. Teks. Ürn. İth, İhr. Tic. Ltd Şti isimli şirketin yetkilisi olup; sanık ile ... ilinden... isimli kişiden alınan 11.350 kg ağırlığındaki hurda malzemeyi nakletmek üzere anlaştıkları ancak malzemenin ... ilinden sanığın abisi üzerine kayıtlı olan ... plakalı araca yüklenmesine rağmen kendisine teslim edilmediği; bu şekilde sanığın üzerine atılı suçu işlediği iddia edilen olayda;
+Dosya kapsamından Bolu 1. Asliye Ceza Mahkemesi 2011/496 E. 2012/597 K. sayılı ilamı ile ...'un beraatine, aynı suçtan ... hakkında suç duyurusunda bulunulmasına karar verilerek temyize konu davanın açıldığı,UYAP sistemi üzerinden yapılan incelemede; Bolu 1. Asliye Ceza Mahkemesi’nin 29/05/2012 tarih, 2011/496 (E) ve 2012/597 (K) sayılı hükmünün Yargıtay 23. Ceza Dairesi’nin 01/03/2016 tarih 2015/733 E. 2016/2162 K. sayılı kararı ile eksik inceleme ile beraat hükmü verildiği gerekçesiyle bozulmasına karar verildiği anlaşılmakla; dosyalar arasında fiili ve hukuki irtibat bulunduğu dikkate alınarak tüm delillerin birlikte değerlendirilmesi bakımından; bu davanın Bolu 1. Asliye Ceza Mahkemesinde görülen dava ile birleştirilmesi yoluna gidilmesi, birleştirme imkanı yok ise söz konusu dosyanın tüm suretinin tastikli olarak dosya içerisine alınarak delillerin birlikte değerlendirilmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayininin gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması;
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükümlerin BOZULMASINA, 21.03.2018 tarihinde oybirliğiyle karar verildi.
