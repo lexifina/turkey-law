@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/2207 E. , 2018/3164 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 27.01.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ÇARŞAMBA 3. Asliye Ceza Mahkemesinin 02.11.2017 gün ve 2017/306 esas, 2017/673 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya,dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, sanığın suç kastının bulunmadığına ve beraat etmesi gerektiğine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 22.03.2018 gününde oybirliğiyle karar verildi.
