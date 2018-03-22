@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2016/5599 E. , 2018/2162 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 20/11/2014 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/01/2016 günlü kararın Yargıtay’ca incelenmesi davalı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, rücuen tazminat tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı vekili; davalının, dava dışı polis memuru ile girdiği tartışma neticesinde memurun yaralanmasına sebebiyet verdiğini,...Asliye Ceza Mahkemesinin 04/04/2014 tarihli 2012/1236 esas, 2014/422 karar sayılı dosyası ile cezalandırıldığını, davalının eylemi nedeniyle 2330 sayılı Nakdi Tazminat ve Aylık Bağlanması Hakkında Kanun uyarınca polis memuruna tazminat ödendiğini belirterek; ödenen tazminat miktarının ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan rücuen tazminini talep etmiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, davalının eyleminin ceza dosyası kapsamıyla sabit olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Dosya kapsamından, dava konusu olaya ilişkin davalı hakkında görevi yaptırmamak için direnme ve hakaret suçlarından.... Asliye Ceza Mahkemesinin 2012/1236 esas, 2014/422 karar sayılı dosyası ile mahkumiyet kararı verildiği; fakat kararın temyiz incelemesinin devam ettiği ve kararın henüz kesinleşmediği anlaşılmaktadır.
+818 sayılı BK'nın 53. maddesi (6098 sayılı TBK'nun 74. maddesi) uyarınca hukuk hakimi, ceza mahkemesinin beraat kararı ile bağlı değil ise de; hem öğretide, hem de kökleşmiş yargı kararlarında ceza mahkemesince belirlenen maddi olgunun hukuk hakimini bağlayacağı kabul edilmektedir. Dava konusu olayın özelliği nedeniyle ... Asliye Ceza Mahkemesinin 2012/1236 esas, 2014/422 karar sayılı dosyasının sonuçlanıp kesinleşmesi beklenmeli ve ondan sonra tüm kanıtlar birlikte değerlendirilerek varılacak sonuca uygun bir karar verilmelidir. Mahkemece açıklanan bu yön gözetilmeden karar verilmiş olması, usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 22/03/2018 gününde oybirliğiyle karar verildi.
