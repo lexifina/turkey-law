@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/16871 E. , 2018/3208 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme suçundan sanık ... hakkında 07.05.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1-a madde ve fıkrası uyarınca hükümlülüğüne dair; KAYSERİ 2. Asliye Ceza Mahkemesinin 02.07.2014 gün ve 2014/31 esas, 2014/426 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işlediği anlaşılan sanık hakkındaki hükmün açıklanması ile yetinilmesi yerine, CMK.nun 231/11. maddesinde tanımlanan hükme uymayacak biçimde uygulama yapılarak, açıklanması geri bırakılan hükümden farklı bir ceza ve uygulama içerecek şekilde hüküm kurulması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma ve kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, kanuni ve yeterli olarak açıklanan gerekçeye göre sanığın, suçsuz olduğuna yönelik yerinde görülmeyen temyiz itirazının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 22.03.2018 gününde oybirliğiyle karar verildi.
