@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/17221 E. , 2018/3148 K.
+
+"İçtihat Metni"
+Taksirle yangına neden olma suçundan sanık ...’in 5237 sayılı Türk Ceza Kanunu’nun 177/1-a, 62 ve 52. maddeleri gereğince 1.500,00 Türk lirası adli para cezası ile cezalandırılmasına dair Kahramanmaraş 1. Asliye Ceza Mahkemesinin 23.03.2017 tarihli ve 2016/566 esas, 2017/152 sayılı kararını kapsayan dosyası ile ilgili olarak;
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile 5237 sayılı Türk Ceza Kanunu'nun TCK.nun 75. maddesinde yapılan değişiklik sonucu anılan Kanun’un 177/1-a maddesinde tanımlanan eylemin önödeme kapsamına alınması nedeniyle, önödeme işlemleri yapılmadan karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 13.06.2017 gün ve 2017/5624 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığı'nın 28.06.2017 gün ve KYB/2017-39935 sayılı ihbarnamesi ile Dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+Gereği görüşülüp düşünüldü:
+Hüküm tarihinden önce 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 12. madde ile değişik 5237 sayılı TCK.nun 75. maddesi uyarınca sanığa yüklenen genel güvenliğin taksirle tehlikeye sokulması suçunun temas ettiği, TCK.nun 171/1-a. maddesinde düzenlenen suçun ön ödeme kapsamına alındığı nazara alınarak, mahkemece sanığa usulüne uygun şekilde ön ödeme ihtarı yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm kurulması,
+Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görül- düğünden Kahramanmaraş 1. Asliye Ceza Mahkemesinin 23.03.2017 gün, 2016/566 esas 2017/152 sayılı kararının CMK.nun 309.maddesi gereğince BOZULMASINA, müteakip işlemlerin mahkemesince yapılmasına, dosyanın Adalet Bakanlığı'na gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 22.03.2018 gününde oybirliğiyle karar verildi.
