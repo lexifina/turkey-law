@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2017/14486 E. , 2018/3202 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerini kullanma
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+1- Gerekçeli karar başlığında suç adının “başkasına ait kimlik veya kimlik bilgilerinin kullanılması” yerine “iftira” olarak yazılması,
+2- Sanık hakkında 5237 sayılı TCK.nun 58/6 maddesi uyarınca en ağır cezayı içeren ilamın tekerrüre esas alınması gerektiği nazara alınmadan sabıka kaydında yer alan tüm ilamların hüküm fıkrasında gösterilmesi,
+3- 5237 sayılı TCK.nun 53. maddesindeki hak yoksunluklarının Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gözetilerek değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, yeniden yargılama yapılmasını gerektirmeyen bu hususların 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, gerekçeli karar başlığında “iftira” olarak yazılı suç adının “başkasına ait kimlik veya kimlik bilgilerinin kullanılması”olarak düzeltilmesine, hüküm fıkrasının (6) numaralı paragrafının hükümden çıkarılarak yerine “Sanığın adli sicil kaydında bulunan, 14.09.2006 tarihinde kesinleşen Kadıköy 5. Asliye Ceza Mahkemesinin 02.05.2006 gün, 2006/108E – 2006/280K sayılı hırsızlık suçundan 2 yıl hapis cezasıyla mahkumiyetine ilişkin ilamı tekerrüre esas olduğundan hükmolunan hapis cezasının TCK.nun 58. maddesi gereğince mükerrirlere özgü infaz rejimine göre infazına cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” ibarelerinin eklenmesine, hükmün (7) numaralı paragrafının hükümden çıkarılarak yerine "Sanık hakkında TCK'nın 53. maddesinin Anayasa Mahkemesinin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararı gözetilmek suretiyle uygulanmasına" ibarelerinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22.03.2018 gününde oybirliğiyle karar verildi.
