@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2016/4922 E. , 2018/3227 K.
+
+"İçtihat Metni"MAHKEMESİ:Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 13.03.2018 Salı günü davacı vekili Av. ... ile davalı vekili Av. ...geldiler. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü.
+-K A R A R-
+Davacılar vekili, müvekkillerinin desteğinin davalıya sigortalı aracın sürücüsü iken gerçekleşen kazada öldüğünü açıklayıp maddi tazminat talebinde bulunmuştur.Davalı vekili; davanın reddine karar verilmesini talep etmiştir.Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kabulü ile davacı ... için 115.267,16 TL, davacı ... için 14.846,71 TL olmak üzere toplam 130.113,87 TL destekten yoksun kalma tazminatının tahsiline karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, 1.630,00 TL vekalet ücretinin davalıdan alınarak duruşmada vekille temsil olunan davacıya verilmesine, aşağıda dökümü yazılı 6.666,06 TL kalan onama
+harcının temyiz eden davalıdan alınmasına 22/03/2018 gününde oybirliğiyle karar verildi.
