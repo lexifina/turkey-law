@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2603 E. , 2018/2084 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sırasında; Milas 3. Asliye Ceza Mahkemesiyle Hopa 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Milas 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hopa 1. Asliye Ceza Mahkemesinin 31/03/2015 gün ve 2007/304 E. 2015/351 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/03/2018 tarihinde oybirliğiyle karar verildi.
