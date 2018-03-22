@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2017/15641 E. , 2018/5186 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Antalya Büyükşehir Belediye Başkanlığı yönünden husumetten reddine Aksu Belediye Başkanlığı yönünden Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı ... Belediye Başkanlığı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir. Mahkemece ... Büyükşehir Belediye Başkanlığı hakkındaki davanın husumetten reddine, ... Belediye Başkanlığı aleyhine açılan davanın kabulüne karar verilmiş, hüküm davalı ... Belediye Başkanlığı vekilince temyiz edilmiştir.Mahallinde yapılan keşif sonucu ... ilçesi ... mahallesi 13467 ada 269 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline ve ecrimisile karar verilmesinde bir isabetsizlik görülmemiştir.Ancak;Dava konusu taşınmazın el atılan kısmında davacı payının iptali ile yetinilmesi gerekirken paya düşen alanın tapusunun iptaline karar verilmesiDoğru değil ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 2/C bendinden (payına tekabül eden 981,54 m2 yerin) ibaresinin çıkarılmasına, yerine (payının) kelimesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 22/03/2018 gününde oybirliğiyle karar verildi.
