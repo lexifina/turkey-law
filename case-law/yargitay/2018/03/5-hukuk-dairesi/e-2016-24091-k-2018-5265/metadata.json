@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "5. Hukuk Dairesi",
+  "chamber_as_listed": "5. Hukuk Dairesi",
+  "esas_no": "2016/24091",
+  "karar_no": "2018/5265",
+  "decision_date": "2018-03-22",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=411919300",
+  "source_id": "411919300",
+  "source_sha256": "00a0e208c4a332266e35efb09edb470fe600b3bb3a84cfee26e9100011e02eed",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:411919300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
