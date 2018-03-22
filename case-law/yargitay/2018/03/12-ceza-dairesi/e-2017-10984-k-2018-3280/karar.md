@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/10984 E. , 2018/3280 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK 'nın 85/2, 62/1, 50/4, 50/1-a, 52/2-4, 53/6 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Bozma ilamına uyularak yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+5237 sayılı TCK'nın 53/6. maddesinde, belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet hâlinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği düzenlendiği; sanığın sürücü belgesi bilgilerinin incelendiğinde, aynı belge numarası adı altında hem E sınıfı, hem B sınıfı, hem de G sınıfı sürücü belgesinin bulunduğu, sanık hakkında bu madde hükümlerinin uygulanmasına karar verilirken, yargılamaya konu kazayı idaresindeki kamyonet ile yaptığı ve bu nedenle sanığın somut olaya konu taksirle yaralama suçu sebebiyle G ve B sınıfı sürücü belgesinin geri alınamayacağı gözetilmeden, sanığa ait sürücü belgesinin ilgili madde hükmünün amacına aykırı şekilde geri alınmasına karar verilmesi;
+Kanuna aykırı olup hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan,aynı maddenin verdiği yetkiye istinaden; Mahkemenin takdiri de göz önüne alınarak hükmün TCK'nın 53/6. maddesinin uygulanması ile ilgili paragrafındaki ''G" ve "B'' ibaresinin çıkarılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 22.03.2018 tarihinde oybirliği ile karar verildi.
