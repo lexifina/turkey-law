@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2017/5173 E. , 2018/4136 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+TEMYİZ EDENLER : Sanıklar müdafiileri
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanıklar hakkında konut dokunulmazlığını bozma suçundan kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+Hükmolunan cezaların miktarları ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizleri mümkün olmadığından, sanıklar ... ve ... müdafiilerinin temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+II-Sanıklar hakkında hırsızlık suçundan kurulan hükümlere yönelik temyiz istemlerinin incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanıklar müdafiilerinin temyiz istemlerinin üst sınırdan ceza verildiği ve lehe hükümlerin uygulanmadığına yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Oluş ve dosya içeriğine göre, sanıkların olay tarihinde gece vakti müştekiye ait eve girerek müştekinin beyanına göre toplam 5.000TL değerinde dört adet altın yüzük, bir adet kol saati ve 300 TL parasını çaldıkları şeklinde gerçekleşen olayda, sanıklar hakkında alt sınırdan uzaklaşılarak hüküm kurulmasında herhangi bir isabetsizlik bulunmadığı gibi verilen ceza miktarına göre sanıklar hakkında 5237 sayılı TCK'nın 50, 51 ve 5271 sayılı CMK'nın 231. maddelerinin uygulanma koşullarının oluşmadığı anlaşılmakla, Bölge Adliye Mahkemesince hırsızlık suçundan verilen istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanıklar sanıklar ... ve ... müdafiiilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan bölge adliye mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN ONANMASINA, 22/03/2018 tarihinde oybirliği ile karar verildi.
