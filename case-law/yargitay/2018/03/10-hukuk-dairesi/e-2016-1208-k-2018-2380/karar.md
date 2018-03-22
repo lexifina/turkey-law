@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2016/1208 E. , 2018/2380 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Gençlik ve Spor Genel Müdürlüğü vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava; 27.05.2010 tarihli iş kazasında sürekli iş göremez durumuna giren sigortalıya bağlanan gelir,geçici iş görmezlik ve tedavi masrafları nedeniyle uğranılan Kurum zararının tahsili istemine ilişkin olup, davanın yasal dayanağı olay tarihinde yürürlükte bulunan ve 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu 21. maddesidir.
+Eldeki davada, davanın yasal dayanağı olan 5510 sayılı Kanunun 21. maddesinin ilk fıkrasında, iş kazası, işverenin kastı veya sigortalıların sağlığını koruma ve iş güvenliği mevzuatına aykırı bir davranışı sonucu meydana gelmişse, Kurumca sigortalıya veya hak sahiplerine bu Kanun gereğince yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değeri toplamının, sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı olmak üzere, Kurumca işverene ödettirileceği belirtilmiş olmakla, anlaşılacağı üzere işverenin rücu alacağından sorumluluğu belirlenirken, gelirin başladığı tarihteki ilk peşin sermaye değeri ile yargılamada yöntemince hesaplanacak gerçek (maddi) zarar karşılaştırması yapılıp düşük (az) olan tutarın hükme esas alınması gerekmektedir.
+Anılan maddenin açık hükmü karşısında; ilk peşin sermaye değerli gelirin, Kurum yararına tazmini mümkün kısmının belirlenebilmesi için gerçek zarar tavan hesabı yapılması zorunluluğu bulunmaktadır.
+Mahkemece, konusunda uzman bilirkişi tarafından yöntemince gerçek zarar tavan hesabı yapılarak, bu miktar gelirin başladığı tarihteki ilk peşin sermaye değeri ile karşılaştırılıp davalının kusur oranına göre sorumluluğu belirlendikten sonra elde edilecek sonuca göre karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı Gençlik ve Spor Genel Müdürlüğü vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle hükmü BOZULMASINA, temyiz harcının istek halinde davalılardan Gençlik ve Spor Genel Müdürlüğü'ne iadesine, 22.03.2018 gününde oybirliği ile karar verildi.
