@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2017/8533 E. , 2018/9837 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Derneğin Sona Erdiğinin Tespiti
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davada, davalı derneğin TMK'nın 87/5. maddesi uyarınca gerekli işlemin yapılması istenilmiş, mahkemece davanın reddine karar verilmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 115. maddesinde, mahkemenin dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştıracağı, dava şartı noksanlığını tespit ederse davanın usulden reddine karar vereceği, ancak, dava şartı eksikliğinin giderilmesi mümkün ise verilecek kesin süre içinde dava şartı eksikliği giderilmemişse dava şartı yokluğu sebebiyle davanın usulden reddedileceği; 119. maddesinde ise, tahdidi olarak dava dilekçesinde bulunması gereken hususlar sayılarak ikinci fıkrasında da dava dilekçesinde bulunması gereken bu unsurlardan mahkemenin adı, dava konusu ve değeri, vakıalar, deliller ve hukuki sebepler dışında kalanlardan herhangi birinin eksik bırakılmış, yazılmamış olması durumunda hakimin davacıya eksikliğin tamamlanması için kesin süre vermesi gerektiği hükme bağlanmıştır. Gerek 115 ve gerekse 119. maddelerde verilen kesin sürenin bir haftalık süre olacağı da belirtilmiştir. Bu süre içinde eksikliğin tamamlanmaması halinde dava açılmamış sayılır. HMK'nın "Hâkimin Davayı Aydınlatma Ödevi" başlığını taşıyan 31. maddesinde; "Hâkim, uyuşmazlığın aydınlatılmasının zorunlu kıldığı durumlarda, maddi veya hukuki açıdan belirsiz yahut çelişkili gördüğü hususlar hakkında, taraflara açıklama yaptırabilir; soru sorabilir; delil gösterilmesini isteyebilir." hükmü yer almaktadır.
+Somut olayda; ... adına Vali Yardımcısı tarafından mahkemeye gönderilen yazının usulüne uygun bir dava dilekçesi niteliğinde olmadığı, kanunda belirtilen hususları içermediği anlaşılmaktadır. Gerçekleşen bu durum karşısında mahkemece, yukarıda açıklanan hususlar dikkate alınmadan ve davacıya eksikliklerin tamamlanması için kesin süre verilmeden davanın reddine karar verilmesi, doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK'nın 428. maddesi gereğince BOZULMASINA, HUMK'nın 440/III-1, 2, 3 ve 4. bentleri gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna, 22.03.2018 gününde oybirliğiyle karar verildi.
