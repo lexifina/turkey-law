@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2015/8790 E. , 2018/3190 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi(Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıya trafik sigortalı, müvekkilinin desteği ...'ın sürücüsü olduğu aracın tek taraflı kaza yapması sonucu desteğin hayatını kaybettiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere davacı eş için 1.000,00 TL (belirsiz alacak) destekten yoksun kalma tazminatı ile cenaze defin giderinin olay tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, 05.01.2015 tarihli dilekçesi ile talebini 109.367,70 TL’ye çıkarmıştır.Davalı vekili, kazanın oluşumunda desteğin tam kusurlu olması nedeniyle davacıların tazminat talep edemeyeceğini ileri sürerek davanın reddini savunmuştur.Mahkemece, iddia, savunma ve toplanan kanıtlara göre, davanın kabulü ile 108.967,70 TL destekten yoksun kalma tazminatı ile 400,00 TL cenaze giderinin dava tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 5.630,80 TL kalan onama harcının temyiz
+eden davalıdan alınmasına 22.03.2018 gününde oybirliği ile karar verildi.
