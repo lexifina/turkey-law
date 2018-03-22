@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2017/804 E. , 2018/4183 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak,
+Dairemizin 16/06/2015 tarihli bozma ilâmına konu mahkemenin 07/09/2012 tarihli hükmü ile sanığa 5237 sayılı TCK'nın 165, 62 maddelerine göre sonuç olarak 10 ay hapis ve 300 gün adli para cezası verildiği ve bu hükmün, yalnızca sanık tarafından temyizi üzerine; anılan hükmün kazanılmış hak gözetilerek bozulduğunun anlaşılması karşısında; sanığın ceza süresi yönünden kazanılmış hakkı gözetilmeden hakkında Yargıtay bozma ilamına uyularak 23/03/2016 tarihinde kurulan son hükümde; 5237 sayılı TCK'nın 165, 43, 62 maddelerine göre 1 yıl 1 ay 10 gün hapis ve 8000 adli para cezası verilerek bozmadan önceki ceza miktarından daha fazla cezaya hükmolunması suretiyle CMUK'un 326/son maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ...'un temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, "1 yıl 1 ay 10 gün hapis ve günlüğü 20,00 TL den 400 gün karşılığı 8.000 TL adli para cezası ile cezalandırılmasına'' cümlesinden sonra eklenmek üzere "netice ceza daha önce verilen karardaki cezadan çok olamayacağından 5320 sayılı Kanun'un 8/1. maddesi yollaması ile 1412 sayılı CMUK'un 326/son maddesi uyarınca sonuç cezanın 10 ay hapis ve ve günlüğü 20,00 TL den 300 gün karşılığı 6.000 TL adli para cezasına indirilmesine" yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22.03.2018 tarihinde oybirliği ile karar verildi.
