@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2016/3956 E. , 2018/2213 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 17/03/2014 gününde verilen dilekçe ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 15/12/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 22/03/2018 gününde oyçokluğuyla karar verildi.
+
+KARŞI OY YAZISI
+
+Türk Borçlar Kanunu’nun 58. maddesi ( 818 sayılı BK 49. maddesi) hükmüne göre kişilik hakları hukuka aykırı olarak saldırıya uğrayan kimse manevi tazminata hükmedilmesini isteyebilir. Hakim manevi tazminatın miktarını tayin ederken saldırı teşkil eden eylem ve olayın özelliği yanında tarafların kusur oranını , sıfatını , işgal ettikleri makamı ve diğer sosyal ve ekonomik durumlarını da dikkate almalıdır. Miktarın belirlenmesinde her olaya göre değişebilecek özel hal ve şartların bulunacağı da gözetilerek takdir hakkını etkileyecek nedenleri karar yerinde objektif olarak gösterilmelidir. Çünkü kanunun takdir hakkı verdiği hususlarda hakimin hukuka ve hakkaniyete göre hüküm vereceği Türk Medeni Kanunu’nun 4. maddesinde belirtilmiştir. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi malvarlığını hukukuna ilişkin bir zararın karşılanmasını da amaç edinmemiştir. O halde tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır.
+Davaya konu olayda; olayın niteliği, tarafların konumu, geçirilen süreç ve davacının kişilik değerlerindeki etkisi ve yukarıdaki ilkeler gözetildiğinde hüküm altına alınan manevi tazminat miktarı az olduğundan kararın bozulması gerektiğini düşündüğümden sayın çoğunluğun onama görüşüne katılmamaktayım. 22/03/2018
