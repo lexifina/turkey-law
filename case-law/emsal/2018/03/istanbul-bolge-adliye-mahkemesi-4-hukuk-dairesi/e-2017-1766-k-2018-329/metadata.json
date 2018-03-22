@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 4. Hukuk Dairesi",
+  "esas_no": "2017/1766",
+  "karar_no": "2018/329",
+  "decision_date": "2018-03-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=398820300",
+  "source_id": "398820300",
+  "source_sha256": "8760a1a0d1004f6c395a9423940b5263f128f038ba3c5153d20374b79969271b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:398820300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
