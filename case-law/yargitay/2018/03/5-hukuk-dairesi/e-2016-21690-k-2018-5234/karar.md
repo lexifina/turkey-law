@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2016/21690 E. , 2018/5234 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ile ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ile ecrimisil istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir. Mahallinde yapılan keşif sonucu ... ili ... ilçesi ... Mahallesi 298 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.Bu nedenle davalı idare vekilinin temyiz itirazları yerinde değildir.Davacı vekilinin temyizine gelince;
+Davacı taraf fazlaya ilişkin hakkını saklı tutarak dava açmış ve yargılama sırasında davasını ıslah etmiş olduğundan ve taşınmaz değerlendirmesi dava tarihine göre belirlendiğinden ıslah ile artırılan miktara da dava tarihinden faiz yürütülmesi gerekirken, yazılı şekilde karar verilmesi,
+Doğru değilse de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden; Gerekçeli kararın hüküm fıkrasının bedele ilişkin1. Bölümündeki (23.431,12-TL tazminat bedelinin) kelimelerinden sonraki bölümün çıkartılmasına, yerine (dava tarihinden itibaren yasal faizi ile tahsili davalıdan alınarak davacıya verilmesine ) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, aşağıda yazılı kalan onama harcının alınmasına, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine temyiz edenlerden peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 22/03/2018 gününde oybirliğiyle karar verildi.
