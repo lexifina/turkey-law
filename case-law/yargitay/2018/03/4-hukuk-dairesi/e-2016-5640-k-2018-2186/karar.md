@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2016/5640 E. , 2018/2186 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 14/10/2009 gününde verilen dilekçe ile kurum zararının tahsilinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 24/12/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalı tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalı diğer temyiz itirazlarına gelince;
+Dava, taksirle orman yangınına neden olma eylemi nedeni ile uğranılan zararın giderilmesi istemine ilişkindir. Mahkemece, istemin kısmen kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Davacı idare; davalının kusurlu eylemleri sonucu çıkan yangının yakınındaki ormana sirayet etmemesi için söndürme yapıldığını, helikopter, arazöz kullanıldığını iddia ederek, ağaçlandırma gideri ile söndürme giderlerinin tazmini isteminde bulunmuştur.
+Davalılar, davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece; bilirkişi raporu doğrultusunda ağaçlandırma giderine ilişkin istemin yangın nedeniyle ağaç yada fidan yanmadığı gerekçesiyle reddine, söndürme giderlerine ilişkin talebin ise kısmen kabulüne karar verilmiştir.
+Davacının davalıdan istediği tazminat miktarı, orman yangınına müdahale eden helikoptere ilişkin gideri de kapsamaktadır. İdarenin sadece dava konusu yangın nedeniyle helikopter kullanım bedeli ödeyip ödemediği ise dosya kapsamından anlaşılmamaktadır. Şu durumda mahkemece; davacı idare tarafından helikopter kiralanmasına ilişkin bir sözleşme yapılıp yapılmadığı, böyle bir sözleşme varsa; helikopter kullanım ücretinin ne şekilde belirlendiği, helikopter hiç kullanılmasa bile kira bedelinin ödenip ödenmeyeceği, bu sözleşmenin kapsadığı süre boyunca kaç orman yangını çıktığı, fiilen kullanımın kira ücretine etkisi araştırılmalıdır. Bu şekilde davacının dava konusu yangın nedeniyle helikopter kullanımından kaynaklanan gerçek bir zararı olup olmadığı, varsa bu zararın miktarı tespit edilmelidir.
+Ayrıca, davacı tarafından yangın söndürmede kullanılan üç adet arazözün kullanımına ilişkin ücretin ne şekilde belirlendiği ve ödendiğine yönelik herhangi bir araştırma yapılmadan karar verilmesi de doğru görülmemiştir.
+Belirtilen hususlarda araştırma yapılıp gerekirse yeniden bilirkişi raporu alındıktan sonra sonucuna göre karar verilmesi gerekirken; eksik inceleme ile hüküm kurulması doğru değildir. Kararın bu nedenle de bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte gösterilen nedenlerle temyiz eden davalı yararına BOZULMASINA, davacının tüm, davalının diğer temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddine ve davalıdan peşin alınan harcın istek halinde geri verilmesine 22/03/2018 gününde oybirliğiyle karar verildi.
