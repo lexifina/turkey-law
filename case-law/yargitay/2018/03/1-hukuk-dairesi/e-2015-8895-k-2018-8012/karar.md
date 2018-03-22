@@ -1,0 +1,20 @@
+1. Hukuk Dairesi 2015/8895 E. , 2018/8012 K.
+
+"İçtihat Metni"MAHKEMESİ : ...ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada:
+Davacı, davalı ...’nin kendisini dava dışı eşi ...’un maliki olduğu 1907 parsel sayılı taşınmazı satın alması için 09.04.2012 tarihli vekaletname ile vekil tayin ettiğini,anılan vekaletnameye istinaden davalı ...’nin vekili sıfatıyla hareket ederek çekişmeli taşınmazı 10.04.2012 tarihinde dava dışı ...’dan satış yoluyla devraldığını , davalı ...’nin eşi diğer davalı ...’un ,ekonomik sıkıntı içinde bulunmasından yararlanmak ve aldatmak suretiyle satış bedeli ödenmeksizin temliki işlemin gerçekleştirilmesini sağladığını,gabin ve hile nedeniyle yapılan satış sözleşmesinin geçersiz olduğunu ileri sürerek, söz konusu satış sözleşmesinin iptal edildiğinin tespitine karar verilmesini istemiştir.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, iddianın ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süre geçtikten sonra eski hale getirme istekli temyiz edilmiş olmakla; Tetkik Hakimi ...'in raporu okundu, düşüncesi alındı. Dosya incelendi,gereği görüşülüp düşünüldü.
+
+-K A R A R-
+
+Mahkemenin gerekçeli kararının,davacı vekiline 20.11.2014 tarihinde tebliğ edildiği, hükmün yasal on beş günlük süre geçtikten sonra 08.12.2014 tarihinde temyiz edildiği, ne var ki, davacı vekilinin,temyiz dilekçesi ile birlikte temyiz süresi içerisinde rahatsızlandığını ve hastalığı nedeniyle sağlık raporu aldığını bildirilerek eski hale getirme isteğinde bulunduğu, dilekçesi ekinde de; Özel ... ... ... l’ dan aldığı 04.12.2014 tarihinden başlamak üzere beş günlük ev istirahatine ilişkin raporu sunduğu görülmektedir. Bu durumda, temyiz aşamasında ileri sürülen mazeretin , HMK.'nun 95. maddesi kapsamında eski hale getirme sebebi teşkil ettiği, söz konusu mazeretin geçerli ... raporu ile belgelendirildiği,anılan raporun mahiyeti itibariyle temyiz süresinin elde olmayan nedenle kaçırıldığını gösterdiği, eski hale getirme talebinin HMK.’nun 96. maddesinde öngörülen iki haftalık yasal süre içerisinde gerçekleştirildiği ve başvurulacak başka bir hukukî yol da bulunmadığı anlaşılmakla; davacı vekilinin HMK.’nun 95. vd. maddeleri koşullarına uygun eski hale getirme isteminin kabulüne karar verilerek işin esasının incelenmesine geçildi;
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle,davanın ,hukuki niteliği itibariyle HMK.'nun 106. maddesine dayalı tespit davası olduğu,anılan maddenin ikinci fıkrasına göre; tespit davası açanın, kanunlarda belirtilen istisnai durumlar dışında, bu davayı açmakta hukuken korunmaya değer güncel bir yararının varlığının gerektiği, davalı ...'nin vekili konumunda olan davacı ...'in ise; eldeki davayı açmakta hukuki yararının bulunmadığı anlaşılmakla, davanın reddine karar verilmiş olması bu gerekçeyle ve sonucu itibariyle doğrudur. Davacı vekilinin, yerinde bulunmayan temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 10.70 TL. bakiye onama harcının temyiz eden davacıdan alınmasına, 22/03/2018 tarihinde oyçokluğuyla karar verildi.
+
+(Muhalif)
+
+-KARŞI OY-
+
+HMK'nun 95 vd. maddeleri uyarınca elde olmayan sebeplerle, kanunda belirtilen veya ... kesin olarak belirlediği süre içinde bir işlemi yapamayan kimse, eski hale getirme talebinde bulunabilir. Düşen bir hakkın eski hale getirilebilmesine karar verilebilmesi için belli bir süre içinde işlem yapmaya mecbur olan kimsenin veya vekilin ... ve isteği dışında o işlemi yapmaktan aciz olduğunu kanıtlanmış bulunmalıdır. Somut olayda, rapor tarihi ile davacı vekilinin doktor raporuna konu rahatsızlığının niteliği de gözetildiğinde mevcut rahatsızlığın kişiyi yapması gereken işlerden alıkoyacak derecede acze düşürmediği gibi dosya kapsamından davacı vekilinin " tevkil" yetkisinin bulunduğu halde bunu kullanmadığı da anlaşılmakla davacı vekilinin eski hale getirme isteği reddedilmelidir. Çoğunluğun görüşüne katılmıyorum.
