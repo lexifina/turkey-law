@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/5701 E. , 2018/2200 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Gaz. Rek. Mat. A.Ş. vekili Avukat ... tarafından, davalı ... Genel Müdürlüğü aleyhine 15/07/2015 gününde verilen dilekçe ile ... kararına itiraz edilmesi ve kararın düzeltilmesinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 31/12/2015 günlü karara yönelik davalı vekilinin temyiz talebinin kararın kesin olduğu gerekçesi ile reddine ilişkin 04/03/2016 günlü ek kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz edilen kararın incelenmesinde; mahkemece, 195 sayılı ... Teşkiline Dair Kanun'un 49. maddesinin (a) ve (b) bendi gereği kesin olduğu gerekçesiyle temyiz talebi reddedilmiş olup kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 22/03/2018 gününde oybirliğiyle karar verildi.
