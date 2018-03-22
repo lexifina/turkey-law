@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2016/27350 E. , 2018/5182 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.Arsa niteliğindeki ... İlçesi ... Mahallesi 1211 ada 178 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak; Toplam kamulaştırma bedelininden acele kamulaştırma dosyasında bloke edilen bedelin mahsubu ile fark 31.434,00 TL'nin ödenmesine karar verilmesi gerekirken fark bedeli açıkça gösterilmeden infazda tereddüt oluşturacak şekilde hüküm kurulması ve fark 31.434,00 TL bedele faiz yürütülmesi ile yetinilmesi gerekirken tüm kamulaştırma bedeline faiz işletilmesi,
+Doğru değilse de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a-Gerekçeli kararın hüküm fıkrasının 3. bendinden (Kamulaştırma fark bedelinin) kelimelerinin çıkarılmasına, yerine (Toplam kamulaştırma bedelinden acele kamulaştırma dosyasında bloke edilen bedelin mahsubu ile bakiye 31.434,00 TL' bedelin) ibaresinin yazılmasına,
+b-Gerekçeli kararın hüküm fıkrasının 4. bendinde (itibaren ) kelimesinden sonra gelmek üzere (31.434,00 TL fark) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 22/03/2018 gününde oybirliğiyle karar verildi.
