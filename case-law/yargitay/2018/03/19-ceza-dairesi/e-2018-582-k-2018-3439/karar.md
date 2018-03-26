@@ -1,0 +1,10 @@
+19. Ceza Dairesi 2018/582 E. , 2018/3439 K.
+
+"İçtihat Metni"MAHKEMESİ :İcraCezaMahkemesi
+SUÇ : 2004SayılıKanunaAykırılık
+HÜKÜM : Beraat
+
+YerelMahkemeceverilenhükümtemyizedilmekle; başvurununsüresi, kararınniteliğivesuçtarihinegöredosyaincelendi, gereğigörüşülüpdüşünüldü:
+Temyizisteğininreddinedenleribulunmadığındanişinesasınageçildi.
+Vicdanikanınınoluştuğuduruşmasüreciniyansıtantutanaklar, belgelervegerekçeiçeriğinegöreyapılanincelemede;
+Eylemeveyükletilensuçayönelikşikayetçivekilinintemyiznedenleriyerindegörülmediğindentebliğnameyeaykırıolarak, TEMYİZDAVASININESASTANREDDİYLEHÜKMÜNONANMASINA, 26/03/2018tarihindeoybirliğiylekararverildi.
