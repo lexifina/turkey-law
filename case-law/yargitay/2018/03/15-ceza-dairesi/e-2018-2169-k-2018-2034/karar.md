@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2018/2169 E. , 2018/2034 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : TCK 204/1, 53. maddeleri gereği mahkumiyet
+
+Resmi belgede sahtecilik suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Mahkeme kararındaki uygulamaya ve temyiz kapsamına göre, Yargıtay Kanunu'nun Değişik 14. maddesi ve Yargıtay Büyük Genel Kurulu'nun 20/01/2017 tarih ve 1 sayılı iş bölümünü kararı gereğince temyiz incelemesinin Yüksek (11.) Ceza Dairesi'nin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye TEVDİİNE, 26/03/2018 tarihinde oybirliğiyle karar verildi.
