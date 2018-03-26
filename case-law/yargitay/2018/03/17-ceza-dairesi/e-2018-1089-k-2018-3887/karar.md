@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2018/1089 E. , 2018/3887 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme, iftira
+HÜKÜM : Mahkumiyet, istinaf başvurusunun esastan reddi
+
+Ankara Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanıklar ... ve ... hakkında işyeri dokunulmazlığının ihlali ve mala zarar verme, sanık ... hakkında iftira suçlarından kurulan hükümlerin temyiz incelemesinde;
+Hükmolunan cezalarnın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizleri mümkün olmadığından, sanıklar ... ve ... müdafilerinin temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca ayrı ayrı REDDİNE,
+II-Sanıklar ... ve ... hakkında hırsızlık suçundan kurulan hükümlerin temyiz incelemesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' aynı Kanun'un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanıklar ... ve ... müdafiinin temyiz isteminin TCK'nın 145. maddesinin uygulanmadığına yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Müştekinin soruşturma aşamasında alınan beyanında, çalınmaya teşebbüs edilen malların 2.000,00 TL değeri olduğunu belirtiği, bu nedenle TCK'nın 145. maddesinin uygulanmamasının isabetli olduğu anlaşılmakla suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanıklar ... ve ... müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 26.03.2018 tarihinde oybirliğiyle karar verildi.
