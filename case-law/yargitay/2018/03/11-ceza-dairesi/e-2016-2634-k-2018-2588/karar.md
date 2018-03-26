@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/2634 E. , 2018/2588 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-“Defter ve belgeleri ibraz etmeme“ suçunun oluşabilmesi için,"..varlığı noter tasdik kayıtları veya sair suretlerle sabit olan" defter ve belgelerin, saklama zorunluluğu olan 5 yıllık süre içerisinde usulüne uygun olarak yapılan tebligata rağmen vergi incelemesi için yetkili memura ibraz edilmemesinin gerektiği, 08.07.2010 tarih ve 2010/79 sayılı vergi suçu raporu ve ekindeki vergi tekniği raporunda mükellefin 2005 takvim yılına ait defter ve belgelerinin noter tasdiki veya belge basım formlarına ilşkin bildirimlere dair bilgi bulunmadığı, yine raporda sözü edilen 20.05.2010 tarih ve 12884 sayılı belge isteme yazısının da aslı yada suretinin dosya içerisinde mevcut olmadığının anlaşılması karşısında; ilgili defter ve belge isteme yazısının aslı veya onaylı bir suretinin dosya içerisine getirtilmesi ile inceleme için istenen defter ve belgelerin varlığına dair noter tasdik bilgisi, belge basım formu bildirimi veya başkaca tespitlerin bulunup bulunmadığı ilgili idareden sorularak sonucuna göre karar verilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-Kabule göre de; 5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca istem gibi BOZULMASINA, 26.03.2018 tarihinde oybirliğiyle karar verildi.
