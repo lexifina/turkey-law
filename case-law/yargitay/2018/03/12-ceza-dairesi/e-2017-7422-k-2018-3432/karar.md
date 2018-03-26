@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/7422 E. , 2018/3432 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 1,42 promil alkollü olarak kullandığı araç ile maddi hasarlı trafik kazasına karıştığı somut olayda, kastının yoğunluğu ve meydana gelen tehlikenin ağırlığı gözetilerek, hak ve nefasete uygun bir ceza yerine, alt sınırdan çok fazla uzaklaşılarak ceza tayini,
+2-Öğrenci olan sanığın geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın geleceği üzerindeki olası etkilerinin değerlendirilerek TCK'nın 62. maddesinin uygulanması gerekip gerekmediği konusunda bir karar verilmesi gerekirken, sanık hakkında "lehine takdiri indirim nedeni öngörülmediğinden" şeklindeki dosya kapsamına uygun olmayan ve yetersiz nitelikteki gerekçe ile anılan maddenin uygulanmamasına karar verilmesi,
+3-Sanık hakkında tayin edilen hapis cezasının adli para cezasına çevrilmesi sırasında, sanığın ekonomik ve diğer şahsî hâllerinin göz önünde bulundurulması gerektiği gözetilmeksizin, öğrenci olduğunu, geçimini aileninin yardımıyla sağladığını beyan eden sanık hakkında, tayin edilen cezanın TCK'nın 52/2. maddesi gereğince günlüğü 40 TL üzerinden paraya çevrilmesi suretiyle fazla ceza tayini,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA; 26/03/2018 tarihinde oybirliği ile karar verildi.
