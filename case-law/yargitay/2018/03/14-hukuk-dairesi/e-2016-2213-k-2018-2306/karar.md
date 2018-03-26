@@ -1,0 +1,25 @@
+14. Hukuk Dairesi 2016/2213 E. , 2018/2306 K.
+
+"İçtihat Metni"....
+
+Davacı vekili tarafından, davalılar aleyhine 08.02.2010 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 04.12.2014 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, 29 adet taşınmaz üzerindeki ortaklığın satış yolu ile giderilmesini talep etmiştir.
+Mahkemece, davanın kabulü ile dava konusu taşınmazlar üzerindeki ortaklığın satış yolu ile giderilmesine karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. HMK'nın 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Öte yandan, 7201 sayılı Tebligat Kanununun 25. maddesinde yabancı memlekette tebligat usulü şu şekilde düzenlenmiştir; "Yabancı memlekette tebliğ o memleketin salahiyetli makamı vasıtasiyle yapılır. Bunun için anlaşma veya o memleket kanunları müsait ise, o yerdeki Türkiye siyasi memuru veya konsolosu tebligat yapılmasını salahiyetli makamdan ister.
+Yabancı memleketlerde bulunan kimselere tebliğ olunacak evrak, tebligatı çıkaran merciin bağlı bulunduğu vekalet vasıtasiyle .... Bakanlığına, oradan da memuriyet havzası nazarı itibara alınarak ilgili ..... Elçiliğine veya Konsolosluğuna gönderilir.
+Şu kadar ki, .... Bakanlığının aracılığına lüzum görülmeyen hallerde tebligat evrakı, ilgili Bakanlıkça doğrudan doğruya o yerdeki ... ... veya .... gönderilebilir.
+"Siyasî temsilcilik aracılığıyla yabancı ülkedeki Türk vatandaşlarına tebligat" başlıklı 25/a maddesi ise; "Yabancı ülkede kendisine tebliğ yapılacak kimse Türk vatandaşı olduğu takdirde tebliğ o yerdeki ..... Büyükelçiliği veya Konsolosluğu aracılığıyla da yapılabilir.
+Bu hâlde bildirimi ... ... veya .... veya bunların görevlendireceği bir memur yapar.
+Tebliğin konusu ile hangi merci tarafından çıkarıldığı bilgilerinin yer aldığı ve otuz gün içinde başvurulmadığı takdirde tebliğin yapılmış sayılacağı ihtarını içeren bildirim, muhataba o ülkenin mevzuatının izin verdiği yöntemle gönderilir.
+Bildirimin o ülkenin mevzuatına göre muhataba tebliğ edildiği belgelendirildiğinde, tebliğ tarihinden itibaren otuz gün içinde Türkiye Büyükelçiliği veya Konsolosluğuna başvurulmadığı takdirde tebligat otuzuncu günün bitiminde yapılmış sayılır. Muhatap Türkiye Büyükelçiliği veya Konsolosluğuna başvurduğu takdirde tebliğ evrakını almaktan kaçınırsa bu hususta düzenlenecek tutanak tarihinde tebliğ yapılmış sayılır. Evrak bekletilmeksizin merciine iade edilir.
+Bu maddeye göre kazaî merciler tarafından çıkarılacak tebligatta, tebliğ evrakı doğrudan o yerdeki Türkiye Büyükelçiliği veya Konsolosluğuna gönderilebilir." şeklindedir.
+Somut olaya gelince;
+1-Davalılardan ...’ın yerleşim yerinin yurt dışı adresi olduğu, davalıya dava dilekçesinin Türkiye Konsolosluğu aracı kılınarak tebliğe çıkarıldığı, ancak tebliğin konusu ile hangi merci tarafından çıkarıldığı bilgilerinin yer aldığı ve otuz gün içinde başvurulmadığı takdirde tebliğin yapılmış sayılacağı ihtarını içeren bildirimin, davalının taşındığından bahisle tebliğ edilemediğinden iade edildiği, dolayısıyla davalıya usulune uygun dava dilekçesi ve gerekçeli karar tebliğinin yapılamadığı anlaşılmaktadır. Bu durumda mahkemece; adı geçen davalıya 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebligat yapılarak, HMK'nın 27. maddesi uyarınca taraf teşkili sağlandıktan sonra işin esası hakkında bir karar verilmesi gerekir.
+2-Ayrıca dava konusu taşınmazda ölü kayıt malikinin “...., mirasçılık belgesi ve nüfus kayıt örneğinde ise mirasbırakanın “..... olduğu anlaşıldığından, mahkemece taraf teşkilinin sağlanabilmesi için davacıya tapu kaydında idari yoldan düzeltme yapılması, mümkün olmadığı takdirde tapuda isim tashihi davası açmak üzere yetki ve makul süre verilerek çelişki giderildikten sonra işin esası hakkında bir karar verilmesi gerekir.
+Mahkemece, yukarıda belirtilen hususlar gözetilmeden ve taraf teşkili tam olarak sağlanmadan davanın esasının karara bağlanması doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatırana iadesine, 26.03.2018 tarihinde oybirliği ile karar verildi.
