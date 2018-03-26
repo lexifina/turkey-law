@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/7 E. , 2018/3910 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, kamu malına zarar verme, işyeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Hırsızlık suçundan kurulan hükümde, uygulama maddesinin "TCK'nın 142/1-a maddesi " yerine, 142/2-a maddesi olarak gösterilmesi, mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye, hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanığın tekerrüre esas kabul edilen Dinar Asliye Ceza Mahkemesinin 2013/142 Esas ve 2013/203 Karar sayılı ilamının birden fazla suça ilişkin ceza içermesi ve bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, TCK'nın 58. maddesinin uygulanmasına karar verilmesi,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, ancak bu hususların yeniden duruşma yapılmaksızın CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümden 5237 sayılı TCK.nın 58/6. maddesinin uygulanmasına ilişkin bölüm çıkarılarak yerine “Sanığın Dinar Asliye Ceza Mahkemesinin 2013/142 Esas, 2013/203 Karar sayılı ilamı ile verilen hırsızlık suçuna ilişkin 3 yıl 9 ay hapis cezasının tekerrüre esas olduğu anlaşıldığından, sanık hakkında hükmolunan cezanın TCK'nın 58/6. maddesi gereği mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” cümlesinin yazılmasına ve hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" cümlelerinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 26.03.2018 tarihinde oybirliğiyle karar verildi.
