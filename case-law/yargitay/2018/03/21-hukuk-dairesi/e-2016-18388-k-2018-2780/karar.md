@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2016/18388 E. , 2018/2780 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Nisbi harca tabi davalarda, 10.5.1965 gün ve 1/1 sayılı İçtihadı Birleştirme Kararı gereğince hükmü temyiz eden davalının temyiz başvuru harcı ve ilam harcının 1/4'nü ( nispi temyiz karar harcı) peşin olarak yatırması gerekir
+Yerel Mahkeme kararının davalılar vekili tarafından temyiz edilmesi nedeniyle her bir davalı için nispi temyiz karar harcı ile temyiz yoluna başvurma harcının ayrı ayrı yatırılması gerekirken, sadece Davalı ... yönünden temyiz yoluna başvurma harcı ile nispi temyiz karar harcı tahsil edildiği, temyiz eden davalı ... yönünden ise harç yatırılmadığı anlaşılmıştır.
+Mahkemece temyiz harçları eksik yatırılan Davalı ... yönünden, nispi temyiz karar harcı ile temyiz yoluna başvurma harcı yatırıldığına ilişkin varsa bu harçların yatırılmış olduğuna dair makbuzun dosyaya eklenmesi, harcın yatırılmamış olması durumunda ise, H.U.M.K'un 434. maddesi (6100 sayılı HMK'nın 344. m) uyarınca davalı vekiline mehil verilmesi, süresi içinde harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde harç yatırılmayan davalı yönünden kararın temyiz edilmemiş sayılmasına karar verilip, ek karar tebliğ edilerek tebliğ parçasının dosyaya eklenmek üzere,Dosyanın mahalline GERİ ÇEVRİLMESİNE, 26/03/2018 gününde oybirliğiyle karar verildi.
