@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/506 E. , 2018/2494 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, haczin fekki istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Öncelikle, 12. Hukuk Dairesinin 27.06.2013 günlü, 2013/18034 Esas, 2013/24235 K. sayılı ilamıyla, ... İcra Hukuk Mahkemesinde görülen davanın iş mahkemesinde görülmesi gerektiğinden bahisle verilen bozma ilamı ve bu ilama dayalı olarak verilen görevsizlik kararının kesinleşmesi neticesinde davanın iş mahkemesinde görüldüğü anlaşılmaktadır. 1086 sayılı Hukuk Usûlü Muhakemeleri Kanununun 25/III ve 6100 sayılı Hukuk Muhakemeleri Kanununun 23/2. maddelerinde; “...kanun yolu incelemesi sonucunda kesinleşen; göreve veya yetkiye ilişkin kararlar, davaya ondan sonra bakacak mahkemeyi bağlar.” hükmü yer almakta olup, Hukuk Genel Kurulu'nun 22.11.2006 gün ve 2006/13-742 E-743 K., 28.03.2007 gün ve 2007/13-191 E. -167 K. sayılı Kararlarında da belirtildiği üzere; temyiz incelemesi sonucu kesinleşen göreve ilişkin kararlar davaya ondan sonra bakacak mahkemeleri olduğu gibi Yargıtay Dairelerini de bağlayacağından, görev konusu incelenmeksizin esasa ilişkin temyiz itirazlarının incelenmesi gerekmiştir.
+Somut olay incelendiğinde, hacze konu taşınmaza ilişkin davacı ile dava dışı müteahhit ...'nin ... Noterliğinin 20.12.1994 tarihli kat karşılığı inşaat sözleşmesi yaptıkları ve kat irtifak tapu işlemlerinin yapılarak taşınmazın 29 adet bağımsız bölüme ayrıldığı anlaşılmakta, ne var ki dosya kapsamında hacze konu bağımsız bölümlerin aidiyeti hususunda herhangi bir bilgi ve belge bulunmamaktadır.
+Mahkemece yapılacak iş; kat karşılığı inşaat sözleşmesinin feshi için yüklenici ve taşınmaz malikleri aleyhine dava açılıp açılmadığı, açılmışsa yapılan yargılama sonucunda kat karşılığı inşaat sözleşmesinin geçmişe etkili olarak feshedilerek davacının da maliki olduğu taşınmazın ve diğer bağımsız bölümlerin tapusunun iptaline karar verilip verilmediği araştırılmalı ve bu bağlamda hacze konu bağımsız
+bölümlerin aidiyeti belirlenmeli, açılmış davalar var ise sözleşme içeriği de gözetilerek yapılacak değerlendirme sonucunda bir karar verilmesi gerekirken Mahkemece yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirir.
+Bu maddi ve hukuki olgular gözetilmeksizin eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı vekilinin bu yönlerini amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 26.03.2018 gününde oybirliğiyle karar verildi.
