@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2017/9567 E. , 2018/3375 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeni ile tazminat
+Hüküm : Davanın kısmen kabulü ile 22.923,78 TL maddi, 23.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında "koruma tedbirleri nedeniyle tazminat" yerine "yakalama veya tutuklama sonrası kyo veya beraat kararı verilmesi halinde tazminat", "22/05/2015" olan dava tarihi yerine "24/11/2014" ibarelerine yer verilmesi, mahallinde düzeltilmesi mümkün yazım yanlışlığı, olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Tazminat davasına dayanak teşkil eden tutukluluk süresinin Van 1.Asliye Ceza Mahkemesinin 18/07/2014 tarih, 2012/85 E 2013/539 sayılı ek kararı ile başka suçtan olan mahkumiyetinden mahsubuna karar verildiği anlaşılmakla; her ne kadar CMK'nın 144/1-a maddesinin yürürlükten kaldırılması nedeniyle mahsup tazminata engel oluşturmayacak ise de, davacının gözaltı ve tutukluluk süresinin diğer bir hükümlülüğünden mahsup edilip edilmediği, mahsup işlemi yapıldığının tespiti halinde haklarında mahsup işlemi yapılmayan kişilerle tutukluluğu başka mahkumiyetinden mahsup edilenler arasındaki dengenin, hak ve nesafetin sağlanması gerektiği dikkate alınarak, davacının gözaltında ve tutuklu kaldığı sürelerin ne kadarının diğer hükümlülüğünden mahsup edildiği araştırılarak, tamamının mahsup edildiğinin belirlenmesi halinde makul bir miktar maddi ve manevi tazminata hükmolunması, bir kısmının mahsup edildiğinin belirlenmesi halinde ise mahsup edilmeyen kısma ilişkin olarak maddi ve manevi zarar dikkate alınıp, mahsup edilen kısım için de makul bir miktar maddi ve manevi tazminata hükmedilmesi gerektiği gözetilmeden eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+Kabule göre;
+Tazminat davasının dayanağı olan ceza dosyasında davacının fiilen tutuklu kaldığı sürenin 617 gün olmasına karşın, tutukluluk süresini 884 gün olarak belirleyen bilirkişi raporunun hükme esas alınması suretiyle maddi tazminatın fazla tayini,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi gereğince, isteme uygun olarak, BOZULMASINA, 26/03/2018 tarihinde oybirliğiyle karar verildi.
