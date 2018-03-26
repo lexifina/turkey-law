@@ -1,0 +1,11 @@
+20. Ceza Dairesi 2017/7454 E. , 2018/1616 K.
+
+"İçtihat Metni"Mahkeme : ..... Çocuk Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1-5237 sayılı TCK'nın suç ve hüküm tarihinde yürürlükte olan 191. maddesinin 5. fıkrasında, tedavi ve denetimli serbestlik tedbirinin gereklerine uymayan sanık hakkında davaya devam edilerek hüküm verileceğinin öngörülmüş olması karşısında; sanığa bu durum nedeniyle “tedavi ve denetimli serbestlik tedbirine uymadığının iddia edilmesi nedeniyle, duruşmaya katılıp bu konuda beyanda bulunması veya diyeceklerini duruşma gününe kadar yazılı olarak bildirmesi gerektiği, aksi takdirde tedavi ve denetimli serbestlik tedbirine uymadığının kabul edilerek, cezaya hükmolunabileceği” uyarısını taşıyan duruşma günü davetiyesi tebliğ edilmeden ya da sanık dinlenmeden mahkûmiyet hükmü kurulması,
+2-28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanunla TCK'nın 191. maddesinde yapılan değişiklik nedeniyle, TCK'nın 191. maddesinin 4. fıkrasının (a) bendinde yer alan, "kişinin, erteleme süresi zarfında; kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi hâlinde, hakkında kamu davası açılır " hükmü gözetildiğinde dosya kapsamına göre; sanığa Bursa Denetimli Serbestlik Şube Müdürlüğü'nün 01/02/2013 tarihli uyarı davetnamesi ile 10 gün içerisinde adı geçen müdürlüğe gelmesi konusunda ihtarda bulunulduğu; bu ihtardan sonra sanığın denetime başladığı ve devam ettiği, sanığın 15/07/2013 tarihli randevusuna gitmemesi üzerine, sanığa Bursa Denetimli Serbestlik Şube Müdürlüğü tarafından 12/08/2013 tarihli birinci uyarının tebliğ edilerek 10 gün içerisinde adı geçen müdürlüğe gelmesi konusunda ihtarda bulunulduğu; ihtara uyan sanığın 05/11/2013 ve 03/12/2013 tarihli randevularına da gitmemesi üzerine, sanığa tekrar yeni bir süre verilerek başvuru yapması konusunda ihtaratta bulunulmadığının anlaşılması karşısında; sanığın ilk uyarıya uymamasının, kendisine yüklenen yükümlülüklere uygun davranmamakta ısrar etmesi olarak kabul edilemeyeceği gözetilmeden mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün BOZULMASINA, 26/03/2018 tarihinde oybirliğiyle karar verildi.
