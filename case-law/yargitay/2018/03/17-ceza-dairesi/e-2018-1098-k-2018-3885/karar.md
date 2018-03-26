@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2018/1098 E. , 2018/3885 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet, istinaf isteminin esastan reddi
+
+Antalya Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' aynı Kanun'un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... müdafiinin temyiz isteminin eylemin teşebbüs aşamasında kaldığına ve alt sınırdan uzaklaşılarak ceza verildiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanığın, katılana ait yapı marketinin eklentisi niteliğindeki etrafı duvarla çevrili ve bekçi ile korunan işyerine gece sayılacak zaman diliminde farklı tarihlerde 3 kere girdiği, mahkemenin uygulamasının doğru olduğu, katılanın zararı da dikkate alındığından alt sınırdan uzaklaşma gerekçesinin yeterli olduğu anlaşılmakla suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık ... müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 26.03.2018 tarihinde oybirliğiyle karar verildi.
