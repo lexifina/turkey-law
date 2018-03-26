@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2017/35502 E. , 2018/5469 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare vekilince vekilince temyiz edilmiştir.Arazi niteliğindeki ... ilçesi, ... köyü, 13 parsel sayılı taşınmaza zirai gelir metodu uygulanarak net gelire göre değer biçilmesinde bir isabetsizlik görülmemiştir.Ancak;Dava konusu taşınmazın tapu kaydının iptali ile davacı idare adına terkinine karar verilmesi gerektiğinin düşünülmemesi,Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 1. bendinin hükümden çıkartılmasına, yerine (... ili, ... ilçesi, ... köyü, 13 parsel sayılı taşınmazın tapudan TERKİNİNE,) kelimelerinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26/03/2018 gününde oybirliğiyle karar verildi.
