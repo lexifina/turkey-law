@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/9669 E. , 2018/3365 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeni ile tazminat
+Hüküm : Davanın kısmen kabulü ile 9.779,00 TL maddi, 20.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında "koruma tedbirleri nedeniyle tazminat" yerine "maddi manevi tazminat" ibaresine yer verilmesi, mahallinde düzeltilmesi mümkün yazım yanlışlığı, olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; davacı vekili ve davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Geliri ve tutuklu kaldığı döneme ilişkin kazanç kaybı miktarı konusunda itibar edilebilecek herhangi bir belge ibraz edemeyen davacının tutuklu kaldığı döneme ilişkin olarak Çalışma ve Sosyal Güvenlik Bakanlığınca 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden hesaplanacak "9.884,69" TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, mahkemece "9.779,00" TL'ye hükmedilmesi suretiyle maddi tazminatın eksik tayini,
+2- "24/02/2011" olan faiz başlangıç tarihinin gözaltına alma değil de tutuklama tarihi olması karşısında "tutuklama tarihi olan 24/02/2011 tarihinden" yerine "gözaltına alındığı tarih olan 24/02/2011 tarihinden" ibarelerine yer verilmesi,
+Kanuna aykırı olup, davacı vekili ve davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden maddi tazminat miktarının "9.884,69" TL’ye yükseltilmesi, hükmün bir ve iki numaralı bentlerindeki faiz başlangıç tarihi olarak yer alan "gözaltına alındığı tarih olan 24/02/2011 tarihinden" ibaresinin çıkartılarak yerine "tutuklama tarihi olan 24/02/2011 tarihinden" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26/03/2018 tarihinde oybirliğiyle karar verildi.
