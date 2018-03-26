@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2015/13380 E. , 2018/5621 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+5237 sayılı Kanun'un 43/2. maddesi uyarınca aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda zincirleme suç hükümlerinin uygulanması neticesinde tek bir ceza verileceğinin düzenlendiği, dosya kapsamına göre sanıkların müştekilere karşı aynı olay bütünlüğü içerisinde müştereken gerçekleştirdikleri tehdit eyleminin bu kapsamda değerlendirilerek, 5237 sayılı Kanun'un 106/2-c maddesi gereğince verilecek cezanın, aynı Kanun'un 43/2. maddesi yollamasıyla anılan maddenin 1. fıkrasına göre artırılarak belirlenmemesi nedeniyle eksik ceza tayin edilmesi ve sanıklar hakkında hükmün açıklanmasının geri bırakılmasına karar verilirken denetim yükümlülüğü getirilmediği halde, 5271 sayılı CMK’nın 231/11 inci maddesinin 1 inci cümlesi gereğince hükmün açıklanmasıyla yetinilmesi yerine hapis cezalarının ertelenmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Ancak;
+Hükmün açıklanmasına neden olan kasıtlı suçların, TCK'nın 125/1 maddesi uyarınca hükmolunan hakaret olması, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanıklara isnat edilen bu suç önceden de uzlaşma kapsamında ise de, 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanıkların hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması karşısında, hakaret suçu yönünden, uyarlama yargılaması yapılıp yapılmadığı araştırılarak,
+anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanıkların denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 26/03/2018 tarihinde oybirliğiyle karar verildi.
