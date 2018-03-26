@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2015/24257 E. , 2018/2532 K.
+
+"İçtihat Metni"
+... vekili Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı vekili Av. ... arasındaki dava hakkında ... . Asliye (İş) Mahkemesinden verilen 14.04.2015 tarih 2014/181 E - 2015/391 K sayılı hükmün davalı Kurum vekili tarafından temyiz edilmesi üzerine doysa incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamında bulunan 18.05.2012 tarihli Kurum yazısında; 06.03.2012 tarihli yazı ile davacıdan aylık prim hizmet belgesi, sigortalı işe giriş bildirgesi ve işten ayrılış bildirgesi talep edildiği, davacı tarafından 28.03.2012 tarihli yazı ekinde istenilen belgelerin merkez müdürlüğüne verildiği ve verilen belgeler işleme alınarak işlem yapıldığının belirtildiği anlaşılmaktadır.
+28.03.2012 tarihinde davacı tarafından verilen aylık prim ve hizmet belgelerinin celbi ile bu belgelere konu primlerin ödenip ödenmediği Kurumdan sorularak ödeme belgelerinin istenilmesi ve Kurumun belge istenmesine ve prim tahakkukuna dair işlemlerine karşı Komisyona itiraz edilip edilmediği sorularak komisyon kararı mevcut ise tebliğ evrakları ile birlikte celp edilerek gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 26.03.2018 gününde oybirliğiyle karar verildi.
