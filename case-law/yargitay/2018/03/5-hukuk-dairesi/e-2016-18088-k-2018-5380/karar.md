@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2016/18088 E. , 2018/5380 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile davalı ... vd. vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.Mahkemece, davanın kabulüne karar verilmiş; hüküm, davacı idare ile ... vd. vekillerince temyiz edilmiştir.Arsa niteliğindeki ... mahallesi 3 ada 93 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine, karar verilmesinde bir isabetsizlik görülmemiştir.Bu nedenle; davacı idare ile ... vd. vekillerinin aşağıdaki bentlerin kapsamı dışında kalan sair temyiz itirazları yerinde değildir. Ancak;
+1-Dava konusu taşınmazın Hazine adına tescil edilmesi gerekirken, davacı idare adına tesciline karar verilmesi,
+2-2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın geçici 6.maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, tespit edilen bedele dava tarihinden 4 ay sonra başlayıp karar tarihine kadar yasal faiz işletilmesi gerekirken, faize dava tarihinden itibaren hükmedilmesi,Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a-2. bendinin son satırında bulunan (davacı kurum) kelimelerinin çıkartılmasına, yerine (Hazine) kelimesinin yazılmasına,
+b-1. bendinde bulunan (dava tarihinden itibaren) kelimelerinin çıkartılmasına, yerine (06.08.2011 tarihinden, karar tarihi olan 12.05.2015 tarihine kadar) ibaresinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, davalı ... vd.'den peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26/03/2018 gününde oybirliğiyle karar verildi.
