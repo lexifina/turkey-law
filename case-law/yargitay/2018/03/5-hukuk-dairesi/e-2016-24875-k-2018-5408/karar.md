@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2016/24875 E. , 2018/5408 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.Mahkemece, davanın kabulüne karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.Arsa niteliğindeki Sırrın mahallesi 438 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde, taşınmaz malın niteliği, tamamının yüzölçümü, geometrik durumu ve su isale hattı güzergâhı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle irtifak hakkı karşılığının tespit edilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1)Acele kamulaştırma bedeli mahsup edilerek fark bedele 27/01/2014 tarihinden karar tarihine kadar yasal faiz işletilmesine karar verilmesi gerekirken faiz başlangıç tarihinin hatalı gösterilerek bitiş tarihinin gösterilmemesi,
+2)Dava konusu taşınmazın tapu kaydında bulanan haczin bedele yansıtılmaması,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının;a)2. paragrafından (26/01/2013 tarihinden itibaren) ibaresinin çıkartılmasına, yerine (27/01/2014 tarihinden karar tarihi olan 29/03/2016 tarihine kadar) ibaresinin yazılmasına,b)2. paragrafının sonuna gelmek üzere (Taşınmazın tapu kaydında ... payı üzerinde bulunan haczin adı geçen davalı payına düşen bedele yansıtılmasına,) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26/03/2018 gününde oybirliğiyle karar verildi.
