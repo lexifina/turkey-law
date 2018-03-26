@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2017/35061 E. , 2018/5342 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.Mahkemece bozma ilamına uyulmuş ise de, bozma gerekleri yerine getirilmemiştir.Şöyle ki;Dairemizin bozma ilamında dava konusu enerji nakil hattının bakım ve onarım sorumluluğunun ... EDAŞ'a ait olduğu gibi sarfedilen elektrik ücreti de aynı şirket tarafından tahsil edileceğinden işin esasına girilerek hüküm kurulması gerektiği belirtildiği ve mahkemecede bozma ilamına uyulmasına karar verildiği davalının yazılı beyanı ile ...Organize Sanayi'nin cevabi yazısına göre davacı tarafından aynı yerle ilgili ... Organize Sanayi'ye karşı 2015/468 Esas sayılı davanın açıldığı, bu davanın eldeki dava ile birleştirilerek sonucuna göre karar verilmesi gerektiği düşünülmeden yazılı gerekçe ile davanın pasif husumet yokluğundan reddine karar verilmesi,Doğru görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 26/03/2018 gününde oybirliğiyle karar verildi.
