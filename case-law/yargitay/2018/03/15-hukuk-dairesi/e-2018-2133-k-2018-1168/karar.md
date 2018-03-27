@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/2133 E. , 2018/1168 K.
+
+"İçtihat Metni"
+Davacı ... San. İnş. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince (Tic.Mah.Sıf.) verilen 15.06.2017 gün ve 2017/208-2017/270 sayılı bozmaya uyularak verilen hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyanın incelenmesinde; davalı ... tarafından mahalli mahkemesince verilen kararın temyiz edildiğinden bahisle dosya Dairemize gönderilmiş ise de temyiz incelemesinin yapılabilmesi için gerekli temyiz harçlarının eksik yatırılmadığı anlaşılmıştır.
+6100 sayılı HMK'nın geçici 3. maddesinin yollamasıyla uygulanması gereken 1086 sayılı HUMK'nın 434/son maddesindeki temyiz dilekçesi verilirken gerekli harç ve giderlerinin tamamının ödeneceği, bunların eksik ödenmiş olduğu sondadan anlaşılırsa hakim veya mahkeme başkanı tarafından verilecek 7 günlük kesin süre içinde tamamlanması gerektiği, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirileceği, verilen süre içinde harç ve giderler tamamlanmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verileceği, bu kararın temyiz edilmesi halinde HUMK 432/son fıkrasının kıyasen uygulanacağı düzenlenmiştir. Bu madde hükmüne göre temyiz itirazlarırnın incelenebilmesi için alınmadığı anlaşılan 446,94 TL nispi temyiz karar harcının daha, kararı temyiz eden davalı ... vekiline tamamlatılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle noksan harcın tamamlatılması için HUMK'nın 434/son maddesinde belirtilen şekilde işlem yapılmak üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.03.2018 gününde oybirliğiyle karar verildi.
