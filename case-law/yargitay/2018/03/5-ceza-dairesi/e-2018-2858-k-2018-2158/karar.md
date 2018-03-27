@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2858 E. , 2018/2158 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Bartın 1. Asliye Ceza Mahkemesiyle Adana 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bartın 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 3. Asliye Ceza Mahkemesinin 18/01/2018 gün ve 2017/841 E. 2018/43 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2018 tarihinde oybirliğiyle karar verildi.
