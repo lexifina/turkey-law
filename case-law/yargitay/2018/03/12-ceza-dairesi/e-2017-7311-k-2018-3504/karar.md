@@ -1,0 +1,17 @@
+12. Ceza Dairesi 2017/7311 E. , 2018/3504 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma, suçluyu kayırma
+Hüküm : a) Sanık ... bakımından; TCK'nın 179/3-2, 62/1, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+b) Sanık ... bakımından; TCK'nın 283/3 ve CMK'nın 223/4-b maddeleri uyarınca ceza verilmesine yer olmadığına
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık ...'un mahkumiyetine, suçluyu kayırma suçundan sanık ... hakkında ceza verilmesine yer olmadığına ilişkin hüküm, sanık ... ve mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+A) Sanık ... hakkında kurulan mahkumiyet hükmü yönünden yapılan incelemede;
+İki sınır arasında temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, sanığın kasta dayalı kusurunun yoğunluğu nazara alınmak suretiyle adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği nazara alınıp, 2,05 promil alkollü olarak araç kullandığı ve maddi hasarlı kazaya sebebiyet verdiği tespit edilen sanık hakkında alt sınırdan uzaklaşılarak ceza tayin edilmesi gerektiği gözetilmeden yazılı şekilde ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Yasa’nın 81.maddesi ile değişik 5275 sayılı Yasa’nın 106/3. maddesi uyarınca adli para cezasının ödenmemesi halinde kamuya yararlı bir işte çalışma kararı verilebileceği de gözetilerek hükümde infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun, aynı Kanunun 322. maddesi gereğince, hükmün (B) maddesinin (5.) fıkrasının ikinci paragrafında yer alan ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına (ihtar edildi) " bölümünün çıkartılması ve diğer kısımlarının aynen bırakılması suretiyle hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA,
+B) Sanık ... hakkında kurulan ceza verilmesine yer olmadığına yönelik hüküm bakımından yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet Savcısının yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Olay günü sanık ...'un, eşi olan diğer dosya sanığı ...'un alkollü olarak araç kullandığını öğrenmesini takiben eşini cezadan kurtarmak için alkollü olarak araç kullanan kişinin kendisi olduğunu beyan etmesi şeklinde gerçekleşen olayda, sanık ...'un eyleminin TCK'nın 270/1. maddesinde düzenlenmiş suç üstlenme suçunu oluşturduğu gözetilmeden, yazılı şekilde suçluyu kayırma suçunun oluştuğunun kabulü ile ceza verilmesine yer olmadığına karar verilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu nedenlerle yerinde görülüp, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 27/03/2018 tarihinde oybirliğiyle karar verildi.
