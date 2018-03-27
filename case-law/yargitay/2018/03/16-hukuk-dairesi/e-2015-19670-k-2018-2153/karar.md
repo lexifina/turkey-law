@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2015/19670 E. , 2018/2153 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat .... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda Narhisar Köyü çalışma alanında bulunan 103 ada 11, 127 ada 19 ve 27 parsel sayılı 270.27, 6.050.31, 3.866,76 metrekare yüzölçümündeki taşınmazlar satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların tapu kaydının 1/2 payının iptali ile adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.630,00 TL vekalet ücretinin davacıdan alınarak, duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 27.03.2018
+gününde oybirliği ile karar verildi.
