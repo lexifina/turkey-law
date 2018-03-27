@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2017/24574 E. , 2018/5534 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Dava konusuz kaldığından davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece, konusuz kalan davada karar verilmesine yer olmadığına karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.Dosya içindeki bilgi ve belgelere, kararın dayandığı gerekçeye göre davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Dosya içeriğinden davalı idarece dava konusu taşınmaza el atıldığı sabittir. Dava açıldıktan sonra yapılan imar uygulaması nedeniyle dava konusuz kalmış ise de, davalı idarece dava açılmasına sebebiyet verildiğinden vekalet ücretinden sorumludur. Aynı taşınmaz için açılan ve Dairemiz denetimenden geçen dava dosyasına göre m² bedelinin 130-TL olarak takdir edilmesinde bir isabetsizlik görülmemiştir.
+Ne var ki Dairemizin 02.12.2013 gün ve 2013/19075-21200 sayılı bozma ilamına uyulan 2 nolu bozma nedenine göre, davalı yönünden kamulaştırmasız el atmaya dayanan tazminat miktarı 152.020-TL olup buna göre davalı lehine 14.911-TL nisbi vekalet ücreti yerine daha fazla nispi vekalet ücretine hükmedilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 4. bendinde yazılı ( 17.169,70) rakamlarının çıkartılmasına, yerine ( 14.911,00) rakamlarının yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 27/03/2018 gününde oybirliğiyle karar verildi.
