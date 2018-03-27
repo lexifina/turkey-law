@@ -1,0 +1,14 @@
+1. Ceza Dairesi 2017/3154 E. , 2018/1417 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak öldürmeye teşebbüs
+HÜKÜM : Sanık hakkında ...'e karşı tasarlayarak öldürmeye teşebbüs suçundan: TCK'nun 82/1-a, 35/2, 62/1, 53. maddeleri uyarınca 12 yıl 6 ay hapis cezası,
+Sanık hakkında ...'e karşı tasarlayarak öldürmeye teşebbüs suçundan: TCK'nun 82/1-a, 35/2, 62/1, 53. maddeleri uyarınca 12 yıl 6 ay hapis cezası,
+Sanık hakkında ...'e karşı tasarlayarak öldürmeye teşebbüs suçundan: TCK'nun 82/1-a, 35/2, 62/1, 53. maddeleri uyarınca 12 yıl 6 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın, katılanlar ..., ...ve ...'yı nitelikli kasten öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin edilmiş , savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme ve eleştiri nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin, vasfa, ceza miktarına, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Sanığın, katılanlardan ...'i sol hemitoraksta, sol humerusta, ve epigastrik bölgede 1 er edet, batın sol alt kadranda 3 adet, sağ temporal bölgede 1adet, sol temporal bölgede 2 adet saçma tanesi isabetiyle akciğer köntüzyonuna, ...'yı sağ interkostal mesafeden isabetle, pnömotoraksa, hemotoraksa ve doku içi kanamaya, ...'i de çok sayıda isabetle, mide perforasyonuna, pnömotoraksa, hemotoraksa ve skortal yaralanmaya neden olacak şekilde öldürmeye teşebbüs ettiği olayda;
+Teşebbüs nedeniyle 13 yıldan 20 yıla hapis cezası öngören TCK'nun 35. maddesi ile yapılan uygulama sırasında yaralanmaların niteliği, meydana gelen zararların ve tehlikenin ağırlığı birlikte değerlendirilerek her üç nitelikli öldürmeye teşebbüs suçuna ilişkin olarak alt ve üst sınırlar arasında makul bir ceza tayini yerine, alt sınıra yakın şekilde ayrı ayrı 15 yıl hapis cezalarına hükmolunmak suretiyle sanık hakkında eksik cezalar tayini, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında, mahkemenin sanık hakkında bu maddeyle yaptığı uygulamanın kanuna aykırı olduğu anlaşılmakta ise de; Bu husus yeniden yargılamayı gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün, “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine” şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 27/03/2018 gününde oybirliği ile karar verildi.
