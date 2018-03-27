@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2016/3255 E. , 2018/2682 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında 2008 takvim yılında sahte fatura düzenlemek suçundan açılan kamu davasında; sanığın Şişli Vergi Dairesi mükellefi olmadığını, Şişli'ye bile gitmediğini, ... ... isimli kişinin kendisinden iş bulma vaadiyle kimliğini istediğini, adına şirket kurulduğunu, sahte fatura düzenlemediğini savunması, sahte fatura düzenleme suçunda suçun maddi konusunun fatura olması ve 213 sayılı Vergi Usul Kanunu'nun 227. maddesinin 3. fıkrasındaki ''Bu Kanuna göre kullanılan veya bu Kanun'un Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından, hiç düzenlenmemiş sayılır'' şeklindeki düzenlemeye göre de faturaların Vergi Usul Kanunu'nun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+1-Suça konu fatura aslı ya da onaylı suretlerinden kanaat oluşturacak sayıda temin edilip dosya arasına konulması ve incelenerek kanunda öngörülen şekil şartlarını taşıyıp taşımadıklarının tespit edilmesi,
+2-Faturaların kanunda öngörülen şekil şartlarını taşıdığının anlaşılması halinde ise;
+
+a-Sanığın savunmasında bildirdiği ... ... isimli şahsın araştırılarak CMK'nın 48. maddesi uyarınca tanık olarak dinlenilmesi; faturalardaki yazı ve imzalar ile vergi dairesine sanık adına ibraz edilen diğer belgelerdeki imza ve yazıların sanık ya da adı geçen tanığa ait olup olmadığı hususunda bilirkişi incelemesi yaptırılması,
+b-Faturaların basıldığı matbaa araştırılarak faturaların kim tarafından teslim alındığının tespit edilmesi,
+c-Suça konu faturaları kullandığı belirtilen şirket yetkilileri haklarında bu faturalardan dolayı kamu davaları açılıp açılmadığı sorulup varsa getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin bu dosyaya aktarılması; gerektiğinde faturaları kullanan şirket yetkilileri veya kişiler tanık olarak dinlenerek, sözü edilen faturaları kimden ve hangi hukuki ilişkiye dayanarak aldıklarının ve bunlarla ilgili belgeler olup olmadığının, sanığı tanıyıp tanımadıklarının sorulması,
+d-Faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedelinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler araştırılarak getirtilip dosya arasına konulması, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 27.03.2018 tarihinde oybirliğiyle karar verildi.
