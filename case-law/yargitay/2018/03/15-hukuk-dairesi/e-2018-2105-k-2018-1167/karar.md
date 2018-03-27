@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2018/2105 E. , 2018/1167 K.
+
+"İçtihat Metni"
+Asıl dosya davacıları ... vs. ile asıl dosya davalıları ... Rektörlüğü vs. arasındaki davadan dolayı ... . Asliye Ticaret Mahkemesince verilen 07.10.2015 gün ve 2014/720-2015/546 sayılı hükmün Yargıtayca incelenmesi asıl dosya davacıları vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin, 18.12.2017 tarihli geri çevirme kararı üzerine asıl ve birleşen dosyalar davacıları vekilleri Avukat ... tarafından 17.01.2018 tarihinde noksan harç tamamlanmış ise de, noksan harcın tamamlatılması için çıkarılan muhtıranın asıl ve birleşen dosyalar davacıları vekiline tebliğine ilişkin belge bulunmadığı ve bu halde harcın süresinde tamamlanıp tamamlanmadığı konusunda tereddüt hasıl olduğundan, davacılar vekilleri adresine çıkartılan muhtıranın tebliğine ilişkin belgenin kalemce araştırılarak dosyasına konulduktan, bulunamaması halinde kayıtlara göre araştırılarak tespit edildikten sonra, mahkeme hakimince geri çevirme kararlarının yerine getirilmesinde gerekli özenin gösterilerek ve kalem personelinin dikkati çekilerek dosyanın Dairemize gönderilmesi için, ikinci kez mahalline GERİ ÇEVRİLMESİNE, 27.03.2018 gününde oybirliğiyle karar verildi.
