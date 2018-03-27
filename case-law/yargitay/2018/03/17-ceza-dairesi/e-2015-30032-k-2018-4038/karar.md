@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2015/30032 E. , 2018/4038 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ...'in tekerrüre esas alınan Kayseri 2. Asliye Ceza Mahkemesi'nin 2011/674 Esas ve 2012/948 Karar sayılı mahkumiyetine konu olan ve 5237 sayılı TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçunun 5271 sayılı CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığı anlaşılmış ise de; sanığın yine tekerrüre esas alınabilecek Kayseri 4. Asliye Ceza Mahkemesi'nin 2007/1182 Esas, 2008/4 Karar sayılı ilamın da TCK'nın 142/1-(b) maddesinde düzenlenen bina içinde muhafaza altına alınmış eşya hakkında hırsızlık suçundan verilen 1 yıl 4 ay hapis cezasına mahkumiyeti içerdiği, bu ilamın 09/09/2013 tarihinde kesinleştiği ve 25/04/2017 tarihinde infaz edildiğinin anlaşılması karşısında bu hususun infaz aşamasında mahallinde gözetilebileceği; ayrıca Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının kapsam ve içerik itibariyle infaz aşamasında mahallinde gözetilebileceğinden bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ..., sanık ... ve sanıklar ... ile ... müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 27/03/2018 günü oybirliğiyle karar verildi.
