@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2910 E. , 2018/2160 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 1. Ağır Ceza Mahkemesiyle Ünye Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen Şanlıurfa 1. Ağır Ceza Mahkemesinin 05/10/2017 gün ve 2017/624 E. 2017/357 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2018 tarihinde oybirliğiyle karar verildi.
