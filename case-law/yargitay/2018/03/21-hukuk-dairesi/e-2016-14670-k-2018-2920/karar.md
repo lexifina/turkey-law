@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2016/14670 E. , 2018/2920 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde 20.06.1984-10.09.1984 tarihleri arasında geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davacı ve davalılardan Kurum vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, davacının davalıya ait işyerinde 20/06/1984-10/09/1984 tarihleri arasında geçen çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile davacı ...'in 506 sayılı yasanın 60-g maddesine göre sigortalılık başlancıç tarihinin 18 yaşını ikmal ettiği 25/02/1988 tarihi olduğunun ve 01/08/1984 tarihindeki 1 günlük çalışmaya yönelik ödenecek sigorta priminin, prim ödeme gün sayısının hesabına dahil edilmesi gerektiğinin tespitine karar verilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır.
+Çalışma olusu her türlü delille ispat kazanabilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Somut olayda, davacının davalıya ait 50505 sicil sayılı işyerinde 01/08/1984 tarihinde işe girdiğine ilişkin bildirgenin süresinde Kurum kayıtlarına intikal ettiği, davacı adına davalı işyerinden sigortalı çalışmanın bildirilmediği, ihtilaflı dönemde dönem bordrolarının verilmediği, Mahkemece fiili çalışmanın varlığı anlatılan şekilde araştırılmadan , eksik incelem ile hüküm kurulduğu anlaşılmaktadır.
+Yapılacak iş, dava konusu dönem bordrolarının Kurum’a verilmediği bildirildiğinden SGK ilgili İl Müdürlüğünden, gerekirse zabıta, vergi dairesi ve meslek odası aracılığı ve muhtarlık marifetiyle işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı komşu iş yeri çalışanlarının; yoksa işyeri sahipleri araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak, muhta ve azaları dinlemek, davalıya ait işyerinin jandarma binası inşaatı olduğu anlaşıldığından jandarma kayıtlarında davacının çalışmasına ilişkin bilgi olup olmadığını sormak ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.
+Kabule göre de, dava kısmen kabul edilmesine ve davalı Kurumun kendisini vekil ile temsil ettirmesine rağmen Kurum lehine vekalet ücretine hükmedilmemesi hatalı olmuştur.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının ve davalı Kurumun bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz edene iadesine, 27/03/2018 gününde oybirliğiyle karar verildi.
