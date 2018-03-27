@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2016/15050 E. , 2018/4363 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, görevi yaptırmamak için direnme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında konut dokunulmazlığını ihlal suçundan hüküm kurulurken temel ceza maddesi 116/1 yerine 116/1-4 şeklinde yazılmış ise de ; temel cezanın doğru şekilde 6 ay üzerinden hesaplanması nedeniyle, hüküm maddesi yerinde düzeltilmesi mümkün maddi hata olarak kabul edilmiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Suç tarihinde, yaz saati uygulaması da dikkate aldındığında güneşin Diyarbakır ilinde saat 05:33'te doğduğu, olay günü emniyete saat 06:30 sıralarında ihbar gelmesi üzerine sanığın yakalandığı, sanığın savunmasında sabaha karşı bir eve girdiğini beyan ettiği dikkate alınarak hırsızlık eyleminin gece sayılan zaman dilimi içerisinde gerçekleştiği kesin olarak belli olmaması nedeniyle, şüpheden sanık yararlanır ilkesi gereği hırsızlık eyleminin gündüz vakti işlendiğinin kabul edilmesi gerekirken 5237 sayılı TCK'nın 143. maddesince artırım yapılıp yazılı şekilde hüküm kurularak sanık hakkında fazla ceza tayin edilmiş olması,
+2- Sanık hakkında tekerrüre esas alınan hükmün kesinleşme tarihinin suç tarihinden sonra olması ve tekerrüre esas alınabilecek başka bir hükümlülük kaydının da bulunmaması sebebiyle tekerrüre esas alınamayacağının gözetilmemesi,
+3-Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 Sayılı TCK 53.madde 1.fıkra b. bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarından 5237 sayılı TCK'nın 143. maddesinin uygulanmasına ilişkin bölümlerin çıkartılarak, aynı yasanın 142/1-b,168/2 ve 62. maddeleri gereğince sonuç cezanın “10 ay hapis cezası” olarak belirlenmesine; yine,“TCK'nın 58. maddesi ile 53. maddesinin uygulanmasına ilişkin bölümlerden “b” bendinin çıkartılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 27/03/2018 gününde oy birliğiyle karar verildi.
