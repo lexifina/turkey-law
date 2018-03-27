@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2926 E. , 2018/2167 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 7. Ağır Ceza Mahkemesiyle Bayburt Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bayburt Ağır Ceza Mahkemesinin 02/02/2018 gün ve 2018/41 E. 2018/9 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/03/2018 tarihinde oybirliğiyle karar verildi.
