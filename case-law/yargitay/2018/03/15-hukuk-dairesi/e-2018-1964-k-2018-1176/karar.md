@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2018/1964 E. , 2018/1176 K.
+
+"İçtihat Metni"
+Davacı ... Bina Tesis Yönetim ve Danışmanlık Hiz. Tic. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... . Asliye Hukuk Hakimliğince verilen 17.10.2017 gün ve 2017/130-2017/339 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 30.01.2018 tarihli geri çevirme kararı üzerine taraf vekillerince ayrı ayrı 26.02.2018 ve 23.02.2018 tarihlerinde noksan harç tamamlanmış ise de dosya arasında noksan harcın tamamlatılması için çıkarılan muhtıranın taraflara tebliğine ilişkin belge bulunmadığı ve bu halde harçların süresinde tamamlanıp tamamlanmadığı konusunda tereddüt hasıl olduğundan, taraf vekilleri adresine çıkartılan muhtıraların tebliğine ilişkin belgelerin kalemce araştırılarak dosyasına konulduktan, bulunmaması halinde kayıtlara göre araştırılarak tebliğ tarihleri tespit edildikten sonra, mahkeme hakimince geri çevirme kararlarının yerine getirilmesinde gerekli özenin gösterilerek ve kalem personelinin dikkati çekilerek dosyanın Dairemize gönderilmesi için, ikinci kez mahalline GERİ ÇEVRİLMESİNE, 27.03.2018 gününde oybirliğiyle karar verildi.
