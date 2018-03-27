@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2017/4450 E. , 2018/2107 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nun 158/1-f, 62, 52/2, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılan ...'nın e-posta adresinin şifresini kırması, ardından da şifreyi değiştirmesi şeklindeki eyleminden dolayı TCK'nın 244/2 maddesinde düzenlenen bilişim sistemindeki verileri bozma yoketme, erişilmez kılma, sisteme veri yerleştirme suçundan zamanaşımı süresi içinde dava açılması mümkün görülmüştür.
+Sanığın olay tarihinde katılan ...'nın e posta adresinin şifresini kırıp, ardından da şifreyi değiştirerek bu adreste kayıtlı olan katılan ...'den vermiş olduğu hesap numarasına 150 TL para yatırttığı, para yatırılan... com internet sitesinde sanığın üyelik hesabı olduğu tespit edildiği, bu suretle sanığın katılan ...'e karşı bilişim sistemlerinin araç olarak kullanılması suretiyle dolandırıcılık suçunu işlediği anlaşıldığından mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak ;
+Sanığın savunmasının alınması için talimat yazılan Amasya Ağır Ceza Mahkemesince sanığın savunmasının naip hakim tarafından alınarak savunma hakkının kısıtlanması,
+Kabule göre de;
+1- Haksız menfaat miktarının 150 TL olması karşısında, kurulan hükümde; 5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (i) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeden, temel gün ceza miktarının 10 gün olarak belirlenmesi neticesinde eksik ceza tayini,
+2- Sanık hakkında ceza tayin edilirken temel gün apc miktarının 10 gün olarak belirlenmesinin ardından, TCK'nın 62 maddesi gereğince yapılan indirim neticesinde 8 gün olarak belirlendiği, gün miktarının günlüğü 20 TL den çevrilmesi sırasında sonuç adli para cezası miktarının 160 TL olarak yazılması gerekirken 240 TL yazılması suretiyle hataya düşülmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkın gözetilmesine, 27/03/2018 tarihinde oybirliğiyle karar verildi.
