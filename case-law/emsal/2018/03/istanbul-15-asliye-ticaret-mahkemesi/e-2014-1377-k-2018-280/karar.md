@@ -1,0 +1,25 @@
+T.C. İSTANBUL 15. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2014/1377 Esas
+KARAR NO: 2018/280
+DAVA : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ: 04/11/2014
+KARAR TARİHİ: 27/03/2018
+Mahkememizde görülmekte olan Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekilinin dava dilekçesi özetle; davalı ... şirketinden poliçeli olan ...'ün sevk ve idaresindeki ... plaka sayılı aracın 14/12/2010 tarihinde yoldan çıkması sonucu yaralanmalı trafik kazası meydana geldiğini, tutulan tutanakta ...'ün tamamen kusurlu olduğunu, yolcu olan müvekkilinin kazada herhangi bir kusurunun bulunmadığını, kaza sonucu müvekkilinin ciddi şekilde yaralandığını, müvekkilinin kaza nedeniyle iş gücü kaybı ve maluliyetinin meydana geldiğini, özürlü sağlık kurulu raporuna göre müvekkilinin %51 oranında vücut fonksiyonunu kaybettiğini ve tüm bu nedenlerle davanın kabulü ile hesaplanacak iş görmezlik maddi tazminatının olay tarihinden itibaren işleyecek ticari avans faiziyle davalıdan tahsiline, yargılama giderlerinin ve vekalet ücretinin davalı tarafa tahmiline karar verilmesini talep ve dava etmiştir.
+Davalı vekilinin cevap dilekçesi özetle; meydana gelen olayda ... plakalı araç sürücüsünün kim olduğunun belirlenmesi gerektiğini, sürücülerin kusur durumu, davacının sakat kalıp kalmadığı ve sakatlık oranının tespiti için Adli Tıp Kurumu'ndan rapor alınması gerektiğini, müvekkil sigorta şirketinin temerrüde düşmediğinden dava açılmasına sebebiyet vermediğini, dava konusu talebin haksız fiil olan trafik kazasından kaynaklandığından ticari iş olarak değerlendirilemeyeceğinden davacı yanın avans faizi talebinin hukuken kabul edilmemesi gerektiğini, müvekkil sigorta şirketinin sorumluluğunun poliçe limiti ile sınırlı olduğunu, bedeni zararlar halinde maddi tazminat talepleri için şahıs başına azami poliçe teminat limitinin 175.000-TL ile sınırlı olduğunu ve tüm bu nedenlerle davanın reddine, yargılama giderlerinin ve vekalet ücretinin davacı tarafa tahmiline karar verilmesini talep etmiştir.
+Usul ve yasaya uygun bilirkişi raporlarında; davadışı otomobil sürücüsü ...'ün davaya konu olayada %100 oranında kusurlu olduğu, davacının hesaplanan iş görmezlik zararının 438.890,21-TL olduğu ancak davalı ... şirketinin teminat kapsamında kalmak kaydıyla 175.000-TL sinden sorumlu olacağı kanaatiyle rapor etmiştir.
+GEREKÇE:
+Mahkememizce dosyanın yapılan incelemesinde davalı ... şirketinin davacının taleplerini ... plaka sayılı otomobilin kaza esnasındaki sürücüsünün davacı ... olduğunu ileri sürerek davacı tarafın maddi tazminat taleplerini karşılamadığı anlaşılmıştır. Davamıza konu uyuşmazlığın temelini ... plakalı aracın kaza esnasında sürücüsünün kim olduğu noktasında toplanmaktadır. Dosyanın yapılan incelemesinde kaza sonrası kolluk tarafından tutulan ilk tutanakta dava dışı ... araç sürücüsünün kendisi olduğunu belirttiği görülmüş daha sonra ... ve davacının alınan ifadelerinde ...'ün aracın sürücüsünün kendisi değil ...olduğunu beyan ettiğini, ...'ın ise araç sürücüsünün ... olduğunu ifade ettiği görülmüştür. Alınan tanık beyanlarınında mevcut çelişkiyi giderecek boyutta olmadığı görülmüştür. Olayın dosya kapsamına göre bizzat görgü şahidi bulunmamaktadır. Bu kapsamda davalı ... şirketinin davaya konu kazada araç sürücüsünün ...olduğunu ispatlayamadığına göre ...'ın uğradığı zorunlu mali mesuliyet poliçesi kapsamındaki zararlarını tazmin ile yükümlüdür. Mahkememizce alınan maluliyet raporu, kusur raporu ve aktüer bilirkişi raporuyla davacının kaza nedeniyle 438.890,21 TL zararının tespit edildiği, davacı vekilince poliçe limiti dahilinde davanın ıslah edildiği, anlaşılmıştır. Davacı yanca her ne kadar kaza tarihinden itibaren ticari avans faizi talep edilmiş ise de davalı ... şirketinin davadan önce temerrüte düşürüldüğü ispatlanamadığından ıslah edilen miktara dava tarihinden itibaren yasal faize hükmedilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davanın KABULÜ ile 175.000,00-TL iş göremezlik maddi tazminatının dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine,
+2-Alınması gerekli 11.954,25-TL karar ilam harcının peşin alınan ıslah harcı olan 598-TL den mahsubu ile eksik kalan 11.356,25-TL harcın davalıdan alınarak hazineye irat kaydına,
+3-Davacı kendisini vekil ile temsil ettirmiş olduğu dikkate alınarak karar tarihinde yürürlükte bulunan A.A.Ü.T.gereğince 16.450-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+4-Davacı tarafından yapılan 25,20-TL ilk gider, 1.000-TL bilirkişi ücreti, 700,40-TL posta gideri olmak üzere toplam 1.725,60-TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+5-HMK. 333. md. uyarınca davacı tarafından yatırılan ve bakiye kalan gider avansının kararın kesinleşmesi sonrası talebi halinde davacılara iadesine,
+Dair, gerekçeli kararın taraflara tebliğinden itibaren iki haftalık yasal süre içinde istinaf yolu açık olmak üzere karar verildi.27/03/2018
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
