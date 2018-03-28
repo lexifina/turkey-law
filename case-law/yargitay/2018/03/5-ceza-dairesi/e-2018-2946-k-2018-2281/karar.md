@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2946 E. , 2018/2281 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Ankara 5. Ağır Ceza Mahkemesiyle İzmir 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Dairemizin 02/03/2016 gün ve 2016/1519 Esas sayılı 2016/2262 sayılı Kararı ile yetki uyuşmazlığının çözülmesi sebebiyle Ankara 5. Ağır Ceza Mahkemesinin 19/06/2017 gün ve 2017/157 Esas 2017/238 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/03/2018 tarihinde oybirliğiyle karar verildi.
