@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2854 E. , 2018/2257 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 7. Ağır Ceza Mahkemesiyle Manavgat 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen Adana 7. Ağır Ceza Mahkemesinin 03/11/2017 gün ve 2017/444 E. 2017/338 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/03/2018 tarihinde oybirliğiyle karar verildi.
