@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/1757 E. , 2018/2126 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen beraat hükmü O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Katılan ...’nın ...'da kurulu ve faaliyet gösteren...Ekmek Fırının sahibi olduğu ve sanık ...’ın da bu iş yerinde hizmet ilişkisi ile çalışan, ekmek dağıtıp katılan adına para toplayan kişi olduğu ve sanığın suç tarihi olan 06/02/2007 günü sanığın katılan dükkanlardan katılan adına topladığı 3000 YTL parayı alarak iş yerine dönmediği ve katılana vermediğinin iddia edildiği olayda; sanığın 07/05/2010 tarihli savunmasında; katılan adına 3.000 TL değil 345 TL para topladığını, ancak katılandan 3 aylık çalıştığı süre içerisinde ücret alamadığı için bu parayı alarak iş yerinden çıktığını beyan etmesi; katılanın aşamalarda alınan beyanlarında sanığın olay günü topladığı 3.000 TL'yi iade etmediğini belirtmesi, tanık...'un alınan beyanında; sanığa olay günü 1.500 TL civarında ödeme yaptığını beyan etmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından; sanığın savunmasında belirttiği şekilde katılandan ücret alacağı olup olmadığı, olduğu takdirde miktarının ne olduğunun belirlenmesi ile sanığın katılan adına topladığı para miktarının da tespit edilmesinden sonra; sanığın ücret alacağı dışında uhdesinde tuttuğu para olup olmadığı açıklığa kavuşturularak sanığın hukuki durumunun tayin ve tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 28/03/2018 tarihinde oybirliğiyle karar verildi.
