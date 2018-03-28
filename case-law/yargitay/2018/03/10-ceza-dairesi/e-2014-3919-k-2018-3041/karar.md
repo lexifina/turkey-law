@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2014/3919 E. , 2018/3041 K.
+
+"İçtihat Metni"Mahkeme : ..... Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Aralarındaki bağlantı nedeniyle Dairemizin 2017/2562 esasında kayıtlı, Gebze 1. Ağır Ceza Mahkemesi'nin 2013/112 esas ve 2014/195 karar sayılı dosyası ile birlikte inceleme yapılmıştır.
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdani kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenin dışındaki yaptırımların doğru olarak belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında 27.12.2012 tarihli suçtan dolayı 04.01.2013 tarihli iddianame ile temyiz konusu davanın açıldığı; Dairemizin 2017/2562 esasında kayıtlı dosyada ise, 26.09.2012 tarihli başka bir suç nedeniyle 03.06.2013 tarihli iddianame ile açılan dava üzerine Gebze 1. Ağır Ceza Mahkemesi'nce TCK'nın 188. maddesinin 3. fıkrası uygulanarak 4 yıl 2 ay hapis ve 80 TL adlî para cezasına hükmolunduğu, bu hükmün temyiz edilmeksizin kesinleştiği, bu dosyaya konu soruşturmada sanık hakkında iletişimin tespiti işlemi yapılarak dava konusu olayda sanık ile suç konusu uyuşturucu maddenin yakalanması, iletişim tespit kayıtlarının her iki suç tarihini kapsaması ve bu dosyanın suç tarihi ile dava konusu suç tarihi de dikkate alındığında; eylemini zincirleme olarak gerçekleştirdiğinde kuşku bulunmayan sanık hakkında, daha ağır sonuç doğuran suçu esas alınarak ve TCK'nın 43. maddesi uyarınca artırma da yapılarak belirlenecek ceza ile kesinleşen hükümle verilen ceza arasındaki fark kadar "ek cezaya" hükmolunması gerekirken sanığın eyleminin ayrı bir suç olarak değerlendirilerek hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 28.03.2018 tarihinde oybirliğiyle karar verildi.
