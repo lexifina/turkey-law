@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2018/1984 E. , 2018/4515 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığa yüklenen ve 5237 sayılı TCK'nın 141/1 maddesine uyan suçun gerektirdiği cezanın türü ve üst sınırına göre; aynı yasanın 66/1-e, 67/4 maddelerinde öngörülen 12 yıllık zamanaşımı süresinin suç tarihi olan 26/03/2006 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322.maddesinin verdiği yetkiye dayanılarak kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 28.03.2018 gününde oybirliğiyle karar verildi.
