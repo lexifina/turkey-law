@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/19135 E. , 2018/3410 K.
+
+"İçtihat Metni" Kasten yaralama ve mala zarar verme suçlarından sanık ... hakkında 30.04.2012 tarihli verilen erteleme ve hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 86/2., 151/1. maddeleri ve fıkraları uyarınca hükümlülüğüne dair; İSTANBUL 18. Asliye Ceza Mahkemesinin 20.05.2014 gün ve 2013/414 esas, 2014/96 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık hakkında mala zarar verme suçundan, 30.04.2012 tarihinde verilen erteli mahkumiyet kararının temyiz edilmeden kesinleşmesi karşısında bu suçla ilgili olarak hükmün açıklanmasına ve sanığın cezalandırılmasına dair hükmün hukuki değerden yoksun olduğundan, kasten yaralama suçuna hasren yapılan temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 28.03.2018 gününde oybirliğiyle karar verildi.
