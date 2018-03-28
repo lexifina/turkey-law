@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Hukuk Genel Kurulu",
+  "chamber_as_listed": "Hukuk Genel Kurulu",
+  "esas_no": "2018/151",
+  "karar_no": "2018/521",
+  "decision_date": "2018-03-28",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=402697000",
+  "source_id": "402697000",
+  "source_sha256": "0a4884851502dc480d67fdfaaeca9d59d158e22cd85e55a878281456db7c726c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:402697000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
