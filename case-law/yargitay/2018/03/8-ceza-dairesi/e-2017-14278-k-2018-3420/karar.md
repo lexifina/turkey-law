@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/14278 E. , 2018/3420 K.
+
+"İçtihat Metni" Başkalarına ait kimlik veya kimlik bilgilerini kullanma suçundan sanık ... hakkında 10.11.2009 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 267/1. madde ve fıkrası uyarınca hükümlülüğüne dair; GERMENCİK Asliye Ceza Mahkemesinin 23.09.2014 gün ve 2014/57 esas, 2014/282 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanığın müşteki hakkında kovuşturma başlamadan önce, parmak izi şeklinde teknik bir araştırma yapılmadan, polisin ısrarla gerçek kimlik bilgilerini sorması üzerine, gerçek kimlik bilgilerini açıklaması şeklinde gerçekleşen eyleminde, TCK.nun 269/2. maddesi uyarınca etkin pişmanlık hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 28.03.2018 gününde oybirliğiyle karar verildi.
