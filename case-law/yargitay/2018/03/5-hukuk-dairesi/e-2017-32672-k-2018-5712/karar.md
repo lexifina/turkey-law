@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2017/32672 E. , 2018/5712 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar davalı idare vekilince temyiz edilmiştir.Mahallinde yapılan keşif sonucu dava konusu Karlık Köyü 260 ada 8 ve 12 parsel sayılı taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsili ile ecrimisile karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Özel bütçeli idareler kapsamına alınan Devlet Su İşleri Genel Müdürlüğünün, 492 sayılı Harçlar Yasasının 13/J maddesi hükmünden kaynaklanan yargı harçlarından muafiyetinin ortadan kalktığı gözetilerek harç alınmasına karar verilmesi gerekirken, davacı idarenin harçtan muaf olduğu belirtilerek harç alınmasına yer olmadığına karar verilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, Gerekçeli kararın hüküm fıkrasının; 2 nolu bendinin hükümden tamamen çıkarılarak yerine (Kabul edilen miktara göre alınması gerekli 859,95 TL nispi harctan peşin alınan 148,50 TL peşin harç, 17,15 TL başvuru harcı, 38,45 TL ıslah harcı olmak üzere toplam 204,1 TL'nin mahsubu ile bakiye 655,85 TL'nin davalı idareden tahsili ile Hazineye irat kaydına,) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 28/03/2018 gününde oybirliğiyle karar verildi.
