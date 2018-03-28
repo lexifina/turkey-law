@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2935 E. , 2018/2274 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 31. Ağır Ceza Mahkemesiyle Erzurum 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen İstanbul 31. Ağır Ceza Mahkemesinin 30/11/2017 gün ve 2017/507 E. 2017/230 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/03/2018 tarihinde oybirliğiyle karar verildi.
