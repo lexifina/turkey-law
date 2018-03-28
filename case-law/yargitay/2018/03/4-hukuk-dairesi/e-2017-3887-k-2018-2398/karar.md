@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/3887 E. , 2018/2398 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...Bölge Adliye Mahkemesi Hukuk Dairesi
+
+Davacılar ..., ... ve yargılama sırasında vefat eden davacı ... vekili Avukat ... tarafından, davalılar ..., ..., ... ve ... aleyhine 04/10/2012 gününde verilen dilekçe ile haksız eylemden kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davacılar ... ve ... yönünden davanın kabulüne, davacı ... yönünden davanın kısmen kabulüne dair verilen 08/03/2017 günlü kararın istinaf incelemesinde; davalıların istinaf başvurusunun esastan reddine, davacı ...'ın istinaf başvurusunun kabulü ile Zonguldak 2. Asliye Hukuk Mahkemesinin 08/03/2017 gün ve 2012/388 esas 2017/146 karar sayılı kararının kaldırılmasına, davanın kabulüne dair verilen 16/06/2017 günlü kararın Yargıtayca incelenmesi davalı ... vasisi ve davalılar tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 28/03/2018 gününde oybirliğiyle karar verildi.
