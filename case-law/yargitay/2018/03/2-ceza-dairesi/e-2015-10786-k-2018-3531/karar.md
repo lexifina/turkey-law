@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2015/10786 E. , 2018/3531 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Oluşa ve dosya içeriğine göre tek delilin müştekiye ait hırsızlık yapılan ikamette yerde bulunan sanığa ait nüfus cüzdanı olduğu ve sanığın aşamalarda olay tarihinden önce nüfus cüzdanını kaybettiğini beyan ederek üzerine atılı suçlamayı kabul etmediğinin anlaşılması karşısında; sanığın atılı suçlardan mahkumiyetine yeterli her türlü şüpheden uzak, kesin, yeterli ve inandırıcı delil bulunmadığı gözetilmeden ve atılı suçu işlediğine ilişkin delillerin nelerden ibaret olduğu denetime olanak verecek şekilde açıklanmadan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+2- Kabule göre de;
+a) Müştekinin soruşturma aşamasında alınan beyanında, 14/06/2013 günü saat 20:30 ile saat 22:30 arasında gerçekleştiğini beyan ettiği, suç saatine ilişkin başka bir tespitin de olmadığı, UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre suç tarihinde gece vaktinin yaz saati uygulaması da dikkate alındığında saat 21:32’den itibaren başladığının anlaşılması karşısında, "şüpheden sanık yararlanır" ilkesi gereğince hırsızlık ve konut dokunulmazlığını bozma suçlarının sanık lehine gündüz vakti işlendiğinin kabul edilmesi gerektiği halde, hırsızlık ve konut dokunulmazlığını bozma suçlarının gece
+vakti işlendiğine dair delillerin nelerden ibaret olduğu karar yerinde denetime olanak verecek şekilde açıklanıp tartışılmadan sanık hakkında TCK'nın 143 ve 116/4. maddesi ile uygulama yapılarak fazla ceza tayin edilmesi,
+b) Sanığa yüklenen konut dokunulmazlığını bozma suçunun zarar oluşumuna elverişli bulunmadığı ve adli sicil kaydına göre sabıkasız olduğu anlaşılan sanık hakkında CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen "sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması" koşulunun oluşup oluşmadığı değerlendirilerek, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, "Mağdur zararı giderilmediğinden" biçimindeki yetersiz gerekçe ile bu suçtan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı istem gibi BOZULMASINA, 28/03/2018 tarihinde oybirliğiyle karar verildi.
