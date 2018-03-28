@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/23742 E. , 2018/3405 K.
+
+"İçtihat Metni" Genel güvenliğin kasten tehlikeye sokulması suçundan sanık ... hakkında 30.01.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı Yasanın 170/1-c madde ve fıkrası uyarınca hükümlülüğüne dair; CİZRE 1. Asliye Ceza Mahkemesinin 15.01.2015 gün ve 2013/579 esas, 2015/38 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Adli emanetin 2008/9 sırasına kayıtlı boş kovanın dosyada delil olarak saklanmasına karar verilmesi gerektiği gözetilmeden, yazılı şekilde müsaderesine karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün müsadereye ilişkin maddesindeki “müsaderesine" ibaresinin çıkarılarak yerine "dosyada delil olarak saklanmasına" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 28.03.2018 gününde oybirliğiyle karar verildi.
