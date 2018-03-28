@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2017/4703 E. , 2018/4114 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Karşılıksız yararlanma, mühür bozma
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık hakkında karşılıksız yararlanma ve mühür bozma suçlarından verilen kararlara karşı temyiz talebinde bulunulduğu halde, karşılıksız yararlanma suçu için tebliğname düzenlenip, mühür bozma suçu yönünden ise tebliğname düzenlenmediği anlaşılmakla; mühür bozma suçundan ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 28.03.2018 tarihinde oybirliğiyle karar verildi.
