@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/280 E. , 2018/4210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Hırsızlık suçu yönünden, kanunun öngördüğü sınırlar arasında ceza tayini hakimin takdir ve değerlendirme yetkisinde ise de; bu yetkinin kullanılmasında adalet ve nesafet kurallarına bağlı kalınması bu konudaki gerekçenin, suçun işleniş şekli, kanuna aykırılığın derecesi, suç konusunun önem ve değeri, suç sebepleri, sanığın kişiliği, kastın yoğunluğu gibi hususların dosya içeriğine uygun olması gerekmektedir.
+Somut olayda, müştekinin dükkanından 5.500,00 TL para, cep telefonları, televizyon gibi eşyaların çalındığının anlaşılması karşısında, hırsızlık suçundan çalınan eşyanın değeri, sanığın kastının yoğunluğu gibi teşdit gerekçeleri bulunduğu halde, sanık hakkında alt sınırdan hüküm kurularak 5237 sayılı TCK'nın 61. maddesine aykırı davranılması ve sanık hakkında, 5237 sayılı Yasa'nın 142/1-b maddesine göre tayin edilen 2 yıl hapis cezasından aynı Yasa'nın 143/1. maddesi ile 1/3 oranında artırım yapılırken 2 yıl 8 ay hapis olarak verilmesi gereken hapis cezasının 2 yıl 4 ay olarak verilerek, hesap hatası sonucu eksik cezaya hükmedilmiş ise de aleyhe temyiz bulunmadığından; Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 28.03.2018 günü oybirliğiyle karar verildi.
