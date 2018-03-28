@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2866 E. , 2018/2266 K.
+
+"İçtihat Metni"Banka veya kredi kartının kötüye kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Afyonkarahisar 2. Asliye Ceza Mahkemesiyle İzmir 9. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Afyonkarahisar 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 9. Asliye Ceza Mahkemesinin 09/01/2018 gün ve 2017/1152 E. 2018/9 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/03/2018 tarihinde oybirliğiyle karar verildi.
