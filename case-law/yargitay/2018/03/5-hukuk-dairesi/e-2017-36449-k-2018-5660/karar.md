@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2017/36449 E. , 2018/5660 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tesbiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava 4650 sayılı kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tesbiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar davacı idare vekilince temyiz edilmiştir.Davacı idare vekilinin temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;Mahkemenin ilk kararında verilen taşınmazın tapusunun iptali tapudan yol olarak terkinine ilişkin hükmün bozma ile ortadan kalktığı düşünülmeksizin, hükmün kesin olduğundan bahisle bu hususta yeniden karar verilmesine yer olmadığına dair hüküm kurulması,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın 1 nolu bendinin (talebi yönünden yeniden değerlendirme yapılmasına yer olmadığına ) kelimelerinin çıkartılmasına, yerine ( ile bu konuda Tapu Müdürlüğüne yazı yazılmasına) kelimelerinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, 28/03/2018 gününde oybirliğiyle karar verildi.
