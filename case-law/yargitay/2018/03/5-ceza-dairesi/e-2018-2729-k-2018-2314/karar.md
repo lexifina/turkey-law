@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2729 E. , 2018/2314 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 5. Ağır Ceza Mahkemesiyle Şanlıurfa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen Şanlıurfa 3. Ağır Ceza Mahkemesinin 11/10/2017 gün ve 2017/578 E. 2017/512 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/03/2018 tarihinde oybirliğiyle karar verildi.
