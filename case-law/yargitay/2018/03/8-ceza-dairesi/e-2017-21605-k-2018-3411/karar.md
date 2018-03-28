@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/21605 E. , 2018/3411 K.
+
+"İçtihat Metni" Korku, kaygı ve panik yaratabilecek tarzda silahla ateş etme ve 6136 sayılı Yasaya aykırılık suçlarından sanık ... hakkında 10.03.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 170/1-c ve 6163 sayılı Yasanın 13/1. madde ve fıkraları uyarınca hükümlülüğüne dair; ANKARA 22. Asliye Ceza Mahkemesinin 23.03.2017 gün ve 2016/512 esas, 2017/183 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, bir sebebe dayanmayan temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 28.03.2018 gününde oybirliğiyle karar verildi.
