@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2017/32329 E. , 2018/5706 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.Bozmaya uyulmuş ise de; gerekleri tam olarak yerine getirilmemiştir. Şöyle ki; Arsa niteliğindeki ... mahallesi 2151 ada 9 parsel sayılı taşınmaza emsal karşılaştırılması yapılmak suretiyle değer biçilmesinde bir isabetsizlik görülmemiştir.Ancak;Dava konusu taşınmazda davacılar dışında ... Belediyesinin de pay sahibi olduğu gözetilmeden taşınmazın tamamı yönünden el atma bedeline hükmedilmesi,Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 1 nolu bendindeki (14.718,62) rakamlarının çıkartılarak yerine (14.627,94) rakamlarının yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 28/03/2018 gününde oybirliğiyle karar verildi.
