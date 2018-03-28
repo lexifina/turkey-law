@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2018/2321 E. , 2018/10167 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+DAVA TÜRÜ : Alacak
+
+KARAR
+
+Davacının dava dilekçesinde tedbir talebinde bulunduğu, mahkemenin 11.06.2015 tarihli kararı ile görevsizlik kararı verdiği, görevsizlik kararının Dairemiz'in 19.04.2016 gün, 2016/1972-7214 Esas ve Karar sayılı kararıyla bozulduğu, bozma sonrasında davacının dava dilekçesindeki tedbir talebi hakkında 30.01.2017 tarihli ara kararla kabulüne karar verildiği, davalının tedbir kararına itirazı üzerine Mahkemece 26.04.2017 tarihli ara kararla davalının talebinin reddine karar verildiği, iş bu karara karşı davalı vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi'nin inceleme görevi Yargıtay Hukuk Dairesi'ne ait olduğu gerekçesi ile mahkemesine iade edildiği, daha sonra dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderildiği ve Dairemizin 26.12.2017 tarih, 2017/16688 Esas-2017/17582 Karar sayılı kararı ile ihtiyati tedbirin kaldırılmasına yönelik ara kararın istinaf incelemesinin bölge adliye mahkemeleri tarafından yapılması zorunlu olduğundan, HMK'nun 343/4. maddesi gereğince ilgili Bölge Adliye Mahkemesi'ne gönderilmek üzere dosyanın mahalli mahkemesine geri çevrilmesine karar vermek gerektiğinden gereği yapılmak üzere dosyanın mahalli mahkemesine geri çevrilmesine karar verildiği görülmektedir.
+Her ne kadar dosya 27.02.2018 tarihli temyiz formu düzenlenerek Dairemize gönderilmişse de, dosya üzerinde ve UYAP ortamında yapılan incelemede Dairemizin 26.12.2017 tarihli geri çevirme kararından sonra taraflarca yeni bir talepte bulunulmadığı, dosyanın yeni bir talep olmadan tekrar Dairemize gönderildiği anlaşılmaktadır.
+SONUÇ: Açıklanan nedenlerle Dairemizin 26.12.2017 tarihli geri çevirme kararından sonra taraflarca yeni bir talepte bulunulmadığı, dosyanın yeni bir talep olmadan tekrar Dairemize gönderildiği anlaşıldığından, bu hali ile Dairemizce dosya hakkında yapılacak bir işlem olmadığından dosyanın Yerel Mahkemeye işlemsiz olarak İADESİNE, 28.03.2018 tarihinde oybirliğiyle karar verildi.
