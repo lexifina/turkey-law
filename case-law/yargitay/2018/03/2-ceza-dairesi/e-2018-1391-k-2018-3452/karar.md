@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2018/1391 E. , 2018/3452 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklar hakkında sayaç söküldüğü halde sayaçsız direkt bağlantı kurmak suretiyle kaçak elektrik kullanıldığına dair tutanak tutulduğu, sanıkların suça konu yerde suç tarihinde oturmadıklarını savunmaları karşısında, suç tarihinde suça konu yerde kimin oturduğu kolluk marifetiyle araştırılarak tereddüte yer vermeyecek şekilde belirlendikten sonra; 02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun'un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde, "yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararın ödenmesi halinde, olayın sanık ya da sanıkları hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi" olduğu değerlendirilip, anılan Kanun'un geçici 2. maddesi gereğince; sanıklara “şikâyetçi kurumun bilirkişi tarafından tespit edilen vergi ve cezalardan arındırılmış gerçek zararını gidermesi halinde hakkında ceza verilmesine yer olmadığı kararı verileceği” hususunda bildirimde bulunulduktan sonra yasal sürenin geçmesi nedeni ile sanıklara makul bir süre de tanınıp bu süre beklenilerek, sonucuna göre sanıkların hukuki durumunun takdir ve tayininin gerekli olduğu halde kurumun bilirkişi tarafından belirlenen vergisiz ve cezasız gerçek zararı belirtilerek ödemesi konusunda süre verilmeden, yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin kısmen istem gibi BOZULMASINA, 28/03/2018 gününde oybirliğiyle karar verildi.
