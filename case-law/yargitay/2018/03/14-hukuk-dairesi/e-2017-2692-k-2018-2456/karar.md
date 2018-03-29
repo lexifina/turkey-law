@@ -1,0 +1,13 @@
+14. Hukuk Dairesi 2017/2692 E. , 2018/2456 K.
+
+"İçtihat Metni"....
+Taraflar arasındaki ortaklığın giderilmesi davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 22.12.2016 gün ve 2015/6338 Esas 2016/10807 Karar sayılı ilamı ile düzeltilerek onanmasına karar verilmişti. Süresi içinde davalı ... tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+_ K A R A R _
+7201 sayılı Tebligat Kanununun;
+1- "Bilinen Adreste Tebligat" kenar başlıklı 10. maddesinin birinci ve ikinci fıkralarında, "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır.
+Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.",
+2- "Adres değiştirmenin bildirilmesi mecburiyeti" kenar başlıklı 35. maddesinin birinci ve ikinci fıkralarında, "Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır.
+Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.",
+Hükümlerine yer verilmiştir.
+Tebligat Kanununun 35. maddesine göre tebligat yapılabilmesi için öncelikle, mahkemece aynı adrese usulüne uygun olarak en azından bir kere tebliğ yapılabilmiş olması gerekir. Bu şarta ilave olarak, muhatabın adres kayıt sisteminde herhangi bir adresinin de bulunmaması gerekir.
+Somut olaya gelince; Dairemizin 22.12.2016 tarih, 2015/6338 Esas, 2016/10807 Karar sayılı ilamının tebliği için davalı ...'ın "....adresine gönderilen tebligatın tanınmadığından iade edildiği, adı geçen davalının "....." adresine Tebligat Kanunu'nun 35. maddesine göre tebliğ edildiği anlaşılmaktadır. Mahkemece adı geçen davalının yeni MERNİS adresi araştırılmadan, hatta "...." olan eski MERNİS adresinde de ilçesi yanlış belirtilerek ....." adresine Tebligat Kanunun 35. maddesine göre Dairemiz kararının tebliğ edilmesi doğru görülmemiştir. Davalı ...'ın güncel MERNİS adresinin tespitiyle Dairemiz kararının Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilmesi ve Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 29.03.2018 tarihinde oybirliği ile karar verildi.
