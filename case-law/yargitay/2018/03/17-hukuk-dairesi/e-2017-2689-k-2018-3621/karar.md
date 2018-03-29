@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/2689 E. , 2018/3621 K.
+
+"İçtihat Metni"Davacı - karşı davalı... ile davalılar - karşı davacılar ... ve ... Gıda Pazarlama San ve Tic. A.Ş ile davalı-karşı davacı Mapfre ...arasındaki dava hakkında ... 18.Asliye Ticaret Mahkemesinden verilen 25.04.2014 gün ve 2013/95 Esas ve 2014/135 Karar sayılı hükmün Dairenin 08.12.2016 gün ve 2014/15238 Esas ve 2016/11323 Karar sayılı ilamı ile bozulmasına karar verilmiş olup, süresi içinde davacı - karşı davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davacı - karşı davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 9,40 TL kalan red harcının karar düzeltme isteyen davacı - karşı davalı ...'dan alınmasına 29.3.2018 tarihinde oybirliğiyle karar verildi.
