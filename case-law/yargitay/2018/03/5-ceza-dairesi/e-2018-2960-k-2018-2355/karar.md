@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2960 E. , 2018/2355 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 7. Ağır Ceza Mahkemesiyle Bursa 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 7. Ağır Ceza Mahkemesinin 03/01/2018 gün ve 2017/524 E. 2018/3 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 29/03/2018 tarihinde oybirliğiyle karar verildi.
