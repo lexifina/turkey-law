@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2016/16728 E. , 2018/5903 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir. Mahkemece bilirkişi incelemesi yaptırılmıştır. Alınan rapor yasa hükümlerine uygundur. Arsa niteliğindeki ... İli ... İlçesi ... Mahallesi 1037 ve 1038 ve 761 parsel sayılı taşınmazlara emsal karşılaştırması yapılarak değer biçilmesinde ve pilon yeri bedeli ile irtifak hakkı karşılıklarının tespiti ile davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalıdan aşağıda yazılı kalan harcın alınmasına, davacıya aşağıda kalan harcın iade edilmesine, taraflardan peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 29/03/2018 gününde oybirliğiyle karar verildi.
