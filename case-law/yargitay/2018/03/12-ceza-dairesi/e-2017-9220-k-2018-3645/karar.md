@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/9220 E. , 2018/3645 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Taksirle Tehlikeye Sokma
+Hüküm : TCK'nın 180/1,62,50/1-a,52. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini taksirle tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Olay günü ... Köyü ... Mezrası Elazığ-Tatvan seferini yapan ... sefer sayılı yolcu, posta ve yük treninin 1 nolu tünel içerisinde 6 adet büyük baş hayvana çarpması ile hayvanların öldüğü, bir yolcu vagonu raydan çıkarak tren yolunun sefere kapandığı olayda; her ne kadar olaya konu hayvanların sanığa ait olduğu kabul edilmiş ise de, kolluk tutanaklarına göre, hayvanların kulak küpelerinin olmaması sebebiyle sahiplerinin kesin olarak belirlenemediği, ancak sanığın hayvanlarının o bölgede bulunduğunun değerlendirildiği; sanığın da savunmalarında, olayın olduğu gün ovada hayvanlarınla ilgilendiğini, trenin geçtiği bölgeden gelen gürültüyü duyması üzerine olay yerine geldiğini, telef olan hayvanların kendisine ait olmadığını beyan etmesi, dosya içeriğine göre hayvanların kime ait olduğu net olarak tespit edilemediği gibi, sanığın savunmalarının aksine hayvanların sanığa ait olduğunun da net olarak belirlenememesi karşısında, unsurları oluşmayan trafik güvenliğini taksirle tehlikeye sokma suçundan sanığın beraatine karar verilmesi gerekirken delillerin hatalı değerlendirilmesi sonucu yazılı şekilde mahkumiyetine karar verilmesi;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA; 29.03.2018 tarihinde oybirliğiyle karar verildi.
