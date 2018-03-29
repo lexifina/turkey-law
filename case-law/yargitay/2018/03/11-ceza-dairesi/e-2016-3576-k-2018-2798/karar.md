@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/3576 E. , 2018/2798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya muhalefet
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ve Cumhuriyet savcısının sair temyiz itirazlarının reddine, ancak;
+1-Defter ve belgelerini vergi incelemesine esas olmak üzere vaki istem üzerine merciine teslim etmediğinden bahisle eylemine uyan 213 sayılı Vergi Usul Kanununun 359/a-2. maddesi uyarınca cezalandırılması istemiyle kamu davası açılan sanık hakkında düzenlenen vergi inceleme raporunda somut bir zarara yer verilmediği, vergi ve cezaların eylemden doğan zarar niteliğinde bulunmadıkları anlaşılmaktadır. Şu halde sanık hakkında "defter ve belgeleri gizlemek" eylemi nedeniyle CMK'nın 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zararın meydana geldiğinin kanıtlanamadığı cihetle, engel sabıkası bulunmayan, hakkında takdiri indirim nedenleri uygulanan ve hükmolunan hapis cezası “bir daha suç işlemekten çekineceği” kanaatiyle ertelenen sanık hakkında, hüküm tarihinde yürürlükte bulunan 08.02.2008 günlü Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 5728 sayılı Kanunun 562. maddesiyle değişik CMK'nın 231. maddesinin uygulanmaması,
+2-Ayrıntısı Yargıtay Ceza Genel Kurulu'nun 23.02.2010 tarih, 2009/6-230 Esas ve 2010/32 Karar sayılı kararında da açıklandığı üzere; uzun süreli hapis cezası ertelenen sanık hakkında TCK'nın 51/3. maddesi uyarınca belirlenecek denetim süresinin hükmolunan hapis cezası süresinden az olamayacağının gözetilmemesi,
+3-Mahkum olduğu uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasındaki yazılı hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık ve Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 29.03.2018 tarihinde oybirliği ile karar verildi.
