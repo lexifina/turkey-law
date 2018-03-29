@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2017/5554 E. , 2018/10202 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın Tahliyesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Dava; kesinleşen icra takibi nedeniyle kiralananın tahliyesi istemine ilişkindir. Mahkemece, kiralananın tahliyesine karar verilmiş, karar davalı borçlu tarafından temyiz edilmiştir.
+6100 sayılı HMK'nın 27. maddesi uyarınca davanın tarafları kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahiptirler. Bu hak; yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını da içermektedir. Taraf teşkili kamu düzenine ilişkin olup, yargılamanın her aşamasında hâkim tarafından re'sen dikkate alınmalıdır.
+Davalı tüzel kişiliği haiz ticari şirket olup Tebligat Yasası'nın 12 ve 13, Tebligat Tüzüğünün 17 ve 18.maddeleri tüzel kişilere yapılacak Tebligat usulünü düzenlemiştir. Anılan madde hükümlerine göre tebligatın tüzel kişinin yetkili temsilcisine yapılması, yetkili temsilcinin herhangi bir sebeple orada bulunmaması veya evrakı bizzat alamayacak bir halde olması durumunda tebliğin tüzel kişinin memur ve müstahdemlerinden birine yapılması gerekir. Tebliaat Kanunu Yönetmeliûi'nin 29,maddesi uereüi tebligat yetkili temsilci yerine kanunda belirtilen sıralı kişilere yapılmışsa, bunun nedenlerinin tebligat mazbatasına açıkça yazılması gerekir.
+Somut olayda: dava dilekçesi ekli duruşma gününü bildirir davetiye, iş yerinde şirket işçisi olduğu bildirilen Yüksel Öztürk imzasına tebliğ edilmiş ise de davalı şirket yetkili temsilcisinin işyerinde bulunup bulunmadığı, işyerinde bulunmuyor ise nerede olduğunun yazılmadığı anlaşılmakla yapılan tebligat, yukarıda açıklanan yasal düzenlemeler gereğince usulsüz olup söz konusu tebligata dayanılarak taraf teşkili sağlandığından söz edilemez. 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 27.maddesi hükmüne göre hâkim davanın taraflarını dinlemeden, onları iddia ve savunmalarını bildirmeleri için usulüne uygun olarak davet etmeden hüküm veremez. Mahkemece dava dilekçesi ve duruşma gününün davalı şirkete usulüne uygun şekilde tebliğ edilerek taraf teşkili sağlandıktan sonra işin esası hakkında karar verilmesi gerekirken bu husus göz ardı edilerek karar verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenle, davalı borçlu vekilinin temyiz itirazlarının kabulü ile hükmün İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın temyiz edene iadesine, 28.03.2018 tarihinde oybirliğiyle karar verildi.
