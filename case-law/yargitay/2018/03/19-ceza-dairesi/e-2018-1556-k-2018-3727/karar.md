@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2018/1556 E. , 2018/3727 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Hükmün açıklanmasına neden olan suçun, TCK'nın 151. maddesi uyarınca hükmolunan mala zarar verme suçu olması, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş olup, sanığa isnat edilen bu suçun da uzlaşma kapsamına alınmış olması nedeniyle TCK'nın 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması karşısında, mala zarar verme suçu yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi gerektiğinin gözetilmemesi,
+2-Anayasanın 141. ve CMK’nın 34. ile 230. maddeleri uyarınca mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet savcısı ile herkesi ikna edecek ve denetim mahkemesine imkan tanıyacak biçimde gerekçeli olması gerekir. Yargıtay’ın gerekçelerde tutarlılık denetimi yapabilmesi için, kararın dayandığı tüm olguların, bu olgular değerlendirilerek mahkemenin ulaştığı sonuçların, iddia, savunma ile mağdur ve tanık anlatımlarına ilişkin değerlendirmelerin, hangi beyanın ne gerekçeyle diğerine üstün tutulduğunun açık olarak hükmün gerekçesinde gösterilmesi ve mahkemece ulaşılan vicdani kanı sonucunda sanığın hangi fiillerinin suç olarak kabul edildiği açıklandıktan sonra kabul edilen bu fiillerin hukuki nitelendirilmesinin yapılması, cezada artırım ve indirim gerektiren nedenlerin kanuni bağlamda tartışılması gerekirken, açıklanan bu hususlara uyulmayarak, hükmün açıklanmasının geri bırakılması kararına atıf yapılarak gerekçesiz hüküm kurulması,
+Kabule göre de;
+1-Sanığın eylemi 6831 sayılı Kanun'un 76/1-d maddesi yollamasıyla 110/2. maddesine uyduğu halde gerekçeli kararda 110/1-c olarak gösterilmesi,
+2- Gerekçeli kararın hüküm kısmının son bölümlerinin iki defa yazılması,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye kısmen uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. Maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, BOZULMASINA, yargılamanın sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 29/03/2018 tarihinde oybirliğiyle karar verildi.
