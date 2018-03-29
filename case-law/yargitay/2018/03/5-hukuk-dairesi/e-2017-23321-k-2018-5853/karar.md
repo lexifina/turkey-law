@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2017/23321 E. , 2018/5853 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar davacı idare vekilince temyiz edilmiştir.Mahkemece bozma ilamına uyularak yapılan inceleme sonucunda davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Davalılardan ... yönünden hüküm altına alınan bedelin ilk karar öncesinde bloke edilmiş olduğu gözetilerek ilk karar tarihine kadar yasal faize hükmedilmesi gerekirken yazılı şekilrde hüküm kurulması,
+2-Davalı idarece fazla bloke edildiği anlaşılan 714,70 TL bedelin davacı idareye iadesine karar verilmesi gerektiğinin düşünülmemesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, Gerekceli kararın hüküm fıkrasının 2. bendinde yeralan ( davalı ... için bankaya depo edilen 5.873,20TL'ye ve davalı ... için bankaya depo edilen 6.039,45TL'ye dava tarihi olan 06/03/2014 tarihinden 4 ay sonrası olan 07/07/2014 tarihinden itibaren dava dosyasının karara çıkma tarihi olan 05/01/2017 tarihleri arasında yasal faiz işletilmesine, ) ibaresinin çıkartılmasına yerine ( davalı ... için bankaya depo edilen 5.873,20TL'ye dava tarihi olan 06/03/2014 tarihinden 4 ay sonrası olan 07/07/2014 tarihinden itibaren dava dosyasının karara çıkma tarihi olan 05/01/2017 tarihleri arasında, davalı ... yönünden ise bankaya depo edilen 6.039,45TL'ye 07/07/2014 tarihinden ilk karar tarihi olan 29.12.2014 tarihine kadar yasal faiz işletilmesine, ) ibaresinin yazılmasına, Hükmün böylece DÜZELTİLEREK ONANMASINA, 29/03/2018 gününde oybirliğiyle karar verildi.
