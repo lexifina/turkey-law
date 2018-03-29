@@ -1,0 +1,22 @@
+20. Hukuk Dairesi 2016/3627 E. , 2018/2419 K.
+
+"İçtihat Metni".....
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili dava dilekçesinde özetle;..... bulunan 898, 900 ve 902 parsel sayılı taşınmazların bir kısmının, müvekkili adına kayıtlı iken .....Hukuk Mahkemesinin 2012/210 E-2012/459 K. sayılı dosyası ile 898 ve 900 parsel sayılı taşınmazların, ..... Hukuk Mahkemesinin 2012/688 E. 2013/665 K. sayılı dosyası ile 902 parsel sayılı taşınmazın ise orman vasfında olduğu gerekçesi, aynı köy 902 parselin ise ile müvekkili adına olan tapunun iptaliyle orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verildiğini, kararın kesinleştiğini, müvekkilinin tapu kaydının iptal edilmesi sebebiyle güvence altına alınan mülkiyet haklarına zarar verildiğini belirterek, fazlaya dair dava ve talep hakları saklı kalmak kaydıyla şimdilik 1.000,00 TL'nin iptal kararının kesinleşme tarihi olan 02/04/2013 ve 26/06/2014 tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davacı vekili 26/11/2015 tarihli talep artırım dilekçesi ile, dava dilekçesinin sonuç kısmındaki 1.000,00 TL'lik talebi HMK'nın 107. maddesi gereği 158.200,35 TL'ye artırdığını, belirtmiştir.
+Mahkemece davacının davasının bedel arttırım talebi dahil olmak üzere kabulü ile talebe bağlı kalınarak 152.138,68 TL'ye 26/06/2014 tarihinden itibaren, 6.061,70 TL'ye 02/04/2013 tarihinden itibaren, işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava, 4721 sayılı TMK'nın 1007. maddesi uyarınca tazminat istemine ilişkindir.
+Mahkemece verilen karar usul ve kanuna aykırıdır. Şöyle ki; tapu sicilinin yanlış tutulması nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkin davalar nisbi harca tabi davalardandır.
+492 sayılı Harçlar Kanununun 32. maddesinin birinci cümlesinde “Yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemler yapılmaz. Ancak ilgilisi tarafından ödenmeyen harçları diğer taraf öderse işleme devam olunmakla beraber bu para muhakeme neticesinde ayrıca bir isteğe hacet kalmaksızın hükümde nazara alınır.” hükmüne yer verilmiştir.
+Harçlar Kanununda, harç alınması veya tamamlanması yanların isteğine bırakılmamış; değinilen yönün mahkemece kendiliğinden (re'sen) gözetilmesi hükme bağlanmış ve yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemlerin yapılamayacağı vurgulanmıştır. Nitekim bu ilkeler, Hukuk Genel Kurulunun 12.10.2011 gün ve E. - 2011/3-629 K. 2011/613 ile 23.10.2013 gün ve E. - 2013/7-31 K. 2013/1481, 24.12.2013 gün ve 2013/21- 445 E. - 2013/1625 K. sayılı ilâmlarında da benimsenmiştir.
+-2- 2016/3627-2018/2419
+
+Yargılama aşamasında taraflardan her biri, yapmış olduğu usûl işlemlerini kısmen veya tamamen ıslah edebilir. Kural olarak ıslah işlemi harca tâbi bir işlem olup; ıslah edilen husus, değer artırımı ise nispi tarifeye göre, değilse maktu harç yatırılmalıdır.
+Davacı taraf, 492 sayılı Kanun kapsamında kendisi harçtan muaf olmadığı gibi, işlemi de yargı harçlarından müstesna değildir. Davacının yargı harçlarını ödeme yükümü altında olduğu anlaşıldığına göre, ıslah edilen dava değeri üzerinden nispi tarifeye göre ıslah harcı ödenmedikçe eldeki davaya devam etme olanağı bulunmamaktadır. Davalı taraf harçtan muaf olsa dahi ıslah harcının alınması gerekir. Islah edilen miktar yönünden bakiye nispi karar ve ilâm harcı ödenmeksizin sonraki işlemlerin yapılmasına olanak bulunmamaktadır.
+Mahkemece, yukarıda açıklanan yasal düzenlemeler ve ortaya konulan ilkeler gözardı edilerek, ıslah harcı alınmadan yargılamaya devamla işin esası hakkında hüküm kurulmuş olması doğru değildir.
+Bu durumda mahkemece; yürürlükteki harçlar tarifesi uyarınca ıslah edilen dava değeri üzerinden ıslah harcını ödemesi konusunda davacıya usulünce süre verilip harç tamamlanırsa ıslah edilen miktar üzerinden, aksi takdirde dava dilekçesinde gösterilen miktar üzerinden hüküm kurulması gerekirken, harcı yatırılmayan ıslah dilekçesine değer verilerek yazılı şekilde karar verilmesi bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 29/03/2018 günü oy birliği ile karar verildi.
