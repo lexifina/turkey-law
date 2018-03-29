@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2017/15752 E. , 2018/3462 K.
+
+"İçtihat Metni" Hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçundan sanık ...'nin cezalandırılmasına dair, SİVAS 1. Asliye Ceza Mahkemesinin 13/12/2016 tarihli ve 2016/344 esas, 2016/423 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Gerekçeli kararda sanığın eyleminin hayvanın tehlike yaratabilecek şekilde serbest bırakılması olarak değerlendirilmesine rağmen, ceza verilirken bu suçla ilgili 5237 sayılı Türk Ceza Kanunu'nun 177. maddesi yerine 141. maddesinin yazılmasının maddi yazım hatası olduğu değerlendirilerek yapılan incelemede;
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile TCK'nın 75. maddesinde yapılan değişiklik sonucu anılan suçun önödeme kapsamına alınması nedeniyle, önödeme işlemleri yapılmadan karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 22.05.2017 gün ve 2758 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 30.05.2017 gün ve KYB/2017-33441 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Hüküm tarihinden önce 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 12. madde ile değişik 5237 sayılı TCK.nun 75. maddesi uyarınca sanığa yüklenen hayvanın tehlike yaratabilecek şekilde serbest bırakılması suçunun temas ettiği, TCK.nun 177/1. maddesinde düzenlenen suçun ön ödeme kapsamına alındığı nazara alınarak, mahkemece sanığa usulüne uygun şekilde ön ödeme ihtarı yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm kurulması,
+Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden Sivas 1. Asliye Ceza Mahkemesinin 13.12.2016 gün, 2016/344 esas, 2016/423 sayılı kararının CMK.nun 309. maddesi gereğince BOZULMASINA, müteakip işlemlerin mahkemesince yapılmasına, dosyanın Adalet Bakanlığı'na gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na tevdiine, 29.03.2018 gününde oybirliğiyle karar verildi.
