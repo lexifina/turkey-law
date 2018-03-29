@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/21238 E. , 2018/3520 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 20.05.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nun 86/1. maddeleri ve fıkraları uyarınca hükümlülüğüne dair; İNEBOLU Asliye Ceza Mahkemesinin 16.07.2014 gün ve 2014/80 esas, 2014/292 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+6136 sayılı Yasaya aykırı davranmak suçundan, "hükmün açıklanmasının geri bırakılmasına" karar verildikten sonra deneme süresi içerisinde işlenen "kullanmak için uyuşturucu madde bulundurmak" suçunun düzenlendiği 5237 sayılı TCK.nun 191. maddesinde 28.06.2014 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa ile yapılan değişikliğin uyarlama yargılaması yapılarak sanık lehine olup olmadığı belirlendikten sonra sonucuna göre sanığın hukuki durumunun tartışılarak hükmün açıklanmasına karar verilip verilmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanık müdafinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 29.03.2018 gününde oybirliğiyle karar verildi.
