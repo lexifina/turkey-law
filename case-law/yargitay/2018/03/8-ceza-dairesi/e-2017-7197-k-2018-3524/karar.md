@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/7197 E. , 2018/3524 K.
+
+"İçtihat Metni" Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan sanık ... hakkında 18.06.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 268/1. madde ve fıkrası uyarınca hükümlülüğüne dair; IĞDIR 2. Asliye Ceza Mahkemesinin 22.05.2014 gün ve 2014/55 esas, 2014/213 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Gerekçeli karar başlığında suç adının ''başkasına ait kimlik veya kimlik bilgilerinin kullanılması'' yerine ''iftira'' olarak yazılmasının mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma ve kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, kanuni ve yeterli olarak açıklanan gerekçeye göre sanığın, bir nedene dayanmayan temyiz itirazının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 29.03.2018 gününde oybirliğiyle karar verildi.
