@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/13386 E. , 2018/3860 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalı idare ile aralarında imzalanan hizmet alım sözleşmesi uyarınca hizmet verildiğini, çalıştırdığı işçiler için 5510 sayılı kanunun 81.maddesi uyarınca % 5 oranındaki teşvik indiriminin davalının hakkı olmadığı halde hakedişinden kesildiğini ileri sürerek toplam 30.693,44 TL'nın kesinti tarihinden itibaren itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile 30.693,44 TL’nın kesintinin yapıldığı 25.10.2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının aşağıdaki bent kapsamı dışındaki sair temyiz itirazlarının reddi gerekir.
+2-Davacı, davalı ile imzalanan hizmet sözleşmesi süresince hazinece karşılanan sigortalı çalışanlarının %5’lik priminin davalı tarafından haksız olarak kesildiğini ileri sürerek yapılan kesintilerin kesinti tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili amacıyla eldeki davayı açmış, mahkemece davanın kabulü ile 30.693,44 TL’nın kesintinin yapıldığı 25.10.2008 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiştir. 6098 sayılı Türk Borçlar Kanunu’nun 117. maddesi uyarınca muaccel bir borcun borçlusu alacaklının ihtarı ile mütemerrit olur. Davacının dava açmadan önce davalıyı ihtar çekerek mütemerrit duruma düşürdüğü ispat edilmemiştir. Bu nedenle davacı ancak dava tarihinden itibaren faiz talep edebilir. Bu durumda mahkemece dava tarihinden itibaren avans faizi yürütülecek şekilde karar verilmesi gerekirken, yasal faiz uygulanmasına karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, usulün 438/7.maddesi uyarınca hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının ikinci bent kapsamı dışındaki sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hüküm fıkrasının 1. bendinde yer alan “25/10/2008 kesinti tarihinden” ibaresinin hükümden çıkartılarak yerine aynen “dava tarihinden itibaren’’ ibaresinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 29/03/2018 gününde oybirliğiyle karar verildi.
