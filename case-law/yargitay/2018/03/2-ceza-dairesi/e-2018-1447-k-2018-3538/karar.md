@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2018/1447 E. , 2018/3538 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hüküm ile ilgili temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca istem gibi REDDİNE,
+2-Sanık hakkında hırsızlık suçundan kurulan hüküm ile ilgili temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin suça konu bisikletlerin maddi değerinin düşük olması sebebiyle sanık hakkında 5237 sayılı TCK'nın 145. maddesinin uygulanmamasına ve sanığın müştekinin zararının gidermek isteyip mahkemece bu durumun dikkate alınmadığına yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Tüm dosya içeriğine göre; sanığın müştekinin ikametinin bahçesindeki ağaca kilitli olan ve müştekinin beyanlarına göre toplam değerleri 2.000-3.750 TL aralığında olan 2 adet bisikleti çalması şeklinde gerçekleşen olayda, suça konu bisikletlerin maddi değerinin az olmadığı ve sanık hakkında kurulan hükümde 5237 sayılı TCK'nın 145. maddesi uyarınca indirim yapılamayacağı; sanığın karar tarihine kadar dosyaya yansıyan ödeme iradesini gösterir bir belge ve girişimi olmadığı ve bu itibarla etkin pişmanlık koşullarının da oluşmadığı anlaşılmakla; istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Antalya Bölge Adliye Mahkemesi 6. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 29/03/2018 gününde oybirliğiyle karar verildi.
