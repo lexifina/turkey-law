@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2016/5788 E. , 2018/1254 K.
+
+"İçtihat Metni"
+Davacı ... İnş. Taah. Müh. Mak. Elk. Elkt. Sağ. Malz. Turz. Mad. Sig. Ara. Hiz. İth. Tic. ve San. Ltd. Şti. ve ... Yapı Grubu Metal Turz. San ve Tic. Ltd. Şti. İş Ortaklığı ile davalı ... arasındaki davadan dolayı ... . Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 24.05.2016 gün ve 2015/194-2016/312 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosya temyiz incelemesi yapılmak üzere Dairemize gönderilmiş ise de;
+1-Dava ... İnş. Taah. Müh. Mak. Elk. Elkt. Sağ. Malz. Turz. Mad. Sig. Ara. Hiz. İth. Tic. ve San. Ltd. Şti. ve ... Yapı Grubu Metal Turz. San ve Tic. Ltd. Şti. İş Ortaklığı adına açılmış olup ve dava dilekçesi ile birlikte sunulan vekâletnamenin ortak girişim beyannamesinde özel ortak olarak adlandırılan ... Yapı Grubu Metal Turz. San. ve Tic. Ltd. Şti. yetkilisi ... tarafından adi ortaklık adına verildiği, dosyada ortaklığı oluşturan şirketlerce gerekçeli kararı tebellüğ eden davacı vekiline ayrı ayrı şirketler adına verilmiş bir vekâlet bulunmadığı anlaşılmıştır.
+Bu nedenle, öncelikle davacı şirketler adına gerekli işlemleri yapmış, gerekçeli karar dilekçesini tebellüğ etmiş ve kararı temyiz etmiş Avukat ...'ın, adi ortaklığı oluşturan şirketlerce verilmiş vekâletnamelerini temin edilerek dosyaya eklenmesinin sağlanması; aksi takdirde gerekçeli karar ile işbu geri çevirme kararınının davacı iş ortaklığını oluşturan ... İnş. Taah. Müh. Mak. Elk. Elkt. Sağ. Malz. Turz. Mad. Sig. Ara. Hiz. İth. Tic. ve San. Ltd. Şti. ile ... Yapı Grubu Metal Turz. San ve Tic. Ltd. Şti. tüzel kişiliklerine ayrı ayrı tebliği ile işlemeye başlayan temyiz sürelerinin dolmasının beklenmesi ve bu işler tamamlandıktan sonra tekrar gönderilmesi,
+2-Heyekçe incelenmesi gerekli görülen;
+a-Davaya konu sözleşme ve ekleri, düzenlenen tüm hakedişlerin ve dayanağı belgelerin, idarece yapılan yazışmaların tamamının dosyaya eklenmesi,
+... İdare Mahkemesi'nin 2013/666 Esas sayılı dosyasının onaylı örneğinin temininden sonra Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 29.03.2018 gününde oybirliğiyle karar verildi.
