@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/23647 E. , 2018/3539 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme, görevi yaptırmamak için direnme ve kamu görevlilerine karşı görevlerinden dolayı hakaret suçundan sanık ... hakkında 05.05.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1-a, 125/1-3-a ve 265/1. maddeleri ve fıkraları uyarınca hükümlülüğüne dair; TERME 1. Asliye Ceza Mahkemesinin 10.04.2014 gün ve 2013/496 esas, 2014/250 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanığın görevi yaptırmamak için direnme suçunu, aynı eylemle birden fazla mağdura karşı işlediği halde, cezanın TCK.nun 43/2. delaletiyle 43/1. madde uyarınca artırılmaması, aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma ve kovuşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, kanuni ve yeterli olarak açıklanan gerekçeye göre sanığın bir nedene dayanmayan temyiz itirazının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 29.03.2018 gününde oybirliğiyle karar verildi.
