@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2018/23 E. , 2018/2353 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, kişiyi hürriyetinden yoksun kılma, 6136 sayılı Yasaya muhalefet
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+1-Sanıklar ..., ..., ... ve ... hakkında mağdurlar ... ve ...'na yönelik kişiyi hürriyetinden yoksun kılma suçlarından kurulan mahkumiyet hükmüne ve sanıklar ... ile ... hakkında 6136 sayılı Yasaya aykırılık suçlarından kurulan hükümlere yönelik incelemede:
+Hükmolunan cezaların tür ve sürelerine göre, kişiyi hürriyetinden yoksun kılma ve 6136 sayılı Yasaya aykırılık suçlarından kurulan istinaf hükmünün kesin olduğu anlaşıldığından, 5271 sayılı CMK'nın 286/2-a-b ve 298/1. maddeleri uyarınca sanık ... savunmanının, sanık ... savunmanının, sanık ... ve savunmanlarının, sanık ... savunmanının temyiz istemlerinin REDDİNE,
+2- Bakırköy 12.Ağır Ceza Mahkemesinin 2016/231 Esas ve 2017/166 Karar sayılı ilamı ile sanıklar hakkında nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar ..., ..., ... ve savunmanları ile sanık ... savunmanının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 11/10/2017 gün ve 2017/1308 Esas 2017/1302 Karar sayılı "esastan red" kararına karşı; sanık ... savunmanının, sanık ... savunmanının, sanık ... ve savunmanlarının, sanık ... savunmanının usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ..., ..., ... ve ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının, sanık ... savunmanının, sanık ... ve savunmanlarının, sanık ... savunmanının temyiz itirazlarının CMK'nın 302/1 maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesinin 11/10/2017 gün ve 2017/1308 Esas 2017/1302 Karar esastan red hükmünün tebliğnameye uygun olarak, ONANMASINA, 29/03/2018 tarihinde oybirliğiyle karar verildi.
