@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/4902 E. , 2018/2529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı .... aleyhine 19/12/2012 gününde verilen dilekçe ile Avukatlık Kanunu 165. maddesinden kaynaklanan alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 19/09/2017 günlü direnme kararının Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Taraflar arasındaki yargılama sonunda mahkemece kurulan hükmün, Dairemizce bozulması üzerine, ilk derece mahkemesinin kararında direnmesi nedeniyle dava dosyası 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Kanun'un 45. maddesi ile 6100 sayılı HMK'ya eklenen geçici 4/1. maddesi uyarınca yerel mahkeme tarafından Dairemize gönderilmiş olmakla, tetkik hakimi tarafından hazırlanan rapor ve dosyadaki kağıtlar ile direnme kararı okundu. Gereği düşünüldü.
+Dairemizin 09/03/2016 gün, 2015/15467 esas ve 2016/3087 karar sayılı bozma ilamında düzeltilecek bir husus bulunmadığı ve ilk derece mahkemesi direnme kararının yerinde olmadığı anlaşıldığından, 6763 sayılı Kanun'un 43. maddesi ile değişik 6100 sayılı HMK'nın 373. maddesinin 5. fıkrası gereğince dosyanın temyiz incelemesi yapılmak üzere Yargıtay Hukuk Genel Kuruluna gönderilmesine 02/04/2018 gününde oy birliğiyle karar verildi.
