@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2017/2849 E. , 2018/2207 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın katılandan almış olduğu borç para karşılığında farklı tarihlerde keşidecisi ... isimli şirket olan suça konu 8.275 TL ve 3.400 TL bedelli çekleri verdiği, daha sonra katılan tarafından çeklerin bankaya ibrazında ödemeden men talimatı olduğunun bildirildiği sanığın bu şekilde nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia olunan olayda;
+1-Resmi belgede sahtecilik suçu yönünden yapılan incelemede;
+Sanığa atılı resmi belgede sahtecilik suçunun 5237 sayılı TCK'nın 7. ve 5252 sayılı TCK'nın Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. madde hükümleri karşısında; TCK’nın 204/1. maddesi kapsamında kanunun gerektirdiği cezalarının türleri ve üstsınırları itibariyle tabi oldukları zamanaşımı süresi itibariyle 5237 sayılı TCK’nın 66/1-e ,67/2-a ve 67/3 maddelerinde öngörülen maddesine göre, öngörülen zamanaşımını kesen son işlem olan savunmasının alındığı 10/02/2010 tarihinin olduğu sorgusu dışında sonraki tarihlerde dava zamanaşımı süresini kesen başkaca bir işlem bulunmadığı, bu işlemden temyiz inceleme gününe kadar 5237 sayılı TCK'nın 66/1-e. maddesinde öngörülen 8 yıllık olağan dava zamanaşımının dolduğu anlaşıldığından; katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak; bu husus yeniden yargılama yapılmasını gerektirmediğinden CMUK'nın 322.maddesinde verilen yetkiye dayanılarak sanık hakkındaki kamu davasının vâki zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+2-Nitelikli dolandırıcılık suçu yönünden yapılan incelemede;
+Sanığın savunması, katılanın ve tanıkların beyanları, ekspertiz raporları ile dosya kapsamından mahkemece sanık hakkında üzerine atılı suçu işlediğine dair cezalandırılmalarına yetecek nitelikte her türlü şüpheden uzak, somut,kesin ve inandırıcı delil elde edilemediği gerekçesine dayanan beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlediğinin sabit olmaması gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin hükmün usul ve yasaya aykırı olduğuna yönelik temyiz itirazının reddiyle, hükmün ONANMASINA, 02/04/2018 tarihinde oybirliğiyle karar verildi.
