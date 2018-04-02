@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/6227 E. , 2018/2532 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ... vekili Avukat ... tarafından, davalı ... aleyhine 30/11/2012 gününde verilen dilekçe ile mübadele kanununa aykırı uygulamadan kaynaklanan tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 08/10/2015 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacılar vekili tarafından süresi içinde istenilmekle daha önceden belirlenen 20/03/2018 duruşma günü için yapılan tebligat üzerine temyiz eden davacılar vekili Avukat ... ile karşı taraftan davalı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; davacıların mirasçılık sıfatının belirlendiği ... 1. Sulh Hukuk Mahkemesinin 2012/699 esas ve 2012/892 karar sayılı dosyasının dosya içerisinde bulunmadığı anlaşılmakla belirtilen dosya eklenmek üzerine dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra, temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 02/04/2018 gününde oybirliğiyle karar verildi.
