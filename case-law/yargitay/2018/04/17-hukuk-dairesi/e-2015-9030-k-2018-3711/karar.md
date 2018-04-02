@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2015/9030 E. , 2018/3711 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+
+1086 sayılı HUMK'nın 434/son maddesi “Temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme kararın temyiz edilmemiş sayılmasına karar verir. Bu kararın da temyiz edilmesi halinde 432'nci maddenin son fıkrası hükmü kıyasen uygulanır.” hükmündedir. Yani temyiz harç ve masraflarının yasal süresi içinde tamamlanmadığının tespiti durumunda mahkemece temyiz isteminden vazgeçilmiş sayılacağına dair bir karar verilmesi gerekir. Dosyanın tetkikinden davalı ... vekiline çıkartılan muhtıra sonrası harç ve masrafların süresinde tamamlanıp tamamlanmadığı tespit edilmek suretiyle bir ek karar verilmediği anlaşılmakla, muhtıra, tebligat ve belgeler değerlendirilmek suretiyle bir ek karar verilmesi, ardından ek kararın taraflara usulüne uygun olarak tebliğ edilerek temyiz süresinin beklenilmesi ve belirtilen işlemler tamamlandıktan sonra başka temyiz talebi de bulunduğundan dosyanın Dairemize tekrar gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 02/04/2018 tarihinde oybirliğiyle karar verildi.
