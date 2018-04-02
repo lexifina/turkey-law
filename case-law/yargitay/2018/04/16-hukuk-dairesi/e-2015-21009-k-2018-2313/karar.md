@@ -1,0 +1,12 @@
+16. Hukuk Dairesi 2015/21009 E. , 2018/2313 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ..
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dava konusu 113 ada 1 parsel sayılı taşınmaz ile söz konusu taşınmaza komşu 72 ada 7, 73 ada 1, 4, 101 ada 1, 113 ada 1, 2 ve 3 parsel sayılı taşınmazlara ait ... tutanak örnekleri ile varsa dayanağı kayıtların, taşınmazların ... sonrası oluşan tedavüllü tapu kayıtlarının getirtilerek dosya içine konulması,
+2- Davacı tarafın dayandığı 24.12.1968 tarih 22 sıra numaralı tapu kaydının tescil ilamıyla oluştuğu anlaşılmakla, ... Sulh Hukuk Mahkemesi'nin 1967/29 Esas, 1968/25 Karar sayılı ilamının onaylı örneği ile söz konusu ilamın krokisinin kararı veren Mahkeme ile Tapu Müdürlüğünden araştırılarak dosya arasına alınması,
+3- Dava konusu taşınmaza komşu 110 ada 78 parsel sayılı taşınmazın tapu kaydının hükmen oluştuğu anlaşılmakla taşınmazın tesciline esas ... Sulh Hukuk Mahkemesi'nin 2006/91 Esas, 2007/80 Karar sayılı dava dosyasının,
+4- Dava konusu taşınmaza komşu 110 ada 19 parsel sayılı taşınmaza revizyon gören tapu kaydının geldisi olan 08.04.1976 tarih, 8 sıra numaralı tapu kaydının, tesisinden itibaren tüm tedavüllerini gösterir şekilde ayrıntılı kayıtlar (köy, mahalle, mevki, cins, sınırlar, yüzölçümü, malik, hisse, geldi, gitti ve revizyona ilişkin tüm bilgileri içerir ve okunaklı şekilde) ile varsa tesis ve ifraz haritalarının Mahalli Tapu Müdürlüğünden (eski yazı tapu kayıtları varsa Tapu ... Genel Müdürlüğü Arşiv Dairesi Başkanlığı'ndan) ayrı ayrı sorulup getirtilmesi,
+5- Davacının babası Sertip Polat’ın kapalı kayıt kalmayacak şekilde tüm mirasçılarını gösterir nüfus aile kayıt tablosunun getirtilerek dosyaya konulması,
+6- Hüküm davalılardan Karayolları Genel Müdürlüğü vekili tarafından temyiz edilmesine rağmen temyiz harcının yatırıldığına ilişkin makbuz dosya içerisinde yer almamaktadır. Temyiz harcı yatırılmış ise makbuzun dosyaya konulması veya belgelendirilmesi, yatırılmamışsa davalı taraftan temyiz harcının alınması,
+7- Davacı adına, 3402 sayılı Yasa'nın 14. maddesi gereğince belgesizden tescil edilen taşınmaz bulunup bulunmadığının Tapu Müdürlüğü, ... Müdürlüğü ve Hukuk Mahkemeleri Yazı İşleri Müdürlüğünden sorularak, alınacak yazı cevaplarının dosya içerisine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.04.2018 gününde oybirliğiyle karar verildi.
