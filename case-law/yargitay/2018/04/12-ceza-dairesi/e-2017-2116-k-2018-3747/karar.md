@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2017/2116 E. , 2018/3747 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddine
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekili ve davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+5271 sayılı CMK'nın 144/1-c maddesinde genel veya özel af, şikâyetten vazgeçme, uzlaşma gibi nedenlerle hakkında kovuşturmaya yer olmadığına veya davanın düşmesine karar verilen veya kamu davası geçici olarak durdurulan veya kamu davası ertelenen veya düşürülen kişilerin tazminat isteyemeyeceğinin belirtildiği, tazminat istemeyecek hallerin belirlenmesine ilişkin nedenlerin niteliği dikkate alındığında, bu hallerin, suçun işlenmesi sonrası değişen taraf iradelerine ya da devletin tasarruflarına dayalı olarak, sanığa ceza verilmemesini öngören kurumlar olduğu, belirtilen maddede, zamanaşımı nedeniyle davanın düşmesine karar verilmesi halinde, tazminat istenemeyeceğine dair açık bir düzenleme bulunmadığı gibi dava zamanaşımı süresinin dolması halinde düşme kararı verilmesi durumunda, bu hususun, dosyanın tarafı olan sanığın eylemlerinden kaynaklanmaması halinde, haksız yere gözaltında veya tutuklu kalan taraf lehine uğranıldığı iddia edilen maddi ve manevi zarar için makul bir tazminata hükmedilmesi gerektiği;
+Bu kapsamda, incelenen dosyada; İstanbul 10. Ağır Ceza Mahkemesi'nin 2014/116 esas sayılı dosyası kapsamında 24/02/2006 - 02/08/2006 tarihleri arasında silahlı örgüt üyeliğinden tutuklu kalan davacı hakkındaki kamu davasının, suç tarihi ile iddianame tarihi olan 01/05/2006 arasında dava zamanaşımı süresinin dolduğu gerekçesiyle düşürülmesine karar verildiği, tutuklama işleminin tabi olduğu 5271 sayılı CMK'da, dava zamanşımının dolması sebebiyle düşme kararı verilmesi halinde tazminata hükmedilemeyeceğine ilişkin açık bir düzenleme bulunmaması karşısında, tutuklu kaldığı halde beraatine karar verilen kişiler hakkında takdir edilen maddi ve manevi tazminat miktarı kadar olmasa da, davacı lehine uğranıldığı iddia edilen zarara ilişkin makul bir maddi ve manevi tazminata hükmedilmesi gerektiği gözetilmeden, davanın reddine dair yazılı şekilde hüküm tesisi,
+
+Kabul ve uygulamaya göre de;
+Davanın tümüyle reddedilmesi karşısında, yargılama sırasında kendisini vekil ile temsil ettiren katılan kurum lehine vekalet ücreti takdir edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 02/04/2018 tarihinde oybirliğiyle karar verildi.
