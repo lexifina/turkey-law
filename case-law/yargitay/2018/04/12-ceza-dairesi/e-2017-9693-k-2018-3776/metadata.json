@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "12. Ceza Dairesi",
+  "chamber_as_listed": "12. Ceza Dairesi",
+  "esas_no": "2017/9693",
+  "karar_no": "2018/3776",
+  "decision_date": "2018-04-02",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=415516700",
+  "source_id": "415516700",
+  "source_sha256": "bb2c7c900643aa1ec7d5395bee3b4c90be1b8c63f625f662d9921cc0354ec5f3",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:415516700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
