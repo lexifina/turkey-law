@@ -1,0 +1,24 @@
+3. Hukuk Dairesi 2018/1129 E. , 2018/3329 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki vasiyetnamenin tenfizi davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, murisin 13/12/2013 tarihinde vefat ettiğini, taşınmazlarının 5000 m2 lik kısmını vasiyet ettiğini, vasiyetnamenin açıldığını, vasiyetnamenin yerine getirilmediğini ileri sürerek vasiyetnamenin tenfizine karar verilmesini talep etmiştir .
+Davalılardan ..., ... ve ...davaya itirazları olmadığını belirtmişlerdir.
+Mahkemece, vasiyet alacaklısının vasiyetin açılması ve vasiyetin kendisine bildirilmesinden itibaren bir ay içerisinde itiraz edilmediği sürece mirasçılık belgesi alabileceği, davayı açmakta hukuki yararı bulunmadığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Davada, vasiyetnamenin tenfizi talep edilmektedir.
+Hukuk Genel Kurulu'nun 13.02.1991 gün, 648-65 sayılı kararında da açıkça vurgulandığı üzere, vasiyetnamenin tenfizi diye adlandırılan davalar, bir ayni hakkın tesisi için değil, yalnızca Sulh Hukuk Mahkemesi'nce açılan vasiyetnamenin, TMK.nun m.595 ve izleyen maddelerinde (MK.nun 535 ve izleyen maddelerinde) düzenlenen tebliği işlemlerinin tamamlanmasından ve gerekli yasal sürelerin geçmesinden sonra, herhangi bir itiraza uğramadığı ve iptalinin istenmediği bu nedenle de kesinleşmiş olduğunun tesbiti içindir.
+Diğer bir anlatımla "Vasiyetnamenin tenfizi, vasiyetnamenin açılıp itiraza uğramadığı veya yapılan itirazların sonuçsuz kaldığının tesbitinden ibarettir. Bu tesbit başlı başına ayni bir hakkın geçirimini sağlamaz. Bilindiği üzere ölüme bağlı tasarrufla;
+a-Mirasçılardan biri veya bir kaçı mirasçılıktan çıkarılabilir. ( TMK. m.510 ),
+b-Koşullar ve yüklemeler (mükellefiyetler) konulabilir (TMK. m.515, yedek mirasçı atama TMK. m.520 art mirasçı atama TMK. m.521),
+c-Mirasçı atanabilir ( TMK.m.516 ),
+d-Mirasçılardan birine veya üçüncü bir kişiye belirli mal vasiyeti yapılabilir (TMK.m.517 ),
+e-Vakıf kurulması öngörülebilir (...Belirtilen tasarrufların ne şekilde yerine getirileceği yine Medeni Kanunda ayrı ayrı gösterilmiştir. Mahrumiyet ve iskat (yoksunluk ve mirasçılıktan çıkarma) halinin aksi kanıtlanmadıkça, mirasçı seçilen kişi, mirasçılık belgesi almadıkça ( MK. m.598 ) kendisine belirli bir mal vasiyet edilen kimse, bu malı ilgilisinden istemedikçe "yasal mirasçı veya varsa tenfiz memurundan" ve karşı çıkılması halinde onlar aleyhine istihkak davası açıp dava ile haklılığını kanıtlamadıkça, vasiyetname ile yapılan tasarrufun sahibi olamaz...)
+Medeni Kanunun 599. maddesi uyarınca, mirasın açılmasıyla terekeye sahip olma hakkı, sadece yasal mirasçılara tanınmıştır. Vasiyetname ile mirasçı seçilenlerin, ( Mirasçı nasb edilenler) hakları, yasal mirasçılar veya öncelikle tasarruf ile yararlarına bağışlama yapılmış olanlar tarafından açıkça itiraza uğramamış ise, bu hususun tebliğinden itibaren bir ay geçtikten sonra bunlar mirasçılık sıfatları hakkında belge verilmesini, Sulh Hakiminden isteyebilirler ( Bununla beraber her nevi istihkak ve iptal davası hakkı saklı olmak üzere ) (MK. m.598 ). Vasiyetname ile verilen hakkın geçirilmesini sağlayacak husus sulh hakiminin vereceği mirasçılık belgesidir.
+Kendisine belirli bir mal vasiyet edilen kimsenin, durumu ise daha farklıdır. Medeni Kanunun 600.maddesi gereği, kendisine belirli bir mal vasiyet edilen kimse, bu vasiyeti yerine getirmekle yükümlü olan varsa ona, yoksa yasal veya atanmış mirasçılara karşı açacağı istihkak davası ile malın kendisine teslimini isteyebilir.
+Somut olayda, muris vasiyetnamede "T.C. hudutları dahilinde sahibi bulunduğum taşınmazlarımdan 5000 m2 lik kısmını torunum ...'ya vasiyet ediyorum" şeklinde beyanda bulunmuş, davacıyı mirasçı atamamış, malvarlığındaki 5000 m2 lik taşınmazını davacı lehine vasiyet etmiştir. Diğer anlatım ile davacı atanmış mirasçı olmadığından davayı açmakta hukuki yararı vardır.
+Mahkemece, vasiyetname kapsamına göre deliller değerlendirilerek varılacak sonuca göre bir karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi isabetli bulunmamıştır.
+SONUÇ; Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davacı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 02.04.2018 tarihinde oybirliğiyle karar verildi.
