@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/4698 E. , 2018/2876 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile ....’ye izafeten ... ... İflas İdaresi adına Av. ...... aralarındaki dava hakkında ... 1. İş Mahkemesi’nden verilen 15.12.2015 gün 2013/193-2015/326 sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan iflasına karar verilip İflas idaresinden gelen yazı cevabı ile iflas işlemlerinin sürdüğü bildirilen ... Yapı İnş.ve Tic. A.Ş. adına iflas idare memurları Av. ..., Av. ..., Av. ...nın yetkili oldukları dikkate alınarak, temsile yetkili her bir iflas memuruna, ayrı ayrı yöntemince gıyabi hükmün tebliğ edilerek, yasal temyiz süresi geçtikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 02.04.2018 gününde oybirliğiyle karar verildi.
