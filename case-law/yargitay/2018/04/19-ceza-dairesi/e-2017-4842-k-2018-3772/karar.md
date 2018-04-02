@@ -1,0 +1,23 @@
+19. Ceza Dairesi 2017/4842 E. , 2018/3772 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Gerekçeli karar başlığında suç tarihinin, birleştirilmesine karar verilen 2016/573 esas sayılı dosya yönünden ''30.03.2005'' yerine ''28.03.2005'', 2016/201 esas sayılı dosya yönünden ''25.05.2006'' yerine ''13.05.2016'' olarak yazılması; 2016/574 esas sayılı dosya yönünden ise 08.03.2005 olan suç tarihinin gerekçeli karar başlığına yazılmaması mahallinde düzeltilmesi mümkün maddi hata olarak görülmüştür.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- Sanık hakkında birleştirilmesine karar verilen 2016/573 esas sayılı, 2016/202 esas sayılı, 2016/391 esas sayılı, 2016/201 esas sayılı ve 2016/574 esas sayılı dava dosyalarının incelemesinde;
+a)Birleştirilmesine karar verilen 2016/391, 2016/574 ve 2016/573 esas sayılı dava dosyaları yönünden;
+Sanığa yükletilen suçun gerektirdiği cezanın türü ve üst haddine göre, 27.10.2004, 08.03.2005 ve 30.03.2005 olan suç tarihleri ile karar tarihi arasında 765 sayılı Türk Ceza Kanunu'nun 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü zamanaşımı süresinin gerçekleşmiş bulunduğunun;
+b) Birleştirilmesine karar verilen 2016/201 ve 2016/202 esas sayılı dava dosyaları yönünden ise;
+Suç tarihi itibariyle sanığa isnat edilen suçun gerektirdiği cezanın türü ve üst sınırına göre davanın 5237 sayılı TCK'nın 66/1-e ve 67. maddelerinde öngörülen 8 yıllık olağan, 12 yıllık olağanüstü zamanaşımı süresine tabi bulunması, zamanaşımını kesen en son işlem olan sanık hakkında mahkumiyet kararının verildiği 2016/201 esas sayılı dosya yönünden 01.02.2007, 2016/202 esas sayılı dosya yönünden ise 12.11.2007 tarihinden hüküm tarihine kadar 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş bulunduğunun anlaşılması karşısında; sanık hakkında zamanaşımı nedeniyle düşme kararı verilmesi gerekirken yazılı şekilde mahkumiyet hükümleri tesisi,
+Kanuna aykırı ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanun'un 322. maddesi uyarınca sanık hakkındaki kamu davalarının gerçekleşen zamanaşımı nedeniyle 5771 sayılı CMK'nın 223/8. maddesi uyarınca DÜŞMESİNE,
+2-Sanık hakkında 2016/400 esas sayılı asıl dava dosyası ve birleştirilmesine karar verilen 2016/401, 2016/399, 2016/204 esas sayılı dava dosyalarının incelenmesinde ise;
+Yükletilen suçun sanık tarafından işlendiğinin kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olduğunun gözetilmemesi,
+Kanuna aykırı ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin BOZULMASINA, 5320 sayılı Kanun'un 8/1. madde ve fıkrası aracılığıyla 1412 sayılı CMUK’nın 322. maddesi uyarınca bu aykırılık, yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, hükümlerden TCK’nın 53. maddesinin uygulanmasına ilişkin bölüm çıkarılarak yerine ''24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı iptal kararı da gözetilerek, kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak, TCK’nın 53. maddesinin uygulanmasına," ibaresinin eklenmesi suretiyle başkaca yönleri Kanuna uygun bulunan hükümlerin tebliğnameye kısmen uygun olarak DÜZELTİLEREK ONANMASINA, 02.04.2018 tarihinde oybirliğiyle karar verildi.
