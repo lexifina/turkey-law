@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2017/6308 E. , 2018/4370 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet, istinaf başvurusunun esastan reddi
+
+Ankara Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık ... hakkında kurulan hükmün temyiz incelemesinde;
+5271 sayılı CMK'nın 294. maddesinde düzenlenen, ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.'' şeklindeki düzenlemede gözetilerek sanığın temyiz dilekçesinde herhangi bir sebep göstermediğinin anlaşılması karşısında; sanık ...'nın temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+II-Sanık ... hakkında kurulan hükmün temyiz incelemesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanun'un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ...'nın temyiz isteminin suçu işlemediğine, yeterli delil olmadığında, kendisne zorunlu müdafii atanması gerektiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Yargıtay Ceza Genel Kurulu'nun 22.11.2016 gün, 2016/950 Esas ve 2016/436 Karar sayılı kararıyla, 5237 sayılı TCK'nın 142/2-h, 143. maddeleri gereğince cezalandırılması istemiyle yargılanan sanığa, 5271 sayılı CMK'nın 150/3. maddesi uyarınca zorunlu müdafii atanmasına gerek olmadığına karar verildiği, bu nedenle mahkeme uygulamasının isabetli olduğu anlaşılmakla, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık ...'nın temyiz nedenlerinin reddiyle, CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 02.04.2018 tarihinde oybirliğiyle karar verildi.
