@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/1220 E. , 2018/2929 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın 11.01.2012 tarihinde işlediği mühür bozma suçundan dolayı Şanlıurfa 4. Asliye Ceza Mahkemesinde yargılanarak 05.06.2013 tarih ve 2012/303 esas, 2013/1469 sayılı kararı ile TCK'nın 203, 62, 52. maddeleri gereğince adli para cezası ile cezalandırıldığı ve daha önce işlediği suçtan dolayı hakkında Şanlıurfa 3. Asliye Ceza Mahkemesinin 18.01.2011 tarih ve 2009/1087 esas, 2011/39 sayılı kararı ile özel belgede sahtecilik suçundan dolayı hükmün açıklanmasının geri bırakılmasına karar verildiği için ihbarda bulunulduğu; ...'nın Şanlıurfa 3. Asliye Ceza Mahkemesinde 2009/1087 esas, 2011/39 karar sayılı dosyada resmi belgede sahtecilik suçundan dolayı ... ile birlikte yargılandığı ve beraat ettiği, sanık ...'nın değil, ...'nın TCK.nın 207, 62. maddesi gereğince cezalandırılıp hükmün açıklanmasının geri bırakılmasına karar verilmesine rağmen, hüküm hatalı biçimde... beraat etmiş, sanık ... hakkında hükmün açıklanmasının geri bırakılmasına karar verilmiş gibi keşinleştirilmiş olması karşısında, beraat eden sanık hakkında deneme süresi içerisinde yeni bir suç işlediğinden bahisle CMK 231/11. maddesi olmayan mahkumiyet hükmünün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 02.04.2018 tarihinde oybirliği ile karar verildi.
