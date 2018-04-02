@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2016/20164 E. , 2018/3165 K.
+
+"İçtihat Metni" MAHKEMESİ : ...İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde 13.04.1993-30.04.1993 tarihleri arasında çalıştığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılardan ... vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, davacının 13/04/1993 tarihi ile 30/04/1993 tarihleri arasında davalı nezdinde geçen ve ...a bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olusu her türlü delille ispat kazanabilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı ...lerde işyerinde çalışmış ve işverenin ... kayıtlara geçmiş ... tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve ...larına ... kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Dosyadaki kayıt ve belgelerden davacı adına 13.04.1993 tarihinde davalı işveren şahıs tarafından işe giriş bildirgesi verildiği, davalı işyerinden tespiti istenen ...de ...a bildirilen hizmet bulunmadığı, davalı işverene ait ... ...larının mevcut olmadığı ve davalıya ait işyeri ile aynı ünvanlı dava dışı işyeri ... ...larının dosyada mevcut olduğu ve davacı tanığının dinlendiği anlaşılmaktadır.
+Somut olayda; ... ...larının davalı tarafından ...a bildirilen işe giriş bildirgesindeki işyeri ... numarası ile istenmeden işyeri adı ve adresi ile istendiği ve bunun sonucunda dava dışı başka bir işyerine ait ...ların gönderildiği anlaşılmakta olup; ... tanığı ve komşu işyeri tanığı dinlenmeden sadece davacı tanığının beyanı ile karar verilmesi hatalıdır.
+Yapılacak iş, ihtilaflı ...e ilişkin olarak davalı işverenin işe giriş bildirgesindeki ... nıumarası ile ... ...larını getirterek, ... bordolarında kayıtlı ve tarafsız tanıklar saptanarak bunların bilgilerine başvurmak, bordolarda adı geçen kişilerin adreslerinin tespit edilememesi veya beyanları ile yetinilmediği takdirde,... ...u, ..., ... aracılığı ve muhtarlık marifetiyle işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu ...de çalıştığı tespit edilen kayıtlı komşu işyeri çalışanları; yoksa işyeri sahipleri ayrıntılı şekilde araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde ortaya koyduktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, ... vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 02.04.2018 gününde oybirliğiyle karar verildi.
