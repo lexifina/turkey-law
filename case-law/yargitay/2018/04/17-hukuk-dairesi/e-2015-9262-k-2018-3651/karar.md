@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2015/9262 E. , 2018/3651 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki, trafik kazası sonucu oluşan cismani zarar nedeniyle maddi ve manevi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kısmen kabulüne ilişkin verilen hüküm, davalı ... Cam San. Tic. Ltd. Şti. ve ... vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın, davacı ...'e çarpmasıyla oluşan kazada ağır biçimde yaralanan davacının çalışamayıp gelir ve işgücü kaybına uğradığını, davacının uğradığı ağır bedensel zarar nedeniyle tüm davacıların manevi açıdan da zarar gördüğünü belirterek fazlaya ilişkin hakları saklı kalmak ve davalı sigortacı sadece maddi tazminattan sorumlu olmak kaydıyla 2.000,00 TL. maddi ve 80.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiş; 02.02.2015 tarihli ıslah dilekçesiyle, maddi tazminat taleplerini 4.578,96 TL'ye yükseltmiştir.
+Davalı ... Cam San. Tic. Ltd. Şti. ve ... vekili, davaya konu kazada davacının kusurlu olduğunu, davacı eş ve çocukların manevi tazminat talep hakkı bulunmadığını, istenen bedellerin fahiş olduğunu belirterek davanın reddini savunmuştur.
+Davalı ... şirketi vekili, poliçe limitiyle sınırlı biçimde ve sigortalı araç sürücüsünün kusuru oranında zarardan sorumlu olduklarını, davadan önce temerrüde düşürülmediklerini belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davanın kısmen kabulü ile 4.578,96 TL. maddi
+tazminatın, davalı sigortacı yönünden dava ve diğer davalılar yönünden kaza tarihinden işleyecek yasal faiziyle birlikte müteselsilen tahsiline; davacı ... için 5.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte sigorta şirketi dışındaki davalılardan müteselsilen tahsiline, diğer davacıların manevi tazminat isteminin reddine karar verilmiş; hüküm, davalı ... Cam San. Tic. Ltd. Şti. ve ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; maddi tazminat yönünden, konusunda uzman bilirkişi tarafından düzenlenen raporun hükme esas alınmış olmasına; manevi tazminatın takdirinde TBK'nun 56. (BK'nun 47.) maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre; davalı ... Cam San. Tic. Ltd. Şti. ve ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA ve aşağıda dökümü yazılı 626,63 TL kalan onama harcının temyiz eden davalı ... Cam San. Tic. Ltd. Şti. ve ...'den alınmasına 2.4.2018 gününde oybirliğiyle karar verildi.
