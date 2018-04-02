@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2017/3291 E. , 2018/2801 K.
+
+"İçtihat Metni"... Mirasçıları 1-... 2-... 3-... 4-... adlarına Av. ... ile 1- ... Başkanlığı adına Av. ... 2-... adına Av. ... aralarındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesi tarafından verilen 16.03.2017 günlü ve 2015/503 E. - 2017/326 K. sayılı hükmün temyizen incelenmesi, davalı Kurum vekili tarafından istenilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+Mahkemenin davalı Kurumdan davacının Kurumca kabul edilen sigortalılık süreleri dikkate alınarak tahsis talep tarihi itibaiyle davacının prim borcunun bulunup bulunmadığının sorulması, gelen belgeler eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 02.04.2018 gününde oybirliğiyle karar verildi.
