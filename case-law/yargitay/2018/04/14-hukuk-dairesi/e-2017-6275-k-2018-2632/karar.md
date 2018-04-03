@@ -1,0 +1,9 @@
+14. Hukuk Dairesi 2017/6275 E. , 2018/2632 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 22.06.2010 gününde verilen dilekçe ile elatmanın önlenmesi, tazminat ve eski hale getirme istenmesi üzerine yapılan muhakeme sonunda; davanın reddine dair verilen 16.02.2016 günlü hükmün Yargıtayca, duruşmalı olarak incelenmesi davacı .... vekili tarafından istenilmekle, tayin olunan 30.05.2017 günü için yapılan tebligat üzerine temyiz eden davacı vekili ...geldi. Karşı taraftan gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelenin sözlü açıklamaları dinlendi. Duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+1-Dairemizin önceki 2016/13932 Esas - 2017/8691 Karar sayılı 21.11.2017 tarihli mahalline iade ilamında ... 4. Asliye Ticaret Mahkemesinin 2010/231 Esas sayılı dosyasının sonuçlanıp sonuçlanmadığı sorulmasına rağmen mahkemece dava ile ilgisi bulunmayan Bakırköy 4. Asliye Ticaret Mahkemesinin 2010/431 Esas sayılı dosyası ile ilgili kararın eklendiği görülmüş olduğundan,
+2-... 4. Asliye Ticaret Mahkemesinin 2010/231 Esas sayılı dosyasının sonuçlanıp sonuçlanmadığı mahkemesinden sorularak, karar verilmiş ise onaylı karar örneğinin ve karar verilmemiş ise ... 4. Asliye Ticaret Mahkemesinin 2010/231 Esas sayılı dosyasının içerisinde bulunan bilirkişi raporlarının suretlerinin mahkemesinden temin edilerek evraka eklenmesi,
+3-Bu defa Dairemizin mahalline iade ilamı dikkatlice okunarak tekrar yazışmaya sebebiyet verilmeden istenilen husus yerine getirildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 03.04.2018 tarihinde oybirliği ile karar verildi.
