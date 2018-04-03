@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/17275 E. , 2018/1741 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi,gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili , taraflar arasında 07/12/2010 tarihli alacağın temliki, sulh, ibra ve feragat sözleşmesi imzalandığını, buna göre davalının davacıya her ay 204 USD olmak üzere 2011 yılı haziran ayından başlamak üzere 2014 yılı kasım ayına kadar toplam 8.587 USD ödeme yapmayı taahhüt ettiğini, toplam 2.338,80 TL ödeme yaptığını, ödeme tarihindeki kur üzerinden yaptığı ödemenin toplam 1.324 USD olduğunu, sözleşmeye göre birbirini takip eden 6 taksidin ödenmemesi durumunda takip eden ay ödemelerinin muaccel olacağını, davalı hakkında icra takibi başlatıldığını itiraz üzerine takibin durduğunu ileri sürerek, itirazın iptaline, takibin devamına, icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, görev itirazında bulunarak davanın reddini istemiştir.
+Mahkemece, taraflar arasında akdedilen sözleşme incelendiğinde davacının dava dışı tasfiye halinde İhlas ... Kurumu A.Ş. den olan alacağını davalı şirkete devir ve temlik ettiği, davalı şirketin bu temlik karşılığı davacıya aylık taksitler halinde ödeme yapmayı taahhüt ettiği, davalı şirketin taahhütünü yerine getirmemesi nedeni ile takip yapıldığını, davada uyuşmazlığın dava dışı İhlas ... Kurumu A.Ş nezdindeki hesabın davalı şirkete temlikine ilişkin sözleşmeden doğduğu; dava konusu işin niteliği itibari ile TTK'nun 4 ve 19. maddeleri dikkate alındığında ticari iş sayılması gerektiği gerekçesiyle mahkemenin görevsizliğine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davacıdan alınmasına, 03/04/2018 gününde oybirliğiyle karar verildi.
