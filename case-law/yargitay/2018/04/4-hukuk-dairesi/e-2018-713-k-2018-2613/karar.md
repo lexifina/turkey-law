@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2018/713 E. , 2018/2613 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... 8. Asliye Ticaret Mahkemesi
+
+Davacı ...Ş. vekili Avukat ...tarafından, davalılar ... Turistik İşletmeleri ve Ticaret Ltd. Şti. ve diğeri aleyhine 26/11/2010 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın konusuz kalması nedeniyle hüküm tesisine yer olmadığına dair verilen 16/05/2017 günlü karara karşı davalı ... Müh. İnşaat Sanayi Ticaret Ltd. Şti. vekilinin istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun reddine dair verilen 04/12/2017 günlü kararın Yargıtay’ca incelenmesi davalı ... Müh. İnşaat Sanayi Ticaret Ltd. Şti. vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine 03/04/2018 gününde oybirliğiyle karar verildi.
