@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/9591 E. , 2018/2374 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ...(Kapatılan) 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce bozmaya uyularak verilen 23/05/2016 tarih ve 2015/215-2016/79 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, müvekkillerinin "Tarihi .... Börekçisi" ibareli markaların sahibi olduğunu, "..." markasını sektörde tanınmış hale getirdiklerini, davalının "..." markasını kötüniyetli olarak adına tescil ettirdiğini, ayrıca markayı tescilli hali ile değil "... Börek Dünyası" olarak kullandığını, tüketicilerin markaları karıştırma ihtimallerinin bulunduğunu ileri sürerek, davalı adına tescilli markanın 43. sınıf "yiyecek ve içecek sağlanması hizmetleri" emtiası yönünden hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin markayı uzun yıllardır kullanarak tanıttığını, her iki tarafın da Bingöl ili Bilice Köyü'nden olduklarını, markaların ilk bakışta birbirlerini hatırlatmadığını savunarak, davanın reddini istemiştir.
+Mahkemece uyulan bozma ilamı ve tüm dosya kapsamına göre; davalının marka başvurusundan önce “...” ibaresini yiyecek ve içecek sağlanması hizmetleri yönünden tescil tarihinden önce kullandığına dair davalı tarafından delil ibraz edilmediği, üstün hak sahibinin davacı olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz edenden alınmasına, 03/04/2018 tarihinde oybirliğiyle karar verildi.
