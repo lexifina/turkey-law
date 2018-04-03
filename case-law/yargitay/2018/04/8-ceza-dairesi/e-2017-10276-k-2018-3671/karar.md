@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/10276 E. , 2018/3671 K.
+
+"İçtihat Metni" Suç delillerini yok etme, gizleme veya değiştirme suçundan sanık ... hakkında 28.03.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın bozulması üzerine, 5237 sayılı Yasanın 281/1. madde ve fıkrası uyarınca hükümlülüğüne dair; BALIKESİR 3. Asliye Ceza Mahkemesinin 01.11.2016 gün ve 2016/545 esas, 2016/658 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sadece sanık tarafından temyiz edilen bozmadan önceki 11.07.2013 tarihli hükümde, TCK.nun 281/1. maddesi uyarınca verilen hapisten çevrili 3600 TL adli para cezası olduğu halde, CMK.nun 326/son maddesi uyarınca kazanılmış hak gözetilmeden yazılı şekilde ceza tayini,
+Yasaya aykırı ise de yeniden yargılama yapılması gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken, 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan hüküm fıkrasında sonuç cezanın belirlendiği bölümden sonra, ''CMUK.326. maddesi uyarınca kazanılmış hak nedeniyle cezasının 3600TL adli para cezası üzerinden infazına'' ibaresinin eklenmesi suretiyle DÜZELTİLEREK ONANMASINA, 03.04.2018 gününde oybirliğiyle karar verildi.
