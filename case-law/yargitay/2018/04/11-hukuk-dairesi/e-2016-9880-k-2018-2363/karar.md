@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2016/9880 E. , 2018/2363 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Hasımsız olarak görülen davada ... 4.Asliye Hukuk Mahkemesi’nce verilen 08/01/2016 tarih ve 2015/485-2016/42 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline tahsil cirosu ile verilen senetlerin şubelerinde kaybolduğunu ileri sürerek kıymetli evrakların iptallerine karar verilmesini talep ve dava etmiştir.
+Mahkemece tüm dosya kapsamına göre; kıymetli evrakın iptaline ilişkin davaların yetkili hamil tarafından açılması gerektiği, tahsil cirosu ile senetleri elinde bulunduran davacı bankanın hukuki yararı olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, zayi nedeniyle bono iptali istemine ilişkin olup, mahkemece, yazılı şekilde davacının hukuki yararı olmadığı gerekçesiyle davanın reddine karar verilmiştir. Ancak, dosya kapsamından, davacı bankanın iptali istenen bonoları tahsil cirosu ile devraldığı ve vekil hamil sıfatına sahip olduğu anlaşılmaktadır. Tahsil cirosu, senedin bedelinin tahsili ile buna bağlı hakları koruyucu işlemleri yapmaya yönelik temsil yetkisinin kıymetli evraka özgü bir görünüş şekli olduğundan, vekil hamil konumundaki bankanın üçüncü şahıs elindeki senedin iadesini talebe veya zayi nedeniyle iptalini istemeye hakkı vardır. Bu durumda, mahkemece, davacının kıymetli evrakın iptali davası açmasında hukuki yararının bulunduğu gözetilerek karar verilmesi gerekirken, yazılı şekilde davanın reddine karar verilmesi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 03/04/2018 tarihinde oybirliğiyle karar verildi.
