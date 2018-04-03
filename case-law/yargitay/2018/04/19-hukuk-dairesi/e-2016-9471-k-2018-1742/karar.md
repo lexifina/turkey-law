@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/9471 E. , 2018/1742 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi,gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, tarafların 18/09/2010 tarihli fesih protokolü başlıklı belge akdettiklerini, anılan protokolde intifa hakkının işlememiş süresine tekabül eden 210.000 - ABD Doları ivaz mukabilinde sona erdirilmesine karar verilerek anılan bedelin 30 iş günü içerisinde ödenmesi konusunda mutabık kalınmış ise de, davalı tarafça ödeme yapılmaması üzerine davalı aleyhine icra takibi başlatıldığını, itiraz üzerine takibin durduğunu ileri sürerek itirazın iptaline, takibin devamına, icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, takip konusu alacağın ... . Asliye Ticaret Mahkemesi'nin 2011/210 Esas sayılı davasına konu edildiğini, derdestlik itirazında bulunduklarını, borcun nedeni olarak gösterilen fesih protokolünün bir geçerliliğinin bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, HMK'nun 114/1-I maddesi gereğince aynı davanın, daha önceden açılmış ve halen görülmekte olmaması dava şartı olduğundan ve HMK'nun 115.maddesine göre dava şartlarının mevcut olup olmadığının mahkemece davanın her aşamasında kendiliğinden araştırılabileceğinden iş bu dava ile tarafları aynı ve aynı bayilik anlaşmasına konu ... . Asliye Ticaret Mahkemesi'nin 2011/210 Esas sayılı dosyasında açılan dava bulunduğu gerekçesiyle davanın derdestlik nedeniyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davacıdan alınmasına, 03/04/2018 gününde oybirliğiyle karar verildi.
