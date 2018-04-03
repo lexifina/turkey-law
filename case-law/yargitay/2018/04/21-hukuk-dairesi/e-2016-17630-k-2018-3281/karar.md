@@ -1,0 +1,22 @@
+21. Hukuk Dairesi 2016/17630 E. , 2018/3281 K.
+
+"İçtihat Metni"MAHKEMESİ : ...... Mahkemesi
+
+Davacılar, murisinin ......sonucu ölümünden ...... maddi ve manevi ...... ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen ...... dosyadaki ...... okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dosyadaki yazılara, kararın dayandığı delillerle, kararın dayandığı kanuni gerektirici nedenler ile temyiz kapsam ve nedenlerine göre davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+Dava, sigortalının ......sonucunda vefatı nedeniyle eşinin maddi ve manevi zararlarının giderilmesi istemine ilişkindir
+Mahkemece, maddi ...... isteminin kabulü, manevi ...... isteminin ise kısmen kabulü ile davacı eş yararına 82.501,13 TL maddi, takdiren 65.000,00 TL manevi ...... ...... tarihi olan 24/08/2012 tarihinden işleyecek yasal faiziyle davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
+1-Gerek mülga BK’nun 47 ve gerekse yürürlükteki 6098 sayılı TBK’nun 56. maddesinde ...... bir kimsenin bedensel bütünlüğünün zedelenmesi durumunda, olayın özelliklerini göz önünde tutarak, ölenin yakınlarına da manevi ...... olarak uygun bir miktar paranın ödenmesine karar verebileceği öngörülmüştür. ...... manevi zarar adı ile ölenin yakınlarına verilmesine karar vereceği para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek ......a benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu ...... sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 26.06.1966 günlü ve 7/7 sayılı Yargıtay......... Kararı’nın gerekçesinde takdir olunacak manevi ...... tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Manevi ...... tutarını belirleme görevi ...... takdirine bırakılmış ise de hükmedilen tutarın uğranılan manevi zararla orantılı, duyulan üzüntüyü hafifletici olması gerekir.
+...... bu takdir hakkını kullanırken, ülkenin ekonomik koşulları tarafların......... durumları paranın satın alma gücü, tarafların kusur durumu olayın ağırlığı olay tarihi gibi özellikleri göz önünde tutması, bunun yanında olayın işverenin işçi sağlığı ve güvenliği önlemlerini yeterince alınmamasından kaynaklandığı da gözetilerek gelişen hukuktaki yaklaşıma da uygun olarak tatmin duygusu yanında caydırıcılık uyandıran oranda manevi ...... takdir edilmesi gerektiği açıkça ortadadır. ( HGK 23.6.2004, 13/291-370)
+Bu ilkeler gözetildiğinde, davacı eş yararına hükmedilen 65.000,00 TL manevi ...... az olduğu açıktır.
+2- Öte yandan hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 10/4 maddesinde; Manevi ...... davasının, maddi ...... veya parayla değerlendirilmesi mümkün diğer taleplerle birlikte açılması durumunda; manevi ...... açısından avukatlık ücreti ayrı bir kalem olarak hükmedileceği, 10/2.maddesinde ise ; davanın kısmen reddi durumunda, karşı taraf vekili yararına Tarifenin üçüncü kısmına göre hükmedilecek ücretin, davacı vekili lehine belirlenen ücreti geçemeyeceği şeklinde belirtilmektedir.
+Somut olayda; maddi ...... ve manevi ...... açısından davacı lehine takdir edilen vekalet ücretinin maddi ve manevi ......ların toplamı üzerinden hükmedilmesi ve kabul edilen manevi ...... miktarı üzerinden davacı lehine 7.500,00 TL vekalet ücretine hükmedilmesi gerekirken reddedilen manevi ...... miktarı üzerinden davalılar lehine 9.550,00 TL red vekalet ücreti verilmesi hatalı olmuştur.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ:Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 03/04/2018 gününde oybirliğiyle karar verildi.
