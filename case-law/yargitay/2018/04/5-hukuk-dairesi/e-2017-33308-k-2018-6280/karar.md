@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2017/33308 E. , 2018/6280 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Mahkemece, bozma kararı gereğince inceleme ve işlem yapılmak suretiyle davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Taraf vekillerinin sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;
+1)Bozma öncesi verilen kararlarda toplam 21.845,77 m² yerin karşılığı olan kamulaştırma bedellerine hükmedilmiş, Kadastro Kanunu gereği yapılan yenileme sonrası kamulaştırılması gereken alan 16.946,20 m² olup, 4.899,55 m² fazla kamulaştırma yapıldığı, bu miktarın karşılığından acele el koyma bedelinin mahsubundan sonra, 6.728,35 TL'nin idareye iadesine karar verilmesi gerekirken, gerekçesi gösterilmeden daha fazla bedelin iadesine karar verilmesi,
+2)Davacı idarece 6459 sayılı Yasa gereğince 147.419,70 TL faiz bedeli bankaya bloke edilmiş ise de; bozma öncesi verilen kararlarda tespit edilen kamulaştırma bedelleri ile acele el koyma bedelinin mahsubundan sonraki fark bedellerine davanın dört ay sonrası olan 09/07/2005 tarihinden itibaren faize hükmedilmesi gerekenden bankaya bloke edilen kamulaştırma bedelinin de fazla olduğu gözardı edilerek infazda tereddüt oluşturur şekilde faize ilişkin açıkça hüküm kurulmaması,
+Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a)Gerekçeli kararın hüküm fıkrasının 4.bendinde yazılı (515,35 m² bölümün bedeli olan 8.657,88) rakam ve kelimelerinin hükümden çıkartılmasına, yerine (6.728,85) rakamının yazılmasına,
+b)Gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak (Mahkemenin 2005/293 Esas sayılı dosyasında tespit edilen 110.890,75 TL'den acele el koyma dosyasında ödenen bedelin mahsubundan sonra kalan 35.306,85 TL'ye 09/07/2005 tarihinden ilk karar tarihi olan 04/04/2006 tarihine kadar, 2008/87 Esas sayılı dosyasında tespit edilen 210.521,80 TL'den ilk kararda yazılı bedelin mahsubundan sonra, kalan 99.631,05 TL'ye 09/07/2005 tarihinden ikinci karar tarihi olan 16/01/2009 tarihine kadar, 2011/392 Esas sayılı dosyasında tespit edilen bedel en son kararda hükmedilen bedelden az olduğu için 284.696,16 TL'den önceki kararda tespit edilen bedelin mahsubundan sonra kalan 74.174,36 TL'ye 09/07/2005 tarihinden 07/03/2012 tarihine kadar yasal faiz işletilmesine, davacı idarece bankaya fazla bloke edilen faiz miktarı davalılardan alınarak davacı idareye iadesine, halen bankada bloke ise davacı idareye iadesine,) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 03/04/2018 gününde oybirliğiyle karar verildi.
