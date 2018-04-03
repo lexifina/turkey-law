@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/1574 E. , 2018/2956 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan, görevi kötüye kullanmak
+HÜKÜM : Beraat
+
+Sanık ...’ın amcasının kızı olan 1965 doğumlu ...’ın(Kılıç), ailesinin kendisini nüfusa büyük yazdırdığını düşünerek, kendisi doğmadan önce 15 yaşındayken, bekar olarak vefat eden 1942 doğumlu ablası ...’ın nüfus bilgilerini kullandığı, 1956 doğumlu ...(...)’ın, 1942 doğumlu ...’ın kimlik bilgilerini kullanarak 1994 yılında... ile evlendiği ve evlilik birliği içerisinde dünyaya gelen çocukların 1942 doğumlu ...(...)’ın çocukları olarak nüfusa kaydedildiği, sanık ...’ın, dedesi ...’dan kalan taşınmazların tapu kayıtlarında pay dağılımı için ...’ın babası ve kendisinin de amcası olan ...’ın aile nüfus kayıt örneğini aldığında 1942 doğumlu ...'nın küçük yaşta bekar ve çocuksuz olarak ölmüş olmasına rağmen nüfus kayıtlarında her iki ...'nın da sağ olarak görünmesi sebebiyle, evli ve çocuklu olarak görünen 1942 doğumlu ... yerine, bekar olarak görünen 1965 doğumlu ...’nın öldüğünü köy muhtarı olan sanık ... ...’a bildirdiği, ...’ın da 1965 doğumlu ...’ın öldüğünü bildiren suça konu ölüm formunu doldurarak Nüfus Müdürlüğüne bildirimde bulunduğu, sanıkların suç kastlarının bulunmadığı, nüfus kayıtlarının gerçeği yansıtmaması nedeniyle söz konusu işlemin yapıldığı anlaşıldığından tebliğnamedeki düşünceye iştirak edilmemiştir.
+Sanıkların yüklenen suçlar bakımından kastlarının bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, Cumhuriyet savcısının temyiz itirazlarının reddiyle hükümlerin isteme aykırı olarak ONANMASINA, 03.04.2018 gününde oybirliği ile karar verildi.
