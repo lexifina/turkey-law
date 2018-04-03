@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/659 E. , 2018/3678 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme suçundan sanık ... hakkında 13.06.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1...a madde ve fıkrası uyarınca hükümlülüğüne dair; ÖDEMİŞ 2. Asliye Ceza Mahkemesinin 26.10.2017 gün ve 2016/559 esas, 2017/402 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 03.04.2018 gününde oybirliğiyle karar verildi.
