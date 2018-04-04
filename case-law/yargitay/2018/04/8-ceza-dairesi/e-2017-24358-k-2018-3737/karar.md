@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/24358 E. , 2018/3737 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme suçundan sanık ... hakkında 01.04.2010 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı Yasanın 152/1...a. madde ve fıkrası uyarınca hükümlülüğüne dair; DİNAR Asliye Ceza Mahkemesinin 19.03.2015 gün ve 2014/687 esas, 2015/93 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 04.04.2018 gününde oybirliğiyle karar verildi.
