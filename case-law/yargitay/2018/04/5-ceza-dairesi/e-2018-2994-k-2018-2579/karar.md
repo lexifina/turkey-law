@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2994 E. , 2018/2579 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma ve Terörizmin Finansmanının Önlenmesi Hakkında Kanununa muhalefet suçlarından sanık ... hakkında yapılan yargılama sırasında; İzmir 13. Ağır Ceza Mahkemesiyle Van 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 13. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 2. Ağır Ceza Mahkemesinin 21/12/2017 gün ve 2017/335 E. 2017/508 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2018 tarihinde oybirliğiyle karar verildi.
