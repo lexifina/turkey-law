@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/25673 E. , 2018/3735 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme suçundan sanık ... hakkında 03.06.2014 tarihli verilen hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı Yasanın 152/1...a madde ve fıkrası uyarınca hükümlülüğüne dair; ... 5. Asliye Ceza Mahkemesinin 27.03.2017 gün ve 2017/131 esas, 2017/215 karar sayılı hükmün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, beraat kararı verilmesi gerektiğine ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 04.04.2018 gününde oybirliğiyle karar verildi.
