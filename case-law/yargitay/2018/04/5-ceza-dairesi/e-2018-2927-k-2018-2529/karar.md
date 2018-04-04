@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2927 E. , 2018/2529 K.
+
+"İçtihat Metni"Bilişim sistemine hukuka aykırı olarak girme ve orada kalma suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Adana 14. Asliye Ceza Mahkemesiyle Samsun 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Samsun 7. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 14. Asilye Ceza Mahkemesinin 03/01/2018 gün ve 2017/983 E. 2018/7 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2018 tarihinde oybirliğiyle karar verildi.
