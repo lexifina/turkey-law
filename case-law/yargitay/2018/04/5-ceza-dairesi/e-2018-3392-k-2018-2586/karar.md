@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3392 E. , 2018/2586 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Iğdır 2. Ağır Ceza Mahkemesiyle Karabük Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Iğdır 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karabük Ağır Ceza Mahkemesinin 04/01/2018 gün ve 2018/1 E. 2018/2 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2018 tarihinde oybirliğiyle karar verildi.
