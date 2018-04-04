@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3432 E. , 2018/2606 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bakırköy 5. Ağır Ceza Mahkemesiyle Yalova Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova Ağır Ceza Mahkemesinin 19/12/2017 gün ve 2017/312 E. 2017/395 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2018 tarihinde oybirliğiyle karar verildi.
