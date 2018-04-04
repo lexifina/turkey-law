@@ -1,0 +1,16 @@
+16. Ceza Dairesi 2017/2237 E. , 2018/982 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olmak
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 62, 53, 58/9, 63. maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine ancak;
+1)Tanık beyanları teşhis ve yakalama tutanakları ile tüm dosya kapsamına göre; PKK silahlı terör örgütünün Şırnak/Silopi ilçesinde öz yönetim ilanından sonra PKK/YDG-H silahlı terör örgütünün bir üyesi olarak, örgütün ilçedeki sorumlu düzeydeki elemanlarına bağlı olarak hiyerarşik yapı içinde faaliyet gösterdiği anlaşılan sanığın, mensubu olduğu silahlı terör örgütünün amaç suçunun gerçekleştirilmesine yönelik vehamet oluşturan güvenlik güçlerine karşı silahlı saldırı gerçekleştirilmesi için hendek ve barikat yapımında çalışması, hendek ve barikatlarda nöbet tutması faaliyetlerine katılması ve bu durumun ancak somut olayla desteklenmesi halinde hukuki değer ifade edebileceği ve özellikle tanık ... ..., sanığın ... Mahallesi .... Cadde üzerinde zırhlı polis aracına ateş
+ettiğine dair beyanı nazara alınarak; tanık beyanlarında belirtilen ... Mahallesi .... Cadde üzerinde mayın ve patlayıcı madde döşenmesi ve silahlı çatışmaların vuku bulup bulmadığına dair olay tutanakları getirtildikten sonra söz konusu olayların gerçekleştiğinin tespit edilmesi halinde eyleminin devletin birliğini ve ülke bütünlüğünü bozma suçunu oluşturacağı gözetilerek, sanığın belirtilen mahalde çatışmaya girdiğinin tespiti halinde en az bir kez olmak üzere öldürmeye teşebbüs suçundan dava açtırılmasına tevessül edilip, dava açılması halinde dosyalar birleştirildikten sonra tüm deliller birlikte değerlendirilerek sonucuna göre hukuki durumun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+2)Kabul ve uygulamaya göre de;
+Mahkemenin "Sanığın PKK-KCK silahlı terör örgütünün şehirlerdeki gençlik yapılanması olan YDG-H üyesi olduğu, bu kapsamda sanığın Silopi ilçe merkezinde mahallelerde açılan hendek ve barikatlarda görev aldığı, buralarda silahlı olarak güvenlik kuvvetlerinin geçişini engellemek amacıyla nöbet tuttuğu, kolluk kuvvetlerine ait araçlara saldırı düzenlediği eylemlerde örgüt hiyerarşisi dahilinde hareket ettiği, emir ve talimatları yerine getirdiği, diğer örgüt mensuplarıyla bir eylem bütünlüğü içinde terör örgütünün amaçlarını gerçekleştirmeye elverişli eylemlerde bulunduğu" şeklindeki kabulünün TCK'nın 302. maddesinde düzenlenen suça yönelik olmasına rağmen örgüt üyeliği suçundan karar verilerek gerekçe ile hüküm arasında çelişki oluşturulması,
+Kanuna aykırı, sanık müdafii ile Gaziantep Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 04.04.2018 tarihinde oybirliğiyle karar verildi.
