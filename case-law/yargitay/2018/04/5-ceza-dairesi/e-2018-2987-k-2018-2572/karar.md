@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2987 E. , 2018/2572 K.
+
+"İçtihat Metni"Resmi belgeyi yok etme, gıyapta ve yüze karşı hakaret, kasten yaralama, tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; Erzurum 1. Ağır Ceza Mahkemesiyle İstanbul 31. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 31. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erzurum 1. Ağır Ceza Mahkemesinin 12/02/2018 gün ve 2018/69 E. 2018/41 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2018 tarihinde oybirliğiyle karar verildi.
