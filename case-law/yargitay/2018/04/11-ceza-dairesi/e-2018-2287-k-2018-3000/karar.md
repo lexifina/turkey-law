@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2018/2287 E. , 2018/3000 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Bozma kararına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Sanığın katılana ait iki adet GSM hattını bilgisi dışında başka bir operatöre taşıma sözleşmesi yapmak suretiyle özel belgede sahtecilik suçunu işlediğinin iddia olunduğu olayda; hükümden önce 10.11.2008 tarihinde yürürlüğe giren 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 2. fıkrasındaki "İşletmeci veya adına iş yapan temsilcisine abonelik kaydı sırasında abonelik bilgileri konusunda gerçek dışı belge ve bilgi verilemez" ve 5. fıkrasındaki "Gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; sanığın eyleminin, özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanununun 56. maddesindeki suçu oluşturduğu ve sanığa ön ödeme önerisinde bulunarak sonucuna göre hüküm kurulması gerektiği gözetilmeden “özel belgede sahtecilik” suçundan hüküm kurulması,
+Kabule göre de;
+2-5271 sayılı CMK'nın 231/8. maddesine, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 72. maddesi ile eklenen "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanması geri bırakılmasına karar verilemez." şeklindeki hükmün ancak yürürlük tarihinden sonra işlenen suçlar bakımından uygulanabileceği gözetilmeden, hakkında takdiri indirim maddesi uygulanan ve tekrar suç işlemeyeceği yönündeki olumlu kanaat sonucunda cezası ertelenen sanık hakkında daha önce hükmün açıklanmasının geri bırakılması kararı verildiğinden ve bu nedenle şartları oluşmadığından bahisle CMK'nın 231. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+3-Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı iptal kararı yanlış yorumlanarak, TCK'nın 53. maddesinin 1. fıkrasının (b) bendinin uygulanmaması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 04.04.2018 tarihinde oybirliği ile karar verildi.
