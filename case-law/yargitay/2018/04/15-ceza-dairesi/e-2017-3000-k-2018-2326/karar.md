@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/3000 E. , 2018/2326 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan ... ve katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ... ile sanık ...’ın .... Medikal Bil. Sağlık Gıda Kim. San. Tic. Limited Şti'nin ortakları olduğu, şirketin 19/02/2005 tarihli ortaklar kurulu kararı ile şirket müdürü olarak katılan ...'nun tayin edildiği, katılanın şirket müdürü olarak .... 1. Noterliği tarafından düzenlenen 11/03/2005 gün ve 3020 sayılı vekaletname ile sanık ...'a ihalelere katılma yetkisi ve buna ilişkin satın alınan malzemelerin parasını ödemeye taahhütname imzalamaya ahzu kabza ve şirketi kamu ve özel kurum ve kuruluşlar nezninde temsil yetkisinin verildiği, sanıkların birlikte hareket ederek katılan ...'nun imzasını taklit ederek şirket adına kredi çektikleri ve katılanların imzasını taklit ederek şirket borçlarının ödenmesinde kredi kartlarını kullandıkları; bu şekilde üzerlerine atılı nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediklerinin iddia edildiği olayda; sanık savunmaları, katılan beyanları, bilirkişi raporları ve dosya kapsamından; sanıkların üzerlerine atılı suçu işlediklerine yönelik mahkumiyete yeter, her türlü şüpheden uzak kesin delil elde edilemediği gerekçesiyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç; sanıkların suç kastının bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan ... ve katılanlar vekillerinin suçun sübutuna ve eksik araştırma yapıldığına ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 04/04/2018 tarihinde oybirliğiyle karar verildi.
