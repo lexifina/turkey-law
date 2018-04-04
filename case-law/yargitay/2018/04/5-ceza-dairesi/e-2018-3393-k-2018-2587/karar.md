@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3393 E. , 2018/2587 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Manisa 1. Ağır Ceza Mahkemesiyle Afyonkarahisar 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen Manisa 1. Ağır Ceza Mahkemesinin 29/12/2017 gün ve 2017/515 E. 2017/394 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2018 tarihinde oybirliğiyle karar verildi.
