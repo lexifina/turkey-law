@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2015/28157 E. , 2018/3906 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Sanık hakkında isnat edilen İİK’nın 338/1. maddesinde düzenlenen “gerçeğe aykırı beyanda bulunma” suçunun oluşabilmesi için, borçlunun; aleyhine başlatılan bir icra takibi nedeniyle İcra İflas Kanunu’na göre istenmesi nedeniyle, süresi içerisinde verdiği ve bu Kanun’un 74'üncü maddesindeki unsurları da içermek suretiyle geçerli olan mal beyanındaki bildirimlerin gerçeğe aykırı olarak yapılmasının gerekmesi karşısında; sanığın 08.11.2013 tarihli haciz sırasında haczedilmek istenen koyunların kendisine ait olmadığını, haciz mahalline çağırdığı ... isimli kişiye ait olduğunu beyan etmesinin gerçeğe aykırı beyanda bulunmak suçunu oluşturmayacağından sanığın beraatine karar verilmesi gerekirken mahkumiyetine karar verilmesi,
+Kabule göre de;
+1-02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu'nun 253. maddesinde değişiklik yapılarak madde içeriğinden "etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan 2004 sayılı İcra ve İflas Kanunu'nun 354. maddesinin aynı Kanun'un 338/1. maddesinde düzenlenen suç yönünden uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, suçun işlenmesinden sonra fail ile mağdur arasındaki çekişmeyi bir uzlaştırmacının girişimiyle kısa zamanda tarafların özgür iradeleriyle ve adli merciler daha fazla meşgul edilmeden sonuçlandırmayı amaçlayan uzlaşmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza ve ceza muhakemesi hukuku kurumu olması ve İcra ve İflas Kanunu'nun 354. maddesinin yerine geçip anılan maddenin uygulanmasını ortadan kaldırmaması karşısında, sanıklar hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK'nın 253, 254. maddelerinin uygulanması zorunluluğu,
+2-Suç tarihi haciz tarihi olan 08.11.2013 olmasına rağmen karar başlığında suç tarihinin 12.03.2014 olarak gösterilmesi
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 04/04/2018 tarihinde oybirliğiyle karar verildi.
