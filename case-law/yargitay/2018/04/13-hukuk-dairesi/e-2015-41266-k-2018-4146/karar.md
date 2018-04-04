@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2015/41266 E. , 2018/4146 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davacılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacılar, davalıya, ölen eş ve babalarından kalan maaşı çekebilmesi için vekalet verdiklerini, davalının çektiği maaşları kendilerine ödemediğini beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL'nin davalıdan tahsiline karar verilmesini istemişlerdir
+Davalı, davanın reddini dilemişlerdir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacılar tarafından temyiz edilmiştir.
+1-Yargıtay Hukuk Genel Kurulu'nun 2009/19-109 Esas ve 2009/123 Karar sayılı ilamında değinildiği üzere, 10.04.1992 tarih, 1991-7 Esas 1992-4 Karar Sayılı İçtihadı Birleştirme Kararı, hâkimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olması gerektiğini öngörmektedir. Yargı erkinin görev ve yetkisi, Anayasa ile yasaları amaçlarına uygun olarak yorumlayıp uygulamak, keza İçtihadı Birleştirme Kararlarının bağlayıcılığını gözetmekten ibarettir. Kısa kararla gerekçeli karar arasındaki çelişkiye cevaz verilmemesinin amacı, kamunun mahkemelere olan güveninin sarsılmamasına yöneliktir. Tefhim edilen hüküm başka, gerekçeli karardaki hüküm başka ise bu durumun mahkemelere olan güveni sarsacağı tartışmasızdır. Öyle ki, İçtihadı Birleştirme Kararında bu konuya çok büyük bir önem verilmiş, çelişkinin varlığı tespit edildiği takdirde, başka hiçbir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir. Ayrıca 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesinde hüküm fıkrasında nelerin yer alacağı açıklanmış; 297. maddenin 2. fıkrası ile "Hükmün sonuç kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir" hükmü getirilmiştir.
+Somut uyuşmazlıkta, açıklanan yasal düzenleme gözetilmeyerek mahkemece, kısa kararda “12.363,58 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline” yazıldığı halde hüküm fıkrasında“ 189.000 USD'nin 5.1.2005 tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline” şeklinde karar verildiği, böylece kısa karar ile gerekçeli kararın hüküm fıkrası arasında çelişki oluşturulması ve bu çelişkinin tashih yada tavzihle de giderilmesine imkan bulunmaması nedeniyle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297. maddesi gereğince hükmün bozulması gerekmiştir
+2-Bozma nedenine göre, davacıların temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün BOZULMASINA, 2. bent gereğince davacıların temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan 27,70 TL harcın istek halinde davacılara iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 04/04/2018 gününde oybirliğiyle karar verildi.
