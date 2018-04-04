@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/26163 E. , 2018/3740 K.
+
+"İçtihat Metni" Genel güvenliğin kasten tehlikeye sokulması suçundan sanık İdris Şencan hakkında 19.04.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı Yasanın 170/1...c. madde ve fıkrası uyarınca hükümlülüğüne dair; ÇARŞAMBA 1. Asliye Ceza Mahkemesinin 21.03.2017 gün ve 2016/433 esas, 2017/171 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre; sanık müdafiinin suçun unsurları itibarıyla oluşmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 04.04.2018 gününde oybirliğiyle karar verildi.
