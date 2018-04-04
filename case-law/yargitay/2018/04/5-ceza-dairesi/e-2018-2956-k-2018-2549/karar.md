@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/2956 E. , 2018/2549 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçundan sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 3. Asliye Ceza Mahkemesiyle Adana 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev ve yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Diyarbakır 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 9. Ağır Ceza Mahkemesinin 30/11/2017 gün ve 2017/512 E. 2017/405 K. Sayılı GÖREVSİZLİK ve YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/04/2018 tarihinde oybirliğiyle karar verildi.
