@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/3041 E. , 2018/2300 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanığın katılan .......'ın yetkilisi bulunduğu şirket adına eczanelere ilaç ve ıtriyat malzemesi satışında aracılık faaliyeti yürüttüğü, olay tarihinde müşteki ...'nun sahibi olduğu .... Eczanesi adına satışı gerçekleştirilen sanık tarafından ecza deposu adına tahsil edilen 16.110 TL bedeli şirket hesabına aktarmayarak mal edindiğinin iddia edildiği olayda;katılanın alınan beyanında; sanığın birden fazla eczaneden tahsil ettiği bedelleri katılan şirkete ödemeyerek yaklaşık 42.000 TL zarara uğrattığını iddia ettiği, sanığın ise katılan şirketten bir araç satın aldığını, bedelinin bir kısmını peşin bir kısmını taksitle ödediğini ancak şirketin aracın devrini üzerine yapmadığını, bunun üzerine tahsil ettiği paranın 10.000 TL'lik kısmına el koyduğunu, kalan kısmı katılan şirkete verdiğini savunduğu anlaşılmakla; gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından; söz konusu araca ilişkin sanık tarafından ödeme yapılıp yapılmadığı, yapıldığı takdirde ne miktarda ödeme yapıldığının belirlenmesi, ayrıca bilirkişi incelemesi yaptırılıp sanığın uhdesinde para bulunup bulunmadığının tespit edilmesi ve neticesine göre sanığın hukuki durumunun tayin ve tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8.maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA, 04/04/2018 tarihinde oybirliğiyle karar verildi.
