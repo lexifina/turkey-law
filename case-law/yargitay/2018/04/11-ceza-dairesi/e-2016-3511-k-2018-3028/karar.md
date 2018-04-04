@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/3511 E. , 2018/3028 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Kocasinan vergi dairesi mükellefi olan sanığın 2005 ve 2006 takvim yıllarına ait defterlerini yasal süresi içerisinde vergi incelemesi için yetkili memura ibraz etmediği iddiasıyla açılan kamu davasında; Defter ve belgeleri ibraz etmeme suçunun oluşabilmesi için,"..varlığı noter tasdik kayıtları veya sair suretlerle sabit olan" defter ve belgelerin, saklama zorunluluğu olan 5 yıllık süre içerisinde usulüne uygun olarak yapılan tebligata rağmen vergi incelemesi için yetkili memura ibraz edilmemesinin gerektiği cihetle; dava dosyası içerisinde bulunan 24/08/2010 tarihli vergi suçu raporunda, mükellefin tarh dosyasının tetkikinde 2005 ve 2006 takvim yılları defter tasdikine ilişkin herhangi bir bilgiye rastlanmadığının belirtilmiş olduğu anlaşılmakla, defter ve belgelerin varlığına dair başkaca tespitlerin bulunup bulunmadığı ilgili idareden sorulup, bulunduğunun tespit edilmesi halinde faturaların ibrazının yeterli olmadığı, istenilen defterlerin de ibraz edilmesi gerektiği, sanık tarafından ilgili yıllara ait defterlerin daireye ibraz edilmediğine dair tutanağın dosyada mevcut olduğu gözetilmeden eksik araştıma ile yazılı şekilde beraat kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 04.04.2018 tarihinde oybirliği ile karar verildi.
