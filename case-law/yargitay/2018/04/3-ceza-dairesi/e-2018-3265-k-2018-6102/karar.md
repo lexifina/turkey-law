@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2018/3265 E. , 2018/6102 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Kamu davasının ortadan kaldırılması
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) 5271 sayılı CMK'nin 231/5. maddesi uyarınca açıklanması geri bırakılan hükmün, 5271 sayılı CMK'nin 231/11. maddesi gereğince denetim süresi içerisinde kasten yeni bir suç işlenmesi halinde açıklanabilmesi için, mahkemece öncelikle duruşma açılması, hükümlüye duruşmaya gelmemesi halinde yokluğunda karar verilebileceği ihtarını içeren duruşma gün ve saatini bildirir davetiye tebliğ edilerek, duruşmadan haberdar olması sağlanarak kendisini savunma imkanı tanınması gerektiği gözetilmeden, savunma hakkını kısıtlayacak şekilde duruşma açılmadan dosya üzerinden yazılı şekilde karar verilmesi,
+Kabule göre de;
+2) Mahkemenin 22/03/2004 tarih, 2001/1469 Esas - 2004/444 sayılı Kararı ile hükümlü hakkında mahkumiyet kararı verilip ertelendiği, hükmün temyiz edilmeden 06.05.2004 tarihinde kesinleştiği daha sonra 04.05.2010 tarihli ek karar ile hükmün açıklanmasının geri bırakılmasına karar verildiği yapılan yargılamanın uyarlama yargılaması niteliğinde olduğundan, 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun “Lehe hükümlerin uygulanmasında usul” kenar başlıklı 9. maddesinin 4. fıkrasında yer alan; “Kesin hükümle sonuçlanmış olan davalarda, sonradan yürürlüğe giren bir kanunla ilgili olarak lehe hükmün belirlenmesi ve uygulanması amacıyla yapılan yargılama bakımından dava zamanaşımına ilişkin hükümler uygulanmaz.” şeklindeki düzenleme karşısında; hükümlü hakkındaki kesinleşmiş hükümle sonuçlanmış olan davanın zamanaşımı sebebiyle ortadan kaldırılmasına karar verilemeyeceği nazara alınarak sanık hakkında 5271 sayılı CMK'nin 231/11. maddesi gereğince denetim süresi içerisinde kasten yeni bir suç işlenmesi nedeniyle hükmün açıklanması gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 04.04.2018 gününde oy birliğiyle karar verildi.
