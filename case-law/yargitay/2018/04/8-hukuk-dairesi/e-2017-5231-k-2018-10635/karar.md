@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2017/5231 E. , 2018/10635 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İcra Takibine İtirazın Kaldırılması
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup, hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı alacaklı tarafından davalı borçlu aleyhine kira alacağı istemli olarak başlatılan icra takibine davalı borçlunun itirazı üzerine davacı icra mahkemesinden itirazın kaldırılması isteminde bulunmuş mahkemece uyuşmazlığın yargılamayı gerektirdiği gerekçesi ile davanın reddine karar verilmiş, karar davacı alacaklı vekili tarafından temyiz edilmiştir.
+Davacı alacaklı, 25/12/2015 tarihinde başlattığı icra takibi ile 2015 yılı Aralık ayına ait 35.689,81 TL kira alacağının tahsilini talep etmiş, davalı borçlu vekili süresinde verdiği itiraz dilekçesi ile; takibe dayanak herhangi bir belgenin icra dosyasına eklenmediği, takip alacaklısına herhangi bir borçlarının bulunmadığını belirterek borca itiraz etmiştir.
+İİK.nın 68. maddesinde “Talebine itiraz edilen alacaklının takibi, imzası ikrar veya noterlikçe tasdik edilen borç ikrarını içeren bir senede yahut resmi dairelerin veya yetkili makamların yetkileri dahilinde ve usulüne göre verdikleri bir makbuz veya belgeye müstenitse, alacaklı itirazın kendisine tebliği tarihinden itibaren altı ay içinde itirazın kaldırılmasını isteyebilir. Bu süre içerisinde itirazın kaldırılması istenilmediği takdirde ilamsız takip yapılamaz.”İİK.nın 269/2 maddesinde '' borçlu itirazında kira akdini ve varsa buna ait sözleşmedeki imzasını açık ve kesin olarak reddetmezse akdi kabul etmiş sayılır '', İİK.nın 269/b maddesinde de “Borçlu itirazında kira akdini ve varsa mukavelenamede kendisine izafe olunan imzayı reddettiği takdirde alacaklı; noterlikçe re’sen tanzim veya imzası tasdik edilmiş bir mukavelenameye istinat ediyorsa merciden itirazın kaldırılmasını ve ihtar müddeti içinde paranın ödenmemesi sebebiyle kiralananın tahliyesini isteyebilir.” düzenlemesi bulunmaktadır.
+
+Her ne kadar davacı alacaklı icra dosyasına yazılı kira sözleşmesi ibraz etmemiş ise de takibin kira alacağından kaynaklandığı açıktır. Davalı itirazında; taraflar arasındaki kiracılık ilişkisine, kira miktarına karşı çıkmadığına göre kira ilişkisi ve alacak miktarı kesinleşmiş olup taraflar arasındaki uyuşmazlık yargılamayı gerektirmez. Davalı borçlu, kira bedelini ödediğini İ.İ.K. 269/c maddesinde sayılan belgeler ile kanıtlamalıdır. Mahkemece, işin esası incelenip sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile davanın reddine karar verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz itirazının kabulü ile hükmün İİK'nın 366. ve 6100 sayılı HMK'nın Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca İİK'nın 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine, 04/04/2018 tarihinde oybirliğiyle karar verildi.
