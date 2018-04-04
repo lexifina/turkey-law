@@ -1,0 +1,15 @@
+4. Hukuk Dairesi 2016/6318 E. , 2018/2681 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekilleri Avukat ..., Avukat ... tarafından, davalı ... aleyhine 02/11/2015 gününde verilen dilekçe ile haksız şikayetten kaynaklanan maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 08/03/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız şikayetten kaynaklanan maddi ve manevi tazminat istemine ilişkindir. Mahkemece davanın reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili; davalının çantasında bulunan parayı çaldığından bahisle davacı hakkında şikayetçi olduğunu, davacının iftiraya uğradığını, yapılan ceza yargılaması sonunda beraat ettiğini belirterek, uğranılan maddi ve manevi zararın tazmini isteminde bulunmuştur.
+Davalı; davanın reddi gerektiğini savunmuştur.
+Mahkemece; davalının Anayasal sınırlar içerisinde şikayet hakkını kullandığı gerekçesi ile davanın reddine karar verilmiştir.
+6100 sayılı HMK'nın 118-186. maddeleri arasında düzenlenen yazılı yargılama usulünde ilk derece yargılaması beş aşamadan oluşmaktadır. Bunlar davanın açılması ve karşılıklı dilekçelerin verilmesi, ön inceleme, tahkikat, tahkikatın sona erdirilmesi ve sözlü yargılama ile hüküm aşamalarıdır.
+Hukuk Muhakemeleri Kanunu “ön incelemenin kapsamı” başlıklı 137. maddesinde dilekçelerin karşılıklı verilmesinden sonra ön inceleme yapılacağı, 138. madde dikkate alınarak öncelikle dava şartları ve ilk itirazlar hakkında karar verileceği, dava şartları ve ilk itirazlar hakkında gerektiği takdirde karar verilmeden önce, bu konuda tarafların ön inceleme duruşmasında dinlenebileceği, ön inceleme duruşmasında tarafların iddia ve savunmaları kapsamında uyuşmazlık konularını tam olarak belirleneceği, hazırlık işlemleri ile tarafların delillerini sunmaları ve delillerin toplanması için gereken işlemlerin yapılacağı, tarafların üzerinde serbestçe tasarruf edebileceği davalarda sulhe ve arabuluculuğa teşvik edileceği ve bu hususların tutanağa geçirileceği belirtilmiştir. HMK 137. maddenin ikinci fıkrasında ise ön inceleme tamamlanmadan ve gerekli kararlar alınmadan tahkikata geçilemeyeceği ve tahkikat için duruşma günü verilemeyeceği düzenlenmiştir.
+
+6100 sayılı HMK 137 ve 140 maddelerine göre ön inceleme duruşmasında gerekli usul işlemleri yapıldıktan sonra, tahkikat duruşmasına geçilmesi gerekir.
+Somut olayda; mahkemece Kanunun bu emredici düzenlemesine rağmen usulüne uygun şekilde yargılama aşamaları tamamlanmadan, 08/03/2016 tarihli ön inceleme duruşmasında karar verilmesi usul ve yasaya uygun bulunmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA; bozma nedenine göre davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 04/04/2018 gününde oybirliğiyle karar verildi.
