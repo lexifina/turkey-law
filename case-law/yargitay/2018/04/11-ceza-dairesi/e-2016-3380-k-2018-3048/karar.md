@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/3380 E. , 2018/3048 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında defter belge ibraz etmemek suçundan açılan kamu davasında; sanığın savunmalarında ... isimli bir kişinin kendisine şirket açacağını ve para vereceğini söylediğini, bu nedenle bazı evrakları imzaladığını, ancak bu tarihten sonra bir daha bu kişiyi görmediğini, şirketle bir alakası olmadığını savunması, ancak şirketin eski yetkilisi ... tarafından ibraz edilen 31.12.2010 tarihli ve “tutanak” başlıklı belgede ...’un 2009 ve 2010 yılına ait defter ve belgeleri sanığa teslim ettiğinin ve tutanağın alt kısmının sanık tarafından imzalandığının anlaşılması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından, mükellef şirket adına vergi beyannamelerinin sanık tarafından verilip verilmediği araştırılarak söz konusu belge altındaki imzanın sanığa ait olup olmadığının sorulması, gerekirse ... ile sanık yüzleştirilerek ...’a belgeleri teslim ettiği kişinin sanık olup olmadığı hususunda beyanının alınması ve belge altındaki imzanın da sanığın eli ürünü olup olmadığına dair bilirkişi raporu alınmasından sonra toplanan tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 04.04.2018 tarihinde oybirliğiyle karar verildi.
