@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2016/19348 E. , 2018/4255 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı şirketten 16 numaralı bağımsız bölümü satın aldığını, aralarında yaptıkları satış sözleşmesinde teslim işlemin yapılacağı tarihin, 15.11.2013 tarihi olarak kararlaştırıldığını, ancak, taşınmazın kendisine 15.08.2014 tarihinde teslim edildiğini ileri sürerek; fazlaya dair haklar saklı tutulmak suretiyle kira kaybından kaynaklı 100,00 TL tazminatın tashisiline karar verilmesini istemiş; ıslah ile talep miktarını 3.600,00 TL'ye artırmıştır.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı şirket vekili tarafından temyiz edilmiştir.
+1-Dava, satıma konu taşınmazın geç teslimi nedeniyle kira kaybı alacağının tahsili isteğine ilişkindir.
+6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3.maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Bir hukuki işlemin sadece 6502 Sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığı tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Taraflar arasındaki uyuşmazlık davacının kendi ihtiyacı için davalı şirketten haricen satın aldığı ve daha sonra tapuda devrinin sağlandığı anlaşılan daire nedeni ile teslim edilmeyen süre için yoksun kalınan kira kaybına ilişkin olup, davacı ile davalı arasındaki satış işlemi Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Bu durumda mahkemece, davanın görüldüğü .... 'ta müsatkil mahkemenin bulunması halinde görevsizlik kararı verilmesi gerekirken işin esasına girilerek karar verilmiş olması, müstakil mahkemenin bulunmaması halinde ise ara karar ile uyuşmazlığa Tüketici Mahkemesi sıfatı ile bakılmasına karar verilerek uyuşmazlığın çözülmesi gerekirken, yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre, davalının temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle, temyiz edilen kararın BOZULMASINA, ikinci bentte açıklanan nedenlerle, davalının temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 05/04/2018 gününde oybirliğiyle karar verildi.
