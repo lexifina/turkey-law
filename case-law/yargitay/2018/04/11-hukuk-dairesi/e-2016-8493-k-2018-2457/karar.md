@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/8493 E. , 2018/2457 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 9. Asliye Ticaret Mahkemesi’nce verilen 25/12/2014 gün ve 2013/377-2014/536 sayılı kararı onayan Daire’nin 06/04/20016 gün ve 2015/15253 - 2016/3712 sayılı kararı aleyhinde davalı vekili ve fer'i Müdahil TMSF vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davacının .... A.Ş. ... Şubesi'ne 25/11/199 tarihinde 4.000 TL yatırdığını, 31/12/1999 vade sonu itibariyle mevduatın 4.318,26 TL'ye ulaştığını, yatırılan paranın .... Bank Ltd'ye aktarıldığını, bu bankanın paravan bir banka olduğunu, paranın iadesi gerektiğini ileri sürerek, şimdilik 1.000 TL'sinin vade bitim tarihi olan 31/12/1999 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep ve dava etmiş, 24/01/2014 havale tarihli dilekçesi ile 26.000 TL'nin dava tarihinden itibaren 4.318,26 TL üzerinden işleyecek avans fazi ile birlikte davalıdan tahsilini talep etmiştir.
+Davalı ve fer'i müdahiller vekilleri, davanın reddini istemişlerdir.
+Mahkemece, davanın kısmen kabulüne, 24.881,59 TL'nin davalıdan tahsili ile davacıya ödenmesine, asıl alacak 4.000,00 TL'ye dava tarihinden itibaren avans faizi uygulanmasına dair verilen kararın davalı vekili ve fer'i müdahil TMSF vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı vekili ve fer'i müdahil TMSF vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekili ve fer'i Müdahil TMSF vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekili ve fer'i Müdahil TMSF vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, karar düzeltme isteyen fer'i müdahil TMSF'den harç ve ceza alınmasına yer olmadığına, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalı Banka iadesine, 05/04/2018 tarihinde oybirliğiyle karar verilmiştir.
