@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/1456 E. , 2018/3784 K.
+
+"İçtihat Metni" Banka veya kredi kartlarının kötüye kullanılması suçundan sanıklar ..., ... hakkında 21.07.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 245/1. madde ve fıkrası uyarınca hükümlülüğüne dair; NAZİLLİ 2. Asliye Ceza Mahkemesinin 21.04.2015 gün ve 2015/152 esas, 2015/275 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanıklar tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanıkların, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 05.04.2018 gününde oybirliğiyle karar verildi.
