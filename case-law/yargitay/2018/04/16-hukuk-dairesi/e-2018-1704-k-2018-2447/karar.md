@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2018/1704 E. , 2018/2447 K.
+
+"İçtihat Metni" MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Mülkiyeti ...’ye ait 1529 parsel sayılı taşınmazın tapu kaydı, ... çalışmaları sonucunda değil 1995 yılında idari yoldan tescil sonucu oluşmuş olup; davacı ..., mülkiyeti kendisine ait bu taşınmaz ile imar uygulaması sonucunda oluşan 11311, 11312 ve 9028 parsel sayılı taşınmazların kısmen mükerrer olarak tapuya tescil edildiği iddiasına dayanarak dava açmış olup; somut uyuşmazlık mükerrer kadastrodan kaynaklanmadığı gibi; çekişmeli taşınmazlar yönünden 3402 sayılı ... Kanunu’nun 41. maddesi uyarınca yapılan bir düzeltme işlemininde bulunmadığı, taraflar arasındaki uyuşmazlığın imar uygulaması sonucunda komşu taşınmazların mükerrer olarak tapuya kayıt ve tescil edilmesinden kaynaklandığı anlaşılmış olup, temyiz inceleme görevi Yargıtay Büyük Genel Kurulu'nun 09.02.2018 tarih ve 1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca Yargıtay 14. Hukuk Dairesi'ne ait bulunmaktadır. Belirtilen nedenle dosyanın anılan Daire Başkanlığına GÖNDERİLMESİNE, 05.04.2018 gününde oybirliğiyle karar verildi.
