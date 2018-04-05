@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/6769 E. , 2018/4012 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/2, 62/1, 50/3-1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+İki sınır arasında temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, sanığın kasta dayalı kusurunun yoğunluğu nazara alınmak suretiyle adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği nazara alınıp, 16.04.2015 tarih ve 2015/426 sayılı Adli Tıp Kurumuna ait rapora göre, olay saatinde yaklaşık 2.78 promil alkollü olarak maddi hasarlı trafik kazasına neden olduğu anlaşılan sanık hakkında alt sınırdan uzaklaşılarak ceza tayin edilmesi gerektiği gözetilmeden yazılı şekilde ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kararın usul ve yasaya aykırı olduğuna, erteleme veya hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasına ilişkin temyiz itirazlarının reddine, ancak;
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanık hakkında temel cezanın tayini sırasında uygulama maddesi olan 5237 Sayılı TCK'nın 179/3. maddesine yer verilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 1. bendinde yer alan ''TCK'nun 179/2. maddesi'' ibaresinin çıkarılarak yerine ''TCK'nın 179/3. maddesi delaletiyle TCK'nın 179/2. maddesi'' ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05/04/2018 tarihinde oybirliğiyle karar verildi.
