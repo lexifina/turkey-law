@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2016/3570 E. , 2018/3108 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1-Türkiye Cumhuriyeti Anayasasının 141, 5271 sayılı CMK'nın 34/1, 230 ve 1412 sayılı CMUK'nın 308/7. maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtay’ın bu işlevini yerine getirmesi için gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi ve ulaşılan kanaat, sanıkların suç oluşturduğu sabit görülen fiili ve bunun nitelendirilmesinin belirtilmesi, delillerle sonuç arasında bağ kurulması gerektiği gözetilmeden gerekçesiz hüküm kurulması,
+Kabule göre ise;
+2-Sahte fatura düzenleme suçunda suçun maddi konusunun fatura olması ve 213 sayılı Vergi Usul Kanunu'nun 227. maddesinin 3. fıkrasındaki ''Bu Kanuna göre kullanılan veya bu Kanun'un Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır'' şeklindeki düzenlemeye göre faturaların Vergi Usul Kanunu'nun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi karşısında, 2006, 2007, 2008, 2009 yıllarına ait fatura ayrıntılarının Vergi Dairesi'nden ve faturayı kullanan mükelleflerden sorularak kanaat oluşturacak sayıda her yıla ait fatura aslı ya da onaylı suretinin istenerek dosya arasında bulundurulması gerektiği gözetilmeden eksik inceleme ile yazılı şekilde karar verilmesi,
+3-Ayrıntıları Ceza Genel Kurulunun 05.03.2002 gün ve 28/179 sayılı kararında açıklandığı üzere 2006, 2007, 2008, 2009 takvim yıllarında "sahte fatura düzenlemek" suçundan açılan kamu davasında her takvim yılında zincirleme biçimde ayrı ve bağımsız suçların oluştuğu gözetilerek her bir takvim yılı için ayrı ayrı hüküm kurulması yerine tek suç kabul edilerek yazılı şekilde hüküm kurulması,
+4-5237 sayılı TCK’nun 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan kurum vekili ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05.04.2018 tarihinde oybirliğiyle karar verildi.
