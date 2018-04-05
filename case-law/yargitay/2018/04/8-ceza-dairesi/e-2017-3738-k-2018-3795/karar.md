@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/3738 E. , 2018/3795 K.
+
+"İçtihat Metni" Mala zarar verme ve hakaret suçlarından sanık ... hakkında 21.10.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 151/1 ve125/1...4 maddeleri ve fıkraları uyarınca hükümlülüğüne dair; SİİRT 1. Asliye Ceza Mahkemesinin 14.11.2013 gün ve 2013/226 esas, 2013/480 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Dosya kapsamı ile UYAP ortamından alınan nüfus kayıt örneğine göre katılan ...'nın yargılama aşamasında 04.12.2012 tarihinde vefat ettiği anlaşılmakla gerekçeli kararın katılanın mirasçılarına yöntemine uygun olarak tebliği sağlanıp belgesi ve temyiz edilmesi halinde dilekçeleri de eklenip bu hususta ek tebliğname düzenlendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.04.2018 gününde oybirliğiyle karar verildi.
