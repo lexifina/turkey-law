@@ -1,0 +1,16 @@
+10. Ceza Dairesi 2017/7528 E. , 2018/3276 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Temyiz incelemesi, yöntemine uygun davetiye tebliğine rağmen müdafileri gelmeyen sanıklar ... ve Mehmet ile sanık ... hakkında duruşmasız olarak yapıldı.
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+A- Sanıklar ... ve ... hakkındaki hükümlerin incelenmesi:
+Sanık ... yönünden tekerrüre esas alınan ilamda yer alan hapis cezalarından en ağırının infaz sırasında dikkate alınması mümkün görülmüştür.
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanıklar ve müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle, re'sen de temyize tabi olan hükümlerin ONANMASINA, hükmolunan hapis cezasının süresi ile tutuklama tarihine göre sanık ... hakkındaki salıverilme isteğinin reddine,
+B- Sanık ... hakkındaki hükmün incelenmesi:
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenin dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine; ancak ;
+5237 sayılı TCK’nın 58. maddesi ile 5275 sayılı Kanun'un 108. maddesinin 2. fıkrasına göre, birden fazla tekerrüre esas alınabilecek hükümlülüğün bulunması durumunda bunlardan en ağırının esas alınması gerektiği gözetilmeden, sanığın adli sicil kaydında yer alan mahkûmiyetlerden en ağır cezayı içeren ... 10. Asliye Ceza Mahkemesi'nin 2010/570 esas ve 2011/305 karar sayılı 2 yıl hapis cezasına ilişkin ilamı yerine, ... 9. Asliye Ceza Mahkemesi'nin 2014/29 esas ve 2014/156 karar sayılı 5 ay hapis cezasına ilişkin ilamının tekerrüre esas alınması,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, CMUK'nın 321. maddesi gereğince re'sen de temyize tabi olan hükmün BOZULMASINA; ancak bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından tekerrürle ilgili bölümün çıkarılması ve yerine “Sanık ...’in ... 10. Asliye Ceza Mahkemesi'nin 2010/570 esas ve 2011/305 karar sayılı ilamı ile verilen 2 yıl hapis cezası nedeniyle, hükmolunan cezanın TCK’nın 58. maddesinin 6 ve 7. fıkraları uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezasının infazından sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına; ancak sanığın kazanılmış hakkı nedeniyle infaz sırasında tekerrüre esas alınan hapis cezası miktarının 5 ay olarak dikkate alınmasına” ibaresinin yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA, hükmolunan hapis cezasının süresi ile tutuklama tarihine göre sanık hakkındaki salıverilme isteğinin reddine, 05.04.2018 tarihinde oybirliğiyle karar verildi.
