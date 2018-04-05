@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/24438 E. , 2018/3776 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 08.06.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 765 sayılı TCK.nun 316/4. madde ve fıkrası uyarınca hükümlülüğüne dair; ... 3. Ağır Ceza Mahkemesinin 18.07.2017 gün ve 2016/311 esas, 2017/235 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin suçun kastının bulunmadığına ve lehe hükümlerin uygulanması gerektiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 05.04.2018 gününde oybirliğiyle karar verildi.
