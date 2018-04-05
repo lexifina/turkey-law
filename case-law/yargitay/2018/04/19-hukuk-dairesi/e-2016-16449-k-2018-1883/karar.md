@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2016/16449 E. , 2018/1883 K.
+
+"İçtihat Metni"
+Davacı ... vek. Av. ... ile davalılar 1-(Temlik eden) ... Finansmanı A.Ş. vek. Av. ... 2-(Temlik alan) ... Otomotiv Tic. ve San. A.Ş. vek. Av. ...) arasındaki menfi tespit davası hakkında ... . Asliye Ticaret Mahkemesi’nden verilen 13.07.2015 gün ve 2008/79 esas ve 2015/541 karar sayılı hükmün taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dairemizin 20.04.2016 gün, 2015/16910 E.-2016/6876 K. sayılı ilamı ile (6) bend halinde giderilmesi gereken eksik hususlar bildirilmiştir. Mahkemece bildirilen bu eksik hususlardan bir kısmı yerine getirilmemiş olup, bu cümleden olarak dava konusu alacağın ... Finansmanı A.Ş. tarafından ... Otomotiv Tic. ve Sanayi A.Ş.’ye temlik edildiğini gösterir temlik sözleşmesinin ve eklerinin onaylı bir suretinin eklenmesi, davacı vekilince verilen temyiz dilekçesinin davalı ... Tüketici Finansmanı A.Ş. vekiline tebliğ edilmesi, tebliğe ilişkin belgenin eklenmesi ve hak kaybına sebebiyet vermemek için geri çevirme karar gereklerinin yerine getirilmesinde titizlik gösterilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 05/04/2018 gününde oybirliğiyle karar verildi.
