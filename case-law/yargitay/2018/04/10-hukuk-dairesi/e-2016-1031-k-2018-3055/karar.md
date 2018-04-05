@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2016/1031 E. , 2018/3055 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı ...Ş. vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava konusu sübjektif hak (dava hakkı) ile taraflar arasındaki ilişkinin varlığı medeni usul hukukumuzda "sıfat" olarak tanımlanmakta ve bir davada taraf olarak gösterilen kişilerin o dava ile ilgili kimseler olması zorunlu bulunmaktadır. Sübjektif bir hakkı dava etme yetkisi (dava hakkı) kural olarak o hakkın sahibine aittir. Bir hakka ilişkin davada davacı olma sıfatı da hakkın sahibine ait bulunmakta ve buna aktif husumet denilmektedir. Sübjektif hak kendisinden istenebilecek olan kişi de o hakka uymakla yükümlü olan kimse olup, bu da pasif husumet (davalı sıfatı) olarak adlandırılmaktadır. Sübjektif hak sahibi ile o hakka uymakla yükümlü bulunan kişinin kimler olduğunun belirlenmesi, bunun neticesinde, dava açan veya aleyhine dava açılan kişiler, o davada davacı veya davalı olarak taraf sıfatına sahip değillerse, mahkemece dava konusu hakkın esası hakkında inceleme yapılmaksızın, davanın sıfat yokluğundan reddedilmesi gerekmektedir. Taraf sıfatı (husumet) ve sıfat yokluğu, davada taraf olarak görünen kişiler arasında dava konusu hakkın doğumuna engel olan bir itiraz niteliğinde olup, Hukuk Muhakemeleri Kanununun 116. maddesinde (HUMK. 187 m.) yer alan ilk itirazlardan olmadığından davanın her aşamasında ileri sürülebileceği gibi, taraflarca ileri sürülmese dahi, gerek, mahkemece, gerekse, Yargıtay'ca tarafların bu yönde bir savunmalarının olup olmadığına bakılmaksızın, kendiliğinden nazara alınır.
+Eldeki davada ise, mahkemece karar başlığında davalı olarak gösterilen ve aleyhine hüküm tesis edilen ... hakkında davacı kurum dava açmamış ve bu husus dava dilekçesinde de ayrıntılı bir şekilde açıklanmıştır. Husumet yöneltilmeyen ... hakkında aleyhe hüküm tesisi usul ve yasaya aykırı olup bozma nedenidir.
+
+O hâlde, davalı ...Ş. vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm sair yönleri incelenmeksizin bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı ...Ş.'ye iadesine, 05.04.2018 gününde oybirliğiyle karar verildi.
