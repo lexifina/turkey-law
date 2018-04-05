@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/13214 E. , 2018/3115 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Atatürk'ü temsil eden heykel, büst ve abideleri veya kabrini kırma veya bozma
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüş, sanığın adli sicil kaydında yer alan Bilecik. Asliye Ceza Mahkemesi'nin 2001/383 esas 2002/276 karar sayılı ilamında verilen bir yıl sekiz ay hapis cezasının 647 sayılı Yasa'nın 6.maddesi gereğince ertelendiği ve hükmün 17.02.2003 tarihinde kesinleştiği, 765 sayılı TCK’nın 95/2. maddesinde “Cürüm ile mahkum olan kimse hüküm tarihinden itibaren beş sene içinde işlediği diğer bir cürümden dolayı evvelce verilen ceza cinsinden bir cezaya yahut hapis veya ağır hapis cezasına mahkum olmazsa, cezası tecil edilmiş olan mahkumiyeti esasen vaki olmamış sayılır” şeklindeki düzenleme karşısında, erteleme kararının kesinleşmesinden sonra beş yıl içinde yeni bir suç işlediği anlaşılan sanık hakkında TCK'nın 58. maddesi uyarınca tekerrür hükümlerinin uygulanmaması isabetsizliği aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı artırıcı ve azaltıcı nedenlerin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 05.04.2018 tarihinde oybirliği ile karar verildi.
