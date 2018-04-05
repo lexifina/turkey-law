@@ -1,0 +1,10 @@
+16. Ceza Dairesi 2018/988 E. , 2018/1032 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Kasten öldürmeye teşebbüs etmek
+Hüküm : TCK'nın 44, 82/1-a-g, 35, 53/1, 58/9, 3713 sayılı Kanunun 5/1 ve CMUK’nın 326/son maddeleri gereğince iki kez mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde aşağıdaki husus dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Öldürmeye teşebbüs suçlarından hüküm kurulurken temel ceza tayin edildikten sonra; TCK 61/4-5 maddesi gereğince öncelikle 3713 sayılı Kanunun 5. maddesi uyarınca artırım yapılıp ardından TCK'nın 35. maddesi uyarınca indirim yapılması gerektiği gözetilmeyerek fazla ceza tayin edilmesi,
+Bozmayı gerektirmiş, bu itibarla hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, aleyhe temyiz bulunmaması ve hükümde teşebbüsten dolayı tayin edilen ceza miktarı dikkate alınmakla; hükmün 2 ve 3 maddelerinin tamamen çıkarılarak 2. bent olarak "Sanık 3713 sayılı Kanunun 4. maddesinde belirtilen suçlardan olan TCK'nın 82. maddesi gereğince cezalandırıldığından sanığa verilen cezanın; 3713 sayılı Kanunun 5. maddesi gereğince; 1/2 oranında artırılarak, sanığın yine 2 kez AĞIRLAŞTIRILMIŞ MÜEBBET HAPİS CEZASI İLE CEZALANDIRILMASINA" ibarelerinin, 3. bent olarak ise "Sanığın eyleminin teşebbüs aşamasında kaldığı anlaşılmakla, TCK'nın 35. maddesi gereğince takdiren 2 kez 18 YIL HAPİS CEZASI İLE CEZALANDIRILMASINA" ibarelerinin yazılması ve hükmün 5. maddesinin 2. fıkrasının tamamen çıkarılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.04.2018 tarihinde oybirliği ile karar verildi.
