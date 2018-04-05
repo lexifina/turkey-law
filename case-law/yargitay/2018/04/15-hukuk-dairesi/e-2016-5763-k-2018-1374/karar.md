@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2016/5763 E. , 2018/1374 K.
+
+"İçtihat Metni"Mahkemesi:Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, asıl ve birleşen dosya davalısı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde asıl ve birleşen dosya davacısı vekili Avukat ... ile asıl ve birleşen dosya davalısı vekili Avukat ... geldi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre tarafların yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 1.630,00'er TL duruşma vekillik ücretinin taraflardan karşılıklı olarak alınarak Yargıtay'daki duruşmada vekille temsil olunan diğer tarafa verilmesine, aşağıda yazılı bakiye 156,90 TL temyiz ilâm harcının temyiz eden asıl ve birleşen dosya davacısından, 15.111,60 TL temyiz ilâm harcının temyiz eden asıl ve birleşen dosya davalısıdan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 05.04.2018 gününde oybirliğiyle karar verildi.
