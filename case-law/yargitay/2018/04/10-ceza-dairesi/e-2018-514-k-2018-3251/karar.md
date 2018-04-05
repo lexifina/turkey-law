@@ -1,0 +1,4 @@
+10. Ceza Dairesi 2018/514 E. , 2018/3251 K.
+
+"İçtihat Metni"Adalet Bakanlığı'nın, 27/02/2018 tarihli yazısı ile ... 27. Asliye Ceza Mahkemesinin 16/03/2016 tarihli ve 2015/298 esas, 2016/215 sayılı kararının kanun yararına bozulmasına yönelik talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 07/03/2018 tarihli yazı ekinde dosyanın Dairemize gönderildiği anlaşılmış ise de,
+Dosya kapsamına göre ... 27. Asliye Ceza Mahkemesinin 16/03/2016 tarihli ve 2015/298 esas, 2016/215 sayılı kararında sanığın adının “...” olduğu halde Adalet Bakanlığı'nın ihbar yazısında ve Yargıtay Cumhuriyet Başsavcılığı’nın talepnamesinde sanık adının “Burak Mak” olarak yazıldığı anlaşıldığından, yazım hatasının düzeltilerek sanık “...” hakkında kanun yararına bozma talebinde bulunulmasının takdiri için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 05.04.2018 tarihinde oybirliğiyle karar verildi.
