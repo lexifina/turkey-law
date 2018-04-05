@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2015/2908 E. , 2018/2610 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yaralama
+HÜKÜM : Kamu davasının düşürülmesine
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay 17.Ceza Dairesinin 21/04/2015 tarihli görevsizlik kararı ile Dairemize gönderilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanıklar ... ve ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 05/04/2018 tarihinde oybirliğiyle karar verildi.
