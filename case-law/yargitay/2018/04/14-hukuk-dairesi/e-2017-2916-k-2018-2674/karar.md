@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2017/2916 E. , 2018/2674 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki geçit hakkı davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 10.01.2017 gün ve 2016/7882 Esas, 2017/85 Karar sayılı ilamı ile düzeltilerek onanmasına karar verilmişti. Süresi içinde davalı ... vekili ve davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Davalılardan ... mirasçıları ..., ... ve Mehmet Erul'a gerekçeli kararların tebliği usulüne uygun olarak yapılmamıştır. Tebligat Kanunu'nun 21 ve Tebligat Tüzüğünün 28. maddeleri uyarınca; yapılacak tebliğ işleminde muhatap adreste bulunmaz ise, adreste bulunmama nedeninin araştırılarak komşu (kapıcı, yönetici) beyanının alınması, beyanda bulunan komşunun mutlaka adı ve soyadının ve komşu olduğunun belirtilmesi ayrıca imzasının alınması ya da imzadan imtina durumunda tebligat parçasına yazılması gerekir. Aksi halde yapılan tebliğ işlemi geçersiz olur. Her üç mirasçıya yapılan tebligatların Tebligat Kanunu'nun hangi maddesine göre yapıldığı tebligat belgesine yazılmadığı gibi gerek Tebligat Kanunu'nun 21. maddesi gerekse Tebligat Tüzüğü'nün 28. maddesinde yazılı şekile uyulmadığı görülmektedir. Bu durumda adı geçen kişilere gerekçeli kararın usulüne uygun tebliğ ettirilerek temyiz süresi beklendikten sonra dosyanın Dairemize gönderilmesi için MAHALLİNE İADESİNE, 05.04.2018 tarihinde oybirliği ile karar verildi.
