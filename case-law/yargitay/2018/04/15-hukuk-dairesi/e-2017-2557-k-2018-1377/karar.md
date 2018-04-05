@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2017/2557 E. , 2018/1377 K.
+
+"İçtihat Metni"Mahkemesi:Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hükmün duruşmalı olarak temyizen tetkiki davalı-karşı davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı-karşı davalı vekili Avukat ... ile davalı-karşı davacı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle ayıbın gizli ayıp olmasına karşı ortaya çıktığı tarihten itibaren derhal bildirme yükümlülüğünün yerine getirildiği kanıtlanamadığına göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 1.630,00 TL duruşma vekâlet ücretinin davalı-karşı davacıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davacı-karşı davalıya verilmesine, aşağıda yazılı bakiye 595,50 TL temyiz ilâm harcının temyiz eden davalı-karşı davacıdan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 05.04.2018 gününde oybirliğiyle karar verildi.
