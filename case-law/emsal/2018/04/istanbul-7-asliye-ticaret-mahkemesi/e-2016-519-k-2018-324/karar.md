@@ -1,0 +1,34 @@
+T.C.
+İSTANBUL
+7. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+DAVA : Alacak (Satım Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 11/05/2016
+KARAR TARİHİ : 06/04/2018
+Mahkememizde görülmekte olan Alacak (Satım Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı Vekili Dava Dilekçesinde Özetle: Müvekkilinin davalı şirketin ... ve...numaralı abonesi olduğunu, düzenlenen elektrik faturalarına enerji bedeli dışında faturada yer almaması gereken kayıp kaçak bedeli altında tüketim ile ilgili olmayan ve gerçek bir hizmetin karşılığı olmayan kalemlerin yazılarak tahsil edildiğini ileri sürerek, 01/06/2006 tarihinden 31/12/2012 tarihine kadar olan toplam dönem için şimdilik 10.000,00 TL'nin her birinin ödeme tarihinden itibaren hesaplanacak ticari avans faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı Vekili Cevap Dilekçesinde Özetle: Müvekkilince tahsil edilen fatura kalemlerinin düzenleyici kurum olan Enerji Piyasası Düzenleme Kurumu tarafından alınan kararlar ile tarifelere uygun olduğunu, müvekkilinin lisansında yer alan hükümler ve ilgili mevzuat hükümleri uyarınca kendisine yüklenmiş olan yükümlülüğü ifa ettiğini, düzenleyici kurumun karar ve işlemlerinin ortadan kaldırılmadan müvekkiline başvuruda bulunulamayacağını savunarak, davanın düzenleyici kuruma karşı idari yargıda açılması gerektiğini ve davanın reddine karar verilmesini talep etmiştir.
+Davaya konu fatura dönemlerine ilişkin tüm belge ve kayıtlar davalı şirketten istenmiş ve dosya arasına alınmıştır.
+Dosya kapsamında bir Elektrik Mühendisi'nden rapor adırılmış, 27/02/2018 havale tarihli raporunda bilirkişi; dava konusu 3 tesisata ait faturalardaki, kayıp kaçak bedeli toplamının, 8.572,19 TL+13.783,29 TL+24.335,02 TL = 46.690,5 TL, Son ödeme tarihi ile dava tarihi arası faizin, 4.085,98 TL+5.273,44TL+24.113TL=33. 472,42 TL olduğunu beyan etmiştir.
+Bilirkişinin 04.06.2016 tarihli, 6719 no.lu “Elektrik Piyasası Kanunu İle Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun” kapsamında bir değerlendirme yapmadığı anlaşılmıştır.
+Tüm dosya kapsamı birlikte değerlendirildiğinde:
+Dava, davalı abonenin elektrik faturalarına yansıtılan kayıp kaçak bedeli altına tahakkuk ettirilen bedellerin istirdadı istemine ilişkindir.
+Dava Konusu Asıl Alacak Yönünden Yapılan Değerlendirme:
+17.06.2016 tarih ve 29745 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6719 sayılı kanunun 21. maddesi ile 6446 Sayılı Elektrik Piyasası Kanunu Kanunu'nun 17. maddesinin birinci, üçüncü ve dördüncü fıkraları ile altıncı fıkrasının (a), (ç), (d) ve (f) bentleri değiştirilmiş ve aynı maddeye 10. fıkra eklenmiştir.
+6719 sayılı kanunun 26. maddesi ile 6446 sayılı Elektrik Piyasası Kanunu'na eklenen Geçici 19. Madde; "Bu maddeyi ihdas eden Kanunla öngörülen düzenlemeler yürürlüğe konuluncaya kadar, Kurul tarafından yürürlüğe konulan mevcut yönetmelik, tebliğ ve Kurul kararlarının bu Kanuna aykırı olmayan hükümlerinin uygulanmasına devam olunur." hükmünü, Geçici 20. Maddenin ise; "Kurul kararlarına uygun şekilde tahakkuk ettirilmiş dağıtım, sayaç okuma, perakende satış hizmeti, iletim ve kayıp-kaçak bedelleri ile ilgili olarak açılmış olan her türlü ilamsız icra takibi, dava ve başvurular hakkında 17’nci madde hükümleri uygulanır." hükmünü içermektedir.
+15.02.2018 tarihli Resmi Gazete’de yayınlanan Anayasa Mahkemesi’nin 28.12.2017 tarih, 2016/150 Esas, 2017/179 Karar Sayılı ilamı ile 6446 Sayılı Yasanın 17. maddesinin (6) numaralı fıkrasının değiştirilen (a), (ç), (d) ve (f) bentleri ile Geçici 19. ve geçici 20. Maddelerinin Anayasaya aykırı olmaması nedeniyle iptal talebinin reddine dair karar verilmiş, 6446 Sayılı Yasanın 17. Maddesine eklenen 10. fıkranın ise Anayasa aykırı olması nedeniyle iptaline dair karar verilmiştir.
+Yukarıda açıklanan yasa değişiklikleri, emsal Yargıtay ... Hukuk Dairesi'nin ... Esas, 2017/9319 Karar sayılı ilamı ve Anayasa Mahkemesi’nin 28.12.2017 tarih, ... Esas, ... Karar Sayılı ilamı birlikte değerlendirildiğinde; Enerji Piyasası Düzenleme Kurumu kararlarına dayanılarak alınmış olan ve dava konusu yapılan bedeller ile ilgili olarak açılan (ve halen derdest olan) davalar, (açıklanan yasa değişikliklerinin yürürlüğe girmesiyle birlikte) konusuz kalmıştır.
+Açıklanan bu sebeplerle mahkememizde açılan davanın konusuz kalmış olduğu sabit olmakla karar verilmesine yer olmadığına dair aşağıdaki şekilde karar verilmiştir.
+Yargılama Gideri ve Vekâlet Ücreti Bakımından Yapılan Değerlendirme:
+6100 sayılı Hukuk Muhakemeleri Kanununun “Esastan Sonuçlanmayan Davada Yargılama Gideri” başlıklı 331. maddesinin 1. fıkrasında; davanın konusuz kalması sebebiyle davanın esası hakkında bir karar verilmesine gerek bulunmayan hâllerde, hâkimin, davanın açıldığı tarihteki tarafların haklılık durumuna göre yargılama giderlerini takdir ve hükmedeceği düzenlenmiştir. Bu durumda yargılamaya devam edilerek dava açıldığı zaman hangi tarafın haksız olduğunun tespit edilmesi ve tutumuyla dava açılmasına sebep olan tarafa yargılama giderinin yükletilmesi gerekmektedir.(Yargıtay 3. H.D. 2016/16610 Esas, 2017/1011 Karar Sayılı Emsal İlamı)
+Yukarıda ki açıklamalara göre dava dosyası incelendiğinde somut olayda, davanın açıldığı tarihteki mevzuat, Yargıtay Hukuk Genel Kurulunun 21.05.2014 tarih ve 2013/7-2454 Esas, 2014/679 Karar Sayılı ilamı ve Yargıtay ...Hukuk Dairesinin kararları gereğince davacı tarafın dava açmakta haklı olduğu, bu kapsamda kayıp kaçak ve diğer bedellerin tahsilini talep edebileceği dikkate alındığında, dava açıldıktan sonra yürürlüğe giren geçmişe etkili yasa değişikliği ya da içtihadı birleştirme kararı gereğince davanın kabul edilmemesine rağmen davacı tarafın yargılama giderlerinden sorumlu tutulamayacağı anlaşılmakla, davacı tarafın yapmış olduğu yargılama giderlerinin ve maktu vekâlet ücretinin davalı taraftan alınarak davacı tarafa verilmesine dair aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere;
+1-Dava konusuz kaldığından KARAR VERİLMESİNE YER OLMADIĞINA,
+2-Karar harcı olarak alınması gereken 35,90-TL'nin peşin alınan 170,78-TL harçtan mahsubu ile bakiye 134,88-TL'nin karar kesinleştiğinde ve talep halinde davacıya iadesine,
+3-Karar tarihinde yürürlükte bulunan AAÜT gereğince hesap olunan maktu 2.180,00-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+4-Davacı tarafından yapılan toplam 713,90-TL (29,20-TL BH, 4,30-TL VH, 35,90-TL PH, 500,00-TL BK, 144,50-TL Müz. ve Diğer Masraflar) yargılama giderinin davalıdan alınarak davacıya verilmesine,
+5-Taraflarca yatırılan ve kullanılmayan gider/delil avansının karar kesinleştiğinde yatıran tarafa iadesine,
+Dair, taraf vekillerinin yüzüne karşı gerekçeli kararın taraflara tebliğinden itibaren 2 hafta içinde İstinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.
+Katip
+Hakim
