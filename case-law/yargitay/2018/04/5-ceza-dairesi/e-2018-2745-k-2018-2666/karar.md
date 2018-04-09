@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2018/2745 E. , 2018/2666 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Adana 6. Ağır Ceza Mahkemesiyle Aydın 1. Ağır Ceza Mahkemesi ve Adana 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Adana 6. Ağır Ceza Mahkemesinin yetkisizlik kararına karşı Aydın 1. Ağır Ceza Mahkemesince verilen yetkisizlik kararı üzerine yetki ihtilafının oluştuğu, Adana 7. Ağır Ceza Mahkemesince verilen yetkisizlik kararının hukuken yok hükmünde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aydın 1. Ağır Ceza Mahkemesinin 24/11/2017 gün ve 2017/703 E. 2017/581 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2018 tarihinde oybirliğiyle karar verildi.
