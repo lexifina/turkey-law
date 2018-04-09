@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2016/9703 E. , 2018/2518 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Hasımsız olarak görülen davada ... Asliye Hukuk Mahkemesi’nce verilen 03/11/2015 tarih ve 2015/292-2015/647 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, 15.08.2015 tarihinde müvekkili olduğu şirketin ... Petrol Ofisi içerisindeki arşiv olarak kullanıldığı yerde elektrik kesintileri sonucu jeneratörün devreye girmesi ile oluşan akım sıkıntısından kaynaklı olarak yangın çıktığını, çıkan yangının çok daha büyük boyutlara ulaşmadan itfaiye ekiplerinin müdahalesi ile söndürüldüğünü, olayla ilgili olarak Emniyet Müdürlüğünün Olay Yeri İnceleme Ekiplerince tutanak tutulduğunu, çıkan yangın sonucu müvekkili olduğu şirketin kurulduğu günden bu yana tuttuğu muhasebe ile ilgili ve saklamakla mükellef olduğu tüm yasal defterlerin okunamaz, tasnif edilemez bir hale geldiğini ileri sürerek TTK madde 82/7 uyarınca zayi belgesi verilmesini talep etmiştir.
+Mahkemece tüm dosya kapsamına göre, sözü edilen belgelerin tamamen zayi olmasına neden olacak büyüklükte bir yangının olmadığının anlaşıldığı, çıkan yangında davacı şirkete ait ticari defter kayıt ve belgelerin yandığı hususunda herhangi bir kesin delil getirilemediği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz edenden alınmasına, 09/04/2018 tarihinde oybirliğiyle karar verildi.
