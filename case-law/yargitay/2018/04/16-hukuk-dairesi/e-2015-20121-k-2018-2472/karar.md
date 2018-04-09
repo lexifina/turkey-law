@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2015/20121 E. , 2018/2472 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davacı tarafından çekişmeli taşınmazın adına tescili istemiyle dava açılmış olup, mahkemece; dava konusu taşınmazın tespit tutanağının istenmesine ilişkin yazıya verilen ... Müdürlüğünün 22.05.2008 tarihli cevabi yazısında taşınmazın 6831 sayılı ... kadastrosu sonucunda ... vasfı ile sınırlandırıldığı ve tespit tutanağının bulunmadığının bildirildiği yine aynı tarihli Tapu Sicil Müdürlüğü yazısında da taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca ... sınırları dışına çıkarılan yerlerden olduğu ve bahçe vasfı ile ... adına tescil edildiği, ... tutanağı ise tutulmadığı belirtilmiş olup, davacı çekişmeli taşınmazın adına tescilini talep ettiğine göre ... yönünden değerlendirme yapılması zorunlu olup; Yargıtay Birinci Başkanlık Kurulu'nun 09.02.2018 tarih ve 1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca temyiz incelemesi Yargıtay 20. Hukuk Dairesine ait bulunmaktadır. Bu nedenle dosyanın, anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 09.04.2018 gününde oybirliğiyle karar verildi.
