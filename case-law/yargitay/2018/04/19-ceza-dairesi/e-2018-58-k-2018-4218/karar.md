@@ -1,0 +1,17 @@
+19. Ceza Dairesi 2018/58 E. , 2018/4218 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Şikayet Hakkının Düşürülmesi, Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanık ... hakkında kurulan tüm hükümler, sanıklar ... ve ... hakkında İİK’nın 337/a ve 345/a maddelerinden, sanık ... hakkında İİK’nın 331/1, 337/a maddelerinden kurulan hükümlere yönelik incelemede,
+Eylemlere ve yükletilen suçlara yönelik şikayetçi vekilinintemyiz nedenleri yerinde görülmediğinden tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA;
+2-Sanıklar ... ve ... hakkında İİK’nın 331/1. maddesinden kurulan hükümlere yönelik incelemede,
+Şikayet dilekçesinde borçlu şirketin hangi malvarlığının eksiltildiği somut olarak belirtilmemiş olup, İİK'nın 351. maddesindeki şikayetçinin dilekçe veya beyanında göstermiş olduğu delillerle bağlı olduğuna ilişkin düzenleme nedeniyle hakimin re'sen araştırma zorunluğunun bulunmadığından sanıkların beraatine karar verilmesi gerekirken yazılı şekilde şikayet hakkının düşürülmesine karar verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin şikayet hakkının düşürülmesine yönelik temyiz nedenleri bu sebeple yerinde görüldüğünden, hükümlerin BOZULMASINA, bozma sebebi 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca, yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, hükmün birinci fıkrasından “ve İİK 331” ibaresi tamamen çıkartılıp, aynı fıkranın sonuna “sanıkların üzerlerine atılı İİK'nın 331. maddesinde düzenlenen suç bakımından beraatlerine, ” ifadesi eklenmek suretiyle başkaca yönleri kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak DÜZELTİLEREK ONANMASINA;
+3-Sanık ... hakkında İİK’nın 345/a maddesine yönelik kurulan hükmün incelenmesinde,
+İİK'nın 345/a maddesindeki suçun oluşabilmesi için, aynı Kanun’un 179 ve 6102 sayılı Türk Ticaret Kanunu'nun 376. (6762 sayılı TTK'nın 324.) maddesinde öngörülen koşullarda şikayet tarihi itibariyle şirketin aktif ve pasif durumu belirlenerek, sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle, öncelikle borçlu şirkete ait ticari defterler, kayıtlar ve banka hesapları bulunduğu yerden temin edilerek, bunlar üzerinde bilirkişi incelemesi yaptırılıp, kesinleşmiş icra takip dosyalarının borçları da pasife dahil edilerek, sonucuna göre hukuki durumunun takdiri gerekirken, şikayet tarihi olan 13/09/2013 tarihi itibariyle mevcut durumu tespit etmeyen sadece 2012 yılına ait bilanço esas alınarak düzenlenen bilirkişi raporuna dayanılarak yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 09/04/2018 tarihinde oybirliğiyle karar verildi.
