@@ -1,0 +1,19 @@
+19. Ceza Dairesi 2016/7608 E. , 2018/4210 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1- İİK’nın 345/a maddesine ilişkin kurulan hükme yönelik incelemede,
+İİK'nın 345/a maddesindeki suçun oluşabilmesi için, aynı Kanun'un 179 ve 6102 sayılı Türk Ticaret Kanunu'nun 376. (6762 sayılı TTK'nın 324.) maddesinde öngörülen koşullarda şikayet tarihi itibariyle şirketin aktif ve pasif durumu belirlenerek, sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle, gerekli araştırmalara rağmen borçlu şirkete ait ticari defterlere ulaşılamamış olması karşısında, banka hesapları bulunduğu yerden temin edilerek, kesinleşmiş icra takip dosyalarının borçları da dosyada mevcut olan vergi borçları ile birlikte pasife dahil edilecek şekilde bilirkişi incelemesi yaptırılıp, şikayet tarihi itibariyle iflasın istenmesinin gerekip gerekmediği tespit edilerek sonucuna göre sanığın hukuki durumunun takdiri gerekirken, şikayet tarihi olan 12/05/2014 tarihi itibariyle mevcut durumu tespit etmeyen sadece bilançolar esas alınarak düzenlenen bilirkişi raporuna dayanılarak yazılı şekilde beraat kararı verilmesi
+Kabule göre de,
+5237 sayılı Türk Ceza Kanunu’nun 75. maddesinin birinci fıkrası uyarınca uzlaştırma kapsamındaki suçlar hariç olmak üzere, yalnız adli para cezasını gerektiren veya kanun maddesinde öngörülen hapis cezasının yukarı sınırı altı ayı aşmayan suçlar ön ödemeye tabi olup, 2004 sayılı İcra ve İflas Kanunu’nun 345/a maddesinde öngörülen suçun cezasının üst sınırının üç ay hapis cezası olduğu ve suç tarihi itibariyle uzlaştırma kapsamında bulunmadığı gözetilerek sanık hakkında önödeme ihtaratında bulunulup sonucuna göre durumunun tayini gerekirken anılan ihtarat yapılmadan mahkumiyet kararı verilmesi,
+2- İİK’nın 331/1. maddesinden kurulan hükme yönelik incelemede,
+Başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu'nun 253. maddesinde değişiklik yapılarak madde içeriğinden "etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan 2004 sayılı İcra ve İflas Kanunu'nun 354. maddesinin aynı Kanun'un 331/1 maddesinde düzenlenen suç yönünden uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, suçun işlenmesinden sonra fail ile mağdur arasındaki çekişmeyi bir uzlaştırmacının girişimiyle kısa zamanda tarafların özgür iradeleriyle ve adli merciler daha fazla meşgul edilmeden sonuçlandırmayı amaçlayan uzlaştırmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza ve ceza muhakemesi hukuku kurumu olması ve İcra ve İflas Kanunu'nun 354. maddesinin yerine geçip anılan maddenin uygulanmasını ortadan kaldırmaması karşısında, sanık hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK'nın 253, 254. maddelerinin uygulanması zorunluluğu,
+2- Sanık hakkında verilen kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmemesi,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 09/04/2018 tarihinde oybirliğiyle karar verildi.
