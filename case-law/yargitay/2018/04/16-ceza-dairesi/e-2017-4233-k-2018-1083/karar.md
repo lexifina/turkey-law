@@ -1,0 +1,22 @@
+16. Ceza Dairesi 2017/4233 E. , 2018/1083 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Devletin birliğini ve ülke bütünlüğünü bozma, Nitelikli
+yağma
+Hüküm : İstinaf başvurusunun esastan reddi
+
+Yapılan yargılama sonunda sanığın devletin birliğini ve ülke bütünlüğünü bozma ve nitelikli yağma suçları nedeniyle yerel mahkemece cezalandırılmasına karar verilmiş, anılan kararın istinaf edilmesi üzerine Gaziantep Bölge Adliye Mahkemesi 4. Ceza Dairesince istinaf başvurusunun esastan reddine karar verilmiş ve karar temyiz edilmiş olmakla Dairemizce duruşmalı yapılan incelemede;
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I-Sanık hakkında devletin birliğini ve ülke bütünlüğünü bozma suçundan verilen hüküm yönünden yapılan incelemede;
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip sanığın üyesi bulunduğu silahlı terör örgütünün, Devletin birliğini bozma ve ülke topraklarından bir kısmını Devlet idaresinden ayırma amacına yönelik olarak vahamet arz eden olayları gerçekleştirdiği, sanığın sübutu kabul olunan eyleminin amaç suçun işlenmesi doğrultusundaki örgütsel bağlılık ve ülke genelindeki organik bütünlüğüne göre amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip, kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosya kapsamına göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesinde ve duruşmada ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA,
+II-Sanık hakkında yağma suçundan verilen hükümler yönünden yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ve duruşmada ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+1-Ceza tayin edilirken uygulama maddesinin "3713 sayılı Kanunun 5 maddesi" yerine "3713 sayılı Kanunun 4 maddesi" olarak gösterilmesi,
+2-Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin uygulanma şekli ile süresi ve mercii, 5275 saylı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanunun 108. maddesinde düzenlenmiş olup aynı maddenin 5. fıkrası ile de tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıverilmeye ilişkin hükümlerin uygulanacağı hükme bağlanmış olması karşısında denetimli serbestlik süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca tayin ve tespiti gerektiği gözetilmeden, infazı kısıtlar biçiminde "1 yıl süre ile" denetimli serbestlik tedbiri uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmeden CMK'nın 303/1 maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 2. fıkrasındaki “3713 sayılı yasanın 4 maddesi” kısmından “4” ibaresinin çıkartılarak yerine “5” ibaresi eklenmesi; tekerrürle ilgili fıkranın çıkarılarak yerine "Sanık hakkında TCK'nın 58/9. maddesi uyarınca mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin eklenmesi suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 09.04.2018 tarihinde oybirliğiyle karar verildi.
+
+TEFHİM ŞERHİ:
+09.04.2018 tarihinde verilen iş bu karar, Yargıtay Cumhuriyet savcısı ... ... huzurunda, duruşmada sanık ...’in savunmasını yapmış bulunan Av. ...'ın yokluğunda, 18.04.2018 tarihinde usulen ve açık olarak tefhim olundu.
