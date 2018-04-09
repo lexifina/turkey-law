@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2015/29716 E. , 2018/4836 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık ... hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde:
+Doğrudan tayin edilen adli para cezasının miktarı itibariyle hüküm tarihinde yürürlükte bulunan ve 14.04.2011 tarihinde yayınlanarak yürürlüğe giren Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a 6217 sayılı Yasa ile eklenen geçici 2. maddesi uyarınca kesin nitelikte olup, temyizi olanaklı bulunmadığından, sanık ... müdafiinin temyiz isteminin 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+2-Sanık ... hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından, sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-5271 sayılı CMK'nın 101/3. maddesi uyarınca tutuklanma talebi ile sorgusu yapılan sanıkların savunmasını yapmak üzere baro tarafından görevlendirilen zorunlu müdafii ücretinin Avrupa İnsan Hakları Sözleşmesi'nin 6/3-c maddesindeki düzenlemeye göre yargılama gideri olarak sanıklardan alınmasına hükmedilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin ve sanık ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, hükümdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısmın bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanıklar hakkında uygulanmasına" cümlelerinin eklenmesi, yargılama giderine ilişkin kısımda yer alan “soruşturma evresindeki müdafiiye ödenecek olan 182,00 TL” cümlelerinin çıkartılması suretiyle, diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 09.04.2018 tarihinde oybirliğiyle karar verildi.
