@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2016/2203 E. , 2018/2659 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5237 sayılı TCK'nın 241. maddesinde; "Kazanç elde etmek amacıyla başkasına ödünç para veren kişi, ..." biçiminde tanımlanan, tefecilik suçunun oluşması için ivaz karşılığında ödünç paranın verilmesinin gerektiği, bozma ilamına uyularak dinlenen sanığın alacaklı olduğu icra dosyalarının borçlusu olan tanıkların, sanıktan araç satın aldıklarını, ödemeleri vadeli yapmaları nedeniyle sanığın faiz uyguladığını ifade etmeleri, sanıktan borç para aldıklarına dair bir beyanlarının bulunmaması karşısında, tefecilik suçunun unsurlarının ne şekilde oluştuğu tartışılmadan yetersiz gerekçelerle yazılı şekilde mahkumiyet hükmü kurulması,
+Kabule göre de;
+Suça konu olayda bir suç işleme kararının icrası kapsamında değişik zamanlarda birden fazla kişiye kazanç elde etmek amacıyla ödünç para verdiği kabul edilen sanık hakkında 5237 sayılı TCK'nın 43/1. maddesinin uygulanması gerektiğinin gözetilmemesi,
+Anayasa Mahkemesinin 08/10/2015 tarih ve E. 2014/140, K. 2015/85 sayılı Kararının 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53/1. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 81. maddesi ile 5275 sayılı Kanunun 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde verilen adli para cezasını ödememesi durumunda hapse çevrileceğine karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca hükmün BOZULMASINA, 09/04/2018 tarihinde oybirliğiyle karar verildi.
