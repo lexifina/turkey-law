@@ -1,0 +1,12 @@
+21. Hukuk Dairesi 2018/1402 E. , 2018/3524 K.
+
+"İçtihat Metni"MAHKEMESİ : ...... Mahkemesi.
+
+Davacı,basından maktaduğuümlığınınsilmesineirrumleminintaline,ksızemerekçesiepılanhsilatındesinerarrilmesinitemiştir.
+...... mahkemesincevanınbulünerarrilmesierinevalıkilinceistinafnunlunaşvurulmuştur.
+......valıkilinintinafşvurusununastanddinerarrilmiştir.
+......hkemesirarınınvalıkilincemyizilmesierinemyizteğininresindeduğulaşıldıktannrazenlenenporlasyadakiğıtlarundu,inreğişünüldüağıdakirarrildi.
+
+KARAR
+
+Dosyadakizılara,kmüniremizcenimsenmişlunansalkuksalrekçeleriyleyanağıddielillereelliklelillerinkdirinderabetsizlikrülmemesine,lgeliyehkemesirarındarabetsizliklunmadığından,valıkilininrindelunmayantünmyizirazlarınınddiyleulnunagunankmünANMASINA,syanınkrecehkemesinenderilmesine,/04/2018nündebirliğiylerarrildi.Başkan
