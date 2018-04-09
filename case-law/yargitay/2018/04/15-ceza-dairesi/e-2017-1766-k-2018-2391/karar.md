@@ -1,0 +1,17 @@
+15. Ceza Dairesi 2017/1766 E. , 2018/2391 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ :Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM :a-TCK'nın 158/1-f, son, 62, 52/2-4, 53. maddeler gereğince mahkumiyet (Ayrı ayrı)
+b- TCK'nın 204/1, 62, 53. maddeler gereğince mahkumiyet (Ayrı ayrı)
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların mahkumiyetine ilişkin hükümler sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkların, çalıntı olan suça konu çeki keşide edip başka bir isimle ciro edip aldıkları hayvanlar karşılığı katılana verip kullanmak suretiyle resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediklerinin iddia edildiği olayda,
+1-Resmi belgede sahtecilik suçundan verilen mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+Sanık, katılan ve tanık beyanları, kriminal raporu ile dosya kapsamına göre, suçun sanıklar tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların suçun sabit olmadığı gerekçesine dayanan temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+2-Nitelikli dolandırıcılık suçundan verilen mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+Sanık, katılan ve tanık beyanları, kriminal raporu ile dosya kapsamına göre, suçun sanıklar tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f) (i), (k ) ve (l) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması temel cezanın belirlenmesi gerektiği gözetilmeden, belirlenen cezanın doğrudan haksız elde olunan yararın iki katına çıkartılıp bu miktar üzerinden takdiri indirim yapılmak suretiyle fazla adli para cezası tayini,
+Kanuna aykırı olup, hükümlerin bu nedenlerle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; adli para cezasının uygulanmasına ilişkin bölümlerin hüküm fıkralarından tamamen çıkartılarak, yerine, “Haksız menfaat miktarına göre sanığın 2000 gün adli para cezasıyla cezalandırılmasına, aynı Kanun'un 62. maddesi gereğince cezasından 1/6 oranında indirim yapılarak 1666 gün adli para cezasıyla cezalandırılmasına ve aynı Kanun'un 52. maddesi gereğince günlüğü 20.00 TL den hesap edilmek suretiyle netice olarak 33.320 TL adli para cezasıyla cezalandırılmasına” cümlelerinin eklenmesi suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 09/04/2018 tarihinde oybirliğiyle karar verildi.
