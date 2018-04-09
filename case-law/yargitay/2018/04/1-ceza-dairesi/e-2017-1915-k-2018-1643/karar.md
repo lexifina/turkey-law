@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2017/1915 E. , 2018/1643 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK.nun 81/1, 35/2, 53, 58. maddeleri uyarınca 12 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+1- Sanık ...'ın, mağdur ...'yi üç tanesi ayrı ayrı yaşamsal tehlike geçirmesine neden olacak şekilde toplam otuz bıçak darbesiyle yaraladığı, sol inguinal bölgedeki yaranın ince bağırsak mezosunda kesiye, göğüs sağ ön yüzdeki iki adet yaradan bir tanesinin akciğer hasarına, diğerinin interkostal arter kesisine sebebiyet verdiği olayda, 5237 sayılı TCK'nun 9 yıldan 15 yıla kadar hapis cezası öngeren 35. maddesi ile yapılan uygulama sırasında, meydana gelen zarar ve tehlikenin ağırlığına göre üst sınıra yakın bir ceza tayini yerine 12 yıl hapis cezası verilerek eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2- Toplanan deliller karar yerinde incelenip, sanık ...'ın, mağdur ...'yi kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin bulunmadığı takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas, 2015/85 sayılı kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alınarak yeniden değerlendirme yapılmasında zorunluluk bulunması bozmayı gerektirmiş, ancak; bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 09/04/2018 gününde oybirliği ile karar verildi.
