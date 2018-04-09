@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2015/15234 E. , 2018/4135 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, işyeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının ve sanık hakkında tekerrüre esas alınan İzmir 7. Asliye Ceza Mahkemesinin 2012/1459 E., 2013/2 K. sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 151/1. cümlesinde yazılı ''mala zarar verme'' suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığının ve sanığın başka da tekerrüre esas alınabilecek sabıkası olmadığının anlaşılması karşısında, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+1- Sanık hakkında mağdur ...'ye karşı hırsızlık ve mala zarar verme, mağdur ...'a karşı hırsızlık suçundan kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+2- Sanık hakkında mağdurlar ... ve ...'a karşı işyeri dokunulmazlığını bozma suçundan kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarına gelince;
+Eylemin birden fazla kişiyle işlendiğinin anlaşılması karşısında TCK'nın 119/1-c maddesinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından; sanık hakkında TCK’nın 116/2-4. maddesi gereğince hükmolunan 1 yıl hapis cezası üzerinden aynı Kanun'un 35/2. maddesi gereği 3/4 oranında indirim yapılması sırasında 3 ay yerine 6 ay hapis cezasına hükmedilmek suretiyle hatalı hesap yapılarak fazla ceza tayini ise, Yargıtay Ceza Genel Kurulu'nun 04.03.2008 gün ve 47/43 sayılı kararında açıklandığı üzere, yukarıda eleştiri konusu yapılan ve sanığın gerçekte alması gereken ceza miktarından daha az bir ceza almasına yol açan mahkeme uygulamasının sanığın lehine olması nedeniyle bu yanılgılı uygulamada yapılan hatadan ötürü ikinci kez atıfet sağlayacak şekilde bozma yapılmasının adalet ve hakkaniyete uygun olmayacağı anlaşıldığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin ONANMASINA, 09.04.2018 tarihinde oybirliğiyle karar verildi.
