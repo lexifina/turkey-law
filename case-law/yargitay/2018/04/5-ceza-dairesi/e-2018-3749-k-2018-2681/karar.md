@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3749 E. , 2018/2681 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kocaeli 3. Ağır Ceza Mahkemesiyle Bilecik Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kocaeli 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bilecik Ağır Ceza Mahkemesinin 11/01/2018 gün ve 2018/16 E. 2018/6 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 09/04/2018 tarihinde oybirliğiyle karar verildi.
