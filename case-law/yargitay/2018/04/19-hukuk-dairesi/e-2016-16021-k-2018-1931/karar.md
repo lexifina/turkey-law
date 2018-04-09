@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2016/16021 E. , 2018/1931 K.
+
+"İçtihat Metni"
+Davacı ... Taş. İnş. Ltd. Şti. vek. Av. ... ile davalı ... Tur. ve Dış. Tic. A.Ş ve dahili davalılar 1- ... Bankası A.Ş. vek. Av. ... 2- ... Bank A.Ş. vek. Av. ... 3- ... A.Ş. vek. Av. ... 4- ... A.Ş. vek. Av. ... 5- ... A.Ş. vek. Av. ... aralarında görülen dava hakkında ... . Asliye Hukuk Mahkemesi'nden verilen 14.04.2015 gün ve 2014/177-2015/203 E.-K. sayılı hükmün bozulmasına ilişkin Dairemizin 07.04.2016 gün ve 2015/14004-2016/6043 E.-K. sayılı ilamına karşı dahili davalı ... ve ... Bankası A.Ş vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü. - KARAR -
+
+Yargıtay ilamında belirtilen gerektirici sebeplere göre ve özellikle Dairemizin 13.05.2015 gün 2014/17899 E-2015/ 7167 K. sayılı bozma ilamı uyarınca yerel mahkemece işlem yapılması gerektiği, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan dahili davalı ... ve ... Bankası A.Ş vekilinin karar düzeltme isteminin REDDİNE, 14,00 TL harç ve takdiren 315.00 TL para cezasının karar düzeltme isteyen dahili davalı ... ve ... Bankası A.Ş'den alınarak Hazineye gelir kaydedilmesine, 09/04/2018 gününde oybirliğiyle karar verildi.
