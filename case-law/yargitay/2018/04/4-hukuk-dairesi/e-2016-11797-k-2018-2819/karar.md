@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/11797 E. , 2018/2819 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ...Tekstil Gıda Otomotiv İnşaat Elektronik İthalat İhracat Ticaret ve Sanayi Limited Şirketi şirket müdürleri ...ve ...vekili Avukat ... tarafından, davalı Gümrük ve Ticaret Bakanlığı (Tasfiye Hizmetleri Genel Müdürlüğü) aleyhine 06/07/2015 gününde verilen dilekçe ile haksız el koymadan kaynaklanan icra takibine itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 12/07/2016 günlü kararın Yargıtay’ca incelenmesi taraflar vekilleri tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; talebe dayanak oluşturan ... 2. Sulh Ceza Mahkemesinin 2008/1355 değişik iş, ... 4. Sulh Ceza Mahkemesinin 2009/1287 değişik iş sayılı dosyası, ... 1. Sulh Ceza Mahkemesinin 2015/1684 değişik iş sayılı dosyası, ... Cumhuriyet Başsavcılığının 2008/3772 kabahat sayılı dosyası ve ... 3. Ağır Ceza Mahkemesinin 2009/376 değişik iş sayılı dosyası ile ... 22. İcra Müdürlüğünün 2015/9516 sayılı dosya asılları dosya içerisine alınmak üzere geri çevrilmesi gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra, temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 09/04/2018 gününde oybirliğiyle karar verildi.
