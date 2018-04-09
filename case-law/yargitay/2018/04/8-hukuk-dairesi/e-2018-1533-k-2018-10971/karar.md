@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2018/1533 E. , 2018/10971 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması ve Tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Dava itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece davanın kabulüne, tüm borçluların borca itirazlarının kaldırılmasına, takip konusu asıl alacağın %20'si oranında icra inkar tazminatının davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesine, davalı ...'nın kiralanandan tahliyesine karar verilmiş, karar davalılardan ... tarafından temyiz edilmiştir.
+Temyiz eden davalı takipte ve davada dayanılan 01.06.2015 başlangıç tarihli ve 5 yıl süreli kira sözleşmesini kefil olarak imzalamıştır. Taraflar arasındaki kira sözleşmesi 6098 Sayılı Türk Borçlar Kanunu'nun yürürlüğe girmesinden sonra düzenlenmiştir. Bu nedenle kefaletin şartlarının 6098 Sayılı Yasa hükümlerine göre belirlenmesi gerekir. TBK.nın kefalet sözleşmesinde şekil şartını düzenleyen 583.maddesi “Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin, sorumlu olduğu azami miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır.” hükmünü içermektedir. Taraflar arasındaki kira sözleşmesinde kefilin sorumlu olduğu azami miktar ve kefalet tarihine ilişkin el yazısı ile yazılmış bir ibare bulunmamaktadır. Bu durumda TBK.nın 583.maddesinde belirtilen şekil şartlarına uyulmadan yapılan kefalet sözleşmesi geçersiz olduğundan, mahkemece davalı ... hakkındaki davanın reddine karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru değildir.
+SONUÇ: Açıklanan nedenlerle temyiz itirazlarının kabulüne, Mahkeme kararının İİK'nun 366/3. maddesi ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeSi uyarınca BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine, 09.04.2018 tarihinde oybirliği ile karar verildi.
