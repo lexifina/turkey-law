@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2016/1032 E. , 2018/3188 K.
+
+"İçtihat Metni"....
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava; 13.11.2011 tarihli iş kazası sonucu yaralanan ve % 36,2 oranında sürekli iş göremez duruma giren sigortalıya bağlanan gelir, geçici iş görmezlik ve tedavi masrafları nedeniyle uğranılan Kurum zararının tahsili istemine ilişkin olup, Mahkemece gerçek zarar tavan hesabı yapılmaksızın, ilk peşin sermaye değerli gelirin davalı işveren kusur karşılığı üzerinden hüküm tesis edilmiştir.
+Davanın yasal dayanağı olay tarihinde yürürlükte bulunan ve 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı ..... Kanunu 21. maddesidir.
+Eldeki davada, davanın yasal dayanağı olan 5510 sayılı Kanunun 21. maddesinin ilk fıkrasında, iş kazası, işverenin kastı veya sigortalıların sağlığını koruma ve iş güvenliği mevzuatına aykırı bir davranışı sonucu meydana gelmişse, Kurumca sigortalıya veya hak sahiplerine bu Kanun gereğince yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değeri toplamının, sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı olmak üzere, Kurumca işverene ödettirileceği belirtilmiş olmakla, anlaşılacağı üzere işverenin rücu alacağından sorumluluğu belirlenirken, gelirin başladığı tarihteki ilk peşin sermaye değeri ile yargılamada yöntemince hesaplanacak gerçek (maddi) zarar karşılaştırması yapılıp düşük (az) olan tutarın hükme esas alınması gerekmektedir. Ayrıca meslekte kazanma gücü kaybı oranının (sürekli iş göremezlik derecesinin) % 60’ın altında kaldığı durumlarda, emsallerine göre sigortalının daha fazla efor harcamak suretiyle de olsa çalışmasını sürdürüp yaşlılık aylığına hak kazanması olası bulunduğundan, 60 yaş sonrası yönünden pasif dönem zarar hesabı yapılmamalıdır.
+Anılan maddenin açık hükmü karşısında; ilk peşin sermaye değerli gelirin, Kurum yararına tazmini mümkün kısmının belirlenebilmesi için gerçek zarar tavan hesabı yapılması zorunluluğu bulunmaktadır.
+Mahkemece, konusunda uzman bilirkişi tarafından yöntemince gerçek zarar tavan hesabı yapılarak, bu miktar gelirin başladığı tarihteki ilk peşin sermaye değeri ile karşılaştırılıp davalının kusur oranına göre sorumluluğu belirlendikten sonra elde edilecek sonuca göre karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm sair yönleri incelenmeksizin bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 09/04/2018 gününde oybirliği ile karar verildi.
+....
