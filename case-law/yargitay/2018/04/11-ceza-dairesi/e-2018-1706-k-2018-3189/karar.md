@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2018/1706 E. , 2018/3189 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Sanık ... hakkında beraat
+Sanık ... hakkında mahkumiyet
+
+Ankara Cumhuriyet Başsavcılığı’nın 07.12.2012 tarih ve 2012/147028 Soruşturma-2012/40911 Esas sayılı iddianamesi ile katılan sanık ...‘nın katılan ... adına kefil kısımları sahte olarak imzalanmış suça konu bonoları ... İcra Müdürlüğü‘nün 2007/6539 Esas sayılı dosyası kapsamında icra takibine konu etmek suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddiasıyla kamu davası açılması karşısında, sanık ... yönünden dolandırıcılık suçunun, TCK‘nın 158/1-d. maddesinde düzenlenen suçu oluşturup oluşturmayacağına ilişkin delilleri takdir yetkisinin üst dereceli ağır ceza mahkemesinde bulunduğundan bahisle, mahkemece görevsizlik verilmesi gerektiğine ilişen tebliğname düşüncesine iştirak edilmemiştir.
+Dosya kapsamına göre, sanık ... ile eylemleri birlikte değerlendirilmesi gereken katılan sanık ...‘nın, katılan ... adına kefil kısımları sahte olarak imzalanmış suça konu bonoları ... İcra Müdürlüğü‘nün 2007/6539 Esas sayılı dosyası kapsamında icra takibine konu etmek suretiyle dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinden bahisle açılan kamu davasında; suçun sübutu halinde eylemlerinin, 5237 sayılı TCK'nın 204/1 ve 158/1-d. maddelerinde öngörülen "resmi belgede sahtecilik“ ve “kamu kurumunun araç olarak kullanılması suretiyle dolandırıcılık" suçlarını oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanık ... ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 09.04.2018 tarihinde oybirliği ile karar verildi.
