@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/2987 E. , 2018/2436 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıklar hakkında ayrı ayrı beraat
+
+Dolandırıcılık suçundan, sanıklar hakkında verilen beraat hükümleri, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Katılanın, sanıklar ile telefon aracılığı ile görüşerek 22.000 TL karşılığında bir kamyonun satımı hususunda anlaşmaya vardıkları, sanık ...’ın talebi üzerine katılanın 19.035 TL’yi sanık ...’ın eşinin banka hesabına gönderdiği, sanık ...’ın da bu paradan 1.500 TL'yi kendisine ayırarak geri kalan parayı sanık ...’ın eşinin banka hesabına havale ettiği, ancak sanıkların satımı konusunda anlaştıkları kamyonu katılana teslim etmedikleri, sanıkların bu surette dolandırıcılık suçunu işledikleri iddia olunan somut olayda, katılanın tüm aşamalardaki istikrarlı beyanları, sanıkların suçtan kurtulmaya yönelik soyut savunmaları ve satmayı taahhüt ettikleri kamyonun plakası hakkında en başından itibaren çelişkili beyanlarda bulunmaları ve en son sundukları yazılı belgede de kamyon plakası olarak belirtilen .... plakasının bir otomobile tescilli olduğunun anlaşılması ve dolayısıyla sanıkların en başından itibaren dolandırıcılık kastı ile hareket ederek katılana gerçekte olmayan hayali bir kamyonu satarak haksız menfaat temin etmiş olmaları karşısında, sanıklar hakkında 6763 sayılı Kanunun ile uzlaşma kapsamına alınan basit dolandırıcılık suçundan mahkumiyet yerine, yasal ve yeterli olmayan gerekçe ile beraat hükmü verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 10/04/2018 tarihinde oybirliğiyle karar verildi.
