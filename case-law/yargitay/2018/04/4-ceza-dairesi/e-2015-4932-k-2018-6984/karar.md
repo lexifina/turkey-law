@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2015/4932 E. , 2018/6984 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, mala zarar verme ve hakaret suçlarının, CMK'nın 253/3-son cümlesinde yer alan "Uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte işlenmiş olması hâlinde de uzlaşma hükümleri uygulanmaz." biçimindeki düzenlemenin yürürlük tarihi olan 09/07/2009'dan önce işlenmesi, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümlerinin yeniden düzenlenmesi karşısında, sanığa yükletilen mala zarar verme ve hakaret suçları yönünden uzlaştırma hükümlerinin uygulanmasının gerektiği belirlenerek yapılan incelemede;
+1-02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesiyle değişik 5271 sayılı CMK’nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümlerinin yeniden düzenlenmesi, sanığa isnat edilen TCK'nın 151/1. maddesi kapsamındaki mala zarar verme suçunun uzlaştırma kapsamına alınması yine TCK'nın 125/1. maddesi kapsamındaki hakaret suçu önceden de uzlaşma kapsamında ise de, 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme karşısında, 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, anılan suçlar yönünden uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+2-Kabule göre de;
+a-Tehdit suçundan kurulan hükümde, soruşturma aşamasında suçlamayı kabul eden sanığın, kovuşturma aşamasında, eylemi olay sırasında yanlarında bulunan arkadaşları Alparslan Kılıç’ın gerçekleştirmesine rağmen, onu korumak için suçu kendisinin kabul ettiğini söylemesi ve inceleme dışı olan diğer sanık ...’ın da sanığın anlatımlarını
+
+desteklemesi karşısında, adı geçen Alparslan Kılıç'ın dinlenmesinden gerekirse müşteki ve tanık ...’un ayrıntılı beyanları alınarak teşhis işlemi de yaptırıldıktan sonra, sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçe ile yazılı şekilde karar verilmesi,
+b-Sanığın, müştekinin, başka araçlarla yarış halinde olup, kendilerinin içinde bulunduğu aracı sıkıştırarak kaldırıma ittiğine dair savunması karşısında, olayın çıkış sebebi üzerinde durularak haksız tahrik hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 10/04/2018 tarihinde oybirliğiyle karar verildi.
