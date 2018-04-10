@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2018/849 E. , 2018/2694 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli şekilde faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 12/05/2015 gün ve 2014/4-655 Esas, 2015/152 sayılı Kararında da açıklandığı üzere kişiler arasında doğmuş bir alacak borç ilişkisine dayanmayan kazanç elde etme amaçlı ödünç para verme eylemlerinin tefecilik suçu kapsamında bulunması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması; bu bağlamda, sanıkların müştekiyi tanıdıkları için bankadan kredi kullanıp parayı müştekiye verdiklerine ilişkin savunmaları karşısında; maddi gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması ve suç tarihinin tespiti açısından sanıklar ve müştekinin yeniden beyanlarına başvurularak senet tanzim ve paranın alındığı tarihler ayrıntılı olarak sorulup aradaki çelişkiler giderilmek suretiyle suç tarihinin kesin olarak saptanması, sanıkların banka kredisi çekip çekmediklerinin ilgili bankalardan tespiti, tefecilik yapıp yapmadıkları hususunda kolluk araştırması yaptırılması, alacaklısı ... olan icra dosyasının getirtilip incelenerek bu kişinin tanık olarak dinlenilmesi ve hasıl olacak sonuca göre hukuki durumlarının tayin ve takdiri gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçelerle yazılı şekilde hükümler kurulması,
+Kabule göre de;
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesinin 08/10/2015 gün ve E. 2014/140; K. 2015/85 sayılı iptal kararının değerlendirilmesi lüzumu,
+Bozmayı gerektirmiş, sanık müdafii ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 10/04/2018 tarihinde oybirliğiyle karar verildi.
