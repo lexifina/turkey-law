@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/2166 E. , 2018/1473 K.
+
+"İçtihat Metni"Davacı ...Ş. ile davalı ...Ş. arasındaki davadan dolayı ... 12. Asliye Ticaret Mahkemesi'nce verilen 20.12.2017 gün ve 2016/582-2017/1123 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Taraflar arasındaki uyuşmazlık, elektrik enerjisinin iletimi için kullanıma sunulan, iletim tesisi bedeli talebine ilişkin olup, Yargıtay 3. Hukuk Dairesi'nin 2014/12032 Esas 2015/5355 Karar sayılı bozma kararına uyularak verilen kararın temyizine ilişkin olduğundan kararın temyizen incelenmesi görevi Yargıtay Yüksek 3. Hukuk Dairesi'ne ait olup, 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21/2. maddesi ile değişik 2797 sayılı Kanun'un 60/3. maddesi gereğince dosyanın anılan Yüksek Daireye gönderilmesi gerekmiştir.SONUÇ: Yukarıda açıklanan nedenlerle dosyanın görevli Yargıtay Yüksek 3. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 10.04.2018 gününde oybirliğiyle karar verildi.
