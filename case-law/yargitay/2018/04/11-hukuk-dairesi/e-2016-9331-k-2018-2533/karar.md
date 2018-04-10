@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/9331 E. , 2018/2533 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Ticaret Mahkemesi’nce verilen 23/10/2014 gün ve 2012/141-2014/447 sayılı kararı bozan Daire’nin17/03/2016 gün ve 2015/6521-20162989 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin 364.000,00 TL'sini 05/01/2001 tarihinde... Bankası T.A.Ş. Aydın Şubesi'ne yatırdığını, daha sonra bu hesaptaki 200.000,00 TL'nin banka müdürü ve personelinin yönlendirmesi ile 24/03/2003 tarihinde off-shore hesabına yatırıldığını, müvekkiline bu hesap açılırken ... Bankası Off Shore Limited'in İmar Bankasından ayrı başka bir banka olduğu, bu hesaba yatırılan paraların devlet güvencesi altında olmadığı gibi hususlarda bilgi verilmediğini, tam tersi yönlendirmelerde bulunulduğunu, daha sonra davalı bankanın bankacılık işlemi yapma yetkisi kaldırılarak TMSF'ye devredildiğini, müvekkiline ait paranın off-shore hesabına gitmeyip ...Bankası A.Ş.'de kaldığını, TMSF'nin resmi sitesinde davalı bankanın iflasına karar verildiği ve iflas sürecinin devam ettiğinin ilan edildiğini, davadan önce davalı bankaya ihtarname gönderilip talepte bulunulmasına rağmen olumsuz yanıt verildiğini ileri sürerek, 265.764,00 TL'nin vade sonu 26/08/2003 tarihinden itibaren işletilecek avans faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Müflis... Bankası T.A.Ş İflas İdaresi vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizin 17.03.2016 tarihli ilamı ile davacı yararına bozulmuştur.
+Bu kez davalı vekili, karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, davalıdan harç ve ceza alınmasına yer olmadığına, 10/04/2018 tarihinde oybirliği ile karar verildi.
