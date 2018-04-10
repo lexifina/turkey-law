@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2017/4756 E. , 2018/2537 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında... Mahallesi çalışma alanında bulunan 2398 ada 29 parsel sayılı 206,00 metrekare yüzölçümündeki taşınmaz, ... tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca ... sınırları dışına çıkarıldığı ve üzerindeki tek katlı kargir binanın ...l'e ait olduğu şerhi yazılarak ... adına tespit ve tescil edilmiş, yargılama sırasında 15.07.2015 tarihinde 6292 sayılı Kanun gereğince dahili davalı ....'e satılmıştır. Davacı ... Belediye Başkanlığı vekili, taşınmaz ile ilgili güncelleme çalışmaları yapılırken Belediyenin haberdar edilmediği, taşınmazın imar planı kapsamında kaldığı iddiasıyla taşınmazın beyanlar hanesine Belediye adına kullanıcı şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 10.04.2018 gününde oybirliği ile karar verildi.
