@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/2913 E. , 2018/2473 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık hakkında ...nın 158/1-d,62,52/2-4,53,58 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılanı telefonla arayıp kendini polis ve başkomiser olarak tanıtmak suretiyle Ziraat Bankasındaki hesabının dolandırıcılık aracıyla bir çete tarafından kullanıldığını ve çeteyi yakalamak için yardım etmesini istediği, telsiz sesi de dinleterek inandırıp güvenini kazanarak sanığın hesabının bulunduğu.... Ziraat Bankası Şubesine 41.000 TL paranın havale edilmesini sağladığı ve bu paranın 20.000 TL'sinin sanık tarafından çekildiği, kalanının çekileceği sırada parayla birlikte yakalandığı iddia edilen eylemin hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 14. maddesi ile 5237 sayılı TCK'nın 158/1. maddesine eklenen (L) bendi kapsamında kaldığı, ancak 27.06.2012 olan suç tarihinde 5327 sayılı TCK'nın 158/1-L maddesinin yürürlükte olmaması nedeni ile eylemin sanık lehine olan aynı sayılı TCK'nın, 02/12/2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253 ve 254. madde fıkraları gereğince uzlaştırma kapsamına alınan 157/1 maddesi kapsamında kalmasına rağmen, vasıfta hataya düşülerek 158/1-d maddesi uygulanmak sureti ile hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesine istinaden halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 10/04/2018 tarihinde oybirliğiyle karar verildi.
