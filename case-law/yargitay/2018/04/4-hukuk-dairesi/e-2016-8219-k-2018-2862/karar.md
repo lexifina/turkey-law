@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2016/8219 E. , 2018/2862 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı-karşı davalı ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 15/08/2011 gününde verilen dilekçe ile davalı-karşı davacı ... vekili Avukat ... tarafından davacı-karşı davalı ... aleyhine 21/09/2011 tarihinde verilen dilekçeler ile haksız eylem nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın kabulüne, karşı davanın reddine dair verilen 05/05/2015 günlü kararın Yargıtay’ca incelenmesi davalı-karşı davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde, usule uygun olarak taraflara tebliğ edilen 05/05/2015 günlü karara karşı davalı-karşı davacı vekilinin temyiz talebinde bulunduğu, mahkemece, dosya üzerinden yapılan inceleme sonucunda 05/01/2016 tarihli ek karar ile davalı-karşı davacı vekilinin temyiz talebinin davacılar ... ve ... yönünden miktar itibariyle reddine karar verildiği; ancak 05/01/2016 tarihli ek kararın taraflara tebliğe çıkarılmadığı anlaşılmaktadır.
+Şu durumda, dosyanın taraflarına 05/01/2016 tarihli ek kararın usule uygun tebliği sağlanarak, temyiz süresi beklendikten sonra dosyanın gönderilmesi için mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ:Yukarıda açıklandığı şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 10/04/2018 gününde oybirliğiyle karar verildi.
