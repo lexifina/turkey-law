@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/2265 E. , 2018/1470 K.
+
+"İçtihat Metni"Davacı ... -Tek Mim. Müh. İnş. Tur. Gıda ve Otom. San. Tic. Ltd. Şti.'ni temsilen ... ile davalılar 1-... 2-... 3-... 4-... 5-..., fer'i müdahil ... İnş. San. Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 17.04.2017 gün ve 2016/247-2017/138 sayılı hükmü onayan 23. Hukuk Dairesi'nin 30.11.2017 gün ve 2017/2072-2017/3528 sayılı ilâmı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmının karar düzeltme isteyen tarafa 30.01.2018 gününde tebliğ edilmiş ve karar düzeltme dilekçesinin 15.02.2018 gününde kaydedilmiş olmasına göre HUMK'nın 440. maddesindeki 15 günlük sürenin geçmiş bulunması nedeniyle dilekçenin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezasının karar düzeltme isteyen davalı ...'a yükletilmesine, 10.04.2018 gününde oybirliğiyle karar verildi.
