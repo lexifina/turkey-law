@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/402 E. , 2018/1456 K.
+
+"İçtihat Metni"Davacı ... İnş.Taah. Nak. San. ve Tic. Ltd. Şti. ile davalılar ... A.Ş. vs. arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesi'nce verilen 15.03.2016 gün ve 2014/2431-2016/483 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Her ne kadar Dairemizin geri çevrime kararı ile davalı şirketin iflasına karar verildiğinden bahisle mahkeme kararının ve davacının temyiz dilekçesinin iflas idare memurlarına tebliği yönünde yapılan geri çevirmeye karşın iflas idare memurlarının atanmadığından bahisle tebligat yapılmamış ise de mahkemece iflas idare memurlarının atanması beklenip kararın ve davacının temyiz dilekçesinin iflas idare memurlarına tebliği ile temyiz ve cevap süresinin beklenerek gerekli işlemlerin ikmâlinden sonra Dairemize gönderilmek üzere mahalli mahkemesine GERİ ÇEVRİLMESİNE, 10.04.2018 gününde oybirliğiyle karar verildi.
