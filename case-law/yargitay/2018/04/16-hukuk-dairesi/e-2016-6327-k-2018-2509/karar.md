@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/6327 E. , 2018/2509 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+... sonucunda ... Köyü çalışma alanında bulunan 162 ada 4, 163 ada 10, 165 ada 55, 214 ada 1, 240 ada 1 parsel sayılı sırasıyla 207.71, 1.158.83, 1.108.09, 1.424.41, 143,05 metrekare yüzölçümündeki taşınmazlar bağışlama ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ... miras yoluyla gelen hakka, satın almaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların tapu kayıtlarının iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 10.04.2018 gününde oybirliği ile karar verildi.
