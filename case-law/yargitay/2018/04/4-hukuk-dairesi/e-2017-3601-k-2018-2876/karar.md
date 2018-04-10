@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/3601 E. , 2018/2876 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... İnşaat Taahhüt Ticaret ve Pazarlama A.Ş. aleyhine 07/12/2010 gününde verilen dilekçe ile haksız fiil nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 31/03/2017 günlü kararın Yargıtay'da duruşmalı olarak incelenmesi davacılar vekili tarafından, duruşmasız olarak incelenmesi de davalı vekili tarafından istenilmekle daha önceden belirlenen 10/04/2018 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacılar vekili Avukat ... ile karşı taraftan davalı şirket vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik Hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA
+ve davalı yararına takdir olunan 1.630,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının 35,90 TL'sinin davacılara, 965,00 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 10/04/2018 gününde oybirliğiyle karar verildi.
