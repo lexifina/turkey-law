@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2017/2624 E. , 2018/1073 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma, Tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirmesi
+Hüküm : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+a-Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden gerekçeli karar başlığında suç tarihinin "12.10.2013'' yerine ''03.11.2012' olarak yazılması ile suç adının da yalnızca “Silahlı terör örgütüne üye olma” olarak gösterilmesi,
+b-Sanık hakkında tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirmesi suçundan tayin olunan temel cezada 3713 sayılı Kanunun 5/2. maddesi uyarınca artırım yapılması yerine "3713 sayılı Terörle Mücadele Kanununun 4 ve 5/2 maddeleri aracılığıyla 5237 sayılı Türk Ceza Kanununun 174/2 maddesi" olarak gösterilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, gerekçeli karar başlığında “Silahlı terör örgütüne üye olma” olarak yazan suç adına “Tehlikeli maddelerin izinsiz olarak bulundurulması veya el değiştirmesi” suçunun da eklenmesi, “03.11.2012” olarak yazan suç tarihinin “12.10.2013” olarak değiştirilmesi ve hüküm fıkrasının 2.2. bendinde geçen "3713 sayılı Terörle Mücadele Kanununun 4 ve 5/2 maddeleri aracılığıyla 5237 sayılı Türk Ceza Kanununun 174/2 maddesi" şeklindeki artırım maddesinin tümüyle çıkarılarak yerine "3713 sayılı Terörle Mücadele Kanununun 5/2 maddesi gereğince" ibaresinin eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.04.2018 tarihinde oybirliğiyle karar verildi.
