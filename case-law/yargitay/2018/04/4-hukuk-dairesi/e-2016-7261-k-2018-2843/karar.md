@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/7261 E. , 2018/2843 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Valiliğine ... ... vekili Avukat ... tarafından, davalı ... aleyhine 27/08/2014 gününde verilen dilekçe ile 5996 sayılı Kanun'a dayalı itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 09/12/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, kurum alacağı nedeniyle yapılan takibe itirazın iptali istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+5996 sayılı Veteriner Hizmetleri, Bitki Sağlığı, Gıda ve Yem Kanunu uyarınca, davalı ...’nin kesimhanesinde görevlendirilen veteriner hekim ücretleri takip konusu yapılmış; mahkemece, 2012 yılında 8 ay süresince hizmet verildiği benimsenmek suretiyle davanın kısmen kabulüne karar verilmiştir.
+3533 sayılı Kanun'un 1. maddesi gereğince genel, katma ve özel bütçelerle yönetilen daireler ve belediyelerle sermayesinin tamamı Devlete veya belediyelere yahut özel idarelere ait olan daire ve müesseseler arasında çıkan uyuşmazlıklardan adli yargının görevi içinde bulunanlar, o Kanun'da yazılı tahkim usulüne göre çözümlenir.
+Yerel mahkemece tarafların durumu gereği aralarındaki uyuşmazlığın tahkim usulüne göre çözümlenmesi gerektiği gözetilerek, sözü edilen Kanun'daki düzenleme uyarınca, mahkemenin görevsizliği nedeniyle dava dilekçesinin reddine karar verilmesi gerekirken işin esasının incelenmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA; bozma nedenine göre tarafların diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve davalıdan peşin alınan harcın istek halinde geri verilmesine 10/04/2018 gününde oybirliğiyle karar verildi.
