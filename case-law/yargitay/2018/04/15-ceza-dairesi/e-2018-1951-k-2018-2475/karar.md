@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/1951 E. , 2018/2475 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kredi kartı almak için sahte belge ibraz etmek
+HÜKÜM : Sanık hakkında 5464 sayılı kanunun 37/2, 5237 sayılı TCK'nın 62, 53 maddeleri gereğince mahkumiyet
+
+Kredi kartı almak için sahte belge ibraz etmek suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Yargıtay Birinci Başkanlık Kurulu'nun 20/01/2017 tarih ve 2017/1 sayılı kararının Yargıtay Ceza Daireleri işbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 4. bendinin 2. fıkrasında, "Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut halleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay'a gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır" hükmüne yer verilmiştir.
+Konya 1. Ağır Ceza Mahkemesi 2013/304 esas ve 2013/358 karar sayılı 26/09/2013 tarihli dosyasında yapılan temyiz incelemesi üzerine; Yargıtay 15. Ceza Dairesi'nin 05/06/2014 tarih ve 2014/10259 esas, 2014/11243 karar sayılı ilamı ile sanık hakkında Garanti Bankasına yönelik dolandırıcılığa teşebbüs ve başkasına ait kimlik bilgilerini kullanma suçlarından verilen beraat ve resmi belgede sahtecilik suçundan verilen mahkumiyet hükmünün onanmasına,Denizbank’a yönelik dolandırıcılığa teşebbüs suçundan verilen mahkumiyet hükmünün düzeltilerek onanmasına, ...’a yönelik dolandırıcılığa teşebbüs suçundan verilen mahkumiyet hükmünün bozularak mahalline gönderildiği, bozma üzerine yapılan yargılama sonucunda kredi kartı almak için sahte belge ibraz etmek suçundan verilen hükmün temyiz edildiği anlaşılmakla;
+Mahkumiyet kararındaki nitelendirme ve temyizin kapsamına göre, Yargıtay Kanunu'nun Değişik 14. maddesi gereğince temyiz incelemesinin Yüksek (8.) Ceza Dairesinin görevi dahilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye TEVDİİNE, 10/04/2018 tarihinde oybirliğiyle karar verildi.
