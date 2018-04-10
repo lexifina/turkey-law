@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/38061 E. , 2018/2477 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik
+HÜKÜM : Sanık hakkında TCK'nın 158/1-f, 43, 52/2-4, 53, 204/1, 43, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve sahtecilik suçlarından sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1)Sanıklar hakkında sahtecilik suçundan kurulan hükmün incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen “sahtecilik ” suçunun 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nın 204/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibarıyla tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 10/07/2005 tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+2)Sanıklar hakkında dolandırıcılık suçundan kurulan hükmün incelenmesinde;
+Sanıkların, hayvancılık işi ile uğraşan katılandan büyük baş hayvan satın alarak karşılığında 10.07.2005 günü Kuveyt Türk.... Şubesinden alınma gözüken ...Gıda Temizlik San.Tic.Ltd.Şti. tarafından keşide edilmiş .... nolu 5.300 TL’lik çeki verdikten bir gün sonra tekrar gelip bu kez aldıkları iki inek karşılığında 26.06.2005 tarihinde keşide edildiği gözüken, 22276 numaralı, 6.700 TL bedelli çeki verdikleri şekilde gerçekleşen eylemlerinin dolandırıcılık suçunu oluşturduğuna dair mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların üzerlerine atılı suçu işlemediklerine dair temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 10/04/2018 tarihinde oybirliğiyle karar verildi.
