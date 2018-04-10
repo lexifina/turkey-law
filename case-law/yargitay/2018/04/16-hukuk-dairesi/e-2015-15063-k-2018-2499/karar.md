@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/15063 E. , 2018/2499 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; Duruşma için belli edilen gün ve saatte taraflardan gelen olmadığı görülerek evrak üzerinde inceleme yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ... Köyü çalışma alanında bulunan 118 ada 13, 14 ve 25 parsel sayılı sırasıyla 65.35, 74.60, 134.30 metrekare yüzölçümündeki taşınmazlardan 13 parsel davalı ..., 14 parsel davalı ..., 25 parsel elbirliği halinde davacı ... ve davalılar adına kazandırıcı zamanaşımı zilyetliği nedeniyle tespit edilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların tespitinin iptali ve veraset ilamındaki paylar oranında adlarına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 10.04.2018 gününde oybirliği ile karar verildi.
