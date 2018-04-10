@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/17290 E. , 2018/1957 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın usulden reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, davacının davalıdan 3 adet faturadan kaynaklı bakiye 15.483,23 TL alacağının olduğunu, çekilen ihtara rağmen borcun ödenmediğini, alacağın tahsili için başlatılan icra takibinde davalının haksız olarak yetkiye ve borca itiraz ettiğini belirterek davalının haksız itirazlarının iptali ile icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
+Davalı vekili, taraflar arasında yetki sözleşmesi olduğunu, mahkemenin yetkisizlik kararı vermesi gerektiğini, taraflar arasında cari hesap şeklinde işleyen bir ticari ilişki olduğunu, davacıya olan borcun tamamen ödendiğini savunarak davanın reddini istemiştir.
+Mahkemece, alacaklının itirazın iptali davası açabilmesi için yetkili icra dairesinde takip başlatması gerektiği, davacının faturalara ve faturalarda belirtilen ticari malların davalıya satışı ile ilgili satım temel ilişkisine dayandığı, davalı tarafından icra takip dosyasında yetkiye ve borca itiraz edildiği, taraflar arasındaki akdi ilişkinin devam ettiğine ilişkin dosya kapsamında somut net delil bulunmadığı, yetkili icra dairesinde yapılmış bir icra takibi bulunmadığı gerekçesiyle dava şartı gerçekleşmediğinden davanın usulden reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere ve özellikle taraflar arasındaki sözleşmenin yetki şartına göre İskenderun İcra Daireleri ve Mahkemelerinin yetkili kılınmış olmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davacıdan alınmasına, 10/04/2018 gününde oybirliğiyle karar verildi.
