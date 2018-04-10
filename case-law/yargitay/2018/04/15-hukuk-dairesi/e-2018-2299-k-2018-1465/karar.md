@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/2299 E. , 2018/1465 K.
+
+"İçtihat Metni"Davacı ... ile davalı... Kuyumculuk İnş. Taah. San. İç ve Dış Tic. Ltd. Şti. arasındaki davadan dolayı ... 23. Asliye Hukuk Hakimliğince verilen 09.04.2015 gün ve 2013/585-2015/205 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davalı yeniden ihyasına karar verilen tasfiye halinde... Kuyumculuk İnş. Taah. San. İç ve Dış Tic. Ltd. Şti. 18.01.2018 tarihli dilekçesiyle yerel mahkeme kararının temyizen bozulmasını talep etmiş ise de, mahkeme kararının davalıya tebliğine dair dosyada tebligat parçası bulunmadığı ve temyizin süresinde olup olmadığı konusunda tereddüt hasıl olduğundan;Mahkeme kararının davalı veya vekile tebliğine dair tebligat parçasının temin edilerek dosyaya konulduktan, bulunamaması halinde kayıtlara göre tebliğ tarihi tespit edildikten sonra dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 10.04.2018 gününde oybirliğiyle karar verildi.
