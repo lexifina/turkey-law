@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/8944 E. , 2018/3968 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 15.02.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 267/1. madde ve fıkrası uyarınca hükümlülüğüne dair; TORBALI 1. Asliye Ceza Mahkemesinin 23.01.2014 gün ve 2011/194 esas, 2012/91 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Adli para cezalarının yerine getirilmemesi halinde 6545 sayılı Kanunla değişik 5275 sayılı Kanunun 106/3. maddesi uyarınca infaz aşamasında resen uygulama yapılması mümkün görülmüştür.
+Deneme süresi içerisinde kasten yeni suç işleyen sanık hakkında CMK.nun 231/11. maddesine aykırı olarak tayin edilen hapis cezasının paraya çevrilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suç işlemediğine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 10.04.2018 gününde oybirliğiyle karar verildi.
