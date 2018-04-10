@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/6269 E. , 2018/2505 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... vd. vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+... sonucunda ... Köyü çalışma alanında bulunan 104 (138) ada 34 ve 43 parsel sayılı 3.723.07 ve 18.751,70 metrekare yüzölçümündeki taşınmazlar tapu kaydı, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ... ve ..., miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların miras payları oranında tapu kayıtlarının iptali ve adlarına tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonucunda davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve muvaza iddiası yöntemince ileri sürülmediğine göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.630,00 TL vekalet ücretinin davacılardan alınarak, duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, 10.04.2018 gününde oybirliği ile karar verildi.
