@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/1033 E. , 2018/4064 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 11.02.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ... (Kapatılan) 3. Sulh Ceza Mahkemesinin 20.12.2013 gün ve 2013/657 esas, 2013/1032 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 11.04.2018 günü oybirliğiyle karar verildi.
