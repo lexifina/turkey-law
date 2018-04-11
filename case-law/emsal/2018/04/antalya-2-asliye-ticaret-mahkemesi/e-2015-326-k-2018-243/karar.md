@@ -1,0 +1,33 @@
+T.C.
+ANTALYA
+2. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2015/326 Esas
+KARAR NO : 2018/243
+DAVA : Tazminat
+DAVA TARİHİ : 17/04/2015
+KARAR TARİHİ: 11/04/2018
+
+Mahkememizde görülmekte bulunan tazminat davasının yapılan açık yargılamasının sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili mahkememize verdiği dava dilekçesinde özetle; ... tarihinde davalı ... şirketine sigortalı bulunan ... plakalı kamyonetin müvekkilinin kullandığı ... plakalı motosikletin sol kısmına hızlı şekilde gelerek çarptığını, kazada sigortalı araç sürücüsünün asli kusurlu olduğunu, zira kavşakta geçiş önceliği kuralına uymadığını, kaza sonrasında kaza tespit tutanağı tutulmadığını, karşı tarafın her türlü yardımı yapacakları hususunda müvekkilini inandırdığını, bu nedenle şikayetçi de olunmadığını, kaza neticesinde müvekkilinin sol bacağının 2 cm kısaldığını, kazada kafasını yere çarpması sebebiyle duyma kaybı oluştuğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00.-TL sürekli iş göremezlik tazminatının olay tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiş, bu talebini duruşmada tekrarlamıştır.
+Davalı ... şirketine usulüne uygun tebligat yapılmış olup, davalı vekilinin ibraz ettiği cevap dilekçesinde özetle; davanın yetkisiz mahkemede açıldığını, davacının sigortalının kusurunu ve zararını ispatla yükümlü olduğunu, davadan önce taraflarına başvuru yapılmadığından faizin davadan itibaren işletilmesi gerektiğini, kaza tarihinde geçerli poliçe limitinin 268.000,00.-TL olduğunu, davacının elde ettiği tazminatların mahsubunun gerektiğini belirterek davanın reddine karar verilmesini talep etmiştir.
+DELİLLER VE GEREKÇE :
+Davacı vekili tarafından araç ruhsatı, müşteki ifade tutanağı, poliçe sureti delil olarak sunulmuş, mahkememizce davacının sosyal ekonomik durumu tespit ettirilmiş, ceza soruşturma dosyası, sigorta şirketinden poliçe ve hasar dosyası getirtilmiş, SGK İl Müdürlüğünden kaza nedeniyle davacıya rücuya tabi yapılan ödemelerle ilgili evrakları celp edilmiş, tedavi evrakları getirtilerek maluliyet raporları alınmış, keşif yapılarak kusur raporu ve akabinde hesap raporu aldırılarak tarafların tüm delilleri toplanmıştır.
+Dava, 2918 Sayılı Karayolları Trafik Kanununun 91/1, 85/1 ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları A.3 maddesi uyarınca trafik kazasından kaynaklı bedensel zararın (sürekli iş gücü kaybı) tazmini istemine ilişkindir. 2918 Sayılı Karayolları Trafik Kanununun 91/1. maddesinde işletenlerin bu kanunun 85/1. maddesine göre olan sorumluluklarını karşılamak üzere mali sorumluluk sigortası yaptırmalarının zorunlu olduğu, bir motorlu aracın işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermiş olması nedeniyle sigortacının sorumlu olacağı düzenlenmiştir.
+... Adli Tıp Kurumu Ana Bilim Dalı Başkanlığından aldırılan raporda davacının kazadan sonra ilk müracaat ettiği hastanede kafa ve kulak bölgesinde herhangi bir yaralanmadan bahsedilmediği, ayakta yaralanmanın olduğunun belirtildiği, duyma kaybı ile ilgili şikayetin kaza ile ilişkisi hakkında kesin bir yorum yapılamayacağı, diz ve bacakta meydana gelen yaralanması sebebiyle sürekli göremezlik oranının % 5.1 olduğu, iyileşme süresinin üç ay olduğu mütalaa edilmiş, tarafların itirazları üzerine İstanbul Adli Tıp Kurumu 3. İhtisas Kurulundan aldırılan ... havale tarihli raporda da davacının diz ayak ve bacakta meydana gelen yaralanmaları sebebiyle sürekli iş gücü kaybının % 5.1 olduğu iyileşme süresinin 9 aya kadar uzayabileceği hususunun mütalaa edildiği görülmüştür.
+Mahkememizce yapılan keşifte davacı tanıkları dinlenmiş, akabinde sunulan bilirkişi raporunda; ... plakalı kamyonet sürücüsünün kazada tam kusurlu olduğu, davacının kusurunun bulunmadığı hususunun mütalaa edildiği görülmüştür.
+... havale tarihli bilirkişi hesap raporunda özetle; kaza sebebiyle davacının sürekli iş gücü kaybından kaynaklanan zararının 25.287,41.-TL olduğu belirtilmiş, davacı vekilince rapor sonrası ... havale tarihli dilekçe ile dava değeri bu miktara arttırılarak ve gerekli harcı yatırılarak dava belirli hale getirilmiştir.
+Tüm dosya kapsamının incelenmesi neticesinde; olay günü davacının sevk ve idaresinde bulunan motosikleti ile seyir halinde olduğu sırada, davalıya sigortalı bulunan ... plakalı kamyonetin kontrolsüz kavşakta motosiklete geçiş önceliği vermeden hızını azaltmadan kavşağa girmesi sonucu motosiklete çarparak davacıyı % 5.1 oranında sürekli maluliyetine sebebiyet verecek şekilde yaraladığı, kazada tam kusurlu olduğu, kamyonetin kaza tarihinde davalı ... şirketine zorunlu mali mesuliyet sigorta poliçesi ile sigortalı bulunduğu, poliçenin kaza tarihi itibariyle geçerli olduğu, bu itibarla davacının sürekli iş gücü kaybı zararının davalıdan talep etmekte haklı bulunduğu, davalı taraf müterafik kusur indirimi yapılmasını talep etmiş ise de, davacının zararın artmasına yönelik herhangi bir kusurlu hareketin somut olayda bulunmadığı kanaati ile davanın hüküm kurmaya elverişli denetime açık bulunan hesap raporu doğrultusunda kabulüne karar vermek gerekmiş, davadan evvel temerrüt olmadığından faize dava tarihinden itibaren hükmetmek gerekmiştir.
+H Ü K Ü M : Neden ve kanıtları yukarıda açıklandığı üzere,
+Davanın KABULÜ ile;
+25.287,41 TL sürekli iş göremezlik tazminatının poliçe limitleri ile sınırlı kalmak kaydıyla dava tarihinden itibaren yasal faiziyle davalıdan alınarak, davacıya verilmesine,
+Alınması gerekli 1.727,38.-TL harçtan, peşin olarak alınan 34,16.-TL ile ıslah yoluyla alınan 52,22.-TL harcın mahsubu ile kalan 1.641,00.-TL harcın davalıdan ALINMASINA,
+Davacı tarafça yapılan dava ilk masrafı 31,80.-TL, tebligat gideri 200,00.-TL, müzekkere gideri 38,40.-TL, bilirkişi ücreti 660,00.-TL, adli tıp rapor gideri 612,90.-TL, dosya gönderme gideri 79,10.-TL, keşif gideri 221,80.-TL olmak üzere toplam 1.844,00.-TL yargılama giderlerinin ve mahkememizde peşin olarak ve ıslah yoluyla alınan harç gideri 86,38.-TL olmak üzere toplam 1.930,38.-TL'nin davalıdan alınarak davacıya VERİLMESİNE,
+Davacı tarafça yatırılan gider avansından arta kalanının karar kesinleştiğinde talebi halinde davacıya İADE EDİLMESİNE,
+Avukatlık Asgari Ücret tarifesi uyarınca davada kabul edilen miktar dikkate alınarak hesap edilen 3.034,49.-TL vekâlet ücretinin davalıdan alınarak davacı tarafa VERİLMESİNE,
+Dair, davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda, HMK'nun 345 maddesi uyarınca gerekçeli kararın taraflara tebliğinden itibaren iki haftalık süre içinde Antalya Bölge Adliye Mahkemesi ilgili hukuk dairesinde istinaf kanun yoluna açık olmak üzere verilen karar açıkça okunup usulünce anlatıldı.11/04/2018
+
+Katip ...
+(E-İmzalı)
+
+Hakim ...
+(E-İmzalı)
