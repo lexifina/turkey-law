@@ -1,0 +1,17 @@
+3. Hukuk Dairesi 2017/5124 E. , 2018/3842 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, 34 RY 503 plaka sayılı aracın davalı tarafından 04/07/2010 tarihinde sağlam ve çalışır vaziyette eksiksiz olarak kiralandığını, davalının araca yüksek hararet yaptırarak motorunun zarar görmesine neden olduğunu, davacının aracı 05/07/2010 tarihinde çekici ile alarak sanayiye getirdiğini, araçtaki zararın ve zarar nedeninin belirlenmesi için ... 2. Asliye Hukuk Mahkemesinin 2010/115-117 değişik iş esas karar sayılı dosyasından tespit yaptırıldığını, tespit sonucu alınan bilirkişi raporu ile araçtaki hasar bedelinin 5.007,33 TL olarak belirlendiğini, bu bedelin tahsili için davalı hakkında yapılan takibin itiraz üzerine durduğunu belirterek davalının itirazının iptaline, takibin devamı ile %20 icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
+Davalı, davacının aracın olağan bakımlarını yaptırmadığını, sözleşme şartlarını yerine getirmediğini belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne, itirazın iptaline, İcra takibinin aynen devamına, İİK'nun 67. Maddesi uyarınca hesaplanan ve takip konusu asıl alacak 5.007,33 TL nin takdiren %20 sini oluşturan 1.001,46 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-) 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK’nun 4/1-a maddesine göre “Kiralanan taşınmazların, 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalarda” Sulh Hukuk Mahkemesi görevlidir.
+Somut olayda, uyuşmazlık kira sözleşmesinden kaynaklanmaktadır. Dava, 19/11/2012 tarihinde 6100 Sayılı HMK'nın yürürlüğe girmesinden sonra açıldığına göre görevli mahkeme Sulh Hukuk Mahkemesidir.
+Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Taraflar da yargılama bitinceye kadar görev itirazında bulunabilirler. Görev itirazı yapılmamış olsa bile re'sen mahkeme, ilk önce görevli olup olmadığını inceleyip karara bağlamalıdır.
+Hal böyle olunca, mahkemece; uyuşmazlığın çözümünde Sulh Hukuk Mahkemesinin görevli olduğu gözetilerek, görevsizlik nedeniyle HMK’nın 114/1-e ve 115/2. maddeleri uyarınca davanın usulden reddine karar verilmesi gerekirken, bu yön gözardı edilerek davanın esası hakkında hüküm kurulması usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+2-) Bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA, ikinci bentte açıklanan nedenle davalı tarafın diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alının temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 11.04.2018 gününde oybirliğiyle karar verildi.
