@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3455 E. , 2018/2784 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Bakırköy 15. Ağır Ceza Mahkemesiyle Adıyaman 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 15. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adıyaman 1. Ağır Ceza Mahkemesinin 23/11/2017 gün ve 2017/394 E. 2017/292 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/04/2018 tarihinde oybirliğiyle karar verildi.
