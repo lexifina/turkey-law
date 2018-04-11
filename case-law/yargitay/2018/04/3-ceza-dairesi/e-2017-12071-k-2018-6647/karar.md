@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2017/12071 E. , 2018/6647 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Açıklanması geri bırakılan hükmün açıklanmasına dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle ihbarda bulunulması üzerine, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmün açıklanmasına karar verilmiş ise de; ihbara konu Tomarza Asliye Ceza Mahkemesinin 18.09.2014 tarih 2014/82 Esas- 2014/125 Karar sayılı ilamında uygulanan ve 5237 sayılı TCK'nin 106/1-1 cümle maddesinde tanımlanan tehdit suçunun hükümden sonra 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nin 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma kapsamına alınmış olması gözetilerek, mahkemece uzlaştırma yapılıp yapılmadığı araştırılarak, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+2)5271 sayılı CMK'nin 231/5. maddesi uyarınca açıklanması geri bırakılan hükmün, kasten yeni bir suç işlenmesi halinde 5271 sayılı CMK'nin 231/11. maddesi uyarınca açıklanmasına dair kararın, 5271 sayılı CMK'nin 223. maddesi kapsamında mahkumiyet hükmü niteliğinde olup hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin gösterilmesi, delillerin tartışılıp değerlendirilmesi, hükme esas alınan ve reddedilen delillerin gösterilmesi suretiyle hükmün açıklanması gerektiğinin gözetilmemesi suretiyle Anayasanın 141/3, 5271 sayılı CMK'nin 34, 223. ve 230/1. 289/1-g maddelerine aykırı davranılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 11.04.2018 gününde oybirliğiyle karar verildi.
