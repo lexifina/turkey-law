@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2016/6283 E. , 2018/2919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 13/01/2015 gününde verilen dilekçe ile haksız fiilden kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 17/02/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız fiilden kaynaklanan manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili; olay günü davalının müvekkilinin oturduğu köy kahvesine geldiğini, müvekkiline hitaben ağır hakaretlerde bulunduğunu, toplum içinde kişilik haklarına saldırıda bulunduğunu, müvekkilinin olay nedeni ile davalıdan şikayetçi olduğunu ve soruşturmanın halen devam ettiğini belirterek; oluşan manevi zararın tazminini talep etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece; davalının hakaret fiili sabit görülerek davanın kısmen kabulüne karar verilmiştir.
+Mahkemece verilen kısa karar ile, "Davacının davasının kısmen kabulü ile, 2.000,00 TL manevi tazminatın haksiz fiil tarihi olan 03/01/2015 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine" şeklinde hüküm tesis edilmiş olduğu halde gerekçeli kararda faize ilişkin hükme yer verilmeyerek '' Davanın kısmen kabulü ile, 2.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine,'' şeklinde hüküm kurulmuş ve böylece kısa kararla gerekçeli karar arasında çelişki oluşmuştur.
+Böyle bir durumun bozma nedeni oluşturacağına ve bozmadan sonra mahkemenin önceki kısa kararla bağlı olmaksızın çelişkiyi giderme koşuluyla vicdani kanaatine göre karar verebileceğine, Yargıtay İçtihadı Birleştirme Kurulunca 10/04/1992 gün ve 7/4 sayıyla karar verilmiştir. O halde, mahkemece yapılacak iş; önceki kısa kararla bağlı olmaksızın, kısa karara uygun olarak gerekçesini yeniden düzenlemek veya gerekçeye uygun nitelikte yeni bir kısa karar oluşturmak ve bu şekilde kısa kararla gerekçeli karar arasındaki çelişkiyi gidermektir.
+Mahkemece kısa kararla gerekçeli karar arasındaki çelişkinin giderilmesi için kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre davacının diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 11/04/2018 gününde oybirliğiyle karar verildi.
