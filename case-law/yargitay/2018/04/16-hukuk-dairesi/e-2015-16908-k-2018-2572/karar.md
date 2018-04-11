@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/16908 E. , 2018/2572 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... Beldesi çalışma alanında ve tapuda davacı ... adına kayıtlı bulunan eski 999 parsel sayılı 28.200,00 metrekare yüzölçümündeki taşınmaz, 190 ada 180 parsel numarasıyla ve 26.072,90 metrekare yüzölçümlü olarak, davalı ...’a ait 1000 parsel sayılı 21.900,00 metrekare yüzölçümündeki taşınmaz ise 190 ada 181 parsel numarasıyla ve 21.901,89 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı ..., uygulama kadastrosu sırasında kendisine ait taşınmazın yüzölçümünün eksildiği ve bu eksilmenin komşu parselden kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli yeni 190 ada 180 ve 181 parsel sayılı taşınmazların uygulama tespiti gibi tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 11.04.2018 gününde oybirliği ile karar verildi.
