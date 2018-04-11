@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3467 E. , 2018/2796 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 7. Ağır Ceza Mahkemesiyle Nazilli Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Nazilli Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 7. Ağır Ceza Mahkemesinin 02/01/2018 gün ve 2017/571 E. 2018/4 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/04/2018 tarihinde oybirliğiyle karar verildi.
