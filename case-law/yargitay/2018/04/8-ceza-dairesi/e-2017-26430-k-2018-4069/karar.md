@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/26430 E. , 2018/4069 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 16.07.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1 ve 5237 sayılı TCK.nun 86/1. maddeleri ve fıkraları uyarınca hükümlülüğüne dair; ... 15. Asliye Ceza Mahkemesinin 16.04.2015 gün ve 2015/83 esas, 2015/344 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Emanete kayıtlı tabanca ve eklerinin müsaderesi konusunda 5237 sayılı TCK.nun 54. maddesi uyarınca mahallinde karar verilmesi mümkün görülmüştür.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın haksız tahrike, para cezasına yönelik ve yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 11.04.2018 gününde oybirliğiyle karar verildi.
