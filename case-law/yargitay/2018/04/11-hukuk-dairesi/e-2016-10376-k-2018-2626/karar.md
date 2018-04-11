@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/10376 E. , 2018/2626 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 28.04.2016 tarih ve 2016/39-2016/205 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı aleyhine açtığı ve verilen hükmün kesinleştiği ... Am Main Eyalet (Asliye Hukuk) Mahkemesi 10. Hukuk Dairesi'nin 2-10 O 441/09 sayılı dava dosyasına ilişkin ilamın ve masraf tayini ile ilgili hükmün onaylanmış tercümesinin tenfizini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin yabancı mahkemedeki davadan haberinin olmadığını, Tebligat Kanunu'nun 35'inci maddesine göre yapılan tebligatın usulsüz olduğunu, zira anılan maddeye göre tebligat yapılabilmesi için adres kayıt sisteminde kişinin adresinin tespit edilememiş olması gerektiğini, oysa tebliğ tarihinde ve halen müvekkilinin adres kayıt sisteminde kayıtlı adresinin bulunduğunu, tebliğ evrakının kapıya yapıştırılmadığını, sunulan evraklarda tebliğin kime yapıldığının belli olmadığını, yabancı mahkeme ilamının Türk kamu düzenine aykırılık taşıdığını savunarak davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak yapılan yargılama neticesinde, yabancı mahkeme ilamında tebligatların usulüne uygun olmadığı ve dosyadaki tenfiz işlemine de davalının tebligata itiraz ettiği ve tenfiz şartlarının oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 11.04.2018 tarihinde oybirliğiyle karar verildi.
