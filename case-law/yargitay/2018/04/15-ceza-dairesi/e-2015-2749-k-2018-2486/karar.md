@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/2749 E. , 2018/2486 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü.
+Katılan ... Çorlu'nun.... köyünde 534 m2'lik arsası bulunduğu, bu arsayı vekaletname verdiği ... aracılığıyla sanık ...'ya kat karşılığı inşaat yapılmak amacıyla 09/01/2009 tarihinde tapuda devrettiği, ancak sanık ...'nun kat karşılığı inşaat yapmak amacıyla kendisine devredilen bu arsayı inşaat yapmadan 24/02/2009 tarihinde ...'a satarak devrettiğinin iddia edildiği olayda; sanığın ağabeyinin müteahhitlik yaptığını ve katılana ait arsa üzerine kat karşılığı inşaat yapacağını, yapılan inşaattan bir adet daire ve dükkanı katılana vereceklerini, ancak ekonomik durumu bozulduğu için inşaatı yapamadıklarını ve arsayı sattıklarını, bu sebeple katılana 25.000 TL ödeme yaptığını belirttiği, arsayı vekaletname ile sanığa satan tanık ...'in de sanığın arsa üzerinde kat karşılığı inşaat yapmak için arsayı aldığını beyan ettiği; sanığın ise katılan tarafından kendisine 10.000 TL ödeme yapıldığını belirttiği anlaşılmakla; sanığın katılana ait arsa üzerinde inşaat yapacağını savunduğu ağabeyinin bu hususta tanık olarak dinlenilmesi, olay tarihinde müteahhitlik yapıp yapmadığının araştırılması, yine sanık tarafından katılana yapılan ödemenin tam miktarının katılandan sorulması ve varsa sanıktan ödemeye ilişkin belgelerin ibrazının istenmesi neticesinde sanığın suç kastının belirlenmesi ve hukuki durumunun tayin ve tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması;
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 11/04/2018 tarihinde oybirliğiyle karar verildi.
