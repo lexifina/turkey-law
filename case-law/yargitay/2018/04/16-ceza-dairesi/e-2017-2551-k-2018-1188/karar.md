@@ -1,0 +1,19 @@
+16. Ceza Dairesi 2017/2551 E. , 2018/1188 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, Terör örgütü propagandası yapma, Görevi yaptırmamak için direnme, 2911 sayılı Kanunun 32 ve 33. maddelerine aykırılık
+Hüküm : 1- TCK’nın 314/3 ve 220/6 maddeleri delaleti ile 314/2, 220/6, 62, 53, 58/9 ve 3713 sayılı Kanunun 5. maddesi uyarınca mahkumiyet
+2- 3713 sayılı Kanunun 7/2, TCK’nın 62, 50/1-a, 52/4 ve 58/9. maddeleri uyarınca mahkumiyet
+3- 2911 sayılı Kanunun 33/1, TCK’nın 62, 50/1-a, 52/4 ve 58/9. maddeleri uyarınca mahkumiyet
+4- 2911 sayılı Kanunun 32/1, TCK’nın 62, 50/1-a, 52/4 ve 58/9. maddeleri uyarınca mahkumiyet
+5- TCK’nın 265/1-3-4, 62, 53, 58/9, 63 ve 3713 sayılı Kanunun 5. maddesi uyarınca mahkumiyet
+6- TCK’nın 54. maddesi uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme suçundan kurulan hükümde, öncelikle temel ceza tayin edilip sonrasında TCK'nın 220/6. maddesi gereğince indirim uygulandıktan sonra 3713 sayılı Kanunun 5. maddesi gereğince artırım yapılması gerektiği düşünülmeden, yazılı şekilde uygulama yapılması sonuç ceza değişmediğinden bozma nedeni yapılmamıştır.
+Yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1- Gerekçeli karar başlığının suç adı kısmında 2911 sayılı Kanuna muhalefet suçunun gösterilmemesi,
+2- Görevi yaptırmamak için direnme suçundan TCK’nın 265/1-3 maddeleri uyarınca belirlenen 8 ay hapis cezasından aynı Kanunun 265/4. maddesi uyarınca 1/2 oranında artırım yapılırken cezanın “12 ay” yerine “12 ay 15 gün” olarak belirlenmesi,
+3-Terör örgütü propagandası yapma, 2911 sayılı Kanunun 32 ve 33. maddelerine aykırılık suçlarından hükmedilen adli para cezalarında uygulanma koşulları oluşmayan TCK’nın 58/9. maddesinin uygulanması ile tayin edilen cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+4- TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 K. sayılı iptal kararının gözetilmesi lüzumu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan gerekçeli karar başlığında suç adı kısmına “2911 sayılı Kanuna muhalefet” ibaresinin eklenmesi, hüküm fıkrasının E bendinin 3. fıkrasında yer alan “12 ay 15 gün hapis cezası” ifadesinden “15 gün” ibaresinin çıkartılması, terör örgütü propagandası yapma, 2911 sayılı Kanunun 32 ve 33. maddelerine aykırılık suçundan kurulan hüküm fıkralarından 58/9. maddenin uygulanmasına ilişkin kısımların çıkartılması ve TCK'nın 53. maddesinin uygulanmasına ilişkin kısmın bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" ibaresi eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.04.2018 tarihinde oybirliğiyle karar verildi.
