@@ -1,0 +1,10 @@
+11. Hukuk Dairesi 2016/10352 E. , 2018/2584 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Hasımsız olarak görülen davada ... 2. Asliye Hukuk Mahkemesi’nce verilen 14/10/2015 tarih ve 2015/128-2015/481 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkili bankanın .../..., .../ ..., .../... ve .../... şubelerine tahsile verilen çok sayıda çekin keşidecilerinin ikamet adresi...de olduğundan tahsil için ... şubeye gönderildiğini, ancak 6-7 Ekim olaylarında şubenin tahrip edildiği ve yakılarak kullanılamaz hale geldiğini ileri sürerek ödeme yasağı konulmasını ve senetlerin iptaline karar verilmesini talep ve dava etmiştir.
+Mahkemece tüm dosya kapsamına göre; 6100 sayılı Kanunun ilgili maddeleri gereğince mahkemenin yetkisiz olduğu gerekçesiyle dava dilekçesinin yetkisizlik nedeniyle reddine, talep halinde dosyanın yetkili ... Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, zayi olduğu iddia edilen çeklerin iptaline ilişkindir. Davacı banka, davaya konu ettiği çekleri tahsil cirosu ile almakla vekil hamil olup, hamile ilişkin müracaat hakkını kullanabileceği gibi, ziyaı halinde çek iptali için dava açmaya yetkili olduğu ve TTK 757. madde hükmüne göre ödeme ve hamilin yerleşim yerinin ... olduğu, bu durumda ... Asliye Hukuk Mahkemesinde açılan davada işin esasına girilmek suretiyle karar verilmesi gerektiği gözetilmeksizin mahkemenin yetkisizliğine karar verilmesi doğru olmamış, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 11/04/2018 tarihinde oybirliğiyle karar verildi.
