@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/1146 E. , 2018/2518 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıklar hakkında; 765 sayılı TCK'nın 102/4,104/2 maddeleri gereği ortadan kaldırma
+
+Sanıklar hakkında dolandırıcılık suçundan açılan kamu davalarının ortadan kaldırılmasına ilişkin hükümler, katılanlar vekilleri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların katılanlardan mal satın alıp karşılığında sanık ...’nın Albaraka Türk ..... Şubesine ait suça konu çekleri düzenleyip verdiği, katılanların çekleri ibraz ettiklerinde karşılıksız olduğunu öğrendikleri, bu şekilde sanıkların üzerine atılı suçu işlediklerinin iddia edildiği olayda; suç tarihlerinin 06/04/2005 ve 15/04/2005 olduğu dikkate alındığında suç tarihlerinde yürürlükte olup, sanıkların eylemine uyan ve lehlerine olan 765 sayılı TCK'nın 504/7 maddesindeki ceza miktarı gözönüne alındığında aynı yasanın 102/4, 104/2 maddeleri gereğince 7,5 yıllık olağanüstü zamanaşımı süresinin hüküm tarihine kadar dolduğu anlaşılması karşısında, sanıklar hakkında açılan kamu davalarının 5237 sayılı TCK'nın 66/1. maddesi uyarınca düşürülmesine karar verilmesi gerekirken, yazılı şekilde ortadan kaldırılmasına karar verilmesi,
+Kanuna aykırı olup, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından "ortadan kaldırılması" ifadesinin çıkartılarak yerine "5271 sayılı CMK'nın 223/8. maddesi uyarınca düşmesine" denilmek suretiyle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca hükümlerin DÜZELTİLEREK ONANMASINA, 11/04/2018 tarihinde oybirliğiyle karar verildi.
