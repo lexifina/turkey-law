@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3485 E. , 2018/2753 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ile ... hakkında yapılan yargılama sırasında; Karşıyaka 2. Ağır Ceza Mahkemesiyle Konya 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Karşıyaka 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 1. Ağır Ceza Mahkemesinin 20/12/2017 gün ve 2017/540 E. 2017/504 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/04/2018 tarihinde oybirliğiyle karar verildi.
