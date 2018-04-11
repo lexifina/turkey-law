@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/14783 E. , 2018/4102 K.
+
+"İçtihat Metni" Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan sanık ... hakkında 21.12.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 268/1. madde ve fıkrası uyarınca hükümlülüğüne dair; NUSAYBİN 1. Asliye Ceza Mahkemesinin 11.09.2014 gün ve 2014/59 esas, 2014/532 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Etkin pişmanlık hükmü uygulanırken, TCK.nun 269/2. fıkrası yerine 1. fıkra uyarınca indirim yapılması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık müdafiinin lehe hükümlerin uygulanması gerektiğine, sanığın ise sebebe dayanmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.04.2018 gününde oybirliğiyle karar verildi.
