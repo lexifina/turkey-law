@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3786 E. , 2018/2816 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Ağrı 1. Ağır Ceza Mahkemesiyle Adana 7. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Dairemizin 07/12/2016 gün ve 2016/9733 E. 2016/9555 K. sayılı kararı ile yetki uyuşmazlığının çözülmüş olmasına göre yerinde görülmeyen Adana 7. Ağır Ceza Mahkemesinin 13/11/2017 gün ve 2017/466 E. 2017/349 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/04/2018 tarihinde oybirliğiyle karar verildi.
