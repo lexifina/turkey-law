@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3465 E. , 2018/2794 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; Burdur 3. Asliye Ceza Mahkemesiyle İstanbul Anadolu 54. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 54. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Burdur 3. Asliye Ceza Mahkemesinin 25/01/2018 gün ve 2018/58 E. 2018/85 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/04/2018 tarihinde oybirliğiyle karar verildi.
