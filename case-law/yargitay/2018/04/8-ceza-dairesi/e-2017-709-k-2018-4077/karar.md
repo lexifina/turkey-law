@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/709 E. , 2018/4077 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Parada sahtecilik
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+14.01.2014 tarihli bozma ilamında belirtildiği üzere; "... mükerrer cezalandırmanın önlenmesi bakımından anılan dosyaların sonucunun araştırılarak birleştirilmesi..." şeklindeki bozmaya uyarak, Aydın 2. Ağır Ceza Mahkemesi'nin 2012/49 esas sayılı dosyası yönünden verdiği birleştirme kararı ile birlikte görülen davalarda, Eskişehir ilinde meydana gelen olayda, hakkında mahkumiyet hükmü onanan sanık ...'ın sahte parayı piyasaya sürmesi sırasında yakalanıp aşamalarda değişmeyen savunmalarında, Eskişehir'e sanık ... ve ölmesi nedeniyle hakkında düşme kararı verilen ... ile birlikte geldiklerini, sahte paraları...'in verdiğini, diğer sanığın da bundan haberdar olduğunu belirtmesi dışında bunu destekleyen delille rastlanmadığı, sanık ...'in ise aşamalarda suçlamayı kabul etmemesi, birleşen Aydın 2. Ağır Ceza Mahkemesi'nin dosyası içinde güvenlik kamera kaydı içeren CD olduğu ve incelenmediği, şikayetçinin fotoğraftan teşhisinin olduğu anlaşılmakla, mümkünse şikayetçi ile sanığın yüzleştirilmesi, CD görüntülerinin sanığa gösterilmesi, kabul etmediği takdirde görüntülerin incelenmesi için Adli Tıp Kurumu veya Emniyet Genel Müdürlüğü yahut Jandarma Kriminal Laboratuvarına gönderilmesi, alınacak rapor esas alınıp tüm delillerin yeniden birlikte değerlendirilerek sonucuna göre, hukuki durumunun tayin ve takdiri gerekirken eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 11.04.2018 gününde oybirliğiyle karar verildi.
