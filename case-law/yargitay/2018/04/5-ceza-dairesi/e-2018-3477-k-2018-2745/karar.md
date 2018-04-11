@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3477 E. , 2018/2745 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Van 3. Asliye Ceza Mahkemesiyle Uludere Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Uludere Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Van 3. Asliye Ceza Mahkemesinin 19/01/2018 gün ve 2018/78 E. 2018/70 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 11/04/2018 tarihinde oybirliğiyle karar verildi.
