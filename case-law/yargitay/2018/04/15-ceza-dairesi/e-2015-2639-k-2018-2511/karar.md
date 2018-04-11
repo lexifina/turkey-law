@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/2639 E. , 2018/2511 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanıkların nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından beraatlarına ilişkin hükümler, katılan vekili tarafından temyiz edilmekle; dosya incelenerek gereği düşünüldü.
+Sanık ...'nun, gelini olan diğer sanık ...'yu gerçekte çalışmadığı halde işyerinde çalışan işçi gibi göstermek amacıyla Sosyal Güvenlik Kurumu'ndan kendisine verilen şifre ile 15/10/2010 tarihinde sigortalı işe giriş bildirgesi düzenlediği, sanık ...'nın sigortalı olarak toplam 899,65 TL sağlık yardımından yararlandığı, sanıkların bu şekilde atılı suçları işledikleri iddia edilen olayda;
+Sanık ...'nin, yatalak hasta olan annesine bakması karşılığında gelini olan sanık ...'yı işyerinde çalışan işçi gibi gösterdiği ve ilk ay sigorta primini ödediği; ancak, sonraki aylara ilişkin prim ödemelerinin yapılmadığı anlaşılmış ise de, sanık ...'nin ödemediği prim borçlarının tarih ve miktarları kolaylıkla belirlenerek katılan SGK tarafından yasal hükümler uyarınca tahsili cihetine gidilmesinin mümkün olduğu, sigortalı işçi çalıştıran işveren olmak için belli kayıt ve şartlar öngörülmediğinden, sanık ...'nın, ödendiğini düşündüğü sigorta primleri karşılığında ... ile SGK arasındaki hukuki ilişkiye dayanarak sigortalı işçi olmanın sağladığı hak ve yardımlardan yararlanmasında hukuka aykırı, cezai anlamda sorumluluğunu gerektirir bir yön bulunmadığı, usulsüz yapılan bir ödeme ve zarar var ise bunun idare tarafından hukuk mahkemelerinde açılabilecek davalar yoluyla tazmin edilebileceği gerekçesiyle sanıklar hakkında verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçların unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin atılı suçların sübut bulduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin ONANMASINA, 11/04/2018 tarihinde oy birliğiyle karar verildi.
