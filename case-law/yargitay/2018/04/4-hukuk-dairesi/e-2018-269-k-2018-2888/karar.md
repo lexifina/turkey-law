@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2018/269 E. , 2018/2888 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Kırtasiye Ticaret ve San. A.Ş. aleyhine 12/09/2011 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 13/06/2017 günlü kararın Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle takip alacaklısı davalının, dava dışı takip borçlusunun davacıdan alacaklı olduğuna dair somut bilgi ve belge sunmamasına göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, İİK'nın 89. maddesi uyarınca menfi tespit istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz olunmuştur.
+İİK'nun 89. maddesinin 3. fıkrasının son cümlesi gereğince bu fıkraya göre açılan menfi tespit davaları maktu harca tabidir. Mahkemece, nispi harç alınması yasaya uygun görülmemiştir. Ne var ki; belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Kanunu'nun 438/7 maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür
+SONUÇ: Temyiz olunan kararın, yukarıda (2) numaralı bentte açıklanan nedenle; hüküm bölümünün harca ilişkin 2. fıkrasının tümden silinerek yerine "Alınması gereken 35,90 TL maktu harcın davalı taraftan tahsili ile hazineye gelir kaydına'' şeklindeki cümlenin eklenmesine, davalının diğer temyiz itirazlarının ilk bentte gösterilen sebeplerle reddi ile kararın düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 11/04/2018 gününde oybirliğiyle karar verildi.
