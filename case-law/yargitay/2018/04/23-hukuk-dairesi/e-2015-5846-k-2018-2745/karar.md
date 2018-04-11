@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/5846 E. , 2018/2745 K.
+
+"İçtihat Metni".....
+
+Taraflar arasındaki maddi manevi tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında arsa payı karşılığı inşaat sözleşmesi yapıldığını, davalı tarafın sözleşme kapsamında edimini yerine getirmediğini, bunun için mahkeme tarafından tespit yaptırdıklarını, sözleşme gereği dairelerin teslim tarihinden geç teslim edildiğini, geç teslimden doğan kira bedelinin ve tespit dosyasındaki tespit edilen bedelin,tespit davası için mahkemeye harcanan bedeli davalı tarafın ödemesi gerektiğini, keza bu dönemde davalı tarafın kaba davranışları ve eksik iş nedeniyle müvekkilinin manevi zarara uğradığını ileri sürerek, toplam 10.486,00 TL maddi tazminat ve 9.000,00 TL manevi tazminatın davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; sözleşmeye göre yapılması gereken bir kısım işlerin eksik ve ayıplı yapıldığı, eksik ve ayıplı iş bedeli toplamının 9.930 TL olduğu ancak taleple bağlı kalınarak 7.050,00 TL eksik ve ayıplı iş bedelinin kabul edileceği, sözleşmeye göre binaların oturma ruhsatlarının sözleşmeye göre teslim tarihinden önce alındığı, teslim tarihine kadar ki dönem için kira bedelinin değerlendirmeye alınmadığı, bu nedenle 2. Kat 6 nolu daire için talep edilen Temmuz ve Ağustos ayı kira kaybı talebinin yerinde olmadığı, 1 nolu bağımsız bölüm için 2 aylık kira kaybının belirlendiği, tespit masrafının 687,00 TL olduğunun anlaşıldığı, eksik ve ayıplı işlerin davacının kişilik haklarına saldırı mahiyetinde olmadığı gerekçesiyle, davacının maddi tazminat talebinin kısmen kabulüne, manevi tazminat talebinin ise reddine karar verilmiştir.
+Kararı,davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, karar düzeltme yolu kapalı olmak üzere, 11.04.2018 tarihinde oybirliğiyle karar verildi.
