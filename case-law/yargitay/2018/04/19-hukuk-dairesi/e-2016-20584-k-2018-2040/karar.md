@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2016/20584 E. , 2018/2040 K.
+
+"İçtihat Metni"
+Davacı Tasfiye Halinde ... İnş. Tur. San. ve Tic. A.Ş. vek. Av. Av. ... ile davalılar 1-... 2-... Yüzme Havuzları İnş.Taah.Nak. Tur. Müh. Hiz. İnş. Mal. Ltd. Şti vek. Av. ... arasındaki menfi tespit davası hakkında ... . Asliye Hukuk Mahkemesi’ nden verilen 03/10/2012 gün 2012/8 E. - 2012/278 K. sayılı hükmün davacı vekili tarafından temyiz edilmesi ve dosyanın temyiz incelemesi yapılması için elektronik ortamdan Dairemize gönderilmesi üzerine dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Dava dosyası içeriğinde yer alan tüm bilgi ve belgelerin elektronik ortama aktarılmadığı anlaşılmıştır. Sağlıklı bir temyiz incelemesi yapılabilmesi dosyada bulunan tüm belgelerin mahkemece UYAP'ta taranması ve UYAP ekranına aktarılması suretiyle mümkündür. Temyize konu dosyada bulunan bir kısım evrakın elektronik ortamda bulunmaması ve türüne uygun, okunaklı şekilde taranmaması halinde temyiz incelemesinin yapılması olanaklı değildir. Bu nedenle, mahkemece dava dosyasının yapılacak dizi pusulasına göre gecikmeye mahal vermemek adına fiziki olarak gönderilmesi için yerel mahkemesine GERİ ÇEVRİLMESİNE, 12/04/2018 gününde oybirliğiyle karar verildi.
