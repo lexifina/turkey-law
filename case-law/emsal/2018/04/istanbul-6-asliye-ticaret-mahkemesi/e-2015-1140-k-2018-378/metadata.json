@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2015/1140",
+  "karar_no": "2018/378",
+  "decision_date": "2018-04-12",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=418750400",
+  "source_id": "418750400",
+  "source_sha256": "4164eddc403d5aaec2f9fbfcb40c43aaece481894531143b41354a53782c6d59",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:418750400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
