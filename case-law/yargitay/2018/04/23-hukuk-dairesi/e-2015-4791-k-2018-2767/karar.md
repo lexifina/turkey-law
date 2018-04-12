@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2015/4791 E. , 2018/2767 K.
+
+"İçtihat Metni"....
+Taraflar arasındaki sözleşmenin iptali ve tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davacı arsa sahibi ile davalı yüklenici arasında 02.04.2009 tarihli arsa payı karşılığı inşaat sözleşmesi imzalandığını, davalının sözleşmeye dayalı yükümlülüklerini yerine getirmediğini, inşai faaliyetlere başlamadığını, davacıya yapması kararlaştırılan kira yardımını yapmadığını ve davacının sözleşme gereği boş olarak teslim ettiği yapının kullanılamaz hale gelmesine sebep olduğunu ileri sürerek, taraflar arasındaki arsa payı karşılığı inşaat sözleşmesinin feshini, kira bedeli alacağı için şimdilik 500,00 TL, eski hale getirme bedeli olarak şimdilik 500,00 TL ve inşaat süresinde bitirilseydi davacının malvarlığında oluşacak artı değer için şimdilik 500,00 TL'nin tahsilini talep ve dava etmiş, bilahare talebini eski hale getirme bedeli bakımından 6.400,00 TL olarak ıslah etmiştir.
+Davalı vekili, sözleşmeye aykırı hareket etmediklerini ve davacıdan tahliye istemediklerini savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalının sözleşme gereklerini yerine getirmek için zamanında yeterli gayreti göstermediği, davacının davalıdan 6.400,00 TL tamirat bedeli talep hakkı bulunduğu gerekçesiyle, davanın kısmen kabulü ile arsa payı karşılığı inşaat sözleşmesinin feshine, 6.400,00 TL tazminatın dava tarihinden itibaren işleyecek yasal faiziyle tahsiline, fazlaya ilişkin talebin reddine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 12.04.2018 tarihinde oybirliğiyle karar verildi.
