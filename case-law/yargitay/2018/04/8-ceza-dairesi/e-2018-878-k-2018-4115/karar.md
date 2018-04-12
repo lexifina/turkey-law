@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/878 E. , 2018/4115 K.
+
+"İçtihat Metni" Genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş suçundan sanıklar ... ve ... hakkında 29.02.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 170/1...c madde ve fıkrası uyarınca hükümlülüklerine dair; AFYONKARAHİSAR 2. Asliye Ceza Mahkemesinin 05.05.2015 gün ve 2014/354 esas, 2015/250 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanıklar müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma ve kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, kanuni ve yeterli olarak açıklanan gerekçeye göre sanıklar müdafiinin suçun unsurlarının oluşmadığına yönelik yerinde görülmeyen temyiz itirazının reddiyle usul ve kanuna uygun olan hükümlerin ONANMASINA, 12.04.2018 gününde oybirliğiyle karar verildi.
