@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3794 E. , 2018/2823 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Silifke Ağır Ceza Mahkemesiyle Kayseri 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne ve yerinde görülmeyen Kayseri 3. Ağır Ceza Mahkemesinin 18/01/2018 gün 2018/37 Esas, 2018/31 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına (TEVDİİNE), 12/04/2018 tarihinde oybirliğiyle karar verildi.
