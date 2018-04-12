@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2018/1829 E. , 2018/2537 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Temyiz talebinin reddi
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından verilen mahkumiyet ve beraat hükümleri hakkında katılan vekili ile sanıklar ..., ... ve ... müdafileri tarafından istinaf başvurusunda bulunulmasından sonra, İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesince sanıklar ...., ... ve ... haklarında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen beraat kararları yönünden istinaf başvurusunun esastan reddine, sanıklar ..., ... ve ... hakkında resmi belgede sahtecilik suçu yönünden verilen hüküm kaldırılarak özel belgede sahtecilik suçundan, nitelikli dolandırıcılık suçundan kurulan hükümler katılan vekili tarafından temyiz edilmesi üzerine, İstanbul Bölge Adliye Mahkemesi 22. Ceza Dairesi'nin temyiz talebinin reddine dair verdiği karar katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+Hükmolunan cezaların miktar ve türleri gözetildiğinde, 5271 sayılı CMK'nın 286/2-a,b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair bölge adliye mahkemesi kararları ile ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, temyiz isteminin reddine dair 12/12/2017 tarih ve 2017/249; 2017/1941 Esas Karar sayılı ek kararda bir isabetsizlik görülmediğinden; bu karara yönelik katılan vekilinin temyiz itirazlarının REDDİNE, 12/04/2018 tarihinde oybirliğiyle karar verildi.
