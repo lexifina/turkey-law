@@ -1,0 +1,21 @@
+10. Hukuk Dairesi 2018/1757 E. , 2018/3457 K.
+
+"İçtihat Metni"......
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak ilamında belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekillerince temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 07.06.2011 tarihinde meydana gelen iş kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan ilk peşin sermaye değerli gelirlerden oluşan Kurum zararının 5510 sayılı Yasanın 21. maddesi 1 ve 4. fıkrası uyarınca davalılardan teselsül hükümlerine dayalı olarak tahsili istemine ilişkindir.
+HMK. nın 297'nci (HUMK. 388, 389) maddesine göre; hüküm, tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri ihtiva eder ve hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Mahkemece, iş kazasının meydana gelmesinde sigortalının % 50, davalılardan işveren .......’nin % 50 kusurlu olduğu, işveren kusurunun % 2,5’er oranında olmak üzere toplam % 10’nun diğer davalılar üçüncü kişilere ait olduğunun tespiti ile 5510 sayılı Yasanın 21. maddesine uygun olarak yapılan hesap raporuna itibar edilerek, davacı Kurumun ıslah ile talep ettiği 117.992,02 TL’den 106.192,82 TL'nin kabulüne, fazlaya ilişkin talebin reddine karar verilmiş ise de hüküm fıkrasında, işveren ve üçüncü kişilerin sorumluluklarının tereddüt yaratmayacak şekilde belirlenmemesi, üçüncü kişilerin harç, vekalet ücreti ve masraflardan sorumlu oldukları miktarın hesaplanmaması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki, bu hususların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hüküm fıkrasının tamamen silinerek;
+“1- Davanın kısmen kabulü ile;
+106.192,82 TL Kurum alacağının gelir bağlama onay tarihinden itibaren işleyecek yasal faizi ile birlikte; 58.996,01 TL’sinin tüm davalılardan müştereken ve müteselsilen, bakiyesi 47.196,81 TL’sinin davalı işveren ......’den alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine,
+2- Alınması gereken 7.254,03 TL karar ve ilam harcının 4.030,01 TL’sinin davalılardan müştereken ve müteselsilen, bakiyesi 3.224,01 TL’sinin davalı ... Fabrikaları A.Ş.’den alınarak hazineye irat kaydına,
+3-Davacı kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesine göre hesaplanan 11.245,42 TL vekalet ücretinin; 6.839,56 TL’sinin davalılardan müştereken ve müteselsilen, 4.405,86 TL’sinin davalı ... Fabrikaları A.Ş.'den alınarak davacıya verilmesine,
+4-Davalılar kendilerini vekil ile temsil ettirdiklerinden Avukatlık Asgari Ücret Tarifesine göre hesaplanan 1.980,00 TL vekalet ücretinin davacıdan alınarak davalılara ödenmesine,
+5-Davacı tarafça yapılan 245,05 TL tebligat gideri, 164,45 TL müzekkere gideri, 1.289,50 TL bilirkişi gideri olmak üzere toplam 1.699,00 TL yargılama giderinden davanın kabul ve ret oranı dikkate alınarak hesaplanan 1.529,10 TL’sinin; 849,48 TL'sinin davalılardan müştereken ve müteselsilen, 679,59 TL’sinin davalı ... Fabrikaları A.Ş.’den alınarak davacıya verilmesine, bakiye giderin davacı üzerinde bırakılmasına,
+6- Davalılar tarafından yapılan 728,95 TL yargılama giderinden davanın kabul ve ret oranı dikkate alınarak hesaplanan 72,90 TL’sinin davacıdan alınarak davalılara ödenmesine, bakiye giderin davalılar üzerinde bırakılmasına,” cümlelerinin yazılmasına, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, temyiz harcının istek halinde davalılara iadesine, 12/04/2018 gününde oybirliği ile karar verildi.
+
+.....
