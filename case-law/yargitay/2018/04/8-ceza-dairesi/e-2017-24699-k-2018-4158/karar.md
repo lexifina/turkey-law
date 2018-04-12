@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/24699 E. , 2018/4158 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve görevi yaptırmamak için direnme suçlarından sanık ... hakkında 15.12.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nun 265/1. madde ve fıkraları uyarınca hükümlülüğüne dair; ... 3. Asliye Ceza Mahkemesinin 22.05.2015 gün ve 2015/84 esas, 2015/278 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanığın görevi yaptırmamak için direnme eylemini birden fazla görevliye karşı işlediği anlaşılmakla, TCK.nun 43/2. maddesi uyarınca, cezaların artırılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sübut bulmadığına ve kastının bulunmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 12.04.2018 gününde oybirliğiyle karar verildi.
