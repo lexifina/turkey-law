@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2017/3512 E. , 2018/3753 K.
+
+"İçtihat Metni"MAHKEMESİ : ...... Mahkemesi
+
+KARAR
+
+......... 17. .........liğinin 11.02.2010 tarih ve 04195 yevmiye nolu ......si uyarınca Av. ...... Yiğit Eraslan ile Av. ...'ın davalı vekilleri olarak ...... sunduğu, Av. ...... Yiğit Eraslan'ın 22.05.2014 tarihinde vekillikten azledildiğinden tebligatı iade ettiği, Dairemizin 09.02.2017 Tarih 2016-6795 E 2017-776 K sayılı geri çevirme kararı üzerine Av. ...'a gerekçeli karar, temyiz başvuru dilekçesi, temyizden ...... dilekçesinin 12.05.2017 tarihinde tebliğ edildiği, bilahare Av. ...'ın 12.05.2017 tarihli dilekçesinde yanında çalışmış olduğu ve ...... A.Ş.'nin asıl vekili olan Av. ...... Yiğit Eraslan'ın bürosundan 07.09.2012 tarihinde ayrıldığından ve vekillik sıfatının sona erdiğinden bahisle tebligatı iade ettiği, kaydının Uyaptan silinmesini tarafına tebligat yapılmamasını talep ettiği, dosya içerisinde ......... 17. .........liğinin 31.07.2007 tarih ve ...... yevmiye nolu ......si uyarınca davalı vekillleri olarak Av. ...... Özsoy, Av. ...... Balcı, Av. ...... Lüta'nın ...... sunduğu ve azledildiklerine ya da isitfa ettiklerine dair belge bulunmadığı anlaşıldığından gerekçeli kararın davalı vekillerine tebliğ edilerek temyiz süresi geçtikten ve tebliğ belgesi dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 12/04/2018 gününde oybirliğiyle karar verildi.
