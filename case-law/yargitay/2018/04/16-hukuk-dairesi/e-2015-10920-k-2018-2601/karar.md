@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2015/10920 E. , 2018/2601 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Çekişmeli taşınmazların tespitlerine esas 8.12.1945 tarih ve 131 sıra, 11.07.1958 tarih ve 308, 307, 306, 305 sıra, 28.08.1970 tarih ve 24, 25 sıra, 22.09.1970 tarih ve 59, 42, 40 sıra, 19.09.1970 tarih ve 24, 25, 26, 28 sıra numaralı tapu kayıtlarının malik ve iktisap sebebini de gösterir şekilde ilk tesisinden itibaren intikal eden tüm payları gösterecek şekilde bilgisayar ortamında hazırlanmış tüm tedavüllerinin ve varsa haritasının, ... sırasında çekişmeli taşınmazlar dışında başka bir taşınmaza revizyon görüp görmediklerinin, görmüş ise revizyon gördüğü taşınmazlara ait ... tespit tutanağının onaylı sureti ve varsa tespite dayanak kayıtlarının, tespitin kesinleşmediği ve davalı olduğu belirlendiği takdirde bu hususta düzenlenecek dosya inceleme tutanağının, hükmen kesinleşenlere ait mahkeme kararları ile Yargıtay ilamlarının onaylı örneklerinin getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 12.4.2018 gününde oybirliğiyle karar verildi.
