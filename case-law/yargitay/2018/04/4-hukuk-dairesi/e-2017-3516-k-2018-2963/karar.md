@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2017/3516 E. , 2018/2963 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... 7. Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 09/02/2016 gününde verilen dilekçe ile haksız eylemden kaynaklı maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; ... değerine yönelik maddi tazminatın kısmen kabulüne, manevi tazminat ve iş gücü kaybına ilişkin istemin reddine dair verilen 01/12/2016 günlü karara karşı davalı tarafın istinaf başvurusu üzerine yapılan incelemede istinaf başvurusunun reddine dair verilen 24/03/2017 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 12/04/2018 gününde oybirliğiyle karar verildi.
