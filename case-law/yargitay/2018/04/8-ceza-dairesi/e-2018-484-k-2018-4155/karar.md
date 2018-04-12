@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2018/484 E. , 2018/4155 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 22.12.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ... 9. Asliye Ceza Mahkemesinin 16.10.2017 gün ve 2017/589 esas, 2017/593 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak;
+Yerinde görülmeyen sair itirazların reddine, ancak;
+Suç tarihinde yürürlükte bulunan 6136 sayılı Yasanın 13/1. maddesi uyarınca temel adli para cezanın 450 TL. olduğu gözetilmeden, sanığın aleyhine olacak şekilde suç tarihinde yürürlükte olmayan ve 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Yasa ile değişik 13/1. madde uyarınca gün adli para cezası belirlenerek sanığa fazla para cezası tayini,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5530 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümde hapis cezası yanında tayin edilen ''30 gün'' yerine ''450 TL.'' TCK.nun 62. maddesinin uygulanması sonucu belirlenen ''25 gün'' yerine ''375 TL.'' yazılması ve TCK.nun 52/2. maddenin uygulanmasına ilişkin bölümün hükümden çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.04.2018 gününde oybirliğiyle karar verildi.
