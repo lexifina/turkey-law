@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2017/3107 E. , 2018/3960 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı; davalıya ... plakalı aracı kiraladıklarını, kira bedelinin ödenmediğini, alacağın tahsiline yönelik başlatılan icra takibine davalının haksız itiraz ettiğini ileri sürerek, davalının icra takibine yaptığı itirazın iptaline karar verilmesini istemiştir.
+Davalı; kira borçlarının bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1-) 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun sulh hukuk mahkemelerinin görevini düzenleyen 4.maddesinin 1/a bendi gereğince kiralanan taşınmazların İcra ve İflas Kanunu'na göre ilamsız icra yolu ile tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalar sulh hukuk mahkemesinin görevine girmektedir. Mülga 1086 Sayılı HMUK'dan farklı olarak bu düzenlemede miktar ayırımı yapılmaksızın tahliye, alacak, tazminat, kiracılık sıfatının tespiti gibi tüm kira ilişkisinden kaynaklanan uyuşmazlıkların çözüm yeri sulh hukuk mahkemesi olarak gösterilmiştir. Taraflar arasındaki uyuşmazlık araç kira sözleşmesinden kaynaklanan kira alacağının tahsiline yöneliktir. HMK.’nun 4/1-a maddesinde; kira sözleşmesinden kaynaklanan alacak davaları da dahil olmak üzere tüm uyuşmazlıkların Sulh Hukuk Mahkemesinde görülüp çözüme kavuşturulacağı hükme bağlanmıştır. Eldeki dava 6100 sayılı HMK’nun yürürlüğe girmesinden sonra 30.05.2013 tarihinde açılmış olup görevli mahkeme sulh hukuk mahkemesidir. Bu nedenle mahkemece görevsizlik kararı verilmesi gerekirken yazılı şekilde davanın esasının incelenmesi doğru görülmemiş, bozmayı gerektirmiştir.
+2-) Bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA, ikinci bentte açıklanan nedenle davalının diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 12.04.2018 tarihinde oybirliğiyle karar verildi.
