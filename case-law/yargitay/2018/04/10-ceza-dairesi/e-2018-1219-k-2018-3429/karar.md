@@ -1,0 +1,4 @@
+10. Ceza Dairesi 2018/1219 E. , 2018/3429 K.
+
+"İçtihat Metni"Adalet Bakanlığı'nın, 14/03/2018 tarihli yazısı ile ... 6. Ağır Ceza Mahkemesi'nin 27/12/2016 tarihli ve 2016/589 değişik iş sayılı kararının kanun yararına bozulmasına yönelik talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 27/03/2018 tarihli yazı ekinde dosyanın Dairemize gönderildiği anlaşılmış ise de,
+Dosya kapsamına göre ... 6. Ağır Ceza Mahkemesi'nin 27/12/2016 tarihli ve 2016/589 değişik iş sayılı kararında sanığın adının “...” olduğu halde Adalet Bakanlığı'nın ihbar yazısında ve Yargıtay Cumhuriyet Başsavcılığı’nın talepnamesinde sanık adının “...” olarak yazıldığı anlaşıldığından, yazım hatasının düzeltilerek sanık “...” hakkında kanun yararına bozma talebinde bulunulmasının takdiri için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 12.04.2018 tarihinde oybirliğiyle karar verildi.
