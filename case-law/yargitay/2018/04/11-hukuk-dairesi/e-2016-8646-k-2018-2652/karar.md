@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/8646 E. , 2018/2652 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce verilen 01/10/2015 gün ve 2014/1122-2015/692 sayılı kararı bozan Daire’nin 16/03/2016 gün ve 2016/338-2016/2876 sayılı kararı aleyhinde fer'i müdahil TMSF vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Fer'i müdahil sıfatıyla karar düzeltme isteminde bulunan TMSF’nin mülga HUMK 57. ve HMK'nin 66 ve devamı maddeleri uyarınca yanında katıldığı tarafla birlikte hareket etmek zorunda olup, tek başına karar düzeltme hakkı bulunmadığından karar düzeltme dilekçesinin bu nedenle reddi gerektiği gibi, Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/1II-1. maddesi uyarınca 01/01/2016 tarihinden itibaren karar düzeltme sınırının 13.410,00 TL'ye yükseltilmiş olmasına ve somut olayda ise, davacı tarafça 4.650,00 TL talep edilip, mahkemece davanın kısmen kabulü ile 3.985,91 TL’nin tahsiline dair verilen kararın Dairemizce görev yönünden bozulmasına, dava konusu edilen miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre Dairemizin 16/03/2016 tarihli kararına yönelik karar düzeltme isteminin bu yönden de reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, feri müdahil TMSF vekilinin karar düzeltme dilekçesinin REDDİNE, 12/04/2018 tarihinde oybirliğiyle karar verildi.
