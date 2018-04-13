@@ -1,0 +1,29 @@
+BAKIRKÖY 3. ASLİYE TİCARET
+MAHKEMESİ KARARIDIR
+
+ESAS NO : 2018/55 Esas
+KARAR NO : 2018/447
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 12/01/2018
+KARAR TARİHİ : 13/04/2018
+KARAR YAZIM TARİHİ : 25/04/2018
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dilekçesinde; ...bank ...Caddesi .... Şubesinin, keşidecisi ... Tic. Ltd. Şti. olan, ... hesap ve çek nolu, 30/03/2018 keşide tarihli, 9.900 TL,.... hesap ve çek nolu, 13/04/2018 keşide tarihli, 9.935 TL, bedelli çeklerin zayi olması nedeniyle, muhatap banka nezdinde çek bedelinin ödenmemesi hususunda ödeme yasağı konulmasına, zayi sebebi ile çekin iptaline karar verilmesini talep etmiştir.
+Davacı vekilinin istemi üzerine ödeme yasağı konularak, iptale konu çeklerin yitirildiği hususu, TTK. md. 762 uyarınca, Türkiye Ticaret Sicil Gazetesinde ayrı ayrı üç kez duyurulmuş, çekleri bulan yada meşru hamili olduğunu iddia edenlerin mahkememize başvurmaları gerektiği belirtilmiştir.
+Yasal duyuru süresi geçmiş, tüm dosya içindekilere nazaran çeklerin yitirildiği mahkememizce kuvvetle muhtemel görüldüğünden T.T.K. md 818, 757 ve 764 hükümleri gereğince iptaline karar vermek gerekmiştir.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+1-Davanın kabulüne,
+2-Dava konusu ...bank ...Caddesi .... Şubesinin, keşidecisi... Ltd. Şti. olan, ... hesap ve çek nolu, 30/03/2018 keşide tarihli, 9.900 TL,.... hesap ve çek nolu, 13/04/2018 keşide tarihli, 9.935 TL, TL bedelli çeklerin zayi nedeniyle iptaline,
+3-Peşin harcın mahsubu ile bakiye harç tayinine yer olmadığına,
+4-Davacı tarafından yapılan yargılama giderinin üzerinde bırakılmasına, kullanılmayan kısmının karar kesinleşince ve HMK 333. maddesi gereğince davacıya iadesine,
+5-Hükmün kesinleşmesinden veya ihtiyati tedbir kararının kalkmasından itibaren bir ay içinde tazminat davasının açılmaması halinde teminatın iadesine,
+Dair davacının yokluğunda gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İstinaf yolu açık olmak üzere karar verildi. 13/04/2018
+
+Katip ...
+E-imza
+
+Hakim ...
+E-imza
