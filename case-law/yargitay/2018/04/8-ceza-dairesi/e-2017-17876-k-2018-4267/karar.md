@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/17876 E. , 2018/4267 K.
+
+"İçtihat Metni" Kumar oynanması için yer ve imkan sağlama suçundan sanık ...'nın 5237 sayılı Türk Ceza Kanunu'nun 228/1, 62 ve 52/1. maddeleri uyarınca 25 gün hapis ve 80,00 Türk Lirası adli para cezaları ile cezalandırılmasına dair ... 76. Asliye Ceza Mahkemesinin 31.01.2017 tarihli ve 2016/295 esas, 2017/34 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, evvelce hapis cezasına ilişkin hükümlülüğü bulunmayan sanık hakkında tayin olunan 25 gün kısa süreli hapis cezasının, 5237 sayılı Türk Ceza Kanunu’nun 50/3. maddesindeki “Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir.” hükmü uyarınca anılan maddenin 1. fıkrası bentlerindeki seçenek yaptırımlardan birine çevrilmesinin zorunlu olduğu gözetilmeden, yazılı şekilde karar verilmiş bulunulmasında isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 11.07.2017 gün ve 5678 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 18.07.2017 gün ve KYB/2017...43819 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Suç tarihi itibariyle sabıkasız olan sanık ... hakkında, 5237 sayılı TCK.nun 228/1 ve 62. maddeleri uyarınca verilen 25 gün hapis cezasının TCK.nun 50/3. maddesi uyarınca, TCK.nun 50/1. maddesinde belirtilen adli para cezası veya seçenek tedbirlerden birine çevrilmesi zorunluluğunun gözetilmemesi,
+Hususuna yönelik olarak kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.04.2018 gününde oybirliğiyle karar verildi.
