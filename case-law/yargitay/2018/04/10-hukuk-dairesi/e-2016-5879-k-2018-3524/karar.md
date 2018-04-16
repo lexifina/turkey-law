@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2016/5879 E. , 2018/3524 K.
+
+"İçtihat Metni".....
+
+Dava, 6552 sayılı Kanun kapsamındaki ihya talebi ve ödemesi doğrultusunda emekliliğe hak kazandığının tespiti istemine ilişkindir.
+Mahkemece ilamında belirtilen gerekçelerle davanın reddine karar vermiştir.
+Hükmün, davacı asil tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava dosyası incelendiğinde, 4/1-b sigortalısı olan davacının 6552 sayılı Kanun kapsamında ilgili ihya bedelinin yatırılması halinde emekli olabileceğini öğrenmesi üzerine, bedelin son yatırılma tarihi olan 02.03.2015 tarihinde bankalardaki sistem arızası nedeniyle paranın bir kısmının ertesi gün olan 03.03.2015 tarihinde yatırılması karşısında, Kurumun davacının emeklilik başvurusunu 6552 sayılı Kanun kapsamında 1 gün geçirdiğinden bahisle işlem yapmaması üzerine, davacının emekliliğe hak kazandığının tespiti istemiyle açtığı eldeki davada, Mahkemece, 6552 sayılı Kanun kapsamında son ödeme tarihinin 02.03.2015 olduğu ve davacı tarafından süresi dahilinde prim borcunun ödenmediğinden kurum işleminin hukuka uygun olduğu gerekçesiyle davanın reddine karar verildiği anlaşılmaktadır.
+24.11.2014 tarihli ve 2014/7016 sayılı Bakanlar Kurulu kararına göre başvuru ve ilk taksit ödeme sürelerine ilişkin alınan kararla, "10.09.2014 tarihli ve 6552 sayılı Kanunun 81. maddesi ile 31.05.2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununa eklenen geçici 60. Maddede yer alan başvuru süresi ile ilk taksit ödeme süresi, anılan maddenin birinci fıkrasının (d) bendi hükümlerine ilişkin süreler hariç olmak üzere, aynı maddede belirtilen sürelerin bitiminden itibaren bir ay uzatılmıştır." hükmü ile 6552 sayılı Kanun ek 19 gereği ihya talebine ilişkin son ödeme tarihinin 02.03.2015 olarak belirlendiği anlaşılmaktadır.
+Yukarıdaki bilgiler ışığında, davaya konu istem, 6552 sayılı Kanun ek 19 gereği ihya talebine ilişkin son ödeme tarihinin 02.03.2015 olduğu ve bu doğrultuda davacının sistem arızası iddiasıyla 03.03.2015 tarihinde yapmış olduğu bir kısım
+./..
+ödemeleri kapsamında 6552 sayılı Kanundan yararlanıp yararlandırılamayacağı hususunda bir uyuşmazlık olup, Mahkemece yapılacak iş; davacının iddiası kapsamında sistemin belirtilen 02.03.2015 tarihinde arızalı olup olmadığının ilgili Banka Genel Müdürlüğünden sorulmalı, ayrıca davacı tarafından dosyaya sunulan ... ...... Şubesinin 02.06.2015 tarihli yazısında belirtildiği gibi davacının 02.03.2015 tarihi itibariyle bankaya gelip gelmediği, bankada olup olmadığı hususları banka kamera kayıtları kapsamında araştırılmalıdır. Yine Mahkemece, davacının, Halkbank dışında başka bankalar nezdinde de ihya bedelinin ödeme imkanının olup olmadığı araştırılarak sonucuna göre karar verilmesi gerekirken, yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı asilin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 16.04.2018 gününde oybirliğiyle karar verildi.
+
+.....
