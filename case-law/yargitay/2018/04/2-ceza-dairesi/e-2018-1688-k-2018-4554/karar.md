@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2018/1688 E. , 2018/4554 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında, Adana 4. Asliye Ceza Mahkemesinin 12/06/2017 tarihli hükmü ile hırsızlık suçundan 5237 sayılı TCK’nın 142/2-h, 143/1 maddeleri uyarınca 12 yıl hapis cezasına hükmedildiği, bu hükme ilişkin istinaf talebi üzerine Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesince davanın yeniden görülmesine karar verilerek yapılan duruşma sonunda 5271 sayılı CMK’nın 280/2. maddesi uyarınca ilk derece mahkemesinin hükmü kaldırılarak sanık hakkında, hırsızlık suçundan TCK’nın 142/2-h, 143/1, 168/2 ve 62. maddeleri uyarınca 3 yıl 9 ay hapis cezasına hükmedildiği ve bu hükmün temyizinin kabil olduğu belirlenerek yapılan incelemede;
+1- Sanığın temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanun'un 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık ...’un 23/10/2017 tarihli temyiz dilekçesinde sebep göstermediğinin anlaşılması karşısında, sanığın temyiz isteminin 5271 sayılı CMK’nın 298. maddesi uyarınca REDDİNE,
+2- Sanık müdafiinin hırsızlık suçundan kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin atılı suça ilişkin her türlü şüpheden uzak somut delil bulunmadığına ve 5237 sayılı TCK'nın 168/1. maddesi yerine aynı Kanun’un 168/2. maddesinin uygulanmasının hatalı olduğuna yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Sanık hakkında mağdura yönelik eylemi sebebiyle hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla sanığın mahkumiyetine dair karar hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Gaziantep Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 16/04/2018 gününde oybirliğiyle karar verildi.
