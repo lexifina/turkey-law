@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2015/4294 E. , 2018/2624 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın çalışmış olduğu.... ili.... caddesinde bulunan.... Telekomünikasyon İletişim Hizmetleri isimli iş yerinde katılan ... adına onun rızası ve bilgisi dışında ....ve .... nolu hatların alındığı, suça konu abonelik sözleşmeleri üzerindeki yazıların bir kısmının sanığa ait olduğunun belirlenmesi nedeniyle sanığın özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediği iddia olunan olayda;
+1- Nitelikli dolandırıcılık suçu yönünden yapılan inceleme;
+Katılanın beyanı, sanığın savunması, alınan ekspertiz raporu ile dosya kapsamından mahkemece sanık hakkında üzerine atılı suçtan cezalandırılmasına yeterli, her türlü şüpheden uzak, kesin ve inandırıcı bir delil elde edilemediği gerekçesine dayanan beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmaması gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin atılı suçun sübut bulduğuna yönelik temyiz itirazının reddiyle, hükmün ONANMASINA,
+2- Özel belgede sahtecilik suçu yönünden yapılan inceleme;
+15/09/2011 tarihli ekspertiz raporuna göre katılan adına çıkartılan .... ve .... nolu hatlardaki yazıların bir kısmının sanığa ait olduğunun belirtilmesi karşısında, sanığın sözleşme hazırlayarak sahte hat çıkartma eyleminin sübut bulduğu, bu şekilde hüküm tarihinden sonra değişiklik yapılan 10/11/2008 gün ve 27050 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi veya işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz’’ hükmü karşısında; özel hüküm niteliğinde bulunan ve lehe olan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme gözetilerek sanığın eyleminin özel belgede sahtecilik suçu mu yoksa 5809 sayılı yasanın 56/4. maddesinde belirtilen suçu mu oluşturacağının mahkemesi tarafından tartışılması gerekirken yazılı şekilde beraat hükmü kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 16/04/2018 tarihinde oybirliğiyle karar verildi.
