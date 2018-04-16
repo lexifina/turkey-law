@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2018/1060 E. , 2018/3053 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+İcra takibine itiraza ilişkin olarak açılan davada ... İcra Hukuk ve ... İcra Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/.... maddesi gereğince Bölge Adliye Mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+Dava, davacı aleyhine davalı tarafından başlatılan kambiyo senetlerine mahsus haciz yolu ile takipte, yetkiye, borca itiraz ile takibin iptali istemine ilişkindir.
+... İcra Mahkemesince her ne kadar davacının dava dilekçesinde usulüne uygun şekilde yetki itirazında bulunmamış ise de, yargılama aşamasında davalı tarafça söz konusu yetki itirazının kabul edildiği görülmüştür. 6100 sayılı HMK'nın "Genel Yetkili Mahkeme" başlıklı 6/...maddesinde; "Genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir." hükmü yer almaktadır. Bu hüküm ve davalının yetki itirazını kabul ettiği de dikkate alınarak mahkememizce yetkisizlik kararı verilerek davaya bakmaya görevli ve yetkili olan ... Nöbetçi İcra Hukuk Mahkemesine ait olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... İcra Mahkemesince de ... İcra Müdürlüğünde yapılan takibe karşı yapılacak itiraz ve şikayetleri çözümleme yeri İİK.'nın .... maddesi gereğince ... İcra Hukuk Mahkemesine ait gerekçesiyle yetkisizlik kararı verilmiştir.
+İİK'nın .... maddesi gereğince, takip hangi icra dairesinden başlamış ise bu takiple ilgili itiraz ve şikayetler, takibin yapıldığı yer icra müdürlüğünün bağlı olduğu icra mahkemesinde çözümlenir. Bu husus, kamu düzenine ilişkin kesin yetki niteliğindedir.
+Somut olayda; ... İcra Müdürlüğünün 2017/154 Esas sayılı dosyasının incelenmesinde; alacaklı ... tarafından borçlu ... aleyhine kambiyo senetlerine özgü haciz yoluyla takip başlatıldığı, davacının takibinin hem yetki hem de borca yönünden iptalini talep ettiği anlaşılmıştır. Bu durumda uyuşmazlığın takibin yapıldığı icra dairesinin bağlı bulunduğu ... İcra Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın ... ve .... maddeleri ve 5235 sayılı Kanunun 36/.... maddesi gereğince ... İcra Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE .../04/2018 gününde oy birliği ile karar verildi.
