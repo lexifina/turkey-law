@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2018/1531 E. , 2018/3150 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-... İcra Hukuk Mahkemesi'nin 2014/127 Esas sayılı dosyası yönünden verilen karara yönelik temyiz itirazlarının incelenmesinde;
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından kambiyo senetlerine özgü haciz yoluyla başlatılan takipte, borçlunun, ödeme emrinin tebliğinden itibaren yasal süresi içinde icra mahkemesine müracaat ederek imzaya itiraz ettiği, mahkemece imzaya itirazın kabulü ile takibin iptaline karar verildiği anlaşılmıştır.
+İİK'nun 170/3. maddesine göre, imzaya itirazın kabulü kararı ile takip durur. Somut olayda, imza itirazı kabul edildiğine göre, mahkemece, "takibin durdurulması" yerine "takibin iptaline" hükmedilmesi isabetsizdir.
+2-... İcra Hukuk Mahkemesi'nin 2014/121-122-124-125 Esas sayılı dosyaları yönünden verilen karara yönelik temyiz itirazlarının incelenmesinde;
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu aleyhine kambiyo senetlerine özgü haciz yoluyla takip başlatıldığı, borçlu icra mahkemesine başvurarak; sair itirazı ile birlikte imza itirazında bulunduğu, mahkemece, bilirkişi raporu hükme esas alınarak davanın kabulüne, takibin iptaline karar verildiği anlaşılmaktadır.
+Takibe konu çeklerdeki itiraza konu imzalar üzerinde yapılan incelemeye ilişkin olarak Adli Tıp Kurumu Fizik İhtisas Dairesi tarafından düzenlenen 12.06.2015 ve 15.06.2015 tarihli raporlarda; inceleme konusu çeklerin arka yüzündeki 1. ciro imzaları ile ..., ..., ... ve ...'ya ait mevcut mukayese imzalar arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından aynı elden çıktıklarını gösterir yeterlilik ve nitelikte bulgu saptanamadığının belirtildiği, alacaklı vekilinin 09/09/2015 tarihli celsede, yeniden bilirkişi incelemesi yapılması talebini ileri sürerek rapora itiraz ettiği görülmüştür.
+Mahkemece hükme esas alınan raporlarda, imzanın borçlu şirket yetkilisinin eli ürünü olup olmadığı hususunda net bir görüş bildirilmemiş, ispat külfeti kendisinde olan alacaklı ise yeni bir bilirkişi incelemesi yapılmasını talep etmiştir.
+Bu durumda, mahkemece, ispat yükünün alacaklıda olduğu kuralı gözetilerek, uzman bilirkişilerden oluşturulacak bir kuruldan yeniden rapor alınarak sonucuna göre karar verilmesi gerekirken, kesin kanaat içermeyen mevcut rapor hükme esas alınarak, borçlunun imzaya itirazının kabulü yönünde hüküm tesisi isabetsizdir.
+Kabule göre de, İİK'nun 170/3. maddesine göre, imzaya itirazın kabulü kararı ile takip durur. Somut olayda, imza itirazı kabul edildiğine göre, mahkemece, "takibin durdurulması" yerine "takibin iptaline" hükmedilmesi de doğru görülmemiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/04/2018 gününde oybirliğiyle karar verildi.
