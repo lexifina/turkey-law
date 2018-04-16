@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2015/9269 E. , 2018/4114 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki, trafik kazası sonucu oluşan cismani zarar nedeniyle maddi ve manevi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kısmen kabulüne ilişkin verilen hüküm, davacı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın, davacının yolcu olduğu araca asli kusurlu olarak çarpmasıyla oluşan kazada davacının yaralandığını, tedavisinin hala devam ettiğini, eski sağlığını ve gücünü kaybedip masraf yapmak zorunda kalan davacının manevi açıdan da zarar gördüğünü belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL. maddi ve 25.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiştir.
+Davalı ... şirketi vekili, davacının tedavi giderleri için Sağlık Bakanlığı'na 823,33 TL. ödediklerini, poliçe limitiyle sınırlı biçimde ve sigortalı araç sürücüsünün kusuru oranında zarardan sorumlu olduklarını, manevi tazminatın teminat dışı olduğunu, kaza tarihinden faiz isteminin yersiz olduğunu belirterek davanın reddini savunmuştur.
+Davalı ... Tekstil San. Tic. A.Ş. ve ... vekili, davacının çalışma gücünde azalma olmadığını, zarardan araç sigortacısının sorumlu olduğunu, davanın kötüniyetli ve taleplerin fahiş olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davanın kısmen kabulü ile 263,57 TL. geçici işgöremezlik tazminatı ve 238,60 TL. tedavi gideri olmak üzere toplam 502,17 TL. maddi tazminatın, davalı sigortacı için dava ve diğer davalılar için kaza tarihinden işleyecek yasal faiziyle birlikte müteselsilen tahsiline; davacı için 1.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte sigorta şirketi dışındaki davalılardan tahsiline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; manevi tazminatın takdirinde TBK'nun 56. (BK'nun 47.) maddesindeki özel haller dikkate alınarak hak ve nasafet kuralları çerçevesinde hüküm kurulmuş olmasına göre; davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA ve aşağıda dökümü yazılı 8,20 TL kalan onama harcının temyiz eden davacıdan alınmasına, 16/04/2018 gününde oybirliğiyle karar verildi.
