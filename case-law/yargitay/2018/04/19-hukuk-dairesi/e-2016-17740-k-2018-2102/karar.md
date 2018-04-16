@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/17740 E. , 2018/2102 K.
+
+"İçtihat Metni"
+Davacı ... Pazarlama ve Ticaret A.Ş. vek. Av. .... ile davalı ... Prodüksiyon Turizm Seyahat Reklam ve Organizasyon Emlak İnş. Gıda San. ve Tic. Ltd. Şti. vek. Av. ... arasında görülen dava hakkında ... . Asliye Ticaret Mahkemesi'nden verilen 24.06.2014 gün ve 2013/7-2014/158 E.- K. sayılı hükmün onanmasına ilişkin Dairemizin 09.05.2016 gün ve 2016/1340 -2016/8509 E.-K. sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü. - KARAR -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve özellikle davacının defterlerinin incelenmesinden vazgeçilmesine ilişkin 08.05.2014 tarihli (1) nolu ara kararına davalı vekili tarafından itiraz edilmediğinden Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı vekilinin karar düzeltme isteminin REDDİNE, 14,00 TL harç ve takdiren 315,00 TL para cezasının karar düzeltme isteyen davalıdan alınarak Hazineye gelir kaydedilmesine, 16/04/2018 gününde oybirliğiyle karar verildi.
