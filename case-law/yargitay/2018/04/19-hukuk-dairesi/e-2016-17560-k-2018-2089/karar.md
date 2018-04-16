@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/17560 E. , 2018/2089 K.
+
+"İçtihat Metni"
+Davacı ... vek. Av. ... ile davalılar 1-... vek. Av. ... 2-... Sigorta A.Ş. vek. Av. ... arasında görülen dava hakkında ... . Asliye Hukuk Mahkemesi'nden verilen 10/09/2015 gün ve 2012/64 E. - 2015/2668 K. sayılı hükmün onanmasına ilişkin Dairemizin 25/05/2016 gün ve 2015/17753 E. - 2016/9412 K. sayılı ilamına karşı davalılar vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü. -KARAR-
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalılar vekilinin karar düzeltme isteminin REDDİNE, takdiren 315,00-TL. para cezasının karar düzeltme isteyen davalılardan alınarak Hazineye gelir kaydedilmesine, fazla yatırılan peşin harcın istek halinde temyiz eden davalılara iadesine, 16/04/2018 gününde oybirliğiyle karar verildi.
