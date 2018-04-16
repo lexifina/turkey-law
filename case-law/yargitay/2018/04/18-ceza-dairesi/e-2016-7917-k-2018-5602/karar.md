@@ -1,0 +1,26 @@
+18. Ceza Dairesi 2016/7917 E. , 2018/5602 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvuruların süreleri ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteklerinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+A- Sanık ... ve sanık ... hakkında görevi yaptırmamak için direnme ile sanık ... hakkında hakaret suçundan kurulan mahkumiyet hükümlerinin temyizinde;
+Sanıklara yükletilen görevi yaptırmamak için direnme ve hakaret eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu ögelerinin ve bu eylemlerin sanıklar tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tiplerine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükümleri etkileyecek oranda hukuka aykırılığa da rastlanmamıştır. Ancak,
+Sağlık Bakanlığı Personeline Karşı İşlenen Suçlar Nedeniyle Yapılacak Hukuki Yardımın Usul ve Esasları Hakkında Yönetmeliğin 11. maddesinde: “Bu Yönetmelik kapsamında yapılacak hukuki yardıma bağlı olarak Avukatlık Asgarî Ücret Tarifesi uyarınca lehe hükmedilecek vekâlet ücretleri hakkında 26/9/2011 tarihli ve 659 sayılı Kanun Hükmünde Kararnamenin 14 üncü maddesi uygulanır.” hükmü, 659 sayılı Kanun Hükmünde Kararnamenin 14. maddesinde ise: “(1) Tahkim usulüne tabi olanlar dahil adli ve idari davalar ile icra dairelerinde idarelerin vekili sıfatıyla hukuk birimi amirleri, muhakemat müdürleri, hukuk müşavirleri ve avukatlar tarafından yapılan takip ve duruşmalar için, bu davaların idareler lehine neticelenmesi halinde, bunlar tarafından temsil ve takip edilen dava ve işlerde ilgili mevzuata göre hükmedilmesi gereken tutar üzerinden idareler lehine vekalet ücreti takdir edilir.
+(2) İdareler lehine karara bağlanan ve tahsil olunan vekalet ücretleri, hukuk biriminin bağlı olduğu idarenin merkez teşkilatında bir emanet hesabında toplanarak idare hukuk biriminde fiilen görev yapan personele aşağıdaki usul ve sınırlar dahilinde ödenir.” ise hükümleri düzenlenmiştir.
+Bu düzenlemeler karşısında, katılan ...’in Sağlık Bakanlığının görevlendirdiği vekil ile temsil edilmesi ve Sağlık Bakanlığı Personeline Karşı İşlenen Suçlar Nedeniyle Yapılacak Hukuki Yardımın Usul ve Esasları Hakkında Yönetmeliğin 11. maddesi ile 659 sayılı Kanun Hükmünde Kararnamenin 14. maddesi uyarınca idare lehine vekâlet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanunu aykırı, katılan ... vekili ile sanık ... ve sanık ...’ın temyiz iddiaları bu nedenle yerinde ise de, bu husus, yeniden duruşma yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, temyiz edilen kararların açıklanan noktası, tebliğnameye uygun olarak, yargılama gideri ile ilgili hüküm fıkrasına “katılan vekille temsil edildiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13/1. maddesi uyarınca 1.500,00 TL vekâlet ücretinin sanıklardan alınarak Sağlık Bakanlığı’na verilmesine” ibaresinin eklenmesi biçiminde HÜKÜMLERİN DÜZELTİLEREK ONANMASINA,
+B- Sanık ... hakkında hakaret suçundan kurulan mahkumiyet hükmünün temyizinde ise;
+Başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref, ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir. Somut olayda sanığın, katılana yönelttiği iddiası olan “lan” kelimesi içeren ifadelerin katılanın onur, şeref ve saygınlığını rencide edici boyutta olmayıp, rahatsız edici, kaba ve nezaket dışı söz niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı gözetilmeden, kanuni olmayan ve yerinde görülmeyen gerekçe ile hakaret suçundan mahkumiyet kararı verilmesi,
+Kabule göre de;
+İddianamede sanık ... hakkında sadece katılan ...’ya yönelik hakaret iddiasına yer verilmesine ve hükümde de bu şekilde kabule rağmen sanık hakkında zincirleme suç hükümleri gereği TCK’nın 43/1-2 maddesi uygulanmak suretiyle fazla ceza tayini,
+Kanuna aykırı, sanık ... ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden, tebliğnamedeki isteme kısmen uygun kısmen aykırı olarak, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 16/04/2018 tarihinde oy birliğiyle karar verildi.
