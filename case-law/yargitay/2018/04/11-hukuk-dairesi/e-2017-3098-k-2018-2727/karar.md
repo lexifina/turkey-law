@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2017/3098 E. , 2018/2727 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3. Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 21/03/2017 tarih ve 2016/750-2017/189 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, ... Cumhuriyeti ... Eyalet (Asliye Hukuk) Mahkemesi 1. Hukuk Dairesinin 1 O 1690/09 numaralı dosyasından verilen 08.02.2010 tarihli kararının ve yargılama masraflarına dair masraf tespit kararının kesinleştiğini, tenfiz şartlarının oluştuğunu ileri sürerek, bu kararın ve yargılama masraflarına dair masraf tespit kararının tenfizine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, yabancı mahkeme tarafından müvekkilinin savunma hakkının ihlal edildiğini, yabancı mahkeme kararının usulüne uygun şekilde kesinleşmediğini, bu nedenle kararın tenfiz edilemeyeceğini savunarak davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre; yabancı mahkemenin hem dava dilekçesi hem de ilamının diplomatik yolla tebliğ edildiği, davalının yabancı mahkemede usulen savunmada bulunulmadığına göre davalının savunma hakkının kısıtlandığının düşünülmesinin mümkün olmadığı, tenfizi istenen ilamın kamu düzenine açıkça aykırı olduğunun da düşünülemeyeceği gerekçesiyle davanın kabulü ile yabancı mahkeme kararının ve masraf tespit kararının tenfizine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,50 TL temyiz ilam harcının temyiz eden davalıdan alınmasına,16/04/2018 tarihinde oybirliğiyle karar verildi.
