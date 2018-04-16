@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2017/4985 E. , 2018/3045 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : 2. Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 12/01/2017 gününde verilen dilekçe ile kasten öldürme nedeni ile manevi tazminat istenmesi üzerine ilk derece mahkemecesince yapılan yargılama sonunda; davanın tüm davacılar yönünden kısmen kabulüne dair verilen 11/07/2017 günlü karara karşı davacılar vekili ve davalılar vekilinin istinaf başvurusu üzerine yapılan incelemede; tarafların istinaf başvurularının ayrı ayrı reddine dair verilen 16/10/2017 günlü kararın Yargıtay’ca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 16/04/2018 gününde oybirliği ile karar verildi.
