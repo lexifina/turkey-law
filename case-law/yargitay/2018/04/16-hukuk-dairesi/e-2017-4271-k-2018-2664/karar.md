@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2017/4271 E. , 2018/2664 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dosya arasında bulunan jeodezi ve fotogrametri mühendisi bilirkişi tarafından düzenlenen bilirkişi raporunda, 1984 yılına ait hava fotoğrafının temin edilip inceleme yapıldığı görülmüştür. Ancak dava konusu taşınmaz bölümünün niteliği, taşınmaz üzerinde imar-ihya işlemlerine başlandığı ve tamamlandığı tarih ile tarımsal amaçlı zilyetliğin başlangıç tarihinin ayrı ayrı saptanabilmesi için dava tarihi olan 2006 yılından geriye doğru 15, 20 ve 25 yıl öncesine ilişkin üç farklı tarihe ait hava fotoğrafı üzerinde inceleme yapılması gerektiğinden, dava konusu taşınmaz bölümüne ilişkin 1984 tarihli hava fotoğrafı dışında başkaca hava fotoğrafının bulunup bulunmadığının (özellikle 1981, 1986 ve 1991 yıllarına ait) Harita Genel Komutanlığından sorulması, alınacak yazı cevabının getirtilerek dosya arasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 16.04.2018 gününde oybirliğiyle karar verildi.
