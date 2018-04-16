@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2017/1714 E. , 2018/1795 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Muhtelif suçlardan dolayı İstanbul 3. Ağır Ceza Mahkemesinin 19/06/2015 tarihli ve 2015/491 değişik iş sayılı içtima Kararı ile 7 yıl 30 ay hapis cezasına hükümlü ...’ın cezasının infazı sırasında, 18/08/2016 tarihinden geçerli olmak üzere koşullu salıverilmesine dair Silivri Ağır Ceza Mahkemesinin 19/08/2016 tarihli ve 2016/1372 değişik iş sayılı Kararı ile ilgili olarak;
+Dosya kapsamına göre;
+1- Hükümlünün 31/07/2003 ile 01/08/2003 tarihlerindeki gözaltı süresi, İstanbul 3. Ağır Ceza Mahkemesinin 19/06/2015 tarihli ve 2015/491 değişik iş sayılı içtima Kararı kapsamı dışında kalan Bakırköy 2. Ağır Ceza Mahkemesinin 2014/125 esas 2014/353 karar sayılı ilâmına ait olup, bahse konu gözaltı süresi bu ilâmla tayin edilen 17 yıl 6 ay hapis cezasından mahsup edilmiş olduğu halde, 1 günlük gözaltı süresi mükerrer olacak şekilde ait olmadığı anılan içtima kararına dahil cezalarından mahsup edilmek suretiyle hükümlünün 18/08/2016 tarihinde koşullu salıverilmesine,
+2- İstanbul 3. Ağır Ceza Mahkemesinin anılan içtima kararı kapsamında yer alan Küçükçekmece 8. Asliye Ceza Mahkemesinin 2012/76 esas 2014/26 karar sayılı ilâmı ile verilen 1 yıl 3 ay hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verildiğinden koşullu salıverilme süresinin 5275 sayılı Kanunun 108/1c-2 maddesine göre hesaplanması gerekirken 5275 sayılı Kanunun 107/2. maddesine hesaplanarak hükümlünün süresinden önce koşullu salıverilmesine karar verilmesinde, isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 28/07/2017 gün ve 94660652-105-34-3217-2017-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Silivri Ağır Ceza Mahkemesinin 19/08/2016 tarihli ve 2016/1372 değişik iş sayılı Kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16/04/2018 gününde oybirliğiyle karar verildi.
