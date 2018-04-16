@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2017/3172 E. , 2018/7187 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı sonrası verilen hüküm, taraf vekillerince temyiz edilmiştir.
+Mahkemece uyulan bozma kararının gerekleri yerine getirilmemiştir. Şöyle ki;
+1-634 sayılı Kat Mülkiyeti Kanunu’nun 46. maddesinin son fıkrası “ana gayrimenkulün arsası ile birlikte kamulaştırılması halinde her bağımsız bölümün kamulaştırma bedeli bağlantılı bulunduğu arsa payı ile eklentileri de göz önünde tutularak ayrı ayrı takdir olunacağı” hükmünü koymuştur. Böyle olunca ana yapının arsasına 2942 sayılı Kanunun 11. maddesinin 1. fıkrasının g bendi göz önünde tutularak kamulaştırma gününden önce özel amacı olmayan emsal satışlara göre, üzerindeki yapılara aynı maddenin h bendi gereğince değerlendirme tarihindeki resmi birim fiyatları ve yapı maliyet hesapları gösterilip yıpranma payı düşülmek suretiyle ve ayrıca i bendi hükmü uyarınca bedelin tespitinde etkili olacak diğer objektif ölçüler de dikkate alınarak kamulaştırma karşılığının yasal biçimde belirlenmesi gerekir. Buna göre yukarıda açıklanan ilkeler doğrultusunda arsa değeri ve tüm yapının (ortak yerleri içerir biçimde) değeri hesaplandıktan sonra arsa payına düşen miktarına göre bağımsız bölümün karşılığı tespit edilir. Şayet o bağımsız bölüm yapısında değeri etkileyecek özellik ve nitelikte ekstra ilaveler varsa bunlar da göz önünde tutulmak gerekir.
+Bu itibarla;
+Taşınmazın zemin bedelinin tespiti yönünden; dava konusu taşınmazın paydaşına karşı aynı kamulaştırma kapsamında açılan ve Dairemizce incelemesi aynı gün yapılan ... 5. Asliye Hukuk Mahkemesi' nin 2012/253 Esas, 2014/319 Karar sayılı dava dosyasında taşınmaza Haziran 2011 itibariyle 7.300,00-TL/m² takdir edilmiş ve 18. Hukuk Dairesinin 28.10.2014 gün, 2014/16776-15071 sayılı ilamında bozma konusu yapılmadığı gözetildiğinde; Haziran 2011 tarihi itibariyle dava konusu taşınmaza 8.150,00-TL/m² değer tespit eden bilirkişi kurulundan güçlü delil niteliğindeki bu bedelden ayrılma nedenleri konusunda ek rapor alındıktan sonra; belirlenen birim m² bedeli doğrultusunda taşınmazın önce zemin bedelinin tespit edilmesi, sonrasında ise dava konusu taşınmaz üzerinde bulunan tüm yapının onaylı mimari projesine göre alanı tespit edilip, dava tarihi itibariyle yapı yaklaşık birim maliyetlerine ilişkin tebliğde yapının sınıfı ve yıpranma payına göre binanın tüm alanının bedelinin tespit edilmesi, zemin ve yapı bedelinin toplandıktan sonra davalının arsa payına bölünerek kamulaştırma bedeline hükmedilmesi gerekirken, anılan yasa hükmüne aykırı, denetime elverişsiz bilirkişi kurulu raporuna göre hüküm kurulması,
+2-Dava konusu taşınmaz üzerinde bulunan ipotek şerhinin hükmedilen bedele yansıtılmaması,
+3-Tespit edilen kamulaştırma bedeline dava tarihinden dört ay sonrası olan 14.10.2011 tarihinden ilk karar tarihine kadar faize hükmedilmesi gerektiğinin düşünülmemesi,
+4-İdarece fazladan depo edilen bedelin iadesine karar verilmemesi,
+5-Mahkemece verilen hüküm bozma kararı ile ortadan kalktığından tescil yönünden yeniden karar verilmesi gerekirken bu yönde herhangi bir karar verilmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 16/04/2018 gününde oybirliğiyle karar verildi.
