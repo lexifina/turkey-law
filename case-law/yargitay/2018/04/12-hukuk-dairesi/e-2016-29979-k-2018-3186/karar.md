@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2016/29979 E. , 2018/3186 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1- Alacaklı vekili tarafından 24/06/2016 tarihli dilekçe ekinde mahkeme dosyasına sunulan ve ... 4. İcra Müdürlüğünün (2003/438 Esas sayılı dosyası yenilenmekle) 2013/8510 Esas sayılı dosyası aslından alındığı iddia edilen belge örnekleri ile mahkeme dosyası ile birlikte gönderilen aynı takip dosyasına ilişkin belge örnekleri arasında farklılıklar olmasının nedeninin ilgili icra müdürlüğü nezdinde araştırılarak, alacaklı vekili tarafından mahkeme dosyasına sunulan belge örneklerinin (özellikle tebliğ mazbatası ile mal beyanı dilekçesinin) aslının bulunup bulunmadığının tespiti ile bulunması halinde aslının ya da aslı gibidir onaylı örneklerinin,
+2- Alacaklı vekili tarafından sunulan belge örnekleri arasında yer alan tebliğ mazbatasının aslının bulunamaması halinde yazılacak yazıya bir örneğinin eklenerek ilgili Posta Dağıtım Merkezi Müdürlüğünden, ... 4. İcra Dairesinin 2003/438 Esas sayılı dosyası (yenilenmekle aynı icra dairesinin 2013/8510 Esas sayılı dosyası) üzerinden gönderilen ödeme emrinin tebliğ edilip edilmediğinin, tebliğ edilmiş ise tebliğ tarihinin sorularak alınacak cevabi yazının,
+3- Takibe dayanak yapılan senet aslının birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 16/04/2018 gününde oybirliğiyle karar verildi.
