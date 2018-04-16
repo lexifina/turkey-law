@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2016/12754 E. , 2018/5776 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanığın eşi adına suça konu mesken için düzenlenen tutanakta sayaçsız ve kablo uçlarının direkt bağlı kullanıldığının tespit edildiği, sanığın ise kovuşturma aşamasında verdiği ifadesinde apartman otomatına bağlayarak elektrik kullandığını söylemesi karşısında, tutanağı düzenleyenlerin tanık olarak ifadesi alınarak, elektriğin merdiven otomatiğine mi yoksa direkt bağlı mı olduğunun tespiti ile, merdiven otomatiğine bağlı olması durumunda apartman yöneticisine davanın ihbarı ile kullanıma rızasının olup olmadığı sorulmadan eksik inceleme ve araştırma sonucu sanık hakkında yazılı şekilde beraat kararı verilmesi,
+2-Sanığın sayaç uçlarını direkt bağlayarak kullandığının tespiti halinde ise; 02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, bilirkişi tarafından belirlenecek normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin zararın belirlenmesi, bunun sanığa tebliği ile zararı gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 16.04.2018 gününde oy birliğiyle karar verildi.
