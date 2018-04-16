@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/9443 E. , 2018/3043 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... Petrol Ltd. Şti. vekili Avukat ... tarafından, davalı ...Ş. aleyhine 21/03/2014 gününde verilen dilekçe ile haksız ihtiyati haciz nedeni ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; maddi tazminat istemi yönünden davanın reddine, manevi tazminat istemi yönünden davanın kabulüne dair verilen 08/12/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; davacı ... Petrol Limited Şirketi vekili aracılığı ile 05/03/2016 tarinde ... 15. Asliye Hukuk Mahkemesinin 2014/1116 esas ve 2015/731 karar sayılı kararına karşı katılma yolu ile temyiz talebinde bulunmuştur. Davalının temyiz başvuru dilekçesinin davacıya tebliğ edildiğine ilişkin tebligat parçasının dosyada bulunmadığı anlaşılmakla; davalının temyiz başvuru dilekçesinin davacıya tebliğine dair tebligat parçasının veya ilgili belgenin eklenerek gönderilmesi için geri çevirme kararı verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 16/04/2018 gününde oybirliğiyle karar verildi.
