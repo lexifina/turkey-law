@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/7726 E. , 2018/4494 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereği açıklanan TCK'nın 179/3-2, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının. 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62, 53/1. maddeleri gereğince 1 ay 20 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Kumluca Sulh Ceza Mahkemesinin 08.03.2013 tarih, 2012/765 esas, 2013/259 karar sayılı kararının 12.04.2013 tarihinde kesinleşmesini müteakip sanığın, deneme süresi içerisinde 10/03/2015 tarihinde işlediği kasten yaralama suçu nedeniyle, Kumluca 1. Asliye Ceza Mahkemesinin 17/12/2014 tarihli ve 2014/267 E.- 2014/397 K. sayılı kararı ile 3.000 TL kesin adli para cezasına ilişkin mahkumiyetin üzerine denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, 08.03.2013 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Kumluca 2. Asliye Ceza Mahkemesi'nin 07.05.2015 tarih, 2015/75 – 2015/88 sayılı kararını kapsayan dosya incelendi;
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 17.04.2018 tarihinde oybirliğiyle karar verildi.
