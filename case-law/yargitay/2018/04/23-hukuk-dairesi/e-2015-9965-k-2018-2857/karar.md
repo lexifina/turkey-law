@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/9965 E. , 2018/2857 K.
+
+"İçtihat Metni".....
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, taraflar arasında yetkili servis sözleşmesi imzalandığını, ve davacıya yetkili servisi olarak faaliyet göstereceğinden bahisle hazırlık yapması hususunun bildirildiğini, ancak davacının gerekli hazırlıkları yapıp faaliyete başladıktan sonra ilişkileri kestiğini, servis hizmetlerine engel olduğunu, gereksiz harcamalara zorlayarak pes ettirmeye çalıştığından bahisle davalıların sözleşmeye ve hukuka aykırı davranışlarından kaynaklanan zararlardan sorumlu oldukları gerekçesiyle, yapılan yatırım bedelleri, mahrum kalınan gelir, vergi ve ...... borçları nedeniyle, 8.000 TL maddi ve 10.000 TL manevi tazminatın ihtar tarihinden itibaren reeskont faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacıya uzun vadeli sözleşme ilişkisi içine girildiğinin bildirilmediğini, zorunlu olarak yapılan masraf ve mahrum kalınan gelir taleplerinin dayanaksız olduğunu öne sürerek, davanın reddini savunmuştur.
+Mahkemece iddia, savunma, benimsenen bilirkişi raporları ve tüm dosya kapsamına göre, davacı tarafından sunulan defter ve kayıtlara göre; sözleşmenin haksız feshinden ötürü bilirkişice belirlenmiş bulunan 155,35 TL'lik aylık yoksun kaldığı kar miktarının 12 ile çarpılması sonucunda 1.864,27 'lik yoksun kaldığı karın davalıdan tahsilini talep edebileceği, ancak yoksun kalınan kar yönünden talebin 1.000,00 TL olduğu, davacının manevi tazminat talebi yönünden ise sözleşmenin haksız olarak fesih edilmesinin mutlak olarak davacı tüzel kişiliğinin ticari itibar ve piyasadaki imajına zarar verdiğine ilişkin herhangi bir delil bulunmadığı gerekçesiyle manevi tazminat isteminin reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, karar düzeltme yolu kapalı olmak üzere, 17.04.2018 tarihinde oybirliğiyle karar verildi.
