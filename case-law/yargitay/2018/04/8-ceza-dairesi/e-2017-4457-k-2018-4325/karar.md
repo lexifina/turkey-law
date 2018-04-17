@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/4457 E. , 2018/4325 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme, hakaret ve görevi yaptırmamak için direnme suçlarından sanık ... hakkında 11.07.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 125/1...3...a, 152/1...a ve 265/1. maddeleri ve fıkraları uyarınca hükümlülüğüne dair; SERİK 2. Asliye Ceza Mahkemesinin 14.02.2014gün ve 2013/209 esas, 2014/40 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin lehe hükümlerin uygulanmadığına ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 17.04.2018 gününde oybirliğiyle karar verildi.
