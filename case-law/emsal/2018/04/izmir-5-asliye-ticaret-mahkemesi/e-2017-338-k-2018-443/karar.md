@@ -1,0 +1,31 @@
+T.C.
+İZMİR
+5. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2017/338 Esas
+KARAR NO : 2018/443
+DAVA : İtirazın İptali
+DAVA TARİHİ : 24/03/2017
+KARAR TARİHİ : 17/04/2018
+Mahkememizde görülen İtirazın İptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili tarafından Mahkememize verilen 24/03/2017 tarihli dilekçe ile, davalı borçlu aleyhine İzmir ... İcra Müdürlüğü'nün ... esas sayılı dosyası ile icra takibi başlatıldığını, borçlunun takibe itiraz ettiğini, davacının demir ticareti ile uğraştığını, davalının kendi işletmesi için davacıdan açık hesap usulü veya çek karşılığında demir ve demir profil ürünleri satın aldığını, cari hesapta görüleceği üzere davalı borçlunun önce malı aldığı ve daha sonrasında daha sonrasında parasını ödemekte olduğunu, yıllardır süren alış verişe karşın birikmiş borcu ödemediğini, taleplerini cevapsız bıraktığını, davalı borçluya satılan tüm mallara ilişkin faturaların keşide edilerek kendisine tebliğ edildiğini, hiç bir faturaya itiraz edilmediğini, ancak itiraz etmeyerek kabul edilen faturalara ilişkin borç için başlatılan takibe itiraz edildiğini, açıklanan nedenlerle, itirazın iptaline, takibin devamına, borçlunun %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davalı yana yükletilmesine karar verilmesi talep ve dava edilmiştir.
+Dava dilekçesi davalıya tebliğ edilmiş, davalı tarafından verilen 03/04/2017 tarihli dilekçe ile, ... Ltd. Şti olan ticari ilişkiden doğan tüm borçlarını ödediğini, 7.234,41 TL'lik bir bakiye borcunun olmadığını, iddia edilen fatura ve malzemeyi almadığını, malzemeleri kime ve nereye teslim ettiklerini bilmediğini beyan ettiği görülmüştür.
+İzmir .... İcra Müdürlüğü'nün ... Esas sayılı dosyası celp edilerek dosyamız içine alınmış, yapılan incelemesinde alacaklının dosyamız davacısı olduğu, borçlunun dosyamız davalısı olduğu, davacı tarafından davalı aleyhine genel haciz yolu ile başlatılan icra takibine davalı tarafından süresinde itiraz edildiği, takipte faturaya dayanıldığı ve takibin durdurulmasına karar verildiği görülmüştür.
+Taraflara, icra takibine konu edilen döneme ait ticari defter ve kayıtları dosyaya sunmaları için süre verilmiş, davacı tarafça ticari defter ve kayıtların bulunduğu adres bildirilmiştir.
+Dosya ticari defterler ile birlikte inceleme yapmak sureti ile icra takibine konu alacağın doğup doğmadığı, doğmuş ise miktarı ve ferilerinin açıklanması hususlarında rapor düzenlemesi için bilirkişiye tevdi edildiği, raporun düzenlenerek 12/02/2018 havale tarihinde dosyaya sunulduğu, raporun incelenmesinde, davacı defterlerinde ve dayanağı belgelerde yapılan incelemeler sonucunda takip tarihi 31/01/2017 ve dava tarihi 31/01/2017 ve dava tarihi 24/03/2017 tarihi itibari ile davacının davalıdan 20/11/2015 tarihli, ... numaralı faturadan kalan 7.234,41 TL bakiye kadar alacaklı kaldığı görülmüş, takibin asıl alacak yönünden bu tutar üzerinden başlatıldığının tespit edildiği kanaatini bildirdiği görülmüştür.
+Davalı tarafından dosyaya sunulan 03/05/2017 tarihli dilekçede, davacı şirket ile olan ticari ilişkiden doğan bütün borçların ödendiği iddiasında bulunulduğundan, ispat yükünün davalıda olduğunun kabulü gerektiği anlaşılmış, davalı adına meşruhatlı davetiye çıkarılarak ödeme iddiasını ispatlamak üzere delillerini bildirmesi istenmiş, davalı tarafça her hangi bir beyanda bulunulmadığı görülmüş ve delillerin ileri sürülmediği görülmüştür.
+Dosyada yapılan yargılama ve toplanan delillere göre, davacı tarafça davalı ile aralarında olduğu beyan edilen ticari ilişkiye dayalı olarak alacaklı olduğu iddiası ile davalı aleyhine başlatılan icra takibine itiraz edildiği, icra takibinde faturaya dayanıldığı, davalı tarafça takibe ve ödeme emrine itiraz edildiği, itirazın iptali istemi ile mahkememizde iş bu davanın açıldığı, davalı tarafından verilen yanıt dilekçesi ile davacı ile aralarında ticari ilişkiye dayalı tüm borçların ödendiğinin beyan edildiği, aynı zamanda takibe konu malların teslim alınmadığının beyan edildiği, davalının tüm borçları ödediği iddiasında bulunması nedeni ile, ödeme iddiasının ispatı yönünden verilen süreye rağmen bu hususta her hangi bir beyanda bulunmadığı ve delil bildirmediği, davacı defterleri üzerinde yapılan bilirkişi incelemesine göre taraflar arasında cari hesaba dayalı ticari ilişki olduğu, takibe dayanak faturanın davacı tarafça vergi dairesine form ile beyan edildiği, davacıya ait ticari defter ve kayıtların usulüne uygun şekilde düzenlendiği ve incelemeye açık tutulduğu görülmekle davalı yönünden aleyhe delil olarak kabul edilebileceği, bunun haricinde tebliğ edilen rapora davalı tarafça itiraz edilmediği, açıklanan hususlar dikkate alınarak davalının ödeme iddiasını ispatladığını gösterir her hangi bir delilin dosya içinde bulunmadığı, taraflar arasındaki cari hesabın varlığı ve bu hesap hareketlerine göre davalının kısmi ödemeler de yaptığı hususu dikkate alındığında bakiye bedelin bu şekilde ödenmediğinin tespit edildiği görülmekle alacağın likit olarak kabul edilmesi gerektiği ve inkar tazminatı isteminin kabulüne karar verilmesi gerektiği anlaşılmış, aşağıdaki hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan gerekçelerle;
+Davanın KABULÜNE,
+İzmir ... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasında davalının itirazının iptaline,
+Takibin kaldığı yerden devamına,
+İnkar tazminatı isteminin kabulü ile, hükmedilen alacak üzerinden hesaplanacak %20 inkar tazminatının davalıdan alınarak davacıya ödenmesine,
+Kabul edilen bedel üzerinden hesaplanan 494,18 TL harçtan, peşin alınan 123,55 TL harcın mahsubu ile bakiye 370,63 TL karar ve ilam harcının davalıdan alınarak Hazineye gelir kaydına,
+Davacı kendisini vekille temsil ettirdiğinden vekilin harcadığı emek ve mesaiye karşılık yürürlükte bulunan AAÜT ne göre 2.180,00 TL vekalet ücretinin davalıdan alınarak davacıya ödenmesine,
+Davacı tarafından yapılan 159,56 TL başvuru harcı, 400 TL Bilirkişi ücreti, 130-TL tebligat ve yazışma gideri olmak üzere toplam 689,56 TL yargılama giderinin davalıdan alınarak davacıya ödenmesine,
+Karar kesinleştiğinde artan gider avansının taraflara ödenmesine,
+Dair karar, kararın tebliğinden itibaren 2 haftalık süre içinde İzmir Bölge Adliye Mahkemesi'ne başvuru yolu açık olmak üzere davacı vekilinin yüzüne karşı açıkça okunup, usulen anlatıldı.17/04/2018
+Katip...
+e-imzalı
+Hakim...
+e-imzalı
