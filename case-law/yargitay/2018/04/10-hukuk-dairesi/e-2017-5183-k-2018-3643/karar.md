@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2017/5183 E. , 2018/3643 K.
+
+"İçtihat Metni"....
+
+Dava, Kurumca tahakkuk ettirilen fark işçilik ve prim borcunun ihtirazi kayıtla ödenmesinden sonra 506 sayılı Yasa'nın 84. maddesi gereğince iadesi ve Kuruma karşı borçlu olunmadığının tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilâmında belirtildiği şekilde, davanın kabulüne karar verilmiştir. Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, davalı Kurum avukatının aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-) Eldeki davada, davanın yasal dayanağını oluşturan ve yersiz alınan primlerin iadesini düzenleyen 506 sayılı Yasa'nın 84. maddesine göre, (5510 Sayılı Yasa'nın 89. maddesi) iadesine karar verilen yersiz primlerin geri verilmesinde faiz başlangıcı, primin kuruma yatırıldığı tarihi (ödemeyi) takip eden aybaşı olarak belirlenmesi gerekirken; ödeme tarihinin esas alınması suretiyle, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki; bu aykırılıkların giderilmesi yeniden yargılamayı gerektirmediğinden, karar bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi uyarınca düzeltilerek onanmalıdır.
+SONUÇ: Hükmün ilk satırının tamamen silinerek yerine "Davanın kabulü ile, davacı tarafından yapılmış bulunan 19.327,83 TL ödemenin 506 sayılı Yasa'nın 84'üncü maddesi kapsamında (5510 sayılı Yasanın 89'uncu maddesi) 20.07.2009 tarihini takip eden aybaşı olan 01.08.2009 tarihinden iadenin yapılacağı ay başına kadar işleyecek yasal faizi ile davalı Kurumdan tahsili ile davacıya ödenmesine" sözcüklerinin eklenmesine ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 17.04.2018 gününde oybirliğiyle karar verildi.......
