@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2016/138 E. , 2018/3072 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl ve birleşen davada davacı ... vekili Avukat ...tarafından, davalı ... aleyhine 10/07/2012 (asıl) - 17/06/2013 (birleşen) günlerinde verilen dilekçeler ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davanın kısmen kabulüne dair verilen 26/06/2015 günlü kararın Yargıtay'ca duruşmalı olarak incelenmesi davalı vekili, duruşmasız olarak incelenmesi de davacı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 17/04/2018 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davalı vekili Avukat ... ile karşı taraftan davacı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçelerinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü.
+1-Dosya ile ilgisi bulunan ... 11. Asliye Hukuk Mahkemesinin 2010/456 esas sayılı dosyasının aslının gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+2-AYİM 2. Daire Başkanlığının 2009/1133 esas, 2011/7 karar sayılı ilamının Milli Savunma Bakanlığına tebliğ edildiği tarihin tespit edilerek, buna ilişkin müzekkere cevabının dosyaya eklenmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda gösterilen nedenlerle ve bildirilen şekilde işlem yapılmak üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 17/04/2018 gününde oybirliğiyle karar verildi.
