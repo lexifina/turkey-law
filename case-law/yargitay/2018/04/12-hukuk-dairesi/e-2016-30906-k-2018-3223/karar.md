@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2016/30906 E. , 2018/3223 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu hakkında genel haciz yolu ile yapılan icra takibinde, borçlu icra mahkemesine başvurarak meskeniyet iddiasına dayalı haczedilmezlik şikayetinde bulunmuş, mahkemece şikayetin reddine karar verilmiştir.
+İİK'nun 82. maddesinin 1. fıkrasının 12. bendi gereğince, borçlunun "haline münasip" evi haczedilemez. İcra mahkemesince, borçlunun haline münasip meskeni temin etmesi için gerekli bedel bilirkişilere tespit ettirildikten sonra, haczedilen yerin kıymeti bundan fazla ise İİK'nun 82/3. maddesine göre satılmasına karar verilmeli ve satış bedelinden haline münasip mesken için gerekli olan miktar borçluya bırakılmalı, kalanı hak sahiplerine ödenmelidir.
+Somut olayda, mahkemece yaptırılan keşif sonucu alınan 17.05.2016 tarihli bilirkişi raporunda, taşınmazın keşif tarihi itibariyle değerinin 130.000,00 TL, borçlunun bulunduğu yerden daha mütevazi koşullara sahip çeşitli yerlerde haline münasip alabileceği evin değerinin ise 90.000,00 TL olduğu belirlenmiştir.
+Bu durumda, mahkemece; "meskeniyet şikayetinin kısmen kabulü ile taşınmazın 90.000,00 TL'den az olmamak üzere satılarak haline münasip ev alması için gerekli 90.000,00 TL'nin borçluya, kalanının ise hak sahiplerine ödenmesine" şeklinde hüküm kurulması gerekirken, İİK'nun 82. maddesinin 3. fıkrasına aykırı olacak şekilde şikayetin tümden reddi yönünde karar verilmesi isabetsizdir.
+Öte yandan, HMK’nun 297. maddesinin (1). fıkrasının (e) bendi gereği hükümde “gerekçeli kararın yazıldığı tarihin” yer alması zorunlu olup, kanunun bu emredici hükmüne aykırı davranılması da doğru bulunmamıştır.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/04/2018 gününde oybirliğiyle karar verildi.
