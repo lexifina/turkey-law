@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2017/2584 E. , 2018/1581 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Hukuk Mahkemesi (Tic. Mah. Sıf.)
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... geldi. Davalı vekili gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve özellikle Dairemizin 01.07.2014 tarihli bozma ilâmında; uyuşmazlığın eser sözleşmesi ilişkisinden kaynaklanmakta olduğunun Denizcilik İhtisas Mahkemesi sıfatıyla davaya bakılamayacağının gerekçesi olarak kullanılmış olup, taraflar arasında eser sözleşmesi ilişkisinin kurulduğunun kabulü anlamında olmadığının anlaşılmasına göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilmediğinden davalı yararına vekâlet ücreti takdirine yer olmadığına, aşağıda yazılı bakiye 4,50 TL temyiz ilâm harcının temyiz eden davacıdan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 17.04.2018 gününde oybirliğiyle karar verildi.
