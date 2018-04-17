@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2018/2246 E. , 2018/4637 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Samsun 1. Asliye Ceza Mahkemesi tarafından 25.05.2017 tarihinde sanık hakkında verilen beraat kararına karşı katılan tarafından istinaf kanun yoluna başvurulması üzerine, Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesi tarafından davanın yeniden görülmesine karar verilerek duruşma açıldığı ve yapılan istinaf yargılaması sonucunda ilk derece mahkemesince verilen beraat kararı kaldırılarak, sanığın 5237 sayılı TCK’nın 165. maddesi uyarınca 1 yıl hapis ve 2.000 TL adli para cezası ile cezalandırılmasına karar verildiği ve bu hükmün temyizi kabil olduğu belirlenerek yapılan incelemede;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin, kasten işlenebilen bir suç için bilme ihtimaline binaen mahkeme kararı verilmesinin yasaya aykırı olduğu, sanığın samimi beyanına itibar edilmeyerek ceza verilmesine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Tüm dosya içeriğine göre; sanığın katılana ait olup çalınan aracının kupasını piyasa fiyatının altında bir fiyata ve belge almadan satın alması şeklinde gerçekleşen olayda; suçun sanık tarafından işlendiğinin sabit olduğu anlaşılmakla; istinaf kararı hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Samsun Bölge Adliye Mahkemesi 4. Ceza Dairesi’nin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 17/04/2018 gününde oybirliğiyle karar verildi.
