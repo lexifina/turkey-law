@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2017/12536 E. , 2018/7057 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Müşteki sanık ... hakkında müşteki ...'ı kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Müştekiye ait doktor raporunda "sağ kulak dış kenarda 1x1 cm kesi" oluştuğunun belirtildiği ve müştekide meydana gelen kesi şeklinde ki yaralanma karşısında, sanığın eylemini 5237 sayılı TCK'nin 6/1-f.4 maddesine göre silahtan sayılan bıçak ile gerçekleştirdiği kabul edilerek sanığın cezasında 5237 sayılı TCK'nin 86/3-e maddesine göre arttırım yapılması gerektiği gözetilmeden eksik ceza tayin edilmesi aleyhe temyiz olmadığından ve yine Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre müşteki sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2)Müşteki sanık ...'ın hakkında müştekiler ... ve ...'i kasten yaralama suçlarından verilen mahkumiyet hükümlerine yönelik temyiz talebinin incelenmesinde;
+a)Anayasanın 141/3, 5271 sayılı CMK'nin 34. ve 230. maddeleri ile Ceza Genel Kurulunun 05.05.2015 tarih ve 2014/145 Esas sayılı kararı gereğince mahkemenin gerekçeli kararında iddia, savunma, tanık beyanları ve diğer deliller somut olarak açıklanarak suçun öğeleri, kanıtlandığı kabul edilen olaylar denetime elverişli şekilde gösterilerek ve deliller tartışılarak mahkemenin ulaştığı sonuç sanık, mağdur, Cumhuriyet savcısı ve diğer okuyan herkesi tatmin edici olması gerekirken, yazılı şekilde sanıklara veya eylemlere göre üst başlıklandırma
+yapılmadan her bir işlem için yeni bir sayı vermek suretiyle karar verilerek 5271 sayılı CMK'nin 231/11. ve 232/6. maddelerine aykırı davranılması,
+b)- Müşteki sanık hakkında iki ayrı müştekiye yönelik yaralama suçundan mahkumiyet hükmü verilmesine rağmen TCK'nin 53 maddesinde düzenlenen hak mahrumiyetinin bir kez uygulanarak TCK 53/1 maddeye aykırı davranılması, yine iki ayrı mahkumiyete rağmen tekerrür hükümlerinin bir kez uygulanması,
+c)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, müşteki sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, ceza miktarı açısından CMUK'un 326/son maddesi gereğince müşteki sanığın kazanılmış hakkının dikkate alınmasına, 17.04.2018 gününde oy birliğiyle karar verildi.
