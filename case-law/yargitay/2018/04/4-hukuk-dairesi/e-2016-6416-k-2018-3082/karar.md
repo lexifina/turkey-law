@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2016/6416 E. , 2018/3082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... Gazete Dergi Basım A.Ş. ve diğerleri aleyhine 28/01/2015 gününde verilen dilekçe ile basın yoluyla kişilik haklarının ihlali nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın davalı ... yönünden husumetten reddine, diğer davalılar yönünden kısmen kabulüne dair verilen 19/01/2016 günlü kararın Yargıtay’ca incelenmesi taraf vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde, mahkemece ... Ticaret Sicil Müdürlüğü’ne yazılan yazıya verilen cevapta davalı ... Haberleşme ve Yayıncılık A.Ş.’nin 22/07/2014 tarihli genel kurul kararına göre 3 yıl için yönetim kurulu başkanı olarak davalı ...’nun seçildiği anlaşılmakta, ancak davaya konu haberin yayın tarihi olan 20/03/2014 itibariyle davalı ... Haberleşme ve Yayıncılık A.Ş.’nin yönetim kurulu başkanının kim olduğu anlaşılamamaktadır.
+Şu durumda, haber tarihi olan 20/03/2014 itibariyle davalı şirketin yönetim kurulu başkanının kim olduğuna dair ilgili Ticaret Sicil Müdürlüğüne yazı yazılarak cevabi yazının dosya arasına alınması, daha sonra dosyanın gönderilmek üzere geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklik tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 17/04/2018 gününde oybirliğiyle karar verildi.
