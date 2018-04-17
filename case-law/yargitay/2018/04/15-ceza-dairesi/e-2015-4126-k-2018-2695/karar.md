@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/4126 E. , 2018/2695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 5237 sayılı TCK’nın 155/2, 62, 52/2, 51. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın kızının telefonuna "Metrekaresi 1 TL'ye Halı Yıkama... Halı" yazılı bir mesaj geldiği, katılanın halılarını yıkatmayı düşündüğü için mesajda belirtilen telefon numarasını aradığı, sanığın da içlerinde bulunduğu iki kişinin katılanın evine gelerek 9 adet halısını aldıkları, 4-5 gün sonra yıkar getiririz diyerek ayrıldıkları, katılana herhangi bir fiş veya makbuz vermedikleri, halıların süresinde gelmemesi üzerine katılanın belirtilen numarayı aradığında sürekli kapalı olduğunu gördüğü, sanığın bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, soruşturma aşamasında yapılan 07/02/2013 tarihli işyeri arama tutanağında, sanığın sahibi bulunduğu işyerinde halı yıkamaya yönelik makineler ile değişik ebatlarda halıların bulunması ve yine soruşturma aşamasında dinlenen tanık...'ın beyanında kendisine ait dükkanı sanığa halı yıkama işi yapması için kiraladığını beyan etmesi karşısında, sanığın eyleminin 5237 sayılı TCK'nın 155/2 maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğuna yönelik kabulde bir isabetsizlik görülmemiş, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 17/04/2018 tarihinde oybirliğiyle karar verildi.
