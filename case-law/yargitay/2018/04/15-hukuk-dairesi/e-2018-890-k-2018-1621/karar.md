@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/890 E. , 2018/1621 K.
+
+"İçtihat Metni"Davacılar ... vs. ile davalılar ... vs. arasındaki davadan dolayı... 7. Asliye Hukuk Hakimliğince verilen 28.06.2016 gün ve 2015/182-2016/320 sayılı hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Heyetçe incelenmesine gerek görüldüğünden;Tarafların iddialarının dayanağını teşkil eden delillerin değerlendirilebilmesini teminen dava dilekçesinde belirtildiği şekli ile ... 11. Noterliği'nce düzenlenen 15.05.1995 tarihli ve 24760 yevmiye nolu Arsa Payı Karşılığı İnşaat Sözleşmesi'nin veya kararda belirtildiği üzere 18.05.1985 tarihli ve 24760 yevmiye nolu Arsa Payı Karşılığı İnşaat Sözleşmesi'nin ya da bozma ilâmında belirtildiği üzere 18.05.1995 tarihli Arsa Payı Karşılığı İnşaat Sözleşmesi ile davacıların paylarını dava dışı yüklenici ... 'a devrettiklerine dair 24.07.1995 tarihli ve 4043 yevmiye nolu sözleşmenin aslı ya da onaylı bir örneğinin tüm ekleri ile birlikte Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.04.2018 gününde oybirliğiyle karar verildi.
