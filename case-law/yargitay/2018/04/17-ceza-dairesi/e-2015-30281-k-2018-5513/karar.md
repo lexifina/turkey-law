@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2015/30281 E. , 2018/5513 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık hakkında hırsızlık suçundan kurulan hükümde, gece vakti işlendiğinden bahisle hükmedilen cezada 1/6 oranında artırım yapılırken, artırım maddesinin 5237 sayılı TCK'nın 143. maddesi olarak yazılmaması mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+Sanığın tekerrüre esas alınan Adana 8. Asliye Ceza Mahkamesi'nin 2009/107 Esas ve 2012/283 Karar sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 141/1. maddesinde yazılı hırsızlık suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığının ve sanığın başka da tekerrüre esas alınabilecek sabıkası olmadığının anlaşılması karşısında, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanması, hak yoksunluklarına hükmedilirken yanılgılı hüküm kurulmuş ise de, mahkumiyetin kanuni sonucu olarak infaz evresinde resen ve doğru olarak, TCK'nın 53. maddesinin 1 ila 3. fıkralarında öngörüldüğü biçimde uygulanması mümkün görüldüğünden ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararları da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’nın temyiz nedeni yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 18/04/2018 tarihinde oybirliğiyle karar verildi.
