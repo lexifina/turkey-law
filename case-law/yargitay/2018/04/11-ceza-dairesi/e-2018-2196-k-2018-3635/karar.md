@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2018/2196 E. , 2018/3635 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+10.04.2013 tarihli iddianame ile, sanığın sahte nüfus cüzdanı kullanmak eylemi nedeniyle resmi belgede sahtecilik suçundan, 5237 sayılı TCK'nın 204/1. maddesi sevkiyle; sanığın sahte nüfus cüzdanı kullanarak ... sözleşmesi imzalaması eylemi nedeniyle de özel belgede sahtecilik suçundan, aynı yasanın 207/1. maddesi sevkiyle açılan davada; 01.10.2013 tarihli hükümde sadece resmi belgede sahtecilik suçundan bir karar verilmiş olup, özel belgede sahtecilik suçundan bir hüküm kurulmadığı cihetle; Dairemizin 21.09.2016 tarihli bozma ilamında belirtildiği üzere zamanaşımı süresi içinde mahkemesince bir karar verilmesi mümkün görüldüğü belirtilerek resmi belgede sahtecilik suçundan verilen hükmün bozularak mahkemeye gönderilmesi üzerine, bozma üzerine yapılan yargılamada, yine sadece resmi belgede sahtecilik suçundan hüküm tesis edilip, özel belgede sahtecilik suçundan bir karar verilmediği ve Cumhuriyet savcısının temyizinin resmi belgede sahtecilik suçundan verilen beraat hükmüne yönelik olmayıp, özel belgede sahtecilik suçundan hüküm verilmemesi gerekçesine dayandığı anlaşılmakla; ortada temyizen incelenecek özel belgede sahtecilik suçundan verilen bir hüküm bulunmaması nedeniyle Cumhuriyet savcısının temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi gereğince REDDİNE, 18.04.2018 tarihinde oybirliği ile karar verildi.
