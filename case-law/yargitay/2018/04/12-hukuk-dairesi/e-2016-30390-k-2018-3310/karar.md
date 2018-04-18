@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2016/30390 E. , 2018/3310 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından yazılı kira sözleşmesi ile kiralanan taşınmazın kira süresinin bitmesi nedeniyle tahliyesi talebiyle ilamsız icra takibine başlandığı, borçluya örnek 14 numaralı tahliye emrinin tebliğ edildiği, borçlunun sair itirazları ile birlikte geçerli bir tahliye taahhütnamesi olmadığından bahisle takibin geçersizliğini ileri sürerek takibin iptali istemiyle icra mahkemesine başvurduğu, mahkemece şikayetin kabulü ile takibin iptaline karar verildiği görülmektedir.
+Borçlunun icra mahkemesine başvurusu itiraz niteliğinde olup, İİK'nun 274. maddesine göre itirazın, tahliye emrinin tebliğinden itibaren yedi gün içerisinde icra dairesine bildirilmesi gerekir. Buna göre, borçlunun itirazı, icra dairesine yasal sürede itiraz edilmesi ve alacaklı tarafından da itirazın kaldırılması istemiyle icra mahkemesine başvurulması halinde, mahkemece incelenir. Şikayet yoluyla icra mahkemesinden takibin iptali istenemez.
+O halde, mahkemece, borçlunun icra mahkemesine yaptığı başvurunun hukuki sonuç doğurmayacağı gerekçesiyle istemin reddi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/04/2018 gününde oybirliğiyle karar verildi.
