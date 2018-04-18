@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/6933 E. , 2018/3121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 17/06/2015 gününde verilen dilekçe ile haksız eylemden kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 24/12/2015 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili ve davalı ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Mahkeme ilamının gerekçe bölümünde iş bu dava ile ilgili olmadığı anlaşılan "İddia, savunma, toplanan deliller ve tüm dosya kapsamına göre, davalı Deniz Erbaş hakkındaki davanın feragat nedeniyle reddine, davanın kısmen kabulüne karar vermek gerekmiştir. " cümlesinin çıkartılması ile dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine 18/04/2018 gününde oybirliğiyle karar verildi.
