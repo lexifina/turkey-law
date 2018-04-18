@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2018/1283 E. , 2018/2894 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesi’nce verilen 11/02/2016 gün ve 2015/157-2016/245 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihinde yürürlükte bulunan HUMK’un ....07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/.... maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi olan 11.02.2016 itibariyle ....190.00 TL'dir. Davacı vekili, icra dosyasına sehven ödediğini ileri sürdüğü 823,54 TL’nin davalıdan tahsilini talep etmiştir. Mahkemece, yapılan yargılama sonunda davanın görevsizlik nedeniyle usulden reddine karar verilmiştir. Bu durumda, reddedilen dava değeri, yukarıda anılan madde hükmüne göre davacı yönünden temyiz sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün, .../4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davacı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 18/04/2018 tarihinde oybirliğiyle karar verildi.
