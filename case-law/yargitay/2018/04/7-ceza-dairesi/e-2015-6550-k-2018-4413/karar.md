@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2015/6550 E. , 2018/4413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya aykırılık
+HÜKÜM : Hükümülülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık 22.06.2013 tarihli talimat mahkemesinde alınan savunmasında hükmün açıklanmasının geri bırakılmasına karar verilmesini istediğini belirtmiş olup, talimat ekinde KEMT bulunmadığı bu nedenle kamu zararından haberdar olmadığı anlaşılmakla, dosya kapsamına göre Adli sicil kaydı bulunmayan sanığa, davaya konu eşyanın ithalinde öngörülen ... vergileri ve diğer eş etkili vergiler ile mali yükler toplamı kamu zararı olduğundan, bu miktar ihtar edilerek sonucuna göre gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken kurum zararı giderilmediğinden bahisle yazılı şekilde hüküm kurulması,
+Uygulamaya göre de;
+1- Mahkemece teşdit ve temel cezanın belirlenmesindeki gerekçede, TCK.nun 61. maddesindeki bir kısım ifadeler yazılmış olmakla beraber, somut olayla ilişkilendirilebilecek hususiyetin bulunmadığı, özellikle kaçak eşyanın miktarı, suçun işlenişinde bir özelliğin bulunmayışı, suç konusunun önem ve değerine göre, cezalann şahsiliği ve uygulamada birliğin sağlanması bakımından, benzer olaylarla mukayese edildiğinde, daha çok miktarda kaçakçılık yapanlarla daha az miktarda kaçakçılık yapanlar arasında hakkaniyete uygun, adil bir ceza tayin edebilmek bakımından, 138 karton sigara kaçakçılığı yapan sanığın cezasının dosya içeriğine uygun düşmeyen gerekçeyle asgari hadden uzaklaşılarak ceza tayini,
+2- Gün adli para cezalarının 1 gününün 20,00 TL'den hesabı sırasında uygulama maddesi olan TCK.nun 52/2. maddesinin gösterilmemesi suretiyle CMK.nun 232/6. madde ve fıkrasına aykırı davranılması,
+3- Sanık hakkında takdiri indirim uygulama maddesinin 5237 sayılı TCK.nın 62/1. maddesi yerine TCK.nun 62/2. maddesinin yazılması suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+4- Anayasa Mahkemesi'nin, TCK.nun 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli ve 2014/140 esas, 2015/85 karar sayılı iptal kararı gözönünde bulundurularak hüküm oluşturulmasının gerekmesi,
+5- 5237 sayılı TCK.nun 51/7. maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde: ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirileceğinin ihtarına karar verilmesi gerektiği halde sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın infaz edileceğine karar verilmesi,
+6- Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13. maddesi yollamasıyla 5237 sayılı TCK.nun 54/4. maddesi uyarınca müsaderesi yerine TCK.nun 54/1. maddesi gereğince müsaderesine karar verilmesi yine müsadere ile yetinilmesi gerekirken yazılı şekilde "5607 Sayılı Yasanın 16. maddesi gereğince suça konu eşyanın bozulma ihtimali nazara alındığında kararın kesinleşmesinin beklenmeksizin anılan eşyanın tasfiyesine " de hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 18.04.2018 tarihinde oybirliğiyle karar verildi.
