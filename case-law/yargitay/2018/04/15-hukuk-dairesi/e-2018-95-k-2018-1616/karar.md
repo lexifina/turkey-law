@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/95 E. , 2018/1616 K.
+
+"İçtihat Metni"Davacı ... Hırd. İnş. Tem. Elk Nak. San. Tic. Ltd. Şti. ile davalı ... İnşaat Taahhüt Turizm San. ve Tic. A.Ş. arasındaki davadan dolayı ... 5. Asliye Ticaret Mahkemesince verilen 29.12.2015 gün ve 2007/600-2015/926 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Heyetçe incelenmesine gerek görüldüğünden;Tarafların iddialarının dayanağını teşkil eden delillerin değerlendirilebilmesini teminen taraflar arasında gerçekleştirilen 10.08.2006 tarihli sözleşmenin 7. maddesi uyarınca davacının, davadışı adi ortaklık ve TCDD’ye karşı üstlenilen tüm sözleşme gereklerinin TCDD ile imzalanan Ana Sözleşme kapsamında yerine getirileceği hususu dikkate alındığında, bahse konu ana sözleşmenin aslı ya da onaylı bir örneğinin tüm ekleri ile birlikte Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.04.2018 gününde oybirliğiyle karar verildi.
