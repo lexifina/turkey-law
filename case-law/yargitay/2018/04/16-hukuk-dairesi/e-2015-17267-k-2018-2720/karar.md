@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/17267 E. , 2018/2720 K.
+
+"İçtihat Metni" MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sonucu ... Mahallesi çalışma alanında bulunan 122 ada 20 parsel sayılı 170,57 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ölü olduğu tutanağın beyanlar hanesinde belirtilen ... adına tespit ve tescil edildikten sonra 30.09.2014 tarihinde hükmen davalı ... adına tescil edilmiştir. Davacılar ... ve arkadaşları irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli taşınmazın tapu kaydının iptali ile davacılar adına... Sulh Hukuk Mahkemesi'nin 2008/62 Esas sayılı veraset ilamındaki payları oranında tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalıdan alınmasına, 18.04.2018 gününde oybirliği ile karar verildi.
