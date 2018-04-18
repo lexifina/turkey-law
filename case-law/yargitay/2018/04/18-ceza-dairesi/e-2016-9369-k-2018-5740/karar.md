@@ -1,0 +1,14 @@
+18. Ceza Dairesi 2016/9369 E. , 2018/5740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İş yeri dokunulmazlığının ihlali
+HÜKÜM : Beraat
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ve suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 15.09.2015 tarih ve 2014/413 E., 2015/273 K. sayılı ilamında da belirtildiği üzere, kural olarak işyerleri; sahibi ya da çalışanlarının iznine ihtiyaç duyulmaksızın, zımni bir rızanın varlığı kabul edilerek herkesin girebileceği ve sunulan hizmeti alabileceği, lokanta, dükkân, mağaza, manav, kasap, alışveriş merkezi, tiyatro, kahvehane, hastane, banka şubesi, sinema, okul gibi yerlerdir. Belirtilen yerlere halka açık bulundukları sırada veya mesai saatleri içinde girilmesi suç teşkil etmeyecektir. Ancak girildikten sonra işyeri sahibi ya da çalışanların çıkılması konusundaki uyarılarına rağmen içeride kalınmaya devam edilmesi veya kapandıkları ya da çalışmaya ara verdikleri saatte, örneğin; öğle saatlerinde veya açılmadan önce girilmesi durumunda, işyeri dokunulmazlığının ihlali suçu oluşacaktır. Açık bir rızaya gerek duyulmaksızın girilmesi mutat olmayan şirket binası, doktorun muayenehanesi, avukatlık bürosu, işyerlerinin üretim yapılan atölyesi veya lokantaların mutfak kısmına girilmesi konusunda kural olarak işyeri sahibinin rızasının bulunmadığı varsayılır. Bu nedenle açık bir rıza bulunmadan söz konusu yerlere girilmesi, işyeri dokunulmazlığının ihlali suçunu oluşturabilecektir. Öte yandan işyerinin bir bölümünün sahibi veya çalışanları tarafından konut olarak kullanılması ve ilgililerin rızaları dışında belirtilen yerlere girilmesi ya da uyarılara rağmen çıkılmaması durumunda ise, işyeri dokunulmazlığının ihlali değil, konut dokunulmazlığının ihlali suçu oluşabilecektir.
+Bu doğrultuda; sanıkların, gece vakti sayılan bir zaman diliminde okula girerek, içerden bir takım malzemeleri çaldıkları somut olayda, belirli bir görevin ifa edilmesi nedeniyle okul binasının da diğer kamu binaları gibi TCK’nın 116/2. maddesi kapsamında iş yeri olarak değerlendirilmesi gerekmekte olup, suçun işlendiği saatte bu yerin açık bir rızaya gerek duyulmaksızın girilmesinin mutat olan yerler dışında kalan iş yerleri kapsamında bulunduğu ve sanıkların üzerlerine atılı suçun yasal unsurlarının oluştuğu gözetilmeden beraat kararı verilmesi,
+Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 18.04.2018 tarihinde oy birliği ile karar verildi.
