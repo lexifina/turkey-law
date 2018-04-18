@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/20894 E. , 2018/2729 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ... Mahallesi çalışma alanında bulunan temyize konu 291 ada 14 parsel sayılı 9.162,90 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacılar ... ve ... irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Yargılama sırasında ... ve arkadaşları, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine, ... ve ..., irsen intikal, kazandırıcı zamanaşımı zilyetliği ve tapu kaydına dayanarak davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davacılar ...ile müdahiller ... ve ...’ın davasının reddine, müdahiller ... ve arkadaşlarının davasının kabulüne, çekişmeli 291 ada 14 parsel sayılı taşınmazın isim ve payları belirtilmek suretiyle ... mirasçıları adına tesciline karar verilmiş; hüküm, ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 18.04.2018 gününde oybirliği ile karar verildi.
