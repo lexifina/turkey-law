@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3762 E. , 2018/2914 K.
+
+"İçtihat Metni"Kaçakçılık suçundan sanık ... hakkında yapılan yargılama sırasında; Küçükçekmece 11. Asliye Ceza Mahkemesiyle Kızıltepe 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kızıltepe 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 11. Asliye Ceza Mahkemesinin 28/11/2017 gün ve 2017/408 E. 2017/762 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/04/2018 tarihinde oybirliğiyle karar verildi.
