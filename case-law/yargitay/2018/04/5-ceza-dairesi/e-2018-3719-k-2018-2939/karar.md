@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3719 E. , 2018/2939 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortağı hakkında yapılan yargılama sırasında; Şanlıurfa 1. Ağır Ceza Mahkemesiyle Nazilli Nöbetçi Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Şanlıurfa 1. Ağır Ceza Mahkemesi tarafından Nazilli Nöbetçi Ağır Ceza Mahkemesine yetkisizlik kararı verildiği ancak bu mahkemeye dosya gönderilmeden Yargıtay'a gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık bulunmadığı anlaşılmakla, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/04/2018 tarihinde oybirliğiyle karar verildi.
