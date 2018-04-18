@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3722 E. , 2018/2942 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; Sivas 2. Asliye Ceza Mahkemesiyle Kandıra Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kandıra Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 2. Asliye Ceza Mahkemesinin 08/12/2017 gün ve 2017/417 E. 2017/613 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/04/2018 tarihinde oybirliğiyle karar verildi.
