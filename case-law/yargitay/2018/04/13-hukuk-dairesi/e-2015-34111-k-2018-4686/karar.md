@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2015/34111 E. , 2018/4686 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, avukat olduğunu, davalıya 01/01/2012 - 31/12/2012 tarihleri arasında avukatlık hizmeti verdiğini, sözleşme süresi içeresinde takip ettiği ... 2. Asliye Hukuk mahkemesinin 2011/645 E. 2012/494 K. sayılı dava dosyası ile ... 1. İcra Müdürlüğünün 2012/2101 nolu dosyasının vekalet ücretlerinin davalı yanca ödenmediğini, gerekçe olarak tahsilatın sözleşmenin bitiminden sonra yapıldığının ileri sürüldüğünü, oysa ki işi almakla avukatın ücrete hak kazandığını iddia ederek fazlaya ilşkin hakları saklı kalmak kaydıyla bu iki dosya için 1/3 oranındaki alacağı olan 14.420,00 TL'nin tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dava tarihinde yürürlükte bulunan 6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi, bu Kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+Bir hukuki işlemin sadece 6502 Sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Eldeki davada, davacı, avukat olduğunu ve davalı üniversitenin hak ettiği karşıyan vekalet ücretini ödemediğini iddia ederek eldeki davayı açmıştır. Somut uyuşmazlıkta davacı mesleki faaliyetinden kaynaklanan ücret talep etmekte olup, davacı da davalı tüzelkişi üniversite de Tüketicinin Korunması Hakkında Kanun'da tanımı yapılan tüketici kapsamında olmadığından, taraflar arasındaki ilişkinin 6502 sayılı yasa kapsamı dışında kaldığı anlaşılmaktadır. Taraflar arasındaki uyuşmazlık, Tüketicinin Korunması Hakkındaki Kanun kapsamı dışında kaldığına göre davaya bakma hususunda genel mahkemeler görevlidir. Eldeki davada Tüketicinin Korunması Hakkındaki Kanun kapsamında bulunmadığından mahkemenin ara karar ile davaya Asliye Hukuk Mahkemesi Sıfatı ile bakılmasına karar vererek yargılamaya devam etmesi ve hasıl olacak sonuca uygun karar vermesi gerekir. Mahkemenin değinilen bu yönü gözardı ederek yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 18/04/2018 gününde oybirliğiyle karar verildi.
