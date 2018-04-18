@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2133 E. , 2018/790 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “kamulaştırmasız el atma nedeniyle tazminat” davasından dolayı, bozma kararı üzerine direnme yoluyla İstanbul Anadolu 2. Asliye Hukuk Mahkemesince verilen 12.09.2013 gün ve 2013/294 E., 2013/320 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 22.06.2016 gün ve 2016/5-1121 E., 2016/837 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacılar vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu kararında yer alan açıklamalara göre, 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 9,40 TL harcın karar düzeltme talep edenden alınmasına, 18.04.2018 gününde oy birliği ile kesin olarak karar verildi.
