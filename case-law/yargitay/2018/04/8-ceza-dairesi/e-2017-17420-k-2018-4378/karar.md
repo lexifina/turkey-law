@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/17420 E. , 2018/4378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Bozma üzerine; mahkemece, kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan, katılan vekilinin, suçun sübutuna yönelik yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 18.04.2018 gününde oybirliğiyle karar verildi.
