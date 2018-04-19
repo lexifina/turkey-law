@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/5372 E. , 2018/4641 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile; TCK'nın 179/3-2, 62/1, 53/1-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 179/3-2, 62/1. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Eskişehir (Kapatılan) 5. Sulh Ceza Mahkemesi'nin 25/12/2012 tarihli ve 2012/850-2012/1155 sayılı kararının, 28.01.2013 tarihinde kesinleşmesini müteakip sanığın deneme süresi içerisinde 20.09.2014 tarihinde, “Trafik Güvenliğini Tehlikeye Sokma” suçunu işlediği ve Eskişehir 10. Asliye Ceza Mahkemesi’nin 16.01.2015 tarih ve 2014/760-2015/42 sayılı kararı ile bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 12.02.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair dosya incelendi;
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın eksik soruşturmaya, hapis cezasının para cezasına çevrilmemesine, hükmün açıklanmasının geri bırakılmamasına, kararın yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 19.04.2018 tarihinde oybirliğiyle karar verildi.
