@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2015/16598 E. , 2018/3737 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1..... adlarına Av. ... 3-... 4-... aralarındaki dava hakkında .... 2. İş Mahkemesinden verilen 26/12/2014 günlü ve 2013/50 E. - 2014/496 K. sayılı hükmün, davacı Kurum ile davalılarda....ve .....ve ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+1- 19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanunun 3. maddesi ile değişik 7201 sayılı Tebligat Kanunu’nun 10/2. maddesine göre “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.”; Yine, 6099 sayılı Kanunun 5. maddesi ile 7201 sayılı Kanunun 21. maddesine eklenen ikinci fıkrasına göre,“Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.” düzenlemelerine yer verilmiştir.
+Tüm bu düzenlemeler gözetildiğinde, artık, adres kayıt sisteminde yazılı adresi bulunanlara, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, adres kayıt sisteminde yazılı adresine, 21. maddenin ikinci fıkrasına göre tebliğ yapılması gerekecektir.
+Yukarıda anlatılanlar çerçevesinde hükmün davalılardan ...’ya usulüne uygun tebliğ edilmediği anlaşılmakla; öncelikle adı geçenin kayıtlı Mernis adresi tespit edilmeli, gıyabi hükmün şahsın Mernis sisteminde kayıtlı görünen adresine ilgili mevzuat hükümleri uyarınca usule uygun bir şekilde tebliğ edilmelidir.
+2- Hükmü davalılardan ... adına temyiz ettiği görülen davalı vekilinin temyiz tarihi itibariyle, usulüne uygun olarak düzenlenmiş vekaletnamesinin bu dosyaya eklendikten ve açıklanan tüm eksiklikler giderildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderildikten sonra incelenmesine, 19/04/2018 gününde oybirliğiyle karar verildi.
+
+....
