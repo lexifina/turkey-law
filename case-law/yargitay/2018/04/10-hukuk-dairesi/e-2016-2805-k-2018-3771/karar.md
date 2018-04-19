@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2016/2805 E. , 2018/3771 K.
+
+"İçtihat Metni"....
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ile davalı avukatları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+02.11.2005 günü davalı işyerinde eski klimaların yerinden kaldırılarak, yerine yeni klimaların montajının yapılması için eski klima santralinin bulunduğu bölümdeki duvarların kırılması gerektiği, yıkım esnasında duvar yıkım ekibinde çalışan sigortalının üzerine duvar bloğunun düşmesi sonucu sürekli iş göremezliğe uğraması nedeniyle oluşan davacı Kurum zararının davalı işverenden rücuan tahsili için 506 sayılı Kanunun 10. ve 26. maddelerine dayalı işbu davanın açıldığı anlaşılmakta olup mahkemece yapılan yargılamada, kazanın oluşumunda davalı işveren....... % 70, sigortalının % 30 oranında kusurlu olduğu yönünde düzenlenen bilirkişi raporları esas alınarak, %85 kusur oranı karşılığı istem kısmen hüküm altına alınmıştır.
+Davanın yasal dayanaklarından olan 506 sayılı Kanunun 9. maddesinde, işverenin, çalıştıracağı kimseleri, işe başlatmadan önce işe giriş bildirgeleriyle Kuruma doğrudan bildirmekle veya bu belgeleri iadeli-taahhütlü olarak göndermekle yükümlü olduğu, inşaat işyerlerinde işe başlatılacak kimseler için işe başlatıldığı gün Kuruma veya iadeli-taahhütlü olarak postaya verilen işe giriş bildirgeleri ile Kuruma ilk defa işyeri bildirgesi verilen işyerlerinde işe alınan işçiler için en geç 1 ay içinde Kuruma verilen veya iadeli-taahhütlü olarak gönderilen işe giriş bildirgelerinin de süresi içinde verilmiş sayılacağı belirtilmiş, 10. maddesinde, sigortalı çalıştırılmaya başlandığının süresi içinde Kuruma bildirilmemesi durumunda bildirgenin sonradan verildiği veya sigortalı çalıştırıldığının Kurumca saptandığı tarihten önce gerçekleşen iş kazası, meslek hastalığı, hastalık ve analık hallerinde ilgililerin sigorta yardımlarının Kurumca sağlanacağı, ancak, belirtilen sigorta olayları için Kurumca
+./..
+
+yapılan ve ilerde yapılması gerekli bulunan her türlü giderlerin tutarı ile gelir bağlanırsa bu gelirlerin hesap edilecek sermaye değerleri tutarının, 26. maddede yazılı sorumluluk halleri aranmaksızın işverene ayrıca ödettirileceği açıklanmıştır.
+Bu tür rücu davalarında 506 sayılı Kanunun 26. maddesi ile birlikte 10. maddesinin de uygulanması gerektiğinde, maddedeki “26. maddede yazılı sorumluluk halleri aranmaksızın” ibarelerinden yola çıkılıp gelir ve giderlerin tümü üzerinden 818 sayılı Borçlar Kanununun 43. ve 44. (6098 sayılı Türk Borçlar Kanununun 51-52.) maddeleri gereğince sigortalının kusurunun yarısından az olmamak üzere hakkaniyet indirimi yapılarak işverenin sorumlu tutulacağı tutarlar belirlenmelidir.
+Bu kapsamda mahkemece 506 sayılı Yasanın 10. maddesi yönünden Kuruma ilk defa işyeri bildirgesi verilen işyerlerinde işe alınan işçiler için en geç 1 ay içinde Kuruma verilen veya iadeli-taahhütlü olarak gönderilen işe giriş bildirgelerinin de süresi içinde verilmiş sayılacağı belirtilmiş olup, kazaya konu işin yeni tescil olup olmadığı araştırılmadan ve değerlendirilmeden karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum ve davalı avukatlarının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 19.04.2018 gününde oybirliğiyle karar verildi.
+
+.....
