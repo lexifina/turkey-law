@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2016/1065",
+  "karar_no": "2018/414",
+  "decision_date": "2018-04-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=404095800",
+  "source_id": "404095800",
+  "source_sha256": "c76c9db5f58cb0f99cec468e850df2edd72118a492e2a5e6be4331ed287c7dac",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:404095800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
