@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/13843 E. , 2018/4855 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliği nedeniyle davanın reddine dair verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, avukat olduğunu, davalı tarafından verilen vekaletnameye istinaden davalının alacağının tahsili amacıyla .... 3.İcra Müdürlüğü’nün 2014/3500 E.sayılı dosyası ile icra takibi başlatıldığını, vekil olarak üzerine düşen tüm yükümlülükleri eksiksiz olarak yerine getirmekte iken haber verilmeden ve muvafakati alınmadan davalının vekili sıfatıyla dosyaya başka bir avukatın vekaletname sunduğunu, davalıya ihtarname göndererek muvafakati olmadığını bildirerek vekalet ücretinin tamamının ödenmesi ihtar edilmesine rağmen ödeme yapılmaması üzerine vekalet ücretinin tahsili amacıyla başlatılan icra takibinin davalının itirazı üzerine durduğunu ileri sürerek itirazın iptali ile takibin devamına, davalı aleyhine icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, Tüketici Mahkemeleri’ne görevsizlik kararı verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3.maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi, bu kanunun uygulanması ile ilgili her türlü ihtilafa Tüketici Mahkemelerinde bakılacağını öngörmüştür.
+Bir hukuki işlemin sadece 6502 sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın Tüketici Mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Eldeki davada davacı avukat, vekalet ücreti alacağının tahsili amacıyla başlatılan takibe vaki itirazın iptalini istemiştir. Vekalet ücreti alacağına konu .... 3.İcra Müdürlüğü’nün 2014/3500 E.sayılı dosyası incelendiğinde, davalının ticari şirketten alacağına kefil olan dava dışı borçlular aleyhine icra takibi başlatıldığı anlaşılmaktadır. Bu durumda davalı 6502 sayılı yasada tanımlanan tüketici vasfını taşımadığından taraflar arasındaki ilişkinin 6502 sayılı yasa kapsamı dışında kaldığı anlaşılmaktadır. Taraflar arasındaki uyuşmazlık, Tüketicinin Korunması Hakkındaki Kanun kapsamı dışında kaldığına göre davaya bakma hususunda genel mahkemeler görevlidir. O halde, mahkemece, işin esasına girilerek sonucuna uygun bir karar verilmesi gerekirken, yazılı şekilde Tüketici Mahkemesi’ne görevsizlik kararı verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-3 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 19/04/2018 gününde oybirliğiyle karar verildi.
