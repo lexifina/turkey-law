@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/29678 E. , 2018/3391 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlular aleyhine ipoteğin paraya çevrilmesi yoluyla takibe girişildiği, ipotekli taşınmaz maliki ...’nin, icra mahkemesine başvurusunda, ipoteğe konu alacak bedelinin ödemesine rağmen ipoteğin fekki taleplerinin icra müdürlüğünce reddine karar verildiğini belirterek icra müdürlüğü işleminin iptalini talep ettiği; mahkemece, üst sınır (limit) ipoteği mevcut olduğundan bahisle şikayetin reddine karar verildiği görülmektedir.
+İpotek senetleri, genel itibariyle ya kesin bir borcun (kesin borç ipoteği) ya da ileride gerçekleşmesi muhtemel bir borcun (limit, teminat veya üst sınır ipoteği) teminat altına alınması amacıyla tesis edilir. Alacağın tahsili amacıyla tesis edilen ipoteğin paraya çevrilmesi yolu ile takip yapılıp alacağın tahsili halinde ipotek akdi de sona erer. Borçlu, dosyanın infazından sonra ipotek kaydının terkini için tapu idaresine yazı yazılmasını icra müdürlüğünden isteyebilir.
+Somut olayda icra müdürlüğünün 03.06.2014 tarihli yazısı ile dosya alacağının tamamının ödendiği bildirilmiştir.
+Bu durumda, cebri icra yoluyla ipoteğe konu borç bedeli tahsil edildiğinden mahkemece, şikayetin kabülüne karar verilmesi gerekirken yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/04/2018 gününde oybirliğiyle karar verildi
