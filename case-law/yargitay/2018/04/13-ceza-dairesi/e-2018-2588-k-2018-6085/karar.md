@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2018/2588 E. , 2018/6085 K.
+
+"İçtihat Metni"KANUN YARARINA BOZMA
+
+Nitelikli hırsızlık ve mala zarar verme suçlarından sanık ...'ın 5237 sayılı Türk Ceza Kanunu'nun 142/1-e, 143 ve 151. maddeleri gereğince 4 yıl 6 ay ve 8 ay hapis cezaları ile cezalandırılmasına dair Çorlu 3. Asliye Ceza Mahkemesinin 30/04/2013 tarihli ve 2012/140 esas, 2013/252 sayılı kararına karşı, Adalet Bakanlığı'nın 03.04.2018 gün ve 94660652-105-59-1728-2018-Kyb sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığı'nın 10.04.2018 gün ve 2018/29842 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+
+Dosya kapsamına göre; sanığın tornavida ile katılana ait aracın ön kapısını açarak aracın kontak vidalarını söktükten sonra, kontak anahtar yerini kırıp, aracı düz kontak yapmak suretiyle üzerine atılı mala zarar verme suçunu işlediği iddia edilmiş ve mahkemece de bu suçtan mahkûmiyetine karar verilmiş ise de, hırsızlık suçunun konusunu oluşturan eşyaya, bu suçu işlemek amacıyla zarar verme eyleminin bir bütün olarak hırsızlık suçunu oluşturduğu, sanığın hırsızlık kastının suça konu aracın mülkiyetine yönelik olduğu, söz konusu araca zarar verilmesine yönelik eylemin ayrıca cezalandırılamayacağı gözetilmeden, mala zarar verme suçundan açılan kamu davasında sanığın beraati yerine, yazılı şekilde mahkûmiyetine karar verilmesinde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+
+Sanığın katılana ait kapıları kilitli aracın ön kapısını tornavida ile açarak aracın kontak vidalarını söktükten sonra, kontak anahtar yerini kırıp, aracı düz kontak yaparak çaldığı şeklinde gerçekleşen olayda; sanığın hırsızlık suçunun yanında mala zarar verme suçundan da mahkumiyetine karar verilmiş ise de; hırsızlık suçunun konusunu çalınmak istenen aracın kendisinin oluşturması durumunda, malın çalınması sırasında araca verilen zarardan dolayı ayrıca mala zarar verme suçundan ceza verilemeyeceği, bu nedenle sanığın suça konu aracı çalmak amacıyla araca zarar vermesi eyleminin suç oluşturmayacağı gözetilmeden yazılı şekilde mala zarar verme suçundan mahkumiyetine karar verilmesi nedeniyle kanun yararına bozma istemi yerinde görüldüğünden KABULÜ ile, Çorlu 3. Asliye Ceza Mahkemesinin 30/04/2013 tarihli ve 2012/140 esas, 2013/252 karar sayılı kararın, 5271 sayılı CMK’nın 309. maddesinin 3. fıkrası uyarınca BOZULMASINA, aynı maddenin 4. fıkra (d) bendinin verdiği yetkiyle, unsurları oluşmayan mala zarar verme suçundan sanık ...'ın BERAATİNE, tayin olunan cezanın çektirilmemesine, 19/04/2018 tarihinde oybirliğiyle karar verildi.
