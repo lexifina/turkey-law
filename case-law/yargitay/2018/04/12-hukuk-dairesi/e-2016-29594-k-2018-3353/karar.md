@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2016/29594 E. , 2018/3353 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından başlatılan bonoya dayalı kambiyo senetlerine mahsuz haciz yolu ile takipte borçlunun, zamanaşımı şikayetinin reddine dair kararı, şikayet tarihi itibariyle takip konusu alacağın ulaştığı değer dikkate alındığında, mahkeme kararının İİK'nun 363. maddesi uyarınca temyizi kabil kararlardan olduğu anlaşılmakla, temyiz talebinin reddine ilişkin ... . İcra Hukuk Mahkemesi’nin 17.06.2016 tarih ve 2016/154 E. - 2016/349 K. sayılı ek kararın kaldırılmasına oybirliği ile karar verildikten sonra, ... . İcra Hukuk Mahkemesi’nin 02.05.2016 tarih ve 2016/154 E., 2016/349 K sayılı kararına yönelik temyiz isteminin incelemesine geçildi;
+Karar temyiz edene 06.06.2016 tarihinde tebliğ edildiği halde temyiz dilekçesi belirli süre geçirildikten sonra, 17.06.2016 tarihinde verilip kaydettirilmiştir. Süre aşımı bakımından temyiz dilekçesinin (REDDİNE), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19.04.2018 gününde oybirliğiyle karar verildi.
