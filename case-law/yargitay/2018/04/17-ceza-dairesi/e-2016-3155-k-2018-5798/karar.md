@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2016/3155 E. , 2018/5798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali,
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Olay günü, müştekilerin çocuklarının bakıcısı olan ... ... ve eşi ..., müştekilerin çocuğunu okuldan alıp eve geldiklerinde kapının açık olmasınından şüphelenmiş, ... kapının önünde beklemiş, ... ... eve girip, içeriyi kontrol ederken banyoya saklanmış sanık ... ... ile hakkında ayırma kararı verilen ve açık kimliği tespit edilemeyen bir kadını görmüş, eve gelenleri fark eden sanık ve kimliği tespit edilemeyen şüpheli kadın, yanlarında müştekilerin evinden çaldıkları eşyalar olduğu halde, müştekilerin evinden kaçmaya çalışmışlar, bu sırada kendilerine engel olmaya çalışan tanık ... ... sanık ...'in eliyle ittiği, kapıda ... ile karşılaştığı, ...'ı itekleyerek düşürdüğü, bu esnada ...'ın dizinde sıyrıklar meydana geldiği, olay sırasında suça konu olan ve müşteki ... ... duruşmadaki beyanınına göre 3.000,00 TL değerindeki eşyanın sanık ...'in üzerinde olması nedeniyle bu eşyaları götürebilmek için olay mahallinde bulunanlara cebir kullandığı anlaşıldığından, eylemin bütünüyle yağma suçunu oluşturup oluşturmadığına ilişkin kanıtları tartışma ve değerlendirmenin üst dereceli Ağır Ceza Mahkemesi'ne ait olduğu gözetilip, görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı biçimde hüküm kurulması,
+Kabule göre de;
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ... temyiz nedeni bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. maddesi aracılığı ile 1412 sayılı CMUK’nun 326/son maddesi uyarınca kazanılmış hakkın korunmasına, 19.04.2018 tarihinde oybirliğiyle karar verildi.
