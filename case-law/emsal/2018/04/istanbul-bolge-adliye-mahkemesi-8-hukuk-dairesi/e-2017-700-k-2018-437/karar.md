@@ -1,0 +1,32 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+8. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F MAHKEMESİ K A R A R I
+DOSYA NO : 2017/700
+KARAR NO : 2018/437
+İNCELENEN KARARIN
+MAHKEMESİ : İstanbul Anadolu 6. Asliye Ticaret Mahkemesi
+TARİHİ : 22/09/2016
+NUMARASI : 2016/3165 E.- 2016/3165 K.
+DAVANIN KONUSU : Hakem Kararının Tebliğe Çıkarılması / Saklanması
+İSTİNAF KARAR TARİHİ: 19/04/2018
+Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına karşı, istinaf yasa yoluna başvurulması üzerine yapılan inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili Sigorta Tahkim Komisyonuna sunduğu dava dilekçesi ile; 26/05/2012 tarihinde ...'nin sevk ve idaresindeki ... plakalı aracın direksiyon hakimiyetini kaybetmesi sonucu meydana gelen trafik kazasında araçta yolcu konumunda bulunan davacının yaralandığını ve sakat kaldığını, kazanın meydana gelmesinde sürücü ....'nin tam kusurlu olduğunu, Niğde Devlet Hastanesinin 07/05/2015 tarihli Engelli Sağlık Kurulu Raporu ile davacının özür oranın %24 olarak belirlendiğini, davalı ... şirketine yapılan başvurudan bir sonuç alınamadığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 16.000,00-TL. maddi tazminatın davalı ... şirketinden tahsiline karar verilmesini talep etmiş, 02/05/2016 tarihli ıslah dilekçesi ile talebin 92.264,00-TL'ye yükseltmiştir.
+Davalı ... şirketi vekili cevap dilekçesi ile; talebin teminat dışı olduğunu istiap haddi fazlası 8 yolcunun kamyona binmiş olduğunu, sürücü ...'nin 303.49 promil alkollü olduğunu, davacının tüm bu hususları bilmesine rağmen araca binmesi nedeniyle asli kusurlu bulunduğunu, tazminat talep etme hakkının bulunmadığını, talebin reddine karar verilmesi gerektiğini, tazminata hükmedilmesi gerektiği düşünülürse davacının alkollü olduğunu bildiği sürücünün aracına binmesi, yolcu taşınmasına izin verilmeyen kasada yolculuk etmesi ve araçta istiap haddini aşılması nedeniyle tazminat miktarından müterafik kusur nedeniyle indirim yapılması gerektiği belirterek talebin reddine karar verilmesini istemiştir.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince; meydana gelen kazada araç sürücüsü ...nin tam kusurlu olduğu, davacının kusursuz olduğu, davacıdaki maluliyet oranının Niğde Devlet Hastanesinin 07/05/2015 tarihli raporu ile %24 olarak belirlendiği, istiap haddi aşımı ile sigortalı araç sürücüsünün 303,49 promil alkollü olması hususunun araçtaki yolcular tarafından bilinmemesinin mümkün olmaması nedeniyle, tazminattan %30 oranda müterafik kusur indirimi yapılması gerektiği, taşımanın hatır taşıması olduğuna ilişkin dosyada bir delil bulunmaması nedeniyle, hatır taşıması indirimi yapılmaması gerektiği kabul edilerek davacının talebinin kısmen kabulüne, 64.584,80-TL. maluliyet tazminatının davalı ... şirketinden tahsiline, fazlaya ilişkin talebin reddine karar verilmiş, karara karşı davalı ... şirketi vekilince yapılan itiraz üzerine, itiraz hakem heyetince, itirazın reddine karar verilmiş, karara karşı davalı ... şirketi vekilince süresi içerisinde istinaf yoluna başvurulmuştur.
+Davalı ... şirketi vekilinin istinaf sebepleri; sürücünün alkollü olması ve istiap haddi aşılarak taşıma yapılması nedeniyle yapılan müterafik kusur indiriminin az olduğu, hakkaniyete uygun olmadığı, olayda hatır taşıması olmasına rağmen hatır taşıması indiriminin yapılmamasının doğru olmadığı, maluliyet tespitinin usule uygun olarak yapılmadığı hususlarına ilişkindir.
+Dava, trafik kazası nedeniyle maluliyet tazminatı talebine ilişkin bulunmaktadır.
+Sigorta Tahkim Komisyonunca Niğde Devlet Hastanesinin 07/05/2015 tarihli Engelli Sağlık Kurulu Raporu hükme esas alınmıştır. Davalı ... şirketi vekili cevap dilekçesinde, davacı tarafça sunulan maluliyet raporuna herhangi bir itirazda bulunmadığı gibi hesap bilirkişisi tarafından rapor düzenlenip kendisine tebliğ edildikten sonra verilen kesin süre içerisinde de söz konusu rapora bir itirazda bulunmamıştır. Yargılamanın tahkim yargılaması oluşu da dikkate alındığında tahkim komisyonunca davacı tarafça sunulan maluliyet raporunun hükme esas alınarak karar verilmesinde usul ve yasaya aykırılık bulunmamaktadır.
+Kaza sonrasında sanık ... hakkında Niğde Ağır Ceza Mahkemesi'nin 2013/8 Esas sayılı dosyası ile açılan ceza davasındaki müşteki ve tanık beyanlarından, davacı ... ile kazaya sebep olan...'nin hala-dayı çocukları olduğu, yine kazada yaralanan diğer kişilerin de aile fertlerinden olduğu anlaşılmaktadır. Aile fertlerinin taşınmasında hatır taşıması söz konusu olmayıp, hatır taşıması indirimi yapılmadan karar verilmesinde bir isabetsizlik bulunmamaktadır.
+Dosya kapsamı ile kazaya sebebiyet veren sürücü ...'nin 303,49 promil alkollü olduğu, yine kamyon niteliğindeki araçta istiap haddi aşılarak 8 yolcunun bulunduğu açıktır. Sürücü ...'nin sevk ve idaresindeki araçta davacı ve kazada yaralanan diğer şahıslar Niğde ili Çiftlik ilçesi Divarlı Kasabası'ndan Kömürcü Köyü'ne gitmektedirler. Olayın kırsal kesimde meydana gelmesi zarar görenin köyde oturuyor olması, söz konusu bölge dikkate alındığında bu tür taşımanın olağan sayılması karşısında tahkim komisyonunca araç sürücüsünün alkollü oluşu ve istiap haddi aşılmak suretiyle taşıma yapılması nedeniyle %30 oranında müterafik kusur indirimi yapılmış olması makul bulunmaktadır.
+Tüm bu nedenlerle davalı ... şirketi vekilinin istinaf talebinin HMK. 353/1-b/1 maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
+HÜKÜM: Gerekçe uyarınca;
+1-Usul ve esas yönünden hukuka uygun bulunan 21/08/2016 tarih ve 2016/İ.1809-2016/İHK-2149 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik olarak davalı ... A. Ş. vekili tarafından yapılan istinaf başvurusunun HMK. 353/1-b/1 maddesi gereğince ESASTAN REDDİNE,
+2-İstinaf yasa yoluna başvuran davalı tarafından peşin olarak yatırılan 143,50-TL başvurma harcından, alınması gereken 85,70-TL başvurma harcının düşümü ile kalan 57,80-TL başvurma harcı ile, alınan 29,20-TL maktu istinaf karar ve ilam harcının talebi halinde kendisine İADESİNE,
+3-İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına,
+4-Davalı tarafından istinaf aşamasında yapılan giderlerin kendi üzerinde bırakılmasına,
+Dosya üzerinde yapılan inceleme sonucunda, 20/7/2017 tarih ve 7035 sayılı Kanunun 31 inci maddesiyle değişik HMK. m. 361/1. hükmü gereğince, kararın tebliğinden itibaren 2 hafta içerisinde Yargıtay'a temyiz başvurusunda bulunma yolu açık olmak üzere, oy birliğiyle karar verildi.
+19/04/2018.
