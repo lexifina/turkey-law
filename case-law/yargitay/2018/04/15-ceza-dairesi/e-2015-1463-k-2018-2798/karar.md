@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/1463 E. , 2018/2798 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+PTT Genel Müdürlüğü'nün Afyonkarahisar – İstanbul hattındaki taşıma işi için.... Turizm isimli şirket ile sözleşmesinin bulunduğu, sanığın da bu hatta ...Turizm isimli şirkete bağlı posta taşıma mutemedi olarak görev yaptığı, katılan ....'ın suça konu Türkiye Halk Bankası....Şubesi'ne ait 31/01/2008 keşide tarihli, 1.500,00 TL bedeli çeki keşide ederek alacaklısı olan ....Oyuncak Ltd.Şti'ye acele posta servisi ile gönderdiği, sanığın, söz konusu çeki posta torbasından çıkartıp mal edindiğinin iddia edildiği olayda; sanığın yargılamaya konu postaları İstanbul Avrupa Yakası Posta İşleme Merkezi'ne teslim ettiğine dair beyanı ile her ne kadar suça konu çekin sanığın zimmetindeyken kaybolduğuna dair Afyonkarahisar PTT Başmüdürlüğü'nün 02.02.2009 tarihli yazısı dosya içerisindeyse de aynı kurumun 20.11.2007 tarihli yazısında da söz konusu çekin 19.10.2007 tarihinde İstanbul Avrupa Yakası Posta İşleme Merkezi tarafından teslim alındığı fakat alıcısına teslim edildiğine dair kaydın bulunmadığı hususunda sanığın savunmasını doğrulayan yazısı karşısında sanığın üzerine atılı suçu işlediğine dair mahkûmiyetine yeter, her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediği gerekçesine dayanan beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanın yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 19/04/2018 tarihinde oybirliği ile karar verildi.
