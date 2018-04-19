@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/6392 E. , 2018/3189 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl davada davacılar ... ve ... vekilleri Avukat ... tarafından, davalı ... aleyhine 28/07/2011 gününde verilen dilekçe ile haksız fiil nedeniyle maddi tazminat, birleşen davada davacılar ... ve diğerleri vekili Avukat ... ve Avukat ... tarafından, davalılar ... ve ... aleyhine 15/08/2011 gününde verilen dilekçe ile haksız fiil nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davanın kısmen kabulüne dair verilen 24/12/2015 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının 35,90 TL'sinin ... ve ...'ya, 906,00 TL'sinin ...'ya, 35,90 TL'sinin de ..., ... ve ...'ya yükletilmesine, peşin alınan harçların bundan mahsubuna 19/04/2018 gününde oybirliğiyle karar verildi.
