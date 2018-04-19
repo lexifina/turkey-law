@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/667 E. , 2018/1658 K.
+
+"İçtihat Metni"İhtiyati haciz kararına itiraz eden ... ile ihtiyati haciz kararı isteyen ... arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 03.02.2015 (Ek karar) gün ve 2015/8 Değişik iş-2015/8 Karar sayılı hükmü bozan 23. Hukuk Dairesinin 08.09.2015 gün ve 2015/6302-2015/5704 sayılı ilâmı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Her ne kadar karar düzeltme talebinde bulunulmuş ise de; İİK 257 ve uygulanması gereken 1086 sayılı HUMK 440. maddesi gereğince ihtiyati hacizle ilgili temyiz üzerine verilen bozma ilâmlarına karşı karar düzeltme talebinde bulunulamayacağından, karar düzeltme isteminin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, 19.04.2018 gününde oybirliğiyle karar verildi.
