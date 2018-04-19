@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/15856 E. , 2018/2750 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosyada, çekişmeli 113 ada 2, 5; 114 ada 1, 2; 115 ada 1, 5, 7, 8, 19, 36, 38, 40; 120 ada 2, 4, 7, 10; 124 ada 1, 5, 6, 7, 8, 14, 17, 18, 23, 30, 40, 42, 43, 45, 51, 55, 57, 59, 60, 86, 87; 129 ada 4; 131 ada 16, 18, 21, 23; 133 ada 1; 136 ada 2; 139 ada 9, 10, 15, 22; 140 ada 3, 4, 7; 143 ada 1, 26; 146 ada 1, 3, 4, 5, 18; 148 ada 1, 2; 149 ada 6, 13, 38, 43 ve 150 ada 9 parsel sayılı taşınmazlara ait ... tutanak asılları bulunmamaktadır. ... davalarında, tutanak aslının dosyada bulunması zorunludur. Bu nedenle tutanak asıllarının, ekleri ve dayanakları ile birlikte bulundukları yerden getirtilerek dosya içine konulması, aynı parseller hakkında ... Mahkemesinde başka bir dava olup olmadığı araştırılarak var ise dava dosyası ya da dosyalarının aslının bulundukları yerlerden getirilerek dosya arasına konulması; yok ise durumun düzenlenecek tutanak ile bildirilmesi;
+2- Bir kısım taşınmazların dava konusu olduğu anlaşılan ... Mahkemesinin 2013/7 Esas sayılı dava dosyasının aslının, dosya içine konulması ve bu işlemler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 19.04.2018 gününde oybirliğiyle karar verildi.
