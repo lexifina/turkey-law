@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2016/16665 E. , 2018/4897 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı yüklenici şirket ile imzalanan hizmet alım sözleşmesi kapsamında davalı şirket nezdinde çalışan dava dışı işçi tarafından İş Mahkemeleri’nde açılan davalar ve bu davalarda hükmedilen kısma yönelik başlatılan icra takipleri sonucu ödeme yapıldığını, yapılan bu ödemelerin davalı yüklenici şirketin sorumluluğunda olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla dava dışı işçiye ödenen 6.205,84 TL’nın ödeme tarihlerinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş; ıslahla talep sonucunu 8.457,18 TL’na yükseltmiştir.
+Davalı, cevap dilekçesi vermemiş, duruşmalara katılmamıştır.
+Mahkemece, davanın kabulü ile 6.205,84 TL’nın ödeme tarihlerinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-6100 sayılı HMK.nun 294.maddesi gereğince mahkeme, yargılamanın sona erdiği duruşmada hükmü vererek tefhim eder. Hükmün tefhimi her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Zorunlu nedenlerle sadece hüküm sonucunun tefhim edildiği hallerde, gerekçeli kararın tefhim tarihinden başlayarak bir ay içinde yazılması gerekir. HMK.nun 297/2 maddesi gereğince hükmün sonuç kısmında taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir. HMK.nun 298/2 maddesi gereğince de gerekçeli karar, tefhim edilen hüküm sonucuna aykırı olamaz. Esasen kısa kararı yazıp, tefhim etmekle davadan elini çekmiş olan hakimin artık bu kararını değiştirmesine yasal olanak da yoktur. Kısa kararla gerekçeli kararın birbirinden farklı olması yargılamanın aleniyeti, kararların alenen tefhim olunmasına ilişkin Anayasanın 141. maddesi ile HMK.nun yukarıda değinilen buyurucu nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca, bu husus kamu düzeni ile ilgili olup, gözetilmesi yasa ile hakime yükletilmiş bir görevdir.
+Somut olayda, mahkemece hüküm kurulurken kısa kararda “davanın kabulü ile 6.205,84 TL’nın ödeme tarihlerinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine,’’ şeklinde hüküm kurulmasına rağmen, gerekçeli kararda “davacı tarafından toplam ödeme yapılan miktarın 8.457,18 TL olmasına rağmen davanın tümünün kabulüne karar verilmiş ise de, kısa kararda miktarın yanlış yazıldığı’’ denilmiş olması, az yukarıda açıklanan kısa kararla gerekçeli kararın birbirine uygun olması gerektiğine ilişkin ilke ve yasa hükümlerine aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davacının sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, (2) nolu bentte yazılı nedenlerle davacının sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 19/04/2018 gününde oybirliğiyle karar verildi.
