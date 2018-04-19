@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2016/5434 E. , 2018/1647 K.
+
+"İçtihat Metni"Davacı ... İnş. San. Tic. Ltd. Şti. adına iflas idaresi ile davalı ... Züccaciye ve İnş. Taah. İşleri ... ve müdahil ... inş. San. Tur. ve Tic. Ltd. Şti. arasındaki davadan dolayı... 13. Asliye Ticaret Mahkemesince verilen 15.05.2014 gün ve 2013/120-2014/144 sayılı hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yerel mahkeme kararı davaya müdahil olan müflis... İnş. San. Tur. ve Tic. Ltd. Şti. vekili tarafından temyiz edilmiş ise de, adı geçen şirket iflas etmiş olup dava, iflas idaresi tarafından açıldığı ve halen iflas halinin devam ettiği, iflasın açılması ile müflis şirketin taraf ehliyeti (medeni hakları kullanma ehliyeti) kalktığından temyiz eden müflis şirketin taraf ehliyeti yokluğu sebebiyle temyiz dilekçesinin REDDİNE, ödediği temyiz peşin ve Yargıtay başvurma harçlarının istek halinde temyiz eden davacıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 19.04.2018 gününde oybirliğiyle karar verildi.
