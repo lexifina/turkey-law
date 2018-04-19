@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/3129 E. , 2018/3742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+1- Ayrıntıları Yargıtay Ceza Genel Kurulunun 18.11.2014 gün ve 2013/830 esas, 2014/502 karar sayılı ilamında da belirtildiği üzere CMK'nın 231/11. maddesine göre hükmün açıklanmasına dair kararda; Türkiye Cumhuriyeti Anayasası'nın 141/3, CMK'nın 34 ve 230. maddeleri uyarınca hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin yazılması, kanıtların tartışılarak değerlendirilmesi, hükme esas alınan ve reddedilen kanıtlar ile mahkemece ulaşılan kanaatin, sanığın suç oluşturduğu veya oluşturmadığı sabit görülen fiilin belirtilmesi ve bu fiilin nitelendirilmesinin yapılması suretiyle bir hüküm kurulması gerekirken, atılı mühür bozma suçu yönünden gerekçesiz hüküm kurulması,
+2-5271 sayılı CMK'nın 231/5. maddesi uyarınca açıklanması geri bırakılan hükmün 5271 sayılı CMK'nın 231/11. maddesindeki “Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar.’’ hükmü gereğince denetim süresi içerisinde kasten yeni bir suç işlenmesi halinde açıklanabileceği, ihbara konu olan sanık hakkında hakaret ve tehdit suçlarından verilen İstanbul Anadolu 4. Sulh Ceza Mahkemesinin 08.07.2013 tarih ve 2012/1301 esas – 2013/1117 karar sayılı ‘‘hükmün açıklanmasının geri bırakılmasına’’ dair kararlarının mahkûmiyet hükmü niteliğinde olmaması karşısında açıklanması geri bırakılan hükmün açıklanmasına karar verilemeyeceğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 19.04.2018 tarihinde oybirliğiyle karar verildi.
