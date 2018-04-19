@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2017/7099 E. , 2018/4628 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile TCK'nın 179/3, 62, 53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1 maddeleri gereğince 25 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Urla Sulh Ceza Mahkemesinin 26.03.2012 tarih, 2012/14 esas, 2012/213 karar sayılı kararının 07.05.2012 tarihinde kesinleşmesini müteakip sanığın, deneme süresi içerisinde 05/12/2012 tarihinde işlediği kasten yaralama suçu nedeniyle, Çeşme Asliye Ceza Mahkemesinin 11/07/2014 tarihli ve 2014/290 E. - 2014/359 K. sayılı kararı ile 3.000 TL kesin adli para cezasına hükmedilmesi üzerine denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, duruşma açılarak sanığın savunması alınıp 18.03.2015 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Urla 2. Asliye Ceza Mahkemesi'nin 2014/979 - 2015/367 karar sayılı kararını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+1- Alkollü olarak araç kullandığı tespit edilen sanık hakkında, TCK'nın 179/3. maddesi yollaması ile 179/2. maddesi gereğince ceza tayin edilmesi gerekirken, uygulama maddesinin eksik gösterilmesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+2- Daha önce hapis cezasına mahkum edilmemiş bulunan sanık hakkında trafik güvenliğini tehlikeye sokma suçundan hükmolunan 25 gün hapis cezasının 5237 sayılı TCK’nın 50/3. maddesi uyarınca maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesinin zorunlu olduğunun gözetilmemesi,
+Kabule göre de;
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 19/04/2018 tarihinde oybirliğiyle karar verildi.
