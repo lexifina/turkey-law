@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/1969 E. , 2018/4467 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 30.11.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nun 86/1, 86/2. madde ve fıkraları uyarınca hükümlülüğüne dair; ... 7. Ağır Ceza Mahkemesinin 26.09.2017 gün ve 2017/237 esas, 2017/251 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, lehe hükümlerin uygulanması gerektiğine yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 19.04.2018 gününde oybirliğiyle karar verildi.
