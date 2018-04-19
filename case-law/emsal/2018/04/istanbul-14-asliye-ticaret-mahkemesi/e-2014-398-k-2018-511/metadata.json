@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 14. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 14. Asliye Ticaret Mahkemesi",
+  "esas_no": "2014/398",
+  "karar_no": "2018/511",
+  "decision_date": "2018-04-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=404712600",
+  "source_id": "404712600",
+  "source_sha256": "0744c3f03064029950591ab498d7faf3a4dd7dc41e50e042025d45dd3ee723f7",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:404712600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\"); 1 further identifiers masked by the dataset compiler"
+}
