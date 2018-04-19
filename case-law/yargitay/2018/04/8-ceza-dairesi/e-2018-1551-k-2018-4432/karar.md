@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/1551 E. , 2018/4432 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 20.10.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; ... 6. Asliye Ceza Mahkemesinin 13.05.2015 gün ve 2015/42 esas, 2015/288 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Oluşa ve dosya kapsamına gore; 23.02.2009 tarihli celsede, soruşturma aşamasında alınan nüfus cüzdanı fotokopisindeki fotoğraf ile sanığın farklı kişi olduğuna ilişkin mahkemece yapılan saptama, soruşturma sırasında alınan imza örnekleri ile sonrasında yapılan karşılaştırmada imzaların sanığın eli mahsulü olmadığına ilişkin bilirkişi raporu karşısında eylemin sanık tarafından gerçekleştirildiğine dair kesin ve inandırıcı delil bulunmadığı gözetilmeden yazılı şekilde mahkümiyet hükmü kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 19.04.2018 gününde oybirliğiyle karar verildi.
