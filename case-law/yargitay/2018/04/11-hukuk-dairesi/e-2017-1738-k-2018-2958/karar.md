@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2017/1738 E. , 2018/2958 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 18/11/2016 tarih ve 2016/1103-2016/883 sayılı kararın Yargıtayca incelenmesi davalı ... vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin 03.11.1999 tarihinde ....'nin ... Şubesi'nde açtığı hesaba 6.000,00 TL'yi vadeli olarak yatırdığını, 22.12.1999 tarihinde ise söz konusu bankanın yönetimine BDDK tarafından el konulduğunu, müvekkilinin bankaya para yatırdığı sırada davalı banka çalışanlarınca yanıltılarak parasının ... hesabına havale yapılması için talimat imzalatıldığını, ... Bankasının devlet güvencesinde olup olmadığı hakkında bilgi verilmediğini, söz konusu bankanın yöneticileri ve hissedarları hakkında ceza davası açıldığını ve bu kişilerin cezalandırılmalarına karar verildiğini, bu karar ile müvekkilinin dolandırıldığının ortaya çıktığını ileri sürerek, 6.000,00 TL'nin 03.11.1999 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili; davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre; diğer davalı yönünden verilen kararın kesinleştiği, ...’nin ...'ye ... dava dilekçesinde yer aldığı, davada ...'ye davalı olarak husumet tahmil edilmeyip, temsilci sıfatıyla davada yer aldığı gerekçesiyle ... yönünden hakkında açılmış bir dava olmadığından karar verilmesine yer olmadığına karar verilmiştir.
+Kararı, davalı ... vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, davalı ...'den harç alınmasına yer olmadığına, 20/04/2018 tarihinde oybirliğiyle karar verildi.
