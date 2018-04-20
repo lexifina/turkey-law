@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2017/1152 E. , 2018/2956 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 29.11.2016 tarih ve 2016/487-2016/947 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin ... ... Şubesi'ne ...'ye devrinden önce 02.12.1999 tarihinde 9.700,00 TL yatırdığını, banka personelinin yanıltıcı telkin ve yönlendirmeleri sonucu müvekkiline imzalatılan havale talimatı ile paranın ... hesabına aktarıldığını, ancak bu şekilde toplanan paraların grup şirketlerine usulsüz krediler verilerek tüketildiğini, müvekkilinin mevduatının ödenmediğini, ...'nin en son ... A....ile birleştiğini ileri sürerek, 9.700,00 TL'nin 02.12.1999 tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalı vekili; müvekkilinin sorumluluğunun bulunmadığını savunarak davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre; ... ... ... Bank Ltd.'nin paravan olarak kurulduğu, ... hesabına aktarılmış gibi gösterilen paraların grup şirketlerine ucuz kredi olarak aktarıldığı, ... aracılığıyla ... hesabı açtıranların banka vasıta kılınmak suretiyle dolandırıldıkları gerekçesiyle, davanın kısmen kabulü ile 7.750,00 TL’nin 20/08/1999 tarihinden itibaren işleyecek avans faizi ile birlikte bu davalı ... A....den tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 20.04.2018 tarihinde oybirliğiyle karar verildi.
