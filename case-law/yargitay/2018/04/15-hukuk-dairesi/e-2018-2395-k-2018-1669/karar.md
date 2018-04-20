@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2018/2395 E. , 2018/1669 K.
+
+"İçtihat Metni"Davacı .... ile davalı ...ve Öğretim Ltd. Şti. arasındaki davadan dolayı ... 6. Asliye Ticaret Mahkemesince verilen 19.04.2016 gün ve 2013/590-2016/299 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Dairemizin 15.02.2018 tarihli geri çevirme kararı üzerine davalı ...ve Öğretim Ltd. Şti. vekili Avukat ... tarafından 02.04.2018 tarihinde noksan harç tamamlanmış ise de, noksan harcın tamamlatılması için çıkarılan muhtıranın davalı vekiline tebliğine ilişkin belge bulunmadığı ve bu halde harcın süresinde tamamlanıp tamamlanmadığı konusunda tereddüt hasıl olduğundan, davalı ... ve Öğretim Ltd. Şti. vekilleri adresine çıkartılan muhtıranın tebliğine ilişkin belgenin kalemce araştırılarak dosyasına konulduktan, bulunamaması halinde kayıtlara göre araştırılarak tespit edildikten sonra, mahkeme hakimince geri çevirme kararlarının yerine getirilmesinde gerekli özenin gösterilerek ve kalem personelinin dikkati çekilerek dosyanın Dairemize gönderilmesi için, ikinci kez mahalline GERİ ÇEVRİLMESİNE, 20.04.2018 gününde oybirliğiyle karar verildi.
