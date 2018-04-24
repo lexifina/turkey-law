@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2018/3841 E. , 2018/4468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Sanık hakkında 4733 sayılı Yasa uyarınca hüküm kurulduktan sonra kazanılmış hak gözetilerek infazın 12 ay hapis cezası ve 200,00 TL adli para cezası üzerinden yapılmasına denilmesi yerine yazılı şekilde sanığın neticeten 12 ay hapis cezası ve 200,00 TL adli para cezası ile cezalandırılmasına karar verilmesi,
+2- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3- Sanık hakkında hem hapis hem de adli para cezasına hükmedilmesi karşısında, TCK.nun 58. maddesinin uygulanmasında adli para cezalarında mükerrirlere özgü infaz rejimi uygulanmasına yasal olanak bulunmadığı halde hiçbir ayrım yapılmaksızın sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+4- Suçta ele geçen eşyaların TCK.nun 54. maddesi gereğince müsaderelerine karar verilirken, hüküm fıkrasında 4733 sayılı Yasanın 8/4. maddesinin de gösterilmesi ve dava konusu eşyaların müsadereleri ile yetinilmesi gerekirken söz konusu eşyaların tasfiyelerine de hükmedilmesi,
+Yasaya aykırı, sanık ve sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca,
+1- Hükümden ''Ancak sanığın mahkememizin önceki kararları ile neticeten toplamda 12 AY HAPİS CEZASI ve 200,00 TL ADLİ PARA CEZASI cezalandırıldığı ve kararın sanık lehine temyiz edilmesi nedeni ile CMK 307/(4) madde nazara alınarak yeni hükümle verilen ceza önceki hüküm ile belirlenmiş olan cezadan daha ağır olamayacağından sanığın netıceten 12 ay hapis cezası ve 200-TL adli para cezası ile cezalandırılmasına'' ibaresinin çıkartılarak yerine gelmek üzere ''Sanığın kazanılmış hakkı gözetilerek infazın 12 ay hapis cezası ve 200,00 TL adli para cezası üzerinden yapılmasına'' ibaresinin eklenmesi,
+2- Hükümden TCK.nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine "24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. Sayılı kararındaki iptal edilen hususlar gözetilerek 5237 sayılı TCK.nun 53/1-2-3. madde ve fıkralarının tatbikine," ifadesinin eklenmesi,
+3- Sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin fıkradaki "sanık hakkında'' ibaresinden sonra gelmek üzere "hükmedilen hapis cezası yönünden" ifadesinin hükme eklenmesi,
+4- Hükümden müsadereye ilişkin bölümünden "4733 sayılı Yasanın 8/4 ve" ibaresi ile tasfiyeye ilişkin kısmın çıkarılması ve sair kısımların aynen bırakılması suretiyle DÜZELTİLEREK ONANMASINA, 24/04/2018 tarihinde oybirliğiyle karar verildi.
