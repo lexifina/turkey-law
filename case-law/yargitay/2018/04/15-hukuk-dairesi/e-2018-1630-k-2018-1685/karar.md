@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/1630 E. , 2018/1685 K.
+
+"İçtihat Metni"Asıl ve birleşen dosya davacısı ... ile asıl dosya davalısı ... Yapı Kooperatifi ve asıl ve birleşen dosya davalısı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 11.02.2015 gün ve 2014/153-2015/43 sayılı hükmü onayan 23. Hukuk Dairesi'nin 02.11.2017 gün ve 2015/4281-2017/3040 sayılı ilâmı aleyhinde asıl ve birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davacısına yükletilmesine, 24.04.2018 gününde oybirliğiyle karar verildi.
