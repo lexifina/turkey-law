@@ -1,0 +1,36 @@
+T.C.
+İSTANBUL
+14. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2015/1072 Esas
+KARAR NO : 2018/516
+
+DAVA : Tazminat
+DAVA TARİHİ : 31/10/2015
+KARAR TARİHİ : 24/04/2018
+
+Mahkememizde görülmekte olan tazminat davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili Mahkememize tevzi edilen dava dilekçesi ile vekil edene ait ... plaka sayılı araca 30/12/2014 tarihinde park halindeyken ... plaka sayılı aracın çarpması sonucu hasarlı trafik kazası meydana geldiğini, ... plaka sayılı araç şoförünün hafif yokuş yerde kaygan zeminde arcın el frenini yarım çekerek, vitese takmadan bırakması nedeni ile aracın kaydığını, müvekkile ait araca çarptığını, inceleme neticesinde karşı tarafın % 100 kusurlu olduğunun tespit edildiğini, müvekkili aracındaki hasarın gerekli servis hizmetinin sağlandığını, bedelinin davalı tarafça karşılandığını belirterek müvekkiline ait ... Marka ... plaka sayılı araçta 30/12/2014 tarihinde meydana gelen trafik kazası nedeniyle oluşan değer kaybının fazlaya ilişkin hakkımız saklı kalmak kaydıyla 1.000,00-TL'sinin dava tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline, yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesini talep ve dava etmiştir.
+Davalı vekili Mahkememize vermiş olduğu yanıt dilekçesi ile davacı tarafın dilekçesinde belirttiği değer kaybının somut ve denetlebilir olup olmadığının belirlenmesi gerektiğini, sigortalı araç sürücünün tam kusurlu olduğu yönündeki iddiaları kabul etmediklerini, davacının faiz oranına ilişkin taleplerinin kabul edilemeyeceğini belirterek davanın reddi ile yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesini talep etmiştir.
+Mahkememizce ön inceleme yapılmış, taraflara delillerini sunmaları için süre verilmiş, sigorta dosyası getirtilmiş ve bilirkişi incelemesi yaptırılmıştır.
+Bilirkişi tarafından dosyaya sunulan raporda kazanın meydana gelmesinde, davalıya sigortalı aracın tam kusurlu olduğu, davacı aracında meydana gelen değer kaybının 2236,78 TL olduğu tespit edilmiştir.
+Dava trafik kazası nedeni ile davacı aracında meydana gelen değer kaybının, zarara yol açan aracın ZMMS poliçesini tanzim eden sigorta şirketinden tahsili istemine dairdir.
+2918 sayılı Yasanın 85 ve devam maddeleri gereğince bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar.
+2918 sayılı Karayolları Trafik Kanunu’nun 91/1. maddesinde, “işletenlerin, bu kanunun 85/1. maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur”, aynı Yasa'nın 85/1. maddesinde, “bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yararlanmasına yahut bir şeyin zarara uğramasına sebep olursa, araç işletenin bu zarardan sorumlu olacağı”, aynı Yasa'nın 85/son maddesinde ise, “işleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur” hükümlerine yer verilmiş, Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartları’nın A-1. maddesinde de, “sigortacı bu poliçede tanımlanan motorlu aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermesinden dolayı 2918 sayılı Karayolları Trafik Kanunu’na göre işletene düşen hukuki sorumluluğu, zorunlu sigorta limitlerine kadar temin eder” şeklinde ifade edilmiştir.
+Anılan yasal hükümlerden, Zorunlu Mali Sorumluluk Sigortasının; motorlu bir aracın karayolunda işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına neden olması halinde, o aracı işletenin zarara uğrayan 3. kişilere karşı olan sorumluluğunu belli limitler dahilinde karşılamayı amaçlayan ve yasaca yapılması zorunlu kılınan bir zarar sigortası türü olduğu anlaşılmaktadır.
+Motorlu araçların işletilme tehlikesine karşı, zarar gören üçüncü şahısları, korumak amacıyla getirilmiş olan bu düzenleme ile öngörülen sorumluluğunun bir kusur sorumluluğu olmayıp, sebep sorumluluğu olduğu; böylece araç işletenin sorumluluğunun sebep sorumluluğunun ikinci türü olan tehlike sorumluluğuna ilişkin bulunduğu, öğretide ve yargısal içtihatlarla kabul edilmektedir.
+İşletenin sorumluluğu hukuki nitelikçe tehlike sorumluluğuna ilişkin bulunmakla, işletenin hukuki sorumluluğunu üstlenen zorunlu sigortacının 91. maddede düzenlenen sorumluluğu da bu kapsamda değerlendirilmelidir. Hem işleten hem de sigortacının sorumluluğu, hukuki niteliği itibariyle tehlike sorumluluğuna ilişkindir.
+2918 Sayılı KTK'nin 99/1 maddesi ile Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın B.2 maddesi gereğince trafik sigortacısının zarar giderim yükümlülüğünün süresi, rizikonun ihbarı ve gerekli belgelerin sigortacıya iletildiği tarihten itibaren 8 işgünü olarak belirlenmiştir.
+Somut durumda, davacıya ait aracın, davalı nezdinde ZMMS bulunan aracın tam kusuru ile neden olduğu kazada 2236,78 TL değer kaybına uğradığı bilirkişi eli ile tespit edilmekle, bu miktarın talep gibi dava tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmiş, her ne kadar davacı ticari faiz talep etmiş ise de davacının tacir olmadığı, olayın da ticari iş değil haksız fiil olduğu anlaşılmakla hükmedilen miktara yasal faiz işletilerek aşağıdaki hüküm tesis edilmiştir.
+HÜKÜM:
+1-Davanın KABULÜ ile 2,236,78-TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile davacıya verilmesine,
+2-Kabul edilen dava değeri üzerinden hesaplanan alınması gerekli 152,79 TL ile ıslah sureti ile yatırılan 22,00 TL harcın mahsubu ile eksik kalan kısmın davalıdan tahsili ile hazineye irat kaydına,
+3-Davacı tarafça yatırılan 27,70 TL başvuru harcı, 27,70 TL peşin harç, 22,00 TL ıslah harcı ve davacı tarafça karşılanan 670,30 TL yargılama giderinin davalıdan tahsili davacı yana verilmesine,
+4-Davacı kendisini vekil ile temsil ettirdiğinden kabul edilen dava değeri üzerinden karar tarihinde yürürlükte bulunan AAÜT'ye göre hesaplanan 268,41 TL vekalet ücretinin davalıdan tahsili ile davacı yana verilmesine, (Dava konusunun para alacağına ilişkin olup, doğrudan Tarifenin 3.Kısmına tabi olduğu, bu itibarla, Tarifenin 13.maddesinde belirtilen ikinci kısım ikinci bölümde gösterilen hukuki yardımlardan olmadığından 13.madde kapsamında değerlendirilemeyeceği, zira anılan maddenin Tarifenin 2.Kısım 2.Bölümüne giren yani konusu para olmayan veya para ile değerlendirilemeyen davalara ilişkin olduğu, eldeki davanın ise doğrudan konusunun para olduğu nazara alınarak vekalet ücreti Tarifenin 3.Kısım hükümlerine göre hesaplanmıştır. )
+5-Taraflarca yatırılan gider avansının kullanılmayan kısmının 6100 sayılı Yasanın 333.maddesi ile Yönetmeliğin 207.maddesi gereğince hükmün kesinleşmesinden sonra hesap numarası bildirilmiş ise elektronik ortamda hesaba aktarmak suretiyle; hesap numarası bildirilmemiş ise masrafı kalan paradan karşılanmak suretiyle PTT merkez ve işyerleri vasıtasıyla adreste ödemeli olarak yazı işleri müdürü tarafından iadesine,
+Dair, miktar itibari ile kesin olmak üzere karar verildi. 24/04/2018
+
+Katip
+
+Hakim
