@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/2 E. , 2018/4536 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 19.11.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; FOÇA Asliye Ceza Mahkemesinin 07.03.2017 gün ve 2016/556 esas, 2017/161 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yargıtay Cumhuriyet Başsavcılığı'nca, Dairemizin 28.11.2017 gün ve 2017/19898 esas, 2017/13391 karar sayılı kararına itiraz edilmekle yapılan incelemede; kararda değişiklik yapılmasını gerektiren bir husus bulunmadığı anlaşılmakla; 6352 sayılı Yasa ile değişik 5271 sayılı Kanun'un 308. madde 3. fıkrası gereğince dosyanın bu hususta itirazı incelemeye yetkili Yargıtay Ceza Genel Kurulu'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 24.04.2018 gününde oybirliğiyle karar verildi.
