@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2016/17408 E. , 2018/2271 K.
+
+"İçtihat Metni"
+Asıl ve birleşen dava davacısı ... vek. Av. ... ile asıl ve birleşen dava davalısı ... vek. Av. ... arasındaki menfi tespit birleşen itirazın iptali davası hakkında ... .Asliye Hukuk Mahkemesi’nden verilen 06/11/2015 tarihli ve 2013/455 E. -2015/854 K. sayılı hükmün asıl ve birleşen dava davacısı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- KARAR -
+Birleşen her dava bağımsızlığını korur. Bu ilkeden hareketle yargılama giderlerine ayrı ayrı hükmedilir. Bu durumda her bir dava bakımından ayrı ayrı temyiz başvuru harcı ile temyiz harcının alınması gerekmektedir. Asıl ve birleşen davada verilen kararı temyiz eden asıl ve birleşen dava davacısı vekili tarafından birleşen davanın temyiziyle ilgili temyiz harcı ile temyiz yoluna başvurma harcının yatırılmadığı dosya arasındaki harç alındı belgesinin tetkikinden anlaşılmaktadır. Kararın temyiz incelemesinin yapılabilmesi için mahkemece belirtilen eksikliğin giderilmesine yönelik HUMK 434/3. maddesi uyarınca muhtıra çıkarılarak sonucuna göre dosyanın yeniden Dairemize gönderilmek üzere yerel mahkemesine GERİ ÇEVRİLMESİNE, 24/04/2018 gününde oybirliğiyle karar verildi.
