@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/2921 E. , 2018/3820 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında 2008 ve 2009 takvim yıllarına ait defter ve belgelerini yasal süresi içerisinde vergi incelemesi amacıyla ibraz etmediği iddiasıyla açılan kamu davasında; sanığın savunmasında, işyerinde 03.12.2008 tarihinde çıkan yangında defter ve belgelerinin tamamen yandığını bu nedenle ibraz etmesinin mümkün olmadığını beyan ederek, buna ilişkin ...Büyükşehir Belediye Başkanlığı Anadolu Yakası İtfaiye Müdürlüğü görevlilerince düzenlenen yangın raporunun bir suretini dosyaya ibraz etmiş ise de, dosya içerisinde mevcut muhasebeci ... ile sanık arasında imzalanan müşteri devir teslim tutanağına göre, şirketin 2008 ve 2009 takvim yıllarına ait yevmiye defteri, işletme defteri, envanter ve bilanço defteri ile belirtilen yıllara ait faturaların 16.12.2009 tarihinde sanığa teslim edildiği, bununla birlikte 21.08.2013 tarihli defter ve belge isteme yazısının 2009 takvim yılına ait defter ve belgelerin ibrazı talebini de içermesine karşın, sanığın savunmasında belirttiği yangının 03.12.2008 tarihinde gerçekleştiğinin görülmesi karşısında, sanığın üzerine atılı suçun tüm unsurlarıyla sübut bulduğu anlaşılmakla, üzerine atılı suçtan mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca istem gibi BOZULMASINA, 24.04.2018 tarihinde oybirliğiyle karar verildi.
