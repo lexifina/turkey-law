@@ -1,0 +1,28 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+15.HUKUK DAİRESİ
+DOSYA NO : 2018/592
+KARAR NO : 2018/439
+TÜRK MİLLETİ ADINA
+BÖLGE ADLİYE MAHKEMESİ KARARI
+İNCELENEN KARARIN
+MAHKEMESİ : İSTANBUL 10. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 21/12/2017
+NUMARASI : 2017/1096 Esas,
+DAVANIN KONUSU : Menfi Tespit
+KARAR TARİHİ : 24/04/2018
+Taraflar arasında görülen davanın yerel mahkemece yapılan yargılaması sonucunda verilen ara karara karşı istinaf yoluna başvurulmuş olup, HMK m. 353 hükmü gereğince duruşmasız olarak dosya üzerinde HMK m. 355 hükmü gereğince istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan inceleme sonunda, sair taleplerinin reddi ile;
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Dava, davalı siteye ait bloklarda Cephe, Çatı ve Ek İşler yapılması işi nedeniyle eser sözleşmesi ilişkisinden kaynaklanan iş bedelinin tahsili ile teminat mektubunun haksız olarak nakde çevrildiği iddiasına dayalı olarak maddi ve manevi zararın tahsili talebine ilişkin olup, davalının gösterilecek banka hesaplarına ihtiyati tedbir uygulanmasına yönelik davacı talebi mahkemece, 21/12/2017 tarih, 2017/1096 Esas, sayılı ara kararı ile talebin yargılamayı gerektirmesi gerekçesiyle reddine dair verilen karar davacı vekilince usulünce istinaf edilmiştir.
+Davacı vekili istinafında özetle, müvekkili yüklenici şirketin sözleşme konusu işi tamamladığı halde davalının teslim almaktan imtina ettiğini ve nihayetinde müvekkiline ait teminat mektubunu da haksız olarak nakde çevirdiğini, üzerine tedbir konulması talep edilen paranın nakde çevrilen bu teminat bedeli olduğunu belirterek kararın kaldırılarak tedbir talebinin kabulüne karar verilmesini talep etmiştir.
+İhtiyatı tedbirin şartları 6100 Sayılı Hukuk Muhakemesi Kanunu’nun 389/1. maddesinde genel olarak düzenlenmiştir. Bu yasa hükmüne göre, mevcut durumda meydana gelebilecek değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hale geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hallerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir. İhtiyati tedbirde asıl olan, ihtiyati tedbire esas bir hakkın varlığı ve bir ihtiyati tedbir sebebinin bulunmasıdır. HMK'nın 390/3. maddesine göre, tedbir talep eden taraf, öncelikle tedbir istemine ilişkin dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak, yasal delillerle ispat etmek zorundadır. Burada sözü edilen ispatın ölçüsü ise, “yaklaşık ispat” kuralına göre belirlenir. Yaklaşık ispat kuralının uygulanmasında hakim, iddianın ağırlıklı ihtimal olarak doğruluğunu kabul etmekle birlikte, aksinin mümkün olduğu ihtimalini de gözetmelidir. Bu nedenle, ihtiyati tedbire karar verilirken, haksız olma ihtimali de dikkate alınarak talepte bulunandan kural olarak teminat alınır.
+Geçici hukuki koruma kararlarından olan ihtiyati tedbir kararı verirken hakim, asıl uyuşmazlığı çözecek içerikte bir karar vermemelidir. Bununla birlikte, ihtiyati tedbire karar verilirken tarafların çıkar dengesini ve ihtiyati tedbirin amacını hakimin gözetmesi gerekli ve zorunludur.
+Kanun koyucu, ihtiyati tedbir hakkında karar verecek olan hakime geniş bir takdir alanı bırakmışsa da; hakim, her somut olayda, ihtiyati tedbir şartlarının gerçekleşip gerçekleşmediğini dikkatlice incelemeli ve hangi yasal sebebe ve hangi somut duruma göre ihtiyati tedbir kararını verdiğini kararında belirtmelidir. İhtiyati tedbir şartları mevcut değilse, Kanun'un öngördüğü ölçüde ispat edilememişse veya yaklaşık da olsa ispatı yargılamayı gerektiriyorsa ihtiyati tedbir isteminin reddine karar verilmelidir. HMK'nın 389. maddesindeki şartların mevcut olması ve talep halinde ise hakim, ihtiyati tedbire davanın her aşamasında karar verebilir.
+Somut olayda davadaki talep para alacağının tahsili talebine ilişkin olup, diğer şartların da mevcut olması halinde ancak ihtiyati haciz söz konusu olabileceğinden mahkemece sonuç itibariyle ihtiyati tedbir talebin reddine karar verilmiş olması usul, yasa ve dosya kapsamına uygun olmakla davacı vekilinin istinaf talebinin reddine karar verilmesi gerekmiştir.
+HÜKÜM: Gerekçesi açıklandığı üzere;
+1-İstanbul 10. Asliye Ticaret Mahkemesi'nin 21/12/2017 tarih ve 2017/1096 Esas sayılı ara kararında usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davacı-karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince REDDİNE,
+2-İstinaf harçları peşin alındığından ayrıca harç alınmasına yer olmadığına,
+3-Davacı-karşı davalı tarafça yapılan istinaf yargılama giderlerinin üzerinde bırakılmasına,
+4-İstinaf incelemesi sırasında duruşma açılmadığından davalı-karşı davacı yararına vekalet ücreti takdirine yer olmadığına,
+Dair, dosya üzerinden yapılan inceleme sonucunda KESİN olmak üzere 24/04/2018 tarihinde oybirliği ile karar verildi.
