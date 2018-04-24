@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/19872 E. , 2018/2855 K.
+
+"İçtihat Metni" MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sonucu ... Köyü çalışma alanında bulunan 114 ada 68 ve 69 parsel sayılı taşınmazlardan 114 ada 68 parsel sayılı taşınmaz vergi kaydı, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve ... adına tespit ve tescil edildikten sonra ... payı tapuda intikal suretiyle ... adına tescil edilmiş, 114 ada 69 parsel sayılı taşınmaz ise tapu kaydı, vergi kaydı, irsen intikal ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve müşterekleri adına tescil edilmiştir. Davacı ..., çekişmeli taşınmazların bir bölümünün kadim köy yolu olduğunu öne sürerek tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 24.04.2018 gününde oybirliği ile karar verildi.
