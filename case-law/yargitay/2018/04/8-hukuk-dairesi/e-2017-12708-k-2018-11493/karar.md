@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2017/12708 E. , 2018/11493 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması ve Tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+Dava itirazın kaldırılması ve tahliye talebine ilişkindir. Mahkemece davanın kısmen kabulüne ve tahliyeye karar verilmiş, karar davalı vekilince temyiz edilmiştir.
+1-Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve mevcut deliller mahkemece takdir edilerek karar verildiğine, takdirde bir isabetsizlik bulunmadığına göre, davalı vekilinin tahliye ve elden ödemelere ilişkin temyiz itirazları yerinde görülmemiştir.
+2-Davalı vekilinin diğer temyiz itirazlarına gelince; davacı alacaklı vekili 16.06.2014 tarihinde başlattığı icra takibi ile aylık 1000 TL üzerinden 2014 yılı Nisan, Mayıs ve Haziran aylarına ait toplam 3000 TL kira alacağının faizi ile birlikte tahsilini talep etmiştir. Ödeme emri borçluya 20.06.2014 tarihinde tebliğ edilmiştir. Borçlu vekili süresi içinde verdiği dilekçe ile kira bedellerinin her ay alacaklı tarafın banka hesabına yatırıldığı, vekil edeninin muaccel olmuş herhangi bir kira borcu bulunmadığı iddiası ile borca itiraz etmiştir. İtiraz üzerine davacı vekili icra mahkemesine başvurarak itirazın kaldırılması ve tahliye isteminde bulunmuştur. Mahkemece, 3000 TL asıl alacak yönünden itirazın kaldırılmasına karar verilmiş ise de dosya arasında bulunan hesap ekstresinden davalı tarafından davacı hesabına 30.06.2014 tarihinde, Haziran 2014 kira bedeli açıklamalı 1.100 TL miktarlı ödemenin olduğu dikkate alınarak sonucuna göre karar verilmesi gerekirken yapılan ödeme değerlendirilmeden 3000 TL asıl alacak üzerinden itirazın kaldırılmasına karar verilmesi yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle (1) nolu bentte belirtilen sebepler ile temyiz itirazlarının reddine, (2) nolu bentte belirtilen sebepler ile temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine 24.04.2018 tahinde oybirliği ile karar verildi.
