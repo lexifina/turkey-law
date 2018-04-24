@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/11341 E. , 2018/4757 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereği açıklanan TCK'nın 179/3-2, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Mahkemenin gerekçesinde bir isabetsizlik bulunmadığından tebliğnamede bozma isteyen görüşe iştirak edilmemiştir.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararı da gözetilmek suretiyle infaz aşamasında nazara alınabileceği değerlendirilerek yapılan incelemede;
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62, 53/1. maddeleri gereğince 3 ay 10 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Milas 1. Sulh Ceza Mahkemesinin 30.04.2012 tarih, 2012/800 esas, 2012/447 karar sayılı kararının 30.05.2012 tarihinde kesinleşmesini müteakip sanığın, deneme süresi içerisinde 05/12/2014 tarihinde işlediği trafik güvenliğini tehlikeye sokma suçu nedeniyle, Milas 1. Asliye Ceza Mahkemesinin 03/02/2015 tarihli ve 2015/24 E.- 2015/85 K. sayılı kararı ile 2.000 TL adli para cezasına ilişkin mahkumiyetin 04.03.2015 tarihinde kesinleşmesi üzerine denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, 30.04.2012 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Milas 4. Asliye Ceza Mahkemesi'nin 19.06.2015 tarih, 2015/135 – 2015/403 sayılı kararını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçun oluşmadığına ilişkin temyiz itirazlarının reddi ile hükmün isteme aykırı olarak ONANMASINA, 24.04.2018 tarihinde oybirliğiyle karar verildi.
