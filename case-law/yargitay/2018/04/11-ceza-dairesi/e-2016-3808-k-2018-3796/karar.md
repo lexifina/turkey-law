@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2016/3808 E. , 2018/3796 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Sanık ... hakkında; mahkumiyet
+Sanık ... hakkında; beraat
+
+A)Sanık ... hakkında verilen beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Yüklenen suçun yasal unsurları itibarıyla oluşmadığı, dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+B)Sanık ... hakkında verilen mahkumiyet hükümlerine yönelik sanığın ve katılan vekilinin temyiz itirazlarının incelenmesinde ise;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1)Sanığa 2004 ve 2005 takvim yıllarına ait defter ve belgelerini ibraz etmesi yönündeki ilk tebligatın 03.11.2009 tarihinde yapıldığı, 2005 takvim yılına ait defter ve belgelerin ibrazı için 11.01.2010 tarihinde ikinci kez yapılan tebliğin yeni bir suç oluşturmayacağı, atılı suçun ilk tebligatın yapıldığı tarihten itibaren 15 günlük sürenin sonu olan 19.11.2009 tarihinde işlenmiş sayılacağı gözetilmeden, sanığın her takvim yılına ait defter ve belgeleri ibraz etmeme eylemi ayrı suç kabul edilerek yazılı şekilde iki kez cezalandırılmasına karar verilmesi,
+2)Hükmolunan temel cezanın suç tarihi itibarıyla 5904 sayılı Kanunun 23. maddesi ile değişik 213 sayılı Kanun'un 359/a-2. maddesine göre 18 ay olduğu gözetilmeden, sanık hakkında temel cezanın 6 ay olarak belirlenmesi suretiyle eksik ceza tayini,
+3)5271 sayılı CMK'nın 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca, hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada, defter ve belgeleri ibraz etmeme suçu neticesinde oluşan herhangi bir somut maddi zarar bulunmadığı gibi adli sicil kaydına göre engel mahkumiyeti olmayıp, hakkında takdiri indirim maddesi uygulanarak cezası ertelenen sanık hakkında, “zararın giderilmediği” şeklindeki yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24.04.2018 tarihinde oybirliğiyle karar verildi.
