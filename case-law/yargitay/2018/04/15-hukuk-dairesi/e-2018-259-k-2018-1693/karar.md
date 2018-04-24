@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2018/259 E. , 2018/1693 K.
+
+"İçtihat Metni"Mahkemesi:Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, davalı-karşı davacı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı-karşı davalı vekili Avukat ... geldi. Davalı-karşı davacı vekili gelmedi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı-karşı davalı avukatı dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre tarafların yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 1.480,00 TL duruşma vekâlet ücretinin davalı-karşı davacıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davacı-karşı davalıya verilmesine, Yargıtay duruşmasında vekille temsil edilmediğinden davalı-karşı davacı yararına vekâlet ücreti takdirine yer olmadığına, aşağıda yazılı bakiye 114,20 TL temyiz ilâm harcının temyiz eden davacı-karşı davalıdan, bakiye 2.696,15 TL temyiz ilâm harcının temyiz eden davalı-karşı davacıdan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 24.04.2018 gününde oybirliğiyle karar verildi.
