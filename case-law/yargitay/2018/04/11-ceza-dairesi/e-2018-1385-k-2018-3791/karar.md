@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/1385 E. , 2018/3791 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Beraat
+
+Mahkemece, Dairemizin 29.09.2016 tarih ve 2016/5585 Esas, 2016/6600 Karar sayılı bozma ilamına uyulup uyulmadığı hususunda bir karar verilmemiş ise de, bozma kararı doğrultusunda işlem yapılması nedeniyle bozmaya eylemli uyulduğu kabul edilerek yapılan incelemede;
+Sahte fatura düzenleme suçunda suç tarihinin en son düzenlenen fatura tarihi olduğu, buna göre en aleyhe kabulle 2005 takvim yılında düzenlenen en son fatura tarihinin 31.12.2005 olduğu kabul edilerek yapılan incelemede; 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2005 takvim yılında sahte fatura düzenleme” suçunun, suç tarihi itibarıyla yürürlükte bulunan yasa maddesinde öngörülen cezasının türü ve üst sınırına göre, 5237 sayılı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının suçun işlendiği 31.12.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e, 67/4 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞMESİNE, 24.04.2018 tarihinde oybirliğiyle karar verildi.
