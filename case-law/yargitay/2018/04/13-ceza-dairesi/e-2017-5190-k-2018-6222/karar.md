@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2017/5190 E. , 2018/6222 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Mahkemenin 07.06.2010 tarihli hükmü, sanık ve müdafii tarafından temyiz edildiği halde, sanık hakkında tekerrür hükümleri uygulandığı sırada sonradan kurulan hükümde kazanılmış hak ilkesine aykırı olarak daha ağır cezayı içeren ilamın tekerrüre esas alınması,
+2-Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK 53. madde 1. fıkra b bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasının TCK'nın 58. maddesinin uygulanmasına ilişkin bölümünden “5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 108. maddesinin 2. fıkrası hükmü dikkate alınarak; tekerrür nedeniyle koşullu salıverilme süresine eklenecek miktarın, tekerrüre esas alınan cezadan fazla olmamak üzere belirlenip uygulanmasına” şeklindeki cümlenin çıkarılarak yerine, “5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK’nın 326/son maddesi uyarınca aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Kanunun 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın Küçükçekmece 2. Asliye Ceza Mahkemesi'nin 15.12.2005 tarihinde kesinleşen, 14.01.2005 tarih,
+2005/561 Esas ve 2005/818 Karar sayılı ilamına konu olan 6 ay hapis cezası esas alınarak belirlenmesine” cümlesinin yazılmasına ve TCK'nın 53. maddesinin uygulanmasına ilişkin bölümünden “b” bendinin çıkarılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.04.2018 gününde oy birliğiyle karar verildi.
