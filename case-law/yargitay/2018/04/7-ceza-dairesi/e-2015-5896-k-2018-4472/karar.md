@@ -1,0 +1,19 @@
+7. Ceza Dairesi 2015/5896 E. , 2018/4472 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya aykırlık, Başkasına Ait Kimlik veya Kimlik Bilgilerini Kullanmak
+HÜKÜM : Hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Kaçakçılık suçuna yönelik temyiz istemine göre yapılan incelemede;
+1-Gerekçeli karar başlığında suç tarihinin 16.10.2011 yerine 15.10.2011 olarak yazılması,
+2-24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3-İddianamede davaya konu kaçak eşyanın müsaderesi talep edilmediği halde, ek savunma hakkı tanınmadan müsadere kararı verilmesi ve ayrıca dava konusu eşyanın ... 1. Asliye Ceza Mahkemesi'nin 2011/584 E.- 2012/693 K. sayılı ilamı ile müsaderesine karar verildiği gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi gereğince,
+1-Gerekçeli karar başlığının suç tarihine ilişkin kısmından ''15.10.2011'' ibaresinin çıkarılarak yerine gelmek üzere ''16.10.2011'' ibaresinin eklenmesi,
+2-Kaçakçılık suçundan kurulan hükmün TCK.nun 53. maddesinin uygulanmasına ilişkin bendinden sonra gelecek şekilde “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK.nun 53/1-2-3. madde ve fıkralarının tatbikine,” ifadesinin eklenmesi,
+3-Kaçak eşyanın müsaderesine ilişin bendin çıkartılması suretiyle ve diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+II- Başkasının kimlik bilgilerini kullanmak suçuna yönelik temyiz istemine göre yapılan incelemede;
+Temyiz incelemesine konu bu dosyaya ilişkin suç tarihinin 16.10.2011, iddianame ... tarihinin ise 14.02.2013 olduğu, sanık hakkında temyiz edilmeden kesinleşen ... 10. Asliye Ceza Mahkemesinin 2012/27 Esas – 2012/434 Karar sayılı dosyasında suç tarihinin 21.11.2011, iddianame ... tarihinin ise 30.12.2011 olduğu anlaşılmakla;
+Sanığın anılan dosyadaki eylemi ile temyiz incelemesine konu dava dosyasındaki eyleminin benzer suç vasfına yönelik olduğu gözetilerek, Yargıtay Ceza Genel Kurulu'nun 08/04/2014 gün ve 2013/7-591 Esas 2014/171 Karar sayılı kararında ayrıntıları belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özelliklerin birlikte değerlendirilmesiyle sanığın eylemlerinin 5237 sayılı TCK.nun 43. maddesi kapsamında zincirleme biçimde başkasının kimlik bilgilerini kullanmak suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosya arasında bulunan kesinleşen dosyadaki eylemin TCK.nun 43. maddesi kapsamında değerlendirilmesi halinde kesinleşen cezanın mahsubuna karar verilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca sair yönü incelenmeksizin BOZULMASINA, 24.04.2018 günü oybirliği ile karar verildi.
