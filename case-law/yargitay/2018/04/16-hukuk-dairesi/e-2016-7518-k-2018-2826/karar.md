@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/7518 E. , 2018/2826 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen ... geldi. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+... sırasında ... Köyü çalışma alanında bulunan 528 ada 3 parsel sayılı 19.159,19 metrekare yüzölçümündeki taşınmaz miras yoluyla gelen hak, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle 1/3 payı veraseten iştirak halinde davalı ... ve ..., 2/3 payı veraseten iştirak halinde davacı ... ve müşterekleri adına tespit edilmiştir. Davacı ..., ... ve ... payına yönelik olarak, davacı ... da miras yoluyla gelen hakka dayanarak ayrı ayrı dava açmışlardır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davacı ...'ın davasının reddine, davacı ...'nın davasının kabulüne, çekişmeli 528 ada 3 parsel sayılı taşınmazın tespitinin iptaline, belirtilen payları oranında ... mirasçıları adına tapuya tesciline karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 24.04.2018 gününde oybirliği ile karar verildi.
