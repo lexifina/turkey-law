@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/16066 E. , 2018/2258 K.
+
+"İçtihat Metni"
+Davacı-birleşen dosya davalısı ... Tekstil Giyim İnş. Tur. San. ve Tic. Ltd. Şti. ve davacı ... Paz. San. ve Tic. Ltd. Şti. vek. Av. ... ile davalı-birleşen davacı ...Ş. vek. Av. ... ve birleşen dosya davalıları 1-... 2-... 3-... arasında görülen dava hakkında ... . Asliye Ticaret Mahkemesi'nden verilen 25/03/2015 gün ve 2013/159-2015/179 E.- K. sayılı hükmün bozulmasına ilişkin Dairemizin 24/03/2016 gün ve 2015/13106-2016/5307 E.-K. sayılı ilamına karşı davalı-karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü. -KARAR-
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı-karşı davacı vekilinin karar düzeltme isteminin REDDİNE, 14,00-TL harç ve takdiren 315,00-TL para cezasının karar düzeltme isteyen davalı-karşı davacıdan alınarak Hazineye gelir kaydedilmesine, 24/04/2018 gününde oybirliğiyle karar verildi.
