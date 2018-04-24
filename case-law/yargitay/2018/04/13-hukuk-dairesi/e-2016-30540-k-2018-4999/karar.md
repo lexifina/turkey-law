@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/30540 E. , 2018/4999 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalının 04.09.2003 tarihinde davacı şirketten toplam 2003 yılı fiyatlarına göre 2.500,00 TL.lik alış veriş yaptığını, borcunu ödemediğini, icra takibi başlatıldığını, bunun üzerine davalının da ... Asliye Hukuk Mahkemesinde 2011/75 Esas sayılı dosya ile şirkete karşı menfi tespit ve manevi tazminat davası açtığını, davalının 2003 yılında almış olduğu mallar ile .... Köyünde bir ev yaptırdığını, bu hususun yerinde yapılacak keşif ve mahallinde dinlenecek yerel bilirkişi ve köy halkının anlatımları ile de ortaya çıkacağını ileri sürerek, 2.500,00 TL nin tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş, hüküm davacı tarafça temyiz edilmiştir.
+1-Davanın açıldığı tarihte yürürlükte bulunan 4822 sayılı yasa ile değişik 4077 sayılı yasanın amaç başlıklı 1.maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2.maddesinde “Bu kanun, birinci maddede belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3.maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder.” şeklinde tanımlanmıştır. Aynı yasanın 23. maddesinin 1. fıkrasında ise “bu kanunun uygulanmasıyla ilgili olarak çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılır” hükmüyle kanunun uygulanmasından doğacak ihtilaflara bakacak görevli mahkeme belirtilmiştir. Taraflar arasındaki uyuşmazlık satım sözleşmesinden kaynaklanan alacağa ilişkin olması nedeniyle Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. O halde, mahkemece verilecek bir ara karar ile davanın Tüketici Mahkemesi sıfatıyla görülmesi ve sonuçlandırılması gerekirken işin esasına girilerek hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre, davacı tarafın temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle temyiz olunan kararın BOZULMASINA, (2) nolu bentte açıklanan nedenlerle davacı tarafın temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 24/04/2018 gününde oybirliğiyle karar verildi.
