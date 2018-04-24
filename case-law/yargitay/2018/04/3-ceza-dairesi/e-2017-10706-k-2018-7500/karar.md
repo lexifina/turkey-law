@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2017/10706 E. , 2018/7500 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Beraat, ceza verilmesine yer olmadığına
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanık ... hakkında, ... yaralama suçundan kurulan ceza verilmesine yer olmadığına dair hüküm ile sanıklar ... ve ... hakkında kasten yaralama suçundan kurulan beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Avukatlık Asgari Ücret Tarifesi, vekalet ücretinin tayininde esas ve ilke olarak davacı veya sanık adedini ya da bir sanığın birden çok suç işlemiş olmasını değil, usulünce açılan ve avukat tarafından takip olunan davaların adedini ele almakta ve taraflara yükletilecek avukatlık ücretinin her dava için ayrı ayrı tayinini öngörmüş bulunmaktadır. Buna göre, ayrı ayrı dava açılmadıkça ücreti vekaletin de ayrı ayrı tayin ve takdiri mümkün değildir. Somut olayda ise açılan dava tek olduğuna göre, mahalli mahkemenin sanıklar ... ve ... yararına tek vekalet ücreti tayininde isabetsizlik görülmediğinden tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıklar müdafii ve katılan sanıklar müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2) Sanık ... hakkında kurulan beraat hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Avukatlık Asgari Ücret Tarifesinin 13/5. maddesi uyarınca beraat eden ve kendisini vekille temsil ettiren sanık yararına hazine aleyhine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar müdafii ve katılan sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasına “Beraatine karar verilen ve kendisini vekil ile temsil ettiren sanık ... lehine karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen 1500 TL maktu vekalet ücretinin Hazineden tahsili ile sanığa verilmesine” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+3) Sanık ... hakkında, katılan ...'e karşı hakaret suçundan verilen ceza vermekten vazgeçilmesine dair hükme yönelik temyiz talebinin incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nin 129/1. maddesi uyarınca doğrudan ceza verilmesine yer olmadığına dair karar verilmesi yerine, ceza maddesi uygulandıktan sonra, "ceza vermekten vazgeçilmesine" biçiminde 5271 sayılı CMK'nin 223/4-c maddesinde öngörülmeyen bir karar türüyle hüküm kurulması,
+Bozmayı gerektirmiş, sanıklar müdafii ve katılan sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, ancak bu husus yeniden yargılanmayı gerektirmediğinden, aynı Kanunun 322. maddesi uyarınca, hüküm fıkrasının (4-b) bendinde yer "TCK'nin 125/1 maddesinin uygulanmasına" dair paragrafın çıkarılması ve hüküm fıkrasında yer alan "ceza vermekten vazgeçilmesine" ibaresinin çıkartılarak yerine ''ceza verilmesine yer olmadığına'' ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24.04.2018 gününde oybirliğiyle karar verildi.
