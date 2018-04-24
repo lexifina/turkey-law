@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/3962 E. , 2018/2837 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik
+HÜKÜM : Beraat
+
+Dolandırıcılık ve sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, o yer Cumhuriyet Savcısının tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1)Sanık hakkında sahtecilik suçundan kurulan hükmün incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen “sahtecilik” suçunun 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nın 204/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibarıyla tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 02/06/2005 tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+2)Sanıklar hakkında dolandırıcılık suçundan kurulan hükmün incelenmesinde;
+5271 sayılı CMK'nın 225/1. maddesine göre ancak iddianamede unsurları gösterilen suça ilişkin fiil ve fail hakkında hüküm verilebileceği, iddianamede bir olayın açıklanması sırasında başka bir olaydan bahsedilmesinin, o olay hakkında da dava açıldığı anlamına gelmeyeceği, 16/04/2007 tarihli iddianamede sanık hakkında nitelikli dolandırıcılık suçundan açılmış bir dava bulunmadığı gibi anlatılmış bir dolandırıcılık eylemi de bulunmadığı, bu haliyle iddianamede anlatılmayan eylemden görevsizlik kararı verilmesinin bu eylemle ilgili dava açıldığı anlamına gelmeyeceği ve sanık hakkında verilen beraat hükümlerinin yok hükmünde olduğu, adı geçen sanık hakkında açılmamış davadan beraatine hükmedilmesi suretiyle CMK'nın 225/1. maddesine aykırı davranılması,
+Kanuna aykırı olup, o yer Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca sair yönleri incelenmeyen hükmün BOZULMASINA, 24/04/2018 tarihinde oybirliğiyle karar verildi.
