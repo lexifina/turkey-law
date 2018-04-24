@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2016/8229 E. , 2018/3205 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 30/03/2015 gününde verilen dilekçe ile haksız fiil nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın esastan reddine dair verilen 12/10/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, tehdit eylemi nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş, hüküm; davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili; müvekkilinin muhtar olarak görev yaptığını, davalının babasının hazine arazisine inşaat yapmak istemesi nedeniyle taraflar arasında ihtilaf oluştuğunu; davalının, müvekkilinin telefonunu arayarak tehdit ettiğini, bu nedenle ceza yargılaması sonunda mahkumiyetine karar verildiğini belirterek, olay nedeniyle oluşan manevi zararının tazmini isteminde bulunmuştur.
+Davalı, davanın reddedilmesi gerektiğini savunmuştur.
+Mahkemece; Ceza Mahkemesinin hükmün açıklanmasının geri bırakılması kararlarının hukuk hakimini bağlamayacağı ve davalının davacıya karşı sarfettiği sözlerin kişilik haklarına saldırı oluşturmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Her ne kadar dava konusu olay nedeniyle davalı hakkında açılan kamu davası sonucunda hükmün açıklanmasının geriye bırakılmasına karar verilmiş ve bu nitelikteki karar hukuk hakimi için bağlayıcı değil ise de; dosyada mevcut deliller ve özellikle ceza yargılamasında toplanan deliller birlikte değerlendirildiğinde; davalının, davacıya yönelik tehdit eyleminin sabit olduğu anlaşılmakla; mahkemece açıklanan olgular gözetilerek, davacı lehine uygun miktarda manevi tazminata hükmedilmesi gerekirken, yazılı gerekçe ile istemin reddine karar verilmiş olması doğru değildir. Bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 24/04/2018 gününde oybirliğiyle karar verildi.
