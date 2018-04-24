@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/11176 E. , 2018/3053 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 09/02/2016 tarih ve 2014/125-2016/87 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava konusu meblağ 22,420 TL'nin altında bulunduğundan 6100 sayılı Kanun'un geçici .../.... maddesi delaletiyle uygulanması gereken HUMK 3156 sayılı Kanun'la değişik 438. maddesi gereğince duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı, davalı ... ortaklığından almış olduğu kâr paylı ortaklık hisse senedi karşılığında parasını alamadığını, 2007 yılı Eylül ayı içinde gazetelerde, davalı holdinge yönelik haberler yayınlandığında, şirketin zarar ettiğinden haberdar olduğunu, yatırdığı ....605 DM bedelin işleyecek faizi ile birlikte davalıdan tahsili talep ve dava etmiştir.
+Davalı vekili, zamanaşımı def'inde bulunmuş, davacının davalı şirkete ödeme yapmadığını savunarak davanın reddini istemiştir.
+Mahkemece uyulan bozma ilamı ve tüm dosya kapsamına göre; davalının yaptığı ortaklık kaydının, yapılan izinsiz mevduat toplamak faaliyetini perdelemek ve bunun olumsuz sonucundan kaçınmak amacıyla yapıldığı, dolayısıyla davacıyı ortak olarak yaptığı esnadaki aldığı tutarın iadesi gerektiği, mevcut ortaklık kaydının tek taraflı ve kendisi tarafından yapılıp gerçek bir ortaklık niteliği de taşımadığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ:Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 1.075,89 TL temyiz ilam harcının temyiz edenden alınmasına, .../04/2018 tarihinde oybirliğiyle karar verildi.
