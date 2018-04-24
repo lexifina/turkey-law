@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/5344 E. , 2018/3802 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Ayrıntıları Ceza Genel Kurulunun 14.10.2003 gün ve 232-250 sayılı, 09.10.2012 gün 2011/8-335 Esas 2012/1804 sayılı kararlarında da açıklandığı üzere, sahtecilik suçunun oluşabilmesi için belgenin nesnel olarak aldatıcılık niteliğinin bulunması ve keyfiyetin belgeden objektif olarak anlaşılması gerektiği, "muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatıcılık niteliğinin varlığını göstermeyeceği cihetle; suça konu nüfus cüzdanı üzerinde heyet olarak yapılan incelemede, fotoğrafın sonradan değiştirildiği, fotoğraf üzerinde bulunması gereken soğuk mühür izinin suça konu belgedeki fotoğraf üzerinde bulunmadığı, mühür izinin Nüfus Hizmetleri Kanununun uygulanmasına ilişkin Yönetmelik'in 130. maddesinin 2. fıkrasında yer alan "Soğuk damga fotoğrafın üzerine gelecek ve fotoğrafın görüntüsünü bozmayacak şekilde ve nüfus cüzdanının plastikle kaplanması işleminden sonra ay-yıldıza doğru uygulanır." hükmüne uygun şekilde olmadığı cihetle, yapılan fotoğraf değişikliğinin ilk bakışta anlaşılması karşısında; mevcut haliyle belge üzerinde yapılan sahteciliğin aldatıcılık niteliğinin bulunmadığı gözetilmeden, yasal unsurları itibarıyla oluşmayan "resmi belgede sahtecilik" suçundan sanığın beraati yerine mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA; 24.04.2018 tarihinde oybirliği ile karar verildi.
