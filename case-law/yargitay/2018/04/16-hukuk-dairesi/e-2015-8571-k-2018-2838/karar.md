@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/8571 E. , 2018/2838 K.
+
+"İçtihat Metni" MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ...Köyü çalışma alanında bulunan temyize konu 143 ada 361 ve 378 parsel sayılı 3.236.47 ve 5.311,76 metrekare yüzölçümündeki taşınmazlardan, kazandırıcı zamanaşımı zilyetliği nedeniyle 143 ada 361 parsel sayılı taşınmaz ... adına, 143 ada 378 parsel sayılı taşınmaz ise ...adına tespit edilmiştir. Davacı ... ve müşterekleri, tapu kaydı, irsen intikal ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine çekişmeli 143 ada 361 parsel sayılı taşınmazın tespit gibi tesciline, 143 ada 378 parsel sayılı taşınmazın ise tespit maliki ...’nın yargılama sırasında vefat etmesi nedeniyle miras payları oranında ... mirasçıları adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacılar ... ve müşterekleri vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, 24.04.2018 gününde oybirliği ile karar verildi.
