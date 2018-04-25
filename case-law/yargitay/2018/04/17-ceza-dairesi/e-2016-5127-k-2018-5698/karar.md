@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2016/5127 E. , 2018/5698 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Hırsızlık suçu yönünden sanığın cezasından, yasal şartları oluşmadığı halde, 5237 sayılı TCK'nın 168/2. maddesinin uygulanması sureti ile indirim yapılması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1-Sanık hakkında 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilirken, 5275 sayılı Yasa'nın 108/2. maddesi gereğince bir tek hükümlülüğün tekerrüre esas alınması gerektiği gözetilmeden, sanık hakkında birden çok cezayı içeren Bursa 8. Asliye Ceza Mahkemesi'nin 2009/820 Esas ve 2009/756 Karar sayılı ilamındaki tüm cezaların tekerrür uygulamasına esas alınması,
+2-Mükerrir olan sanık hakkında TCK’nın 58/6-7. maddesi gereğince “Mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” karar verilmesi ile yetinilmesi gerekirken, infazdan başlamak üzere 1 yıl süre ile denetim süresi belirlenmesi,
+Bozmayı gerektirmiş, sanık ...’ün temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, tekerrür uygulamasına ilişkin hüküm fıkrası çıkarılarak yerine "Sanık hakkında Bursa 8. Asliye Ceza Mahkemesi'nin 2009/820 Esas ve 2009/756 Karar sayılı ilamıyla verilip içinde birden çok cezayı içeren ilamında yer alan tehdit suçundan hükmedilen 2 yıl 1 ay hapis cezası esas alınarak, TCK'nın 58/6-7. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra hakkında denetimli serbestlik tedbirinin uygulanmasına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 25.04.2018 tarihinde oybirliğiyle karar verildi.
