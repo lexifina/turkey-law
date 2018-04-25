@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2017/5557 E. , 2018/5106 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Anayasanın 141, CMK’nın 34 ve 230. maddeleri uyarınca mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet Savcısını ve herkesi inandıracak ve Yargıtay denetimine imkan verecek biçimde olması gerekir. Yargıtay’ın gerekçelerde tutarlılık denetimini yapabilmesi için; kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddia, savunma ile mağdur ve tanık anlatımlarına ilişkin değerlendirmelerin, hangi anlatımın ne gerekçeyle diğerine üstün tutulduğunun açık olarak hükmün gerekçesine yansıtılması ve mahkemece ulaşılan vicdani kanı sonucunda sanığın hangi fiillerinin suç sayıldığı açıklandıktan sonra kabul edilen bu fiillerin hukuki nitelendirilmesinin yapılması, cezada artırım ve indirim gerektiren nedenlerin kanuni bağlamda tartışılması gerekirken, açıklanan bu hususlara uyulmayarak, hükmün açıklanmasının geri bırakılması kararına atıf yapılarak gerekçesiz hüküm kurulması,
+Kabule göre;
+1-Hakkında daha önce hükmün açıklanmasının geri bırakılmasına karar verilen sanığın denetim süresi içinde işlediği kasıtlı bir suçtan dolayı mahkum olması üzerine, dosyayı ele alan mahkemece duruşma açılarak ve sanığın savunması alınarak CMK'nın 231/11. maddesine uygun olarak hükmün açıklanması gerektiği halde sanığa duruşma davetiyesi tebliğ edilmeden yokluğunda yargılama yapılmak suretiyle savunma hakkı kısıtlanarak yazılı şekilde mahkumiyet kararı verilmesi,
+2-Sanığın, ticari amaçla iş yerinde bandrolsüz CD bulundurmak şeklinde gerçekleşen eyleminin, suç tarihinde yürürlükte bulunan 5846 sayılı Kanun'un 5101 sayılı Kanun ile değişik 81/9-1-b ve karar tarihinde yürürlükte bulunan 5846 sayılı Kanun'un 5728 sayılı Kanun ile değişik 81/4. maddelerinde düzenlenen suça uyduğu gözetilerek, suç ve karar tarihlerinde yürürlükte bulunan yasa hükümleri birlikte ele alınıp, 5237 sayılı TCK'nın 7/2. maddesi uyarınca önceki ve sonraki yasaların bütün hükümleri olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle denetime olanak sağlayacak biçimde lehe olan hüküm belirlenerek sanığın cezalandırılması yerine yazılı şekilde hüküm kurulması,
+3-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye kısmen uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 25.04.2018 tarihinde oybirliğiyle karar verildi.
