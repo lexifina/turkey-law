@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/10567 E. , 2018/3069 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 31/05/2016 tarih ve 2016/81-2016/379 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı şirketin %40 pay sahibi olduğunu, aynı zamanda proje ve yapı denetçisi olarak çalıştığını, şirket kurulurken kendisine ....000,00 TL maaş verileceğinin kararlaştırıldığını, ancak şirketin kendisini toparlaması gerekçe gösterilerek bu alacağından aylık 500,00 TL olmak üzere ... ay ödeme yapıldığını, defter ve kayıtların gösterilmediğini, maaşının tam ödenmemesi yanında kâr payı da verilmediğini, davalı şirketin çektiği kredilere kefil olduğunu, risk altına girdiğini, huzur hakkının da verilmesinin gerektiğini ileri sürerek, şimdilik ....000 TL'nin tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, müvekkili şirkette pay sahibi olan davacıya maaş ödemesinin kararlaştırılmadığını, şirkette çalışmadığından iki ayrı makine mühendisi istihdam edildiğini, şirketin zarar ettiğini, ilerde hissesine düşecek kazanç payına istinaden kendisine avans ödemeleri yapıldığını, bir alacağının bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı sonrasında yapılan yargılamada iddia, savunma ve tüm dosya kapsamına göre, görev itirazı yönünden dosyanın işçi alacağı iddiasına yönelik kısmı yönünden tefrik edilerek yeni esasa kaydedilmesine, bozma öncesi ilamlarda kesinleştiğinden huzur hakkı talebi yönünden karar verilmesine yer olmadığını, kâr payı alacağı talebi yönünden davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, .../04/2018 tarihinde oybirliğiyle karar verildi.
