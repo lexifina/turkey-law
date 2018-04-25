@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3884 E. , 2018/3045 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Gerede Sulh Ceza Hakimliğiyle Adana 6. Sulh Ceza Hakimliği ve Ceyhan Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Gerede Sulh Ceza Hakimliği ve Adana 6. Sulh Ceza Hakimliğinin yetkisizlik kararındaki gerekçeye göre, yerinde görülmeyen Ceyhan Sulh Ceza Hakimliğinin 07/06/2017 gün ve 2017/2263 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2018 tarihinde oybirliğiyle karar verildi.
