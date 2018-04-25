@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3938 E. , 2018/3126 K.
+
+"İçtihat Metni"Silahlı terör örgütü kurma veya yönetme suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziantep 10. Ağır Ceza Mahkemesiyle Kırıkkale 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkkale 2. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gaziantep 10. Ağır Ceza Mahkemesinin 06/12/2017 gün ve 2017/523 E. 2017/109 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2018 tarihinde oybirliğiyle karar verildi.
