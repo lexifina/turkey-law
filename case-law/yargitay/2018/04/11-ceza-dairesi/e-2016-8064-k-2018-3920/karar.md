@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/8064 E. , 2018/3920 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Suç tarihinin 0 541 256 64 82 numaralı hatta ilişkin sözleşme tarihi olan 22.10.2010 tarihi olduğu kabul edilerek; mahkemenin sanık hakkında tekerrür hükümlerini uygulamasında isabetsizlik görülmediğinden bu yönde bozma isteyen tebliğname görüşüne iştirak edilmemiştir.
+Sanığın sahte abonelik sözleşmeleri düzenlemek sureti ile özel belgede sahtecilik suçunu işlediği iddia ve kabul olunan davada; her ne kadar, hükme esas alınan abonelik sözleşmelerinin ...-...-... ve... nolu hatlar ile ... abonelik sözleşmesi olduğu belirtilmiş ise de; Bursa Cumhuriyet Başsavcılığının 16/08/2011 tarih 2011/2649 karar sayılı, 14/09/2011 tarih 2011/28069 karar sayılı ve 16/11/2011 tarih 2011/3492 karar sayılı yetkisizlik kararlarının “ ..., ... , ..., ..., ..., ... nolu gsm hatları ve Digiturk abonelik sözleşmesi” hakkında olduğu ve sanığın savunmalarında suçu ikrar ile pişmanlığını ifade ettiği anlaşılmakla eylemin subuta erdiği yönündeki mahkeme kabulünde isabetsizlik görülmediğinden sanığın sair temyiz itirazlarının reddine ancak;
+Hükümden önce,10.11.2008 gün ve 27050 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 2. fıkrasındaki "İşletmeci veya adına iş yapan temsilcisine abonelik kaydı sırasında abonelik bilgileri konusunda gerçek dışı belge ve bilgi verilemez" hükmü karşısında; sanığın sahte abonelik sözleşmesi düzenletmek şeklindeki eyleminin, özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki suçu oluşturduğu gözetilerek ön ödeme önerisinde bulunulup sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine “özel belgede sahtecilik” suçundan mahkumiyetine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 25.04.2018 tarihinde oybirliğiyle karar verildi.
