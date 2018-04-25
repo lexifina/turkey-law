@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/355 E. , 2018/975 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki “şirkete kayyım atanması" istemli davadan dolayı bozma üzerine direnme yoluyla Denizli Asliye Ticaret Mahkemesince verilen 03.03.2016 gün ve 2015/1525 E., 2016/193 K. sayılı kararın reddini kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 15.11.2017 gün ve 2017/11-160 Esas, 2017/1370 Karar sayılı kararın, karar düzeltme yoluyla incelenmesi ferî müdahil ... tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun temyiz isteminin reddine ilişkin kararında yer alan açıklamalar da dikkate alındığında ferî müdahilin kararı tek başına temyiz yetkisi olmadığı gibi karar düzeltme isteminde de bulunamayacağı sonucuna varılmakla adı geçenin karar düzeltme dilekçesinin REDDİNE aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 25.04.2018 gününde oy birliği ile kesin olarak karar verildi.
