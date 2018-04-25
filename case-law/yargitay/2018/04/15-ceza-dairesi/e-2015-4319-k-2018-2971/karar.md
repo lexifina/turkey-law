@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/4319 E. , 2018/2971 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın beraatine ilişkin hüküm, o yer Cumhuriyet Savcısı ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılan firmaya ait uluslararası nakliyat yapan tır araçlarında sözleşmeli şoför olarak çalıştığı; firmaya ait tır aracını ve bir miktar avans parayı teslim alarak İngiltere'ye ihracatı yapılacak olan deterjanları yüklediği tır aracını gemiye teslim ederek kendisinin de uçak ile İtalya'ya gittiği, sanığın İtalya’da tır aracını teslim aldıktan sonra; oradan karayolu ile İngiltere'ye vardığı, burada tır kasasında bulunan deterjanları ithalatçı firmaya teslim ettikten ve ayrıca Türkiye'ye getirilmek üzere de bazı makinaları tır kasasına yükledikten sonra Türkiye'ye dönmek üzere karayolu ile İtalya'nın Trieste Limanı'na geldiği, burada katılan firmaya ait yüklü tır aracını Türkiye'ye indirilmek üzere gemiye teslim etmesi gerektiği halde; tır aracının deposunda bulunan 1.500 TL tutarındaki mazotu boşaltarak ve iade etmesi gereken 740 Euro avans parayı alarak tır aracını Trieste Limanı'ndaki boşluk alana terkettiği, bu şekilde üzerine atılı suçu işlediği iddia edilen olayda; sanık savunması, katılan beyanı, bilirkişi raporu ve tüm dosya kapsamından; sanığın üzerine atılı suçu işlediğine yönelik mahkumiyete yeter, her türlü şüpheden uzak kesin delil elde edilemediği anlaşılmakla; sanığın beraatine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, o yer Cumhuriyet Savcısının ve katılan vekilinin suçun sübut bulduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 25.04.2018 tarihinde oybirliğiyle karar verildi.
