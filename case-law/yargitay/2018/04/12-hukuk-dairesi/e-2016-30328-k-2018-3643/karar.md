@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/30328 E. , 2018/3643 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan icra takibinde, borçlunun örnek 10 numaralı ödeme emrinin tebliği üzerine yasal süre içerisinde icra mahkemesine başvurusunda, sair itirazları ile birlikte yetkiye itiraz ettiği, mahkemece yetki itirazının kabulüne karar verildiği görülmektedir.
+6100 sayılı HMK'nın "Yetki itirazının ileri sürülmesi" başlıklı 19/2. maddesinde; "Yetkinin kesin olmadığı davalarda, yetki itirazının, cevap dilekçesinde ileri sürülmesi gerekir. Yetki itirazında bulunan taraf, yetkili mahkemeyi; birden fazla yetkili mahkeme varsa seçtiği mahkemeyi bildirir. Aksi takdirde yetki itirazı dikkate alınmaz" hükmü yer almaktadır.
+Somut olayda, icra takibi ... İcra Müdürlüğü'nde başlatılmış, muteriz borçlunun icra mahkemesine verdiği dilekçede, ... veya ... İcra Dairelerinin yetkili olduğunu ileri sürdüğü, ancak seçtiği icra dairesini bildirmediği görülmüştür. Bu durumda, borçlu birden fazla yerin yetkili olduğunu ileri sürerek, yetkili icra dairelerinden hangisini seçtiğini belirtmediğinden, HMK'nun 19/2. maddesi uyarınca usulüne uygun bir yetki itirazından söz edilemez.
+O halde, mahkemece, yetki itirazının açıklanan nedenle reddi ile borçlunun sair itirazları incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25/04/2018 gününde oybirliğiyle karar verildi.
