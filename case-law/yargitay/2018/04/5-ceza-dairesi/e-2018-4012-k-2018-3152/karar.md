@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/4012 E. , 2018/3152 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Çerkezköy 3. Asliye Ceza Mahkemesiyle Denizli 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Çerkezköy 3. Asliye Ceza Mahkemesinin 12/02/2018 gün ve 2018/55 E. 2018/160 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2018 tarihinde oybirliğiyle karar verildi.
