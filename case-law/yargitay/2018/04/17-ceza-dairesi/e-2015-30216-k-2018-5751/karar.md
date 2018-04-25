@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2015/30216 E. , 2018/5751 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık ... hakkında hırsızlık suçundan kurulan beraat hükmünün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve takdire göre, katılan ...Ş. vekilinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun ve de takdire dayalı bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2-Sanık ... hakkında hırsızlık suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Tanık ... soruşturma aşamasında kahvehanede oturduğunu, minibüsüne yakıt almak için petrole doğru gittiğini, bir süre sonra yanına ... plakalı aracın geldiğini, daha önce köyün civarında bulunan direklerden yağ çalma olayı nedeniyle şüphe üzerine aracı takip ettiğini, araçta bir kişi gördüğünü, aracın Denizli istikametine doğru yola çıktığını, daha sonra ... istikametine geri döndüğünü, direklerin olduğu ana yoldan çıkarak gittiğini, Jandarmaya haber verdiğini, yağı alan kişi veya kişileri görmediğini, daha sonra direklerin yağının boşlatılmış olduğunu ve yerlerde yağ akıntılarını gördüğünü, mahkemedeki beyanında ise olay günü bekçiliğini yaptığı fabrikanın önünde aracının içinde bulunduğu sırada ...plaklı aracın önünde durduğunu, aracı kullanan şahsın araçtan indiğini, daha sonra şüphelendiği için aracı takip etmeye başladığını, aracın bir süre sonra baz istasyonlarının yanında durduğunu, daha sonra iki kişinin bir kaç tane bidonu arabaya yüklediklerini, şoförle beraber toplam üç kişi olduğunu, baz istasyonundaki yağların çalındığını görmesi üzerine Jandarmaya haber verdiğini beyan ettiği, beyanları arasında çelişki meydana geldiği, çelişkiler giderilmeden ve sanık ... olay günü kiralamış olduğu .... araç ile annesi, eşi ve kız kardeşleri ..., ... ve ... ile birlikte Dazkırı ... ... Köyü'nde bulunan babasını ziyarete gittiğini beyan etmesi karşısında; adı geçen şahıslar tanık olarak dinlendikten sanığın suç tarihinde kullandığı telefon hattına ait suç tarihi ve saatlerini içeren HTS raporunun da temini ve incelendikten, sonra sanığın hukuki durumun değerlendirilmesi gerekirken eksik kovuşturma sonucu yazılı şekilde mahkumiyet kararı verilmesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 25.04.2018 tarihinde oybirliği ile karar verildi.
