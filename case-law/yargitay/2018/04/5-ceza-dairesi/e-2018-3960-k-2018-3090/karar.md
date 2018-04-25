@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3960 E. , 2018/3090 K.
+
+"İçtihat Metni"Haksız yakalama ve gözaltına alma nedeniyle tazminat talebine ilişkin yapılan yargılama sırasında; Malatya 3. Ağır Ceza Mahkemesiyle Ankara 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Malatya 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 3. Ağır Ceza Mahkemesinin 22/12/2017 gün ve 2017/519 E. 2017/513 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2018 tarihinde oybirliğiyle karar verildi.
