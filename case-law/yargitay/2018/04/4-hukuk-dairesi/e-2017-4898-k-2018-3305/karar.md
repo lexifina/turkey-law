@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2017/4898 E. , 2018/3305 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE MAHKEMESİ : 2. Asliye Hukuk Mahkemesi
+
+Davacı ... Elektrik Mekanik Sağlık İnş. Gıda Teks. Taş. İth. İhr. San. ve Tic. A.Ş. yetkilisi ... vekili Avukat ... tarafından, davalı ... San. ve Tic. Ltd. Şti. aleyhine 27/07/2015 gününde verilen dilekçe ile haksız ihtiyati haciz nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 18/07/2017 günlü karara karşı davacı tarafın istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-B.1 maddesi gereğince esastan reddine dair verilen 10/10/2017 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava konusu olayla ilgili ... 2. İcra Müdürlüğünün 2015/4632 sayılı takip dosyasının, ... 2. Asliye Hukuk Mahkemesinin 2015/94 değişik iş sayılı dosyasının eksik belgelerinin, ... 1. Asliye Hukuk Mahkemesinin 2015/544 esas ve 2016/782 karar sayılı dosyasının tamamının dosya içerisinde bulunmadığı anlaşılmaktadır. Uyuşmazlığın çözümü için belirtilen dosyaların incelenmesi gerektiğinden, aslı veya okunaklı tüm belge ve bilgilerin onaylı örneklerinin ekleriyle birlikte temin edilerek dosya içerisine alınması gerekmektedir.
+SONUÇ: Dosyanın yukarıda gösterilen şekilde işlem yapılmak üzere ... Bölge Adliye Mahkemesi 4. Hukuk Dairesine GERİ ÇEVRİLMESİNE 25/04/2018 gününde oybirliğiyle karar verildi.
