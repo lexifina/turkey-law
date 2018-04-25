@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3359 E. , 2018/3120 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziantep 3. Asliye Ceza Mahkemesiyle Nazilli 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Nazilli 3. Asliye Ceza Mahkemesinin 28/07/2017 gün ve 2017/293 E. 2017/457 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2018 tarihinde oybirliğiyle karar verildi.
