@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2016/17741 E. , 2018/2302 K.
+
+"İçtihat Metni"
+Davacı ...Ş. vek. Av. ... ile davalı ... İnş. Petrol Mob. Spor Tes. Teks. San. ve Tic Ltd. Şti. vek. Av. ... aralarındaki menfi tespit davası hakkında ... . Asliye Ticaret Mahkemesi'nden verilen 23/05/2016 gün ve 2014/69 E. - 2016/474 K. sayılı hükmün davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu . - KARAR -
+Davalı Şallı ... Ltd. Şti.’nin davaya cevabında 25.04.2007 tarihli vekaletnameye istinaden Av. ... cevap vermiş ve yargılamaya onun yetkilendirdiği Av. ... devam etmiştir. Ancak cevap veren vekil Av. ... vekillikten çekilmiştir. Bu durumda yetki belgesi geçersiz hale geldiğinden mahkeme kararının Av. ...’a tebliği usulsüzdür. Bu durumda mahkeme kararının 25.04.2007 tarihli vekaletnamede müşterek vekil olan Av. ...’ye veya davalı asile tebliği ya da Av. ...’tan yeni bir vekaletname ibrazının istenerek dosyaya sunulması ve yasal süreler beklenilip yeniden gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 25/04/2018 gününde oybirliğiyle karar verildi.
