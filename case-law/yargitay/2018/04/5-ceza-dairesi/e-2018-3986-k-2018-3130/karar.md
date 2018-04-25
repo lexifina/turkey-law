@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3986 E. , 2018/3130 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 16. Asliye Ceza Mahkemesiyle Ünye 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ünye 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 16. Asliye Ceza Mahkemesinin 18/07/2017 gün ve 2017/374 E. 2017/427 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2018 tarihinde oybirliğiyle karar verildi.
