@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/7914 E. , 2018/3844 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Resmi belgede sahtecilik suçundan; beraat
+Dolandırıcılık suçundan; mahkumiyet
+
+Sanıkların gerçekte hiç bir ticari faaliyeti olmayan ...Konfeksiyon isimli işyeri adına sahte işe giriş bildirgeleri vermek suretiyle resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işledikleri iddia edilen kamu davasında; sanıkların atılı suçlamaları kabul etmedikleri, idari soruşturma aşamasında dinlenen sigortalı gösterilen şahısların kendilerini çalışan olarak gösteren kişinin açık kimliğini bilmedikleri "... bey" olduğunu beyan ettikleri, sanık ...'ın mahkeme huzurundeki beyanında kayınpederi ...'in kendisini ... isimli kişi ile tanıştırdığı ve bu kişinin para karşılığı kendileri adına şirket kurduğunu iddia ettiği anlaşılmakla gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından adlarına sahte işe giriş bildirgeleri düzenlenen şahıslar ve ... ile açık kimliklerinin tespit edilmesi halinde... ve... isimli şahıslar tanık olarak dinlenilip, ticaret sicilinden sanık ...'in şirket ile ortaklık veya vekalet ilişkisi olup olmadığı tespit edilip, suça konu işe giriş bildirgelerinin verilmesinde sanıkların iştirakinin olduğunun tespiti halinde sanıkların sahte e-bildirge vermek şeklinde gerçekleşen eylemlerinde, sahte oluşturulmuş maddi varlığı haiz somut bir belge olmadığı, eylemin bu hali ile TCK'nın 244/2-3. maddelerinde düzenlenen sisteme veri yerleştirme suçunu oluşturduğu gözetilmeksizin eksik araştırma ile yazılı şekilde mahkumiyet ve beraat hükümleri verilmesi,
+Yasaya aykırı, sanık ... müdafii, sanık ... ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 25.04.2018 tarihinde oybirliğiyle karar verildi.
