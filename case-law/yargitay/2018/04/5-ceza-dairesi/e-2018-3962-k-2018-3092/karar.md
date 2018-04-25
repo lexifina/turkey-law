@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3962 E. , 2018/3092 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Bakırköy 4. Ağır Ceza Mahkemesiyle Denizli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 4. Ağır Ceza Mahkemesinin 02/01/2018 gün ve 2017/356 E. 2018/1 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2018 tarihinde oybirliğiyle karar verildi.
