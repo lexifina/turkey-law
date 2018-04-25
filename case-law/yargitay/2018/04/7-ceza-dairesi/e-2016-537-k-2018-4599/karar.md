@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2016/537 E. , 2018/4599 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan ... İdaresi vekilinin beraat hükmüne yönelik temyiz istemlerinin incelenmesinde,
+Zamanaşımını kesen son işlem olan sanıklar ... ve ... için savunmasının alındığı 04.12.2008, sanık ... için 20.04.2009; sanık ... için 19.12.2008 tarihinden sonra zamanaşımını kesen başkaca bir işlem yapılmadığından temyiz inceleme gününde 5237 sayılı TCK.nun 66/1-e maddesinde öngörülen asli zamanaşımı süresi tamamlanmış olmakla hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK.nun 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,... plakalı aracın sahibine İADESİNE,
+II-Katılan vekilinin dava konusu eşyanın iadesine yönelik temyiz istemlerinin incelenmesinde ise,
+Sanık ...'ın savunmalarında ele geçirilen eşyaya ilişkin faturalar ibraz ettiğinden dava konusu eşyaya ilişkin ibraz edilen ... Ticarete ait faturalarla ile ilgili olarak düzenleyici firma yetkililerinden ...'ın 20.09.2007 tarih ve 66417 nolu faturada yazılı bulunan çayı ... Büyükçiftlik çay endüstri ve tic. A.Ş'den aldığını beyan etmesi karşısında; yine ... Hoca Otomotiv Gıda Pet. Ürn. Tic. Ltd. Şti tarafından düzenlenen fatura yönüyle araştırma yapılmadığı anlaşılmakla; anılan şirket yetkililerinin beyanlarının alınması, faturanın firma defterlerinde kayıtlı olup olmadığının tespiti ile ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanması, ilgili ... idaresinden ... giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşei ve sair özellikleri itibariyle ayniyet tespiti yaptırılması ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile dava konusu eşyanın iadesine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.04.2018 tarihinde oybirliğiyle karar verildi.
