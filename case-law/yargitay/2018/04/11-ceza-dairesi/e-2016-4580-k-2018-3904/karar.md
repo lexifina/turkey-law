@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2016/4580 E. , 2018/3904 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında defter belge ibraz etmeme suçundan kurulan hükme yönelik sanığın temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+a) 5271 sayılı CMK'nın 5728 sayılı Kanun ile değişik 231/5. maddesi uyarınca mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada, suçtan doğan somut bir zarar bulunmayıp engel sabıkası bulunmayan ve hakkında takdiri indirim uygulanarak cezası ertelenen sanık hakkında, aynı Yasanın 231/6. madde ve fıkrasında gösterilen objektif ve subjektif koşullar değerlendirilmeksizin, hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+b) Kabule göre de;
+aa) Ayrıntısı Yargıtay Ceza Genel Kurulu'nun 23.02.2010 tarih, 2009/6-230 Esas ve 2010/32 Karar sayılı kararında da açıklandığı üzere; uzun süreli hapis cezası ertelenen sanık hakkında TCK'nın 51/3. maddesi uyarınca belirlenecek denetim süresinin hükmolunan hapis cezası süresinden az olamayacağının gözetilmemesi,
+bb) 5237 sayılı TCK'nın 51/7. maddesinde "hükümlünün deneme süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hâkimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin" belirtilmesi karşısında; mahkemece denetim süresi içinde kasıtlı bir suç işlemesi halinde cezanın tamamen infaz kurumunda çektirilmesine karar verilerek infazın kısıtlanması,
+cc) Mahkum olduğu uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasındaki yazılı hak yoksunluklarına hükmedilmesi gerektiğinin değerlendirilmemesi,
+dd) Suç tarihinin gerekçeli karar başlığında, defter ve belgelerin ibrazı için tebligatın yapıldığı tarihten itibaren 15 günlük sürenin sonu olan “16.11.2009” yerine, “2009” olarak eksik yazılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA,
+2- Sanık hakkında 2007 takvim yılına ait sahte fatura kullanma suçundan kurulan hükme yönelik sanığın temyiz itirazlarının incelenmesinde ise;
+a) Sanık hakkında, 2007 takvim yılında sahte fatura kullanmak suçuna ilişkin mütalaa alınmadan dava açıldığı dikkate alınarak; 213 sayılı VUK'nın 367. maddesi gereğince kovuşturma şartı olan mütalaanın verilip verilmeyeceği Vergi Dairesi Başkanlığından sorulduktan sonra, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, yargılamaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+b) Sanık hakkında sahte fatura kullanmak suçundan dava açılıp gerekçede de eylem bu şekilde kabul edildiği halde hüküm kısmında “defter, kayıt ve belgeleri yok etme” denilmek suretiyle karışıklığa sebep olunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 25.04.2018 tarihinde oybirliğiyle karar verildi.
