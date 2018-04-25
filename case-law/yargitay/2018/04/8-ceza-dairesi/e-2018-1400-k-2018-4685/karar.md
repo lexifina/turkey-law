@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/1400 E. , 2018/4685 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 23.07.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/son madde ve fıkrası uyarınca hükümlülüğüne dair; ... 28. Asliye Ceza Mahkemesinin 29.04.2015 gün ve 2015/362 esas, 2015/362 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık hakkında doğrudan hükmolunan adli para cezasının miktar ve türüne göre; 14.04.2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000 TL dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından sanığın temyiz isteğinin 1412 sayılı CMUK.nun 317. maddesi gereğince REDDİNE, 25.04.2018 gününde oybirliğiyle karar verildi.
