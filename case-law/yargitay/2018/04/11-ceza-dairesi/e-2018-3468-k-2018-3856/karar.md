@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/3468 E. , 2018/3856 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Suç delillerini yok etme, gizleme veya değiştirme, sahte resmi belge düzenleme, nitelikli dolandırıcılık
+HÜKÜM : Suç delillerini yok etme, gizleme veya değiştirme ile sahte resmi belge düzenleme suçlarından beraat
+Nitelikli dolandırıcılık suçundan açılmış dava bulunmadığından suç ihbarı
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” şeklindeki düzenleme ile 21.02.2018 tarih ve 30339 sayılı Resmi Gazete’de yayımlanarak 01.03.2018 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 09.02.2018 tarih ve 2018/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü ortak hükümlerin 6. maddesindeki “Ceza Dairelerinin görevlerinin belirlenmesinde, mahkumiyet kararlarında mahkeme hükmündeki, mahkumiyet dışındaki kararların temyiz incelemesinde ise dava açan belgedeki nitelenen suç esas alınır. ”karşısında; iddianamedeki nitelemeye, hükümlerin konusuna, temyizin kapsamına, işbölümüne ve tebliğname tarihindeki suç delillerini yok etme, gizleme veya değiştirme suçunun ceza miktarına göre temyiz inceleme görevi Yüksek 8. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli daireye gönderilmesine, 25.04.2018 tarihinde oybirliği ile karar verildi.
