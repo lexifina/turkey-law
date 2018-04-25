@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/16774 E. , 2018/2926 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ... Köyü çalışma alanında bulunan 125 ada 28, 30, 127 ada 12, 13, 14, 128 ada 4, 5, 13 ve 130 ada 2 parsel sayılı 3.651.14, 3.304.80, 2.748.38, 2.263.98, 2.507.65, 5.348.66, 2.399.63, 5.579,61 ve 3.082,33 metrekare yüzölçümündeki taşınmazlar, vergi kaydı, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle; 125 ada 28, 127 ada 14 ve 128 ada 5 parseller davalı ... adına; 125 ada 30, 127 ada 12, 128 ada 4, 13 ve 130 ada 2 parseller davalı ... adına; 127 ada 13 parsel ise davalı ... adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tapuya tescillerine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 25.04.2018 gününde oybirliği ile karar verildi.
