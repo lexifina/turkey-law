@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2017/4381 E. , 2018/5685 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme, kasten silahla basit yaralama
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Katılan sanık ... hakkında kasten silahla basit yaralama ve mala zarar verme suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Mala zarar verme ve kasten silahla basit yaralama suçlarından doğrudan hükmolunan adli para cezalarının miktar ve türüne göre; 14.04.2011 tarihinde yürürlüğe giren 6217 sayılı Yasa'nın 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3.000,00 TL dahil adli para cezasına mahkumiyet hükümlerinin temyizi mümkün olmadığından, katılan sanık ...’in temyiz isteminin 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II-Katılan sanık ... ve katılan sanık ... hakkında kurulan hükümlere yönelik temyiz istemlerinin incelenmesinde;
+1-Katılan sanık ...’ın, katılana ait araçtan akü, koltuk kılıfı ve dikiz aynası çalma biçimindeki eyleminin 5237 sayılı TCK'nın 142/1-e maddesinde tanımlanan adet gereği açıkta bırakılan eşya hakkında hırsızlık suçunu oluşturmasına karşın, aynı Yasa'nın 141/1. maddesi ile eksik ceza tayin edilmesi,
+2-Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 151. maddesinde tanımı yapılan mala zarar verme suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca, "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü de gözetilerek 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usullere göre uzlaştırma işlemleri yerine getirildikten sonra, sonucuna göre katılan sanık ...’ın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, katıan sanıklar ... ve ...’ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, katılan sanık ... yönünden diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye kısmen uygun kısmen aykırı olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca katılan sanık ...'ın kazanılmış hakkının korunmasına 25.04.2018 tarihinde oybirliğiyle karar verildi.
