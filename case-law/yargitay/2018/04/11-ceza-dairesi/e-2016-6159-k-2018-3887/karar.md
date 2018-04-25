@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2016/6159 E. , 2018/3887 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+1-Sanık hakkında 2007, 2008 ve 2009 takvim yıllarında sahte fatura kullanma suçlarından açılan kamu davasında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a)Sahte olduğu iddia olunan faturaları düzenleyen ... Plastik ve Tekstil San. İç ve Dış Tic. Ltd. Şti. hakkında düzenlenmiş vergi inceleme raporlarının ilgili vergi dairesinden getirtilmesi,
+b)... Plastik ve Tekstil San. İç ve Dış Tic. Ltd. Şti. hakkında dava açılıp açılmadığının araştırılması; açılmış ise, dava dosyasının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+c)Faturaları düzenleyen şirket yetkilisinin, CMK'nın 48. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenmesi; kendisinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kime verdiğinin, sanığı tanıyıp tanımadığının ve faturaların verilmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+d)Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+aa)Faturaları düzenleyen şirkete ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin getirtilmesi; faturaları düzenleyen mükellefin yeterli mal girişi, stoku veya üretimi olup olmadığının araştırılması,
+bb)Daha sonra, faturaları düzenleyen şirket ile kullanan şirket ve kişilerin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+2-UYAP kayıtları üzerinde yapılan incelemede, sanık hakkında 2008 takvim yılında sahte fatura kullanma suçundan, Bakırköy 37. Asliye Ceza Mahkemesinin 2014/862 E. - 2016/47 K. sayılı dosyasında yapılan yargılamada mahkumiyet kararı verildiği, Bakırköy 30. Asliye Ceza Mahkemesinin 2014/47 E. - 2015/89 K. sayılı dosyasında yapılan yargılamada ise beraat kararı verildiği ve her iki dosyanın da temyiz inceleme sırası beklediğinin anlaşılması karşısında; sanığın aynı takvim yılında başka mükelleflerden de temin ettiği sahte faturaları kullandığına ilişkin tespitin, yeni bir suçu oluşturmayıp, zincirleme suç içinde değerlendirilmesi gerekeceği cihetle, mükerrer yargılama yapılmaması ve eylemlerin zincirleme suç içinde kalıp kalmadığının değerlendirilmesi açısından; söz konusu dosyaların duruşmaya getirtilip incelenmesi, mümkün olması halinde davaların birleştirilmesi, mükerrer dava açılıp açılmadığının veya sanığın eyleminin zincirleme suç niteliğinde olup olmadığının belirlenmesi ile sonucuna göre hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 25.04.2018 tarihinde oybirliği ile karar verildi.
