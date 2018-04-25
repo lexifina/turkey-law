@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/4008 E. , 2018/3148 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Söke 3. Asliye Ceza Mahkemesiyle Bilecik 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bilecik 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Söke 3. Asliye Ceza Mahkemesinin 08/01/2018 gün ve 2018/8 E. 2018/2 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/04/2018 tarihinde oybirliğiyle karar verildi.
