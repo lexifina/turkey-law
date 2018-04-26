@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2018/1433 E. , 2018/5886 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dairemizin bozma kararı üzerine, yargılama konusu suçun 6763 sayılı Kanun ile uzlaşma kapsamına alınması sebebiyle mahkemece dosyanın uzlaşma işlemlerinin yapılması için uzlaştırma bürosuna gönderildiği, uzlaştırmacı tarafından sanığa APS yoluyla uzlaşma teklif formu çıkarıldığı, ancak tebligatın kime ve ne şekilde yapıldığına dair bilginin yer almadığı , uzlaştırmacı tarafından uzlaştırma yapılamadığına dair 18/05/2017 tarihli rapor düzenlenerek dosyanın mahkemeye iade edildiği ve mahkemece uzlaşma sağlanamadığından bahisle sanığın cezalandırılmasına karar verilmiş ise de, 05/08/2017 tarihli ve 30145 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Ceza Muhakemesi'nde Uzlaştırma Yönetmeliği'nin "Uzlaşma teklifi" başlıklı 29. maddesindeki "Uzlaştırmacının uzlaşma teklifinde bulunacağı şüpheli, sanık, katılan, mağdur veya suçtan zarar gören ya da kanunî temsilcilerine iletişim araçlarıyla ulaşılamaması hâlinde açıklamalı uzlaşma teklifi büro aracılığıyla yapılır. Bu işlem uzlaştırmacının, büroya başvurarak teklif formunu vermesi üzerine gerçekleştirilir." şeklindeki 6. fıkra hükmü gereğince, uzlaştırma teklifinin 7201 sayılı Tebligat Kanunu hükümlerine uygun olarak uzlaştırma bürosunca yapılması gerektiği gözetilmeksizin,sanığın uzlaşma teklifine 3 gün içinde cevap vermediğinden ve bu suretle uzlaşma sağlanamadından bahisle sanığın mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’in temyiz talepleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 26.04.2018 tarihinde oybirliğiyle karar verildi.
