@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2016/17410 E. , 2018/4205 K.
+
+"İçtihat Metni"
+
+... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ..... verilen 21.01.2016 günlü ve 2015/120 Esas ve 2016/74 Karar sayılı hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Temyiz talebinde bulunan davalı vekilinden nisbi temyiz harcı alınması gerekirken maktu harçla temyiz yoluna başvurulmak suretiyle eksik harç yatırıldığı anlaşılmaktadır.
+6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesi gereğince halen uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 434. maddesi ile ilgili 25.01.1985 gün ve 5/l sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş, sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir."
+Davada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak hükmü temyiz eden davalı vekili tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamı ödenmemiş bulunmaktadır. Böyle olunca da, Hukuk Usulü Muhakemeleri Kanununun anılan maddesinde öngörülen prosedür işletildikten, şayet temyiz dilekçesinin reddi yönüne gidilirse davalı vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan iade edilmek üzere dosyanın gönderilmesine,
+2) Davalıya, Kurumca aylık iptali sonrası 01.11.2009 tarihinden itibaren tekrar aylık bağlandığı anlaşılmakta olup, davacı Kurumdan, 01.11.2009-22.05.2010 arası hak edilen 5.202,51 TL aylık farklarının Kurum alacağından mahsubunun yapılıp yapılmadığının sorularak cevabı yazının ve belgelerin dosyaya konularak gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 26.04.2018 gününde oybirliğiyle karar verildi.
+
+......
