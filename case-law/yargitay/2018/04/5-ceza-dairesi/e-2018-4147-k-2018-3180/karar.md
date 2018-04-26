@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/4147 E. , 2018/3180 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Amasya Ağır Ceza Mahkemesiyle Yalova Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Amasya Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova Ağır Ceza Mahkemesinin 30/10/2017 gün ve 2017/777 E. 2017/280 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2018 tarihinde oybirliğiyle karar verildi.
