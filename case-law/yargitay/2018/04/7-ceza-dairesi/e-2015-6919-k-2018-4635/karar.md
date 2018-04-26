@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/6919 E. , 2018/4635 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın 24.12.2013 tarihli dilekçe ile eski hale getirme ve infazın durdurulması ile temyiz talebinde bulunduğu, mahkemece 25.12.2013 tarihli 2013/15 E.-2013/380 K. sayılı ek kararı ile eski hale getirme talebinin kabulüne ve infazın durdurulmasına karar verilmiş ise de, temyiz talebi ile birlikte yapılan eski hale getirme talebi 5271 sayılı CMK.nun 42/1. maddesi gereğince Yargıtay'ca karara bağlanacağından bu konuda verilen kabul kararı kaldırılarak yapılan incelemede;
+Sanığın yokluğunda verilen mahkumiyet hükmünü içerir gerekçeli kararın sanığın savunmasında bildirdiği aynı zamanda MERNİS adresinde 03.10.2013 tarihinde kardeşi ... imzasına tebliğ edilmiş ise de, sanığın hükmün tebliğ tarihi olan 03.10.2013 tarihinde askerde olduğunun 25.12.2013 havale tarihli Askerlik Şubesi Başkanlığınca düzenlenmiş belgeden anlaşılması karşısında, eski hale getirme talebinin kabulü ile öğrenme üzerine sanığın temyiz isteği yasal süresinde kabul edilerek yapılan incelemede;
+Sanık adına kargo yoluyla gönderilen 2 adet çuval içerisinde 181 karton kaçak sigara ele geçen olayda; Mahkemece teşdit ve temel cezanın belirlenmesindeki gerekçede, “suçun işleniş şekli, biçimi, meydana gelen zararın ağırlığı, ele geçirilen sigaraların miktarı” olarak yazılı olduğu anlaşılmakla, somut olayla ilişkilendirilebilecek hususiyetin bulunmadığı, özellikle kaçak eşyanın miktarı, suçun işlenişinde bir özelliğin bulunmayışı, suç konusunun önem ve değerine göre, cezaların şahsiliği ve uygulamada birliğin sağlanması bakımından, benzer olaylarla mukayese edildiğinde, daha çok miktarda kaçakçılık yapanlarla daha az miktarda kaçakçılık yapanlar arasında hakkaniyete uygun, adil bir ceza tayin edebilmek bakımından sanık hakkında alt sınırdan ceza tayini yerine hakkaniyete uygun düşmeyecek miktarda fazla ceza tayini,
+Kabule göre de;
+24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 26.04.2018 tarihinde oybirliğiyle karar verildi.
