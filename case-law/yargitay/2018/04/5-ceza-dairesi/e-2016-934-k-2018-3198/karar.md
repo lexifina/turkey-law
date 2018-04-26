@@ -1,0 +1,16 @@
+5. Ceza Dairesi 2016/934 E. , 2018/3198 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma, resmi belgede sahtecilik
+HÜKÜM : Her iki suçtan da mahkumiyetine
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesinin 08/10/2015 tarih ve E. 2014/140; K. 2015/85 sayılı kararının infaz aşamasında gözetilmesi mümkün görülmüş, adli sicil kaydına göre mükerrir olduğu anlaşılan sanık hakkında TCK'nın 58/6-7 maddelerinin uygulanmaması ise aleyhe temyiz bulunmadığından bozma nedeni sayılmamıştır.
+Delillerle iddia ve savunma duruşma gözönünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiilin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanık müdafiin temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA,
+İhaleye fesat karıştırma suçundan verilen mahkumiyet hükmü ile ihalelere katılmaktan yasaklanmaya dair verilen hükme yönelik temyiz itirazlarının incelenmesinde ise;
+TCK'nın 235. maddesinde ihaleye fesat karıştırma halleri yasa koyucu tarafından tahdidi olarak sayılmış olup, maddede sayılan seçimlik hareketlerin ya da faillik durumunun genişletilmesinin anılan Yasanın 2. maddesindeki kanunilik ilkesine aykırılık teşkil edeceğinde bir kuşku bulunmadığı, her ne kadar bir kısım öğretide özgü suç olarak kabul edilmese de madde metni gerekçesiyle birlikte incelendiğinde; 2. fıkranın "a" ve "b" bentlerinde sayılan hallerde ihale sürecinde görev alan ilgili görevlilerin, "d" bendinde belirtilen halde ise ihaleye katılan ya da katılmak isteyen kişilerin suçun faili olabileceği, dolayısıyla söz konusu suçun özel faillik niteliği taşıyan kimselerce işlenebileceğinde bir tereddüt bulunmadığının kabulü gerektiği, bu itibarla 5237 sayılı TCK'nın 40/2. maddesine göre özgü suç niteliğinde olan ve TCK'nın 235/2-(a-1) maddesi uyarınca ihale sürecinde görev alan kamu görevlisi tarafından işlenebilen ihaleye fesat karıştırma suçuna iştirak eden diğer kişilerin azmettiren veya yardım eden olarak sorumlu tutulabilecekleri dikkate alındığında, kamu görevlileri hakkında açılmış bir kamu davası bulunmaması, faili bulunmayan suça şerikliğin mümkün olmaması ve suça konu sahte resmi belgenin ihale yetkilisine verilmesi eylemiyle ilgili olarak resmi belgede sahtecilik suçundan ayrıca hüküm kurulduğu da gözetilerek unsurları oluşmayan atılı ihaleye fesat karıştırma suçundan beraatine karar verilmesi gerektiği halde yanılgılı değerlendirmeyle yazılı şekilde mahkumiyetine ve ihalelere katılmaktan yasaklanmasına karar verilmesi,
+Kabule göre de;
+TCK'nın 53. maddesinin Anayasa Mahkemesinin 08/10/2015 tarih ve E. 2014/140; K. 2015/85 karar sayılı ilamı doğrultusunda uygulanması lüzumu,
+Adli sicil kaydına göre mükerrir olduğu anlaşılan sanık hakkında TCK'nın 58/6-7. maddelerinin uygulanmaması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 26/04/2018 tarihinde oybirliğiyle karar verildi.
