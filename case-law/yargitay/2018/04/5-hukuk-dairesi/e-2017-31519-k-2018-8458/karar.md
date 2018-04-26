@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2017/31519 E. , 2018/8458 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 19/04/2017 gün ve 2017/5437 Esas - 2017/11193 Karar sayılı ilama karşı davacı ... vd. ile davalı ... vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Dava ve birleşen davalar kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin olup, mahkemece asıl ve birleşen 2011/558E. sayılı sayılı davaların husumetten reddine, birleşen 2011/326E. sayılı dava hakkında karar verilmesine yer olmadığına, birleşen 2012/81E. ve birleşen 2012/400E. sayılı davaların kabulüne, birleşen 2012/695E. sayılı davanın kısmen kabulüne karar verilip Yargıtay 18.Hukuk Dairesince düzeltilerek onanan karar, davacılardan ... ve ... vekili ile davalılardan ... vekilinin karar düzeltme isteminde bulunması üzerine Dairemizce verilen 19.04.2017 gün ve 2017/5437E.-11193K. sayılı ilamdaki maddi hatanın düzeltilmesi istemine ilişkindir.
+Bir kısım davacı vekili ile davalı ... vekilinin karar düzeltme talepleri üzerine Dairemizce verilen 19.04.2017 gün ve 2017/5437E.-11193K. sayılı kararın ... Mahkemesinin iptal kararının yürürlülük tarihi dikkate alındığında, yerinde olduğu ve maddi hata bulunmadığı anlaşıldığından, davalı ... vekilinin maddi hatanın düzeltilmesine ilişkin talebinin REDDİNE, temyiz edenlerden peşin alınan karar düzeltme harçlarının istenildiğinde iadesine, 26/04/2018 gününde oybirliğiyle karar verildi.
