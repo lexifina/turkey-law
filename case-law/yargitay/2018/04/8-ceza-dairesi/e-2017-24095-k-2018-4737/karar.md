@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/24095 E. , 2018/4737 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 02.06.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nun 86/1. maddeleri ve fıkraları uyarınca hükümlülüğüne dair; DÜZCE 1. Asliye Ceza Mahkemesinin 19.02.2015 gün ve 2014/410 esas, 2015/166 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+01.11.2013 tarihli Düzce Cumhuriyet Savcılığının Emanet Bürosunun yazı içeriğinden adli emanetin 2008/646 emanet sırasında kayıtlı emanetler hakkında karar verilmiş olduğu anlaşılmakla,
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, eksik incelemeye yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 26.04.2018 gününde oybirliğiyle karar verildi.
