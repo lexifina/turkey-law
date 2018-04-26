@@ -1,0 +1,23 @@
+T.C. İstanbul Anadolu 8. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+ESAS NO : 2018/477 Esas
+KARAR NO : 2018/369
+
+DAVA : Tazminat (Rücuen Tazminat)
+KARAR TARİHİ : 26/04/2018
+
+İstanbul Anadolu 11.Asliye Hukuk Mahkemesi’nin ..... tarihli .. sayılı görevsizlik kararı üzerine Mahkememize tevzi edilen ve iş bu esasa kaydedilen dosya kapsamı incelenmekle;
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA: Davacı vekili; müvekkili nezdinde ZMMS ile sigortalı bulunan davalıya ait ...... plakalı aracın sürücüsünün alkollü olarak 14/12/2016 tarihinde, dava dışı şahıslara ait araçlara çarparak araçların hasarlanmasına neden olduğunu, alkolün etkisi altında araç kullanımının sigorta genel şartları uyarınca teminat kapsamı dışında olduğunu, müvekkili tarafından dava dışı araç sahiplerine hasar tazminatlarının ödendiğini, ödenen bu tutarlardan davalının sorumlu olduğunu ileri sürerek 10.855,00 TL’nin ödeme tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+İNCELEME ve GEREKÇE: Dava, trafik sigorta poliçesinden kaynaklanan rücuen tazminat istemine ilişkindir.
+HMK’nun 115/1.maddesi uyarınca dava şartlarının bulunup bulunmadığı davanın her aşamasında resen araştırılır. HMK’nun 114/1-c maddesi uyarınca mahkemenin görevli olması dava şartı olarak düzenlenmiştir. 26/06/2012 tarihli 6335 sayılı Yasanın 2.maddesiyle değiştirilen TTK’nun 5.maddesinin 3.fıkrası uyarınca, ticaret mahkemesi ile asliye hukuk mahkemesi ve diğer mahkemeler arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır.
+6102 Sayılı TTK’nun 4. maddesine göre, bir davanın ticari dava sayılması için uyuşmazlık konusu işin taraflarının her ikisinin birden ticari işletmesiyle ilgili olması ya da tarafların tacir olup olmadıklarına veya işin tarafların ticari işletmesiyle ilgili olup olmamasına bakılmaksızın TTK veya diğer kanunlarda o davaya Asliye Ticaret Mahkemesi'nin bakacağı yönünde düzenleme bulunması gerekir.
+Bunun yanında 28.11.2013 tarihli Resmi Gazete'de yayımlanan ve 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un (TKHK) 2. maddesinde kanunun kapsamı “bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar” şeklinde belirtilmiştir. Kanun'un “tanımlar” başlıklı 3. maddesinde ise tüketici işlemi, “Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder” biçiminde tanımlanmıştır.
+6502 sayılı TKHK'nın 73. maddesi uyarınca tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda tüketici mahkemesinin görevli olduğu hüküm altına alınmıştır. Yine kanunun 83. maddesinde de taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenlenme olmasının, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği belirtilmiştir.
+Somut olayda; davacı vekili, davalıya ait sigortalı aracın karıştığı kaza neticesinde zarar görene poliçe kapsamında yapılan ödemenin zorunlu mali sorumluluk sigorta sözleşmesi genel şartlarına aykırılık sebebiyle davalıdan tahsiline karar verilmesini talep etmektedir. Taraflar arasında akdi bir ilişki olup davalının sorumluluğunun kaynağı davacıyla yaptığı trafik sigorta sözleşmesine aykırılıktır. Davalının tacir olduğu yönünde bir iddiada bulunulmadığı gibi bu yönde bilgi veya belgeye de rastlanılmamış olup sigortalı araç da hususi bir araçtır. Bu durumda davaya bakma görevi Tüketici Mahkemelerine ait olduğundan(Emsal Yüksek Yargıtay 17 HD’nin 21/01/2016 tarihli 2016/392 E., 2016/721 K. sayılı kararı), HMK’nun 114/1-c ve 20. maddeleri uyarınca mahkememizin görevsizliğine dair aşağıdaki şekilde karar verilmiştir.
+H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere:
+1-TTK’nun 5/3. ve HMK’nun 114/1-c, 20. maddeleri uyarınca mahkememizin görevsizliği nedeniyle davanın dava şartı yokluğundan REDDİNE,
+2-HMK'nun 20.maddesi uyarınca, iş bu kararın kesinleştiği tarihten itibaren iki haftalık süre içinde başvuru halinde, dava dosyasının görevli İstanbul Anadolu Nöbetçi Tüketici Mahkemesine gönderilmesine,
+3-HMK'nun 331/2 maddesi uyarınca yargılama giderlerinin görevli mahkemece değerlendirilmesine,
+Dair, dosya üzerinde yapılan inceleme sonucu, gerekçeli kararın tebliğinden itibaren 2 haftalık süre içinde istinaf yolu açık olmak üzere karar verildi.
