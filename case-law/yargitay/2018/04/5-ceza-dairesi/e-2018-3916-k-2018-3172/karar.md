@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/3916 E. , 2018/3172 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Bafra Ağır Ceza Mahkemesiyle Doğubayazıt Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2 maddesi hükmüne göre, yerinde görülmeyen Doğubayazıt Ağır Ceza Mahkemesinin 15/01/2018 gün ve 2018/20 E. 2018/5 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/04/2018 tarihinde oybirliğiyle karar verildi.
