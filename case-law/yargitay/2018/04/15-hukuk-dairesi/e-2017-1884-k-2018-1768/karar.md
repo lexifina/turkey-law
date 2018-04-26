@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1884 E. , 2018/1768 K.
+
+"İçtihat Metni"Davacı ... Mak. San. ve Tic. Ltd. Şti. ile davalı .... Tic. A.Ş. birleşen 2012/646 Esas sayılı davada davacı ... Mak. San. ve Tic. Ltd. Şti. ile davalı .... Tic. A.Ş. birleşen 2012/710 Esas sayılı davada davacı .... Tic. A.Ş. ile davalı ... Mak. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı... 4. Asliye Hukuk Hakimliğince verilen 27.05.2017 gün ve 2012/341-2015/204 sayılı hükmü bozan Dairemizin 25.05.2017 gün ve 2017/131-2017/2258 sayılı ilâmı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 26.04.2018 gününde oybirliğiyle karar verildi.
