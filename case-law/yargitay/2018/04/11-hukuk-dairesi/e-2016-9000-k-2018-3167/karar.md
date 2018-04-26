@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/9000 E. , 2018/3167 K.
+
+"İçtihat Metni"-MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Ticaret Mahkemesi’nce verilen .../03/2015 gün ve 2014/1067-2015/136 sayılı kararı düzelterek onayan Daire’nin 29/02/2016 gün ve 2015/7474-20162205 sayılı kararı aleyhinde davalı vekili ve fer'i müdahil ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı, ... ...Şubesi'ne 20.763,49 TL para yatırdığını, ...’a ... tarafından el konulduğunu, söz konusu hesabın ... hesabı olduğu bildirilerek paranın ödenmediğini, ... ...Şubesi ile yıllardır çalıştığını, banka çalışanlarına güvenerek onların yönlendirmesiyle bankaya ait mevduat türü olduğu belirtildiğinden ilgili hesabın açıldığını, hesabın devlet güvencesinin bulunmadığı bilgisinin verilmediğini, ...'ın son olarak ... A.Ş.'ye devredildiğini ileri sürerek alacağının faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı ile fer'i müdahiller vekilleri, davanın reddini istemişlerdir.
+Mahkemece, davanın kısmen kabulüne, ....585,00 TL'nin .../09/1999 tarihinden, 919,46 TL'nin ise 22/.../1999 tarihinden itibaren 3095 sayılı Yasa'nın .../.... maddesi hükmü gereğince yürütülecek ticari faiziyle birlikte davalı bankadan tahsiline dair verilen kararın davalı vekili ile fer'i müdahil ... vekilince temyizi üzerine karar Dairemizce düzeltilerek onanmıştır.
+Davalı vekili ve fer'i müdahil ... vekili bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekili ve fer'i müdahil ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekili ve fer'i müdahil ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyen davalıya iadesine, fer'i müdahil ...'den harç ve ceza alınmasına yer olmadığına, .../04/2018 tarihinde oybirliğiyle karar verildi.
