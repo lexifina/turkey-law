@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/119 E. , 2018/4766 K.
+
+"İçtihat Metni" Kumar oynanması için yer ve imkan sağlama suçundan sanık ... hakkında 16.10.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 228/1. madde ve fıkrası uyarınca hükümlülüğüne dair; EDİRNE (KAPATILAN) 6. Asliye Ceza Mahkemesinin 31.03.2015 gün ve 2015/176 esas, 2015/411 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Adli para cezalarının yerine getirilmemesi halinde 6545 sayılı Kanunla değişik 5275 sayılı Kanunun 106/3. maddesi uyarınca infaz aşamasında resen uygulama yapılabileceğinden, hüküm fıkralarındaki TCK.nun 52/4. maddesi gereğince yapılan ihtaratlar sonuca etkili görülmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, sübuta ve eksik araştırmaya ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 26.04.2018 gününde oybirliğiyle karar verildi.
