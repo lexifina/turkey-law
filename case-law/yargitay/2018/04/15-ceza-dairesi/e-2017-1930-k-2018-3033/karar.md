@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2017/1930 E. , 2018/3033 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Nitelikli dolandırıcılık suçundan TCK.nın 158/1-j-son, 62, 52/2, 53 maddeleri gereğince mahkumiyet (Ayrı ayrı)
+Özel belgede sahtecilik suçundan TCK.nın 207/1, 62, 53 maddeleri gereğince mahkumiyet (Ayrı ayrı)
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Fikir ve eylem birliği içerisinde hareket eden sanıkların İş Bankası... Şubesi’nden 15.000 TL tüketici kredisi aldıkları, kredi sözleşmesini sanık ...’ın müşteri olarak, sanık ...’nın ise kefil olarak imzaladıkları, ayrıca katılan ... adına temin ettikleri sahte nüfus cüzdanı ile kimliği tespit edilemeyen üçüncü bir şahsı da ... olarak tanıtıp sözleşmeyi kefil sıfatıyla imzalattıklarının iddia edildiği somut olayda,
+A) Sanık ... hakkında nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından kurulan mahkumiyet hükümlerine yönelik yapılan temyiz itirazlarının incelenmesinde:
+Dosya kapsamında toplanan delillere göre sanığın üzerine atılı suçu işlediğine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanık hakkında nitelikli dolandırıcılık suçundan kurulan hükümde; 5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f) (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin TCK'nın 158/1-f-son maddesi gereğince temel ceza belirlenirken önce 100 gün adli para cezası belirlenmesi, daha sonra da haksız elde olunan yararın iki katının esas alınarak hüküm kurulması sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın atılı suçu işlemediğine, diğer sanık ...'nın kendisini eylemin içerisine çektiğine ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+B) Sanık ... hakkında nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından kurulan mahkumiyet hükümlerine yönelik yapılan temyiz itirazlarının incelenmesinde:
+Sanığın, hükümden sonra 06/08/2014 tarihinde öldüğünün UYAP sistemi aracılığıyla MERNİS'ten temin edilen nüfus kaydından anlaşılması karşısında, hakkında açılan kamu davasının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşürülmesine karar verilip verilmeyeceğinin mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 26/04/2018 tarihinde oybirliğiyle karar verildi.
