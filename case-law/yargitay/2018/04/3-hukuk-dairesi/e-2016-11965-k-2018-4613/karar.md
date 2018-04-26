@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2016/11965 E. , 2018/4613 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davacı vekili ile feri müdahil vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1)7201 Sayılı Tebligat Kanununun bilinen adrese tebligatı düzenleyen 10. maddesinin 1. fıkrasına göre; tebligat muhatabın bilinen en son adresinde yapılır. 6099 Sayılı Kanunun 3. maddesi ile eklenen aynı maddenin 2. fıkrasına göre ise, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
+7201 Sayılı Kanunun 21. maddesi ile ilgili değişikliğe ilişkin kanun gerekçesinde, 21/1. maddeye göre bilinen en son adrese çıkartılan tebligattan sonuç alınamazsa, 10. madde gereği adres kayıt sistemindeki adres esas alınarak başkaca araştırma yapılmaksızın o adrese tebligat çıkarılacağı açıklanmıştır. Muhatap o adreste hiç oturmamış ya da adresten ayrılmış dahi olsa tebligat iade edilmeyecek, 21/2. madde gereğince işlem yapılacaktır. Bunun yapılabilmesi için de tebligatı çıkaran merciin, adresin, adres kayıt sistemindeki mernis adresi olduğunu tebliğ evrakında belirtmesi gerekmektedir.
+Tüm bu açıklamalar doğrultusunda, kişiye önce bilinen en son adresi esas alınarak (bilinen bir adresi yok ise adres kayıt sistemindeki adresi esas alınarak) Tebligat Kanunu'nun 21/1. maddesine göre tebligat çıkartılmalı, adres tebligata elverişli değilse ya da tebligat yapılamazsa adres kayıt sistemindeki adresine buna ilişkin şerh de düşülerek 21/2. madde uyarınca tebligat çıkartılmalıdır.
+Tebligat Kanununun 35.maddesine göre ise; ''Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır. Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.''
+7201 sayılı Tebligat Kanununun 35. maddesine göre tebligat yapılabilmesi için, daha önce aynı adrese kanunun gösterdiği usullere göre bir tebligat yapılmış olması gerekmektedir.
+Somut olayda, gerekçeli karar ile davacının temyiz dilekçesinin tebliği için davalı ...'ya çıkarılan tebligat evrakının, daha önce tebligat yapılmayan bir adreste Tebligat Kanunu 35. maddesine göre tebliğ edildiği, yukarıda açıklanan yasal hükümler gereğince davalı ...'ya yapılan tebligatın usulsüz olduğu anlaşılmaktadır.
+Davalı ...'ya gerekçeli kararın ve davacının temyiz dilekçesinin Tebligat Kanunu'nda belirlenen usullere uygun şekilde tebliği sağlanarak, temyiz süresinin beklenilmesi,
+2) İncelenmesine gerek görülen, ...Asliye Hukuk Mahkemesinin 2006/406 E., 2010/62 K. sayılı dosyasının aslı veya onaylı örneğinin dosyasına konularak temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 26/04/2018 gününde oybirliğiyle karar verildi.
