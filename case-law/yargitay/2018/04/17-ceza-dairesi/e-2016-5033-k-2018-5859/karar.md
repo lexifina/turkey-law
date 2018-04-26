@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/5033 E. , 2018/5859 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ... hakkında, adli sicil kaydında yazılı olan ve tekerrüre esas alınan Konya 10. Asliye Ceza Mahkemesi'nin 2010/761 Esas ve 2011/551 Karar sayılı ilamına konu suçun 5237 sayılı TCK'nın 141/1. maddesinde yazılı hırsızlık suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alınan bu suçtan dolayı uyarlama yargılaması yapılıp yapılmadığı araştırılarak, uzlaşma gerçekleştiği takdirde sanığın adli sicil kaydında yer alan Malkara Asliye Ceza Mahkemesi'nin 2009/15 Esas ve 2009/118 Karar sayılı mahkumiyetinin tekerrür uygulamasına esas alınması gerektiği, uzlaşma gerçekleşmediği takdirde karar uyarınca Konya 10. Asliye Ceza Mahkemesi'nin 2010/761 Esas ve 2011/551 Karar sayılı mahkumiyetinin tekerrür uygulamasına esas alınması gerektiğinin, infaz aşamasında mahallinde gözetilmesi mümkün görüldüğünden bu husus bozma nedeni yapılmamış; Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/ 85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceği mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 26.04.2018 gününde oybirliğiyle karar verildi.
