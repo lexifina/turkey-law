@@ -1,0 +1,25 @@
+11. Ceza Dairesi 2016/3838 E. , 2018/4029 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı Yasaya muhalefet
+HÜKÜM : Mahkumiyet
+
+A)Sanık hakkında defter ve belgeleri ibraz etmeme suçundan verilen mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde;
+1-Defter ve belgeleri ibraz etmeme suçu yönünden; 213 sayılı VUK'nın 139/2. maddesinde öngörülen ve incelemenin dairede yapılmasına imkan veren istisnalardan birinin varlığı önceden saptanmadan, faaliyetini sürdürdüğü anlaşılan şirkete ait defter ve belgelerin ibrazı için işyeri adresinde yapılan tebligat hukuken geçersiz olduğundan, yüklenen suçun unsurları itibarıyla oluşmadığı gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine hükmolunması,
+2-Kabule göre de; suç tarihinde yürürlükte olan 213 sayılı VUK'nın 359/a-2 maddesi uyarınca sanığa yüklenen suçun cezasının alt sınırının 1 yıl hapis cezası olduğu gözetilmeden, yazılı şekilde 18 ay hapis cezası verilmek suretiyle sanık hakkında fazla cezaya hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu sebeple 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK'nın 321. maddesi uyarınca BOZULMASINA;
+B)Sanık hakkında sahte fatura kullanma suçundan verilen mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde;
+1-Sanığın suça konu olan faturaların gerçek bir ticari ilişkiye dayandığını savunması, sahte fatura kullanma suçunda, suçun maddi konusunun fatura olması; 213 sayılı Vergi Usul Kanunu'nun 230. maddesinin 1. fıkrasında, faturalarda bulunması zorunlu olan bilgilerin neler olduğunun belirtilmesi, aynı Kanunun 227. maddesinin 3. fıkrasında ''Bu Kanuna göre kullanılan veya bu Kanunun Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır'' hükmünün yer alması; suç konusu faturaların dosya içinde bulunmadığının ve getirtilip duruşmada incelenmediğinin anlaşılması karşısında; suç unsurlarının ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından, sanığın 2007 takvim yılında kullandığı iddia olunan faturalardan, kanaat oluşturacak sayıdaki asıllarının veya onaylı örneklerinin getirtilerek incelenmesi ve 213 sayılı Kanunun 230. maddesinde öngörülen zorunlu bilgileri içerip içermediğinin tespit edilmesi,
+2- Faturaların zorunlu bilgileri içerdiğinin tespit edilmesi durumunda;
+a)Suça konu olan faturaları düzenleyen mükellefler hakkında düzenlenmiş vergi inceleme raporlarının ilgili vergi dairesinden getirtilmesi,
+b)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+c) Faturaları düzenleyen mükellef yetkilileri veya kişilerin, CMK'nın 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kime verdiklerinin, sanığı tanıyıp tanımadıklarının ve faturaların verilmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+d) Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+aa) Faturaları düzenleyen mükellefe ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin; faturaları kullananlara ait yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi,
+bb)Daha sonra, faturaları düzenleyen mükellef ile kullanan mükellef ve kişilerin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+3-Kabule göre de;
+a)Sanık hakkında ertelemeye göre daha lehe sonuçlar doğuran hükmün açıklanmasının geri bırakılmasının uygulanıp uygulanmayacağının tartışılmaması,
+b) Her takvim yılı içinde kullanılan faturaların ayrı suçları oluşturması, ancak aynı takvim yılına ait birden fazla fatura kullanılması halinde zincirleme suç hükümlerinin uygulanması gerektiği dikkate alınarak, sanık hakkında TCK'nın 43. maddesinin 1. fıkrasının uygulanması gerektiğinin gözetilmemesi,
+c)Hükümden sonra 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08/10/2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 26.04.2018 tarihinde oybirliğiyle karar verildi.
