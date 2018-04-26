@@ -1,0 +1,18 @@
+13. Hukuk Dairesi 2015/39531 E. , 2018/5105 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalının dava dışı İlker Yüksel'in kullanmış olduğu 26.05.2005 tarihli ve 35.000,00 TL bedelli konut kredisinin müşterek ve müteselsil borçlusu olduğunu, davalıya keşide edilen 10.06.2008 tarihli ihtarname ile borcun muaccel hale geldiğini, davalının kredi borcundan dolayı 62.038,21 TL borcu bulunduğunu ileri sürerek 62.038,21 TL'nin dava tarihinden itibaren % 28,60 oranında temerrüt faizi işletilmek sureti ile davalıdan tahsilini istemiştir.
+Davalı, davacının taleplerinin zamanaşımına uğradığını savunarak davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne, 53.957,51 TL'nin dava tarihinden itibaren işleyecek % 23,24 oranında temerrüt faizi ile % 5 oranında işletilecek gider vergisi ile birlikte davalıdan tahsiline, fazlaya dair talebin reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dava tarihi itibari ile yürürlükte bulunan 4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi, Hizmet; bir ücret veya menfaat karşılığında yapılan mal sağlama dışındaki her türlü faaliyeti sağlayıcı; Kamu tüzel kişileri de dahi olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye hizmet sunan gerçek veya tüzel kişileri ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut uyuşmalık konusu sözleşmenin incelenmesinden, kullanılan kredinin tüketici kredilerinin çeşitlerinden olan bireysel kredi olduğu anlaşılmaktadır.
+4077 sayılı yasanın 23. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Mahkemece, davaya tüketici mahkemesi sıfatı ile bakılarak karar verilmesi gerekirken, genel mahkeme olarak yazılı şekilde hüküm tesisi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre davalının temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenle kararın BOZULMASINA, 2. bentte gösterilen nedenle davalının temyiz itirazlarının incelenmesine gerek olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 26/04/2018 gününde oybirliğiyle karar verildi.
