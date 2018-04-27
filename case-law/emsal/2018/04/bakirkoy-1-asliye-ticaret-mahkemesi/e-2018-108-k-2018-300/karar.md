@@ -1,0 +1,26 @@
+BAKIRKÖY (1) NO'LU ASLİYE TİCARET
+MAHKEMESİ KARARIDIR
+
+GEREKÇELİ KARAR
+
+ESAS NO : 2018/108
+KARAR NO : 2018/300
+
+DAVA : MENFİ TESPİT (Kıymetli Evraktan Kaynaklanan)
+DAVA TARİHİ : 27/01/2018
+KARAR TARİHİ : 27/04/2018
+KARAR YAZIM TARİHİ : 02/05/2018
+
+Mahkememizde görülmekte olan Menfi Tespit (Kıymetli Evraktan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; davalı tarafından müvekkili aleyhine İstanbul Bakırköy ...İcra Müdürlüğünün ... Esas sayılı dosyasıyla 20/06/2016 haciz yolu ile icra takibi yapıldığını, yapılan bu takip soncu müvekkilinin borçlu hale geldiğini, müvekkilinden 11.487,06-TL tahsil edildiğini, müvekkilinin haczine neden olan kambiyo senedinin 25/05/2016 keşide tarihli, 32.000,00-TL'lik çekte yapılan takipte ciranta olarak gözüktüğünü, müvekkilinin haciz yolu ile takibine konu olan çeki hiç bir şekilde imzalamadığını, kendi adına kıymetli evrak imzalaması için hiç kimseye yetki vermediğini, bu nedenle takibe konu olan çekin arkasındaki ... kaşesi üzerindeki imzanın müvekkiline ait olmadığını belirterek, dava konuna kadar herhangi bir icra-i işlem yapılmaması için teminatsız tedbir konulmasına, şayet mahkeme teminat karşılığında koyacaksa maaşından tahsil edilen ödenmiş olan 11.487,06-TL paranın teminat olarak kabul edilmesine, müvekkilinin söz konusu çekin borçlusu olmadığının imza incelemesi yapılarak tespitine, davaya konu olan icra takibinin müvekkilinin açısından iptaline, müvekkilinden haksız yere tahsil edildiğini iddia ettiği 9.150,65-TL tutarın en yüksek ticari faiz oranı işletilerek geri iadesine, %40'dan az olmamak kaydıyla tazminata mahkum edilmesine, ücreti vekalet ve yargılama giderlerinin davalıya yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özetle; davacı tarafın müvekkilinin faktoring müşterisi olduğunu, kendisi ile imzalanmış sözleşmenin mevcut olduğunu, iş bu icra dosyalarının da aynı sözleşme kaynaklı olduğunu, yine tarafları aynı olan bir diğer icra dosyası sebebi ile davacı tarafından açılmış olan Bakırköy ...Asliye Ticaret Mahkemesinin ... Esas sayılı menfi tespit dosyasının mevcut olduğunu, söz konusu iki dava dosyasında alacağın temeli, tarafları ve talep konusunun aynı olduğunu, öncelikle usul ekonomisi açısından taleplerinin iş bu dosyalarından daha önce ikame edilen Bakırköy ...Asliye Ticaret Mahkemesinin ... Esas sayılı dosyası ile birleştirilmesinin gerektiğini belirterek, birleştirme taleplerinin kabulü ile daha önce ikame edilmiş olan Bakırköy ... Asliye Ticaret Mahkemesinin .... Esas sayılı dava ile birleştirilmesine, borçlu davacının haksız ve hukuki dayanaktan yoksun olduğunu, kötü niyetle açmış olduğunu iddia ettiği davanın reddine, takip konusu alacağın %20'sinden aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine, tüm yargılama giderleri ve vekalet ücretinin davalı şirket üzerine tahmiline karar verilmesini talep etmiştir.
+Bakırköy ... .İcra Dairesine ve Bakırköy ....Asliye Ticaret Mahkemesine yazılan müzekkerelere cevap geldiği görülmüştür.
+HMK.nun 166/1-4 maddesinde "aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar, aralarında bağlantı bulunması durumunda, davanın her aşamasında, talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Birleştirme kararı, ikinci davanın açıldığı mahkemece verilir ve bu karar, diğer mahkemeyi bağlar.... Davaların aynı veya birbirine benzer sebeplerden doğması ya da biri hakkında verilecek hükmün diğerini etkileyecek nitelikte bulunması durumunda, bağlantı var sayılır. " düzenlenmiştir. Mahkememizin .... Esas sayılı dosyasının taraflarının ... ve ...Faktoring olduğu, Bakırköy .... Asliye Ticaret Mahkemesinin ....Esas sayılı dosyasının taraflarının mahkememiz dosyasının tarafları ile aynı olduğu, her iki davanın da menfi tespit davası olduğu, Bakırköy ... Asliye Ticaret Mahkemesinin ....Esas sayılı dava dosyasının mahkememizin .... Esas sayılı davadan daha önce açıldığı, davalar arasında taraf birliği, hukuki sebep ve deliller yönünden bağlantı bulunduğu, delillerin birlikte değerlendirilmesi gerektiği, dosyalardan biri hakkındaki verilecek hükmün diğerini etkileyecek nitelikte olduğu anlaşılmakla, usul ekonomisi de nazara alınarak HMK.nun 166/1, 4 madde ve bendleri uyarınca mahkememiz dosyasının daha önce açıldığı anlaşılan Bakırköy ... .Asliye Ticaret Mahkemesinin ....esas sayılı dosyası ile birleştirilmesine ilişkin dosya üzerinde yapılan incelemede aşağıdaki şekilde karar vermek gerekmiştir.
+1-Mahkememizdeki dava ile aynı ve birbirine benzer sebepten doğan ,biri hakkında verilecek hükmün diğerini de etkileyecek nitelikte bulunması sebebiyle aralarında hukuki ve fiili bağlantı bulunan Bakırköy .... .Asliye Ticaret Mahkemesi'nin ....Esas sayılı dava dosyasının HMK'nun 166. md gereğince mahkememiz dosyası ile BİRLEŞTİRİLMESİNE, esasın bu şekilde kapatılmasına, yargılamanın Bakırköy ... .Asliye Ticaret Mahkemesinin .... Esas sayılı dosyası üzerinden YÜRÜTÜLMESİNE,
+2)Birleştirme kararı verildiğinin HMK.nun 166/3 maddesi uyarınca derhal ilk davanın açıldığı mahkemeye bildirilmesine,
+3-Dair, asıl karar ile birlikte kanun yolu açık olmak üzere dosya üzerinde yapılan inceleme sonunda karar verildi. 27/04/2018
+
+KATİP ...
+
+HAKİM ...
