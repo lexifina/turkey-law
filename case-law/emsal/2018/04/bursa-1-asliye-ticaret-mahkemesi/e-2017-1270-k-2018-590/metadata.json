@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/1270",
+  "karar_no": "2018/590",
+  "decision_date": "2018-04-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=908739500",
+  "source_id": "908739500",
+  "source_sha256": "908dc68ed2daea1fdcd9589c2b9b0198e1b0f3b7a39df68cc01f3e38dfbcc80f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:908739500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
