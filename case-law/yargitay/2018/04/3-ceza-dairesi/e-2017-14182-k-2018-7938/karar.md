@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/14182 E. , 2018/7938 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Açıklanması geri bırakılan hükmün açıklanamsına dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)5271 sayılı CMK'nin 231/5. maddesi uyarınca açıklanması geri bırakılan hükmün, 5271 sayılı CMK'nin 231/11. maddesi gereğince denetim süresi içerisinde kasten yeni bir suç işlenmesi halinde açıklanabilmesi için, mahkemece öncelikle duruşma açılması, sanığa '' geçerli bir mazeret olmadan duruşmaya gelinmemesi halinde yoklukta karar verilebileceği" ihtarını içeren duruşma gün ve saatini bildirir davetiye tebliğ edilerek, sanığın duruşmadan usulune uygun olarak haberdar olması sağlanıp böylece sanığa kendisini savunma imkanı tanınması gerektiği gözetilmeden, savunma hakkını kısıtlayacak şekilde duruşma açılmadan dosya üzerinden yazılı şekilde karar verilmesi,
+2)Sanığın, haklarında yaş küçüklüğü nedeniyle ayrı soruşturma yapılan kardeşi ... ve onun arkadaşı İbrahim ile mağdurun kavga ettiklerini, mağdurun kardeşine vurması üzerine mağdura vurduğunu savunması karşısında,soruşturma dosyasının akıbeti araştırılarak,dava açıldı ise dosyanın aslı getirtilip incelenerek ve denetime imkan verecek şekilde onaylı sureti dosya içine alınarak ve ...'ın da tanık sıfatıyla dinlenerek sonucuna göre, sanık hakkında 5237 sayılı TCK'nin 29. maddesi gereğince haksız tahrik hükmünün uygulanıp uygulanmayacağının tartışmaması,
+3)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle 5237 sayılı TCK'nin 53. maddesinde belirilen hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 30.04.2018 gününde oy birliğiyle karar verildi.
