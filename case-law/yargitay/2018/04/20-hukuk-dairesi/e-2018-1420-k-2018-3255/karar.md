@@ -1,0 +1,16 @@
+20. Hukuk Dairesi 2018/1420 E. , 2018/3255 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... .... Asliye Ticaret ile ... .... Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+
+K A R A R
+
+Dava, trafik kazası nedeniyle sigortalıya ödenen tazminatın rücuan tahsili istemine ilişkindir.
+... .... Asliye Ticaret Mahkemesince, davacı ... tarafından sigortalısına trafik kazası sebebiyle hasarlanan aracına ödenen maddi tazminatın zarara sebebiyet verdiği iddia edilen davalılardan rücuen tahsilinin talep edildiği, davanın nitelendirilmesi yapılırken sigortalı ile zarara neden olduğu iddia edilen arasındaki hukuki ilişkiye bakılması gerektiği, bu davanın ticari bir niteliği bulunmayıp haksız fiile dayanan tazminat davası olduğu ve Borçlar Kanunu hükümlerine göre çözümlenmesi gerektiği gerekçesiyle görevsizlik kararı verilmiştir.
+... .... Asliye Hukuk Mahkemesince ise, dava konusu somut olayda, uyuşmazlık 6102 sayılı TTK'nın 1472. maddesi uyarınca kasko sigorta şirketi tarafından sigortalısına ödenen tazminatın haksız fiile sebebiyet veren aracın zorunlu mali mesuliyet sorumluluk sigorta poliçesini düzenleyen davalı ... şirketinden, davalı araç maliki ile davalı sürücüden rücuen tahsili isteminden ibarettir. Bu durumda uyuşmazlık davalı ... açısından sigorta poliçesindeki miktar ile sınırlı olarak ödeme yapılmasına ilişkin olup, zorunlu sigortanın 6102 sayılı TKK'nın da düzenlenmesine ve aynı yasanın .... Maddesi uyarınca bu kanunda düzenlenen işlerden kaynaklanan hukuk davalarının ticari bir dava niteliğinde olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+Somut olayda uyuşmazlık 6102 sayılı TTK'nın 1472. maddesi uyarınca sigorta şirketi tarafından sigortalısına ödenen tazminatın, trafik kazasına sebebiyet veren aracı sigorta eden davalı şirketten, sürücüsünden ve işleteninden rücuan tahsili isteminden kaynaklanmaktadır.
+Davacı ... halefiyet yoluyla dava açmakla birlikte, davalı ...Ş. kusurlu aracın zorunlu mali mesuliyet sigortacısıdır. Zorunlu mali mesuliyet sigortası TTK'nın 1483 ve devamı maddelerinde düzenlenmiş olup, dava TTK'nın .../...a maddesinde sayılan "Mutlak ticari dava” mahiyetindedir.
+Aynı davada, bir kısım davalılar hakkında genel mahkemenin, diğer davalılar hakkında ise uzman olan özel mahkemenin görevli bulunması halinde, uyuşmazlık aynı olaydan kaynaklanıyor ve zarar tek ise ya da taleplerden biri yönünden verilecek karar diğerini doğrudan ilgilendirecek nitelikte bulunuyorsa; sözkonusu özel mahkeme ile genel mahkeme arasında “yargılama usûlüne” ilişkin esaslı farklılıklar bulunmaması kaydıyla, bütün taraflar ve talepler yönünden uzman olan özel yetkili mahkemece uyuşmazlığın çözülmesi gerekir.
+O halde, gerek davalı araç sürücüsü , işleteni ve gerekse de davalı şirketinin sorumluluğu aynı maddî olaydan kaynaklanmış ve zarar tek olmakla, davaların birlikte görülmesi ve bütün talepler yönünden ihtilafın özel mahkeme olan asliye ticaret mahkemesince çözüme kavuşturulması gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın ... ve .... maddeleri gereğince ... .... Asliye Ticaret Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 30/04/2018 gününde oy birliği ile karar verildi.
