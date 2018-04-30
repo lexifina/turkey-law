@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2017/13186 E. , 2018/7943 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetlerine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Sanık ... hakkında kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Hükmolunan adli para cezalarının 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanunun 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanunun Yürürlük ve Uygulama Şekli Hakkındaki Kanuna eklenen geçici 2. madde uyarınca kesin nitelikte olduklarından bahisle reddine ilişkin kararda usul ve yasaya aykırı bir yön bulunmadığından, sanık müdafiinin temyiz itirazlarının reddi ile red'de ilişkin 08.08.2014 tarihli Ek Kararın istem gibi ONANMASINA,
+2)Sanık ... hakkında kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz incelemesinde;
+a)Mağdurun beyanlarına ve sanık ikrarına göre, sanığın oğlu olan mağduru 5237 sayılı TCK'nin 6/1-f maddesince silahtan sayılan süpürge sapı yaraladığının anlaşılmakla, 5237 sayılı TCK'nin 86/3-a-e bentlerini ihlal etmesi ve sanık hakkında aynı olayda iki ağırlaştırıcı neden bulunması gözetilerek 5237 sayılı TCK'nin 86/1. maddesi temel ceza tayininde alt sınırdan uzaklaşılması ve sanığa aynı yasanın 86/3-e maddesi gereğince ek savunma hakkı verilerek TCK'nin 86/1. maddesi gereğince belirlenen cezası artırılırken TCK'nin 86/3-a maddesi yanında silahla işlendiği de belirtilerek TCK'nin 86/3-e maddesinin de gösterilmesi gerektiğinin gözetilemesi,
+b)Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ile ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında artırılması öngörülmüş olması karşısında, mağdurun adli raporunda vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin orta (2) derece olduğunun belirtilmesine rağmen, TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak (1/3) oranında artırım yapılması suretiyle sanık hakkında fazla ceza verilmesi,
+c)Mahkemece "... kavgaya hangi tarafın haksız hareketi ile sebebiyet verildiği belirlenemediğinden" gerekçesiyle haksız tahrik hükümleri uygulandığına göre, 5237 sayılı TCK'nin 3. maddesi uyarınca orantılılık ilkesi dikkate alınarak sanığın cezasından asgari (1/4) oranda indirim yapılması yerine yazılı şekilde (1/2) oranda indirim yapılmak suretiyle eksik ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkı saklı kalmak kaydı ile 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 30.04.2018 gününde oy birliğiyle karar verildi.
