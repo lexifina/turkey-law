@@ -1,0 +1,15 @@
+20. Hukuk Dairesi 2018/1390 E. , 2018/3248 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davada... Kadastro,... Asliye Hukuk ve... Sulh Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+K A R A R
+Dava, tapu iptali ve tescil istemine ilişkindir.
+Malazgirt Kadastro Mahkemesince, 30 günlük askı ilan süresinden sonra açıldığı gerekçesiyle görevsizlik kararı vermiş, temyiz üzerine .... Hukuk Dairesince onanmasına karar verildiği,... Kadastro Mahkemesince .../05/2012 tarihli ek karar ile davacının süresinde dilekçe vermemesi sebebiyle davanın açılmamış sayılamasına karar verildiği, verilen ek kararın davacı ... tarafından temiz edilmesi üzerine Yargıtay 7. Hukuk Dairesince ek kararın bozulmasına karar verildiği,... Kadastro Mahkemesince .../03/2013 tarihli ek karar ile direnme kararı verildiği, direnme kararının davacı ... vekili tarafından temyiz edilmesi üzerine Yargıtay Hukuk Genel Kurulunca kararın usulden bozulmasına karar verildiği,... Kadastro Mahkemesince dosyanın yeni esasa kaydedilerek 02/07/2014 tarihli ilam ile önceki kararda direnilmesine kararı verildiği ve bu kararın da davacı ... vekili tarafından temyiz edilmesi üzerine Yargıtay Hukuk Genel Kurulunun .../04/2015 tarihli kararı ile direnme kararının usulden bozulmasına karar verildiği,... Kadastro Mahkemesince dosyanın yeniden esasa kaydı yapılarak davanın daha önce hükme bağlanmış olması sebebiyle dava şartı yokluğu nedeniyle davanın usulden reddine dosyanın görevli ve yetkili... Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir.
+Malazgirt Asliye Hukuk Mahkemesince de mahkemenin görevsizliğine, dosyanın görevli ve yetkili... Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş.
+... Sulh Hukuk Mahkemesince görevli mahkemenin asliye hukuk mahkemesi olması sebebiyle görevsizlik kararı vermiştir.
+6100 sayılı HMK'nın .../.... maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.”
+6100 sayılı HMK'nın .../.... maddesinde, “Yargıtayca verilen merci tayini kararları ile temyiz incelemesi sonucu kesinleşen göreve ve yetkiye ilişkin kararlar davaya ondan sonra bakacak mahkemeyi bağlar” hükümlerine yer verilmiştir.
+Somut olayda ... Kadastro Mahkemesince verilen görevsizlik kararı .... Hukuk Dairesince onanmıştır. Bu durumda davaya bakma görevinin sulh hukuk mahkemesine ait olduğu özel dairenin kabulündedir. Özel Dairenin onama kararının mahkemeleri bağlayıcılığı özelliği vardır.
+O halde uyuşmazlığın... Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın ... ve .... maddeleri gereğince;... Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 30/04/2018 gününde oy birliği ile karar verildi.
