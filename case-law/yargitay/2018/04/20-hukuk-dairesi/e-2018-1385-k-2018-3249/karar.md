@@ -1,0 +1,18 @@
+20. Hukuk Dairesi 2018/1385 E. , 2018/3249 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasındaki davada ... .... İş ile ... 8. İş Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, kıdem tazminatı, fazla mesai, asgari geçim indirimi ile milli gün ve bayram tatili ücreti alacakları istemine ilişkindir.
+... .... İş Mahkemesince: davalı işverenin ikametgahının ... olduğu, davacı ile davalı arasında imzalanan 03/06/2013 tarihli belirsiz süreli iş sözleşmesinin .../... fıkrasında taraflar arasındaki uyuşmazlıklarda çözüm mercinin ... İş mahkemeleri ve İcra Dairelerinin olduğu düzenlendiği gerekçesiyle yetkisizlik kararı verilmiştir.
+... 8. İş Mahkemesince: 5521 sayılı Kanunun .... maddesindeki düzenleme gözönüne alındığında işçinin işini yaptığı yer olan ... İş Mahkemeleri mevcut uyuşmazlığı çözmede yetkili olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+5521 sayılı İş Mahkemeleri Kanununun .... maddesinde, iş uyuşmazlıklarında yer itibarıyla yetkili olarak iş mahkemeleri belirlenmiştir. Buna göre, "İş mahkemelerinde açılacak her dava, açıldığı tarihte dava olunanın Türk Medenî Kanunu gereğince ikametgahı sayılan yer mahkemesinde bakılabileceği gibi, işçinin işini yaptığı işyeri için yetkili mahkemede de bakılabilir. Bunlara aykırı sözleşme muteber sayılmaz." hükmü yer almaktadır .
+6100 sayılı HMK'nın 116-a maddesinde kesin yetki kuralının bulunmadığı hallerde yetki itirazının ilk itiraz olarak ileri sürülmesi gerektiği belirtilmiş, 117/.... maddesinde de cevap dilekçesinde ileri sürülmeyen ilk itirazların dinlenemeyeceği hükmü getirilmiştir. Kesin yetki bulunmayan hallerde davalı tarafından süresinde ileri sürülmeyen yetki itirazının daha sonra ileri sürülmesi mümkün olmadığı gibi mahkemece de kendiliğinden dikkate alınamaz. 6100 sayılı HMK'nın .... maddesinde tacirler ve kamu tüzel kişilerinin aralarında doğmuş veya doğabilecek bir uyuşmazlık hakkında bir veya birden fazla mahkemeyi sözleşme ile yetkili kılabilecekleri, taraflarca aksi kararlaştırılmadıkça davanın sadece sözleşme ile belirlenen bu mahkemelerde görülebileceği şeklinde düzenleme yapılmıştır. Yetki sözleşmesi de ancak kesin yetki bulunmayan hallerde ve tarafların tacir veya kamu tüzel kişisi olmaları halinde geçerli olarak yapılabilir.
+İş Mahkemelerinde yetki kuralı, Hukuk Muhakemeleri Kanununun yetki kurallarına uygun olup buna ek olarak işin yapıldığı yer, diğer bir ifadeyle işyerinin bulunduğu yer mahkemelerini de yetkili kılmaktadır.
+İş mahkemesine açılan dava, dava tarihinde davalının ikametgâhının bulunduğu veya işçinin işini yaptığı yerdeki iş mahkemesi veya iş davalarına bakmakla görevli asliye hukuk mahkemesinde açılmalıdır.
+İş mahkemesinin yetkisini düzenleyen anılan maddede yer alan yetki kuralı kamu düzenine ilişkin olup, kesin niteliktedir. Söz konusu hükme göre davacı işçi, davayı işin yapıldığı yer mahkemesinde açabileceği gibi davalının ikametgâhı mahkemesinde de açabilir.
+Somut uyuşmazlıkta, davacının işini yaptığı yer adresinin "..." olduğu, bu adresin de ... .... İş Mahkemelerinin yargı alanında kaldığı, davacının seçimlik hakkını kullanarak yetkili olan işini yaptığı yer mahkemesinde dava açtığı, bu nedenle uyuşmazlığın ... .... İş Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, 6100 sayılı HMK’nın ... ve .... maddeleri ve 5235 sayılı Kanunun 36/.... maddesi gereğince ... .... İş Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 30/04/2018 gününde oy birliği ile karar verildi.
