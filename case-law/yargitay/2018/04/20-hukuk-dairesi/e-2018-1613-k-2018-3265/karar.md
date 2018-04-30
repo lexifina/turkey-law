@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2018/1613 E. , 2018/3265 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davada ... .... Asliye Ticaret ve ... 6. Asliye Hukuk Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+K A R A R
+Dava, itirazın iptali istemine ilişkindir.
+... .... Asliye Ticaret Mahkemesince eldeki davada TTK'nın .../.... maddesi uyarınca; “her iki tarafın tacir olması” koşulu gerçekleşmediğinden ve genel hükümlere göre açılan itirazın iptali davaları TTK'nın .... maddesinde tadadi sayılan ihtilaflardan olmadığı gerekçesiyle görevsizlik kararı vermiştir.
+... 6. Asliye Hukuk Mahkemesi ise uyuşmazlığın taşıma sözleşmesinden kaynaklandığı gerekçesiyle görevsizlik kararı vermiştir.
+Somut olayda, davacı vekili tarafından ... .... Asliye Ticaret Mahkemesine verilen dava dilekçesinde; davalı ile arasında yapmış olduğu ........2012 tarihli taşeronluk sözleşmesi gereği davalı firmanın taahhüdü altındaki TOKİ'ye ait ...İlçesi Belediye Hizmet Binası ve 36 adet konut inşaat işinin kalıp, demir, beton ve asmolen döşeme işlerinin yapımını üstlendiğini, ....02.2013 günlü yer teslim tutanağı ile taşeronluk sözleşmesindeki koşullar çerçevesinde işe başlanmak üzere yer teslimi yapıldığını ve müvekkilinin ekipleriyle işe başlama tarihinden Temmuz 2013 ayının ilk günlerine kadar işlerin yapımını gerçekleştirdiğini, yüklenici tarafından işin kalan kısmının yaptırılmasından vazgeçildiğini, taşeronluk sözleşmesi .... maddesi gereği müvekkilinin evvel yaptığı işlerdeki alacakları muaccel hale geldiğini, bu nedenlerle ... 30. İcra Müdürlüğünün 2013/11055 Esas sayısıyla takip yapıldığını, davalının itirazıyla takibin durduğunu, itirazın haksız olduğunu ileri sürerek davalının itirazının iptaline ve %...den aşağı olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Dosya kapsamından taraflar arasında tanzim edilen ........2012 tarihli sözleşme ile davalının yüklenici ile davacının da taşeron olarak TOKİ'ye ait ...ilçesi, Belediye Hizmet Binası ve 36 adet konut inşaat işinin kalıp, demir, beton ve asmolen döşeme işlerinin yapımı hususunda anlaştıkları görülmüştür.
+Taraflar arasında Borçlar Kanununun 355. maddesinde düzenlenen eser sözleşmesinin mevcut olduğu, davacının tacir olmadığı anlaşılmakla, uyuşmazlığın asliye hukuk mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın ... ve .... maddeleri gereğince; ... 6. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 30/04/2018 gününde oy birliği ile karar verildi.
