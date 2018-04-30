@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2018/2258 E. , 2018/5995 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+5320 sayılı Ceza Muhakemesi Kanunu’nun Yürürlük Ve Uygulama Şekli Hakkında Kanunun temyiz ve karar düzeltme başlıklı 8. maddesinin 1. Fıkrasında "Bölge Adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun’un geçici 2. maddesi uyarınca Resmi Gazete’de ilan edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanunu’nun 322. maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ila 326. maddeleri uygulanır. (Ek cümle: 01/07/2016-6723 S.K./33. md) Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez." hükmünün düzenlendiği,
+Sanık hakkında her ne kadar daha önce 03/11/2010 tarih ve 2010/159 Esas ve 2010/1070 Karar sayılı hükmün açıklanmasının geri bırakılmasına karar verilmiş ise de; 5271 sayılı CMK'nın hükmün açıklanması ve hükmün açıklanmasının geri bırakılmasını düzenleyen 231. maddesinin 5. fıkrasının son cümlesinde "Hükmün açıklanmasının geri bırakılması, kurulan hükmün sanık hakkında bir hukukî sonuç doğurmamasını ifade eder." hükmü uyarınca, hükmün ancak açıklandıktan sonra hukuki sonuç doğuracağı, somut olayda ise 05/01/2017 tarih, 2016/609 Esas ve 2017/7 Karar sayılı kararın hukuki sonuç doğurduğu ve infaz kabiliyetinin bulunduğu dikkate alındığında hükmün bölge adliye mahkemelerinin göreve başladığı 20/07/2016 tarihinden sonra verilmiş bulunması nedeniyle kanun yolu incelemesinin istinaf olduğu anlaşılmakla, dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı’na İADESİNE, 30.04.2018 tarihinde oybirliğiyle karar verildi.
