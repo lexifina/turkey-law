@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2015/29824 E. , 2018/6098 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın hırsızlık suçunu, katılanın doktor olarak görev yaptığı hastanede, yine katılanın özel ve şahsi olarak kullanımına tahsis edilmiş doktor odası içerisinde işlediği, hastane içerisindeki suçun işlendiği bu yerin katılanın rızası olmaksızın girilmesi mutad olan yer olarak değerlendirilemeyeceği anlaşıldığından işyeri dokunulmazlığının ihlali suçunun unsurlarının oluştuğu gözetilerek dava zamanaşımı süresi içerisinde sanık hakkında işlem yapılması olanaklı görülmüştür.
+Olayın hemen akabinde 28/02/2014 tarihinde saat:15.30’da düzenlenen görgü tespit tutanağında ahşap dolabın sert bir cisimle kanırtılmak suretiyle açıldığının belirtildiği, yine 28/02/2014 tarihinde saat:17.07’de olay yeri inceleme ekibi tarafından düzenlenen ayrıntılı olay yeri inceleme raporunda bahse konu oda içerisinde bulunan dolabın kilit kısmından zorlanmış olduğunun tespit edildiği, katılan ...’nun alınan ifadesinde de kilitli vaziyette bulunan dolabın kilidinin kırılmış, kapağının zorlanmış olduğunun beyan edildiği, mala zarar verme suçunun dosyada mevcut delillerden tüm unsurları ile oluştuğunun anlaşılması karşısında; uzman bilirkişiden zarar konusunda rapor alınması gerektiği yönünde tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye kısmen uygun olarak ONANMASINA, 30/04/2018 tarihinde oybirliğiyle karar verildi.
