@@ -1,0 +1,30 @@
+Ceza Daireleri Başkanlar Kurulu 2018/14 E. , 2018/76 K.
+
+"İçtihat Metni"Görevsizlik Kararı Veren
+Yargıtay Daireleri : 11 ve 15. Ceza
+Mahkemesi :Ağır Ceza
+Günü : 10.09.2014
+Sayısı : 297-329
+
+Sanık ... hakkında resmi evrakta sahtecilik suçundan açılan kamu davasında yapılan yargılama sonucunda atılı suçtan sanığın mahkûmiyetine karar verilmiştir.
+Hükmün sanık tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 15. Ceza Dairesince 08.05.2014 gün ve 8867-9199 sayı ile bozulmasına karar verilmiştir.
+Bozmaya uyan Bursa 1. Ağır Ceza Mahkemesince 10.09.2014 gün ve 297-329 sayı ile, sanığın resmi evrakta sahtecilik suçundan mahkûmiyetine karar verilmiştir.
+Bu hükmün de sanık tarafından temyiz edilmesi üzerine dosyanın gönderildiği Yargıtay 11. Ceza Dairesince 08.11.2017 gün ve 14336-7615 sayı ile;
+"27.01.2017 tarih ve 29961 sayılı Resmi Gazete’de yayımlanarak 01.02.2017 tarihinde yürürlüğe giren Yargıtay Birinci Başkanlık Kurulunun işbölümüne ilişkin 20.01.2017 tarih ve 2017/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümünü düzenleyen Ortak hükümler kısmının 4. maddesinde 'Ceza daireleri yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır.' şeklindeki düzenleme uyarınca, davaya daha önce Yüksek 15. Ceza Dairesince bakılarak 08.05.2014 tarih ve 2014/8867 esas, 2014/9199 karar sayılı bozma kararının verilmesine göre; dosyanın temyiz inceleme görevinin Yüksek 15. Ceza Dairesi'ne ait olduğu",
+Dosyanın gönderildiği Yargıtay 15. Ceza Dairesince de 21.12.2017 gün ve 37688-28671 sayı ile;
+"Yargıtay Birinci Başkanlık Kurulu'nun 20.01.2017 tarih ve 2017/1 sayılı kararının Yargıtay Ceza Daireleri işbölümünü düzenleyen II nolu bölümün, ortak hükümler başlığının 4. bendinin 2. fıkrasında, 'Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut halleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay'a gelmesi halinde yada olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır' hükmüne yer verilmiştir.
+Bursa 1. Ağır Ceza Mahkemesi’nin 2007/193 E., 2009/109 K. sayılı 07.04.2009 tarihli dosyasında yapılan temyiz incelemesi üzerine; Yargıtay 15. Ceza Dairesi’nin 08.05.2014 tarih ve 2014/8867 E., 9199 K. sayılı ilamı bozularak mahalline gönderildiği, bu kez bozma üzerine yapılan yargılama sonucunda resmi belgede sahtecilik suçundan verilen hükmün temyiz edildiği ve tebliğname tarihinin de 09/09/2017 olduğu anlaşılmakla,
+Mahkeme kararındaki uygulamaya ve temyizin kapsamına göre, Yargıtay Kanununun Değişik 14. maddesi ve Yargıtay Büyük Genel Kurulunun 20.01.2017 tarih ve 1 sayılı işbölümü kararı gereğince temyiz incelemesi Yüksek 11. Ceza Dairesinin görevi dâhilinde olduğu",
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Oluşan olumsuz görev uyuşmazlığının çözümü için Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçelerle karara bağlanmıştır.
+TÜRK MİLLETİ ADINA
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 11 ve 15. Ceza Daireleri arasında oluşan ve çözülmesi gereken uyuşmazlık; temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanununun 6110 sayılı Kanunla değişik 14. maddesi uyarınca hazırlanıp 01.02.2017 günü yürürlüğe giren ve tebliğname tarihi itibarıyla uygulanması gereken 20.01.2017 tarih ve 2017/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri iş bölümü Ortak Hükümler" kısmının ikinci maddesinde; "Bu iş bölümündeki düzenlemeler, yürürlüğe girdiği tarih dahil olmak üzere tebliğnamesi bu tarihten sonra tanzim olunan işler için geçerli olup, temyiz incelemesi bu iş bölümüne göre görevli bulunan ceza dairesi tarafından yapılır." denildikten sonra, dördüncü maddesinde; "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına gönderen dairece yapılır. Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut hâlleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtaya gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır." hükmü getirilmiştir.
+2017/1 sayılı iş bölümüne göre bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu, bu suçun dairenin temyizen inceleme görevine giren suç ile birlikte geri gelmesi durumunda söz konusu olacaktır.
+İncelemeye konu dosyada, Yargıtay 15. Ceza Dairesince 08.05.2014 gün ve 8867-9199 sayı ile resmi belgede sahtecilik suçundan kurulan hükmün bozulmasına karar verildiği, bozma sonrası yapılan yargılama sonucunda da sanık hakkında resmi belgede sahtecilik suçundan mahkûmiyet hükmü kurulduğu ve bu suça yönelik hükmün temyiz incelemesine konu olduğu anlaşıldığından, hükmü temyizen inceleme görevi, 09.09.2017 olan tebliğname tarihi itibarıyla uygulanması gereken 20.01.2017 tarih ve 2017/1 sayılı iş bölümü kararı uyarınca Yargıtay 11. Ceza Dairesine aittir.
+Bu itibarla, Yargıtay 15. Ceza Dairesinin görevsizlik kararı isabetli olduğundan, Yargıtay 11. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın anılan daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle,
+1- Yargıtay 11. Ceza Dairesinin 08.11.2017 gün ve 14336-7615 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın Yargıtay 11. Ceza Dairesine GÖNDERİLMESİNE, 02.05.2018 tarihinde oybirliğiyle karar verildi.
