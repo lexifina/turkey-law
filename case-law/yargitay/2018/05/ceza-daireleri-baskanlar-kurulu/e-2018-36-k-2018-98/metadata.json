@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Ceza Daireleri Başkanlar Kurulu",
+  "chamber_as_listed": "Ceza Daireleri Başkanlar Kurulu",
+  "esas_no": "2018/36",
+  "karar_no": "2018/98",
+  "decision_date": "2018-05-02",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=415268700",
+  "source_id": "415268700",
+  "source_sha256": "e5381fe31b00cfea36ab7398645561884c832622dbf7598d56214fe13a419f7b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:415268700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
