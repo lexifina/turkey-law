@@ -1,0 +1,31 @@
+Ceza Daireleri Başkanlar Kurulu 2018/82 E. , 2018/144 K.
+
+"İçtihat Metni"Görevsizlik Kararı Veren
+Yargıtay Daireleri : 6 ve 13. Ceza
+Mahkemesi :Ağır Ceza
+Günü : 03.12.2009
+Sayısı : 180-467
+
+Sanık ... hakkında nitelikli yağma suçundan açılan kamu davasında yapılan yargılama sonucunda eyleminin hırsızlık suçunu oluşturduğu kabul edilerek bu suçtan sanığın mahkûmiyetine karar verilmiştir.
+Hükmün sanık tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 6. Ceza Dairesince 15.10.2012 gün ve 15685-17538 sayı ile;
+"09.02.2011 tarih ve 6110 sayılı Kanunu'nun 8. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 14. maddesi gereğince Başkanlar Kurulu tarafından hazırlanıp Yargıtay Büyük Genel Kurulu'nun onayından geçen ve 09.02.2012 tarihli Resmi Gazete'de yayımlanarak 01.03.2012 tarihinde yürürlüğe giren işbölümü kararına göre, işin incelenmesi Yüksek 13. Ceza Dairesi'ne ait olduğu",
+Dosyanın gönderildiği Yargıtay 13. Ceza Dairesince 03.12.2012 gün ve 25123-25951 sayı ile;
+"Yargıtay 6. Ceza Dairesi tarafından görevsizlik kararı verilerek dosya Dairemize gönderilmiş ise de; iddianamedeki nitelendirmeye, sevk ve uygulama maddelerine, 5237 sayılı TCK'nın 149/1-c-h maddesinde öngörülen temel cezaların alt ve üst sınırlarına, temyizin kapsamına ve Yargıtay Kanunun 14 ve 17. maddelerine göre, işin incelenmesi Yargıtay 6. Ceza Dairesi'nin görevine girdiği",
+Dosyanın sehven gönderildiği Yargıtay 6. Ceza Dairesince; 2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. maddesi uyarınca hazırlanan ve Yargıtay Büyük Genel Kurulunun 22.01.2015 gün ve 8 sayılı kararıyla kabul edilerek 02.02.2015 tarihinde yürürlüğe giren yeni iş bölümü nedeniyle, Daire Başkanı tarafından imzalanan 17.12.2015 gün ve 3488-23397 sayılı tevdi kararıyla dosyanın devredildiği Yargıtay 22. Ceza Dairesince 08.07.2015 gün ve 4863-3539 sayı ile;
+"Yargıtay Birinci Başkanlık Kurulu'nun, Dairelerin işbölümünü düzenleyen 19.01.2015 tarih, 2015/8 sayılı kararının 'Ortak Hükümler' başlığını taşıyan 3. bendinde, 'Daireler arasındaki işbölümünün belirlenmesinde, 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli dairenin belirleneceği, bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirmenin esas alınacağı'nın düzenlendiği anlaşılmakla;
+İddianamede açıklanan eylem ve görevsizlik kararı, sevk maddeleri ile temyizin kapsamı ve Yargıtay Kanunu'nun 14. maddesi, Yargıtay Büyük Genel Kurulu'nun 09.02.2012 gün ve 2012/1 sayılı kararına göre, 25.08.2012 tarihli tebliğname tarihi itibarıyla işin incelenmesi Yüksek 6. Ceza Dairesi'nin görevine girdiği"
+Gerekçesiyle karşılıklı görevsizlik kararı verilmiştir.
+Ceza Daireleri Başkanlar Kurulu yerine sehven Özel Daireye gönderilen dosya, Yargıtay 6. Ceza Dairesince 13.03.2018 gün ve 4962-1722 sayı ile; oluşan olumsuz görev uyuşmazlığının çözülmesi için Yargıtay Birinci Başkanlığına gönderilmekle, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+TÜRK MİLLETİ ADINA
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 6 ve 13. Ceza Daireleri arasında oluşan ve çözümlenmesi gereken uyuşmazlık, temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+Yargıtay Kanununun Ceza Dairelerinin görevini düzenleyen 14/3. maddesinin (a) bendi; "Daireler arasındaki iş bölümünün belirlenmesinde dava açılan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda açıklamaya itibar edilir" şeklinde iken, 28.06.2014 gün ve 29044 sayılı Resmi Gazetede yayınlanarak yürürlüğe giren 6545 sayılı Kanunun 31. maddesiyle; "Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır" şeklinde değiştirilmiş,
+2797 sayılı Yargıtay Kanununa 6545 sayılı Kanunun 37. maddesi ile eklenen geçici 13/5. maddesinde; "Yargıtay Büyük Genel Kurulunun iş bölümünün onaylanmasına ilişkin kararı uygulanmaya başlayıncaya kadar bu kanunla yapılan değişiklikten önceki iş bölümüne ilişkin hükümler uygulanmaya devam olunur" düzenlemesi yapılmıştır.
+Bu bakımdan, Yargıtay Kanununun Ceza Dairelerinin görevlerini düzenleyen 14. maddesinin üçüncü fıkrasının (a) bendinde 6545 sayılı Kanunla yapılan değişikliğin yürürlük tarihi olan 28.06.2014 tarihinden önce düzenlenen tebliğnameler bakımından uygulanması mümkün olmayıp, uyuşmazlığın tebliğname tarihinde yürürlükte bulunan iş bölümüne ilişkin hükümler uyarınca çözümlenmesi gerekmektedir.
+İncelenen dosya kapsamına göre;
+25.08.2012 olan tebliğname tarihi itibarıyla ceza dairelerinin görevinin belirlenmesinde esas alınması gereken iddianamede eylemin; "...şüphelinin kim olduğu tespit edilemeyen bir kişinin kullandığı motosikletin arkasına oturmuş vaziyette şikâyetçinin arkasından yanaştığı ve şikayetçinin kolunda asılı bulunan ve içinde 100 TL para, cep telefonu ve kişisel eşyalarının bulunduğu çantasını çekmeye başladığı, şikâyetçinin vermemek için direndiği, bu sırada çantanın sapının koptuğu, şüphelinin şikâyetçinin boynunda bulunan altın kolyeyi de çekerek aldığı, bu sırada şikâyetçinin yere düşerek yaralandığı, şüphelinin çanta ve kolye ile birlikte olay yerinden uzaklaştığı..." şeklinde anlatılması karşısında, sanık hakkında yağma suçundan kamu davası açıldığı kabul edilmelidir. Hükmü temyizen inceleme görevi de; 2797 sayılı Yargıtay Kanununun 14. maddesi uyarınca bu suça ilişkin temyiz davalarına bakmakla yetkili ve görevli olan Yargıtay 6. Ceza Dairesine aittir.
+Bu itibarla, Yargıtay 13. Ceza Dairesinin görevsizlik kararı isabetli bulunduğundan, Yargıtay 6. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın anılan daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle,
+1- Yargıtay 6. Ceza Dairesinin 15.10.2012 gün ve 15685-17538 sayılı görevsizlik kararlarının KALDIRILMASINA,
+2- Dosyanın Yargıtay 6. Ceza Dairesine GÖNDERİLMESİNE, 02.05.2018 tarihinde oybirliğiyle karar verildi.
