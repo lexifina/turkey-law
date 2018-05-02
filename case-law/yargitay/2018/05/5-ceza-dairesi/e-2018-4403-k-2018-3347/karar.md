@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/4403 E. , 2018/3347 K.
+
+"İçtihat Metni"
+
+Devletin birliğini ve ülke bütünlüğünü bozma, tehdit, yağma ve kişiyi hürriyetinden yoksun kılma suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Giresun 2. Ağır Ceza Mahkemesiyle Sivas 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Giresun 2. Ağır Ceza Mahkemesinin 2017/39 Esas sayılı dava dosyası ile Sivas 2. Ağır Ceza Mahkemesinin 2016/125 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Giresun 2. Ağır Ceza Mahkemesinin 2017/39 Esas, 2018/8 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/05/2018 tarihinde oybirliğiyle karar verildi.
