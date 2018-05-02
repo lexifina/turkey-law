@@ -1,0 +1,28 @@
+Ceza Daireleri Başkanlar Kurulu 2017/413 E. , 2018/35 K.
+
+"İçtihat Metni"Görevsizlik Kararı Veren
+Yargıtay Daireleri : 1 ve 3. Ceza
+Mahkemesi :Ağır Ceza
+Günü : 15.12.2016
+Sayısı : 14-242
+
+Sanıklar ..., ... ve ... hakkında neticesi sebebiyle ağırlaşmış yaralama suçundan açılan kamu davasında yapılan yargılama sırasında sanıkların eylemlerinin TCK'nun 81/1 ve 35. maddeleri kapsamında kasten öldürme suçuna teşebbüsü oluşturabileceğinden bahisle Mersin 11. Asliye Ceza Mahkemesince verilen görevsizlik kararı üzerine Mersin 4. Ağır Ceza Mahkemesince yapılan yargılama sonucunda 25.06.2013 gün ve 43-201 sayı ile; sanık ...'ın neticesi sebebiyle ağırlaşmış yaralama; sanıklar ... ve ...'ün ise kasten yaralama suçlarından mahkûmiyetlerine karar verilmiştir.
+Hükümlerin sanıklar müdafiileri, katılan ... vekili ve Cumhuriyet savcısı tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 3. Ceza Dairesince 30.11.2015 gün ve 13463-33998 sayı ile bozulmasına karar verilmiştir.
+Bozmaya uyan yerel mahkemece sanıkların kasten öldürme suçuna teşebbüsten mahkûmiyetlerine karar verilmiştir.
+Hükümlerin sanıklar müdafiileri tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 1. Ceza Dairesince 04.12.2017 gün ve 797-4658 sayı ile;
+“Temyizin kapsamına, daha önce temyiz incelemesi yapan Yargıtay Yüksek 3. Ceza Dairesinin 30.11.2015 günlü 2015/13463 esas 2015/33998 karar sayılı bozma ilamının içeriğine, Yargıtay Kanununun 6110 sayılı Kanunla değişik 14. maddesine dayanılarak Yargıtay Büyük Genel Kurulunca hazırlanan ve Resmi Gazetede yayımlanarak 01.02.2013 tarihinde yürürlüğe giren iş bölümüne göre, sanıklar hakkında mahkemece verilen hükümlerle ilgili olarak temyiz incelemesi yapma görevinin Yargıtay 3. Ceza Dairesine ait olduğu",
+Dosyanın gönderildiği Yargıtay 3. Ceza Dairesince de 27.12.2017 gün ve 21108-17626 sayı ile;
+"Dairemizin 30.11.2015 tarih 2015/13463 esas 2015/33998 karar sayılı bozma ilamına uyularak yapılan yargılama neticesinde verilen karardaki yasal nitelendirmenin 'kasten öldürmeye teşebbüs' suçu, uygulanan yasa maddelerinin 5237 sayılı TCK'nun 81, 35 olmasına, temyizin kapsamına ve tebliğname tarihine göre; mahkemece kurulan hükme yönelik temyiz itirazlarının incelenmesi görevinin, 28.06.2014 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 31. maddesi ile değişik Yargıtay Kanununun 14. maddesi ve Yargıtay Birinci Başkanlık Kurulunun 27.01.2017 tarihli Resmi Gazetede yayımlanarak 01.02.2017 tarihinde yürürlüğe giren 20.01.2017 tarihli ve 1 sayılı kararı uyarınca Yüksek Yargıtay 1. Ceza Dairesine ait olduğu"
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Olumsuz görev uyuşmazlığının çözümü için Birinci Başkanlığa gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçelerle karara bağlanmıştır.
+TÜRK MİLLETİ ADINA
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 1 ve 3. Ceza Daireleri arasında oluşan ve çözülmesi gereken uyuşmazlık, temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanununun 6110 sayılı Kanunla değişik 14. maddesi uyarınca hazırlanıp 01.02.2017 günü yürürlüğe giren ve tebliğname tarihi itibarıyla uygulanması gereken 20.01.2017 tarih ve 2017/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri iş bölümü Ortak Hükümler" kısmının ikinci maddesinde; "Bu işbölümündeki düzenlemeler, yürürlüğe girdiği tarih dahil olmak üzere tebliğnamesi bu tarihten sonra tanzim olunan işler için geçerli olup, temyiz incelemesi bu işbölümüne göre görevli bulunan ceza dairesi tarafından yapılır." denildikten sonra, dördüncü maddesinde; "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına gönderen dairece yapılır. Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut hâlleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay’a gelmesi halinde yada olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır." hükmü getirilmiştir.
+2017/1 sayılı iş bölümüne göre bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu, bu suçun dairenin temyizen inceleme görevine giren suç ile birlikte geri gelmesi durumunda söz konusu olacaktır.
+İncelemeye konu dosyada, Yargıtay 3. Ceza Dairesince 30.11.2015 gün ve 13463-33998 sayı ile; neticesi sebebiyle ağırlaşmış yaralama ve kasten yaralama suçlarından kurulan mahkûmiyet hükümlerinin bozulmasına karar verildiği, bozmaya uyularak kurulan ve temyize konu olan kasten öldürme suçuna teşebbüsten verilen hükümleri temyizen inceleme görevi, 07.02.2017 olan tebliğname tarihi itibarıyla uygulanması gereken 20.01.2017 tarih ve 2017/1 sayılı iş bölümü kararı uyarınca Yargıtay 1. Ceza Dairesine aittir.
+Bu itibarla, Yargıtay 3. Ceza Dairesinin görevsizlik kararı isabetli bulunduğundan, Yargıtay 1. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın anılan daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle,
+1-Yargıtay 1. Ceza Dairesinin 04.12.2017 gün ve 797-4658 sayılı görevsizlik kararının KALDIRILMASINA,
+2-Dosyanın, temyiz incelemesi yapılması için Yargıtay 1. Ceza Dairesine GÖNDERİLMESİNE, 02.05.2018 tarihinde oybirliğiyle karar verildi.
