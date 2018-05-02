@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2016/2730 E. , 2018/4051 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+I- Sanık müdafiinin, “2005,2006 ve 2007 takvim yıllarında sahte fatura kullanma” suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK’nın 231/12. maddesi gereğince, “hükmün açıklanmasının geri bırakılması” kararı temyiz yasa yoluna tabi olmayıp itiraza tabi olduğundan, sanık müdafiinin vaki temyiz isteminin CMK'nın 264/2. maddesine göre itiraz olarak kabulü ile dava dosyasının merciince karara bağlanmak üzere mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+II- Sanık müdafiinin, “2008 takvim yılında sahte fatura kullanma” suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+Sanık hakkında 2008 takvim yılında sahte fatura kullanmak suçundan açılan kamu davasında, sanığın faturaların gerçek mal alışverişine dayandığını savunması, sahte fatura kullanma suçunda suçun maddi konusunun fatura olması ve 213 sayılı Vergi Usul Kanunu'nun 227. maddesinin 3. fıkrasındaki ''Bu Kanuna göre kullanılan veya bu Kanun'un Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından, hiç düzenlenmemiş sayılır'' şeklindeki düzenlemeye göre de faturaların Vergi Usul Kanunu'nun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+1-Suça konu fatura aslı ya da onaylı suretlerinden kanaat oluşturacak sayıda temin edilip dosya arasına konulması ve incelenerek kanunda öngörülen şekil şartlarını taşıyıp taşımadıklarının tespit edilmesi,
+2-Faturaların kanunda öngörülen şekil şartlarını taşıdığının anlaşılması halinde ise;
+a-Sahte olduğu iddia olunan faturaları düzenleyen şirket yetkilisi hakkında açılan dava dosyası getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi,
+b-Faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılıp, gerektiğinde karşılaştırmalı bilirkişi incelemesi yaptırılması ve toplanan tüm deliller değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 02.05.2018 tarihinde oybirliği ile karar verildi.
