@@ -1,0 +1,24 @@
+T.C.
+İSTANBUL
+4. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2014/1615 Esas
+KARAR NO : 2018/591
+
+DAVA : Menfi Tespit (Ticari Satım Kaynaklı)
+DAVA TARİHİ : 09/12/2014
+KARAR TARİHİ : 02/05/2018
+
+Mahkememizde görülmekte olan Menfi Tespit (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı tarafından açılan davanın takip edilmemesi nedeni ile işlemden kaldırıldığı ve yasal 3 aylık yasal süresi içerisinde yenilenmediği anlaşılmakla; davanın 6100 Sayılı HMK'nun 150. maddesi gereğince açılmamış sayılmasına karar verilerek aşağıdaki hüküm kurulmuştur.
+HÜKÜM:Yukarıda açıklanan nedenlerle;
+Davanın H.M.K.'nun 150. maddesi gereğince açılmamış sayılmasına,
+Harçlar Kanununca alınması gerekli 35,90 TL ilam harcının davacıdan alınarak hazineye gelir kaydedilmesine,
+Davalı ... A.Ş vekil ile temsil edildiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T gereğince 2.180,00 TL avukatlık ücretinin davacıdan alınarak bu davalıya verilmesine,
+Davacı tarafça yapılan masrafların kendi üzerinde bırakılmasına, kullanılmayan gider avanslarının karar kesinleştiğinde ve talep halinde taraflara iade edilmesine,
+Dair tebliğ tarihinden itibaren iki haftalık yasal süresi içerisinde İstanbul Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere dosya üzerinde yapılan inceleme sonucunda karar verildi. 02/05/2018
+
+Katip ...
+
+Hakim ...
