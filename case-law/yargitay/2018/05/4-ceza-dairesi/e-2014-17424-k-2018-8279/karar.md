@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2014/17424 E. , 2018/8279 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Ancak
+1-Sanık ...'nin tekerrüre esas alının, adli sicil kaydındaki ilama konu suçların TCK'nın 86/2., 125/1, 106/1-1 maddeleri uyarınca hükmolunan yaralama, tehdit ve hakaret suçları olması, hükümden sonra 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığın tekerrüre esas alınan bu suçlarından yaralama ve hakaret önceden de uzlaştırma kapsamında ise de, hükümden sonra yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre tehdit suçunun uzlaştırma kapsamına alındığının ve yine 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme karşısında, anılan hükümlere ilişkin uyarlama yargılaması yapılıp yapılmadığının araştırılarak sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının değerlendirilmesi zorunluluğu,
+2-Kabule göre de;
+a-Sanık hakkında, 5237 sayılı TCK'nın 58. maddesi uyarınca tekerrür hükümleri uygulanıp 5275 sayılı Kanunun 108//1. maddesi uyarınca infazı yapıldıktan sonra tekrar suç işlemesi durumunda ikinci kez tekerrür hükümlerinin uygulanmasının gerektiği göz önüne alındığında, sabıka kaydında yer alan Sultanhisar Asliye Ceza Mahkemesi'nin 02/02/2010 tarih, 2008/9 Esas ve 2010/32 Karar sayılı ilamının getirtilerek, ikinci kez tekerrür şartlarının oluşup oluşmadığı değerlendirilmesi gerektiğinin gözetilmemesi,
+2-Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazetede yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendinde yer alan “ve diğer siyasi hakları kullanmaktan” ibaresinin iptaline karar verilmiş, ayrıca aynı bentte yer alan “seçme ve seçilme” ehliyetleri ile ilgili olarak da, hükümlünün, hapis cezasına mahkumiyetin kanuni sonucu olarak bu hak ve ehliyetlerden yoksun bırakılması uygulamasını engelleyici nitelikte iptal kararları verilmiş olması ve doğan boşluk nedeniyle bu hususta yeni bir yasal düzenleme yapılması ihtiyacının ortaya çıkması karşısında, yerel mahkeme hükmünde bu hak ve ehliyetlerden yoksun bırakmaya ilişkin uygulamanın dayanaksız kalması,
+Kanuna aykırı ve sanık ...'nin temyiz iddiaları bu nedenle yerinde görülmüş olduğundan HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 02/05/2018 tarihinde oybirliğiyle karar verildi.
