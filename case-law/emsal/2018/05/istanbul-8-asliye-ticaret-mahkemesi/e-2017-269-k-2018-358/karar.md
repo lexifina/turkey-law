@@ -1,0 +1,22 @@
+T.C.
+İSTANBUL
+8. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2017/269 Esas
+KARAR NO : 2018/358
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 04/12/2015
+KARAR TARİHİ : 03/05/2018
+Davacı tarafından açılan iş bu davanın, işlemden kaldırıldığı (başvuruya bırakıldığı) 27/11/2017 tarihinden itibaren üç aylık yasal süre içerisinde yenilenmediği anlaşıldığından açılmamış sayılmasına karar vermek gerekmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davanın H.M.K' nun 150/1.-5 maddesi uyarınca AÇILMAMIŞ SAYILMASINA;
+2-Harçlar Kanunu gereğince alınması gereken 35,90 TL harçtan peşin alınan 47,67 TL'den mahsubu ile karar kesinleştiğinde ve talep halinde fazla yatırılan 11,77 TL harcın davacı yana İADESİNE,
+3-Davacı tarafından yapılan yargılama giderinin üzerinde BIRAKILMASINA,
+4-Davalı Tasfiye Halinde ... A.Ş'nin 6,50 TLvekalet pul giderinin davacıdan alınarak davalıya verilmesine,
+5-Davalı Tasfiye Halinde ... A.Ş. kendisini vekille temsil ettirdiğinden, karar tarihi Avukatlık Asgari Ücret Tarifesi gereğince hesap ve takdir olunan 2.180,00 TL ücreti vekaletin davacıdan tahsili ile bu davalıya verilmesine,
+6-Taraflar tarafından HMK 120 madde gereğince yatırdıkları gider avansı ve delil avansından var ise kalan miktarın karar kesinleştiğinde ve talep halinde taraflara İADESİNE,
+Dair, karar tarafların yokluğunda HMK'nun 341/1 vd. maddeleri uyarınca gerekçeli kararın tebliğinden itibaren iki hafta içerisinde mahkememize ya da mahkememize gönderilmek üzere başka yer mahkemesine istinaf dilekçesi sunulmak suretiyle, İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere oybirliğiyle karar verildi.
+Başkan
+Üye
+Üye
+Katip
