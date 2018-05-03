@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2017/14498 E. , 2018/8237 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanık hakkında 5237 sayılı TCK'nin 86/2, 53/1. maddeleri gereğince kamu davası açıldığı, söz konusu kasten yaralama suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile 5271 sayılı CMK'nin 253. ve 254. maddelerinde yapılan değişiklikten önce de uzlaşma kapsamında bulunduğu, müştekinin usulüne uygun şekilde yapılan uzlaşma teklifini kabul etmediği, düzenlemenin yürürlüğe girdiği tarihten önce usulüne uygun olarak yapılan uzlaşma tekliflerinin geçerli olduğu ve bu nedenle uzlaşma teklifi yapılmış ve kabul edilmemiş olan dosyalarda yeniden uzlaşma teklifi yapılmasına gerek bulunmadığı anlaşılmakla, tebliğnamedeki bozma görüşüne iştirak edilmemiştir.
+Sanık hakkında 5237 sayılı TCK'nin 53/1. maddesi uygulanmamış ise de, hak yoksunluğu kasıtlı suçtan verilen hapis cezasının kanuni sonucu olup, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı iptal kararı da gözetilerek infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+O yer Cumhuriyet savcısının temyiz isteminin sanık aleyhine olduğu anlaşılmakla yapılan incelemede;
+Yerinde görülmeyen diğer temyiz itirazların reddine, ancak;
+Sanığın adli sicil kaydında yer alan, Antalya 1. Ağır Ceza Mahkemesinin 27.01.2009 tarih ve 2008/490 Esas - 2009/19 Karar sayılı, nitelikli yağma suçundan "8 yıl" hapis cezasına ilişkin 01.12.2010 tarihinde kesinleşen ilamının, tekerrüre esas alınan ilamdan daha ağır ceza içerdiği gözetilmeden, daha az cezayı içeren ilamın tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, hükmün TCK'nin 58. maddesinin uygulanmasına ilişkin fıkrasından "Antalya 5. Asliye Ceza Mahkemesinin 17/02/2010 tarih 2007/463 Esas - 2010/224 Karar sayılı ilamı ile verilen cezanın 26/09/2013 tarihinde kesinleştiği" ibaresi çıkartılarak yerine "Antalya 1. Ağır Ceza Mahkemesinin 27.01.2009 tarih ve 2008/490 Esas - 2009/19 Karar sayılı ilamı ile nitelikli yağma suçundan verilen 8 yıl hapis cezasının 01.12.2010 tarihinde kesinleştiği" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 03.05.2018 gününde oybirliğiyle karar verildi.
