@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2014/17359 E. , 2018/8643 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; sanık hakkında 2 yıl 1 ay yerine 1 yıl 13 ay hapis cezasına hükmolunması aleyhe temyiz olmadığı için bozma nedeni yapılmamıştır.
+Sanığın suç tarihinde köy korucusu olduğu, 442 sayılı Köy Kanunun 70, 74 ve devamı maddelerine göre köy korucularının görev ve yetkilerinin 24096 sayılı Köy Korucuları Yönetmeliğinde ayrıntılı bir şekilde belirlendiği, Yönetmeliğin 9/a maddesinde, "Köy halkının ...... malına ve tasarruf emniyetine tecavüz edenleri belirlemek, bunları takip etmek, köy muhtarına ve en yakın jandarmaya en seri vasıtasıyla bildirmek, kaçmalarını, saklanmalarını önlemek, köy halkının ve köyün zabıta görevlilerinin de yardımıyla yakalamak .....” yine (f) bendinde ise; “Bağ, bahçe ve yolları, içme suyu tesisleri ile trafo ve köy orta malları, su kuyuları, su setleri ve kanallarına ve benzeri köy tesislerine yönelik her türlü tecavüzleri önleyecek tedbirleri almak ve bu gibi tesislerin korunmasında genel ve özel kolluk kuvvetlerine yardımcı olmak." şeklinde sayılan görevlerinin bulunduğu, sanığın aşamalardaki ısrarlı anlatımları dikkate alındığında, köy halkının hayvanlarını otlatmak amacıyla ayrılan meraya mağdurların tecavüz etmeleri nedeniyle kendilerini defalarca uyardığı, bu nedenle olay günü çıkan tartışma sebebiyle yükletilen suçu işlediğinin anlaşılması karşısında; olayın çıkış nedeni ve gelişmesi değerlendirilerek sonucuna göre sanık hakkında TCK’nın 29. maddesinde düzenlenen haksız tahrik hükmünün uygulanıp uygulanmayacağının tartışılmaması,
+Kanuna aykırı ve sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden, tebliğnamedeki düşünceye uygun olarak HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 03.05.2018 tarihinde oybirliğiyle karar verildi.
