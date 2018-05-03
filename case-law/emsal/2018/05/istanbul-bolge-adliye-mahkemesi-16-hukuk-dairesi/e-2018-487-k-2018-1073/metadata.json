@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi",
+  "esas_no": "2018/487",
+  "karar_no": "2018/1073",
+  "decision_date": "2018-05-03",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=403293700",
+  "source_id": "403293700",
+  "source_sha256": "c5aa922fbac167ce7d05fe37984f3298750ef95e26d68928af227c3b5e67dde8",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:403293700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
