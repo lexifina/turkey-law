@@ -1,0 +1,21 @@
+11. Ceza Dairesi 2017/9382 E. , 2018/4119 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanıklar hakkında 2006, 2007 ve 2008 takvim yıllarında sahte fatura düzenleme suçundan açılan kamu davasında, sanık ...’un ifadesinde özetle‘‘ sadece vekalete dayalı işlemler yaptıklarını ve bu işlemleri vekalet aldıkları kişilerin bilgisi içinde yaptıklarını, çalıştıkları iş yerinin ... 'ın amcası ...’ın iş yeri olduğunu, ...’ın da böyle bir olayı bilerek yapıp yapmadığını bilmediğini, muhasebede çalıştığını, fatura düzenlemediğini’’ beyan etmesi; diğer sanıkların da üzerine atılı suçlamayı kabul etmemeleri karşısında, suçların unsurlarının ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için;
+1-Sahte fatura düzenleme suçunda, suçun maddi konusunun fatura olması; 213 sayılı Vergi Usul Kanunu'nun 230. maddesinin 1. fıkrasında, faturalarda bulunması zorunlu olan bilgilerin neler olduğunun belirtilmesi, aynı Kanunun 227. maddesinin 3. fıkrasında ''Bu Kanuna göre kullanılan veya bu Kanunun Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır'' hükmünün yer alması; suç konusu faturalardan 2006 yılının faturalarının dosyada bulunması 2007 ve 2008 takvim yıllarına ait faturaların dosya içinde bulunmadığının ve getirtilip duruşmada incelenmediğinin anlaşılması karşısında; sanığın 2006, 2007 ve 2008 takvim yıllarında düzenlendiği iddia olunan faturalardan, her takvim yılına ait kanaat oluşturacak sayıdaki asıllarının veya onaylı örneklerinin getirtilerek incelenmesi ve 213 sayılı Kanunun 230. maddesinde öngörülen zorunlu bilgileri içerip içermediğinin tespit edilmesi,
+2- Faturaların zorunlu bilgileri içerdiğinin tespit edilmesi durumunda;
+a)Faturaların sanıklara gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması,
+b)Faturalardaki yazı ve imzaların sanıklara ait olmadığının savunulması durumunda sanıklara ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+c) Faturalardaki yazı ve imzaların sanıklara ait olmadığının anlaşılması halinde ise;
+aa)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+bb)Aynı mükellefler hakkında dava açılıp açılmadığını araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+cc)Faturaları kullanan mükelleflerin veya yetkililerinin, CMK'nın 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanıkları tanıyıp tanımadıklarının ve faturaların düzenlenmesi konusunda sanıkların bir iştirakinin bulunup bulunmadığının sorulması,
+d)Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+aa)Faturayı düzenleyen mükellefe ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin olup olmadığının araştırılması,
+bb)Daha sonra, faturaları düzenleyen ve kullanan mükelleflerin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanıkların hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+3-Kabule göre de; sahte fatura düzenlenme ve sahte fatura kullanma suçlarının birbirinden ayrı ve bağımsız suçları oluşturduğu, her bir takvim yılının da birbirinden bağımsız ve ayrı suçlar olduğu gözetilmeden, yazılı şekilde hangi takvim yılından hüküm kurulduğu belirtilmeksizin tek suçtan hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA, 03.05.2018 tarihinde oybirliğiyle karar verildi.
