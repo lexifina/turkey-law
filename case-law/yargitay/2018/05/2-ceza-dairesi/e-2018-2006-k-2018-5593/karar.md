@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2018/2006 E. , 2018/5593 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazete'de yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanun'un geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, Dairemizin 03/03/2015 tarihli bozma kararına uyulmasına karar verilmesi karşısında bozma kararı uyarınca 6352 sayılı Yasa'nın 83. maddesi ile değiştirilen 5237 sayılı TCK'nın 163. maddesi uyarınca, abonelik esasına bağlı olarak kullanılan su tüketim miktarının belirlenmesini engelleyecek şekilde tüketilip tüketilmediğinin tespiti gerekeceğinden, sanığın usulsüz su kullandığı tarihten itibaren, sayaçtaki endeks ile tespit anında belirlenen kullanımın uyumlu olup olmadığı konusunda uzman bilirkişiden rapor alınarak sanığın karşılıksız yararlanma kastının bulunup bulunmadığı değerlendirilerek, sanığın suçunun sübutu halinde sanığa bilirkişi tarafından hesaplanacak vergiler ve cazalar hariç kaçak kullanım bedelini ödemesi durumunda hakkında 6352 sayılı Yasa'nın geçici 2. maddesinin 2. fıkrası uyarınca ceza verilmesine yer olmadığına karar verileceği ihtarında bulunulup, ödemesi için makul bir süre de verilerek sonucuna göre, hukuki durumunun tayin ve tespiti gerekirken, Yargıtayın bozma kararının sanığa tebliğ edilmesi ile yetinilerek eksik inceleme ve araştırma ile delil değerlendirilmesi yapılmak suretiyle yazılı şekilde beraat kararı verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, 03/05/2018 gününde oybirliğiyle karar verildi.
