@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2017/8184 E. , 2018/3336 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Mahkumiyet
+
+İlk derece mahkemesince bozma üzerine verilen hükümlerin sanıklar müdafileri tarafından temyiz edilmesi ve sanıklar ...ile ... müdafilerince incelemenin duruşmalı yapılmasının talep edilmesi üzerine, dosya Yargıtay Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle, belirlenen tarihte sanıklar ...ve ... müdafilerinin yerinde görülen taleplerine istinaden duruşmalı yapılan incelemede gereği düşünüldü:
+Sanıklar haklarında kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılama sonucunda, atılı suçtan mahkûmiyetlerine dair İzmir 7. Ağır Ceza Mahkemesinden verilen 24.12.2014 gün ve 2011/348 Esas, 2014/549 Karar sayılı hükümlerin sanıklar müdafileri, katılan vekili ile O Yer Cumhuriyet Savcısı tarafından temyiz edilmesi üzerine Dairemizin 14.04.2016 gün ve 2015/9096 Esas, 2016/3803 Karar sayılı ilamıyla, hükümlerin bozulması yönündeki kararı ile ilgili olarak ilk derece mahkemesince direnme kararı verilerek kurulan 14.12.2016 gün ve 2016/287 Esas, 2016/408 Karar sayılı ilamın sanıklar müdafilerince duruşmalı temyiz edilmesinin ardından Dairemizde bekleyen dosya ile ilgili olarak 02.12.2016 günlü, 29906 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 24.11.2016 günlü, 6763 sayılı Kanunun 38. maddesi ile 5320 sayılı Kanuna eklenen geçici 10. maddenin iki ve üçüncü bentlerine istinaden direnme kararıyla ilgili yapılan incelemede gereği düşünüldü:
+İlk derece mahkemesince kurulan 14.12.2016 gün ve 2016/287 Esas, 2016/408 Karar sayılı direnme ilamında belirtilen gerekçeler yerinde görüldüğünden, sanıklar müdafilerinin yerinde görülmeyen temyiz itirazları ile sanıklar ...ve ... müdafilerinin duruşmalı inceleme sırasındaki sözlü savunmalarının reddiyle usul ve kanuna uygun olan direnme hükmünün ONANMASINA, 03.05.2018 tarihinde oybirliğiyle karar verildi.
