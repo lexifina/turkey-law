@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/1319 E. , 2018/4093 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı ... Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+26.9.2004 tarih ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile ... Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanuna paralel olarak, 2004 sayılı İcra ve İflas Kanunu'nun temyiz ve karar düzeltmeye ilişkin hükümlerinde değişiklik yaparak istinaf ve temyiz ile ilgili hükümleri yeniden düzenleyen 18.3.2005 tarih ve 5311 sayılı Kanun ile İcra İflas Kanunu'na eklenen geçici 7.maddeye göre, 5311 sayılı Kanun hükümleri Bölge Adliye Mahkemelerinin göreve başladığı 20.07.2016 tarihinden sonra verilen kararlar hakkında uygulanır.
+02/03/2005 tarih ve 5311 sayılı Kanun'un 24. maddesi ile değişik 2004 sayılı ... 363/1. maddesi ile aynı Kanunun bazı maddelerinde (m. 134/4, m. 97/5, m. 36/5 gibi), istinaf yoluna başvurulamayacak icra mahkemesi kararları sayılmıştır.
+Şikayetçi alacaklının icra mahkemesine başvurusu; icra müdürlüğünün taşınmaz satışının düşürülmesine ilişkin kararının iptali istemi olup, satış işlemlerine yöneliktir. Bu karar yukarıda anılan yasa hükümleri uyarınca kesindir.
+O halde, ... Adliye Mahkemesince, ... 365/3. maddesi gereğince istinaf isteminin reddine karar verilmesi gerekirken, işin esasının incelenmesi doğru değil ise de, sonuçta istem reddedildiğinden, sonucu itibariyle doğru olan ... Adliye Mahkemesi kararının onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının reddi ile sonucu doğru ... Adliye Mahkemesi kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik ... 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddesi uyarınca (ONANMASINA), harç alınmasına yer olmadığına, 03/05/2018 gününde oybirliğiyle karar verildi.
