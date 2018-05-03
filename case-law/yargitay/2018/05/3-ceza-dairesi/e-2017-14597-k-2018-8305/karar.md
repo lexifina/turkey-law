@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2017/14597 E. , 2018/8305 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyete dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Gerekçeli karar başlığında müştekinin adı ve soyadının yazılmaması suretiyle 5271 sayılı CMK'nin 232/2-b maddesine aykırı davranılması,
+2) Sanığın üzerine atılı suçun 5237 sayılı TCK'nin 86/1, 86/3-e, 87/2-b,son maddeleri kapsamında olup alt sınırı 5 yıl hapis cezasından fazla olduğundan 5271 sayılı CMK'nin 150/3. maddesinin açık hükmü karşısında sanığa zorunlu müdafii tayini gerektiğinden müdafii atanmadan yargılama yapılması ve sorgusu sırasında zorunlu müdafii bulunmaksızın savunması alınması suretiyle sanığın savunma hakkı kısıtlanarak CMK’nin 188/1. maddesine muhalefet edilmesi,
+3) Kasten yaralama suçundan hakkında hükmün açıklanmasının geri bırakılmasına karar verilen sanığın, denetim süresi içinde kasıtlı suç işlemesi nedeniyle 5271 sayılı CMK'nin 231/11. maddesi uyarınca hakkındaki hükmün açıklanması sırasında sanık hakkında infaz edilecek hüküm, kurulan yeni hüküm olacağından kararın dayandığı tüm delillerin, bu delillere göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerektiği nazara alınmadan, yazılı şekilde gerekçesiz hüküm kurulmak suretiyle Anayasanın 141. ve CMK'nin 34 ve 223 ve 230. maddelerine aykırı davranılması,
+4) Müştekinin organ yitirilmesine neden olur nitelikteki yaralanması nedeniyle hükmün sanığın cezasında artırım yapılan paragrafında uygulama maddesinin TCK’nin 87/2-b yerine, TCK’nin 86/2-b maddesi olarak gösterilmesi suretiyle maddi hata yapılması,
+5) Sanık hakkında TCK'nin 86/1 ve 86/3-e maddeleri uygulanarak verilen 1 yıl 6 ay hapis cezasının TCK'nin 87/2-b maddesi gereğince iki kat artırılması ile 3 yıl 18 ay hapis cezasını çıkartılması, ardından TCK'nin 87/2,son fıkrası uygulanarak 8 yıl hapis cezasına hükmedilmesi gerekirken, doğrudan 8 yıl hapis cezasına hükmedilmesi suretiyle uygulama hatası yapılması,
+6) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle, 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 03.05.2018 gününde oybirliğiyle karar verildi.
