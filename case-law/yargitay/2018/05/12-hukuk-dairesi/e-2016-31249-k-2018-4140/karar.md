@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2016/31249 E. , 2018/4140 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile başlatılan takipte, borçlunun imza itirazında bulunarak takibin iptali istemiyle icra mahkemesine başvurduğu, mahkemece imzaya itirazın kabulü ile takibin iptaline karar verildiği görülmektedir.
+İİK'nun 170/3. maddesinde; "İcra mahkemesi, 68/a maddesinin dördüncü fıkrasına göre yapacağı inceleme sonunda, inkâr edilen imzanın borçluya ait olmadığına kanaat getirirse itirazın kabulüne karar verir. İtirazın kabulü kararı ile takip durur." hükmüne yer verilmiştir.
+Somut olayda mahkemece, borçlunun imzaya itirazı kabul edildiğine göre, İİK'nun 170/3. maddesi uyarınca takibin durdurulması ile yetinilmesi gerekirken iptali yönünde hüküm tesisi isabetsiz olup, mahkeme kararının bu nedenle bozulması gerekir ise de; anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... 1. İcra Hukuk Mahkemesi'nin 15.06.2016 tarih ve 2014/430 E. - 2016/193 K. sayılı kararının hüküm bölümünün (1) nolu bendinde yer alan, "iptaline" sözcüğünün karar metninden çıkarılmasına ve yerine "durdurulmasına" sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/05/2018 gününde oybirliğiyle karar verildi.
