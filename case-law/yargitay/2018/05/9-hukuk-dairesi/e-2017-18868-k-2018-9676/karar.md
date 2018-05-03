@@ -1,0 +1,10 @@
+9. Hukuk Dairesi 2017/18868 E. , 2018/9676 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK (İŞ) MAHKEMESİ
+
+YARGITAY KARARI
+
+Davacı kararın temyizinden sonra 11.04.2018 tarihli imzalı dilekçe ile davadan feragat ettiğinden, feragat konusunda bir karar verilmek üzere hükmün BOZULMASINA karar vermek gerekmiştir.
+SONUÇ:
+Temyiz edilen kararın yukarıda gösterilen sebeple BOZULMASINA, temyiz harcının istek halinde ilgiliye iadesine, 03/05/2018 tarihinde oy birliğiyle karar verildi.
