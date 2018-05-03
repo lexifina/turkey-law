@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2018/986 E. , 2018/4099 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu takibin iptali istemiyle icra mahkemesine başvurmuş, mahkemece taraf vekilleri huzurunda 27/09/2016 tarihinde tefhim kılınan kısa kararda "şikayetin reddine, sair hususların gerekçeli kararda yazılmasına" şeklinde hüküm kurulmuştur.
+Alacaklı vekilinin mahkeme kararını temyizi üzerine, mahkemece 10/11/2017 tarih ve 2016/458 E -2016/814 sayılı ek kararla "27.09.2016 tarihinde alacaklı vekiline karar tefhim olduğu, yasal süresinde temyiz dilekçesi verilmediği ancak, yasal süre geçtikten sonra verilen 23/10/2017 tarihli temyiz başvurusu süresinde olmadığından temyiz talebin reddine" karar verilmiştir.
+Kısa kararda vekalet ücreti ve yargılama giderlerine ilişkin bir hüküm bulunmaması durumunda, bu hususlar yönünden temyiz süresi gerekçeli kararın tebliği ile başlar (HGK'nun 24.06.2006 tarih ve 2006/21-198 E. 2006/249 K. sayılı kararı).
+Alacaklının temyizi vekalet ücretine ilişkin olup, lehine hükmedilen vekalet ücretinin miktarını 19/10/2017 tarihinde gerekçeli kararın tebliğiyle öğrendiğinden temyiz süresinin karar tebliğ tarihinden itibaren başladığının kabulü gerekir. Bu durumda temyizin 10 günlük süre içerisinde 23/10/2017 tarihinde yapıldığı görüldüğünden, alacaklı vekilinin temyiz dilekçesinin reddine ilişkin ... 1. İcra Hukuk Mahkemesi'nin 10/11/2017 tarih ve 2016/458 E -2016/814 ek kararının oy birliğiyle kaldırılmasına karar verilerek, temyiz talebinin incelenmesine geçildi:
+İİK'nun 4949 Sayılı Kanunla değiştirilen 363/1. maddesinin son cümlesindeki kesinlik sınırının aynı kanunun ek 1. maddesinin 1. fıkrası uyarınca 01.01.2016 tarihinden itibaren artırılan miktarı dikkate alındığında uyuşmazlık konusu değerin 6.310,00 TL'yi geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur.
+Temyiz dilekçesinin (REDDİNE), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/05/2018 gününde oybirliğiyle karar verildi.
