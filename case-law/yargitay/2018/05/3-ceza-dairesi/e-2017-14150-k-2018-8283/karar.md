@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2017/14150 E. , 2018/8283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyete dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 72. maddesi ile 5271 sayılı CMK'nin 231/8. maddesinde yapılan değişiklikten önce işlenen suçlarla ilgili olarak, CMK'nin 231. maddesi uyarınca verilmiş hükmün açıklanmasının geri bırakılmasına ilişkin kararların sanık hakkında yeniden hükmün açıklanmasının geri bırakılması kararı verilmesine engel teşkil etmediği için, temyize konu kasıtlı suçun tarihinin kanunun yürürlük tarihi olan 28.06.2014 tarihinden önce olması nedeniyle, kurulacak yeni hükmün açıklanmasının geri bırakılmasına objektif engel teşkil etmeyeceği, bu nedenle CMK'nin 231. maddesine uygun şekilde objektif ve subjektif koşulların gerçekleşip gerçekleşmediğinin ayrı ayrı değerlendirilmesi gerekirken, sanık hakkında daha önceden hükmün açıklanmasının geri bırakılması kararı verilmiş olduğu gerekçesi ile yeniden hükmün açıklanmasının geri bırakılmasına yer olmadığına ilişkin karar verilmesi,
+2) Sanığın 25.11.2014 tarihli duruşmada, lehe hükümlerin uygulanmasını talep etmesine rağmen, sanık hakkında 5237 sayılı TCK'nin 52/4. maddesinin uygulanıp uygulanmayacağının karar yerinde tartışılmaması,
+3) TCK'nin 50/6. maddesi seçenek tedbirlere uyulmaması halinde yapılacak uygulamayı düzenlemiş olup, seçenek yaptırım olan adli para cezasının yerine getirilmemesi halinde 5275 sayılı Kanunun 106/3. maddesi ile uygulama yapılacağı, seçenek tedbirlerinin yasal süresi içerisinde yerine getirilmeye başlanmaması ya da başlandığı halde devam edilmemesi halinde TCK'nin 50/6. maddesi uyarınca hükmü veren mahkemece hapis cezasının kısmen ya da tamamen infazına dair bir karar verileceği gözetilmeksizin, hakkında adli para cezasına hükmolunan sanığa TCK'nin 50/6. maddesine göre bildirim yapılmasına karar verilmesi suretiyle infazı kısıtlayacak şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle, 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı BOZULMASINA, 03.05.2018 gününde oybirliğiyle karar verildi.
