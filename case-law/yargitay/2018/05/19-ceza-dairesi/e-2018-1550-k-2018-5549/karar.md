@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2018/1550 E. , 2018/5549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜM : Düşme
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+Sanık hakkında 25/01/2002 suç tarihli 6831 sayılı Kanuna aykırılık eylemiyle ilgili olarak mahkemece verilen hükmün açıklanmasının geri bırakılmasına dair kararının kesinleşmediğinin anlaşılması üzerine yapılan incelemede; suç tarihi itibariyle sanığın lehine olan 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü zamanaşımının karar tarihi itibariyle gerçekleşmiş bulunduğunun gözetilmemesi,
+Kanuna aykırı, katılan vekili ve O Yer Cumhuriyet Savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nın 321. maddesi uyarınca tebliğnameye aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nın 322. maddesinin verdiği yetkiyle, 5271 sayılı CMK'nın 223/8. maddesi uyarınca zamanaşımı sebebiyle KAMU DAVASININ DÜŞMESİNE, yediemindeki testereler, makineler, planyan ve suçta kullanılan 08 AE 679 plakalı aracın sahibine iadesine, 03/05/2018 tarihinde oybirliğiyle karar verildi.
