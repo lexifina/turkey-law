@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/7478 E. , 2018/4184 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Aydın Cumhuriyet Başsavcılığı’nın 24.01.2012 tarih ve 2012/348 Esas sayılı iddianamesi ile sanık ...’nin, hakkında hükmün açıklanmasının geri bırakılmasına karar verilen sanık ... ’la beraber... ’ın katılan ... ile evlilik dışı birlikteliğinden doğan çocuğunu kendi adına nüfusa kaydettirdiğinden bahisle TCK’nın 231/1. maddesi uyarınca cezalandırılması talebiyle kamu davası açıldığı, Aydın 2. Asliye Ceza Mahkemesinin 2012/45 Esas, 2012/111 Karar sayılı kararı ile eylemlerin TCK’nın 204. maddesindeki resmi belgede sahtecilik suçunu oluşturduğundan bahisle sanıklar hakkında beraat hükümleri verildiği ve bu kararın kesinleştiği; bu kez Aydın Cumhuriyet Başsavcılığı’nın 24.01.2013 tarih ve 2013/582 Esas sayılı iddianamesi ile sanığın eyleminin resmi belgede sahtecilik suçunu oluşturduğu iddiasıyla aynı eylemden dolayı kamu davası açıldığı anlaşılmıştır. 5271 sayılı CMK'nın 225. maddesi uyarınca hükmün konusunun duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olduğu aynı Kanun’un 223/7. maddesinde yer alan “Aynı fiil nedeniyle, aynı sanık için önceden verilmiş bir hüküm veya açılmış bir dava varsa, davanın reddine karar verilir.” hükmünün öngörüldüğü dikkate alınarak, sanık hakkında aynı eylem sebebiyle mükerrer olarak açılan bu davanın reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 04.05.2018 tarihinde oybirliğiyle karar verildi.
