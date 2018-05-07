@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/10281 E. , 2018/3005 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "mahallinde yeniden keşif yapılarak yerel bilirkişi ve tanıklardan taraflar arasındaki paylaşım sonucu belirlenen ortak sınırın nereden geçtiği, aradaki sınırın eskiden geçen patika yol ve bu yola yapılan beton yol olup olmadığı sorularak aradaki sınırın kesin olarak saptanması; bu hususta tespit bilirkişilerinden bilgi alınması, teknik bilirkişiden keşfi takibe imkan verir gerekçeli ve ayrıntılı rapor alınması, bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, dava konusu ... ada ... parsel sayılı taşınmazın fen bilirkişi raporunda (B) harfiyle gösterilen 225,77 metrekarelik kısmının davacı ... adına, (A) harfiyle gösterilen 6.175,03 metrekarelik kısmının ise davalı ... adına tapuya tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 07.05.2018 gününde oybirliği ile karar verildi.
