@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/21017 E. , 2018/3045 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... Köyü çalışma alanında bulunan ve ... sırasında tespit harici bırakılan taşınmaz bölümünün, adına kayıtlı bulunan ... ada ... parsel sayılı taşınmazın devamı niteliğinde bulunduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, TMK’nın 713/1 ve 3402 sayılı ... Kanunu’nun 14. maddelerine dayalı tescil isteğine ilişkindir. Bu nitelikteki davalarda, TMK'nın 713/4 ve 5. fıkraları gereğince keşif sonucu elde edilen bilirkişinin rapor ve krokisine göre gerekli yerel ve gazete ilanlarının yöntemine uygun bir biçimde yapılması, ilanın yapıldığı gazete ile ilan tutanaklarının dosya arasına konulması, yasal 3 aylık sürenin dolmasının beklenilmesi gerekir. Mahkemece sözü edilen yasal ilanlar yapılmamıştır. TMK'nın 713/5'inci maddesinde belirtilen gerekli ilanların mutlak surette yapılarak yararı olan kişilere itiraz hakkı tanınması gerektiğinin düşünülmemiş olması isabetsiz olup, davacı vekilinin temyiz itirazları anılan sebeplerle yerinde görüldüğünden hükmün BOZULMASINA, bozma sebebine göre sair hususların incelenmesine yer olmadığına, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davacıya iadesine,
+07.05.2018 gününde oybirliğiyle karar verildi.
