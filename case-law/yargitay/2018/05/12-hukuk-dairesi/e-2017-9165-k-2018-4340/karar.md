@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2017/9165 E. , 2018/4340 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 21/09/2017 tarih, 2017/5150 Esas - 2017/11180 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme nedenleri yerinde değil ise de;
+Alacaklı tarafından genel haciz yoluyla başlatılan ilamsız takipte, borçlunun ödeme emri tebliğ işleminin usulsüz olduğunu ileri sürerek öğrenme tarihinin 12.11.2015 olarak düzeltilmesi istemiyle icra mahkemesine başvurduğu, mahkemece ödeme emri tebliğ işleminin usulüne uygun olduğu gerekçesi ile şikayetin reddine karar verildiği görülmektedir.
+Tebliğ işleminin usulsüzlüğü iddiasının yasal dayanağı, İİK'nun 16. maddesi olup, bu yöndeki şikayetin, aynı maddenin 1. fıkrası uyarınca usulsüz tebliğ işleminin öğrenildiği tarihten itibaren 7 günlük süre içerisinde icra mahkemesine yapılması gerekir.
+Somut olayda, usulsüz de olsa ödeme emrinin borçluya 16.04.2014 tarihinde tebliğ edildiği, bundan sonra, takip alacaklısı tarafından şikayetçi borçlu ve 3. kişi aleyhine ... 1. Asliye Hukuk Mahkemesi'nin 2014/103 Esas sayılı dosyası ile açılan tasarrufun iptali davasında, dava dilekçesinin 25.11.2014 tarihinde borçluya bizzat tebliğ edildiği görüldüğünden, borçlunun bu tarihte takipten haberdar olduğunun kabulü gerekir.
+Bu durumda, borçlunun ödeme emri tebliğ işleminin usulsüz olduğuna yönelik 14.12.2015 tarihinde icra mahkemesine yaptığı başvuru, İİK'nun 16/1. maddesinde öngörülen yasal yedi günlük süreden sonradır.
+O halde mahkemece, borçlunun ödeme emri tebliğ işleminin usulsüz olduğuna yönelik şikayetinin süre aşımı nedeniyle reddine karar verilmesi gerekirken, işin esasının incelenerek yazılı şekilde hüküm tesisi doğru değil ise de, sonuçta istem reddedildiğinden, Dairemizce, sonucu doğru hükmün farklı gerekçe ile onanması yerine, doğrudan onandığı anlaşılmakla borçlunun karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile Dairemizin 21/09/2017 tarih ve 2017/5150 Esas - 2017/11180 Karar sayılı onama ilâmının kaldırılmasına, sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), 07/05/2018 gününde oybirliğiyle karar verildi.
