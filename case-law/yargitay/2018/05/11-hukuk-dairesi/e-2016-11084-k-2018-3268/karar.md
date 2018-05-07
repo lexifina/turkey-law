@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/11084 E. , 2018/3268 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Hukuk Mahkemesi’nce verilen 10/05/2016 tarih ve 2015/728-2016/430 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline olan borcundan dolayı 25.07.2007 tanzim tarihli, 25.08.2007 ödeme tarihli, 100.000,00 TL bedelli bir adet bonoya dayalı olarak davalı aleyhine icra takibi başlatıldığını, davalının borca itiraz etmediğini, icra dosyasına sunulan mal beyanında taşınmazını bildirdiğini, bu taşınmazın haczine karar verildiğini, davalının hissesine haciz şerhi düşüldüğünü, davalı tarafça borcun kabul edildiğini ancak icra dosyasına ödemede bulunulmadığını, icra dosyasının takipsiz kalması nedeniyle düştüğünü ileri sürerek, 100.000 TL tutarındaki alacağın, davalının vermiş olduğu senedin vade tarihi olan 25.08.2007 tarihinden itibaren işleyecek yasal faiziyle davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davacının müdürü olan ...'la aralarında düzenlenen protokol uyarınca taşınmazı devrettiğini, birbirlerinden bir hak ve alacak taleplerinin kalmadığını, davacı tarafın davasının geri alacağını, kendisinin buna muvafakat ettiğini savunarak dosyanın işlemden kaldırılmasını istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacının davadan feragat ettiklerini bildirdiği, feragatın kesin hüküm gibi hukuki sonuç doğurduğu, davayı sonuçlandıran işlemlerden olduğu gerekçesiyle, davanın feragat nedeniyle reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 07/05/2018 tarihinde oybirliğiyle karar verildi.
