@@ -1,0 +1,21 @@
+20. Hukuk Dairesi 2018/1992 E. , 2018/3514 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki davada ...Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) ve ... Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+
+K A R A R
+
+Dava, davacının, davalının kaçak elektrik bedelini ödemesi için yaptığı ilamsız takibe, davalının itiraz ederek takibi durdurması nedeniyle, itirazın iptali istemine ilişkindir.
+...Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesince; davalının ikametgahının ..., ... .../...olduğu, kaçak, usulsüz elektrik tespit tutanaklarında da bu adreste kaçak usulsüz elektrik kullanıldığının tespit edildiğinin belirtildiği, ödeme emrinin de bu adrese tebliğ edildiği, tüm bu hususlar nazara alındığında davalının ikametgahının ve icraya konu alacağın dayanağı olan kaçak, usulsüz elektrik kullanım yerinin ".../..." olduğu gerekçesi ile yetkisizlik kararı verilmiştir.
+... Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesince, kaçak elektrik kullanımından kaynaklanan alacağın tahsili için yapılan icra takibine vaki itirazın iptali talebi hususunda kesin yetki kuralının bulunmadığı, davalı tarafın cevap dilekçesi ibraz etmediği, dolayısıyla davalı tarafından süresinde ve usulüne uygun bir yetki itirazı bulunmadığından HMK'nın 119/4. maddesi gereğince davanın açıldığı ...Asliye Hukuk Mahkemesinin (Tüketici Mahkemesi sıfatıyla) yetkili olduğu gerekçesi ile yetkisizlik kararı verilmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 6. maddesinde "Genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir." denilerek genel yetkili mahkeme düzenlenmiştir.
+Bu yetki kuralı kesin olmadığından, HMK'nın 19. maddesinde belirlenen süre ve yöntemle yetkisizlik itirazında bulunulmaz ise davanın açıldığı mahkeme yetkili hale gelir ve mahkemece kendiliğinden yetkisizlik kararı verilemez. 6100 sayılı Hukuk Muhakemeleri Kanununun "Yetki itirazının ileri sürülmesi" başlıklı 19/2. maddesinde; "Yetkinin kesin olmadığı davalarda, yetki itirazının, cevap dilekçesinde ileri sürülmesi gerekir. Yetki itirazında bulunan taraf, yetkili mahkemeyi; birden fazla yetkili mahkeme varsa seçtiği mahkemeyi bildirir. Aksi takdirde yetki itirazı dikkate alınmaz." hükmünü içermektedir. Yine, 116/1-a maddesinde "Kesin yetki kuralının bulunmadığı hâllerde yetki itirazı"nı "ilk itiraz" olarak düzenlemektedir. 117/1. madde ise; "ilk itirazların hepsi cevap dilekçesinde ileri sürülmek zorundadır; aksi hâlde dinlenemez." hükmünü içermektedir.
+Bundan başka, taraflar sözleşmeye koyacakları bir yetki şartı ve ayrı bir yetki sözleşmesi (bkz. m. 17) ile başka bir yer mahkemesinin yetkili olduğunu kararlaştırabilirler. Ancak dikkat edilmesi gereken husus, 6100 sayılı Kanun ile getirilen bu yeni düzenlemede yetki sözleşmesinin sadece tacirler veya kamu tüzel kişileri arasında yapılabilecek olmasıdır. Zira,
+- 2 -
+2018/1992 - 2018/3514
+
+1086 sayılı Hukuk Usûlü Muhakemeleri Kanununda yetki sözleşmesinin kimler arasında yapılacağı belirtilmediği için yetkinin kamu düzenine ilişkin olmadığı hallerde taraflar istedikleri mahkemeyi yetki sözleşmesi ile yetkili kılabilmektedirler.
+Somut olayda davacı vekilinin, davalının kaçak elektrik bedelini ödemesi için yaptığı ilamsız takibe, davalının itiraz ederek takibi durdurması nedeniyle, itirazın iptali istemine istemiyle davanın ... Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesinde açıldığı, davalının süresinde yetki itirazında bulunmadığı anlaşılmakla, uyuşmazlığın davanın ilk açıldığı ...Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+İnceleme konusu ihtilaf, yetki uyuşmazlığına ilişkin olup, henüz görev uyuşmazlığı bulunmadığından, görev hususu değerlendirilmemiştir. Bu durumda, uyuşmazlıkta ... Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) yetkilidir. (Abonelik Ticarethane )
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince; ... Asliye Hukuk (Tüketici Mahkemesi sıfatıyla) Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 07/05/2018 gününde oy birliğiyle karar verildi.
