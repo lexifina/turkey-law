@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2018/8951 E. , 2018/12255 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Davacı vekili, müvekkilinin davalı ve dava dışı kişilerle 222 parsel sayılı taşınmaza paydaş olduğunu, müvekkilinin payına 8945 metrekarelik bir alan düştüğünü,davalının bu alana tecavüzde bulunduğunu ileri sürerek müvekkilinin payına yönelik elatmanın önlenmesine karar verilmesini istemiştir.
+Davalı vekili, dava konusu taşınmazın taksim edildiğini,müvekkilinin taşınmazın bir kısmını kullandığını, taraflar arasındaki çekişmenin ancak taksim davasıyla çözümlenebileceğini belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir. Karar, davalı tarafından temyiz edilmiştir.
+Dava; paydaşlar arası elatmanın önlenmesi istemine ilişkindir.
+Dava konu taşınmazda taraflar paydaştırlar. Paylı mülkiyette taşınmazdan yararlanamayan paydaş, engel olan öteki paydaş veya paydaşlardan her zaman payına vaki elatmanın önlenilmesini ve/veya ecrimisil istiyebilir. Elbirliği mülkiyetinde de paydaşlardan biri öteki paydaşların olurlarını almadan veya miras şirketine temsilci atanmadan tek başına ortak taşınmazdan yararlanmasına engel olan ortaklar aleyhine ecrimisil davası açabilir.
+Ancak, o paydaşın, payına karşılık çekişmesiz olarak kullandığı bir kısım yer varsa açacağı ecrimisil davasının dinlenme olanağı yoktur. Yerleşmiş Yargıtay içtihatlarına ve aynı doğrultudaki bilimsel görüşlere göre payından az yer kullandığını ileri süren paydaşın sorununu, kesin sonuç getiren taksim veya ortaklığın satış yoluyla giderilmesi davası açmak suretiyle çözümlemesi gerekmektedir.
+Somut olaya gelince; dava konusu 222 parsel sayılı taşınmazda tüm paydaşları bağlayan fiili kullanma biçiminin oluşup oluşmadığı, oluşmuşsa çekişmeli bölümün kim veya kimlerin paylarına isabet ettiği ve kimler tarafından kullanıldığı, oluşmamışsa davacının kullanabileceği yer bulunup bulunmadığı ortaya konulmuş değildir.
+Hâl böyle olunca, yukarıda değinilen ilkeleri kapsar biçimde araştırma ve inceleme yapılması, tarafların bildirdikleri tüm delillerin toplanması, yerinde uzman bilirkişiler aracılığıyla keşif yapılarak tüm paydaşları bağlayan fiili kullanma biçiminin oluşup oluşmadığının, oluşmuş ise kimin nereyi kullandığının belirlenip krokiye yansıtılması, fiili kullanma biçimi oluşmamışsa davacının payına karşılık taşınmazda kullandığı veya kullanabileceği yer olup olmadığı ‘Mülkiyet ve Zilyet Teslim Mukavelesi’ de değerlendirilerek tespit edilmesi, varılacak sonuç çerçevesinde bir karar verilmesi gerekirken, eksik soruşturmayla yetinilerek yazılı olduğu üzere hüküm kurulmuş olması doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı temyiz itirazlarının kabulüne, usul ve yasaya aykırı olan hükmün 6100 sayılı HMK'nın Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 428. maddesi uyarınca BOZULMASINA, HUMK.nın 440/1. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 07.05.2018 tarihinde oybirliğiyle karar verildi.
