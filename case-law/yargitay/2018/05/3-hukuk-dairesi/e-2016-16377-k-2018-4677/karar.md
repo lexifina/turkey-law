@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2016/16377 E. , 2018/4677 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK (TÜKETİCİ) MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda,davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine;mahkemece ‘’...muhtıranın 23.12.2015 tarihinde davacı vekiline tebliğ edildiği ve fakat verilen 7 günlük kesin süreden sonra 04.01.2016 tarihinde temyiz giderlerinin mahkeme veznesine aktarıldığı... ‘’ gerekçesiyle temyiz isteminin reddine karar verilmiş, davacı vekili temyiz isteminin reddi kararı ile birlikte hükmü temyiz etmiştir.
+Dosyanın incelenmesinde ise,davacı vekiline ilgili muhtıranın 23.12.2015 tarihinde tebliği sonrasında 25.12.2015 tarihinde temyiz harcının yatırıldığı temyiz isteminin süresinde olduğu anlaşılmakla, mahkemenin 20.07.2016 tarihli ek kararının kaldırılmasına ve davacı vekilinin temyiz dilekçesinin kabulüne karar verildi,dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, davacı yönünden 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar davalı yönünden düzeltme yolu açık olmak üzere, 07.05.2018 gününde oybirliğiyle karar verildi.
