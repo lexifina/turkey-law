@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2017/13222 E. , 2018/12236 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : Kiralananın Tahliyesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Dava kesinleşen icra takibi nedeniyle tahliye istemine ilişkindir. Mahkemece davanın İİK 269/a maddesi gereğince ihtar müddetinin bitim tarihinden itibaren 6 ay içerisinde açılmamış olması sebebi ile reddine, davalı vekili yararına vekalet ücretine hükmedilmiş, karar davacı vekilince temyiz edilmiştir.
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve mevcut deliller mahkemece takdir edilerek karar verildiğine, takdirde bir isabetsizlik bulunmadığına göre, davacı vekilinin aşağıdaki bendin dışında kalan temyiz itirazları yerinde görülmemiş ise de;
+Dosya kapsamından davalının kendisini vekil ile temsil ettirmediği anlaşılmaktadır. Mahkemece davalı borçlu yararına vekalet ücretine hükmedilmesi doğru olmamak ile birlikte bu durum yeni bir yargılamayı gerektirmediğinden hükmün 4. maddesindeki “Davalı kendini vekil ile temsil ettirdiği için Avukatlık asgari ücret tarifesi gereğince takdir olunan 660,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine” ibaresinin çıkarılmak sureti ile sonucu itibariyle doğru kararın düzelterek onanması gerekmiştir.
+SONUÇ: Açıklanan nedenler ile davacı vekilinin temyiz itirazlarının kısmen kabulü ile ... 11. İcra Hukuk Mahkemesi'nin 09.02.2017 tarih ve 2016/882 Esas, 2017/182 Karar sayılı kararının hüküm bölümünün 4. maddesindeki “Davalı kendini vekil ile temsil ettirdiği için Avukatlık asgari ücret tarifesi gereğince takdir olunan 660,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine” ibaresinin çıkarılmak sureti ile Yerel Mahkeme hükmünün 6100 sayılı HMK'nun Geçici 3. maddesi yollaması ile HMK'nun 370. maddesi (1086 sayılı HUMK'nun 438/7. fıkrası) gereğince düzeltilmiş bu şekli ile ONANMASINA, taraflarca İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, 07.05.2018 tarihinde oybirliğiyle karar verildi.
