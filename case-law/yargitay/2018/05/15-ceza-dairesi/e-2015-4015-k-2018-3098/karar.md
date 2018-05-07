@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2015/4015 E. , 2018/3098 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nun 15/2, 43/2, 62, 52/2-4, 51. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafıdan temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanlara ait hayvanların çobanlığını yapan sanığın, kendisine hizmet ilişkisi nedeniyle tevdii edilen hayvanları kamyona yükleyerek götürüp uhdesinde tuttuğu, bu şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda, sanık ve katılan beyanları ile dosya kapsamına göre, suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Her ne kadar uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nın 53/1-a, b, d, e maddelerinin uygulanmasına karar verilmemiş ise de; sanığın belli hakları kullanmaktan yoksun bırakılmasının, kasten işlenen suçtan dolayı hapis cezası ile cezalandırılmasının kanuni sonucu olması nedeniyle, bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanığın, her bir katılana karşı ayrı ayrı suç işlediği dikkate alınarak hizmet nedeniyle güveni kötüye kullanmak suçundan iki kez mahkumiyet kararı verilmesi gerektiği gözetilmeden tek bir suçtan hüküm kurulup zincirleme suç hükümleri gereğince verilen ceza arttırılmak suretiyle eksik ceza tayin edilmiş ise de, aleyhe temyiz bulunmadığından bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 51/7 maddesine göre; sanığın denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere, hakimin uyarısına rağmen, uymamakta ısrar etmesi halinde; ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin hüküm altına alınmasına rağmen, infazı kısıtlar biçimde, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezasının tamamen infaz kurumunda çektirilmesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün TCK'nın 51/7. maddesi ile ilgili bölümünde, tamamen ibaresinden önce gelmek üzere "kısmen veya" ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 07/05/2018 tarihinde oybirliğiyle karar verildi.
