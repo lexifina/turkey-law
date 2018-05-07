@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2016/11502 E. , 2018/5602 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Davanın Reddi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+İİK'nın 44.maddesi ile, ticareti terk eden bir tacire; 15 gün içerisinde keyfiyeti kayıtlı bulunduğu ticaret siciline bildirme ve bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini gösteren bir mal beyanında bulunma, Ticaret Sicili Memurluğunca ticaret sicili ilanlarının yayınlandığı gazetede ve alacaklıların bulunduğu yerlerde de mutat ve münasip vasıtalarla ilan etme ve ilan masraflarını da ödeme yükümlülükleri yüklenmiş, bu yükümlülüklere aykırı davranmanın yaptırımı ise İİK’nın 337/a maddesinde düzenlenmiş olup, bu yükümlülüklere aykırı hareket edilip edilmediğinin farklı tarihlerde yapılan her bir şikayet açısından ayrı ayrı değerlendirilmesi gerekeceği, sanıklar hakkında daha önce; aynı ticari işletme ile ilgili ve aynı icra dosyası kapsamında ticareti terk ettikleri iddası uyarınca yapılan şikayet nedeni ile beraat kararı verilmiş ve anılan karar kesinleşmiş dahi olsa, mevcut ilamın şikayet tarihi itibarı ile sanıkların yetkilisi oldukları ticari işletmenin terk durumunu ortaya koyduğu, daha sonra ortaya çıkan yeni sebepler uyarınca yapılacak şikayetle ilgili yargılamada, şikayete konu suçun unsurlarının oluşup oluşmadığının araştırılarak sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği halde ilk kararın kesinleşmesinden yaklaşık olarak 2 yıl sonra yapılan şikayet uyarınca sanıklar hakkında CMK' nın 223/7 maddesinin uygulanma imkanı bulunmadığı gözetilmeden, sanıklar hakkında davanın reddine karar verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye aykırı olarak HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 07/05/2018 tarihinde oybirliğiyle karar verildi.
