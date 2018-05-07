@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2016/14320 E. , 2018/4678 K.
+
+"İçtihat Metni"MAHKEMESİ:TÜKETİCİ MAHKEMESİ
+
+Taraflar arasındaki borçlu olmadığının tespiti ve istirdat (kanal katılım ve şebeke hisse bedelinden kaynaklı) davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+İlgisi nedeniyle dosya arasında bulunması gereken;
+- Dava konusu ... İli,... İlçesi, ... Mahallesi, 61565 ada, 3 parsel sayılı ana taşınmaz ile bu taşınmaz üzerine bulunan B Blok 50 nolu bağımsız bölüme ilişkin tüm tedavüllü tapu kayıtlarının (özellikle davacının iş bu taşınmaza- bağımsız bölüme ilk defa malik olduğu tarihi gösterir şekilde), -Dava konusu... İli, ... İlçesi, ... Mahallesi, 61565 ada, 3 parsel sayılı taşınmaza, davalı idare tarafından ada içi ve ada dışı yeni su ve kanalizasyon şebekesi yada mevcut şebeke tesislerinin tevsii ve ıslahının yapılıp yapılmadığı, yapılmış ise bu hizmetlerin hangi tarihte yapıldığına ilişki tüm kayıt ve belgelerin (tarihleri mutlaka gösterir şekilde açık, net ve ayrıntılı olarak),-Dava konusu ... İli, ... İlçesi,... Mahallesi, 61565 ada, 3 parselde buluna ... Sitesi B Blok 50 nolu taşınmazla ilgili olatak yapılan su aboneliğine ilişkin tüm abonelik belgelerinin (abonelik sözleşmesini içerir şekilde),İlgili kurumlardan celbedilerek dosya içerisine konulmesi ve bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 09.04.2018 gününde oybirliğiyle karar verildi.
