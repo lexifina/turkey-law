@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2016/6081 E. , 2018/3363 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli zimmet
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Dairemizin bozma kararları üzerine yapılan yargılama sonunda kurulan hükmün lehe yasa değerlendirilmesinde; mülga 4389 sayılı Yasanın 22/3,22/3 son cümle ve 765 sayılı TCK'nın 80, 59 maddeleri gereğince sonuç olarak 7 yıl 9 ay 10 gün hapis ve 299,00 TL adli para cezası ile 5411 sayılı Yasanın 160/2-5, 5237 sayılı TCK'nın 43/1 ve 52/2. maddeleri uyarınca ise 8 yıl 4 ay hapis ve 680,00 TL adli para cezası ile cezalandırılacağının anlaşılması karşısında; ceza miktarına göre 4389 sayılı Yasanın sanık lehine olduğu gözetilmeden, 5411 sayılı Yasa hükümlerinin 765 sayılı TCK hükümleri ile birlikte uygulanması suretiyle karma uygulama yapılarak yazılı şekilde hüküm kurulması,
+Kanuna aykırı, O yer Cumhuriyet Savcısı ve sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu hususun yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan hüküm fıkrasının 5. ve 6. paragraflarının tümüyle çıkarılarak, hüküm fıkrasında yer alan “5411 S.Y.nın 160/2. maddesi gereğince takdiren 12 yıl hapis ve para cezası bakımından takdiren ve teşdiden 50 gün karşılığı”, “765 sayılı TCK'nın 80. maddesi gereğince takdiren 1/6 oranında arttırılarak 14 yıl hapis ve 62 gün karşılığı”, “5411 S.Y.nın 160/5 maddesine göre 1/3 oranında indirilerek 9 yıl 4 ay hapis ve 41 gün karşılığı ”, “765 sayılı TCK'nın 59.
+
+maddesi gereğince takdiren 1/6 oranında indirilerek 7 yıl 9 ay 10 gün hapis ve 34 gün karşılığı” şeklindeki ibarelerin sırasıyla “4389 sayılı Yasanın 22/3. maddesi gereğince takdiren 12 yıl hapis ve haksız menfaatin 3 misli olan 539,00 TL”, “765 sayılı TCK'nın 80. maddesi gereğince takdiren 1/6 oranında arttırılarak 14 yıl hapis ve 539,00 TL”, “4389 S.Y.nın 22/3 son cümlesine göre 1/3 oranında indirilerek 9 yıl 4 ay hapis ve 359,00 TL, “765 sayılı TCK'nın 59. maddesi gereğince takdiren 1/6 oranında indirilerek neticeten 7 yıl 9 ay 10 gün hapis ve 299,00 TL” şeklinde değiştirilmesi, suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 07/05/2018 tarihinde oybirliğiyle karar verildi.
