@@ -1,0 +1,18 @@
+20. Hukuk Dairesi 2018/2008 E. , 2018/3525 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi
+DAVALILAR : Eman Enerji Elek.Ürt.Tic.Ltd.Şti.-...-... İnş. San. Tic. Ltd. Şti.
+
+Taraflar arasındaki davada ...Bölge Adliye Mahkemesi ... Hukuk Dairesi ile ... Bölge Adliye Mahkemesi ... Hukuk Dairesince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+K A R A R
+
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+...Bölge Adliye Mahkemesi ... Hukuk Dairesince; istinafa konu kararın verildiği tarih itibariyle istinaf incelemesinin ... Bölge Adliye Mahkemesine ait olduğu anlaşılmakla, dosyanın ... Bölge Adliye Mahkemesi ilgili hukuk dairesine gönderilmek üzere mahal mahkemesi olan ilk derece mahkemesine geri çevrilmesine karar verilmiştir.
+... Bölge Adliye Mahkemesi ... Hukuk Dairesince ise ... 1. Asliye Ticaret mahkemece verilen 22.07.2016 tarihli ve 29.05.2017 tarihli ara kararlara karşı ... Adliye Mahkemesine istinaf başvurusunda bulunulduğu ve ... Adliye Mahkemesi ... Hukuk Dairesinin 30/12/2016 tarih 2016/80-89 E.K. sayılı ve 18/09/2017 tarih ve 2017/1128-848 E.K. sayılı kararların verdiği anlaşılmakla, her ne kadar 05/09/2017 tarihinden bu yana ..., ... Bölge Adliye Mahkemesi yargı sınırları içinde kalmakta ise de ...'in daha önce ... Adliye Mahkemesi yargı sınırları içinde kaldığı ve ... Bölge Adliye Mahkemesinin faaliyet tarihinden önce söz konusu dosyanın ... Adliye Mahkemesi ... Hukuk Dairesi nezninde istinaf denetiminden geçmiş olması nedeniyle dosyanın, ... Adliye Mahkemesi ... Hukuk Dairesi ile Dairemiz arasında oluşan yetki uyuşmazlığını gidermek için Yargıtayın ilgili dairesine gönderilmek üzere ilk derece mahkemesine geri çevrilmesine karar verilmiştir.
+6100 sayılı HMK'nın 22. maddesi uyarınca "Yetkili mahkemenin bir davaya bakmasına herhangi bir engel bulunduğu yahut iki mahkeme arasında yargı çevrelerinin sınırlarının belirlenmesinde tereddüt ortaya çıktığı takdirde, yetkili mahkemenin tayininde, ilk derece mahkemeleri için bölge adliye mahkemelerine, bölge adliye mahkemeleri için Yargıtaya başvurulur."
+694 Sayılı Kanun Hükmünde Kararnamenin 136. maddesi ile 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri hakkında Kanuna ek 1. maddenin 1.fıkrasında:"Bölge Adliye Mahkemelerinin yargı çevresinin 25. madde uyarınca değişmesi halinde, bu değişikliğinin uygulanması durumunda Resmi Gazete'de belirlenen tarihten önce ilk derece mahkemelerince verilen kararların istinaf incelenmesinde, karar tarihi itibariyle yetkili Bölge Adliye Mahkemelerince yargı çevresinin değiştiği gerekçesiyle yetkisizlik kararı verilemez. Yargı çevresinin değiştirilmesinden önce istinaf incelemesinden geçen dosyalar, yeniden istinaf incelemesine konu edilmesi halinde de ilk incelemeyi yapan bölge adliye mahkemesince sonuçlandırılır.
+
+-2- 2018/2008-3525
+
+Dosya kapsamında ... 1. Asliye Ticaret Mahkemece verilen 22/07/2016 tarihli ve 29/05/2017 tarihli ara kararlara karşı ... Adliye Mahkemesine istinaf başvurusunda bulunulduğu ve ... Adliye Mahkemesi ... Hukuk Dairesinin 30/12/2016 tarih 2016/80-89 E.K. sayılı ve 18/09/2017 tarih ve 2017/1128-848 E.K. sayılı kararlar verdiği anlaşılmaktadır. Bu durumda uyuşmazlığın ...Bölge Adliye Mahkemesi ... Hukuk Dairesince görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK'nın 21 ve 22. maddeleri gereğince; ...Bölge Adliye Mahkemesi 11. Hukuk Dairesinin YARGI YERİ OLARAK BELİRLENMESİNE 07/05/2018 gününde oy birliğiyle karar verildi.
