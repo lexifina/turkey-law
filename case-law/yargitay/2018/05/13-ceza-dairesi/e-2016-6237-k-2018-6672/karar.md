@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2016/6237 E. , 2018/6672 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Karşılıksız yararlanma, mühür bozma
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1- Sanık hakkında mühür bozma suçundan kurulan hükmün incelenmesinde,
+Mühür bozma suçunun fiil öğesi bağlamında hukuka aykırılık unsurunun oluşması için mühürleme yetkisinin kanuni dayanağının bulunmasının zorunlu olduğu, elektrik idaresinin ise özelleştirildiği bu sebeple kayıt dışı elektrik kullanımının engellenmesini sağlayan mühürlemenin kamu güvencesine haiz olmadığı, ilgili kanunlarda özel şirketlere mühürleme yetkisi verildiğine ve buna aykırı davrananlar hakkında 5237 sayılı TCK’ nın 203. maddesi hükümlerinin uygulanacağına ilişkin bir hükme yer verilmediği, buna göre özel hukuk tüzel kişisinin kamusal yetki kullanma hakkı olmadığından, Anayasa ve Kanuna dayalı kamusal yetkiyi kullanan bir makam tarafından konulmuş mühürleme güvencesinin özelleştirme nedeniyle sona erdiği bu nedenle sanığa yüklenen "mühür bozma" suçunun unsurlarının oluşmadığı gözetilmeden, sanığın atılı suçtan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+2- Sanık hakkında karşılıksız yararlanma suçundan kurulan hükmün incelenmesine gelince,
+02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı “Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkındaki” Kanun’un geçici 2. maddesinin 1. ve 2. fıkrası hükümleri birlikte ele alınıp değerlendirildiğinde yapılan değişiklikle amaçlananın bu kapsam dâhilindeki suçlar bakımından kurum zararının ödenmesi halinde, olayın sanığı hakkında ceza verilmesine yer olmadığı kararı verilerek işin esasına girilmesinin önlenmesi olduğu gözetilerek, sanığa bilirkişi tarafından hesaplanan 95, 34 TL değerindeki kaçak kullanım bedelini ödeyerek şikayetçi kurumun zararını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre sanığın hukuki durumunun belirlenmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 07/05/2018 tarihinde oybirliği ile karar verildi.
