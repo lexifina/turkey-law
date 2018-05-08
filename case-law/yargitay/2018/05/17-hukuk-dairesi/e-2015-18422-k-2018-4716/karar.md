@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2015/18422 E. , 2018/4716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki BK'nun 19.maddesine dayalı muvazaalı işlemin iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vergi idaresi vekili, borçlu ... hakkında 6183 sayılı Yasa uyarınca takip başlatıldığını, dava konusu taşınmazı alacağın tahsiline imkan bırakmamak ve mal kaçırma amacı ile 30.05.2000 tarihinde davalı ...'a onunda 21.05.2005 tarihinde borçlunun eski eşi diğer davalı ...'e devrettiğinden bu satışların muvazaa nedeni ile iptaline karar verilmesini istemiştir.
+Davalılar ayrı ayrı verdikleri cevap dilekçelerinde haksız açılan davanın reddi gerektiğini savunmuşlardır.
+Mahkemenin, dava konusu tasarrufun 30.05.2000 tarihinde yapıldığı, davanın ise 07.08.2008 tarihinde açıldığı, 5 yıllık hak düşürücü sürenin geçtiğinden tasarrufun iptali davasının reddine dair ilk kararı Dairemizin 11.04.2013 tarih 2012/8252 Esas 2013/5223 Karar sayılı ilamı ile, davanın BK'nun 19.maddesine göre değerlendirilmesi gerektiği, hak düşürücü sürenin söz konusu olmadığı gerekçesi ile bozulmuş, bozmadan sonra mahkemece, borçluya ödeme emrinin 01.10.2002 tarihinde tebliğ edildiği, bundan önce takip olmadığı taşınmazın ise bu tarihten önce 30.05.2000 tarihinde davalı ...'a satıldığı, ilk satışının muvazaalı olmasının mümkün olmadığı zira takipten 2 yıl önce yapıldığından bahisle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, Borçlar Kanunu'nun 19. maddesinde düzenlenen dava konusu işlemin danışıklı (muvazaalı) yapıldığı iddiası ile işlemin iptali istemine ilişkindir.
+Gerek, tasarrufun iptali davaları gerekse BK'nun 19.maddesine dayalı olarak açılan muvazaalı işlemin iptali davalarında, diğer dava koşullarının yanında iptali istenilen işlemin borcun doğumundan sonra yapılmış olması gerekmektedir. Borcun doğumundan kasıt ise borçlu hakkında başlatılan takibin tarihi değil, takibe esas olan borcun doğduğu tarihtir.
+Somut olayda, davacı alacaklı idare borçlu hakkında 1997-1999 dönemine ait vergi alacağı nedeniyle 2002 yılında takip başlatmış ve ödeme emri 30.09.2002 tarihinde tebliğ edilmiştir. Buna göre borcun doğumu 1997-1999 yılına ait vergi borcunun yasa uyarınca ödeme zamanı olup ilk tasarruf ise bundan sonra 30.05.2000 tarihinde yapılmıştır.
+Mahkemece,işin esasına girilerek, oluşacak sonuca göre karar verilmesi gerekirken hatalı değerlendirme ile yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 08/05/2018 gününde oybirliğiyle karar verildi.
