@@ -1,0 +1,17 @@
+13. Ceza Dairesi 2017/513 E. , 2018/6800 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanıklar ... ve ... hakkında mala zarar verme suçundan kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+14.04.2011 tarihinde yayımlanarak yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanuna eklenen ek 2. madde uyarınca doğrudan verilen 3.000 TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, sanıklar hakkında ayrı ayrı tayin edilen 2.400 TL adli para cezasına ilişkin hükmün, cezanın türü ve miktarı itibariyle temyizi mümkün bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 317. maddesi gereğince sanıklar ... ve ...'ın temyiz istemlerinin tebliğnameye uygun olarak REDDİNE,
+II-Sanık ... hakkında hırsızlık ve işyeri dokunulmazlığının ihlali suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...'ın temyiz istemi yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+III-Sanık ... hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanığın tekerrüre esas alınan Bilecik Asliye Ceza Mahkemesi'nin 31.03.2009 tarih, 2007/47 Esas ve 2009/160 Karar sayılı ilamının 5275 sayılı Kanunun 99. maddesi uyarınca verilen toplama kararına ilişkin olduğu, dosyada ilamın bulunmadığı, UYAP üzerinden yapılan araştırmada da ilama ulaşılamadığı ve dosya içerisinde bulunan Bilecik 1. Asliye Ceza Mahkemesi'nden alınan 04.04.2016 tarihli cevabi yazıya göre sanığın adli sicil kaydının mahkeme
+kayıtları ile örtüşmediğinin belirtildiğinin anlaşılması karşısında, tekerrüre esas Bakırköy 2. Asliye Ceza Mahkemesi'nin 20.12.2006 tarih, 2004/609 Esas ve 2006/904 Karar sayılı ilamı bulunan sanık hakkında anılan ilam yerine, Bilecik Asliye Ceza Mahkemesi'nin 31.03.2009 tarih, 2007/47 Esas ve 2009/160 Karar sayılı ilamının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılarak yerine “Sanık hakkında 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca Bakırköy 2. Asliye Ceza Mahkemesi'nin 28.12.2006 kesinleşme tarihli 2004/609 Esas ve 2006/904 Karar sayılı ilam dosyasındaki hükümlülüğünün mükerrirliğe esas alınmasına; cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” cümlesinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.05.2018 gününde oy birliğiyle karar verildi.
