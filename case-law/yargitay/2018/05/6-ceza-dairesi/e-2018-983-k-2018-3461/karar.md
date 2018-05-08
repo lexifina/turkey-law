@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/983 E. , 2018/3461 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Balıkesir 1. Ağır Ceza Mahkemesinin 17/07/2017 tarih, 2017/231 Esas ve 2017/225 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar ..., ... ve ... savunmanlarının, CMK'nın 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurmaları üzerine; İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 17/10/2017 gün, 2017/1739 Esas ve 2017/1478 Karar sayılı "istinaf başvurusunun esastan reddine" dair kararına karşı, sanıklar ..., ... ve ... savunmanlarınca usulüne uygun olarak yasal süre içerisinde temyiz davası açıldığı, ancak 18 yaşından büyük sanık ...'nın 19/02/2018 tarihli dilekçesi ile "dosyasının onanmasını" talep ettiği ve bu isteminin temyizden vazgeçme iradesini içerdiği anlaşıldığından, sanık ... savunmanının temyiz itirazları inceleme dışı bırakılarak, sanıklar ... ve ... savunmanlarının temyiz itirazları ile sınırlı olarak yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ... ve ... savunmanlarının temyiz itirazlarının CMK'nın 302/1 maddesi gereğince reddiyle, İzmir Bölge Adliye Mahkemesi 8. Ceza Dairesinin 17/10/2017 gün, 2017/1739 Esas ve 2017/1478 Karar sayılı esastan red hükmünün ONANMASINA, 08/05/2018 tarihinde oybirliğiyle karar verildi.
