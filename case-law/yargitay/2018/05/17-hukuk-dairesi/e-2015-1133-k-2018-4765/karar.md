@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2015/1133 E. , 2018/4765 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+1-Dosyanın tetkikinde ihbar olunan ... A.Ş. vekilinin süresi içerisinde karara itiraz dilekçesi verdiği ve hükümdeki yanlışlığın lehlerine olarak giderilmesini talep ettiği ancak temyiz harcını yatırmadığı, ihbar olunan mürtehin ...A.Ş. hakkında da hüküm kurulduğu anlaşılmakla, bu durumda ihbar olunan mürtehin ...A.Ş. vekiline eksik harcı ikmal etmesi için 6100 Sayılı HMK'nun geçici 3/2 maddesi delaletiyle, 1086 Sayılı HUMK'nun 434. maddesi gereğince süre verilmesi, süresi içerisinde harç yatırılmadığı takdirde kararın ihbar olunan mürtehin ...A.Ş. tarafından temyiz edilmemiş sayılmasına karar verilmesi, süresi içerisinde harç yatırıldığı takdirde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi,
+2-Temyiz harcı tamamlandığı taktirde, mürtehin ...A.Ş. ...Şubesine müzekkere yazılarak, sigortalı muris ... ’nin kredi borcunun vefat tarihi olan 15.3.2011 tarihi itibariyle kaç TL olduğunun sorulup belgelendirilmesi istenerek, verilecek cevabi yazının dosya içerisine alınması için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, belirtilen işlemler tamamlandıktan sonra başka temyiz talebi bulunduğundan dosyanın Dairemize tekrar gönderilmesine, 08/05/2018 tarihinde oybirliğiyle karar verildi.
