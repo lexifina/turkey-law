@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/7112 E. , 2018/3112 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... ile aleyhine temyiz istenilen Hazine vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Davacı tarafından asıl dava konusu edildiği bildirilen ... ada ... parsel sayılı taşınmaz hakkında 3402 sayılı Yasa'ya 5831 sayılı Yasa'nın 8. maddesi ile eklenen Ek-4. madde kapsamında kullanım kadastrosu tutanağı veya güncelleme listesi düzenlenip düzenlenmediğinin, düzenlenmişse askı ilanlarının yapılıp yapılmadığına, kullanım kadastrosu yapılmış ise ilgili kadastro tutanak örneği (Kesinleşme şerhlerini de gösterecek şekilde) veya varsa güncelleme listeleri ile güncelleme askı ilan tutanak örneklerinin, güncel tapu kaydının Kadastro Müdürlüğü ve Tapu Müdürlüğünden ayrı ayrı sorulması, gelen cevapların ilgili Hakim tarafından titizlikle incilenerek yeniden geri çevirmeye sebebiyet verilmemesi, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.05.2018 gününde oybirliğiyle karar verildi.
