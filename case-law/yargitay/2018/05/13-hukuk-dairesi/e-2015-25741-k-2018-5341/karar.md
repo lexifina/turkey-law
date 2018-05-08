@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2015/25741 E. , 2018/5341 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı şirket yetkilisi davalı ... ile aralarında imzalanan Gayrimenkul Satış Vaadi Sözleşmesine göre satışı kararlaştırılan daire için 160.000,00 TL ödeyerek sözleşmede kararlaştırılan edimlerini yerine getirmiş olmasına rağmen, taşınmazın dava dışı arsa sahibi adına tapuda tescil edildiğini ileri sürerek öncelikle tapu iptal ve tescil ile sözleşmede kararlaştırılan 20.000,00 TL kira bedelinin, mümkün olmadığı takdirde 160.000,00 TL nin faiziyle birlikte ile davalılardan tahsiline karar verilmesini istemiştir.
+Davalılar, davanın reddini dilemiştir.
+Mahemece, davanın kabulüne karar verilmiş, hüküm, davalılar tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalıların aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava, tapu iptal tescil ve kira kaybı olmadığı takdirde ödenen satış bedelinin tahsili istemine ilişkindir. Mahkemece, davacının tapu iptal tescil talebinin reddi ile 160.000,00 TL konut bedeli ve 20.000,00 TL kira tazminatının dava tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmiştir. Hemen belirtmek gerekir ki sözleşmeden dönülmesi halinde, taraflar, karşılıklı olarak birbirlerine vermeyi taahhüt ettikleri şeyi vermekten kaçınır ve verdiklerini de geri isteyebilirler (B.K. m. 108/I). Müspet zarar daima ileriye dönük olup, bir beklenti kaybıdır. Dairenin teslimi halinde getirmesi beklenen kira geliri kaybı, satışı nedeniyle beklenen kazanç, geciken ifa nedeniyle ifaya bağlı ceza (B.K. m. 158/II)… hepsi, müspet zarar kapsamındaki alacak kalemleridir. Müspet zarar; kusursuz olan tarafın, temerrüde düşen taraftan, sözleşmenin yürürlükte kaldığı sürece isteyebileceği tazminat türü olmaktadır. Davacı ödemiş olduğu daire bedelini istediği dava ile sözleşmeden döndüğüne göre artık aynı sözleşmeye dayanarak davalıdan kira kaybı ve cezai şart talebinde bulunması mümkün değildir. Mahkemece, kira alacağının talep edilemeyeceği göz önünde bulundurulmaksızın yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, kararın bozulmasını gerektirmiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalıların sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 08/05/2018 gününde oybirliğiyle karar verildi.
