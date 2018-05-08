@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2016/19073 E. , 2018/4554 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, 744.665,21 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi taraf vekillerince istenilmesi ve de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 08/05/2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı vekili Avukat ... ile davalılar vekili Avukat ... ve ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki kayıt ve belgeler ile UYAP ortamında yapılan inceleme sonucu ıslah dilekçesi ile birlikte yatırılan harçlara dair 17/12/2015 tarihli iki adet sayman mutemedi alındısı düzenlendiği bunlardan birisinin iptal edildiği anlaşılmaktadır. Bu nedenle ıslah dilekçesi ile talep edilen manevi tazminata dair peşin harç ve başvuru harcının yatırılıp yatırılmadığı araştırılarak yatırılmış ise sayman mutemedi alındılarının dosyaya eklenmesinden sonra temyiz incelemesi yapılmak üzere geri gönderilmesi için, dosyanın mahalline GERİ ÇEVRİLMESİNE, 08/05/2018 gününde oybirliğiyle karar verildi.
