@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2016/19210 E. , 2018/4558 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Asıl ve birleşen dava bakımından; Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, asıl davanın kısmen kabulüne, 164.054,56 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalı şirketten alınarak davacılardan ... ve ...'e verilmesine, birleşen dava dosyasında 40.000,00TL manevi tazminatın yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacılar ... ve ...'e verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davacılardan ... vs. vekilince duruşmasız, davalılardan ...San.Tic. Ltd. Şti.vekilince de duruşmalı olarak istenilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 08/05/2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ...San.Tic. Ltd. Şti.vekili Avukat ... ile davacılardan ... vs. vekili Avukat ... geldiler. Duruşmaya başka gelen olmadı. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+... 12. Asliye Ticaret Mahkemesi 2014/277 Esas sayılı dosyası aslının mahkemesinden celbi ile dosyaya eklenmesinden sonra temyiz incelemesi yapılmak üzere geri gönderilmesi için, dosyanın mahalline GERİ ÇEVRİLMESİNE, 08/05/2018 gününde oybirliğiyle karar verildi.
