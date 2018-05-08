@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2018/1288 E. , 2018/4426 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Rücuan tazminat davasının bozmaya uyularak yapılan yargılaması sonunda; ilâmda yazılı nedenlerle davanın kabulüne ilişkin hükmün süresi içinde temyizen incelenmesi taraflar avukatlarınca istenilmesi ve davalılardan ... Gemi İnş. San. Tic. A.Ş. avukatı tarafınadan duruşma talep edilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 08.05.2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü duruşmayı temyiz eden davalı ... Gemi İnş. San. Tic. A.Ş. adına Av. ... Kim ve temyiz eden davalı .... A.Ş. adına Av....ile davacı Kurum adına Av. ...geldiler. Diğer davalı adına gelen olmadı. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalılardan alınmasına, 08.05.2018 gününde oybirliğiyle karar verildi.
