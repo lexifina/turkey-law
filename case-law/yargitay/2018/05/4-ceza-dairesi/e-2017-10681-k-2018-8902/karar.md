@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2017/10681 E. , 2018/8902 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit,yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararlarIn niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede,
+1-Sanık hakkında TCK’nın 58. maddesinin uygulanmasına esas olarak Küçükçekmece 6. Asliye Ceza Mahkemesinin 2010/248 esas, 2011/1830 karar sayılı ilamı alınmış ise de, sanığın Küçükçekmece 8. Asliye Ceza Mahkemesinin 2012/11277Esas 2013/587 Karar sayılı ilamında, TCK’nın 157/1, 58. maddeleri uyarınca verilen ve daha ağır olan bir cezayı içeren mahkumiyetinin bulunması ve TCK’nın 157/1. maddesinde yer alan suçun hükümden sonra yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma kapsamına alındığının anlaşılması karşısında, anılan hükme ilişkin uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre en ağır cezayı içeren hükümlülüğün tekerrüre esas alınmasında zorunluluk bulunması,
+2-5275 sayılı Yasa'nın 108/4-5-6. maddesi gereğince, mükerrir sanık hakkında denetim süresini belirleme ve gerektiğinde uzatma görevinin, hükümlünün infaz aşamasında davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan mahkemeye ait olduğu gözetilmeden infazı kısıtlayacak biçimde denetim süresi belirlenmesi,
+3-02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesiyle değişik 5271 sayılı CMK’nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK’nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu, yaralama suçu yönünden ise, uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK’nın 253/3. maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında bu suç yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 08/05/2018 tarihinde oybirliğiyle karar verildi.
