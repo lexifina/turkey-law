@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/10845 E. , 2018/3307 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi’nce verilen 04/03/2016 tarih ve 2014/2117-2016/429 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili ile davalı arasında 22.10.2012 tarihinde genel kredi sözleşmesi imzalandığını ve müvekkiline bu sözleşmeye istinaden 60 ay vadeli kredi verildiğini, müvekkilinin 01.04.2014 tarihinde krediyi vadesinden önce ödediğini, davalı bankanın haksız olarak erken kapama komisyonu aldığını ileri sürülerek 10.311,94 TL'nin davalıdan tahsiline karar verilmesini istemiştir.
+Davalı vekili, kredi sözleşmesinin 6/2. maddesine göre müvekkilinin kredinin vadesinden önce ödenmesini kabul etmeme hakkı bulunduğunu, erken kapatma nedeniyle nedeniyle komisyon almasının da sözleşmeye uygun bulunduğunu savunarak davanın reddine karar verilmesini istemiştir.
+Mahkemece tüm dosya kapsamına göre, taraflar arasındaki sözleşmede davacının vadesinden önce bakiye borcu ödemesi davalının kabulüne bağlı tutulduğu, davalı tarafından erken kapama tarihinde kalan borcun %5'ine tekabül edecek şekilde 10.311,94 TL komisyon tahsil edildiği, oysa %3 nispetinde komisyon alınmasının makul olduğu, bu oranın üzerindeki erken kapama komisyonunun fahiş olduğu, gerekçesiyle davanın kısmen kabulü ile 3.798,54 TL'nin tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 194,62 TL temyiz ilam harcının temyiz edenden alınmasına, 08/05/2018 tarihinde oybirliğiyle karar verildi.
