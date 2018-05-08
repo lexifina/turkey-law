@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/5585 E. , 2018/4982 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya Muhalefet
+HÜKÜM : Sanık ... hakkında Beraat, İade ve diğer sanıklar hakkında Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gürpınar Asliye Ceza Mahkemesi'nin 05/05/2009 tarihli 2008/224 Esas sayılı kararı ile sanık ...’ün beraatine karar verildiği, katılan ... İdaresi vekilinin temyiz isteminden feragat etmesi üzerine sanık ... hakkında verilen beraat hükmünün temyiz edilmeksizin kesinleştiği gözetilerek,
+Temyiz incelemesine konu Gürpınar Asliye Ceza Mahkemesi'nin 17/09/2013 tarihli kararında sanık ...’ün beraatine dair karar yok hükmünde sayılarak katılan ... İdaresi vekilinin sanık ...’ün beraatine ilişkin temyiz talebi inceleme dışı bırakılmak suretiyle, katılan ... İdaresi vekilinin sanıklar ... ile ... hakkında kurulan mahkumiyet hükümlerine yönelik ve sanıklar ... ve ... müdafiinin temyizleri ile sınırlı olarak yapılan incelemede;
+1- Dairemizin 06.06.2012 tarih ve 2011/10187 E.ve 2012/21310 K. sayılı ilamında sanıklar ... ve ..., hakkında kurulan mahkumiyet hükümlerinin “ Dosya kapsamından, dava konusu şekerin, 2000 yılından itibaren ithali yapılmayan şeker kamışından elde edildiği anlaşılmakla, 08.03.2008 tarihli faturada ismi bulunan ... Tic. Şirketi(...) yetkililerinin dinlenilerek sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken eksik incelemeye dayalı olarak hüküm tesisi,” gerekçesiyle bozulduğu, yerel Mahkemece bozma ilamına uyulup, ... Tic. Şirketi(...) şirketi yetkilisinin dinlenmesine karar verildiği, bu işlem için Mahkemesine talimat yazıldığı, talimatın da işlemsiz olarak iade edildiği, şirket yetkilisinin adresi araştırılıp, dinlenilmeden eksik incelemeyle karar verilmesi,
+2- İddianame ile tüzel kişilik hakkında güvenlik tedbiri talep edilmediği halde, ek savunma da verilmeden sanıklara ait şirketin üretim izninin iptaline karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin ve sanıklar ... ve ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 08/05/2018 tarihinde oybirliğiyle karar verildi.
