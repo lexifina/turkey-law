@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2017/4294 E. , 2018/3922 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 18/07/2011 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 16/03/2017 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacı vekili tarafından, duruşmasız olarak incelenmesi de davalı vekili tarafından istenilmekle daha önceden belirlenen 08/05/2018 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacı vekili Avukat ... geldi. Karşı taraftan davalı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmeine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1- Davalının temyiz itirazları yönünden;
+Hukuk Usulü Muhakemeleri Kanununun 432. maddesinin birinci fıkrası hükmünce temyiz süresi on beş gündür. Dosya içeriğinden ilamın temyiz eden davalıya 22/08/2017'de tebliğ edilmiş olduğu ve temyiz dilekçesinin 07/09/2017'de kaydedildiği görülmektedir. Her ne kadar tebliğ adli ara vermede yapılmışsa da, temyiz süresinin bitmesinin adli ara vermeye rastlamaması karşısında, burada aynı kanunun 177. maddesi hükmü uygulanmaz. O nedenle süre geçirilmiş bulunduğundan temyiz dilekçesi reddedilmelidir.
+2- Davacının temyiz itirazları yönünden;
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacının yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) numaralı bentte gösterilen nedenlerle davacının temyiz istemleri yönünden ONANMASINA, (1) numaralı bentte gösterilen nedenlerle davalının temyiz dilekçesinin REDDİNE ve davalıdan peşin alınan harcın istek halinde geri verilmesine 08/05/2018 gününde oybirliğiyle karar verildi.
