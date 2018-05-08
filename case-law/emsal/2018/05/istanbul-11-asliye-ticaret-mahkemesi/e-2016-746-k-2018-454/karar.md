@@ -1,0 +1,27 @@
+T.C.
+İSTANBUL
+11. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARARIDIR.
+ESAS NO : 2016/746 Esas
+KARAR NO : 2018/454
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 01/07/2016
+KARAR TARİHİ : 08/05/2018
+Davacı vekili tarafından mahkememizde açılan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde; taraflar arasındaki mutabakata göre davalı davacı şirketten aldığı hizmet karşılığında davacıya ödeme yapmayı beyan ve kabul ve taahhüt ettiğini, dava dilekçesinde dökümü yapılan faturaların düzenlenerek tebliğ edildiğini, davalının söz konusu fatura bedellerini zamanında ödemediği gibi eksik ödeme yaptığını, davalının sadece 12.608,29 TL ödeme yaptığını, hali hazırda cari hesaptan kaynaklanan 83.351,25 TL borcu bulunduğunu, müvekkilinin taraflar arasındaki anlaşmadan kaynaklanan görev ve sorumluluklarını eksiksiz ifa ettiğini, bunun üzerine İstanbul ... İcra Müdürlüğünün... E. Sayılı dosyasından yapılan takibe davalının haksız ve mesnetsiz itiraz ettiğini beyanla itirazın iptalini, takibin devamını, davalının % 20' den az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde; taraflar arasındaki anlaşmaya istinaden gerekli tüm ödemeleri müvekkili tarafından yapıldığını, iş bu dava konusu alacağın ise taraflar arasında yapılan anlaşma bedelinin davacı tarafından tamamının faturalandırılmak suretiyle hizmetlerin tamamının verilmiş gibi gösterilmesi ve verilmemiş olan bu hizmet bedelinin müvekkilinden talep edilmesinden kaynaklandığını, davacı tarafça talep edilen 83.351,25 TL ' lik tutarın 38.710,25 TL ' lik kısmının haksız ve kötü niyetli olarak tahsil edilmek istendiğini beyanla davanın reddine, davacı tarafın % 20' den az olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
+Mahkememizce takip dosyası celp edilip incelenmiş, taraf delilleri toplanmış, iddia, savunma, toplanan deliller ve tarafların ilişki dönemine ait taraf ticari defter ve kayıtları üzerinde resen seçilen uzman bilirkişi marifetiyle bilirkişi incelemesi yaptırılarak bilirkişi raporu tanzimi için dosya uzman bilirkişiye tevdi edilmiş, bu yönden sunulan 11/12/2017 tarihli bilirkişi raporu incelenip denetlenmiş, dosya kapsamına, toplanan delillere uygun olduğu, denetime elverişli olduğu saptanarak mahkememizce de benimsenmiştir.
+İddia, savunma, toplanan deliller, takip dosyası kapsamı ve bilirkişi raporu kapsamı birlikte değerlendirilmiş, dava konusu uyuşmazlığın taraflar arasındaki ticari ilişkiden kaynaklanan cari hesap alacağına dayalı davalı hakkında başlatılan itirazın iptali davası olduğu, mahkememizce de benimsenen bilirkişi raporunda da belirtildiği gibi davacı tarafından incelemeye sunulan 2015-2016 mali dönemlerine ait ticari defterinin e-defter olduğu, ait olduğu yılda yürürlükte olan TTK ve VUK hükümlerine göre tutulduğu, ticari defterin yasal süresi içerisinde açılış ve kapanış tasdiklerinin yaptırılmış olduğu, davacı tarafın kayıtlarında 06/06/2016 takip tarihi itibariyle davalıdan 253.724,09 TL alacaklı olduğu ancak davacı tarafın 83.351,25 TL üzerinden icra takibi başlatmış olduğu, davalı tarafın ihtaratlı tebligata rağmen inceleme gün ve saatinde ticari defter ve kayıtlarını bilirkişi incelemesine sunmadığı, defter ibrazından kaçındığı, davalı tarafın dosyaya sunduğu 2015 yılı cari hesap ekstresinde 31/12/2015 tarihi itibariyle davacı tarafa 201.665,92 TL borçlu olduğu, söz konusu 31/12/2015 devir bakiye borcunun davacı tarafın 31/12/2015 tarihindeki ticari defterlerindeki devir bakiyesini teyit ettiği saptanmış olmakla takip tarihi itibariyle davacının davalıdan 83.351,25 TL alacaklı olduğu, alacağın likit itirazın haksız oluşu karşısında icra inkar tazminatı tayini de kapsar şekilde davanın kabulüne ilişkin aşağıdaki gibi karar vermek gerektiği sonuç ve kanaatine varılmıştır.
+KARAR : Gerekçede açıklandığı üzere;
+1-Davanın kabulü ile; İstanbul ... İcra Dairesinin ... E. sayılı takip dosyasında davacının davalıdan 83.351,25 TL alacaklı olduğunun tespitine, bu miktara vaki itirazın iptaline, bu miktara takipten itibaren değişebilir oranlarda işleyecek avans faizi yürütülmek suretiyle takibin diğer kayıt ve şartlarda aynen devamına,
+2-Alacak likit ve belirlenebilir olduğundan alacağın % 20'si oranındaki icra inkar tazminat tutarı 16.670,25-TL'nin davalıdan alınıp davacıya verilmesine,
+3-Alınması gerekli 5.693,72-TL karar ve ilam harcından 1.006,68-TL peşin harcın mahsubu ile geriye kalan 4.687,04-TL eksik harcın davalıdan alınmasına,
+4-Davacı tarafça başlangıçta yapılan 1.040,18-TL yargılama gideri ile yargılama aşamasında yapılan 814,50-TL olmak üzere toplam1.854,68 TL yargılama giderinin davalıdan alınıp davacıya verilmesine,
+5-Davacı taraf vekille temsil olunduğundan Avukatlık Asgari Ücret Tarifesi uyarınca hesap ve taktir olunan 9.418,10-TL vekalet ücretinin davalıdan alınıp davacıya verilmesine,
+6-Gider avansının harcanmayan kısmının karar kesinleştiğinde ve istek halinde ilgili tarafa iadesine,
+Dair; HMK'nun 6723 sayılı Kanunla değişik Geçici 3. ve 341/1 vd. maddeleri uyarınca gerekçeli kararın tebliğinden itibaren iki hafta içerisinde mahkememize ya da mahkememize gönderilmek üzere başka yer mahkemesine istinaf dilekçesi sunulmak suretiyle, İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar taraf vekillerinin yüzlerine karşı açıkça okunup, usulen anlatıldı.
+Katip ...
+¸e-imzalıdır
+Hakim ...
+¸e-imzalıdır
