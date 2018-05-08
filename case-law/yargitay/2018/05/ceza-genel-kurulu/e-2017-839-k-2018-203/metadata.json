@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Ceza Genel Kurulu",
+  "chamber_as_listed": "Ceza Genel Kurulu",
+  "esas_no": "2017/839",
+  "karar_no": "2018/203",
+  "decision_date": "2018-05-08",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=414479400",
+  "source_id": "414479400",
+  "source_sha256": "d73c0fa991b15bc17b6cf12ff71b432989eaf74c384f8f1d15ed8335e2878a1a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:414479400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
