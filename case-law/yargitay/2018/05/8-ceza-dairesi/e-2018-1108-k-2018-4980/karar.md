@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/1108 E. , 2018/4980 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 10.04.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca hükümlülüğüne dair; KUŞADASI 1. Asliye Ceza Mahkemesinin 27.05.2015 gün ve 2014/781 esas, 2015/446 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 11. maddesi uyarınca vekille takip edilen işlerde, tebligatın vekile yapılması zorunlu olup, incelemeye konu dosyada yoklukta verilen 10.04.2009 günlü hükmün açıklanmasının geri bırakılması kararının sanığın vekaletnameli müdafine tebliğ edilmediği, kararın bu nedenle kesinleşmediği ve denetim süresinin başlamadığı gözetilmeden yazılı şekilde hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 08.05.2018 gününde oybirliğiyle karar verildi.
