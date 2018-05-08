@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2016/24532 E. , 2018/8783 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki enerji nakil hattı nedeniyle kamulaştırılarak üzerinde irtifak hakkı tesis edilen taşınmaz üzerindeki hattın sökülerek iptal edilmesi nedeniyle taşınmazın tapu kaydındaki irtifak hakkının terkini davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi davalı idare vekili tarafından verilen dilekçe ile istenilmiş; davacılar vekili de temyize cevap dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 08/05/2018 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek, dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, enerji nakil hattı nedeniyle kamulaştırılarak üzerinde irtifak hakkı tesis edilen taşınmaz üzerindeki hattın sökülerek iptal edilmesi nedeniyle taşınmazın tapu kaydındaki irtifak hakkının terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.
+Davalı idarenin dava konusu 154 kw'luk boğaz atlama 1. enerji nakil hattının ... Yönetim Kurulunun 13.03.2008 tarih, 7-66 sayılı kararı ile demontesine (sökülmesine) karar verildiği ve 236.891 TL bedelin ... hesabına Kamulaştırma Kanununun 22.maddesi uyarınca üç ay içinde ödenmesi halinde irtifak haklarının terkin edileceğinin davacı tarafa bildirdiği, davacıların ise bedeli karşılığında irtifak hakkının terkinini istediği anlaşılmakla, mahkemece, belirlenen bedelin ödendiği tarihteki alım gücü de dikkate alındığında Kamulaştırma Kanununun 10/8.maddesine göre adil ve hakkaniyete uygun olduğu anlaşıldığından davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı kalan harcın davalı idareden alınmasına, 08/05/2018 gününde oybirliğiyle karar verildi.
