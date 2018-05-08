@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/1873 E. , 2018/5248 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a, 52/son, 53/6. maddeleri gereğince
+mahkumiyet
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm fıkrasında, sanığa hükmedilen uzun süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken, uygulanan kanun maddesinin “TCK'nın 50/4. maddesi yollamasıyla aynı Kanun'un 50/1-a maddesi” yerine “TCK'nun 50/1-a maddesi” olarak gösterilmesi ve bir gün karşılığı olarak takdir edilen miktarın belirlenmesi esnasında uygulanan kanun maddesinin gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususlarda aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün 4. paragrafının, “Sanığa hükmedilen 3 yıl 4 ay hapis cezasının, TCK'nın 50/4. maddesi yollamasıyla aynı Kanun'un 50/1-a maddesi gereğince adli para cezasına çevrilmesine, TCK'nın 52/2. maddesi uyarınca, sanığın ekonomik durumu ve diğer şahsi halleri göz önünde bulundurulup, 1 gün karşılığı takdiren 20,00 TL olarak belirlenerek, sanığın neticeten 1215 gün karşılığı 24.300,00 TL adli para cezası ile cezalandırılmasına,” şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 08.05.2018 tarihinde oybirliğiyle karar verildi.
