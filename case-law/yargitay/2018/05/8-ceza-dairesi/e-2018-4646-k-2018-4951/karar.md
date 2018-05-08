@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2018/4646 E. , 2018/4951 K.
+
+"İçtihat Metni" Görevi yaptırmamak için direnme, görevli memura hakaret ve nitelikli mala zarar verme suçlarından sanık ... hakkında 18.05.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 265/1, 125/3-a, 152/1-a maddeleri ve fıkraları uyarınca hükümlülüğüne dair; ANKARA 15. Asliye Ceza Mahkemesinin 11.02.2016 gün ve 2011/74 esas, 2011/259 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında görevi yaptırmamak için direnme suçundan kurulan hükümde TCK.nun 43. maddesinin uygulanmaması ve hakaret suçundan kurulan hükümde TCK.nun 125/4. maddesinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, suç unsurlarının oluşmadığına, suçların sabit olmadığına ve lehe hükümlerin uygulanmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 08.05.2018 gününde oybirliğiyle karar verildi.
