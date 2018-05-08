@@ -1,0 +1,16 @@
+21. Hukuk Dairesi 2016/13408 E. , 2018/4593 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde geçen çalışmalarının tespitiyle sigorta başlangıç tarihinin 01.03.1996 tarihi olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dava, davacının 01.03.1996-07.05.2011 tarihleri arasında davalı işverene ait iş yerinde geçen ve Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile hükümde yazılı şekilde karar verilmiş ise de bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Somut olayda; ihtilaflı tüm döneme ait dönem bordrolarının dosya içerisinde olmadığı, dinlenen davacı tanıkların kısmi dönem bordro tanığı oldukları, ihtilaflı tüm dönemde çalışması olan ve resen belirlenecek tanık ifadelerinin alınmadığı, eksik araştırma ve inceleme ile hüküm kurulduğu anlaşılmıştır.
+Yapılacak iş, davalı işverene ait işyerinin ihtilaflı tüm döneme ait bordrolarını getirtmek, bu bordrolarda ihtilaflı dönemin tamamında kayıtlı ve tarafsız tanıklar saptayarak bunların bilgilerine başvurmak, bordrolarda adı geçen kişilerin adreslerinin tespit edilememesi veya beyanları ile yetinilmediği takdirde, Kurumdan sorulmak suretiyle veya zabıta araştırması ile tespit edilecek komşu işyerlerinin işverenleri veya bu işverenlerin resmi kayıtlarına geçmiş çalışanların beyanlarına başvurmak, dinlenen bordro ve komşu işyeri tanıklarının çalışma süresini tereddütsüz belirlemek amacıyla gerek görüldüğü takdirde hizmet döküm cetvellerini getirtmek, uzun yılları kapsayan bu bilgilerinin doğruluğu konusunda tanıkları özenle dinlemek ve bu yöndeki beyanlarını buna göre irdelemek, gerekirse bu hususları dinlenen bu tanıklara ayrıntılı şekilde açıklattırmak, davacının çalışmalarının niteliği gereği gün boyu sürüp sürmediği de gözetilerek, davacının fiili çalışmalarının varlığı, başlangıç ve bitiş tarihleri, kesintili mi, sürekli mi olduğu, kısmi süreli mi (part time) yoksa tam süreli mi (full time) çalıştığı hiçbir kuşku ve duraksamaya meydan vermeyecek biçimde belirlemek; böylelikle, toplanan ve toplanacak delillerin sonucuna göre davaya konu talep hakkında bir karar verilmekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalı kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 08.05.2018 gününde oybirliğiyle karar verildi.
