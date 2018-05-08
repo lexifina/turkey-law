@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2015/2932 E. , 2018/3750 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yaralama
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay 17.Ceza Dairesinin 22/04/2015 tarihli görevsizlik kararı ile Daireye gönderilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesinin 24/11/2015 tarih ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08/10/2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının TCK’nın 53.maddesinin uygulanması yönünden infaz aşamasında gözetilmesi mümkün görülmüş; tekerrüre esas hükümlülüğü bulunan sanık hakkında, 5237 sayılı TCK'nın 58.maddesi uyarınca değerlendirme yapılmaması, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulu'nun takdirine göre, sanık ... savunmanının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve yasaya uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 08/05/2018 tarihinde oybirliğiyle karar verildi.
