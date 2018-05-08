@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2017/4733 E. , 2018/3579 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+
+Davacılar vekili tarafından, 21.03.2014 tarihinde verilen dilekçeyle mirasın hükmen reddi talep edilmesi üzerine yapılan duruşma sonunda davanın kabulüne dair verilen 20.01.2017 tarihli hükmün ... Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davalı ...Ş. vekili, dahili davalı Turkcell İletişim A.Ş. vekili tarafından talep edilmiştir. Bölge adliye mahkemesince istinaf taleplerinin kabulüyle yerel mahkeme kararının ortadan kaldırılmasına ve davanın reddine dair verilen kararın davacılar vekili tarafından temyiz edilmesi üzerine ... Bölge Adliye Mahkemesi 1. Hukuk Dairesince 19.07.2017 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davacılar vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü.
+K A R A R
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere, özellikle dava değeri ve hükme esas alınan miktar itibari ile geçerli olan 41.530,00 TL’lik temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi ek kararının ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, dosyanın ilk derece mahkemesine, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 08.05.2018 tarihinde oybirliği ile karar verildi.
