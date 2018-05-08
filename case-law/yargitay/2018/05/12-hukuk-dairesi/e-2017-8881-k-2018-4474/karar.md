@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2017/8881 E. , 2018/4474 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 05/06/2017 tarih, 2016/31059 Esas - 2017/8758 Karar sayılı daire ilamının müddeti içinde tashihen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Karar düzeltme istemini inceleme görevi Yargıtay'a ait olup, temyiz talebi hakkında uygulanan İİK'nun 365. maddesindekine benzer bir düzenleme, karar düzeltme talebi hakkında mevcut olmadığından, mahkemenin karar düzeltme dilekçesini reddetme yetkisi bulunmamaktadır.
+Bu nedenle Keşan İcra Hukuk Mahkemesi'nin 13/09/2017 tarih ve 2016/30 Esas - 2016/195 Karar sayılı ek kararının oybirliğiyle kaldırılmasına karar verildikten sonra, şikayetçinin, Dairemizin 05/06/2017 tarih ve 2016/31059 E.-2017/8758 K. sayılı onama ilâmına yönelik karar düzeltme isteminin incelenmesine geçildi;
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK'nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK'nun 366. ve HUMK'nun 442. maddeleri uyarınca (REDDİNE), takdiren 315,00 TL para cezasının karar düzeltme isteyenden alınmasına, 74,80 TL karar düzeltme harcından, evvelce alınan harç varsa mahsubu ile eksik harcın karar düzeltme isteyenden tahsiline, 08/05/2018 gününde oybirliğiyle karar verildi.
