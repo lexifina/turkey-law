@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/11322 E. , 2018/5213 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereği açıklanan TCK'nın 179/3-2, 62, 53/1.maddeleri gereğince mahkumiyet
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62, 53/1. maddeleri gereğince 25 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Antalya 12. Sulh Ceza Mahkemesinin 04.02.2014 tarih, 2013/1054 esas, 2014/83 karar sayılı kararının 18.02.2014 tarihinde kesinleşmesini müteakip sanığın, deneme süresi içerisinde 29/05/2014 tarihinde işlediği kasten yaralama suçu nedeniyle, Antalya 20. Asliye Ceza Mahkemesinin 09/02/2015 tarihli ve 2014/657 E.- 2015/107 K. sayılı kararı ile 2.000 TL kesin adli para cezasına ilişkin mahkumiyetin üzerine denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, 24.12.2013 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Antalya 28.Asliye Ceza Mahkemesi'nin 15.05.2015 tarih, 2015/293 – 2015/803 sayılı kararını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın, sair temyiz itirazlarının reddine, ancak;
+Daha önce hapis cezasına mahkum edilmemiş bulunan sanık hakkında tayin edilen 25 gün hapis cezasının TCK’nın 50/3. maddesi uyarınca maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesinin zorunlu olduğunun gözetilmemesi,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 08.05.2018 tarihinde oybirliğiyle karar verildi.
