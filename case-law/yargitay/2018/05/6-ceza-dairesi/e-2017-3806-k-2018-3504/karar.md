@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2017/3806 E. , 2018/3504 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Karşıyaka 1. Ağır Ceza Mahkemesinin 29.02.2016 gün 2016/1 esas ve 2016/59 karar sayılı ilamında sanıklar ..., ..., ... hakkında mağdur ...'ya yönelik eylemleri nedeniyle ayrı ayrı olmak üzere yağma suçundan mahkumiyetine ilişkin kararın sanıklar savunmanının yüzüne karşı verildiği,
+Sanık ...' ın 23.05.2016 tarihli dilekçesi ile eski hale getirme ve temyiz isteminde bulunduğu, eski hale getirme talebinin Yargıtay incelemesine tabi olduğu gözetilmeden Karşıyaka 1. Ağır Ceza Mahkemesinin 31.05.2016 gün 2016/1 esas ve 2016/59 karar sayılı ek kararı ile temyiz talebinin reddine karar verildiği,
+Sanık ...'ın 27.05.2017 tarihli dilekçesi ile eski hale getirme ve temyiz isteminde bulunduğu, eski hale getirme talebinin Yargıtay incelemesine tabi olduğu gözetilmeden Karşıyaka 1. Ağır Ceza Mahkemesinin 29.03.2017 gün 2016/1 esas ve 2016/59 karar sayılı ek kararı ile temyiz talebinin reddine karar verildiği, sanık ...'ın 09.11.2017 tarihli dilekçesi ile tekrar eski hale getirme ve temyiz isteminde bulunduğu, bu kez Karşıyaka 1.Ağır Ceza Mahkemesinin 23.01.2018 gün 2016/1 esas ve 2016/59 karar sayılı ek kararı ile hükümlünün dilekçesinin içeriği itibari ile temyizle birlikte eski hale getirme niteliğinde olduğu, eski hale getirme istemi hakkında karar verme yetkisinin CMK'nın 42/1. maddesi uyarınca temyiz merciine ait olması nedeniyle dosyanın Yargıtay ilgili Ceza Dairesine gönderilmesine karar verildiği;
+Sanık ...'ın 28.12.2017 tarihli dilekçesi ile eski hale getirme ve temyiz isteminde bulunduğu, Karşıyaka 1. Ağır Ceza Mahkemesinin 10.01.2018 gün 2016/1 esas ve 2016/59 karar sayılı ek kararı ile hükümlünün dilekçesinin içeriği itibari ile temyizle birlikte eski hale getirme niteliğinde olduğu, eski hale getirme istemi hakkında karar verme yetkisinin CMK'nın 42/1. maddesi uyarınca temyiz merciine ait olması nedeniyle dosyanın Yargıtay ilgili Ceza Dairesine gönderilmesine, karar verilerek dosyanın Dairemize gönderildiğinin anlaşılması karşısında;
+Sanık ..., ... ve ...'ın vaki talepleri hakkında tebliğnamede bir görüş belirtilmediği görülmekle, bu konuda ek tebliğname düzenlenerek incelenmek üzere gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 08.05.2018 tarihinde oybirliğiyle karar verildi.
