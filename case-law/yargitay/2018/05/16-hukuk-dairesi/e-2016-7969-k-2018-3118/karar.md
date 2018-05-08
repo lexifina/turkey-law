@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/7969 E. , 2018/3118 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden ... ile aleyhine temyiz istenilen Hazine vekili Avukat ..., ... ve ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "temyize konu taşınmaz bölümünün dört tarafının yaylak ile çevrili olduğu, zirai bilirkişi rapor ekinde bulunan fotoğraflardan çekişmeli taşınmaz bölümü ile çevresinde bulunan yaylak parseli arasında ayırıcı herhangi bir unsurun bulunmadığı, bu durumda taşınmazın öncesinin yaylak olduğunun ve yaylakın ortasında kalan şahıs taşınmazının yaylak bütünlüğünü bozduğunun kabulü gerekeceği, ot biçme suretiyle öncesi yayla yeri olan taşınmaz üzerindeki kullanımının hukuki değer taşımayacağı, bu nitelikteki taşınmazlar üzerinde sürdürülen zilyetlik süresi neye ulaşırsa ulaşsın 3402 sayılı Kadastro Kanunu'nun 14. maddesi gereğince zilyetlikle kazanılamayacağından açılan davanın reddine, çekişmeli taşınmazın yaylak olarak sınırlandırılmasına ve özel siciline yazılmasına karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın komisyon kararı gibi yaylak vasfıyla sınırlandırılmasına karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.630,00 TL vekalet ücretinin davacıdan alınarak, duruşmada kendisini vekil ile temsil ettiren davalı Hazineye verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına,
+08.05.2018 gününde oybirliği ile karar verildi.
