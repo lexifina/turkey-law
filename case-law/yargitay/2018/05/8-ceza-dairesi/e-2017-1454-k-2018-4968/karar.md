@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/1454 E. , 2018/4968 K.
+
+"İçtihat Metni" Mala zarar verme suçundan sanık ... hakkında 29.12.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 151/1. madde ve fıkrası uyarınca hükümlülüğüne dair; BURDUR Ağır Ceza Mahkemesinin 06.06.2013 gün ve 2013/77 esas, 2013/177 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 08.05.2018 gününde oybirliğiyle karar verildi.
