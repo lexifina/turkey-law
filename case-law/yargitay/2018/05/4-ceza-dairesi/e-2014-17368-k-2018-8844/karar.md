@@ -1,0 +1,19 @@
+4. Ceza Dairesi 2014/17368 E. , 2018/8844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, 6136 sayılı Kanuna aykırılık
+HÜKÜMLER : Mahkumiyet, temyiz isteğinin reddi
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, 7201 sayılı Tebligat Kanununun 10/2. madde ve fıkrasının, “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.” hükmü ile gerçek kişilere yapılacak tebligat ile ilgili olarak iki aşamalı bir yöntem benimsenmiş olması karşısında, önce bilinen en son adres (bilinen bir adres yoksa ya da bilinen en son adres ile adres kayıt sistemindeki adres aynı ise mernis adresi olduğu belirtilmeksizin adres kayıt sistemindeki adres) esas alınarak, Tebligat Kanununun 21/1. maddesine göre normal tebligat çıkarılıp, çıkarılan tebligatın bila tebliğ iade edilmesi halinde, aynı Kanunun 21/2. maddesi uyarınca adres kayıt sistemindeki adres bilinen en son adres olarak kabul edilerek, merci tarafından, tebligata, Tebligat Kanununun 23/1-8 ve Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 16/2. maddesi hükümlerine göre, “Tebligat çıkarılan adres muhatabın adres kayıt sistemindeki adresi olduğundan, tebliğ imkansızlığı durumunda, tebligatın, Tebligat Kanununun 21/2. maddesine göre bu adrese yapılması” gerektiğine dair şerh düşülerek tebliğ işlemlerinin tamamlanması gerektiği gözetilmeksizin, sanığın yokluğunda verilen 12/11/2013 tarihli hükmün tebliği için sanığın 30/04/2013 tarihli talimat duruşmasında beyanı alınırken bildirdiği en son adresi esas alınarak doğrudan "mernis adresi" ibareleri ile çıkarılan ve Tebligat Kanununun 21/2. maddesi gereğince tebliğ edilmesinin usule aykırı olmasından dolayı yapılan tebligatın geçerli sayılamayacağı, bu nedenle sanığın 18/02/2014 tarihli dilekçesi ile yaptığı temyiz talebinin öğrenme üzerine süresinde olduğu belirlenip, temyiz isteğinin süreden reddine dair 21/02/2014 tarihli ek kararın kaldırılmasına karar verilerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-6136 sayılı Kanuna aykırılık eyleminden kurulan hükmün incelenmesinde;
+Sanığa yükletilen 6136 sayılı Kanuna aykırılık eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı,
+Anlaşıldığından sanık ...'in ileri sürdüğü nedenler yerinde görülmemiş olmakla, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+2-Tehdit suçundan kurulan hükmün temyizine gelince;
+Başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Sanığın aşamalarda kendisine ait aracın müşteki tarafından izinsiz alındığını, kaza yaparak araca zarar verdiğini, tartışmanın araca verdiği zarardan dolayı yapılan masrafların karşılanmasını istediği için başladığını savunması ve bu durumun tanık ...'in beyanı ile de doğrulanması karşısında, olayın çıkış nedeni ve gelişmesi değerlendirilerek sonucuna göre sanık hakkında haksız tahrik hükmünün uygulanıp uygulanmayacağının tartışılmaması,
+Kanuna aykırı ve sanık ...'in temyiz nedenleri yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 08/05/2018 tarihinde oybirliğiyle karar verildi.
