@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/24600 E. , 2018/5039 K.
+
+"İçtihat Metni"Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçundan sanık ... hakkında 06.07.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 170/1-c. madde ve fıkraları uyarınca hükümlülüğüne dair; Şarköy Asliye Ceza Mahkemesi’nin 20.02.2015 gün ve 2014/929 E. 2015/150 K.sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında hükmün aynen açıklanması gerekirken, CMK.nun 231/11. madde ve fıkrasına aykırı olarak hapis cezasının paraya çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, suçun unsurları itibarıyla oluşmadığına ilişkin ve yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 09.05.2018 gününde oybirliğiyle karar verildi.
