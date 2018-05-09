@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/6864 E. , 2018/4023 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl davada davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 23/07/2014 gününde verilen dilekçe ile haksız şikayetten kaynaklanan manevi tazminat istenmesi, karşı davada davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 22/09/2014 gününde verilen dilekçe ile haksız fiilden kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın kısmen kabulüne, karşı davanın redddine dair verilen 19/11/2015 günlü kararın Yargıtay’ca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; dava konusu olay ile ilgisi bulunan ... Cumhuriyet Başsavcılığının 2014/2529 soruşturma numaralı dosyasının, dosya içerisinde bulunmadığı anlaşılmıştır. Temyiz incelemesine esas olmak üzere, ... Cumhuriyet Başsavcılığının 2014/2529 soruşturma numaralı dosyasının aslının veya onaylanmış bir suretinin, dosya içine alındıktan sonra temyiz incelemesi yapılmak üzere Yargıtay'a yeniden gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 09/05/2018 gününde oybirliğiyle karar verildi.
