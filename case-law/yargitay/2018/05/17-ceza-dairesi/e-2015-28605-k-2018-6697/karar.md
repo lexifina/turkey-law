@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2015/28605 E. , 2018/6697 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Tebligat Kanunu'nun 21. maddesinde “Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir." hükmü karşısında;
+Somut olayda, temyiz dışı sanıklardan ...'ın çarşıda olduğunun ve ...'ın ise annesinin tebliğden imtina ettiğinin öğrenilmesi üzerine, Tebligat Kanunu'nun 21. maddesine göre tebligat yapıldığı ancak sanığa haber verilmesi için en yakın komşusuna veya varsa binanın yönetici veya kapıcısına bildirimde bulunulduğuna ilişkin (hangisine) ve haber verilen kişinin (imzasının olmadığı) imzadan imtina etme hali varsa buna ilişkin şerhin tebligat parçasında yer almadığının anlaşılması karşısında, tebligatın usulsüz olduğu anlaşılmakla; sanıklar ... ve ...’ın hükmü temyiz etme yetkisi olduğu, nereye, nasıl ve ne şekilde başvurabileceği ve temyiz süresi de gösterilmek suretiyle açıklamalı davetiyeyle usulüne uygun tebliği ile bunu gösterir belge ve sunması halinde temyiz dilekçesi ve bu konuda düzenlenecek olan ek tebliğname de eklendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 09/05/2018 tarihinde oybirliğiyle karar verildi.
