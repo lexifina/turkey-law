@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2016/5348 E. , 2018/6705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1)Sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden ve sanık ...'ın adli sicil kaydında yazılı olan ve tekerrüre esas alınan Edirne 4. Asliye Ceza Mahkemesi'nin 2011/272 Esas ve 2011/339 Karar sayılı ilamına konu suçun 5237 sayılı TCK'nın 141/1. maddesinde yazılı hırsızlık suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığının ve sanığın başkada tekerrüre esas alınabilecek sabıkası olmadığının anlaşılması karşısında, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+2)Sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Dairemizce de benimsenen ve YCGK'nın 05.03.2013 günlü, 2012/1-1560 Esas ve 2013/81 Karar sayılı ve aynı günlü 2013/8-131 Esas ve 2013/75 Karar sayılı içtihatlarında da belirtildiği üzere, temyiz incelemesinden önce sanığın ölmesi hâlinde, müsadereye tâbi eşya olsun ya da olmasın, 5237 sayılı TCK'nın 64. maddesi uyarınca hükmün bozulmasıyla yetinilmesi, müteakip işlemlerin ise; mahkemesince yapılması gerekir.
+UYAP'tan alınan nüfus kayıt örneğine göre, sanık ...’ün hüküm tarihinden sonra 02.11.2014 tarihinde öldüğü ve ölüm kaydının nüfusa işlendiğinin anlaşılması karşısında, 5237 sayılı TCK'nın 64. ve 5271 sayılı CMK'nın 223/8. maddeleri gereği kamu davasının düşürülmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ün temyiz nedeni bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, 09.05.2018 tarihinde oybirliğiyle karar verildi.
