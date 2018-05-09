@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2016/30740 E. , 2018/4556 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından başlatılan 2 adet çeke dayalı kambiyo senetlerine mahsus takipte borçlunun icra mahkemesine başvurusunda, banka ödeme dekontunu dilekçesinin ekinde sunarak, 14/08/2015 tarihli çeke karşılık alacaklı şirket hesabına 24.000,00 TL ödemede bulunduğunu, ancak bu ödeme düşülmeden söz konusu çekin tamamı üzerinden icra takibine geçildiğini, 24.000,00 TL ödemenin mahsup edilmeden ve fahiş tazminat talebi nedeniyle haksız olarak talep edilen 8,966,00 TL de olmak üzere toplam 32.966,00 TL 'lik kısmının iptalini talep ettiği, mahkemece kısmen kabule karar verilerek, icra dosyasının 26.400,00 TL' lik kısmının iptal edildiği görülmektedir.
+Bu karar alacaklı yanca 28/03/2016 tarihinde temyiz edilmiş ise de bilahare borçlu tarafından mahkemeye verilen 21/09/2016 tarihli dilekçe ile davadan feragat ettiğini bildirmiştir. Borçlu asilin davadan feragatı hakkında bir karar verilmesini teminen icra mahkemesi kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ : Borçlu asilin davadan feragati hakkında bir karar verilmek üzere kararın İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), 09/05/2018 gününde oybirliğiyle karar verildi.
