@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/3849 E. , 2018/4343 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Hükmün açıklanmasına neden olan kasıtlı suçların, TCK'nın 151/1. maddesinde düzenlenen mala zarar verme suçu ve aynı Kanunun 125/1-4. maddesinde düzenlenen hakaret suçu olması, hakaret suçu, önceden de uzlaşma kapsamında ise de, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenip, mala zarar verme suçunun da uzlaşma kapsamına alınmış olması, birlikte işlenen suçlardan birinin uzlaşma kapsamında olmadığı için daha önce uzlaştırma işlemi yapılmadığının anlaşılması, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması karşısında, hakaret ve mala zarar verme suçları yönünden, uyarlama yargılaması yapılıp yapılmadığı araştırılarak, uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, ayrıca sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 09.05.2018 tarihinde oybirliğiyle karar verildi.
