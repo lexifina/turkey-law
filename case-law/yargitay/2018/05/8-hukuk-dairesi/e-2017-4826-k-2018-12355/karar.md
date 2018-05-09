@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2017/4826 E. , 2018/12355 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İcra Takibine İtirazın Kaldırılması
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın görevsizlik nedeniyle reddine karar verilmiş olup, hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Davacı alacaklı tarafından davalı borçlu aleyhine kira alacağı istemli olarak başlatılan icra takibine davalı borçlunun itirazı üzerine davacı icra mahkemesinden itirazın kaldırılması isteminde bulunmuş, mahkemece davanın görevsizlik nedeniyle reddine karar verilmiş, karar davalı borçlu tarafından temyiz edilmiştir.
+Davacı alacaklı, 03/08/2015 tarihinde başlattığı icra takibi ile 4.000,00 TL kira ve 549,28 TL işlemiş faiz alacağının tahsilini talep etmiş, davalı borçlu borca itiraz etmiştir.
+HMK'nın 4. maddesi ile sulh hukuk mahkemesinin görev alanı tanımlanırken 4/a fıkrasında ilamsız icra yoluyla tahliyeye ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu olan davalar ile bu davalara karşı açılan davalara sulh hukuk mahkemesi tarafından bakılacağı belirtilmektedir. Bu düzenlemeye göre de İİK'nun 269 ve devamı maddeleri gereğince icra mahkemesinde açılacak davalar istisna olarak gösterilmiş, bunun dışındaki kira sözleşmesinden kaynaklanan davalar yönünden sulh hukuk mahkemesinin görevli olduğu düzenlenmiştir.
+Takip talebine itiraz olunan alacaklı İ.İ.K.nın 68, 68/a maddesindeki belgelerden birine dayanarak İcra Hukuk Mahkemesinden itirazın kaldırılmasını isteyebilir. Davacı, dava dilekçesinde açık ve net bir biçimde itirazın kaldırılmasını talep etmiştir. Bu durumda icra hukuk mahkemesince görevsizlik kararı verilemez. Mahkemece, işin esası incelenip sonucuna göre karar verilmesi gerekirken yazılı gerekçe ile görevsizlik kararı verilmesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenle, davacı alacaklı vekilinin temyiz itirazlarının kabulü ile hükmün İİK'nın 366. ve 6100 sayılı HMK'nın Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nın 428. maddesi uyarınca BOZULMASINA, bozma nedenine göre davalının sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, taraflarca İİK'nın 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine, 09/05/2018 tarihinde oybirliğiyle karar verildi.
