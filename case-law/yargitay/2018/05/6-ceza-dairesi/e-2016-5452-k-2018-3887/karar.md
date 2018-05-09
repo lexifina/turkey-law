@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2016/5452 E. , 2018/3887 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hürriyeti tahdi, suç örgütü kurma ve yönetme, suç örgütüne üye olma, kasten yaralama (yağmadan dönüşen) 6136 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, Düşme
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Yakınan ...’nun 30.04.2015 tarihli celsede sanık ... hakkında şikayetçi olmadığını bildirmek suretiyle katılma hakkından vazgeçtiğinin anlaşılması karşısında; sanık ... hakkında katılan ...’ya yönelik kasten yaralama suçundan verilen düşme kararı ile hürriyeti tahdit ve suç örgütüne üye olma suçlarından verilen beraat kararlarını, mağdur ... ... vekilinin hükmü temyiz etmeye hakları bulunmadığından 1412 sayılı CMUK'nın 317. maddesi gereğince; sanık ... hakkında 6136 sayılı Kanuna aykırılık suçundan verilen beraat kararı yönünden, bu suçtan doğrudan doğruya zarar görmeyen katılan ... ... vekilinin verilen hükme yönelik temyiz yetkisi bulunmadığından, adı geçen katılan vekilinin temyiz isteminin, 5320 sayılı Kanunun 8/1. maddesi yollaması ile 1412 sayılı CMUK.nın 317. maddesi gereğince; sanık ...’nın ise, yüzüne karşı 15.10.2015 günü tefhim olunan karara, 04.11.2015 günü verdiği dilekçelerle, yasal süresinden sonra temyiz ettiği anlaşılmakla, bir haftalık yasal süresinden sonra yapmış olduğu vaki temyiz isteminin, CMUK'nın 317. maddesi uyarınca tebliğnameye kısmen uygun olarak ayrı ayrı REDDİNE,
+1-Sanıklar ..., ... ve ... hakkında katılan ...’ya yönelik hürriyeti tahdit suçundan verilen beraat; sanıklar ... ve ... hakkında suç örgütü kurma ve yönetme suçundan verilen beraat; sanık ... hakkında suç örgütüne üye olma suçundan verilen beraat kararlarının incelenmesinde;
+Dosya içeriğine, kararın dayandığı gerekçeye ve takdire göre, katılan ... ... vekilinin temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve yasaya uygun ve takdire dayalı bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2-Sanıklar ..., ... ve ... hakkında mağdur ...’ya yönelik kasten yaralama suçundan verilen düşme kararının incelenmesinde ise;
+Mağdur ... ...’nun 30.04.2015 tarihli celsede sanıklar ..., ... ve ... hakkında şikayetçi olup davaya katılmak istediğini bildirmesi ve katılan sıfatını aldığının anlaşılması karşısında; bir sanığa yönelik olarak katılma hakkından (sanık ... hakkında) vazgeçilmesinin, diğer sanıklar ..., ..., ...’a sirayet etmeyeceğinin ve açıklanan nedenle kasten yaralama suçundan bu gerekçe ile düşme kararı verilemeyeceğinin gözetilmemesi,
+Kanuna aykırı, katılan ...... vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, 09.05.2018 tarihinde oybirliğiyle karar verildi.
