@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/4139 E. , 2018/3229 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 52, 51 maddeleri gereği mahkumiyet
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanık ...'ın tanık ...’den tekstil makinelerini satın alıp tanık ...’e ait işyerini kiraladığı, ertesi gün katılan ...’in yanına giderek kendisinin kardeşi ... ile birlikte fason tekstil dikimi yapmaya başladıklarını söyleyip dükkana gelip burayı gören ve buna inanan katılandan 5000 adet tekstil penyesini dikmek üzere alıp hemen ertesinde penyeler ve makineleri alıp dükkanı boşaltarak ortadan kaybolduğu iddia olunan olayda, katılan ... ve tanıklar ... ile ...'nun soruşturma ve yargılama aşamasındaki birbiri ile örtüşür nitelikteki beyanları ve dosya kapsamından sanığın baştan beri dolandırıcılık kastı ile eylemi gerçekleştirdiği anlaşılmakla, sanığın eyleminin kül halinde TCK'nın 157/1. maddesinde düzenlenen ve hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma kapsamına alınan basit dolandırıcılık suçunu oluşturacağı göz ardı edilerek vasıfta hataya düşülmek sureti ile TCK 155/2. maddesinde düzenlenen hizmet nedeni ile güveni kötüye kullanma suçundan hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 09.05.2018 tarihinde oybirliğiyle karar verildi.
