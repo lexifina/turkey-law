@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/8858 E. , 2018/4505 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Çeke dayalı kambiyo takibinde lehtar borçlu şirketin icra mahkemesine başvurusunda, takibe dayanak çekin keşide tarihi itibariyle borçlu şirketin çift imza ile temsil edildiği, takibe dayanak çekte tek imza olduğundan borçlu olmadıkları bu nedenle takibin iptalini talep ettiği, mahkemece alacaklı tarafından sunulan çek tevdi bordrosundaki teslim tarihi itibariyle borçlu şirketin tek temsilcisi olduğu gerekçesiyle istemin reddine karar verildiği anlaşılmıştır.
+Çekin asli unsurlarından olan keşide tarihi, gerçek keşide tarihinden sonraki bir tarih olarak da yapılabilir. Bu durumda ibraz süresi uzatılmış olmaktadır (...Kıymetli Evrak Hukuku sayfa: 1054).
+Çekin ileri tarihli düzenlendiği ancak tarafların müşterek imzasını taşıyan bir belgeyle kanıtlanması halinde kabul edilir.
+Somut olayda; alacaklı çekin ileri tarihli düzenlendiğini, çekin kendisine çek tevdi bordrosu ile teslim edildiğini ileri sürmüş ise de; alacaklının dayanmış olduğu her zaman düzenlenmesi mümkün olan çek tevdi bordrosu, tek taraflı olup, borçlunun imzasını taşımamaktadır. Alacaklının bu durumda çekin ileri tarihli düzenlendiği iddiasını kanıtlayamadığı, ticaret sicil müdürlüğününün yazısına göre de keşide tarihi itibariyle borçlu şirket çift imza ile temsil edildiğinden takip konusu çek yönünden borçlunun isteminin kabulü ile takibin durudurulması gerekirken yazılı gerekçeyle reddi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/05/2018 gününde oybirliğiyle karar verildi.
