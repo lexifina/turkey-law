@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2103 E. , 2018/1026 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “kamulaştırmasız el atmadan kaynaklanan tazminat” davasından dolayı, bozma kararı üzerine direnme yoluyla Seferihisar Asliye Hukuk Mahkemesince verilen 11.03.2014 gün ve 2013/151 E., 2014/104 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 09.11.2016 gün ve 2014/5-1123 E., 2016/1049 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalılardan DSİ Genel Müdürlüğü vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu kararında yer alan açıklamalara göre, 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 09.05.2018 gününde oy birliği ile kesin olarak karar verildi.
