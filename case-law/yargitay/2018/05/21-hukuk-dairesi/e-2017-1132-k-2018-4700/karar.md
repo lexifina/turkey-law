@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2017/1132 E. , 2018/4700 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalı işveren nezdinde 1 tam gün esasıyla çalıştığının ve eksik bildirilen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dava; davacının, davalı ...'na bağlı ...Müdürlüğü'nde tam gün esasıyla çalıştığını belirterek, Kuruma eksik bildirilen sigortalı çalışmalarının tespitini istemiştir.
+Mahkemece; davanın reddine karar verilmiştir.
+T.C. Anayasası’nın 141. maddesinin 3.fıkrası; bütün mahkemelerin her türlü kararlarının gerekçeli yazılması gerektiği vurgulanmıştır. 6100 sayılı HMK’nun 297. maddesine (HUMK.'nun 388. maddesi) göre ise; hükmün kapsamında iki tarafın iddia ve savunmalarının özeti, anlaştıkları ve anlaşamadıkları hususlar, ihtilaflı konular hakkında toplanan deliller, delillerin tartışması, ret ve üstün tutma sebepleri, sabit görülen vakıalarla, bunlardan çıkarılan sonuç ve hukuki sebep gösterilir. Gerekçe hakimin tespit etmiş olduğu maddi vakıalar ile hüküm fıkrası arasında bir köprü görevi yapar. Hakim gerekçe sayesinde verdiği hükmün doğru olup olmadığını, yani kendi kendini denetler. Yargıtayda, bir hükmün hukuka uygun olup olmadığını ancak gerekçe sayesinde denetleyebilir.
+Dairemizin 10.06.2013 tarih ve 2012/7417esas - 2013/12193karar sayılı bozma ilamında “davacının günlük mesaisinin tamamını bu işe ayırıp ayırmadığının ve aynı işyerinde tam gün süreli çalışan emsal çalışanlarla aynı işi yapıp yapmadığının ya da tam gün süreli çalışan emsal çalışanlara göre önemli ölçüde daha az çalışıp çalışmadığının belirlemek için davalı işyerinden ücret bordrolarının, puantaj kayıtlarının, görevlendirme çizelgelerinin davacı adına düzenlenen ders programları, devam-devamsızlık çizelgesi ve kursa geliş ayrılış saatlerini gösterir belgelerin de getirtilerek, davacı ile birlikte çalışan müdür, müdür yardımcısı, öğretmen ve usta öğreticileri dinlemek, davacının kayıtlarda gözükmeyen çalışmalarının hangi nedenle bildirim dışı kaldığını araştırmak, dosyada bulunan diğer belgelerle birlikte değerlendirilmek suretiyle, okula geliş ve ayrılış saatleri de göz önüne alınarak, davacının günlük girilen ders saati itibariyle mesaisini tam gün olarak davalı işveren nezdinde geçirip geçirmediği, diğer bir anlatımla, bir günlük çalışma mesaisinin tümünü davalı işyerine hasredip etmediği saptanmalı, daha az saat derse girilen günlerde tam gün mesaisinin davalı işveren nezdinde geçtiği kabul edilemeyeceğine göre, 7,5 saatlik çalışmanın 1 gün kabul edilmek suretiyle hesap yapılmasından ibaret” olduğu belirtilmiştir.
+Mahkemece bozma kararına uyulduğu halde, bozma kararı gerekleri yerine getirilmemiştir. 9.5.1960 gün ve 21/9 sayılı İçtihadı Birleştirme Kararı uyarınca bozma kararına uyan mahkeme artık bozma kararı gereğince işlem yapmak ve hüküm vermek zorundadır.
+Mahkemece, bozma kararına uyulmasına rağmen bozma kararı doğrultusunda bir karar verilmemesi ve kararın gerekçesiz olması usul ve yasaya aykırı olup bozma nedenidir.
+Yapılacak iş;bozma kararına uyan mahkemenin bozma kararı gereklerini yerine getirmek ve kararını gerekçeli yazmaktan ibarettir
+O halde davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine,
+09.05.2018 gününde oybirliğiyle karar verildi.
