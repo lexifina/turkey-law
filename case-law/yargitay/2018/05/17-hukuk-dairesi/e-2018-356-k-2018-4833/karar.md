@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2018/356 E. , 2018/4833 K.
+
+"İçtihat Metni"MAHKEMESİ :Bölge Adliye Mahkemesi 9.Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : Asliye Ticaret Mahkemesi
+
+Davacı ile davalılar arasındaki tazminat davasına ilişkin davadan dolayı .... Asliye Ticaret Mahkemesi 2017/1069 D.İş E. - 2017/1069 D.İş K. (Uyuşmazlık Hakem Heyetinin 17/02/2017 tarihli 2016/E.29177 - K - 2017/5894 sayılı kararı) sayılı kararına karşı davalı vekili tarafından Bölge Adliye Mahkemesi'ne istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 9.Hukuk Dairesi’nin 2017/856 E - 2017/963 K sayılı kararının Yargıtay'ca incelenmesi davalı ... şirketi vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+-K A R A R-
+Dava, trafik kazasından kaynaklanan hasar tazminatı istemine ilişkindir.
+Davacı vekili, davalı tarafça kasko poliçesi ile sigortalı bulunan aracının trafik kazası nedeniyle uğradığı 3.700,00 TL.'lik hasar tazminatının tahsili için başvurmuştur.
+Uyuşmazlık Hakem Heyeti, başvuru sahibinin talebinin kabulüne, 3.700,00 TL.'nin ... Sigorta A.Ş. tarafından başvuru sahibine ödenmesine kesin olarak karar vermiş, karara karşı süresi içinde davalı vekili tarafından istinaf incelemesi isteminde bulunulmuştur.
+İstinaf mahkemesince,davalı vekilinin, istinaf başvuru dilekçesinde belirttiği ve 5684 Sayılı Sigortacılık Kanunu'nun 30/12 maddesinde istisnai olarak düzenlenen dört durumun bulunmadığı, Uyuşmazlık Hakem Heyeti kararının usul ve yasaya uygun olduğu, kararın miktar itibariyle de kesin olduğu anlaşıldığından, bu bağlamda H.M.K.'nın 352. ve 353/1-b-1 maddeleri gereğince davalı vekilinin istinaf başvurusunun reddine karar verilmiş olup, verilen bu karara karşı davalı vekilince bu kez temyiz isteminde bulunulmuştur.
+Davalı ...Ş. hakkında mahkemece 27.11.2017 tarihli verilen kararın incelenmesinde;6100 Sayılı Hukuk Mahkemeleri Kanunu'nun 362/1.a maddesinde öngörülen kesinlik sınırı 6763 Sayılı Kanunun 44. maddesiyle HMK'a eklenen EK-Madde 1'de öngörülen yeniden değerleme oranı da dikkate alındığında 2017 yılı için 41.530,00 TL'dir. Adı geçen davacının belirlenen zararı miktarı da göz önüne alındığından temyize konu edilen karar kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1/6/1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden; davalı vekilinin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ...vekilinin temyiz isteminin (dilekçesinin) nedeniyle REDDİNE, dosyanın ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine, peşin alınan harcın istek halinde temyiz eden davalı ...Ş.’ye geri verilmesine 09.05.2018 tarihinde kesin olarak oy birliğiyle karar verildi.
