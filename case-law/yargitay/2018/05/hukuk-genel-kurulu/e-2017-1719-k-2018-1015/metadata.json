@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Hukuk Genel Kurulu",
+  "chamber_as_listed": "Hukuk Genel Kurulu",
+  "esas_no": "2017/1719",
+  "karar_no": "2018/1015",
+  "decision_date": "2018-05-09",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=411345200",
+  "source_id": "411345200",
+  "source_sha256": "b040c67dbe81b6ed81ec25e89e0451c64295f43df769aa74a2a3ca6daad5fb3a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:411345200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
