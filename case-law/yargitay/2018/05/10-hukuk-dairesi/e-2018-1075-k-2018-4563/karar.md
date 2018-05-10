@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/1075 E. , 2018/4563 K.
+
+"İçtihat Metni"... ile ... Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... 9. İş Mahkemesi'nden verilen 11/11/2015 günlü ve 2015/313-2015/447 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Önceki geri çevirme kararı gereğince gerekçeli kararın davacıya tebliğ edildiği halde davalı Kurumun temyiz dilekçesinin davacıya tebliğ edilmediği anlaşılmaktadır.
+Mahkemece, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davalı Kurumun temyiz dilekçesinin bir örneğinin davacı ...'ya usulüne uygun tebliğ yapılarak takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.05.2018 gününde oybirliğiyle karar verildi.
