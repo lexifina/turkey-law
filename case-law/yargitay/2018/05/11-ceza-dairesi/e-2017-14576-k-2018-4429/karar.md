@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/14576 E. , 2018/4429 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat, Düşme
+
+I-Sanıklar hakkında 2004 takvim yılında sahte fatura düzenlemek suçundan kurulan düşme hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde:
+Bozmaya uyularak yapılan yargılamada, sanıklara yüklenen “2004 takvim yılında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve lehe olan 765 Sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımı suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının vaki zamanaşımı nedeniyle ortadan kaldırıldığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II-Sanıklar hakkında 2005 takvim yılında sahte fatura düzenlemek suçundan kurulan beraat hükümlerine yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Bozmaya uyularak yapılan yargılamada, sanıklara yüklenen “2005 takvim yılında sahte fatura düzenlemek” suçunun suç tarihinde yürürlükte bulunan 213 sayılı Vergi Usul Kanunu‘nun 359/b-1. maddesinde öngörülen cezasının üst sınırı itibarıyla tabi olduğu, suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nın 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları üzerine sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. yollamasıyla 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanıklar hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e, 67/4 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 10.05.2018 tarihinde oybirliği ile karar verildi.
