@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/1169 E. , 2018/5156 K.
+
+"İçtihat Metni" Suç delillerini yok etme, gizleme veya değiştirme suçundan sanık ... hakkında 12.01.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 281/1. madde ve fıkrası uyarınca hükümlülüğüne dair; EREĞLİ (KONYA) 2. Asliye Ceza Mahkemesinin 06.06.2017 gün ve 2016/133 esas, 2017/241 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın suçun unsurlarının oluşmadığına ve lehe hükümlere yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,10.05.2018 günü oybirliğiyle karar verildi
