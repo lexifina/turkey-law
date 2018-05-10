@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/10663 E. , 2018/3175 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Çekişmeli ... ada ... ve ... parsel sayılı taşınmazların komşusu durumunda bulunan ... ada ..., ..., ..., ..., ..., ..., ... ve ... parsel sayılı taşınmazların; ... ada ... parsel sayılı taşınmazın komşusu olan aynı ada ... ve ... parsel sayılı taşınmazın; ... ada ... parselin komşusu olan aynı ada ... parsel sayılı taşınmazın; ... ada ... parselin komşusu olan aynı ada ..., ..., ... ve ... parsel sayılı taşınmazların; ... ada ... parsel sayılı taşınmazın komşusu olan aynı ada ...-... ve ... parsel sayılı taşınmazların; ... ada ... ve ... parsel sayılı taşınmazların komşusu olan ... ve ... parsel sayılı taşınmazların; kadastro tespit tutanakları iken dayanağı olan tüm kayıtları ile (tapu kaydı-vergi kaydı vs.) ve kadastro tepiti sonucu oluşan tapu kayıtlarının,
+2- ... ada ... parsel sayılı taşınmazın kuzey-doğu ve güney hudutlarında bulunan yerlerin ve ... ada ... parsel sayılı taşınmazın güney hududunda bulunan yerlerin tespit dışı bırakıldığı anlaşılmakla hangi vasıf ve nedenle tespit dışı bırakıldığı hususunun Kadastro Müdürlüğünden sorularak alınacak cevabı yazının,
+3- ... ve ...'den olma 1303 doğumlu 1944 yılında olan ...'ün verasete esas şekilde nüfus kayıt örneğinin (kapalı kayıt kalmayacak şekilde); ve bir kısım davalılar murisi ...'ün kardeşlerini gösterir şekilde Aile Nüfus Kayıt tablosunun Nüfus Müdürlüğü'nden getirtilerek dosya arasına konulması, bu eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 10.05.2018 gününde oybirliğiyle karar verildi.
