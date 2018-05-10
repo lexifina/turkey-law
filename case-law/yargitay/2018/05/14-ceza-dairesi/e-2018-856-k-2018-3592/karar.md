@@ -1,0 +1,8 @@
+14. Ceza Dairesi 2018/856 E. , 2018/3592 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma, 6136 sayılı Kanuna muhalefet, kasten yaralama
+HÜKÜM : Sanıkların atılı suçlardan mahkumiyetlerine dair İstanbul Anadolu 2. Ağır Ceza Mahkemesinden verilen 13.07.2017 gün ve 2017/123 Esas, 2017/320 Karar sayılı hükümlere yönelik istinaf başvurusunun esastan reddi, sanık ...'ın temyiz isteminin reddi
+
+Bölge Adliye Mahkemesince verilen hükümler ile temyiz isteminin reddine dair Ek karar temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar haklarında ilk derece mahkemesi tarafından yapılan yargılama sonucunda kurulan hükümlerin istinaf incelemesini gerçekleştiren İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesince anılan hükümlere yönelik istinaf başvurusunun esastan reddine dair verilen kararı sanık ...'in süresinde temyiz etmesi üzerine düzenlenen 02.01.2018 günlü tebliğnamede adı geçen sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan kurulan hükme ilişkin görüş bildirilmesine karşılık kasten yaralama ve 6136 sayılı Kanuna muhalefet suçlarından kurulan hükümlere yönelik görüş bildirilmediği ve diğer sanık ...'ın da Bölge Adliye Mahkemesi kararını süresinden sonra temyiz etmesi nedeniyle mahkemece vaki temyiz isteminin reddine dair verilen Ek kararı süresinde temyiz etmesine rağmen tebliğnamede Ek karara yönelik temyizle ilgili görüş belirtilmediği anlaşıldığından, anılan hususlarda ek tebliğname düzenlendikten sonra Dairemize iade edilmek üzere esası incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10.05.2018 tarihinde oybirliğiyle karar verildi.
