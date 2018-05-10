@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/4749 E. , 2018/3315 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan ...Ş.'nin... Acentesi olarak 19.01.2007 tarihli Beyoğlu 5. Noterliğince düzenlenen acentelik sözleşmesi kapsamında faaliyete başladığı, tahsil ettiği poliçe primlerini katılan şirkete aktarmaması nedeniyle ihtarname çekilip sözleşmesinin ... Sigorta A.Ş. tarafından feshedildiği, toplamda 30.11.2008 tarihi itibariyle sanığın tahsil ettiği, 46.365.61 TL tutarındaki sigorta pirimini katılan şirkete aktarmayarak üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; katılan vekili tarafından sunulan suça konu sigorta poliçeleri ile prim alacaklarına dair belgeler, dosyada bir sureti bulunun sanığın hakkında yapılan icra takibine itiraz etmesi üzerine İstanbul 12. Asliye Ticaret Mahkemesi'nin 2009/484 esas sayılı dosyası nezdinde görülen itirazın iptali davası kapsamında alınan 20.09.2012 tarihli bilirkişi raporu içeriğine göre; sanığın katılan ile arasındaki hizmet ilişkisine dayanarak tahsil ettiği sigorta primlerini sözleşmede belirtilen sürede katılan şirkete vermeyerek mal edindiğinin sabit olduğu, böylece sanığın hizmet nedeni ile güveni kötüye kullanma suçunu işlediği gözetilmeden oluşa ve dosya içeriğine aykırı şekilde ihtilafın hukuki nitelikte olduğu gerekçesine dayanarak yazılı şekilde beraat hükmü kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 10/05/2018 tarihinde oybirliğiyle karar verildi.
