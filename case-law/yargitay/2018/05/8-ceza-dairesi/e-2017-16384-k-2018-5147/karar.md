@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/16384 E. , 2018/5147 K.
+
+"İçtihat Metni"Nitelikli mala zarar verme suçundan sanık ... hakkında 29.06.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1-a madde ve fıkrası uyarınca hükümlülüğüne dair; İSTANBUL ANADOLU 15. Asliye Ceza Mahkemesinin 29.05.2014 gün ve 2013/89 esas, 2014/203 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun sübut bulmadığına ve lehe hükümlerin uygulanması gerektiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 10.05.2018 gününde oybirliğiyle karar verildi.
