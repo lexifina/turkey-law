@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2017/2193 E. , 2018/4607 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine özgü haciz yolu ile başlatılan takibe karşı borçlu icra mahkemesine verdiği dilekçede, takibe konu senedin taraflar arasındaki sözleşmeye dayalı olarak teminat olarak verildiğini ileri sürerek takibin iptalini talep ettiği, mahkemece istemin kabulü ile takibin iptaline karar verildiği görülmektedir.
+İİK'nun 169/a-1. maddesi gereğince; borcun bulunmadığı veya itfa yahut imhal edildiği resmi veya imzası ikrar edilmiş bir belge ile kanıtlanmalıdır.
+HGK'nun 14.3.2001 tarih 2001/12-233 ve 20.6.2001 tarih, 2001/12-496 sayılı kararlarında da benimsendiği üzere, dayanak belgenin hangi ilişkinin teminatı olduğu yazılı belge ile kanıtlanmalıdır. İİK'nun 169/a maddesi uyarınca, belgede, takip dayanağı senede açıkça atıf yapılması zorunlu olup, açıkça atıf yapıldığının kabulü için senedin, vade ve tanzim tarihleriyle miktarlarının belirtilmesi gereklidir.
+Öte yandan, takip dayanağı bonoda “sözleşme senedi” ibaresinin bulunması, Dairemizin yerleşik içtihatları doğrultusunda neyin teminatı olduğu açıklanmadığı sürece, başlı başına senedin teminat senedi niteliğinde olduğunun kabulünü gerektirmez.
+Bu durumda borçlu itirazını yazılı bir belge ile ispat edemediği ve alacaklı tarafından da takip dayanağı bononun teminat senedi olduğuna yönelik bir kabul beyanı bulunmadığına göre mahkemece itirazın reddine karar verilmesi gerekirken yazılı gerekçe ile takibin iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10.05.2018 gününde oybirliğiyle karar verildi.
