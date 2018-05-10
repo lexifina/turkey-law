@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/9031 E. , 2018/5492 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, üyesi olduğu davalı kooperatiften 2.850,00 TL bedel ödeyerek aldığı gübreleri tarlasına haşhaş ekerken kullandığı gübrelerin ayıplı çıkması nedeniyle zarara uğradığını, zararın giderilmesi için davalı kooperatiften talepte bulunmasına rağmen sonuç alamadığını ileri sürerek, ayıplı ürün nedeniyle uğradığı zararların davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+1-Bir hukuki işlemin sadece 6502 Sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Eldeki davada, davacı üyesi olduğu davalı ... kooperatifinden satın aldığı gübre ayıplı çıkması nedeniyle uğradığı zararın tazminini istemiştir. Davacı, gübreyi, ekimini yaptığı tarım ürününün verimini artırmak amacıyla satın almış olup, 6502 sayılı yasada tanımlanan tüketici vasfını taşımamaktadır. Somut uyuşmazlıkta davacı, tüketici yasasında tanımı yapılan tüketici kapsamında olmadığından, taraflar arasındaki ilişkinin 6502 sayılı yasa kapsamı dışında kaldığı anlaşılmaktadır. Taraflar arasındaki uyuşmazlık, Tüketicinin Korunması Hakkındaki Kanun kapsamı dışında kaldığına göre davaya bakma hususunda genel mahkemeler görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında res'en gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. O halde, mahkemece, genel mahkeme sıfatıyla işin esasına girerek hasıl olacak sonuca uygun karar vermesi gerekirken değinilen bu yön gözardı edilerek yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, (2) nolu bent gereğince davalının temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 10/05/2018 gününde oybirliğiyle karar verildi.
