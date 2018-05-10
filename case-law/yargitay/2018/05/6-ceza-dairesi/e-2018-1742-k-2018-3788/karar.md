@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2018/1742 E. , 2018/3788 K.
+
+"İçtihat Metni"Adalet Bakanlığı'nın, 29/03/2018 tarihli yazısı ile yağma suçundan şüpheliler ... ve ... hakkındaki iddianamenin iadesine dair, Salihli Ağır Ceza Mahkemesinin 05/12/2017 tarihli ve 2017/101 sayılı kararına yönelik, ALAŞEHİR Ağır Ceza Mahkemesinin 14/12/2017 tarih ve 2017/602 değişik iş sayılı itirazın reddine ilişkin kararının, kanun yararına bozulmasına yönelik talebi üzerine, Yargıtay Cumhuriyet Başsavcılığının KYB/2018/30886 sayılı ihbar yazısı ile dosya Dairemize gönderilmekle incelendi:
+
+Anılan Yazıda;
+
+''Her ne kadar iddianamede anlatılan olay, şüpheli savunmaları ve tanık beyanı bir arada değerlendirildiğinde şüphelilere isnad edilen eylemin yağma suçunu değil alacağın tahsili amacıyla yağma suçunu oluşturduğu, bu suçun unsuru olan tehdit suçunun uzlaşma kapsamına alındığı, önödeme ve uzlaşma usulü uygulanmadığından bahisle Ceza Muhakemesi Kanunu'nun 174/1-c maddesi uyarınca iddianamenin iadesine karar verilmiş ise de; iddianame tanzim edilirken suçun vasıflandırılmasının Cumhuriyet savcısına ait olduğu, 5271 sayılı Ceza Muhakemesi Kanunu’nun 174/1. maddesinde iddianamenin hangi hâllerde iadesine karar verileceğinin belirtildiği, aynı maddenin 2. fıkrasında ise ''Suçun hukukî nitelendirilmesi sebebiyle iddianame iade edilemez'' şeklinde hükme yer verildiği, iddianamede bahsi geçen suçun unsurlarının tartışılıp mahkemesince değerlendirilmesi gerektiği cihetle, iddianamenin iadesi kararının 5271 sayılı Kanun’un 174/2. maddesine aykırılık teşkil ettiği gözetilmeksizin itirazın kabulü yerine yazılı şekilde karar verilmesinde isabet görülmemiştir.'' gerekçesi ile 5271 Sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca anılan kararın bozulması lüzumu ve Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 29/03/2018 gün ve 94660652-105-45-1174-2018-Kyb sayılı yazılı istemlerine müsteniden ihbar ve mevcut evrak tebliğ olunur. ’ denilerek 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla, Dosya incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığının ihbar yazısı, incelenen dosya içeriğine göre yerinde görüldüğünden KABULÜ ile;
+Alaşehir Ağır Ceza Mahkemesinin 14/12/2017 tarih ve 2017/602 değişik iş sayılı itirazın reddine ilişkin kararının, 5271 sayılı CMK'nın 309. maddesinin 3. fıkrası gereğince kanun yararına BOZULMASINA, 10/05/2018 tarihinde oybirliğiyle karar verildi.
