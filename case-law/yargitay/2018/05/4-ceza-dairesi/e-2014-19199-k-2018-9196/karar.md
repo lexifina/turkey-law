@@ -1,0 +1,19 @@
+4. Ceza Dairesi 2014/19199 E. , 2018/9196 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, sanığın, müşteki ...'na yönelik silahla tehdit ve müşteki ...'a yönelik silahla yaralama suçlarını, diğer müştekiler ..., ... ve ...'a yönelik TCK'nın 106/1-1. cümle kapsamındaki tehdit ve 125/1. madde kapsamındaki hakaret suçlarından farklı zamanlarda işlediği belirlenerek yapılan incelemede;
+A-Sanığın müşteki ...'na yönelik silahla tehdit ve müşteki ...'a yönelik silahla yaralama eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tiplerine uyduğu,
+Silahlı tehdit suçundan hüküm kurulurken netice ceza; 2 yıl 1 ay hapis yerine, 1 yıl 13 ay hapis olarak eksik belirlenmiş ise de; aleyhe temyiz olmadığından bozma yapılamayacağı,
+Eleştiri dışında, cezaların kanuni bağlamda uygulandığı,
+Anayasa Mahkemesi’nin karar tarihinden sonra 24/11/2015 günlü Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararın ve TCK'nın 53/1-c maddesinde düzenlenen hak yoksunluğunun uygulanma süresi ve şeklinin Kanunda öngörülen biçimde infaz aşamasında gözetilebileceği,
+Anlaşıldığından sanık ...'ın ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA,
+B-Sanığın, müştekiler ..., ... ve ...'a yönelik tehdit ve hakaret suçlarından kurulan hükümlere yönelik temyize gelince;
+1-Müştekiler ... ve ...'ın, hükümden sonra 11.02.2016, müşteki ...'ın ise, 20.06.2017 havale tarihli şikayetten vazgeçme dilekçeleri verdiklerinin anlaşılması karşısında, takibi şikayete bağlı hakaret suçları yönünden sanığa vazgeçmeye karşı diyecekleri sorularak, sonucuna göre hukuki durumunun belirlenmesi zorunluluğu,
+2-02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK’nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesinin 1. cümlesi kapsamındaki tehdit suçlarının uzlaştırma kapsamında bulunduğu, sanık hakkında (1) nolu bozmaya konu olayla ilgili olarak şikayetten vazgeçmenin kabul edilmemesi halinde, hakaret suçundan kurulacak hükümler yönünden ise; uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK'nın 253/3. maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında bu suçlar yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 10.05.2018 tarihinde oybirliğiyle karar verildi,
