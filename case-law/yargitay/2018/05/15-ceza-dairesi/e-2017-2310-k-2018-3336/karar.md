@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/2310 E. , 2018/3336 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat (Ayrı ayrı)
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'ün ... Kozmetik San. ve Tic. A.Ş. isimli şirketin ortağı ve yönetim kurulu başkanı olduğu, diğer sanık ...’ün ise adı geçen sanığın kızı ve şirket çalışanı olduğu, fikir ve eylem birliği içerisinde hareket eden sanıkların, şirket hesaplarından ...’ün hesabına para aktardıkları, şirket kaynaklarını şirket dışına çıkardıkları, SGK ve vergi borçlarını ödemediklerinin iddia edildiği somut olayda, soruşturma aşamasında yaptırılan bilirkişi incelemesinde şirketin hazır değer kayıtlarında varlık olup olmadığının, şirketin diğer şirketlere yaptığı aktarımların ne amaçla yapıldığının, borçların neden ödenmediğinin incelenmesi gerektiğinin belirtilmesi, adı geçen şirkete kayyım ve özel denetçi atanmasına yönelik İstanbul 5. Asliye Ticaret Mahkemesi’ne açılan 2009/324 esas sayılı dosya kapsamında yaptırılan bilirkişi incelemesinde de şirketin ticari defter kayıtları ve muhasebe tablolarının incelenmesi gerektiğinin belirtilmesi karşısında gerçeğin kuşkuya yer vermeyecek şekilde tespiti amacıyla adı geçen şirkete ilişkin tüm defter, belge, fatura, hesap kayıtları temin edilerek konusunda uzman üç kişiden oluşan bilirkişi heyetine inceleme yaptırılması, sonucuna göre sanıkların hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 10/05/2018 tarihinde oybirliğiyle karar verildi.
