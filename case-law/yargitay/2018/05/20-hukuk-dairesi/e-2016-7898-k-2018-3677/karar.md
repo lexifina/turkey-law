@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/7898 E. , 2018/3677 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+DAVALILAR : Hazine-...-... ve Ark.
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine ve ... vekili ile davalı ... vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1-Dava konusu taşınmazın bulunduğu yörede yapıldığı anlaşılan 2/B madde uygulamasına ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin getirtilmesi,
+2-Bir kısım dahili davalıların dayandığı anlaşılan 23.02.1971 tarih ve 66 cilt, 80 sayfa, 49 sıra nolu tapu kaydının ilk oluşumundan itibaren tüm gittileri ve varsa krokisi ile birlikte getirtilmesi, bu tapu kaydının revizyon görüp görmediğinin, revizyon görmemişse nedeninin, revizyon görmüşse bu kayıtların hangi parsellere revizyon gördüğünün ilgili birimlerden sorulması, revizyon görmesi halinde bu parsellerin kadastro tutanakları ve eklerinin, çaplarının, kesinleşmişse tapu kayıtlarının ilk oluşumundan itibaren tüm gittileri ile birlikte getirtilmesi,
+3-En eski tarihli stereoskopik hava fotoğrafları ve bu fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları bulunduğu yerlerden getirtilip dava dosyası hükme esas alınan raporu düzenleyen fen ve orman bilirkişisine verilerek memleket haritaları ve hava fotoğrafları ölçekleri kadastro pafta ölçeğine kadastro paftası ölçeği de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra dava konusu taşınmazın konumunun çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterilmesi, hava fotoğrafları ve dayanağı haritalar stereoskop aletiyle ve üç boyutlu olarak incelettirilip taşınmazların niteliğinin bu belgelerde ne şekilde görüldüğü ve üzerindeki bitki örtüsünün cinsi, yaşı, sayısı, dağılımı ve kapalılık oranı ile kullanım durumu ve tasarruf sınırlarının bulunup bulunmadığına ve çekişmeli taşınmazın yapılan 2/B madde uygulamasına konu olup olmadığına ilişkin kendilerinden müşterek imzalı krokili rapor alınması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 10/05/2018 günü oybirliğiyle karar verildi.
