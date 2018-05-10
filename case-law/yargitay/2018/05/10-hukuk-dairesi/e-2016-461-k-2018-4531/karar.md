@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/461 E. , 2018/4531 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-..., 2- ... adlarına Av. ..., 3-... arasındaki dava hakkında ... ... 19. İş Mahkemesinden verilen 18.06.2015 günlü 2014/404 E. - 2015/303 K. sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyanın incelenmesinde; davalıların muris ...un mirasçıları oldukları belirtilerek dava açıldığı, ancak mirasın reddine ilişkin kararda davalılardan ...’in bulunmadığı tespitle; dosyada murisin mirasçılarını gösteren mirasçılık belgesi ile nüfus kayıt örnekleri bulunmadığından, bu evrakların da temin edildikten ve işbu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davacı Kurum vekilinin temyiz itirazlarının bu noksanlık giderilip dosyanın gönderilmesinden sonra incelenmesine, 10.05.2018 gününde oybirliğiyle karar verildi.
