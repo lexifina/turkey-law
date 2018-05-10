@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/4422 E. , 2018/6818 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Mağdur öğretmenlere ait çay ocağında bulunan masa üzerinde bırakılan 3 ayrı bayan çantasının doğası gereği 3 ayrı kişiye ait olduğu bilinebilir ve anlaşılabilir olduğu halde bu çantaların hepsinden ayrı ayrı cüzdan çalınması eylemi ile mağdur sayısınca hüküm kurulması gerektiği halde yasaya aykırı ve yerinde olmayan gerekçe ile tek suç kabul edilerek yazılı şekilde mahkumiyet hükmü kurulması aleyhe temyiz olmadığından; Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden; sanığa isnat edilen suçun TCK'nın 142/1-b maddesi kapsamında kalan "Bina veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında hırsızlık" olmasına rağmen, gerekçeli karar başlığına suç olarak "Kilitlenmek suretiyle muhafaza altına alınmış olan eşya hakkında hırsızlık" yazılarak karışıklığa sebebiyet verilmesi ise mahallinde düzeltilebilir maddi hata olarak görüldüğünden bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 10/05/2018 tarihinde oybirliğiyle karar verildi.
