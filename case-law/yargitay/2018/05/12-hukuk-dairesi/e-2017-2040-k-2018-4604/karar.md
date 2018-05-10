@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2017/2040 E. , 2018/4604 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değilse de;
+İİK'nun 169/a-6. maddesinde, borçlunun itirazının esasa ilişkin nedenlerle kabulüne karar verilmesi halinde, senedi takibe koymada kötü niyeti veya ağır kusuru bulunan alacaklının, borçlunun isteği üzerine takip konusu alacağın %20'sinden aşağı olmamak üzere tazminata mahkum edileceği düzenlemesine yer verilmiştir.
+Somut olayda, mahkemece takipten önce açılan menfi tespit davasında verilen tedbir kararı gereğince ihtiyati tedbir kararına konu çeke dayalı olarak takip yapılamayacağı gerekçesiyle borca itiraz kabul edildiğine ve kabul gerekçesi esasa ilişkin olmadığına göre, alacaklının tazminat ile sorumlu tutulması doğru olmayıp, hükmün bu nedenlerle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, mahkeme kararının düzeltilerek onanması gerekmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile Simav İcra Hukuk Mahkemesi'nin 06.10.2016 tarih ve 2016/1235 E. - 2016/57 K. sayılı kararının hüküm bölümünün ikinci bendindeki ''tazminata'' ilişkin paragrafın karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/05/2018 gününde oybirliğiyle karar verildi.
