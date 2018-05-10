@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/10906 E. , 2018/5609 K.
+
+"İçtihat Metni" MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı tarafından 333 kalem ilaç alımına ilişkin yapılan ihale sonucu imzalanan sözleşme gereğince ilaçları teslim edildiği halde bir kısım teslimatın geç yapıldığı gerekçesi ile sözleşmenin 34.2. maddesine göre gecikme cezası uygulandığını, herhangi bir gecikme olmadığı, olsa bile uygulamanın eksik ve yanlış uygulandığını ileri sürerek 24.502,30 TL gecikme cezasının 28.11.2011 tarihinden itibarenişleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Davalı davanını reddine dilemiştir.
+Mahkemece, davanın kısmen kabulüne, 24.479,29 TL'nin 28.12.2011 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre davalının aşağıdaki bent kapsamı dışındaki sair temyiz itirazlarının reddine karar vermek gerekir.
+2-2547 sayılı Yükseköğretim Kanununun 3708 Sayılı Yasa ile değişik 56/b maddesi delaletiyle 492 sayılı Harçlar Kanununun 13/j maddesi uyarınca üniversiteler harçtan muaftır. Açıklanan kanun hükmü nedeniyle davalı üniversiteden harç alınması olanaksızdır. Buna göre, davalının harçtan muaf tutulması gerekirken, bakiye harcın ve davacı tarafından yatırılan harçların da davalıdan tahsiline karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlıkların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, usulün 438/7. maddesi uyarınca hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının ikinci bendin kapsamı dışında kalan sair temyiz itirazlarının reddine, ikinci bent gereğince kararın “Hüküm” başlıklı bölümünün 2. bendinde yer alan "Alınması gereken 1.672,18 TL ilam harcından, 363,90 TL peşin harcın mahsubu ile bakiye 1.308,28 TL harcın davalıdan tahsiline," ibaresinin hükümden tamamen çıkartılmasına, yerine aynen "Davalı kurum harçtan muaf olduğundan harç alınmasına yer olmadığına," ibaresinin yazılmasına, 5.bendinde yer alan "Davacı tarafından yatırılan 21,15 TL başvurma harcı, 363,90 TL peşin harç olmak üzere toplam 385,05 TL'nin davalıdan alınarak, davacıya verilmesine," ibaresinin hükümden tamamen çıkartılmasına, yerine aynen “Davacı tarafından yatırılan 21,15 TL başvurma harcı, 363,90 TL peşin harç, 3,30 TL vekalet harcı olmak üzere toplam 388,35 TL harcın karar kesinleştiğinde ve istek halinde davacıya iadesine," ibaresinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 10/05/2018 gününde oybirliğiyle karar verildi.
