@@ -1,0 +1,18 @@
+20. Hukuk Dairesi 2016/14531 E. , 2018/3657 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : ... ve Ark.
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı gerçek kişiler vekili 03.06.2013 havale tarihli dilekçesiyle; müvekkilinin maliki olduğu ...ili, ... ilçesi, ... mahallesi 5359 ada 6 sayılı parselin tapu kaydının 2011 yılında kesinleşen mahkeme kararıyla orman olduğu gerekçesiyle iptal edilmesi nedeniyle müvekkilinin uğradığı zarardan TMK’nın 1007. maddesi uyarınca Hazinenin sorumlu olduğunu belirterek fazlaya ilişkin hak saklı kalmak kaydıyla şimdilik 1000,00.-TL maddi tazminatın taşınmazın tapu iptal kararının kesinleştiği tarihten itibaren işleyecek yasal faizi ile birlikte davalı Hazineden tahsiline karar verilmesi isteğiyle dava açmıştır. Daha sonra 20.06.2014 tarihli harçsız ıslah dilekçesiyle tazminat isteğini artırarak toplamda 49.501,00.-TL tazminatın tapu iptal kararının kesinleştiği tarihten itibaren işleyecek yasal faizi ile birlikte davalı Hazineden tahsiline karar verilmesi isteğinde bulunmuştur.
+Mahkemece yapılan yargılama sonunda; davanın kabulüne ve 49.501,00.-TL maddi tazminatın, tapu iptal kararının kesinleşme tarihi olan 04/10/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı Hazineden alınarak davacılara verilmesine karar verilmiş, davalı Hazinenin temyizi üzerine hüküm Dairece onanmış, davalı Hazine vekilinin kararı düzeltme istemi ise kabul edilerek hüküm dairenin 16/05/2016 gün ve 2016/5343 – 5520 E.K. sayılı kararıyla "mahkemece, ıslah harcını tamamlamak üzere davacılara süre ve sonucuna göre karar verilmesi gerekirken harcı yatırılmayan ıslah beyanına değer verilerek yazılı şekilde hüküm kurulması usul ve kanuna aykırı olup bozma nedenidir." gerekçesiyle onama kararı ortadan kaldırılıp hüküm bozulmuştur.
+Mahkemece bozmaya uyularak ıslah harcı tamamlattırılmış, yapılan yargılama sonucu davanın kabulüne ve 49.501,00.-TL maddi tazminatın, tapu iptal kararının kesinleşme tarihi olan 04/10/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı Hazineden alınarak davacılara verilmesine karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava dilekçesindeki açıklamaya göre dava, tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini isteğine ilişkindir.
+Tazminat isteğine dayanak 5359 ada 6 parsel sayılı taşınmaz arsa niteliğiyle ve 495,1m² yüzölçümüyle davacı gerçek kişiler adına hisseli olarak tapuda kayıtlı iken, ...2. Asliye Hukuk Mahkemesinin 11.05.2011 gün ve 2011/149 E. – 2011/281 K. sayılı kararı ile 5359 ada 6 sayılı parselin tamamının kesinleşmiş orman kadastro sınırları içinde kaldığı gerekçesiyle, tapu kaydı iptal edilerek orman vasfıyla Hazine adına tapuya kayıt ve tesciline karar verilmiş ve bu karar temyiz edilmeksizin 04.10.2011 tarihinde kesinleşmiştir.
+- 2 -
+2016/14531 - 2018/3657
+
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve arsa niteliğindeki taşınmaza emsal karşılaştırması yapılmak suretiyle, tapu iptal kararının kesinleştiği tarih esas alınarak değer biçilmesinde ve taşınmazın gerçek bedelinin TMK'nın 1007. maddesi gereğince davalı Hazineden tahsiline karar verilmesinde bir isabetsizlik bulunmadığına göre, davalı Hazine vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 10/05/2018 günü oybirliği ile karar verildi.
