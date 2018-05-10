@@ -1,0 +1,19 @@
+17. Ceza Dairesi 2016/6002 E. , 2018/7253 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık ... hakkında hırsızlık suçundan kurulan hükmün temyiz incelenmesinde;
+5271 sayılı CMK'nın 231. maddesinin 5. fıkrasına göre verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlar aynı kanun maddesinin 12. fıkrası uyarınca itiraza tabi olduğu, bu kararların temyizi mümkün olmadığı ve 5271 sayılı CMK'nın 264. maddesine göre de kanun yolunun ve merciin belirlenmesinde yanılma başvuranın hakkını ortadan kaldırmayacağından sanığın dilekçesi itiraz niteliğinde kabul edilerek itirazın merciince incelenmesi için dosyanın, incelenmeksizin mahalline İADESİ,
+II-Sanıklar ... ve ... hakkında mala zarar verme suçundan kurulan hükümlerin temyiz incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ...'in temyiz sebepleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+III-Sanık ... hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında hırsızlık suçundan verilen hapis cezaları hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verirken, 5271 sayılı CMK'nın 231. maddesinde sayılan nesnel ve özel koşulların değerlendirilip buna göre ilişkin gerekçelerin gösterilmesi gerekiği, sanığın adli sicil kaydında daha önce kasıtlı suçtan mahkumiyetinin bulunmadığı, adli sicil kaydında ki ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olduğu ve atılı suçun 6545 sayılı Kanun'un 72. maddesi ile değişik 5271 sayılı CMK'nın 231/8. maddesinin yürürlüğe girmesinden önce işlendiği, dolayısıyla hükmün açıklanmasının geri
+bırakılmasına karar verebilmek için aranan 5271 sayılı CMK'nın 231/6-a maddesinde gösterilen ''Kasıtlı suçtan mahkum olmama'' nesnel koşulunun bulunduğu, hırsızlık suçunun konusunu oluşturan musluk ve bataryanın şikayetçiye teslim edilmesi, nedeni ile de hükmün açıklanmasının geri bırakılmasına ilişkin nesnel koşullardan bir diğeri olan mağdurun maddi zararının olmadığı da gözetilerek, sanık hakkında 5271 sayılı CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, ''Sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması'' öznel koşulunun da hükmolunan cezaların ertelenmesi gerekçesinde gerçekleştiğinin açıklanmış olması karşısında, sanık hakkında tekerrüre esas olmayan ve ''Hakkında hükmün açıklanmasının geri bırakılması kararı bulunduğundan'' biçimindeki yasal ve yeterli olmayan gerekçe ile hırsızlık suçundan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Kabule göre de;
+2-Sanık ... hakkında hırsızlık suçundan; TCK'nın 142/1-b, 35/2, 62. maddeleri uyarınca hükmolunan 1 yıl 15 gün hapis cezasının kısa süreli olmaması karşısında, ertelenmesi halinde TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 10.05.2018 tarihinde oybirliğiyle karar verildi.
