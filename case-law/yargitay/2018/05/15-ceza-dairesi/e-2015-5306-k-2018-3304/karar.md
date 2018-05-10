@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/5306 E. , 2018/3304 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Sanığın TCK'nın 158/1-d, 35/2, 52/2 ve 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'in temyiz kapsamında olmayan diğer sanık ... ile katılanın yeni devraldığı tekstil atölyesine geldikleri, sanık ...'in katılanın tekstil atölyesine girdiği, kendisini olmadığı halde Sosyal Güvenlik Kurumu (SGK) memuru olarak tanıttığı, kuruma ait sahte kimlik belgesini katılana gösterdiği, sigortalılık ile ilgili birtakım sorular sorduğu, katılanın tereddütlü cevap vermesi üzerine, sanığın 6000 TL ceza kesileceğini beyan ettiği, katılanı arabada bekleyen diğer sanık ...'nın yanına götürerek ceza makbuzunu vermesini istediği, katılanın kesilen cezayı ödeyemeyeceğini beyan etmesi üzerine sanık ...'in katılandan önce 1000 TL fahiş bulunmasına üzerine daha sonra 500 TL ayarlamasını istediği, katılanın işyerine döndükten sonra 155 polis hattını arayarak olayı anlattığı,sanıkların iki saat sonra işyerine geldikleri, katılanın sanıklara parayı verirken işyerinde gizlenen polis memurlarının sanıkları yakaladıkları, eylemin teşebbüs aşamasında kaldığı, bu şekilde sanık ...'in kamu kurum ve kuruluşlarını aracı kılarak nitelikli dolandırıcılık suçuna teşebbüs ettiği, sanığın tevil yollu ikrarı, katılan beyanları ve tüm dosya kapsamından anlaşıldığından, nitelikli dolandırıcılık suçunun oluştuğuna yönelik kabulde bir isabetsizlik görülmemiştir.
+Adli sicil kaydına göre tekerrüre esas sabıkası bulunan sanık hakkında TCK'nın 58. maddesinin uygulanmaması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin suçun sübutuna, eksik incelemeye ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 10/05/2018 tarihinde oybirliğiyle karar verildi.
