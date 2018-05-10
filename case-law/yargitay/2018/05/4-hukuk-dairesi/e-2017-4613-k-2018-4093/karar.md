@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2017/4613 E. , 2018/4093 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi
+İLK DERECE
+MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ...Ş. aleyhine 25/06/2013 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl alacak davadan önce ödendiğinden karar verilmesine yer olmadığına, takibin asıl alacağın faizi ve takip masrafları yönünden devamına dair verilen 29/09/2016 günlü karara karşı davalının istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun kabulüne davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına dair verilen 25/01/2018 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine 10/05/2018 gününde kesin olarak oybirliğiyle karar verildi.
