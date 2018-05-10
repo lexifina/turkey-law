@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2017/8864 E. , 2018/12468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Nüfusta Yaş Düzeltim İstemli
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı ... tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Dava dilekçesinde, davacının 02.01.1982 olan doğum tarihinin 01.01.1984 olarak düzeltilmesi istenmiş; mahkemece, davanın kabulüne dair verilen karar davalı ... tarafından temyiz edilmiştir.
+Dava, 5490 sayılı Nüfus Hizmetleri Kanunu'nun 36.maddesi kapsamında nüfus kayıtlarındaki doğum tarihinin düzeltilmesi istemine ilişkindir.
+... Üniversitesi ... Eğitim ve Araştırma Hastanesinin 10.02.2016 tarihli sağlık kurulu raporunda, davacının kemik yaşının 30-35 (otuz-otuzbeş) yaş aralığı ile uyumlu olduğu bildirilmesi üzerine mahkemece bu rapor ile tanık beyanları ve dosya kapsamı dikkate alınarak davacının doğum tarihinin 01.01.1984 olarak düzeltilmesine karar verilmiş ise de; alınan rapor davacının düzeltilmek istenen doğum tarihini kesin olarak doğrulamadığı, ayrıca 25 yaşından sonra tıbben yaş tespiti mümkün olmadığı gibi kayden 25 yaşın üzerinde olan davacının bu yaşının düzeltilmesi için mevcut bilgi ve belgelerin yeterli sayılamayacağı, ilgilinin doğum tarihi ile tanıkların dinlendiği tarih arasında uzunca bir zaman geçtiğinden beyanlarında yanılgı ihtimali bulunduğu, Nüfus Hizmetleri Kanununa göre açılan kayıt düzeltme davalarının kamu düzeni ile yakından ilgili bulunması, mahkemelerin tarafların veya tanıkların beyanları ile bağlı kalmaksızın gerçeği araştırıp doğru sicil oluşturmak mecburiyetinde olduğu dikkate alınarak davanın reddine karar verilmesi gerekirken, kamu düzeni ile ilgili olan resmi kaydın mücerret iddia esas alınarak değiştirilmesi doğru görülmemiştir.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle 6100 sayılı HMK'nın Geçici 3. maddesi ve 1086 sayılı HUMK'nın 428. maddesi gereğince BOZULMASINA, taraflarca HUMK'nın 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 10.05.2018 tarihinde oybirliğiyle karar verildi.
