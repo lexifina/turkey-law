@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2018/2164 E. , 2018/4532 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, trafik kazası sonucu yaralanan sigortalı için yapılan tedavi masrafları ve ödenen geçici işgöremezlik ödeneklerinin tahsili istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı ... vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı Kurum, 26.09.2008 tarihinde meydana gelen trafik kazası sonucu yaralanan sigortalı için yapılan tedavi masrafları ile ödenen geçici iş göremezlik ödeneğinden oluşan Kurum zararının davalılardan tahsilini talep etmiş olup, davanın yasal dayanağı olay tarihinde yürürlükte bulunan 506 sayılı Kanunun 39. maddesidir.
+Mahkemece davanın kısmen kabulüne dair verilen 19.02.2015 tarihli ilk karar Dairemizin 15.06.2017 tarihli, 2015/16681 Esas, 2017/5119 Karar sayılı ilamı ile bozulmuş, mahkemece bozma ilamına uyulmuş ise de davalılardan ... yönünden dosyada alınan kusur oran ve aidiyetine ilişkin raporda tespit edilen kusur oranı karşılığı tedavi giderinin hüküm altına alınması gerekirken, tedavi giderinin 15.976,27 TL olup bunun ...’ ın % 25 kusuru karşılığı 3.994,07 TL olduğu gözetilmeksizin eksik rücu alacağının hüküm altına alındığı, ayrıca davalı ... Sigorta ve ... Şirketleri Birliğinden talep edilen tedavi giderleri yönünden 6111 sayılı Kanunun 59. maddesi uyarınca, karar verilmesine yer olmadığına dair hüküm kurulması nedeniyle davacı ... aleyhine vekalet ücretine hükmedilemeyeceğinin gözetilmediği görülmüştür.
+Ne var ki, bu yanlışlıkların giderilmesi, yeniden yargılamayı gerektirmediğinden, hüküm bozulmamalı, 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun Geçici 3. maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Kararın gerekçe kısmının son paragrafında yer alan “davaya ve talebe konu” ibaresinden sonra gelen “3.994,07 TL tedavi giderinin % 25’ ine tekabül eden 998,51 TL” ibaresinin silinerek “15.967,27 TL tedavi giderinin % 25’ ine tekabül eden 3.994,07 TL” ibaresinin yazılmasına,
+Kararın Hüküm kısmının;
+1) 1. fıkrasında yer alan “3.994,07 TL” ibaresinin silinmesine, yerine “15.967,27 TL” yazılmasına, “998,51 TL” ibaresi yerine ise “3.994,07 TL”ibaresinin yazılmasına,
+2) 4. fıkrasının silinerek yerine “Alınması gereken 331,24 TL harcın 58,41 TL nın davalılardan müşterek müteselsil (davalı ... Sigorta ve ... Şirketleri Birliği yönünden teminat limiti ile sınırlı olmak üzere), bakiyesinin davalılardan ...’ dan tahsili ile hazineye irat kaydına,” yazılmasına,
+3) 5. fıkrasının silinerek yerine, “Davacı tarafından yapılan 1.360 TL yargılama giderinin 239,83 TL nın davalılardan müştereken ve müteselsilen (davalı ... Sigorta ve Reasürans Şirketleri Birliği yönünden teminat limiti ile sınırlı olmak üzere), bakiyesinin davalı ...’ dan tahsili ile davacıya verilmesine,
+4) 6. fıkrasında yer alan “1.853,65 TL” ibaresinin silinmesine, yerine “1.980 TL” ibaresinin yazılmasına, fıkranın sonuna “(davalı ... Sigorta ve Reasürans Şirketleri Birliği yönünden teminat limiti ile sınırlı olmak üzere)” ibaresinin eklenmesine,
+5) 7. fıkrasının tamamen silinmesine, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 10.05.2018 gününde oybirliğiyle karar verildi.
