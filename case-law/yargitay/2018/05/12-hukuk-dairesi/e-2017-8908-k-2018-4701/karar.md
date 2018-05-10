@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2017/8908 E. , 2018/4701 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 05/10/2017 tarih, 2017/709 Esas - 2017/11918 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK'nun 134/8. maddesinde; "İhalenin feshini şikayet yolu ile talep eden ilgili, vaki yolsuzluk neticesinde kendi menfaatlerinin muhtel olduğunu ispata mecburdur" düzenlemesi yer almaktadır.
+Somut olayda, 373.500,00 TL muhammen bedelli taşınmazın 402.600,00 TL'ye satıldığı ve dolayısıyla taşınmazın satış bedelinin, muhammen bedelinin üzerinde olduğu anlaşılmaktadır. Bu durumda zarar unsuru gerçekleşmemiş olup, İİK'nun 134/8. maddesi gereğince borçlunun ihalenin feshini istemekte hukuki yararı yoktur.
+Mahkemece istemin bu nedenle reddi yerine işin esasının incelenerek sonuca gidilmesi yerinde değil ise de, sonuçta istem reddedildiğinden bu husus bozma nedeni sayılmamış, sair karar düzeltme nedenleri yerinde görülmemiştir.
+Ancak, istemin İİK'nun 134/8. maddesi uyarınca şikayetçinin menfaatinin muhtel olmaması nedeniyle reddi halinde işin esasına girilmemiş olacağından, aynı maddenin 2. fıkrasının son cümlesi uyarınca para cezasının tatbik imkanı bulunmamaktadır.
+Mahkemece borçlunun para cezasına mahkum edilmesi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından, Dairemizce mahkeme kararının düzeltilerek onanması gerekirken doğrudan onandığı anlaşılmakla, borçlunun karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Borçlunun karar düzeltme isteminin kısmen kabulü ile 05.10.2017 tarih ve 2017/709 E. - 2017/11918 K. sayılı onama ilâmının kaldırılmasına, ... 23. İcra Hukuk Mahkemesi'nin 17.11.2016 tarih ve 2015/1259 E.- 2016/874 K. sayılı kararının hüküm bölümünün para cezasına ilişkin 2. paragrafının tümüyle karar metninden çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 10/05/2018 gününde oybirliğiyle karar verildi.
