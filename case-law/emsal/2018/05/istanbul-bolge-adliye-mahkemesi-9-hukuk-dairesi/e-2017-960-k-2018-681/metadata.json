@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 9. Hukuk Dairesi",
+  "esas_no": "2017/960",
+  "karar_no": "2018/681",
+  "decision_date": "2018-05-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=410090600",
+  "source_id": "410090600",
+  "source_sha256": "f2e1023ee20c0aae6445ec049737c360ae5539047d6491f8984caadb6198a1ac",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:410090600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
