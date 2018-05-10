@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2017/2678 E. , 2018/1907 K.
+
+"İçtihat Metni"Davacı ... Reklam İnş. Taah. Mak. Gıda San. ve Tic. Ltd. Şti. ile davalılar 1-... Elek. İnş. Taah. San. ve Tic. Ltd. Şti. 2-... İnş. San. ve Tic. Tur. Ltd. Şti. arasındaki davadan dolayı ... 6. Asliye Ticaret Mahkemesince verilen 19.06.2015 gün ve 2010/676-2015/350 sayılı hükmün Yargıtayca incelenmesi davalı ... İnş. San. ve Tic. Tur. Ltd. Şti. vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dairemizin 07.07.2017 tarihli geri çevirme kararında muhtıranın temyiz eden şirkete çıkartılarak diğer adi ortak ... Elektrik İnşaat Taahhüt San. ve Tic. Ltd. Şti.'nin temyiz talebine muvafakatinin sağlanması belirtildiği halde temyiz eden davalı şirkete meşruhatlı tebligat çıkarılmadığından;
+Adi ortaklardan her biri arasında zorunlu dava arkadaşlığı bulunduğu ve kararı birlikte temyiz etmeleri gerektiği ve diğer davalı adi ortağın temyize muvafakati bulunmadığından diğer adi ortak ... Elektrik İnşaat Taahhüt San. ve Tic. Ltd. Şti.'nin temyize muvafakatini sağlamak üzere temyiz eden ... İnşaat Sanayi ve Ticaret Turizm Ltd. Şti. vekiline çıkartılacak meşruhatlı davetiye ile 2 haftalık kesin süre verilip, verilen kesin sürede muvafakatin sağlanmaması halinde adi ortaklardan birinin yaptığı temyiz incelenemeyeceğinden temyiz itirazlarının reddedileceği de meşruhatlı davatiyede ihtar edilip sürenin geçlmesi beklendikten sonra ve sunulması halinde muvafakat belgesiyle birlikte dosyanın Dairemize gönderilmesi için 2. kez mahalline GERİ ÇEVRİLMESİNE, 10.05.2018 gününde oybirliğiyle karar verildi.
