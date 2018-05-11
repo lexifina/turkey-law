@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 13. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 13. Asliye Ticaret Mahkemesi",
+  "esas_no": "2015/1038",
+  "karar_no": "2018/393",
+  "decision_date": "2018-05-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=407450300",
+  "source_id": "407450300",
+  "source_sha256": "3a414452dc492493552df44d42afcfec3a16cd5041a663b2a175c5792442a398",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:407450300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
