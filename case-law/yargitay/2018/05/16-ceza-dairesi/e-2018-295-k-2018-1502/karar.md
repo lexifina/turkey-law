@@ -1,0 +1,18 @@
+16. Ceza Dairesi 2018/295 E. , 2018/1502 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 62, 53, 58/9, 63, 54, 3713 sayılı
+Kanunun 5/1. maddeleri uyarınca mahkumiyet
+kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-)Ayrıntıları Dairemizin 09.04.2018 tarih ve 2018/125 Esas 2018/1049 Karar sayılı kararında belirtildiği üzere; somut olayda silahlı terör örgütü üyeliği suçundan CMK’nın 101/3. maddesi gereğince tutuklamaya sevk edilip tutuklu olarak yargılanan sanığın, yargılama aşamasında kendisinin seçtiği bir müdafii bulunmadığı gibi CMK’nın 156. maddesi gereğince re’sen müdafii görevlendirilmeyerek bulunduğu hal nedeniyle, delillere erişme ve savunma hazırlama imkanları itibariyle çelişmeli yargılamanın gereği olan “silahların eşitliği” ilkesinin ve Anayasanın 36, Avrupa İnsan Hakları Sözleşmesinin 6. maddeleri ile teminat altına alınan adil yargılama hakkının ihlali sonucunu doğuracak biçimde, adaletin selameti açısından gerekli olan müdafiinin hukuki yardımından yararlandırılmadan yargılama yapılıp sorgusu tespit edilmek ve hüküm kurulmak suretiyle savunma hakkının kısıtlanması sonucunu doğuracak biçimde CMK'nın 101/3, 188/1 ve 289/1-a-e maddelerine muhalefet edilmesi,
+2-)Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 Karar sayılı kararında "bylock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle; örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının, her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde, kişinin örgütle bağlantısını gösteren delil olacağı"nın kabul edildiği dikkate alınarak, dosyada sanığın bylock kullanıcısı olup olmadığının atılı suçun vasfının tayini açısından belirleyici nitelikte olması karşısında; kovuşturma aşamasından sonra dosya içerisine konulduğu anlaşılan ve sanığın bylock kullanıcısı olduğunu bildiren ayrıntılı tespit ve değerlendirme tutanağı, 13.11.2017 tarihli değerlendirme tutanağı, 10.04.2017 tarihli HTS analiz raporu ile başka dosya şüphelisi ...'ın beyanı ve teşhisinin CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunarak diyeceklerinin sorulması gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+3-)Başka dosya şüphelisi ...'in duruşmada dinlenmesi, mümkün olmaması halinde ise aşamalarda usulüne uygun alınan beyanlar dosyaya getirilerek okunması sonrasında sanık ve müdafiinden diyecekleri sorulup tartışılması lüzumu nazara alınmadan kolluk beyanlarının hükme esas alınması suretiyle savunma hakkının kısıtlanması,
+4-)Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden gerekçeli karar başlığında suç tarihinin "08.08.2016" olarak yazılmaması,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, verilen ceza miktarı ile tutuklulukta geçirilen süre ve mevcut delil durumu dikkate alınarak sanığın tahliye talebinin REDDİNE, 14.05.2018 tarihinde oybirliğiyle karar verildi.
