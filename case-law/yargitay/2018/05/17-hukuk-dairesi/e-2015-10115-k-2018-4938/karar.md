@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2015/10115 E. , 2018/4938 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki, trafik kazası sonucu oluşan cismani zarar nedeniyle maddi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın reddine ilişkin verilen hüküm, davacı vekili tarafından süresi içinde, adli yardım talepli olarak temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, kaza tarihi itibariyle trafik sigortası bulunmayan aracın, davacının idaresindeki araca çarpmasıyla oluşan kazada ağır biçimde yaralanan davacının maluliyete uğradığını, zarara neden olan aracın trafik sigortası bulunmadığından davalının zarardan sorumlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 30.000,00 TL. maddi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, davacı tarafın kusur ve zararı ispat etmesi gerektiğini, kaza tarihinde geçerli ... teminat limitiyle sınırlı biçimde ve sigortasız araç sürücüsünün kusuru oranında zarardan sorumlu olduklarını, kaza tarihinden faiz isteminin yersiz olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davacının zarara uğramasına yol açan davaya konu kazanın gerçekleşmesinde davacının tam kusurlu olduğunun alınan bilirkişi heyeti raporuyla saptandığı, davacının kendi kusuruna dayanarak tazminat talep hakkı bulunmadığı gerekçesiyle, davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içerisinde mevcut olan muhtarlık yazısı ile diğer belgelere istinaden, 6100 sayılı HMK'nun 336. maddesi uyarınca, davacı vekilinin adli yardım talebinin kabulüne karar vermek gerekmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; oluşa ve dosya kapsamına uygun olarak düzenlenen, uzman bilirkişi heyeti raporundaki kusur tespitinin benimsenmesinde bir usulsüzlük bulunmamasına göre; davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA;
+davacı adli yardım talebi Dairemizce kabul edilmiş ise de HMK 339.maddesi gereğince temyizde haksız çıktığından 35,90 TL harcın davacıdan tahsili ile hazineye irat kaydına 14/05/2018 gününde oybirliğiyle karar verildi.
