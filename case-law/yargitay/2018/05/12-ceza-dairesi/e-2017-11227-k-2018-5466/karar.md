@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/11227 E. , 2018/5466 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 2.789,60'ar TL maddi, 7.000,00'er -TL manevi tazminatın davalı hazineden alınarak davacılara verilmesine
+
+Davacıların tazminat taleplerinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında "koruma tedbirleri nedeni ile tazminat" yerine "yakalama veya tutuklama sonrası kyo veya beraat kararı verilmesi halinde tazminat" ibaresine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Tazminat talebi kısmen kabul edilen her bir davacı lehine ayrı vekalet ücreti takdir edilmesi gerektiği gözetilmeden tüm davacılar lehine tek vekalet ücreti takdir edilmesi, geliri ve tutuklu kaldığı döneme ilişkin kazanç kaybı miktarı konusunda itibar edilebilecek herhangi bir belge ibraz edemeyen davacının tutuklu kaldığı döneme ilişkin olarak Çalışma ve Sosyal Güvenlik Bakanlığınca 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden hesaplama yapılarak "3.017,84" TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, "2.789,60" TL'ye hükmedilmesi suretiyle maddi tazminatın eksik tayini, temyiz edenin sıfatına göre bozma nedeni yapılmamıştır.
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Dava dilekçesinde, tarih belirtilmeden faiz talebinde bulunulmasına rağmen, hükmolunan maddi ve manevi tazminatlar için dava tarihi yerine, haksız tutuklama tarihinden itibaren faize hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının birinci bendinde hükmolunan maddi ve manevi tazminatların faize ilişkin kısmında yer alan ''tutuklandıkları tarih olan 23/03/2006 tarihinden'' ibaresi yerine "dava tarihi olan 03/12/2010 tarihinden" ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA, 14/05/2018 tarihinde oybirliğiyle karar verildi.
