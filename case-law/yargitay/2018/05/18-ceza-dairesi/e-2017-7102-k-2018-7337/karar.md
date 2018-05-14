@@ -1,0 +1,16 @@
+18. Ceza Dairesi 2017/7102 E. , 2018/7337 K.
+
+"İçtihat Metni"KARAR
+
+Hakaret suçundan sanık ...’ın, 5237 sayılı Türk Ceza Kanunu’nun 125/1-3-a, 125/4 ve 43/1. maddeleri uyarınca 1 yıl 5 ay 15 gün hapis cezası ile cezalandırılmasına dair Dinar Asliye Ceza Mahkemesinin 28/09/2016 tarihli ve 2016/400 esas, 2016/723 sayılı kararını kapsayan dosya incelendi.
+İstem yazısında; “5237 sayılı Türk Ceza Kanunu’nun 125/4. maddesinde ağırlaştırıcı neden olarak öngörülen aleniyetin gerçekleşmesi için olay yerinde başkalarının bulunması yeterli olmayıp, hakaretin belirlenemeyen sayıda kişi ve herkes tarafından görülme, duyulma ve algılanabilme olasılığının bulunması, herhangi bir sınırlama olmaksızın herkese açık olan yerlerde işlenmesinin gerekmesi karşısında, eylemin “Dinar T Tipi Kapalı Ceza İnfaz Kurumunda” gerçekleştiği ve aleniyet unsurunun oluşmadığı gözetilmeksizin, yazılı şekilde sanığa verilen cezadan artırım yapılmasında isabet görülmemiştir.” Denilmektedir.
+Hukuksal Değerlendirme:
+5237 sayılı TCK’nın 125. maddesinin 1. fıkrasında; Bir kimseye onur, şeref ve saygınlığını rencide edebilecek nitelikte somut bir fiil veya olgu isnat eden ... veya sövmek suretiyle bir kimsenin onur, şeref ve saygınlığına saldıran kişi, üç aydan iki yıla kadar hapis veya adlî para cezası ile cezalandırılır. Mağdurun gıyabında hakaretin cezalandırılabilmesi için fiilin en az üç kişiyle ihtilât ederek işlenmesi gerekir.” hükmüne yer verilmiş, aynı Kanun’un 4. fıkrasında da “Hakaretin alenen işlenmesi halinde ceza altıda biri oranında artırılır.” hükmü düzenlenmiştir.
+TCK'nın 125/4. maddesinde ağırlaştırıcı neden olarak öngörülen aleniyetin gerçekleşmesi için olay yerinde başkalarının bulunması yeterli olmayıp, hakaretin belirlenemeyen sayıda kişi ve herkes tarafından görülme, duyulma ve algılanabilme olasılığının bulunması, herhangi bir sınırlama olmaksızın herkese açık olan yerlerde işlenmesi gerekmektedir.
+İnceleme konusu somut olayda; sanığın, cezaevinde koğuşta hakaret içerikli sözcükleri söylediği, hakaret içerikli sözlerin söylendiği mahkum kabul alanının aleni yerlerden olmadığı, dolayısıyla, sanık hakkında koşulları oluşmadığı halde aleniyet artırımı yapılarak fazla ceza verilmesi hukuka aykırıdır.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığının, düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Hakaret suçundan sanık ... hakkında, Dinar Asliye Ceza Mahkemesinin 28/09/2016 tarihli ve 2016/400 esas, 2017/723 sayılı kararının sanık ...’nın hakaret suçundan aldığı mahkumiyet hükmü ile kısmının, 5271 sayılı CMK'nın 309. maddesi uyarınca BOZULMASINA,
+2- Karardaki hukuka aykırılık sanığa daha hafif bir cezanın verilmesini gerektirmekle, aynı yasa maddesinin 4-d fıkrası uyarınca, yerel Mahkemece yapılan uygulama da gözetilerek, sanığın, TCK'nın 125/3-a. maddesi gereğince 1 yıl hapis cezası ile cezalandırılmasına,
+3- Sanığın eylemini bir suç işleme kararının icrası kapsamında birden fazla kişiye karşı tek bir eylem ile gerçekleştirdiği anlaşılmakla sanık hakkında düzenlenen cezadan TCK 43/2. maddesi yollamasıyla TCK'nın 43/1. maddesi uyarınca ¼ oranında artırım yapılarak sanığın 1 yıl 3 ay hapis cezası ile cezalandırılmasına, infazın bu miktar üzerinden yapılmasına, kararın diğer yönlerinin olduğu gibi bırakılmasına, 14/05/2018 tarihinde oy birliğiyle karar verildi.
