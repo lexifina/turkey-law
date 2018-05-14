@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2017/6077 E. , 2018/4627 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, ödeme emirlerinin iptali istemine ilişkindir.
+Mahkemece, bozmaya uyularak davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece, uyulan bozma ilamında "Yukarıdaki açıklama ve yasal düzenlemeler ışığında dava değerlendirildiğinde, davacıların sigorta prim borçlarından sorumlulukları öncelikle işveren olduklarının ortaya konulmasına bağlı olup davacıların iddiası kapsamında yöntemince araştırma yapılarak inşaatın kim/kimler tarafından yapıldığı belirlenmeli, davacılarca inşaatın bir kısmının yapılması durumunda bitirilen bölüm ve bitirme tarihi saptanmalı, bu konuda davacılar ile arsa malikleri arasında süregelen veya sonuçlanmış tüm dava dosyalarından kanıt olarak yararlanılmalı, böylelikle işverenin kim/kimler olduğu açıklıkla ortaya konularak toplanan kanıtlardan elde edilecek sonuca göre karar verilmelidir." şeklinde bozma nedenleri belirtilmiştir.
+Bozma ilamı gerekleri yerine getirilmemiştir.
+Dosya kapsamındaki kayıt ve belgelerden; prim borcunun tahakkuk ettirildiği işyerinin ilk önce arsa sahipleri adına tescil edildiği, arsa sahiplerinin itirazı üzerine 08.03.2005 tarihinde davacılar adına düzeltme ile işyeri tescilinin yapıldığı, inşaatın 03.12.2003 tarihinde mühürlendiği, 2003 yılında arsa sahipleri tarafından davacılara tebliğ edilen ihtarnamede; imar mevzuatına aykırılıkların giderilerek sözleşmeye uyulmasının ihtar edildiği, 08.02.2006 tarihli ihtarname ile sözleşmenin feshedildiğinin ihtar edildiği anlaşılmaktadır. Dosya kapsamından; işyerinin kanun kapsamına alınış ve çıkış tarihleri, işyeri işverenlerinin kim oldukları, prim borcunun işyeri sahipleri tarafından yapılan bildirim neticesi mi yoksa denetim neticesi Kurum tarafından re'sen tahakkuk ettirilen prim borcu mu olduğu, mühürleme işleminden sonra davacılar veya arsa sahipleri veya başka müteahhitler tarafından inşaat faaliyetinin devam edip etmediği anlaşılamamaktadır.
+Yukarıda belirtilen hususlar kapsamında araştırma yapılarak prim borç tahakkuk işleminin dayanağı olan tüm tahakkuk belgeleri Kurumdan celp edilerek, bozma ilamı gerekleri yerine getirilmek suretiyle işverenlik sıfatları araştırılarak sonucuna göre karar verilmelidir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu, inşaatın davacılar tarafından yapılmadığı gerekçesiyle davanın kabul edilmesi, usûl ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 14/05/2018 gününde oybirliğiyle karar verildi.
