@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/2571 E. , 2018/5208 K.
+
+"İçtihat Metni"Genel güvenliği taksirle tehlikeye sokacak şekilde yangına neden olma suçundan sanık ... hakkında 22.06.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 171/1-a madde ve fıkrası uyarınca hükümlülüğüne dair; YILDIZELİ Asliye Ceza Mahkemesinin 23.11.2017 gün ve 2017/129 esas, 2017/219 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanığa, suç tarihinde yürürlükte ve lehe olan TCK.nun 75. maddesi uyarınca günlüğü 20 TL yerine, suç tarihinden sonra yürürlüğe giren 24.11.2016 tarihli 6763 sayılı Kanun ile değişik TCK.nun 75. maddesi uyarınca günlüğü 30 TL'den hesaplanması suretiyle fazla ön ödeme ihtarı yapılması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 14.05.2018 gününde oybirliğiyle karar verildi.
