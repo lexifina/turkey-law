@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2017/15115 E. , 2018/8480 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Hükmün açıklanmasına neden olan kasıtlı suçun, 5237 sayılı TCK'nin 151/1. maddesinde düzenlenen mala zarar verme suçu olduğu, mala zarar verme suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nin 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma kapsamına alınmış olması gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre, sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması karşısında; TCK'nin 7. maddesi uyarınca uyarlama yargılaması yapılıp yapılmadığı araştırılarak, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi zorunluluğu,
+Kabule göre de;
+2) Sanığın aksi sabit olmayan aşamalardaki savunmasında, mağdurun kendisine küfrettiğini ve saldırdığını, kendisini savunmak için mağdura kafa attığını belirtmesi karşısında, şüpheli kalan bu hal nedeniyle sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin asgari oranda uygulanması gerektiğinin gözetilmemesi,
+3) Sanığın, hakkındaki hükmün açıklanmasının geri bırakılmasından sonra, denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmedilen hapis cezasının aynen açıklanması ile yetinilmesi gerektiği gözetilmeden, 5237 sayılı TCK'nin 50. maddesi gereğince adli para cezasına çevrilmesine karar verilmesi,
+4) Sanık hakkında TCK'nin 86/1, 87/3, 62. maddeleri uyarınca hükmedilen hapis cezasının TCK'nin 50/1-a maddesi uyarınca adli para cezasına çevrilmesi ile neticeten 7000 TL adli para cezasına hükmedildiği halde, TCK'nin 52/4. maddesinin uygulanmasına ilişkin paragrafta, hükmedilen adli para cezasının 4000 TL olarak belirtilmesi suretiyle hükmün karıştırılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkının saklı tutulmasına, 14.05.2018 gününde oybirliğiyle karar verildi.
