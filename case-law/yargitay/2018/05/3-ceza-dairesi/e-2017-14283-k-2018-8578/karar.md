@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2017/14283 E. , 2018/8578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın katılanı hayati tehlike geçirecek ve hayati fonksiyonlarını hafif (1) derecede etkileyecek şekilde kemik kırığına neden olacak şekilde yaralaması karşısında, birden fazla nitelikli hal ihlal ederek eylemini gerçekleştiren sanık hakkında TCK'nin 86/1. maddesi uyarınca temel ceza belirlenirken TCK'nin 61 ve 3. maddelerinde belirtilen cezada orantılılık ilkeleri dikkate alınarak alt sınırdan uzaklaşarak ceza tayini gerekliliğinin gözetilmemesi, sanık hakkında TCK'nin 86/1, 86/3-e, 87/1, 87/1-son ve 29. maddeleri uyarınca hükmolunan 3 yıl 9 ay hapis cezasından, TCK'nin 62. maddesine göre (1/6) oranında indirim yapılırken, “3 yıl 1 ay 15 gün” hapis cezası yerine, sanığın “2 yıl 13 ay 15 gün” hapis cezası ile cezalandırılmasına karar verilmesi suretiyle eksik ceza tayini aleyhe temyiz olmadığından, hayati tehlike nedeniyle uygulanan yasa maddesinin TCK'nin 87/1-d yerine 87/1 şeklinde gösterilmesi mahallinde düzeltilmesi mümkün yazım hatası olarak kabul edildiğinden ve yine Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas 2015/85 sayılı kararı ile TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık ve müdafiinin temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 14.05.2018 gününde oybirliğiyle karar verildi.
