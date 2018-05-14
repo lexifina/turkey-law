@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/17887 E. , 2018/3199 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ... ve müşterekleri, Keşap İlçesi Hisarüstü Köyü çalışma alanında bulunan ve 2006 yılında yapılan ... sırasında yol olarak tespit harici bırakılan taşınmazın bir bölümü hakkında tapu kaydına dayanarak tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, fen bilirkişisi ... Koç'un rapor ve krokisinde (B) harfiyle gösterilen yeşil renk ile taralı 15,78 metrekare yüzölçümündeki taşınmazın hüküm yerinde gösterilen payları oranında davacı ... ve müşterekleri adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dava, TMK'nın 713/1, 3402 sayılı ... Kanunu'nun 14 ve 17. maddelerine dayalı tescil isteğine ilişkindir. Bu nitelikteki davalarda TMK'nın 713/4 ve 5. fıkraları gereğince keşif sonucu elde edilen bilirkişinin rapor ve krokisine göre gerekli yerel ve gazete ilanlarının yöntemine uygun bir biçimde yapılması, ilanın yapıldığı gazete ile ilan tutanaklarının dosya arasına konulması, yasal 3 aylık sürenin dolmasının beklenilmesi gerekir. Mahkemece yasal ilanlar yapılmadan yazılı olduğu şekilde davanın esası hakkında karar verilmesi isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, 14.05.2018 gününde oybirliğiyle karar verildi.
