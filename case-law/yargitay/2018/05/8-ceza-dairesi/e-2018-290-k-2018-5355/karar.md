@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/290 E. , 2018/5355 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 13.03.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca hükümlülüğüne dair; KONYA 8. Asliye Ceza Mahkemesinin 09.03.2015 gün ve 2015/128 esas, 2015/145 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanıkta ele geçen silah sayısı, kastın yoğunluğu, tehlike ile zararın ağırlığı, suçun işlenmesindeki özellikler gözetilerek TCK.nun 3 ve 61/1. maddeleri uyarınca alt sınırdan uzaklaşılarak ceza tayini gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin,bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 15.05.2018 gününde oybirliğiyle karar verildi.
