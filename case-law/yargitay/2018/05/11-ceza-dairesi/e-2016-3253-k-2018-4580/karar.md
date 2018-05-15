@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2016/3253 E. , 2018/4580 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+... Kuyumculuk Altın İnş. Kon. Tic. Ltd. Şti.'nin yetkilisi olan sanık hakkında faiz karşılığı borç olarak verdiği paranın mali kayıtlara girmesini sağlamak amacı ile birden fazla kez altın satmış gibi fatura düzenleyerek bedelini kredi kartı post makinasından geçirmek sureti ile 2009 ve 2010 takvim yılında sahte fatura düzenlemek suçundan açılan kamu davasında; sanığın suçlamayı kabul etmemesi, hakkında tefecilik suçundan açılan davada İstanbul Anadolu 32. Asliye Ceza Mahkemesinin 2011/428 Esas, 2014/69 Karar sayılı dosyası ile mahkumiyetine hükmedilmesi ve kararın henüz kesinleşmemesi karşısında, suçların unsurlarının ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için;
+1-Sahte fatura düzenleme suçunda, suçun maddi konusunun fatura olması; 213 sayılı Vergi Usul Kanunu'nun 230. maddesinin 1. fıkrasında, faturalarda bulunması zorunlu olan bilgilerin neler olduğunun belirtilmesi, aynı Kanunun 227. maddesinin 3. fıkrasında ''Bu Kanuna göre kullanılan veya bu Kanunun Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır'' hükmünün yer alması; suç konusu faturaların dosya içinde bulunmadığının ve getirtilip duruşmada incelenmediğinin anlaşılması karşısında; 2009 ve 2010 takvim yıllarında düzenlendiği iddia olunan faturalardan, her takvim yılına ait kanaat oluşturacak sayıdaki asıllarının veya onaylı örneklerinin getirtilerek incelenmesi ve 213 sayılı Kanunun 230. maddesinde öngörülen zorunlu bilgileri içerip içermediğinin tespit edilmesi,
+2- Faturaların zorunlu bilgileri içerdiğinin tespit edilmesi durumunda;
+a)İstanbul Anadolu 32. Asliye Ceza Mahkemesinin 2011/428 Esas, 2014/69 Karar sayılı dosyasının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+b)Sanıktan altın alan kişilerin tespiti ile kanaat oluşturacak sayıda kişinin CMK'nın 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sanıktan gerçekten altın alıp almadıklarının sorulması,
+c)Faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden, satıcı ile alıcılar arasında mal ve para akışının araştırılıp, yine sanığın satımını yaptığı iddia edilen altın miktarı ile satmak üzere aldığı altının miktarının tesbitine yönelik sanığın kayıtları celbedilip, yeterli mal girişi veya üretimi olup olmadığı da değerlendirilip alım ve satım miktarları karşılaştırılarak bilirkişi raporu alınması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+3-Kabule göre de;
+a)Sahte fatura düzenlemek suçlarında her takvim yılında işlenen suçların birbirinden ayrı ve bağımsız suçları oluşturduğu gözetilmeden hangi takvim yılından hüküm kurulduğu belirtilmeksizin sanık hakkında tek beraat hükmü kurulması,
+b)Suç tarihinin 2009 ve 2010 takvim yılları olmasına rağmen karar başlığına suç tarihinin 2011 olarak yanlış yazılması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 15.05.2018 tarihinde oybirliğiyle karar verildi.
