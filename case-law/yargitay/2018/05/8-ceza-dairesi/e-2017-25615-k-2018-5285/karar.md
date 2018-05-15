@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/25615 E. , 2018/5285 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 02.10.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. ve 5237 sayılı TCK.nun 86/2. maddeleri ve fıkraları uyarınca hükümlülüğüne dair; DEVELİ (KAPATILAN) Sulh Ceza Mahkemesinin 20.05.2014 gün ve 2014/101 esas, 2014/225 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+1- Sanığın yivli ve yivsiz silahlarla bıçak ve diğer aletleri sırf saldırıda kullanmak amacıyla taşımak ve kasten yaralama suçlarından kurulan hükümlerin temyiz incelemesinde;
+Sanık hakkında yivli ve yivsiz silahlarla bıçak ve diğer aletleri sırf saldırıda kullanmak amacıyla taşımak ve kasten yaralama suçlarından tayin edilen adli para cezasının nevine ve miktarına göre hükümler, 6217 sayılı Yasanın 26. maddesiyle 5320 sayılı Yasaya eklenen geçici 2. madde uyarınca kesin nitelikte olup temyizi olanaklı olmadığından, sanığın temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 317. maddesi gereğince REDDİNE,
+2- Sanığın pek az sayıda mermi bulundurma veya taşıma suçundan kurulan hükmün temyiz incelemesinde ise;
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile değişik 5237 sayılı TCK.nun 75. maddesi uyarınca sanığa yüklenen yasak niteliğe haiz mermi bulundurma suçunun temas ettiği, 6136 sayılı Yasanın 13/4. maddesinde düzenlenen suçun önödeme kapsamına alındığı nazara alınarak, sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 15.05.2018 gününde oybirliğiyle karar verildi.
