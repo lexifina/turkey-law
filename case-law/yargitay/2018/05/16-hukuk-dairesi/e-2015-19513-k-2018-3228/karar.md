@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/19513 E. , 2018/3228 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosya içinde, dava konusu ... parsel sayılı taşınmaza ait ... tutanağı aslı bulunmamaktadır. ... davalarında tutanak aslının dosyada bulunması zorunludur. Bu nedenle çekişmeli taşınmazlara ait ... tutanak aslının ve başka bir dosyada davalı ise dava dosyasının getirtilmesi,
+2- Dava konusu ... parsel sayılı taşınmaza ait ... tutanağı aslı bulunmamaktadır. ... davalarında tutanak aslının dosyada bulunması zorunludur. Bu nedenle çekişmeli taşınmazlara ait ... tutanak aslının ve dosya kapsamından dava konusu edildiği anlaşılan ... Mahkemesinin 1995/248 Esas, 1998/197 Karar sayılı dosyanın,
+3- Dava konusu taşınmazlara komşu ... Köyü ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... parsel sayılı taşınmazlara ait ... tutanak örnekleri ile kesinleşmiş iseler tapu kayıt örneklerinin ilgili yerlerden getirtilerek dosyasına konulması,
+4- Davalılardan ..., ... ve ...'un bilinen yurtdışı adreslerine Tebligat Kanunu'nun 25/a maddesine göre çıkartılan gerekçeli karar tebligatı tebliğ edilmeden iade edildiği halde adı geçenlere yeniden tebligat yapılmadığı anlaşıldığından, adı geçenlerin tespit edilecek yurtdışı adreslerine uluslararası anlaşmalar çerçevesinde ve Tebligat Kanunu'na uygun biçimde mahkemenin gerekçeli kararı ile davalı ... temsilcisinin temyiz dilekçesinin tebliğ edilmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 15.05.2018 gününde oybirliğiyle karar verildi.
