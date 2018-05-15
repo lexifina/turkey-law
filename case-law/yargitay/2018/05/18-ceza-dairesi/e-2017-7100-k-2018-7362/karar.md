@@ -1,0 +1,16 @@
+18. Ceza Dairesi 2017/7100 E. , 2018/7362 K.
+
+"İçtihat Metni"
+KARAR
+
+Hakaret ve tehdit suçlarından sanık ...’in, 5237 sayılı Türk Ceza Kanunu'nun 125/1, 106/1-2.cümle, 52/1 ve 62/1.(iki kez) maddeleri gereğince 1.800 Türk lirası(iki kez) adli para cezaları ile cezalandırılmasına dair İstanbul Anadolu 71. Asliye Ceza Mahkemesinin 10/03/2015 tarihli ve 2014/84 esas, 2015/52 sayılı kararının, Adalet Bakanlığınca yasa yararına bozulmasının istenmesi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nın 06/11/2017 gün ve 2017/61305 sayılı tebliğnamesiyle, dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında; “ 5271 sayılı Ceza Muhakemesi Kanunu'nun 195. maddesindeki istisnai durumlar dışında sanığın savunması alınmadan mahkûmiyet hükmü kurulmasının mümkün olmadığı gözetilmeden, sanığın savunması alınmadan savunma hakkı kısıtlanmak suretiyle yazılı şekilde karar verilmesinde isabet görülmemiştir.” denilmektedir.
+Hukuksal Değerlendirme:
+5271 sayılı CMK’nın 191. maddesinde duruşmaya başlanmasına ilişkin kurallar ile sanığın sorgusunun nasıl icra edileceğine ilişkin hükümlere yer verilmiş, anılan Kanunun 193/1. maddesinde ise, kanunun ayrık tuttuğu haller saklı kalmak üzere, hazır bulunmayan sanık hakkında duruşma yapılamayacağı belirtilmiştir. Kanunun ayrık tuttuğu hallere ise 5271 sayılı Kanun’un 193/2 ve 195. maddelerinde yer verilmiştir.
+CMK’nın 195. maddesinde, suçun yalnız veya birlikte adli para cezasını veya müsadereyi gerektirmesi halinde, sanık gelmese de duruşma yapılabilecektir, ancak maddenin uygulanabilmesi için iki koşulun bir arada bulunması gerekmektedir. Bunlardan ilki, suçun yaptırımın adli para cezası veya müsadereden ibaret bulunması, ikinci koşul ise, sanığa gönderilecek davetiyeye gelmese de duruşmanın yapılacağı ihtarının yazılmış olmasıdır.
+193. maddenin 2. fıkrasında ise, “Sanık hakkında, toplanan delillere göre mahkûmiyet dışında bir karar verilmesi gerektiği kanısına varılırsa, sorgusu yapılmamış olsa da dava yokluğunda bitirilebilir” hükmüne yer verilmiştir. Bu hükümler yüz yüze yargılama ilkesinin istisnasını oluşturmakta ise de, somut olayda uygulanma imkanı bulunmamaktadır.
+İncelenen somut olayda; hakaret ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında, savunmasının alınması için hakkında yakalama kararı çıkarıldığı, yakalama kararının infazı beklenmeksizin, 10/03/2015 tarihli oturumda yargılamaya devam edilerek CMK’nın 193/1. maddesinde yazılı olup, savunma hakkı yanında yargılama yönteminin temel ilkelerinden olan “doğrudan doğruyalık/vasıtasızlık ve yüzyüzelik” ilkelerinin gerçekleştirilmesi amaçlarına da yönelik bulunan; "hazır bulunmayan sanık hakkında duruşma yapılamaz" hükmüne uyulmayarak, mahkumiyet hükmü kurulması, hukuka uygun bulunmamıştır.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+1-Hakaret ve tehdit suçlarından sanık ... hakkında, İstanbul Anadolu 71. Asliye Ceza Mahkemesinin 10/03/2015 tarihli ve 2014/84 esas, 2015/52 sayılı kararının, 5271 sayılı CMK’nın 309. maddesi uyarınca BOZULMASINA,
+2- Bozma kararı doğrultusunda, anılan Kanun maddesinin 4/b fıkrası uyarınca yeniden yargılama yapılmak üzere dosyanın mahkemesine iadesine, dosyanın Yüksek Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 15/05/2018 tarihinde oy birliğiyle karar verildi.
