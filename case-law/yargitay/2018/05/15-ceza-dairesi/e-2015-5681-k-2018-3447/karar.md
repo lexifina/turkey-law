@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/5681 E. , 2018/3447 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan ...'ün psikolojik rahatsızlığının bulunduğu, suç tarihlerinde sanığın yanında çalıştığı, sanığın katılan ...'in rahatsızlığından faydalanarak ... adına 18/10/2010 tarihinde...Bankasından 5.000 TL tüketici kredisi çektirdiği, 27/08/2010 tarihinde ise ...'tan kredi kartı çıkarttırdığı ve kendisine aldığı, bu suretle bankaca tahsis edilmemesi gereken bir kredinin açılmasını sağlamak amacıyla dolandırıcılık ve özel belgede sahtecilik suçlarını işlediğinin iddia olunduğu olayda;
+Banka sözleşmelerindeki müşteri imzalarının katılan ...'e ait olmadığının tespit edilmesi nedeniyle, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, ... adına...'tan çıkarılan kredi kartına ait ekstrelerin dosya arasına alınması ve yapılan harcamalar incelenerek bu harcamaların sanığın işyeri olan ... Mimarlık ile irtibatının olup olmadığının tespit edilmesi; dosya arasında bulunan ...'a ait 21/03/2011 tarihli müşteri hesap özetinden 06/09/2010 ve 21/10/2010 tarihlerinde telefon bankacılığı ile ... nolu hesaba havale işlemleri yapıldığı anlaşıldığından, bu hesabın ait olduğu kişi tespit edilerek sanıkla bir bağlantısının olup olmadığının araştırılması; ayrıca ...'e dosya arasında bulunan doktor raporlarından bipolar duygu durum bozukluğu tanısı konulduğu anlaşıldığından, ...'ün suç tarihlerinde yaptığı işlemlerin hukuki anlam ve sonuçlarını algılama yeteneğinin bulunup bulunmadığı hususunda rapor aldırılması ve toplanan tüm delillerin sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1.
+maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 15/05/2018 tarihinde oybirliğiyle karar verildi.
