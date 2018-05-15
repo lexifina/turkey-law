@@ -1,0 +1,8 @@
+10. Hukuk Dairesi 2018/2465 E. , 2018/4747 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında ... 2. İş Mahkemesinin 13.01.2015 günlü ve 2013/603 E. - 2015/1 K. sayılı davanın Kısmen kabulüne ilişkin kararının, Dairemizin 24.10.2017 tarih ve 2015/8844 - 2017/7236 sayılı ilamı ile bozulmasına karar verilmiştir.
+Davacı adına Av. ... tarafından, kararın düzeltilmesi istemiyle başvurulması üzerine, ... 2. İş Mahkemesi 20.12.2017 tarihli ek karar ile talebin reddine ilişkin karar vermiş, verilen bu karar temyiz edilmiş olmakla, dosya incelendi, gereği konuşulup düşünüldü.
+Hukuk Usulü Muhakemeleri Kanunu’nun 440 ve devam eden maddelerinde yer alan düzenlemeler itibariyle karar düzeltme (Tashihi Karar) istemi Yargıtay’ın (temyiz incelemesi sonucunda vermiş olduğu bazı) kararlarına karşı tanınmış bir kanun yolu olup, karar düzeltme talebi, bu kararı vermiş olan Yargıtay Dairesinde incelenip karara bağlanması gerekirken, yerel mahkemenin Yargıtay’ın yerine geçerek karar düzeltme isteminin reddine karar vermiş olması, usul ve yasaya aykırıdır.
+Açıklanan nedenlerle mahkemenin 20.12.2017 tarihli ek kararının bozularak ortadan kaldırılmasına ve işin esastan incelenmesinde;
+Davacı avukatı tarafından karar düzeltme talep edilmiş ise de, Dairemizin kararında maddi hata bulunmamaktadır. 5521 sayılı İş Mahkemeleri Kanunu’nun 8. maddesinin son fıkrası hükmüne göre İş Mahkemelerinden verilen kararlara karşı karar düzeltme yoluna başvurulamaz. Bu bakımdan davacı avukatının karar düzeltme başvurusunun reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 15/05/2018 gününde oybirliğiyle karar verildi.
