@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2017/28772 E. , 2018/9311 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 29/03/2017 gün ve 2017/1019Esas - 2017/9524 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davada; mahkemece davanın kabulüne dair verilen karar Dairemizce Bozulmuş; taraf vekillerince süresi içinde karar düzeltme isteminde bulunulmuştır.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre davacı idarenin tüm, davalı vekilinin aşağıdaki bent kapsamı dışında kalan sair karar düzeltme istekleri HUMK’nun 440.maddesinde yazılı nedenlerden hiç birisine uymadığından yerinde değildir. Ancak;
+Yerel mahkeme kararı düzeltilerek onanırken, maddi hata sonucu (Kuru tarım arazisi niteliğindeki taşınmazın değeri belirlenirken Dairemizin yerleşmiş uygulamalarına göre % 5 oranında kapitalizasyon faizi uygulanması gerekirken, bu oranın % 6 olarak kabulü ile az bedel tespiti ) yerine (Kuru tarım arazisi niteliğindeki taşınmazın değeri belirlenirken Dairemizin yerleşmiş uygulamalarına göre % 5 oranında kapitalizasyon faizi uygulanması gerekirken, bu oranın % 4 olarak kabulü ile fazla bedel tespiti) ibaresi yazılarak düzeltme yapıldığı, bu kez yapılan inceleme anlaşılmakla, Dairemizin 29.03.2017 tarih ve 2017/1019 Esas- 2017/9524 K. sayılı kararının kaldırılmasına karar verildikten sonra yapılan incelemede,
+Dava, 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arazi niteliğindeki ... ilçesi ... Köyü 110 ada 37 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden, davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle; davacı idare vekilinin temyiz itirazları yerinde değildir.
+Davalılar vekilinin temyiz itirazlarına gelince;
+Taşınmazın kuru tarım arazisi niteliği, konumu ve yüzölçümü dikkate alındığında değeri belirlenirken kapitalizasyon faiz oranının % 5 uygulanması gerekirken, bu oranın % 6 kabulü ile az bedel tespiti,
+Doğru görülmemiştir.
+Davalılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davacı idareden peşin alınan harçların istenildiğinde iadesine, davalılardan peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine, temyize başvurma harcının Hazineye irad kaydedilmesine, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 315,00-TL. para cezasının davacı idareden alınarak Maliye Hazinesine gelir kaydedilmesine,15/05/2018 gününde oybirliğiyle karar verildi.
