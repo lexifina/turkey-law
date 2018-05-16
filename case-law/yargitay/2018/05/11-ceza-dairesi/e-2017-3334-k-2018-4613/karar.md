@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/3334 E. , 2018/4613 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında, katılan ... adına sahte senet düzenleyip kullanmak suretiyle resmi belgede sahtecilik suçunu işlediği iddiasıyla açılan kamu davasında; UYAP kayıtları üzerinden yapılan araştırmada, sanığın benzer nitelikteki fiilleri nedeniyle mahkûmiyetine karar verilip, temyiz aşamasında olan kamu davaları bulunduğunun anlaşılması karşısında; ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.04.2014 gün ve 2013/11-397-2014/202 sayılı kararında açıklandığı üzere, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve fiil tarihleri de dikkate alınarak; mükerrer yargılamanın önlenmesi ve zincirleme suç hükümlerinin değerlendirilmesi bakımından, sanık hakkında benzer eylemlerden açılan tüm dava dosyaları getirtilip incelenerek, mümkünse davaların birleştirilmesi, değilse bu davayı ilgilendiren belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması, sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+2- Kabule göre de; hükümden sonra 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08/10/2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 16.05.2018 tarihinde oybirliği ile karar verildi.
