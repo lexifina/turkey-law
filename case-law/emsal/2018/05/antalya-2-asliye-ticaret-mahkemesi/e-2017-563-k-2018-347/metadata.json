@@ -1,0 +1,14 @@
+{
+  "court": "Antalya 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Antalya 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/563",
+  "karar_no": "2018/347",
+  "decision_date": "2018-05-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=681642700",
+  "source_id": "681642700",
+  "source_sha256": "5f45808ec30b35f02a04053ee645b0d6a5bee5b83396b2b0b7c16981c7aa815b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:681642700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
