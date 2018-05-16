@@ -1,0 +1,24 @@
+1. Hukuk Dairesi 2015/11558 E. , 2018/10240 K.
+
+"İçtihat Metni"....
+
+Taraflar arasında görülen tapu iptal ve tescil davası sonunda, yerel mahkemece davanın reddine ilişkin olarak verilen karar davacı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi Hande Bozuklu'nun raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, hile hukuksal nedenine dayalı tapu iptal ve tescil isteğine ilişkindir.
+Davacı, maliki olduğu 66 ada 33 parsel sayılı taşınmazını 24/06/2008 tarihinde davalı kızına ölünceye kadar bakması kaydıyla temlik ettiğini, ancak davalı kızının ilgilenmediğini ileri sürerek dava konusu taşınmazların davalı adına olan tapu kaydının iptali ile adına tesciline karar verilmesini istemiştir.
+Davalı, dava konusu taşınmazın bağışlandığını, zamanaşamı yönünden davanın reddedilmesi gerektiğini, davacının ilk eşi öldükten sonra tekrar evlenmek istediğini, bu sebeple maliki olduğu taşınmazları kendisine ve diğer kardeşi Remzi'ye bağışladığını belirterek davanın reddini savunmuştur.
+Mahkemece, iddianın kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Davacının 66 ada 3 parsel sayılı taşınmazını 24.06.2008 tarihinde intifa hakkı üzerinde kalacak şekilde çıplak mülkiyetini davalıya satış suretiyle temlik ettiği kayden sabittir.
+Bilindiği üzere, "hile"(aldatma); genel olarak bir kimseyi irade beyanında bulunmaya, özellikle sözleşme yapmaya sevk etmek için onda kasten hatalı bir kanı uyandırmak veya esasen var olan hatalı bir kanıyı koruma yahut devamını sağlamak şeklinde tanımlanır. Hatada yanılma, hilede ise yanıltma söz konusudur. 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 36/1. maddesinde açıklandığı gibi; taraflardan biri diğer tarafın kasıtlı aldatmasıyla
+./..
+
+sözleşme yapmaya yöneltilmişse, yanılma(hata) esaslı olmasa bile aldatılan taraf için sözleşme bağlayıcı sayılamaz. Değinilen koşulların varlığı halinde aldatılan taraf hakkını kullanmak suretiyle hukuki ilişkiyi geçmişe etkili (makable şamil) olarak ortadan kaldırabilir ve verdiği şeyi geri isteyebilir.
+Diğer taraftan, sözleşmenin konusu, niteliği ve ödenecek miktar gibi hususlarda dikkatsizliği veya bilgisizliği sonucu gerçek iradesine uymayan beyanda bulunmak suretiyle esaslı hataya düşen tarafın sözleşme ile bağlı sayılamayacağı kuşkusuzdur. Hemen belirtmek gerekir ki, 6098 sayılı Türk Borçlar Kanunu'nda esaslı hatanın (yanılmanın) tanımı yapılmamış, 31 ve 32. maddelerde sınırlayıcı olmamak üzere örnekler gösterilmiştir. Kısaca, iç irade ile açıklanan irade arasındaki bilmeyerek yapılan uyumsuzluk olarak tanımlanan hatanın(yanılmanın) esaslı kabul edilebilmesi için uygulamada ve bilimsel alanda ortaklaşa benimsendiği gibi, girişilen taahhüdün başlıca sebebini teşkil etmesi, daha açık söyleyişle hem yanılgıya düşen taraf yönünden(sübjektif unsur) hem de iş hayatındaki dürüstlük kuralları (objektif unsur) açısından hataya düşülmese idi böyle bir sözleşmenin hiç veya açıklanan biçimde yapılmayacağının ispatlanması zorunludur.
+Bu koşulların varlığı halinde hataya düşen taraf, isterse iptal hakkını kullanmak suretiyle hukuki ilişkiyi geçmişe etkili (makable şamil) olarak ortadan kaldırılabilir ve verdiği şeyi geri isteyebilir. Yeter ki hatanın ileri sürülmesi TBK'nın 35. ve 4721 sayılı Türk Medeni Kanunu'nun(TMK) 2. maddesinde hükme bağlanan dürüstlük kuralına aykırı olmasın.
+Hemen belirtmek gerekir ki, sözleşme yapılırken hataya düşen tarafın kusurlu bulunması sözleşmenin iptaline engel değildir. Ne var ki, TBK'nın 35. maddesinde öngörüldüğü gibi hatayı bilmeyen veya bilecek durumda bulunmayan ve kusursuz olan karşı tarafın menfi, gerektiğinde müspet zararının ödenmesi gerekir.
+Öte yandan, hile ve hata her türlü delille ispat edilebileceği gibi iptal hakkının kullanılması hiçbir şekle bağlı değildir. Hile ve hatanın öğrenildiği tarihten itibaren bir yıllık hak düşürücü süre içerisinde, sözleşmenin karşı tarafına yöneltilecek tek taraflı bir irade açıklaması ile bildirilebileceği gibi def'i veya dava yoluyla da kullanılabilir.
+Somut olaya gelince; tarafların tanık deliline dayandığı ve tanık isimlerini bildirdikleri halde tanıkların dinlenmediği anlaşılmaktadır. Oysa ki yukarıda da değinildiği üzere hile iddiasının tanık dahil her türlü delille ispat edilmesi mümkündür.
+Hal böyle olunca; öncelikle davanın hak düşürücü süre içerinde açılıp açılmadığının tespit edilmesi, süresi içinde açıldığının saptanması halinde tarafların bildirdiği tüm deliller toplanarak yukarıda değinilen ilkeler çerçevesinde değerlendirilmesi ve sonucuna göre bir karar verilmesi gerekirken, noksan araştırma ve inceleme ile yetinilip yazılı biçimde hüküm kurulması isabetsizdir.
+Davacının yerinde bulunan temyiz itirazlarının kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 16.05.2018 tarihinde oybirliğiyle karar verildi.
