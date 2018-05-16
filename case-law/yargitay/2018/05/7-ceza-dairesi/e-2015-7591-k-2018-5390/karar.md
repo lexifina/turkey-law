@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/7591 E. , 2018/5390 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Temyiz incelemesine konu dairemizin 2015/7591 Esas sayılı dosyasında suç tarihinin 14.04.2012, İddianame düzenleme tarihinin ise 03.05.2012 olduğu, Uyap sisteminden yapılan sorgulamaya göre hakkında Konya 1. Asliye Ceza Mahkemesi'nin E.2012/1081 - K.2013/820 sayılı dosyası üzerinden yargılaması yapılıp temyizin reddi kararı ile kesinleştiği anlaşılan dosyanın suç tarihinin 22.04.2012, İddianame düzenleme tarihinin ise 04.07.2012 olduğu anlaşılmakla;
+Sanığın anılan dosyadaki eylemi ile temyiz incelemesine konu dava dosyasındaki eyleminin benzer suç vasfına yönelik olduğu gözetilerek, Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarih ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özelliklerin birlikte değerlendirilmesiyle eylemin TCK.nun 43. maddesi kapsamında kalıp kalmadığının belirlenmesi için sanık hakkındaki kesinleşmiş olan dosya celbedilip incelendikten, varsa benzer dosyalarda araştırılıp tespit edildikten sonra sanığın bu eylemleri bir suç işleme kararının icrası kapsamında işleyip işlemediği ve hakkında 5237 sayılı TCK.nun 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanıp uygulanmayacağı hususu tartışılarak bir karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık ...'nın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 16.05.2018 günü oybirliği ile karar verildi.
