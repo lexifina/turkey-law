@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/513 E. , 2018/1092 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki “kıymet takdirine itiraz ve şikâyet” istemi hakkında, bozma üzerine direnme yoluyla İstanbul 9. İcra (Hukuk) Mahkemesince verilen 29.05.2014 gün ve 2014/406 E., 2014/520 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 19.04.2017 gün ve 2017/12-705 Esas, 2017/832 Karar sayılı kararın, karar düzeltme yoluyla incelenmesi şikâyet olunan .... vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440’ıncı maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 9,4 TL harcın karar düzeltme talep edenden alınmasına, 16.05.2018 gününde oy birliği ile kesin olarak karar verildi.
