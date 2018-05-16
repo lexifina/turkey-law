@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2017/15278 E. , 2018/8981 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Oluşa,tüm dosya kapsamına ve mahkemnin kabulüne göre; suç tarihinde eşi ile ayrı yaşayan ve kendisi ile birlikte kalan iki çocuğundan 11 yaşındaki mağdur ...'u akşam 20.00 sıralarında geldiğinde evde bulamayan, kaygı duyan, bir saat kadar internet kafelerde dolaşarak ...'u bulan ve oluşan kaygının yarattığı öfkeyle patolojik bulgu oluşmayacak şekilde darp eden sanık hakkında TCK'nin 29. maddesi gereğince haksız tahrik hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+2)Mahkum olduğu hapis cezasının tekrar suç işlemeyeceği hususunda mahkemede olumlu kanaat oluştuğundan bahisle TCK'nin 51. maddesi gereğince ertelenmesine karar verilen sanığın suçu işlediği tarihin 6545 sayılı Kanunun yürürlük tarihinden önce olduğu, adli sicil belgesinde hükmün açıklanmasının geri bırakılmasına ilişkin kaydın olduğu, bu kaydın yeniden hükmün açıklanmasının geri bırakılmasına engel teşkil etmeyeceği, 5271 sayılı CMK'nin 231/5. maddesinin uygulanmasını kabul ettiği gözönüne alındığında, 5271 sayılı CMK'nin 231/6. maddesindeki diğer şartlar açısından da değerlendirme yapılıp sonucuna göre sanık hakkında hükmün açıklanmasının geri bırakılması kurumunun uygulanıp uygulanmayacağına karar verilmesi gerekirken “5271 sayılı CMK’nin 231/8 (ikinci cümle) maddesi gereğince açıklanmasının geri bırakılmasına yer olmadığına” şeklindeki yetersiz gerekçe ile CMK'nin 231/5. maddesindeki hükmün açıklanmasının geri bırakılmasının uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 16.05.2018 gününde oy birliğiyle karar verildi.
