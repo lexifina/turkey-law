@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/17731 E. , 2018/5433 K.
+
+"İçtihat Metni" Suç işlemek amacıyla kurulan örgüte üye olma suçundan sanık ... hakkında 21.05.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine TCK.nun 220/2. madde ve fıkrası uyarınca hükümlülüğüne dair; ANTALYA 1. Ağır Ceza Mahkemesinin 03.10.2016 gün ve 2016/248 esas, 2016/262 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 16.05.2018 gününde oybirliğiyle karar verildi.
