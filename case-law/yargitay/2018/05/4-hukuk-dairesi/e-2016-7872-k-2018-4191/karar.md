@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/7872 E. , 2018/4191 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 01/12/2010 gününde verilen dilekçe ile 2330 sayılı Kanun'dan kaynaklanan rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 03/03/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili ile davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davalılardan ... ve ... dava tarihi itibarıyla reşit olmalarına rağmen dava, adı geçen davalıların velileri tarafından vekaletname verilen Av. ... tarafından yürütülmüştür. Dosya kapsamında davalılar ... ve ... tarafından asaleten verilen vekaletname de bulunmamaktadır. Şu durumda; adı geçen davalılar tarafından kararı temyiz eden Av. ...'a asaleten verilmiş vekaletnamenin dosya arasına alınması, aksi halde gerekçeli kararın ve davacı vekilinin temyiz dilekçesinin adı geçen davalılara usulüne uygun tebliğ edilip temyiz süresi beklenildikten sonra temyiz incelemesi yapılmak üzere Yargıtay'a yeniden gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay'a yeniden gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 16/05/2018 gününde oybirliğiyle karar verildi.
