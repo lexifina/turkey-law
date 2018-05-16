@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2018/3529 E. , 2018/4615 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında resmi belgede sahtecilik suçundan açılan kamu davasında, UYAP ortamında yapılan araştırmaya göre, sanığın benzer nitelikteki fiilleri nedeniyle, derdest, mahkumiyetine karar verilip onanmış veya temyiz süreci devam eden davalarının bulunduğu anlaşılmakla; ayrıntıları Yargıtay Ceza Genel Kurulu'nun 22.04.2014 tarih ve 2013/11-397-2014/202 sayılı kararında da açıklandığı üzere, belgelerde sahtecilik suçunun hukuki konusunun kamu güveni olduğu ve fiil tarihleri de dikkate alınarak, sanığın fiillerinin her biri yenilenen kararla işlenmiş ayrı suçları mı, yoksa bir suç işleme kararının icrası kapsamında zincirleme biçimde işlenmiş tek suçu mu oluşturduğunun değerlendirilmesi açısından; UYAP ortamından ve sair surette tespit edilebilecek benzer suçlara ilişkin davalar araştırılarak, mümkünse mevcut dava ile birleştirilmesi, aksi halde özetlerinin duruşma tutanağına geçirilip, bu davayı ilgilendiren belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması, zincirleme suç hükümlerinin uygulanma olanağının bulunup bulunmadığının tartışılması; kesinleşmiş hükmün zincirleme suç kapsamında kaldığının anlaşılması halinde, tayin olunacak cezadan, kesinleşmiş önceki cezanın mahsup edilmesi gerektiği gözetilerek, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+2- Kabule göre de,
+a) Sanığın adli sicil kaydında yer alan hükmün açıklanmasının geri bırakılmasına dair kararın kesinleşme tarihinin, temyiz konusu suç tarihinden sonra olduğu gözetilmeden, hükmün açıklanması hususunda ihbarda bulunulmasına karar verilmesi,
+b) 5237 sayılı TCK’nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 16.05.2018 tarihinde oybirliği ile karar verildi.
