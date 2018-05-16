@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2015/7217 E. , 2018/5411 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarih ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerinin bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK.nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+İncelemeye konu bu dosyaya ilişkin suç tarihlerinin 02.07.2010 ve 28.08.2010 iddianame düzenleme tarihinin 08.03.2011 olduğu,
+Dairemizde aynı gün incelenen 2015/7739 Esas sırasında kayıtlı İstanbul 1. Asliye Ceza Mahkemesi'nin 2012/3329 Esas, 2013/667 Karar sayılı dosyasında suç tarihinin 07.02.2011, iddianame düzenleme tarihinin 03.05.2011 olduğu gözetilerek suç tarihlerine ve işlenen suçun niteliğine göre sanığın eylemlerinin TCK.nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyanın celp edilerek incelenmesi,gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Kabule göre ise;
+1-Sanık hakkında mahkumiyet hükmü kurulan ilk olayın suç tarihinin 02.07.2010 ve ikinci olayın suç tarihinin 28.08.2010 olduğu, her iki olay için 08.03.2011 tarihinde TCK.nun 43. maddesinde yer alan zincirleme suç hükümlerinin de uygulanarak cezalandırılması istemiyle iddianame düzenlendiği, sanığın üzerine atılı eylemlerin benzer mahiyette olduğu dikkate alınarak suç tarihlerine ve işlenen suçun niteliğine göre sanığın eylemlerinin TCK.nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturduğu gözetilmeden ve TCK.nun 43. maddesinin uygulanmamasına dair gerekçe de gösterilmeden yazılı şekilde ayrı ayrı mahkumiyet hükmü tesisi,
+2-Sanık hakkında 5237 sayılı TCK.nun 53/1. maddesinin c bendinde yer alan hak yoksunluğunun sanığın altsoyu bakımından koşullu salıverilme tarihine kadar altsoyu dışında kalan kişiler bakımından ise infaz tamamlanıncaya kadar uygulanması gerektiğinin gözetilmemesi,
+24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3-Suça konu kaçak sigaraların müsaderesine karar verilirken uygulama yeri olmayan 4733 sayılı Yasanın 8/4. maddesine atıf yapılması,
+4-Suçtan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresi'nin davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 16.05.2018 tarihinde oybirliğiyle karar verildi.
