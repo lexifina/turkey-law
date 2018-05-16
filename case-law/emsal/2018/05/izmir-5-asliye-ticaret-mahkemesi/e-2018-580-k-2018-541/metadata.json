@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/580",
+  "karar_no": "2018/541",
+  "decision_date": "2018-05-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1078466700",
+  "source_id": "1078466700",
+  "source_sha256": "9e0a2d645afe453994c53be3c234a2adfd82a92581c50ccaede3d0a3e45e8c2a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1078466700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
