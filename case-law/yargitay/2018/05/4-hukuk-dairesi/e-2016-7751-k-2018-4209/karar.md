@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/7751 E. , 2018/4209 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı Botaş Boru Hatları İle Petrol Taşıma A.Ş. vekili Avukat ... tarafından, davalı ... aleyhine 13/01/2014 gününde verilen dilekçe ile haksız eylemden kaynaklanan maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 13/04/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle uğranılan maddi zararın giderilmesi istemine ilişkindir. Mahkemece, maddi tazminat isteminin kabulüne karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı BOTAŞ vekili, hükmedilecek tazminata olay tarihinden itibaren yasal faiz işletilmesini talep etmiş, mahkemece; hükmedilen tazminata dava tarihinden itibaren faiz işletilmesine karar verilmiştir.
+Davanın dayanağı olan eylem, haksız fiil niteliğinde olduğundan, olay tarihinden itibaren faiz talep edilebilir. Dosya içeriğindeki suç tutanağına göre, olay tarihinin 29/12/2005 olduğu anlaşılmaktadır. Talep gözetilerek olay tarihinden itibaren faize hükmedilmesi gerekirken, dava tarihi olan 14/01/2014 tarihinden itibaren faize hükmedilmesi doğru değildir. Kararın bu nedenle bozulması gerekir ise de, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, mahkeme kararının 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438/7. maddesi gereğince düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz olunan kararın, yukarıda gösterilen nedenle, hüküm bölümünün 1. bendinden "...dava tarihi olan 14/01/2014 tarihinden" söz ve rakam dizisinin çıkartılarak, yerine "olay tarihi olan 29/12/2005 gününden" biçimindeki söz ve rakam dizisinin yazılmasına, kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 16/05/2018 gününde oybirliğiyle karar verildi.
