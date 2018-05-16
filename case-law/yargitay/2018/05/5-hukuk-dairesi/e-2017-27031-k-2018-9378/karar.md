@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2017/27031 E. , 2018/9378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırılan taşınmazın geri alınması davasının reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 23/03/2017 gün ve 2017/1637 Esas - 2017/8996 Karar sayılı ilama karşı davacı vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Dosyada bulunan kanıt ve belgelere, Yargıtay kararında yazılı gerekçelere göre, ... Toplu Konut Projesine ilişkin kamulaştırma kararı doğrultusunda birtakım işlemlerin yapılmış olduğu dosya ekinde yer alan belgelerden anlaşıldığına göre ,açılan davanın kamulaştırma amacına uygun tesis veya işlem yapılmış olması gerekçesiyle reddi gerekirken yanlış değerlendirme sonucu 23.maddede öngörülen bir ve beş yıllık hak düşürücü sürelerin dolmuş olması sebebiyle reddine karar verilmesi yerinde değil ise de sonucu itibarıyla doğru olan kararın onanmasına ilişkin karar düzeltme isteği HUMK'nun 440.maddesinde yazılı nedenlerden hiçbirine uymadığından REDDİNE, peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 315,00-TL. para cezasının karar düzeltme isteyenden alınarak Maliye Hazinesine gelir kaydedilmesine, 16/05/2018 gününde oybirliğiyle karar verildi.
