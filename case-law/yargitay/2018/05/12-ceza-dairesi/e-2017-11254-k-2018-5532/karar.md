@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/11254 E. , 2018/5532 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 179/3-2, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan Bozdoğan Sulh Ceza Mahkemesi’nin 02/02/2012 tarih ve 2011/240 E. 2012/70 K. sayılı, 06/03/2012 tarihinde kesinleşmiş bulunan ilamı ile hakkında hükmün açıklanmasının geri bırakılması kararı verilip, 5 yıl denetim süresi belirlenen sanığın denetim süresi içinde 23/08/2014 tarihinde işlediği hakaret suçu nedeniyle Bozdoğan Asliye Ceza Mahkemesi’nin 11/02/2015 tarih ve 2014/382 E. 2015/70 K. sayılı ilamı ile mahkumiyetine karar verildiği ve bu hükmün 11/02/2015 tarihinde kesinleştiği, ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair dosya kendisine devredilen Bozdoğan Asliye Ceza Mahkemesi'nin 01/07/2015 tarihli ve 2015/133 Esas, 2015/339 sayılı kararını kapsayan dosya incelendi.
+İki sınır arasında temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, sanığın kasta dayalı kusurunun yoğunluğu nazara alınmak suretiyle adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği nazara alınıp, 296 promil alkollü vaziyette tek taraflı trafik kazasına sebebiyet veren sanık hakkında alt sınırdan uzaklaşılarak ceza tayin edilmesi gerektiği gözetilmeden yazılı şekilde ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın pişmanlığına ve ödeme gücü bulunmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 16/05/2018 tarihinde oybirliğiyle karar verildi.
