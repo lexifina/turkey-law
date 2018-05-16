@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2016/472 E. , 2018/6303 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Katılan ...'in yokluğunda verilen hükmün katılanın ifadesinde bildirdiği son bilinen adresine tebliğ yapılamaması üzerine katılan ...'in tebligat tarihi itibariyle güncel mernis adresi yerine katılanın eski mernis adresine 7201 sayılı Tebligat Kanunu'nun 21/2. maddesi uyarınca yapılan karar tebliği işleminin geçersiz olduğu; katılan sıfatını alabilecek surette suçtan zarar gördüğü anlaşılan şikayetçi ...'un 5271 sayılı CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, şikayetçinin sanık hakkında açılan davadan usulüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında; yokluğunda verilen kararın, şikayetçi ...'a da tebliğinin gerektiği halde, kendisine hükmün tebliğ edildiğine dair dosya içerisinde bilgi ve belgeye rastlanmadığından; gerekçeli kararın katılan ...'in güncel mernis adresine olmak üzere usulüne uygun olarak tebliğ edilmesi ve şikayetçi ...'a ise öncelikle soruşturma aşamasındaki ifadesinde bildirdiği son bilinen adresine tebliğ yapılması, bu adrese tebligat yapılamaması halinde güncel mernis adresine tebliğ yapılmak suretiyle usulüne uygun olarak tebliği ile, tebligat belgeleri ve sunmaları halinde temyiz dilekçeleri de eklenerek ve ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 16/05/2018 gününde oybirliğiyle karar verildi.
