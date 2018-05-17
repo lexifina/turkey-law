@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/11113 E. , 2018/3674 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi’nce verilen 16/04/2015 gün ve 2014/1073-2015/205 sayılı kararı onayan Daire’nin 10/05/2016 gün ve 2015/11227-2016/5274 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı banka tarafından, müvekkilince gerçekleştirilen bozuk, çökük, hasarlı, hizmet dışı kalmış mevcut atıksu ve içme suyu hatlarında komple yenileme ve rehabilitasyon işini taahhüt eden Çekdaş İnşaat Sanayi ve Ticaret Ltd. Şti.'nin taahhüdünün teminatı olmak üzere 21/07/2009 tarihli kesin teminat mektubunun düzenlenip müvekkili idareye verildiğini, davalı tarafça verilen kesin teminat mektubunun ilk talepte ödeme kaydını havi olduğunu, Kamu İhale Sözleşme Kanunu ve Tip Sözleşmenin 11.4.1. maddesi hükümlerinde mektubun iade koşullarının belirlendiğini, bu sözleşmenin 11.4.2. maddesinde de, protesto çekilmesine gerek olmaksızın paraya çevrilebileceğine ilişkin hükümler içerdiğini, davalı bankanın bu mektubu nakde çevirmemesinin hukuka aykırılık teşkil ettiğini, davalının ilk talepte nakde çevirme ve tamamen ödeme yükümlülüğü altına girdiğini ileri sürerek 364.000 TL alacağın ilk talep tarihi olan 05/09/2013 tarihinden işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davanın kabulüne dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 17/05/2018 tarihinde oybirliğiyle karar verildi.
