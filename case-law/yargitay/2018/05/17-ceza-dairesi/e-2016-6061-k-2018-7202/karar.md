@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/6061 E. , 2018/7202 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanıklar ... ve ...'nun atılı suçları işlediklerini kabul etmedikleri, sanıkların katılana ait işyerinden hırsızlık yaptıklarına dair sanıklardan ...'ın, başka soruşturmada sebebiyle beyanı alınan eşi,...'ın, sanık ...'ın kendisini Antep iline götürmek için Tokat iline geldiğinde kendisine "Niksarda bir ...bayiine hırsızlık için girdiklerini söyledi" beyanı dışında sanıkların atılı suçu işlediklerine dair kesin delil bulunmaması, sanıklardan Mehmet'in Niksar ilçesine hayatında hiç gitmediğini, sanık ...'ın diğer sanık ... ile Niksar ilçesine hiç gitmediğini savunması karşısında, sanıkların UYAP'ta bulunan ''GSM numarası sorgulama ekranından, ayrıca gerektiğinde ilgili GSM operatörlerinden sanıkların kullandığı tüm GSM numaraları tespit edilerek, sanıkların bildirdiği numaralar ve elde edilecek diğer numaralara ilişkin olarak suç tarihi, bir gün öncesi ve bir gün sonrasını kapsar şekilde aranan, arayan numaralar ile görüşme sürelerini ve baz istasyonlarını gösterir ayrıntılı HTS kayıtlarının Bilgi Teknolojileri ve İletişim Kurumu'ndan temin edilerek, sanıkların cep telefonlarının olay mahallerinden sinyal verip vermediğinin tespitinden sonra sonucuna göre, dosyadaki tüm deliller birlikte değerlendirilerek sanıkların hukuki durumunun tayin ve takdiri gerekirken eksik kovuşturma sonucu yazılı şekilde üzerlerine atılı hırsızlık, işyeri dokunulmazlığının ihlali ve mala zarar verme suçlarından mahkumiyetlerine karar verilmesi,
+Kabule görede;
+1-Sanık ......'nun tekerrüre esas alınan ilamının kesinleşme tarihinin suç tarihinden sonra olduğu, bu ilamın tekerrüre esas alınamayacağı gözetilmemesi,
+2-Sanık ...'ın tekerrüre esas alınan ilamının sanık ... ile ilgili olmayıp diğer sanık ...'na ait olduğu, tekerrüre esas mahkumiyeti bulunmayan sanık hakkında mükerrirlik uygulanması,
+3-Sanıklar hakkında T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ..., ...'nun temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 17.05.2018 tarihinde oybirliğiyle karar verildi.
