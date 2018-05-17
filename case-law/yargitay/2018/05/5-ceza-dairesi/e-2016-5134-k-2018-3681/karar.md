@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2016/5134 E. , 2018/3681 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Zamanaşımı nedeniyle düşme
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç tarihlerinde Selimpaşa Belediyesinde muhasip olarak görev yapan sanığın belediye işçileri ... ve ...'ndan fazladan mesai ücreti yazacağını bunu alıp kendisine vermelerini istemesi üzerine adı geçenlerin fazla ücreti alarak sanığa verdikleri ve işçi ücretlerine dair bordrolarda yazılı rakamlar ile ödeme hanelerine sonradan elle yazılan rakam arasında 678,35 TL fark bulunduğu iddiasıyla sanık hakkında zimmet suçundan açılan kamu davasında; sanığın işlediği iddia edilen basit zimmet suçunun cezasının üst sınırı itibariyle suç tarihinde yürürlükte olan ve lehine bulunan 765 sayılı Yasanın 102/3. maddesinde belirtilen 10 yıllık asli zamanaşımına tabi olduğu, sanığın sorgu tarihi olan 29/09/2005 ile mahkemenin karar günü arasında bu sürenin henüz gerçekleşmediği gözetilmeden yazılı şekilde eylemin dolandırıcılık suçunu oluşturduğu kabulüyle kamu davasının düşürülmesine karar verildiği, ancak söz konusu sürenin sanığın sorgu tarihi ile inceleme günü arasında gerçekleştiği anlaşıldığından, 5237 sayılı TCK'nın 7/2 ile 5320 sayılı Yasanın 8/1. maddesi de gözetilmek suretiyle hükmün CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden aynı Kanunun 322/1 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca sanık hakkında zimmet suçundan açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE,17/05/2018 tarihinde oybirliğiyle karar verildi.
