@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2016/3606 E. , 2018/5446 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan Gümrük İdaresi vekilinin temyizine göre yapılan incelemede;
+Açılan kamu davasının niteliğine göre, suç tarihinde suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin davaya katılmasına karar verilmesi hukuken geçersiz olup, hükmü temyize hak vermeyeceğinden, vaki temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 317. maddesi uyarınca REDDİNE,
+I- TAPDK vekilinin temyizine göre yapılan incelemede;
+Olay tarihinde yaya olarak seyreden sanığın elinde bulunan valizden şüphelenilmesi sonucunda açılan valiz içinde 25 karton kaçak sigara ele geçirildiği cihetle; dosya kapsamına göre sanık ve kaçak eşya konusunda mahkemece verilmiş bir arama kararı olmadığı gibi gecikmesinde sakınca olduğu gerekçesiyle Cumhuriyet Savcısı tarafından da verilmiş bir yazılı arama kararının da bulunmadığı buna göre yapılan aramanın usul ve yasaya aykırı olduğu ve ele geçen delillerin de hukuka aykırı delil niteliğinde olup, Anayasamızın 38. maddesinin 6. fıkrası da "Kanuna aykırı olarak elde edilmiş bulgular delil olarak kabul edilemez." hükmü ve yine 5271 sayılı CMK.nun 206/2-a, 217/2, 230/1. madde ve fıkraları da hukuka uygun surette elde edilen delillerin kullanılabileceğini, kanuna aykırı elde edilenlerin ise hükme esas alınamayacağı şeklinde açık düzenlemeleri karşısında, hiçbir aşamada suçlamayı kabullenmemiş olan sanık hakkında hukuka aykırı şekilde elde edilen ve kaçak olduğu anlaşılan eşyanın hükme esas alınamayacağı gözetilerek bu nedenle sanık hakkında beraat kararı verilmesi gerekirken sanıkta ele geçen 25 karton sigaranın miktar itibariyle ticari mahiyette olduğu gözetilmeksizin kişisel kullanım kapsamında olduğu şeklindeki hatalı gerekçe ile beraat kararı verilmiş ise de; neticesi itibariyle hüküm doğru olduğundan bu husus bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan TAPDK vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 17.05.2018 tarihinde oybirliğiyle karar verildi.
