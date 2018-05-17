@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/3427 E. , 2018/4697 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+I-Sanık ... hakkında sahte belge kullanmak ve defter ve belgeleri ibraz etmemek suçlarından verilen beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde:
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık ... hakkında 2006 takvim yılında sahte belge kullanmak suçundan verilen beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesine gelince;
+Sanığın 2006 takvim yılında sahte fatura kullandığı iddiasıyla açılan kamu davasının yargılaması sonucunda, her ne kadar sanığın beraatine karar verilmiş ise de; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; faturaları düzenleyen kişi ve şirket yetkilileri hakkında kamu davası açılıp açılmadığı araştırılarak, açıldığının tespiti halinde dava dosyasına intikali sağlanarak ayrıntılı özetlerinin tutanağa geçirilmesi ve bu davayı ilgilendiren bilgi ve belgelerin onaylı örneklerinin alınarak dosyaya konulması ve sanığın savunması doğrultusunda faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim ve tesellüm belgeleri, bedellerinin ödendiğine dair ticari teamüle uygun, kanıtlama yeterliliği olan banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları düzenleyen mükelleflerin yeterli mal girişi veya üretimi olup olmadığı da dikkate alınarak gerekli görülmesi halinde karşılıklı bilirkişi incelemesi yaptırılmasından sonra, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, eksik inceleme ve araştırma ile yazılı şekilde mahkûmiyet hükümleri kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17.05.2018 tarihinde oybirliği ile karar verildi.
