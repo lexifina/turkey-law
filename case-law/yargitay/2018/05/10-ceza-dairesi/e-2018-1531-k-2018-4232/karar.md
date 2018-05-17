@@ -1,0 +1,4 @@
+10. Ceza Dairesi 2018/1531 E. , 2018/4232 K.
+
+"İçtihat Metni"Adalet Bakanlığı'nın, 03/04/2018 tarihli yazısı ile sanık Aykut Altuğ hakkındaki Antalya 21. Asliye Ceza Mahkemesi’nin 03/11/2016 tarihli ve 2016/589 esas, 2016/436 sayılı kararının kanun yararına bozulmasına yönelik talebi üzerine, Yargıtay Cumhuriyet Başsavcılığı’nca 11/04/2018 tarihli yazı ekinde dosyanın Dairemize gönderildiği anlaşılmış ise de,
+Uyap sisteminde sanık ... hakkındaki Antalya 11. Asliye Ceza Mahkemesi’nin 2016/589 esas, 2016/640 sayılı kararını kapsayan dosyanın bulunduğu anlaşıldığından, kanun yararına bozulması istenilen Antalya 21. Asliye Ceza Mahkemesinin 2016/589 esas, 2016/436 sayılı kararını kapsayan dosyanın Uyap üzerinden gönderilmesi için, dosyanın Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 17.05.2018 tarihinde oybirliğiyle karar verildi.
