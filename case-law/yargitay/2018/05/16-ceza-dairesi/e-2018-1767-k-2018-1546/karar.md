@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2018/1767 E. , 2018/1546 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Anayasayı ihlal
+Hüküm : TCK'nın 309, 62/1, 53/1 ve CMUK’nın 326/son maddeleri gereğince ayrı ayrı mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+3713 sayılı Kanunun 3. maddesi gereğince mutlak terör suçu sayılan TCK'nın 309. maddesinde tanımlanan suçla ilgili hüküm kurulurken belirlenen temel cezadan sonra anılan kanunun 5/1. maddesinin uygulanması gerektiğinin gözetilmemesi sonuç ceza değişmeyeceğinden ve aleyhe temyiz olmadığından bozma nedeni yapılmamış, TCK'nın 63. maddesi uyarınca sanıkların gözaltında ve tutuklulukta geçirdiği sürenin cezasından mahsubuna karar verilmemiş olmasının ve TCK'nın 58/9. maddesi bir ceza değil, cezaya bağlı olarak uygulanacak infaz rejimi ile ilgili olup, bu konunun gerek Yargıtay Ceza Genel Kurulunun, gerekse Dairemizin yerleşik uygulamaları karşısında kazanılmış hak oluşturmayacağı da gözetilerek; sanıklar hakkında anılan maddelerin uygulanmalarının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıkların üyesi bulunduğu silahlı terör örgütünün Türkiye Cumhuriyeti Anayasasını cebir ve şiddet kullanarak değiştirme amacına yönelik olarak vahamet arz eden olayları gerçekleştirdiği, sanığın sübutu kabul olunan eylemlerinin amaç suçun işlenmesi doğrultusundaki örgütsel bağlılık ile ülke genelindeki organik bütünlüğe göre amacı gerçekleştirme tehlikesi yaratabilecek nitelikte olduğu belirlenip kovuşturma sonuçlarına uygun şekilde suçun vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya nazaran verilen hükümde bir isabetsizlik görülmemiş olduğundan sanıklar müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 17.05.2018 tarihinde oybirliğiyle karar verildi.
