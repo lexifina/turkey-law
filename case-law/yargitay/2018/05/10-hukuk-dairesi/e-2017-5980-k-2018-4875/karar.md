@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2017/5980 E. , 2018/4875 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesinden verilen 26.10.2015 günlü ve 2014/1219 E – 2015/820 Karar sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Yeniden geri çevirmeye neden olunmayacak şekilde, davacının aylık için yurda kesin dönüş şartlarının denetimine imkan verecek şekilde ...’daki sigortalılık durumunun tamamını gösterir yeni tarihli TR 4 (yurtdışı çalışma) belgesi getirtilip, dosyaya konulduktan sonra, gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine,17.05.2018 gününde oybirliğiyle karar verildi.
