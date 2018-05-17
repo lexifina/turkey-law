@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2015/9458 E. , 2018/3801 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Mağdurun olaydan hemen sonra sıcağı sıcağına alınan beyanı, tanık ...'in mağdurun beyanını destekler nitelikteki anlatımı, sanığın kısmen mağdur anlatımlarını doğrular nitelikteki savunması ile tüm dosya kapsamı birlikte değerlendirildiğinde; olay günü sanığın, alkollü bir şekilde mağdurun kullandığı ticari taksiye müşteri olarak bindiği, mağdura ...'a gideceğini söyledikten sonra yolda seyir halinde bulundukları sırada "sen beni hatırlamadın, beni bir kez daha götürmüştün, senin ismin..." dediği, mağdurun isminin ... olduğunu söylediğinde, bu sefer "sen benden 100 TL almıştın, karakola gideceğiz dediği", sanık ile mağdurun birlikte araçtan inip, dürümcüye girip çıktıktan sonra tekrar araca bindikleri, bu sefer sanığın arka koltuktan, mağdurun alnına yumruk attığı, boğazına bıçağı dayadığı ve "benim 100 TL paramı vereceksin lan seni keserim" dediği, mağdurun "bana zarar verme 100 TL'ni vereyim, bıçağı çek, cebimden 100 TL'yi çıkarıyım" diye söylediğinde, sanığın bıçağı çektiği, bunu fırsat bilen mağdurun araçtan inerek ... isimli iş yerine girerek polise haber verdiği, 3-5 dakika içinde olay yerine gelen polisler tarafından sanığın aracın yanında yakalandığı ve yapılan üst aramasında mağdurun anlatımlarında geçen bıçağın ele geçirildiğinin anlaşılması karşısında; delillerin takdirinde yanılgıya düşülerek ve sanığın atılı yağmaya teşebbüs suçunu işlediği gözetilmeden, yazılı şekilde atılı suçtan beraatine karar verilmesi,
+Bozmayı gerektirmiş, O yer Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, 17/05/2018 tarihinde oybirliğiyle karar verildi.
