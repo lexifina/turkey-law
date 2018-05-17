@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2016/3054 E. , 2018/3702 K.
+
+"İçtihat Metni"
+MAHKEMESİ : Erzincan Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle;
+Dairemizin 2016/2464 Esasında kayıtlı Erzincan Ağır Ceza Mahkemesinin 2014/232 Esas ve 2015/120 Karar sayılı dosyası ile 2016/3054 Esasında kayıtlı aynı Mahkemenin 2013/187 Esas ve 2014/90 Karar sayılı dosyası arasında suç ve sanıklar yönünden fiili ve hukuki bağlantı olduğundan birlikte ele alınarak yapılan inceleme sonunda gereği düşünüldü:
+5237 sayılı TCK'nın 40/2. maddesine göre özgü suç niteliğinde olan ve aynı Kanunun 235/2-d bendinde sayılan ihaleye katılan kişilerin fiyatı etkilemek için aralarında açık veya gizli anlaşma yapmaları suçunun ihaleye katılan ya da katılmak isteyen kişiler tarafından işlenebileceği, ihale komisyonu üyesi olan sanıkların ise bu suç bakımından sadece azmettiren veya yardım eden olarak sorumlu tutulabilecekleri nazara alınarak ihaleye katılan istekliler .....ve ....hakkında Erzincan Cumhuriyet Başsavcılığının 2006/1300 soruşturma sayılı dosyasında verilen 01/05/2006 tarihli kovuşturmaya yer olmadığına dair kararıyla ilgili olarak kanun yararına bozma yoluna gidilmesi suretiyle, anılan kararın kaldırılması ve haklarında kamu davası açılması halinde bu dava ile birleştirilmesi ve kamu görevlisi olan sanıklar hakkında resmi belgede sahtecilik suçundan da hüküm kurulması gerektiğine dair 07/10/2013 tarihli bozma ilamımız sonrasında; Dairemizin 2016/2464 Esasına kayıtlı olan aynı mahkemenin 2014/232 Esas sayılı dosyası kapsamında ihaleye katılan kişiler hakkında ihaleye fesat karıştırma ve resmi belgede sahtecilik, ihale komisyonunu oluşturan sanıklar hakkında ise resmi belgede sahtecilik suçlarından kamu davası açıldığı anlaşılmakla, aralarında hukuki ve fiili bağlantı bulunmakla CMK'nın 8 ve devamı maddeleri gereğince söz konusu dosyanın bu dosya ile birleştirilmesi gerektiğinin gözetilmemesi,
+
+Kabule göre de;
+Mahallinde keşif icrası suretiyle kiralanan taşınmazların rayiç kira bedelleri belirlenerek, sanıkların eylemleri neticesinde oluşan kamu zararı bulunup bulunmadığı hususu üzerinde durulmasından ve bu konuda bilirkişi raporu alınmasından sonra atılı ihaleye fesat karıştırma suçundan dolayı 6459 sayılı Yasayla değişik TCK'nın 235/2-a, 235/3-b maddelerindeki düzenlemeler ve zarar olmadığı kanaatine varılması halinde zamanaşımı süresi gözetilmek suretiyle sanıkların hukuki durumlarının tayin ve takdiri gerekirken eksik inceleme ve yetersiz gerekçe ile yazılı şekilde hükümler kurulması,
+Kanuna aykırı, sanıklar müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17/05/2018 tarihinde oybirliğiyle karar verildi.
