@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2018/2586 E. , 2018/6445 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Hırsızlık suçundan sanık hakkında Büyükçekmece 3. Asliye Mahkemesince verilen 26/01/2011 tarih, 2009/653 E. – 2011/114 K. sayılı ilamı ile sanığın 5237 Sayılı TCK'nın 142/2-d, 62, 53/1 ve 58/6 maddeleri gereğince 2 yıl 6 ay hapis cezası ile cezalandırılmasına karar verildiği, 06/02/2012 tarihinde sanığa tebliğ edilen hükmün, sanık tarafından 06/03/2012 günlü dilekçe ile temyizi üzerine, Mahkemece 08/03/2012 günlü ek kararla temyiz talebinin süre yönünden reddine karar verildiği, sanığın 14/03/2012 günlü dilekçesi üzerine temyiz incelemesine gönderilen dosyanın Dairemizin 16/05/2012 tarih ve 2012/17445 E.-2012/14047 K. sayılı ilamı ile ek karara yönelik temyiz talebi bulunmadığı gerekçesiyle dosyanın incelenmeksizin mahalline iadesine dair verilen karara karşı Yargıtay Cumhuriyet Başsavcılığı'nın 25/04/2018 gün ve KD-2018/25498 sayılı yazısı ile İTİRAZ kanun yoluna başvurulması üzerine, 5271 sayılı CMK'nın 6352 sayılı Kanun'un 99. maddesi ile değişik 308. maddesi uyarınca itiraz hakkında karar verilmek üzere dosya dairemize gönderilmekle yapılan incelemede;
+Yargıtay Cumhuriyet Başsavcılığının; sanığın süresi içerisinde temyiz dilekçesi verdiğinin anlaşılması karşısında, işin esasına girilerek sanık hakkında verilen mahkumiyet hükmünün onanmasına karar verilmesi yönündeki İTİRAZININ KABULÜNE ve mahkemenin 08/03/2012 tarihli temyiz talebinin reddine dair ek kararının ve Dairemizin 16/05/2012 tarih ve 2012/17445 -2012/14047 Esas - Karar sayılı iade kararının KALDIRILMASINA karar verilerek yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 17/05/2018 gününde oybirliğiyle karar verildi.
