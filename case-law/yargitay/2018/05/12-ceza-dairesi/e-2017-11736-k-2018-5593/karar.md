@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/11736 E. , 2018/5593 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 18.06.2015
+Sanık ...
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : Trafik Güvenliğini Tehlikeye Sokma Suçundan Ceza Verilmesine Yer Olmadığı
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında ceza verilmesine yer olmadığına ilişkin hüküm, mahalli Cumhuriyet Savcısı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Sanığın sevk ve idaresindeki otomobille tek yönlü cadde üzerinde ters yönde seyri sırasında, katılan idaresindeki motosiklete çarpması sonucu katılanın nitelikli şekilde yaralanmasına sebebiyet verdiği olayda, sanığın 2.32 promil alkollü olarak sevk ve idare ettiği araçla yaralamalı trafik kazasına neden olması eyleminde trafik güvenliğini tehlikeye sokma ve taksirle yaralama suçlarının oluştuğu; ancak, TCK'nın “Trafik güvenliğini tehlikeye sokma” başlıklı 179. maddesinin 3. fıkrasında alkol veya uyuşturucu madde etkisiyle emniyetli bir şekilde araç sevk ve idare edemeyecek olan kişinin araç kullanma hâlinin suç olarak düzenlendiği, anılan maddede belirtilen suçun tehlike suçu olduğu, somut olayda ise bir kişinin yaralanmış olması nedeniyle zarar suçunun oluştuğu, tehlike suçunun meydana gelen netice ile zarar suçuna dönüşmüş olması nedeniyle trafik güvenliğini tehlikeye sokma suçundan hüküm kurulmasına yer olmadığına karar verilmesi gerektiği gözetilmeden, TCK'nın 44. maddesinde düzenlenen fikri içtima hükümleri uyarınca Trafik Güvenliğini Kasten Tehlikeye Sokmak suçundan sanık hakkında ceza verilmesine yer olmadığına dair yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, trafik güvenliğini tehlikeye sokma suçundan kurulan hüküm bölümünün tümüyle çıkartılarak yerine "sanık hakkında trafik güvenliğini tehlikeye sokma suçundan hüküm verilmesine yer olmadığına" ilişkin bendin ilave edilmesi suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 17.05.2018 tarihinde oybirliğiyle karar verildi.
