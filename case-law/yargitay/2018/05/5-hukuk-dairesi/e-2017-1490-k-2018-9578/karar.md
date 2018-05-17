@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2017/1490 E. , 2018/9578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırma bedelinin tespiti ve tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 10/05/2018 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+1)Dava konusu ... ili, ... ilçesi, ... mahallesi, 68 ada 52 parsel sayılı taşınmazın değerlendirme tarihi olan 25.03.2013 tarihi itibarıyla belediyece düzenlenen imar planı içinde olup olmadığı (kesinleşmiş 1/1000 ölçekli uygulama imar planı içinde veya nazım planı içinde), bu imar planının hangi tarihte onaylandığı, kısmen imar planı içinde ise ne kadarlık bölümünün bu plan dahilinde olduğu, belediye ve mücavir alan sınırları içinde olup olmadığı, belediye ve diğer alt yapı hizmetlerinden (yol, su, elektrik, çöp toplama, kanalizasyon, aydınlatma gibi hangilerinden yararlandığı, hangilerinden yararlanmadığı tek tek ayrıntılı olarak açıklanarak) yararlanma durumu, etrafının meskûn olup olmadığı, belediye nazım imar planı içinde ise bu plandaki konumu, hangi amaçla plan kapsamına alındığı, yerleşim merkezine uzaklığı, beldenin gelişme yönünde olup olmadığı, kullanım biçimi itibarıyla iskan amacına yönelik yapılaşma olanakları vs. gibi hususlar (krokiye bağlanarak açıkça gösterilmek suretiyle) ilgili belediye başkanlığından istenildikten,
+2)Dava konusu taşınmazın değerlendirme tarihi olan 25.03.2013 günü itibariyle ... Organize Sanayi Bölgesi 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı içinde olup olmadığı ... sorulduktan,
+3)Dava konusu taşınmaz için davacı idarece düzenlenen ... Takdir Raporu dosyaya celp edildikten,
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 17/05/2018 gününde oybirliğiyle karar verildi.
