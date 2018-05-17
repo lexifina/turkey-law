@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2017/12222 E. , 2018/9038 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Anayasanın 141/3, 5271 sayılı CMK'nin 34 ve 230. maddeleri uyarınca, mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet savcısını ve herkesi inandıracak ve temyiz denetimine olanak verecek biçimde olması, Yargıtayın gerekçedeki disiplin işlemini yerine getirmesi için, kararın dayandığı tüm verilerin, bu veriler konusunda mahkemenin ulaştığı sonuçların, iddia, savunma ve tanık anlatımlarına ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması, suçun öğeleri ve kanıtlandığı kabul edilen olayların açıkça gösterilmesi gerekirken, bu ilkelere uyulmadan gerekçesiz hüküm kurulması,
+2) Mağdura ait Gaziosmanpaşa Adli Tıp Şube Müdürülüğünün 14/01/2014 tarihli raporunda kişinin sigmoid kolon kapatılması ameliyatından sonra yapılacak genel cerrahi muayenesine ait raporun gönderilmesi halinde organlardan birinin işlevinin sürekli zayıflaması yada yitirilmesi hususunda tekrar değerlendirilebileceğinin belirtilmesine karşın, bu yönde bir rapor alınmadan eksik inceleme ile yazılı şekilde hüküm kurulması,
+3) Sanık hakkında 5237 sayılı TCK'nin 86/1, 86/3-e, 87/1-d maddeleri uyarınca tayin edilen hapis cezasının TCK'nin 87/1-son maddesi uyarınca 5 yıldan az olamayacağının gözetilmemesi suretiyle eksik ceza tayini,
+4) Yargıtay Ceza Genel Kurulunun 22/10/2002 tarihli ve E.2002/4 - 238 - K.2002/367 sayılı kararı uyarınca, taraflar arasında çıkan kavgada, dosya kapsamındaki delillerden kavgaya hangi tarafın haksız hareketi ile sebebiyet verdiğinin kesin olarak belirlenememesi karşısında, sanık hakkında 5237 sayılı TCK'nin 29. maddesi uyarınca haksız tahrik hükmünün asgari oranda uygulanması gerektiğinin gözetilmemesi,
+5) 6136 sayılı Kanuna muhalefet suçundan kurulan hükümde, sanığın suç tarihi itibariyle sabıkasının olmadığı, 6136 sayılı Kanuna muhalefet suçundan maddi zararın bulunmadığı göz önüne alındığında, sanık hakkında 5271 sayılı CMK'nin 231/6-b maddesindeki koşulun oluşup oluşmadığı değerlendirilerek karar verilmesi gerektiği gözetilmeden, yasal olmayan gerekçe ile yazılı şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+6) Anayasa Mahkemesinin 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarihli ve E.2014/140-K.2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu nedenlerle 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca, CMUK’un 326/son maddesi uyarınca sanığın kazanılmış hakları saklı kalmak kaydıyla, BOZULMASINA, 17/05/2018 gününde oybirliğiyle karar verildi.
