@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/3847 E. , 2018/3619 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, görevi kötüye kullanma
+HÜKÜM : 1.Sanıklar ..., ..., ..., ... hakkında nitelikli dolandırıcılık suçundan beraat kararı
+2.Sanıklar ... ve ... hakkında görevi kötüye kullanmak suçundan beraat kararı
+
+Nitelikli dolandırıcılık suçundan sanıklar ..., ..., ..., ...'ın, görevi kötüye kullanma suçundan sanıklar ... ve ...'ın beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Böbrek rahatsızlığı nedeni ile hayatını kaybeden ...'ın sanıklar ..., ..., ... ve ... tarafından ... Devlet Hastanesi'ne götürüldüğü, ... yerine sanık ...'ın kimliğini hastanede görevli diğer sanıklar ... ve ...'e ibraz ettikleri, sanıklar ... ve ...'in hasta ile ibraz edilen kimliğin aynı kişi olup olmadığını kontrol etmekte ihmal göstermeleri sayesinde herhangi bir sosyal güvencesi olmayan ...'ın... Devlet Hastanesi'nde muayene olduğunun iddia edildiği olayda; sosyal güvencesi ve ödeme gücü bulunmayan ...'dan acil sağlık hizmet bedellerinin alınmasının mümkün olmadığı, bu nedenle kamunun herhangi bir zararından söz edilemeyeceği ve nitelikli dolandırıcılık suçunun yasal unsurlarının somut olayda oluşmayacağı gerekçesi ile sanıklar ..., ..., ... ve ...'ın somut olayda unsurları gerçekleşmeyen nitelikli dolandırıcılık suçundan; sanıklar ... ile ...'ın ise hastayı görmedikleri gibi, sanık ...'ın sanıklar ... ve ...'ın yanına gelip kimliğini ibraz etmesi, Kamu Hastaneleri Birliği Genel Sekreterliği'nin yazısında acil servislerde kimlik doğrulatma zorunluluğunun bulunmadığının bildirilmesi karşısında sanıklar ... ve ...'ın unsurarı oluşmayan görevi kötüye kullanma suçlarından beraatlerine ilişkin hükümlerde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 17/05/2018 tarihinde oybirliği ile karar verildi.
