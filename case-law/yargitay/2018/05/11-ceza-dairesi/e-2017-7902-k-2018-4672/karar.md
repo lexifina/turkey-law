@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/7902 E. , 2018/4672 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+... Alkollü ve Alkolsüz İçecekler Gıda Med. İth. Ihr. San. Tic. Ltd.Şti.'nin yetkilisi olan sanığın, vergi incelemesine esas olmak üzere kendisinden istenilen 2009 takvim yılına ait defter ve belgeleri yasal süresi içerisinde ibraz etmeyerek defter ve belge ibraz etmeme suçunu işlediği iddiasıyla hakkında kamu davası açıldığı; UYAP üzerinden yapılan sorgulamada Dairemiz 2016/6776 Esasına kayıtlı Ankara 9. Asliye Ceza Mahkemesi'nin 2012/242 Esas, 2014/34 Karar sayılı dosyasında sanığın aynı şirkete ilişkin 2009 ve 2010 takvim yıllarına ait defter ve belgeleri ibraz etmeme ile 2009 ve 2010 takvim yıllarında sahte fatura düzenlemek suçlarından yargılandığı ve her iki suçtan mahkumiyetine karar verildiği anlaşılmakla, mükerrer yargılama olup olmadığının tespiti için bu dosya ile mümkünse mevcut dosyasının birleştirilmesi, mümkün olmadığı takdirde dava dosyasının getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesinden sonra, aynı takvim yılı/yıllarına ait defter ve belgelerin birden fazla kez ibrazının istenilmesi halinde yapılan ilk tebliğ ile suçun oluşacağı, ikinci kez istenmesi üzerine ibraz edilmemesinin ikinci bir suç oluşturmayacağı hususu da gözetilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 17.05.2018 tarihinde oybirliği ile karar verildi.
