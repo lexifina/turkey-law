@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/10729 E. , 2018/5628 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 65/1, 5237 sayılı TCK'nın 62, 53/1, 58/6. maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında suç tarihinin gösterilmemesi, mahallinde düzeltilebilir eksiklik olarak kabul edilmiştir.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, kaçak yapı inşa etmediğine, lehe hükümlerin uygulanmadığına, silinme koşulları oluşmuş bir sabıka kaydı nedeniyle tekerrür hükümlerinin uygulandığına ilişkin sair temyiz itirazlarının reddine, ancak;
+1- Tekerrüre esas sabıkası bulunması nedeniyle sanık hakkında 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilirken, hangi mahkeme ilamının tekerrüre esas alındığının ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanacağının hükümde gösterilmemesi,
+2- Bir tam gün karşılığı takdir edilen adli para cezasının miktarı belirlenirken uygulanan kanun maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine muhalefet edilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının dördüncü paragrafının başına, “5237 sayılı TCK'nın 52/2. maddesi uyarınca” ibaresinin eklenmesi; altıncı paragrafı hükümden çıkarılarak yerine, “Sanığa ait adli sicil kaydındaki İstanbul 13. Ağır Ceza Mahkemesinin 14/02/2006 tarihli ve 2003/248 Esas, 2006/27 Karar sayılı ilamı ile uyuşturucu veya uyarıcı madde imal ve ticareti suçundan hükmedilen 4 yıl 2 ay hapis cezası tekerrüre esas olduğundan, sanık hakkında hükmolunan hapis cezasının, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” paragrafının eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 17/05/2018 tarihinde oybirliğiyle karar verildi.
