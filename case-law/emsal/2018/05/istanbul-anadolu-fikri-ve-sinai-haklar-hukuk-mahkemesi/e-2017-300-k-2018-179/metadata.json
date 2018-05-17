@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu Fikrî ve Sınaî Haklar Hukuk Mahkemesi",
+  "esas_no": "2017/300",
+  "karar_no": "2018/179",
+  "decision_date": "2018-05-17",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=416591300",
+  "source_id": "416591300",
+  "source_sha256": "404e353fa0465aec9ee9c95f03615c2b0b2b7fbcd7ded1f0aa50d03a9c2c41cc",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:416591300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
