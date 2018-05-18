@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2016/11476 E. , 2018/5460 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki vasiyetnamenin iptali, olmadığı taktirde tenkis davasının mahkemece yapılan yargılaması sonucunda, davanın vasiyetnamenin iptali istemi yönünden kabulüne dair verilen hüküm, davalı vekili tarafından duruşma istemli olarak temyiz edilmekle; duruşma günü olarak belirlenen 10.04.2018 tarihinde davalı asil ... ve vekili Av.... ile davacı vekili Av....'in sözlü açıklamaları dinlendikten sonra işin daha derinlemesine incelenmesi ve bu konuda bir araştırma yapılması gerektiği heyetçe zorunlu görüldüğünden, Yargıtay Kanununun 24/1 ve Yargıtay İç Yönetmeliğinin 21/3 maddeleri uyarınca görüşmenin 18.05.2018 günü saat 09.00'a bırakılması uygun görüldü.Belirli gün ve saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 1.630 TL Yargıtay duruşması vekalet ücretinin davalıdan alınıp davacıya verilmesine, 6.70 TL bakiye temyiz harcının temyiz edene yükletilmesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 18.05.2018 tarihinde oybirliğiyle karar verildi.
