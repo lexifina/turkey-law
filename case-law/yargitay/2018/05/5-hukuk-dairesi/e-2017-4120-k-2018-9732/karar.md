@@ -1,0 +1,5 @@
+5. Hukuk Dairesi 2017/4120 E. , 2018/9732 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Yapılan incelemede; 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davada mahkemece davanın kabulüne dair verilen kararı, taraf temyizi üzerine .... Hukuk Dairesinin 07.10.2015 gün, 2015/11796-13813 Esas/Karar, sayılı ilamı ile onanmıştır. Mahal mahkemesince incelemesinin yapılması için Dairemize gönderilmiş ise de, dava dosyasının temyiz incelemesinin yapıldığı, Yargıtay İlamının taraflara tebliği ve tarafların karar düzeltme isteminde bulunup bulunmadığı dosya kapsamından anlaşılamadığından, Yargıtay İlamının taraflara tebliği yapılmış ve taraflarca karar düzeltme isteminde bulunulmuş ise buna ilişkin tebligat parçalarının, karar düzeltme dilekçelerinin dosyaya eklenmesinden sonra oluşacak duruma göre Dairemize gönderilmek üzere mahal mahkemesine İADESİNE, 21/05/2018 gününde oybirliğiyle karar verildi.
