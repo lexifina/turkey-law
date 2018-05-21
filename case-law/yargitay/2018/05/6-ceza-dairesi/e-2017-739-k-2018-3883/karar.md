@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2017/739 E. , 2018/3883 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay 4.Ceza Dairesinin 04/01/2017 tarihli görevsizlik kararı ile Dairemize gönderilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+I-Sanık ... hakkında, mağdur ...'a yönelik tehdit suçundan 5237 sayılı TCK'nın 106/1, 43/1, 62 ve 53. maddeleri gereği sonuç ceza olarak verilen 6 ay 7 gün hapis cezasının ve 5271 sayılı CMK'nın 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair verilen kararın, 08.06.2010 tarihihinde kesinleştiği, sanığın denetim süresi içerisinde kasıtlı yeni bir suç işlemesi nedeniyle Denizli 1. Sulh Ceza Mahkemesinin 03.04.2012 gün 2009/668 Esas, 2010/308 Karar sayılı 5271 sayılı CMK.nın 231.maddesine göre hükmün açıklanmasının geri bırakılmasına dair kararını ele alıp duruşma açtıktan sonra infaza esas bir hüküm kurulması gerektiği düşünülmeden, açıklanması geri bırakılan hükmün sonuç cezasının duruşma açılmadan açıklanmasıyla yetinilmesi,
+II-20.08.2009 tarihli iddianame anlatımına göre; mağdur ...'ın senet karşılığında borç para aldığı sanık ...'e borcunu ödemesine rağmen senedini kendisine iade etmeyip "Senin bana borcun bitmedi. Bende açık senedin var. Bana olan borcunu ödemezsen seni mafyaya veririm. Senedin üzerine istediğim rakamı yazarım. Bu rakamı bana ödemek zorundasın, seni kaldırırım" şeklinde sözlerle mağduru tehdit eden sanık ...'in eyleminin sübutu halinde 5237 sayılı TCK’nın 150/1. maddesi yollamasıyla tehdit suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve tartışmanın üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek, görevsizlik kararı verilmesi gerekirken, duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenlerle isteme uygun olarak BOZULMASINA, CMUK.nın 326. maddesi gereğince sanığın kazanılmış hakkının korunmasına, 21.05.2018 tarihinde oybirliğiyle karar verildi.
