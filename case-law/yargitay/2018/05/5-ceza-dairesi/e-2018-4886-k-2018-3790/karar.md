@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/4886 E. , 2018/3790 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütü kurma veya yönetme, silahlı terör örgütüne üye olma, kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Erzurum 4. Ağır Ceza Mahkemesiyle Ankara 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanığı ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla; davaların birlikte yürütülmesinde yarar görüldüğünden, Erzurum 4. Ağır Ceza Mahkemesinin 2018/103 Esas sayılı dava dosyası ile Ankara 2. Ağır Ceza Mahkemesinin 2017/982 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Ankara 2. Ağır Ceza Mahkemesinin 2017/982 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Ankara 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/05/2018 tarihinde oybirliğiyle karar verildi.
