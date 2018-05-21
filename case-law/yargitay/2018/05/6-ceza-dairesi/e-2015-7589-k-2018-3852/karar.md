@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2015/7589 E. , 2018/3852 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140-2015/85 sayılı iptal kararının TCK'nın 53. maddesinin uygulanması yönünden infaz aşamasında gözetilmesi olanaklı görülmekle yapılan incelemede;
+Oluşa ve dosya içeriğine göre, yakınanın kulanılmayan bir iş yerine elleri kelepçelenerek götürülüp silah zoruyla belli bir miktar parasının alınması şeklinde gelişen olayda; eylemin 765 sayılı TCK'nın 499/1 (2.cümle), 522. maddelerine uyan suçu; 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’na göre yağma suçunun yanı sıra aynı Kanun'un 109/2-3-a-b maddelerinde öngörülen kişiyi hürriyetinden yoksun kılma suçunu da oluşturduğu gözetilmeden, lehe yasa belirlenirken suçun vasıflandırılmasında yanılgıya düşülerek, yazılı şekilde uygulama yapılması; yağma suçunun, TCK’nın 149/1. maddesinin (a, c, d ve h) bentlerine aykırı biçimde, silahla, birden fazla kişi tarafından birlikte, iş yerinde ve gece vakti işlenmesine karşın, (d ve h) bendlerinin değerlendirmeye esas alınmaması karşı temyiz olmadığından bozma nedeni yapılmamış,
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, uyulan bozmaya, gerekçeye ve Hakimler Kurulunun takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Mahkemece 5271 sayılı Yasa'nın 150. maddesi uyarınca, sanıkların savunmalarını yapmak üzere zorunlu savunman görevlendirilmesi nedeniyle, savunmanlara ödenen avukatlık ücretinin, Avrupa İnsan Hakları Sözleşmesi'nin 6/3-c maddesindeki düzenlemeye açıkça aykırı biçimde, sanıklara yargılama gideri olarak yükletilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık ... ve savunmanı ile sanıklar ..., ..., ..., ... ve ... savunmanlarının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi yollamasıyla CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından "zorunlu savunman ücreti"nin alınmasına ilişkin bölümün çıkartılması suretiyle, eleştiri dışında, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.05.2018 tarihinde oybirliğiyle karar verildi.
