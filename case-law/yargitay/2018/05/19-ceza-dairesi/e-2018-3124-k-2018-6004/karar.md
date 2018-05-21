@@ -1,0 +1,14 @@
+19. Ceza Dairesi 2018/3124 E. , 2018/6004 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 298 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+298 sayılı Kanun’un 170. maddesinde, oy verme günü, oy verme müddetince, umuma açık yerlerde ispirtolu içki verenler, satanlar veya içenler veya herhangi bir suretle açık veya kapalı şişelerde ispirtolu içki satanlar veya alanların cezalandırılacağı ve aynı Kanun’un 89. maddesine göre, oy verme süresinin saat sekizden onyediye kadar geçen zaman olduğunun belirtilmesi, sanığın savunmasında, oy verme gününden bir gün önce almış olduğu iki şişe birayı oy verme günü evinde içtiğini söylemesi ve bu savunmanın aksini ispatlayacak delil ve emarenin kovuşturma dosyası içeriğinde bulunmaması karşısında, sanığın yasal unsurları oluşmayan müsnet suçtan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kabule göre de;
+1- 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile TCK'nın 75. maddesinde yapılan değişiklik sonucu 298 sayılı Kanun'un 170. maddesinde öngörülen suçun ön ödeme kapsamına alınması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+2- TCK'nın 52/4. maddesi gereğince taksitlerden birisinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilebileceğinin ve ödenmeyen adli para cezasının hapis cezasına çevrilebileceğinin ihtarı ile yetinilmesi gerekirken sonuç itibariyle hükmedilen adli para cezasının ödenmemesi halinde 28/06/2014 tarihinde Resmi Gazete'de yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile değişik 5275 sayılı Kanun’un 106/3. maddesi uyarınca infaz işlemini yapacak olan Cumhuriyet Başsavcılığınca hapis cezasına çevrilebileceği gözetilmeden, TCK'nın 52/4 maddesi yerine infaz aşamasında infaz mercii tarafından uygulama olanağı bulunan 5275 sayılı kanunun 106/3 maddesi uyarınca taksitlerden birisinin süresinde ödenmemesi halinde geri kalan kısmın tamamının tahsil edilebileceğinin ve ödenmeyen adli para cezasının hapis cezasına çevrileceğinin ihtarına karar verilerek uygulama maddesinin yanlış gösterilmesi ve buna bağlı olarak infaz aşamasındaki işlemle ilgili ihtarda bulunularak infaz yetkisinin kısıtlanması,
+Bozmayı gerektirmiş, sanık ve O Yer Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 21.05.2018 tarihinde oybirliğiyle karar verildi.
