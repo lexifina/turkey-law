@@ -1,0 +1,17 @@
+11. Hukuk Dairesi 2016/11910 E. , 2018/3745 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi’nce verilen 27/04/2016 tarih ve 2015/259-2016/355 sayılı kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı aleyhine faturaya dayalı alacağı için başlattığı icra takibine yapılan itirazın haksız olduğunu ileri sürerek itirazın iptalini ve icra inkar tazminatının tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, taraflar arasında taşıma ilişkisinin bulunduğu, her ne kadar icra takibi 4.008 Usd karşılığı TL üzerinden yapılmışsa da davacının kendi defterlerine göre 1.974 Usd alacaklı olduğu, bu tutarın takip tarihi itibariyle 4.500,72 TL'ye tekabül ettiği, davacının, davalıya hizmet verdiğinin sabit olduğu, bu hizmetinin karşılığı bir ücret isteyebileceği gerekçesiyle davanın kısmen kabulüne, takibe itirazın 4.500,72 TL üzerinden iptaline, 900,14 TL icra inkar tazminatının davalıdan tahsiline karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+1- Dava, deniz taşıma ilişkisine dayalı olarak düzenlenen demuraj faturasının ödenmemesi üzerine başlatılan icra takibine vaki itirazın iptali istemine ilişkin olup, uyuşmazlık, TTK’nın ....başlıklı beşinci kitabı kapsamında yer almaktadır.
+6102 sayılı TTK'nın 5/2. maddesi "Bir yerde asliye ticaret mahkemesi varsa, asliye hukuk mahkemesinin görevi içinde bulunan ve 4 üncü madde hükmünce ticari sayılan davalarla özel hükümler uyarınca ticaret mahkemesinde görülecek diğer işlere asliye ticaret mahkemesinde bakılır. Bir yerde ticaret davalarına bakan birden çok asliye ticaret mahkemesi varsa, iş durumunun gerekli kıldığı yerlerde Hâkimler ve Savcılar Yüksek Kurulunca, asliye ticaret mahkemelerinden biri veya birkaçı münhasıran bu Kanundan ve diğer kanunlardan doğan deniz ticaretine ve deniz sigortalarına ilişkin hukuk davalarına bakmakla görevlendirilebilir" şeklinde düzenlenmiştir.
+Hakimler ve Savcılar Yüksek Kurulu'nun 24.03.2005 tarih ve 188 sayılı kararının 18. maddesi ile İstanbulda kurulup faaliyete geçirilen Deniz İhtisas Mahkemeleri'nin yargı alanı, İstanbul il mülki hudutları olarak belirlendiğinden, İstanbul ili mülki hudutları içerisinde bulunan Bakırköy Mahkemeleri bakımından da Deniz Ticaret ve Deniz Sigortaları'ndan kaynaklanan uyuşmazlıklarda HSYK tarafından görevlendirilen Ticaret Mahkemeleri ihtisas mahkemesi olarak görevlidir. Görev hususu re'sen ve davanın her aşamasında incelenmesi gereken hususlardan olduğundan, mahkemece davanın görev yönünden reddi gerekirken, esası hakkında hüküm tesis etmesi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.
+
+2- Bozma neden ve kapsamına göre, davalı vekilinin sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle, kararın BOZULMASINA, (2) no'lu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 21/05/2018 tarihinde oybirliğiyle karar verildi.
