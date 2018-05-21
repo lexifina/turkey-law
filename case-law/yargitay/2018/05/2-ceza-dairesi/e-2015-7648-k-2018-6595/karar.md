@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2015/7648 E. , 2018/6595 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık ... hakkında; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanıkların eylemlerine uyan 5237 sayılı TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçunun uzlaştırma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanıkların hukuki durumlarının değerlendirilmesinde zorunluluk bulunması,
+2- Temyiz dışı sanık ...’in bir yakını tarafından kovuşturma aşamasında tüm zararın karşılanmasına açıkça bir karşı duruşu bulunmayan sanıklar ... ve ... hakkında 5237 sayılı TCK'nın 168/2. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+3- Müşteki ...’a yönelik hırsızlık suçuyla ilgili olarak; sanıkların, Ziraat Bankası ATM'sine kurdukları düzenekle müştekinin ATM'den çekmeye çalıştığı 3.100 TL parasını almasını engellediklerinin; ancak müştekinin bankaya başvurusu üzerine banka görevlilerinin ATM'ye müdahale ettiklerinin ve ATM içerisinde sıkışmış olan suça konu paranın kolluk görevlilerince müştekiye iade edildiğinin anlaşılması karşısında, sanıkların Müşteki ...’a yönelik eylemlerinin teşebbüs aşamasında kaldığı gözetilmeden yazılı şekilde tamamlanmış suçtan hükümler kurulması,
+4- Kısa süreli hapis cezaları ertelenen sanık ... hakkında 5237 sayılı TCK’nın 53/4. maddesi uyarınca anılan Kanun’un 53/1. maddesindeki hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+5- Sanık ...’ın suç tarihinde sabıkasız olduğu, zararın kovuşturma aşamasında giderildiği, 5271 sayılı CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde yer alan ölçütün değerlendirilmek suretiyle sanığın tekrar suç işlemeyeceği yolunda kanaate ulaşılarak tayin edilen cezaların ertelendiği, erteleme müessesesinden daha lehe olan hükmün açıklanmasının geri bırakılması koşullarının da anılan nedenlerle oluştuğu gözetilmeden, “katılan ve mağdurların zararını karşılamadığından” şeklindeki dosya içeriği ile bağdaşmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı kısmen istem gibi BOZULMASINA, 21/05/2018 gününde oybirliğiyle karar verildi.
