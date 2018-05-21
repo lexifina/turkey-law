@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/11170 E. , 2018/4754 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Özel belgede sahtecilik, Güveni kötüye kullanmak
+HÜKÜM : Sanıkların tüm suçlardan mahkumiyetine
+
+Denizli Cumhuriyet Başsavcılığının 02.05.2012 tarih ve 2008/16104 Soruşturma-2012/3743 Esas sayılı iddianamesi ile sanıklar hakkında ... ve ... adlarına düzenlenmiş sahte sürücü belgeleri ile katılana ait işyerinden... plaka sayılı aracı kiralayarak, kira süresi bitiminde iade etmemeleri şeklinde şeklinde gerçekleşen eylemleri nedeniyle güveni kötüye kullanma ve resmi belgede sahtecilik suçlarından cezalandırılmaları talebiyle açılan kamu davasında; sahtecilik suçu yanında, sanıkların kamu kurumu olan Emniyet Müdürlüğü Trafik Tescil Büro Amirliği'nin maddi varlıklarından sayılan sahte sürücü belgelerini kullanmaları nedeniyle, eylemlerinin sübutu halinde 5237 sayılı TCK'nın 158/1-d. maddesinde öngörülen "Kamu kurum ve kuruluşlarının araç olarak kullanılması suretiyle nitelikli dolandırıcılık" suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilip görevsizlik kararı verilmesi gerekirken, yargılamaya devamla sanıklar hakkında güveni kötüye kullanma suçundan yazılı şekilde mahkumiyet hükümleri kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin, bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sanıkların sonuç ceza itibarıyla kazanılmış haklarının saklı tutulmasına, 21.05.2018 tarihinde oybirliğiyle karar verildi.
