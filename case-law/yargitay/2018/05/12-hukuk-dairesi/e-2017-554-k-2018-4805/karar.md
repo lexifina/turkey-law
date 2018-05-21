@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2017/554 E. , 2018/4805 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Avukatlık Asgari Ücret Tarifesinin 3/2. maddesi hükmüne göre; müteselsil sorumluluk da dahil olmak üzere, birden fazla davalı aleyhine açılan davanın reddinde, ret sebebi ortak olan davalılar vekili lehine tek, ret sebebi ayrı olan davalılar vekili lehine ise, her ret sebebi için ayrı ayrı avukatlık ücretine hükmolunur.
+Somut olayda, mahkemece, davalılar yönünden itirazın kaldırılması isteminin reddi, aynı hukuksal nedene dayandırılmıştır.
+Bu durumda, Avukatlık Asgari Ücret Tarifesinin uygulanması gereken 3/2. maddesi gereğince, ret sebebi ortak olan davalılar lehine tek vekalet ücreti takdiri gerekirken, itirazın kaldırılmasını isteyen alacaklının, davalılar için ayrı ayrı avukatlık ücreti ile sorumlu tutulması isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 18/05/2016 tarih ve 2015/91 E., 2016/69 K. sayılı kararının hüküm bölümünün 3. paragrafının karar metninden çıkarılmasına, yerine "davalılar kendilerini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan ...’ye göre hesaplanan 600,00 TL vekalet ücretinin davalılar ... ve ...’a verilmesine" ibaresinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/05/2018 gününde oybirliğiyle karar verildi.
