@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "9. Hukuk Dairesi",
+  "chamber_as_listed": "9. Hukuk Dairesi",
+  "esas_no": "2016/17650",
+  "karar_no": "2018/11225",
+  "decision_date": "2018-05-21",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=422499800",
+  "source_id": "422499800",
+  "source_sha256": "fc0b994e2e94b0bcbd2a33bbaff23a8dfdc47afcf20c890531a180f0103ae30b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:422499800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
