@@ -1,0 +1,13 @@
+5. Ceza Dairesi 2014/10952 E. , 2018/3762 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+TCK'nın 257. maddesinde bir zarar suçu olarak düzenlenen görevi kötüye kullanma suçunun oluşabilmesi için norma aykırı davranışın yeterli olmadığı, ayrıca objektif cezalandırma şartlarının da gerçekleşmesi gerektiği gözetilerek kazı heyeti başkanı olan katılan ....n hakkında hırsızlık suçundan isnatlarda bulunulduğuna dair beyanları üzerinde durularak bu hususun da araştırılması suretiyle eylem neticesinde kişi mağduriyeti, kamu zararı ve kişilere haksız menfaat sağlanması unsurlarının oluşup oluşmadığı varsa ne şekilde oluştuğunun denetime imkan verecek şekilde gerekçeleriyle karar yerinde tartışılması ile neticesine göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçelerle yazılı şekilde mahkumiyet hükmü kurulması,
+Kabule göre de;
+Yargıtay Ceza Genel Kurulunun 03/06/2008 gün ve 2008/149-163, 13/11/2007 gün ve 2007/171-235 sayılı Kararlarında da belirtildiği üzere, hükmün açıklanmasının geri bırakılmasına karar verilip verilemeyeceğinin CMK’nın 231/5-6. maddesindeki şartlar gözetilmek suretiyle seçenek yaptırımlara çevirme ve erteleme gibi diğer kişiselleştirme nedenlerinden önce hakim tarafından değerlendirilmesinin zorunlu bulunduğu ve CMK'nın 231/8. maddesine 18/06/2014 tarih ve 6545 sayılı Kanunun 72. maddesi ile eklenen cümlenin de eylem tarihinde yürürlükte bulunmadığından 6545 sayılı Yasa ile yapılan değişiklikten önceki hükmün açıklanmasının geri bırakılmasına ilişkin kararların niteliği gereği yasal engel teşkil etmeyeceği gözetilerek, görevi kötüye kullanma suçundan hapis cezası ertelenen sanık hakkında, kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyecekleri hususunda ulaşılacak kanaate
+göre, hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken yasal ve yeterli olmayan gerekçeyle anılan hükmün açıklanmasına yer olmadığına karar verilmesi,
+Yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle işleyen ve hapis cezası ile cezalandırılmasına karar verilen sanık hakkında, 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 21/05/2018 tarihinde oybirliğiyle karar verildi.
