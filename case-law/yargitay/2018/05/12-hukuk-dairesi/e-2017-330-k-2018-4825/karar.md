@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2017/330 E. , 2018/4825 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mahkemenin 27.09.2016 tarihli ara kararı ile şikayetçi borçlu ... vekiline dosyada mevcut gider avansı dikkate alınarak eksik olan 160,00 TL. bilirkişi ücreti ve tebligat gider avansının tamamlanması için tebliğden itibaren iki haftalık kesin süre verilmesine, kesin süre içerisinde tamamlanmaması halinde davanın usulden reddedileceği husunun ihtarına (ihtarat yapılamadı) karar verildiği görülmekle, işbu ara karar ile meşruhatı içeren muhtıra tebligatının borçlu vekiline tebliğ edilip edilmediği, tebliğ edilmiş ise muhtıra da belirtilen eksik avansın ödenip ödenmediğinin araştırılarak; muhtıranın tebliğ edildiğine dair tebligat parçasının aslının, temin edilemediği taktirde ... tebliğ tarihinin sorularak tebliğ tarihinin tespiti ile ödenmiş ise eksik gider avansına ilişkin sayman mutemet alıntısının da eklenerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 21/05/2018 gününde oybirliğiyle karar verildi.
