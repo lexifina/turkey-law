@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/18070 E. , 2018/2867 K.
+
+"İçtihat Metni"....
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, taraflar arasında ticari ilişki bulunduğunu, davacının davalıya fuel oil satttığını, fatura düzenleyerek davalıya gönderdiğini, davalının faturaya itiraz etmediğini ancak bedelini de ödemediğini, bunun üzerine takip başlatıldığını, davalının takibe itiraz ettiğini, belirterek itirazın iptalini talep etmiştir.
+Davalı vekili, davacının faturaya konu malı davalı şirkete teslim etmediğini, faturaya itiraz edilmemesinin sebebinin davacı tarafa duyulan güven olduğunu, belirterek davanın reddini talep etmiştir.
+Mahkemece yapılan yargılama, toplanan delillere ve benimsenen bilirkişi raporuna göre; faturaya dayalı takip başlatmış ise de faturanın tek başına alacağı ispata yeterli olmadığı, malın teslim edildiğinin de davacı tarafça ispat edilmesi gerektiği, davacının yemin deliline dayandığı ve davalı tarafın usulüne uygun şekilde yemin ettiği, bu durumda davacının davasını ve alacağını ispat edemediği gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava faturaya konu alacağın tahsili istemine ilişkin itirazın iptaline yöneliktir. Dosya içinde bulunan 15.05.2015 tarihli Vergi Dairesi yazısında davaya konu faturanın davalı ticari defterinde kayıtlı olduğu ve vergi dairesine bildirildiği anlaşılmış olup ayrıca davalı vekili de 23.03.2015 tarihli celsede takibe konu faturanın davalının ticari defterlerinde kayıtlı olduğunu beyan etmiştir. Bu durumda davacı tarafından icra takibine konu faturadaki malların davalıya teslim edildiği ispatlanmıştır. Mahkemece bu durum göz önüne alınmadan dosya içeriğine uygun düşmeyen yanılgılı gerekçe ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde temyiz eden davacıya iadesine, 21/05/2018 gününde oybirliğiyle karar verildi.
