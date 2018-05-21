@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/17310 E. , 2018/4802 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+01.01.2011 tarihinde yürürlüğe giren, 23.07.2010 gün ve 6009 sayılı Kanun'un 13. maddesi ile değişik 213 sayılı Vergi Usul Kanunu'nun 367. maddesinin birinci fıkrasında "Yaptıkları inceleme sırasında 359 ve 360. maddelerde yazılı suçların işlendiğini tespit eden vergi müfettişleri ve vergi müfettiş yardımcıları tarafından ilgili rapor değerlendirme komisyonunun mütalaasıyla doğrudan doğruya ve vergi incelemesine yetkili olan diğer memurlar tarafından ilgili rapor değerlendirme komisyonunun mütalaasıyla vergi dairesi başkanlığı veya defterdarlık tarafından keyfiyetin Cumhuriyet Başsavcılığına bildirilmesi mecburidir." hükmünün bulunması ve dosya üzerinde yapılan incelemede sanık hakkında “2006 takvim yılında sahte fatura kullanmak” suçundan verilmiş bir komisyon mütalaasının bulunmadığının anlaşılması karşısında; “2006 takvim yılında sahte fatura kullanmak” suçundan durma kararı verilerek sanık hakkında anılan Kanunun 367. maddesi uyarınca dava şartı olan “mütalaanın” verilip verilmeyeceği sorulup sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden yargılamaya devamla yazılı şekilde mahkumiyet hükmü kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 21.05.2018 tarihinde oybirliğiyle karar verildi.
