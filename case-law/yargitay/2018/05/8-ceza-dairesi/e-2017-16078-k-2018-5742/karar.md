@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/16078 E. , 2018/5742 K.
+
+"İçtihat Metni"6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 19.02.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1., 5237 sayılı TCK.nun 86/2-3-e maddeleri ve fıkraları uyarınca hükümlülüğüne dair; ADANA 8. Asliye Ceza Mahkemesinin 05.03.2015 gün ve 2014/675 esas, 2015/158 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, mahkumiyete yeter delil bulunmadığına, sanığın beraat etmesi gerektiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 22.05.2018 gününde oybirliğiyle karar verildi.
