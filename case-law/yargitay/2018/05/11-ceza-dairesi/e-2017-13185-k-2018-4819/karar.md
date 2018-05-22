@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/13185 E. , 2018/4819 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanmak
+HÜKÜM : Beraat
+
+1-Sanık hakkında 2006, 2010 ve 2011 takvim yıllarında sahte fatura kullanma suçlarından açılan kamu davasında, sanığın suçlara konu olan faturaların gerçek bir ticari ilişkiye dayandığını savunması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından, sahte olduğu iddia olunan faturaları düzenleyen ... hakkında sahte fatura düzenleme suçundan açılan dava dosyasının getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına eklenmesi; faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin; faturaları kullananlara ait yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi; daha sonra, faturaları düzenleyen ... ile sanığın ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması, sonucuna göre tüm deliller tartışılarak sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması,
+2-Kabule göre de; sahte fatura kullanma suçlarında her takvim yılında işlenen suçların birbirinden ayrı ve bağımsız suçları oluşturduğu gözetilmeden, yazılı şekilde tek hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 22.05.2018 tarihinde oybirliğiyle karar verildi.
