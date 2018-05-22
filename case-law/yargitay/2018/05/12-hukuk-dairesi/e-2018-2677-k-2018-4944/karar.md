@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/2677 E. , 2018/4944 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlu ... Belediye Başkanlığı hakkında iş mahkemesi ilamından doğan alacak nedeniyle başlatılan ilama dayalı takipte, alacaklının şikayetçi kuruma atamasının yapıldığından bahisle, 6360 sayılı kanunun geçici 1.maddesinin 9.nolu bendi ve a fıkrasının son cümlesi uyarınca şikayetçiye 11.09.2015 tarihli borç muhtırasının gönderildiği, şikayetçinin, muhtıranın iptali talebi ile icra mahkemesine başvurduğu, mahkemece, şikayetin süreden reddine karar verildiği anlaşılmıştır.
+Somut olayda, takibe dayanak yapılan ilamda davalının ... Belediye Başkanlığı olduğu, takibin dayanak ilama uygun olarak bu belediye aleyhine başlatıldığı görülmüştür. Şikayetçinin icra mahkemesine başvurusu ise, ilama aykırı olarak kendisine gönderilen borç muhtırasının iptali talebi olup, bu istek İİK.nun 16/2. maddesi gereğince süresiz şikayete tâbidir.
+O halde, mahkemece şikayetçinin 11.09.2015 tarihli muhtıranın iptaline ilişkin şikayetinin esasının incelenerek olumlu ya da olumsuz bir karar verilmesi gerekirken, istemin süre aşımından reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre şikayetçinin sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22.05.2018 gününde oybirliğiyle karar verildi.
