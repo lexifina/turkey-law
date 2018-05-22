@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2017/502 E. , 2018/4907 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı senet lehtarı tarafından bonoya dayalı olarak başlatılan kambiyo senetlerine mahsus haciz yoluyla icra takibinin uzun süre işlemsiz bırakıldıktan sonra 13.07.2010 tarihinde yenilendiği, dosyada ...'un takip dosyası ile bir ilgisinin bulunmamasına rağmen yenileme işleminden sonra hakkında takip alacaklısı gibi işlem yapıldığı, iş bu davanın da ... hakkında açıldığı görülmüş olup, ...'un takiple ilgisi bulunmadığından ve davada husumetin kamu düzenine ilişkin olduğu için yargılamanın her aşamasında re'sen gözetilmesi gerektiğinden husumet yokluğundan davanın reddi gerekirken aksi yönde hüküm tesisi isabetsizdir.
+SONUÇ : Davalının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/05/2018 gününde oybirliğiyle karar verildi.
