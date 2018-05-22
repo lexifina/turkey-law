@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2017/7961 E. , 2018/12990 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Nüfus Kayıtlarının Düzeltilmesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davacı ... tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+... Cumhuriyet Başsavcılığının 25.12.2014 gün ve 2014/10 sayılı davanamesinde ...'ın gerçek babasının adının ... olduğu ileri sürülerek nüfus kayıtlarının buna göre düzeltilmesi istenilmiş; mahkemece, davanın kabulüne dair verilen karar ... tarafından temyiz edilmiştir.
+5490 Sayılı Nüfus Hizmetleri Kanunu'nun 36.maddesinin 1/a bendinde, nüfus kayıtlarına ilişkin düzeltme davalarının, düzeltmeyi isteyen şahıslar ile ilgili resmi dairenin göstereceği lüzum üzerine Cumhuriyet Savcıları tarafından yerleşim yeri adresindeki görevli asliye hukuk mahkemesinde açılacağı hükme bağlanmıştır. Buna göre nüfus kayıtlarına ilişkin düzeltme davalarının Cumhuriyet Savcısı tarafından açılabilmesi için Kanunda öngörülen koşulların bulunması gerekir.
+Somut olayda; Cumhuriyet Savcılığında yürütülmekte olan soruşturma sırasında ...'ın nüfusta gerçek babası yerine ... üzerine kaydedildiğinin öğrenilmesi sonucu bu davanın açıldığı, ancak Cumhuriyet Savcısının bu davayı açmasını gerektirir bir durumun bulunmadığı, ilgili resmi dairenin dava açılmasına ilişkin bir yazısının olmadığı, dava hakkının yanlış yazılım nedeni ile hukukları etkilenecek olan kişilere ait olduğu, bunların da harç ve diğer yükümlülüklerini yerine getirerek böyle bir davayı gerek gördükleri takdirde her zaman açabilecekleri anlaşıldığından; mahkemece açıklanan hususlar gözönünde bulundurularak davanın reddine karar verilmesi gerekirken kabulü doğru görülmemiştir.
+SONUÇ: Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK'nın 428.maddesi gereğince BOZULMASINA, taraflarca HUMK'nın 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 22.05.2018 tarihinde oybirliğiyle karar verildi.
