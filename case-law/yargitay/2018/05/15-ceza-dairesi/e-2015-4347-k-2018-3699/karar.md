@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/4347 E. , 2018/3699 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanıklar hakkında TCK'nın 155/2, 43/1, 52, 53 maddesi uyarınca mahkumiyet
+
+Sanıkların hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine ilişkin hükümler sanıklar ...ve... müdafii ile sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Serbest muhasebecilerin 3568 sayılı Kanun’un 2. maddesinde belirtilen görevleri arasında prim borcunu yatırmak gibi bir görevleri olmadığı gibi, Türkiye Serbest Muhasebeciler Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliği’nin Mecburi Meslek Kararlarına ilişkin 26.01.1996 tarihli Resmi Gazete’de yayınlanan 1996/1 sayılı genelgesinin 1 inci maddesinde yer alan “meslek mensupları, müşteri adına üçüncü kişilere ödeme yapmak üzere her ne isim altında olursa olsun mali değerler alamazlar” şeklindeki hükmü karşısında sanıkların iştirak halinde; prim borçlarının ödenmesi için katılanlar tarafından muhtelif aylarda verilen paraları ilgili kurumlara yatırmayarak uhdelerinde tuttuklarının iddia edilmesi karşısında; sanıkların savunmaları, SGK yazısı, katılan beyanları, oluş ve tüm dosya kapsamına göre eylemin şikayete tabi olan ve 6763 sayılı Kanun'un 31. maddesi ile değişik 5271 sayılı CMK'nın 253 ve 254 maddeleri gereğince uzlaşma kapsamındaki TCK'nın 155/1 maddesinde tanımlanan suça uyduğu gözetilmeksizin suç vasfında yanılgıya düşülerek sanıkların TCK'nın 155/2 maddesi uyarınca mahkumiyetlerine hükmedilmesi,
+Bozmayı gerektirmiş, sanıklar .. ve ... müdafiinin, sanık ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 22/05/2018 tarihinde oybirliği ile karar verildi.
