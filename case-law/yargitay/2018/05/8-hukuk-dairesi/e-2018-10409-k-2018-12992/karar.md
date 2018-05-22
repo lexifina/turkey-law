@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2018/10409 E. , 2018/12992 K.
+
+"İçtihat Metni"MAHKEMESİ : 7. Sulh Hukuk Mahkemesi
+DAVA TÜRÜ : Derneğin Kendiliğinden Sona Erdiğinin Tespiti
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Davacı vekili dava dilekçesinde; davalı derneğin TMK'nın 87-2 maddesi gereği kendiliğinden sona erdiğinin tespitini istemiş, mahkemece davanın reddine karar verilmiştir.
+TMK'nın 62.maddesine göre derneklerin, 60.maddenin son fıkrası gereğince yapılan yazılı bildirimi izleyen altı ay içinde ilk genel kurul toplantılarını yapmak ve zorunlu organlarını oluşturmakla yükümlü oldukları; 87-2. maddesinde ise, ilk genel kurul toplantısının kanunda öngörülen sürede yapılmamış ve zorunlu organların oluşturulmamış olmasının derneklerin kendiliğinden sona erme sebebi olduğu hükme bağlanmıştır.
+Dosya içerisindeki bilgi ve belgelerin özellikle karar defterinin incelenmesinden; derneğin 23.02.2014 tarihinde yönetim kurulunun üye alımı ve derneğin açılış tarihini belirlemek için, 04.01.2015 tarihinde genel kurulun belirlenmesi için, 20.01.2015 tarihinde üye alımı, 23.01.2015 tarihinde yönetim kurulu başkanlığı vb işler için toplandığı ve daha sonraki tarihlerde de yönetim kurulunun karar almak için toplandığı, 18.11.2017 tarihinde ise genel kurul toplantısı içeriğinde toplantı yapıldığı ancak hazırun cetveli, çağrı belgeleri vb dosya içerisinde mevcut olmadığı, 19.11.2014 tarihinde kurulan derneğin ilk genel kurulunu TMK'nın 87-2 ve TMK'nın 62. maddeleri gereği yapmadığı anlaşıldığından; mahkemece, derneğin kendiliğinden sona erdiğinin tespitine karar verilmesi gerekirken, yerinde olmayan gerekçe ile davanın reddine karar verilmesi, doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK'nın 428.maddesi gereğince BOZULMASINA, HUMK'nın 440/III-1, 2, 3 ve 4. bentleri gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna, 22.05.2018 gününde oybirliğiyle karar verildi.
