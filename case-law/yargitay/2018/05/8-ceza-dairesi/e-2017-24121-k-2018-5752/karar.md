@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/24121 E. , 2018/5752 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık, kasten yaralama, nitelikli mala zarar verme
+HÜKÜM : Sanıklar ..., ..., ... hakkında hükümlülük
+
+Gereği görüşülüp düşünüldü:
+05.01.2015 tarihinde duruşma açılarak sanıklar ... ve ... haklarında katılan ...'a yönelik yaralama suçundan verilen hükümleri sanıklar müdafiilerinin süre tutum dilekçesi vererek temyiz ettikleri ve gerekçeli kararın kendilerine tebliğini talep ettikleri anlaşılmış bulunmakla gerekçeli kararın hazır bulunmayan katılan ... ve adı geçen sanıklar müdafiilerine tebliğinin sağlanarak tebellüğ belgeleri ile gerekçeli temyiz dilekçelerinin sunulması halinde gerekçeli temyiz dilekçelerinin dosya içerisine alınması, sanık ... hakkında mala zarar verme suçundan kurulan hüküm açısından da suçtan zarar görme ihtimali bulunan ve duruşmadan da haberdar edilmeyen, İçişleri Bakanlığı'nın yokluğunda verilen 03.12.2014 tarihli hükmün tebliğ edildiğine ilişkin herhangi bir belgeye rastlanılmadığından, varsa dosyasına konulması, aksi halde gıyabi hükmün CMK.nun 34/2. madde ve fıkrasında belirtilen başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak tebliği sağlanarak tebellüğ belgesi ve temyiz edilmesi halinde dilekçenin eklenmesi ve ...'ın temyiz etmesi halinde bu yönlerden ek tebliğname düzenlendikten sonra iadesi, temyiz etmemeleri halinde ise sanıklar ..., ... ve ... müdafiilerinin temyizine hasren inceleme yapılmak üzere iadesi için mahalline gönderilmek üzere dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 22.05.2018 gününde oybirliğiyle karar verildi.
