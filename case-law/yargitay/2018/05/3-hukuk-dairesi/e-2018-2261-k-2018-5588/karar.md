@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2018/2261 E. , 2018/5588 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali ve kiralananın tahliyesi davasının mahkemece yapılan yargılaması sonucunda, davanın davalı ... Yönünden reddine, davalı şirket yönünden itirazın iptali isteminin kısmen kabulüne ve kiralanandan tahliyesine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Tebligat Kanununun 17.maddesi; “Belli bir yerde devamlı olarak meslek veya sanatını icra edenler, o yerde bulunmadıkları takdirde tebliğ aynı yerdeki daimi memur veya müstahdemlerinden birine, meslek veya sanatını evinde icra edenlerin memur ve müstahdemlerinden biri bulunmadığı takdirde aynı konutta oturan kişilere veya hizmetçilerinden birine yapılır” düzenlemesini içermektedir.Davalı ... Yapım Reklem ve Tanıtım Hizmetleri Ltd. Şti vekiline, temyiz talebinin reddine ilişkin ek kararın tebliği sırasında davalı vekilinin iş yerinde bulunup bulunmadığı ve bulunmama nedeni belirtilmeksizin iş yerinde çalışan imzasına tebliğ yapıldığı anlaşılmakla, davalı vekiline yapılan bu tebligat usulsüzdür.Mahkemece, adı geçen davalı vekiline ek kararın Tebligat Kanunu'nda belirlenen usullere uygun şekilde tebliği sağlanarak, temyiz süresinin beklenilmesi ve ondan sonra temyiz incelemesi yapılmak üzere dairemize gönderilmesi için dosyanını mahkemesine GERİ ÇEVRİLMESİNE, 22/05/2018 gününde oybirliğiyle karar verildi.
