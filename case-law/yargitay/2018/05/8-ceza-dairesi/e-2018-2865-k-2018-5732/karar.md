@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2018/2865 E. , 2018/5732 K.
+
+"İçtihat Metni"Muhafaza görevini kötüye kullanma suçundan sanık ... hakkında 29.04.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 289/1-1. madde ve fıkrası uyarınca hükümlülüğüne dair; BURDUR 3. Asliye Ceza Mahkemesinin 24.12.2014 gün ve 2014/946 esas, 2014/716 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi Cumhuriyet Savcısı ve sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Yedieminlik kurumunun yediemine yalnızca kendisine teslim edilen hacizli malı saklama ve istendiğinde iade etme yükümlülüğü yüklediği, yedieminin malları satış yerine götürme yükümlülüğünün bulunmadığı, salt hacizli malların satış yerine götürülmemesinin suçun maddi öğesini oluşturmaması karşısında, mahcuzları satış mahalline götürme yükümlülüğü bulunmayan sanığın, teslim amacı dışında tasarrufta bulunup bulunmadığı araştırılmadan eksik incelemeyle yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın ve Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 22.05.2018 gününde oybirliğiyle karar verildi.
