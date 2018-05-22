@@ -1,0 +1,37 @@
+TÜRK MİLLETİ ADINA
+T.C.
+BURSA
+2. ASLİYE TİCARET MAHKEMESİ GEREKÇELİ KARAR
+ESAS NO : 2017/
+KARAR NO : 2018/
+
+HAKİM : ... ...
+KATİP : ... ...
+
+DAVACI : ... - ...
+VEKİLİ : Av. ... - ...
+DAVALI : Hasımsız
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 22/09/2017
+KARAR TARİHİ : 22/05/2018
+KARARIN YAZILDIĞI TARİH : 23/05/2018
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili 07/05/2018 havale tarihli dilekçe ile; davadan feragat ettiğini bildirmiştir.
+Dava açıldıktan sonra davadan feragat edilebilir. Davadan feragat, iki taraftan birinin (davacının) talep sonucundan vazgeçmesidir.
+Davadan feragat kesin bir hükmün hukuki sonuçlarını doğurur.
+Davacının davasından (tamamen) feragat etmesi üzerine, mahkeme, davanın feragat nedeniyle reddine kararını verir.
+Açıklanan yasal ve hukuksal olgu göz önüne alınarak, davanın feragat nedeniyle reddine karar vermek gerekmiş aşağıdaki şekilde hüküm oluşturulmuştur.
+HÜKÜM : Yukarıda açıklanan nedenlere, kararın dayandığı yasal ve hukuksal gerekçeye, dosyadaki kanıtlara göre:
+1-Davanın feragat nedeniyle reddine,
+2-Çek hakkında konulan ihtiyati tedbir kararının kaldırılmasına,
+3-Harçlar Kanunun 22. Maddesi gereğince gereğince alınması gereken 35,90-TL maktu karar ve ilam harcının feragatın ilk celseden sonra vuku bulması sebebiyle 2/3' ü olan 23,93-TL'den peşin alınan 35,90-TL harcın mahsubu ile bakiye 11,97-TL fazla harcın karar kesinleştiğinde ve istek halinde davacıya iadesine
+4-Davacı tarafından yapılan yargılama giderlerinin davacı üzerinde bırakılmasına,
+5-Karar kesinleştiğinde taraflarca yatıralan avansın kullanılmayan kısmının HMK 333.md.uyarınca yatıranlarına iadesine,
+Dair; davacı yanın yokluğunda kararın tebliğinden itibaren 2 hafta içerisinde Bursa BAM'da İstinaf yolu açık olmak üzere karar verildi. 22/05/2018
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
