@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/7712 E. , 2018/3744 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatına ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Eczacı olan katılanın, daha önceden tanıdığı olan sanık ile sağlık sektörüne ilişkin bir internet sitesi kurması üzerine anlaştığı, kurulacak bu server için değişik tarihlerde para isteyen sanığa, katılanın farklı tarihlerde para gönderdiği, ancak katılan tarafından, gönderilen bu paraların sanık tarafından uhdesinde tutulduğunun ve ödeme makbuzlarının gerçek olmadığının öğrenildiği, bunun üzerine tüm masrafların yarı yarıya ödeneceği konusunda sanık ile katılan arasında yazılı anlaşma yapıldığı, bu anlaşmadan sonra da katılanın sanığa para gönderdiği, yine kendisine ait aracı satıp parasını geri getirmek üzere vermesine rağmen sanığın aracı satarak parasını geri getirmediği, ayrıca sanığın kurup ortak olduğunu söylediği sitenin de serverinin söylendiği gibi 12 TB değil, 150 GB’lık küçük bir server olduğu ve bunun da satın alınmayıp yıllık 60 TL gibi bir bedelle kiralanmış olduğunu öğrendiği, bu surette sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda, sanık ile katılan arasında hukuk mahkemelerinde çözümü mümkün, edimlerin eksik ifasında ilişkin hukuki ihtilaf mahiyetinde anlaşmazlık bulunduğu tüm dosya kapsamından anlaşıldığından, sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen beraat hükmünde her hangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin suçun sübut bulduğuna yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 22/05/2018 tarihinde oybirliğiyle karar verildi.
