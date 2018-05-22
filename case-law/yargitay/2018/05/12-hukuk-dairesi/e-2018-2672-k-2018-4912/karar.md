@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2018/2672 E. , 2018/4912 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İcra mahkemesinin 13.08.2015 tarihinde tefhimle verilen kararının, borçlu vekilinin 14.08.2015 havale tarihi süre tutum dilekçesi ile temyiz edildiği, 25.08.2015 tarihli temyiz harçlarının tamamlatılmasına ilişkin muhtıranın borçlu vekiline 03.09.2015 tarihinde tebliğ edilmesi üzerine muhtıra gereğince eksik harçların 08.09.2015 tarihinde borçlu vekilince yatırıldığına ilişkin sayman mutemedi alındısının dosya arasına alındığı görülmüştür.
+Bu nedenle, mahkemenin 21.09.2015 tarihli, davacı tarafın temyiz isteminden vazgeçmiş sayılmasına dair ek kararının oybirliğiyle kaldırılmasına karar verildikten sonra, mahkemenin aynı sayılı 13.08.2015 tarihli asıl kararına yönelik temyiz itirazlarının incelenmesine geçildi:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/05/2018 gününde oybirliğiyle karar verildi.
