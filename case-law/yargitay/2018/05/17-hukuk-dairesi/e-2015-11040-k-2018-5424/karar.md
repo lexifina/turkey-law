@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2015/11040 E. , 2018/5424 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki manevi tazminat davası üzerine yapılan yargılama sonunda davanın kısmen kabulüne ilişkin verilen hüküm davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 06/09/2010 günü meydana gelen trafik kazasında davalının sürücüsü ve işleteni olduğu aracın aynı yönde gitmekte olan motosiklete çarparak motosiklet sürücüsü davacının yaralanmasına ve daimi beden gücü kaybına uğramasına sebep olduğunu, kaza tespit tutanağında davalının tam kusurlu bulunurken davacının kusursuz bulunduğunu, davacının beden gücü kaybı oranının %7 olarak belirlendiğini, davacının yaşadığı acı elem ve ızdırabın bir nebze olsun giderilebilmesi için 20.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faiziyle birlikte ödenmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, zamanaşımı definde bulunarak, davacının kask takmaması sebebiyle zararın artmasına neden olduğundan bahisle davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre; davacının davasının kısmen kabulü ile 9.000,00 TL manevi tazminatın olay tarihi olan 06/09/2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, davacının fazlaya ilişkin isteminin reddine karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle, oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına ve manevi tazminatın takdirinde BK' nın 47.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 461,10 TL kalan onama harcının temyiz eden davalıdan alınmasına 23/05/2018 gününde oybirliğiyle karar verildi.
