@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2015/11058 E. , 2018/5426 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi ve manevi tazminat davası üzerine yapılan yargılama sonunda maddi tazminatın kısmen kabulüne, manevi tazminat davasının reddine ilişkin verilen hüküm davalı ... tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, 15/11/2010 tarihinde davalı sürücü sevk ve idaresindeki aracın yaya ...'ye çarparak ölümüne sebebiyet verdiğini, trafik kazası ile ölen davacıların çocukları ...'in olay tarihinde 5 yaşında olduğunu, çocuklarının ölümü ile onun maddi ve manevi desteğinden yoksun kaldıklarını beyanla fazlaya ilişkin hakları saklı kalmak koşulu ile davacı baba için 500,00 TL, davacı anne için 500,00 TL destekten yoksun kalma tazminatı ile 200,00 TL defin taziye gideri olmak üzere toplam 1.200,00 TL maddi tazminatın davalılardan tahsiline, manevi tazminat davasını da belirsiz alacak davası olarak açtıklarından bahisle davanın kabulüne karar verilmesini talep ve dava etmiştir.
+Davalı .... vekili, yapılan ödeme ile bakiye limit ile sorumlu olduklarından bahisle davanın reddini savunmuştur.
+Davalı ... cevap dilekçesi sunmamıştır.
+Mahkemece, iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre; Davanın kısmen kabulü ile 24.591,06 TL destekten yoksun kalma tazminatı ve 1.325,00 TL cenaze ve defin giderleri olmak üzere toplam 25.916,06 TL tazminatın 1.200,00 TL'lik kısmını dava tarihi olan 30/04/2013 tarihinden geri kalan 24.716,06 TL'lik kısmını da 22/10/2014 ıslah tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacılara verilmesine, manevi tazminata ilişkin talebin reddine karar verilmiş; hüküm davalı ... tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir isabetsizlik bulunmamasına göre, davalı ...'in yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 1.742,62 TL kalan onama harcının temyiz eden davalı ...'den alınmasına, 23/05/2018 gününde oybirliğiyle karar verildi.
