@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/11890 E. , 2018/5871 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2, 62, 53, 58/6. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+1-TCK'nın 179/3. maddesinde alkol ve uyuşturucu madde etkisiyle araç kullanmanın suç olarak düzenlenip aynı maddenin 2. fıkrasında ise yaptırımının belirlendiği gözetilmeksizin temel ceza tayininde TCK'nın 179/3. maddesinin gösterilmemesi,
+2-Sanığın adli sicil kaydında yer alan kesinleşmiş ilamlardan hangisinin tekerrüre esas alındığı açıklanmadan, sanığın cezasının TCK'nın 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, ayni maddenin verdiği yetkiye istinaden hüküm fıkrasının 1. bendinde yer alan “179/2” ibaresinin “5237 sayılı TCK'nın 179/3. maddesi yollamasıyla 179/2. maddesi” ibaresi ile değiştirilmesi ve hükmün tekerrür hükümlerinin uygulanmasına ilişkin bölümünün çıkarılarak yerine ''Sanığın, sabıkasına konu Kırşehir 2.Sulh Ceza Mahkemesinin 2014/38-2014/96 sayılı ilamı ile trafik güvenliğini tehlikeye sokma suçundan 2400, 00 adli para cezası ile cezalandırıldığı, hükmün 30.05.2014 tarihinde kesinleştiği anlaşıldığından sanığın TCK'nın 58/6. maddesi gereğince cezasının mükerrirlere özgü infaz rejimlerine göre çektirilmesine ve sanığın TCK'nın 58/7. maddesi uyarınca denetimli serbestlik tedbirine tabi tutulmasına'' ibaresinin yazılması suretiyle, sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 23.05.2018 tarihinde oybirliğiyle karar verildi.
