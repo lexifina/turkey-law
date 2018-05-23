@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/26162 E. , 2018/5781 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması, kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+Katılana ait gerçek kredi kart bilgilerini ele geçiren sanık ... ile ...'in bu bilgileri kullanarak internetten alışverişler yaptıklarından bahisle açılan davalarda, sanık ... kart bilgilerini kendisinin katılandan alıp diğer sanığa verdiğini, onun da kullanarak internetten alışveriş yaptığını savunması, sanık ...'in ise geçici olarak kaldığı sanık ... ile eşi ...'un evlerine devamlı elektronik eşyalar geldiğini gördüğünü ancak sormadığını daha sonrada ayrıldığını, ...'la beraber suç işleyen sanık ...'nın onu korumak için kendisine iftira atıldığını savunması karşısında, suça konu kartla yapılan alışverişlerde alıcı olarak kimin gösterildiği, sipariş ve teslime ilişkin belgelerle IP numaraları getirtilip IP numaralarının kime ait olduğunun, teslim belgelerdeki imzaların sanıklara gösterilip kabul edilmediği takdirde sanıkların ve ...'un suç tarihinden önceki resmi dairelerde varolan imzaları araştırılıp karşılaştırılması için bilirkişiden rapor alınması, sanık ...'un eşi olduğu belirtilerek hakkında suç duyurusunda bulunulan ...'un da CMK.nun 48. maddesi uyarınca ifadesine başvurulması, hakkında açılan dava varsa bu dava ile birleştirilmesi, sübutu halinde eylemlerinin bir bütün olarak TCK.nun 245/1. maddesi kapsamında değerlendirilmesi gerektiği de gözetilerek sonucuna göre hukuki durumlarının tayin ve takdiri gerekirken eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 23.05.2018 gününde oybirliğiyle karar verildi.
