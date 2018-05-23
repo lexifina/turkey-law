@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2017/14963 E. , 2018/9576 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın yakalama emri ile 03.01.2014 tarihli duruşmada savunması alınırken bildirdiği bilinen en son adresinin aynı zamanda mernis adresi olduğunun, yokluğunda verilen gerekçeli kararın sanık adına mernis adresine tebliğe çıkartıldığının ve 21.0.2014 tarihinde tebliğ imkansızlığı nedeniyle muhtara tebliğ edildiğinin anlaşılması karşısında; 7201 sayılı Tebligat Kanununun 21/1. maddesine göre sanığın adreste bulunmaması halinde, tebliğ memurunun tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim ederek ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirmesi gerekirken; bu işlemler yapılmadan, sanığın mernis adresinde oturup oturmadığı veya mernis adresinden sürekli olarak ayrılıp ayrılmadığı tespit edilmeden doğrudan aynı Kanunun 21/2. maddesine göre işlem yapılarak tebliğ evrakının muhtara teslim edilmesi nedeniyle tebligatın usulsuz olduğu anlaşıldığından; sanığın eski hale getirme isteminin kabulü ile temyiz isteminin öğrenme üzerine süresinde olduğu kabul edilerek yapılan incelemede;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükümlerin isteme aykırı olarak ONANMASINA, 23.05.2018 gününde oy birliğiyle karar verildi.
