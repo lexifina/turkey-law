@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2017/3035 E. , 2018/7546 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Suçu gece vakti 2.30’da işlediği anlaşılan sanık hakkında 5237 sayılı TCK’nın 143. maddesi gereği hükmedilen cezada artırım yapılmaması aleyhe temyiz olmadığından, hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçu uzlaşma kapsamına alınmışsa da, hırsızlık suçunun gece vakti işlenmesi halinde eylemin nitelikli hırsızlık suçuna dönüşeceği, Yargıtay Ceza Genel Kurulu’nun 04.03.2008 gün, 2008/6-47 Esas ve 2008/43 sayılı Kararı ışığında, sanığın yanılgılı uygulama nedeniyle ortaya çıkacak sonuçtan ikinci kez yararlandırılmasının hakkaniyete aykırı sonuçlar doğmasına, adalet ve eşitlik ilkelerinin sakatlanmasına yol açacağı değerlendirildiğinden suçu gece vakti işleyen sanık hakkında uzlaşma hükümleri uygulanamayacağı anlaşılmakla bu husus bozma sebebi yapılmamış ve tebliğnamedeki bu yönde bozma isteyen görüşe iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’in temyiz talebi yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün açıklanan nedenle tebliğnameye aykırı olarak ONANMASINA, 23/05/2018 tarihinde oybirliğiyle karar verildi.
