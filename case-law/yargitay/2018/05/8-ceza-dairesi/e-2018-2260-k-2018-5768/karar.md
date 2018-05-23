@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/2260 E. , 2018/5768 K.
+
+"İçtihat Metni"Suç delillerini yok etme gizleme veya değiştirme suçundan sanık ... hakkında 07.12.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 281/1. madde ve fıkrası uyarınca hükümlülüğüne dair; DENİZLİ 8. Asliye Ceza Mahkemesinin 22.12.2017 gün ve 2017/689 esas, 2017/897 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 23.05.2018 gününde oybirliğiyle karar verildi.
