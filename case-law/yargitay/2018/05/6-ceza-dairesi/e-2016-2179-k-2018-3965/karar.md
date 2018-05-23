@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2016/2179 E. , 2018/3965 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Mahkumiyet, Hükmün açıklanmasının geri bırakılması
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay 2.Ceza Dairesinin 11/01/2016 tarihli görevsizlik kararı ile Daireye gönderilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanık ... hakkında 6136 sayılı Kanuna Muhalefet suçundan verilen hükmün açıklanmasının geri bırakılması kararına yapılan itiraz üzerine mahallince reddedildiği, bu nedenle inceleme kapsamında olmadığı görülmüştür. 29.01.2013 tarihli oturumda mağdur ...’in 15 yaşından büyük olup aynı celsede şikayetçi olmadığı yönünde beyanda bulunduğu ve katılma hakkı bulunmadığı anlaşılmakla; adı geçen mağdur vekili Av....’ın temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye aykırı olarak REDDİ ile sanık ... hakkında yakınan ...’e yönelik nitelikli yağma suçundan verilen mahkumiyet hükmünün temyiz incelemesinde;
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre, suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Mahkemece 5271 sayılı Yasa’nın 150. maddesi uyarınca, sanığın savunmasını yapmak üzere zorunlu savunman görevlendirilmesi nedeniyle savunmana ödenen avukatlık ücretinin, Avrupa İnsan Hakları Sözleşmesi’nin 6/3-c maddesindeki düzenlemeye açıkça aykırı biçimde, sanığa yargılama gideri olarak yükletilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hükmün yargılama giderlerine ilişkin kısmından savunmana ödenen avukatlık ücreti çıkartılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.05.2018 tarihinde oybirliğiyle karar verildi.
