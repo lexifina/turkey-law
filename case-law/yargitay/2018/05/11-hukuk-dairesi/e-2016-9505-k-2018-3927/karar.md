@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/9505 E. , 2018/3927 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada Asliye Ticaret Mahkemesi’nce verilen 11.12.2014 gün ve 2014/905-2014/421 sayılı kararı bozan Daire’nin 25.04.2016 gün ve 2015/10212-2016/4621 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkili şirket ile davalı şirket arasında acente aracılığı ile 2010 yılından itibaren makine kırılma sigorta poliçesi imzalandığını, bu kapsamda son olarak acente tarafından davalı adına 03.05.2011 başlangıç, 21.04.2012 bitiş tarihli poliçenin bitiş tarihini takiben, bu kez 21.04.2012 başlangıç, 21.04.2013 bitiş tarihli poliçenin 26.04.2012 tarihinde tanzim edildiğini, poliçe kapsamında teminat altına alınan rizikonun 07.06.2012 tarihinde gerçekleşmesi ve hasar dosyası ile 08.06.2012 tarihinde davalı ... şirketine bildirim yapılmasına rağmen, davalı tarafından 15.11.2012 tarihli yazı ile rizikonun gerçekleştiği tarihte herhangi bir prim tahsilatı olmadığı ve sigorta poliçesinin yürürlüğe girmediğinden bahisle hasar tazminatı talebinin reddedildiğini, söz konusu poliçenin prim bedellerinin acente aracılığı ile ödendiğini ileri sürerek, 98.830,17 TL sigorta tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davanın kabulüne dair verilen kararın davalı vekili tarafından temyizi üzerine karar Dairemizce bozulmuştur.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 24.05.2018 tarihinde oybirliğiyle karar verildi.
