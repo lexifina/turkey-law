@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/6982 E. , 2018/3878 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın,...İnşaat ve Ticaret A.Ş. isimli şirketin yetkilisi olduğu, adı geçen şirketin katılan şirketten finansal kiralama yoluyla tünel kalıp ve aparatları kiraladığı, sanığın sözleşmeyi müşterek ve müteselsil sıfatıyla kiraladığı, kira ücretlerinin ödenmemesi üzerine katılan şirketçe sanığın yetkilisi olduğu şirket ile sanığa ihtar çektiği halde sözleşmeye konu makinelerin teslim edilmediğinin iddia edildiği somut olayda, bahse konu kiralama eylemi nedeniyle sanık hakkında Beyoğlu Cumhuriyet Başsavcılığı’nın 2008/23145 soruşturma nolu iddianamesi ile nitelikli dolandırıcılık suçundan kamu davası açıldığı, Beyoğlu 4. Ağır Ceza Mahkemesi’nin 2008/452 esas sayılı dosyası ile yapılan yargılama sonucunda beraat kararı verilerek sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan suç duyurusunda bulunulması üzerine bu davanın açıldığı, Beyoğlu 4. Ağır Ceza Mahkemesi’nin 2008/452 esas sayılı dosyası ile verilen beraat hükmünün temyiz edilmesi üzerine Dairemiz’ce bozulduğu ve dosyanın halen İstanbul 21. Ağır Ceza Mahkemesi’nin 2015/129 esas sayısı ile derdest olduğu anlaşılmakla, bu dosya ile bahse konu dosyanın birleştirilme imkanı varsa birleştirilmesi, birleştirme imkanı yoksa onaylı bir örneğinin dosya arasına alınarak sonucuna göre hüküm kurulması gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 24/05/2018 tarihinde oybirliğiyle karar verildi.
