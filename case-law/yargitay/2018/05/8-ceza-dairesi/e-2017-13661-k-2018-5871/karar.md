@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/13661 E. , 2018/5871 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+6545 sayılı Kanun'un 65. maddesiyle, 5237 sayılı TCK.nun 152. maddesinde yapılan değişikliğin, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliğine göre, 5237 sayılı Kanunun 152. maddesinin birinci fıkrasında yer alan “altı” ibaresinin “dört” şeklinde değiştirildiği, buna göre, 5237 sayılı TCK.nun 66/1-e, 2 ve 152/1-c maddelerine göre, nitelikli zarar verme suçunda; asli zamanaşımı süresinin 8 yıl, olağanüstü zamanaşımı süresinin ise 12 yıl olduğu, 5237 sayılı TCK.nun 7/2. ve 5252 sayılı Kanun'un 9/3. maddesine göre, sanığın lehine olan 6545 sayılı Kanun'un 65. maddesiyle değişik 5237 sayılı TCK.nun 152/1-c, son maddesi gereğince belirlenen 8 yıllık dava zamanaşımı süresinin, zamanaşımını kesen son işlem olan 03.06.2009 mahkumiyet hükmü tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla katılanlar vekilinin temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e ve CMK.nun 223/8. maddeleri gözetilerek DÜŞÜRÜLMESİNE, 24.05.2018 gününde oybirliğiyle karar verildi.
