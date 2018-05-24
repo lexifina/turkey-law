@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/10219 E. , 2018/4440 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl ve birleşen davada Davacı ... vekili Avukat ... ve Avukat ... tarafından, davalılar Julide Yılmaz ve diğerleri aleyhine 18/04/2002 gününde verilen dilekçe ile kurum zararının tazmini istenmesi üzerine mahkemece yapılan yargılama sonunda; her iki davanın kısmen kabulüne dair verilen 05/11/2015 günlü kararın Yargıtay’ca incelenmesi asıl ve birleşen davada davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; mahkemenin gerekçeli kararının davalılardan ... vekili Av. ...'a 08/02/2016 tarihinde tebliğ edildiği, ancak asıl ve birleşen dava davacısı vekilinin temyiz dilekçesinin ... vekili yerine diğer davalılar vekili olan Av. ...'a davalı ... ve diğerleri vekili şeklinde tebliğ edildiği bu nedenle davalı ... vekiline usulüne uygun yapılmış bir tebligatın bulunmadığı anlaşılmış, davacı tarafın temyiz dilekçesinin davalı ... vekiline tebliği sağlanarak eksikliğin giderilmesi için dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 24/05/2018 gününde oybirliğiyle karar verildi.
