@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2018/981 E. , 2018/4452 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi
+İLK DERECE
+MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 28/10/2016 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 13/04/2017 günlü karara karşı davacı tarafın istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun kabulü ile ... 1. Asliye Hukuk Mahkemesinin 2016/516-2017/240 sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca düzeltilerek; davacının davasının pasif husumet yokluğu (dava şartı) sebebiyle HMK. 114, 115. maddeleri uyarınca usulden reddine dair verilen 25/12/2017
+günlü kararın Yargıtay’ca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine 24/05/2018 gününde oybirliğiyle karar verildi.
