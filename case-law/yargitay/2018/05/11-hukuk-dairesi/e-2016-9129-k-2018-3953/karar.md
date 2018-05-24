@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2016/9129 E. , 2018/3953 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 09/03/2015 gün ve 2014/5-2015/31 sayılı kararı onayan Daire’nin 25/04/2016 gün ve 2015/8108-2016/4572 sayılı kararı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, davalı gerçek kişinin ... ibareli markasının TPE'de 2011/08823 başvuru sayı ile işlem görmesi üzerine, müvekkili firmanın 100127, 2006/21536, 2004/7202, 178747, 2004/29425, 2006/46232, 93791, 2006/21527, 186932, 2008/13129, 185864 sayılı ve ..., ibareli TANINMIŞ ve diğer birçok tescilli markasını mesnet göstererek, iltibas ve tanınmışlık iddiasına dayalı yaptıkları itirazın TPE YİDK tarafından reddedildiğini, müvekkilinin ... ibareli markasının Türkiye'nin en iyi bilinen yerli tohum markası olduğunu, davalı başvurusunun müvekkilinin markalarıyla benzer olduğunu, ileri sürerek, YİDK kararının iptaline, marka tescil edilmiş ise markanın hükümsüz sayılmasına ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne, TPE YİDK'nın 2013-M-5209 sayılı kararında davacının itirazına ilişkin “43,-03 Veterinerlik ve hayvancılıkla ilgili hizmetler, 43-04 Tarım bahçecilik ve ormancılıkla ilgili hizmetler” yönünden YİDK kararının kısmen iptaline, fazlaya ilişkin taleplerin reddine, dava konusu marka TPE'de tescil edilmediği belirtilmekle hükümsüzlük konusunda karar verilmesine yer olmadığına dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı ... vekili bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 24/05/2018 tarihinde oybirliğiyle karar verildi.
