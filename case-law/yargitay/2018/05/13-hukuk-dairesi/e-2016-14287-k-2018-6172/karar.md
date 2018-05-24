@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/14287 E. , 2018/6172 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, ikamet ettiği ... evleri sitesinin güvenlik hizmetini davalı şirketin üstlendiğini, ancak evine hırsız girdiğini ve maddi ve manevi zarara uğradığını ileri sürerek, 15.000 TL. maddi ve 5.000,00 TL. manevi tazminatın faizi ile ödetilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile, 7.500,00 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle davalıdan alınıp davacıya verilmesine, fazlaya ilişkin talebin ve manevi tazminat talebinin reddine karar verilmiş; hüküm, davacı ve davalı tarafından temyiz edilmiştir.
+1-4822 sayılı kanun ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 3.maddesinde, kanunun uygulanmasıyla ilgili tanımlar yapılıp, bu arada “Alışverişe konu olan taşınır eşyayı...” mal, “Bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek yada tüzel kişiyi” tüketici, “kamu tüzel kişileri de dahil olmak üzere, ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri” satıcı olarak, tanımlanmıştır. Aynı Yasanın 23. maddesinin 1. fıkrasında ise, “Bu kanunun uygulanmasıyla ilgili çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılır” hükmüyle, kanunun uygulanmasından doğacak ihtilaflara bakacak görevli mahkeme belirtilmiştir.
+Somut olay değerlendirildiğinde, tüketici davacı ile, güvenlik hizmeti veren davalı şirket arasında hizmet satışından kaynaklanan bir uyuşmazlık bulunmaktadır. 4077 sayılı yasanın 23. maddesi bu kanunu uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre, davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Tüketici mahkemesi tarafından verilen görevsizlik kararı temyiz edilmeden kesinleştiğinden sonuca etkili değildir. Bu durumda, mahkemece, görevsizlik kararı verilmesi gerekirken, davanın esasına girilerek hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre, tarafların diğer temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda açıklanan 1. bent gereğince temyiz olunan kararın BOZULMASINA, 2. bent gereğince tarafların diğer temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 29,20 TL harcın istek halinde davacıya iadesine, 128,08 TL harcında davalıya iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 24/05/2018 gününde oybirliğiyle karar verildi.
