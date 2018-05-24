@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2018/2513 E. , 2018/5892 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokmak suçlarından sanık ... hakkında 30.04.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1., 5237 sayılı TCK.nun 170/1-c maddeleri ve fıkraları uyarınca hükümlülüğüne dair; ANTALYA 4. Asliye Ceza Mahkemesinin 20.12.2017 gün ve 2017/170 esas, 2017/1186 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+1- Sanık hakkında 6136 sayılı Kanuna muhalefet suçundan kurulan hüküm bakımından yapılan incelemede;
+Yerinde görülmeyen sair itirazların reddine; Ancak,
+Dosyada mevcut ekspertiz raporu içeriğinde, davaya konu gaz tabancasının namlusu içerisinde gaz dağılımını temin eden gaz ayırıcı parçasının bulunduğu, bu haliyle uygun çapta, özel şekil ve nitelikte saçma, kurşun, metal küre vb. bir cisim geçebileceği ancak, teknik özelliklerinde sonradan değişiklik yapıldığını gösterir nitelikte herhangi bir bulgu ve emarenin tespit edilmemesi, sanıkta özel yapım mermi de ele geçirilememiş olması ve sanığın da silahın kuru sıkı silah olduğunu savunması karşısında, sanığın ele geçen tabancanın vasıflarını bilerek taşıdığına dair her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı halde, sanığın beraati ve bizatihi suç teşkil eden tabancanın müsaderesine karar verilmesi yerine, yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA,
+2- Sanık hakkında genel güvenliğin kasten tehlikeye sokulması suçundan kurulan hüküm bakımından yapılan incelemede;
+Oluşa ve tüm dosya kapsamına göre, kardeşi Fatih ile tartışan sanığın, onu korkutmak amacıyla havaya doğru ateş etmesi şeklinde gerçekleşen eyleminin, TCK.nun 106/2-a maddesinde düzenlenen silahla tehdit suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde TCK.nun 170/1-c maddesi uyarınca cezalandırılmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 24.05.2018 gününde oybirliğiyle karar verildi.
