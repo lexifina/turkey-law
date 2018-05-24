@@ -1,0 +1,25 @@
+5. Hukuk Dairesi 2017/24550 E. , 2018/10305 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında .Hukuk Dairesinden çıkan kararı kapsayan 06/12/2016 gün ve 2016/8233 Esas - 2016/12705 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü: - K A R A R -
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davanın kabulüne dair verilen karar davalı idare vekilinin temyizi üzerine düzeltilerek onanmış, bu karara karşı taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Dava konusu taşınmazda, bir kısım davacılar murisi ..., ... ve ... hisseleri üzerinde bulunan takyidatların hükmedilen bedele yansıtılmadığı ve bu bakımdan da düzeltme yapılması gerektiği yapılan inceleme ile anlaşılmakla,
+(...) . Hukuk Dairesinin 06.12.2016 gün 2016/8233 -Esas -2016/12705 Karar sayılı onama ilamının kaldırılmasına karar verildikten sonra işin esasının incelenmesinde;
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
+1-Ecrimisil yönünden;
+Temyize konu miktar karar tarihi itibarıyla 1.890,00 TL.sını geçmemektedir.
+HUMK.nun 5219 Sayılı Yasa ile değişik 427. maddesinin ikinci fıkrası uyarınca miktar veya değeri 1.890,00 TL.yi geçmeyen kararlar kesin olduğundan miktar yönünden temyiz dilekçesinin REDDİNE,
+2-El atma yönünden;
+Mahallinde yapılan keşif sonucu ... ili ... ilçesi ... mahallesi 4544 ada 2 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
+Ancak;
+1-Mahkemece bedeline hükmedilen dava konusu taşınmazın tapu kaydının iptali ile 5018 sayılı Yasanın 45. maddesi uyarınca ... adına tescili yerine davalı ... adına tapuya tesciline karar verilmesi,
+2-Davalı ... Bakanlığının Genel Bütçeye dahil olup 492 sayılı Harçlar Kanunu'nun 13/j maddesi uyarınca harçtan muaf olduğu gözetilmeksizin aleyhine harca hükmedilmiş olması,
+3- Dava konusu taşınmazda, bir kısım davacılar murisi ...,... ve ... hisseleri üzerinde bulunan takyidatların hükmedilen bedele yansıtılmaması,
+Doğru değil ise de, bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;
+Gerekçeli kararın;
+a)Hüküm fıkrasının 3. parağrafında yer alan (“...”) ibaresinin hükümden çıkartılarak, yerine ("...") ibaresinin yazılmasına,)
+b)Hüküm fıkrasının 4.parağrafının hükümden çıkartılarak yerine ("Davalı kurum harçtan muaf olduğundan davacılar tarafından yatırılan harçların talep halinde yatırana iadesine,) cümlesinin yazılmasına,
+c) Hüküm fıkrasına ayrı bir bent olarak; (Dava konusu taşınmazda, bir kısım davacılar murisi ..., ... ve ... hisseleri üzerinde bulunan takyidatların hükmedilen bedele yansıtılmasına) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacıdan peşin alınan karar düzeltme harcının istenildiğinde iadesine, 24/05/2018 gününde oybirliğiyle karar verildi.
