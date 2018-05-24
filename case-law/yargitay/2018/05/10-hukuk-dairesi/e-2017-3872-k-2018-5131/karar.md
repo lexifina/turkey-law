@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/3872 E. , 2018/5131 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 1.İş Mahkemesinden verilen 6.6.2017 günlü ve 2016/445 E – 2017/302 karar sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyanın incelemesinden, bozma öncesi celp edilen ... çalışma belgesinde en son yurt dışı çalışma tarihi 20.10.2015 tarihi iken bozma sonrası celp edilen ve hükme esas alınan yurtdışı çalışma belgesinde en son yurtdışı çalışma tarihi 31.12.1989 olarak belirtildiği, yurtdışı çalışma belgelerinin birbiriyle çelişkili olduğu anlaşılmaktadır.
+Yeniden geri çevirmeye neden olunmayacak şekilde, çalışma belgeleri arasındaki çelişkinin giderilmesi ve davacının aylık için yurda kesin dönüş şartlarının denetimine imkan verecek şekilde ...’daki sigortalılık durumunun tamamını gösterir yeni tarihli (yurtdışı çalışma) belgesi getirtilip, dosyaya konulduktan sonra, gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 24.05.2018 gününde oybirliğiyle karar verildi.
