@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/3022 E. , 2018/5129 K.
+
+"İçtihat Metni" ... Başkanlığı adına Av. ... ile 1-... Sigorta A.Ş. adına Av. ... 2-... 3- ... 4- ... adlarına Av. ... arasındaki dava hakkında ... 2. Asliye Hukuk Mahkemesince verilen 05.05.2015 günlü ve 2015/103 Esas-2015/114 Karar sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+İncelemeye konu dava dosyası, her ne kadar dosyaya bakmakla görevli olduğumuzdan bahisle Dairemize gönderilmiş ise de, Asliye Hukuk Mahkemesince hükme bağlanan davanın konusu, trafik kazasında vefat eden Emekli Sandığı iştirakçisinin hak sahiplerine yaptığı ödemeler nedeniyle oluşan kurum zararının tahsiline ilişkin olup, talebin temyiz incelemesi, 17. Hukuk Dairesi görev alanına girmektedir.
+SONUÇ : Yukarıda açıklanan nedenlerle temyiz incelemesi Dairemizin görevine girmediğinden, dava dosyasının 2797 sayılı Yargıtay Kanunu'nun 6723 sayılı Kanun ile değişik 60/3. maddesi gereğince Yargıtay 17. Hukuk Dairesinin görev alananı içerisinde bulunması nedeniyle, dosyanın Hukuk İnceleme İşbölümü Kuruluna GÖNDERİLMESİNE, 24.05.2018 tarihinde oybirliğiyle karar verildi.
