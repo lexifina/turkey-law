@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2017/22412 E. , 2018/10277 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi . Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusunun ... Bölge Adliye Mahkemesinin . Hukuk Dairesince esastan reddi ile ilk derece mahkemesinin TERKİNE ilişkin hükmünün kaldırılarak düzeltilmesine ilişkin yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi . Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, gerekçeli kararın hüküm fıkrasının tescile ilişkin bendinin HMK'nu 353/1-b-2 maddesi uyarınca düzeltilmesine ilişkin hüküm davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ili, ... ilçesi, ... mahallesi, 29 ada 24 parsel sayılı taşınmazın zeminine 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsalin üstün ve eksik yönleri belirlenip kıyaslaması yapılarak; üzerindeki ağaçlara ise maktuen değer biçilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun bedel yönünden 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Davacı idarenin dava dilekçesinde taşınmazın davalı adına olan tapu kaydının iptali ile idare adına tesciline karar verilmesini talep ettiği gözetildiğinde taşınmazın tapu kaydının davacı idare adına tesciline ilişkin ilk derece mahkemesinden verilen karar yerinde olduğu halde gerekçeli kararın hüküm fıkrasının tescile ilişkin bendinin HMK'nu 353/1-b-2 maddesi uyarınca terkin olarak düzeltilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... Bölge Adliye Mahkemesinin 2016/51E.-29K. sayılı ilamının hüküm fıkrasının,
+a)1 nolu bendinin hükümden çıkartılmasına, yerine (Davacı idare vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE,) cümlesinin yazılmasına,
+b)2 nolu bendinin tümü ile hükümden çıkartılmasına,
+Hükmün böylece HMK'nun 370/2.maddesi uyarınca DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 24/05/2018 gününde oybirliğiyle karar verildi.
