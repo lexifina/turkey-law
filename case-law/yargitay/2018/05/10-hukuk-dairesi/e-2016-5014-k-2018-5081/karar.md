@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/5014 E. , 2018/5081 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile ... Kardeşler Otomotiv Nak.İnş. ve Dış Tic.Ltd.Şti. aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 26.05.2015 günlü ve 2014/40-2015/82 sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... Kardeşler Otomotiv Nak.İnş. ve Dış Tic.Ltd.Şti. temyiz dilekçesi davacı ... Başkanlığına usulüne uygun tebliğ edilmediği anlaşılmakla; temyiz dilekçesinin, bizzat mahkeme kaleminde yapılması halinde ise ilgili mevzuat hükümleri uyarınca usule uygun bir şekilde tebliğ edilerek temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 24.05.2018 gününde oybirliğiyle karar verildi.
