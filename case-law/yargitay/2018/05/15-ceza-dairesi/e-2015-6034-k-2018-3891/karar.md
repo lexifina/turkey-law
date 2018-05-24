@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/6034 E. , 2018/3891 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+Bir dönem... Tur ve Bilgisayar İşl. Çöz. San. ve Tic. Ltd. Şti'de işçi olarak çalışan sanığın daha önceden de çalıştıkları katılan şirket ile aralarındaki güven ilişkisini kullanarak işten ayrılmasına rağmen ... Tur ve Bilgisayar İşl. Çöz. San. ve Tic. Ltd. Şti. adına ürün siparişi verdiği, teslim alacak kişi olarak kendi ismini yazdırdığı 4170,53 TL bedelindeki kargoyu ... Şubesi'nden alıp ortadan kaybolduğunun iddia edildiği olayda; sanık ...'ın ve tanık ...'ın soruşturma ve kovuşturma aşamasındaki çelişkili beyanları gözetildiğinde sanığın ...Tur ve Bilgisayar İşl. Çöz. San. ve Tic. Ltd. Şti'de işçi olarak çalışıp çalışmadığının şirket merkezinden araştırılması, sanığın ismini verdiği ... isimli şahıs ile ...'ın tanık olarak dinlenmesi, sanığın savunmaları arasındaki çelişkiler giderilerek suça konu güvenlik sistemlerini taktıklarını iddia ettiği at çiftliğinin tespiti ve suça konu güvenlik sistemlerinin bahsi geçen çiftliğe takılıp takılmadığının araştırılması, çiftlik sahiplerinden kiminle anlaşma yaptıklarının sorulması, katılan şirket yetkililerinden...Tur ve Bilgisayar İşl. Çöz. San. ve Tic. Ltd. Şti ile daha önceki ticari ilişkilerine konu ödemelerin ürün tesliminden önce mi kargonun ulaşmasından sonra mı yapıldığının öğrenilip tüm deliller birlikte değerlendirildikten sonra sanığın hukuki durumunun tayin ve tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24/05/2018 tarihinde oybirliğiyle karar verildi.
