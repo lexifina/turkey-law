@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2017/6873 E. , 2018/13182 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Vakıf
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, görevsizlik nedeni ile davanın usulden reddine karar verilmiş olup hükmün ... tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Dava dilekçesinde, vakfın tescilini istenmiş, mahkemece davanın görev yönünden reddine karar verilmiştir.
+Dava, 4721 sayılı Türk Medeni Kanunun 101 ve devamı maddeleri kapsamında yeni kurulacak vakfın kuruluşuna ilişkin düzenleme şeklindeki noter senedinin tescili istemine ilişkindir.
+Dava tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun görev konusunu düzenleyen 2. maddesinde dava konusunun değer ve miktarına bakılmaksızın malvarlığı haklarına ilişkin davalarla şahıs varlığına ilişkin davalarda görevli mahkemenin aksine bir düzenleme bulunmadıkça asliye hukuk mahkemesi olacağı; 382. ve 383. maddelerinde ise, çekişmesiz yargı işleri ilgililer arasında uyuşmazlık konusu olmayan ve ilgililerin ileri sürülebileceği herhangi bir hakkın bulunmadığı haller ile hakimin re'sen harekete geçtiği durumlar olarak hükme bağlanmış olup çekişmesiz yargı işlerinin neler olduğu açıkça belirtilmiştir. Vakıf hukukundan kaynaklanan uyuşmazlıkların niteliği ve mevzuat gereği ...'nün her zaman ilgili sıfatına sahip olarak uyuşmazlık çıkartabileceği ve mahkemece verilen kararı temyiz etme hakkı bulunduğu gözetildiğinde vakıf davalarının çekişmesiz yargı işi olduğundan söz edilemeyeceğinden; mahkemece gösterilecek deliller toplanıp işin esası hakkında bir karar verilmesi gerekirken, kanun maddelerinin yanlış yorumlanıp, sulh hukuk mahkemesinin görevli olduğu kabul edilerek görevsizlik kararı verilmesi doğru görülmemiştir.
+SONUÇ: ... vekilinin temyiz itirazlarının yukarıda açıklanan nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nın 428.maddesi gereğince BOZULMASINA, HUMK'nun 440/III-1, 2, 3 ve 4. bentleri gereğince ilama karşı karar düzeltme yolu kapalı bulunduğuna ve peşin harcın istek halinde temyiz edene iadesine, 24.05.2018 gününde oybirliğiyle karar verildi.
