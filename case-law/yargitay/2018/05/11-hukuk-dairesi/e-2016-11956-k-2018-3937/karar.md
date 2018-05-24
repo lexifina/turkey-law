@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2016/11956 E. , 2018/3937 K.
+
+"İçtihat Metni"
+MAHKEMESİ : FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 18/05/2016 tarih ve 2015/102-2016/72 sayılı kararın Yargıtayca incelenmesi taraf vekilleri tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketin Seyşeller adasında mukim olduğunu, davalı yanın 2000/13012 nolu "Orsa By Luciano" ibareli tescilli markayı hiç kullanmadığını ileri sürerek, dava konusu markanın 556 sayılı KHK'nın 14. maddesi uyarınca iptal edilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, markanın tescil edilen emtiası arasında bulunan mallardan deriden mamul konfeksiyon ürünleri, deri giysi ve aksesuarlar dışında kalan mal bakımından, keza deri ürünlerinin mağazacılığı dışında kalan sair 35. sınıf mağazacılık bakımından kullanılmadığı, bu mal ve hizmetler dışındaki emtia bakımından ise kullanımın kuşkuya yer vermeyecek biçimde kanıtlanamadığı gerekçesiyle, davanın kısmen kabulüne karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+1-Dava, kullanmama nedenine dayalı markanın iptali istemine ilişkin olup, mahkemece, yazılı şekilde, 556 sayılı KHK’nin 42/1-c maddesinin Anayasa Mahkemesi'nin 09.04.2014 gün ve 2013/147 esas ve 2014/75 karar sayılı kararı ile iptal edildiği gözetilerek 556 sayılı KHK’nin 14. maddesi gereğince dava konusu markanın 18. ve 35. sınıftaki bazı ürünler ve hizmetler yönünden kullanmama nedeniyle iptaline karar verilmiştir. Ancak, karar tarihinden sonra 06.01.2017 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 14.12.2016 gün ve 2016/148 esas ve 2016/189 karar sayılı kararı ile 556 sayılı KHK’nin 14. maddesinin de iptaline karar verilmiştir. Bu durumda, Anayasa Mahkemesi'nin anılan iptal kararı değerlendirilerek sonucuna göre bir karar verilmesi gerektiğinden kararın bozulması gerekmiştir.
+2-Bozma sebep ve şekline göre, taraf vekillerinin temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle hükmün resen BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, ödedikleri peşin temyiz harcının isteklere halinde temyiz edenlere iadesine, 24/05/2018 tarihinde oybirliğiyle karar verildi.
