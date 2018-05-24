@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2014/11004 E. , 2018/3890 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 12/05/2015 gün ve 2014/4-655 Esas, 2015/152 sayılı Kararında da açıklandığı üzere kişiler arasında doğmuş bir alacak borç ilişkisine dayanmayan kazanç elde etme amaçlı ödünç para verme eylemlerinin tefecilik suçu kapsamında bulunması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması nazara alındığında; tanık ....n sanıktan 2006 yılında aylık % 20 faiz ödemek şartıyla 3.000 TL aldığı, 30/11/2006 tarihinde 6.600 TL olarak ödenmesi için anlaştıkları ancak vade tarihinde borcu ödeyemeyince 10/05/2007 tarihine uzatmak şartıyla 13.000 TL'lik senet düzenledikleri ve tanık Kerim Yılmaz'ın da 2007 yılı Nisan ayında sanıktan bir yıl vadeli 5.000 TL borç para aldığı, vade bitiminde 8.000 TL olarak ödemek üzere sanıkla anlaştıkları, karşılığında senet düzenledikleri yönündeki beyanları ile sanığın ikrazatçılık yaptığına dair vergi tekniği raporu ve tüm dosya kapsamı birlikte değerlendirildiğinde, sanığın kazanç elde etmek için ödünç para verdiği hususunun sübuta erdiği ve bu itibarla yüklenen zincirleme tefecilik suçundan mahkumiyetine karar verilmesi gerektiği gözetilmeden dosya kapsamı ve oluşa uygun düşmeyen gerekçelerle yanılgılı değerlendirme sonucu yazılı şekilde beraat kararı verilmesi,
+
+Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24/05/2018 tarihinde oybirliğiyle karar verildi.
