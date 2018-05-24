@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/1076 E. , 2018/3487 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki tarihli geri çevirme kararı ile çekişmeli ... ada ... parsel sayılı taşınmaza komşu, ... ada ..., ... ada ... parsel, numarası dosyaya ekli krokiden anlaşılamayan ve taşınmazın güney hududunda bulunan arazi yolundan sonra gelen ... ve ... parsel sayılı taşınmazların tüm dayanakları ile birlikte onaylı kadastro tespit tutanakları ile oluşmuş ise tapu kayıtlarının, davalı ise dava dosyalarının getirtilerek dosyasına konulması istenildiği halde geri çevirme kararımız sonrasında ... ada ..., ... ada ... parsel sayılı taşınmazların tespitine esas evrakın getirtilerek dosyasına konulduğu, ancak; numarası, dosyaya ekli krokiden anlaşılamayan ve taşınmazın güney hududunda bulunan arazi yolundan sonra gelen ... ve ... parsel sayılı taşınmazlara ilişkin evrakın getirtilmediği anlaşıldığından, numarası dosyaya ekli krokiden anlaşılamayan ve taşınmazın güney hududunda bulunan arazi yolundan sonra gelen ... ve ... parsel sayılı taşınmazların tüm dayanakları ile birlikte onaylı kadastro tespit tutanakları ile oluşmuş ise tapu kayıtlarının, davalı ise dava dosyalarının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 24.05.2018 gününde oybirliğiyle karar verildi.
