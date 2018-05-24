@@ -1,0 +1,11 @@
+3. Hukuk Dairesi 2016/17929 E. , 2018/5808 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki vasiyetnamenin iptali davasının mahkemece yapılan yargılaması sonucunda, asıl ve birleşen davanın usulden reddine yönelik olarak verilen hükmün, süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+1) Dosyada, gerekçeli kararın davalı...'e tebliğine dair belgeye rastlanılamamıştır. Gerekçeli karar tebliğ edilmişse, tebliğ belgesinin eklenmesi, tebliğ belgesi yok ise kayıtlara dayanılarak tebliğ tarihinin saptanması, gerekçeli karar tebliğ edilmemişse, Tebligat Kanununa uygun şekilde tebliği sağlanarak temyiz süresi beklenmesi,
+2) Dosyada, hükmü temyiz eden davacı tarafın temyiz dilekçesinin davalılar ... ile davalı...'a tebliğine dair belgeye rastlanılamamıştır. Temyiz dilekçesi tebliğ edilmişse, tebliğ belgesinin eklenmesi, tebliğ belgesi yok ise kayıtlara dayanılarak tebliğ tarihinin saptanması, temyiz dilekçesi tebliğ edilmemişse, Tebligat Kanununa uygun şekilde tebliği sağlanarak temyiz süresi beklenmesi,
+3) İncelenmesine gerek görülen; dava konusu vasiyetnamenin açılmasına ilişkin ... 2. Sulh Hukuk Mahkemesinin 2014/358 Esas sayılı dosyasının,
+4) İncelenmesine gerek görülen; ... Noterliğince düzenlenen 04.11.1991 tarih ve 73669 yevmiye nolu vasiyetnamenin iptaline ilişkin ... 8. Asliye Hukuk Mahkemesinde görülen 2015/374 Esas sayılı dosyasının aslı veya onaylı örneğinin, dosyasına konulması,
+5) Ayrıca, gerekçeli kararda vasiyetnamenin iptali konusunda açılan bir dava ile ilgili olarak ... 3. Asliye Hukuk Mahkemesi 2004/393 Esas ve/veya 2004/593 E. ile ... 4. Asliye Hukuk Mahkemesinin 2004/393 E.sayılı dosyalarından bahsedilmekle birlikte, gerekçeli kararda dosya numarası ile ilgili maddi hata yapılmış olabileceği de gözetilerek, bahsi geçen üç dosyanın ayrı dosyalar olup olmadığı araştırılarak, muris ...'ın vasiyetnamesinin iptaline ilişkin kesinleştiği belirtilen ilgili dosya veya dosyalarıın aslı veya onaylı örneğinin, dosyasına konulmasından sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 24/05/2018 gününde oybirliğiyle karar verildi.
