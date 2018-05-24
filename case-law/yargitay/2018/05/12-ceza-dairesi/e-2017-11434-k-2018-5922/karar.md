@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/11434 E. , 2018/5922 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar tarihi : 26/03/2015
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 53/1-3, 58/6-7. maddeleri gereğince mahkumiyet
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı ve sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararı doğrultusunda TCK'nın 53.maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilebilmesi mümkün görülmüştür.
+Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden alınan ve sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Eğirdir (kapatılan) Sulh Ceza Mahkemesinin 2011/235 esas, 2012/81 karar sayılı ilamında sanık hakkında tekerrür hükümlerinin uygulandığı anlaşılmakla, birinci kez tekerrür hükümleri uygulanmadığı halde, sanığın cezasının ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerekçesiyle, tebliğnamede bozma öneren (2) numaralı görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın ve mahalli Cumhuriyet savcısının yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 2,84 promil alkollü olarak araç kullandığı tespit edilen somut olayda, kastının yoğunluğu ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınırdan daha fazla uzaklaşılarak hak ve nasafete uygun bir ceza yerine, yazılı şekilde ceza tayini,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince kısmen isteme uygun olarak BOZULMASINA, 24/05/2018 tarihinde oybirliğiyle karar verildi.
