@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2017/31498 E. , 2018/10269 K.
+
+"İçtihat Metni"MAHKEMESİ : Adliye Mahkemesi . Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davalı idareler vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin . Hukuk Dairesinin istinaf isteminin esastan reddine dair karar ile birlikte ... ... . Asliye Hukuk Mahkemesince 2015/317 Esas - 2016/320 Karar sayılı kararının Yargıtay'ca incelenmesi davalı idareler vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü: - K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davalı idareler vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi . Hukuk Dairesince HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup; hüküm, davalı idareler vekillerince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; mahallinde yapılan keşif sonucu, ... ili, ... ilçesi, ... mahalle 2199 ada 209 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesine ve alınan rapor uyarınca bedelinin davalı idarelerden tahsiline ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davalı idareler vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, aşağıda yazılı kalan harçların davalı idarelerden alınmasına ve peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 24/05/2018 gününde oybirliğiyle karar verildi.
