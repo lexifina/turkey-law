@@ -1,0 +1,18 @@
+23. Hukuk Dairesi 2015/8023 E. , 2018/3328 K.
+
+"İçtihat Metni".....
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, taraflar arasındaki arsa payı karşılığı inşaat sözleşmesi gereğince, müvekkili yükleniciye verilmesi gereken B1 numaralı bağımsız bölümün tapu kaydının iptali ile tescilini mümkün olmadığı takdirde değerinin tahsilini talep ve dava etmiştir.
+Mahkemece, dosya kapsamındaki belgeleri özetlendikten sora “tüm dosya kapsamına” göre davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından temyiz edilmiştir.
+1- Anayasa'nın 141/3. maddesi uyarınca, bütün mahkemelerin her türlü kararları gerekçeli olarak yazılmalıdır.
+Dava tarihinde yürürlükte olan HMK'nın 297/1-c maddesi uyarınca da, hükmün tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri içermesi gerekir. Kararlarda bulunması gereken gerekçeler sayesinde taraflar, hükmün hangi maddi ve hukuki sebebe dayandırıldığını anlayabilecekleri gibi, karar aleyhine kanun yoluna başvurulduğunda da HUMK'nın 428. maddesi uyarınca Yargıtay incelemesi sırasında ancak bu gerekçe sayesinde kararın usul ve yasaya uygun olup olmadığı saptanabilecektir. Diğer bir anlatımla, Yargıtay denetimi ancak bir kararın gerekçe taşıması halinde mümkün olabilir. Açıklanmaya çalışıldığı üzere, mahkemece, tarafların tüm delilleri açıkça değerlendirilerek davanın hangi gerekçeyle reddedildiğinin karara yansıtılması gerekirken, gerekçesiz hüküm kurulması, Anayasa'nın 2. maddesinde düzenlenen hukuk devleti ilkesini, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 27. maddesinde düzenlenen hukuki dinlenilme hakkını ve Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılanma hakkını ihlâl edecektir. YHGK'nın 07.12.2011 tarih 15-708 E, 737 K. sayılı ilamında açıklandığı üzere; gerekçe, hakimin (mahkemenin) tespit etmiş olduğu maddi vakıalar ile hüküm fıkrası arasında bir köprü görevi yapar. Gerekçe bölümünde hükmün dayandığı hukuki esaslar açıklanır. Hakim, tarafların kendisine sundukları maddi vakıaların hukuki niteliğini (hukuk sebepleri) kendiliğinden (re'sen) araştırıp bularak hükmünü dayandırdığı hukuk kurallarını ve bunun nedenlerini gerekçede açıklar ..... Hakim, gerekçe sayesinde verdiği hükmün doğru olup olmadığını, yani kendini denetler. Üst mahkeme de, bir hükmün hukuka uygun olup olmadığını ancak gerekçe sayesinde denetleyebilir. Taraflar da ancak gerekçe sayesinde haklı olup olmadıklarını daha iyi anlayabilirler.
+
+../..
+S.2.
+
+Mahkemece, dosyadaki belgeler ve bilirkişi raporları özetlendikten sonra hiçbir gerekçe gösterilmeden, yukarıda açıklanan ilkelere aykırı şekilde davanın reddine karar verilmiş olup, hükmün bu nedenle bozulması gerekmiştir.
+2- Bozma nedenine göre, davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle, bozma nedenine göre davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz edene iadesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 24.05.2018 tarihinde oybirliğiyle karar verildi.
