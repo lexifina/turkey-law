@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2018/2248 E. , 2018/5972 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeni ile tazminat
+Dava Tarihi : 24/02/2015
+Hüküm : Davanın kısmen kabulü ile 4.015,04 TL maddi, 4.000,00 TLmanevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında "koruma tedbirleri nedeniyle tazminat" yerine "CMK'nın 142 maddesi uyarınca tazminat talebi", "24/02/2015" olan dava tarihi yerine "30/03/2015" ibaresine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı, olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; davacı vekili ve davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, ceza infaz kurumunda fazladan kaldığı süre, olayın cereyan tarzı ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar yasal faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nasafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması,
+2- Tazminat davasına dayanak olan dava dosyasında tutuklanmadan önce lpg tüp bayiliği işi yaptığı anlaşılan davacının, hakkında koruma tedbiri uygulanmadan önceki 01/01/2009-15/10/2009 tarihleri ile hakkında koruma tedbiri uygulanan 15/10/2009-14/05/2010 tarihleri arasındaki net kârının kayıtlı olduğu Kazım Karabekir Vergi Dairesi'nden istenilip ortalama günlük geliri tespit edilerek davacının tutuklu kaldığı dönem itibariyle elde edilen gelirinde azalma olup olmadığı araştırılarak, gelir kaybı tespit edilmesi halinde gelir kaybı miktarının, tespit edilememesi halinde veya vergi kaydına göre tespit edilen gelir kaybının asgari ücretten az olması durumunda, en azından temel ihtiyaçları karşılayan asgari ücret üzerinden hesaplanacak miktarın maddi tazminat olarak belirlenmesi gerektiği dikkate alınarak, davacının vasıfsız bir işçi gibi değerlendirilerek tutuklu kaldığı döneme ilişkin geçerli net asgari ücret üzerinden hesaplanacak miktarın maddi tazminat olarak ödenmesine karar verilmesi gerektiğinin gözetilmemesi,
+
+Kanuna aykırı olup, davacı vekili ve davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, isteme uygun olarak, BOZULMASINA, 28/05/2018 tarihinde oybirliğiyle karar verildi.
