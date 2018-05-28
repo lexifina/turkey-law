@@ -1,0 +1,21 @@
+20. Hukuk Dairesi 2017/3568 E. , 2018/3965 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+DAVACILAR : ...-...
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili dava dilekçesinde; 09/01/2016 tarihli kat malikleri kurulunun 6. maddesinin iptali istenmiştir.
+Mahkemece; 6306 sayılı Kanuna dayalı olarak yapılan toplantıların iptali davalarına asliye hukuk mahkemesi bakacağından mahkemenin görevsizliğine, karar kesinleştikten sonra ve istek halinde HMK'nın 20. maddesi gereğince iki hafta süre içerisinde dosyanın görevli ... Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine, kararın kesinleşmesinden itibaren 2 hafta içinde dosyanın görevli mahkemeye gönderilmesi talep edilmemesi halinde HMK'nın 20. maddesi gereğince davanın açılmamış sayılmasına karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
+Dava, kat malikleri kurul kararının iptali istemine ilişkindir.
+Dosya içindeki bilgi ve belgelerden, özellikle 27.03.2016 tarihli tapu müdürlüğünce hazırlanmış tapu kaydından dava konusu 357 ada 23 parseldeki 11 bağımsız bölüm bulunan anataşınmazda kat mülkiyeti kurulu olduğu anlaşılmıştır.
+İptali istenen 09.01.2016 tarihli kat malikleri toplantısında genel olarak toplantı başkanlık divanı seçimi yapılmış, binanın yıkımının ne şekilde yapılacağı görüşülmüş ve yeniden yapacak firma tarafından yıkım işlerinin yapılmasına karar verilmiş, yıkım sonrasında uygulanacak proje ve projeyi uygulayacak firmanın seçimine geçilmiş ve ... Mühendislik Taah. Sanayi ve Tic. A.Ş. firmasına binanın yeniden yaptırılmasına yıkım işlerinin de aynı firma tarafından üstlenilmesi kabul edilmiştir.
+İptali istenen toplantının 6. maddesinde ise ilgili toplantının 5. maddesinde seçilen projeyi yapmayı kabul ve taahhüt eden ... Mühendislik Taah. Sanayi ve Tic. A.Ş. firmasının bu projeyi uygulamasına arsa payı çoğunluğu ile karar verildiği, bu proje gereği çatı piyesli dairelerin yönetmeliklere uygun olarak büyütülmüş alanlardan kaynaklanan m2 artışları için m2 başına 15.000 TL'sı bu daire maliklerinin diğer maliklere ödeme yapmasına bu ödemelerin inşaatı yapacak olan müteahhite inşaat bitmeden aralarındaki anlaşmaya göre yapılmasına toplam 32768/43520 arsa payı na sahip malikler tarafından kabul edildiği anlaşılmıştır.
+6306 sayılı Kanunun 6. maddesinin 1. fıkrasına göre, üzerindeki bina yıkılarak arsa haline gelen taşınmazlarda daha önce kurulmuş olan kat irtifakı veya kat mülkiyeti, ilgililerin muvafakatları aranmaksızın bakanlığın talebi üzerine ilgili tapu müdürlüğünce re'sen terkin edilerek malikleri adına payları oranında tescil edilir. Bu parsellerin malikleri tarafından değerlendirilmesi esastır. Bu çerçevede parsellerin tevhit edilmesine, münferit veya birleştirilerek veya imar adası bazında uygulama yapılmasına, yeniden bina yaptırılmasına,
+
+-2- 2017/3568-2018/3965
+
+payların satışına, kat karşılığı veya hasılat paylaşımı ve diğer usuller ile yeniden değerlendirilmesine sahip oldukları hisseleri oranında paydaşların en az üçte iki çoğunluğu ile karar verilir. 6306 sayılı Kanun ve bu kanunun bu hükmü anataşınmaz üzerinde yapının yıkılıp kat mülkiyetinin veya kat irtifakının sona ermesinden sonra uygulanabileceğinden dava konusu taşınmaz üzerindeki yapının iptali istenen toplantının yapıldığı tarihte halen mevcut olduğu ve davaya konu kat malikleri kurul kararının alındığı tarihte kat mülkiyetinin kurulu bulunduğu dikkate alındığında somut olayda Kat Mülkiyeti Kanununun uygulanması gerekmektedir. Uyuşmazlıkta Kat Mülkiyeti Kanununun uygulanması gerektiği anlaşılmakla 634 sayılı Kat Mülkiyeti Kanununun geçici ek 1. maddesi gereği bir parsel üzerinde kurulu taşınmaz sözkonusu olup sulh hukuk mahkemesi görevli olduğu halde işin esasına girip inceleme yapılması gerekirken 6306 sayılı Kanuna dayalı olarak yapılan toplantıların iptali davalarına asliye hukuk mahkemesi bakacağından mahkemenin görevsizliğine karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 28/05/2018 günü oy birliği ile karar verildi.
