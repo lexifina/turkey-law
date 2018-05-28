@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2015/10814 E. , 2018/5526 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Dosyanın ve davalı ...Ş. vekilinin temyiz dilekçesinin incelenmesinden; davacı desteğinin idaresindeki araçla yolcu taşımacılığı işini yaparken kaza yaptığının davacı tarafça ifade edildiği; davacı desteğinin yaptığı kazada ölümü nedeniyle, dava dışı ... Başkanlığı tarafından davacıya iş kazası nedeniyle rücuya tabi ödeme yapılıp yapılmadığı hususunun netleştirilmediği; ... Emeklilik Hizmetleri Genel Müdürlüğü tarafından verilen cevapta, sadece davacıya ölüm aylığı bağlandığının bildirildiği ve bu ödemenin rücuya tabi olup olmadığı yönünden bilgi verilmediği görülmüştür.
+Dairemizce, temyiz talebinin değerlendirilebilmesi bakımından; ...'ya yazı yazılarak, dava konusu kazada davacı desteğinin ölümü nedeniyle, iş kazası yönünden herhangi bir inceleme yapılıp yapılmadığı, olayın iş kazası olarak kabul edilmiş olması halinde bu nedenle davacıya ödeme yapılıp yapılmadığı, yapılan ödemenin miktarı ve niteliği ile ilk peşin sermaye değeri tutarının ne olduğu, rücuya tabi olup olmadığı hususlarının sorulması, dayanak ödeme belgelerinin temin edilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 28/05/2018 tarihinde oybirliğiyle karar verildi.
