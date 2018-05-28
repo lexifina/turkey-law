@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/486 E. , 2018/6020 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1,89/2-b, 22/3, 62, 52/2-4, 53/6 maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanığın verilen cezanın ağır olduğuna, katılan vekilinin azami hadden sanığa ceza verilmesi gerektiğine yönelik temyiz itirazlarının reddine; ancak;
+1-Sanık ...‘un sevk ve idaresindeki aracıyla seyir halindeyken benzin istasyonunu geçtiğini fark etmesi üzerine aracıyla geri manevra yaparak geri geri geldiği esnada karşıdan karşıya geçmek üzere olan katılan ... Gül‘e çarpması sonucu katılanın vüudunda kemik kırığı oluşturacak şekilde yaralandığı somut olayda;sanığın benzinlik istasyonunu 15-20 metre geçtikten sonra fark etmesi üzerine, 4-5 metre geri geri giderken katılana çarptığını savunması karşısında; bilinçli taksirle hareket ettiğine ilişkin somut delil bulunmayan sanık hakkında, koşulları oluşmadığı gözetilmeden TCK'nın 22/3. maddesi gereğince bilinçli taksir hükümlerinin uygulanmasına karar verilmesi;
+2-Sanık hakkında mahkumiyet hükmü kurulurken, TCK'nın 61/2. maddesi gereğince, belirlenen temel ceza üzerinden öncelikle bilinçli taksir nedeniyle artırım yapılması gerektiği gözetilmeksizin, TCK'nın 89/2-b maddesi gereğince artırım yapıldıktan sonra bilinçli taksir hükümlerinin uygulanması,
+3-5237 sayılı TCK'nın 53/6. maddesinde, belli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet hâlinde, üç aydan az ve üç yıldan fazla olmamak üzere, bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği düzenlendiği; sanık hakkında bu madde hükümlerinin uygulanmasına karar verilirken, yargılamaya konu kazayı idaresindeki otomobil ile yaptığı gözetilmeden, ilgili madde hükmünün amacına aykırı şekilde sanığa ait "B, A2" sınıfı sürücü belgesinin geri alınmasına karar verilmesi,
+Kanuna aykırı olup , sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 28.05.2018 tarihinde oybirliğiyle karar verildi.
