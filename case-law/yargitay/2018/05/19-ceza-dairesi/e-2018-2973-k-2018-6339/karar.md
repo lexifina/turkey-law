@@ -1,0 +1,20 @@
+19. Ceza Dairesi 2018/2973 E. , 2018/6339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1163 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet, Hükmün Açıklanmasının Geri Bırakılması
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+1-Sanık ...' ın temyiz talebinin incelenmesinde;
+Hüküm tarihinde yürürlükte bulunan 5560 sayılı Kanun ile değişik 5271 sayılı CMK'nın 231/12. maddesi uyarınca, hükmün açıklanmasının geri bırakılması kararlarına karşı itiraz yasa yolu açık olup, kararın temyizi mümkün bulunmadığından ve sanığın dilekçesini itiraz merci olan Ağır Ceza Mahkemesi'ne hitaben yazmış olmasına karşın, talebinin konusunu kararın temyizi olarak belirtmiş olduğu anlaşılmakla, sanığın dilekçesinin itiraz merciince değerlendirilmek üzere dosyanın incelenmeksizin iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2- Sanık ...' ın temyiz talebinin incelenmesinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile TCK'nın 75. maddesinde yapılan değişiklik sonucu 1163 sayılı Kanun'un Ek 2/2. maddesinde öngörülen suçun önödeme kapsamına alınması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Kabule göre ise;
+1-1163 sayılı Kanun’un Ek 2. maddesinde yer alan "Bu madde öngörülen hürriyeti bağlayıcı cezalar paraya tahvil edilemez" hükmünün 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun ile yürürlükten kaldırıldığı ve 5237 sayılı TCK'nın 5. maddesinde yer alan "Bu Kanun'un genel hükümleri, özel ceza kanunları ve ceza içeren kanunlardaki suçlar hakkında da uygulanır." düzenlemesi uyarınca 01.01.2009 tarihinden itibaren özel kanunların TCK’nın genel hükümlerine aykırı hükümlerinin uygulanamayacağı cihetle, adli sicil kaydında sadece hükmün açıklanmasının geri bırakılmasına ilişkin kayıt bulunan ve bu hali ile daha önce hapis cezasına mahkum edilmediği anlaşılan sanık hakkında hükmolunan 25 gün hapis cezasının TCK'nın 50/3. maddesinde düzenlenen “Daha önce hapis cezasına mahkum edilmemiş olmak koşuluyla mahkum olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği sırada onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkum olduğu bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir” hükmü uyarınca TCK'nın 50/1. maddesindeki seçenek yaptırımlardan birine çevrilmesi zorunluluğunun gözetilmemesi,
+2-TCK'nın 51/3 maddesinde, cezası ertlenen sanık hakkında 1 yıldan az, 3 yıldan fazla olmamak üzere denetim süresi belirlenmesi gerektiğinin belirtilmesine rağmen, cezası ertlenen sanğın 1 ay süreyle denetime tabi tutulması,
+3-Sanığın adli sicil kaydında sadece hükmün açıklanmasının geri bırakılmasına ilişkin bir ilam mevcut olduğu, hükmün açıklanmasının geri bırakılması kurumu, davayı sonuçlandıran ve uyuşmazlığı çözen bir hüküm niteliğinde olmadığı, dolayısıyla suç tarihi itibarıyla sanığın kasten suç işlediğine dair kesinleşmiş mahkumiyet kararının bulunmadığı gözetilmeden ''... H.A.G.B. kurumundan farklı olan ve ayrı ayrı tartışılması gereken erteleme hükümleri uygulandığından ve kasıtlı suçtan mahkumiyet hükümleri bulunduğundan...'' şeklinde yetersiz gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+4-Gerekçeli karar başlığında suç tarihinin ''01.07.2014'' yerine ''30.06.2014'' olarak gösterilmesi,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 28/05/2018 tarihinde oybirliğiyle karar verildi.
