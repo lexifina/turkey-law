@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2015/15876 E. , 2018/5527 K.
+
+"İçtihat Metni"MAHKEMESİ : Tüketici Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar; Murisleri ... 'nın davalı bankadan kullanmış olduğu tüketici kredisi ile ilgili geri ödemeler bitmeden 21/05/2012 tarihinde solunum yetmezliği sebebi ile vefat ettiğini, kredi çeken kişinin vefat etmesi ile kalan miktarın sigorta şirketi tarafından ödenmesi yasal olarak gerektiği halde sigorta yetkililerin muris babalarının 15 yıl önce kanser hastası olması ve ölüm sebebini kansere bağladıklarından sigorta şirketi tarafından ödeme yapılmayacağının bildirildiği, babalarının kanser hastalığını atlattığı, ölüm sebebinin kanser olmadığı, bu nedenle kalan miktarın tümüyle sigorta şirketince karşılanması için karar verilmesini talep ve dava etmişlerdir. Davacılardan ... 29/01/2015 tarihli celsede talep sonucunu ıslah ederek bankaya ödenen kredi bedeli 5.400,00-TL nin davalıdan tahsiline karar verilmesini ıslah ederek talep ve dava etmiştir.
+Davalı vekili; davacıların murisinin ölmeden önce sigorta sözleşmesini yaptığı sırada kanser hastası olduğunu, bunu sigorta şirketine bildirmesi gerektiği halde bildirmediğini bu nedenle ölümü sonrasında kredi bedelinin ödenmediğini kredi bedelinin mirasçılarından tahsil edilmesi gerektiğini, açılan davanın haksız ve yersiz olduğunu bildirerek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere göre; Davanın kısmen kabulüne, 4.725,00-TL'nin 27/08/2014 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile davacılara verilmesine, davacıların fazlaya ilişkin isteminin reddine, karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içindeki bilgi ve belgelere kararın dayandığı gerektirici nedenlere göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar verilmiştir.
+2-Dava, tüketici kredisi nedeni ile hayat sigorta poliçesinden kaynaklanan tazminat istemine ilişkindir.
+Mahkemece sigorta hukuku uzmanı ve banka hukuk danışmanı bilirkişilerden rapor alınmış olup, doğru beyan mükellefiyetinin ihlali sonucunu doğurup doğurmadığının araştırılması yönünde müteveffanın sigorta poliçesi yapılırken gizlediği belirtilen hastalığı ile ölüm nedeni arasında illiyet bağı olup olmadığı bunun sonucunda poliçesin geçerli olup olmadığı (TTK'nın 290.md) hususunun müteveffanın hastane kayıtları ve ilgili belgelere göre uzman doktor bilirkişi (ATK) marifetiyle bu konuda araştırma yapılmaksızın hüküm kurulmuş olması doğru değildir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, 2 nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile verilen hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 28/05/2018 gününde oybirliğiyle karar verildi.
