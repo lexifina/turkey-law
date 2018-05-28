@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/1972 E. , 2018/5045 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+A-Sanık hakkında "2006 takvim yılında sahte fatura düzenlemek" suçundan verilen beraat hükmüne karşı katılan vekilinin temyiz itirazlarının incelenmesinde;
+Bozma kararına uyularak yapılan yargılama sonucu, suçun yasal unsurlarının oluşmadığı, dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA,
+B-Sanık hakkında "2005 takvim yılında sahte fatura düzenlemek" suçundan verilen beraat hükmüne karşı katılan vekilinin temyiz itirazlarının incelenmesine gelince;
+Sahte fatura düzenleme suçunda suç tarihinin en son düzenlenen fatura tarihi olduğu, buna göre en aleyhe kabul ile 2005 takvim yılında düzenlenen en son fatura tarihinin 31.12.2005 olarak kabul edilerek yapılan incelemede; 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2005 takvim yılında sahte fatura düzenlemek” suçunun, suç tarihinde yürürlükte bulunan yasa maddesinde öngörülen cezasının türü ve üst sınırına göre, 5237 sayılı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının suçun işlendiği 31.12.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e, 67/4 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞMESİNE, 28.05.2018 tarihinde oybirliğiyle karar verildi.
