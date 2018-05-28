@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2017/4025 E. , 2018/4121 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+İstanbul 18. Ağır Ceza Mahkemesinin 23.11.2016 gün, 2015/307 Esas ve 2016/277 Karar sayılı ilamı ile, nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının CMK'nın 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine, İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 15.03.2017 gün, 2017/241 Esas ve 2017/320 Karar sayılı "esastan red" kararına karşı, sanık ... ve savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, infaz aşamasında gözetilmesi mümkün görülmüştür.
+İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesi’nin başkan ve üyelerinin isim ve soyisimlerinin karar yerinde gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/2-b maddesine aykırı davranılması kanuna aykırı ise de; yerinde eklenilerek düzeltilmesi mümkün görülmekle, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda eleştiri dışında hukuka aykırılık bulunmadığından, sanık ... ve savunmanı tarafından temyiz itirazlarının CMK'nın 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 14. Ceza Dairesinin 2017/241 Esas ve 2017/320 Karar sayılı “Esastan Red” hükmünün tebliğnameye uygun olarak ONANMASINA, 28.05.2018 tarihinde oybirliğiyle karar verildi.
