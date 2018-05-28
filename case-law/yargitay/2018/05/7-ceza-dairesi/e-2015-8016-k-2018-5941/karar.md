@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/8016 E. , 2018/5941 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Temel gün adli para cezası tayin edilip, artırım ve indirim nedenleri uygulandıktan sonra gün adli para cezasının paraya çevrilmesi gerektiği kuralının gözetilmemesi ve tayin olunan adli para cezasının 1 gününün 20,00 TL'den hesabı sırasında uygulama maddesi olan TCK.nun 52/2. maddesinin gösterilmemesi suretiyle CMK.nun 232/6. madde ve fıkrasına aykırı davranılması,
+2-5237 sayılı TCK.nun 53/4. maddesinde yer alan "Kısa süreli hapis cezası ertelenmiş veya fiili işlediği sırada onsekiz yaşını doldurmamış olan kişiler hakkında birinci fıkra hükmü uygulanmaz" hükmüne aykırı olarak, sanık hakkında erteli 1 yıl 8 ay hapis cezasına hükmolunduğu halde TCK.nun 53/1. maddesi gereğince hak yoksunluklarına hükmedilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi gereğince;
+1-Sanık hakkında temel ceza tayinine ilişkin hükmün 1. bendinde yer alan "... GÜN KARŞILIĞI 20.00 TL OLMAK ÜZERE 5 GÜN (20X5=100 TL )...” ibaresinin çıkartılarak, yerine gelmek üzere ''...5 GÜN...” ibaresinin eklenmesi ve hükmün 2. bendinde yer alan “... GÜN KARŞILIĞI 20.00 TL OLMAK ÜZERE 4 GÜN (20,00TLX4=80) TL...” ibaresinin çıkartılarak, yerine gelmek üzere ''...4 GÜN...” ibaresinin eklenmesi ve sonraki bent olarak da “Sanık hakkında hükmedilen 4 gün adli para cezasının, 5237 sayılı TCK.nun 52/2. maddesi gereğince günlüğü 20,00 TL'den paraya çevrilmek suretiyle sanığın 80,00 TL adli para cezası ile cezalandırılmasına,” ibaresinin eklenmesi,
+2-Hükmün 9. bendinde yer alan “Sanığa verilen kısa süreli hapis cezası ertelendiğinden, 5237 sayılı TCK.nun 53/4. maddesi gereği TCK.nun 53/1. maddesinin uygulanmasına yer olmadığına,'' ifadesinin çıkartılarak hükme "24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK.nun 53/1-2-3. madde ve fıkralarının tatbikine," ifadesinin eklenmesi ile diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 28.05.2018 günü oybirliği ile karar verildi.
