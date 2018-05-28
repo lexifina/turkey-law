@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2018/8903 E. , 2018/13312 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi-Yıkım ve Ecrimisil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın açılmamış sayılmasına; elatmanın önlenmesi ve kal'e yönelik davasının kabulü ile 13 nolu parsele yönelik davalılar ve birleştirilen davanın davasının elatmasının önlenmesine, muhdesatların kal'ine, muhtesatların bedelleri olarak mahkeme veznesine yatırılan paraların davalılar ... ve ...'a karar kesinleştiğinde ve talep halinde ödenmesine, müdahil davacı ...'nin davasının açılmamış sayılmasına birleştirilen ... 1. Asliye Hukuk Mahkemesi'nin 2004/100 Esas, 2004/134 karar sayılı dosyası ile karşı davacı-davalı ... tarafından açılan tapu iptali ve tescil davasının reddine karar verilmiştir. Karar, davacı ... ve davalı-karşı davacı ... tarafından temyiz edilmekle, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile Usul ve Kanuna uygun olan hükmün ONANMASINA, taraflarca HUMK'nun 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 2.179,00 TL peşin harcın onama harcına mahsubu ile kalan 6.534,62 TL'nin temyiz eden davalı-karşı davacı ...'dan alınmasına ve 25,20 TLpeşin harcın onama harcına mahsubu ile kalan 10,70 TL'nin temyiz eden davacıdan alınmasına, 28.05.2018 tarihinde oybirliğiyle karar verildi.
