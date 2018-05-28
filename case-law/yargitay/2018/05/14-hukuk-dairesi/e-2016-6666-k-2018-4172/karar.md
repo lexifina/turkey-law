@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2016/6666 E. , 2018/4172 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 28.01.2013 gününde verilen dilekçe ile mirasın reddinin iptali talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 08.09.2015 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı, davalı aleyhine ... 6. İcra Müdürlüğü'nün 2009/8931 Esas sayılı dosyası ile icra takibi başlatıldığını, alacağın tahsili için davalının, ..., ..., ... Mahallesi, 7995 ada 1 parselde muris ...’dan intikal eden miras hissesinin satışına yönelik ... 2. Sulh Hukuk Mahkemesinin 2012/665 E. sayılı dosyasında ortaklığın giderilmesi davası açıldığını, yargılama sırasında davalının, ... 2. Sulh Hukuk Mahkemesi 2011/819 E. - 916 K. sayılı dosyasında, murisi ...’dan intikal eden miras hissesini kayıtsız ve şartsız reddettiğine dair mahkeme ilamını ibraz ettiğini belirterek davalının murisinden kalan mirası reddinin iptaline karar verilmesini istemiştir.
+Mahkemece, davanın kabulüne karar verilmiş, hükmü davalı vekili temyiz etmiştir.
+Dava, ... 2. Sulh Hukuk Mahkemesi 2011/819 E. - 916 K. sayılı ilamı ile davalının murisi ...’ın mirasının reddine dair verilen kararın iptali istemine ilişkindir.
+Malvarlığı borcuna yetmeyen mirasçı alacaklılarına zarar vermek amacıyla mirası reddederse, alacaklıları veya iflas idaresi, kendilerine yeteri kadar bir güvence verilmediği takdirde ret tarihinden başlayarak altı ay içinde reddin iptali hakkında dava açabilir. (TMK m. 617/1) Somut olayda murisin ölüm tarihi 25.04.2011 olup, davalı 08.06.2011 tarihinde mahkemeye müracaat ederek “mirası kayıtsız şartsız reddettiğine” dair beyanda bulunmuş, 04.08.2011 tarihinde mirasın reddine karar verilmiştir. Türk Medeni Kanununun 617/1 maddesinin açık hükmü karşısında ret tarihi ile davanın açıldığı tarih arasında 6 aylık hak düşürücü sürenin geçtiği anlaşılmaktadır. Belirtilen nedenle mahkemece de resen nazara alınması gereken 6 aylık hak düşürücü süre geçtikten sonra açılan davanın reddine karar verilmesi gerekirken, yazılı gerekçeyle hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda yazılı nedenlerle hükmün BOZULMASINA, istek halinde temyiz harcının yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 28.05.2018 tarihinde oybirliği ile karar verildi.
