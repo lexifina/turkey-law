@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2018/2864 E. , 2018/5582 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dosya içeriğine göre dava, haksız hacizden kaynaklanan tazminat istemine ilişkin olup, trafik kazasından kaynaklanan bir zarar bulunmamaktadır. Dairemizce; haksız fiil hükümlerine göre Yargıtay 4.Hukuk Dairesi'nin görevli olduğu düşünüldüğünden görevsizlik kararı verilmiş, ancak 01/07/2016 tarihinden önce ilk derece mahkemelerinden temyiz ve karar düzeltme incelemesi için gönderilen dava dosyalarının ilgili temyiz incelemesi ve karar düzeltme talepleri ile eksiklik, bozma ve sair nedenlerle mahalline geri çevrilmesi durumunda ilgili temyiz incelemesi ve karar düzeltme taleplerinin Yargıtay 17. Hukuk Dairesine ait olduğu gerekçesi ile Dairemize iade edilmiştir.
+2797 sayılı Yargıtay Yasasının 14.maddesi ve Yargıtay Büyük Genel Kurulu'nun; 09/02/2018 tarihli ve 2018/1 Sayılı Kararı ve 21.02.2018 tarihinde 30339 sayılı Resmi Gazetede yayımlanarak 01.03.2018 tarihinde yürürlüğe giren İşbölümü Kararı uyarınca temyiz incelemesi Dairemizin görevi dışında olup Yargıtay 4. Hukuk Dairesine ait olduğu düşünüldüğünden aynı Kanunun, 6723 sayılı Kanunun 21.maddesiyle değişik 60/3. maddesi uyarınca görevli Dairenin belirlenmesi için dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesine karar vermek gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 28/05/2018 tarihinde oybirliği ile karar verildi.
