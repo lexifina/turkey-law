@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2017/1656 E. , 2018/5304 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+6100 sayılı HMK'nun geçici 3. maddesinin 2. fıkrası uyarınca, 5236 sayılı Kanunla yapılan değişiklikten önceki HUMK'nun 434/son maddesinde; temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödeneceği, bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlattırılacağı, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirileceği, verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkemece kararın temyiz edilmemiş sayılmasına karar verileceği, bu kararın da temyiz edilmesi halinde ise; 432. maddenin son fıkrası hükmünün kıyasen uygulanacağı hükmüne yer verilmiştir.
+Bu durumda, yukarıda açıklanan HUMK'nun 434/son maddesi gereğince, kararı temyiz eden borçlu vekiline temyiz karar harcını kesin süre içerisinde yatırması, aksi halde mahkemece kararın temyiz edilmemiş sayılamsına karar verileceği meşruhatını içeren muhtıra tebliğ edilerek, bu husustaki tebliğ mazbatası ile muhtırada belirtilen harcın ödenmesi halinde ödemeye ilişkin belgelerin birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.05.2018 gününde oybirliğiyle karar verildi.
