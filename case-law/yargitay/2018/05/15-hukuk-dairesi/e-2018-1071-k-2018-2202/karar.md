@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2018/1071 E. , 2018/2202 K.
+
+"İçtihat Metni"Davacılar ... vs. ile daval... Yapı ve Malz. Mob. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince verilen 21.06.2016 gün ve 2014/710-2016/272 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkemece, davanın kısmen kabulü ile ... 6. İcra Müdürlüğü'nün 2014/2706 Esas sayılı dosyasına davalının yaptığı itirazın kısmen iptâli ile takibin 18.610,00 TL asıl alacak üzerinden devamına karar verilmiş olup, taraflarca süresi içerisinde temyiz yoluna başvurulmuştur.
+Davalı taraftan temyiz karar harcı olarak hüküm altına alınan miktar üzerinden nispi temyiz karar harcı alınması gerekirken maktu harç alındığı anlaşılmaktadır. Harçlar Kanunu’nun 32. maddesi uyarınca eksik harç tamamlanmadıkça müteakip işlemler yapılmaz. 6100 sayılı HMK'nın geçici 3. maddesinin yollamasıyla uygulanması gereken 1086 sayılı HUMK'nın 434/son maddesinde temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamının ödeneceği, bunların eksik ödenmiş olduğu sonradan anlaşılırsa kararı veren hakim veya mahkeme başkanı tarafından verilecek 7 günlük kesin süre içinde tamamlanması gerektiği, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirileceği, verilen süre içinde harç ve giderler tamamlanmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verileceği, bu kararın temyiz edilmesi halinde HUMK'nın 432/son fıkrasının kıyasen uygulanacağı düzenlenmiştir. Bu madde hükmüne göre, temyiz itirazlarının incelenebilmesi için eksik alınan harç ve masrafların tamamlatılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle eksikliklerin ikmâli için dosyanın mahalline GERİ ÇEVRİLMESİNE, 29.05.2018 gününde oybirliğiyle karar verildi.
