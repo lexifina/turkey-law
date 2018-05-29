@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2016/675 E. , 2018/4565 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 07/10/2011 gününde verilen dilekçe ile kasten yaralama eylemi nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; maddi tazminat isteminin kabulüne, manevi tazminat isteminin kısmen kabulüne dair verilen 12/11/2015 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davalı ... vasisi ... vekili tarafından istenilmekle daha önceden belirlenen 29/05/2018 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davalı vekili Avukat ... geldi, karşı taraftan davacı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildiridildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Gerekçeli karar başlığına dava tarihi olarak 07/10/2011 yazılması gerekirken 18/10/2011 yazılmış olmasının maddi hatadan kaynaklandığı ve mahallinde düzeltilebileceği anlaşılmakla, bu husus bozma nedeni yapılmamıştır.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA
+ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 29/05/2018 gününde oybirliğiyle karar verildi.
