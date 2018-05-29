@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2018/3002 E. , 2018/6018 K.
+
+"İçtihat Metni"Dâvacılar ..., ..., ..., ..., ... ile dâvâlı ... Sağlık Ve Eğitim Hizmetleri San. Ve Tic. A.ş. aralarındaki kira bedelinin tespiti dâvasına dair ... 7. Sulh Hukuk Mahkemesinden verilen 15/12/2015 günlü ve 2014/861 E. - 2015/1062 K. sayılı hükmün bozulması hakkında dairece verilen, 13.12.2017 günlü ve 2017/3676 E. -2017/17600 K. sayılı ilâma karşı davalı tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kâğıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dava, kira bedelinin tespiti istemine ilişkin olup, hüküm Sulh Hukuk Mahkemesinden verilmiştir.HUMK'nun 440/III-2. maddesi uyarınca; kira bedelinin tespitine ilişkin kararların onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltilmesi yoluna gidilemez. Bu nedenle dilekçenin REDDİNE, peşin alınan karar düzletme harcının istek halinde düzeltme isteyene iadesine, 29.05.2018 tarihinde oybirliğiyle karar verilmiştir.
