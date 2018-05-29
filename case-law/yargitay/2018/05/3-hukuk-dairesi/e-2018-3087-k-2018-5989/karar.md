@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2018/3087 E. , 2018/5989 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki tazminat davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, duruşmalı olarak incelenmesi taraf vekillerince istenilmekle; daha önceden belirlenen, 20.02.2018 tarihli duruşma günü için yapılan tebligat üzerine temyiz eden davacı vekili Av.... geldi. Temyiz eden davalı vekil iAv.... geldi. Açık duruşmaya başlandı ve hazır bulunan vekillerin sözlü açıklamaları dinlenildikten sonra nevakısın giderilmesi bakımından dosya mahalline geri çevrilmiş, bu kez yeniden gelmekle; belli gün ve saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 1.630 TL Yargıtay duruşması vekalet ücretinin yek diğerinden alınıp yek diğerine verilmesine, 4.341.30 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, 1.372.30 TL fazla alınan temyiz harcının istek halinde temyiz eden davacıya iadesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 29.05.2018 tarihinde oybirliğiyle karar verildi. Başkan
