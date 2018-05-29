@@ -1,0 +1,9 @@
+22. Hukuk Dairesi 2018/4596 E. , 2018/13347 K.
+
+"İçtihat Metni"BÖLGE ADLİYE
+MAHKEMESİ : ... 7. Hukuk Dairesi
+DAVA TÜRÜ : İŞE İADE
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle ilk derece mahkemesince ispat yükü üzerinde olan davalı tarafça fesih nedenlerinin ispatlanamadığı gerekçesiyle feshin geçersizliğine dair hüküm kurulmuşsa da 4857 İş Kanunu’nun 19’uncu maddesine göre: “Hakkındaki iddialara ... savunmasını almadan bir işçinin belirsiz süreli iş sözleşmesi, o işçinin davranışı veya verimi ile ilgili nedenlerle feshedilemez. Ancak, işverenin 25’inci maddenin (II) numaralı bendi şartlarına uygun fesih hakkı saklıdır”. Bu hükümle, işçinin savunmasının alınması, işçinin davranışı veya verimi ile ilgili nedenlerle iş sözleşmesinin feshi için bir şart olarak öngörülmüş ve salt işçinin savunmasının alınmamasının tek başına, süreli feshin geçersizliği sonucunu doğuracağı ifade edilmiştir. Yasa işverene savunma alma yükümlülüğünü, sadece iş sözleşmesinin feshinden önce yüklemektedir. İşverence davacının iş sözleşmesinin 25.11.2016 tarihli fesih bildirimi ile geçerli nedenle feshedildiği belirtilmesine rağmen fesih öncesinde davacıdan savunma alınmadığının anlaşılmasına göre, davalının yerinde görülmeyen tüm temyiz itirazlarının reddiyle sonucu itibariyle doğru olan kararın bu gerekçeyle ONANMASINA, dava dosyasının İlk Derece Mahkemesi'ne, kararın bir örneğinin Bölge Adliye Mahkemesi'ne gönderilmesine, 29.05.2018 gününde oybirliği ile kesin olarak karar verildi.
