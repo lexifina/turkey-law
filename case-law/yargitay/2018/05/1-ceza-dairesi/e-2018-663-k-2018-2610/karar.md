@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2018/663 E. , 2018/2610 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, 6136 sayılı Kanuna muhalefet
+HÜKÜM : TCK.nun 81/1, 35/2, 62/1, 53 ve 63. maddeleri uyarınca 10 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+O yer Cumhuriyet savcısı, iddianamede ve mütalada sanığın sırf saldırıda kullanmak amacıyla bıçak taşımak suçundan cezalandırılması talep edildiği halde, bu suç yönünden karar verilmemesi nedeniyle de temyiz itirazında bulunmuş ise de, ortada sırf saldırıda kullanmak amacıyla bıçak taşımak suçundan verilmiş temyizen incelenebilecek bir karar olmadığı, zamanaşımı müddeti içinde her zaman mahkemesince bu konuda bir karar verilmesi mümkün görüldüğünden, bu suçla ilgili temyiz itirazının, CMUK'nun 317. maddesi uyarınca REDDİNE karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanık ...'in mağdur ...'i kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı takdiri indirim sebebinin nitelik ve derecesi takdir kılınmış, sanık savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin; kararın usul ve yasaya aykırı olduğuna yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle;
+Sanık beyanı ile de suçta kullanıldığı anlaşılan, "WHİTE SWAN" ibareli namlu kısmı 15 cm, kabze kısmı 13 cm uzunluğunda, kırmızı siyah renkli, plastik saplı bıçağın müsaderesi yerine, suçta kullanılmayan diğer bıçaklarla birlikte sanığa iadesine karar verilmesi yasaya aykırı olduğu ancak bu hususun yeniden yargılamayı gerektirmediği anlaşıldığından, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından bıçakların iadesine ilişkin kısmın çıkartılarak, yerine "Adli Emanetin 2015/7061 sırasında kayıtlı bıçaklardan WHİTE SWAN ibareli namlu kısmı 15 cm, kabze kısmı 13 cm uzunluğunda, kırmızı siyah renkli, plastik saplı bıçağın 5237 sayılı TCK.nun 54. maddesi uyarınca müsaderesine, diğer 4 adet bıçağın ise suçta kullanılmamaları ve münhasıran müsadereye tabi olmamaları nedeniyle sanığa iadesine" ibaresinin eklenilmesine karar verilmesi suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 29/05/2018 gününde oybirliği ile karar verildi.
