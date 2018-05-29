@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2015/16083 E. , 2018/4240 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 08.06.2007 gününde verilen dilekçe ile ipoteğin kaldırılması talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 24.04.2008 günlü hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, ipoteğin kaldırılması istemine ilişkindir.
+Davacı, maliki olduğu dava konusu 8471 ada 2 parsel sayılı taşınmazda davalı lehine kurulan 03.03.2000 tarihli ipoteğin bedeli depo ettirilmek suretiyle kaldırılmasına karar verilmesini talep etmiştir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Davalı, dava dilekçesinin kendisine tebliğ edilmediğinden bahisle kararı temyiz etmiştir.
+7201 Tebligat Kanununda 6099 sayılı Kanun ile yapılan ve 19.01.2011 tarihinde yürürlüğe giren değişiklik uyarınca "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Şu kadar ki; kendisine tebliğ yapılacak şahsın müracaatı veya kabulü şartıyla her yerde tebligat yapılması caizdir. Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır." (m. 10)
+Tebligat Kanununun değişik 21/2. maddesi gereğince; "Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır."
+Aynı Kanunun 35. maddesi gereğince; “Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır.” (m. 35/1)
+"Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır." (m. 35/2)
+Hükümlerine yer verilmiştir.
+Somut olaya gelince; şerh lehtarı davalı ...’a dava dilekçesi ekli duruşma gününü bildirir tebligat evrakı "...l Cad. No:26/4” adresine gönderilmiş olup posta memuru tarafından tebligat evrakının merciine iade edilmesi üzerine aynı adrese Tebligat Kanununun 35. maddesine göre tebligat çıkarılmıştır. Ancak Tebligat Kanununun 35. maddesine göre dava dilekçesinin tebliğ edildiği bu adrese yargılama esnasında usulüne uygun şekilde yapılmış bir tebligat bulunmadığından yapılan tebligatın usulsüz olduğu anlaşılmıştır.
+Bu durumda mahkemece, davalıya 7201 sayılı Tebligat Kanunundaki düzenlemeler gözetilmek suretiyle dava dilekçesi usulüne uygun şekilde tebliğ edilerek davalının savunma ve delilleri toplandıktan sonra işin esası hakkında bir karar verilmesi gerekirken taraf teşkili sağlanmaksızın ve 6100 sayılı HMK'nın 27. maddesi uyarınca hukuki dinlenme hakkı ihlal edilerek yazılı şekilde hüküm kurulması doğru görülmemiş, bu nedenle kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatıranlara iadesine, 29.05.2018 tarihinde oybirliğiyle karar verildi.
