@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2018/3845 E. , 2018/6041 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Yargıtay 2. Hukuk Dairesinin bozma ilamına uyan mahkemece verilen hüküm; TMK'nın 510 ila 512. maddeleri uyarınca mirasçılıktan çıkarma nedenlerinin yerinde olmaması nedeniyle vasiyetnamenin iptali istemine ilişkindir.Yargıtay Büyük Genel Kurulu'nun 09.02.2018 tarih ve 1 sayılı kararı ile kabul edilen İş Bölümü Kararı ile Yargıtay 3. Hukuk Dairesinin temyiz inceleme görevi; "Vasiyetname" hükümlerinden (TMK. md. 520-526, 542-544, 550-556, 557-559, 600-604 ve 595-597) kaynaklanan davalar sonucu verilen hüküm ve kararlar olarak düzenlenmiştir.Davanın açıklanan bu niteliği ve Yargıtay İş Bölümü Kararına göre, temyiz inceleme görevi Yüksek Yargıtay 14. Hukuk Dairesinindir.Ne var ki dosya, Yüksek Yargıtay 2. Hukuk Dairesinin görevsizlik kararı ile Dairemize gönderilmiş olduğundan, 23.07.2016 tarihinde yürürlüğe giren 6723 Sayılı Yasanın 21. Maddesi ile değiştirilen 2797 Sayılı Yargıtay Kanununun 60/3 maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesine, 29.05.2018 gününde oybirliğiyle karar verildi.
