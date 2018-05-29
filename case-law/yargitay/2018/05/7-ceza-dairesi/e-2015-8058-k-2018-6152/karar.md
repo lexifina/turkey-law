@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/8058 E. , 2018/6152 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-İncelemeye konu mahkemenin 2012/19 Esas sayılı ana dosyası ile yine incelemeye konu birleşen mahkemenin 2011/1313 ve 2011/1345 Esas sayılı dosyalarında sanık hakkında aynı neviden suç nedeniyle kamu davalarının açılmış olduğu anlaşıldığından, bu suçlar arasında iddianame ile kesinti bulunmadığı gibi Yargıtay Ceza Genel Kurulu'nun 08.04.2014 gün ve 2013/7-591 Esas - 2014/171 Karar sayılı kararında belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme tarih aralıkları, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirildiğinde sanık hakkında TCK.nun 43. maddesinin uygulanması gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+2-5237 sayılı TCK.nun 61. maddesi uyarınca, suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ile failin kast veya taksire dayalı kusurunun ağırlığı unsurları dikkate alınarak temel cezanın belirlenmesi gerektiği gözetilmeden, sanık hakkında 21/10/2011 ve 24/10/2011 tarihli eylemler yönüyle temel gün adli para cezasının tayininde uygulama yeri bulunmayan “sanığın sosyal ve ekonomik durumu” şeklinde yasal olmayan gerekçeyle alt sınırdan uzaklaşılarak teşdiden hüküm kurulması,
+3-Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle bir karar verilmesinin gerekmesi,
+4-Açılan davanın niteliğine göre, suçtan doğrudan zarar görmeyen ve davaya katılma hakkı bulunmayan Gümrük İdaresi'nin müdahilliğine karar verilerek lehine vekalet ücreti takdir edilmesi,
+5-Hüküm fıkrasında 1 numaralı hükümde suç tarihinin 21/10/2011 yerine 20/10/2011 olarak yazılması,
+Yasaya aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 29/05/2018 tarihinde oybirliğiyle karar verildi.
