@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/1647 E. , 2018/7029 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Olay tarihinde mağdurun alışveriş merkezi içerisinde mağazada bulunduğu sırada deneme kabininde asılı bulunan pantolonunun cebinden parasının çalınması şeklindeki eyleminin, 5237 sayılı TCK'nın 142/1-b maddesi kapsamında değerlendirilmesi gerekirken, suç vasfının belirlenmesinde yanılgıya düşülerek yazılı şekilde aynı Kanun'un 141. maddesi gereği hüküm kurulması aleyhe temyiz olmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında bulunan ve tekerrüre esas alınan Dinar Asliye Ceza Mahkemesinin 06/11/2012 tarihli ve 2010/203 esas, 2012/324 karar sayılı kararına konu suçu işlediği sırada sanığın on sekiz yaşını tamamlamadığı, 5237 sayılı TCK'nın 58/5. maddesi hükmüne göre anılan karar nedeniyle sanığın mükerrir sayılamayacağı ve sanığın suç tarihi itibari ile de adli sicil kaydında başkaca tekerrüre esas mahiyette bir mahkumiyet kaydının bulunmadığı gözetilmeden, 5237 sayılı TCK'nın 58/6. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321.maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümlerin çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 29.05.2018 gününde oybirliğiyle karar verildi.
