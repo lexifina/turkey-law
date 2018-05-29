@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2016/2582 E. , 2018/3954 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+2797 sayılı Yargıtay Kanununun 6545 sayılı Kanunla değiştirilmeden önceki 14. maddesinde, "Daireler arasındaki işbölümünün belirlenmesinde dava açan belgedeki nitelendirme esas alınır. Açıklama ile sevk maddelerinin uyumsuz olduğu durumlarda, açıklamaya itibar edilir." hükmü yer almaktadır. Ayrıca "tavsif"in ve buna bağlı olarak görevli dairenin neye göre belirleneceğine ilişkin Ceza Daireleri Başkanlar Kurulunun 15/07/2009 gün ve 2009/7-7, 15/07/2009 gün ve 2009/8-8, 25/12/2009 gün ve 2009/13-13 sayılı ve benzeri kararlarında da belirtildiği üzere, iddianamedeki anlatım ile sevk maddeleri arasında uyumsuzluk bulunması ve sevk maddelerinin yanılgı sonucu belirlenmesi durumunda görevli dairenin yanlış belirlenmiş sevk maddelerine göre değil, vasfı iddianame metninden açıkça saptanabilen suça göre belirlenmesi gerekmektedir.
+İddianame içeriğine göre özetle "Eskişehir Yolu MTA karşısında geçirdiği trafik kazası sonucu Atatürk Eğitim ve Araştırma Hastanesine kaldırılan ...'a görevli doktorların ihmal ve dikkatsizlikleri sonucunda yanlış tedavi uygulandığı bu nedenle de kazada oluşan problemlerinin devam ettiği iddiasıyla ilgili olarak hastayı muayene eden görevli doktorlardan Dr. ...'ın hastaya yanlış tedavi uyguladığı hastanın röntgenini çeken Radyoloji Teknisyenleri ... ve ...'nın da olayda ihmallerinin bulunduğu " iddia edilmiş ve TCK'nın 257/2. maddesi uyarınca cezalandırılması talep edilmiş ise de, niteleme ve anlatımın taksirle yaralama suçuna ait olduğu, Yargıtay Kanununun 14. maddesi ve yukarıda açıklanan Ceza Daireleri
+
+Başkanlar Kurulu kararlarında ortaya konan ilkeler doğrultusunda, tesis edilen hükmün incelemesini yapmakla görevli dairenin belirlenmesinde, yanlış gösterilen sevk maddelerinin değil vasfı iddianame metninde açıkça anlatılan taksirle yaralama suçunun dikkate alınması gerektiği ve tebliğname tarihi de gözetilerek temyiz inceleme görevinin Yüksek 12. Ceza Dairesine ait olduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 29/05/2018 tarihinde oybirliğiyle karar verildi.
