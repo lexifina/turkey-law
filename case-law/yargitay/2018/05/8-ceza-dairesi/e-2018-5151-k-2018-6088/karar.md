@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2018/5151 E. , 2018/6088 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Hükümlü veya tutuklunun kaçması, hakaret
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+1- Sanık hakkında hakaret suçundan kurulan hükmün temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+a- Sanık hakkında TCK.nun 58. maddesi uygulanırken, mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının gösterilmesi ile yetinilmesi gerekirken, ayrıca infazı sınırlar biçimde denetim süresinin de belirlenmesi,
+b- Zorunlu müdafii için ödenen avukatlık ücretinin, sanığa yargılama gideri olarak yükletilmesinin, Avrupa İnsan Hakları Sözleşmesi’nin 6/3-c maddesindeki düzenlemeye aykırı olacağının gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususların, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün tekerrür uygulanmasına ilişkin bölümlerden "1 yıl süre ile" ibaresinin çıkartılması ve hükmün yargılama giderlerine ilişkin bölümünden “karar tarihinde yürürlükte bulunan tarifeye göre 291,00 TL zorunlu müdafi ücretinden ibaret toplam 373,10 TL” ibareleri çıkarılarak (291,00 TL'lik müdafi ücretinin 373,10 TL'den düşülmesi suretiyle) yerine ''ibaret toplam 82,10 TL'' ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2- Sanık hakkında hükümlü ve tutuklunun kaçması suçundan kurulan hükmün temyiz incelemesine gelince;
+Sanığın, firara teşebbüs ettiği kabul edilen cezaevinin kapalı bir cezaevi olduğu ve dava konusu olayın gündüz 13:00 sıralarında meydana geldiği, sanığın cezaevi çatısına çıkmasının, iç ve dış güvenlik görevlileri ile firara karşı konulan teknik, mekanik, elektronik veya fizikî engelleri aşarak cezaevinden firar etmesine imkan verebilecek bir hareket olup olmadığının tespiti için olay mahallinde keşif yapılıp sanığın cezaevi çatısına çıkmasının belirtilen engelleri aşarak cezaevinden firar etmesi sonucunu doğurup doğuramayacağının bilirkişi raporu ile tespiti ve rapor sonucunda firara imkan olmadığının belirtilmesi durumunda, akli sağlığı hususunda dava dosyasına yansıyan iddia ve şüpheler bulunan sanığın eyleminin, akıl ve muvazene dışı davranış olup, ortada cezaevi disiplin mevzuatının uygulanmasını gerektiren ve işlenemez suç olduğu kabulü gereken bir eylem olduğu kabul edilerek hakkında beraat kararı verilmesi gerektiği gözetilmeden eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, Cumhuriyet Savcısının ve sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince BOZULMASINA, 29.05.2018 gününde oybirliğiyle karar verildi.
