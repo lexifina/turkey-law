@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2016/10923 E. , 2018/6103 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm :TCK'nın 85/1, 62/1, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1-Sanığın idaresindeki araçla alacakaranlıkta şehir içinde tek yönlü orta refüj ile bölünmüş tek yönlü yolda seyri sırasında kaza mahali olan dört yönlü kontrolsüz kavşağa geldiğinde seyrine göre solundan kavşak ortasından karşıya geçmeye çalışan yayaya kavşak içinde yolun sol bölümünde çarparak ölümüne sebebiyet verdiği olayda, tali kusurlu olduğu ve mahkemece de kabulün bu yönde yapılmasına rağmen sanığın hareket halinde olduğunu farkettiği yayanın yola çıkabileceğini öngörerek hızını düşürmemesi sebebiyle ağır kusurlu olduğundan bahisle dosya kapsamıyla uyuşmayan gerekçeyle cezasında teşdit uygulanması,
+2-5237 sayılı TCK'nın 50. maddesinin sanık hakkında uygulanıp uygulanmamasına karar verilirken, sanığın kişiliği, sosyal ve ekonomik durumu, suçun işlenmesindeki özellikler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle takdir hakkının kullanılmasının gerektiği, dosya içeriğine göre; sabıkası bulunmayan ve dosyaya yansıyan olumsuz davranışlarının bulunmaması ve iyi hali nedeniyle cezasında TCK'nın 62. maddesi gereğince indirim yapılan, kazadan sonra olay yerini terketmeyerek yayaya yardım eden tali kusurlu olduğu tespit edilen sanık hakkında suçun işlenmesindeki özellikler ve ağır kusurlu olduğundan bahisle dosya kapsamıyla uyuşmayan gerekçe ile, TCK'nın 50/4. maddesi delaletiyle TCK'nın 50/1-a maddesinde belirtilen paraya çevirme hükümlerinin uygulanmamasına karar verilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi ve halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 29/05/2018 tarihinde oybirliğiyle karar verildi.
