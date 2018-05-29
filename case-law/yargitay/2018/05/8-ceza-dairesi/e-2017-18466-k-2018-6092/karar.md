@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2017/18466 E. , 2018/6092 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, kasten yaralama
+HÜKÜM : Hükümlülük
+
+Gereği görüşülüp düşünüldü:
+1- Sanık hakkında katılan ... ”ya yönelik basit yaralama suçundan kurulan hükmün temyiz incelemesinde;
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sair temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında yer alan çek kanununa muhalefet ile 1983 ve 1987 tarihli hakaret ve yaralama suçlarından mahkumiyet kararlarının Adli Sicil Kanununa göre silinme şartlarının oluştuğu ve hükmün açıklanmasının geri bırakılmasına engel oluşturmadığı anlaşılmakla, sanık hakkında CMK.nun 231. maddesi uyarınca hükmün açıklanmasının geri bırakılması hususunda kişilik özellikleri ile duruşmadaki tutum ve davranışları irdelenerek bir karar verilmesi gerektiği gözetilmeden, somut bir zarar oluşmayan olayda "müdahilin zararını gidermemesi nedeniyle" biçiminde yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- Sanık hakkında katılan ...'e yönelik basit yaralama ve mala zarar verme suçundan kurulan hükümlerin temyiz incelemesinde;
+a- 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK.nun 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen basit yaralama suçu önceden de uzlaşma kapsamında ise de, 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK.nun 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+b- 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK.nun 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen 5237 sayılı TCK.nun 151/1. maddesi kapsamındaki mala zarar verme suçunun uzlaştırma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, katılan ...'e yönelik basit yaralama ve mala zarar verme suçları yönünden sair yönleri incelenmeksizin, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince BOZULMASINA, 29.05.2018 gününde oybirliğiyle karar verildi.
