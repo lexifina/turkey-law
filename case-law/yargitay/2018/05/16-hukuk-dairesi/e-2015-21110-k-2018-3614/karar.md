@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2015/21110 E. , 2018/3614 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ... İlçesi, ... Köyü çalışma alanında bulunan ... parsel sayılı 206750 metrekare yüzölçümündeki taşınmaz kamu orta malı mera vasfıyla tespit edilmiştir. İtirazı ... Komisyonunda reddedilen davacılar ..., ..., ... ve ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Yargılama sırasında ..., ..., ... ve ... aynı nedenlere dayanarak davaya katılmış, yargılama devam ederken vefat eden davacılar ..., ..., ... ve müdahil ... mirasçıları davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli ... parsel sayılı taşınmazın tespit gibi mera vasfıyla sınırlandırılarak özel siciline kayıt ve tesciline karar verilmiş; hüküm, davacılar ..., ..., ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 29.05.2018 gününde oybirliği ile karar verildi.
