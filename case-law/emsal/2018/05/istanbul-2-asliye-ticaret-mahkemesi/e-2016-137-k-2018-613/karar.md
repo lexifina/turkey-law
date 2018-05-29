@@ -1,0 +1,34 @@
+T.C.
+İSTANBUL
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2016/137 Esas
+KARAR NO : 2018/613
+
+DAVA :Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ : 20/05/2014
+KARAR TARİHİ : 29/05/2018
+
+Mahkememizde görülmekte olan Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; 21/04/2009 tarihinde sürücüsü ve plakası tespit edilemeyen aracın asli ve tam kusurlu sebep olduğu kazada müvekkili ağır yaralanarak sakat kaldığını, kazaya ait evraklar ... C.Başsavcılığının ... soruşturma-2009/1494 K.sayılı dosyasında bulunduğunu, müvekkilinin kazadan sonra tedavileri ... Devlet Hastanesi ve ... Üniversitesi Eğitim ve Araştırma Hastanesinde yapıldığını, ... Devlet Hastanesi Özürlü Sağlık Kurulu 21/06/2011 tarih ve 1007 sayılı heyet raporunda müvekkilinin bu kazaya bağlı olarak vücut fonksiyon kayıp oranının %12 olduğu tespit edildiğini, müvekkili kazada yaralanıp sakatlanmasına sebep olan araç ve sürücüsü tespit edilemediğinden kazaya bağlı talep edilebilecek tazminat muhatabı davalı ... olduğunu, bu nedenle yapılan müracaat sonunda davalı ... dava öncesinde 15.568 TL kısmi tazminat ödediğini ancak yapılan ödeme gerçek zararın çok altında olup mağduriyetine gidermediğini bu nedenle müvekkilinin kalıcı iş gücü kaybından doğan halihazırda ve geleceğe dönük maddi kaybının giderilmesi için şimdilik 2.000 TL maddi tazminatın davalıya başvuru tarihinden sonra 8. İş günü bitimi tarihinden itibaren işleyecek ticari faiz ile birlikte tahsiline, mutad iştigalinden geri kalan ve çalışamayarak gelir kaybına uğrayan müvekkili için şimdilik 100,00 TL maddi tazminatın davalıya başvuru tarihini müteakip 8. iş günü bitimi tarihinden itibaren işleyecek ticari faizi ile birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili davaya cevap dilekçesinde özetle; zaman aşımı itirazlarının olduğunu, davacı yan dava öncesi vekil eden kuruma başvuruda bulunmuş olup 28/07/2011 tarihinde 15.568 TL tazminat ödemesi yapılmış ve ibraname alındığını, açılan dava haksız olduğunu ve 2918 sayılı K.T.K 111. Maddesi düzenlemesine aykırı şekilde tazminat ödemesi yapıldıktan iki sene geçtikten sonra açılan davanın esastan reddi gerektiğini bu nedenle öncelikle usule itirazları değerlendirilerek zaman aşımı yönünden davanın reddini, kabul edilmemesi halinde davanın esastan reddini talep etmiştir.
+GEREKÇE:
+Dava, yaralamalı trafik kazası sonucu davacının yaralanması nedeniyle 2918 sayılı KTK kapsamında karayolları ZMMS poliçesi bulunmayan aracın vermiş olduğu zararlardan sorumlu tutulan ...ndan maddi zararların (sürekli iş göremezlik zararı) tazminine ilişkindir.
+Bozma öncesi yapılan yargılama sonucu davanın zamanaşımı nedeniyle reddine karar verilmiş, yapılan temyiz incelemesi sonucu Yargıtay 17. H.D.'nin 07/12/2015 tarih 2015/12664 esas 2015/13142 karar sayılı bozma kararı ile hükmün bozulmasına karar verilmiş, bozmaya uyularak yapılan yargılama sonucu davacının alınan adli tıp raporunda maluliyetinin sabit olduğu, buna göre %13,1 destekte kazanma gücünü kaybettiği iyileşme süresinin 9 aya kadar uzayabileceği rapor edilmiş; bilirkişi heyetinden alınan rapor ile davacının yolcusu olduğu plakası belirsiz motosikletin sürücüsü ... isimli şahsın %100 (tam) kusurlu olduğu, dava dışı otomobil sürücüsü ...'in kusursuz olduğu, davacının plakası belirsiz motosiklete yolcu olarak bindiğinden ve kaza sırasında yaralanmasını önlemek bakımından alabileceği bir tedbir olmadığından olayda kendisine yüklenebilecek müterafik kusurun bulunmadığı tespit edilmiş, davalı ... tarafından 28/07/2011 günü 15.568,00 TL kısmi ödeme yapılmış olup, bakiye tazminat hesabı kısmi ödemenin güncellenmiş tutarının mahsup edilmesi ile belirlenmiş olup, buna göre davacının geçici iş göremezlik zararının 4.985,00 TL, sürekli iş göremezlik zararının 37.391,21 TL olduğu rapor edilmiş, senelik bazda asgari ücrette yapılan artış dikkate alındığında hüküm tarihine en yakın tarih itibariyle hesaplama yapılması gerektiğinden hesap bilirkişisinden ayrıca ek rapor alınmış olup, ek rapora göre davacının geçici iş göremezlik zararının 4.985,47 TL, sürekli iş göremezlik zararının 43.938,51 TL olduğu hesaplanmış, davacı vekili talep artırım dilekçesi sunarak tazminat taleplerini bilirkişi raporu ile tespit edilen toplam zarar tutarına artırmış, ıslah harcını yatırmıştır.
+Davacının yukarıda yapılan tespit ve değerlendirmeler çerçevesinde tazminat talebinin yerinde olduğu, ancak olayda hatır taşıması bulunduğundan %30 oranında hakkaniyet indirimi yapmak gerekmiş; çıkan tutarlara ayrıca davacının meydana gelen kazada motosiklet sürücüsü olmamakla birlikte yaya olarak bulunduğu gözetildiğinde kask takmamanın ayrıca zararı ağırlaştıran bir unsur olduğu ve bu nedenle müterafik kusur yönünden %20 oranında hakkaniyet indirimi yapılması gerektiği kanaatine varılmış, mahkememizce bu suretle yapılan hesaplama sonucu geçici iş göremezlik zararının 2.791,60 TL, sürekli iş göremezlik zararının 24.605,28 TL olduğu hesaplanarak davanın bu tutarlar üzerinden kısmen kabulüne ilişkin aşağıdaki şekilde hüküm tesis edilmiştir.
+Hatır taşıması ve kask takmama yönünden yapılan indirimlerin hakkaniyet gereği olduğu gözetilerek reddedilen dava tutarı üzerinden davalı lehine yargılama gideri ve vekalet ücreti takdir olunmayarak karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davanın kısmen kabulü ile 2.791,60-TL geçici iş göremezlik zararı, 24.605,28-TL sürekli iş göremezlik zararının ödeme tarihi olan 28/07/2011 tarihinden itibaren işleyip yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine fazla istemin reddine,
+2-Davacı taraf vekille temsil olunduğundan Avukatlık Asgari Ücret Tarifesi uyarınca hesap ve taktir olunan 3.287,63-TL nispi vekalet ücretinin davalıdan alınıp davacıya verilmesine,
+3-Davacı tarafça yapılan ilk dava açma gideri 54,20-TL, posta ve tebligat masrafı 235,10-TL, ıslah harcı 160,00 TL, adli tıp ücreti 511,35 TL, bilirkişi ücreti 1.400,00 TL olmak üzere toplam 2.360,65-TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+4-Davacı tarafından yatırılan gider avansından yargılama sırasında yapılan masraflar ile karar tebliğ giderlerinden geriye kalan avansın karar kesinleştiğinde ve istek halinde davacıya iadesine,
+5-Alınması gereken harç 1.871,48-TL olup, peşin alınan 25,20-TL ile ıslah ile alınan 160,00 TL'nin mahsubu ile bakiye 1.686,28-TL karar ve ilâm harcının davalıdan alınarak Hazineye gelir kaydına,
+6-Davalı tarafından yapılan yargılama giderlerinin davalı üzerinde bırakılmasına, lehine vekalet ücreti takdirine yer olmadığına,
+Dair, davacı vekili ve davalı vekilinin yüzüne karşı, kararın tebliğ tarihinden itibaren 2 HAFTA içerisinde mahkememize ve bulunulan yer Asliye Ticaret Mahkemesine dilekçe ile başvurmak koşuluyla İSTİNAF yasa yolu açık olmak üzere verilen karar açıkça okunup anlatıldı. 29/05/2018
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
