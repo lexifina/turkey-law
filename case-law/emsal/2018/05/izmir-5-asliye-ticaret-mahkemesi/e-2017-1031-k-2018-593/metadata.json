@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/1031",
+  "karar_no": "2018/593",
+  "decision_date": "2018-05-29",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1082146000",
+  "source_id": "1082146000",
+  "source_sha256": "1a6cc43e5df02c21dcca1b40c43c15880f137f5dedcb1f4aee504715ad7e2097",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1082146000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
