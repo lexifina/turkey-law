@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/4733 E. , 2018/5251 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkeme, ilamında belirtildiği şekilde davanın kabulüne karar vermiştir.
+Hükmün, taraf vekileri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, tarafların sair temyiz itirazlarının reddi gerekir.
+2-Dava 20.12.2009 tarihli iş kazası nedeniyle vefat eden sigortalının hak sahiplerine bağlanan ilk peşin sermaye değerli gelir ve tedavi giderlerinden oluşan kurum zararının davalı işveren tahsili istemine ilişkin olup, davanın yasal dayanağı, olay tarihinde yürürlükte bulunan ve 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı ... ve ... Sigortası Kanun’unun 21.maddesidir.
+5510 sayılı ... ve ... Sigortası Kanununun “İş kazası ve meslek hastalığı ile hastalık bakımından işverenin ve üçüncü kişilerin sorumluluğu” başlığını taşıyan 21. maddesinin birinci fıkrasında, iş kazası ve meslek hastalığı, işverenin kastı veya sigortalıların sağlığını koruma ve iş güvenliği mevzuatına aykırı bir hareketi sonucu meydana gelmişse, Kurumca sigortalıya veya hak sahiplerine bu Kanun gereğince yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değeri toplamının, sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı olmak üzere, Kurumca işverene ödettirileceği açıklanmıştır. Anılan madde ile tazmin sorumlularının Kurum karşısındaki sorumluluğu bir tavanla sınırlandırılmış olup, bu sorumluluk “...sigortalı veya hak sahiplerinin işverenden isteyebilecekleri tutarlarla sınırlı…” bulunmaktadır. Maddenin açık hükmü karşısında; ilk peşin sermaye değerli gelirin, Kurum yararına tazmini mümkün kısmının belirlenebilmesi için gerçek zarar tavan hesabı yapılması zorunluluğu bulunmaktadır. Buna göre, gelirlerin başladığı tarihteki ilk peşin sermaye değerleri ile yargılamada yöntemince hesaplanacak maddi zarar karşılaştırması yapılıp, düşük (az) olan tercih edilmek suretiyle varılacak sonuca göre karar verilmelidir.
+Mahkemece, yukarıda açıklanan maddi ve hukuki ilkeler uyarınca sigortalının hak sahipleri yönünden gerçek zarar tavan hesabı yapılmaksızın, yazılı şekilde karar tesisi hatalıdır.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece, eksik inceleme ve araştırma sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, hükmü temyiz eden taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 29.05.2018 gününde oybirliğiyle karar verildi.
