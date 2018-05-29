@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2016/19390 E. , 2018/5065 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+K A R A R
+7201 Sayılı Yasa'nın 35.maddesine göre kendisine veya adresine Kanun'un gösterdiği usullere göre tebliğ yapılmış olan kimsenin adresini değiştirmesine rağmen yenisini hemen tebliği yaptırmış olan kaza merciine bildirmemesi nedeniyle eski adrese çıkarılan tebliğlerin muhataba yapılmış sayabilmesi için tebligat çıkarılan adreste daha önce Kanun'un gösterdiği usullere göre tebliğ yapılmış olması veya daha önce tebligat yapılmamış olsa bile tüzel kişiler bakımından resmî kayıtlardaki adreslerinde tebliğ yapılması gerekir.
+Davalı ... Tic. Ltd. Şti‘nin Ticaret Sicil Memurluğu'nda kayıtlı adresi araştırılırken; memurluğun 09/04/2015 havale tarihli cevabi yazısında başka bir şirket olan ... Tic. Ltd. Şti.'nin adresinin bildirildiği, mahkemece tebligatların bu hatalı adrese yapıldığı anlaşıldığından, davalı şirketin Ticaret Sicil Memurluğunda kayıtlı son adresinin 28/11/2016 tarihli ve 9207 sayılı ticaret sicil gazetesinde yayınlanan "... Cad. 479. Sok. Yanmaz Apt. Altı No: 1 Haliliye/..." adresi olduğu gözetilerek gerekçeli karar örneğinin bu adrese usulüne uygun şeklide tebliği ile tebligat parçası konulduktan ve temyiz süresi geçtikten sonra ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu‘nun 432 ve 433. maddelerindeki prosedür işletilerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 29/05/2018 gününde oybirliğiyle karar verildi.
