@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2017/4243 E. , 2018/5514 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, borçlunun, ödeme emrinin usulsüz tebliğ edildiği şikayeti ile birlikte, takibe dayanak yapılan senetteki imzanın kendisine ait olmadığını, çekin kambiyo vasfının bulunmadığını ileri sürerek takibin iptali istemiyle icra mahkemesine başvurduğu görülmüştür.
+Mahkemece, şikayetin kabulü ile takibin iptaline karar verilmiş, kararın temyiz edilmesi üzerine üzerine, Dairemizce yapılan temyiz incelemesi sonucunda, özetle; usulsüz tebligat şikayeti ile ilgili karar verildikten sonra işin esasına girilmesi gerektiği yönünde verilen bozma kararına uyulmasına rağmen bozma gereklerine uygun şekilde usulsüz tebligat şikayeti nedeniyle ödeme emrinin hangi tarihte tebliğ edilmiş sayıldığına ilişkin hüküm kurulmaması isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile şimdilik diğer yönler incelenmeksizin mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 30/05/2018 gününde oybirliğiyle karar verildi.
