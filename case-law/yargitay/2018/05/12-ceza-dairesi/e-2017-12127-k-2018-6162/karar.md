@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/12127 E. , 2018/6162 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3. maddesi yollamasıyla aynı Kanun'un 179/2, 53/1-2-3, 58/6. maddeleri gereğince mahkumiyet
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+1- Adli sicil ve arşiv kaydına ilişkin belge örneğine ve dosya içerisine konulan ilam içeriklerine göre, sanığın, tekerrüre esas alınan Kahramanmaraş 8. Asliye Ceza Mahkemesinin 17.10.2014 tarihli, 2014/108 esas, 2014/344 karar sayılı ilamına konu erteli 25 gün hapis cezası dışında daha önce başkaca hapis cezasına mahkûmiyetinin bulunmadığı ve 25 gün hapis cezasının da TCK'nın 50/3. madde ve fıkrası uyarınca bu maddenin birinci fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesinin zorunlu olduğu gözetilerek, öncelikle bu hususta bir karar verilip verilmediğinin Kahramanmaraş 8. Asliye Ceza Mahkemesinden sorulup, gerekmesi halinde de mahkemesinden kanun yararına bozma yoluna müracaat edilmesi istenilerek, sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanıp uygulanmayacağına karar verilmesi gerektiği gözetilmeksizin, anılan ilamdan dolayı tekerrür hükümlerinin uygulanmasına ve erteli cezaya ilişkin ilamı veren mahkemeye ihbarda bulunulmasına dair yazılı şekilde karar verilmesi,
+2- Sanık hakkında TCK'nın 53. maddesi tatbik edilirken, Anayasa Mahkemesinin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 30.05.2018 tarihinde oybirliğiyle karar verildi.
