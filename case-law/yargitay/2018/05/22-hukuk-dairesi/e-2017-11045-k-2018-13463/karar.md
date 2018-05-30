@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2017/11045 E. , 2018/13463 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkilinin davalı şirketler arasında ihale süreci sonrasında imzalanan 38 Ay Süreli Özel Güvenlik İşi İçin Belirli Süreli Hizmet Sözleşmesi ile davalı işyerinde güvenlik görevlisi olarak çalıştığını, 38 ay sonunda ihale süresinin sona erecek olup yenilenen ihaleye alt işverenin girip girmeyeceği, girse bile kazanıp kazanmayacağının belli olmadığını, bu sebeplerle işin objektif niteliği itibari ile belirli süreli iş sözleşmesi kabul edilmesi gerektiğini ve müvekkilinin davalı şirket tarafından hiçbir haklı sebebe dayanmaksızın işten çıkarıldığını ileri sürerek, terditli olarak akdin belirli süreli olduğunun değerlendirilmesi halinde, kıdem Tazminatı, 11 aya karşılık bakiye ...ile yıllık izin alacağının tahsilini; akdin belirsiz süreli olarak kabul edilmesi halinde ise kıdem ve ihbar tazminatı ile yıllık izin alacağının tahsilini talep etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
+Kararı davalılar vekilleri temyiz etmiştir.
+Taraflar arasındaki uyuşmazlık iş sözleşmesinin belirli süreli olup olmadığı noktasındadır.
+Belirli süreli iş sözleşmesinden söz edilebilmesi için sözleşmenin açık veya örtülü olarak süreye bağlanması ve bunun için objektif nedenlerin varlığı gerekir.
+4857 sayılı İş Kanunu'nun 11. maddesinde, “İş ilişkisinin bir süreye bağlı olarak yapılmadığı halde sözleşme belirsiz süreli sayılır. Belirli süreli işlerde veya belli bir işin tamamlanması veya belirli bir olgunun ortaya çıkması gibi objektif şartlara bağlı olarak işveren ile işçi arasında yazılı şekilde yapılan iş sözleşmesi belirli süreli iş sözleşmesidir. Belirli süreli iş sözleşmesi, esaslı bir sebep olmadıkça, birden fazla üst üste (zincirleme) yapılamaz. Aksi halde iş sözleşmesi başlangıçtan itibaren belirsiz süreli kabul edilir. Esaslı sebebe dayalı zincirleme iş sözleşmeleri, belirli süreli olma özelliğini korurlar” şeklinde düzenleme ile bu konudaki esaslar belirlenmiştir.
+İş ilişkisinin süreye bağlı olarak yapılmadığı hallerde sözleşmenin belirsiz süreli sayılacağı vurgulanarak ana kural ortaya konulmuştur...sözleşmelerinin belirsiz süreli olması asıl, belirli süreli olması istisnadır. Kanunda belirli süreli işlerle, belirli bir işin tamamlanması veya belli bir olgunun ortaya çıkması gibi objektif şartlara bağlı olarak belirli süreli iş sözleşmesi yapılabilecektir.
+Somut olayda, davacı, davalı şirketler arasında ihale süreci sonrasında imzalanan 38 Ay Süreli Özel Güvenlik İşi İçin Belirli Süreli Hizmet Sözleşmesi ile davalı işyerinde güvenlik görevlisi olarak çalıştığını, 38 ay sonunda ihale süresinin sona erecek olup yenilenen ihaleye alt işverenin girip girmeyeceği, girse bile kazanıp kazanmayacağının belli olmadığını, bu sebeplerle işin objektif niteliği itibari ile belirli süreli iş sözleşmesi kabul edilmesi gerektiğini iddia etmiştir. Davacı, davalılar nezdinde güvenlik görevlisi olarak çalışmıştır. Taraflar arasında iş sözleşmesinin yapıldığı tarihte yürürlükte olan 4857 sayılı İş Kanununun 11. maddesinde, belirli süreli iş sözleşmesi, belirli süreli işlerde veya belli bir işin tamamlanması veya belirli bir olgunun ortaya çıkması gibi objektif koşullara bağlı olarak işveren ile işçi arasında yazılı şekilde yapılan sözleşmeler olarak açıklanmıştır. Yapılacak işin niteliği dikkate alındığında sözleşmenin belirli süreli yapılmasını gerektiren objektif nedenler bulunmadığından sözleşmenin belirli süreli olarak düzenlense de belirsiz süreli sözleşme olduğu dikkate alınmadan bakiye süre ücretinin kabulüne karar verilmesi hatalı olup bozma nedenidir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA, peşin alınan temyiz harcının istek halinde davalıya iadesine, 30.05.2018 gününde oybirliğiyle karar verildi.
