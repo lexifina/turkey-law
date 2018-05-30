@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2015/7627 E. , 2018/3432 K.
+
+"İçtihat Metni".....
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl ve karşı davanın kabulüne, birleşen davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde asıl davada davalı-karşı ve birleşen davada davacı ... vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+1- Mahkemece 12.05.2015 tarihinde asıl ve karşı davanın kabulü ile birleşen davanın kısmen kabulüne karar verilmiş olup, taraflar vekilleri 07.09.2015 tarihinde asıl -karşı dava ile birleşen davalarından ayrı ayrı feregat etmişlerdir. Dosyaya ibraz edilen vekaletnameler kapsamından taraflar vekillerinin davadan feragat yetkilerinin olduğu anlaşılmaktadır. Feragat, 6100 sayılı HMK'nun 311 nci madde hükmü uyarınca, kesin hüküm sonuçlarını doğurduğu gibi, aynı Kanun'un 309/2 nci maddesi uyarınca karşı tarafın kabulüne de bağlı bulunmamaktadır. Öte yandan, aynı Kanun'un 310 ncu maddesi uyarınca davadan feragat, karar kesinleşinceye kadar her aşamada mümkündür. Bu itibarla, davalardan feragat nedeniyle mahkemece bir karar verilmesi gerektiğinden, bunun sağlanabilmesi için hükmün öncelikle bu nedenle bozulması gerekmiştir.
+2-Bozma neden ve şekline göre, davalı – karşı dava ile birleşen davada davacı vekilinin temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMASINA, (2) nolu bentte açıklanan nedenlerle bozma neden ve şekline göre asıl davada davalı – karşı ve birleşen davada davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, temyiz peşin harcının istek halinde temyiz edene iadesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 30.05.2018 tarihinde oybirliğiyle karar verildi.
