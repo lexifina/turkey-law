@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/24687 E. , 2018/6206 K.
+
+"İçtihat Metni"Genel güvenliğin kasten tehlikeye sokulması suçundan sanık ... hakkında 19.03.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Yargıtayca bozulması üzerine 5237 sayılı TCK.nun 170/1-c. madde ve fıkrası uyarınca hükümlülüğüne dair; MUŞ 1. Asliye Ceza Mahkemesinin 11.07.2017 gün ve 2016/302 esas, 2017/248 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Oluşa ve tüm dosya kapsamına göre sanığın husumetli olduğu diğer sanıklarla çıkan kavga sırasında sanıkları korkutmak amacıyla havaya tabanca ile ateş etmek şeklinde gerçekleşen eyleminin, TCK.nun 106/2-a madde ve fıkrasında düzenlenen silahla tehdit suçunu oluşturup oluşturmayacağının tartışılması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. ve 326. maddeleri gereğince ceza miktarı bakımından kazanılmış hakları saklı kalmak kaydıyla BOZULMASINA, 30.05.2018 gününde oybirliğiyle karar verildi.
