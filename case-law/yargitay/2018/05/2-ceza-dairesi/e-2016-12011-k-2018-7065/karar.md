@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2016/12011 E. , 2018/7065 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Katılan ...'ün yokluğunda verilen hükmün tebliği gerektiği halde, kendisine hükmün tebliğ edildiğine dair dosya içerisinde bilgi ve belgeye rastlanmadığından, gerekçeli kararın adı geçen katılana usulüne uygun olarak (öncelikle katılanın ifadesinde bildirdiği son bilinen adresine tebliğ yapılması, bu adrese tebligat yapılamaması halinde güncel mernis adresine tebliğ yapılmak suretiyle) tebliği ile, tebligat ilmühaberi ile birlikte verilmesi halinde temyiz dilekçesi de eklenerek ve ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 30/05/2018 gününde oybirliğiyle karar verildi.
