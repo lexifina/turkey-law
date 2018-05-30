@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/5761 E. , 2018/4059 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 43/1, 62/1, 51, 52/2-4, 53/1 maddeleri gereğince mahkumiyet
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü sanık müdafi ve katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın, katılan şirkette ambar sorumlusu olarak çalışıp kargodan gelen malzemeleri teslim alarak kargo ücretlerini ödediği, farklı zamanlarda ... Kargo A.Ş den, ...isimli şirketten ve... Kargo’dan gelen kargo bedellerini ödemek için muhasebeden toplam 4292,20 TL alıp uhdesine geçirdiği iddia olunan olayda; sanığın uhdesine para geçirmediğini beyan etmesi ve bu konuda katılan şirketin defter ve belgeleri üzerinde inceleme yaptırılmamış olunması ile faturalarının ödenmediği iddia edilen kargoların tesliminin sanığa yapılıp yapılmadığının araştırılamamış olması karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; katılan şirketin defter ve belgeleri üzerinde sanığa davaya konu olay ile ilgili bir ödeme yapılıp yapılmadığı, yapıldı ise hangi tarihlerde ne kadar ödeme yapıldığının alanında uzman bilirkişilerce araştırılarak konu ile ilgili rapor düzenlenmesi ve sanıktan başka ambar bölümünde o dönem çalışan olup olmadığının araştırılması, başka çalışan var ise konu ile ilgili olarak dinlenmesi, faturaları ödenmeyen kargoların tesliminin sanık tarafından gerçekleşip gerçekleşmediğinin araştırılmasının ardından sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ve araştırma ile hüküm kurulması,
+Kanuna aykırı olup, sanık müdafi ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 30.05.2018 tarihinde oybirliğiyle karar verildi.
