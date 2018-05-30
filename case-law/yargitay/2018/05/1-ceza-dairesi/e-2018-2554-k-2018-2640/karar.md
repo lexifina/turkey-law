@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2018/2554 E. , 2018/2640 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : 1- Hükümlü ...'in ... oğlu ...'i öldürmeye teşebbüs suçundan TCK'nun 81/1, 35, 62/1-2, 53, 63. maddeleri uyarınca 12 yıl 6 ay hapis cezasına ilişkin Alaşehir Ağır Ceza Mahkemesinin 21/02/2018 tarih 2017/113 esas 2018/8 karar sayılı kararı,
+2- Dosya kapsamında dava konusu olay hakkında Alaşehir Ağır Ceza Mahkemesinin 14.12.1995 tarih 1995/62 esas 1995/113 sayılı kararıyla karar verildiği, kararın 21.12.1995 tarihinde kesinleştiği, Alaşehir Ağır Ceza Mahkemesinin 26.10.2017 tarihli şartla tahliyenin geri alınması yazısı üzerine uyarlama yargılanmasına başlandığı, aynı mahkemenin 2017/113 Esas 2018/8 kararıyla aynı olay hakkında yeniden karar verildiği, ilk derece mahkemesince kararın ilk olarak 20.07.2016 tarihinden önce 14.12.1995 tarihinde karar verildiği anlaşıldığından, dosyanın Yargıtaya gönderilmek üzere kararı veren ilk derece mahkemesi olan Alaşehir Ağır Ceza Mahkemesine iadesine dair İzmir Bölge Adliye Mahkemesi 4. Ceza Dairesinin 29/03/2018 gün 2018/955-794 sayılı kararı.
+
+TÜRK MİLLETİ ADINA
+
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 25. ve geçici 2. maddeleri uyarınca kurulan Bölge Adliye Mahkemelerinin, 07.11.2015 tarih ve 29525 sayılı Resmi Gazetede yayımlanan karar uyarınca tüm yurtta 20.07.2016 tarihinde göreve başladığı, Alaşehir Ağır Ceza Mahkemesinin 14/12/1995 tarih 1995/62 esas 1995/113 karar sayılı hükmünün temyiz edilmeyerek 21/12/1995 tarihinde kesinleştiği, uyarlama kararı ile lehe olduğundan 5237 sayılı TCK'na göre hüküm kurulduğu, kesinleşen hükmün Yargıtay aşamasından geçmediği, 21/02/2018 tarihinde uyarlama sonucu verilen hükmün karar tarihi itibariyle temyize tabi olmadığı, CMK'nun 272. maddesi uyarınca istinaf kanun yoluna tabi olduğu anlaşıldığından,
+İzmir Bölge Adliye Mahkemesi 4. Ceza Dairesinin 29/03/2018 gün 2018/955-794 sayılı kararı kaldırılarak uyarlama hükmünün istinaf incelemesi için İzmir Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30/05/2018 gününde oybirliği ile karar verildi.
