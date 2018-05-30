@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/484 E. , 2018/1150 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında birleştirilerek görülen “itirazın iptali” davalarından dolayı, bozma kararı üzerine direnme yoluyla İstanbul (Kapatılan) 46. Asliye Ticaret Mahkemesince verilen 17.07.2014 gün ve 2014/188 E., 2014/190 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 29.11.2017 gün ve 2017/19-1305 E., 2017/1469 K. sayılı kararın, karar düzeltilme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30’uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440’ıncı maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 492 sayılı Harçlar Kanunu uyarınca karar düzeltme harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, 30.05.2018 gününde oy çokluğu ile karar verildi.
