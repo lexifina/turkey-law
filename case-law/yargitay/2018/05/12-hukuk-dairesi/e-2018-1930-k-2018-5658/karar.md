@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2018/1930 E. , 2018/5658 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklının temyiz itirazlarının incelenmesinde;
+Alacaklı tarafından ... 20. İş Mahkemesi'nin 24.12.2015 tarih ve 2015/1047 E.- 730 K. sayılı ilamına dayalı olarak başlatılan ilamlı icra takibinde, borçlu idare vekilinin, alacaklı tarafından 2577 sayılı İdari Yargılama Usulü Kanunu’nun 02/07/2012 tarih ve 6352 sayılı Kanun'la değişik 28. maddesinin 2. fıkrasına aykırı olarak 30 günlük yasal süre beklenmeden takip başlatıldığını ileri sürerek takibin iptalini istediği, mahkemece dosya üzerinden yapılan inceleme sonucunda şikayetin kabulü ile takibin iptaline karar verildiği görülmektedir.
+İİK 18/3 maddesi gereğince aksine hüküm bulunmayan hallerde duruşma yapılmasına gerek olup olmadığı icra mahkemesinin takdirine bırakılmış ise de, anılan takdir yetkisi mutlak olmayıp, halin icabına göre işin duruşmalı olarak incelenmesi gerektiği durumlarda mahkeme takdir yetkisini duruşma yapmaktan yana kullanmalıdır.
+Somut olayda, alacaklı vekilinin temyiz dilekçesinde, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 28. maddesi gereğince karar tarihinden sonra kuruma ödeme yapılması için müracaatta bulunulduğunu, müracaatın üzerinden 30 günlük yasal sürenin geçmesi üzerine icra takibi başlatıldığını ileri sürdüğü görülmektedir.
+O halde, mahkemece, duruşma açılıp taraf delilleri toplanarak sonuca gidilmesi gerekirken, eksik inceleme ile yazıl şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre alacaklının sair temyiz itirazları ile borçlunun temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 31/05/2018 gününde oybirliğiyle karar verildi.
