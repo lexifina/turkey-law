@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/5567 E. , 2018/4139 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 39/2-a, 62, 52/2-4, 53 ve CMK'nın 231/5 maddeleri gereğince açıklanması geri bırakılan mahkumiyet hükmünün açıklanması
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, temyiz dışı sanıklar ..., ... ve ... ile plan yaparak katılanın yetkilisi olduğu şirkette kurye olarak çalışan ve altın taşıyan sanık ...’un elinde bulunan çantayı gasp süsü vererek almayı planladıkları, yaptıkları plana göre sanıklar ... ve ... sanık...’u darp ederek elindeki çantayı alıp kaçmaya daha sonra da muhafaza etmesi amacıyla sanık ...’e teslim etmeye karar verdikleri, yaptıkları bu plan çerçevesinde hareket ederek sanıklar ..., ...’ün sanık ...’un sırtına vurarak içinde 350 TL para ve 675 gram altın bulunan çantayı alıp kaçtıkları ancak sanık ...’e getirip teslim etmediklerinin iddia edildiği somut olayda, dosya kapsamında toplanan delillere göre sanığın diğer sanıklara çantayı sanık ...'dan aldıktan sonra muhafaza etme vaadinde bulunarak üzerine atılı suça iştirak ettiğine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin sanıkların çantayı sanık ...'a hiç getirmediklerine, bu nedenle beraat etmesi gerektiğine, hükmün açıklanmasının geri bırakılması kararının açıklanmasına neden olan hükmün kesin nitelikte olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 31/05/2018 tarihinde oybirliğiyle karar verildi.
