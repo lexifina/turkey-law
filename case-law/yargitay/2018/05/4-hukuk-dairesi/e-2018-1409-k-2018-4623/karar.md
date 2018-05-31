@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2018/1409 E. , 2018/4623 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 06/07/2012 gününde verilen dilekçe ile trafik kazası nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın davalı ... yönünden husumetten reddine, diğer davalı ... yönünden ise kısmen kabulüne dair verilen 08/09/2015 günlü kararın Yargıtay’ca incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava konusu olayla ilgili olarak davacı tarafın İETT aleyhine ... 19. Asliye Hukuk Mahkemesi’nin 2015/413 esas sayılı dosyasıyla dava açtığı ve dosyanın ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi 2017/2136 esas sayılı dosya numarası ile istinaf incelemesinde olduğu ve dosyanın dosya içerisinde bulunmadığı anlaşılmaktadır. Uyuşmazlığın çözümü için belirtilen dosyanın incelenmesi gerektiğinden, aslı veya okunaklı tüm belge ve bilgilerin onaylı örneklerinin ekleriyle birlikte temin edilerek dosya içerisine alınması gerekmektedir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay'a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 31/05/2018 gününde oybirliğiyle karar verildi.
