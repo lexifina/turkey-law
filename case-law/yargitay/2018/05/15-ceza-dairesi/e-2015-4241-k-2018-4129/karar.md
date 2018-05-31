@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/4241 E. , 2018/4129 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43, 62, 52/2, 51/1-3 maddeleri gereğince ayrı ayrı mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların mahkumiyetlerine ilişkin hükümler, katılan ile sanıklar tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+... ilçesinde bulunan...Sitesinin yönetim kurulu başkan ve üyeleri olan sanıkların görev yaptıkları süre zarfında, aidatları zamanında toplamadıkları, aidat ödemeyen bir kısım üye hakkında icra takibi yaparken bir kısmı hakkında yapmayarak üyeler arasında eşit davranmadıkları, sitenin gelir ve giderleri için usulüne uygun belgeler düzenlemediklerini, bir kısım harcamanın neye karşılık olarak yapıldığının belirlenemediği, usulüne uygun defter tutmadıklarının iddia edildiği olayda; mahkemece belirtilen şekilde davranan sanıkların hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerinin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların atılı suçları işlemediklerine, katılanın ise sanıklara az ceza verildiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanıklar hakkında hükmedilen temel cezadan TCK'nın 43 maddesi gereğince artırım yapılıp 6 gün adli para cezası bulunduktan sonra, aynı kanunun 62 maddesi gereğince 1/6 oranında indirim yapılırken hesap hatası sonucu 5 gün yerine 4 gün adli para cezasına hükmedilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8. maddesi uyarınca uygulanması gereken CMUK'un 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükmün fıkrasının, adli para cezasının uygulanmasına ilişkin 3. Fıkradaki "4 gün", ve 4.fıkradaki "80 TL" adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 gün" ve "100 TL" adli para cezası ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 31.05.2018 tarihinde oybirliğiyle karar verildi.
