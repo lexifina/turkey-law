@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2016/4592 E. , 2018/5367 K.
+
+"İçtihat Metni"
+... Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... 2-... İnş.Yapı Taah. Plan Proje San. Tic. Ltd. Şti. adlarına Av. ...
+aralarındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesinden verilen 15/12/2015 günlü ve 2013/453 E. - 2015/863 K. sayılı hükmün, davalılar avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Kararı temyiz eden davalılar ... İnş. Yapı Taah. Plan Proje San. Tic. Ltd. Şti. ve ... arasında zorunlu dava arkadaşlığı bulunmadığından, her bir davalı adına ayrı ayrı başvurma ve nispi temyiz harcının yatırılması gerekirken, kararı tüm davalılar adına temyiz eden davalılar vekili tüm davalılar adına tek bir başvurma ve nispi harç yatırılması nedeniyle eksik harç yatırıldığı anlaşılmaktadır.
+“Hukuk Usulü Muhakemeleri Kanunu'nun 434. maddesi ile ilgili 25.01.1985 gün ve 5/1 sayılı İçtihadı Birleştirme Kararı hükmü gereğince, temyiz isteği, dilekçenin temyiz defterine kaydettirildiği tarihte yapılmış sayılır ve temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Temyiz harç ve giderlerinin eksik ödenmiş veya hiç ödenmemiş olduğunun sonradan anlaşılmış bulunması halinde, karar veren Hakim tarafından yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilir. Ancak temyiz harcının mahkeme kalemince hesaplanıp temyiz edenden istendiği halde süresinde ödenmediği belgelendirilmiş ise temyiz isteğinin reddi gerekir.”
+Davada ise, yukarıda sözü edilen yasa ve İçtihadı Birleştirme Kararı hükmüne aykırı olarak hükmü temyiz eden anılan davalılar vekili tarafından temyiz dilekçesinin verildiği sırada ve yasal temyiz süresi içerisinde gerekli harç ve giderlerin tamamı ödenmemiş bulunmaktadır. Böyle olunca da;
+(a)Hukuk Usulü Muhakemeleri Kanunu'nun anılan maddesinde öngörülen prosedür işletildikten,
+(b)Tüm davalılar adına başvurma ve nispi temyiz harcının yatırılmaması halinde; temyiz harcının hangi davalı adına yatırıldığı tespit edildikten sonra,
+(c)Adına temyiz harcı yatırılmayan davalılar yönünden temyiz dilekçesinin reddi yönüne gidilirse ilgili ek kararın davalılar vekiline tebliğ edilerek temyiz süresi geçtikten, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan ve her halükarda davacı Kurum vekilinin temyiz itirazları incelenmek amacıyla iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 31/05/2018 gününde oybirliğiyle karar verildi.
