@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/16028 E. , 2018/6264 K.
+
+"İçtihat Metni"İhbarname No : KYB - 2017/34478
+
+6136 sayılı Ateşli Silâhlar ve Bıçaklar ile Diğer Aletler Hakkında Kanun’a muhalefet suçundan sanık ...’nun, anılan Kanun’un 13/1 ve 5237 sayılı Türk Ceza Kanunu’nun 62. maddeleri uyarınca 1 yıl 8 ay hapis ve 375,00 Türk Lirası adlî para cezası ile cezalandırılmasına dair Ankara 11. Ağır Ceza Mahkemesinin 19.06.2012 tarihli ve 2008/409 esas, 2012/135 sayılı kararını kapsayan onaylı karar suretleri incelendi.
+Dosya aslının, diğer sanıklar bakımından derdest bulunduğu anlaşılmakla onaylı karar suretleri üzerinden yapılan incelemede;
+Sanığın 18.04.2007 tarihinde, ruhsatsız tabanca bulundurma şeklinde kabul edilen eyleminden dolayı, Ankara 23. Asliye Ceza Mahkemesinin 28.11.2007 tarihli ve 2007/639 esas, 2007/968 sayılı kararı ile 6136 sayılı Kanun’un 13/1. maddesi uyarınca 1 yıl 6 ay hapis ve 450,00 Türk Lirası adlî para cezası ile cezalandırılmasına karar verildiği gözetilmeden, aynı sanık hakkında aynı eylem nedeniyle açılan ikinci davanın 5271 sayılı Ceza Muhakemesi Kanunu’nun 223/7. maddesi gereğince reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulmasında isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 22.05.2017 gün ve 1922 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 05.06.2017 gün ve KYB/2017-33478 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+TÜRK MİLLETİ ADINA
+Gereği görüşülüp düşünüldü:
+Kanun yararına bozma istemine konu Ankara 11. Ağır Ceza Mahkemesinin 19.06.2012 tarihli hükmünün, sanığın yokluğunda verilmesi ve adı geçene tebliğ edildiğine ilişkin tebligat evrakına dosyada ve UYAP sisteminde rastlanılmaması karşısında, sanığa kararın tebliğ edildikten ve karar kesinleştikten sonra, tebliğ edilmiş ise tebliğ evrakı eklenerek gönderilmesi, dosyanın mahalline İADESİ için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, dosyanın Adalet Bakanlığı'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na tevdiine, 31.05.2018 gününde oybirliğiyle karar verildi.
