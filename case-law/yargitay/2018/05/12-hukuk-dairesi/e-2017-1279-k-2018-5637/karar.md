@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2017/1279 E. , 2018/5637 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından üç adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibine başlandığı, borçlunun, icra mahkemesine başvurusunda, senetteki imzaları kooperatif yetkilisi olarak attığını, şahsı adına borçlanmadığını, dolayısıyla aleyhinde takip başlatılamayacağını ileri sürdüğü, mahkemece işin esasının incelenerek istemin reddine karar verildiği görülmektedir.
+Borçlunun başvurusu, borca itiraz niteliğinde olup, İİK'nun 168/5. maddesine göre, borca itirazın beş günlük süre içerisinde icra mahkemesine yapılması zorunludur. Bu süre ödeme emrinin, itiraz edene tebliğinden itibaren başlar ve hak düşürücü süre niteliğinde olup mahkemece re'sen gözetilir.
+Somut olayda, borçluya örnek 10 numaralı ödeme emrinin 21.04.2015 tarihinde tebliğ edildiği, borçlunun yasal beş günlük itiraz süresinin sona ermesinden sonra 30.04.2015 tarihinde icra mahkemesine başvurarak takibin iptalini talep ettiği, süresinde itiraz edemediğinden talebinin süresiz şikayet olarak ele alınmasını talep ettiği görülmektedir.
+Bu durumda, mahkemece, İİK’nun 168/5. maddesi uyarınca borçlunun borca itirazının süre aşımından reddi gerekirken, işin esasının incelenerek sonuca gidilmesi doğru değil ise de, sonuçta istem reddedildiğinden sonucu itibariyle doğru kararın onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 31/05/2018 gününde oybirliğiyle karar verildi.
