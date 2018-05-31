@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/12230 E. , 2018/6242 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar tarihi : 17/10/2017
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/1, 89/3-b, 62/1, 52/2-4, 53/6. maddeleri gereğince mahkumiyet
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur tespitine, beraat kararı verilmesi gerektiğine, tayin edilen cezaya, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasına, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+1-Dairemizin 06/04/2017 tarih ve 2015/17125-2017/2908 sayılı bozma ilamında da belirtildiği üzere; taksirle işlenen suçlarda iştirak hükümlerinin uygulanamayacağı gözetilerek, haklarında mahkumiyet hükmü kurulan sanıkların, sarfına neden olduğu miktarda yargılama gideri yükletilmesi gerektiğinin gözetilmemesi,
+2-Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (b) bendinde yer alan ''suçun işlenmesinde kullanılan araçlar'' gerekçesine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (2) numaralı bendin birinci paragrafında yer alan, “suçun işlenmesinde kullanılan araç” ibaresinin hükümden çıkarılması, hükmün yargılama giderleriyle ilgili (4) numaralı bendinde yer alan “eşit olarak” ibaresinin, “sebebiyet verdikleri oranda” ibaresi olarak değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün tebliğnamedeki isteme uygun olarak DÜZELTİLEREK ONANMASINA, 31.05.2018 tarihinde oybirliğiyle karar verildi.
