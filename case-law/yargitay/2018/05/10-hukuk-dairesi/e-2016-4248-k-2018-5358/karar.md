@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/4248 E. , 2018/5358 K.
+
+"İçtihat Metni"... adına Av.... ile ... Boru Profil Üretim San. Tic. A.Ş. adına Av.... ve ihbar olunan ... Sigorta A.Ş. adına Av. ... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 20/01/2016 günlü ve 2013/433 E. - 2016/14 K. sayılı hükmün, taraf avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davacı ...'nın temyiz dilekçesi davalı ... Boru Profil Üretim San. Tic. A.Ş.'ye, davalı şirketin temyiz dilekçesi, davacı Kurum'a usulüne uygun tebliğ edilmediği anlaşılmakla; temyiz dilekçelerinin, bizzat mahkeme kaleminde yapılması halinde ise ilgili mevzuat hükümleri uyarınca usule uygun bir şekilde tebliğ edilerek temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 31/05/2018 gününde oybirliğiyle karar verildi.
