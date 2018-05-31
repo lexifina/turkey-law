@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2016/3986 E. , 2018/4292 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; Yargıtay 4. Ceza Dairesinin 20/04/2016 tarihli görevsizlik kararı ile Dairemize gönderilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Oluşa, dosya kapsamına ve kabule göre; sanıkların eylemi TCK'nın 150/1. delaletiyle 106/2.c kapsamında kaldığı düşünülmeden yazılı şekilde karar verilmesi karşı temyiz olmadığından bozma sebebi yapılmamıştır.
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre, suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede eleştiri dışında usul ve Yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-26.02.2009 tarihli 5739 sayılı Yasanın 4. maddesi ile 5237 sayılı TCK'nın 50. maddesinin 6. fıkrasında yer alan “yaptırımın” ibaresinin “tedbirin” olarak değiştirilmesi, keza 5739 sayılı Yasanın 5. maddesi ile 5275 sayılı C.G.T.İ.H.K'nun 106. maddesinin 4. ve 9. fıkralarının değiştirilmesi ve aynı yasa maddesinin 10. fıkrasının yürürlükten kaldırılmış olduğu hususları dikkate alındığında, kısa süreli hapis cezasından seçenek yaptırım olarak çevrilen adli para cezasının ödenmemesi halinde bu cezanın hapse çevrileceğine hükmolunması,
+2- T.C. Anayasa’sının 90. maddesinin son fıkrası ve Avrupa İnsan Hakları Sözleşmesinin 6/3-c maddesi ışığında, 5271 sayılı CMK'nın 150, 234 ve 239.maddeleri ile 5320 sayılı Yasanın 13. maddesine dayanılarak hazırlanan, Ceza Muhakemesi Kanunu Gereğince Müdafi ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmeliğin 8. maddesi gereğince, sanık için baro tarafından görevlendirilen zorunlu savunmanın ücretinin sanıktan alınmasına hükmedilemeyeceği, bu ücretin Adalet Bakanlığı bütçesinde bu amaçla ayrılan ödenekten karşılanacağı gözetilmeden, yazılı şekilde zorunlu savunman ücretinin sanıklardan alınmasına hükmedilmesi,
+Bozmayı gerektirmiş, sanıklar ... ve ... savunmanlarının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından savunman ücretine ilişkin bölüm ve " ödenmeyen adli para cezasının hapis cezasına dönüştürüleceğinin sanıklara ihtarına" ibaresinin çıkartılarak, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 31/05/2018 tarihinde oybirliğiyle karar verildi.
