@@ -1,0 +1,18 @@
+21. Hukuk Dairesi 2016/14326 E. , 2018/5143 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde 21.09.1991-06.08.1999 tarihleri arasında çalıştığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kabulüne karar vermiştir.
+Hükmün davalılar vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici nedenlere göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine,
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, istek gibi davanın kabulüne karar verilmişse de eksik inceleme ve araştırma ile sonuca gidilmesi hatalı olmuştur.
+Dosyadaki kayıt ve belgelerden; davalı işveren tarafından davacı adına düzenlenmiş 21.09.1991 tarihli işe giriş bildirgesinin ve 21.09.1991-30.04.1992,1993/3-28/2/1994 tarihleri arasında geçen çalışmalarının Kuruma bildirildiği, davacının çalıştığını iddia ettiği iş yeri ile ilgili Kurumdan ilgili dönem bordrolarının istenildiği ancak nizalı dönemin tamamında çalışması bulunan tanıkların dinlenilmediği, davacının nizalı döneme ilişkin açtığı işçilik alacakları davasını dosya kapsamında talep edilen sürelerde davalı işyerinde çalıştığı kabul edilerek hüküm kurulduğu ve Yargıtay tarafından onanarak kesinleştiği anlaşılmıştır.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa’nın 79/10. maddesinde bu tür hizmet tespiti davalarının kanıtlanması yönünden özel bir yöntem öngörülmemiştir. Kimi ayrık durumlar dışında resmi belge ve yazılı delillerin bulunması sigortalı sayılması gereken sürelerin saptanmasında güçlü delil olmaları itibariyle sonuca etkili olurlar. Ne var ki bu tür kanıtların bulunmaması halinde somut bilgilere dayanması inandırıcı olmaları koşuluyla bordro tanıkları veya iş ilişkisini bilen komşu işyeri çalışanları gibi kişilerin bilgileri ve bunları destekleyen diğer tanıklarla dahi sonuca gitmek mümkündür.
+Somut olaya gelince; mahkemece açıklanan şekilde fiili çalışmanın varlığı yeterince araştırılmadan, uyuşmazlık konusu dönemin tamamını kapsar şekilde bordro tanıkları araştırılıp dinlenmeden davanın kabulüne karar verilmiştir.
+Yapılacak iş; mahkemece nizalı döneme ait dönem bordroları davalı Kurumdan celp edip, uyuşmazlık konusu dönemin tamamında çalışmış bordro tanıklarını tespit ederek dinlemek, bordrolarda adı geçen kişilerin adreslerinin tespit edilememesi veya bunların tanıklığıyla yetinilmediği taktirde, SGK ilgili il müdürlüğünden, gerekirse zabıta, vergi dairesi ve meslek odası aracılığı ve muhtarlık marifetiyle işyerine o tarihte komşu olan diğer işyerlerinde uyuşmazlık konusu dönemde çalıştığı tespit edilen kayıtlı komşu iş yeri çalışanlarının; yoksa işyeri sahipleri araştırılıp tespit edilerek çalışmanın niteliği ile gerçek bir çalışma olup olmadığı yönünde yöntemince beyanlarını almak, tanık beyanları arasındaki çelişkiyi gidermek ve davacının işe giriş ve çıkış sürelerini net belirlemek ve gerçek çalışma olgusunu somut ve inandırıcı bilgilere dayalı şekilde 506 sayılı Yasanın 2,6,9 ve 79/10 maddeleri gereğince ortaya konulduktan sonra sonucuna göre karar vermekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular gözetilmeksizin yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davalıların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden davalılardan ...'a iadesine, 31.05.2018 gününde oybirliğiyle karar verildi.
