@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2017/2513 E. , 2018/11131 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. Maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. Maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki ... köyü 1358 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1)Dava konusu taşınmazın tapu kaydında ... VE ... lehine tesis edilen daimi irtifak hakkının taşınmazda meydana getireceği değer düşüklüğü yönünden bilirkişi kurulundan ek rapor alınıp, sonucuna göre hüküm kurulması gerektiği düşünülmeden, eksik inceleme ile karar verilmesi,
+2) Arsa niteliğindeki taşınmaz üzerindeki zeytin ağaçlarına dava tarihi olan 2014 yılı verileri esas alınmak suretiyle değer biçilmesi gerekirken, bu husus gözetilmeden 2013 yılı resmi verilerine göre belirlenen zeytin ağacının adet fiyatına endeks uygulanmak suretiyle ağaç bedeli belirleyen bilirkişi kurulu raporuna göre hüküm kurulması,
+3)Tespit edilen bedelden acele el koyma bedelinin mahsubundan sonra kalan fark bedele dava tarihinden itibaren dört aylık sürenin dolduğu tarihi takip eden 20.06.2014 tarihinden karar tarihine kadar yasal faiz uygulanmasına karar verilmesi gerektiği halde, faiz başlangıç tarihi hüküm fıkrasında açıkça gösterilemeyerek infazda tereddüte yol açılması,Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle HUMK’nun 428.maddesi gereğince BOZULMASINA, davacı idareden peşin alınan harçların istenildiğinde iadesine, davalılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 04/06/2018 gününde oybirliğiyle karar verildi.
