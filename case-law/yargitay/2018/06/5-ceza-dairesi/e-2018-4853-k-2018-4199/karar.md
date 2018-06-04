@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/4853 E. , 2018/4199 K.
+
+"İçtihat Metni"Kullanmak için uyuşturucu veya uyarıcı madde kabul etmek veya bulundurmak suçundan sanık ... hakkında yapılan yargılama sırasında; Gemlik 2. Asliye Ceza Mahkemesiyle Gaziosmanpaşa 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gaziosmanpaşa 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Gemlik 2. Asliye Ceza Mahkemesinin 15/01/2018 gün ve 2017/1036 E. 2018/39 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/06/2018 tarihinde oybirliğiyle karar verildi.
