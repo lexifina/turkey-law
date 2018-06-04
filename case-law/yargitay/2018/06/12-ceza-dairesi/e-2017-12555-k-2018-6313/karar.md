@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/12555 E. , 2018/6313 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 973,80 TL maddi ve 3.000 TL manevi tazminatın
+davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Nesnel bir ölçüt olmamakla birlikte, davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp değerlendirildiğinde, hükmedilen manevi tazminatın hak ve nesafet ilkelerine uygun makul bir miktar olduğu anlaşıldığından tebliğnamedeki bozma öneren düşünceye iştirak edilmemiş, hükmün verildiği duruşmaya iştirak eden Cumhuriyet savcısının isim ve sicil bilgilerinin duruşma tutanağında gösterilmemesi mahallinde ilavesi mümkün yazım eksikliği, gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'' olarak yazılması ile ''Davacı: K.H.'' ibaresine yer verilmesi mahallinde düzeltilebilir yazım yanlışlıkları kabul edilmiştir.
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Maddi ve manevi tazminat miktarlarına 14/10/2005 tarihinden itibaren yasal faize hükmolunması gerekirken, tutuklama tarihinin 14/01/2005 olarak belirtilmesi ile bu tarihten itibaren yasal faize hükmedilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 2 ve 3 numaralı bentlerindeki ''14/01/2005'' ibarelerinin çıkarılarak yerlerine ''14/10/2005'' ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04/06/2018 tarihinde oybirliğiyle karar verildi.
