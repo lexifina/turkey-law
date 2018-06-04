@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2017/36353 E. , 2018/11152 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılarak enerji nakil hattı geçirilen taşınmazın, irtifak hakkı karşılığının tahsili istemine ilişkindir.Mahkemece bozma ilamına uyularak karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.Mahkemece bilirkişi incelemesi yaptırılmıştır. Alınan rapor yasa hükümlerine uygundur. Arsa niteliğindeki ... mahallesi 145 ada 35 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve irtifak hakkı karşılığının tesbiti ile davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dosyada bulunan kanıt ve belgelere göre dava konusu taşınmaza davalı idarece 04/11/1983 tarihinden önce el atıldığı anlaşıldığından, maktu harca hükmedilmesi gerekirken nispi harca hükmedilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 3. bendinde yazılı (Alınması gereken 2.003,13 TL harçtan peşin alınan 24,30 TL ve sonradan tamamlanan 0,90 TL harcın mahsubu ile bakiye 1.977,93 TL harcın davalıdan alınarak hazineye irat kaydına) kelimelerinin çıkartılmasına yerine ( Alınması gereken harç alındığından yeniden harç alınmasına yer olmadığına) ibaresinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 04/06/2018 gününde oybirliğiyle karar verildi.
