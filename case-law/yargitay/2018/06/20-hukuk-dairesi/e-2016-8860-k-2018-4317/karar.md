@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/8860 E. , 2018/4317 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+
+Temyiz incelenmesi yapılabilmesi için;
+1)Dava konusu taşınmaza komşu 604 sayılı parsele ait kadastro tutanağı ve ekleri ile varsa tapu ve vergi kayıtlarının tüm tedavülleriyle birlikte davalı iseler dava dosyalarının, kesinleşmişse kadastroca oluşan tapu kayıt örneklerinin, tapu ve ilgili kadastro müdürlüklerinden getirtilerek,
+2) Çekişmeli taşınmazların bulunduğu yörede 1988 yıllında 6831 sayılı Kanuna göre yapılan orman tahditlerine ilişkin (tüm tahditlerin) işe başlama, işi bitirme, çalışma tutanakları(dava konusu taşınmazın bulunduğu yerin yer aldığı) ile askı ilân tutanaklarının ve orman tahdit haritaları orijinalinden çekilmiş renkli fotokopi örneklerinin eksiksiz bir şekilde Orman Yönetiminden temin edilerek,
+3) Çekişmeli taşınmazın bulunduğu yöreye ait en eski tarihli memleket haritası ve dayanağı hava fotoğrafı ile 1956 yılı hava fotoğrafı ile 1958 ve öncesi yıllarına ait memleket haritası ve memleket haritasının dayanağı hava fotoğrafı dosyaya getirtildikten sonra; dava dosyasının, mahkemece yapılan keşifte yer alan fen ve orman bilirkişisine verilerek orijinal-renkli (renkli fotokopi) memleket haritasının ölçeğini kadastro paftası ölçeğine, kadastro paftası ölçeğinin de memleket haritası ve hava fotoğrafı ölçeğine bilgisayar ortamında (... veya benzeri programlar kullanılarak) çevrildikten sonra, komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunun çevre parsellerle birlikte memleket haritaları ve hava fotoğrafları üzerinde gösterilmesi, hava fotoğraflarının ... vasıtasıyla üç boyutlu incelemesi yapılarak, bitişiğinde bulunan yolun haritalarda mevcut olup olmadığı, orman içi açıklık konumunda olup olmadığı, taşınmaz üzerindeki bitki örtüsünü oluşturan unsurların tek tek sayı olarak tarif edildiği, ağaçların cinsi, ortalama yaşı, kapalılık oranı, hâkim ağaç türü ve kulanım şeklinin detaylı olarak açıklandığı ek rapor alınarak, dosya içine konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 04/06/2018 gününde oy birliği ile karar verildi.
