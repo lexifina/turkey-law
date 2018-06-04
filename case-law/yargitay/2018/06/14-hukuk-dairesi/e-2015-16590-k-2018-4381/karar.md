@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2015/16590 E. , 2018/4381 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalılar aleyhine 16.05.2014 gününde verilen dilekçe ile geçit hakkı tesisi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 21.05.2015 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, Türk Medeni Kanununun 747. maddesi gereğince geçit hakkı kurulması isteğine ilişkindir.
+Davacı, maliki olduğu ... İli, ... İlçesi, ... Köyü, 105 ada 415 parsel sayılı taşınmaz lehine geçit hakkı kurulmasını talep ve dava etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, 105 ada 415 parsel lehine 23.03.2015 tarihli fen bilirkişisi raporunda “A” harfi ve kırmızı renk ile gösterilen yerden 105 ada 417 parsel sayılı taşınmaz aleyhine 3 metre genişliğinde geçit hakkı tesis edilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve tüm dosya kapsamına göre aşağıdaki bendin kapsamı dışındaki sair temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-Ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi geçit davalarının nedenidir. Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+
+Saptanan geçit nedeniyle yükümlü taşınmaz malikine ödenmesi gereken bedel taşınmazın niteliği gözetilerek uzman bilirkişiler aracılığı ile objektif kıstaslar esas alınarak belirlenmelidir. Saptanacak bedel de hükümden önce depo ettirilmelidir. Hemen belirtmek gerekir ki, bedelin saptanmasından sonra hüküm tarihine kadar taşınmazın değerinde önemli derecede değişim yaratabilecek uzunca bir süre geçmiş veya bedel tespitinden sonra yörede taşınmazın değerini artıracak değişiklikler meydana gelmiş olabilir. Bu gibi durumlarda mülkiyet hakkı kısıtlanan taşınmaz malikinin mağduriyetine neden olmamak ve diğer tarafın hakkın kötüye kullanılması sonucunu doğuracak olası davranışlarını önlemek için hüküm tarihine yakın yeni bir değer tespiti yapılmalıdır.
+Somut olaya gelince, mahkemece 23.03.2015 tarihli bilirkişi raporu esas alınarak geçit bedeli belirlenmiş ise de taşınmazda bulunduğu anlaşılan duvarın bedeli tespit edilmemiştir. Geçit irtifakı tesis edilen davalı ...’e ait 417 parsel sayılı taşınmaz üzerindeki duvarın, geçit irtifakı nedeniyle yıkılması gerekmektedir. Bu nedenle duvarın yıkılmasından dolayı davalının oluşan zararının, mahkemece bilirkişiden ek rapor alınarak duvar bedelinin hüküm tarihine yakın bir tarih itibariyle belirlenmesi geçit bedeline eklenmek suretiyle depo edilmesi gerekir. Mahkemece açıklanan bu husus gözardı edilerek yazılı şekilde davanın kabulüne karar verilmesi doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle, davalı ...’ün sair temyiz itirazlarının reddine; 2. bentte açıklanan nedenlerle, davalı ...’ün temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 04.06.2018 tarihinde oybirliği ile karar verildi.
