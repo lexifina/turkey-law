@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2018/2232 E. , 2018/11284 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Mahkemece uyulan bozma kararı neticesinde inceleme ve işlem yapılarak kamulaştırmasız el atılan taşınmaz bedelinin tahsili yönünden karar verilmesine yer olmadığına, ecrimisil yönünden davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.Yapılan incelemede; dava konusu ... ili, ... ilçesi, ... Mahallesi, 467 ada 47 parsel sayılı taşınmazın kamulaştırılmasına karar verildiği ve ...2. Asliye Hukuk Mahkemesinin 2015/634E.-2016/348K. sayılı dava dosyası ile ... tarafından 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesi gereğince kamulaştırma bedelinin tespiti ve tescil istemi ile açılan davada tescil yönünden verilen hükmün kesin olması sebebiyle taşınmazın idare adına hükmen tapuya yol olarak terkin edildiği, bedel yönünden ise kararın henüz kesinleşmediği anlaşılmıştır.Bu durumda dava konusu taşınmaz için açılan bedel tespit ve tescil davası bekletici mesele yapılarak sonucuna göre karar verilmesi gerektiği gözetilmeden yazılı gerekçeyle karar verilmesine yer olmadığına dair hüküm kurulması,
+Doğru görülmemiştir.Davalı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, 04/06/2018 gününde oybirliğiyle karar verildi.
