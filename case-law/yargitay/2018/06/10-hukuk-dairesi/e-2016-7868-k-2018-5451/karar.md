@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/7868 E. , 2018/5451 K.
+
+"İçtihat Metni"... ile ... adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 22.02.2016 tarih 2015/36 E - 2016/86 K sayılı hükmün davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının Sosyal Güvenlik Destek Primine tabi sigortalılığın ne zaman başladığı, davacı hakkında hangi dönemlere ilişkin Sosyal Güvenlik Destek Primi borcu tahakkuk ettirildiği, ödenen borçlar ve ödemelerin hangi dönem prim borçları için yapıldığı, davacının ödenmemiş hangi dönemlere ilişkin prim borcunun olduğu ve miktarına ilişkin tüm bilgi ve belgeler Kurumdan celp edilerek gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 04.06.2018 gününde oybirliğiyle karar verildi.
