@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2018/3259 E. , 2018/11291 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.Arazi niteliğindeki ... Köyü 2541 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine, dava konusu taşınzın davalı adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesinde bir isabetsizlik görülmemiştir.Davanın mahiyeti gereği kendini vekillie temsil ettiren taraflara lehine karar tarihinde yürürlükteki Avukatlık Asgari Ücret Tarifesi uyarınca 1.500,00 TL maktu vekalet ücretine hükmedilmesi gerektiği düşünülmeden, daha düşük miktar üzerinden vekalet ücreti verilmesi,Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının (5) numaralı bendindeki (740,40) rakamının hükümden çıkartılmasına, yerine (1.500,00) rakamlarının yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, 04/06/2018 gününde oybirliğiyle karar verildi.
