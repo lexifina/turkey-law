@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2018/1206 E. , 2018/11177 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.Mahallinde yapılan keşif sonucu; ... Mahallesi, 265/A parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Dosya içindeki bilgi ve belgelere göre dava konusu taşınmaza fiilen el atma tarihinin 04.11.1983 tarihinden önce olduğu anlaşıldığından, maktu vekalet ücretine hükmedilmesi gerektiğinin düşünülmemesi,Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının vekalet ücretine ilişkin 5. bendinde bulunan (14.361,12) rakamlarının çıkartılmasına, yerine (1.500,00) rakamlarının yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, 04/06/2018 gününde oybirliğiyle karar verildi.
