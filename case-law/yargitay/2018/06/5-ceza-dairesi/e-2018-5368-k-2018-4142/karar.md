@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5368 E. , 2018/4142 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bakırköy 4. Ağır Ceza Mahkemesiyle Silifke Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bakırköy 4. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silifke Ağır Ceza Mahkemesinin 29/12/2017 gün ve 2017/457 E. 2017/387 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/06/2018 tarihinde oybirliğiyle karar verildi.
