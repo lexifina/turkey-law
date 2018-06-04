@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/3044 E. , 2018/6300 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeni ile tazminat
+Hüküm : Davanın reddi
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında "koruma tedbirleri nedeni ile tazminat" yerine "yakalama veya tutuklama sonrası kyo veya beraat kararı verilmesi halinde tazminat", "suç, suç tarihi/saati, suç yeri" ibaresine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı, "18/03/2015" olan dava tarihinin gösterilmemesi mahallinde ilavesi mümkün yazım eksikliği olarak kabul edilmiştir.
+Tazminat davasının kararın kesinleşmesinden itibaren açılmasını öngören CMK'nın 142/1. maddesi, tazminat istemeye hak sahibi olan kimsenin soruşturma ve kovuşturmanın akıbetini ve kesin sonuca bağlanışını takip ederek dava hakkını gecikmeden kullanması öngörülerek düzenlenmiştir. Dava açma süresi en fazla kararın kesinleşmesinden itibaren 1 yıllık hak düşürücü süreye bağlanmıştır. Davaya konu olay açısından baktığımızda; davacı hakkında 03/02/2011 tarihinde verilen beraat kararının 11/02/2011 tarihinde temyiz edilmeksizin kesinleştiği ve davanın ise kesinleşme tarihinden itibaren bir yıldan fazla süre geçtikten sonra 18/03/2015 tarihinde açıldığının anlaşılması karşısında, öncelikle süresinde açılmadığı gerekçesi ile davanın reddine karar verilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi, gerekçesi itibariyle yanlış, sonucu itibariyle doğru kabul edilmekle;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahkemece davacı lehine tazminat isteme şartlarının oluşmadığı gerekçeleri gösterilerek davanın reddine karar verilmesinde usul ve kanuna aykırı yön bulunmadığından, davacı vekilinin tüm temyiz itirazlarının reddiyle hükmün, isteme uygun olarak, ONANMASINA, 04/06/2018 tarihinde oybirliğiyle karar verildi.
