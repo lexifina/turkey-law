@@ -1,0 +1,32 @@
+T.C. BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/290
+KARAR NO : 2018/572
+
+DAVA : İtirazın İptali (Taşıma Sözleşmesi Kaynaklı)
+DAVA TARİHİ : 20/03/2018
+KARAR TARİHİ : 04/06/2018
+KARARIN YAZIM TARİHİ : 05/06/2018
+
+DAVA;Davacı vekili dava dilekçesinde özetle; davalı borçlu ile müvekkili arasındaki ticari ilişki neticesinde müvekkilinin yapmış olduğu işlere karşılık kestiği fatura bedellerinin davalı tarafça ödenmediğini, Bakırköy ... İcra Müdürlüğü'ne ... esas sayılı dosyası ile icra takibi başlatıldığını, icra dairesine yapılan yetki itirazının reddine, itirazın iptaline, takibin devamına, asıl alacağın %20'sinden aşağı olmamak üzere müvekkili lehine icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+CEVAP; Usulüne uygun davetiye tebliğine rağmen davalı davaya cevap vermemiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;Bakırköy ... İcra Müdürlüğü'nün ... Esas sayılı dosyası fiziki olarak celbedilmiş, dosyanın tetkikinde; takip alacaklısı ... tarafından takip borçlusu ...'a karşı 8.879,99-TL bedelli takip talebinde bulunulmuş, süresinde itiraz edilerek takip durmuştur.
+6102 Sayılı T.T.K.'nun 4. maddesinin 1. fıkrası 6335 Sayılı Yasanın 1. maddesi ile değiştirilerek ticari davalar her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları, T.T.K.'nun 4. Maddesinin a bendi gereğince T.T.K.'nun dan kaynaklanan davalar, T.T.K.'nun 4. maddesinin b, c, d, e, f bentlerinde sayılan davalar ve diğer özel kanunlarda Ticaret Mahkemelerinin görevli olduğu kararlaştırılan davalar ticari dava olarak Ticaret Mahkemelerinde görülecektir.
+6102 sayılı Türk Ticaret Kanunu'nun 4.maddesinde hangi işlerin ticari dava olarak nitelendirilecekleri belirlendikten sonra anılan kanunun 5.maddesinde ticaret mahkemelerinin kuruluşu ve hangi mahkemelerin ticaret mahkemesi sıfatıyla bakacağı belirlendikten sonra asliye ticaret mahkemesi ile asliye ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu belirtilmiştir.
+Ticari davaları, mutlak ticari davalar, nisbi ticari davalar, yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç grubta toplamak mümkündür.
+Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar, 6102 sayılı TTK'nın 4/1. maddesinde bentler halinde sayılmıştır. Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır. Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz. TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Bu davalar kanun gereği ticari dava sayılan davalardır.
+Nispi ticari davalar, her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalardır. 6102 sayıl TTK'nın 4/1. maddesine göre, her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Bu hükme göre bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi, hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir. 6102 sayılı Türk Ticaret Kanunu'nun 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmeyecektir. Zira; Türk Ticaret Kanunu, kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez.
+Üçüncü grup ticari davalar, yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalardır. Yukarıda açıklandığı üzere bir davanın ticari dava sayılması için kural olarak ya mutlak ticari davalar arasında yer alması ya da her iki tarafın ticari işletmesiyle ilgili bulunması gerekirken havale, vedia ve fikri haklara ilişkin davaların ticari nitelikte sayılması için yalnızca bir yanın ticari işletmesiyle ilgili olması TTK'da yeterli görülmüştür.
+Ticaret Sicil Müdürlüğüne ve Vergi Dairesine yazılan müzekkereye davacının gerçek kişi ticari işletme kaydı bulunmadığından bahisle cevap verildiği anlaşılmıştır.
+Somut olayda, davacının gerçek kişi tacir olmadığı, davanın konusu itibariyle mutlak ticari davalardan olmadığı nazara alındığında uyuşmazlığın genel hükümler çerçevesinde Asliye Hukuk Mahkemesi'nde görülüp sonuçlandırılması gerekmektedir. Göreve ilişkin usul kuralları HMK'nun 114/1-c maddesi uyarınca dava şartıdır.Dava şartları kamu düzeninden olup kamu düzenine ilişkin hususlarda resen dikkate alınacak hususlardan olup dava şartı yokluğu halinde HMK'nun115/2.maddesi gereğince dava şartı yokluğundan davanın usulden reddine karar verilmesi gerektiği sonucuna varılarak aşağıdaki gibi hüküm fıkrası oluşturulmuştur.
+
+HÜKÜM;Yukarıda açıklanan nedenlerle;
+Açılan davanın görev dava şartı yokuğul nedeni ile reddine mahkememizin GÖREVSİZLİĞİNE,
+1-Dosyanın karar kesinleştiğinde ve talep halinde Bakırköy Asliye Hukuk Mahkemesine gönderilmesine,
+2-HMK 20 maddesi gereğince verilen kararın kanun yoluna başvurulmayarak kesinleşmesi halinde kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren 2 hafta içerisinde mahkememiz başvurarak dava dosyasının görevli ve yetkili Bakırköy Nöbetçi Asliye Hukuk Mahkemesine gönderilmesinin talep edilmesine, aksi halde mahkememizce davanın açılmamış sayılmasına karar verileceği hususunun kararın tebliği ile ihtar edilmiş sayılmasına,
+3-HMK nun 331/2.maddesi gözetilerek davaya görevli mahkemede devam edilmesi halinde harç, vekalet ücreti ve yargılama giderlerinin görevli mahkemece karara bağlanmasına,
+Dair, taraf vekillerinin yüzüne karşı, yapılan yargılama neticesinde kararın tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize müracaatla İstanbul Bölge Adliye Mahkemesi istinaf yolu açık olmak üzere verilen karar açıkça okunup, anlatıldı. 04/06/2018
+
+Katip ...
+
+Hakim ...
