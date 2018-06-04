@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2018/783 E. , 2018/2713 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs, kasten yaralama, kasten yaralamaya teşebbüs
+HÜKÜM : 1- Sanık ... hakkında; TCK.nun 81, 35, 29, 62, 53, 54, 63. maddeleri uyarınca 7 yıl 6 ay hapis cezası, ..., ... ve ...'u
+yaralamaya teşebbüs suçlarından ayrı ayrı beraat.
+2- Sanıklar ..., ..., ..., ... ve ... hakkında; ...'ın; ...,... ve ...'ı yaralamaya teşebbüs, ...'in; ...'ı yaralama, ..., ... ve ...'ın; ... ve ...'ı yaralama suçlarından ayrı ayrı beraat.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... müdafiinin 07.06.2017 tarihli dilekçesi ile temyiz talebinden vazgeçtiği anlaşılmakla, sanık müdafiinin temyiz isteminin CMUK'nun 317. maddesi gereğince REDDİYLE, Cumhuriyet savcısının sanık ... hakkında kurulan mahkumiyet ve beraat hükümleri ile sanıkla.... ve... hakkında verilen beraat hükümlerine yönelik temyiz talebiyle sınırlı olarak yapılan incelemede;
+Toplanan deliller karar yerinde incelenip, sanık ...'nin, mağdur ...'ı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin derecesi ve niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, beraat hükümleri yönünden elde edilen delillerin sanıkların hükümlülüklerine yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış, sanık ...'ın,...'ye yönelik eylemini meşru müdafaa şartları altında gerçekleştirdiği anlaşılmış, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında isabetsizlik görülmemiş olduğundan, Cumhuriyet savcısının; mahkumiyet hükmü yönünden haksız tahrikin bulunmadığına, beraat hükümleri yönünden sübuta yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas, 2015/85 sayılı kararı ile TCK'nun 53. maddesinin iptal edilen bölümleri nazara alınarak yeniden değerlendirme yapılmasında zorunluluk bulunması bozmayı gerektirmiş, ancak; bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN mahkumiyet hükmü ile beraat hükümlerinin tebliğnamedeki düşünce gibi ONANMASINA, 04/06/2018 gününde oybirliği ile karar verildi.
