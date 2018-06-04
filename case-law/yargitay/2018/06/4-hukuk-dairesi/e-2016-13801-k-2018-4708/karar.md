@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2016/13801 E. , 2018/4708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 18/08/2015 gününde adli yardım talepli olarak verilen dilekçe ile staj eğitimi nedeniyle alacak istenmesi üzerine mahkemece adli yardım talebi kabul edilerek yapılan yargılama sonunda; dava konusuz kaldığından karar verilmesine yer olmadığına dair verilen 23/03/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davalı kurumun kendisini vekille temsil ettirdiği ve davalı lehine vekalet ücretine hükmedildiği halde, mahkemece karar başlığında davalı vekilinin gösterilmemiş olması mahallinde düzeltilebilir maddi hata niteliğinde görülmekle bozma nedeni yapılmamıştır.
+Dava, staj ücreti alacağı istemine ilişkindir. Mahkemece, dava konusuz kaldığından karar verilmesine yer olmadığına karar verilmiş; hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili; müvekkilinin ... Kız Teknik ve Meslek Lisesinde öğrenciyken okulunun gönderdiği okulda staj yaptığını, ancak staj ücretinin ödenmediğini belirterek, müvekkilinin staj ücreti alacağının tahsilini istemiştir.
+Davalı vekili, davacının rehabilitasyon merkezinde staj yaptığını, bu nedenle husumetin davalı kuruma yöneltilemeyeceğini belirterek, davanın reddi gerektiğini savunmuştur.
+Mahkemece, dava açıldıktan sonra davalı tarafın davacıya staj ücretini ödemesi nedeniyle dava konusuz kaldığından karar verilmesine yer olmadığına karar verilmiştir.
+Dosyanın incelenmesinde; davacı vekili tarafından dava açıldıktan sonra müvekkiline ödeme yapıldığının bildirildiği, davalı vekili tarafından ise davacıya yapılan ödemenin sehven yapıldığının bildirildiği anlaşılmaktadır. Davalı vekili, yargılama sırasında ve temyiz dilekçesinde davacıya sehven ödeme yapıldığını, davacının özel eğitim kurumunda staj yaptığını ileri sürdüğüne göre; mahkemece bu husus açıklığa kavuşturulduktan sonra, davalının husumet durumu da değerlendirilerek uyuşmazlığın çözümü gerektiği halde bu hususa riayet edilmeden karar verilmiş olması doğru değildir. Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle davalı yararına BOZULMASINA, bozma nedenine göre davacının temyiz itirazlarının şimdilik incelenmesine yer olmadığına 04/06/2018 gününde oybirliğiyle karar verildi.
