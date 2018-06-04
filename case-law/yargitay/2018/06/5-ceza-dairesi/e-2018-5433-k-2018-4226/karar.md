@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5433 E. , 2018/4226 K.
+
+"İçtihat Metni"Haksız koruma tedbiri nedeniyle tazminat istemi üzerine açılan davanın yapılan yargılama sırasında; Antalya 6. Ağır Ceza Mahkemesiyle Bakırköy 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 16. Ağır Ceza Mahkemesinin 26/02/2018 gün ve 2017/402 E. 2018/68 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/06/2018 tarihinde oybirliğiyle karar verildi.
