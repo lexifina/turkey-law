@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2018/2729 E. , 2018/7256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ...’un temyiz itirazlarının incelenmesinde;
+Temyiz isteminin reddine dair, 17/02/2015 tarih ve 2013/143 Esas - 2013/445 Karar sayılı ek kararda bir isabetsizlik görülmediğinden, bu karara yönelik temyiz itirazlarının reddiyle, temyiz isteminin reddine dair ek kararın ONANMASINA,
+2-Sanık ... hakkında konut dokunulmazlığının ihlali suçundan kurulan hükme yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+3-Sanıklar hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlere yönelik o yer Cumhuriyet savcısı ile sanık ... müdafiinin temyiz itirazlarının incelenmesinde; 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanıklar hakkında hırsızlık suçundan kurulan hükümde, TCK'nın 142/1-b maddesi uyarınca belirlenen 2 yıl hapis cezasından, aynı Kanun'un 62. maddesi uyarınca 1/6 oranında indirim yapılırken 1 yıl 8 ay yerine 20 ay hapis cezasına, mala zarar verme suçundan kurulan hükümde ise TCK'nın 151/1 maddesi uyarınca belirlenen 4 ay hapis cezasından, aynı Kanun'un 62. maddesi uyarınca 1/6 oranında indirim yapılırken 3 ay 10 gün yerine 100 gün hapis cezasına hükmedilmesi,
+Bozmayı gerektirmiş, sanık ... müdafii ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan, “sanıklar hakkında 5237 sayılı TCK'nın 142/1-b maddesi uyarınca hırsızlık suçundan ayrı ayrı hükmolunan 2 yıl hapis cezasından aynı Kanun'un 62. maddesi uyarınca 1/6 oranında indirim yapılarak ayrı ayrı 1 yıl 8 ay hapis cezası ile, yine aynı Kanun’un 151/1 maddesi uyarınca mala zarar verme suçundan ayrı ayrı hükmolunan 4 ay hapis cezasından aynı Kanun'un 62. maddesi uyarınca 1/6 oranında indirim yapılarak ayrı ayrı 3 ay 10 gün hapis cezası ile cezalandırılmalarına” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 04/06/2018 gününde oybirliğiyle karar verildi.
