@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/4808 E. , 2018/3721 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “tarafların murisi ...’ndan kalan taşınmazların murisin ölümünden sonra mirasçıları arasında paylaşılıp paylaşılmadığı, paylaşılmış ise hangi mirasçılara hangi parsellerin düştüğü, tüm mirasçıların yapılan paylaşıma katılıp katılmadığı, davacının dayandığı 28.08.2001 tarihli miras payının devri senedi ile davalı tarafın dayandığı 23.12.2004 tarihli miras payının devrine ilişkin senetlerde bulunan mevkii ve hudutları okumak suretiyle hangi taşınmazlara ait olduğu, özellikle 28.08.2001 tarihli senedin sadece bir taşınmazdaki miras payının devrine ilişkin olduğu gözetilerek dava konusu parsellerden hangisine ait bulunduğu, ...’nın hangi parseldeki payını devrettiğinin yeniden yapılacak keşifle yerel bilirkişi ve tanıklardan sorularak açıklığa kavuşturulması ve davalı ile satıcı ... ve ... arasında yapılan 23.12.2004 tarihli senedin muristen kalan tüm taşınmazlara yönelik bulunduğu hususunun göz önünde tutularak metrekareden ziyade taşınmazlardaki miras payları göz önünde tutularak sorunun çözümlenmesi” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... mirasçıları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 04.06.2018 gününde oybirliği ile karar verildi.
