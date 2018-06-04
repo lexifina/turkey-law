@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/8078 E. , 2018/4165 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçundan sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Müşteki ...’in, sanıklara işyerinin sigorta primlerinin bildirilmesi yetkisini içeren vekaletname verdiği, ancak; sanık ... ve tanıklar ... ile ...'ın müştekiye ait işyerinde gerçekte çalışmalarının olmamasına rağmen, sigortalı olarak çalıştırılmış gibi göstererek nitelikli dolandırıcılık ve resmi belgede sahtecilik suçunu işledikleri iddia edilen olayda; sanıkların savunmaları, müşteki beyanları, tanık anlatımları, katılan kurum yazıları ve dosya kapsamına göre; suça konu iş yerinin gerçek bir iş yeri olması, sanıkların kurumun denetim imkanını ortadan kaldıracak mahiyette hileli bir hareketinin bulunmaması, kurumun kendisine bildirilen işyerini ve işe giriş bildirgelerini denetleme yetkisinin her zaman bulunması, sigorta primlerinin katılan kuruma yatırılmamış olması halinde, katılan kurumun alacaklarını her zaman tahsil etme imkanının bulunması nedenleriyle katılan kurumun zararından da bahsedilemeyeceği, bu sebeplerle sanıkların üzerine atılı resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarının yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçların unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükmünün kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 04/06/2018 tarihinde oybirliğiyle karar verildi.
