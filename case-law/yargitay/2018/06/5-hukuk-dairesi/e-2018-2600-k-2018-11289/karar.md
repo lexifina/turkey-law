@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2018/2600 E. , 2018/11289 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan yol olarak terkini istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; hüküm, taraf vekillerince temyiz edilmiştir.
+Arsa niteliğindeki ... ilçesi, ... mahallesi, 249 ada 16 parsel parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve dava konusu taşınmazın davalılar adına olan tapu kaydının iptali ile yol olarak terkinine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Tespit edilen kamulaştırma bedelinden bozma öncesi tespit edilen bedele 15.08.2014 tarihinden, ilk karar tarihi 19.12.2014 tarihine, bozma sonrası tespit edilen fark bedele ise 15.08.2014 tarihinden ikinci karar tarihi 20.09.2017 tarihine kadar faize karar verilmesi gerekirken infazda tereddüt oluşturacak şekilde hüküm kurulması,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden;Gerekçeli kararın hüküm fıkrasının; 5. bendinin hükümden çıkartılmasına, yerine (Tespit edilen kamulaştırma bedelinden bozma öncesi tespit edilen 14.796,43TL bedele 15.08.2014 tarihinden, ilk karar tarihi 19.12.2014 tarihine, bozma sonrası tespit edilen fark 34.192,97TL bedele ise 15.08.2014 tarihinden ikinci karar tarihi 20.09.2017 tarihine kadar yasal faiz işletilmesine,) ibaresinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 04/06/2018 gününde oybirliğiyle karar verildi.
