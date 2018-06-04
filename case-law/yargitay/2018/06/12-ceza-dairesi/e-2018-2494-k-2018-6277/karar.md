@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/2494 E. , 2018/6277 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulüne 3.512.75 TL maddi, 20.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre davacı vekili ve davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-)Vezirköprü Belediyesi'nde zabıta müdür vekili olarak görev yapan davacının, Cebir Tehdit veya Hile Kullanarak Kişiyi Hürriyetinden Yoksun Kılma suçu nedeni ile sanık olarak yargılandığı ve beraat ettiği Ankara 12. Ağır Ceza Mahkemesi'nin 2012/15 Esas sayılı dosyasında 301 gün tutuklu kaldığı, 657 sayılı Kanun gereği tutuklu kaldığı süre boyunca maaşından 1/3 ü tutarında kesinti yapıldığı, tutuklu kaldığı dönemde maaşından yapılan kesintilerin davanın beraatle neticelenmesi sonrası bağlı olduğu kamu idaresince davacıya ödendiğinin anlaşılması karşısında; davacıya tutuklu kaldığı döneme ilişkin fazla mesai ve makam tazminatı olarak ödenmesi gereken miktarların maddi zarar kapsamında değerlendirilemeyeceği gözetilerek maddi tazminat talebinin reddi yerine kısmen kabulüne dair yazılı şekilde hüküm kurulması,
+2-)Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda fazla manevi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, 04/06/2018 tarihinde oybirliğiyle karar verildi.
