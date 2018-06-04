@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5461 E. , 2018/4196 K.
+
+"İçtihat Metni"Şantaj suçundan sanık ... hakkında yapılan yargılama sırasında; Nazili 1. Asliye Ceza Mahkemesiyle Ortaköy (Aksaray ) Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Nazili 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ortaköy (Aksaray) Asliye Ceza Mahkemesinin 20/07/2017 gün ve 2017/326 E. 2017/337 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/06/2018 tarihinde oybirliğiyle karar verildi.
