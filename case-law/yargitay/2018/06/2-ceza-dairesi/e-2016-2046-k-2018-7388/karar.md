@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/2046 E. , 2018/7388 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya kapsamı ve oluşa göre; şikayetçinin olay günü dolmuşunu, kalkış ve varış yerlerinden olmayan camii önüne sokak üzerine kapılarını kilitleyerek park ettiğinin anlaşılması karşısında; dolmuşun camını zorlamak suretiyle açarak 100 TL ve cep telefonu çalan sanığın eyleminin, suç tarihi itibarıyla 5237 sayılı TCK’nın 142/1-b maddesinde düzenlenen hırsızlık suçunu oluşturduğu gözetilmeden suç vasfının değerlendirilmesinde yanılgıya düşülerek aynı Kanun’un 142/1-c maddesi gereğince uygulama yapılması, her iki bentteki suçun öngördüğü cezaların alt ve üst sınırlarının aynı olması nedeniyle sonuca etkili görülmediğinden bozma sebebi yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının ve 5271 sayılı CMK’nın 324/4 maddesinde atıfta bulunan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun’un 106.maddesindeki terkin edilmesi gereken tutar olan 20 TL’den az olduğu halde (16,00 TL) yargılama giderinin sanıktan tahsiline karar verilmiş ise de, toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 05.06.2018 gününde oybirliğiyle karar verildi.
