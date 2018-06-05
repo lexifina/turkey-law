@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2017/829 E. , 2018/11480 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki imar uygulaması sonucu davacılar murisinin taşınmazına karşılık daha az yer verilmesi nedeniyle eksik verilen kısmın bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın görev yönünden reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacılar vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, imar uygulaması sonucu davacılar murisinin taşınmazına karşılık daha az yer verilmesi nedeniyle eksik verilen kısmın bedelinin tahsili istemine ilişkindir.Mahkemece, davaya bakma görevi idare mahkemesine ait olduğundan bahisle, davanın görev yönünden reddine karar verilmiş; hüküm, davacılar vekilince temyiz edilmiştir.Dava konusu 2037 ada 37 parsel sayılı taşınmazda davalı idare tarafından 2981/3290 sayılı Yasa uyarınca imar uygulaması yapıldığı, imar uygulamasına giren payına karşılık daha az yer verildiği, bu nedenle bu bölüme kamulaştırmasız el atıldığı anlaşılmakla, işin esasına girilerek sonucuna göre karar verilmesi gerekirken, yazılı gerekçelerle davanın idari yargının görevine girdiğinden bahisle, reddine karar verilmesi,
+Doğru görülmemiştir.Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 05/06/2018 gününde oybirliğiyle karar verildi.
