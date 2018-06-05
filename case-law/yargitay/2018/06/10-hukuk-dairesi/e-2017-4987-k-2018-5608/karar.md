@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/4987 E. , 2018/5608 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... 2. İş Mahkemesinden verilen 10/12/2015 günlü ve 2014/734 E. - 2015/781 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Bir önceki geri çevirme kararımızda, davacının eşine ait 5434 sayılı Yasa kapsamındaki tahsis dosyası ile, davacının babası üzerinden almış olduğu ölüm aylıklarının hangi dönemler (davalı Kurum tarafından yersiz ödendiği iddia edilen dönemler) arasına ilişkin olduğuna (ay be ay döküm yapılmak suretiyle) dair cevabi yazının, davalı Kurumdan ikmal edilmesi istenilmiş, geri çevirme kararı sonrası davalı Kurum tarafından bir takım belgeler gönderilmiş ise de, davacının eşine ait 5434 sayılı Yasa Kapsamında tahsis dosyası ikmal edilmediği gibi, yersiz ödemelere ilişkin dönemler ve miktarları ayrıca ve açıkça belirtilmediğinden, söz konusu eksikliklerin giderilmesi için dosyanın mahalline tekrar GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 05/06/2018 gününde oybirliğiyle karar verildi.
