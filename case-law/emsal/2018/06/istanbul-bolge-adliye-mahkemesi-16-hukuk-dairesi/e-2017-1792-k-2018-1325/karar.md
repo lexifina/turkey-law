@@ -1,0 +1,42 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+16. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+DOSYA NO : 2017/1792 Esas
+KARAR NO : 2018/1325
+İNCELENEN KARARIN
+MAHKEMESİ : İSTANBUL 1.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TARİHİ : 02/02/2017
+NUMARASI : 2014/83 E. - 2017/26 K.
+DAVANIN KONUSU : Tazminat (Fikir Ve Sanat Eserleri Sahipliğinden Kaynaklanan)
+KARAR TARİHİ : 05/06/2018
+İstinaf incelemesi için dairemize gönderilen dosyanın ilk incelemesi tamamlanmış olmakla, HMK 353. ve 356. maddeleri gereğince dosya içeriğine göre duruşma yapılmasına gerek görülmeden dosya üzerinde yapılan inceleme sonucu;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili, müvekkilinin söz ve müziği kendisine ait olan ... adlı eserin mali haklarını....şirketine devrettiğini, bu müzik eserinin, davalı şirketin çıkardığı ve davalı ...'ın icra ettiği "..." adlı albümde yer aldığını, taraflar arasındaki 15.03.2004 tarihli sözleşme ile bu eserin çoğaltma ve yayma hakkının 31.12.2010 tarihine kadar ... müzik'e devredildiğini, ancak verilen mali haklar arasında eseri temsil (klip yapma, konserlerde, Tv programlarında icra etme) hakkı bulunmadığını, buna rağmen davalıların söz konusu eser klip çektiğini, ... www....com.tr adresinde uzun süre yayınlandığını, bu klibin ....'ın katıldığı programlarda yayınlandığını, eseri konserlerde de seslendirdiğini, bu durumla ilgili suç duyurusunda bulunduklarını ve açılan ceza davasının derdest olduğunu, müvekkilinin maddi ve manevi zarara uğradığını" iddia ile FSEK 68.maddesine göre 2.500 TL maddi, 2.500 TL manevi tazminatın, olay tarihinde itibaren işleyecek yüksek faizle birlikte tahsilini talep ve dava etmiştir.
+Davalılar vekili cevap dilekçesinde, "davacı tarafla yapılan sözleşme ile albüm yapma, çoğaltma ve yayma hakkının müvekkiline devredildiğini, zaten davacının bunu kabul ettiğini, hal böyle iken albümde yer alan eserin radyo ve tv'de konserlerde seslendirilmemesinin hem yasanın ruhuna aykırı hem de hayatın olağan akışına ters olduğunu, müvekkilinin sözleşme sırasında böyle bir kısıtlama olabileceğini hiç düşünmediğini, davacının dürüst ve iyi niyetli davranmadığını, davanın zamanaşımına uğradığını, maddi ve manevi tazminat koşullarının oluşmadığını, ... diye bir şirket tüzel kişiliği bulunmadığı için davanın husumet yönünden reddi gerektiğini" beyanla davanın reddini istemiştir.
+Mahkemece davanın kabulüne, FSEK 68.maddesine göre hesaplanan 1.500 TL'nin üç katı 4.500 TL maddi tazminatın yayın tarihi olan 26.10.2009 tarihinden itibaren işleyecek en yüksek banka faizi ile birlikte 2.500 TL manevi tazminatın ise yayın tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmiş karar davalılar tarafından istinaf edilmiştir.
+Davalılar vekili istinafında, FSEK 68.maddesinin sözleşme olmayan durumlar için dolduğunu, taraflar arasında bir sözleşme olduğundan FSEK 68.maddesinin uygulanamayacağını, Yargıtay uygulamasının da bu yönde olduğunu, bu husususun bilirkişi raporunda da belirtildiğini, klip çekme ve tv'de yayınlanma tarihlerine bakıldığında zamanaşımının da dolduğunu" iddia ile istinaf incelemesinin duruşmalı yapılmasını ve kararın kaldırılmasını, davanın reddini talep etmiştir.
+13.04.205 tarihli ve tek bir bilirkişi tarafından hazırlanan raporda sonuç olarak, kullanım tarihi itibariyle mali hak bedeli karşılı sektör rayiç bedeli 1,500 TL olduğunu belirtilmiştir.
+01.12.2015 havale tarihli ve 3 bilirkişi tarafından hazırlanan 2.bilirkişi raporunda, "fonogram haklarına sahip olduğundan kendi oluşturduğu kaydın kullanımlarından dolayı davalılardan ... Yapım şirketinin konser, festival vs. eserin canlı okunmalarından dolayı ise temsili hakların takip ve tahsili yetkisi meslek birliklerinde olduğundan icracı sanatçı ...'ın maddi tazminat hesabını gerektirecek bir ihlalinin söz konusu olmadığı, buna mukabil miktarın belirlenmesi cihetine gidildiği taktirde ... meslek birliğinden kullanım tarihi itibariyle tarife ve birim fiyatlarının istenmesi gerektiği bildirilmiştir.
+Aynı heyetçe düzenlenen ek raporda ise, "İstanbul 2.FSH Ceza Mahkemesi için hazırlanan 31.05.2013 tarihli raporda ...'de ve ....'te ...'a ait klibin yayınlandığı, icra edildiği, ...'dan 2 ayrı linkte 1.246.790 adet izlendiği, TV'lerdeki kullanımlar için sektör uygulamaları dikkate alındığında, önceki raporda yer alan 1.500 TL'lik tespite iştirak edildiği, ....izlemeleri için ise 300 USD olarak hesaplama yapılabileceği ifade edilmiştir.
+Her ne kadar davalı şirket hakkında da davanın kabulüne karar verilmiş ise de, sabit görülen ihlal eyleminin davacıya ait eserin davalı gerçek kişi .... tarafından TV programlarında ve konserlerde icra edilmesi olup, bu biçimdeki ihlal eyleminin ne şekilde davalı şirket tarafından gerçekleştirildiği kararda gösterilmemiştir. Dosya içeriğine göre de davalı şirketin bu ihlalleri gerçekleştirdiğine dair bir delil mevcut değildir. ... 'daki videonun da davalı şirket tarafından konulduğu kanıtlanmamıştır. Davanın konusuna göre 17.07.2014 günlü 2.nolu ara kararıyla ...'ın, eseri konserlerde, radyo ve televizyonda icra etmesi nedeniyle söz konusu kullanımlar karşılığı tazminat hesabı yapılmasına karar verilmiş olup, bu fiillere göre şirketin dahili söz konusu olmayıp, internet ortamındaki kullanımında davalı şirket tarafından yapıldığı kanıtlanamadığından, şirket hakkındaki davanın reddi gerekir.
+Ayrıca, eser daha önce kamuya sunulduğundan eserin değiştirilerek icra edildiği ya da adı belirtilmediği de iddia ve ispat edilemediğine göre manevi hak ihlali de söz konusu olmayıp, davalılardan .... hakkında sadece maddi tazminat hükmü kurulması ile yetinilerek, manevi tazminat isteminin reddi gerekirken, manevi tazminat talebinin kabulü dahi isabetli değildir.
+Bu nedenlerle ilk derece mahkemesinin istinaf konusu kararının kaldırılarak aşağıdaki şekilde yeniden karar verilmesi gerekmiştir.
+H Ü K Ü M : Yukarıda açıklanan nedenlerle:
+1-Davalılar vekilinin istinaf isteminin kısmen kabulü ile, 6100 sayılı HMK.'nın 353/1-b-2 maddesi gereğince İstanbul 1.FSHHM'nin 02.05.2017 tarih ve 2014/83 E., 2017/26 K. sayılı kararının KALDIRILMASINA,
+2- Davalılardan .... Ltd. Şirketi hakkında açılmış bulunan davanın, husumet yokluğu nedeniyle REDDİNE,
+3- Davalılardan ... hakkındaki davanın kısmen kabulü ile davacıya ait ... adlı müzik eserinin izinsiz olarak icraası nedeniyle FSEK 68/1 maddesi gereğince rayiç bedel 1.500 TL kabul edilerek ve takdiren 3 kat hesabıyla 4.500 TL telif tazminatının TV yayın tarihi olan 26.10.2009 tarihinden itibaren bankaların uyguladığı en yüksek faiz ile birlikte davalı ...'dan tahsili ile davacıya verilmesine, manevi tazminat talebinin reddine,
+4-İlk derece yargılaması için harç ve yargılama giderleri;
+-Alınması gereken 307,39 TL karar ve ilam harcının peşin alınan 27,70 TL harçtan mahsubu ile bakiye 279,69 TL harcın davalı ...'dan tahsili ile hazineye gelir kaydına,
+-Maddi tazminat talebi yönünden Avukatlık ücret tarifesi uyarınca 3.145,00 TL vekalet ücretinin davalı ...'dan alınarak davacıya verilmesine,
+-Manevi tazminat talebi yönünden Avukatlık ücret tarifesi uyarınca talep edilen miktarın aşılmaması nedeniyle 2500 TL vekalet ücretinin davacıdan alınarak davalılara verilmesine,
+-Davalı şirket hakkında açılan davanın reddine karar verilmiş olmakla,Avukatlık ücret tarifesi uyarınca 3.145,00 TL vekalet ücretinin davacıdan alınarak davalı şirket'e verilmesine,
+-Davacı tarafça yapılan masraflar 85,40 TL başvurma harcı, 25,20 TL peşin harç, 2.000,00 TL bilirkişi ücreti, 181,70 TL tebligat, müzekkere ve posta ücreti olmak üzere 2.292,30 TL'nin, davanın kısmen kabul olması nedeniyle 1.473,62 TL'sinin davalı ... dan alınarak davacı tarafa verilmesine,
+5- İstinaf yargılaması için harç ve yargılama giderleri;
+-Davalı tarafın istinaf talebi kabul edildiğinden peşin yatırılan istinaf harcının karar kesinleştiğinde ve talep halinde davacı tarafa iadesine,
+-İstinaf yargılaması için davalılar tarafından yapılan 85,70 TL istinaf yoluna başvurma harcı, 34,10 TL tebligat, müzekkere ve posta gideri olmak üzere toplam 119,80 TL'nin davacıdan alınarak davalılara verilmesine,
+-İstinaf incelemesi duruşmasız yapıldığından avukatlık ücreti tayinine yer olmadığına,
+-Karar kesinleştiğinde, artan gider avanslarının talepleri halinde davacı ve davalı taraflara iadesine,
+dair, dosya üzerinde yapılan inceleme sonucunda iş bu kararın tebliğinden itibaren 2 hafta içinde Yargıtayda temyiz yolu açık olmak üzere 05/06/2018 tarihinde oy birliği ile karar verildi.
