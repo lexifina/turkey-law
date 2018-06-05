@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/9804 E. , 2018/4295 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL 1.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada İstanbul 1.Fikrî ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 18.11.2014 gün ve 2014/74-2014/213 sayılı kararı düzeltilerek onayan Daire’nin 09.05.2016 gün ve 2015/10608-2016/5185 sayılı kararı aleyhinde davacı vekili ve katılma yoluyla davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin yazarı ... isimli kitabın mali haklarının sahibi olduğunu, davalı tarafından anılan kitabın haksız olarak basıldığını, çoğaltıldığını, dağıtılarak satıldığını, bu nedenle müvekkilinin zarara uğradığını ileri sürerek FSEK'nin 68. maddesi uyarınca talep edebilecekleri tazminata istinaden şimdilik 1.000,00 TL'nin tahsilini talep ve dava etmiş, yargılama sırasında talebini 82.584,00 TL olarak ıslah etmiş anılan miktarın haksız fiil başlangıcından itibaren işlenecek faiziyle tahsilini talep etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar taraf vekillerinin temyizi üzerine Dairemizin 09/05/2016 tarihli ilamı ile düzeltilerek onanmıştır.
+Davacı vekili ile katılma yoluyla davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekili ve katılma yoluyla davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekili ve katılma yoluyla davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyen davacı ve davalıdan ayrı ayrı alınarak Hazine'ye gelir kaydedilmesine, 05.06.2018 tarihinde oybirliğiyle karar verildi.
