@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/2040 E. , 2018/5607 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 18/10/2017 günlü ve 2017/52 E. - 2017/656 K. sayılı karara karşı davacı avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 9. Hukuk Dairesinin 01/02/2018 gün ve 2018/243 E. - 2018/225 K. sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+
+Davacı adına tahakkuk ettirilen 28.445,21 TL ye ilişkin olmak üzere, bu tahakkukun 5510 sayılı Yasa’nın 96. maddesinin 1. fıkrasının hangi bendine göre (a veya b) yapıldığı ile, tahakkuk içinde varsa faiz hesabının ayrıntılı olarak davalı Kurumdan sorularak ikmal olunacak cevabi yazının gönderilmesi için, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 05/06/2018 gününde oybirliğiyle karar verildi.
