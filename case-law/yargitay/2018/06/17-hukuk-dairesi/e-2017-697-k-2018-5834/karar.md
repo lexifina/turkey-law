@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/697 E. , 2018/5834 K.
+
+"İçtihat Metni"Davacılar ... ve ... ile davalılar ..., ..., ... Oto Kiralama Turizm Sigortacılık San. ve Tic.A.Ş., ... Sigorta A.Ş., ... Matbaacılık Basın Yayın Ltd.Şti., ... Sigorta A.Ş., Marmara Metal San. İç ve Dış Tic. Ltd.Şti. arasındaki dava hakkında ... ... 12. Asliye Hukuk Mahkemesinden verilen 12/07/2013 gün ve 2007/371 E. 2013/398 K. sayılı hükmün Dairenin 18.11.2015 gün ve 2014/4371 E 2015/12350 K sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 14,00 TL kalan red harcının karar düzeltme isteyen davalı ...'den alınmasına 05/06/2018 tarihinde oybirliğiyle karar verildi.
