@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/8884 E. , 2018/4259 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyanda bulunmak (Suç vasfı değişikliği ile dolandırıcılık, sahtecilik)
+HÜKÜM : Beraat
+
+Dolandırıcılık ve sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, o yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklardan ...’ın ...’na haricen satıp teslim ettiği aracı karşılığında aldığı çekin karşılıksız çıkması nedeniyle arkadaşı olan diğer sanık ... ile aralarında bir borç varmış gibi anlaşıp sanık ...’nun vekili marifetiyle ... İcra Müdürlüğü'nün 2008/3009 esas sayılı dosyası ile sanık ... hakkında ilamsız icra takibine başlayıp araç üzerine haciz koydurup aracı teslim alıp başkasına sattıkları iddia edilen olayda; 19/01/2012 tarihli iddianameyle, 5237 sayılı TCK'nın 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyan suçundan dava açıldığı, ancak eylemin dolandırıcılık ve sahtecilik suçunu oluşturduğundan bahisle verilen görevsizlik kararı sonucu mahkeme tarafından hüküm kurulduğu, nitelikli dolandırıcılık ve resmi belgenin düzenlenmesinde yalan beyan suçlarının bağımsız suçlar olup, birinin diğerine dönüşmeyeceği ve hükmün konusunun iddianamedeki fiil olduğu gözetilmeden hüküm kurulmuş ise de sanık ...’nun sanık ...’dan alacaklı olmadığına dair delil elde edilemediği anlaşıldığından sanıkların üzerlerine atılı resmi belgenin düzenlenmesinde yalan beyan suçu işlediklerinin sabit olmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçu işlediğinin sabit olmaması gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, o yer Cumhuriyet savcısının görevsizlik kararı verilmesi gerekirken işin esasına girilerek yargılama yapılmaması gerektiğine dair temyiz itirazlarının reddiyle, beraatine ilişkin hükmün ONANMASINA, 05/06/2018 tarihinde oybirliğiyle karar verildi.
