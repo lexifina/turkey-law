@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/9708 E. , 2018/4292 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 3. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 16/12/2014 gün ve 2014/480-2014/301 sayılı kararı onayan Daire’nin 18/04/20106 gün ve 2015/9357-2016/4213 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, müvekkillerinin “...” asıl unsurlu tanınmış markaların sahibi olduğunu, davalının “... + şekil” ibaresini marka olarak tescil ettirmek üzere davalı TPE’ye başvuruda bulunduğunu, başvuruya davacılar tarafından yapılan itirazın önce Markalar Dairesince nihai olarak YİDK tarafından reddedildiğini, davalı başvurusunun davacılara ait “...” ibareli markaları ile iltibas yaratacak derecede benzer olduğunu, işitsel ve görsel olarak karıştırılma ihtimalinin bulunduğunu, markaların kapsamlarında aynı ürünlerin yer aldığını, davacı markalarının tanınmış marka olduğunu ileri sürerek; dava konusu YİDK kararının iptaline, tescili halinde markanın hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar davalı TPE vekili ve davacılar vekili vekilinin temyizi üzerine Dairemizin 18/04/2016 tarihli ilamı ile onanmıştır.
+Davacılar vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 05/06/2018 tarihinde oybirliğiyle karar verildi.
