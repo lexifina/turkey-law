@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2017/26304 E. , 2018/11435 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı ile davalı ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı vekilince temyiz edilmiştir.Mahkemece bozma ilamına uyulmuş ise de; bozma gerekleri tam olarak yerine getirilmemiştir. Şöyle ki;Acele el koyma dosyasında 19.592,50 TL, ilk kararla 10.215,61 TL nin bankaya depo edildiği gözetilerek, fazla yatırılan 9076,01 TL nin davacı idareye iadesine karar verilmesi gerekirken 5717,01 TL nin iadesine karar verilmesi Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının, 1 numaralı bendinin ikinci paragrafında geçen (26.449,11) ve (5717,01) sayılarının hükümden çıkartılmasına, yerine sırasıyla (29.808,11) ve (9076,01) sayılarının yazılmasına, cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idareden peşin alınan harçların iadesine, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 05/06/2018 gününde oybirliğiyle karar verildi.
