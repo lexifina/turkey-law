@@ -1,0 +1,5 @@
+5. Hukuk Dairesi 2017/30217 E. , 2018/11424 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Mahkemenizin 2012/144 esas sayılı davasının yargılaması sonucunda verilen 25/06/2013 tarih ve 2013/971 sayılı kararı Yargıtay 18. Hukuk Dairesinin 2013/18976 Esas - 2014/3245 Karar sayılı ilamı ile bozulduğu; bozma sonrası mahkemece 2015/31 esasa kayıtla yapılan yargılama sonucu 28/05/2015 tarihinde davanın kabulüne karar verilmiş, bu karar davacı vekili tarafından temyiz edilmiştir.Aynı bozma ilamının mahkeminizce esasa ikinci kez kayıt edildiğinin anlaşılması üzerine tutanak düzenlenmiş ve birlikte temyiz incelemesi yapılmak üzere gönderilmiş ise de; UYAP sisteminde halen sehven açılan 2016/157 esasın görüldüğü bu esasın içeriğininde "sehven yapılan ikinci kayıt ile ilgili tutanak olduğu" görüldüğünden mahkemenizce bu esas kapatılarak UYAP sistem kayıtları düzeltilip 2015/31 esaslı kararın temyiz incelemesi yapılmak üzere Yargıtaya gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 05/06/2018 gününde oybirliğiyle karar verildi.
