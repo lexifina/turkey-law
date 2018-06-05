@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2017/2645 E. , 2018/5843 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla icra takibine başlandığı, örnek 10 numaralı ödeme emrinin tebliği üzerine borçlunun, yasal sürede icra mahkemesine yaptığı başvuruda, diğer itiraz ve şikayetlerinin yanısıra imzaya da itiraz ettiği, mahkemece takip konusu senetteki imzaların borçlunun eli ürünü olduğuna ilişkin bilirkişi raporları doğrultusunda davanın reddine karar verildiği anlaşılmıştır.
+6100 sayılı HMK'nun 294. maddesi gereğince, hükmün tefhimi, her halde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur. Aynı Kanun'un 297/2. maddesine göre; hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Somut olayda, aval veren borçlunun imzaya itirazı yanında, senede ilişkin bir borcunun bulunmadığını, senedin sahte düzenlendiğini ve sair şikayetlerini ileri sürerek takibin iptalini talep ettiği, mahkemece, sadece borçlunun imzaya itirazına ilişkin inceleme yapılarak karar verildiği görülmüştür.
+O halde, mahkemece, borçlunun dava dilekçesinde ileri sürdüğü diğer itiraz ve şikayetleri ayrı ayrı incelenerek oluşacak sonuca göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 05.06.2018 gününde oybirliğiyle karar verildi.
