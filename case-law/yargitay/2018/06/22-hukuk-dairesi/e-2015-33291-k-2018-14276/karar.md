@@ -1,0 +1,28 @@
+22. Hukuk Dairesi 2015/33291 E. , 2018/14276 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA TÜRÜ : İTİRAZIN İPTALİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı, davalı işverence iş akdinin haksız feshi nedeniyle açtığı işe iade davası sonucunda işe iadesine karar verildiğini, verilen hükmün Yargıtay onamasından geçerek kesinleşmesi üzerine işe başlatılmayı talep ettiğini, işverenin başka bir projede asgari ücretle çalışmasını teklif ettiğini, haksız fesih tarihinde asgari ücretin üzerinde maaş aldığından işe davetin samimi olmadığını, ... 29. İcra Müdürlüğünün 2013/19860 esas sayılı dosyası ile takip yapıldığını, davalının dosyaya haksız yere itirazı üzerine takibin durduğunu ve iş bu davayı açmak zorunda kaldığını belirterek, icra takibine haksız itirazın iptali ile icranın devamına, %20 icra inkar tazminatı ile 6.323.60 TL işe başlatmama tazminatı ile bunun işlemiş faizi 7.90 TL olmak üzere toplam 6.331.50 TL alacağın davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı, davacının işe davet edilmesine rağmen işe başlama isteğinde samimi olmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, itirazın iptaline ve takibin devamına, asıl alacığın % 20 nispetinde icra inkar tazminatına karar verilmiştir.
+Temyiz Başvurusu:
+Karar davalı vekili tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-İşçilik alacaklarıyla ilgili olarak yapılmış olan icra takibine itiraz üzerine açılan itirazın iptali davasında icra inkar tazminatına karar verilmesinin gerekip gerekmediği noktasında taraflar arasında uyuşmazlık bulunmaktadır.
+Genel haciz yoluyla ilamsız icra takiplerinde borçlunun itirazı üzerine takip durur ve alacaklının takibin devamını sağlamaya yarayan imkanlarından biri İcra İflas Kanunu'nun 67. maddesinde öngörülen itirazın iptali davasıdır. İtirazın iptali davası, takip alacaklısı tarafından itiraz etmiş olan takip borçlusuna karşı açılır. İcra takibinde yer alan ve borçlu tarafından itiraza uğrayan kısım davanın konusunu oluşturur. Borcun tamamına ya da bir kısmına itiraz hallerinde olduğu gibi imzaya itiraz ile faize itiraz edilmesi durumunda da itirazın iptali davası açılabilir. İcra İflas Kanunu'nun 68 ve 68 (a) maddelerinde sözü edilen belgelerden birine sahip olmayan alacaklı, itirazın giderilmesini sağlayabilmek için yalnız itirazın iptali yoluna başvurabilir. Borçlu ödeme emrine itiraz etmemiş ya da itiraz geçerli değilse alacaklının itirazın iptali davası açmasında hukuki yarar yoktur. İtirazın iptali davası süreye tabidir. Alacaklı itirazın kendisine tebliğinden itibaren bir yıl içinde davayı açabilir.
+İcra takibi konusu alacak (davası) iş mahkemesinin görevine girmekte ise, itirazın iptali davası da iş mahkemesinde açılır. Buna göre davada 5521 sayılı İş Mahkemeleri Kanunu'nun 7. maddesi uyarınca sözlü yargılama usulü uygulanır.
+İtirazın iptali davasında, işçilik alacaklarıyla ilgili olarak tahsil hükmü kurulması mümkün olmaz.
+İtirazın iptali davasında borçlunun haksızlığına karar verilmesi halinde ve alacaklının talep etmiş olması şartıyla, borç miktarının yasada gösterilen orandan az olmamak kaydıyla icra inkar tazminatına hükmedilir. İcra inkar tazminatına karar verilebilmesi için alacağın belirli ya da belirlenebilir olması gerekir. Özellikle işçinin kıdemi, ücreti gibi hesap unsurları, işverence bilinen ya da belirlenebilecek hususlardır. 4857 sayılı İş Kanunu'nun 8 ve 28. maddelerinin işverene bu gibi konularda belge düzenleme yükümü yüklediği de gözden uzak tutulmamalıdır. Ancak, hak tartışmalı ise icra inkar tazminatına hükmedilemez. Alacağın likit olması şartıyla, itirazın iptali davası sonunda borçlunun itirazının kısmen kabulü halinde dahi, kabul edilen kısım bakımından icra inkar tazminatına hükmedilmelidir. İcra inkar tazminatı, asıl alacak bakımından söz konusu olur. İşlemiş faiz isteği yönünden icra inkar tazminatına hükmedilmesi mümkün değildir.
+Somut olayda davacının itirazın iptali davasına konu ettiği alacakların belirlenmesi yani işverenin işe daveti ve bunun samimi bir işe davet sayılıp sayılamayacağı hususu ve işe başlatılmama tarihindeki ücret miktarı çekişmeli olup gerçek durum yargılama ile ortaya çıkarılmıştır. O halde ortada likit bir alacağın varlığından söz edilemez. Bu nedenle, Mahkemece icra inkar tazminatı talebinin reddi gerekirken kabulü hatalı olup, bozma sebebi ise de bu yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+Sonuç:
+Hüküm fıkrasının 1. bendinde son kısmı olan "alacak likit olduğundan davalının asıl alacağın %20'si nisbetinde icra inkar tazminatı ile mahkum edilmesine" rakam ve sözcüklerinin hükümden çıkartılmasına yerine; "icra inkar tazminatı talebinin reddine" cümlesinin yazılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 05.06.2018 gününde oybirliğiyle karar verildi.
