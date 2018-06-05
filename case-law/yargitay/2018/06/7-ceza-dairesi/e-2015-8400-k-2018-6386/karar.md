@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/8400 E. , 2018/6386 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+İncelemeye konu Ulukışla 1. Asliye Ceza Mahkemesi'nin 2012/35 Esas, 2012/98 Karar sayılı dosyasının suç tarihinin 01/10/2011, iddianame düzenleme tarihinin 03/02/2012 olduğu, temyiz edilmeden kesinleşen ... 1. Asliye Ceza Mahkemesinin 2011/439 Esas, 2013/630 Karar sayılı dosyasına ilişkin suç tarihinin 15/09/2011, iddianame düzenleme tarihinin 22/10/2011 olduğu, sanık hakkında Gürpınar Asliye Ceza Mahkemesi'nde aynı tür suçtan açılan ve halen derdest olan mahkemenin 2012/131 Esas sayılı dosyasında 01/10/2011 ve 15/09/2011 tarihli eylemlerin suç tarihi ve içeriği itibariyle benzer olduklarının anlaşılması karşısında, dosyaların birlikte incelenerek mükerrer dava açılıp açılmadığının tespiti ... da sanık hakkında Gürpınar Asliye Ceza Mahkemesi'nin 2012/131 Esas sayılı dosyasındaki iddianameye konu diğer benzer eylemler yönünden TCK.nun 43. maddesi kapsamında zincirleme suç hükümlerinin uygulanması gerekip gerekmediğinin mahkemesince değerlendirilmesi, derdest dosyaların gerektiğinde birleştirilmesi, kesinleşen dosyanın getirtilip incelenerek ilgili belgelerin örneklerinin dosya arasına konulması, eylemin TCK.nun 43. maddesi kapsamında değerlendirilmesi halinde kesinleşen cezanın mahsubunun düşünülmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca sair yönü incelenmeksizin BOZULMASINA, 05/06/2018 tarihinde oybirliğiyle karar verildi.
