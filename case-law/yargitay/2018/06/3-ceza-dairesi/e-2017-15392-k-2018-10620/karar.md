@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/15392 E. , 2018/10620 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın denetim süresinde işlediği ve hükmün açıklanmasına neden olan suçun TCK'nin 86/1. maddesinde yer alan kasten yaralama suçu olduğu ve söz konusu suçun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile 5271 sayılı CMK'nin 253. ve 254. maddelerinde yapılan değişiklikten önce de uzlaşma kapsamında bulunduğu bu nedenle yeniden uzlaşma yapılmasına gerek bulunmadığı anlaşılmakla, tebliğnamedeki (1) numaralı bozma görüşlerine iştirak edilmemiştir.
+Dosya arasında bulunan 07.01.2015 tarihli tutanağa göre sanık hakkında yapılan adres araştırması sonucunda sanığa ulaşıldığı ve Kuşadası 1. Asliye Ceza Mahkemesinin 2014/31 Esas sayılı dosyası için mahkemeye gelerek beyanda bulunması gerektiğinin bilgisi verildiği anlaşıldığından, tebliğnamedeki (2) numaralı bozma görüşlerine iştirak edilmemiştir.
+Sanığın eylemi neticesinde mağdurdaki yaralanmanın, yüzde sabit ize neden olduğu ayrıca hayat fonksiyonlarını orta (2) derecede etkileyen kemik kırığının meydana geldiği olayda, birden fazla nitelikli hal ihlaline neden olan sanık hakkında TCK'nin 86/1 maddesince temel cezaya hükmedilirken meydana gelen zararın ağırlığı ve kastının yoğunluğu da dikkate alınarak TCK'nin 61 ve TCK'nin 3. maddesindeki orantılılık ilkesi gözetilerek alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından ve yine Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden, bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre o yer Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 05.06.2018 gününde oybirliğiyle karar verildi.
