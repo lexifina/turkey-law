@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2016/17417 E. , 2018/3193 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hüküm süresi içinde taraf vekillerince temyiz edilmiş ve davalı vekili tarafından her ne kadar temyiz isteminin duruşmalı incelenmesi talep edilmiş ise de, duruşma isteminin miktardan reddine karar verildikten sonra dosya incelendi,gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili,müvekkili şirketin davalı şirketten 2 adet konteyner satın aldığını, satın alınan konteynerların ayıplı olması nedeniyle yangına sebebiyet verdiğini ve müvekkili şirketin maddi zararının oluştuğunu ayrıca çıkan yangın nedeniyle şirketin ticari itibarının zedelendiğini ileri sürerek 25.000 TL maddi,20.000 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, satılan malların ayıplı olmadığını savunarak davanın reddini istemiştir.
+Mahkemece toplanan delillere,benimsenen bilirkişi raporuna göre, davacı tarafından davalıdan satın alınan iki adet konteynerda elektrik tesisatından kaynaklı olarak meydana gelen yangın nedeniyle davacının 16.400,00 TL zarar gördüğü, yangının konteynerlardaki gizli ayıptan kaynaklandığı, davacının süresinde ayıp ihbarında bulunduğu, sözleşmeden dönmeye ve satım bedelinin iadesini talebe hak kazandığı , davacının elinde bulunan konteynerların hurda bedeli indirimi ile birlikte 10.000,00 TL satım bedeli tutarı ve ayıp dolayısıyla uğradığı zararlar nedeniyle 6.400,00 TL davacıdan talep edebileceği, manevi tazminata ilişkin talebinin ise koşullarının oluşmadığı gerekçesiyle davanın kısmen kabulüne kısmen reddine karar verilmiş,hüküm taraf vekillerince temyiz edilmiştir.
+Uyuşmazlık satım konusu malın ayıplı olduğu ve ayıp nedeniyle yanması sonucu uğranılan zararın tazmini istemine ilişkindir. Öncelikle malın ayıplı olduğunu mal üzerinde inceleme yapılarak tespit edilmelidir. Ne var ki davacı taraf bu konuda her hangi bir tespit ve bilirkişi incelemesi yaptırmadan malı imha etmiş olup böylece delil yok edilmiştir. Diğer yandan dosya üzerinden yapılan bilirkişi incelemesinde esas alınan 04.12.2013 tarihli yangın raporunda satım konusu malın ayıplı olduğu yönünde bir belirleme değil yangının sadece çıkış nedeni bildirilmiştir. Bu durumda konteynerın üretim hatasından mı yoksa kullanıcı hatasından mı kaynaklandığı davacının malı imha etmesi nedeniyle tespit olunamayacağından davanın reddi gerekirken yazılı şekilde kabulü usulsüzdür.
+SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, davacı vekilinin temyiz itirazlarının incelenmesine yer olmadığına, peşin harçların istek halinde temyiz eden taraflara iadesine, 05/06/2018 gününde oybirliğiyle karar verildi.
