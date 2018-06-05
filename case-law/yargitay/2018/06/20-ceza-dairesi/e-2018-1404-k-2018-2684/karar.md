@@ -1,0 +1,7 @@
+20. Ceza Dairesi 2018/1404 E. , 2018/2684 K.
+
+"İçtihat Metni"
+
+Bölge Adliye Mahkemesi'nce verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği, ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler dikkate alınarak, CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanık müdafinin arama kararının hukuka aykırı olduğuna, tutanak tanıklarının dinlenmediğine, sanığın eyleminin kullanmak için uyuşturucu madde bulundurma suçunu oluşturduğuna, sanığın kolluk görevlilerince darp edilmesi nedeniyle delillerin hukuka aykırı olduğuna, sanık ile hakkında kullanmak için uyuşturucu madde bulundurma suçundan ayrı soruşturma yapılan ...’ın SEGBİS kullanılarak yüzleştirildiğini, ayrıca sanığın mahkûmiyetine ilişkin Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesi kararının hukuka aykırı olduğunu belirtmesi karşısında temyiz isteminin CMK 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede, sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme ilişkin istinaf isteğinin esastan reddine dair Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık müdafinin yerinde görülmeyen temyiz isteğinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, 05/06/2018 tarihinde oybirliğiyle karar verildi.
