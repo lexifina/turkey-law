@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2018/2428 E. , 2018/11432 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı ve bir kısım davalılar vekillerince temyiz edilmiştir.Mahkemece bozma ilamına uyulmuş ise de; bozma gerekleri tam olarak yerine getirilmemiştir. Şöyle ki;Kısmen kapama bağ kısmen kapama elma bahçesi niteliğindeki ... Mahallesi 588 ada 27 parsel sayılı taşınmaza net meyve geliri esas alınarak bilimsel yolla değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak Bankaya bloke edilen bedelden tespit edilen kamulaştırma bedelinin mahsubu ile fazla bloke edilen bedel olan 1539,12 TL'nin davacı idareye iadesine karar verilmemesi,Doğru değilse de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın; hüküm fıkrasının 2 numaralı bendinin sonuna gelmek üzere, (Fazla bloke edilen 1539,12 TL'nin davacı idareye iadesine) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacı idaredenpeşin alınan harçların istenildiğinde iadesine, 05/06/2018 gününde oybirliğiyle karar verildi.
