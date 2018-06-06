@@ -1,0 +1,17 @@
+18. Ceza Dairesi 2016/10418 E. , 2018/9003 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, görevi yaptırmamak için direnme, trafik güvenliğini tehlikeye sokma
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye yönelik olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref, ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövmek fiilini oluşturması gerekmektedir. Yargılamaya konu somut olayda; sanığın mağdura yönelttiği “ulan” şeklindeki ifade bir bütün olarak değerlendirildiğinde, mağdurun onur, şeref ve saygınlığını rencide edici boyutta olmayıp, rahatsız edici, kaba ve nezaket dışı davranış niteliğinde olduğu ve hakaret suçunun unsurlarının oluşmadığı gözetilmeden, yasal olmayan ve yerinde görülmeyen gerekçe ile mahkumiyet kararı verilmesi,
+Kabule göre ise;
+1) Sanığın adli sicil kaydında hükmün açıklanmasının geri bırakılmasına dair karar varsa da, atılı suçun 6545 sayılı Kanun'un 72. maddesi ile değişik 5271 sayılı CMK'nın 231/8. maddesine eklenen ek cümlenin yürürlüğe girmesinden önce işlendiği dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nın 231/6-a maddesinde gösterilen “kasıtlı suçtan mahkum olmama” nesnel koşulunun bulunduğu, bu nedenle sanık hakkında 5271 sayılı CMK'nın 231/6-b maddesinde belirtilen “sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” koşulunun oluşup oluşmadığı değerlendirilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken “sanığın daha önceden kasten bir suç işlediği sabit görüldüğünden ” şeklindeki yasal ve dosya içeriğine uygun olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2) Hakaret suçundan adli para cezası tayin edilirken TCK’nın 52. maddesi uyarınca temel cezanın gün üzerinden belirlenmesi, artırım ve indirimlerin de gün üzerinden yapılması gerektiği düşünülmeden, yönteme aykırı biçimde yıl ve ay üzerinden hesaplama yapılarak eksik ceza tayini,
+3) Görevi yaptırmamak için direnme ve trafik güvenliğini tehlikeye sokma suçlarından verilen hapis cezalarının seçenek yaptırıma çevrilmesi karşısında, TCK'nın 53/1. maddesindeki hak yoksunluklarına hükmolunamayacağının gözetilmemesi,
+Kanuna aykırı, sanık ...'ün temyiz nedenleri yerinde görüldüğünden tebliğnameye kısmen uygun olarak HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken CMUK'nın 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 06/06/2018 tarihinde oy birliğiyle karar verildi.
