@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2018/3746 E. , 2018/5368 K.
+
+"İçtihat Metni"
+
+Resmi belgede sahtecilik suçundan sanık ... hakkında yapılan yargılama sonucunda; Kadirli 1. Asliye Ceza Mahkemesince verilen 21.10.2009 gün 2008/243 esas ve 2009/353 karar sayılı hükmün sanık müdafii tarafından temyizi üzerine Dairemizin 21.05.2014 gün 2014/11694 esas, 2014/9851 karar sayılı onama kararına karşı Yargıtay Cumhuriyet Başsavcılığının 24.05.2018 tarihli sanığın lehine olan vaki itirazı üzerine dosya Dairemize gönderilmekle incelenerek gereği görüşüldü:
+Sanığın suça konu belgenin beraat eden sanık tarafından Van ilinden gönderildiğini savunmasına karşın,belgenin SSK Osmaniye Sigorta İl Müdürlüğü tarafından düzenlenmiş görünmesi,sanık tarafından ibraz edilen kargo listesinde gönderilen evrakların niteliğinin belli olmaması,dosyada sureti mevcut suça konu belge üzerinde heyetimizce yapılan gözlem,dosya içeriği ve Dairemizin kararındaki gerekçeye göre Yargıtay Cumhuriyet Başsavcılığı’nın itirazı yerinde görülmediğinden KARARIN DÜZELTİLMESİNE YER OLMADIĞINA, 6352 sayılı Yasa ile değişik 5271 sayılı CMK'nun 308/3. maddesi uyarınca itiraz konusunda karar verilmek üzere dosyanın Yargıtay Ceza Genel Kurulu’na GÖNDERİLMESİNE, 06.06.2018 tarihinde oybirliği ile karar verildi
