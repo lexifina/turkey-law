@@ -1,0 +1,7 @@
+8. Hukuk Dairesi 2018/8902 E. , 2018/13791 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Ecrimisil
+
+K A R A R
+... . Asliye Hukuk Mahkemesinin 2004/248 Esas sayılı dava dosyasının kesinleşme şerhli karar örneğininin talep edilmesi üzerine ... . Asliye Hukuk Mahkemesince 2004/248 Esas sayılı dava dosyasının 2006/35 Esasını aldığı ancak mahzende bulunamadığının belirtilmesi üzerine mahkemece 02.09.2013 tarihli müzekkere ile “Mahkemenizin 2004/248 E. (Yeni numarası 2006/35 E.) sayılı dosyanın kesinleşmiş karar örneğinin..” çıkarılarak gönderilmesinin talep edildiği, ... . Asliye Hukuk Mahkemesince ... . Asliye Hukuk Mahkemesinin 2006/35 Esas sayılı dava dosyasının karar örneğinin gönderildiği anlaşılmaktadır. ... . Asliye Hukuk Mahkemesince gönderilen ... . Asliye Hukuk Mahkemesinin 2006/35 Esas sayılı dava dosyası ile ... . Asliye Hukuk Mahkemesinin 2004/248 Esas sayılı dava dosyasının konusu ve taraflarının aynı olmadığı farklı dosyalar olduğu görülmektedir. Bu nedenlerle mahkemece; ... . Asliye Hukuk Mahkemesinin 2004/248 Esas sayılı dava dosyasının hangi Asliye Hukuk Mahkemesine devredildiği belirlendikten sonra dosya aslının veya onaylı örneğinin eklenmesi, geri çevirmeyle istenilen hususun yerine getirilip getirilmediği denetlendikten sonra dairemize gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 06.06.2018 tarihinde oybirliğiyle karar verildi.
