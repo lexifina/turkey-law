@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/8560 E. , 2018/4292 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Sanık hakkında dolandırıcılık suçundan verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın ... İletişim ve Servis Hizmetleri Tic.Ltd.Şti.yetkilisi olduğu,sanık ...'ın iş yeri abonesi olduğu ve kullanım bedeli karşılığında sekiz adet senet düzenlediği, ilk iki senedi ödediği, kalan her biri 945 TL'lik olan senetleri ödemediği, sanık ...'ın çalışanı olan açık kimliği tespit edilemeyen ...'ın katılanın çalışanı tanık ... ile görüşüp senetleri getirirse parayı ödeyeceğini söylediği, buluştuktan sonra bankadan para çekeceği bahanesiyle senetleri alıp bankaya girdiği ve ortadan kaybolduğu, tanık ...’un sanık... ile yaptığı görüşmede senetlerin alındığını inkar ettiği, sanığın bu şekilde senetleri hile ile aldırıp atılı suçu işlediğinin iddia edildiği olayda;sanığın savunmasında senet bedellerini tanık ...’a teslim ettiğini ve ...’ın senetleri getirmesi üzerine bedeli ödendiği için yırtıp attığını belirttiği, tanık ...’un ise alınan beyanında; olay sonrası sanık ile yaptığı görüşmede; sanığın tanık ...’ın kendisinden senetleri teslim aldığını bilmediğini söyleyerek olayı inkar ettiğini belirtmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından; ... aboneliği karşılığında katılana verilen senetleri katılanın çalışanı ...'dan alarak borcu ödemeden ortadan kaybolan sanığın çalışanı olan tanık ...'ın dinlenilmesi neticesinde sanığın hukuki durumunun tayin ve tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükümlerin BOZULMASINA 06.06.2018 tarihinde oybirliğiyle karar verildi.
