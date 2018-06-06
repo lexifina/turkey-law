@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/8340 E. , 2018/4291 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanıklar hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların ... İlçesinde faaliyet göstermekte olan ...Hastanesi'nin sigortalı çalışanları oldukları, sanık ...'ın söz konusu hastanede, hasta yatış ve çıkış yetkilisi olarak, sanık ...'in, acil servis bölümünde hasta yatış yetkilisi olarak, sanık ...'nın da hasta kayıt yetkilisi olarak ve diğer sanık ...'ın ise hasta yatış çıkış ve acil servis bölümünde görevli oldukları, sanıkların hastaların bir kısmından yaklaşık bir yıldır normal tedavi giriş ücreti ve tedavi ücretini almalarına rağmen, bilgisayar kayıtlarına girişleri eksik ve yanlış yapmak suretiyle ücretleri hastane kasasına eksik olarak yatırıp mal edindikleri, sanık ...'ın yakınım diyerek hastaneye yatışını yaptırdığı ve vefat eden ... isimli bir hastanın yakınlarından normal tedavi ücreti olarak 8.000 TL. alındığı halde bu hasta için toplam 4060 TL'lik faturanın kesildiği, ayrıca sanık ...'in olay nedeniyle yakalandığı gün çantasında bulunan 515 TL’nin hastaneye ait olduğu, sanıkların iştirak halinde atılı suçu işlediklerinin iddia edildiği olayda; sanıklar savunmaları, katılan ve tanıklar beyanları ile dosya kapsamından; sanıkların atılı suçu işlediklerine dair savunmalarının aksini gösteren mahkumiyetlerine yeterli delillerin bulunamadığı gerekçesine dayanan mahkemenin beraat yönünde kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin bir sebebe dayanmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 06.06.2018 tarihinde oybirliğiyle karar verildi.
