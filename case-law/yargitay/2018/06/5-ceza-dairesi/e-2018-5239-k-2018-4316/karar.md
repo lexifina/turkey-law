@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5239 E. , 2018/4316 K.
+
+"İçtihat Metni"Yaralama suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; İskenderun 5. Asliye Ceza Mahkemesiyle İskenderun 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İskenderun 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İskenderun 1. Ağır Ceza Mahkemesinin 13/11/2014 gün ve 2014/96 E. 2014/272 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/06/2018 tarihinde oybirliğiyle karar verildi.
