@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5339 E. , 2018/4283 K.
+
+"İçtihat Metni"Hizmet nedeniyle güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 26. Asliye Ceza Mahkemesiyle İstanbul 46. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 26. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 46. Asliye Ceza Mahkemesinin 04/01/2018 gün ve 2018/44 E. 2018/1 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/06/2018 tarihinde oybirliğiyle karar verildi.
