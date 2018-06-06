@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/10689 E. , 2018/6390 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : Her iki sanık hakkında ayrı ayrı; TCK'nın 89/1, 89/2-b-e, 51, 53/6. maddeleri gereğince mahkûmiyet
+vekili
+
+Taksirle yaralama suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... müdafii, sanık ... ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya içerisinde bulunan 22/01/2014 tarihli kaza tespit raporunda "yol güvenlik ekipmanları ile çevre ve diğer özellikleri" bölümünde aydınlatmanın bulunduğunun belirtilmesi, sanık ...'nun katılan yaya ...'ı fark ettiğinde 12,5 metre fren tedbiri ile yayaya çarptığının ve hızı nedeniyle 28,5 metre fren tedbiri ile duruşa geçebildiğinin görülmesi karşısında, olay mahalli yaya geçidinde aydınlatmanın mevcut olduğu ve sanıkların ışıklandırma olmadığı yönündeki savunmalarının suçtan kurtulmaya yönelik olduğu kanaatine varıldığından ve düzenlenen uzmanlık raporu hüküm kurmaya yeterli görüldüğünden, tebliğnamenin eksik incelemeye ilişkin (1) numaralı bozma görüşüne, sanıkların sürücü belge örneklerinin dosya içerisinde bulunması nedeniyle kısmen (2) numaralı bozma görüşüne iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ..., sanık ... müdafii ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+TCK'nın 51/1. maddesinde "işlediği suçtan dolayı iki yıl veya daha az süreyle hapis cezasına mahkûm edilen kişinin cezası ertelenebilir" denilmekle yalnızca hükmedilen hapis cezalarının ertelenmesinin olduğunun belirtilmesine karşın, sanıklar haklarında sürücü belgelerinin geri alınmasına ilişkin güvenlik tedbirinin TCK'nın 51. maddesi gereği 1 yıl süreyle ertelenmesine karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden sanık ... hakkındaki (A) hükmünün 6. Bendinin ikinci cümlesinin ve sanık ... hakkındaki (B) bendinin 6. Bendinin ikinci cümlesinin hükümlerden çıkarılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06/06/2018 tarihinde oybirliğiyle karar verildi.
