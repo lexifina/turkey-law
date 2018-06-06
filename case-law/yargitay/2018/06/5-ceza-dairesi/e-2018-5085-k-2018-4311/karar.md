@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2018/5085 E. , 2018/4311 K.
+
+"İçtihat Metni"İhaleye fesat karıştırma ve edimin ifasına fesat karıştırma suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Erdek Asliye Ceza Mahkemesiyle Bandırma Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... ilinde tek Ağır Ceza Mahkemesi bulunduğu, bu itibarla Bandırma Ağır Ceza Mahkemesinin itiraz üzerine verdiği 25/03/2015 gün ve 2015/233 Değişik İş sayılı kararın zımni görevsizlik kararı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Bandırma Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Erdek Asliye Ceza Mahkemesinin 30/10/2014 gün ve 2014/134 E. 2014/469 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/06/2018 tarihinde oybirliğiyle karar verildi.
