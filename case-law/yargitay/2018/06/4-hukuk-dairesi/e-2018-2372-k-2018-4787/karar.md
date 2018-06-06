@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2018/2372 E. , 2018/4787 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 25. Hukuk Dairesi
+
+Davacı ... tarafından, davalılar ... ve diğerleri aleyhine 07/08/2015 gününde adli yardım talepli olarak verilen dilekçe ile haksız fiilden kaynaklanan manevi tazminat istenmesi üzerine adli yardım talebi kabul edilerek mahkemece yapılan yargılama sonunda; davanın açılmamış sayılmasına dair verilen 15/12/2016 günlü karara karşı davacı tarafın istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun esastan reddine dair verilen 25/09/2017 günlü kararın ve bu karara yönelik davacının temyiz dilekçesinin süre yönünden reddine dair verilen 17/01/2018 günlü ek kararın Yargıtay’ca incelenmesi davacı vekili tarafından istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 366. maddesi atfıyla 346/2. maddesine göre, bölge adliye mahkemelerince temyiz dilekçesinin reddine dair verilen karara karşı temyiz süresi 1 haftadır. ... Bölge Adliye Mahkemesi 25. Hukuk Dairesinin 17/01/2018 günlü temyiz dilekçesinin süre yönünden reddine dair verilen ek karar, davacıya 22/01/2018 tarihinde tebliğ edilmiş, davacı bu ek karara karşı 01/03/2018 tarihinde temyiz yoluna başvurmuştur. Şu durumda; davacı tarafından ek karara karşı verilen temyiz dilekçesi kanuni 1 haftalık süre içerisinde verilmemiştir. Bu nedenle davacının ek karara karşı temyiz dilekçesinin HMK'nın 366. maddesi atfıyla 346/2. maddesi gereğince REDDİNE 06/06/2018 gününde oybirliğiyle karar verildi.
