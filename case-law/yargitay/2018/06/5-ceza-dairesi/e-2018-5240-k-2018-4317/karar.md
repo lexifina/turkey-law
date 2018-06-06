@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5240 E. , 2018/4317 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Mersin 6. Ağır Ceza Mahkemesiyle Van 3. Ağır Ceza Mahkemesi ve Erçiş Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mersin 6. Ağır Ceza Mahkemesi ile Van 3. Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Erçiş Ağır Ceza Mahkemesinin 07/02/2018 gün ve 2018/22 E. 2018/12 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/06/2018 tarihinde oybirliğiyle karar verildi.
