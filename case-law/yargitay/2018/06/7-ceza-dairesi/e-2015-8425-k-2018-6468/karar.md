@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/8425 E. , 2018/6468 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ...'nın kullanımındaki araç içerisinde yapılan kontrolde, aracın sağ ön koltuğunun arkasında siyah poşette aynı marka 3 karton kaçak ve bandrolsüz sigara ele geçirilen olayda, sanığın aşamalardaki savunmalarında ele geçen eşyayı kişisel ihtiyaç için bulundurduğu savunması karşısında, sanığın savunmasının aksine, ele geçen sigaraları ticari amaçla bulundurduğuna ilişkin cezalandırılmasına yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gözetilerek beraati yerine mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık ...'nın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 06/06/2018 gününde oybirliğiyle karar verildi.
