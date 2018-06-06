@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5340 E. , 2018/4284 K.
+
+"İçtihat Metni"Hileli evlenme suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Büyükçekmece 1. Asliye Ceza Mahkemesiyle Eskişehir 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Büyükçekmece 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 2. Asliye Ceza Mahkemesinin 16/02/2017 gün ve 2016/267 E. 2017/87 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/06/2018 tarihinde oybirliğiyle karar verildi.
