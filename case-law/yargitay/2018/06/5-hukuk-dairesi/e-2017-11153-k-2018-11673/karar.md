@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2017/11153 E. , 2018/11673 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 07/06/2018 günü usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden taraf vekillerinin yokluklarında incelemenin evrak üzerinden yapılmasına karar verilerek, dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.Kapama karışık meyve bahçesi niteliğindeki ... mahallesi 468 ada 1 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+28.04.2018 tarihinde yayımlanarak yürürlüğe giren 7139 sayılı yasanın 6. maddesi gereğince Devlet Su İşleri Genel Müdürlüğünün harçtan muaf tutulması gerektiğinden,Gerekçeli kararın hüküm fıkrasının harca ilişkin 6 nolu bendinin hükümden çıkartılmasına, yerine (Davacı idare harçtan muaf olduğundan başlangıçta yatırılan harçların talep halinde yatırana iadesine) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine, 07/06/2018 gününde oybirliğiyle karar verildi.
