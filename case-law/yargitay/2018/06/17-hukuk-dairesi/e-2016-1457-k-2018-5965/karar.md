@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2016/1457 E. , 2018/5965 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın açılmamış sayılmasına dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacılar vekili; davalı borçlu şirket ... Nak.Ltd. Şti. hakkında takip başlattıklarını, takibin semeresiz kaldığını, şirketin mal kaçırmak amacı ile diğer davalılarla rehin ve temlik sözleşmeleri yaptığını belirterek muvazaalı olan sözleşmelerin iptalini talep etmiştir.
+Davalılar davanın reddini talep etmişlerdir.
+Mahkemece, takip edilmeyen davanın HMK'nun 150/5. maddesi gereğince açılmamış sayılmasına karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacılar vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, İİK madde 277 vd maddelerince açılan tasarrufun iptali davasıdır.
+Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin Görevsizlik, yetkisizlik, dava ön şartlarının yokluğu veya husumet nedeniyle davanın reddinde, davanın nakli ve açılmamış sayılmasında ücret başlıklı 7. maddesinin 1. bendi "Görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda Tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti, Tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçemez." ifadesi yer almaktadır.
+Bu düzenlemeler karşısında davalılar lehine karar tarihinde yürürlükte olan A.A.Ü.T. Uyarınca "1.500,00 TL" maktu vekalet ücretine hükmedilmesi gerekirken, nispi vekalet ücretine karar verilmesi doğru değil bozma nedeni ise de, yapılan yanlışlığın giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK'nın geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nun 438/7.maddesi gereğince düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün 2.bentteki “13.600.00 TL” ibaresinin çıkarılarak yerine “1.500,00 TL” ibaresinin yazılmasına hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine, 07/06/2018 gününde oybirliğiyle karar verildi.
