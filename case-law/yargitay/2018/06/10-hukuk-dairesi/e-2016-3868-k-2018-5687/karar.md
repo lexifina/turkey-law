@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2016/3868 E. , 2018/5687 K.
+
+"İçtihat Metni"
+....adına Av. ... ile .... adına Av. ... 2...... adına Av. ... 3-... aralarındaki dava hakkında ..... verilen 15/05/2015 günlü ve 2014/105 E. - 2015/179 K. sayılı hükmün, davalılardan .... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Eldeki dosyada aleyhine hüküm kurulan davalı “.....’ne” gıyabi hükmün usulüne uygun olarak tebliğ edilmediği anlaşılmaktadır. Şirketlerin adresi, Ticaret Sicil Memurluğunda kayıtlı bulunan adresidir. Öncelikle davalının ticaret unvanı ve adresi Ticaret Sicil Memurluğundan belirlenmelidir. Tebligat Kanunu'nun 12. maddesine göre, hükmi şahıslara tebliğin selahiyetli mümessillerine, bunlar birden ziyade ise yalnız birine yapılır. Aynı Kanunun 13. maddesine göre de; tebliğ yapılacak bu kişiler her hangi sebeple mutad iş saatlerinde işyerinde bulunmadıkları veya o sırada evrakı bizzat alamayacakları bir halde oldukları takdirde tebliği orada hazır bulunan memur veya müstahdemlerinden birine yapılır. Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 20 ve 21. maddelerinde de tüzel kişilere yapılacak tebligat usulü belirlenmiştir.
+Ayrıca, Tebligat Kanununun 7/a maddesinde, “Tebligata elverişli bir elektronik adres vererek bu adrese tebligat yapılmasını isteyen kişiye, elektronik yolla tebligat yapılabilir. Anonim, limited ve sermayesi paylara bölünmüş komandit şirketlere elektronik yolla tebligat yapılması zorunludur.
+Birinci ve ikinci fıkra hükümlerine göre elektronik yolla tebligatın zorunlu bir sebeple yapılamaması hâlinde bu Kanunda belirtilen diğer usullerle tebligat yapılır” denilmiş, elektronik ortamda yapılacak tebligatlara ilişkin usul ve esasları düzenleyen “Elektronik Tebligat Yönetmeliği” çıkarılmıştır (RG 19.1.2103 t. S. 28533).
+Mahkemece yetkili Ticaret Sicil Memurluğundan davalı “.......” kayıtlı adresi sorularak, adı geçen davalı şirkete açıklandığı gibi yöntemince gerekçeli karar tebliğ edilerek, temyiz süresi geçtikten sonra, gerekirse 6100 sayılı HMK’nın 366 ve 346. maddelerindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 07/06/2018 gününde oybirliğiyle karar verildi.
+
+.....
