@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/2636 E. , 2018/7525 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Yargıtay Ceza Genel Kurulu'nun 22.11.2016 gün, 2016/950 Esas ve 2016/436 Karar sayılı kararıyla, 5237 sayılı TCK'nın 142/2-h, 143. maddeleri gereğince cezalandırılması istemiyle yargılanan sanıklara, 5271 sayılı CMK'nın 150/3. maddesi uyarınca zorunlu müdafii atanmasına gerek olmadığına karar verilmesi karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiş,işyeri dokunulmazlığını bozma suçunun birden fazla kişi tarafından birlikte işlendiğinin anlaşılması karşısında, sanık hakkında 5237 sayılı TCK’nın 119/1-c maddesi gereğince uygulama yapılması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış,5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının ve sanık hakkında tekerrüre esas alınan Bursa 11. Asliye Ceza Mahkemesinin 19.11.2013 tarih 2013/166 Esas , 2013/609 Karar sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 141/1. maddesinde yazılı ''hırsızlık'' suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığının ve sanığın başka da tekerrüre esas alınabilecek sabıkası olmadığının anlaşılması karşısında, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin ONANMASINA, 07/06/2018 gününde oybirliğiyle karar verildi.
