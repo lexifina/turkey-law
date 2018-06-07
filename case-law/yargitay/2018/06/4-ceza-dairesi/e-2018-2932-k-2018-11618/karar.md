@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2018/2932 E. , 2018/11618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, yokluğunda verilen kararın sanığın aynı konutta babası ....'ya 30.03.2016 tarihinde tebliğ olması, sanık müdafiinin 08.06.2016 tarihli dilekçesinde sanığın babasının tebligatı almadığını iddia etmesi, mahkemece yapılan araştırmada sanığın babası ....'nun 02.09.2016 tarihinde vefat ettiğinin tespit olması karşısında tebligatın alınıp alınmadığı hususunda şüphe oluştuğundan bu şüphe sanık lehine değerlendirilerek temyizin süresinde olduğunun kabulüyle dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Sanığın önceki mahkumiyetine konu kullanmak için uyuşturucu madde bulundurma suçundan dolayı, 5237 sayılı TCK'nın 7/2. maddesi uyarınca, aynı Kanunun 5560 sayılı Kanunla değişik 191/2. maddesine göre tedavi ve denetimli serbestlik tedbirine karar verilebileceği, bu tedbirin gereklerine uyması halinde ise açılmış olan davanın düşmesine karar verilecek olması karşısında, öncelikle uyarlama yargılaması yapılıp yapılmadığı saptanarak, sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun değerlendirmesi gerektiğinin gözetilmemesi,
+2-Kabule göre ise;
+02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümlerinin yeniden düzenlenmesi, sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunması, hakaret suçunun ise, suç tarihi itibariyle 5271 sayılı CMK’nın 253/3-son cümlesi uyarınca tehditle birlikte işlenmesi nedeniyle uzlaşma kapsamında bulunmadığının anlaşılması ve yeni düzenleme karşısında, hakaret suçu yönünden de uzlaştırma önerisinde bulunulmasının gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 07/06/2018 tarihinde oybirliğiyle karar verildi.
