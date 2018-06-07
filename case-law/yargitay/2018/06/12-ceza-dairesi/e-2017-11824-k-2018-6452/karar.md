@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2017/11824 E. , 2018/6452 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3, 62, 53. maddeleri ile CMK'nın 231/11. maddesi gereğince mahkumiyet hükmünün açıklanması
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Mahkemece 30.05.2011 tarihinde sanık hakkında TCK'nın 179/3,62. maddeleri gereğince 25 gün hapis cezasından ibaret mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verildiği, söz konusu kararın 04.07.2011 tarihinde kesinleştiği, denetim süresi içinde sanığın yeniden kasıtlı bir suç işlemesi nedeniyle Gazipaşa Asliye Ceza Mahkemesi tarafından sanık hakkında TCK'nın 179/3,62,50,52. maddeleri gereğince 500 TL adli para cezasına hükmolunduğu, bu ikinci suçtan kurulan mahkumiyet hükmünün suç tarihinin 19.07.2014 olduğunun anlaşıldığı, bunun üzerine mahkemece ilk hükme yönelik dosya yeniden ele alınarak, hükmün açıklanmasına dair kararını kapsayan dosyanın incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine;ancak;
+1-TCK'nın 50/3. maddesi uyarınca, daha önce hapis cezasına mahkum edilmemiş bulunan onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş sanıkların kısa süreli, diğer sanıkların ise otuz gün ve daha az süreli hapis cezalarının aynı maddenin birinci fıkrasında yazılı yaptırımlara çevrilmesi zorunlu olup, suç tarihi itibariyle daha önce hapis cezasına mahkum edilmemiş olan sanık hakkında hükmün açıklanmasın geri bırakılması uygulansa dahi hükmedilen 25 gün hapis cezasının TCK nın 50/3 maddesi gereğince seçenek yaptırımlara çevrilmesi zorunluluğunun gözetilmemesi;
+2-Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının değerlendirilmesinde zorunluluk bulunması;
+3-TCK'nın 179/3. maddesinde alkol ve uyuşturucu madde etkisiyle araç kullanma suç olarak düzenlenip aynı maddenin 2. fıkrasında ise yaptırımının belirlendiği gözetilmeksizin, olay günü yapılan tespitte 1.04 promil alkollü araç kullandığı anlaşılan sanık hakkında kurulan hükümde TCK'nın 179/2. maddesinin gösterilmemesi;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA; 07.06.2018 tarihinde oybirliğiyle karar verildi.
