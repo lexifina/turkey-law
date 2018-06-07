@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5300 E. , 2018/4357 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Finike Asliye Ceza Mahkemesiyle Konya 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Konya 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Finike Asliye Ceza Mahkemesinin 14/02/2018 gün ve 2018/153 E. 2018/172 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2018 tarihinde oybirliğiyle karar verildi.
