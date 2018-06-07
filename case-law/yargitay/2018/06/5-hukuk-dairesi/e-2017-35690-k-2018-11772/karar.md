@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2017/35690 E. , 2018/11772 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atmanın önlenmesi,kal, eski hale getirme ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı ile davalılardan ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atmanın önlenmesi, kal, eski hale getirme ve ecrimisil istemine ilişkindir.Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, davalılardan ... hakkında açılan davanın kısmen kabulüne karar verilmiş; hüküm,davacı ve davalı ... vekillerince temyiz edilmiştir.Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre davanın kısmen kabulüne karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Davalı idarece el atılan taşınmazın eski hale getirilmesine karar verilirken eski hale getirme bedeli kararda gösterilmiştir. Eski hale getirme bedeli, kararın infazı sırasında belirleneceğinden infazda tereddüt yaratacak şekilde eski hale getirme bedelinin hüküm altına alınması,Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının; 2 nolu bendinin hükümden çıkartılmasına, yerine (Dava konusu taşınmazın davalı ... tarafından eski hale getirilmesine,) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 07/06/2018 gününde oybirliğiyle karar verildi.
