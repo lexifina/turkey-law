@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2016/2417 E. , 2018/4339 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın işyerinde herhangi bir alışveriş yapılmadığı halde, alışveriş yapılmış gibi kendisine para ihtiyacı nedeniyle başvuran şahısların hamili oldukları kredi kartı ile pos cihazı aracılığıyla işlem yapıp, gerçek olmayan bu alışveriş tutarlarından belli bir komisyon kesintisi yaparak geriye kalan kısmı nakit olarak ödeme biçiminde eylemler gerçekleştirmesi ve bankaya komisyon ödememesi veya kredi kartı sahiplerinden aldığı komisyon miktarından az ödemesi halinde, eylemin kazanç elde etmek maksadıyla başkasına ödünç para verme niteliğinde olacağı gözetilerek, öncelikle sanığın adına olan pos cihazlarına ilişkin suç tarihlerini kapsayacak şekilde hesap dökümlerinin getirtilmesi, suç tarihlerine göre pos cihazlarından yapılan alışverişler karşılığında bankaya komisyon ödenip ödenmediği ve ödenmiş ise miktarlarının sorulması, hesap dökümlerinde adı geçen kişilerin bir kısmı ile soruşturma aşamasında dinlenen tanıklar ... ve ...'in dinlenilerek gerçekten alışveriş yapıp yapmadıklarının tespit edilmesi, ayrıca sanık ile yüzleştirilerek komisyon karşılığı para aldıkları kişinin sanık ... olup olmadığının sorulması, yine sanığın bağlı bulunduğu Vergi Dairesi Müdürlüklerinden vergi beyannameleri getirtilerek dosya arasına konulması, sanığın tefecilik yapıp yapmadığına dair kolluk marifetiyle araştırma yaptırılması ile toplanan tüm kanıtlar birlikte irdelenerek hasıl olacak sonuca göre bir karara varılması gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 07/06/2018 tarihinde oybirliğiyle karar verildi.
