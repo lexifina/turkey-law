@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/8321 E. , 2018/4413 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanık hakkında hizmet nedeni ile güveni kötüye kullanma suçundan verilen beraat hükmü, katılan vekili tarafından esasa yönelik olarak, sanık müdafii tarafından ise vekalet ücreti yönünden temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Emlakçılık işiyle uğraşan sanığın, katılan ile kayden ...'a ait taşınmazın alım satımı konusunda 55.000 TL bedel üzerinden anlaştığı, katılanın sanığa bu alım satım nedeniyle, alım satım ücreti birlikte 2.000 TL komisyon verdiği, sanığın katılandan toplamda 57.000 TL para almasına rağmen, taşınmazın devrini sağlamadığı gibi parasını da uhdesinde tuttuğu, sanığın bu surette hizmet nedeni ile güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda,
+Sanığın tüm aşamalardaki istikrarlı savunması, katılan beyanı ile tanık anlatımları ve tüm dosya kapsamı karşısında, sanık ile katılan arasında hukuk mahkemelerinde çözümü mümkün hukuki ihtilaf mahiyetinde anlaşmazlık bulunduğu anlaşıldığından, sanık hakkında hizmet nedeni ile güveni kötüye kullanma suçundan verilen beraat hükmünde her hangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekili ve sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Beraat eden ve kendisini vekil ile temsil ettiren sanık yararına, hazine aleyhine, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13/5.maddesi gereğince, maktu vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekili ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasına “Beraat eden ve kendisini vekil ile temsil ettiren sanık yararına, hazine aleyhine, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13/5.maddesi gereğince, 1.320,00 TL maktu vekalet ücreti tayin edilmesine” şeklindeki bendin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07/06/2018 tarihinde oybirliğiyle karar verildi.
