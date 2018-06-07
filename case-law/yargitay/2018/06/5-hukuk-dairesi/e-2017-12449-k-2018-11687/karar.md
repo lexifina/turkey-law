@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2017/12449 E. , 2018/11687 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davalılar vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 07/06/2018 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.Bilirkişi incelemesi yaptırılmıştır. Arazi niteliğindeki ... köyü 305 parsel sayılı taşınmaza gelir metoduna göre değer biçilmesi yöntem itibariyle doğrudur. Ancak;
+1)4650 sayılı Kanunla değişik 2942 sayılı Kanunun 10. maddesi gereğince açılan tespit ve tescil davalarında değerlendirmenin; aynı Kanunun 15/son maddesi uyarınca dava tarihi itibariyle yapılması gerekir.Belirtilen nedenle; dava konusu taşınmaza dava tarihi olan 2014 yılı verileri esas alınmak suretiyle değer biçilmesi gerekirken, bu husus gözetilmeden 2013 yılı resmi verilerine göre tespit edilen metrekare birim fiyatına endeks uygulanmak suretiyle değer biçen bilirkişi kurulu raporuna göre hüküm kurulması,
+2)Kuru tarım arazisi niteliğindeki taşınmazın özellikleri dikkate alınarak kapitalizasyon faiz oranının % 5 oranında kabulü ile buna göre hesaplama yapılması gerekirken, % 6 oranında alınmak suretiyle aza hükmedilmesi,
+3)Dava konusu taşınmazın konumu ve bilirkişi kurulu raporunda belirtilen özellikleri dikkate alınarak, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun % 250 oranında olacağı gözetilmeden, daha düşük objektif değer artış oranı kabul eden bilirkişi raporuna göre eksik bedel tespiti,
+4)Dava konusu taşınmazın kamulaştırmadan arta kalan fen bilirkişi rapor ve krokisinde (A) harfi ile gösterilen 14.172,65 m2'lik kısmın yüzölçümü ve geometrik durumu dikkate alındığında bu bölümde değer kaybı olmayacağı gözetilmeden yazılı şekilde değer azalışı hesaplayan bilirkişi raporu hükme esas alınmak suretiyle fazlaya hükmedilmesi,
+5)Fazla ödenen kamulaştırma bedelinin faizsiz olarak davacı idareye iadesine karar verilmesi gerektiği gözetilmeden, ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte iadesine ilişkin hüküm kurulması,
+Doğru olmadığı gibi,
+6)28.04.2018 tarihinde yayımlanarak yürürlüğe giren 7139 sayılı yasanın 6. maddesi gereğince Devlet Su İşleri Genel Müdürlüğünün harçtan muaf tutulması gerektiğinden,
+Mahkeme kararının açıklanan nedenlerle taraf vekillerinin temyiz itirazları doğrultusunda HUMK’nun 428.maddesi gereğince BOZULMASINA, temyiz eden davalı idare yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 625,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 07/06/2018 gününde oybirliğiyle karar verildi.
