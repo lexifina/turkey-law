@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2016/2435 E. , 2018/5681 K.
+
+"İçtihat Metni"......
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı ......, ... ve ... vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-) Dosyadaki yazılara, toplanan delillere, hükmün dayandığı gerektirici sebeplere göre, davacı Kurum vekilinin tüm, davalı ..... ... ve ... vekilinin aşağıdaki belirtilen husus kapsamı dışında kalan temyiz itirazlarının reddi gerekir.
+2-) Yapılan yargılama sonunda, sigortalının %31.2 oranında sürekli iş göremezlik oranı belirlendiği, hükmü temyiz eden davalı şirketin bu orana itiraz ettiği ancak mahkemece anılan itiraz üzerine gerekli prosüdür uygulanmadan ve ilgili ihtilaf giderilmeden hüküm kurulduğu anlaşılmıştır.
+Kesinleşen Kurum kararının değişmezliği, sürekli işgöremezlik derecesinin aynı kaldığı süre ile sınırlı olup, sigortalının lehine veya aleyhine, sürekli işgöremezlik derecesinin değişmesi halinde Kurum kararı da değişecektir. Kurumun da her zaman bu konuda sigortalıyı kontrol muayenesine tabi tutabileceğine dair 506 sayılı Kanunun 25. maddesi ile 5510 sayılı Kanunun 94. maddesi dikkate alındığında, mahkemece yapılacak iş, raporlar arasındaki çelişkiyi gidererek yöntemince yapılacak araştırma sonunda karar vermek olacaktır.
+Bu yönde, sürekli iş göremezlik ve malullük halinin belirlenmesinde izlenecek yolun ne olduğu 506 sayılı Kanunun 109. maddesi ile 01.10.2008 tarihinde yürürlüğe giren 5510 sayılı Kanunun “Sağlık Raporlarının Usul ve Esasları”na dair 95. maddesinde hükme bağlanmıştır. Buna göre, kurum sağlık tesisleri tarafından raporlara dayanılarak verilen kararlara karşı ilgililerin S.S. Yüksek Sağlık Kuruluna itiraz hakları mevcuttur. Söz konusu kurulun raporlarının Kurumu bağlayacağı diğer ilgililer yönünden bağlayıcı olmayıp, Adli ....... ilgili ana bilim dalı konseylerinden......apılmasını isteyebilecekleri 28.06.1976 tarih ve 6/4 sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu kararının gereğidir. Öte yandan; Sosyal Sigorta Yüksek Sağlık Kurulu raporu ile.....i raporu arasında çelişki ortaya çıkması durumunda, çelişkinin .....Kurullarınca giderilmesi gereklidir. Çelişkinin Yüksek Sağlık Kurulu ile Tıp Fakültelerinin ilgili ana bilim dalından alınan sağlık kurulu arasında çıkması halinde de, amacın uyuşmazlığı en geniş katılımlı bir kurul kararı ile sona erdirmek, yeni çelişkilerin ortaya çıkıp uyuşmazlığı çözümsüzlüğe itmeyi engellemek olduğu dikkate alındığında, ilgili Adli Tıp Üst Kuruluna başvurulmalı ve alınacak raporla uyuşmazlık sona erdirilmelidir.
+Yukarıda belirtilen hukuki ve fiili durumlar gözetilmeksizin, yanılgılı değerlendirme ile eksik inceleme ve araştırma sonucunda yazılı şekilde hüküm kurulmuş olması, usûl ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı ....... ... ve ...'in vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan......, ... ve ...'e iadesine, 07.06.2018 gününde oybirliğiyle karar verildi.
+
+.....
