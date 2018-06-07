@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2015/11854 E. , 2018/5945 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacı vekili ile davalılar ... ve ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıların işleten, sürücüsü ve trafik sigortacısı olduğu aracın, davacının kullandığı motorsiklete çarpmasıyla meydana gelen kazada davacının ağır biçimde yaralandığını, davalı sürücünün kazada kusurlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL maddi tazminatın işleyecek yasal faiziyle birlikte tüm davalılardan, 10.000,00 TL manevi tazminatın işleyecek yasal faiziyle birlikte davalı ... dışındaki davalılardan müteselsilen tahsilini talep etmiş, ıslah dilekçesiyle maddi talebini 18.865,00 TL'ye yükseltmiştir.
+Davalı ... vekili ile diğer davalılar, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre, maddi tazminat talebinin kabulü ile 18.865,00 TL maddi tazminatın, manevi tazminat talebinin kısmen kabulü ile 4.000,00 TL manevi tazminatın tahsiline karar verilmiş; hüküm, davacı vekili ile davalılar ... ve ... tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde bir usulsüzlük bulunmamasına göre davalılar ... ve ...’ın tüm, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarar sebebi ile maddi ve manevi tazminat istemine ilişkindir.
+Manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkında hüküm kurulurken olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı ve bu sebeple tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli de göz önünde tutularak, hak ve nasafet kuralları çerçevesinde bir sonuca varılmalıdır. Zira, M.K.nun 4. maddesinde, kanunun takdir hakkı verdiği hallerde hakimin hak ve nasafete göre hükmedeceği öngörülmüştür.
+Yukarıda belirtilen hususlar dikkate alındığında, davacı vekilinin temyiz itirazının kabulüyle davacı için takdir olunan manevi tazminatın düşük olduğu görülmüş ve hakkaniyete uygun bir manevi tazminata hükmedilmek üzere kararın davacı yararına bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar ... ve ...’nin tüm, davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, aşağıda dökümü yazılı 1.534,36 TL kalan harcın temyiz eden davalılar ... ile ...'dan alınmasına, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine, 07/06/2018 gününde oybirliğiyle karar verildi.
