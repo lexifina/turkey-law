@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5290 E. , 2018/4354 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 63. Asliye Ceza Mahkemesiyle Mersin 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 63. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 7. Asliye Ceza Mahkemesinin 22/11/2017 gün ve 2017/999 E. 2017/667 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2018 tarihinde oybirliğiyle karar verildi.
