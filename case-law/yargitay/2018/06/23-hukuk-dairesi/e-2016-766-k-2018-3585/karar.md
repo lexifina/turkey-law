@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2016/766 E. , 2018/3585 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, davalı ile müvekkilleri arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, davalı yüklenicinin arsa sahiplerine ait binayı yapmadığını ileri sürerek, sözleşmenin geriye etkili feshi ile menfi zararın tahsilini talep ve dava etmiştir.
+Mahkemece, bilirkişi raporu ve tüm dosya kapsamından, inşaatların süresinde tamamlanmadığı gerekçesiyle, davanın kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+...) Dava, taraflar arasında imzalanan ....04.2006 günlü arsa payı karşılığı inşaat sözleşmesinin feshi istemine ilişkindir. Bilindiği üzere, TMK'nun 692. maddesi gereğince, paylı taşınmaz malın özgülendiği amacın değiştirilmesi, korumanın veya olağan şekilde kullanmanın gerekli kıldığı ölçüyü aşan yapı işlerine girişilmesi olağanüstü tasarruflardan sayıldığından, oybirliği ile aksi kararlaştırılmış olmadıkça, bütün paydaşların kabulüne bağlıdır. Bu itibarla, arsa payı karşılığı inşaat sözleşmelerinin feshi tüm paydaşların muvafakatıyla mümkündür. Anılan sözleşmede, davacılar dışında hissedarlar bulunduğu, bu hissedarların bir kısmı ile davalı yüklenicinin ek sözleşmeler yaptığı ve sözleşmedeki haklarını davalı yükleniciye devrettikleri, diğer hissedarların ise, tapuda davalı yükleniciye hisselerini devrettikleri anlaşılmaktadır. Bununla birlikte, davalı yüklenici, paylarını davalıya devreden diğer hissedarların sözleşme gereğince haklarının devam ettiğini bildirmiştir.
+O halde, mahkemece, davacı tarafa; sözleşmede imzası bulunan ancak davalı yüklenici ile ek sözleşme imzalamamış olan ve davada yer almayan paydaşların davaya muvafakatlarının alınması, muvafakat vermeyen paydaşlar hakkında ise, ayrı bir dava açması için süre verilmesi, dava açılması halinde eldeki dava ile birleştirilmesi ve bu şekilde taraf teşkili sağlandıktan sonra işin esasına girilip, sonucuna uygun bir hüküm kurulması gereklidir.
+Açıklanan nedenlerle kararın bozulması gerekmiştir.
+...) Bozma nedenine göre davalı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ:Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının BOZULMASINA, (...) numaralı bentte açıklanan nedenlerle, bozma nedenine göre davalı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz edene iadesine, karar düzeltme yolu kapalı olmak üzere, 07.06.2018 tarihinde oybirliğiyle karar verildi.
