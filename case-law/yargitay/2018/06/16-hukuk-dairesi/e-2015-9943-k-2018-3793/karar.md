@@ -1,0 +1,12 @@
+16. Hukuk Dairesi 2015/9943 E. , 2018/3793 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacılardan ..., ..., ..., ... adlarına çıkartılan gerekçeli kararın aynı konutta oturduklarından bahisle yeğenleri ... imzasına tebliğ edildiği, dosya kapsamından adı geçenlerin farklı adreslerde oturduğunun anlaşılması nedeni ile yapılan tebligatın usulsüz olduğu belirlenmiştir. Bu nedenle gerekçeli kararın ..., ..., ..., ...'a 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenilmesi,
+2- Tebligat Kanunu'na göre tebligat üzerinde tebliğ memurunun ad, soyad ve kaşesinin bulunması zorunludur. Davacı ..., adına çıkartılan gerekçeli karar tebliğinde dağıtıcı ad, soyad ve kaşesi bulunmamakta olup, davacıya yapılan gerekçeli karar tebliği usulüne aykırıdır. Açıklanan nedenle, gerekçeli kararın adı geçene 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+3- Çekişmeli taşınmazın kuzey hududunda bulunan taşınmazın hangi nedenle tescil harici bırakıldığının Kadastro Müdürlüğünden sorulması,
+4- Çekişmeli taşınmaza komşu 229 ve 230 parel sayılı taşınmazların kadastro tutanaklarının onaylı suretleri ile varsa dayanağını oluşturan kayıt ve belgelerin tesisinden itibaren tüm tedavüllerinin, kadastro tespitleri kesinleşmiş ise, kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşenlere ait mahkeme kararları ile Yargıtay ilamlarının onaylı suretlerinin,
+5- Çekişmeli taşınmazın güney hududunda bulunan 233 parsel sayılı taşınmazın güneyinde bulunan 234, 238 ve 239 parel sayılı taşınmazların kadastro tutanaklarının onaylı suretleri ile varsa dayanağını oluşturan kayıt ve belgelerin tesisinden itibaren tüm tedavüllerinin, kadastro tespitleri kesinleşmiş ise, kadastro sonucu oluşan tapu kayıtlarının, davalı iseler bu hususta düzenlenecek dosya inceleme tutanaklarının, hükmen kesinleşenlere ait mahkeme kararları ile Yargıtay ilamlarının onaylı suretlerinin, getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07.06.2018 gününde oybirliğiyle karar verildi.
