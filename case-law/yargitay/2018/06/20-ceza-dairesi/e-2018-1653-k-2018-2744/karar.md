@@ -1,0 +1,16 @@
+20. Ceza Dairesi 2018/1653 E. , 2018/2744 K.
+
+"İçtihat Metni"
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Temyiz incelemesi; duruşmalı inceleme talebinde bulunan sanık müdafiinin yöntemine uygun davetiye tebliğine rağmen duruşmaya gelmemesi ve geçerli bir mazeret de bildirmemesi nedeniyle duruşmasız olarak yapılmıştır
+"Uyuşturucu Maddelere Dair 1961 Tek Sözleşmesinin 1. maddesinin 1 (n) bendinde yer alan, “İmal deyimi: istihsal hariç, uyuşturucu madde elde edilmesini mümkün kılan bütün işlemleri ifade eder ve uyuşturucu maddelerin arıtılması ve diğer uyuşturucu maddelere dönüştürülmesi işlemlerini kapsar,” şeklinde uyuşturucu madde imali işlemini tanımlanmış olup bu bilgiler ışığında sözleşmedeki tanıma göre;
+a) Başlı başına uyuşturucu veya uyarıcı özelliği bulunmayan maddelerden, kimyasal işlemler sonunda uyuşturucu veya uyarıcı bir maddenin elde edilmesi (Başlı başına uyuşturucu veya uyarıcı niteliği bulunmayan maddelerden, tümüyle sentetik olarak uyuşturucu veya uyarıcı madde elde edilmesi),
+b) Bir uyuşturucu veya uyarıcı maddenin başka bir uyuşturucu veya uyarıcı maddeye dönüştürülmesi (Morfinin eroine dönüştürülmesi gibi),
+c) Herhangi bir uyuşturucu veya uyarıcı maddenin damıtma, elektroliz ya da flotasyon gibi yöntemlerle arıtılması (Bir karışım içindeki uyuşturucu veya uyarıcı nitelikteki etken madde oranının yükseltilmesi).
+Durumlarında uyuşturucu veya uyarıcı maddenin imal edildiği kabul edilebilir.
+Olay, yakalama ve arama tutanakları ile tüm dosya kapsamına göre; sanığın beyanıyla tespit edilen Tepecik Mah. Bedir Sk. No: 5 K. 3 Geyve/Sakarya sayılı adreste yapılan arama ile kolluk tarafından bilinen adresi ve mernis adresi olan Tepecik Mah. Hira Sk. No: 35 Geyve/Sakarya adresinde ele geçirilen, yeşil renkli bitkiler, toz maddeler ve diğer materyaller ile ilgili olarak ‘’XLR 11‘’ isimli sentetik kannabioidin imal etmeye elverişli olup olmadığı hususunda Adli Tıp 5. İhtisas Kurulu'nun 24/08/2015 tarihli raporunun sonuç bölümünün (2) numaralı kısmında "Çok miktarda sentetik kannabinoid emdirilmiş ve emdirilmemiş bitkisel madde, üzerlerinde bulaşıklılık saptanan leğen, gaz maskesi, huni, damacana, sulama ibriği ve terazinin birlikte bulunması hususu tüm olarak değerlendirildiğinde, sorulduğu üzere bu malzemelerin imalatta kullanılmış olduğu oy birliği ile mütalâa olunur." şeklinde görüş bildirilmiş ise de ele geçirilen tüm madde ve materyaller ile Uyuşturucu Maddelere Dair 1961 Tek Sözleşmesinin 1. maddesinin 1 (n) bendine göre "XLR-11’’ isimli sentetik kananabinoidin imal edilmeye elverişli olup olmadığı hususunda Adli Tıp Kurumu Genel Kurulu'ndan rapor alınıp sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma ile hüküm kurulması,
+Kabule göre de;
+2- Ele geçen uyuşturucu madde miktarı ve imalde kullanılan malzemeler dikkate alındığında temel ceza belirlenirken alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, re'sen de temyize tabi olan hükmün, BOZULMASINA, CMUK’nın 326/son maddesi uyarınca sanığın kazanılmış hakkının saklı tutulmasına, tutuklu kalınan süre ve tutuklama koşullarında bir değişiklik bulunmamasına göre sanık müdafiinin tahliye talebinin reddine 07.06.2018 tarihinde oybirliğiyle karar verildi.
