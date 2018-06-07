@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2015/34629 E. , 2018/14552 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş)Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle temyiz nedenlerine göre davalı tarafın yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan kararın ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 07/06/2018 gününde oybirliğiyle karar verildi.
