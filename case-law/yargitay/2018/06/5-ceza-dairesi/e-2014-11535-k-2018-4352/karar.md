@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2014/11535 E. , 2018/4352 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Olay tarihinde ...PTT Müdürlüğünde köy dağıtıcısı olarak görev yapan sanığın katılan hakkında Siverek Sulh Ceza Mahkemesi tarafından verilen 2012/526 E. 2012/588 K. sayılı mahkumiyet kararını usule aykırı olarak köy muhtarına tebliğ etmesi sonucu katılanın temyiz süresini geçirmesine sebep olup mağduriyetine yol açtığı iddia ve kabul olunan olayda; TCK 257. maddesinde düzenlenen görevi kötüye kullanma suçunun oluşabilmesi için norma aykırı davranışın yeterli olmadığı, ayrıca objektif cezalandırma şartlarının da gerçekleşmesi gerektiği cihetle; eylem neticesinde kişi mağduriyeti, kamu zararı veya kişilere haksız menfaat sağlanması unsurlarının bulunup bulunmadığı varsa ne şekilde oluştuğunun denetime imkan verecek şekilde gerekçeleriyle, yine katılanın aşamalarda değişmeyen beyanlarında sanığın, Siverek Sulh Ceza Mahkemesi tarafından verilen karar dışında başka mahkemelerce verilmiş kararları da usulüne uygun tebliğ etmemesi sonucu temyiz hakkını kaybettiğini beyan etmesi karşısında, katılanın yeniden beyanına başvurularak ilgili mahkeme kararlarının araştırılıp getirtilerek incelenmesi suretiyle sanık hakkında TCK 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanıp uygulanmayacağı tartışılarak neticesine göre sanığın hukuki durumunun tayin ve takdir edilmesi gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçelerle yazılı şekilde mahkumiyet hükmü kurulması,
+Kabule göre de;
+Yüklenen suçu TCK'nın 53/1-a maddesindeki hak ve yetkiyi kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmasına karar verilen sanık hakkında, 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Hükümden sonra 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 81. maddesi ile değişik 5275 sayılı Kanunun 106/3. maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezasının hapse çevrileceğine karar verilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 07/06/2018 tarihinde oybirliğiyle karar verildi.
