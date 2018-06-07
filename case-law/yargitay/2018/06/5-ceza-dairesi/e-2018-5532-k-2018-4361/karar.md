@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5532 E. , 2018/4361 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve kişisel verilerin hukuka aykırı kaydedilmesi suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Mersin 6. Ağır Ceza Mahkemesiyle Afyonkarahisar 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Mersin 6. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 1. Ağır Ceza Mahkemesinin 07/11/2017 gün ve 2017/235 E. 2017/442 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 07/06/2018 tarihinde oybirliğiyle karar verildi.
