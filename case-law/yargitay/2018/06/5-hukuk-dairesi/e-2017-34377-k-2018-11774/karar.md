@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2017/34377 E. , 2018/11774 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.Mahallinde yapılan keşif sonucu Bingöl ili Merkez Ilıcalar köyü 1 ada 61, 62, 64, 66, 92, 93, 94, 234 parsel sayılı taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Dava konusu taşınmazın tapu kaydında davacı ... hissesi üzerinde bulunan haciz şerhinin hükmedilen bedele yansıtılması gerektiğinin gözetilmemesi,Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasına ayrı bir bent olarak (Dava konusu taşınmazın tapu kaydında davacı ... hissesi üzerinde bulunan haciz şerhinin hükmedilen bedele yansıtılmasına) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, 07/06/2018 gününde oybirliğiyle karar verildi.
