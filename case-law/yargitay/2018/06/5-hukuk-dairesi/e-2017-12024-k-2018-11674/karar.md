@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2017/12024 E. , 2018/11674 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davacı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 07/06/2018 günü temyiz eden davacı ve davalı ... vekillerinin yüzlerine karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davalı ... vekilinin yokluğunda duruşmaya başlanarak sözlü açıklamalar da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Mahkeme hükmü davalılardan ... vekili Av. ... tarafından temyize cevap dilekçesi ile temyiz edilmiş ise de; dilekçenin temyiz defterine kaydedilip kaydedilmediği ve harç alınıp alınmadığı dosya kapsamından anlaşılamamaktadır.Temyiz harcı alınmış ise; buna ait belgenin dosyasına konulması, dilekçenin temyiz defterine kayıt tarihine göre süresi geçmemiş ve harç da alınmamış ise HUMK.nun 434/3.maddesine göre işlem yapılarak harcı ödemeye imkan tanınması, aksi halde veya yazılı bildirime rağmen harcın yatırılmaması durumunda 432/4 veya 434/3.maddeler uyarınca işlem yapılması için,Dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 07/06/2018 gününde oybirliğiyle karar verildi.
