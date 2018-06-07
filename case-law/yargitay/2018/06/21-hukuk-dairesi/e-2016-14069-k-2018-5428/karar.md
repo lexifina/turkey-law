@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2016/14069 E. , 2018/5428 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı, davalılardan işverene ait işyerinde 15.09.2006 – 07.10.2013 tarihleri arasında çalıştığının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın kısmen kabulü ile, hükümde yazılı şekilde karar verilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Dosyadaki kayıt ve belgelerden; davacı adına davalı işveren tarafından düzenlenen işe giriş bildirgeleri ile 15.09.2006-31.10.2013 tarihleri arasında geçen kısmi çalışmalarının Kuruma bildirildiği, dönem bordrolarının bulunduğu ve kayıtlara geçen tanıkların dinlenildiği, tanık beyanlarından davacının çağrı üzerine çalıştığının belirtildiği, bir kısım imzalı ücret ve puantaj kayıtlarının bulunduğu ve imzası inkar edilmediği, nizalı döneme ilişkin imzalı ücret bordrolarının bulunmasına ve imzasına inkar edilmemesine rağmen, bu hususları irdelemeyen ve sırf dosya içerisindeki cari hareketlere ilişkin belge uyarınca sonuca gidildiği anlaşılmaktadır.
+Gerçekten, davacının, işyerindeki bir kısım çalışmaları aylık bordrolara dayanılarak Kuruma kısmi olarak bildirilmiş ve bildirime uygun olarak da primleri ödenmiştir. İmzalı bordrolar davacı çalışmalarının işyerinde otuz günün altında geçtiğinin karinesidir. Karinenin tersinin ise, eşdeğerdeki belgelerle kanıtlanması gerektiği söz götürmez. Başka bir anlatımla, yazılı belgelerin varlığı halinde tanık sözlerine itibar edilemez.
+Yapılacak iş; dava konusu yapılan çalışma döneminin tamamında, imzalı ücret bordrosu olan dönemlerde imzalı ücret bordrosu kadar, imzalı ücret bordrosu olmayan veya olup da itiraz edilen imzaların davacıya ait olmadığı anlaşılan dönemlerde ise nizalı dönemin tamamında çalışması olan işyeri çalışanları res'en tespit edilip dinlendikten sonra ve davalı işyeri imza ve kaşesi bulunmayan cari hareketlere ilişkin belgenin gerçekten var olup olmadığı hususlarının gerekirse işveren kayıtlarında bilirkişi tarafından yapılan inceleme ile tespit ettikten sonra, toplanan tüm deliller birlikte değerlendirildikten sonra çıkacak sonucuna göre karar vermekten ibarettir
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, tarafların bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde temyiz eden davacı ile davalılardan ... Gıda Ürünleri İşl.Tur. Nak. İht. Ltd.Şti'ye iadesine
+07.06.2018 gününde oybirliğiyle karar verildi.
