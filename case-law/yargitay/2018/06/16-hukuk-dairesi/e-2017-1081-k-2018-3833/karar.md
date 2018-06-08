@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/1081 E. , 2018/3833 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "kullanımsız olarak tespiti yapılan 25806 ada 2 parsel sayılı taşınmazın (B) bölümü ve 25806 ada 3 parsel sayılı taşınmazın (A) bölümünün davacının kullanımında olduğu, bu bölümlerde evi bulunduğundan çekişmeli taşınmazların dava konusu bölümleri yönünden davanın kabulüne karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 25806 ada 2 ve 3 parsel sayılı taşınmazların arsa vasfıyla Hazine adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazların 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 25806 ada 2 parsel sayılı taşınmazın sınırlandırma krokisinde (B) harfi ile gösterilen bölümü ile 25806 ada 3 parsel sayılı taşınmazın (A) harfi ile gösterilen bölümün davacı ...’ın fiili kullanımında bulunduğu şerhinin yazılmasına, taşınmazların dava dışı bölümlerinin tespit gibi kullanıcı ve muhtesat şerhlerinin aynen korunmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 08.06.2018 gününde oybirliği ile karar verildi.
