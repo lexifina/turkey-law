@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2017/1145 E. , 2018/3835 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "dahili davalı ... Belediyesi vekilinin sair temyiz itirazlarının yerinde olmadığı ancak kullanım kadastrosuna itiraz davası devam ederken, uygulama kadastrosu yapılması ve kullanım kadastrosuna itiraz davasının, uygulama kadastrosuna engel teşkil etmesi söz konusu olmayacağından, çekişmeli taşınmaza ait uygulama kadastro tutanağının usulünce askı ilanına alınarak, yöntemince kadastronun ikmali için Kadastro Müdürlüğü’ne iadesine karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda uygulama kadastrosu tutanağının olağan yöntemle kesinleştirilmesi için ... Kadastro Müdürlüğüne iadesine, kullanım kadastrosu yönünden ise davanın kabulüne, çekişmeli 101 ada 3 parsel sayılı taşınmazın tarla vasfıyla Hazine adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazın ... mirasçılarının fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, dahili davalı ... Belediyesi vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece hükmüne uyulan bozma ilamı gereğince karar verilmiş olmasına göre sair temyiz itirazları yerinde değildir. Ancak; çekişmeli taşınmazın beyanlar hanesine orman sınırları dışına çıkartıldığına dair şerh verilmemesi isabetsiz olup, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, kararın hüküm fıkrasının 1. maddesinde yer alan "tesciline" sözcüğünden sonra gelmek üzere "taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığının beyanlar hanesine şerh verilmesine” sözcüklerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden dahili davalıdan alınmasına,
+08.06.2018 gününde oybirliği ile karar verildi.
