@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/1600 E. , 2018/6546 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeni ile tazminat
+Hüküm : Davanın kısmen kabulü ile 1.173,07 TL maddi, 2.500,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davacı vekili ve davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında "koruma tedbirleri nedeniyle tazminat" yerine "cmk. gereceğince haksız tutuklama nedeniyle tazminat" ibaresine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Hüküm tarihi itibariyle yürürlükte bulunan 694 sayılı KHK'nın 144 maddesi ile değişik 5271 sayılı CMK'nın 142/9. maddesine göre, davacı lehine tayin olunan maddi ve manevi tazminat miktarlarının toplamı üzerinden karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesinin üçüncü kısmında yer verilen oranlar üzerinden nispi vekalet ücretine hükmedilmesi gerektiği ancak ödenecek miktarın tarifede sulh ceza hâkimliklerinde takip edilen işler için belirlenen maktu ücretten az, ağır ceza mahkemelerinde takip edilen davalar için belirlenen maktu ücretten fazla olamayacağının gözetilmemesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün vekalet ücretine ilişkin dört numaralı bendinin ''Yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 770,00 TL vekalet ücretinin davalı ... Hazinesinden alınarak davacıya verilmesine'' şeklinde değiştirilmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11/06/2018 tarihinde oybirliğiyle karar verildi.
