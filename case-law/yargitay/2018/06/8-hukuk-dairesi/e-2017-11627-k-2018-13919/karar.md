@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2017/11627 E. , 2018/13919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Nüfus Kayıtlarının Düzeltilmesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün ... Cumhuriyet Başsavcılığı tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Dava dilekçesinde ... adlı çocuğun nüfus kayıtlarının düzeltilmesi istenmiş, karar Cumhuriyet savcısı tarafından temyiz edilmiştir.
+Bir hakkı dava etme yetkisi (dava hakkı) kural olarak o hakkın sahibine aittir. Bir hakkın sahibinin kim olduğu, dolayısıyla o hakkı dava etme yetkisinin kime ait olduğu, (o davada davacı sıfatının kime ait olacağı) veya bir hakkın elde edilmesi amacıyla kime karşı dava edileceği (o davada davalı sıfatının kime ait olacağı) tamamen maddi hukuk kurallarına göre belirlenir. Ancak özel kanun hükümleri ile bazı hallerde dava konusu hakkın sahibi olmayan üçüncü kişiye de dava açma hak ve yetkisi tanınmıştır. Bu haller istisnai niteliktedir ve ancak özel bir kanun hükmüne dayanabilir. Cumhuriyet Savcılarının görev ve yetkileri ile açabilecekleri özel hukuk davaları da dahil tüm davalar kanunda gösterilmiştir. Dolayısıyla, Cumhuriyet Savcıları dava açma hak ve yetkisini kanundan alır ve kanunla verilmiş bu hak ve yetkiyi kullanarak dava açabilirler. Bir davada hüküm, davada taraf olanlar hakkında verilebileceğinden, bu hükme yönelik temyiz yoluna başvurma yetkisi de sadece davanın taraflarına aittir.
+5490 sayılı Nüfus Hizmetleri Kanunu'nun 36. maddesinde; nüfus kayıtlarına ilişkin düzeltme davalarının, düzeltmeyi isteyen şahıslar ile ilgili resmî dairenin göstereceği lüzum üzerine Cumhuriyet savcıları tarafından yerleşim yeri adresinin bulunduğu yerdeki görevli asliye hukuk mahkemesinde açılacağı kayıt düzeltme davalarının, nüfus müdürü veya görevlendireceği nüfus memuru huzuru ile görüleceği ve karara bağlanacağı, hükme bağlanmıştır.
+Somut olayda, dava nüfus kayıtlarının düzeltilmesi istenen küçük ... babası ile annesi olduğunu iddia eden kişi tarafından birlikte açıldığına göre; davada Cumhuriyet savcısının taraf sıfatı bulunmamaktadır. Taraf sıfatı bulunmayan Cumhuriyet savcısının verilen kararlara karşı kanun yoluna başvurmakta hukuki yararı yoktur.
+SONUÇ: Yukarıda açıklanan nedenlerle Cumhuriyet savcısının temyiz dilekçesinin REDDİNE, 11.06.2018 gününde oybirliğiyle karar verildi.
