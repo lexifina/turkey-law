@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2016/872",
+  "karar_no": "2018/663",
+  "decision_date": "2018-06-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=418943300",
+  "source_id": "418943300",
+  "source_sha256": "44eaf001e198431d614f269082379b6eb11b379d181d29f2457772ed2ce30bfa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:418943300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
