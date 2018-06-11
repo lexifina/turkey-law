@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2017/22080 E. , 2018/6658 K.
+
+"İçtihat Metni"
+Mala zarar verme suçundan sanıklar ... ve ...’ın, 5237 sayılı Türk Ceza Kanunu'nun 151/1 ve 52/1. maddeleri gereğince 3.000,00 Türk lirası adli para cezası ile cezalandırılmalarına dair ŞANLIURFA 3. Asliye Ceza Mahkemesinin 30.09.2014 tarihli ve 2012/82 esas, 2014/1077 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Sanıkların eylemlerine uyan ve zamanaşımı bakımından lehe olan 765 sayılı Türk Ceza Kanunu’nun 516/1. maddesine uyan mala zarar verme suçunun gerektirdiği cezanın türü ve üst sınırına göre; aynı Kanun’un 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık olağanüstü dava zamanaşımı süresinin suç tarihi olan 17/02/2005 tarihinden hüküm tarihi olan 30/09/2014 tarihine kadar dolduğu gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 17.10.2017 gün ve 8055 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 26.10.2017 gün ve KYB/2017-59554 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+5237 sayılı Türk Ceza Kanunu'nun 7, 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri karşısında; sanıklara yüklenen mala zarar verme suçunun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle tabi olduğu suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK.nun 102/4 ve 104/2. maddelerinde belirlenen 7 yıl 6 aylık dava zamanaşımının suç tarihinden karar tarihine kadar gerçekleştiğinin gözetilmemesi,
+Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığınca düzenlenen ihbarname içeriği bu nedenle yerinde görüldüğünden, Şanlıurfa 3. Asliye Ceza Mahkemesinin 30.09.2014 tarihli 2012/82 esas, 2014/1077 karar sayılı kararının 5271 sayılı CMK.nun 309/4-d maddesi uyarınca BOZULMASINA, açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 765 sayılı TCK.nun 102/4, 104/2 ve CMK.nun 223/8. maddeleri gözetilerek düşürülmesine, hükmedilen cezaların infaz edilmemesine, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.06.2018 gününde oybirliğiyle karar verildi.
