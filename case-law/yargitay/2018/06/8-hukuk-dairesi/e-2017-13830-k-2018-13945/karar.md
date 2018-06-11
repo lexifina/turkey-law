@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2017/13830 E. , 2018/13945 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması ve Tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Dava icra takibine vaki itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece davanın aidat ve su alacağı ile bu kısma işlemiş faiz yönünden itirazın kaldırılması talebinin reddine, kira bedelleri ve işlemiş faizleri yönünde itirazın kaldırılmasına karar verilmiş, karar davalı vekilince temyiz edilmiştir.
+1- Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve mevcut deliller mahkemece takdir edilerek karar verildiğine, takdirde bir isabetsizlik bulunmadığına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2- Davalı vekilinin vekalet ücretine yönelik temyiz itirazlarının incelenmesinde; Davacı vekili dava dilekçesinde, davalının takibe konu borca yönelik itirazının kaldırılmasını istemiş, Mahkemece davanın kısmen kabulü ile davanın aidat ve su alacağı ile bu kısma işlemiş faiz yönünden itirazın kaldırılması talebinin reddine, kira bedellerinin 14.100,00 USD karşılığı 31.207,53 TL ve bu kısma ait 123,60 USD işlemiş faiz karşılığı 273,56 TL olmak üzere 31.481,09 TL üzerinden itirazın kaldırılmasına karar verilmiştir. Mahkemece davanın kısmen kabulüne karar verildiğine göre kendini vekille temsil ettiren davalı lehine maktu vekalet ücretine hükmedilmesi gerekirken yazılı şekilde davalı lehine vekalet ücretine hükmedilmemiş olması doğru değildir.
+SONUÇ; Yukarıda açıklanan nedenlerle davalı vekilinin (1) numaralı bentte yazılı sebepler ile sair temyiz itirazlarının reddine, (2) numaralı bentte yazan sebepler ile temyiz itirazlarının kabulü ile 6100 sayılı HMK.a 6217 sayılı Kanunla eklenen Geçici 3.madde hükmü gözetilerek HUMK.nın 428. maddesi uyarınca hükmün BOZULMASINA, taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 11.06.2018 tarihinde oybirliği ile karar verildi.
