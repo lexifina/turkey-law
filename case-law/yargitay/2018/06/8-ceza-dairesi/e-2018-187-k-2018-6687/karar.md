@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/187 E. , 2018/6687 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme suçlarından sanık ... hakkında 06.05.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nun 170/1-c madde ve fıkraları uyarınca mahkumiyetine dair; İZMİR 15. Asliye Ceza Mahkemesinin 21.04.2015 gün ve 2014/888 esas, 2015/352 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanığın 06.05.2008 tarihinde alınan savunmasında üzerinde yakalanan tabancayı kuru sıkı tabancadan çevrilmiş halde satın aldığını belirtmiş olması ve ekspertiz raporu içeriğine göre tebliğnamedeki bozma düşüncesine iştirak olunmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazının reddiyle hükümlerin ONANMASINA, 11.06.2018 gününde oybirliğiyle karar verildi.
