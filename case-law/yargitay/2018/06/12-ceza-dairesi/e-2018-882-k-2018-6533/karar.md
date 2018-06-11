@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2018/882 E. , 2018/6533 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 62/1, 50/1-a, 52/2-4 maddeleri gereğince
+mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli cumhuriyet savcısının görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-5271 sayılı CMK'nın 231/8. maddesine, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 72. maddesi ile eklenen "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanması geri bırakılmasına karar verilemez" şeklindeki emredici kuralın ancak yürürlük tarihinden sonra işlenen suçlar bakımından uygulanabileceği gözetilmeksizin ve diğer uygulanma şartları usulünce değerlendirilmeksizin "kasıtlı bir suçtan mahkum olmama" koşulunun bulunmaması nedeniyle koşulları oluşmadığından " sanık hakkında aynı yasanın 231/5 ve devamı maddelerinin uygulanmasına yer olmadığına" şeklindeki hatalı gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmamasına karar verilmesi,
+2-Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 2.15 promil alkollü olduğu halde sevk ve idaresindeki araç ile tek taraflı maddi hasarlı trafik kazasına karıştığı somut olayda, kastının yoğunluğu ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınırdan daha fazla uzaklaşılarak hak ve nasafete uygun bir ceza yerine, yazılı şekilde eksik ceza tayini,
+Kanuna aykırı olup, mahalli cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 11/06/2018 tarihinde oybirliğiyle karar verildi.
