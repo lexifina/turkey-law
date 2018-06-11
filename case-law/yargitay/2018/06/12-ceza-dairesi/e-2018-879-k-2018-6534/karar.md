@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2018/879 E. , 2018/6534 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 231. maddesi gereğince açıklananTCK’nın 179/3-2, 62/1, 50/1-a, 52/2-4 maddeleri gereğince
+mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonucunda 03/04/2013 tarihli karar ile sanığın TCK.nın 179/3-2,62. ve 5271 sayılı CMK'nın 231/5. maddesi gereğince 5 ay hapis cezası ile cezalandırılmasına, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verildiği, anılan kararın 15/04/2013 tarihinde kesinleştiği, daha sonra sanığın 06/11/2014 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği sabit kabul edilerek Kemer 1. Asliye Ceza Mahkemesi'nin 27/02/2015 tarihli ilamı ile mahkumiyetine hükmedildiği, ihbar üzerine yeniden ele alman dosyada 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasına karar verildiği anlaşılmakla;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;
+5271 sayılı Kanununun 231. maddesinin 11. fıkrasında, denetim süresi içerisinde kasten yeni bir suçun işlenmesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranılması halinde mahkemece hükmün açıklanacağı belirtilmiş olup, bu iki halin gerçekleştiğinin saptanması durumunda, mahkemece yapılacak işlemin, önceden verilen ancak, hükmün açıklanmasının geri bırakılması kararına konu olması nedeniyle hukuki varlık kazanmayan hükmün açıklanmasından ibaret olduğu, "Mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkumiyet hükmü kurabilir." hükmünün şartları olmadığından, kasıtlı bir suç işleyen sanık hakkındaki önceki hükümde bir değişiklik yapılmayacağının gözetilmemesi,
+Kanuna aykırı olup, mahalli cumhuriyet savcısının temyiz itirazı bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 11.06.2018 gününde oybirliğiyle karar verildi.
