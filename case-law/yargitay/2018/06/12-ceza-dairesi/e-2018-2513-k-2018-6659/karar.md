@@ -1,0 +1,6 @@
+12. Ceza Dairesi 2018/2513 E. , 2018/6659 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+
+Dairemizce verilen 09/01/2018 gün ve 2016/3541 Esas, 2018/184 sayılı karara Yargıtay Cumhuriyet Başsavcılığınca, “olay günü sanığın 250 promil alkollü vaziyette kullandığı araçla sebebiyet verdiği kaza neticesinde bir kişinin vücudunda kemik kırığı oluşacak şekilde, bir kişinin de basit tıbbi müdahale ile giderilebilir şekilde yaralanmış olduğu olayda, sanığın gerçek içtima kuralları gereğince hem taksirle yaralama, hem de trafik güvenliğini tehlikeye sokma suçlarından ayrı ayrı cezalandırılması gerektiği” gerekçesiyle itiraz edilmekle, 5271 sayılı CMK'nın 308. maddesine 02/07/2012 gün ve 6352 sayılı Kanunun 99. maddesi ile eklenen 3. fıkra uyarınca itiraz konusu değerlendirildi;
+02/07/2012 gün ve 6352 sayılı Kanunun 99. maddesi ile 5271 sayılı CMK'nın 308. maddesine eklenen (2) ve (3). fıkra hükümleri uyarınca itiraz konusu değerlendirilip, önceki kararda değişiklik yapılmasını gerektiren herhangi bir nedenin bulunmadığı, konunun Yargıtay Ceza Genel Kurulunca sonuca bağlanmasının daha uygun olacağı anlaşıldığından, dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12/06/2018 tarihinde oybirliğiyle karar verildi.
