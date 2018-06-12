@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/10194 E. , 2018/4516 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, görevi kötüye kullanma
+HÜKÜM : Beraat (her iki sanık hakkında)
+
+Nitelikli dolandırıcılık ve görevi kötüye kullanma suçlarından sanıklar hakkında verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanık ...'ın ... İlköğretim Okulu müdürü, diğer sanık ...'in de aynı okulda müzik öğretmeni olarak çalıştığı, sanık ...'ın okuldaki derslere girmemesine rağmen, okul idaresince herhangi bir işlem yapılmadığı ve sanık ...'ın girmemesine rağmen ek ders ücretine ilişkin çizelgeye dahil edildiği ve bu şekilde ödeme aldığı, bu şekilde her iki sanığın fikir ve eylem birliği içerisinde sanık ...’ın menfaatine kamu kurum ve kuruluşlarının zararına dolandırıcılık ve görevi kötüye kullanmak suçlarını işledikleri iddia olunan olayda; ... İlçe Milli Eğitim Müdürlüğünden gelen görevlendirme belgelerine göre, sanık ...'ın, 23 Nisan törenleri, Avrupa Birliği Projeleri ve...Köşkü Çocuk Kültür Evinde görevlendirildiğinin bildirildiği, yine sanık ...'ın raporlu veya görevli olduğu zamanlar dışında derse girmediğine ilişkin herhangi bir delil ve emareye ulaşılamadığı, dosya kapsamında dinlenen tanıkların beyanlarının da bu hususları doğruladığı neticede sanıkların üzerilerine atılı suçları işledikleri yönünde cezalandırmaya yeter her türlü kuşkudan uzak, kesin, somut, inandırıcı ve yeterli kanıt elde edilemediği gerekçesine dayanan mahkemenin kararında isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, beraatine ilişkin hükmün ONANMASINA, 12.06.2018 tarihinde oybirliğiyle karar verildi.
