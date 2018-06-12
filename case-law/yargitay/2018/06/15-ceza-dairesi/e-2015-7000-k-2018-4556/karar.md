@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/7000 E. , 2018/4556 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52, 53 maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Küçükçekmece C.Başsavcılığı'nın 13/09/2012 gün, 2012/11723 Karar sayılı kararıyla, "Müşteki ... firmasının deposunda 5 adet cep telefonunun kaybolduğu, hırsızlık suçunun işlendiğine dair delil olmadığından" gerekçesiyle kovuşturmaya yer olmadığına dair karar verildiği, katılan vekilinin 03/10/2012 tarihinde, kararın usul ve yasaya aykırı olduğuna ilişkin beyanları içerir dilekçeyle ekinde şirket kayıtları ve gider pusulalarını dosyaya sunduğu, evrakın yeniden soruşturmaya kayıt edildiği ve İstanbul C.Başsavcılığı'nın 19/12/2012 tarih, 2012/67992 Esas sayılı İddianamesinin tanzim edilerek ... Tel.ve İl. Hiz. San. ve Tic. Aş'de toptan depo uzman yardımcısı sıfatıyla çalışan sanığın 5 adet cep telefonunu alıp, 3. kişilere satmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; CMK'nın 172-173.maddelerine göre ''hırsızlık'' suçundan Kovuşturmaya Yer Olmadığına Dair Karar'ın kaldırılıp kaldırılmadığının dosya kapsamından anlaşılamadığı ve bu yönde bir araştırma yapılmaksızın yargılamaya devam edilerek usulüne uygun şekilde açılmayan “hizmet nedeniyle güveni kötüye kullanma” suçundan hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 12/06/2018 tarihinde oybirliğiyle karar verildi.
