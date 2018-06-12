@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "23. Hukuk Dairesi",
+  "chamber_as_listed": "23. Hukuk Dairesi",
+  "esas_no": "2016/3111",
+  "karar_no": "2018/3633",
+  "decision_date": "2018-06-12",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=430583500",
+  "source_id": "430583500",
+  "source_sha256": "2061eaab2eaea265e0764958fabfc1804ec8d4f134cb533f62a373fe39c60b82",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:430583500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
