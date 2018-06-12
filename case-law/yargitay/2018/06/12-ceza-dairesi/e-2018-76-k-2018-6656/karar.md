@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/76 E. , 2018/6656 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasıyla TCK'nın 179/3-2, 62/1, 53/1. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu'nun 179/2-3, 62/1. maddeleri gereğince 5 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Dikili (kapatılan) Sulh Ceza Mahkemesinin 27/02/2014 tarihli ve 2011/411 esas, 2014/188 sayılı kararının 09/04/2014 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 08/06/2014 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve Bergama 1. Asliye Ceza Mahkemesi’nin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 04/03/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Dikili Asliye Ceza Mahkemesi'nin 08/06/2015 tarihli ve 2015/227 esas, 2015/651 sayılı kararını kapsayan dosya incelendi.
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 12/06/2018 tarihinde oybirliği ile karar verildi.
