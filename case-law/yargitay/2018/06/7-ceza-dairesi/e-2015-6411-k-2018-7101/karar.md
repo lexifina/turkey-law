@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2015/6411 E. , 2018/7101 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Sanık ... için beraat, diğer sanıklar hakkında hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan ... vekilinin sanık ...’ın beraatine ilişkin temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II-Sanıklar ... ve ...’in temyiz isteminin incelenmesinde;
+Dosya kapsamına göre, sanıkların ... işlemlerine tabi tutulmaksızın kaçak olarak ülkeye sokulan 2.980 paket ... kaçağı sigarayı ticari maksatla bulundurmak eyleminden ibaret somut olayda, sanıkların 5607 sayılı Kanunun 3/18. maddesi uyarınca teşdiden cezalandırılmasına karar verilmiş olmakla, hükümden sonra 28/06/2014 tarihinde yürürlüğe girin 6545 sayılı Kanun ile 5607 sayılı Kanunun 3/18. maddesinde değişiklik yapıldığı, sanıkların eyleminin kaçakçılık fiiline iştirak etmeksizin kaçak olarak ülkeye sokulan suça konu eşyayı ticari maksakla bulundurmak eyleminden dolayı 5607 sayılı Kanunun 3/10. maddesindeki "Kaçakçılık suçunun konusunu oluşturam eşyanın akaryakıt ile tütün, tütün mamulleri, etil alkol, metanol ve alkolllü içkiler olması halinde, yukarıdaki fıkralara göre verilecek cezalar yarısından iki katına kadar artırılır, ancak bu fıkranın uygulanması suretiyle verilecek ceza üç yıldan ... olamaz" şeklindeki düzenlemeye nazaran; 6545 sayılı Kanun ile değişik 5607 sayılı Kaçakçılıkla müdacede Kanununun 3/5-10. maddeleri ile 6455 sayılı Kanun ile değişik 5607 sayılı Kanunun 3/18. maddelerinin ilgili tüm hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe yasanın belirlenmesinin gerekmesi,
+Kabule göre ise,
+1- Sanıklardan olay tarihinde 2.980 paket sigara yakalanması olayında mahkemece "suça konu eşyanın miktar ve değeri de nazara alınarak" gerekçe gösterilerek verilen cezaya teşdit uygulanmış ise de TCK.nun 61. maddenin ...g bentlerinde belirtilen teşdit nedenlerine göre sigara miktarı gözetildiğinde kastının yoğunluğu ve işleniş şeklinin bir özelliğinin bulunmadığı ve benzer olaylar ile mukayese edildiğinde, daha çok miktarda kaçakçılık suçunu işleyenler ile daha ... miktarda kaçakçılık suçunu işleyenler arasında hakkaniyete uygun adil ceza tayin edilmesi gerektiğinden asgari hadden uzaklaşılarak ceza tayini,
+2- 24/11/2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08/10/2015 tarih, 2014/140 esas ve 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3- Dava konusu eşyanın müsaderesi ile yetinilmesi gerekirken tasfiyesine de hükmedilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarlarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 12/06/2018 günü oybirliğiyle karar verildi.
