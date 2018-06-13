@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2018/11086 E. , 2018/14137 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İstihkak
+
+KARAR
+Dairemize ait 14.03.2018 gün, 2015/15123 Esas, 2018/9280 Karar sayılı geri çevirme kararı üzerine dava dosyası ekinde ... . İcra Müdürlüğü'nün 2013/6871 ve 2013/7706 Esas sayılı dosyalarının suretleri gönderilmişse de; takip talebi, dayanak senetler, ödeme emri, ödeme emri tebligat parçaları ve ihtiyati haciz kararının dosyalar içerisinde bulunmadığı ve ... . İcra Müdürlüğü’nün 2013/3161 ve 2013/3164 Talimat sayılı dosyalarında 06.09.2013 tarihinde gerçekleştirilen haciz tutanağı suretlerinin okunaklı olmadığının görülmesi üzerine ... . İcra Müdürlüğü'nün 2013/6871 ve 2013/7706 Esas sayılı dosyalarının ve ... . İcra Müdürlüğü’nün 2013/3161 ve 2013/3164 Talimat sayılı dosyalarının aslının ya da okunaklı onaylı örneğinin dava konusu haciz tutanakları ve ödeme emri tebligat parçaları dahil tüm belgeleri ile noksansız ve sıralı olarak temin edilip dosyaya eklenmesi istenilmiş olmasına rağmen suret dosya içerisinde var olan belgelerin fotokopilerinin yeniden çekilerek gönderildiği, geri çevirme kararında yer alan eksik belgelerin ise temin edilmediği anlaşıldığından bu kez bizzat hakim denetiminde gerekli dikkat ve özenin gösterilerek yeni bir iade kararına mahal verilmeden;
+... . İcra Müdürlüğü'nün 2013/6871 ve 2013/7706 Esas sayılı dosyalarının ve ... . İcra Müdürlüğü’nün 2013/3161 ve 2013/3164 Talimat sayılı dosyalarının aslının ya da okunaklı onaylı örneğinin dava konusu haciz tutanakları ve ödeme emri tebligat parçaları dahil tüm belgeleri ile noksansız ve sıralı olarak temin edilip, eklenmesinden sonra gönderilmesi için dosyanın Yerel Mahkemesi’ne GERİ ÇEVRİLMESİNE, 13.06.2018 tarihinde oybirliğiyle karar verildi.
