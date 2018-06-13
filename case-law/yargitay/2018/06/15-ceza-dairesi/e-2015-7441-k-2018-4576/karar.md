@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/7441 E. , 2018/4576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43/1, 62, 52/2-4, 53 ve 51/1-3 maddeleri gereğince mahkumiyet
+
+Sanığın hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılana ait şirkette pazarlama elemanı olarak çalışan sanığın, katılan adına müşterilerden değişik tarihlerde tahsil ettiği parayı katılana teslim etmediği iddia edilen olayda;
+Sanığın savunmalarında, atılı suçlamayı kabul etmediğini, tahsil ettiği paraları katılana elden teslim ettiğini beyan etmesi karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, katılan şirket tarafından kayıt altına alınan defter ve belgelerin dosyaya celbi sağlandıktan sonra, temin edilen bu kayıt ve belgeler ile birlikte, sanığın para tahsil ettiği iddia edilen tüm firma yetkililerinin sanığa yaptıkları ödemelere ilişkin varsa makbuzlarının sorulması, ibraz edilen makbuzlar incelenerek, makbuzlara karşı herhangi bir itiraz olduğunda değerlendirilmek suretiyle, dosyanın bilirkişiye teslimi ile dava konusu edilen iddialara ilişkin ayrıntılı ve denetime elverişli olacak şekilde bilirkişi raporu alınarak, sanığın uhdesinde para olup olmadığı, var ise miktarının ne olduğunun belirlenmesi, sanıkla aynı dönemde bu işyerinde çalışan kişilerin tespit edilip tanık sıfatıyla ifadelerine başvurularak, sanığın şirket adına tahsil ettiği paraları katılana ne şekilde teslim ettiğinin, elden teslim etmesi gibi bir uygulamanın olup olmadığının sorulması, sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde hüküm tesisi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13/06/2018 tarihinde oy birliğiyle karar verildi.
