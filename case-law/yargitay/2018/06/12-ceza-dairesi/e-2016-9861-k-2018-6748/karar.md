@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/9861 E. , 2018/6748 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 53/1-3, 58/2-b, 58/7. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararı doğrultusunda TCK'nın 53.maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilebilmesi mümkün görülmüştür.
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 199 promil alkollü vaziyette trafik kazası yaptığı anlaşılan sanık hakkında, kastının yoğunluğu ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınırdan uzaklaşılarak hak ve nesafete uygun bir ceza yerine, alt sınırdan ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+5275 sayılı Kanunun 108/3. maddesi hükmü uyarınca, ikinci kez tekerrür hükümlerinin uygulanması durumunda hükümlünün koşullu salıvermeden yararlanamayacağı göz önüne alınarak, sanığa ait tekerrüre esas alınan Erdek Asliye Ceza Mahkemesi'nin 28/06/2012 tarih ve 2011/242 esas-2012/199 karar sayılı, 06/05/2013 kesinleşme tarihli ilamda tekerrür hükümlerinin uygulandığı anlaşılmakla, ikinci kez mükerrir olan sanığın denetimli serbestlik hükümlerinden yararlanamayacağı gözetilmeksizin, denetimli serbestlik hükümlerinden yararlanmasına karar verilmesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13/06/2018 tarihinde oybirliğiyle karar verildi.
