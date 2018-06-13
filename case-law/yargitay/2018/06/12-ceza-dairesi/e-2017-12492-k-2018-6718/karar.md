@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/12492 E. , 2018/6718 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 179/3-2, 62, 53. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan Kadıhanı Sulh Ceza Mahkemesi’nin 08/12/2010 tarih ve 2010/171 E. 2010/347 K. sayılı, 10/01/2011 tarihinde kesinleşmiş bulunan ilamı ile hakkında hükmün açıklanmasının geri bırakılması kararı verilip, 5 yıl denetim süresi belirlenen sanığın denetim süresi içinde 14/05/2012 tarihinde işlediği kullanmak için uyuşturucu ve uyarıcı madde satın alma suçu nedeniyle Konya 6. Sulh Ceza Mahkemesi’nin 14/05/2012 tarih ve 2010/745 E. 2012/1287 K. sayılı ilamı ile mahkumiyetine karar verildiği ve bu hükmün 13/02/2012 tarihinde kesinleştiği, ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair dosya kendisine devredilen Kadıhanı Asliye Ceza Mahkemesi'nin 10/02/2015 tarihli ve 2015/7 Esas, 2015/138 sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 50/3. maddesinde, daha önce hapis cezasına mahkum edilmemiş olmak koşuluyla, mahkum olunan otuz gün ve daha az süreli hapis cezasının aynı maddenin birinci fıkrasında yazılı yaptırımlara çevrilmesi zorunlu olduğu belirtilmiş olmasına karşın, suç tarihi itibariyle sabıkasız sanık hakkında tayin olunan 25 gün hapis cezasının, aynı maddenin birinci fıkrasında yazılı seçenek yaptırımlara çevrilmesi gerektiğinin yasal zorunluluk olduğunun gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 13/06/2018 tarihinde oybirliğiyle karar verildi.
