@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/3662 E. , 2018/6702 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : 765 sayılı TCK nın 455/1-son maddesi ile 5237 sayılı TCK'nın 62, 53/1. maddesi ve CMK'nın 231/11. maddesi gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında Görele Asliye Ceza Mahkemesi'nin 2009/71-144 sayılı kararıyla hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın 08.07.2009 tarihinde kesinleştiği, bu tarih itibariyle zamanaşımı süresinin durduğu, denetim süresi içinde kişiyi hürriyetinden yoksun kılma suçunu işlediğinden sanık hakkında Zonguldak 1. Asliye Ceza Mahkemesi'nde yapılan yargılama sonunda mahkumiyet kararı verildiği ve ikinci suç tarihi olan 22.08.2012 tarihi itibariyle zamanaşımı süresinin yeniden işlemeye başladığı anlaşılmakla,
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem 765 sayılı TCK’nın 455/1-son maddesinde yaptırıma bağlanmış olup, anılan suç aynı Kanunun 102/4. maddesi uyarınca 5 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre 104/2. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 11.05.2004 tarihinden itibaren 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımı durma nedeni ve süresi de dikkate alındığında hüküm tarihinden önce gerçekleşmiş olmakla, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince BOZULMASINA, aynı Kanunun 322. maddesinin verdiği yetkiye dayanılarak, 765 sayılı TCK’nın 102/4, 104/2 ve 5271 sayılı CMK’nın 223/8. maddeleri gereğince kamu davasının DÜŞMESİNE; 13.06.2018 tarihinde oybirliğiyle karar verildi.
