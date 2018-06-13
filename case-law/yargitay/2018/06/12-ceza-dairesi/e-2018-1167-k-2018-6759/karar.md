@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2018/1167 E. , 2018/6759 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Verileri hukuka aykırı olarak verme veya ele geçirme, Tehdit
+Hüküm : 1- Verileri hukuka aykırı olarak verme veya ele geçirme suçundan TCK'nın 136/1, 62/1, 53/1, 51/1-3. maddeleri gereğince mahkumiyet
+2- Tehdit suçundan TCK’nın 106/1-2, 43/2-1, 62/1, 52/2. maddeleri gereğince mahkumiyet
+
+Verileri hukuka aykırı olarak verme veya ele geçirme ve tehdit suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Tehdit suçundan kurulan mahkumiyet hükmüne ilişkin temyiz isteminin incelenmesinde:
+Anayasa Mahkemesinin 07.10.2009 gün ve 27369 sayılı Resmi Gazete'de yayımlanıp, yayımından itibaren bir yıl sonra 07.10.2010 tarihinde yürürlüğe giren, 23.07.2009 gün ve 2006/65 Esas, 2009/114 karar sayılı iptal hükmünün yürürlüğe girdiği tarihe kadar 5237 sayılı TCK'nın 50 ve 52. maddeleri ve 765 sayılı TCK hükümleri uyarınca doğrudan hükmedilip, başkaca hak mahrumiyeti içermeyen 2000 TL'ye kadar (2000 TL dahil) adli para cezalarına ilişkin mahkumiyet hükümleri 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı Kanun'un 305. maddesi gereğince kesin nitelikte olup, 07.10.2010 ila 6217 sayılı Kanun'un yürürlüğe girdiği 14.04.2011 tarihine kadar ise mahkumiyet hükümlerinin hiçbir istisna öngörülmeksizin temyizinin mümkün olduğu, 14.04.2011 ve sonrasında ise, doğrudan hükmedilen 3000 TL’ye kadar (3000 TL dahil) adli para cezalarının 5320 sayılı Kanun'un Geçici 2. maddesi uyarınca kesin nitelikte olduğu anlaşılmakla; 20.05.2015 tarihinde doğrudan hükmedilen 600 TL'den ibaret mahkumiyet hükmüne yönelik sanığın temyiz isteminin 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi uyarınca isteme aykırı olarak REDDİNE,
+2- Verileri hukuka aykırı olarak verme veya ele geçirme suçundan kurulan mahkumiyet hükmüne ilişkin temyiz isteminin incelenmesine gelince:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın verilen kararın haksız ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13.06.2018 tarihinde oybirliğiyle karar verildi.
