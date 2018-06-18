@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "18. Ceza Dairesi",
+  "chamber_as_listed": "18. Ceza Dairesi",
+  "esas_no": "2016/5564",
+  "karar_no": "2018/9658",
+  "decision_date": "2018-06-18",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=439450600",
+  "source_id": "439450600",
+  "source_sha256": "e5ae8b4fe3cfe99341c5353838454edbb2a6f85257abac2d2839bf33e55d7985",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:439450600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
