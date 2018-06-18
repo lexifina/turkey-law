@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/8439 E. , 2018/7002 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tarihinde sanıklar ... ve ... arasında çıkan tartışma nedeniyle yapılan ihbar üzerine olay yerine gidildiği, sanık ...'nın güvenlik güçlerine sanık ...'...kaçak sigara satın alması için 2000 TL para verdiğini ve sigaraların ...'ın ikametinde saklandığını ifade etmesi üzerine yapılan aramada herhangi bir suç unsuruna rastlanılmadığı ancak ikametin yanında bulunan harabe yerde poşet içerisinde suça konu 48 paket kaçak sigaranın ele geçirildiği cihetle, sanık ... aşamalardaki savunmalarında yakalanan sigaraların alınması için 2000 TL verdiğini ve sonradan paranın kendisine iade edilmediğini ifade etmiş ise de, sanık ...'ın aşamalardaki değişmeyen savunmalarında, suça konu sigaraları içmek amacıyla aldığını ve ele geçen eşyanın sanık ... ile bir ilgisinin bulunmadığını beyan etmiş olması karşısında, sanık ... tarafından kaçak sigara alınması için verildiği iddia olunan paranın yakalanan 48 paket sigaranın veya başka sigara alımında kullanıldığına ve söz konusu sigaraların ticari amaçla bulundurulduğuna yönelik savunmanın aksine somut bir kanıt bulunmaması nedeniyle sanıkların atılı suçtan beraatleri yerine yazılı şekilde mahkumiyetlerine karar verilmiş olması,
+Yasaya aykırı, sanıklar ... ve ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 18.06.2018 tarihinde oybirliğiyle karar verildi.
