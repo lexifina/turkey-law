@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/7029 E. , 2018/8757 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanıklar hakkında kurulan hükümlerde TCK'nın 142/1-b, 143/1, 35/2 ve 62. maddeleri uygulanırken yapılan hesap hatası sonucu sonuç cezanın 2 yıl 7 ay 7 gün olması gerekirken 1 yıl 19 ay 7 gün olarak eksik tayin edilmesi ve çalınan eşyalarının olduğuna dair soruşturma aşamasındaki müşteki beyanı karşısında eylemin tamamlanmış olduğu gözetilmeden, koşulları bulunmayan TCK'nın 35. maddesi uyarınca teşebbüs hükümlerinin uygulanması suretiyle eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1)Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2)Sanık ... yönünden, 5271 sayılı CMK'nin 150/3. maddesi uyarınca sanığa atanan zorunlu müdafii ücretinin ve 5237 sayılı TCK'nın 31/2. maddesi kapsamında Adli Tıp Kurumu'ndan aldırılan raporların bedelinin yargılama gideri olarak sanığa yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafii ile sanık ... ve müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasına T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesinin eklenmesi ve 310,00 TL zorunlu müdafi ücreti ile 984,00 TL Adli Tıp yargılama giderine ilişkin kısmın çıkartılması suretiyle, eleştiriler dışında usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 18/06/2018 tarihinde oybirliğiyle karar verildi.
