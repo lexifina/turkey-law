@@ -1,0 +1,29 @@
+22. Hukuk Dairesi 2015/34913 E. , 2018/15018 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar ...-... Ortaklığı vekili ve davalı ... tarafından tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin 01/06/1995-08/10/2014 tarihleri arasında Büyükşehir Belediyesi Otobüs Terminali'nde zemin kat 38 numaralı işletmede kesintisiz olarak asgari ücret ile çalıştığını, izmet süresi içerisinde işverenlerin devir ilişkisi ile sürekli değişmiş olmasına rağmen müvekkilinin aynı işyerindeki hizmetinin kesintisiz olarak devam ettiğini, iş akdini emeklilik nedeni ile feshettiğini ileri sürerek kıdem tazminatı, yıllık izin, fazla mesai, ulusal bayram ve genel tatil ücreti alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı Cevabının Özeti:
+Davalılar vekili, talep konusu alacaklardan fazla mesai ve genel tatil ücreti alacaklarının zamanaşımına uğradığını, kıdem tazminatı ve yıllık izin ücreti alacaklarına ise davacının hak kazanamadığını ileri sürerek davanın reddini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanılan deliller ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar süresi içerisinde davalılar ...-... Ortaklığı vekili ve davalı ... tarafından temyiz edilmiştir.
+Gerekçe:
+1. Dosyadaki yazılara, belgelere ve tüm dosya kapsamına göre; davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2. Taraflar arasındaki temel uyuşmazlık, davalı ...'nun işçilik alacaklarından doğan sorumluluğunun sınırlı olup olmadığı hususudur.
+İşyeri devrinin esasları ve sonuçları 4857 sayılı İş Kanununun 6.ncı maddesinde düzenlenmiştir. Sözü edilen hükümde, işyerinin veya bir bölümünün devrinde devir tarihinde mevcut olan iş sözleşmelerinin bütün hak ve borçlarıyla devralan işverene geçeceği öngörülmüştür. Devir tarihinden önce doğmuş ve devir tarihinde ödenmesi gereken borçlar açısından, devreden işverenle devralan işverenin birlikte sorumlu oldukları aynı yasanın üçüncü fıkrasında belirtilmiş, devreden işverenin sorumluluğunun devir tarihinden itibaren iki yıl süreyle sınırlı olduğu hükme bağlanmıştır.
+Değinilen Yasanın 120. nci maddesi hükmüne göre, 1475 sayılı Yasanın 14. üncü maddesi halen yürürlükte olduğundan, işyeri devirlerinde kıdem tazminatına hak kazanma ve hesap yöntemi bakımından belirtilen madde hükmü uygulanmalıdır. Anılan maddeye göre, işyerlerinin devir veya intikali yahut herhangi bir suretle bir işverenden başka bir işverene geçmesi veya başka bir yere nakli halinde, işçinin kıdemi işyeri veya işyerlerindeki hizmet akitleri sürelerinin toplamı üzerinden hesaplanmalıdır. Bununla birlikte, işyerini devreden işverenlerin bu sorumlulukları, işçiyi çalıştırdıkları sürelerle ve devir esnasındaki işçinin aldığı ücret seviyesiyle sınırlıdır.
+İşyeri devri halinde kıdem tazminatı bakımından devreden işveren kendi dönemi ve devir tarihindeki son ücreti ile sınırlı olmak üzere sorumludur. 1475 sayılı Yasanın 14. üncü maddesinin ikinci fıkrasında, devreden işverenin sorumluluğu bakımından bir süre öngörülmediğinden, 4857 sayılı Yasanın 6. ncı maddesinde sözü edilen devreden işveren için öngörülen iki yıllık süre sınırlaması, kıdem tazminatı bakımından söz konusu olmaz. O halde kıdem tazminatı işyeri devri öncesi ve sonrasında geçen sürenin tamamı için hesaplanmalı, ancak devreden işveren veya işverenler bakımından kendi dönemleri ve devir tarihindeki ücret ile sınırlı sorumluluk belirlenmelidir.
+Feshe bağlı diğer haklar olan ihbar tazminatı ve kullanılmayan izin ücretlerinden son işveren sorumlu olup, devreden işverenin bu işçilik alacaklarından herhangi bir sorumluluğu bulunmamaktadır.
+İşyerinin devredildiği tarihe kadar doğmuş bulunan ücret, fazla çalışma, hafta tatili çalışması, bayram ve genel tatil ücretlerinden 4857 sayılı Kanunun 6.ncı maddesi uyarınca devreden işveren ile devralan işveren müştereken müteselsilen sorumlu olup, devreden açısından bu süre devir tarihinden itibaren iki yıl süreyle sınırlıdır. Devir tarihinden sonraki çalışmalar sebebiyle doğan sözü edilen işçilik alacakları sebebiyle devreden işverenin sorumluluğunun olmadığı açıktır. Bu bakımdan devirden sonraya ait ücret, fazla çalışma, hafta tatili çalışması, bayram ve genel tatil ücreti gibi işçilik alacaklarından devralan işveren tek başına sorumlu olacaktır.
+Yargıtay ilke kararlarında işçilik alacaklarından işverenlerin sorumlulukları yukarda belirtildiği üzere kabul edilmektedir.
+Somut olayda davacı, 21/11/2012-14/01/2014 taraihleri arasında davalı ... nezdinde, 17/01/2014-08/10/2014 tarihleri arasında da davalılar ...-... Ortaklığı nezdinde çalışmıştır. Davalılar ...-..., davalı ... ile aralarında herhangi bir bağ bulunmadığını, işyeri devri ilişkisi olmadığını, işyeri adreslerinin dahi farklı olduğunu ileri sürmüşlerdir. Dosya kapsamında yer alan davalılar ...-... Ortaklığına ilişkin yoklama fişinde davalılar tarafından farklı olduğu belirtilen işyeri adresinin yalnızca emanet deposu olduğu, faaliyet konusunun eski işverenin faaliyet konusu ile aynı olduğu, dosya kapsamındaki tanık beyanları uyarınca da faaliyet gsöterilen işyerinin ve işin aynı olduğu anlaşılmakla davalılar arasında işyeri devri ilişkisi bulunduğu anlaşılmıştır. Bu sbeeple davalı ...'nun hüküm altına alınan işçilik alacaklarından sorumluluğunun yukarıdaki ilkeler dikkate alınarak belirlenmesi gerekirken, müşterek müteselsil sorumlu olduğu yönünde hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine,18.06.2018 tarihinde oybirliğiyle karar verildi.
