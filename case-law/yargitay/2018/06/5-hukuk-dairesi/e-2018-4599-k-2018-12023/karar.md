@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2018/4599 E. , 2018/12023 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı...Genel Müdürlüğü vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir.Arazi niteliğindeki ... mahallesi 119 ada 10 parsel ve 184 ada 5 parsel sayılı taşınmazlara gelir metoduna göre değer biçilmesinde ve pilon yeri bedeli ile irtifak hakkı karşılığının tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Davacı taraftan ıslah harcı ile birlikte peşin alınan 380,38-TL harç üzerinden kabul ve red oranına göre hesaplanan miktarların davalılardan alınarak davacıya verilmesine karar verildiği halde, 380,38-TL yerine sehven 411,20-TL üzerinden hesaplandığının belirtilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 9 numaralı bendinin üçüncü satırındaki (411,20) rakamının hüküm fıkrasından çıkartılmasına, yerine (380,38) rakamının yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 18/06/2018 gününde oybirliğiyle karar verildi.
