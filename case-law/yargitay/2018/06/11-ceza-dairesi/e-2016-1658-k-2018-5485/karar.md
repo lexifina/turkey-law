@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/1658 E. , 2018/5485 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+1- Daha önce hakkında hükmün açıklanmasının geri bırakılması kararı verilen ve denetim süresi içinde kasten yeni bir suç işleyen ve duruşmalara gelmeyen sanık hakkındaki hüküm açıklanmış ise de; sanığın savunmasında bildirdiği son adresine, ihbar yazısının örneği de eklenerek, dosyanın yeniden ele alındığı ve duruşmaya gelmediği takdirde açıklanması geri bırakılan hükmün açıklanacağı uyarısı da yazılarak duruşma tarihi ve saatiyle birlikte usulüne uygun olarak tebligat yapılmadan hükmün açıklanması suretiyle sanığın savunma hakkının kısıtlanması,
+2-Belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu olan Senar Buzoba adına düzenlenmiş sahte nüfus cüzdanı aslının emanetten getirtilerek incelenmek suretiyle, özelliklerinin duruşma tutanağına yazılması ve denetime olanak verecek şekilde dosya içine konularak, ‘‘Nüfus Hizmetleri Kanununun uygulanmasına ilişkin Yönetmelik’in 130. maddesinin 2. fıkrasında yer alan ‘‘Soğuk damga fotoğrafın üzerine gelecek ve fotoğrafın görüntüsünü bozmayacak şekilde ve nüfus cüzdanının plastikle kaplanması işleminden sonra ay-yıldıza doğru uygulanır.’’ hükmüne uygun şekilde fotoğraf üzerindeki soğuk damga izinin belge üzerine taşıp taşmadığının belirlenmesi, tüm deliller birlikte tartışılarak sanığın hukuki durumu ile suçun niteliğinin tayini gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 18.06.2018 tarihinde oybirliğiyle karar verildi.
