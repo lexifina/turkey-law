@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2017/22074 E. , 2018/7037 K.
+
+"İçtihat Metni"
+Mala zarar verme suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu’nun 151/1, 62/1-2 ve 52/2. maddeleri gereğince 2.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair KARAMÜRSEL Asliye Ceza Mahkemesinin 31.03.2017 tarihli ve 2016/439 esas, 2017/251 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, 02.12.2016 tarihli ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı Ceza Muhakemesi Kanunu'nun 253. maddesinin 3. fıkrasında yapılan değişiklik sonucunda uzlaştırma kapsamında bulunmayan mala zarar verme suçunun uzlaştırma kapsamına alındığı cihetle, 5271 sayılı Kanun'un 254. maddesine göre dosyanın anılan suç yönünden öncelikle uzlaştırma bürosuna gönderilmesi ve sonucuna göre bir karar verilmesi gerektiği gözetilmeksizin, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 16.10.2017 gün ve 9017 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 27.10.2017 gün ve KYB/2017-59773 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK.nun 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, hükümlünün eylemine uyan 5237 sayılı TCK.nun 151/1 maddesinde düzenlenen suçun uzlaştırma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre hükümlünün hukuki durumunun değerlendirilmesinde zorunluluk bulunması gerektiği gözetilmeden yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden Karamürsel Asliye Ceza Mahkemesi'nin 31.03.2017 tarih, 2016/439 esas ve 2017/251 karar sayılı kararının CMK.nun 309. maddesi uyarınca BOZULMASINA,
+müteakip işlemlerin mahkemesince yerine getirilmesine, dosyanın Adalet Bakanlığı'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 18.06.2018 gününde oybirliğiyle karar verildi.
