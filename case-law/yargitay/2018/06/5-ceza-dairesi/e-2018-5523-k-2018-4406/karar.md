@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5523 E. , 2018/4406 K.
+
+"İçtihat Metni"Özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Antalya 1. Ağır Ceza Mahkemesiyle İstanbul 18. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 18. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 1. Ağır Ceza Mahkemesinin 16/04/2018 gün ve 2018/186 E. 2018/211 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/06/2018 tarihinde oybirliğiyle karar verildi.
