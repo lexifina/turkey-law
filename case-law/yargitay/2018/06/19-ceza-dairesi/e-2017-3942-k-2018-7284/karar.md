@@ -1,0 +1,10 @@
+19. Ceza Dairesi 2017/3942 E. , 2018/7284 K.
+
+"İçtihat Metni"
+
+Otoyol veya köprülerden geçiş ücreti ödemeden geçmek eyleminden dolayı ... hakkında 6001 sayılı Karayolları Genel Müdürlüğünün Teşkilat ve Görevleri Hakkında Kanun’un 30/1. maddesi uyarınca Otoyol Yatırım ve İşletme A.Ş. tarafından uygulanan 976,25 Türk lirası geçiş ücreti ve ceza tutarı uygulanmasına dair 21/08/2016 tarihli ve 352128160820230700 sayılı; 107,25 Türk lirası geçiş ücreti ve ceza tutarı uygulanmasına dair aynı tarihli ve 350525160820232901 sayılı ihlalli geçiş ihbarnamelerine karşı yapılan başvurunun kabulüyle iptallerine dair ... 6. Sulh Ceza Mahkemesinin 29/11/2016 tarihli ve 2016/4658 değişik iş sayılı kararı aleyhine Adalet Bakanlığının 13/06/2017 gün ve 3347 sayılı kanun yararına bozma istemini içeren yazısı ekinde bulunan dava dosyası Yargıtay Cumhuriyet Başsavcılığının 04/07/2017 gün ve KYB-2017-38342 sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, kabahatli hakkında idari para cezasının yanı sıra geçiş ücreti de tahakkuk ettirildiği, ... 6. Sulh Ceza Hakimliğince kabahatlinin ödemesi gereken otoyol geçiş ücretilerinin mahsup edilmesinden sonra kalan miktara ilişkin olarak idari para cezasının iptal edilmesi gerekirken, mahkemesince yetkisi olmadığı halde, hem idari para cezasının hem de geçiş ücretinin tamamın iptal edilerek yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla;
+Gereği görüşülüp düşünüldü;
+Kabahatliye ait otomobilin plakalarının çalınarak başka bir araca takılmak suretiyle ihlalli geçişler yapıldığının kabahatliye ait müşteki ifade tutanağı ve ihlalli geçişlere ait kamera görüntüleri ile sabit olduğundan, kabahati oluşturan eylemin faili olmayan kabahatli hakkında ihlalli geçiş cezası uygulanamayacağı gibi kabahatliden otoyol geçiş ücreti de talep edilemeyeceği anlaşılmakla;
+Yargıtay Cumhuriyet Başsavcılığının yerinde görülmeyen kanun yararına bozma isteğinin REDDİNE, 18/06/2018 tarihinde oybirliğiyle karar verildi.
