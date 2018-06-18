@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/2019 E. , 2018/2528 K.
+
+"İçtihat Metni"
+Davacı .... .... Emlak San. Tic. Ltd. Şti. ile davalı ... İnş. San. Tic. Ltd. Şti., Fer'i müdahil ..., birleşen 2013/802 Esas sayılı davada davacılar 1-... San. Tic. Ltd. Şti. 2-... ile davalı .... .... Emlak San. Tic. Ltd. Şti., birleşen 2013/803 Esas sayılı davada davacılar 1-... San. Tic. Ltd. Şti. 2-... ile davalı .... .... Emlak San. Tic. Ltd. Şti., birleşen 2014/37 Esas sayılı davada davacı-karşı davalı ... İnş. San. Tic. Ltd. Şti. ile davalı-karşı davacı .... .... Emlak San. Tic. Ltd. Şti. arasındaki davadan dolayı ... 6. Asliye Ticaret Mahkemesince verilen 23.12.2015 gün ve 2014/1438-2015/844 sayılı hükmü bozan Dairemizin 26.12.2017 gün ve 2017/1130-2017/4552 sayılı ilâmı aleyhinde fer'i müdahil ile davalı birleşen dosya davacıları ... San. Tic. Ltd. Şti. ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında fer'i müdahil ile davalı birleşen dosyalar davacılarının HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezasının karar düzeltme isteyen fer'i müdahile, 315,00 TL para cezasının davalı birleşen dosyalar davacıları ... ve ... San. Tic. Ltd. Şti.'ye yükletilmesine, fazla alınan karar düzeltme peşin harcının karar düzeltme isteyen fer'i müdahil ile davalı birleşen dosyalar davacılarına geri verilmesine 18.06.2018 gününde oybirliğiyle karar verildi.
