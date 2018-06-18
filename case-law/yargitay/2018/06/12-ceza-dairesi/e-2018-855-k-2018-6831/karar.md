@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2018/855 E. , 2018/6831 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 62/1, 50/1, 52/2-4 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın 4.25 promil alkollü olduğu halde sevk ve idaresindeki araç ile maddi hasarlı trafik kazasına karıştığı somut olayda, kastının yoğunluğu ve meydana gelen tehlikenin ağırlığı gözetilerek, alt sınırdan yeterince uzaklaşılmadan eksik ceza tayin edilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın hakkında verilen kararın lehine bozulması talebine ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilirken uygulanan kanun maddesinin TCK’nın 50/1-a maddesi yerine TCK’nın 50/1. maddesi gösterilmesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+2-Hükmedilen, adli para cezasının taksitlendirilmesi sırasında, 5237 sayılı TCK'nın 52/4. maddesi gereğince, ödenmeyen adli para cezalarının hapse çevrileceğinin belirtilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden,hükmün 3. paragrafındaki “ TCK’nın 50/1” ibaresinin çıkartılarak “ TCK’nın 50/1-a” ibaresinin eklenmesi ve hükmün 5. paragrafındaki “tamamının tahsil edileceği” ibaresinden sonra “ ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.06.2018 tarihinde oybirliğiyle karar verildi.
