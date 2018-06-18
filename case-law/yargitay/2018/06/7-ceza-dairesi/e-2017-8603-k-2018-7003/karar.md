@@ -1,0 +1,20 @@
+7. Ceza Dairesi 2017/8603 E. , 2018/7003 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Sanık hakkında takdiri indirim uygulanırken uygulama maddesi olarak TCK.nun 62/1. maddesi yerine 62/2. maddesinin gösterilmesi suretiyle CMUK.nun 232/6. maddesine muhalefet edilmesi,
+2- Sanık hakkında hükmolunan adli para cezasının taksitle tahsiline karar verilirken 5237 sayılı TCK.nun 52/4, 5275 sayılı Yasanın 109. ve bu maddeye dayanılarak çıkarılan Ceza Güvenlik Tedbirlerinin İnfazı Hakkındaki Tüzüğün 51. maddelerine aykırı olarak infaz yetkisini kısıtlar şekilde ''5237sy ... 52/4. uyarınca Cumhuriyet Başsavcılığınca yapılacak ödeme emrinin tebliğinden itibaren'' ibaresinin yazılması,
+3- Hapis cezasına mahkum olan sanıklar hakkında 5237 sayılı TCK.nun 53/1. maddesinin e bendinde yer alan hak yoksunluklarının uygulanmasına karar verilmesinden sonra, takip eden bentte hapis cezası ertelenmediği halde e bendi yönünden erteli hapis cezası gibi hüküm tesisi,
+24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4- Sanık ... hakkında adli sicil kaydında gözüken en ağır ceza olan Aksaray Ağır Ceza Mahkemesi'nin 2006/125 Esas, 2006/404 Karar sayılı ilamı ile uyuşturucu veya uyarıcı madde imal ve ticareti suçundan hükmolunan 8 yıl 4 ... hapis cezasına ilişkin hükümlülüğün tekerrüre esas alınması gerekirken, daha ... cezayı içeren Kilis 1. Asliye Ceza Mahkemesinin 2006/1007 Esas, 2007/137 Karar sayılı ilamı gözetilerek tekerrür hükümlerinin uygulanması,
+5- Sanık ... hakkında Adana 2. Asliye Ceza Mahkemesi'nin 2006/161 Esas sayılı dosyasının tekerrüre esas alınması gerekirken Esas numarasının 2006/1061 şeklinde yazılması,
+Yasaya aykırı, sanık ... müdafiinin ve sanıklar ... ile ...'nın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/l. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca,
+Sanıklar için kurulan hükümlerde ayrı ayrı;
+1-Hükmün takdiri indirim uygulandığı bendinden "62/2" ibaresinin çıkartılarak yerine "62/1" ibaresinin eklenmesi,
+2-Hükmün adli para cezasının taksitlendirilmesine ilişkin bendinden ''C.Başsavcılığınca yapılacak ödeme emrinin tebliğinden itibaren'' ifadesinin çıkartılması,
+3-Hükümden TCK.nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK.nun 53/1...3. madde ve fıkralarının tatbikine,” ifadesinin eklenmesi,
+4-Hükmün sanık ... hakkında hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesi ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına ilişkin olan kısmının çıkartılarak, yerine "Sanığın Adana 1. Ağır Ceza Mahkemesi'nin 2002/491-131 esas ve karar sayılı ilamı ile tekerrüre esas mahkumiyeti bulunduğundan, sanığın hapis cezasının TCK.nun 58/6-7. maddeleri gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirine tabi tutulmasına, ancak aleyhe değiştirme ilkesi gözetilerek 5275 sayılı Yasanın 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverilme süresine eklenecek miktarın Adana 1. Asliye Ceza Mahkemesi'nin 2011/329 E., 2011/791 K. sayılı ilamı esas alınarak belirlenmesine" ifadelerinin eklenmesi,
+5-Hüküm fıkrasının 7. bendinde yer alan "2006/1061" ibaresi çıkarılarak yerine "2006/161" ibaresinin eklenmesi ve sair kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 18.06.2018 tarihinde oybirliğiyle karar verildi.
