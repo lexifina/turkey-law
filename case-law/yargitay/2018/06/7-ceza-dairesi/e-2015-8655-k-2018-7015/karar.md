@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/8655 E. , 2018/7015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1)Hükmün gerekçe bölümünde suç tarihinde yürürlükte bulunmayan 5607 sayılı Yasa ile suç tarihinden sonra 6455 sayılı Yasa ile değişiklik yapılan 5607 sayılı Yasanın 3/10. maddesi tartışıldıktan sonra, hüküm fıkrasında 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/11. fıkrasında hüküm tesis edildiğinin belirtilmesi suretiyle çelişki yaratılması;
+2)Ele geçen eşyanın niteliğine ve suç tarihine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasanın 8/4. maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin TCK.nun "zaman bakımından uygulama" başlıklı 7. maddesi nazara alınarak, 11.04.2013 tarihinde yürürlüğe giren ve olay tarihinde yürürlükte olmayan, lehe hüküm içermeyen ve uygulama yeri olmayan 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 6455 sayılı Kanun ile değişik 3/11. maddesi göre hüküm kurulması,
+3)Mahkemece teşdit ve temel cezanın belirlenmesindeki gerekçede, TCK.nun 61. maddesindeki bir kısım ifadeler yazılmış olmakla beraber, somut olayla ilişkilendirilebilecek hususiyetin bulunmadığı, özellikle kaçak eşyanın miktarı itibarıyla suç konusunun önem ve değerine göre, cezaların şahsiliği ve uygulamada birliğin sağlanması bakımından, benzer olaylarla mukayese edildiğinde, daha çok miktarda sigara kaçakçılığı yapanlarla daha ... miktarda kaçakçılık yapanlar arasında hakkaniyete uygun, adil bir ceza tayin edebilmek bakımından, 48 karton sigara kaçakçılığı yapan sanığın cezasının teşdiden verilerek dosya içeriğine uygun düşmeyen ve yasal olmayan gerekçeyle asgari hadden uzaklaşılarak fazla miktarda ceza tayini,
+4) 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürülükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 18.06.2018 günü oybirliğiyle karar verildi.
