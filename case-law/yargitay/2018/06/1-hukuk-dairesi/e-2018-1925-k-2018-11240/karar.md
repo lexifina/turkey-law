@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2018/1925 E. , 2018/11240 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU KAYDINDA DÜZELTİM
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakanları ...’nın maliki olduğu ..., ..., ... ve ... parsel sayılı taşınmazların tapu kayıtlarında baba adının yanlışlıkla ... olarak yazıldığını ileri sürerek tapu kayıtlarında baba adının nüfus kaydına uygun “...” olarak düzeltilmesini istemiştir.
+Davalı , iddianın ispatı gerektiğini belirterek davanın reddini savunmuştur.
+Mahkemece, kesin hüküm nedeni ile davanın reddine ilişkin verilen karar Dairece; “...Somut olaya gelince, ... 2. Asliye Hukuk Mahkemesinin 1985/360 Esas ve 1985/304 karar sayılı ilamında; ... köyü ..., ..., ... ve ... sayılı parsel sayılı taşınmazların maliki ...'nın adının düzeltilmesi talebiyle açılan davada taşınmazların maliki ... ismine ... ilave edilerek “...; ... oğlu” olarak düzeltilmesine ilişkin kararın kesin hüküm oluşturduğundan bahisle eldeki davanın reddine karar verilmiş ise de; eldeki davada tapu kayıtlarında “Ethem” olarak geçen baba adının “... efendi” olarak düzletilmesinin talep edildiği anlaşılmakla kesin hükmün varlığından söz edilemez.Hâl böyle olunca, davanın esasının incelenmesi, yukarıda değinilen ilkeler çerçevesinde araştırma yapılıp hasıl olacak sonuca göre karar verilmesi gerekirken yazılı gerekçelerle davanın reddine karar verilmiş olması doğru değildir...” gerekçesiyle bozulmuş, mahkemece bozma ilâmına uyularak yapılan yargılama sonunda davanın kabulüne karar verilmiştir.
+Karar, davalı vekilince süresinde temyiz edilmiş olunmakla Tetkik Hâkimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-K A R A R-
+Dava, tapu kayıtlarında düzeltim istemine ilişkin olup,dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle dava konusu taşınmazların tapu kayıt maliki ...’nın baba adının“... Efendi” olduğu belirlenerek, tapu kayıtlarının nüfus kayıtlarına uygun şekilde düzeltilmesine karar verilmiş olmasında kural olarak bir isabetsizlik yoktur.
+Ancak, davacıların mirasbırakanının baba adının ... Efendi olmasına rağmen ... Efendi olarak yazılması doğru değil ise de, anılan bu hususlar yargılamanın yeniden yapılmasını gerektirmediğinden hükmün 1.,2.,3. ve 4. bendinde yer alan " ... Efendi" adının " ... Efendi” olarak, düzeltilmesine davalının bu yöne ilişkin temyiz itirazlarının kabulü ile 6100 sayılı HMK'nin geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 438/7. maddesi uyarınca hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, 18.06.2018 tarihinde oybirliğiyle karar verildi.
