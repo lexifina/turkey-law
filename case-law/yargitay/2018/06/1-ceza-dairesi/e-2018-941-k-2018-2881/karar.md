@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2018/941 E. , 2018/2881 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Çocuğu veya beden veya ruh bakımından kendini savunamayacak kişiyi öldürme
+HÜKÜM : TCK'nun 81/1, 82/1-e, 53/1, 63. maddeleri uyarınca ağırlaştırılmış müebbet hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in, çocuk maktul ...'ı nitelikli kasten öldürme, suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin edilmiş, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bozma nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin, ceza miktarına, kararın usul ve yasaya aykırı olduğuna, vesaireye yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+1-TCK 32 maddesi kapsamında suç tarihinde “işlediği fiilin hukuki anlam ve sonuçlarını algılama yeteneğinin bulunup bulunmadığı veya bu fiille ilgili olarak davranışlarını yönlendirme yeteneğinin önemli derecede azalmış olup olmadığına” dair, önceye ait raporlar ve adli tahkikat dosyası ile birlikte sanığın Adli Tıp Kurumu Başkanlığı Gözlem İhtisas ve 4. İhtisas Kuruluna gönderilerek gerekli raporların alınması, alınan raporlar arasında çelişki bulunması halinde, bu kez Adli Tıp Kurumu Genel Kurulundan rapor alınarak sonuca göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden, Hınıs Sulh Ceza Mahkemesinin 20/08/2015 tarih ve 2015/348 değişik iş sayılı, sanığın CMK’nun 74/1 maddesi uyarınca gözlem altına alınmasına ilişkin kararına karşın, hiç müşahadeye tabi tutulmadan,...Ruh ve Sinir Hastalıkları Hastanesi tarafından düzenlenen yetersiz raporla yetinilerek, eksik inceleme sonucu hüküm kurulması, 2-24.11.2015 tarihli Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri doğrultusunda sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı olup, bozmayı gerektirdiğinden, sanık müdafiinin temyiz itirazları yerinde görülmekle, hükmün, 1412 sayılı CMUK'nun 321. maddesi uyarınca, tebliğnameye uygun olarak BOZULMASINA, 19/06/2018 gününde oybirliği ile karar verildi.
