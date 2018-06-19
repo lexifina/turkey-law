@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2017/18590 E. , 2018/7127 K.
+
+"İçtihat Metni"
+Hakaret, görevi yaptırmamak için direnme ve nitelikli mala zarar verme suçlarından sanık ... hakkında 26.02.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 125/3-a-son delaletiyle 125/1, 265/1, 152/1-a-son maddeleri ve fıkraları uyarınca mahkumiyetine dair; SAKARYA 3. Asliye Ceza Mahkemesinin 13.11.2012 gün ve 2012/749 esas, 2012/831 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+I- Sanık hakkında görevi yaptırmamak için direnme ve mala zarar verme suçlarından kurulan hükümlere yönelik yapılan temyiz incelemesinde;
+Deneme süresi içinde kasten yeni bir suç işleyen sanık hakkında CMK.nun 231/11. maddesine aykırı olarak tayin edilen hapis cezalarının ertelenmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, mahkumiyetlere yeter delil bulunmadığına, kendi beyanlarına itibar edilmediğine, mala zarar verme suçu açısından suç kastının bulunmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA,
+II- Sanık hakkında hakaret suçundan kurulan hükme yönelik yapılan temyiz incelemesinde ise;
+5271 sayılı Ceza Muhakemesi Kanunu’nun 231/11. maddesinde denetim süresi içinde kasten yeni bir suç işlenmesi halinde hükmün aynen açıklanması gerektiği cihetle; mahkemece açıklanması geri bırakılan adli para cezasına ilişkin hükmün aynen açıklanması gerekirken, yazılı şekilde hüküm kurulmak suretiyle CMK.nun 231/11. madde ve fıkrasına aykırılık yapılması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 19.06.2018 gününde oybirliğiyle karar verildi.
