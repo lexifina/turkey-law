@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2018/2820 E. , 2018/12174 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaza yönelik müdahalenin meni, eski hale getirme ve zararın tazmini davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacılar vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaza yönelik müdahalenin meni, eski hale getirme ve zararın tazmini istemine ilişkindir.Mahkemece davanın kısmen kabulüne, müdahalenin men'i ve eski hale getirilmesi ile eski hale getirme bedelinin kabulüne karar verilmiş; hüküm, davacılar vekilince edilmiştir.Taşınmazın ...çalışmayından kaynaklı toprak kayması sureti ile el atılan bölümünün eski hale getirilmesine karar verilmesi ile yetinilmesi gerekirken, eski hale getirilmediği takdirde bedelinin kararın infazı sırasında belirleneceği gözetilmeksizin infazda tereddüt yaratacak şekilde eski hale getirme bedelinin tahsiline dair hüküm kurulması, Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 2 nolu bendinin (Eski hale getirme bedeli olan 5.439,00 TL nin dava tarihinden işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara tapu kaydındaki hisseleri oranında verilmesine, fazlaya ilişkin talebin reddine,) cümlesinin çıkartılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 19/06/2018 gününde oybirliğiyle karar verildi.
