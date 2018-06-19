@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2016/10968 E. , 2018/6917 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın olay günü kardeşi de olduğu halde kendilerine ait kamyonet tipi araçla geceleyin şehir içinde seyrettikleri sırada aracın mazotu bitmesi sebebiyle arızalandığı, öncesinden oto tamirciliği yaptığını bildikleri yakınları olan mağdur ...'i arayıp olay yerine çağırdıkları, sanığın mazot filtresinin hava yapması nedeniyle aracın ön kısmından altına girerek filtreyi çıkarıp temizlediği, elindeki mazot bidonu ile araca yakıt takviyesi yaptığı tekrar filtreyi yerine takmak isterken havanın karanlık olması dolayısıyla filtreyi takacağı yeri görebilmek için çakmağını ateşlediği sırada yüzünün alev aldığı, can havliyle elindeki mazot bidonunu fırlattığı, bidonun kardeşi olan İmam'a isabet ederek yandığı, tedavi gördüğü hastanede yanık sebebiyle üç gün sonra hayatını kaybettiği, mağdur ...'in kolundan hafif şekilde yandığı, sanığın da ağır şekilde yaralandığı olayda, olayın oluş biçimi göz önüne alındığında, sanığın yüzünün yanması sebebiyle içinde bulunduğu tehlikeli durumu savuşturmak için can havliyle elindeki bidonu fırlattığı sırada bidonun kardeşine isabet ederek yanmasında sanıktan dikkat ve özen yükümlülüğüne uygun davranmasının beklenemeyeceği nazara alındığında, sanığa kusur izafe edilemeyeceği, dolayısıyla sanığın atılı suçtan beraatine karar verilmesi gerektiği gözetilmeden, yazılı şekilde mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 19/06/2018 tarihinde oybirliğiyle karar verildi.
