@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2018/2295 E. , 2018/12172 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan yol olarak terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekili ile davalı ... yönünden verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın tapudan yol olarak terkini istemine ilişkindir.
+Mahkemece uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak davanın kabulüne karar verilmiş; hüküm, davacı idare vekili ile davalı ... yönünden temyiz edilmiştir.Taraf vekillerinin aşağıdaki bentlerin kapsamı dışında kalan sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;1)Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasa ile eklenen hüküm uyarınca, davanın dört ay içinde sonuçlandırılamaması nedeniyle kamulaştırma bedeli olarak tespit edilen miktara faiz uygulanması sırasında faiz başlangıç tarihinin, tespit edilen bedel bozma öncesi tespit edilen bedelden az olduğundan dava tarihinden 4 ay sonrasından ilk karar tarihine kadar faiz uygulanması gerekirken faiz sonunun yanlış gösterilmesi,
+2) İdarece fazla yatırılan bedelin davalı tarafından bankadan çekilmesine kadar varsa işlemiş mevduat faizi ile davacı idareye iadesine karar verilmemiş olması,Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a)3 nolu bendinde yer alan (27/09/2016) tarihinin çıkartılmasına, yerine (ilk karar tarihi olan 13/05/2014 ) ibaresinin eklenmesine,
+b)3nolu bendinin sonuna (fazla yatırılan 9.101.48-TL'nin davalılar tarafından bankadan çekilmesine kadar varsa işlemiş mevduat faizi ile birlikte davalılardan tahsili ve davacı idareye iadesine ,) ibaresinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, davalıdan aşağıda yazılı onama harcının alınmasına, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine, ve temyize başvurma harcının Hazineye irad kaydedilmesine,19/06/2018 gününde oybirliğiyle karar verildi.
