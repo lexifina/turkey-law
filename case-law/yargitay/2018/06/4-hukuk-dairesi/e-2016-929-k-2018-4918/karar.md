@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/929 E. , 2018/4918 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... Gazete Dergi Basım A.Ş. (...Gazetesi) ve ... Televizyon Prodüksiyon A.Ş (ATV Televizyonu) vekilleri Avukat ... tarafından, davalı ... Tic. Ltd. Şti. aleyhine 07/02/2014 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırıdan kaynaklanan tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 07/05/2015 günlü kararın Yargıtay’da duruşmalı olarak incelenmesi davacılar vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 19/06/2018 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacılar vekili Avukat...geldi, karşı taraftan davalı şirket adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davalı ... Ticaret Limited Şirketi'nin kapatılan kurumlardan olup olmadığının tespiti için kayıtlı olduğu ticaret sicil müdürlüğünden en son kaydı sorulup dosya içerisine alındıktan sonra Dairemize gönderilmek üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 19/06/2018 gününde oybirliğiyle karar verildi.
