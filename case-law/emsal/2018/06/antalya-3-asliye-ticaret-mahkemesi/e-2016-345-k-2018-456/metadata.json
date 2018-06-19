@@ -1,0 +1,14 @@
+{
+  "court": "Antalya 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Antalya 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2016/345",
+  "karar_no": "2018/456",
+  "decision_date": "2018-06-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=682211200",
+  "source_id": "682211200",
+  "source_sha256": "be2a22b75ee1b2ed1ec3a5c768c9819e9c4c9592c2346a58d857aefea534ea00",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:682211200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
