@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/21386 E. , 2018/7113 K.
+
+"İçtihat Metni"
+Genel güvenliği tehlikeye sokacak şekilde kasten yangın çıkarma suçundan sanık ... hakkında 06.06.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine TCK.nun 170/1-a. madde ve fıkrası uyarınca mahkumiyetine dair; İZMİR 1. Asliye Ceza Mahkemesinin 24.04.2017 gün ve 2017/131 esas, 2017/250 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine,incelenen dosya kapsamına göre sanığın, yerinde görülmeyen temyiz itirazlarının reddine, ancak:
+Bozmadan önce verilen 03.11.2010 tarihli kararda sanık hakkında TCK 170/1-a, 62, 52/2 madde ve fıkrası uyarınca 3600 TL adli para cezasına hükmedildiği ve bu kararın aleyhe temyiz edilmediği gözetilmeden CMUK.nun 326/son maddesinde yer alan kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı ise de yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken, 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan hüküm fıkrasında sonuç cezanın belirlendiği bölümden sonra, ''CMUK.nun 326. maddesi uyarınca kazanılmış hak nedeniyle cezasının 3600 TL adli para cezası üzerinden infazına'' ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 19.06.2018 gününde oybirliğiyle karar verildi.
