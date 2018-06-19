@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2018/776 E. , 2018/3992 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 28.11.2017 gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen ..., ..., ..., ..., ... ve ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirilip, süresinde yapılan inceleme sonucu verilen geri çevirme kararı ile istenilen belgeler de getirtilip dosyasına konulduktan sonra yeniden inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucunda ... Köyü çalışma alanında bulunan 159 ada 10 parsel sayılı 7.061,32 metrekare yüzölçümündeki taşınmaz ham toprak niteliğiyle davalı Hazine adına tespit, 27.03.2006 tarihinde hükmen davalı ... adına tescil edilmiştir. Davacı ... miras yoluyla gelen hakka, satın almaya, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın bir bölümünün tapu kaydının iptali ile murisi adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 1.949,58 metrekare yüzölçümündeki bölümünün tapu kaydının iptali ile davacı adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 19.06.2018 gününde oybirliği ile karar verildi.
