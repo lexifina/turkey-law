@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 8. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 8. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/398",
+  "karar_no": "2018/582",
+  "decision_date": "2018-06-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=415675300",
+  "source_id": "415675300",
+  "source_sha256": "71b1e25d84359eb202546e97a3ba7d30ef353acb7c5ac05259eeb7dfc2dfd14c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:415675300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
