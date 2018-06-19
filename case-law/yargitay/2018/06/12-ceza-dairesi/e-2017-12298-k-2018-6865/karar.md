@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/12298 E. , 2018/6865 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62, 53/1. maddeleri gereğince 5 ay hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Gaziantep 6.Sulh Ceza Mahkemesinin 16.05.2014 tarih, 2014/196 esas, 2014/424 karar sayılı kararının 16.06.2014 tarihinde kesinleşmesini müteakip sanığın, deneme süresi içerisinde 27/12/2014 tarihinde işlediği trafik güvenliğini tehlikeye sokma suçu nedeniyle, Gaziantep 9. Asliye Ceza Mahkemesinin 26/03/2015 tarihli ve 2015/94 E.- 2015/201 K. sayılı kararı ile 2.000 TL adli para cezasına ilişkin mahkumiyetin 06.04.2015 tarihinde kesinleşmesi üzerine denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, 16.05.2014 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Gaziantep 26. Asliye Ceza Mahkemesi'nin 11.05.2015 tarih, 2015/277 – 2015/262 sayılı kararını kapsayan dosya incelendi;
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararı da gözetilmek suretiyle infaz aşamasında nazara alınabileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 19.06.2018 tarihinde oybirliğiyle karar verildi.
