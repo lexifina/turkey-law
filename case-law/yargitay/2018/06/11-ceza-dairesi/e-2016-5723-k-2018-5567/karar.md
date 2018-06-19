@@ -1,0 +1,18 @@
+11. Ceza Dairesi 2016/5723 E. , 2018/5567 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında 2005 takvim yılında sahte fatura kullanma suçundan verilen mahkumiyet hükmüne yönelik sanık müdafinin temyiz itirazlarının incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "2005 takvim yılında sahte fatura kullanmak" suçunun yasada gerektirdiği cezasının üst sınırı itibariyle tabi olduğu, suçun işlendiği 26.01.2006 tarihinde yürürlükte bulunan 5237 sayılı TCK’nın 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nın 66/1-e, 67/4 ve 5271 sayılı CMK’nın 223/8. maddeleri uyarınca DÜŞMESİNE,
+2-Sanık hakkında 2006, 2007 ve 2008 takvim yıllarında sahte fatura kullanmak suçlarından verilen mahkumiyet hükümlerine yönelik sanık müdafinin temyiz itirazlarının incelenmesinde;
+Sanığın suçlara konu olan faturaların gerçek bir ticari ilişkiye dayandığını savunması karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a)Suçlara konu olan faturaları düzenleyen mükellefler Taş-er Granit Mermer ... Ltd. Şti, Bulutoğlu İnşaat ... Ltd. Şti, Negtaş ... Ltd. Şti, Mavpet ... Ltd. Şti hakkında düzenlenmiş vergi inceleme raporlarının ilgili vergi dairesinden getirtilmesi,
+b)Aynı mükellefler ile Doğukan Petrol .. Ltd. Şti. hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+c)Faturaları düzenleyen şirket yetkilileri veya kişilerin, CMK'nın 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kime verdiklerinin, sanığı tanıyıp tanımadıklarının ve faturaların verilmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+d)Faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+aa)Faturayı düzenleyen şirketlere ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin; sanığın yetkilisi olduğu Toksöz.. Ltd. Şti.’ye ait yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilmesi,
+bb) Daha sonra, faturaları düzenleyen şirketler ile kullanan Toksöz.. Ltd. Şti.’nin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA, 19.06.2018 tarihinde oybirliğiyle karar verildi.
