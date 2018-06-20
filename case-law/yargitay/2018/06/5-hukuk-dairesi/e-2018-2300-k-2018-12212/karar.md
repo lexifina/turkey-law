@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2018/2300 E. , 2018/12212 K.
+
+"İçtihat Metni"MAHKEMESİ:2. Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile davalı ... vd. vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare ile davalı ... vd. vekillerince temyiz edilmiştir.Davacı idare vekilinin tüm, bir kısım davalı vekilinin ise aşağıdaki bentlerin kapsamı dışında kalan sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;
+1-) Bozmadan sonra tespit edilen kamulaştırma bedeli, ilk karar ile hüküm altına alınan bedelden düşük olduğundan, tespit edilen bedele ilk karar tarihine kadar faiz işletilmesi gerektiğinin düşünülmemesi,
+2-) Davacı idare tarafından fazla yatırılan bedelin davalılar tarafından bankadan çekilmesine kadar varsa işlemiş mevduat faizi ile birlikte davalılardan alınarak davacı idareye iadesine, bankadan çekilmemiş ise davacı idareye iadesine ilişkin hüküm kurulması gerekirken, yasal faizi ile birlikte iadesine karar verilmesi,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a-) Gerekçeli kararın hüküm fıkrasının (1) numaralı bendinde yer alan (TESPİTİNE) kelimesinden sonra (fazla) kelimesinden önce gelmek üzere, (tespit edilen bedele 10/10/2015 tarihinden ilk karar tarihi olan 11/04/2016 tarihine kadar yasal faiz yürütülmesine,) cümlesinin yazılmasına,
+b-) Gerekçeli kararın hüküm fıkrasının (1) numaralı bendinde yer alan (bankadan çekilmesine kadar işleyecek yasal faizi ile birlikte davalılardan alınarak davacı kuruma verilmesine) ibaresinin hükümden çıkartılmasına, yerine (bankadan çekilmiş ise bankadan çekilmesine kadar varsa işlemiş mevduat faizi ile birlikte davalıların hisseleri nispetinde alınarak davacı idareye verilmesine; bankadan çekilmemiş ise davacı idareye iadesine,) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davalı ... vd. peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 20/06/2018 gününde oybirliğiyle karar verildi.
