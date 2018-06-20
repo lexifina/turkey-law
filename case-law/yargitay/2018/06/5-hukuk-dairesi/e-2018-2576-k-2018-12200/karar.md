@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2018/2576 E. , 2018/12200 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Asıl ve birleştirilen davalar, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece asıl dava ile 318 ada 6 ve 20 parsel sayılı taşınmazlara yönelik birleştirilen davaların kısmen kabulüne; 318 ada 2, 3, 8 ve 21 parsel sayılı taşınmazlara yönelik birleştirilen davaların konusu kalmadığından karar verilmesine yer olmadığına karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.Mahallinde yapılan keşif sonucu ... Köyü 733 parsel ile 318 ada 6 ve 20 parsel sayılı taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 20/06/2018 gününde oybirliğiyle karar verildi.
