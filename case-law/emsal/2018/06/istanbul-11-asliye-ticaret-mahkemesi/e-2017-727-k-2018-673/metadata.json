@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 11. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 11. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/727",
+  "karar_no": "2018/673",
+  "decision_date": "2018-06-20",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=416046300",
+  "source_id": "416046300",
+  "source_sha256": "353c7b2ab65d418cfac8c092872f9e6ce7003e4d0e6bac7b2aba7784864b81ac",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:416046300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
