@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/2991 E. , 2018/4064 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+DAVA TÜRÜ : KADASTRO
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Çekişmeli 167 ada 10 parsel sayılı taşınmazın, kadastro tespitinin yapıldığı tarihte davalı olarak yer aldığı iddia edilen ... Asliye Hukuk Mahkemesi’nin 1986/78 Esas, 1996/123 Karar sayılı dava dosyasının temini için dosyanın Mahkemesine geri çevrilmesi üzerine; söz konusu dosyanın, ... Kadastro Mahkemesi’nin 2006/151 Esas sayılı dava dosyası içerisinde olduğu bildirilmiş, bu kez ... Kadastro Mahkemesi’nin 2006/151 Esas sayılı dava dosyasının getirtilmesi için yapılan geri çevirme işlemi ile getirtilen ... Kadastro Mahkemesi’nin 2006/151 Esas sayılı dava dosyasının incelenmesi neticesinde, ... Asliye Hukuk Mahkemesi’nin 1986/78 Esas, 1996/123 Karar sayılı dava dosyasının adı geçen dosya içerisinde yer almadığı anlaşılmıştır. ... Asliye Hukuk Mahkemesi’nin 1986/78 Esas, 1996/123 Karar sayılı dava dosyasının akıbetinin titizlikle araştırılması, dosya içerisinde yer alan suretlere göre kadastro tespit işlemi ile birlikte 24.12.1996 tarihli ek karar ile Kadastro Mahkemesine aktarılmış olduğu gözetilerek Kadastro Mahkemesinden de sorgulama yapılması, bulunduğu yerden getirilerek dosyasına konulması, bulunamaması halinde nedenine ilişkin tutanak tanzim edilerek dosyaya konulması, geri çevirme kararının tam olarak yerine getirilmemesinde ihmali ya da kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun unutulmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.06.2018 gününde oybirliğiyle karar verildi.
