@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2018/866 E. , 2018/6926 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki muarazanın önlenmesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı eczacı, şeklen sahih, içerik itibariyle sahte reçeteleri kabul ettiğinden bahisle sözleşmesinin 3 yıl süre ile feshedildiğini, her üç reçetenin de sahte olmadığını, ilgili doktor tarafından düzenlenip imzalandığını, devlete fatura edilen ilaç kupürlerinin orijinal olduğunun tespit edildiğini, her üç reçetede de ilacı alan şahsın adı soyadı ve imzasının mevcut olduğunu ileri sürerek; protokolün feshine ilişkin işleminin iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Davacı, kurum tarafından uygulanan cezai işlemin iptaline karar verilmesi istemiyle ile eldeki davayı açmış, davalı ise uygulanan cezai işlemin hukuka uygun olduğunu savunmuştur. Mahkemece, alınan bilirkişi raporu doğrultusunda davanın kabulüne karar verilmiştir. Borçlar Kanununun 53.maddesi (6098 sayılı BK.nun 74.maddesi) uyarınca hukuk mahkemesi ceza mahkemesinin beraat kararı ile bağlı değilse de, ceza mahkemesince verilecek mahkumiyet kararı ve ceza mahkemesinde kabul edilen maddi vakıalar hukuk mahkemesini bağlar. Bu nedenle açılmış bir ceza davası var ise ceza davasının sonucunun beklenmesi gerekir. Somut olayda davacı hakkında cezai işleme dayanak reçetelerle ilgili olarak ...1. Ağır Ceza Mahkemesi'nin 2017/213 Esas sayılı dosyasında resmi belgede sahtecilik ve kamu kurum ve kuruluşlarının zararına dolandırıcılık suçundan yapılan yargılamanın devam ettiği anlaşılmaktadır. Davacı, kuruma fatura edilen reçetelerle ilgili olarak sahte olduğu gerekçesiyle uygulanan cezai işlemin iptali istemiyle eldeki davayı açtığına göre yargılama konusu reçetelerin sahte olup olmadığının sabit olması gerekmektedir. Davalı kurum tarafından uygulanan cezai işleme dayanak sahte olduğu iddia edilen reçetelerle ilgili olarak davacı hakkında açılan ceza davasının yargılamasının devam ettiği anlaşılmaktadır. O halde, mahkemece, BK.nun 53. (6098 sayılı BK.nun 74) maddesi uyarınca bu ceza davası sonucunun HMK.nın 165. maddesi de gözetilerek bekletici mesele yapılarak hasıl olacak sonuca uygun karar verilmesi gerekirken, yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen kararın davalı yararına bozulmasına, 2. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının incelenmesine yer olmadığına, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 20/06/2018 gününde oybirliğiyle karar verildi.
