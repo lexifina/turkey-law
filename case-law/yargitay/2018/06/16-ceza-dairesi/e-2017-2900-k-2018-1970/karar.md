@@ -1,0 +1,12 @@
+16. Ceza Dairesi 2017/2900 E. , 2018/1970 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, Mala zarar verme, 2911 sayılı Kanunun 32 ve 33. maddelerine aykırılık, Görevi yaptırmamak için direnme
+Hüküm : 1- Sanıklar ..., ..., ..., ..., ... ve ... hakkında; a) TCK’nın 314/3 ve 220/6 maddeleri delaleti ile 314/2, 220/6, 62, 53, 58/9 ve 3713 sayılı Kanunun 5. maddesi uyarınca mahkumiyet b) Görevi yaptırmamak için direnme, 2911 sayılı Kanunun 32 ve 33. maddelerine aykırılık suçlarından; Hükmün açıklanmasının geri bırakılmasına
+2- Sanık ... hakkında; a)TCK’nın 314/3 ve 220/6 maddeleri delaleti ile 314/2, 220/6, 62, 53, 58/9 ve 3713 sayılı Kanunun 5. maddesi uyarınca mahkumiyet b)2911 sayılı Kanunun 33/1, TCK’nın 62, 53 ve 58/9 maddeleri uyarınca mahkumiyet c) 2911 sayılı Kanunun 32. maddesine aykırılık ve görevi yaptırmamak için direnme suçlarından; hükmün açıklanmasının geri bırakılmasına
+3- Sanık ... hakkında; a) TCK’nın 314/3 ve 220/6 maddeleri delaleti ile 314/2, 220/6, 62, 53, 58/9 ve 3713 sayılı Kanunun 5. maddesi uyarınca mahkumiyet b)TCK’nın 152/1-a, 62, 53, 58/9 ve 3713 sayılı Kanunun 5. maddesi uyarınca mahkumiyet c) 2911 sayılı Kanunun 32 ve 33. maddesine aykırılık ile görevi yaptırmamak için direnme suçlarından; hükmün açıklanmasının geri bırakılmasına
+4- Sanıklar ... ve ... hakkında silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, görevi yaptırmamak için direnme ile 2911 sayılı Kanunun 32 ve 33. maddelerine aykırılık suçlarından; Beraat
+5- Sanıklar ..., ..., ..., ..., ... ve ... yönünden TCK’nın 63. maddesi uyarınca mahsup
+
+Dosya incelenerek gereği düşünüldü:
+Silahlı terör örgütüne üye olmamakla birlikte örgüt adına suç işleme, görevi yaptırmamak için direnme ile 2911 sayılı Kanunun 32 ve 33. maddelerine aykırılık suçlarından hakkında beraat kararı verilen sanık ... ve müdafiine gerekçeli kararın tebliğ edildiğine ilişkin bir belgeye rastlanılmadığından, varsa dosyasına konulması, aksi halde yoklukta verilen hükmün CMK'nın 34/2. madde ve fıkrasında belirtilen başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak tebliği ile temyiz edilmesi halinde dilekçesi de eklenip ek tebliğname düzenlendikten sonra iadesi, temyiz etmemesi halinde ise diğer sanıklar müdafii ve katılan vekilinin temyizine hasren inceleme yapılmak üzere dosyanın geri gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 20.06.2018 tarihinde oybirliğiyle karar verildi.
