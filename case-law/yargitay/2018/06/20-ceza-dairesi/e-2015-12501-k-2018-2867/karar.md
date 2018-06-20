@@ -1,0 +1,9 @@
+20. Ceza Dairesi 2015/12501 E. , 2018/2867 K.
+
+"İçtihat Metni"
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1-Suç tarihindeki CMK'nın 139. maddesi uyarınca, gizli soruşturmacı örgütle ilgili her türlü araştırmada bulunmak ve bu örgütün faaliyetleri çerçevesinde işlenen suçlarla ilgili delilleri toplamak için görevlendirilir. Oysa mevcut olayda örgüt faaliyeti çerçevesinde işlenen uyuşturucu madde ticareti yapma suçu bulunmamaktadır ve suç tarihinde CMK'nın 139/4. maddesine göre örgüt faaliyeti çerçevesinde işlenmeyen suçlarda gizli soruşturmacı görevlendirilmesi mümkün değildir. 02/12/2016 tarihinde Resmi Gazetede yayımlanan 6763 sayılı Kanun'un 27. maddesiyle yapılan değişiklikle örgüt faaliyeti çerçevesinde işlenip işlenmediğine bakılmaksızın uyuşturucu madde ticareti yapma suçu CMK'nın 139. maddesindeki katalog suçlar arasında yer almıştır. Dosya içinde CMK'nın 140. maddesine uygun olarak teknik araçlarla izlemeye ilişkin bir karar da bulunmamaktadır. Buna rağmen teknik araçlarla izleme, görüntü ve ses kaydı alma işlemi yapıldığı anlaşılmış olup, mahkemece olayların sübutu gizli soruşturmacının faaliyetleri ile teknik izlemeye dayandırılmıştır.
+CMK’nın 217. maddesine göre; yüklenen suç, hukuka uygun bir şekilde elde edilmiş her türlü delille ispat edilebilir. Hukuka uygun olmayan delillere dayanılarak sübuta gidilmesi mümkün değildir.
+Mevcut olayda, gizli soruşturmacılar tarafından düzenlenen raporu ve atılı suçu sanığın kabul etmemesi karşısında, gizli soruşturmacının kamu görevlisi ya da adli kolluk görevlisi olup olmadığı belirlenerek, kolluk görevlisi ise tanık olarak dinlenmesinden sonra sanığın hukuki durumunun tayin ve takdiri gerekirken, bu hususlar gözetilmeden hüküm kurulması,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu nedenlerle yerinde olduğundan, CMUK’nın 321. maddesi gereğince hükmün BOZULMASINA, 20/06/2018 tarihinde oybirliğiyle karar verildi.
