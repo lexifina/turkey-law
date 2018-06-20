@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/15671 E. , 2018/5646 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Mahkumiyet
+
+1- Memurun resmi belgede sahteciliği suçunun oluşabilmesi için, düzenlenen sahte belgenin memurun görevi gereği düzenlemeye yetkili olduğu bir belge olmasının gerekli olduğu, Şırnak Emniyet Müdürlüğü Pasaport Şube Müdürlüğünde polis olarak görev yapan sanıklar ... ve ...'ün, pasaport yeniletmek veya süresini uzatmak için müracaat eden mağdurlara ait pasaportların üzerine hayali makbuz tarih ve sayısı yazarak, kurum yetkilisi adına sahte imza atmak suretiyle sahtecilik suçunu işledikleri iddiası ile açılan davalarda, sanıkların pasaportlara hayali makbuz numaraları yazıp kendilerine verilen şifre ile bilgi girişleri yaptıkları belirlenmiş ise de; suça konu pasaportları, kurum yetkilileri olan emniyet müdürleri veya vekilleri yerine sahte olarak imzaladıkları, bu kısımları imzalama görev ve yetkileri olmadığı, böylece görevleri gereği düzenlemeye yetkili olmadıkları suça konu pasaportlara sahte bilgi girişi yapmak şeklinde gerçekleşen eylemlerinin 5237 sayılı TCK’nın 204/1 maddesinde düzenlenen resmi belgede sahtecilik suçunu oluşturduğu gözetilmeksizin, sanıklar hakkında kamu görevlisinin resmi belgede sahteciliği suçundan mahkumiyetlerine hükmolunması,
+2- 5237 sayılı TCK'nın 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi’nin 08/10/2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 20.06.2018 tarihinde oybirliğiyle karar verildi.
