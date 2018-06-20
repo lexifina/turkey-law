@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2017/19395 E. , 2018/12311 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Yasa ile değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.Arazi niteliğindeki ...köyü, 802 parsel sayılı taşınmaza gelir metodu esas alınarak zeminine, resmi birim fiyatları esas alınıp, yıpranma payı da düşülerek binalara değer biçilmesi ve üzerindeki ağaçlara ise yaş, cins ve verim durumlarına göre karşılık saptanmasında ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Dosya içindeki bilgi ve belgeler ile hakimin kabulünden ve acele el koyma dosyasında yatırılan bedele ek olarak bloke ettirilen miktara bakıldığında kamulaştırma bedelinin 137.077,60 TL olduğu anlaşıldığı halde, gerekçeli kararda sehven 70.833,60 TL bedele hükmedilmesi,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 1 nolu bendinin ikinci paragrafında yer alan (70.833,60) rakamının çıkartılmasına, yerine (137.077,60) rakamının yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 20/06/2018 gününde oybirliğiyle karar verildi.
