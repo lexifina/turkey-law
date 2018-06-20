@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/2319 E. , 2018/7787 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Tarsus 4. Asliye Ceza Mahkemesi’nin 29.12.2010 tarih 2010/43E, 2010/946 K. sayılı kararı ile sanık hakkında hırsızlık suçundan beraat kararı verilip, suç eşyasının satın alınması veya kabul edilmesi suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, sanığın denetim süresi içinde işlediği kasıtlı suçtan dolayı açıklanan mahkumiyet hükmünün sanık tarafından temyiz edildiği ve sanık hakkında hırsızlık suçundan verilen beraat hükmünün temyiz kapsamı dışında olduğunun anlaşılması karşısında; tebliğnamedeki 1 numaralı bozma düşüncesine iştirak edilmemiş; TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+TCK'nın 165/1. maddesinde hem hapis, hem de adli para cezasının öngörüldüğü, sanık hakkında yüklenen suçtan dolayı temel hapis cezasının kanun maddesinde gösterilen alt sınırdan belirlendiği halde, aynı gerekçe ile adli para cezasının gün sayısının 5 gün yerine, 100 gün olarak belirlenmesi suretiyle TCK'nın 165/1 ve 52/1. maddelerine açıkça aykırı davranılması sonucu, fazla adli para cezasına hükmedilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321.maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, TCK'nın 165/1. ve 62. maddeleri uyarınca belirlenen 4 gün adli para cezasının, aynı Kanun'un 52.maddesi gereğince günlüğü 20 TL'den paraya çevrilerek 80 TL adli para cezası ile cezalandırılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20/06/2018 gününde oybirliğiyle karar verildi.
