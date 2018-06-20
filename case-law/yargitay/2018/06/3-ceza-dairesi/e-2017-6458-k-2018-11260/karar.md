@@ -1,0 +1,21 @@
+3. Ceza Dairesi 2017/6458 E. , 2018/11260 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında katılan ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiin temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a) İstanbul Adli Tıp Kurumu Başkanlığı 2. İhtisas Kurulu tarafından düzenlenen ve hükme esas alınan 04.04.2012 tarihli rapora göre; sanığın eylemi nedeniyle katılanın, yaşamını tehlikeye sokan bir duruma neden olacak şekilde yaralandığı ve mahkemenin de hükmün gerekçe kısmında katılanın bu şekilde yaralandığını kabul ettiği halde, sanık hakkında 5237 sayılı TCK'nin 87/1-d-son maddesinin uygulanmaması suretiyle eksik ceza tayini,
+b) İlk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4 - 238 Esas - 367 sayılı kararı uyarınca, 5237 sayılı TCK'nin 29. maddesi gereğince asgari seviyede (1/4) oranında haksız tahrik indirimi uygulanması gerekirken, yazılı şekilde (1/3) oranında uygulanması suretiyle eksik ceza tayini,
+c) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+d) Sanık hakkında hüküm kurulurken, TCK'nin 86/1. maddesi gereğince belirlenen "1 yıl" hapis cezası üzerinden, TCK'nin 29. maddesi gereğince (1/3) oranında indirim yapıldığı belirtildiği halde, (1/3) oranında artırım yapılarak sanığın "8 ay" yerine "1 yıl 4 ay" hapis cezası ile cezalandırılması ve devamında TCK'nin 62. maddesi gereğince bu ceza miktarı üzerinden (1/6) oranında indirim yapılarak sonuç cezanın "6 ay 20 gün" yerine "1 yıl 1 ay 10 gün" hapis cezası olarak hatalı hesaplanması suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi gereğince istem gibi BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına,
+2) Sanık ... hakkında katılan ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiin temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a) İlk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 sayılı kararı uyarınca, 5237 sayılı TCK'nin 29. maddesi gereğince asgari seviyede (1/4) oranında haksız tahrik indirimi uygulanması gerekirken, yazılı şekilde (1/3) oranında uygulanması suretiyle eksik ceza tayini,
+b) Sanığın adli sicil kaydına konu ilamın silinme koşullarının oluştuğu anlaşılmakla, fiili işlediği sırada 65 yaşını bitirmiş olan sanık hakkında, 1 yıldan az süreli hapis cezasının TCK'nin 50/3. maddesindeki zorunluluk gereğince, TCK'nin 50/2. maddesi de gözetilerek, TCK'nin 50/1-a maddesindeki adli para cezası dışındaki diğer seçenek yaptırımlardan birine çevrilmesi gerektiğinin gözetilmemesi,
+c) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi gereğince istem gibi BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 20.06.2018 gününde oybirliğiyle karar verildi.
