@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/10659 E. , 2018/5661 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi bozma, yok etme veya gizleme
+HÜKÜM : Mahkumiyet
+
+1) 5237 sayılı TCK’nın 205. maddesindeki "resmi belgeyi bozmak, yok etmek ya da gizlemek” suçunun oluşabilmesi için resmi bir belgenin içeriğindeki bilgilerin anlaşılmaz, kullanılamaz hale getirilmekle birlikte maddi varlığına dokunulmaksızın ondan faydalanma olanağının imkansız hale getirilmesi suretiyle bozulması veya belgenin maddi varlığına son verilerek yok edilmesi ya da belgenin bütünlüğüne dokunmaksızın hak sahibinin ondan yararlanmasını engelleyecek şekilde gizlenmesi gerekmektedir. Failin bir belgeyi ortadan kaldırmak, bozmak veya gizlemekle elde etmek istediği sonuç, hak sahibinin o belgeden yararlanmasını engellemek olmalıdır. Oğlu ... üzerine telefon hattı almak için Ulaş Vodafone isimli iş yerine başvuran ancak ...'a ait kimliğin üst kısmının kesik olması nedeniyle iş yerinde bulunan görevlilerin talebi yerine getirmemesi nedeniyle sinirlenen sanığın, oğluna ait olan nüfus cüzanını yırtmaktan ibaret somut olayda, sanığın bir hakkın kullanımını engellenmek kastının olmadığı, bu haliyle unsurları oluşmayan suçtan sanığın beraati yerine yazılı şekilde mahkûmiyetine karar verilmesi,
+2) Kabule göre de;
+a) Atılı suçun, maddi unsurunun, belgenin maddi varlığına son verilmesi olup, hareketin tamamlanması durumuna ve sonucun elde edilmiş olup olmamasına göre suçun tamamlanmış ya da kalkışma aşamasında kalmış olacağı cihetle; adli emanetin 2013/ 541 sırasında kayıtlı bulunan yırtılmış nüfus cüzdanı parçalarının getirilerek incelenmesi, birleştirildiği taktirde nüfus cüzdanından yararlanma olanağının bulunup bulunmadığı saptanarak, suçun teşebbüs aşamasında kalıp kalmadığının karar yerinde tartışılması, sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine eksik inceleme ile hüküm kurulması,
+b)Suça konu nüfus cüzdanının dosyada delil olarak saklanması yerine nüfus müdürlüğüne gönderilmesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA, 20.06.2018 tarihinde oybirliğiyle karar verildi.
