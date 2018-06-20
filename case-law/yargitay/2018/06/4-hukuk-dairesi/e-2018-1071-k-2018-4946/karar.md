@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/1071 E. , 2018/4946 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki haksız eylem nedeniyle maddi tazminat davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 23/01/2017 gün ve 2016/10768 - 2017/436 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde asıl ve birleşen davada davacılar ile asli müdahale talebi reddedilen ... İnşaat Tic. San. Ltd. Şti. vekili ve davalılar Maliye Hazinesi vekili, davalı ... Müsteşarlığı adına Doğu ... Gümrük ve Ticaret Bölge Müdürlüğü-...Gümrük Müdürlüğü vekili ve ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Temyiz ilamında bildirilen gerektirici nedenler karşısında tarafların Hukuk Usulü Muhakemeleri Kanunu’nun değişik 440. maddesinde sayılan nedenlerden hiç birine uygun olmayan karar düzeltme isteklerinin reddine ve aynı kanunun 442/3. ve 4421 sayılı Kanunun 2. ve 4/b-1. maddeleri gereğince takdiren 310,00'ar TL para cezalarının karar düzeltme isteyenlerden alınarak hazineye gelir kaydedilmesine ve aşağıda yazılı ret karar harcının davacılara yükletilmesine 20/06/2018 gününde oybirliğiyle karar verildi.
