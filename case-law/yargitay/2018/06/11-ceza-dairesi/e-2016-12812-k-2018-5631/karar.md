@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/12812 E. , 2018/5631 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK'nın 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup, bunun dışına çıkılarak dava konusu edilmeyen eylem esas alınarak hüküm kurulamayacağı somut olayda, Beyoğlu Cumhuriyet Başsavcılığının 05.08.2008 tarihli iddianamesi ile kamu davasının “resmi belgenin düzenlenmesinde yalan beyan” suçundan açıldığı, Beyoğlu 1. Sulh Ceza Mahkemesi eylemin "iftira" suçunu oluşturduğu gerekçesi ile 26.03.2009 tarihinde görevsizlik kararı ile dosyayı İstanbul 23. Asliye Ceza Mahkemesine gönderdiği, bu mahkemece de eylemin 5237 sayılı TCK'nın 204/1. maddesinde düzenlenen resmi belgede sahtecilik suçunu oluşturduğunu kabul ederek sanığa ek savunma hakkı vermek suretiyle sanık hakkında 5237 sayılı TCK'nın 204/1. maddesi uyarınca mahkumiyet hükmü tesis edildiği anlaşılmakla; iddianamede anlatılan eylem resmi belgenin düzenlenmesinde yalan beyan suçu olup, bu suçun resmi belgede sahtecilik suçuna dönüşmeyeceği gözetilmeden, iddianame dışına çıkılarak dava konusu yapılmayan “resmi belgede sahtecilik” suçundan hüküm kurmak suretiyle 5271 sayılı CMK’nın 225. maddesine aykırı davranılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca istem gibi BOZULMASINA, 20.06.2018 tarihinde oybirliği ile karar verildi.
