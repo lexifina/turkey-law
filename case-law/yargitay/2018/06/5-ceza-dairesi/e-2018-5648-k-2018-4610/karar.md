@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5648 E. , 2018/4610 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Çorum 2. Ağır Ceza Mahkemesiyle Ankara 26. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Ankara 26. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine dosyayı ele alan Çorum 2. Ağır Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın Kırıkkale Ağır Ceza Mahkemesi yerine Dairemize gönderildiği, Kırıkkale Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 20/06/2018 tarihinde oybirliğiyle karar verildi.
