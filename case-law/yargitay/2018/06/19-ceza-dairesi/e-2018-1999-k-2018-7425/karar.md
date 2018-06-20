@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2018/1999 E. , 2018/7425 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜM : İdari Para Cezası Verilmesine Yer Olmadığına
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Davanın dayanağını oluşturan aksi ispatlanıncaya kadar geçerli suç tutanağına göre sanığın istihsal bölmesi içinde parçalara ayrılmış meşe odununu kamyonuna yüklerken yakalanması; sanığın savunmalarında, makta kesim ve teslim işiyle uğraştığını, emvali ... isimli şahsa götürdüğünü, emvalin köylüye ait olduğunu, tutanak mümzilerinin, orman idaresince zat'i ihtiyaç için verilen orman kenarında nereden kesildiğini tespit edilemeyen ve istiflenmeyen emval yüklenirken sanığı yakaladıklarını beyan etmesi, sanık tarafından sunulan ... adına düzenlenen nakliye tezkeresinin yed'iemine alınan orman emvali ile bir ilgisinin bulunmadığına dair orman idaresi cevabi yazısı, emvalin satılmış olması nedeniyle üzerinde keşif yapılamaması, bu itibarla kaçak orman emvali kesildiğinin tespit edilememesi karşısında eylemin nakliye tezkeresiz orman emvali nakletmek suçuna vücut verdiği gözetilmeksizin yerinde görülmeyen gerekçelerle idari para cezası verilmesine yer olmadığına karar verilmesi,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, suç oluşturan eylem hakkında zamanaşımını kesen en son işlem olan görevsizlik kararından sonra sanığın savunmasının alındığı 26/06/2009 tarihinden inceleme tarihine kadar 8 yıllık olağan zamanaşımı süresinin gerçekleşmiş bulunduğunun anlaşılması nedeniyle CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK'nın 223/8. maddesi uyarınca gerçekleşen zamanaşımı nedeniyle KAMU DAVASININ DÜŞMESİNE, suça konu orman emvalinin satılmış olması nedeniyle satış bedelinin MÜSADERESİNE, 20/06/2018 tarihinde oybirliğiyle karar verildi.
