@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5684 E. , 2018/4546 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; İzmir 12. Asliye Ceza Mahkemesiyle Küçükçekmece 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Küçükçekmece 6. Asliye Ceza Mahkemesinin 22/12/2017 gün ve 2017/853 E. 2017/662 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/06/2018 tarihinde oybirliğiyle karar verildi.
