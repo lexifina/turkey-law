@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2017/1058 E. , 2018/4610 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Asliye Hukuk Mahkemesi’nce verilen 10/12/2015 tarih ve 2014/564-2015/839 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili; müvekkilinin bitkisel ürün sigorta poliçesi ile tarım ürünlerini sigorta teminatına aldırdığını, ürünlerinin fırtına nedeniyle zarar gördüğünü ve hasar tespiti yaptırdığını ileri sürerek maddi zararının sigorta poliçesi kapsamında davalıdan tazminini talep ve dava etmiştir.
+Davalı vekili; poliçede daini mürtehin kaydı bulunduğunu ve davaya muvafakatı gerektiğini, ayrıca ürünlerde fırtına hasarı oluşmadığını savunarak davanın reddini istemiştir.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre; poliçede ... Bankası A.Ş. ... Şubesinin daini mürtehin olarak yer aldığını, davaya şartlı muvafakat verildiği, tazminatın davacıya verilmesinin kabul edilmediği gerekçesiyle davanın husumet yokluğu nedeniyle reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, bitkisel ürün sigorta poliçesine dayalı tazminat istemine ilişkindir. Mahkemece, poliçede dain mürtehin kaydı bulunduğu, ancak dain mürtehin T.C. ... Bankası A.Ş'nin açılan davada hükmedilecek tazminatın davacıya ödenmesine muvafakat etmemesi nedeniyle aktif husumet ehliyeti yokluğundan davanın reddine karar verilmiş ise de, davacı vekili, temyiz dilekçesine ekli olarak 17.06.2016 tarihli ... Bankası A.Ş'nin davaya muvafakatını gösterir belgeyi sunmuş olup aktif husumete ilişkin noksanlığı gidermiştir. Bu durumda, mahkemece artık işin esasına girilerek tarafların iddia ve savunmalarının değerlendirilmesi gerektiğinden davanın reddi yönündeki kararın davacı yararına bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile kararın davacı yararına BOZULMASINA, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 20/06/2018 tarihinde oybirliğiyle karar verildi.
