@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5686 E. , 2018/4547 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve suç işlemek amacıyla örgüt kurmak suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; İnegöl Ağır Ceza Mahkemesiyle Şanlıurfa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Şanlıurfa 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İnegöl Ağır Ceza Mahkemesinin 26/04/2018 gün ve 2018/144 E. 2018/65 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/06/2018 tarihinde oybirliğiyle karar verildi.
