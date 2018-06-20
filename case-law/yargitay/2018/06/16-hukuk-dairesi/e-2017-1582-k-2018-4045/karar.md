@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/1582 E. , 2018/4045 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... Köyü çalışma alanında bulunan 124 ada 1 parsel sayılı 1.500,64 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı şerhi verilerek ham toprak vasfıyla Hazine adına tespit edilmiştir. Davacı ..., çekişmeli taşınmazın kendi fiili kullanımında olduğu iddiasıyla dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 124 ada 1 parsel sayılı taşınmazın tespit gibi Hazine adına tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 20.06.2018 gününde oybirliği ile karar verildi.
