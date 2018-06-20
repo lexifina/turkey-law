@@ -1,0 +1,15 @@
+12. Hukuk Dairesi 2018/2911 E. , 2018/6362 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Borçlunun temyiz itirazlarının incelenmesinde;
+İİK'nun 4949 Sayılı Kanunla değiştirilen 363/1. maddesinin son cümlesindeki kesinlik sınırının aynı kanunun ek 1. maddesinin 1. fıkrası uyarınca 01.01.2015 tarihinden itibaren artırılan miktarı dikkate alındığında uyuşmazlık konusu değerin 5.980,00 TL'yi geçmediği anlaşıldığından mahkeme kararının temyiz kabiliyeti yoktur.
+Temyiz dilekçesinin (REDDİNE),
+2- Alacaklının temyiz itirazlarının incelenmesinde;
+Sair temyiz itirazları yerinde değil ise de;
+Borçlu vekili, takip dayanağı ilamda hükmolunan alacak kalemlerinin nete çevrilmeksizin takibe konulduğunu belirterek brüt miktarlar üzerinden talep edilen fazlalığın iptalini istemiştir.
+Mahkemece, 25.03.2015 tarihli bilirkişi raporu hükme esas alınarak şikayetin kabulüne, icra emrinin iptaline, alacaklı tarafından talep edilmesi halinde fazla çalışma alacağı 6.244,77 TL, hafta tatili alacağı 1.621,33 TL, Ulusal Bayram ve Genel Tatil Alacağı da 147,45 TL olarak belirlenmek, bu miktarlara dava tarihi olan 06/01/2014 tarihinden itibaren yasal faiz işletilmek suretiyle yeniden icra emri düzenlenerek borçluya tebliğine karar verilmiş, hüküm alacaklı vekilince temyiz edilmiştir.
+Borçluya gönderilen icra emri, ilama veya takip talebine aykırı ise, borçlu icra emrinin veya ilamlı icra takibinin iptali veya düzeltilmesi için icra mahkemesine şikayet yoluna başvurabilir (İİK.nun 41, 16.maddeleri). Şikayeti inceleyecek icra mahkemesinin yetkisi ise sınırlıdır. Bu nedenledir ki, yerleşik yargısal uygulamada, ilamların infaz edilecek kısmının, hüküm bölümü olduğu, hükmün içeriğinin aynen infazı gerektiği ve gerek icra dairesi ve gerekse sınırlı yetkili icra mahkemesinin ilamın infaz edilecek kısmını yorum yolu ile belirleme yetkisine sahip olmadığı kabul edilmiştir (Yargıtay Hukuk Genel Kurulu’nun 08.10.1997 tarih ve 1997/12-517 E. -1997/776 K.; 22.03.2006 gün ve 2006/12-92 E.-2006/85 K.; 25.06.2008 gün ve 2008/12-451 E.- 2008/453 K. 03.03.2010 tarih, 2010/12-124 E.-2010/110 K.,Sayılı ilamları).
+Somut olayda; şikayet, ilamlı takipte ilama aykırılık olup mahkemece borçlunun itirazları doğrultusunda hesap yapılarak ve taleple bağlı kalınarak icra emrinin kısmen kabulüne karar verilmesi gerekirken icra emrinin tümünün iptali ile yeniden icra emrinin düzenlenmesi yönündeki karar isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/06/2018 gününde oybirliğiyle karar verildi.
