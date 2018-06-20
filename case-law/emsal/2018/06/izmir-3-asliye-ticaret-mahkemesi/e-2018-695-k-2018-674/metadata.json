@@ -1,0 +1,14 @@
+{
+  "court": "İzmir 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İzmir 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/695",
+  "karar_no": "2018/674",
+  "decision_date": "2018-06-20",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1150206000",
+  "source_id": "1150206000",
+  "source_sha256": "65c8f49a1d4c620b0459f665e11e7b0ec66fe8dc5f519dab7c427be0b7e045c2",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1150206000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
