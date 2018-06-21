@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2018/1995 E. , 2018/7123 K.
+
+"İçtihat Metni"
+... vekili avukat ... ile ... vekili avukat ... Kaçkar aralarındaki dava hakkında ... 9. Asliye Hukuk Mahkemesinden verilen 11/04/2017 tarih ve 2016/88-2017/252 sayılı hükmün Dairenin 3/10/2017 tarih ve 2017/6344-2017/8997 sayılı ilamiyle onanmasına karar verilmişti. Süresi içinde davacı avukatı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+KARAR
+
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL'ye 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2017 tarihinden itibaren 13.900,00 TL'ye çıkarılmıştır. Anılan yasalarda derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay Daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 1.1.2017 tarihinden sonra verilen ve 13.900,00 TL'den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Karar düzeltme isteği Dairemizin 3.10.2017 günlü kararına ilişkin olduğuna göre davacı tarafın 2.326,22 TL alacağa yönelik karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davacının karar düzeltme dilekçesinin REDDİNE, peşin alınan harcın istek halinde iadesine, 21/06/2018 gününde oybirliğiyle karar verildi.
