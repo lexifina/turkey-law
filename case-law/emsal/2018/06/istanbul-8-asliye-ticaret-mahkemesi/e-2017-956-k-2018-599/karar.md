@@ -1,0 +1,33 @@
+T.C.
+İSTANBUL
+8. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2017/956
+KARAR NO : 2018/599
+DAVA : Alacak (Ticari Satıma Konu Malın İadesi)
+DAVA TARİHİ : 01/11/2017
+KARAR TARİHİ : 21/06/2018
+Davacı tarafından davalı aleyhine açılan Malın İadesi davasının mahkememizde yapılan açık yargılaması sonunda dosya incelendi.
+D A V A /
+Davacı vekili 01/11/2017 harç ikmal tarihli dilekçesi ile; müvekkili şirketi ile finansal kiracı arasında 6361 Sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu çerçevesinde finansal kiralama sözleşmeleri akdedildiğini ve sözleşmeye konu menkul mallarını davalı kiracıya finansal kiralandığını, davalı ... kiracı, finansal kiralama sözleşmesinden doğan kira bedelleri toplamını ve temerrüt faizlerini vadesinde ödemediğinden temerrüde düştüğünü ve bu nedenle aleyhine ...Noterliği'nin ... Noterliği'nin 15/08/2017 tarih ve ... yevmiye sayılı ihtarnamesi keşide edildiğini, sözü geçen ihtarnameler aleyhine tedbir talep edilen finansal kiracının sözleşme adresine 17/08/2017 tarihinde tebliğ edildiğini, kiracının ihtarnamenin tebliğinden itibaren 60 günlük yasal sürenin hitamından itibaren 3 günlük süre zarfında müvekkili şirkete olan borçlarını tam ve eksiksiz olarak ödememiş olduğunu, sözleşme konusu malı teslim etmediğini ve bu suretli işbu dilekçesinin birinci maddesinde yazılı finansal kiralama sözleşmesi 6361 Sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu'nun 31/1 maddesi uyarınca feshedildiğini, davalı kiracı aleyhine açılan işbu davadan önce İstanbul 3. Asliye Ticaret Mahkemesi'nin ... D. İş sayılı dosyası ile davalıya finansal kiralanan menkul malların üzerine ihtiyati tedbir konulmasına karar verildiğini, bu sebeplerle davalıya finansal kiralanan malların üzerinde davalı kiracının haksız ve kötü niyetli zilyetliğine son verilmesini, istihkak taleplerinin kabulü ile mülkiyeti müvekkili şirkete ait bulunan menkul malların teslim alındığı şekilde iadesine karar verilmesini, ihtiyati tedbir kararının mahkeme kararının kesinleşeceği tarihe dek devamına karar verilmesini, yargılama giderleri ve vekalet ücretinin davalıya yükletilmesine dair karar verilmesini vekaleten talep ve dava etmiştir.
+S A V U N M A /
+Davalı tarafa usulüne uygun olarak dava dilekçesi ve tensip tutanağının tebliğ edildiği, ancak süresinde herhangi bir cevap dilekçesi sunmadığı anlaşılmıştır.
+G E R E K Ç E /
+Dava, 6361 sayılı Finansal Kiralama, Faktoring Ve Finansman Şirketleri Kanunu 18. vd. maddeleri ( Mülga 3226 sayılı Finansal Kiralama Kanunun 24 ve 25. Maddesi) hükümlerine dayalı olarak açılmış olup, finansal kiralama konusu malın davalı kiracıdan alınarak davacı kiralayana verilmesi istemine ilişkindir.
+Taraflar arasında Finansal kurumlar Birliğince 10/02/2017 tarihli ... Tescil numaralı, 10/02/2017 tarihli ... sayılı finansal kiralama sözleşmesi, 6361 sayılı Kanunun 12 ve 23. maddelerine göre düzenleme şeklinde yapılmıştır. Sözleşmede yazılı mallar davacı tarafından sunulan belgelere göre, kiralayan davacı tarafından davalı-kiracıya teslim edilmiştir.
+Finansal Kiralama konusu mal 6361 sayılı Kanun 12 ve 23. maddeleri (3226 sayılı Kanunun 17. maddesi) gereğince kiralayan şirketin mülkiyetindedir. 6361 sayılı Kanun 24/1.maddesi (mülga 3226 sayılı Kanun 13. maddesi) hükmü gereğince de kiracı, sözleşme süresince finansal kiralama konusu malın zilyedi olup, malı sözleşmede öngörülen şart ve hükümlere göre özenle kullanmak zorundadır. 6361 sayılı Kanun 30.maddesi sözleşmenin sona ermesi, 31.maddesi sözleşmenin ihlali (finansal kiralama bedelini ödemede temerrüde düşme), 32.maddesinde de sözleşmenin feshinin sonuçları düzenlenmiş; (mülga 3226 sayılı Yasa'nın 21.maddesine göre, sözleşme süresinin dolması, 22.maddesine göre sözleşmenin diğer sebeplerle sona ermesi ve 23.maddesi hükmüne göre de sözleşmenin ihlali hallerinde aynı yasanın 24 ve 25.mad. gereğince) ve 6361 sayılı Kanunun 33/1.maddesinde de sözleşmenin kiralayan tarafından feshi halinde (ve yine 30/2.maddede öngörülen “kiracının tasfiye sürecine girmesi gibi” hallere ilişkin olarak sözleşmenin kiracı tarafından feshi halinde de), kiracı finansal kiralama konusu mal yahut malları kiralayana geri vermek ve teslim etmekle yükümlüdür.
+Dosyaya sunulan deliller birlikte değerlendirildiğinde, davalı kiracının finansal kiralama sözleşmesinde belirtilen ödeme tablosu dahilinde kira bedelini ödemediği saptanmıştır. Keza davalı tarafça yapılan kısmi ödemelerin icra dosyasına beyanla tahsil harcının alındığı, taraflarca kararlaştırılan ödeme tablosu tarih ve miktarlarına uygun ödeme yapılmadığı anlaşılmaktadır. 6361 sayılı Kanun 23/1.maddesi uyarınca finansal kiralama konusu malın mülkiyeti kiralayana aittir. Yine 6361 sayılı Kanun’un 33/1maddesi hükmüne nazaran da sözleşmenin kiralayan tarafından feshi halinde kiracı malı iade ile yükümlüdür. Davalı, finansal kiralama bedelini ödediğini, yahut ödememesi gerektiğini, bedelin istenebilir olmadığını, Türk Medeni Kanunun 6. maddesi ve HMK. 200 ve izleyen maddeleri hükümleri uyarınca yasal delillerle kanıtlayamadığından sözleşme hükümlerine göre malın aynen iadesi ile yükümlü olduğu sonucuna varılarak, davanın kabulüne ilişkin aşağıdaki gibi hüküm kurulmuştur.
+H Ü K Ü M / Yukarıda açıklanan nedenlerle;
+1-Davanın KABULÜNE, dava konusu
+"1 adet ... model, ...marka, ... Tipinde, ... şasi nolu, ... motor nolu, ... seri nolu, ... plakalı ekskavatör
+1 adet ... model, ... marka ... Model Hidrolik Kırıcı Seri no:..."malların davalıdan alınıp aynen davacı yana iadesine, İİK 24. Maddenin infaz aşamasında dikkate ALINMASINA,
+2-Alınması gereken 26.640,90 TL harçtan peşin alınan 6.660,25 TL (peşin+tamamlama) harcın mahsubu ile bakiye 19.980,65 TL harç giderinin davalıdan tahsili ile HAZİNEYE İRAT KAYDINA,
+Davacının peşin olarak yatırdığı 6.660,25 TL (peşin+tamamlama) harcın davalıdan tahsili ile davacıya VERİLMESİNE,
+3-Davacı kendisini vekille temsil ettirdiğinden, karar tarihi Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 29.350,00 TL ücreti vekaletin davalıdan tahsili ile davacıya VERİLMESİNE,
+4-Davacının yaptığı ilk masraf 36,00 TL, posta gideri 39,00 TL olmak üzere toplam 75,00 TL'nin davalıdan tahsili ile davacıya VERİLMESİNE,
+5-Davacının HMK 120 madde gereğince yatırdığı gider avansından kalan miktarın karar kesinleştiğinde davacıya İADESİNE,
+Dair, davacı vekilinin yüzüne karşı,davalı vekili yokluğunda HMK'nun 341/1 vd. maddeleri uyarınca gerekçeli kararın tebliğinden itibaren iki hafta içerisinde mahkememize ya da mahkememize gönderilmek üzere başka yer mahkemesine istinaf dilekçesi sunulmak suretiyle, İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere oybirliği ile karar verildi.
+Başkan ...
+Üye ...
+Üye ...
+Katip ...
