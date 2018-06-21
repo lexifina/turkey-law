@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/6076 E. , 2018/4642 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Diyarbakır 5. Ağır Ceza Mahkemesiyle Ankara Nöbetçi Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Diyarbakır 5. Ağır Ceza Mahkemesi tarafından Ankara Nöbetçi Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, ancak dosyanın bu mahkemeye gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2018 tarihinde oybirliğiyle karar verildi.
