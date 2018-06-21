@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2017/32254 E. , 2018/12514 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davalı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava; kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin olup, mahkemece davanın kabulüne dair verilip, bozulan karara karşı, davacı vekilinin karar düzeltme isteğinde bulunması üzerine, Dairemizin 08.06.2017 gün ve 2016/12868-2017/15598 E/K sayılı ilamı ile talebin reddine karar verilmiş, davacı vekili tarafından bu karara karşı tekrar maddi hataya dayalı düzeltim istemi üzerine, yerel mahkemece dosyanın Dairemize gönderildiği anlaşılmıştırYapılan incelemede; Dairemizin 20.09.2017 gün ve 2017/5295-19495 E/K sayılı kararında usul ve yasaya aykırı bir yön bulunmadığı davacılar vekilinin maddi hata düzeltim talebini içerir dilekçesinde iş bu dosya ile arasında çelişki olduğunu belirttiği ... 2. Asliye Hukuk Mahkemesinin 2014/296 esas sayılı dosyasının da karar düzeltme aşamasında Dairemizin 2017/30225 esas sayılı ilamı ile bozulmasına karar verildiği anlaşıldığından, davacı vekilinin talebinin REDDİNE, 21/06/2018 gününde oybirliğiyle karar verildi.
