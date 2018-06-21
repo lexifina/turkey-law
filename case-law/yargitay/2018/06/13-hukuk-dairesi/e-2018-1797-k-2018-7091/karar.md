@@ -1,0 +1,18 @@
+13. Hukuk Dairesi 2018/1797 E. , 2018/7091 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılar-... ile ... tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacılar, davalıların müteahhit olduğunu ve... İnş Ltd. Şti. adı altında faaliyet gösterdiklerini, 7.5.2007 tarihinde imzalanan sözleşme ile 65.000,00 TL bedelle davalılardan daire satın aldıklarını, bu sözleşme kapsamında toplamda 28.000,00 TL ödeme yapıldığını ancak sözleşmeye konu dairenin dava dışı üçüncü kişiye satıldığını, davalıların başka yerdeki inşaattan daire teklif etmeleri üzerine 15.9.2008 tarihinde ikinci bi sözleşme imzalandığını ve bu sözleşme kapsamında da 24.000,00 TL ödeme yapıldığını ancak davalılar tarafından bu dairenin de dava dışı üçüncü kişilere satıldığını, toplamda ödenen 52.000,00 TL’nın tahsili amacıyla başlatılan icra takibinin davalıların itirazı üzerine durduğunu ileri sürerek itirazın iptali ile takibin devamına, davalılar aleyhine icra inkar tazminatına hükmedilmesini istemiştir.
+Davalılar, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılar ... ve ... tarafından temyiz edilmiştir.
+6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3.maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi, bu kanunun uygulanması ile ilgili her türlü ihtilafa Tüketici Mahkemelerinde bakılacağını öngörmüştür.
+Bir hukuki işlemin sadece 6502 sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın Tüketici Mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir.
+Somut olayda, davacılar, müteahhit olan davalılardan satın aldıkları dairenin dava dışı üçüncü kişiye satıldığını ileri sürerek ödenen bedelin tahsili istemiyle başlatılan icra takibine vaki itirazın iptalini isteminde bulunmuş olup, uyuşmazlık taşınmaz satış sözleşmesinden kaynaklandığına göre, davacılar bu hukuki işlem içerisinde tüketici konumunda olup, taraflar arasındaki hukuki ilişkinin tüketici işlemi olduğunun kabulü gerekir. Bu itibarla uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görev konusu, kamu düzenine ilişkin olup, re'sen gözetilir. Görev konusunda kazanılmış hak olmaz. O halde mahkemece, Tüketici Mahkemesi’ne görevsizlik kararı verilmesi gerekirken değinilen bu husus gözardı edilerek işin esası hakkında karar verilmiş olması usul ve yasaya aykırı olup bozmayı gerektirir.
+2-Bozma nedenine göre kararı temyiz eden davalıların temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, ikinci bentte açıklanan nedenlerle kararı temyiz eden davalıların temyiz itirazlarının incelenmesine şimdilik gerek görülmediğine, peşin alınan 1.175,97 TL harcın davalılar-İlhan-...'ya iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 21/06/2018 gününde oybirliğiyle karar verildi.
