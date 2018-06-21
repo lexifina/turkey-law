@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/6073 E. , 2018/4639 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 16. Ağır Ceza Mahkemesiyle Erzurum 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre Erzurum 4. Ağır Ceza Mahkemesi tarafından İzmir 16. Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, İzmir 16. Ağır Ceza Mahkemesince ise Konya Ağır Ceza Mahkemesine yetkisizlik kararı verildiği ancak bu mahkemeye dosyanın gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2018 tarihinde oybirliğiyle karar verildi.
