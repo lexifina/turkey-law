@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/6035 E. , 2018/4684 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 26. Ağır Ceza Mahkemesiyle Adıyaman Ağır Ceza Mahkemesi ve Çorum Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; İstanbul 26. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine Adıyaman Ağır Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, Adıyaman Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2018 tarihinde oybirliğiyle karar verildi.
