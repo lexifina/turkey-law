@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2018/789 E. , 2018/6514 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 05.06.2017 tarih, 2016/16620 E., 2017/8762 K. sayılı daire ilamının tashihen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Yargıtay ilamı, kararın düzeltilmesini isteyene 20/07/2017 tarihinde tebliğ edildiği halde karar düzeltme dilekçesi belirli süre geçirildikten sonra, 25/08/2017 tarihinde verilip kaydettirilmiştir.
+Karar düzeltme dilekçesinin süre aşımı bakımından (REDDİNE), 21/06/2018 gününde oybirliğiyle karar verildi.
