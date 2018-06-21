@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5605 E. , 2018/4668 K.
+
+"İçtihat Metni"Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Erzincan 1. Ağır Ceza Mahkemesiyle Rize Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erzincan 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Rize Ağır Ceza Mahkemesinin 20/02/2018 gün ve 2017/330 E. 2018/91 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2018 tarihinde oybirliğiyle karar verildi.
