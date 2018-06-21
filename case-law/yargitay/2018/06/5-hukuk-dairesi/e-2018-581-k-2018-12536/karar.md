@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2018/581 E. , 2018/12536 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma ilamı uyarınca inceleme ve işlem yapılarak hüküm kurulmuş, karar davalı vekilince temyiz edilmiştir.Arsa niteliğindeki Bakraçlı mahallesi 422 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde, taşınmaz malın niteliği, tamamının yüzölçümü, geometrik durumu ve enerji nakil hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle mülkiyet kamulaştırmasına konu olan pilon yeri bedeli ile irtifak hakkı karşılığının tespit edilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1) Bozmadan önce tespit edilen fark bedel olan 5.291,66 TL 'ye, bozmadan sonra yasal faiz uygulanmasına ilişkin hüküm kurulmaması,
+2) Davanın niteliği gereği kendisini vekille temsil ettiren davalı lehine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Doğru değil ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+a) Gerekçeli kararın hüküm fıkrasının 1 numaralı bendinde yer alan (tespitine) kelimesinden sonra gelen kısmın çıkartılmasına, yerine (bozma öncesi tespit edilen 5.291,66 TL’ye 18.06.2014 tarihinden ilk karar tarihi olan 20.03.2015 tarihine, bozma sonrası tespit edilen fark bedel 22.821,02 TL’ye ise 18.10.2014 tarihinden, son karar tarihi olan 14.09.2017 gününe kadar işleyecek yasal faizi ile davacı idareden alınarak davalıya verilmesine) cümlesinin yazılmasına,
+)bGerekçeli kararın hüküm fıkrasına ayrı bir bent olarak, (Kendisini vekille temsil ettiren davalı lehine hükmedilen 1.980,00TL vekalet ücretinin davacı idareden alınarak davalıya verilmesine,) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 21/06/2018 gününde oybirliğiyle karar verildi.
