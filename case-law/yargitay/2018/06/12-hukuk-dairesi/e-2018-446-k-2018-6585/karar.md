@@ -1,0 +1,16 @@
+12. Hukuk Dairesi 2018/446 E. , 2018/6585 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 09.11.2017 tarih, 2016/22484 E., 2017/13887 K. sayılı daire ilamının müddeti içinde tashihen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK.nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK.nun 366. ve HUMK.nun 442. maddeleri uyarınca (REDDİNE), takdiren 315,00 TL para cezasının karar düzeltme isteyenden alınmasına, 74,80 TL karar düzeltme harcından, evvelce alınan harç varsa mahsubu ile eksik harcın karar düzeltme isteyenden tahsiline, 21/06/2018 gününde oyçokluğuyla karar verildi.
+
+(M)
+
+Üye Dr. ...'in Karşı Oy Yazısı:
+Alacaklı vekili hacizli aracın satışının 21.10.2014 ve 12.1.2014 ve 11.03.2015 tarihli satış taleplerinin icra müdürlüğünce reddedildiğini bu icra müdürlüğü kararlarının kaldırılarak aracın satışına karar verilmesini talep etmiştir.
+İcra müdürlüğü şikayete konu 25.02.2015 tarihli kararında ... 2. Asliye Hukuk Mahkemesi'nin 2009/222 Esas numaralı dosyası üzerindeki tedbirin satışa engel olduğu mahkemece bildirildiğinden satış talebinin reddine karar verildiğini belirtmektedir.
+...2. Asliye Hukuk Mahkemesi'nin 2009/222 Esas sayılı dosyasının incelenmesinde; davacı ...'in takip borçlusu ... hakkında maddi manevi tazminat davası açıldığı, 09.04.2012 tarihli ara kararı ile ...plaka nolu borçluya ait aracı üzerine ihtiyati tedbir konulmasına karar verildiği, ara kararında satışa engelleyici bir ibarenin olmadığı görülmektedir.
+İcra müdürlüğünce söz konusu araca konan tedbirin cebri satışa engel bir durum olup olmadığının sorulduğu, mahkemenin 25.02.2015 tarihli cevabi yazısında 22.04.2014 tarihli trafik kaydındaki haczin 10.04.2014 tarihli mahkeme tedbir kararından sonra olduğu ve tedbirin devam ettiği gerekçesi ile satışa engel olduğunu bildirmiştir. Söz konusu kararda tedbir kararının satışa engel olduğundan bahsedilmemiş, sadece tedbir kararının haczinden önce olması nedeniyle satışa engel olduğundan bahsedilmiştir. Bu yorum yeni bir karar niteliğinde olmayıp önce verilen tedbirin satışa engel olduğu yönündeki yorum yoluyla tedbirinin açıklanması niteliğinde de değildir. Kaldı ki mahkemenin ara kararı ile verildiği tarihte tedbir kararı sadece malikin taşınmazı üçüncü kişilere rızai devrini ve tasarruflarını engeller. Tedbir kararında taşınıra cebri icra ile satışın uygulayıcı bir ibare bulunmamaktadır.
+Öte yandan dava konusu maddi ve manevi tazminat talebi olduğuna göre uyuşmazlık konusu olmayan mahcuz araç için tedbir kararı verilmesi de HMK'nun 389 ve devamı maddelerine uygun düşmemektedir.
+Bu nedenlerle mahkemenin satış talebinin reddine ilişkin icra müdürlüğü kararının kaldırılması yerine şikayetin reddi kararı verilmesi usul ve yasaya aykırı olup, alacaklının karar düzeltme isteminin yazılı gerekçe ile kabulü yerine reddi yönündeki Dairemiz çoğunluk kararına katılamıyorum. 21/06/2018
