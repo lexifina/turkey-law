@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2017/11800 E. , 2018/12472 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı diare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı diare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.Arazi niteliğindeki ... köyü 604 ve 1005 parsel sayılı taşınmazların değerini belirleyen rapor, hüküm kurmaya elverişli değildir. Şöyle ki;
+1-Bilirkişi kurulunca değerlendirmeye esas alınan buğday, arpa, kavunun 2012 yılı itibarıyla kuru şartlarda dekar başına asgari ve azami verim miktarını, ayrıntılı üretim giderini (harcama kalemlerini tek tek gösteren) ve kg. başına toptan satış fiyatlarını gösteren veri cetveli Gıda, Tarım ve Hayvancılık İlçe Müdürlüğünden getirtilip sermaye faizi, genel idarecilik giderleri, tarla kirası ve bilinmeyen masraflar kalemlerinin üretim masraflarına dahil edilmeyeceği gözönünde tutularak hükme esas alınan raporun denetlenmemesi,
+2-Arazi niteliğindeki taşınmazların olduğu gibi kullanılması halinde getireceği net gelirine göre bulunan bedeline, özellikleri ve mevcut durumu dikkate alındığında % 200 objektif değer arttırıcı unsur eklenmesi gerekirken yazılı şekilde karar verilmesi,
+3-Taşınmazın kuru tarım arazisi niteliği, konumu ve yüzölçümü dikkate alındığında değeri belirlenirken kapitalizasyon faiz oranının % 5 uygulanması gerekirken, bu oranın % 4 kabulü ile fazla bedel tespiti,
+4-Dava tarihi 19/10/2012 olduğu halde karar başlığında 16/10/2014 olarak yazılması,Doğru görülmemiştir.Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 21/06/2018 gününde oybirliğiyle karar verildi.
