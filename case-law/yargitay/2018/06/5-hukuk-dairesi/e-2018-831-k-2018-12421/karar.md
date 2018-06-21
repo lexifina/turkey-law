@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2018/831 E. , 2018/12421 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne tavzih talebinin reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince ek karar davacılar vekili verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, kamulaştırmasız elatılan taşınmazlar bedelinin tahsili istemine ilişkindir.Mahkemece, davanın kabulüne karar verilmiş; davacılar vekilince tavzih talebinde bulunulmuş, talep reddedilmiş, hüküm, davalı idare vekilince, hüküm ve ek karar davacılar vekilince temyiz edilmiştir.
+Kamulaştırmasız el atmaya dayanan tazminat davalarında davacılar arasında zorunlu dava arkadaşlığı bulunmadığı ve tavzih talebinin hükmün açıklanması niteliğinde olduğu dikkate alınarak, davacılar vekilinin tavzih isteminin kabulü yerine reddine karar verildiğinden mahkemece verilen 02.05.2016 tarihli ek kararın kaldırılmasına karar verildikten sonra yapılan incelemede; Mahallinde yapılan keşif sonucu, taşınmazın dava tarihindeki değerinin biçilmesinde bir isabetsizlik görülmemiştir. Bu nedenle taraf vekillerinin aşağıda belirtilen hususlar haricindeki sair temyiz itirazları yerinde değildir. Ancak;
+1-Hernekadar mahkemece taşınmazın imar planında rekreasyon alanı olarak ayrılması ve ağaçlandırma yapılarak el atılması nedeniyle davanın kabulüne karar verilmişse de; dosyadaki bilgi ve belgelere göre yenilenen onaylı imar planı gereğince taşınmazların ticaret alanı olarak ayrılmış olduğu anlaşıldığından, taşınmazların imar durumu davalı idareden getirtildikten sonra mahallinde keşif yapılıp imar uygulaması ile ticaret alanında kalan taşınmazlara fiilen elatmanın halihazırda bulunup bulunmadığı araştırılıp sonucuna göre karar verilmesi gerektiği gibi,
+2- Kabule göre de;
+a)Davacıların herbirinin paylarının infazda tereddüt yaratmayacak şekilde hüküm fıkrasında ayrı ayrı gösterilmemesi,
+b)Taşınmazların tapu kaydında yeralan takyidatların hükmedilen bedele yansıtılması gerektiğinin düşünülmemesi,Doğru görülmemiştir.Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 21/06/2018 gününde oybirliğiyle karar verildi.
