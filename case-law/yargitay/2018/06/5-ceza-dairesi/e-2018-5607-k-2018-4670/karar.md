@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5607 E. , 2018/4670 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Denizli 1. Ağır Ceza Mahkemesiyle Bursa 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 4. Ağır Ceza Mahkemesinin 27/10/2017 gün ve 2017/460 E. 2017/301 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2018 tarihinde oybirliğiyle karar verildi.
