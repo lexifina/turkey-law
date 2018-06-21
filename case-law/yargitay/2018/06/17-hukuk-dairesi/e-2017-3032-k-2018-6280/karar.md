@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/3032 E. , 2018/6280 K.
+
+"İçtihat Metni"Davacı ... Bankası A.Ş. ile davalılar ..., ..., ... aralarındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinden verilen 28/02/2014 gün ve 2011/197-2014/223 sayılı hükmün Dairenin 21.02.2017 gün ve 2015/665-2017/1764 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davacı ve davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00'er TL para cezasının davacı ve davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 9,40'er TL kalan red harcının karar düzeltme isteyen davacı ve davalı ...'dan alınmasına 21/06/2018 tarihinde oybirliğiyle karar verildi.
