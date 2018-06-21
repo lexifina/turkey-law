@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/6078 E. , 2018/4644 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 3. Asliye Ceza Mahkemesiyle Çanakkale 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Antalya 3. Asliye Ceza Mahkemesi tarafından Çanakkale 3. Asliye Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, ancak dosyanın bu mahkemeye gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 21/06/2018 tarihinde oybirliğiyle karar verildi.
