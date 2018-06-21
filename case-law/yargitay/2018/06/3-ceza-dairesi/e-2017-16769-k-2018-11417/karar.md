@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/16769 E. , 2018/11417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+"02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 35. maddesiyle değişik 5271 sayılı CMK'nin 254. maddesinin 1. fıkrasında yer alan "uzlaştırma işlemleri" ibaresi "kovuşturma dosyası, uzlaştırma işlemlerinin" şeklinde ve "göre, mahkeme tarafından yapılır." ibaresi "göre yerine getirilmesi için uzlaştırma bürosuna gönderilir." şeklinde değiştirilmiş bulunması ve bu düzenlemenin sanık lehine olması ve mahkemenin suç vasfına ilişkin kabul ve uygulamasına göre de sanığın üzerine atılı suçun uzlaştırmaya tabi olması karşısında, oluşa, müştekinin aşamalarda değişmeyen beyanları ve bu beyanları doğrulayan doktor raporuna göre, sanığın müştekiye sopayla, diğer sanığın ise yumrukla vurduğunu beyan ettiğinden, sanıkların fikir ve eylem birliği içerisinde silahtan sayılan sopa ile müştekiye karşı basit yaralama suçunu işlediklerinden tebliğnamedeki bozma düşüncesine iştirak edilmememiştir.
+Oluşa, müştekinin aşamalarda değişmeyen beyanları ve bu beyanları doğrulayan doğrulayan doktor raporuna göre, sanığın diğer sanıkla birlikte fikir ve eylem birliği içerisinde silahtan sayılan sopa ile müştekiye karşı basit yaralama suçunu işlediklerinden, sanık hakkında temel ceza 5237 sayılı TCK'nin 86/2. maddesi uyarınca alt sınırdan 4 ay uygulandıktan sonra aynı Kanunun 86/3-e maddesi uyarınca silahtan artırım yapılmayarak eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 21.06.2018 gününde oybirliğiyle karar verildi.
