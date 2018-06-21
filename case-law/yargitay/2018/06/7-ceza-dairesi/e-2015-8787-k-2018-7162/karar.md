@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/8787 E. , 2018/7162 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere, tasfiye, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yol kontrol arama noktasında sanığın şoför olarak bulunduğu yolcu otobüsünde, otobüsün sol arka lastiğinin üstündeki boşluk kısmına kapak yapılmak suretiyle gizlenmiş 260 karton kaçak sigara ele geçirilen olayda, otobüste muavin olarak çalışan ... ’ın gerek savcılık beyanında gerekse ... Asliye Ceza Mahkemesi’nde 2012/358 E., 2013/283 K. numarası ile görülen ve mahkumiyetle sonuçlanıp Dairemizce de 2014/28108 E., 2015/6865 K. numarası ile düzeltilerek onanmasına karar verilen dosyasındaki savunmasında sigaraların kendisine ait olduğunu, araca kendisinin yerleştirdiğini, sigaralardan kendisinden başka kimsenin bilgisi olmadığını ve yakalanmasaydı sigaraları Diyarbakır’da satacağını belirtmesi karşısında, sigaraların ele geçirildiği yer ve muavin ...’ın beyanları da gözönüne alındığında sanığın araçta bulunan sigaralardan haberdar olduğuna dair savunmasının aksine somut bir kanıt da bulunmaması nedeniyle beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kabule göre de;
+1- 260 karton kaçak sigara ele geçirilen olayda; 5237 sayılı TCK.nun 61.maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz etmeyen fiili, eylem ile ceza arasındaki dengeyi bozacak şekilde teşdidi gerektirmediği halde, hakkaniyet ölçüleri ile bağdaşmayacak biçimde alt sınırdan uzaklaşılarak sanık hakkında fazla ceza tayini,
+2- Anayasa Mahkemesi'nin, TCK.nun 53.maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı gözönünde bulundurularak hüküm oluşturulmasının gerekmesi,
+3- Suça konu kaçak sigaraların 5237 sayılı TCK.nun 54. maddesi uyarınca müsaderesine karar verilmesi ile yetinilmesi gerekirken tasfiyesine de karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 21/06/2018 gününde oybirliğiyle karar verildi.
