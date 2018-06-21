@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2018/1316 E. , 2018/6985 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, oğlunun davalı bankadan kullandığı krediye kefil olduğunu, asıl borçlunun ödeme yapmaması nedeni ile hakkında icra takibi başlatıldığını, davalı bankanın maaş hesabına bloke koyduğunu ve son 1 yıldır maaşını alamadığını ileri sürerek haksız blokenin kaldırılmasına ve fazlaya ilişkin hakları saklı kalmak kaydı ile haksız olarak el konulan 8.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiştir.
+Davalı, davacının kefil olduğu kredi sözleşmesinin ticari kredi olduğunu, konulan bloke ve yapılan kesintilerin hukuka uygun olduğunu savunarak davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulü ile hesaplarına konulan blokenin kaldırılarak haksız alınan 7.367,75TL alacağın 26/03/2014 dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, fazlaya ilişkin talebin reddine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dava tarihi itibari ile yürürlükte bulunan 4077 sayılı Tüketicinin Korunması Hakkında Kanunun 3. maddesinde, kanunun uygulanmasıyla ilgili tanımlar yapılıp, bu arada “Alışverişe konu olan taşınır eşyayı...” mal, “Bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen, kullanan veya yararlanan gerçek yada tüzel kişiyi” tüketici, “kamu tüzel kişileri de dahil olmak üzere, ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri” satıcı olarak tanımlanmıştır. Aynı Yasanın 23. maddesinin 1. fıkrasında ise, “Bu kanunun uygulanmasıyla ilgili çıkacak her türlü ihtilaflara tüketici mahkemelerinde bakılır” hükmüyle, kanunun uygulanmasından doğacak ihtilaflara bakacak görevli mahkeme belirtilmiştir.
+Yargılama sırasında alınan bilirkişi raporu ile dava konusu kredinin, genel kredi sözleşmesi niteliğinde olduğu, tüketici kredisi niteliği taşımadığı tespit edilmiştir. Genel kredi sözleşmeleri 4077 sayılı kanunun kapsamında olmadığından davaya bakmaya Tüketici Mahkemesi değil, genel mahkeme görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Görevle ilgili hususlarda, kazanılmış hak söz konusu olmaz. O halde, mahkemece, yargılamaya genel mahkeme olarak Asliye Hukuk Mahkemesi sıfatıyla bakılarak bir karar verilmesi gerekirken, Tüketici Mahkemesi sıfatıyla davanın esası hakkında karar verilmesi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre, davalının temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz edilen kararın BOZULMASINA, ikinci bentte açıklanan nedenlerle davalının temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 21/06/2018 gününde oybirliğiyle karar verildi.
