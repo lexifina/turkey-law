@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2018/4463 E. , 2018/12384 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın pilon yeri bedeli ile irtifak hakkı karşılığının tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava ve birleşen dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir. Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar, davalı idare vekilince temyiz edilmiştir.Davalı idare vekilinin aşağıdaki bentler kapsamı dışında kalan sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Şöyle ki;
+Dava konusu taşınmaz tek olup, asıl dava ve birleştirilen dava tek bir hukuki nedene dayalı olarak açıldığından, davacı lehine tek vekalet ücretine hükmedilmesi gerekirken, asıl ve birleştirilen dava yönünden ayrı ayrı vekalet ücretine hükmedilmesi,Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapmayı gerektirmediğinden;
+Gerekçeli kararın hüküm fıkrasının; 7 nolu bendin hükümden çıkarılmasına, (Davacı taraf vekil ile temsil edildiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereği 2.180,00 TL vekalet ücretinin davalı idareden alınıp davacı tarafa verilmesine) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 21/06/2018 gününde oybirliğiyle karar verildi.
