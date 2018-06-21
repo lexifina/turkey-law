@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2018/1959 E. , 2018/7116 K.
+
+"İçtihat Metni"
+
+... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında ... 6. Asliye Hukuk Mahkemesinden verilen 04/11/2015 tarih ve 2015/323-2015/907 sayılı hükmün Dairemizin 22/01/2018 tarih ve 2016/17145-2018/424 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+Davacı, dar gelirli ailelere konut edindirmesi kapsamında davalı belediye ile aralarında sözleşme düzenlendiğini, arsa tahsisi yapıldığını, satış bedelinin taksitler halinde ödendiğini, tahsis kararının iptal edildiğini, imar planı değişikliği ile ifanın imkansız hale geldiğini, davalının arsa tahsis bedeli olarak ödenen bedele bir miktar ekleme yaparak iade ettiğini ileri sürerek arsanın rayiç değerinin tespiti ile iade edilen bedel mahsup edilerek, bu bedelin yasal faiziyle birlikte ödetilmesine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş, davacının temyizi üzerine Dairemizin 22.1.2018 tarih 2016/17145 esas- 2018/424 karar sayılı ilamı ile hüküm onanmış, davacı bu sefer karar düzeltme isteğinde bulunmuştur.
+1-20.8.2016 tarihinde kabul edilen 6745 sayılı kanunun 12. Maddesi ile 775 sayılı Gecekondu Kanununa eklenen geçici 10. maddesi ile “... ili, ... ilçesi sınırları içerisinde bu maddenin yürürlüğe girdiği tarihten önce bu Kanuna göre ilgili idarelerce yapılan arsa veya konut tahsis işleminin gerçekleştirilememesi hâlinde; arsa veya konut tahsisi için ödenen bedeller, ilgili idarece yapılacak tebligatı müteakip en geç üç ay içerisinde, ödeme gününden itibaren hesaplanacak kanuni faizi ile birlikte hak sahiplerine veya kanuni mirasçılarına ödenir. Hak sahipleri bunun dışında ilgili idareden herhangi bir hak, bedel ve tazminat talebinde bulunamazlar.
+Bu maddenin birinci fıkrası hükmü; bu maddenin yürürlüğe girdiği tarihten önce hak sahipleri tarafından, ilgili idarelerce yapılan arsa veya konut tahsis işleminin gerçekleştirilememesi nedenleriyle arsa veya konutların adlarına tescili, bedel veya tazminat ve benzeri taleplerle açılan ve henüz kesinleşmeyen her türlü davada da uygulanır. Bu hükmün mahkemelerce uygulanması nedeniyle reddedilen davaların yargılama giderleri davalı idare tarafından ödenir. Bu madde kapsamında kalan davalarda mahkeme harçları ile her türlü vekâlet ücreti maktu olarak belirlenir.” hükmü düzenlenmiştir. Mahkemece, anılan yasa kuralı uyarınca değerlendirme yapılarak sonucuna göre bir karar verilmesi için hükmün bozulması gerekir.
+2-Bozma nedenine göre davacının diğer karar düzeltme itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle Dairemizin 22.1.2018 tarih 2016/17145 esas- 2018/424 karar sayılı ilamının kaldırılmasına, hükmün açıklanan nedenle BOZULMASINA, 2. bent gereğince davacının diğer karar düzeltme itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, 21/06/2018 gününde oybirliğiyle karar verildi.
