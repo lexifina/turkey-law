@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2018/221 E. , 2018/7235 K.
+
+"İçtihat Metni"
+
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 27.05.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; AKSARAY 2. Asliye Ceza Mahkemesinin 21.09.2017 gün ve 2015/177 esas, 2017/240 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Ceza Genel Kurulu'nun 03.04.2018 tarih ve 2017/853 esas, 2018/135 karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 esas, 2016/42 karar sayılı ilamı da gözetildiğinde; bozmadan önce verilen ve yalnızca sanık müdafii tarafından temyiz edilen Aksaray 2. Asliye Ceza Mahkemesinin 31.10.2013 tarihli kararı ile hükmedilen hapis cezasının adli para cezasına çevrildiği ve aleyhe temyiz olmaması nedeniyle CMUK'nun 326/son madde ve fıkrası uyarınca sanık lehine kazanılmış hak oluşturduğu görülmekle, son hükümde verilen hapis cezasının adli para cezasına çevrilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükme sonuç cezanın belirlendiği bölümden sonra gelmek üzere “1412 sayılı CMUK.nun 326/son maddesi uyarınca sanığın cezasının 6.000,00 TL ve 500 TL adli para cezaları üzerinden infazı ile adli para cezalarının 20 ay eşit taksitle tahsiline" ibaresinin eklenmesi ve TCK.nun 53. maddesinin uygulanmasına ilişkin 4 ve sonraki 5. bendinin çıkarılmak suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.06.2018 gününde oybirliğiyle karar verildi.
