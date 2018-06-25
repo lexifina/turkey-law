@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2016/7668 E. , 2018/6009 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde, davanın kabulüne karar verilmiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 24.01.2005 tarihinde gerçekleşen trafik kazasında vefat eden sigortalının hak sahiplerine bağlanan peşin değerli gelirler nedeniyle uğranılan kurum zararının 1479 sayılı Yasanın 63.madde hükmü uyarınca rücuan tahsili istemine ilişkindir.
+Sigorta şirketlerinin 2918 sayılı Kanun kapsamından poliçeye dayalı akdi sorumluluğu nedeniyle poliçe limitini teşkil eden miktar, Kurumun rücu davasından önce sigortalı-hak sahiplerine ödediğinin geçerli belgelerle kanıtlanması durumunda; sigorta şirketlerinin mükerrer ödeme ile karşı karşıya bırakılmaması bakımından ödediği miktar kadar sorumlu tutulmaması gerekir.
+Davalı ... Şirketi tarafından, trafik kazası sonucu ölen sigortalının mirasçılarının yaptıkları başvuruya istinaden, poliçe limiti uyarınca ödeme yapıldığının iddia edilmesi karşısında; Sigorta Şirketi’nin, trafik kazası sonucu ölen sigortalının hak sahiplerine bağlanan gelir yönünden sorumluluğunun açıklığa kavuşturulması için, ödemeye ilişkin tüm kayıt ve belgeleri ile ödeme iddiasının varlığı usulünce araştırılarak (belge asılları davalı Şirketten celbedilerek, gerekirse sigorta şirketinin kayıtları üzerinde sigorta ve mali mevzuattan anlayan bilirkişiler marifetiyle inceleme yapılarak) ödeme olgusu araştırılmalı ve varılacak sonuç uyarınca bir karar verilmelidir.
+Mahkemece; davalı ... şirketinin ödeme yaptığı yönündeki iddiası, yukarıda açıklanan ilkeler gözetilmek suretiyle, sigorta şirketinin sorumluluğunun poliçeye dayalı akdi bir sorumluluk olması nedeniyle, trafik kazasında vefat eden sigortalının hak sahiplerine yaptığı ödeme ölçüsünde akdi sorumluluktan kurtulacağı, poliçe limitinin tamamının ödenmiş olması durumunda ise, artık, sigorta şirketinin sorumlulukta kurtulduğu hususunun gözetilip hasıl olacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve araştırmayla yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 25.06.2018 gününde oybirliğiyle karar verildi.
