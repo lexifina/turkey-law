@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/11462 E. , 2018/7061 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 231/11. maddesi gereğince açıklanan; TCK’nın 179/2- 3,62,53/1 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu'nun 179/2-3, 62/1. maddeleri gereğince 3 ay 10 gün gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Fatsa Kapatılan Sulh Ceza Mahkemesinin 04/12/2013 tarihli ve 2013/472 esas, 2013/1014 sayılı kararının 07/01/2014 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 28/11/2014 tarihinde yeniden trafik güvenliğini tehlikeye sokma suçunu işlediği ve Fatsa 2. Asliye Ceza Mahkemesi’nin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 14/04/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Fatsa 2. Asliye Ceza Mahkemesi'nin 03/06/2015 tarihli ve 2015/299 esas, 2015/622 sayılı kararını kapsayan dosya incelendi.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın herhangi bir sebebe dayanmayan temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 25.06.2018 tarihinde oybirliğiyle karar verildi.
