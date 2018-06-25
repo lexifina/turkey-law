@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2018/7966 E. , 2018/15630 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+DAVA TÜRÜ : ALACAK
+
+Y A R G I T A Y K A R A R I
+
+Dairemizce kararı temyiz eden davalılar ... İnşaat Nakliyat Taah. San. ve Tic. Ltd. Şti., ... ile ... İnşaat Nak.Taah. San ve Tic. Şti. adına nisbi temyiz karar harcı yerine maktu karar harcı yatırıldığı ve kararın davalılar tarafından ayrı ayrı temyiz edilmesine karşın, her üç davalı adına tek maktu temyiz karar harcı ile temyiz kanun yoluna başvurma harcı yatırıldığı, yine kararın davalılar ... Petrol Gıda Nakl. İnş. Taah. San. Tic. Ltd. Şti. ile Man İnş. Ltd. Şti. tarafından ayrı ayrı temyiz edilmesine karşın, her iki davalı adına tek nisbi temyiz karar harcı ile temyiz kanun yoluna başvurma harcı yatırıldığı gerekçesiyle yapılan geri çevirme üzerine Mahkemece davalılar ... İnşaat Nakliyat Taah. San. ve Tic. Ltd. Şti., ... ile ... İnşaat Nak.Taah. San ve Tic. Şti. vekiline gönderilen muhtırada her bir davalı yönünden yatırılması gereken harç tutarının ayrı ayrı gösterilmediği böylelikle gönderilen muhtıranın usulüne uygun olmadığı ayrıca davalılar ... Petrol Gıda Nakl. İnş. Taah. San. Tic. Ltd. Şti. ile Man İnş. Ltd. Şti. Vekiline de muhtıra gönderilmediği anlaşılmaktadır.
+Bu itibarla; davalılar vekillerine yukarıda açıklanan şekilde temyiz karar harcı ile temyiz kanun yoluna başvurma harcı ve gerekiyor ise temyiz masraflarının yatırılması için geçerli muhtıra (harç yatıran şirketler dışında diğer şirketler yönünden temyiz yoluna başvurma harcı ile nispi temyiz karar harcının - şirket adları ve yatırılması gereken tutarlar ayrı ayrı yazılarak) tebliğ edilerek tebellüğe dair belgenin gönderilmesi, temyiz eden davalılar tarafından yatırılması halinde temyiz harcı ve gerekiyorsa temyiz masraflarının yatırıldığına dair belgenin gönderilmesi, yukarıda açıklandığı şekilde geçerli muhtıra tebliğ edilmesine rağmen temyiz eden davalılar tarafından temyiz harcı ve gerekiyorsa temyiz masraflarının yatırılmaması halinde buna ilişkin mahkeme tarafından tutanak tutularak bu tutanağın gönderilmesi için dosyanın Mahkemesine İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 25/06/2018 gününde oybirliği ile karar verildi.
