@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2017/10822 E. , 2018/12729 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalılar vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar vekillince temyiz edilmiştir.Arazi niteliğindeki ... Köyü 1397 parsel sayılı taşınmazın olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tesbit edilmesinde; üzerinde bulunan ve taşınmaz mala bahçe niteliği vermeyen ağaçlara maktuen değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1)Taşınmazın sulu tarım arazisi niteliği, konumu ve yüzölçümü dikkate alındığında değeri belirlenirken kapitalizasyon faiz oranının % 4 uygulanması gerekirken, bu oranın % 5 kabulü ile az bedel tespiti,
+Doğru olmadığı gibi,
+2)Davalılar vekilince dava konusu taşınmaz üzerinde ev olduğu ileri sürüldüğünden mahallinde bilirkişi kurulu eşliğinde yeniden keşif yapılarak ev bulunup bulunmadığı, var ise yapının iç kısımları da gezilip, mahkemece yapılan gözlem tutanağa geçirilerek fotoğrafları da çekilmek suretiyle yapının tüm nitelikleri (cinsi, yaşı, fiziki durumları) kesin ve net olarak tespit edildikten sonra yapıya Çevre ve Şehircilik Bakanlığı yapı birim maliyet cetvelindeki sınıfına ve yapının yaşı itibariyle yıpranma oranını belirleyen rapor sonucuna göre hüküm kurulması gerekirken eksik inceleme ile hüküm kurulması,
+Doğru görülmemiştir.Davalılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 25/06/2018 gününde oybirliğiyle karar verildi.
