@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/841 E. , 2018/7066 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 231/11. maddesi gereğince açıklanan;TCK 179/3 delaletiyle 179/2,53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu'nun 179/2-3, 62/1. maddeleri gereğince 2 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Eskişehir 5. Ceza Mahkemesinin 04/03/2012 tarihli ve 2015/134 esas, 2015/138 sayılı kararının 13/03/2015 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 05/04/2015 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve Eskişehir 8. Asliye Ceza Mahkemesi’nin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 26/06/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Eskişehir 5. Asliye Ceza Mahkemesi'nin 07/07/2015 tarihli ve 2015/546 esas, 2015/569 sayılı kararını kapsayan dosya incelendi.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hakkında verilen kararın lehine bozulması gerektiğine yönelik temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 25/06/2018 tarihinde oy birliğiyle karar verildi.
