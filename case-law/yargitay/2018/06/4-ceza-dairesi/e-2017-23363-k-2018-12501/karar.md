@@ -1,0 +1,22 @@
+4. Ceza Dairesi 2017/23363 E. , 2018/12501 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Bozmaya uyularak yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, dosya görüşüldü:
+I)Hükmün sanığın yokluğunda verildiği, gerekçeli kararın sanığa 20/02/2015 tarihinde tebliğ edildiği ve sanığın da, 23/02/2015 tarihinde süresi içerisinde hükmü temyiz ettiği, sanık vasisinin, 5271 sayılı CMK.nun 262.maddesi uyarınca sanığın yasal temsilcisinin sanığa yapılan tebliğ işleminden itibaren yasal süre içerisinde temyiz isteminde bulunabilmesi mümkün olup, sanığın vasisi ...'ın temyiz dilekçesini, süresinden sonra 04/03/2015 tarihinde havale ettirdiği anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanık vasisi ...'ın TEMYİZ İSTEĞİNİN REDDİNE,
+II) Sanık ...'ın temyizine gelince;
+A) Sanık hakkında müştekiler ... ve ...'a yönelik gerçekleştirdiği kasten yaralama eylemleri nedeniyle kurulan hükümlerin temyiz itirazlarının incelenmesinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığa yükletilen kasten yaralama eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalardan ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Cezaların kanuni bağlamda uygulandığı,
+Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının Kanunda öngörülen biçimde infazda gözetilebileceği,
+Anlaşıldığından sanık ...'ın ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+B)Sanık hakkında müşteki ...'a yönelik gerçekleştirdiği kasten yaralama ve tehdit eylemleri nedeniyle kurulan hükümlerin temyizine gelince;
+5271 sayılı Yasa'nın 253. maddesinin 3. fıkrasına 5918 sayılı Yasa'nın 8. maddesi ile eklenen son cümlesinin yürürlük tarihinin 09.07.2009 olduğu ve bu tarihten önce uzlaşma kapsamında bulunan bir suçun, uzlaşma kapsamında bulunmayan başka bir suçla birlikte işlenmiş olması halinde de uzlaşmaya konu olabileceği belirlenerek yapılan incelemede;
+1)Tehdit suçu bakımından; 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1 maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu, sanığa isnat edilen TCK'nın 86/2 maddesi kapsamındaki kasten yaralama suçu ise önceden de uzlaşma kapsamında ise de, 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+2) Kabule göre de; Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının Kanunda öngörülen biçimde uygulanması zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, iki numaralı bozma nedeni hariç diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 25/06/2018 tarihinde oybirliğiyle karar verildi.
