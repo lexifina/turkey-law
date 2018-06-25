@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2016/6983 E. , 2018/9296 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1)Sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan hükmün temyiz incelemesinde;
+T.C. Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...’nın temyiz nedeni yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2)Sanık ... hakkında hırsızlık, işyeri dokunulmazlığının ihlali ve ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde;
+1- Sanık ... Önül’ün aşamalarda atılı suçlamaları kabul etmediğini beyan etmesi karşısında; diğer sanık ... tarafından sunulan ve bilirkişi raporu ile çözümlenen ses kayıtlarının dinletilerek sanıktan diyeceklerinin sorulması, görüşmelerin kendisine ait olmadığını belirtmesi durumunda ses örneklerinin alınması ve ses kayıtlarının sanığa ait olup olmadığı konusunda Adli Tıp Kurumu Fizik İhtisas Dairesi'ne veya uzman bir kurum ya da kuruluşa ses analizi yaptırılarak rapor alınıp, sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik kovuşturma ile üzerine atılı hırsızlık, işyeri dokunulmazlığının ihlali ve mala zarar verme suçlarından mahkumiyetine karar verilmesi,
+2- Suça konu eşyaların bulunduğu deponun inşaat halindeki binada bulunan ve inşaatta kullanılan bir kısım malzemelerin konulduğu bir yer olduğu, görgü tespit tutanağına göre, herhangi bir konut veya işyerinin eklentisi niteliğinde olmadığı gibi, dosya içeriğine göre de devamlı olarak çalışan kişi veya kişilerin de burada bulunduğuna ilişkin bir bilginin de bulunmadığının anlaşılması karşısında; suçun işlendiği deponun ne şekilde işyeri niteliğinde bulunduğu karar yerinde açıklanıp tartışılmadan yazılı şekilde işyeri dokunulmazlığının ihlali suçundan hüküm kurulması,
+3- T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 25/06/2018 tarihinde oybirliğiyle karar verildi.
