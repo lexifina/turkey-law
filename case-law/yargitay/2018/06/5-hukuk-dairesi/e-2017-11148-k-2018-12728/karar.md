@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2017/11148 E. , 2018/12728 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi davacı idare vekilince verilen dilekçe ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı ve pilon yeri bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.Arazi niteliğindeki ... mahallesi 1816 parsel sayılı taşınmaza net geliri esas alınarak değer biçilmesinde, taşınmaz malın niteliği, tamamının yüzölçümü, geometrik durumu ve enerji nakil hattı güzergahı dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle mülkiyet kamulaştırmasına konu olan pilon yeri bedeli ile irtifak hakkı karşılığının tespit edilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Dava konusu taşınmazın tapu kaydına göre; malik olmayan ve taşınmaz ile hukuki ilişkileri belirlenmeyen ... ve ...'in isimlerinin karar başlığına yazılması,
+2-İrtifak tesis edilen alanın kararda açıkça gösterilmesi ve fen raporunun kararın eki sayılmasına karar verilmesi gerekirken, infazda tereddüt oluşturacak şekilde irtifak tesisine karar verilmesiyle yetinilmesi,Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a)Karar başlığından (davalılar ... ve ...) isimlerinin çıkartılmasına,
+b)1 nolu bendindeki (taşınmazın) kelimesinden sonra gelmek üzere (fen raporunda gri ile taralı), (16.126,09) rakamından sonra gelmek üzere (fen raporunda kırmızı ile taralı) ibaresinin eklenmesine, 1 nolu bendin sonuna eklenmek üzere (10.03.2015 tarihli ve fen bilirkişisi Ökkeş Keskin tarafından düzenlenen raporun kararın eki sayılmasına,) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 25/06/2018 gününde oybirliğiyle karar verildi.
