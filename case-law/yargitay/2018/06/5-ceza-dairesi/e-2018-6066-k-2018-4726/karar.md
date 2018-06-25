@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/6066 E. , 2018/4726 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Akçakoca Asliye Ceza Mahkemesiyle Afyonkarahisar 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Akçakoca Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 6. Asliye Ceza Mahkemesinin 11/09/2017 gün ve 2017/498 E. 2017/687 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/06/2018 tarihinde oybirliğiyle karar verildi.
