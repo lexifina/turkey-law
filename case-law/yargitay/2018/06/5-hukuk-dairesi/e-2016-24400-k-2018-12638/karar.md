@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2016/24400 E. , 2018/12638 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki ... ilçesi, ...mahallesi, 1221 ada 51 parsel sayılı taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin davalı idareden tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;Dosyada bulunan kanıt ve belgelere göre, dava konusu taşınmaza 04/11/1983 tarihinden sonra el atıldığı anlaşıldığından, nispi harca ve nispi vekalet ücretine hükmedilmesi gerekirken, maktu harca ve maktu vekalet ücretine hükmedilmesi ve kendilerini vekil ile temsil ettiren davacılar lehine tek vekalet ücretine hükmedilmesi gerekirken, ayrı ayrı vekalet ücretine hükmedilmesi,
+Doğru değilse de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının;
+a)Harca ilişkin 1. ve 2. fıkralarının c ve ç bentlerinin hükümden çıkartılmasına, yerlerine ayrı bir bent olarak (Alınması gereken 2.264,944 TL karar ve ilam harcından 29,20 TL karar ve ilam harcı ile 566,60 TL ıslah harcının mahsubu ile bakiye 1.669,144 TL harcın davalı idareden alınarak Hazineye irat kaydına, davacı tarafça yatırılan 566,60 TL ıslah harcının davalıdan alınarak davacılara verilmesine) yazılmasına,
+b)Vekalet ücretine ilişkin 1. ve 2. fıkralarının d bentlerinin hükümden çıkartılmasına, yerlerine (Davacı taraf kendisini vekil ile temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 3.996,96 TL vekalet ücretinin davalı taraftan alınarak davacı tarafa verilmesine) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 25/06/2018 gününde oybirliğiyle karar verildi.
