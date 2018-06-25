@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/3529 E. , 2018/4257 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "dava konusu taşınmaz üzerinde, Kadastro Müdürlüğünce 3402 sayılı Yasa'nın Ek-4. maddesi gereği kullanım kadastrosu yapıldığı, dava tarihinden önce 26.04.2012 tarihli 28275 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6292 sayılı Kanun'un 9. maddesinin 2. bendi ile; "bu Kanuna göre yapılacak işlemler sonuçlanıncaya kadar 2/B alanları hakkında Hazine tarafından kişiler aleyhine açılması gereken davalar açılmaz, açılmış ve devam eden davalar durdurulur." hükmü getirildiği, davacı Hazinenin, 6292 sayılı Kanun'un yürürlüğünden sonra 18.04.2013 tarihinde, taşınmazın bir bölümünün davalı yanın kullanımında olmadığını, bu nedenle davalı lehine kullanım şerhi verilmesinin hukuka aykırı olduğunu öne sürerek şerhin iptali istemiyle dava açtığı anlaşıldığından, 6292 sayılı Kanun'un 9/2. maddesi göz önüne alınarak davanın dava şartı yokluğundan usulden reddine karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın dava şartı yokluğu nedeniyle usulden reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 25.06.2018 gününde oybirliği ile karar verildi.
