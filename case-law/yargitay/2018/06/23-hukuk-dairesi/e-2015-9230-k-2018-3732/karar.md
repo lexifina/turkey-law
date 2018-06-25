@@ -1,0 +1,17 @@
+23. Hukuk Dairesi 2015/9230 E. , 2018/3732 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, davalı ... ile müvekkili arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, müvekkilinin sözleşme gereği edimlerini yerine getirerek davalıdan 02...2012 tarihli ibraname aldığını, davalının edimlerini tam olarak yerine getirmediğini, söz konusu binanın iskan ruhsatını halen almadığını, diğer davalı ... Mühendislik Ltd. Şti.'nin davalı ... aleyhine ... .... ... Müdürlüğünün 2012/4658 E. sayılı dosyasında başlattığı takipten dolayı müvekkili adına ..., ... ve .... haciz ihbarnameleri çıkarılarak mernis adresine tebliğ edildiğini, başka adreste ikamet eden davacının bundan haberdar olmadığı için itiraz edemediğini, aracının fiilen haczedilmesi üzerine durumu öğrendiğini ileri sürerek, müvekkilinin davalılara borçlu olmadığının tespitine, haciz ihbarnamelerinin ve hacizlerin iptaline ve % ...'den az olmamak üzere tazminata karar verilmesini talep ve dava etmiştir.
+Davalılardan ... ve ... Mühendislik Makine İnşaat Elektronik San. ve Tic. Ltd. Şti. vekilleri, davanın reddini istemişlerdir.
+Davalılardan ..., davaya cevap vermemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, davacı ile davalılardan ... arasında düzenlenen ibranamenin borçtan kurtulmaya yönelik olup .... kişilere karşı ileri sürülmesinin mümkün olmadığı gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, İİK 89 maddesine dayalı menfi tespit davasıdır.
+Dosya incelendiğinde, davacı arsa sahibi ile davalılardan yüklenici .... arasında 01.04.2011 tarihli arsa payı karşılığı inşaat sözleşmesi düzenlendiği, 02...2012 tarihinde de davalı yüklenicinin davacı arsa sahibini ibra ettiğini gösterir ibraname düzenlendiği görülmüştür.
+Davalı yükleniciden alacaklı olan diğer davalı ... Mühendislik Makine İnşaat Elektronik San. ve Tic. Ltd. Şti.'nin arsa sahibi davacıdan talep edebileceği bedel yüklenici davalının davacı arsa sahibinden alacaklı olduğu bedel ile sınırlıdır. Bu nedenle, dava tarihi itibariyle yüklenicinin arsa sahibine karşı edimlerini yerine getirip getirmediğinin, sözleşmeden kaynaklı alacağı olup olmadığının tespit edilmesi gerekmektedir. Bu durumda mahkemece, yüklenici davalı ...’ın arsa payı karşılığı inşaat sözleşmesinden kaynaklanan edimlerini yerine getirip getirmediği, davacı arsa sahibinden alacaklı olup olmadığı araştırılarak, sonucuna göre karar verilmesi gerekirken, sadece ibranameye dayalı olarak yazılı şekilde hüküm tesisi doğru görülmemiştir.
+Temyiz aşamasında davacı vekili, davaya konu ... dosyasına ödemede bulunduklarını iddia etmektedir. Davacı tarafça ... dosyasına ödemede bulunulduğu takdirde İİK’nun 72/.... maddesi uyarınca davanın kanunen istirdat davasına dönüşeceği de göz önüne alınarak, sonucuna göre karar vermek gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, ....06.2018 tarihinde oy birliğiyle karar verildi.
