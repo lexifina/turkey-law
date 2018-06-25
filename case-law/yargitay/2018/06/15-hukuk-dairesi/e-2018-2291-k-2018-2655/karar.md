@@ -1,0 +1,14 @@
+15. Hukuk Dairesi 2018/2291 E. , 2018/2655 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı hüküm taraf vekillerince temyiz edilmiş, davacı vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... geldi. Davalı vekili gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davacı avukatı dinlendikten sonra, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmak dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan alacak istemine ilişkindir. Mahkemece davanın reddine dair verilen karar, taraf vekillerince yasal süresi içerisinde temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin tüm, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesine göre; tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (7'nci maddenin ikinci fıkrası, 9'uncu maddenin birinci fıkrasının son cümlesi ile 10'uncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla) tarifenin üçüncü kısmına göre belirlenir. Açıklanan tarife hükmüne göre, asıl davada reddedilen miktar üzerinden davalı lehine 14.194,80 TL vekâlet ücretine hükmedilmesi gerekirken, mahkemece vekâlet ücretine hükmedilmemesi doğru olmamıştır. Kararın bu sebeple bozulması gerekirse de, düşülen bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, hükmün HMK'nın geçici 3. maddesi yollamasıyla HUMK'nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, 2. bentte yazılı nedenlerle davalı vekilinin temyiz
+itirazlarının kabulü ile kararın hüküm bölümünün 3. bendinden sonra gelmek üzere “Davalı kendisini vekil ile temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesine göre hesaplanan 14.194,80 TL vekâlet ücretinin davacıdan alınarak davalıya verilmesine” cümlesinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, Yargıtay duruşmasında vekille temsil edilmediğinden davalı yararına vekâlet ücreti takdirine yer olmadığına, aşağıda yazılı bakiye 6,70 TL temyiz ilâm harcının temyiz eden davacıdan alınmasına, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 25.06.2018 gününde oybirliğiyle karar verildi.
