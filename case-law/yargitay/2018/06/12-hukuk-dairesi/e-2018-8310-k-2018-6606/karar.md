@@ -1,0 +1,13 @@
+12. Hukuk Dairesi 2018/8310 E. , 2018/6606 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25/06/2018 gününde oyçokluğuyla karar verildi.
+(M)
+
+Üye Dr. ...'in Karşı Oy Yazısı:
+
+Limit ipoteğine dayalı ilamsız icra takibine borçlunun itirazı üzerine ... 30. Asliye Ticaret Mahkemesi’nce 16.04.2014 tarihinde itirazın iptaline, takibin devamına, borçlu aleyhine %40 oranında icra inkar tazminatına hükmetmiş olup, alacaklı icra inkar tazminatının TL karşılığı olan 117945 TL nin ayrı bir icra dosyası üzerinden ilamlı icra takibine konu yapmıştır. Borçlu itirazın iptal kararını teminat olarak teminat mektubu ibraz ederek temyiz etmiş olup 08.10.2014 tarihinde 19 HD.den 08.10.2014 tarihinde tehiri icra kararı almıştır. Bu arada borçlu 31.07.2014 tarihinde ... 4. İcra Mahkemesi’ne başvurarak ipoteğin paraya çevrilmesi yolu haricinde ayrı takip yapılmasının hukuka aykırı olduğunu ileri sürerek takibin iptalini talep etmiş, icra mahkemesince talep kabul edilerek takibin borçlu yönünde iptaline karar vermiştir. Borçlu vekili icra mahkemesinden aldığı bu kararı icra müdürlüğüne ibraz ederek teminat mektubunun iadesini talep etmiş olup icra müdürlüğünce bu talebin reddedildiği, bu red kararının şikayet konusu yapıldığı, mahkemece
+şikayetin kabulü ile 24.04.2015 tarihli icra müdürlüğünün red kararının iptaline karar verildiği görülmektedir. İadesi istenen teminat mektubu tehiri icra kararı için İİK 36 göre verilen teminat mektubu olup anılan maddenin 5. fıkrasına göre hükmün bozulması halinde ancak davayı görmekte olan mahkemesince iadesine karar verilebilir. Takibin iptal edilmiş olmasının sonuca etkisi yoktur. Alacaklının itirazın iptali davasında hükmedilen inkar tazminatını ayrı bir takip konusu yapması da mümkündür.
+Bu nedenle mahkemece şikayetin reddi gerektiğinden kararın bozulması görüşünde olduğumdan, Dairemizin çoğunluğunun onanması yönündeki kararına katılamıyorum. 25/06/2018
