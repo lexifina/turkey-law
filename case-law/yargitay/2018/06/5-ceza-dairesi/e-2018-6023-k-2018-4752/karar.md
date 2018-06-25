@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/6023 E. , 2018/4752 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; İzmir 18. Ağır Ceza Mahkemesiyle Kocaeli 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Kocaeli 5. Ağır Ceza Mahkemesi tarafından Yalova Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, ancak bu mahkemeye dosyanın gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, tahliye talebinin mahallince değerlendirilmesine, 25/06/2018 tarihinde oybirliğiyle karar verildi.
