@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2017/16856 E. , 2018/11483 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Mağdur ... hakkında ....Devlet Hastanesinin Göz Hastalıkları uzmanınca düzenlenen 13.05.2014 tarihli raporunda, mağdurun travma öncesi ne kadar gördüğü taraflarınca bilinmediğinden ileri merkeze sevkinin önerildiğinin belirtilmesi ve raporun sonuç kısmında denetime olanak vermeyecek şekilde mağdurun yaralanmasının duyularından veya organlarından birinin işlevinin sürekli zayıflamasına ve yitirilmesine ve ayrıca iyileşmesine imkan bulunmayan bir hastalığa veya bitkisel hayata girmesine neden olduğunun belirtilmesi karşısında, raporun bu haliyle hüküm kurmaya elverişli olmadığı anlaşılmakla, mağdurun 2005 yılında sağ gözünden ameliyat olduğunu belirtmesi de dikkate alınarak, daha önceki tedavi ve ameliyatına ilişkin evraklar temin edilip, bu olay sebebiyle düzenlenen tedavi evrakları, geçici ve kati raporlar ile birlikte mağdurun Adli Tıp Kurumu İlgili İhtisas Dairesine sevki ile mağdurun yaralanmasının niteliği hususunda ayrıntılı rapor aldırılarak, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+2) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın, sanık müdafiinin ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, 25.06.2018 gününde oybirliğiyle karar verildi.
