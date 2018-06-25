@@ -1,0 +1,10 @@
+18. Ceza Dairesi 2016/10843 E. , 2018/10071 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını ihlal etme
+HÜKÜM : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+İddianamede açıklanan eyleme, verilen hükme, 2797 sayılı Yargıtay Kanunu'na 6752 sayılı Kanun'un 27. Maddesi ile eklenen geçici 14. madde uyarınca oluşturulan Birinci Başkanlık Kurulu'nca hazırlanan ve 21.02.2018 tarih ve 30339 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 13.01.2018 tarih, 2018/1 sayılı iş bölümü kararına, daha önce Yargıtay 22. Ceza Dairesi tarafından verilen 02.11.2015 tarihli bozma kararına ve temyizin kapsamı ile tebliğname tarihine göre, işin incelenmesi Yüksek 2. Ceza Daierisinin görevine girdiğinden, dosyanın ilgili Daireye GÖNDERİLMESİNE, 25.06.2018 tarihinde oy birliğiyle karar verildi.
