@@ -1,0 +1,14 @@
+8. Hukuk Dairesi 2018/10731 E. , 2018/14343 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi ve Yıkım
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Davacı vekili, müvekkilinin 877 parsel sayılı taşınmazın maliki olduğunu, davalı şirketin taşınmazına kurduğu baz istasyonunun üç yıldır faaliyetini sürdürdüğünü, yönetmeliklere ve fiziki koşullara uygun olmadığını, müvekkilinin rızası alınmadan kurulduğunu, müvekkilinin ve tüm köy halkının imza toplayarak baz istasyonundan rahatsız olduklarını baz istasyonunun hem insan sağlığı hem de bitki ve hayvan sağlığı açısından son derece olumsuz etki ve zararlarının bulunduğunu ileri sürerek baz istasyonunun faaliyetinin durdurulmasına, muarazanın giderilmesine karar verilmesini istemiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne, dava konusu 877 parsel sayılı taşınmaz içerisinde bulunan baz istasyonun kaldırılmasına karar verilmiştir. Karar, davalı vekili tarafından süresinde temyiz edilmiştir.
+Dava; elatmanın önlenmesi ve yıkım istemine ilişkindir.
+1-Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller Mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiştir.
+2-Mahkemece, davanın kabulüne, dava konusu 877 parsel sayılı taşınmaz içerisinde bulunan baz istasyonun kaldırılmasına karar verilmiştir. Mahkemece yapılan araştırma ve inceleme hüküm kurmaya elverişli değildir. Fen bilirkişisi raporunda dava konusu 877 parselin kadastro sınırıyla zemindeki sınırın farklı olduğu tespit edilmiş olup, davalı vekili baz istasyonunun bulunduğu direğin 877 parsel dışında olduğunu iddia etmektedir. Öncelikle bu hususun açıklığa kavuşturulması ve sonucuna göre karar verilmesi, baz istasyonu dava konusu 877 parsel sınırları dışında ise uyuşmazlığın Türk Medeni Kanununun 877.maddesi kapsamında komşuluk hukuku çerçevesinde değerlendirilerek karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda 2. bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüne, usul ve yasaya aykırı olan hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 428. maddesi uyarınca BOZULMASINA, davalının sair temyiz itirazlarının yukarıda 1.nolu bentte yazılı nedenlerle reddine, HUMK.nın 440/1. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 25.06.2018 tarihinde oybirliğiyle karar verildi.
