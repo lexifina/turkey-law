@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2017/8827 E. , 2018/12727 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Tarım arazisi niteliğindeki ... İlçesi, ... Köyü, 176 ada 113 parsel sayılı taşınmazın olduğu gibi kullanılması halinde getireceği net geliri üzerinden bilimsel yolla değerinin tesbit edilmesinde; üzerinde bulunan yapılara resmi birim fiyatları esas alınıp, yıpranma payı düşülerek ve ağaçlara ise yaş, cins ve verim durumlarına göre değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;28.04.2018 tarihinde yayınlanarak yürürlüğe giren 7139 sayılı Yasanın 6.maddesi gereğince davacı idare yargı harçlarından muaf hale geldiğinden, davacı idare aleyhine harca hükmedilmesi,Doğru değilse ise de; bu yanılgıların giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının harca ilişkin 5. bendinin çıkartılmasına, yerine (davacı idare harçtan muaf olduğundan harç alınmasına yer olmadığına, yatırılan harçların istek halinde yatıran tarafa iadesine,) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine, 25/06/2018 gününde oybirliğiyle karar verildi.
