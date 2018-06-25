@@ -1,0 +1,16 @@
+15. Ceza Dairesi 2015/6725 E. , 2018/4641 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma (değişen suç vasfına göre hırsızlık), 6136 sayılı Kanun’a Muhalefet
+HÜKÜM : a- TCK’nın 141/1, 62, 53. maddeleri gereğince mahkumiyet
+b- 6136 sayılı Kanun’un 13/1 ve TCK’nın 62, 53. maddeleri gereğince mahkumiyet
+
+Hırsızlık ve 6136 sayılı Kanun’a muhalefet suçlarından suçundan sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın mağdura ait işyerinde muhasebe sorumlusu olarak çalışırken kendisine görevi nedeniyle tevdii ve teslim edilen kasanın kilidini açarak mağdura ait silahı alarak uhdesinde tuttuktan sonra söz konusu silahı ruhsatsız olarak taşımaya başladığı, yapılan üst aramasında sanığın ruhsatsız silahla yakalandığı, böylece sanığın hizmet nedeniyle güveni kötüye kullanma ve 6136 sayılı Kanun’a muhalefet suçlarını işlediğinin iddia edildiği olayda,
+1- 6136 sayılı Kanun’a muhalefet suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Sanık, mağdur ve tanık beyanları ile dosya kapsamına göre, suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçun sabit olmadığı gerekçesine dayanan temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2- Hırsızlık suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Güveni kötüye kullanma suçunun oluşabilmesi için; failin bir malın zilyedi olması, malın iade edilmek veya belirli bir şekilde kullanmak üzere faile rızayla tevdi ve teslim edilmesi, failin kendisine verilen malı,veriliş gayesinin dışında,zilyedi olduğu malda malikmiş gibi satması, rehnetmesi tüketmesi,değiştirmesi veya bozması ve benzeri şekillerde tasarrufta bulunması ya da devir olgusunu inkar etmesi şeklinde, kendisine veya başkasına yarar sağlaması gerekmektedir. Bu hukuksal olgular ışığında somut olay incelendiğinde, sanıkla işyeri sahibi olan mağdur arasında bir hizmet ilişkisinin bulunduğu ve suça konu eşyanın da sanığa görevi nedeniyle tevdii ve teslim edilen eşya niteliğinde bulunduğu dikkate alınarak sanığın eyleminin, daha özel bir düzenleme olan 5237 sayılı TCK’nın 155/2. maddesinde belirtilen hizmet nedeniyle güveni kötüye kullanma suçu kapsamında kaldığı gözetilmeden suç vasfında yanılgıya düşmek suretiyle hırsızlık suçundan hüküm kurularak eksik ceza tayini,
+Kabule göre de; sanığa yüklenen hırsızlık suçu nedeniyle, hükümden sonra ve 02.12.2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. maddeleri gereğince uzlaştırma işlemleri yapılmasından sonra sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca sonuç ceza miktarı yönünden sanığın kazanılmış haklarının saklı tutulmasına, 25/06/2018 tarihinde oybirliğiyle karar verildi.
