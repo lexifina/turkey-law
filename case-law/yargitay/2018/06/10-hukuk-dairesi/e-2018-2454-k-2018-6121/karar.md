@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2018/2454 E. , 2018/6121 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Rücuan tazminat davasının bozmaya uyarak yapılan yargılaması sonunda; ilamda yazılı nedenlerle davanın kabulüne ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalılardan ... avukatınca istenilmesi üzerine, dosya incelenerek, işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 26.06.2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü duruşmalı temyiz eden davalı adına Av. ... ile ... Başkanlığı adına Av. ... geldiler. Diğer davalı adına gelen olmadı. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalı ...'dan alınmasına, davacı avukatı yararına takdir edilen 1.630,00 TL duruşma avukatlık parasının davalılardan ...'a yükletilmesine, 26.06.2018 gününde oybirliğiyle karar verildi.
