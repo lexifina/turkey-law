@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2018/434 E. , 2018/6119 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Ödeme emrinin iptali davasının bozmaya uyularak yapılan yargılaması sonunda; ilâmda yazılı nedenlerle davanın kısmen kabulüne ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davacı Avukatınca istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 26.06.2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü davacı adına Av. ... ile karşı taraf adına Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, hükmün uyulan önceki Yargıtay bozma ilâmına uygun biçimde verilmiş olmasına, bozma ile kesinleşen ve karşı taraf yararına kazanılmış hak durumunu oluşturan yönlerin yeniden incelenmesine hukukça ve yasaca cevaz bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıdan alınmasına, davalı Avukatı yararına takdir edilen 1.630,00 TL duruşma avukatlık parasının davacıya yükletilmesine, 26.06.2018 gününde oybirliğiyle karar verildi.
