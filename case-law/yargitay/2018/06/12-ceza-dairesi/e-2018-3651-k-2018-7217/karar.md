@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2018/3651 E. , 2018/7217 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 110,11 TL maddi ve 200 TL manevi tazminatın
+davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1- Davalı vekilinin temyiz isteminin incelenmesinde;
+Davalı vekilinin temyizinin katılma yolu ile temyiz vasfında olmadığı dikkate alınarak, 6100 sayılı HMK’nın geçici 3. maddesi uyarınca halen uygulanmakta olan ve 21.07.2004 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 2. maddesi ile değişik HUMK’un 427. ve ek 4. maddelerindeki temyiz sınırı ve hükmolunan tazminat miktarına göre hükmün davalı taraf açısından kesin olması nedeniyle davalı vekilinin temyiz isteminin 1086 sayılı HUMK’un 432. maddesi gereğince isteme uygun olarak REDDİNE,
+2- Davacı vekilinin temyiz isteminin incelenmesine gelince;
+Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Haksız Tutuklama Nedeniyle Tazminat'', ''29.03.2010'' olan dava tarihinin ise ''09.12.2009'' olarak yazılması, mahallinde düzeltilebilir yazım yanlışlıkları kabul edilmiştir.
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+694 sayılı KHK ile 5271 sayılı CMK'nın 142. maddesinde yapılan değişiklik öncesindeki düzenlemeye göre, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 14/3. maddesinde, koruma tedbirleri nedeniyle tazminat davalarında Tarifenin üçüncü kısmı gereğince avukatlık ücretine hükmolunacağının ancak hükmolunacak avukatlık ücretinin aynı Tarifenin ikinci kısmının ikinci bölümünün onuncu sırasındaki ücretten az olamayacağının belirtildiği dikkate alınmadan, davacı yararına anılan Tarifenin ikinci kısmının ikinci bölümünün onuncu sırasında belirlenen 3.000 TL tutarındaki maktu vekalet ücretinin altında kalacak şekilde 310.11 TL vekalet ücretine hükmolunması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün vekalet ücretine ilişkin 2 numaralı bendi hüküm fıkrasından çıkarılarak yerine ''Davacı kendisini vekil ile temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 3.000 TL maktu vekalet ücretinin davalı ... Hazinesinden alınarak davacıya verilmesine'' cümlesinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 26.06.2018 tarihinde oybirliğiyle karar verildi.
