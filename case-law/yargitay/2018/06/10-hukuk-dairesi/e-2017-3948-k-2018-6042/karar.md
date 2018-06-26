@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2017/3948 E. , 2018/6042 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... aralarındaki dava hakkında ... 2. İş Mahkemesinden verilen 22.12.2016 günlü ve 2016/44-2016/334 sayılı karara karşı davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 7. Hukuk Dairesinin 08.05.2017 gün ve 2017/827-2017/875 sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının, ...’daki sigortalılık durumunun tamamını gösterir yeni tarihli (yurtdışı çalışma) belgesi getirtilip dosyaya konulduktan sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 26.06.2018 gününde oybirliğiyle karar verildi.
