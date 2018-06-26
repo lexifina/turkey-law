@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2015/9870 E. , 2018/3755 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili; davacı ile davalı şirket arasında düzenleme şeklinde daire karşılığı inşaat yapımı satış vaadi sözleşmesi imzalandığını ancak davalı tarafın inşaata başlamayıp edimini yerine getirmediğini belirterek sözleşmenin geriye etkili olarak feshine karar verilmesini talep ve dava etmiştir.
+Davalı taraf cevap dilekçesi vermemiştir.
+Mahkemece iddia, deliller ve tüm dosya kapsamına göre; Belediye Yapı İşleri Daire Başkanlığı yazısından inşaata başlanılması için ruhsat onayının yapılmamış olduğunun anlaşıldığı, resmi yazı ile inşaatın yapılmadığı ve davalı tarafın edimini yerine getirmediği açıkça belli olduğundan bir tarafın edimini mazeretsiz olarak yerine getirmemesi halinde diğer tarafın sözleşmeyi fesih etme hakkı doğacağı gerekçesiyle davanın davanın kabulü ile; ... .... Noterliğinin ....05.2011 tarihli ve ... yevmiye numaralı düzenleme şeklinde kat karşılığı inşaat yapım ve satış vaadi sözleşmesinin geriye etkili olarak feshine karar verilmiştir.
+Kararı, davalı taraf temyiz etmiştir.
+Dosyaya celp edilen tapu kayıtlarına göre, söz konusu taşınmaz üzerinde birden ziyade hissedar bulunduğundan, sözleşmenin tüm hissedarlar ile akdedilmesi zorunludur. Taraflar arasındaki düzenleme şeklinde daire karşılığı inşaat sözleşmesi incelendiğinde, sözleşmenin tüm hissedarlar tarafından imzalanmadığı görülmektedir.Bu sebeple söz konusu sözleşme geçersizdir. Ancak mahkemece sözleşmenin geçersizliğinin tespiti yerine, akdin başlangıçta geçerli olduğu zannını uyandıracak biçimde, sözleşmenin geriye etkili olarak feshine karar verilmesi doğru olmamıştır. Kararın bu nedenle bozulması gerekmiş ise de, yapılan yanlışlığın giderilmesi yeniden yargılamaya gereksinim göstermediğinden, HUMK m. 438/... uyarınca, hükmün aşağıda yazılı olduğu şekilde düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, davalının temyiz itirazlarının reddi ile hüküm kısmındaki "sözleşmenin geriye etkili olarak feshine" ifadesinin çıkartılarak, "sözleşmenin geçersiz olduğunun tespiti" ifadesinin yazılarak, hükmün düzeltilmiş bu şekliyle DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, ....06.2018 tarihinde oy birliğiyle karar verildi.
