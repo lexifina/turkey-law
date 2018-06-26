@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2017/36048 E. , 2018/12923 K.
+
+"İçtihat Metni" MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş, davacılar vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 17/01/2017 günü temyiz eden davalı idare vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden temyiz eden davacılar vekilinin yokluğunda duruşmaya başlanarak davalı idare vekilinin sözlü açıklamaları dinlenip verilen geri çevirme kararı üzerine gelen dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.Mahkemece kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne, ecrimisil isteminin reddine karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki dava konusu taşınmazlara emsal karşılaştırması yapılarak değer biçilmesinde ve tespit edilen bedelin davalı idareden tahsiline, ecrimisil isteminin reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Bu nedenle davalı idare vekilinin tüm, davacılar vekilinin ise sair temyiz itirazları yerinde değildir. Ancak;
+a)Dava konusu 746 ada 36 parsel sayılı taşınmazın kamulaştırmasız el atmadan arta kalan bölümünün yüzölçümü, geometrik durumu ve geri çevirme üzerine alınan belediye imar müdürlüğü yazısına göre bu bölümünde bedelinin verilmesi gerekirken, eksik inceleme sonucu sadece el atılan bölüm bedeline hükmedilmesi,
+b)Dava konusu taşınmazlara 04.11.1983 tarihinden sonra el atıldığı anlaşıldığından nispi harca ve nispi vekalet ücretine hükmedilmesi gerekirken maktu harç ve maktu vekalet ücretine hükmedilmesi,
+Doğru görülmemiştir.Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine, 26/06/2018 gününde oybirliğiyle karar verildi.
