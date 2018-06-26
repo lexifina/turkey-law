@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/8166 E. , 2018/4672 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılığa teşebbüs, resmi belgede sahtecilik
+HÜKÜM : TCK'nın 158/1-d, 35/2, 62, 52/2, 52/4, 53 maddeleri gereğince mahkumiyet
+TCK'nın 204/1, 62, 53 maddeleri gereğince mahkumiyet
+
+Sanık hakkında nitelikli dolandırıcılığa teşebbüs ve resmi belgede sahtecilik suçlarından Balıkesir 2. Ağır Ceza Mahkemesi’nin 31/01/2012 tarih ve 2010/5 E, 2012/23 K sayılı ilamı ile verilen hükmün açıklanmasının geri bırakılması kararlarının kesinleşmesinden sonra beş yıllık denetim süresi içerisinde yeni bir suç işlenmesi nedeniyle 2013/11 sayılı esas üzerinden yeniden duruşma açılması üzerine, atılı suçlardan sanığın mahkûmiyetine dair hükümler, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Balıkesir 2. Ağır Ceza Mahkemesince sanık hakkında atılı suçlardan hükmün açıklanmasının geri bırakılmasına dair kararların verildiği mahkemenin 2010/5 E, 2012/23 K sayılı dosyasının, aynı dosyada sanık olarak bulunan...'a atılı silahla tehdit suçundan verilen mankumiyet hükmünün temyiz incelemesi amacıyla Yargıtay'a gönderilmiş olması nedeniyle dosya evraklarına ulaşılamadığından, sanık hakkındaki hükümler açıklanırken; işbu dosyaya sadece iddianame ve yargılama duruşma evraklarının Uyap çıktılarının alındığı, bu evraklar ile temyiz incelemesinin sağlıklı bir şekilde yapılmasının mümkün olmaması ve Uyap'tan yapılan sorgulamada mahkemenin 2010/5 E sayılı dosyasının temyiz incelemesinden dönmüş olduğu anlaşıldığından; Balıkesir 2. Ağır Ceza Mahkemesi'nin 2010/5 E sayılı dosyasının işbu dosya arasına alındıktan sonra dosyanın tekrar gönderilmesi için dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 26/06/2018 tarihinde oybirliğiyle karar verildi.
