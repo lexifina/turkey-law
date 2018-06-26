@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2017/25347 E. , 2018/12867 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davacı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 26/06/2018 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece, uyulan bozma ilamına uyularak davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki dava konusu taşınmaza emsal karşılaştırması yapılarak değer biçilmesinde yöntem itibariyle yasa hükümlerine uygundur.Bu nedenle davalı idare vekilinin temyiz itirazları yerinde değildir.Davacı vekilinin temyizine gelince;
+Aynı taşınmaza ilişkin açılan ve Dairemizin 2015/25055 E. 2016/4388 K. sayılı ilamı ile denetimden geçen ... 6. Asliye Hukuk Mahkemesinin 2013/292 Esas – 2015/60 sayılı dava dosyasında 2013 Mayıs ayında 3.595,00 TL m² birim fiyatı değer biçildiğinden, işbu dava tarihinde m² birim fiyatının 3.500,00 TL olacağı gözetildiğinde, dosya içindeki 16.06.2016 tarihli ek rapora göre karar verilmesi gerekirken, m² birim fiyatının daha az belirlenen rapora göre karar verilmesi,
+Doğru görülmemiştir.Davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine, aşağıda yazılı kalan harcın davalı idareden alınmasına, temyiz eden davacı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 1.630,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 26/06/2018 gününde oybirliğiyle karar verildi.
