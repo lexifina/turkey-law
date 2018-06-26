@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/665 E. , 2018/7168 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 50/1-a, 52/2-4. maddeleri
+gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın takdiri indirim maddesinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Dairemiz'in 2016/7313- 2017/3608 sayılı ve 27.04.2017 tarihli bozma ilamında “ Gece vakti, idaresindeki aracı ile meskun mahalde seyri sırasında kolluk kuvvetlerince yapılan yol kontrolünde 2,72 promil alkollü halde araç kullandığı tespit edilen sanık hakkında, almış olduğu alkol miktarı dikkate alınarak, temel cezanın asgari hadden uzaklaşılarak belirlenmesinde bir isabetsizlik bulunmamakta ise de, temel ceza belirlenirken, TCK'nın 61/1. maddesinde yer alan ölçütler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle, aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerektiği gözetilmeden, teşdidin derecesinde yanılgıya düşülerek, temel hapis cezası 1 yıl 6 ay olarak olarak belirlenmek suretiyle, sanık hakkında fazla ceza tayini” gerekçesiyle mahkemenin 22.01.2015 tarih, 2014/270 esas, 2015/54 karar sayılı kararının bozulmasına karar verilmesine ve mahkemece bozma ilamına uyulmasına rağmen sanık hakkında temel hapis cezanın 1 yıl olarak belirlenip, bir gün karşılığı adli para cezasının günlüğü 30-TL hesabıyla, sonuç olarak sanığın 10.950-TL adli para cezası ile cezalandırılmasına karar verilmek suretiyle, bozma ilamını etkisiz kılacak şekilde, fazla ceza tayini;
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, tebliğnamedeki isteme aykırı olarak BOZULMASINA, 26.06.2018 tarihinde oybirliği ile karar verildi.
