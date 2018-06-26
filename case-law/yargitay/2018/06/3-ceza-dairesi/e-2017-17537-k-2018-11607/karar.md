@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/17537 E. , 2018/11607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Kuşadası 1. Asliye Ceza Mahkemesinin 12.03.2010 tarih ve 2009/461 Esas 2010/218 Karar sayılı kararı ile sanık hakkında kasten yaralama suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın 21.04.2010 tarihinde kesinleşmesinden sonra denetim süresi içerisinde Karşıyaka 5. Asliye Ceza Mahkemesinin 01.12.2014 tarih, 2014/388 Esas ve 2014/510 Karar sayılı ilamıyla 5237 sayılı TCK'nin 106/1-1. cümle gereğince 3.000,00 TL adli para cezası ile cezalandırılmasına karar verildiği, söz konusu kararın 13.01.2015 tarihinde kesinleştiği anlaşılmakla; sanığın denetim süresi içinde işlediği ve ihbara konu tehdit suçunun, TCK'nin 106/1-1. cümlesi kapsamında bulunduğu, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nin 253. maddesi ile yeniden düzenlenen uzlaşma müessesesi kapsamına alındığı anlaşılmakla; söz konusu ilamın akıbetinin mahkemesinden sorularak sonucuna göre, kararın açıklanma koşullarının oluşup oluşmadığının değerlendirilmesinde zorunluluk bulunması,
+2) Sanığın aşamalarda alınan savunmalarında, mağdurun kendisine küfür etmesine sinirlenmesi nedeni ile mağdura yumruk attığını beyan ettiği anlaşıldığından, sanık lehine TCK'nin 29. maddesinde yer alan haksız tahrik hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 26.06.2018 gününde oybirliğiyle karar verildi.
