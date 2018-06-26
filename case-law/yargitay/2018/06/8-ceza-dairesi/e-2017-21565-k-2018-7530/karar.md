@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/21565 E. , 2018/7530 K.
+
+"İçtihat Metni"
+Nitelikli Mala Zarar Verme, Görevi Yaptırmamak için Direnme ve Hakaret suçlarından sanık ... hakkında 02.05.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine TCK.nun 265/1., TCK.nun 152/1-a., TCK.nun 125/1. maddeleri ve fıkraları uyarınca mahkumiyetine dair; ISPARTA 3. Asliye Ceza Mahkemesinin 19.01.2017 gün ve 2016/807 esas, 2017/61 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Görevi yaptırmamak için direnme fiili, aynı eylemle birden fazla mağdura karşı işlendiği halde, cezanın TCK.nun 43/2. delaletiyle 43/1. madde uyarınca artırılmaması, aleyhe temyiz bulunmadığından bozma sebebi sayılmamıştır.
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçların oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, sanığın suç işleme kastının bulunmadığına ve zararın giderildiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 26.06.2018 gününde oybirliğiyle karar verildi.
