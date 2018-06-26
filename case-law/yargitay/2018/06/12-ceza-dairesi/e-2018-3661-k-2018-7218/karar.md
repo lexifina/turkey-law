@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/3661 E. , 2018/7218 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 133,14 TL maddi ve 250 TL manevi tazminatın
+davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+6100 sayılı HMK’nın geçici 3. maddesi uyarınca halen uygulanmakta olan ve 21.07.2004 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 5219 sayılı Kanunun 2. maddesi ile değişik HUMK’un 427. ve ek 4. maddelerindeki temyiz sınırı ve davacı lehine hükmolunan tazminat miktarına göre, hüküm davalı yönünden kesin nitelikte ise de, hükmün davacı vekili tarafından süresinde temyiz edildiği, dava dilekçesinde talep edilen tazminat miktarının reddedilen bölümünün temyiz sınırının üzerinde olduğu ve davacı tarafça bu bölümün temyiz edilmesinin davalı tarafa davacı tarafın temyiz dilekçesine Hukuk Usulü Muhakemeleri Kanunu hükümlerine uygun olarak katılma yoluyla hükmü temyiz etme hakkı vereceği, bu kapsamda, davacı vekilinin temyiz dilekçesinin davalı vekiline tebliği için dosyanın tevdiine dair Dairemizin 05.03.2018 tarihli kararı üzerine davalı vekilinin, davacı vekilinin temyiz dilekçesinin tebliğinden itibaren süresi içinde verdiği dilekçesinde hükme ilişkin itirazlarını bildirerek katılma yoluyla temyiz isteminde bulunduğu dikkate alındığında, hükmün davalı yönünden kesin nitelikte olduğundan bahisle davalı vekilinin temyiz isteminin reddini öneren tebliğnamedeki düşünceye iştirak edilmemiştir.
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin kararın usule ve yasaya aykırı olduğuna, manevi tazminat kalemlerinin kabulünün somut delillerle açıklanmadığına, vekalet ücretine ve sair nedenlere, davacı vekilinin tazminat miktarına ve sair nedenlere ilişkin temyiz itirazlarının reddiyle hükmün, isteme uygun olarak ONANMASINA, 26.06.2018 tarihinde oybirliğiyle karar verildi.
