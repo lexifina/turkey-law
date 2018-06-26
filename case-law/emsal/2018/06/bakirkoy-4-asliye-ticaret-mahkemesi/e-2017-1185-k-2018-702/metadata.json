@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/1185",
+  "karar_no": "2018/702",
+  "decision_date": "2018-06-26",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=411004300",
+  "source_id": "411004300",
+  "source_sha256": "f4610a5961be496f7ae4c16a8fd84f96348df11e9ea3c40060eab1b9ac81fe49",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:411004300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
