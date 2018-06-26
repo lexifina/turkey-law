@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2015/19895 E. , 2018/4324 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+DAVA TÜRÜ : 3402 SY'NIN 41.MD.Sİ UYARINCA YAPILAN YENİLEME KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen Hazine vekili Avukat ... geldi. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+3402 sayılı Yasa'nın 22/a maddesi uyarınca yapılan yenileme kadastrosu sırasında davacılar ile dava dışı kişiler adına paylı olarak kayıtlı eski 242 parsel sayılı 44.500,00 metrekare yüzölçümündeki taşınmaz 106 ada 7 parsel numarasıyla, 33.839,61 metrekare yüzölçümlü olarak tespit edilmiştir. Davacılar, taşınmazlarının yüzölçümünün azaldığını öne sürerek eski yüzölçümüyle tescili istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda Kadastro Müdürlüğü aleyhine açılan davanın husumet nedeniyle, diğer davalılar hakkında açılan davanın esastan reddine, çekişmeli taşınmazın uygulama tespiti gibi tapuya tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.630,00 TL vekalet ücretinin davacılardan alınarak, duruşmada kendisini vekil ile temsil ettiren davalı Hazineye verilmesine, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 26.06.2018 gününde oybirliği ile karar verildi.
