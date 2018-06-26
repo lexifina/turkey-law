@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2016/6481 E. , 2018/9354 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Dosya kapsamına göre, olay günü müştekinin aracının camı kırılmak suretiyle hırsızlık meydana geldiği, Sabahattin'in yeri isimli işyerinin kamera görüntülerinden eylemi gerçekleştiren şahsın sanık olduğunun tespit edildiği, sanığın atılı suçları kabul etmeyip, görüntülerdeki kişinin kendisi olmadığı yolunda savunmada bulunduğunun anlaşılması karşısında, sanığın değişik cephelerden çektirilecek teşhise elverişli boy fotoğrafları temin edilerek dosya içinde mevcut kamera görüntülerindeki kişilerin sanık olup olmadığının, bilirkişi marifetiyle, gerektiğinde Adli Tıp Kurumu veya Kriminal Daire Başkanlığı'ndan alınacak rapor ile tereddüde mahal vermeyecek şekilde belirlenmesi ile yine UYAP kaydına göre sanığın 13.08.2012 tarihinden 23.11.2012 tarihine kadar Selçuk A1 Tipi Kapalı Ceza İnfaz Kurumu'nda hükümlü olarak bulunduğunun anlaşılması karşısında, kolluk görevlilerinin tespiti ve resmi kayıtların birbiriyle örtüşmediği dikkate alınarak, sanığın suç tarihi olan 29.08.2012 tarihinde özel bir izinle veya farklı bir gerekçe ile ceza infaz kurumundan ayrılıp ayrılmadığının ilgili kurumdan sorulması, ayrıca sanığın yerine başka şahsın cezaevinde bulunma ihtimaline binaen ceza infaz kurumunda hükmü infaz eden şahsın fotoğrafının temin edilerek, sanık ... ile aynı şahıs olup olmadığının tespit edilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken eksik kovuşturma ile yazılı şekilde üzerine atılı hırsızlık ve mala zarar verme suçlarından mahkumiyetine karar verilmesi,
+Kabule göre de;
+2-Sanığın tekerrüre esas alınan ilamında hükümlülüğünün birden fazla suçtan verilen cezalardan oluşması karşısında, en ağır cezayı içeren hükümlülüğünün tekerrüre esas alınması gerektiğinin gözetilmemesi,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 26.06.2018 tarihinde oybirliğiyle karar verildi.
