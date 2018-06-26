@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2017/5107 E. , 2018/6828 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+1- Borçluların katılma yoluyla temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre borçluların temyiz itirazlarının (REDDİNE);
+2-Alacaklının temyiz itirazlarının incelenmesinde;
+Alacaklı vekili tarafından ipoteğin paraya çevrilmesi yolu ile ilamsız icra takibi yapıldığı, borçluya örnek 9 numaralı ödeme emrinin 30.07.2015 tarihinde tebliğ edildiği, borçlunun ise 06.08.2015 tarihinde icra mahkemesine başvurarak sair sebeplerin yanısıra takip dayanağı belgenin onaylı bir örneğinin ödeme emri ile birlikte kendisine gönderilmediği nedeniyle İİK.nun 61/l. maddesi (2). cümlesi gereğince ödeme emrinin iptalini talep ettiği, mahkemece dayanak belgelerin gönderilmediği gerekçesi ile şikayetin kabulüne ödeme emrinin iptaline karar verildiği anlaşlmıştır.
+İİK.nun 150 maddesi aynen; “Borçlu veya üçüncü şahıs ödeme emrinin tebliğinden itibaren yedi gün içinde itirazda bulunabilirler. Ancak, rehin hakkı itiraz konusu yapılamaz. İpoteğin iptali hakkında dava açılması halinde 72. madde hükümleri kıyasen uygulanır," İİK.nun 150/a maddesinde "Ödeme emrine itiraz hakkında 62'den 72. maddeye kadar olan hükümler uygulanır", hükmünü içermektedir. Anılan maddede ödeme emriyle birlikte dayanak belgenin borçluya gönderileceğine dair yasal bir düzenlemeye yer verilmemiştir. Öte yandan İİK.nun 61/l. maddesi (2). cümlesinin, ipoteğin paraya çevrilmesi yolu ile ilamsız icra takipleri hakkında da uygulanacağına dair bir hüküm mevcut değildir.
+O halde mahkemece borçlunun şikayetinin reddi yerine genel haciz yoluyla yapılan takiplerde uygulanması gereken İİK.nun 61.maddesindeki prosedürün gerekçe gösterilerek yazılı şekilde ödeme emrinin iptaline karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26.06.2018 gününde oybirliğiyle karar verildi.
