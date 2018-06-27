@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2016/27452 E. , 2018/13168 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Asıl davanın kısmen kabulüne, birleştirilen davanın derdestlik sebebiyle usulden reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R -
+Dava ve birleştirilen dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece asıl davanın kısmen kabulüne, birleştirilen davanın derdestlik sebebiyle usulden reddine karar verilmiş; hüküm taraf vekillerince temyiz edilmiştir.Mahallinde yapılan keşif sonucu ... İlçesi, ... Mahallesi 13672 ve 13673 parsel sayılı taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde; birleştirilen davanın derdestlik sebebiyle usulden reddine hükmedilmesinde bir isabetsizlik görülmemiştir.Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, davacı peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 27/06/2018 gününde oybirliğiyle karar verildi.
