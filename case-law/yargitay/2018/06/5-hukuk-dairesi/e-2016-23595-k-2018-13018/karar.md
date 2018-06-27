@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2016/23595 E. , 2018/13018 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davaların kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Asıl ve birleşen davalar, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece asıl ve birleşen davanın kabulüne karar verilmiş; hüküm, davalı idare vekilince temyiz edilmiştir.Mahallinde yapılan keşif sonucu; ... İlçesi, ... Mahallesi, 720 ada 42/A parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.Ancak; Dava konusu taşınmaz tek olup asıl dava ile birleşen dava tek bir hukuki nedene dayalı olarak açıldığından, davacılar lehine toplam bedel üzerinden tek vekalet ücretine hükmedilmesi gerekirken, asıl ve birleşen dava yönünden ayrı ayrı vekalet ücreti takdir edilmesi,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının 5 nolu bendinin hükümden çıkartılmasına, yerine (Asıl ve birleşen davada, davacılar kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 45.781,00-TL nispi vekalet ücretinin davalı idareden alınarak davacılara verilmesine,) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 27/06/2018 gününde oybirliğiyle karar verildi.
