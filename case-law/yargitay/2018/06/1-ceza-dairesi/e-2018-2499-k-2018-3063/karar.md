@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2018/2499 E. , 2018/3063 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Eşini öldürmeye teşebbüs, 6136 sayılı Kanuna muhalefet
+HÜKÜM : 1- 6136 sayılı Yasanın 13/1, TCK.nun 62, 50, 52, 54/1, 63. maddeleri gereğince 6000 ve 500.TL adli para cezası,
+2- TCK.nun 82/1-d, 35/2, 62/1, 53, 63. maddeleri gereğince 14 yıl 2 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın, katılan ...'ı nitelikli öldürmeye teşebbüs ve 6136 sayılı Kanuna aykırılık suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ilişen indirim sebebinin niteliği takdir kılınmış, savunmaları değerlendirilip inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme sebepleri dışında isabetsizlik görülmediğinden, sanık müdafiinin, sanığın akıl hastası olup ceza ehliyeti bulunmadığına, eylemin taksirle yaralama olduğuna, haksız tahrik hükümlerinin uygulanması gerektiğine, sanığın öldürme kastı ile ateş etmediğine, kararın usul ve yasaya aykırı olduğuna ve sair hususlara yönelen yerinde görülmeyen temyiz itirazlarının reddiyle,
+24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri dikkate alındığında, mahkemenin bu madde ile yaptığı uygulama ile, 6136 sayılı Kanuna aykırılık suçundan kurulan hüküm bakımından; 5275 sayılı Kanunun 106/3. maddesinde 6545 sayılı Kanunla yapılan değişikliğe uygun olmayacak biçimde, "ödenmeyen adli para cezasının hapse çevirileceğinin ihtarına" denilmesi suretiyle infazda yetkiyi kısıtlayacak şekilde karar verilmesi, yasaya aykırı ise de, CMUK'nun 322. maddesi gereğince bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine ve "ödenmeyen adli para cezasının hapse çevirileceğinin ihtarına" ibarelerinin çıkarılması suretiyle DÜZELTİLEN hükümlerinin tebliğnamedeki düşünceye uygun olarak ONANMASINA, 27.06.2018 gününde oybirliğiyle karar verildi.
