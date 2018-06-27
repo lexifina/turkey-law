@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/1205 E. , 2018/6486 K.
+
+"İçtihat Metni"Davacı İNG ... A.Ş. ile davalılar ..., ..., ... arasındaki dava hakkında ... ... 8. Asliye Hukuk Mahkemesinden verilen 16.12.2014 tarih, 2013/145 E.- 2014/513 K. sayılı hüküm Dairemizin 27.09.2016 gün 2015/1506 E.- 2016/8288 K. sayılı Kararı ile onanmasına karar verilmiş olup bu kez süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK. nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davalı ... ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 9,40 TL kalan red harcının karar düzeltme isteyen davalı ...'den alınmasına 27/06/2018 tarihinde oybirliğiyle karar verildi.
