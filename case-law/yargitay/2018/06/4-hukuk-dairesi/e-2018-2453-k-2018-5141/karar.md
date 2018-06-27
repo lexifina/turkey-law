@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2018/2453 E. , 2018/5141 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... mirasçıları ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 14/11/2012 gününde verilen dilekçe ile trafik kazası nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalı ... hakkındaki davanın husumet nedeniyle reddine, davalı ... hakkındaki davanınkısmen kabulüne dair verilen 07/05/2015 günlü kararın Yargıtay’ca incelenmesi davacılar vekili ile davalı ... tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde, davalı ...’in 01/12/2015 tarihinde cezaevinden temyiz dilekçesi gönderdiği, ancak temyiz harcının yatırılmadığı anlaşılmıştır.
+Hukuk Usulü Muhakemeleri Kanunu’nun değişik 434. maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilir. 25/01/1985 günlü, Esas: 1984/5 ve Karar: 1985/1 sayılı Yargıtay İçtihadı Birleştirme Kararına göre, harca tabi olmasına rağmen mahkeme kalemince harç hesap edilip ilgilisinden istenilmeden ve dolayısıyla harç alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da sözü edilen fıkrada öngörülen eksik harç ödenmesi halinde yapılacak işlemle ilgili kuralın kıyasen uygulanması ve bu durumda dilekçenin temyiz defterine kaydedildiği tarihte temyizin yapılmış sayılması gerekir.
+SONUÇ: Yukarıda gösterilen şekilde işlem yapılmak üzere dosyanın mahal mahkemesine geri çevrilmesine 27/06/2018 gününde oybirliğiyle karar verildi.
