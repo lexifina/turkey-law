@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5984 E. , 2018/4811 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Nevşehir 1. Ağır Ceza Mahkemesiyle Antalya 5. Ağır Ceza Mahkemesi ve İstanbul Nöbetçi Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Nevşehir 1. Ağır Ceza Mahkemesinin yetkisizlik kararı üzerine İstanbul Anadolu Nöbetçi Ağır Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, İstanbul Anadolu Nöbetçi Ağır Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 27/06/2018 tarihinde oybirliğiyle karar verildi.
