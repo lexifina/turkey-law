@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2017/2881 E. , 2018/1254 K.
+
+"İçtihat Metni"MAHKEMESİ : Yargıtay 13. Hukuk Dairesi (İlk Derece Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki “tazminat” davasından dolayı, ilk derece mahkemesi sıfatıyla Yargıtay 13. Hukuk Dairesinden verilen 10.02.2015 gün ve 2013/4 E., 2015/1 K. sayılı kararın onanmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 10.05.2017 gün ve 2015/13-1780 Esas, 2017/925 Karar sayılı kararın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Temyiz kararında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00-TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 9,40-TL harcın karar düzeltme talep edenden alınmasına, 27.06.2018 gününde oy birliğiyle karar verildi.
