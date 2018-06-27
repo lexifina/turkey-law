@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/6010 E. , 2018/4862 K.
+
+"İçtihat Metni"Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; Doğanşehir Asliye Ceza Mahkemesiyle Bitlis 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Bitlis 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Doğanşehir Asliye Ceza Mahkemesinin 14/02/2018 gün ve 2017/355 E. 2018/24 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/06/2018 tarihinde oybirliğiyle karar verildi.
