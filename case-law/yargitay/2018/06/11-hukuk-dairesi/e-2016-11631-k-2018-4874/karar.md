@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2016/11631 E. , 2018/4874 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 7. Asliye Ticaret Mahkemesi’nce verilen 15/06/2016 gün ve 2015/293-2016/496 sayılı hükmün Yargıtayca incelenmesi davalı/karşı davacı vekili ve katılma yolu ile davacı/karşı davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen kararın davalı/karşı davacı vekili ve katılma yoluyla davacı/karşı davalı vekili tarafından temyizi üzerine dosya Dairemize gönderilmiş olup, yapılan ilk incelemesinde, davalı/karşı davacı vekilinin temyiz dilekçesinin davacı/karşı davalı vekiline tebliğinden sonra davacı/karşı davalı vekili tarafından katılma yolu ile temyiz süresi içerisinde temyize cevap dilekçesi ibraz edildiği ve işbu dilekçede temyize cevapların yanı sıra temyiz istemleri de belirtilmek suretiyle kararın bozulmasının talep edildiği, katılma yoluyla temyiz süresi içerisinde ibraz edilen ve havalesi yapılan bu dilekçesinin katılma yoluyla temyiz dilekçesi olarak kabul edilmesi gerektiği ancak, temyiz harcının yatırılmamış olduğu anlaşılmıştır.
+Bu durumda, temyiz incelemesi yapılabilmesi için, temyiz harç ve giderlerinin yatırılması hususunda ve HUMK 434/son maddesi gereğinin yerine getirilmesi için mümeyyiz davacı/karşı davalı vekiline usulüne uygun süre verilmesi ve her halükarda davalı/karşı davacı vekilinin temyiz itirazlarının incelenmek üzere Dairemize gönderilmesi için dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, anılan eksikliğin ikmali için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 27/06/2018 tarihinde oybirliğiyle karar verildi.
