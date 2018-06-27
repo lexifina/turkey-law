@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/7208 E. , 2018/9453 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık hakkında hırsızlık ve işyeri dokunulmazlığının ihlali suçundan kurulan hükümlerin incelenmesinde;
+Sanık hakkında TCK'nın 142/1-b ve 143. maddeleri uyarınca tayin olunan 2 yıl 8 ay hapis cezası üzerinden TCK'nın 62. maddesi gereğince 1/6 oranında indirim yapılırken 2 yıl 2 ay 20 gün hapis cezası yerine 1 yıl 14 ay 20 gün hapis cezası tayin edilerek eksik cezaya hükmedilmiş olması, aleyhe temyiz olmadığından, Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı Kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla ve hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4. maddesine atıfta bulunan 6183 sayılı Amme Alacaklarının Tahsil Usulü hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20,00 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin miktarından az olması halinde Devlet hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün olduğundan bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’un temyiz nedeni yerinde görülmemiş olduğundan reddiyle, eleştiri dışında diğer yönleri usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında mala zarar verme suçundan kurulan hükmüm incelenmesinde;
+Olay yeri inceleme raporuna göre işyeri giriş kapısının “Sert bir cisimle zorlanarak açılmış olduğu” belirtilip bunun dışında herhangi bir kırılma, bozulma, tahrip etme, kullanılamaz hale getirme veya kirletmeden bahsedilmemesi ve katılanında aşamalarda buna ilişkin herhangi bir beyanının olmamasına karşın; sanığın beraati yerine yerinde olmayan gerekçeyle mala zarar verme suçundan yazılı şekilde mahkumiyetine karar verilmiş olması,
+Bozmayı gerektirmiş, sanık ...’un temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 27/06/2018 tarihinde oybirliği ile karar verildi.
