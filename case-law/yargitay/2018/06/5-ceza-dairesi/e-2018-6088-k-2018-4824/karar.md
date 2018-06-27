@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/6088 E. , 2018/4824 K.
+
+"İçtihat Metni"Vergi Usul Kanununa muhalefet suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Maden Asliye Ceza Mahkemesiyle Ankara 23. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Maden Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 23. Asliye Ceza Mahkemesinin 25/01/2018 gün ve 2017/791 E. 2018/50 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/06/2018 tarihinde oybirliğiyle karar verildi.
