@@ -1,0 +1,7 @@
+5. Hukuk Dairesi 2018/4181 E. , 2018/13150 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemine ilişkindir.Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davalı idare vekili tarafından temyiz edilmiştir.Davalı idare vekilinin aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;Dava kısmen kabul edildiğinden yargılama giderlerinin kabul ve ret oranına göre taraflar üzerinde bırakılması gerektiğinin düşünülmemesi,Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının yargılama giderlerine ilişkin (7) numaralı bendinde yer alan (yargılama giderinin) ibaresinden sonra gelen kısmın hükümden çıkartılmasına, yerine (kabul ve ret oranına göre 1.558,42 TL'sinin davalı idareden alınarak davacılara verilmesine, bakiyesinin davacılar üzerinde bırakılmasına) cümlesinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, 27/06/2018 gününde oybirliğiyle karar verildi.
