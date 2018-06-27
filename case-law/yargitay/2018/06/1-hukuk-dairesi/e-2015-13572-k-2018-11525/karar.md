@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2015/13572 E. , 2018/11525 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen davada;
+Davacı, evlatlığı olduğu mirasbırakan ...’nin maliki olduğu ... parsel sayılı taşınmazını davalıya satış suretiyle temlik ettiğini, temlikin muvazaalı ve mal kaçırma amaçlı yapıldığını, satış tarihinde murisin yaklaşık 80 yaşında bulunduğunu ve bunama halinde olduğunu, kandırıldığını ileri sürerek, tapu iptal ve tescile karar verilmesini istemiştir.
+Davalı, iddiaların gerçeği yansıtmadığını, taşınmazın intifa hakkı mirasbırakanda kalmak kaydı ile çıplak mülkiyetinin satış suretiyle temlik edildiğini, bedelinin ödediğini belirterek davanın reddini savunmuştur.
+Davanın reddine ilişkin olarak verilen karar Dairece “...mahkemece ehliyetsizlik iddiası yönünden hükme yeterli bir araştırma ve inceleme yapıldığının söylenebilme imkanı yoktur. O halde, hukuki ehliyetsizliğin kamu düzeni ile ilgili olduğu gözetilerek ve önemine binaen öncelikle incelenmesi, tarafların bu yönde bildirecekleri tüm delillerin toplanması, varsa miras bırakana ait sağlık kurulu raporları, hasta müşahade kağıtları, reçeteler vs. istenmesi, tüm dosyanın Adli Tıp Kurumu’na gönderilmesi, akit tarihinde miras bırakanın ehliyetli olup olmadığı yönünde rapor alınması, miras bırakanın ehliyetli olduğunun saptanması halinde muris muvazaası hukuksal nedenine dayalı isteğin değerlendirilmesi gerekeceği kuşkusuzdur. Hal böyle olunca, yukarıda açıklanan ilkeler çerçevesinde gerekli araştırma ve incelemenin yapılması, soruşturmanın eksiksiz tamamlanması, sonucuna göre bir karar verilmesi gerekirken eksik soruşturma ile yetinilerek hüküm kurulması doğru değildir...” gerekçesiyle bozulmuş, bozmaya uyularak yapılan yargılama neticesinde, mahkemece mirasbırakanın işlem tarihinde ehliyetli olduğu, muvazaa iddiasının da ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş, olmakla Tetkik Hâkimi ...' nün raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 101.10.-TL bakiye peşin harcının temyiz eden davacıya iadesine, 27.06.2018 tarihinde oybirliğiyle karar verildi.
