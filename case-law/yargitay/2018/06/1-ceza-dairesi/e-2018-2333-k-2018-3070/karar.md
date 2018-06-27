@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2018/2333 E. , 2018/3070 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK'nun 81, 35, 29, 62 ve 53. maddeleri uyarınca 6 yıl 10 ay 15 gün hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Dosya kapsamına göre, sanığın bıçakla mağdurun batın bölgesine iki kez vurarak mağdurun karaciğerinde laserasyona, sağ böbreğinin alınmasına ve hayati tehlike geçirmesine neden olacak şekilde öldürmeye teşebbüs ettiği olayda 9 ile 15 yıl aralığında hapis cezası öngören TCK’nun 35. maddesinin uygulanması sırasında, mağdurda meydana gelen zarar ve tehlikenin ağırlığı gözönünde bulundurularak, makul bir ceza yerine, yazılı biçimde daha az vahamet gösteren olaylarda uygulama olanağı bulunan 11 yıl hapis cezasına hükmedilmesi suretiyle eksik ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...'un müşteki ...'na yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, tahrike ve takdire ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen mahkumiyet hükmünde eleştiri ve düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ve müdafiinin kararın usul ve yasaya aykırı olduğuna, yeterli delil toplanmadığına, sanığın olay esnasında kendini korumak isterken müştekiyi kazara yaraladığına, suçun vasfına,sanığın öldürme kastıyla hareket etmediğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu maddeyle yaptığı uygulamanın hukuka aykırı olduğu anlaşıldığından ve bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN mahkumiyet hükmünün tebliğnamedeki düşünce gibi ONANMASINA, 27.06.2018 gününde oybirliği ile karar verildi.
