@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2018/10280 E. , 2018/14497 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması ve Tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup, hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Dava, süre bitimi nedeniyle kiralananın tahliyesine yönelik olarak yapılan icra takibine vaki itirazın kaldırılması ve tahliye istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş karar davalı vekili tarafından temyiz edilmiştir.
+Davacı alacaklı 13.09.2010 başlangıç tarihli yazılı kira akdine dayanarak 22.04.2015 tarihinde başlattığı icra takibi ile 13.09.2010 başlangıç tarihli ve 55 ay süreli yazılı kira sözleşmesi uyarınca 14.04.2015 tarihinde süresi biten üstü örtülü olmayan stand kiralama akdi gereğince gayrimenkulün tahliyesini talep etmiştir. Tahliye emrinin davalıya 27/04/2015 tarihinde tebliğ edildiği, itirazın 05/05/2015 tarihinde yapıldığı anlaşılmaktadır. İcra ve İflas Kanunu 272. maddesi uyarınca tahliye emrinin tebliğinden itibaren 7 gün içinde itiraz yapılması gerekirken yasal süre geçtikten sonra yapılan itiraz takibi durdurmaz. İcra takibi kesinleştiğinden itirazın kaldırılması davasının açılmasında hukuki yarar bulunmamaktadır. Bu durumda, Mahkemece hukuki yarar bulunmadığından davanın reddine karar verilmesi gerekirken yazılı gerekçeyle davanın kabulüne karar verilmiş olması doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının incelenmesine yer olmadığına, taraflarca İİK'nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine, 27.06.2018 tarihinde oybirliğiyle karar verildi.
