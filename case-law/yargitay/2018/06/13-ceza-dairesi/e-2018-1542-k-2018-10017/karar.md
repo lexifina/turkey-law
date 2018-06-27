@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2018/1542 E. , 2018/10017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dairemizin 15.02.2017 tarihli ilamı ile uzlaşma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesi gerekçesi ile hükmün bozulduğu, bozma sonrası uzlaşmacıya tevdi edilen dosyanın katılanın dosyanın uzlaşmacıya tevdiinden önce 05.08.2017 tarihinde vefat etmesi nedeniyle Uzlaştırma Yönetmeliğinin 7. maddesinin 7. fıkrası gereğince uzlaşma hükümlerinin uygulanamayacağı gerekçesiyle mahkemeye iade edildiği, mahkemece uzlaştırmanın sağlanamaması nedeniyle sanık hakkında TCK’nın 141. maddesi gereği mahkumiyet hükmü kurulmuş ise de; Ceza Muhakemesinde Uzlaştırma Yönetmeliğinin 7. maddesinin 7. fıkrasının “Soruşturma evresinde mağdur veya suçtan zarar görenin ölümü halinde uzlaştırma işlemi sonlandırılır. Kovuşturma evresi için Kanunun 243. maddesi hükmü saklıdır.” şeklindeki düzenleme karşısında katılanın bozma öncesinde 16.01.2009 tarihli celsede katılmak istediğini beyan etmesi ve hakkında katılma kararı verildiği, katılanın nüfus kaydına göre katılanın anne, baba ve kardeşinin kendisinden önce vefat ettiği, eşi ile çocuklarının bulunmadığı, yasal mirasçısı olarak hayatta olan tek kardeşi ...’nun bulunduğu anlaşıldığından, yasal mirasçı ...’ya uzlaşma teklifi yapılarak sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, 27/06/2018 tarihinde oybirliği ile karar verildi.
