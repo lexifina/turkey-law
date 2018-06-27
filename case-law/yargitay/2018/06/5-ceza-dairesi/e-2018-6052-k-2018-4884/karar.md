@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/6052 E. , 2018/4884 K.
+
+"İçtihat Metni"Taksirle ölüme neden olma suçundan sanık ... hakkında yapılan yargılama sırasında; Silopi 1. Asliye Ceza Mahkemesiyle İstanbul Anadolu 4. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 4. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silopi 1. Asliye Ceza Mahkemesinin 09/05/2017 gün ve 2017/544 E. 2017/1018 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/06/2018 tarihinde oybirliğiyle karar verildi.
