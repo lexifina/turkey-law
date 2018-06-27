@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "6. Ceza Dairesi",
+  "chamber_as_listed": "6. Ceza Dairesi",
+  "esas_no": "2015/4992",
+  "karar_no": "2018/4824",
+  "decision_date": "2018-06-27",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=432192800",
+  "source_id": "432192800",
+  "source_sha256": "c4c26b7ce8013b730832212b37a25f860f92f9bee7ee9a299c3100c03cf4738b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:432192800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
