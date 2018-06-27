@@ -1,0 +1,17 @@
+12. Ceza Dairesi 2016/2241 E. , 2018/7254 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık, Silahla Tehdit
+Hüküm : 1- 2863 sayılı Kanuna aykırılık suçundan her iki sanık hakkında; 2863 sayılı Kanunun 65/b, 5237 sayılı TCK'nın 62/1, 52/2, 53/1. maddeleri uyarınca mahkumiyet
+2- Silahla tehdit suçundan sanık ... hakkında; 5237 sayılı TCK'nın 106/2-a, 43/1, 62/1, 53/1. maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan her iki sanığın, silahla tehdit suçundan sanık ...'ın mahkumiyetlerine ilişkin hükümler, sanık ... müdafii ile sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Sanık ...'ın silahla tehdit suçundan mahkumiyetine ilişkin hükmün incelenmesinde;
+Anayasa Mahkemesinin, 5237 sayılı TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, atılı suçlamayı kabul etmediğine ilişkin temyiz itirazlarının reddiyle, sanık ...'ın silahla tehdit suçundan mahkumiyetine ilişkin hükmün isteme uygun olarak ONANMASINA,
+2- Sanıkların 2863 sayılı Kanuna aykırılık suçundan mahkumiyetlerine ilişkin hükmün incelenmesine gelince;
+Anayasa Mahkemesinin, 5237 sayılı TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin, sanığın suç işleme kastı bulunmadığına, bölgenin sit alanı ilan edildiğinin sanığa tebliğ edilmediğine, suçun unsurlarının oluşmadığına; sanık ...'ın, atılı suçlamayı kabul etmediğine ilişkin sair temyiz itirazlarının reddine, ancak;
+a- Sanıklar hakkında tesis edilen mahkumiyet hükmünde, 2863 sayılı Kanunun 5728 sayılı Kanun ile değişik ve Anayasa Mahkemesince iptal edilen 65/b maddesi yerine, suç tarihinden sonra yürürlüğe giren 6498 sayılı Kanun ile değişik 65/1. maddesinin dayanak gösterilmesi gerektiğinin gözetilmemesi,
+b- Katılan kurum lehine vekalet ücretinin sanıklardan eşit olarak alınması yerine müştereken ve müteselsilen tahsiline karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının (A) bendinin (1) numaralı alt bendinde yer alan, “2863 sayılı Yasanın suç tarihinde yürürlükte bulunan 65/b” ibaresi hükümden çıkarılarak yerine, “2863 sayılı Kanunun 6498 sayılı Kanun ile değişik 65/1” ibaresinin eklenmesi; (10) numaralı alt bendinde yer alan “müştereken ve müteselsilen” ibaresinin “eşit olarak” şeklinde düzeltilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27/06/2018 tarihinde oybirliğiyle karar verildi.
