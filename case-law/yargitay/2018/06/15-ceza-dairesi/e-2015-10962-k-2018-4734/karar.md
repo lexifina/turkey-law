@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/10962 E. , 2018/4734 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından, sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın eşi olan ... ile birlikte hissedarı olduğu ... Yerli Ürün Hayvancılık Nakliyecilik Isıtma Gıda San. Ltd. Şti.'nin vergi borcuna karşılık şirketin ... ...bankası Şube Müdürlüğü nezdinde bulunan çek hesabından suça konu 10.000 TL bedelli 09/09/2009 keşide tarihli çeki, çek keşide etmeye yetkili eşi yerine imza ederek katılan ... dairesine verdiği, çekin süresinde bankaya ibrazında karşılıksız çıktığı, bu nedenle Vergi Dairesi Başkanlığınca karşılıksız çek keşide etmek suçundan suç ihbarında bulunulduğu, hesap sahibi olan ... hakkında açılan dava nedeniyle beraat kararı verilerek sanık hakkında suç duyurusunda bulunulduğu, bu şekilde sanığın üzerine atılı suçları işlediği iddia edilen olayda; sanık savunması ve dosya kapsamından; suça konu çekin sanığın eşi ... ve sanığın ortak oldukları şirketin önceden doğmuş vergi borcuna karşılık olarak verildiği, önceden doğmuş borç için hileli davranışlarda bulunulması halinde zarar kandırıcı nitelikteki davranışlar nedeniyle meydana gelmediğinden dolandırıcılık suçunun yasal unsurlarının oluşmadığı, şirketi temsile yetkili olan sanığın eşi ...'ın sanığın kendisi adına çek kesmesine rıza gösterdiği, sanığın sahte çek düzenleme kastının bulunmadığı gerekçeleriyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirizlarının reddiyle, beraate ilişkin hükümlerin ONANMASI, 27/06/2018 tarihinde oybirliğiyle karar verildi.
