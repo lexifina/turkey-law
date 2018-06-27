@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2017/612 E. , 2018/3623 K.
+
+"İçtihat Metni"
+Davacı ...Ş. vek. Av. ... ile davalılar 1- ...Ltd. Şti. 2- ... vek. Av. ...aralarındaki alacak davası hakkında ... 6. Asliye Ticaret Mahkemesi’nden verilen 09.12.2015 gün, 2014/845 E. - 2015/792 K. sayılı hükmün davacı vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı vek. Av. ... gelmiş, diğer taraftan kimse gelmemiş olduğundan onların yokluğunda duruşmaya başlanarak hazır bulunan avukatın sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+
+Dava dosyası Dairemizin 2016/9650 Esas 2016/15852 Karar sayılı ve 15.12.2016 tarihli geri çevirme kararı ile gerekçeli kararın davalı ...'nın mernis adresi esas alınarak tebliğ edilmesi için geri çevrilmiş ancak geri çevirmeden sonra davalının güncel mernis adresinin bulunmadığına dair belge eklenerek dosya iade edilmiştir. Dava dosyasının incelenmesinde dava dilekçesinin davalı ...'nun dava tarihinde mevcut olan ".../..." şeklindeki mernis adresine tebliğ edildiği anlaşılmış olup Dairemizce geçerli kabul edilmeyen gerekçeli kararın tebliğ edildiği ".../..." adresinin de davalı ile ilgisi saptanamadığından ve davalının güncel mernis adresi de bulunmadığı anlaşıldığından dava dilekçesinin tebliğ edildiği yukarıda yazılı mernis adresine bu kerre Tebligat Kanunu 35. maddesine göre tebliği için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 27/06/2018 gününde oybirliğiyle karar verildi.
