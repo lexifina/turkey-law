@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2018/1860 E. , 2018/6876 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 06.02.2017 tarih ve 2015/843 Esas - 2017/1210 Karar sayılı daire ilamının müddeti içinde tashihen tetkiki davalı vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Borçlunun takibin iptali istemine ilişkin şikayetinin kabulüne dair ... İcra Hukuk Mahkemesi'nin 03.07.2014 tarih ve 2012/25 E., 2014/316 K. sayılı kararı, alacaklı tarafça temyiz edilmekle Yargıtay 8.Hukuk Dairesi'nce 06.02.2017 tarih ve 2015/843 E., 2017/1210 K. sayılı ilamı ile onanmıştır.
+Alacaklı kooperatif vekili tarafından onama ilamına karşı süresi içerisinde karar düzeltme talebinde bulunulmasından sonra alacaklı kooperatif yetkililerinin 13.07.2017 tarihli dilekçeleri ile karar düzeltme isteminden feragat ettikleri, ancak karar düzeltme talebinden feragat eden ... ve ...’in kooperatif adına karar düzeltmeden vazgeçmeye yetkilerini gösterir anasözleşmenin varsa sair belgelerin temin edilip eklenmesinden sonra gönderilmesi için dosyanın mahalline geri çevrildiği, bu kez, borçlu kooperatif yetkilileri ... ve ...’in karar düzeltmeden feragat etmeye yetkili olduklarına dair yazı ile birlikte ana sözleşmenin gönderildiği görülmekle, alacaklı yanın karar düzeltme isteminin feragat nedeni ile reddine karar verilmesi gerekmiştir.
+SONUÇ : Davalı vekilinin karar düzeltme isteminin kooperatif yetkililerinin feragati nedeniyle (REDDİNE), 27.06.2018 gününde oybirliğiyle karar verildi.
