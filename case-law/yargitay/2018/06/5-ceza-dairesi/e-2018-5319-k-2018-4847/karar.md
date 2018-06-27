@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5319 E. , 2018/4847 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 18. Ağır Ceza Mahkemesiyle Ünye Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 18. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ünye Ağır Ceza Mahkemesinin 05/03/2018 gün ve 2018/69 E. 2018/66 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/06/2018 tarihinde oybirliğiyle karar verildi.
