@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2016/26550 E. , 2018/13157 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.Mahallinde yapılan keşif sonucu; ... ilçesi, ... köyü, 1235 parsel sayılı arazi niteliğindeki taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir.Bu nedenle; davalı idare vekilinin temyiz itirazları yerinde değildir.Davacılar vekilinin temyiz istemine gelince,
+1-)4650 sayılı Kanunla değişik 2942 sayılı Kanunun 10. maddesi gereğince açılan tespit ve tescil davalarında değerlendirmenin; aynı Kanunun 15/son maddesi uyarınca dava tarihi itibariyle yapılması gerekir.Belirtilen nedenle; dava konusu taşınmaza dava tarihi olan 2015 yılı verileri esas alınmak suretiyle değer biçilmesi gerekirken, bu husus gözetilmeden 2014 yılı resmi verilerine göre değer biçen bilirkişi raporu doğrultusunda hüküm kurulması,
+2-)Taşınmazın değeri belirlenirken, bilirkişi raporunda sermaye faizi ve bilinmeyen masrafların, üretim masraflarına dahil edilmek suretiyle düşük bedele hükmedilmesi,
+3-)Dava konusu taşınmazın bilirkişi raporunda belirtilen nitelikleri, konumu ve yerleşim yerine mesafesi nazara alındığında, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun % 50 oranında olacağı gözetilmeden, daha düşük objektif değer artış oranı kabul eden bilirkişi raporuna göre az bedele hükmedilmesi,
+Doğru görülmemiştir.Davacılar vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, davalı idare harçtan muaf olduğundan harç alınmamasına, davacılardan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 27/06/2018 gününde oybirliğiyle karar verildi.
