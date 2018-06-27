@@ -1,0 +1,12 @@
+18. Ceza Dairesi 2016/10862 E. , 2018/10418 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Beraat
+
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+Sanık hakkında beraat kararı verilirken uygulanan Kanun maddesi gösterilmeyerek, CMK'nın 230/2. maddesine muhalefet edilmesi,
+Kanuna aykırı, katılan ... vekilinin temyiz iddiaları bu nedenle yerinde ise de, bu aykırılık, yeniden duruşma yapılmasına gerek olmaksızın düzeltilebilir nitelikte bir yanılgı olduğundan, temyiz edilen kararın açıklanan noktası tebliğnameye kısmen uygun olarak, hükümde "beraatine" kelimesinden önce gelmek üzere "CMK'nın 223/2-a ibaresinin eklenmesi" suretiyle HÜKMÜN DÜZELTİLEREK ONANMASINA, 27/06/2018 tarihinde oy birliğiyle karar verildi.
