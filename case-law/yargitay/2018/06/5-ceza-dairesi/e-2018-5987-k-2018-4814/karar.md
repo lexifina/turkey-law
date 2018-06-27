@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/5987 E. , 2018/4814 K.
+
+"İçtihat Metni"Haksız yakalama ve gözaltına alma nedeniyle tazminat talebine ilişkin yapılan yargılama sırasında; Bingöl 1. Ağır Ceza Mahkemesiyle Ankara 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, iddianamede olayın anlatılış biçimine ve Bingöl 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 9. Ağır Ceza Mahkemesinin 08/12/2017 gün ve 2017/525 E. 2017/388 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/06/2018 tarihinde oybirliğiyle karar verildi.
