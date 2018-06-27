@@ -1,0 +1,6 @@
+20. Ceza Dairesi 2015/13366 E. , 2018/2956 K.
+
+"İçtihat Metni"
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+2797 sayılı Yargıtay Kanunu'nun 14. maddesi uyarınca, Yargıtay Başkanlar Kurulu tarafından hazırlanıp 27.01.2017 tarih ve 29961 sayılı Resmi Gazete’de yayımlanarak 01.02.2017 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu’nun 20.01.2017 tarih ve 2017/1 sayılı iş bölümü kararının Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümler II/A bölümünde yer alan "Birden fazla suçun yer aldığı hükümlerin temyiz incelemesi, incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılır. Çeşitli suçlara ilişkin açılan davalardan en ağırı belirlenirken de suçun temel şekline göre hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır, üst sınırların eşit olması halinde ise alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu kabul edilir. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde nazara alınır" kuralı gereğince işin incelenmesi görevi Yargıtay 6. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın Yargıtay 6. Ceza Dairesi'ne gönderilmesine, 27/06/2018 tarihinde oybirliğiyle karar verildi.
