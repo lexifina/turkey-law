@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/2029 E. , 2018/7363 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalı ile aralarında " Güvenlik Hizmeti Sözleşmesi" imzalandığını, sözleşme gereği tüm edimlerin yerine getirildiğini, buna rağmen bir kısım ücretinin ihtara rağmen ödenmediğini ,alacağın tahsili için başlattığı takibe haksız itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına, davalı tarafın kötüniyetli itiraz sebebi ile takibe konu alacağının %20'sinden az olmayacak icra inkar tazminatının tahsiline karar verilmesini talep etmiştir.
+Davalı ..., davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Davanın açıldığı tarihte yürürlükte bulunan 4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Sağlayıcı; Kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye hizmet sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır.
+Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.Eldeki davada davacı, güvenlik hizmet bedelinin ödenmediğini ileri sürerek itirazın iptaline vaki eldeki davayı açmıştır.Somut uyuşmazlıkta ,davacı ticari ve mesleki amaçla hareket eden sağlayıcı olup, davalı ... de tüketicidir. Taraflar arasındaki uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Bu durumda mahkemece, mahallinde müstakil bir tüketici mahkemesi bulunması nedeniyle görevsizlik kararı verilmesi gerekirken yazılı şekilde işin esasına girilerek hüküm tesisi usul ve yasaya aykırıdır.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, ikinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 27/06/2018 gününde oybirliğiyle karar verildi.
