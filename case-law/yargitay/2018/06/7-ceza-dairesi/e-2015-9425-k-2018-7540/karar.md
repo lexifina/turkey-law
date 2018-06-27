@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/9425 E. , 2018/7540 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Dosya kapsamına göre bir ihbarın değerlendirilmesi üzerine sanık ...'un ev ve eklentilerinde kolluk görevlileri marifeti ile yapılan aramalarda sanığın evinin yanında ahır olarak kullanılan yapıda, muhtelif markalarda toplam 54.000 paket gümrük kaçağı sigara ele geçirilen olayda; hakkındaki karar temyiz edilmeksizin kesinleşen sanık ...'ın suça konu sigaraları sanık ...'un rızası olmaksızın bıraktığını söylemesi, sanık ...'un da aşamalardaki savunmalarında suçlamayı kabul etmemesi karşısında, mahkemenin gerekçesinde mahkumiyete esas alınan olay yeri fotoğraflarını içerir cd'nin ya da cd içerisindeki görüntülerin denetime olanak verecek şekilde dosya arasına alınması veya cd içerisindeki görüntülerin içeriğinin duruşmada zapta geçirilmesi, arama ve el koyma tutanağında suça konu sigaraların konulduğu ahırın kilitli olduğu ve açtırıldığının belirtilmesi karşısında da; zabıt mümzileri dinlenilerek kapı kilidinin kim tarafından ne şekilde açıldığı, anahtar ile açıldığının belirlenmesi halinde anahtarının kim tarafından teslim edildiği belirlenip, gerekmesi halinde suça konu yerde keşif yapılarak ahır ile sanık ...'un evi arasındaki mesafe de belirlenerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm tesisi,
+2- 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3- Dava konusu kaçak sigaraların müsaderesi ile yetinilmesi gerekirken söz konusu sigaraların tasfiyesine de hükmedilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 27/06/2018 tarihinde oybirliğiyle karar verildi.
