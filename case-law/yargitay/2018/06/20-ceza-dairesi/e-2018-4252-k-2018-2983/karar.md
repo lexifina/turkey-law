@@ -1,0 +1,7 @@
+20. Ceza Dairesi 2018/4252 E. , 2018/2983 K.
+
+"İçtihat Metni"
+
+Bölge Adliye Mahkemesince verilen hükümler sanıklar müdafiileri tarafından temyiz edilmekle temyiz edenlerin sıfatı, başvurusu süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK.nın 288. ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı kanunun 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanıklar müdafilerinin temyiz dilekçesinde sanıkların eyleminin kullanmak için uyuşturucu madde bulundurma suçunu oluşturduğunu, zincirleme suç hükmünün uygulanmaması gerektiğini, uyuşturucu madde ticareti yaptıklarına dair dosyada delil bulunmadığını, mevcut delillerin yeniden incelenerek suçun vasfına yönelik olarak kararın bozulması gerektiğini belirtmeleri karşısında temyiz isteminin CMK 294/2. maddesi kapsamında olduğu ve hükümlerin hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede,sanıklar hakkında uyuşturucu madde ticareti yapma suçundan kurulan Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından gerçekleştirilen inceleme neticesinde “istinaf başvurusunun düzeltilerek esastan reddine” dair hükümlere yönelik temyiz sebepleri yerinde görülmediğinden, 5271 sayılı CMK 302/1 maddesi gereğince, sanıklar müdafiilerinin TEMYİZ İSTEMİNİN ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık ... hakkındaki salıverilme talebinin reddine, 27/06/2018 tarihinde oybirliğiyle karar verildi.
