@@ -1,0 +1,8 @@
+5. Hukuk Dairesi 2016/26906 E. , 2018/13151 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idareler vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece, davanın kısmen kabulüne hükmedilmiş; karar, davalı idareler vekillerince temyiz edilmiştir.Mahallinde yapılan keşif sonucu ... İlçesi, ... Mahallesi 1232 ada 8/A-B parsel sayılı taşınmazların dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesinde bir isabetsizlik görülmemiştir. Ancak; Davacılar, dava konusu taşınmazda 100/2904 oranında pay sahibi olduklarından, davacıların payı oranında tapunun iptaline karar verilmesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,Gerekçeli kararın hüküm fıkrasının (3) numaralı bendinde yer alan (parsellerinin) kelimesinden sonra (yol) kelimesinden önce gelmek üzere, (davacıların payı oranında tapu kaydının iptali ile) ibaresinin yazılmasına,Hükmün böylece DÜZELTİLEREK ONANMASINA, temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 27/06/2018 gününde oybirliğiyle karar verildi.
