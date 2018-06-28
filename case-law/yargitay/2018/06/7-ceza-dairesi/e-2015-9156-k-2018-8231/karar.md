@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/9156 E. , 2018/8231 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya aykırılık
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Denizli Pınarkent beldesinde faaliyet gösteren Beyler Konağı isimli ...'ya ait işyerinde TAPDK ve İl Jandarma Komutanlığı görevlileri tarafından yapılan aramada kayıp bandrol ihtiva eden 750 ml boyutunda 14 adet şarap ele geçirilen olayda; bahse konu şarapların sanık ...'nun sahibi ve yetkilisi olduğu ... isimli işletme tarafından üretildikten sonra ... Gıda isimli işletmeye fatura karşılığında verilmiş olan şaraplar olduğu ve işletmenin Çal ilçesinde faaliyet göstermekte olduğundan bahisle Denizli Cumhuriyet Başsavcılığınca sanık hakkında yürütülen soruşturma evrakının tefrik edilmiş ve yetkisizlik kararıyla Çal Cumhuriyet Başsavcılığı'na gönderilmiş olması karşısında; ... isimli şahıs hakkında Denizli Cumhuriyet Başsavcılığınca yürütülen soruşturma evrakının akibeti araştırılarak, adı geçen hakkında kamu davası açılmış ise dava dosyanın getirtilerek incelenmesi, karar verilip kesinleşmiş olması halinde ilgili evrakların onaylı örneklerinin denetime elverişli olacak biçimde dosya arasına alındıktan ve ibraz edilen faturaların sanığa ait işletme defterlerinde kayıtlı olup olmadığının tespiti ile zincirleme menşei araştırmasının tamamlanmasından sonra tüm deliller birlikte değerlendirilmek suretiyle sanığın hukuki durumunun tayin ve takdiri yerine eksik araştırma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 28.06.2018 tarihinde oybirliğiyle karar verildi.
