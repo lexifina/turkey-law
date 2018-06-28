@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/7468 E. , 2018/6184 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 24.03.2016 günlü ve 2013/379-2016/203 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davacı Kurum avukatının temyiz dilekçesi davalı ...'na usulüne uygun tebliğ edilmediği anlaşılmakla; temyiz dilekçesinin, bizzat mahkeme kaleminde yapılması halinde ise ilgili mevzuat hükümleri uyarınca usule uygun bir şekilde tebliğ edilerek temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 28.06.2018 gününde oybirliğiyle karar verildi.
