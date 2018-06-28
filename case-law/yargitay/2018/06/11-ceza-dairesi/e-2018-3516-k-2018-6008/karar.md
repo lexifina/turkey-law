@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2018/3516 E. , 2018/6008 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmemek, sahte fatura kullanmak
+HÜKÜM : Beraat
+
+Sanıklar hakkında defter ve belgeleri ibraz etmemek suçundan açılan kamu davası hakkında mahallinde hüküm kurulması mümkün görülmüştür.
+I-Sanık ... hakkında 2005 takvim yılında 213 sayılı VUK'na muhalefet suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesine gelince;
+Sanığa yüklenen "213 sayılı VUK'na Muhalefet" suçunun suç tarihinde yürürlükte bulunan 213 sayılı VUK.nun 359/b-1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu 5237 sayılı TCK'nın 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları üzerine sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e, 67/4 ve 5271 sayılı CMK'nın 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE,
+II-Tüm sanıklar hakkında 2006 takvim yılında sahte fatura kullanmak suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesine gelince;
+5271 sayılı CMK'nın 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; 213 sayılı Kanunun 367. maddesi uyarınca dava şartı olan vergi dairesi başkanlığı mütalaası ve dayanağı olan vergi suçu raporu ile eklerinin 2005 takvim yılında işlenen 213 sayılı VUK'na muhalefet suçlarına ilişkin olduğu, Küçükçekmece Cumhuriyet Başsavcılığının 14.02.2011 tarih ve 2011/3454 esas sayılı iddianamesinin içeriği ve anlatımından mütalaa ve vergi suçu raporuna uygun olarak sanıklar hakkında 2005 takvim yılına ilişkin suçlardan kamu davası açıldığı, iddianame başlığında suç tarihinin ''2005 ve 2006'' olarak yazılmasının sanıklar hakkında 2006 takvim yılı için de dava açıldığı anlamına gelmeyeceği gözetilmeksizin, iddianame dışına çıkılarak vergi incelemesine konu yapılmayan ve dava şartı olan “mütalaa” verilmeyen “2006 takvim yılında sahte fatura kullanmak” suçundan yargılamaya devamla karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, 28.06.2018 tarihinde oybirliği ile karar verildi.
+
+.
