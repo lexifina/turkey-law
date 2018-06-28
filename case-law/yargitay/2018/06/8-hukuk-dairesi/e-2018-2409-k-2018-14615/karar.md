@@ -1,0 +1,10 @@
+8. Hukuk Dairesi 2018/2409 E. , 2018/14615 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tazminat
+
+KARAR
+Taraflar arasındaki uyuşmazlık müdahalenin meni, ecrimisil ve tazminat isteklerine ilişkin olup, Yargıtay 1. Hukuk Dairesi'nin 2017/5086 Esas, 2018/1801 Karar sayılı kararı ile " ... taşınmaz mallara ilişkin, tapu kaydına ve mülkiyet hakkına dayalı el atmanın önlenmesi, yıkım (kal) istemli davalar ile haksız işgal tazminatı (ecrimisil) istemli davalar sonucu verilen hüküm ve kararların temyiz incelemesinin Yargıtay Sekizinci Hukuk Dairesinin görevine girdiğine ilişkin karar verildiğinden , iş bu dava türlerine ait Dairemizin esasına kayıtlı dosyaların UYAP bilişim sistemi üzerinden Sekizinci (8.) Hukuk Dairesine gönderilmesine, esasın bu şekilde kapatılmasına ve dosyaların fiziki olarak dairesine teslimine" karar verilerek Dairemize gönderilmiştir.
+Ne var ki, Dairece yapılan incelemede, temyize konu hükmün davacı vekili tarafından duruşma istekli olarak temyiz edildiği, Yargıtay 1. Hukuk Dairesi tarafından duruşma gününün 30.05.2017 olarak belirlendiği ve duruşma gününe temyiz eden vekili Avukat ...'ın katıldığı, vekilin sözlü açıklamaları dinlenerek, duruşmanın bitirilmesinden sonra, dosya incelenmesi neticesinde yerel Mahkemesine geri çevrilmesi kararı verildiği görülmüştür.
+Yargıtay Başkanlar Kurulu'nun 13.01.2018 tarih ve 1 sayılı kararı ile hazırlanan, 09.02.2018 günlü ve 2018/1 sayılı Yargıtay Büyük Genel Kurulunca kabul edilip 21.02.2018 tarihli ve 30339 sayılı Resmi Gazete'de yayımlanarak 01.03.2018 günü yürürlüğe giren Hukuk Daireleri'ne ilişkin iş bölümünün genel esas ve ilklerine ilişkin 5. maddesinde "...Daireler ön inceleme yapmadan duruşma günü veremezler. Ön inceleme yaparak duruşma gününü bildirir tebligat çıkartan daire görevsizlik kararı veremez. " şeklindedir.
+Hal böyle olunca, az yukarıda zikredilen iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (1.) Hukuk Dairesi'nin görevi cümlesinden bulunmakla, dosyanın anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 28/06/2018 tarihinde oybirliğiyle karar verildi.
