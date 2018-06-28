@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/3970 E. , 2018/6176 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Uyuşmazlığın, 21.3.2009 tarihinde iş kazası neticesinde vefat eden ...'nün mirasçıları tarafından açılan tazminat davası neticesinde ödenen bedelin haksız fiil hükümleri kapsamında davalılardan rucüan tahsiline ilişkin olduğu, davada 5510 sayılı Kanunun uygulama yeri bulunmadığı gibi, uyuşmazlığın 5510 sayılı Kanunun uygulanmasından kaynaklandığını ortaya koyacak yasada başka bir hüküm de mevcut değildir. Aksine, haksız fiilden kaynaklanan bu davanın yasal dayanağı Borçlar Kanunu maddeleri olduğu, davanın genel görevli asliye hukuk mahkemesinde görülmesi ve Yargıtay Hukuk ve Ceza Daireleri İş Bölümü Dördüncü Hukuk Dairesi Başlılıklı 1. maddesinde “Tarafların sıfatına bakılmaksızın haksız fiilden kaynaklanan davalar nedeniyle verilen hüküm ve kararlar...” kaynaklı davalarda görevli olduğu belirtildiğinden, dosyanın 4. Hukuk Dairesinin görev dahilinde bulunduğu anlaşılmakta olup, dosyanın 4. Hukuk Dairesine GÖNDERİLMESİNE, 28.06.2018 gününde oybirliğiyle karar verildi.
