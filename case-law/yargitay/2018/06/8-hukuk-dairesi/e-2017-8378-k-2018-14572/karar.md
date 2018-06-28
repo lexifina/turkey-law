@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2017/8378 E. , 2018/14572 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Galle Fazlasına Müstehak Vakıf Evladı Olduğunun Tespiti
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı Vakıflar Genel Müdürlüğü vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Dava dilekçesinde, davacıların ... ... ... Vakıfının galle fazlasına müstehik evlatları olduğunun tespiti istenmiş; mahkemece, davanın kabulüne dair verilen karar davalı Vakıflar Genel Müdürlüğü vekili tarafından temyiz edilmiştir.
+1- Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve mevcut deliller mahkemece takdir edilerek karar verildiğine, takdirde bir isabetsizlik bulunmadığına göre, aşağıdaki bent kapsamı dışında kalan davalı vekilinin sair temyiz itirazları yerinde görülmemiştir
+2- 5737 Vakıflar Kanunu’nun 76. maddesi (2762 sayılı Vakıflar Yasası 40. Maddesi) gereğince, gaile fazlasına müstehak vakıf evladı olduğunun tespitine ilişkin davalarda Vakıflar Genel Müdürlüğü Kanuni hasım olduğundan davanın kabulü halinde yargılama giderlerinden sorumlu tutulmaması gerektiğinin düşünülmemesi doğru değil ise de; bu hatanın düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden bozma nedeni yapılmamış, hükmün, yargılama giderine dair fıkralarının HUMK'nın 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (2) numaralı bentte açıklanan sebeplerle hükmün 2. fıkrasının 2. satırındaki “davalıdan” sözcüğü metinden çıkarılarak yerine “davacıdan" sözcüğünün yazılmak ve 3 numaralı fıkrasının metinden çıkarılarak yerine “3-Davanın niteliği gereği davacıların yaptığı yargılama giderlerinin üzerlerinde bırakılmasına” ibaresinin yazılmak suretiyle mahkeme hükmünün 6100 sayılı HMK'nın Geçici 3. maddesi yollaması ile HMK'nın 304. maddesi (1086 sayılı HUMK'nın 438/7. fıkrası) gereğince DÜZELTİLMİŞ BU ŞEKLİ İLE ONANMASINA, diğer temyiz itirazlarının yukarıda (1) nolu bentte gösterilen nedenle reddine, taraflarca HUMK'nın 440/1 maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine, 28/06/2018 tarihinde oybirliğiyle karar verildi.
