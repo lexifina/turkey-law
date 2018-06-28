@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/1208 E. , 2018/4420 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 12.12.2017 tarihli geri çevirme kararına istinaden dosya arasına gelen ... Tapu Müdürlüğü’nün 13.02.2018 tarih ve 43561667-622.03-E.414689 sayılı müzekkere cevabında; “dosya içerisinde bulunan ve Tapu Müdürlüğü’nün 18.12.2012 tarih ve 3056 sayılı yazısına ekli 1458 numaralı taşınmaza ait Kadastro tutanağının, dava konusu olan “... Kasabası 1458 parsel” sayılı taşınmaza değil, “... Kasabası 1458 parsel” sayılı dava dışı bir başka taşınmaza ait olduğu ve bu tutanağın sehven gönderildiği” belirtilmekle; dava konusu ... Kasabası 1458 parsel sayılı taşınmazın kadastro tutanak aslı ile eklerinin ve davalı bulunduğu Kadastro Mahkemesi dosyasının Kadastro Müdürlüğü’nde olma ihtimaline binaen; bir kez de Kadastro Müdürlüğü’nden sorularak saptanması; var ise asıllarının getirtilerek dosya arasına konulması; kadastro tutanak aslı ve dava konusu olduğu dava dosyasının bulunamaması halinde ise tutanak örneği, komisyon kararı ve ekleri ile askı ilan cetvelinin onaylı örneklerinin getirtilerek dosyasına konulması, bu eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 28.06.2018 gününde oybirliğiyle karar verildi.
