@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/9874 E. , 2018/4920 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Asliye Ticaret Mahkemesi’nce verilen 25/12/2014 gün ve 2014/875-2014/663 sayılı kararı onayan Daire’nin 30/11/2015 gün ve 2015/5582-2015/12744 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin yağlı tohumları nihai ürün haline getirdiğini, davalının ise ham ayçiçeği yağı ve rafine mısır yağı emtiasını taşımada kullanılan flexi tankların üreticisi olduğunu, müvekkilinin davalıdan satın aldığı flexi tankları iki ayrı taşımada kullandığını ancak her iki taşımada da müvekkili tarafından ihraç edilen emtiaların hasarlandığını, hasarların flexi tankların üretim hatasından ve ayıplı olmasından kaynaklandığının tespit edildiğini, sigorta şirketinin hasarların teminat kapsamı dışında kaldığından bahisle zararını karşılamadığını ileri sürerek, toplam 66.981,30 USD'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, flexi tanklarda üretim hatası bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 28/06/2018 tarihinde oybirliğiyle karar verildi.
