@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/6373 E. , 2018/4931 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Doğubeyazıt 1. Asliye Ceza Mahkemesiyle Malkara Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Malkara Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Doğubeyazıt 1. Asliye Ceza Mahkemesinin 19/04/2018 gün ve 2018/461 E. 2018/833 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 28/06/2018 tarihinde oybirliğiyle karar verildi.
