@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/8075 E. , 2018/9549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın tekerrüre esas alındığı anlaşılan Kırşehir 1. Asliye Ceza Mahkemesi'nin 2012/239 Esas ve 2012/310 Karar sayılı ilamının yerine Kırıkkale 1. Asliye Ceza Mahkemesi yazılması mahallinde düzeltilebilir yazım hatası olarak değerlendirilmiştir
+Sanığın tekerrüre esas alınan Kırşehir 1. Asliye Ceza Mahkemesi'nin 2012/239 Esas ve 2012/310 Karar sayılı mahkumiyetine konu suçun TCK'nın 155/1. maddesinde yazılı güveni kötüye kullanma suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası suçun uzlaşma kapsamına alındığının ve sanığın başka da tekerrüre esas alınabilecek sabıkası olmadığının anlaşılması karşısında, tekerrüre esas alınan bu ilam hakkında uzlaşmanın gerçekleşip gerçekleşmediği tespit edildikten sonra sanık hakkında tekerrür hükümlerinin uygulanıp uygulanamayacağının infaz aşamasında gözetilebileceğinden, olay günü gecenin 17.42'de başladığı, sanığın müştekinin bulunduğu binaya saat 18.30'da gelerek eylemine başladığının anlaşılması karşısında, sanık hakkında 5237 sayılı TCK'nın 143. maddesi ile uygulama yapılması gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından, Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre, sanık ...'ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında, usûl ve kanuna uygun bulunan hükmün, tebliğnameye uygun olarak ONANMASINA, 28.06.2018 tarihinde oybirliğiyle karar verildi.
