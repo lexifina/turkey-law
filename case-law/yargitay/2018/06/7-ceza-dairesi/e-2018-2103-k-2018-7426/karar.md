@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2018/2103 E. , 2018/7426 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsadere talebinin reddine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Sanık ... hakkında verilen hükme yönelik sanığın ve katılan ... İdaresi vekilinin temyizine göre yapılan incelemede;
+Sanık ...'ın sürücülüğünü yaptığı araçta 21910 paket kaçak sigara ele geçirilen olayda; sanığın, bahse konu sigaraların yakalandığı 16 YJ 932 plaka sayılı aracı ... isimli şahıstan kiraladığı, arkadaşı ...'ın hastasının olduğunu, Diyarbakır iline götüreceğini söyleyerek arabayı istediği, sigara taşıyacağını bilmediği şeklindeki savunmasının aksine dosyada delil bulunmaması karşısında, beraati yerine dosya kapsamına uymayan yetersiz gerekçeyle yazılı şekilde hüküm tesisi,
+II-Sanık ... hakkında verilen hükme yönelik sanığın ve katılan ... İdaresi vekilinin temyizine göre yapılan incelemede;
+İncelemeye konu Baykan Asliye Ceza Mahkemesi'nin 2015/289 Esas, 2016/228 Karar sayılı dosyasının suç tarihinin 12/12/2015, iddianame tarihinin 15/12/2015 olduğu, sanık hakkında Kelkit Asliye Ceza Mahkemesi'nde aynı tür suçtan açılan ve halen derdest olan mahkemenin 2015/665 Esas sayılı dosyasında da suç tarihinin 07/07/2015, iddianame düzenleme tarihinin 30/01/2016 olduğu anlaşılmakla;
+Sanığın anılan dosyadaki eylemleri ile temyiz incelemesine konu dava dosyasındaki eyleminin benzer suç vasfına yönelik olduğu gözetilerek Yargıtay Ceza Genel Kurulu'nun 08/04/2014 gün ve 2013/7-591 Esas 2014/171 Karar sayılı kararında ayrıntıları belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işleme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özelliklerin birlikte değerlendirilmesiyle sanığın eylemlerinin TCK.nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından sanığa ait dosyaların incelenmesi, gerektiğinde birleştirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanıkların ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca (II nolu bozma yönünden sair yönleri incelenmeksizin) BOZULMASINA, 28.06.2018 tarihinde oybirliğiyle karar verildi.
