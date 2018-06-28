@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/16186 E. , 2018/7477 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Ticari amaç ile bandrolsüz sigara nakletmek
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 5607 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 26.01.2011 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın Tütün ve Alkol Piyasası Kurumu'na tebliğ edilmeden 17.03.2011 tarihinde kesinleştirildiği, akabinde sanığın 02.05.2012 tarihinde işlediği kaçakçılık suçu nedeniyle hakkında verilen 1 yıl 8 ay hapis ve 80,00 TL adli para cezasının 07.11.2012 tarihinde kesinleşmesi nedeniyle hükmün açıklanmasının geri bırakılmasına dair kararın açıklanması için mahkemesine bildirimde bulunulduğu, bunun üzerine sanık hakkında verilen önceki hükmün açıklanmasına karar verilerek temyize konu hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 26.01.2011 tarihli hükme yönelik Tütün ve Alkol Piyasası Düzenleme Kurumu’nun itiraz hakkının bulunduğu, ancak söz konusu karar anılan kuruma tebliğ edilmediği için henüz kesinleşmediği ve sanık hakkındaki denetim süresinin de başlamadığı, dolayısıyla sanığın 02.05.2012 tarihinde işlediği suç nedeniyle verilen mahkumiyet kararının kesinleşmesi üzerine yapılan bildirim sonucunda sanık hakkında açıklanması geri bırakılan hükmün açıklanamayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+Kabule göre;
+1- Suç tarihi ve suça konu eşyanın niteliğine göre, sanığın atılı eylemi 4733 sayılı Kanunun 8/4. maddesinde öngörülen suçu oluşturacağı gözetilmeden, 5607 sayılı Kanuna muhalefet suçundan mahkumiyet hükmü verilmesi,
+2- 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarlarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 03/07/2018 tarihinde oybirliğiyle karar verildi.
