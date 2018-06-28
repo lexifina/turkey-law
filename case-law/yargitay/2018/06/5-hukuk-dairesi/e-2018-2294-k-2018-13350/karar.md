@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2018/2294 E. , 2018/13350 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+K A R A R –
+Dava kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.Mahkemece bozma ilamına uyularak inceleme ve işlem yapılarak karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
+Mahallinde yapılan keşif sonucu ... ilçesi ... mahallesi 715 ada 15 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde bir isabetsizlik görülmemiştir.Bu itibarla, taraf vekillerinin aşağıdaki bent dışında kalan sair temyiz itirazları yerinde değildir. Ancak;Dava konusu taşınmazın tapu kaydında dava dışı ... lehine intifa hakkı bulunduğu anlaşılmaktadır.Bu nedenle, tapu kaydında lehine intifa hakkı bulunan ...’ın davaya dahil etmesi için davacıya süre verilip, taraf teşkili sağlandıktan sonra, taşınmaz bedelinin intifa hakkı sona erinceye kadar bir milli bankaya çıplak mülkiyet sahibi davalı adına yatırılarak bu bedelin nemalarından intifa hakkı sahibinin yararlanmasına, intifa hakkı sona erdiğinde davalı tapu malikine ödenmesine karar verilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, aşağıda yazılı kalan başvuru harcın davalıdan alınmasına ve temyize başvuru harcının istenildiğinde iadesine, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 28/06/2018 gününde oybirliğiyle karar verildi.
