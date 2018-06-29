@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2016/3370 E. , 2018/5330 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Hükümden önce 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesi hükümlü lehe hükümler içermekte ise de tedavi ve denetimli serbestlik tedbiri uygulaması ilk olarak 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı Türk Ceza Kanunu'nun 191. maddesinde düzenlendiği için, suç tarihi itibariyle hükümlünün bu suçu herhangi bir tedavi ve denetimli serbestlik tedbirinin infazı sırasında işlemiş olması mümkün olmadığından; olayda 6545 sayılı Kanun'un 68. maddesi ile değişik TCK'nın 191. maddesinin 5. fıkrasının uygulanma şartları bulunmadığı gibi, bu suç nedeniyle uyarlama sonucu doğrudan tedavi ve/veya denetimli serbestlik tedbiri uygulanmış olması nedeniyle de hükümlü hakkında, 6545 sayılı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesinin 2. fıkrasının hükümlü lehine uygulanma şartları bulunmayıp, bu suçtan tedavi ve denetimli serbestlik tedbiri uygulandıktan sonra, yükümlülüklerini ihlal eden hükümlü hakkında, 6545 sayılı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 3. fıkrası uyarınca, yargılamaya devam olunarak, hüküm kurulmuş olduğu anlaşıldığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 29/06/2018 tarihinde oybirliğiyle karar verildi.
