@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2018/2419 E. , 2018/4967 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki davadan dolayı ... 4. Asliye Hukuk Mahkemesi’nce verilen 09/03/2016 gün ve 2013/754-2016/38 sayılı hükmün Yargıtayca incelenmesi taraf vekilleri tarafından istenilmekle bazı noksanlıkların ikmali için dosya mahalline gönderilmişti. Bu noksanlıkların giderilerek dosyanın gönderildiği anlaşılmakla, dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dairemizce, kayyım kararının ve şirketin mevcut yönetim durumunun araştırılarak edinilen bilgi ve belgelerin dosya içerisine alınması ve ... 2. İcra Müdürlüğünün 2011/7464 Esas sayılı dosyasının mahallinden istenerek dosya kapsamına alınarak Dairemize gönderilmek üzere dosya mahalline geri çevrilmişse de, ... İcra Hukuk Mahkemesince verilen cevapta, ... 2. İcra Müdürlüğünün 2011/7464 Esas sayılı dosyasının 2012/946 Esas sayılı dosya içerisinde olduğu ve Yargıtay 8. Hukuk Dairesi’ne gönderildiğinin bildirildiği anlaşılmıştır. Bu durumda, geri çevirme kararının gereği tam olarak yerine getirilmemiş olup, icra dosyasının aslının veya onaylı suretinin temin edilerek temyiz incelenmesi yapılmak üzere dosya kapsamına alınması, mahkemece anılan noksanlığın yeni bir gecikmeye sebebiyet verilmeksizin tamamlanması açısından dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 29/06/2018 tarihinde oybirliğiyle karar verildi.
