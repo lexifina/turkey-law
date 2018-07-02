@@ -1,0 +1,6 @@
+20. Ceza Dairesi 2018/553 E. , 2018/3046 K.
+
+"İçtihat Metni"
+İzmir Bölge Adliye Mahkemesi'nce verilen hüküm, sanık ve müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurusunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nun 288 ve 294. maddelerinde yer alan düzenlemeler nazara alınıp aynı Kanun'un 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanık müdafiinin temyiz dilekçesinde belirttiği suçun unsurlarının oluşmadığına, kararın eksik ve yanlış olduğuna ilişkin nedenler ile sanığın temyiz dilekçesinde, davaların birlikte görülmesi gerektiğine, suçun vasfına yönelik temyiz nedenleri gözetilerek yapılan değerlendirmede, sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme ilişkin istinaf isteğinin esastan reddine dair İzmir Bölge Adliye Mahkemesi 3. Ceza Dairesi'nin kararı hukuka uygun bulunduğundan sanık ve müdafiinin yerinde görülmeyen temyiz isteğinin CMK'nın 302/1 maddesi uyarınca ESASTAN REDDİNE, tutuklu kalınan süre ve tutuklama koşullarında bir değişiklik bulunmamasına göre sanık hakkındaki tahliye talebinin reddine, 02/07/2018 tarihinde oybirliğiyle karar verildi.
