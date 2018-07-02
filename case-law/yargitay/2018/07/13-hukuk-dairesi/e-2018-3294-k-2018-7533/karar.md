@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2018/3294 E. , 2018/7533 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalı şirketten ... Plakalı ...marka, beyaz renkli, 2009 model, aracı satın alındığı, araçta uğultulu ses ve seyiri sırasında titreme oluştuğunu, defalarca yetkili servise götürüldüğünü ancak arızanın giderilemediğini, ayrıca aracın kapılarında boya olduğunu tespit edildiğini ileri sürerek araçtaki gizli ayıplar nedeniyle aracın misli ile değiştirilmesine olmadığı takdirde 103.681,41 TL nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsil edilmesini talep etmiştir.
+Davalı, davanın reddine karar verilmesini dilemiştir.
+Mahkemece, yapılan yargılama, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davanın kabulü ile ... Plakalı ...marka, beyaz renkli, 2009 model, dava konusu aracın davacı tarafından davalıya iadesine, 103.681,41 TL'nin davalıdan alınarak davacıya ödenmesine, karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Dava konusu araç 06.08.2010 tarihinde davacı tarafından satın alınmıştır. Aracın satın alınmasından sonra davacı kullanımındayken dava konusu aracın 02.09.2009 tarihinde maddi hasarlı kazaya karıştığı ve araçta hasar oluştuğunun davalı tarafça iddia edilmesi karşında Mahkemece yapılması gereken iş, hangi arızaların kullanıcı hatası, hangilerinin imalattan kaynaklı hata olduğu, bu arızlardan hangilerinin açık hangilerinin gizli ayıplı olduğu ve ayıpların kaynağının kaza olup olmadığının sonraki iş emirleri de irdelenmek suretiyle gösterir aydınlatıcı, taraf, hâkim ve Yargıtay denetimine elverişli bir rapor alınmasıdır. O halde, mahkemece, dava konusu hususlarda uzman ve tarafsız 3 kişilik heyetten oluşan yeni bir kuruldan az yukarda belirtilen hususları karşılar mahiyette rapor alınmak suretiyle oluşacak sonuca göre hüküm tesis edilmesi gerekirken, eksik inceleme ve yetersiz değerlendirme sonucu karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre tarafların sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+3-Kabule göre de, mahkemece davacının araçla karıştığı kaza nedeniyle değer kaybı tespit edilmesi halinde de bedel indirimin yapılması gerektiğinin düşünülmemesi eleştiri sebebi olup bozma nedeni yapılmamıştır.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın BOZULMASINA, ikinci bentte açıklanan nedenle davacıların sair temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan 1.770,62 TL harcın davalıya iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 02/07/2018 gününde oybirliğiyle karar verildi.
