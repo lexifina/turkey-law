@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2014/12377 E. , 2018/5009 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Özel hukuk statüsüne tabi olarak faaliyet gösteren ... Tabldot İnş. Teks. Bil. San. Tic. Ltd. Şti.'nin şirket müdürü olan, ceza hukuku uygulamasında (memur) "kamu görevlisi" sayılmayan ve "kamu görevlisi gibi" cezalandırılması olanağı bulunmayan sanığın, ...2. İcra Müdürlüğünün 15/04/2011 ve 24/08/2011 tarihli müzekkereleri gereğince borçlunun maaşından kesinti yapılmama ve cevap vermeme şeklindeki eylemlerinin, 5326 sayılı Kabahatler Kanununun 15/3. maddesine göre bir fiil hem kabahat, hem de suç olarak tanımlanmış ise, sadece suçtan dolayı yaptırım uygulanabileceği, suçtan dolayı yaptırım uygulanamayan hallerde ise kabahat dolayısıyla yaptırım uygulanabileceği nazara alındığında; aynı Kanunun 32. maddesinde düzenlenen "emre aykırı davranış" niteliğinde bulunduğu gözetilmeden yazılı şekilde hüküm kurulmuş ise de, anılan maddede öngörülen idari para cezasının miktarına göre eylem tarihi ile inceleme günü arasında 5326 sayılı Yasanın 20/2-c maddesinde öngörülen 3 yıllık zamanaşımı süresinin gerçekleştiği anlaşılmış ve O yer Cumhuriyet Savcısı ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 322. maddesi uyarınca bu hususta bir karar verilmesi mümkün olduğundan gerçekleşen zamanaşımı nedeniyle 5326 sayılı Kanunun 20. maddesi
