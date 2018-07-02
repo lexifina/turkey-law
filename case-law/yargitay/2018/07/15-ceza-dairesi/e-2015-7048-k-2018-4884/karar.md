@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/7048 E. , 2018/4884 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43/1, 62, 51. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, kumaş alım satımı yapan katılan şirkette, kumaş dağıtım işi ve depo görevlisi olarak çalıştığı sırada, şirkete ait kumaşların piyasada satıldığının belirlenmesi üzerine, yapılan sayımda toplam 75.000. TL'lik kumaşın olmadığının tespit edildiği, sanığın bu şekilde katılan şirketin izni ve bilgisi olmadan kumaş satımı yaparak, hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; sanık savunmaları, tanık ...’nin suça konu kumaşları aldığı şahıslar arasında sanık ...’un olduğuna dair beyanları, mahkemece alınan bilirkişi raporlarında; katılan firmanın ithalat faturalarındaki fiyatlar ile sayım tutanağında belirtilen tutarların uyumlu olduğu, firmanın 15-16 Haziran 2008 yıllarında yapılan kumaş sayımına ilişkin tutanakta şirketin yapılan sayım neticesinde 27.468 eksik mal bulunduğu, toplam zararının döviz kuru üzerinden 75.060 TL olarak tespit edildiği yönünde görüş ve kanaatlerin bildirilmesi ve dosya kapsamı birlikte değerlendirildiğinde; sanığın üzerine atılı hizmet güveni kötüye kullanma suçu sübut bulduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 53.maddesinde öngörülen belli hakları kullanmaktan yoksun bırakılma tedbirlerinin, kasten işlenen suçlarda mahkumiyetin yasal sonucu olduğu gözetilmemişse de, bu hususun hükümlülüğün yasal sonucu olarak infaz aşamasında öngörülmesi mümkün olduğundan, bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçun sabit olmadığı gerekçesine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 02/07/2018 tarihinde oybirliğiyle karar verildi.
