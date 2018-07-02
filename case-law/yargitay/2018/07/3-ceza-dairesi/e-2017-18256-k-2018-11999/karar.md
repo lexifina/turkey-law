@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/18256 E. , 2018/11999 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın tekerrüre esas olan Çubuk Asliye Ceza Mahkemesinin 20.11.2008 tarih, 2007/269 Esas, 2008/512 Karar sayılı ilamında TCK'nin 58. maddesinin uygulanması karşısında incelemeye konu dosyada, 5275 sayılı Kanunun 108/2. maddesi gereğince ikinci defa tekerrür hükümlerinin uygulanması ve sanığın koşullu salıverilemeyeceğinin kararda belirtilmesi gerektiği gözetilmemiş ise de, bu husus aleyhe temyiz bulunmadığından ve yine Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrüre esas alınan Akyurt Asliye Ceza Mahkemesinin 22.07.2009 tarih, 2004/39 Esas, 2009/161 Karar sayılı ilamı ile hükmün açıklanmasının geri bırakılmasına karar verildiği, söz konusu kararın tekerrüre esas alınabilecek nitelikte bir mahkumiyet kararı olmaması nedeniyle tekerrüre esas alınamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden ve sanığın adli sicil kaydında tekerrüre esas başka mahkumiyet hükmü bulunduğundan CMUK’un 322. maddesi gereğince, hükümde TCK'nin 58. maddesinin uygulanmasına ilişkin paragrafta yer alan "Akyurt Asliye Ceza Mahkemesinin 22/07/2009 tarihli, 2014/39 Esas, 2009/161 Karar sayılı" şeklindeki ibarenin çıkartılması, yerine "Çubuk Asliye Ceza Mahkemesinin 20.11.2008 tarih, 2007/269 Esas, 2008/512 Karar sayılı" şeklindeki ibarenin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 02.07.2018 gününde oybirliğiyle karar verildi.
