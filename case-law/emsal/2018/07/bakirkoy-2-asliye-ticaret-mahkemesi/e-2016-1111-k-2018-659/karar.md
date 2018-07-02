@@ -1,0 +1,32 @@
+T.C. BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2016/1111
+KARAR NO : 2018/659
+
+DAVA : İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan)
+DAVA TARİHİ : 05/12/2016
+KARAR TARİHİ : 02/07/2018
+KARARIN YAZILDIĞI TARİH: 02/07/2018
+
+DAVA; Davacı vekili tarafından davalı aleyhine açılan iş bu davanın dava dilekçesinde özetle;davalı borçlu ile müvekkili arasında genel kredi sözleşmesi imzalandığını, borcun ödenmemesi nedeniyle kredilerin kat edilerek ihtarname keşide edildiğini, ihtarnameye rağmen ödenmemesi üzerine Bakırköy ...İcra Müdürlüğünün ... esasına kayıtlı olarak icra takibi başlatıldığını, davalının itirazı ile takibin durduğunu belirterek açılan davanın kabulü ile itirazın iptaline, takibin devamına ve icra inkar tazminatına hükmedilmesini yargılama giderleri ve vekalet ücretinin davalıya tahmiline karar verilmesini talep ve dava etmiştir.
+CEVAP;Davalı adına yapılan usulüne uygun davetiye tebliğine rağmen cevap dilekçesi ibraz edilmemiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;
+Dava Bakırköy ...İcra Müdürlüğünün.... esasına kayıtlı olarak yapılan ilamsız icra takibine itirazın iptali istemine ilişkin olduğu, uyuşmazlığın taraflar arasında imzalandığı belirtilen genel kredi sözleşmesine istinaden davacının takibe konu miktarlarda alacaklı olup olmadığı, takibe konu miktarın davalı tarafça ödenip ödenmediği noktalarında toplandığı anlaşılmıştır.
+Bakırköy ...İcra Müdürlüğünün .... esas sayılı dosyası celbedilmiş olmakla tetkikinde, davacı tarafından davalı aleyhine toplam 37.699,81 TL’nin tahsili istemiyle icra takibi başlatıldığı, davalının icra dairesinin yetkisine ve borca itirazı üzerine takibin durduğu anlaşılmıştır.
+Mahkememizce dosya bilirkişilere tevdi edilmiş olup, birbirinden farklı iki çelişkili rapor nedeniyle yeniden bilirkişiye tevdi edilmiş olup tanzim olunan 01/04/2018 tarihli bilirkişi raporunda ayrı ayrı hesaplama yapılarak neticeten talep edilebilecek tutarın 35.665,67 TL olduğunu tespit etmiştir.
+Dava, ilamsız icra takibine itirazın iptali istemine ilişkin olup davacı banka ile davalı arasında imzalanan çek sözleşmesi, tacirler için bankacılık sözleşmesi ve bankacılık işlemleri sözleşmesinden kaynaklanmaktadır. Davalının takip tarihinden önce temerrüde düşürülmediğinden temerrüt tarihi olarak takip tarihi olan 08/09/2016 tarihi alınarak bilirkişi tarafından tanzim olunan 01/04/2018 tarihli raporda davacının ödemekle yükümlü olduğu miktarlar hesaplanmıştır. Davalı tarafından ödeme yapıldığına ilişkin delil ve belge sunulmamıştır. Karşılıksız çek ödemelerine ilişkin talebe konu .... no'lu çeke ilişkin ödemenin takip tarihinden sonra 02/12/2016 tarihinde yapıldığı anlaşılmakla bu miktar dikkate alınmamış ve 21930,00 TL çek ödemesi yapıldığı tespit edilmiş olmakla mahkememizce bilirkişi raporuna itibar olunarak açılan davanın kısmen kabul kısmen reddine, Bakırköy ...İcra Müdürlüğünün .... esas sayılı dosyasında davalı borçlunun .... no’lu kredi kartı borcu için 4507,90 TL asıl alacak, 296,39 TL işlemiş faiz, 14,82 TL BSMV, 3467 no’lu kredi kartı borcu için 6.637,26 TL asıl alacak, 164,27 TL işlemiş faiz, 8,21 TL BSMV, ödenmiş çek bedelleri yönünden 21.930,00 TL asıl alacak, 1929,93 TL işlemiş faiz, 96,49 TL BSMV, 16,13 TL asıl alacak, 1,19 TL işlemiş faiz, 0,06 TL BSMV yönünden itirazının iptaline, takibin 4507,90 TL asıl alacak, 296,39 TL işlemiş faiz, 14,82 TL BSMV,6.637,26 TL asıl alacak, 164,27 TL işlemiş faiz, 8,21 TL BSMV, 21.930,00 TL asıl alacak, 1929,93 TL işlemiş faiz, 96,49 TL BSMV, 16,13 TL asıl alacak, 1,19 TL işlemiş faiz, 0,06 TL BSMV üzerinden devamına, takip tarihinden itibaren çek bedeline ilişkin asıl alacak yönünden % 46,50’yi diğer asıl alacak miktarları yönünden % 30,24 oranını geçmeyecek şekilde faiz işletilmesine, fazlaya ilişkin talebin reddine, davacı tarafın icra inkar tazminatı talebinin kabulü ile % 20 oranında 6615,03 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilerek aşağıda yazılı olduğu biçimde hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere:
+AÇILAN DAVANIN KISMEN KABUL KISMEN REDDİNE
+Bakırköy ...İcra Müdürlüğünün....7 esas sayılı dosyasında davalı borçlunun .... no’lu kredi kartı borcu için 4507,90 TL asıl alacak, 296,39 TL işlemiş faiz, 14,82 TL BSMV, .... no’lu kredi kartı borcu için 6.637,26 TL asıl alacak, 164,27 TL işlemiş faiz, 8,21 TL BSMV, ödenmiş çek bedelleri yönünden 21.930,00 TL asıl alacak, 1929,93 TL işlemiş faiz, 96,49 TL BSMV, 16,13 TL asıl alacak, 1,19 TL işlemiş faiz, 0,06 TL BSMV yönünden İTİRAZININ İPTALİNE, takibin 4507,90 TL asıl alacak, 296,39 TL işlemiş faiz, 14,82 TL BSMV,6.637,26 TL asıl alacak, 164,27 TL işlemiş faiz, 8,21 TL BSMV, 21.930,00 TL asıl alacak, 1929,93 TL işlemiş faiz, 96,49 TL BSMV, 16,13 TL asıl alacak, 1,19 TL işlemiş faiz, 0,06 TL BSMV üzerinden devamına, takip tarihinden itibaren çek bedeline ilişkin asıl alacak yönünden % 46,50’yi diğer asıl alacak miktarları yönünden % 30,24 oranını geçmeyecek şekilde faiz işletilmesine, fazlaya ilişkin talebin reddine,
+Davacı tarafın icra inkar tazminatı talebinin kabulü ile % 20 oranında 6615,03 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+2-Alınması gereken 2259,36 TL harçtan davacı tarafından peşin olarak yatırılan 455,32TL nin mahsubu ile eksik kalan 1804,04TL'nin davalıdan tahsili ile hazineye gelir kaydına,
+3-Dava ilk açılış harç gideri olan 488,32 TL'nin davalıdan alınarak davacıya verilmesine,
+4-Yapılan yargılama gideri olarak toplam 1350,75 TL'den kabul-red oranına göre(%88) hesaplanan 1185,05 TL 'nin davalıdan alınarak davacıya verilmesine, bakiye kısmın davacı üzerinde bırakılmasına,
+5-Davacı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte olan AAÜT gereğince takdir olunan 3969,02 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+6-Davalı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte olan AAÜT gereğince takdir olunan 2180,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+7-Davacı tarafça yatırılan ve kullanılmayan bakiye gider avansının karar kesinleştiğinde ve talep halinde davacıya iadesine,
+Dair, davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda, yapılan yargılama neticesinde kararın tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize müracaatla İstanbul Bölge Adliye Mahkemesi istinaf yolu açık olmak üzere verilen karar açıkça okunup, anlatıldı. 02/07/2018
+
+Katip ....
+
+Hakim ....
