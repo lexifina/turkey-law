@@ -1,0 +1,19 @@
+17. Hukuk Dairesi 2015/19002 E. , 2018/6592 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yargılaması sonunda, kararda yazılı nedenlerle davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, 13.04.2014 tarihinde dava dışı ... idaresindeki ve davalının trafik sigortacısı bulunduğu aracın karıştığı tek taraflı trafik kazasında, araçta yolcu olarak bulunan müvekkillerinin eş/anneleri ...'nın vefat ettiğini belirterek, fazlaya dair hakları saklı kalmak kaydı ile her bir davacı için 1.000,00'er TL maddi tazminatın dava tarihinden işleyecek ticari faizi ile davalıdan tahsilini talep etmiş, 20.04.2015 tarihli dilekçe ile talebini toplam olarak 117.578,00 TL olarak ıslah etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulü ile, davacı ... için 107.358,61 TL ve davacı ... için 10.220,09 TL olmak üzere toplam 117.578,00 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinden tahsili ile davacılara ödenmesine, davacı ... yönünden davanın reddine karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Dava, trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkindir.
+6098 sayılı Borçlar Yasasının, "Tazminatın belirlenmesi" üst başlıklı 51/1 maddesi ile (818 sayılı Borçlar Kanunu'nun 43.maddesi); Hâkimin, tazminatın kapsamını ve ödenme biçimini, durumun gereğini ve özellikle kusurun ağırlığını göz önüne alarak belirleyeceği hükme bağlanmıştır.
+Tazminattan indirim sebeplerini düzenleyen, Türk Borçlar Yasasının 52.maddesinde (Borçlar Kanunu 44. Madde) öngörülen sebepler, daha çok zarar görenle ilgilidir. "Hiç kimsenin kendi kusurundan yararlanamayacağı" yönündeki genel
+hukuk ilkesinin etkisiyle, maddede sayılan belirli hal ve durumlarda tazminattan indirim yapılması mümkün bulunmaktadır.
+Anılan madde kapsamında yer alan indirim sebeplerinden bir kısmı; zarar verici fiile rıza, ortak veya kişisel kusurdur. Zarar gören, zararlandırıcı olayın sebep olacağı zarara önceden razı olabilir. Zarar gören, zarara açık veya örtülü bir irade beyanıyla razı olabileceği gibi, rızanın, diğer bir takım olgulardan da çıkarılması mümkündür. Bu duruma yargısal kararlarda en sık rastlanılan örnek; içkili sürücünün arabasına, onun bu durumunu bilerek binen bir kişinin, meydana gelebilecek zarara önceden, kapalı bir şekilde razı olduğunun kabulü yönündedir. Makul bir insanın aynı şartlarda kendi yararı gereğince yapmaması gereken harekette bulunması da, zarar görenin ortak kusurunu ifade etmektedir. Zarar görenin bu kusuru, illiyet bağını kesmeyecek yoğunlukta ise tazminattan bir indirim sebebidir. Burada da hâkim, somut olayın özelliklerini dikkate alarak, hakkaniyet düşüncesiyle indirim yapabilecektir.
+Müterafik kusur; aynı şartlar altındaki makul, dürüst ve ortalama bir kişinin, kendi menfaati icabı, zarara uğramamak için kaçınacağı veya kaçınması gereken bir davranış tarzını ifade etmektedir. (EREN, Fikret. Borçlar Hukuku Genel Hükümler. Y. 2015. S. 582) Buna göre, müterafik kusur indirimi için zarar görenin, zararı önleyici ya da azaltıcı tedbirleri almamasında kusurlu olması ifade edilmektedir.
+Açıklamalar ışığında; ceza dosyası kapsamından murisin emniyet kemerinin takılı olmadığı açıkça anlaşılmakta olup murisin müterafik kusuru bulunduğundan hesap bilirkişisi tarafından belirlenen tazminat miktarından Dairemiz uygulamalarına göre, mahkemece % 20 oranında müterafik kusur indirimi yapılarak tazminatın belirlenmesi gerekirken, yazılı şekilde hüküm verilmiş olması doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 02.07.2018 gününde oybirliğiyle karar verildi.
