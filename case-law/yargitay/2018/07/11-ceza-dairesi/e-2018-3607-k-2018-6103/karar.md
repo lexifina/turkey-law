@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2018/3607 E. , 2018/6103 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Meram Eğitim ve Araştırma Hastanesi ile Numune Hastanesinde görevli olan doktor sanıklar ..., ..., ..., ... ve ...'nın, Sağlık Bakanlığı ve Sosyal Güvenlik Kuruluşlarınca onaylanan listede ismi bulunmayan ve hastaların büyük bir kısmı için kullanılmadığı anlaşılan, kullanılanların ise ithalatçı firma tarafından 75 Euro'dan ithal edilip 490 Euro'dan fatura edilerek fahiş fiyatlarla satıldığı belirlenen Collatamp isimli ilacı gerçekte kullanılmadığı halde reçeteye yazarak katılan kurumun zararına sebebiyet verdiklerinin iddia olunduğu olayda; haklarında özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarından yürütülen kovuşturma iş bu dosyadan tefrik edilen ... Medikal Sistemler İthalat ve İhr. San. ve Tic. Ltd. Şti. yetkilisi sanık ... ..., ... Tıbbi Cihazlar San. ve Tic Ltd. Şti'nin yetkilisi sanık ... ..., ... Medikal ve İnş. Malz. Reklamcılık San. ve Tic. Ltd. Şti. yetkilisi sanık ... ... ... haklarındaki Konya 2. Ağır Ceza Mahkemesi’nin 2010/130 Esas-2015/37 Karar sayılı dosyasının, halen Cumhuriyet Başsavcılığı arşivinde 15-2015/111195 numarası ile temyiz inceleme sırasında bulunduğu anlaşılmakla, bağlantılı olduğu anlaşılan bu dosyaya da tebliğname düzenlendikten sonra her iki dosyanın birlikte temyiz incelemesi için dairemize gönderilmesinin temini amacıyla dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 02.07.2018 tarihinde oybirliği ile karar verildi.
