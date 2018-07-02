@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/25696 E. , 2018/7844 K.
+
+"İçtihat Metni"
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 07.05.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; AMASYA 2. Asliye Ceza Mahkemesinin 05.09.2017 gün ve 2016/255 esas, 2017/127 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hapis cezası yanında hükmedilen adli para cezasının kesin olduğu belirtilmiş ise de; hüküm bir bütün olup bölünemeyeceği cihetle, hükmün tamamına yönelik yapılan incelemede;
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sair temyiz itirazlarının reddine, ancak:
+Hükmün sanığın yüzüne karşı verildiği ve 7035 sayılı Yasa ile değişik 5271 sayılı CMK.nun 291. maddesinin 1. fıkrasının İstinaf Mahkemelerine ilişkin temyiz süresini düzenlediği, daha önce Yargıtay incelemesinden geçen dosyalara ilişkin temyiz süresinin CMUK.nun 310. maddesine göre 1 hafta olduğu gözetilmeden, hüküm kısmında temyiz süresinin tefhim veya tebliğden itibaren on beş gün olarak belirlenmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümde yer alan “tefhim ya da tebliğinden itibaren 15 gün” kısmı çıkartılarak, yerine “itibaren 1 hafta” ibarelerinin yazılması suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 02.07.2018 gününde oybirliğiyle karar verildi.
