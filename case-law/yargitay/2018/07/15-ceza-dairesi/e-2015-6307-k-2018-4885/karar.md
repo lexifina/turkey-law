@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/6307 E. , 2018/4885 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçundan sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklardan, ...'ün kardeşi olan ...'e ait 6.000,00 TL meblağlı çeki yetki belgesi olmadan sanık ... adına imzalayarak, katılana verdiği, bu şekilde sanıkların dolandırıcılık ve resmi belgede sahtecilik suçunu işledikleri iddia edilen olayda; katılanın suça konu çekin önceden doğan borç nedeni ile verildiğine dair beyanları karşısında; ayrıntıları Yargıtay Ceza Genel Kurulunun 03/03/1998 tarih ve 6/ 8-69 E. K. sayılı kararında açıklandığı üzere, önceden doğmuş bir borç için sonradan hileli davranışlarda bulunulması halinde, zarar veya borç kandırıcı nitelikte davranışlar sonucu doğmayacağından dolandırıcılık suçunun unsurları itibariyle oluşmayacağı, ayrıca suça konu çekin gerçek bir çek olması, çek bedeli karşılığında oluşan borcun sanıklar tarafından açık bir şekilde kabul edilmesi, sanıkların katılan ile aralarında süregelen bir ticari ilişkinin olması ve sanıkların çeklerle ilgili ödemeden men talimatı vermemeleri birlikte değerlendirildiğinde; sanıkların sahtecilik suçunu işlemeye yönelik kasıtlarının olmadığı anlaşıldığından, aynı gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir
+Yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükmünün kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 02/07/2018 tarihinde oybirliğiyle karar verildi.
