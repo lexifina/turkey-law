@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/7044 E. , 2018/4881 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitekli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçundan sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'in doktor, eşi olan diğer sanık ...'in eczacı olduğu, diyaliz hastası olan tanıklar, ..., ... ve ...'a ait 4 adet reçete üzerine sonradan eklemeler yapılarak, yazılan bu reçetelerdeki ilaçların sanık ...'e ait eczaneden alındığı, bu şekilde sanıkların fikir ve eylem birliği içerisinde resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işledikleri iddia edilen olayda; sanıkların savunmaları, tanıkların anlatımları, bilirkişi raporları, SGK yazıları ve dosya kapsamına göre; tanıklar , ..., ... ve ...'a reçete edilen ilaçların sadece diyaliz merkezlerinde veya hastanelerde uzmanlarca hastalara uygulanan ilaçlar oldukları, soğuk zincir ilaçları diye tabir edilen bu ilaçların diyaliz tedavisi esnasında temin edilmesi gereken yada diyaliz hastalarının tedavi sonrasında immobilize olmaları sebebiyle bu hastalara yardım gerektiğinden, eczane veya ecza deposundan getirtilmesi gereken ilaçlar olduğu, bu uygulamanın hastaların ve hastalığın özel durumundan dolayı hayatın olağan akışı içinde uygun kabul edilmesinin gerekeceği, ilaç eklemelerinin alt nüshaya değil de asıl nüshaya yapılmış olması hususları birlikte değerlendirildiğinde, sanıkların üzerlerine atılı resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını suç işlemek kastı ile hareket ettiklerine dair mahkumiyetlerine yeter her türlü şüpheden uzak kesin ve inandırıcı deliller elde edilemediği gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanıkların üzerlerine atılı resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını suç işlemek kastı ile hareket ettiklerine dair mahkumiyetlerine yeter her türlü şüpheden uzak kesin ve inandırıcı deliller elde edilemediği gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan
+
+vekilinin, beraat hükümlerinin kanuna aykırı olduğuna ve eylemlerin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 02/07/2018 tarihinde oybirliğiyle karar verildi.
