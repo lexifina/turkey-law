@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2015/13104 E. , 2018/6617 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, müvekkillerinin desteğini trafik kazası sonucu kaybetmeleri nedeniyle uğradıkları zararlardan dolayı fazlaya ilişkin hakları saklı kalma kaydıyla davacı anne Diba için 40.000,00 TL, baba ... için 40.000,00 TL, müteveffanın kardeşleri ..., ... ve ... için 35.000,00’er TL olmak üzere toplam 185.000,00 TL destekten yoksun kalma tazminatı ve cenaze ile defin masrafı 20.000,00 TL olmak üzere toplam 205.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizle tahsilini talep etmiş, 08.05.2015 tarihli ıslah dilekçesi ile talebini cenaze giderleri yönünden 2.687,50 TL’ye, baba için 9.129,73 TL’ye, anne için 13.516,84 TL’ye düşürmüştür.
+Davalı vekili, davacıların destek zararlarının bulunmadığını, temerrüde düşmediğini, cenaze ve defin giderlerinin teminat kapsamı dışında kaldığını beyan ederek davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve tüm dosya kapsamına göre, davacılar ... ve ...'un destekten yoksun kalma tazminatına ilişkin davalarının kabulüne, davacı ... için 9.129,73 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faiz ile birlikte davalıdan (poliçe limitiyle sınırlı) alınarak
+davacıya ödenmesine, davacı ... için 13.516,84 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faiz ile birlikte davalıdan (poliçe limitiyle sınırlı) alınarak davacıya ödenmesine, davacılar ..., ..., ...'un davalarının reddine, davacıların defin ve cenaze gideri taleplerinin reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 8,20 TL kalan onama harcının temyiz eden davacılardan alınmasına 2.7.2018 gününde oybirliğiyle karar verildi.
