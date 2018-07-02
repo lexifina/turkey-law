@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2017/2145 E. , 2018/5182 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili dava dilekçesinde özetle; 7/1/2007 tarihli genelkurulda ... Devremülk tatil köyünde bulunan bağımsız bölümlerin oturulamaz hale gelmesi nedeni ile bu kısmında iyileştirme ve tadilata başlanılmasına yenileme bedeli olarak her malikten 1.550,00 Euro tahsiline dair oy birliği ile karar verildiğini son olarak 2011 kat malikleri kurulunda daha önce belirlenen yenileme bedeli ödememiş maliklerden yenileme bedelinin enflasyon ve piyasa koşullarına göre güncellenmiş hali ile 2.000,00 Euro olarak tahsiline karar verildiğini davalının bu bedeli ödemediğinden ... . İcra Müdürlüğünün 2011/12935 Esas sayılı dosyası ile takip başladıklarını davalının itirazı üzerine takibin durduğunu beyanla itirazın iptaline takibin devamına, davalının borçlunun asıl alacağının %40'ından aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
+Mahkemece davanın kabulüne ... . İcra (... . İcra Müdürlüğünün) 2011/12935 Esas sayılı dosyasına yapılan itirazın iptaline, takibin devamına, takip konusu asıl alacağın % 20'si oranında icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava konusu uyuşmazlık ortak gider alacağının tahsili amacıyla yapılan takibe itirazın iptali istemine ilişkindir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre davalı tarafın borçlu olduğu miktar belirlenerek davanın kabulüne karar verildiği anlaşıldığından, yerinde görülmeyen temyiz itirazının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 02/07/2018 günü oy birliği ile karar verildi.
