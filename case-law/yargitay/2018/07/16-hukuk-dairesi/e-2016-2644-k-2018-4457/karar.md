@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/2644 E. , 2018/4457 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dava konusu eski 6571 yeni 538 ada 5 parsel sayılı taşınmazın yüzölçümü 305,00 metrekare iken uygulama kadastrosu sırasında 246,08 metrekare olarak düzeltildiği ve bu tespit eldeki dava nedeniyle henüz kesinleşmediği halde davacı tarafından dosyaya ibraz edilen 16.11.2015 tarihli dilekçe ekinde bulunan taşınmaza ait güncel tapu kayıt örneğinde taşınmazın yüzölçümünün eski yüzölçümü olan “305,00” metrekare olarak tescil edildiği anlaşılmaktadır. Taşınmazın uygulama kadastrosu tespitine karşı açılmış bir dava bulunmasına rağmen taşınmazın eski yüzölçümü ile tapuya tescil edilmiş olmasının hangi nedenden kaynaklandığı, uygulama tespitinden sonra taşınmaz hakkında başkaca tespit ya da düzeltme yapılıp yapılmadığı Tapu Müdürlüğü ve ... Müdürlüğünden ayrı ayrı sorularak alınacak cevabi yazının ve taşınmaz ile ilgili olarak uygulama tespitinden sonra yapılmış bir tespit ya da düzeltme kararı mevcut ise bu düzeltmeye ilişkin tüm bilgi ve belgenin getirtilerek dosya arasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 02.07.2018 gününde oybirliğiyle karar verildi.
