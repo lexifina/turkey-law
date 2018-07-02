@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/1834 E. , 2018/6234 K.
+
+"İçtihat Metni"
+... adına Av.... ile 1- ... A.Ş adına Av. ..., 2- ... San. ve Yatırım A.Ş. arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 20.10.2015 tarih 2009/509 E 2015/443 K sayılı hükmün, davalı ... A.Ş vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... San. ve Yatırım A.Ş.'nin ticaret sicil kayıtlarındaki adresi tespit edilip, gıyabi hükmün bu adrese 7201 sayılı Yasanın 12. ve 13. maddeleri ile Tebligat Tüzüğünün 17. maddesi gereği yöntemince tebliği ile iade gelmesi halinde sicile kayıtlı mevcut son adresine Tebligat Kanunu 35'nci maddesine göre tebligat yapılıp, gerektiğinde (6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesinde yer alan 1086 sayılı Yasanın temyize ilişkin hükümlerinin uygulanmasının gerektiğine ilişkin düzenleme gereğince) Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.07.2018 gününde oybirliğiyle karar verildi.
