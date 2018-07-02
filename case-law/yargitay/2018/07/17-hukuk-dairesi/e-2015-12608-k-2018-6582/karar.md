@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2015/12608 E. , 2018/6582 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yargılaması sonunda; kararda yazılı nedenlerle davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R -
+
+Davacı vekili, 07.12.2009 tarihinde davacının eşi ...'ın sürücüsü olduğu ve davalı ... şirketine trafik sigortalı motosikletin karıştığı çift taraflı trafik kazasında kısmen kusurlu olan Hasan'ın vefat ettiğini, davacının 3. kişi sıfatı ile dava açtığını belirterek, HMK'nın 107. maddesi uyarınca 10.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren avans faizi ile davalıdan tahsilini talep etmiş, 16.12.2014 tarihli dilekçe ile talebini 97.055,00 TL olarak belirlemiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kısmen kabulü ile 74.262,00 TL tazminatın 22/10/2013 tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline, fazla istemin reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde, özellikle oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında bir usulsüzlük bulunmamasına, ceza zamanaşımı süresinin dolmadığının anlaşılmasına, davacının talebinin doğrudan kendisi üzerinde doğan destekten yoksunluk zararına ilişkin olması, bu zararın oluşumundaki desteğin kusurunun davacıya yansıtılamayacağı, sürücü desteğin kusurlu olmasının, onun desteğinden yoksun kalan davacıyı etkilemeyeceğine ilişkin HGK'nun 15.6.2011 gün ve 2011/17-142 E-411 K., HGK'nun 22.2.2012 gün 2011/17-787 E- 2012/92 K., HGK'nun 16.1.2013 gün ve 2012/17-1491 E- 2013/74 K sayılı ilamları uyarınca, davalının tazminattan sorumluluğuna hükmedilmesinde usul ve yasaya aykırı bir yön bulunmamasına
+göre; davalı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazası nedeniyle destekten yoksun kalma tazminatı istemine ilişkindir.
+Pasif devre zararının hesaplanması sırasında esas alınan ücret, bir çalışmanın karşılığı değil, ekonomik bir değer taşıyan yaşamsal faaliyetlerin sürdürülmesinin karşılığıdır. Hal böyle olunca da ücretle fiilen çalışanlara uygulanmak için getirilen asgari geçim indiriminin, ücretli bir çalışmanın söz konusu olmadığı pasif dönem (devre) zararının hesaplanmasında dikkate alınamayacağı açıktır. Zira, asgari geçim indirimi (AGİ), ücretin eki olmadığından, tazminat alacaklarının hesaplanmasına esas ücrete dahil edilemez. Pasif döneme ilişkin hesaplamanın, AGİ dahil edilmemiş asgari ücret üzerinden yapılması gerekirken yazılı olduğu şekilde esas ücrete dahil edilerek hesaplama yapılması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 02/07/2018 gününde oybirliğiyle karar verildi.
