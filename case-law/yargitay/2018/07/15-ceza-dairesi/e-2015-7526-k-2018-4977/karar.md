@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/7526 E. , 2018/4977 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 50/1-a ve 52 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılana ait 15 çuval fındığı katılanın evine götürmesi karşılığında 10 TL alan sanığın, katılandan teslim aldığı söz konusu fındıkları belirtilen yere götürmeyip uhdesinde tutmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda, sanığın savunmasında, fındıkların taşınması konusunda anlaşılmasına karşın fındıkların bir sonraki gün taşınması için fındık bahçesine bırakıldığını, fındık bahçesine gittiklerinde ise fındıkları bulamadıklarını beyan etmesi, katılan ...'un 03/09/2012 tarihli soruşturma aşamasındaki ifadesinde, sanığın olay günü fındıkları teslim almadığını, sonraki gün taşıması konusunda anlaştıklarını, birlikte fındık bahçesine gittiklerinde fındıkların bıraktıkları yerde olmadığını gördüklerini beyan etmiş olması, tanıkların sanık ve katılan arasında fındıkların taşınması konusunda yapılan anlaşmadan haberdar olmalarına karşın fındıkların teslimi konusunda görgüye dayalı bilgilerinin olmaması karşısında, sanığın üzerine atılı TCK'nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmaması nedeniyle beraati yerine, yazılı şekilde mahkumiyetine hükmedilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 03/07/2018 tarihinde oybirliğiyle karar verildi.
