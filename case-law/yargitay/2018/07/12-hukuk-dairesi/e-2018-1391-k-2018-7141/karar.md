@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/1391 E. , 2018/7141 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 134. maddesinin 2. fıkrasında; “...Talebin reddine karar verilmesi halinde icra mahkemesi davacıyı feshi istenilen ihale bedelinin yüzde onu oranında para cezasına mahkum eder. Ancak işin esasına girilmemesi nedeniyle talebin reddi halinde para cezasına hükmolunamaz” düzenlemesine yer verilmiştir.
+Somut olayda, mahkemece, Dairemizin 05.10.2015 tarih ve 2015/18429 Esas - 2015/23021 Karar sayılı ilamına uyularak, işin esasına girilmeksizin, ihalenin feshi davasının 7 günlük süreden sonra açıldığı gerekçesiyle istemin reddine karar verilmiş olmasına rağmen, şikayetçi aleyhine %10 para cezasına hükmedilmesi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi, yeniden yargılama yapılmasını zorunlu kılmadığından hükmün düzeltilerek onanması gerekmiştir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile ... İcra Hukuk Mahkemesi'nin 21.02.2017 tarih ve 2016/147 E., 2017/106 K. sayılı kararının hüküm bölümünün para cezasına ilişkin (2) numaralı bendinin karar metninden tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/07/2018 gününde oybirliğiyle karar verildi.
