@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/20253 E. , 2018/8056 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme ve görevi yaptırmamak için direnme suçlarından sanık ... hakkında 02.06.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve TCK.nun 152/1...a., TCK.nun 265/1. maddeleri ve fıkraları uyarınca mahkumiyetine dair; KASTAMONU 1. Asliye Ceza Mahkemesinin 10.06.2014 gün ve 2014/96 esas, 2014/153 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık hakkında kamu malına zarar verme ve görevi yaptırmamak için direnme suçlarından kurulan hükme yönelik temyiz incelemesinde;
+Dosya kapsamına göre sanığın polis memurlarına yumruk ve kafa atmaya kalkışmak ve ...'ın kelepçelenmesini engellemek amacıyla güç kullanmak suretiyle direndiği bu nedenle mahkemenin delilleri takdir ve değerlendirmesinde bir isabetsizlik bulunmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, suç kastının bulunmadığına ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 03.07.2018 gününde oybirliğiyle karar verildi.
