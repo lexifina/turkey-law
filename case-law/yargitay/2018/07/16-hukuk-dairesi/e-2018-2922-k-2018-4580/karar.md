@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2018/2922 E. , 2018/4580 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 27.02.2018 gün ve saatte temyiz eden ... ... vd. vekili Avukat ... ve ... vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirilip, süresinde yapılan inceleme sonucu verilen geri çevirme kararı ile istenilen belgeler de getirtilip dosyasına konulduktan sonra yeniden inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "mahalli bilirkişinin tapu kaydı sınırlarının varlığına ilişkin sözleri ile tapu kaydının kapsamının belirlenmesinin mümkün olmadığı, tapu kaydı usulünce uygulanarak denetime elverişli fen bilirkişi raporuna uygulamanın yansıtılması, kapsamının sabit mi, gayri sabit mi olduğunun belirlenmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar ve müdahil davacılar vekilleri tarafından ayrı ayrı temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.630,00 TL vekalet ücretinin temyiz edenlerden alınarak, duruşmada kendisini vekil ile temsil ettiren aleyhine temyiz olunan tarafa verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 03.07.2018 gününde oybirliği ile karar verildi.
