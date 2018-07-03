@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/3307 E. , 2018/7334 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Karar Tarihi : 08/09/2015
+Dava : 466 sayılı yasa uyarınca tazminat
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında "466 sayılı yasa uyarınca tazminat" yerine "haksız olarak el koyma nedeniyle tazminat istemi" ibaresine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1 Haziran 2005 tarihinde yürürlüğe giren 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkındaki Kanunun 18. maddesi ile 07.05.1964 gün ve 466 sayılı Kanun Dışı Yakalanan ve Tutuklanan Kimselere Tazminat verilmesi hakkındaki Kanunun yürürlükten kaldırıldığı, 5271 sayılı CMK'nın yedinci bölümünde, Koruma Tedbirleri Nedeniyle Tazminat ana başlığı altında, 141 ila 144. maddelerinde, tazminat isteme koşulları ve sonuçlarının yeniden kapsamlı bir şekilde düzenlendiği ve 5320 sayılı Kanunun 6. maddesinde, Ceza Muhakemesi Kanununun 141 ila 144. madde hükümlerinin 1 Haziran 2005 tarihinden itibaren yapılan işlemler hakkında uygulanacağının, bu tarihten önceki işlemler hakkında ise, 466 sayılı Kanun Dışı Yakalanan veya Tutuklanan Kimselere Tazminat Verilmesi Hakkında Kanun hükümlerinin uygulanmasına devam olunacağının belirtildiği dikkate alındığında; el koyma nedeniyle tazminat istemi 466 sayılı Kanunda düzenlenmediğinden, davacıya ait araca 19/06/1998 tarihinde el konulması nedenine dayalı tazminat isteminin 466 sayılı Kanunun 1. maddesinde düzenlenmediği gözetilerek, bu konudaki talebin genel hükümlere göre hukuk mahkemelerinde talep edilebileceği nedeniyle görev yönünden reddine kararı verilmesi gerekirken, yazılı gerekçeyle görevsizlik kararı verilmesi,
+İsabetsiz olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi gereğince, BOZULMASINA, 03/07/2018 tarihinde oybirliğiyle karar verildi.
