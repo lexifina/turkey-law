@@ -1,0 +1,7 @@
+20. Ceza Dairesi 2018/1478 E. , 2018/3081 K.
+
+"İçtihat Metni"
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Hükümden önce 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanunla TCK'nın 191. maddesinde yapılan değişiklik nedeniyle, TCK'nın 191. maddesinin 4. fıkrasının (a) bendinde yer alan, "kişinin, erteleme süresi zarfında; kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi hâlinde, hakkında kamu davası açılır" hükmü gereğince sanığa Hatay Denetimli Serbestlik Şube Müdürlüğü'nün 27/01/2016 tarihli uyarı davetnamesi ile 10 gün içerisinde adı geçen müdürlüğe gelmesi konusunda ihtarda bulunulduğu; ancak sanığın yasal sürede herhangi bir başvuru yapmaması üzerine, sanığa tekrar yeni bir süre verilerek başvuru yapması konusunda ihtaratta bulunulmadığının anlaşılması karşısında; sanığın ilk ihtarata uymamasının, kendisine yüklenen yükümlülüklere uygun davranmamakta ısrar etmesi olarak kabul edilemeyeceğinin anlaşılması karşısında, adı geçen Mahkeme tarafından CMK'nın 223. maddesinin 8. fıkrasının 2. cümlesi gereğince bu şartın gerçekleşmesini beklemek üzere davanın durmasına kararı vermesi gerekirken CMK'nın 223. maddesinin 2. fıkrasının (a) bendi gereğince beraat kararı verilmesi,
+Kanuna aykırı, Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün BOZULMASINA, 03/07/2018 tarihinde oybirliği ile karar verildi.
