@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2017/8868 E. , 2018/5235 K.
+
+"İçtihat Metni"MAHKEMESİ :Kadastro Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı gerçek kişiler, .../02/2013 havale tarihli dava dilekçesi ile; adlarına tapuda kayıtlı olan ... ili, ... ilçesi, ... köyü 185 ve 236 parsel sayılı taşınmazların ormanla ilgisi olmadığı halde, 2013 yılında yapılan orman kadastro çalışması sonucunda orman sınırı içine alındığını belirterek, taşınmazların orman sınırı dışına çıkarılması istemiyle dava açmış, davalı/karşı davacı ... Yönetimi vekili de .../03/2013 tarihli karşı dava dilekçesi ile taşınmazların kesinleşen orman sınırı içinde kaldığı iddiasıyla, tapu kayıtlarıının iptali ile orman niteliğiyle ... adına tesciline, elatmanın önlenmesine karar verilmesini talep etmiş, mahkemece, Orman Yönetiminin karşı davasının 2013/52 sayılı dosyadan tefrikine, temyize konu dosyaya kaydedilmesine ve görev yönünden reddine, asliye hukuk mahkemesine gönderilmesine karar verilmiş, hüküm davacı ... Yönetimi tarafından temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yörede 3116 sayılı Kanun hükümlerine göre yapılıp 1949 yılında keşinleşen orman kadastrosu, 01/02/2013 tarihinde ilan edilip kesinleşen, evvelce sınırlaması yapılmamış ormanların kadastrosu ve sınırlaması yapılmış ormanlarda aplikasyon ve 6831 sayılı Kanunun 3302 sayılı Kanun ile değişik .../B madde uygulaması, 1971 yılında kesinleşen arazi kadastrosu vardır.
+Dava, tapu iptali tescil ve elatmanın önlenmesi istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, özel mahkeme niteliğinde bulunan ve tasfiye amacıyla kurulan kadastro mahkemelerinin görev alanının 3402 sayılı Kadastro Kanununun .... ve .../.... maddeleri ile düzenlendiği, mülkiyetin nakli sonucunu doğuran tapu iptali tescil davalarının ise genel mahkeme niteliğindeki asliye hukuk mahkemesinde görülüp sonuçlandırılması gerektiğinden yazılı şekilde karar verilmesinde isabetsizlik bulunmamaktadır..
+Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA 7139 sayılı Kanununun 33. maddesi uyarınca Orman Yönetiminden harç alınmasına yer olmadığına
+03/07/2018 gününde oybirliğiyle karar verildi.
