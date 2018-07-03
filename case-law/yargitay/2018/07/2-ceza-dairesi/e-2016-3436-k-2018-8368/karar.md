@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2016/3436 E. , 2018/8368 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+Dosya incelenerek gereği düşünüldü;
+Sanıkların, müştekinin kilitli aracını çalması şeklindeki eyleminin TCK'nın 142/1-b maddesinde tanımlanan suçu oluşturduğu gözetilmeden suç vasfının nitelendirilmesinde hataya düşülerek aynı Kanun'un 141/1. maddesi ile uygulama yapılması aleyhe temyiz olmadığından bozma sebebi yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+1-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Sanığın adli sicil kaydına göre Finike Asliye Ceza Mahkemesinin 17/11/2005 tarih, 2005/404 E.-490 K.sayılı ilamı ile verilmiş 12/02/2009 tarihinde kesinleşen 3 yıl hapis cezasının daha ağır olması sebebiyle tekerrüre esas alınması gerekirken, Antalya 8. Asliye Ceza Mahkemesinin 26/12/2008 tarih ve 2008/172 E.- 1103 K. sayılı 1 yıl hapis cezasına ilişkin ilamın tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan,hüküm fıkrasından sanık hakkında Antalya 8. Asliye Ceza Mahkemesinin 26/12/2008 tarih ve 2008/172 E.- 1103 K. sayılı kararının tekerrüre esas alınmasına ilişkin bölümün çıkartılarak yerine Finike Asliye Ceza Mahkemesinin 17/11/2005 tarih, 2005/404 E.-490 K.sayılı kararına konu 3 yıl hapis cezasına ilişkin kararın mükerrirliğe esas alınmasına, ancak karşı temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek sürenin, Antalya 8. Asliye Ceza Mahkemesinin 26/12/2008 tarih ve 2008/172 E.- 1103 K. sayılı kararındaki ceza süresine göre belirlenmesine karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/07/2018 gününde oybirliğiyle karar verildi.
