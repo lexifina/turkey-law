@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/3494 E. , 2018/2869 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ...Ltd. Şti., birleşen 2014/640 Esas sayılı davada davacı ... ile davalı ... Ltd. Şti. arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 20.02.2018 gün ve 2017/716-2018/110 sayılı hükmün Yargıtayca incelenmesi asıl ve birleşen dosya davacısı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+
+Mahkemece asıl davanın reddine ve asıl alacağın %20'si oranında kötüniyet tazminatının davacıdan tahsiline; birleşen davanın reddine, asıl alacağın %20'si oranında kötüniyet tazminatının davacıdan tahsiline karar verilmiş, asıl ve birleşen davalar davacısı ... tarafından süresi içerisinde temyiz yoluna başvurulmuştur. Asıl ve birleşen davalar birbirinden bağımsız davalar olup, her bir kararın temyiz incelemesinin yapılabilmesi için ayrı ayrı temyiz harçlarının yatırılması zorunludur. İki ayrı uyuşmazlığın tek dosya üzerinden çözüme kavuşturulması da, bu davaların bağımsız niteliklerinin ortadan kalkmasına neden olmaz. Bu nedenlerle, birleşen dava için de temyiz tarihine göre 176,60 TL temyiz yoluna başvurma harcı ile 35,90 TL maktu temyiz karar harcı yatırılmamıştır. Harçlar Kanunu'nun 32. maddesi uyarınca eksik harç tamamlanmadıkça müteakip işlemler yapılmaz. 1086 sayılı HUMK'nın 434/III. maddesinde de temyiz dilekçesi verilirken gerekli harç ve giderlerinin tamamının ödeneceği, eksik ödeme yapılması halindeyse 7 günlük kesin süre verilerek tamamlanmasının isteneceği düzenlendiğinden HUMK'nın 434/III. maddesine göre işlem yapılarak eksik harcın tamamlatılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenle dosyanın mahalline GERİ ÇEVRİLMESİNE, 03.07.2018 gününde oybirliğiyle karar verildi.
