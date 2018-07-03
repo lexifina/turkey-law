@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/10205 E. , 2018/5000 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Güveni kötüye kullanma suçundan sanık hakkında verilen beraat hükmü katılan tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın rent a car işi yaptığı ve katılan ile tanış oldukları, katılanın Balıkesir ili Edremit ilçesinde bulunan fiat oto galerisinden aldığı plakalı aracın peşinatının sanık tarafından sanığın arkadaşı ...’ten alınan çekle ödendiği, araç satın alındıktan sonra aracın bir süre kiralamak üzere sözleşme yapılmaksızın sanıkta bırakıldığı, sonrasında katılanın aracı istemesine rağmen sanığın aracı iade etmediği iddia olunan olayda; aksi ispatlanamayan sanık beyanı ile örtüşür tanık Harun beyanına göre; sanığın araç satın alınırken peşinat olarak Harun’dan aldığı çek bedelini Harun’a ödediği ama aralarındaki sözlü anlaşmaya göre katılanın bu bedeli sanığa vermesi gerekirken vermediği, sanığın katılandan çek bedeli kadar alacaklı olduğu, bu kapsamda taraflar arasındaki ilişkinin Türk Medeni Kanunu’nun 950 maddesinde düzenlenen " alacaklı, borçluya ait olup onun rızasıyla zilyedi bulunduğu taşınır veya kıymetli evrakı, borcun muaccel olması ve niteliği itibariyle bu eşyanın alacak ile bağlantısı bulunması halinde borç ödeninceye kadar hapsedebilir" şeklindeki düzenleme karşısında hukuki ihtilaf mahiyeti taşıdığı, sanığın üzerine atılı suçu işlediği yönünde delil bulunmadığı gerekçelerine dayanan mahkemenin kabulünde isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanın temyiz itirazlarının reddiyle, sanığın beraatine ilişkin hükmün ONANMASINA, 03/07/2018 tarihinde oybirliğiyle karar verildi.
