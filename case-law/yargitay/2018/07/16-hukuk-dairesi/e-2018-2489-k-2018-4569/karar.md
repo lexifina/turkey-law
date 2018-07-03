@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2018/2489 E. , 2018/4569 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 27.03.2018 gün ve saatte temyiz eden ... vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirilip, süresinde yapılan inceleme sonucu verilen geri çevirme kararı ile istenilen belgeler de getirtilip dosyasına konulduktan sonra yeniden inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+... sonucunda .... Köyü çalışma alanında bulunan 103 ada 10 ve 124 ada 243 parsel sayılı 181.86, 12.158,04 metrekare yüzölçümündeki taşınmazlar miras yoluyla gelen hak, paylaşma, kazandırıcı zamanaşımı zilyetliği ve 243 parsel için ayrıca satın alma nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların tapu kaydının miras payı oranında iptali ile adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, 103 ada 10 parsel sayılı taşınmaz ile 124 ada 243 parsel sayılı taşınmazın fen bilirkişi raporunda (B) ve (C) harfleri ile gösterilen bölümlerinin tapu kaydının davacının miras payı oranında iptali ile bu payın davacı adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 03.07.2018 gününde oybirliği ile karar verildi.
