@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2016/4319 E. , 2018/10324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I- Katılan vekilinin temyiz talebi yönünden yapılan incelemede;
+Yüzüne karşı verilen hükmü 1412 Sayılı CMUK'nun 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 01.12.2015 tarihinde temyiz eden katılan vekilinin temyiz isteminin aynı Kanunun 317. maddesi gereğince tebliğnameye uygun olarak REDDİNE,
+II- Sanık ... müdafiinin temyiz talebi yönünden yapılan incelemeye gelince;
+1-Katılan kurum görevlilerince 14/01/2014 tarihinde abonesiz ve sayaçsız araborudan su kullanıldığına dair tutanak düzenlenmesi, sanığın kovuşturma aşamsında evi 01/01/2014 tarihinde ... isimli kişiden kiraladığını beyan etmesi, kolluk görevlilerince düzenlenen 11/03/2015 tarihli tutanakta ise sanığın iş yerini 01/01/2013 tarihinden itibaren çalıştırdığının belirtilmesi karşısında, sanığın beyanı doğrultusunda araştırma yapılarak sonucuna göre sanığın karşılıksız yararlanma kastıyla hareket edip etmediğinin değerlendirilmesi zorunluluğu,
+2-Sanığın karşılıksız yararlanma kastıyla hareket ettiğinin tespit edilmesi durumunda, karşılıksız yararlanma suçu bakımından özel bir etkin pişmanlık düzenlemesi olan 5237 sayılı TCK'nın 168/5. maddesi gereğince ve kanun koyucunun amacı doğrultusunda katılan kurumun uğradığı zararı, suç tutanakları ile belirlenmiş veya belirlenecek olan vergili ve cezasız tutarı ödemesi halinde hakkında kamu davası açılamayacağı hususu, ödeme süresi ve yeri soruşturma merciince sanığa bildirilmeden, bildirime ilişkin belge denetime esas şekilde dosyaya konmadan, sanığa dava açılmasını engelleme imkanı tanınmadan kamu davası açılması karşısında; bunun iddianamenin iadesi sebebi olduğu gözetilmeden kabul edilip yapılan yargılamada, katılan kurumun normal tarifeye göre vergili ve cezasız gerçek zararının ne olduğunun bilirkişiye hesaplattırılarak, sanığın ödemesi halinde 5271 sayılı CMK'nın 223/8. maddesi uyarınca kovuşturma şartının gerçekleşmemesi nedeniyle sanık hakkındaki kamu davasının düşürülmesi, zarar karşılanmıyor ise sanığa kaçak kullanım bedelini hükümden önce ödemesi halinde TCK'nın 168/5. maddesi uyarınca etkin pişmanlıktan yararlanabileceği hususu hatırlatılıp, talep etmesi halinde zararı gidermesi için kendisine süre verilerek sonucuna göre sanığın hukuki durumunun değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 03/07/2018 tarihinde oybirliği ile karar verildi.
