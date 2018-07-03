@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/3298 E. , 2018/8398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü,
+5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi’nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığa ait adli sicil kaydında yer alan ve tekerrür esas alınan Kadıköy 1. Asliye Ceza Mahkemesince 29.05.2008 tarihli, 2008/447 E, 2008/458 K, sayılı ilamı uyarınca verilen 2 yıl 6 ay hapis cezasının TCK'nın 141/1 maddesi uyarınca verilmiş olduğu, bahse konu suçun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi uyarınca uzlaştırma kapsamına alındığı, ancak sanığın adli sicil kaydında yer alan TCK'nın 142/1-b maddesi uyarınca verilmiş 2 yıl 6 ay hapis cezasını içeren Kadıköy 4. Asliye Ceza Mahkemesinin 03.08.2011 tarihli, 2011/529 E.-2011/604 K. sayılı ilamın tekerrüre esas olduğu ve bu mahkumiyet hükmünün tekerrüre esas alınmasında zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nun 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün çıkarılmasına ve yerine ''... Kadıköy 4. Asliye Ceza Mahkemesinin 03.08.2011 tarihli, 2011/529 E.-2011/604 K. sayılı ilamı tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve buna bağlı olarak denetimli serbestlik tedbirinin uygulanmasına karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 03.07.2018 gününde oybirliğiyle karar verildi.
