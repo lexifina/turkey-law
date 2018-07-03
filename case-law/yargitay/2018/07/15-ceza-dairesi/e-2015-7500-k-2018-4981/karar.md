@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/7500 E. , 2018/4981 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : a) Sanık ... hakkında TCK'nın 155/2, 62, 52, 50/1-a, 52/4. maddeleri gereğince mahkumiyet (iki kez)
+b)Sanık ... hakkında TCK'nın 155/2, 62, 52, 51/1. maddeleri gereğince mahkumiyet (iki kez)
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların mahkumiyetine ilişkin hükümler sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İşlem Bank İletişim Bilgisayar Elektronik isimli fatura ödeme merkezi olarak faaliyet gösteren işyerinin sahibi ve yetkilisi olan sanıkların, katılan ... tarafından elektrik fatura bedeli olarak yatırılan 63,47 TL ile şikayetçi ... tarafından doğalgaz fatura bedeli olarak yatırılan 96,07 TL parayı ilgili kurumlara yatırmayıp uhdelerinde tutmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerinin iddia edildiği olayda, sanıklar tarafından işletildiği belirtilen fatura ödeme merkezinin gerçek ve hukuksal temellerle açılan bir işyeri olması halinde katılandan alınan paranın ilgili kurumlara gönderilmemesi eyleminin hizmet nedeniyle güveni kötüye kullanma suçu kapsamında kalacağı, ancak fatura ödeme merkezinin gerçek olmaması halinde ise, eylemin, dolandırıcılık suçu kapsamında kalacağı anlaşılmakla, gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, ilgili kurumlar ile sanıkların işyeri arasında fatura tahsilatı konusunda suç tarihinde geçerli bir sözleşme bulunup bulunmadığı, işyerinin bu kapsamda kurumlara ödeme yapıp yapmadığı hususları da araştırılarak, sanıkların işlettiği merkezin faal ve çalışan bir işyeri olup olmadığı, hukuka uygun yollarla açılıp açılmadığı hususunun belirlenmesi, sonucuna göre sanıkların hukuki durumlarının tayin ve takdir edilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm verilmesi,
+Kanuna aykırı olup, sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 03/07/2018 tarihinde oybirliğiyle karar verildi.
