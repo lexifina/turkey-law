@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/2212 E. , 2018/6664 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davacı vekili ve davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, dava dışı borçlu ... aleyhine takip yapıldığını ve sonuçsuz kaldığını, alacaklılarından mal kaçırmak amacıyla adına kayıtlı dava konusu taşınmazın davalı üçüncü kişi ... İnşaat ve Eğitim Hiz. A.Ş. devrine ilişkin tasarrufun iptali istemi ile ... 1.Asliye Hukuk Mahkemesi'nin 2003/335 Esas 2005/592 Karar sayılı dosyasından dava açıldığını ve kabul kararı verildiğini ancak infaz aşamasında taşınmazın 21.11.2006 tarihinde davalı üçüncü kişi şirket tarafından dava dışı ...'a sattığından kararın infaz edilemediğini ve zarara uğradığından 20.000,00 TL tazminatın dava tarihinden itibaren yasal faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, haksız açılan davanın reddini istemiştir.
+Mahkemece, davalı şirketin İİK.'nun 283.maddesi gereğince malı elinden çıkarması nedeni ile davacı alacağından fazla olmamak üzere elden çıkardığı değer nispetinde zararı tazmin etmek zorunda bulunduğundan, ıslah ve bilirkişi raporu göz önüne alınarak davanın kabulüne karar verilmiş; hüküm, faiz ve miktar yönünden davacı vekili tarafından esas yönünden davalı vekili tarafından temyiz edilmiştir.
+Dava İİK'nın 277. ve devamı maddeleri gereğince açılmış tasarrufun iptali istemine ilişkindir.
+... ve İflas Kanunu'nun 277. ve izleyen maddelerinde düzenlenen tasarrufun iptali davalarında amaç, borçlunun haciz yada iflasından önce yaptığı ve aslında geçerli olan bazı tasarrufların geçersiz ya da "iyiniyet kurallarına aykırılık" nedeniyle alacaklıya karşı sonuçsuz kalmasını ve dolayısıyla o mal üzerinden cebri icraya devamla alacağın tahsilini sağlamaktır.
+Tasarrufun iptali davalarında 3. kişinin borçludan satın aldığı malı elinden çıkarması ve satın alan dördüncü kişinin davaya dahil edilmemesi ya da davaya dahil edilmekle birlikte iyi niyetli olduğunun anlaşılması halinde İİK’nın 283/2. maddesi uyarınca bedele dönüşen davada üçüncü kişinin dava konusu malı elinden çıkardığı tarihteki gerçek değeri oranında bedelle sorumlu tutulması gerekir. Öte yandan İİK'nun 284.maddesine göre iptal davası hakkı batıl tasarrufun gerçekleştiği tarihten itibaren 5 sene geçmekle düşer.
+Somut olayda, iptaline karar verilen ilk tasarruf 16.05.2001 tarihinde yapılmış eldeki dava ise 24.10.2013 tarihinde 5 yıllık süreden sonra açılmıştır.
+Bu durumda, mahkemece davanın hakdüşürücü süreden reddine karar verilmesi gerekirken hatalı değerlendirme ile yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre davacı vekilinin temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davacı ile davalıya geri verilmesine, 03/07/2018 gününde oybirliğiyle karar verildi.
