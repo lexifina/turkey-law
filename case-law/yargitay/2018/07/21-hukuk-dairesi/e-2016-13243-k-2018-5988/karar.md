@@ -1,0 +1,24 @@
+21. Hukuk Dairesi 2016/13243 E. , 2018/5988 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, iş kazası sonucu sürekli iş göremezliğe uğrayan sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, 1.000,00 TL manevi tazminatın olay tarihi olan 03/04/2010'dan itibaren işleyecek yasal faizi ile birlikte davalı ... Enerji Sağ. Tur. San. Ve Tic. Ltd. Şti ve davalı ...'dan müştereken ve müteselsilen alınarak davacıya verilmesine, davalı ... bakımından maddi ve manevi tüm davalılar bakımından maddi tazminat taleplerinin reddine, karar verilmiştir
+5510 sayılı Yasa’nın 95. maddesine göre "Bu Kanun gereğince, yurt dışında tedavi için yapılacak sevklere, çalışma gücü kaybı, geçici iş göremezlik ödeneklerinin verilmesine ilişkin raporlar ile iş kazası ve meslek hastalığı sonucu meslekte kazanma gücü veya çalışma gücü kaybına esas teşkil edecek sağlık kurulu raporlarının usûl ve esaslarını, bu raporları vermeye yetkili sağlık hizmeti sunucularının sahip olması gereken kriterleri belirlemeye, usûlüne uygun olmayan sağlık kurulu raporu ve dayanağı tıbbî belgeleri düzenleyen sağlık hizmet sunucusuna iade edecek belirlenen bilgileri içerecek şekilde yeniden düzenlenmesini istemeye Kurum yetkilidir. Usûlüne uygun sağlık kurulu raporu ve dayanağı tıbbî belgeler ile gerekli diğer belgelerin incelenmesiyle; yurt dışında tedavi için yapılacak sevklere, vazife malullük derecesini, iş kazası veya meslek hastalığı sonucu tespit edilen meslekte kazanma gücünün kaybına veya meslekte kazanma gücünün kaybı derecelerine ilişkin usûlüne uygun düzenlenmiş sağlık kurulu raporları ve diğer belgelere istinaden Kurumca verilen karara ilgililerin itirazı halinde, durum Sosyal Sigorta Yüksek Sağlık Kurulunca karara bağlanır.
+Kural olarak Yüksek Sağlık Kurulunca verilen karar Sosyal Güvenlik Kurumunu bağlayıcı nitelikte ise de, diğer ilgililer yönünden bir bağlayıcılığı olmadığından Yüksek Sağlık Kurulu Kararına itiraz edilmesi halinde inceleme Adli Tıp Kurumu aracılığıyla yaptırılmalıdır. Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 28.06.1976 günlü, 1976/6-4 sayılı Kararı da bu yöndedir.
+Somut olayda, Kurum tarafından davacının sürekli iş göremezlik derecesinin % 31 olarak kontrol kayıtlı olarak belirlendiği, Adli Tıp 3. İhtisas Kurulu tarafından ise mamuliyete mahal olmadığı sonucuna varıldığı, şu halde yukarıda belirtilen prosedür izlenerek sürekli iş göremezlik derecesi tespiti yapılmadığı anlaşılmış olup, söz konusu hüküm bu yönleri ile usul ve yasaya aykırıdır.
+Yapılacak iş, Kurum raporu ile Adli Tıp Kurumu 3. İhtisas Dairesi raporu arasındaki çelişkinin Adli Tıp 2. Üst Kurulu'ndan rapor alınmak suretiyle giderilmesinin ardından oluşacak sonuca göre bir karar vermektir.
+Kabule göre de;
+818 sayılı Borçlar Kanunu'nun 46/1 ve 6098 sayılı Türk Borçlar Kanunu'nun 54.maddesine göre bedensel zarara uğrayan kişi tamamen veya kısmen çalışamamasından kaynaklanan zararını isteyebilir. Sigortalının bedensel zarar sonucu işgücü kaybı geçici veya sürekli olabilir.
+Geçici iş göremezlik nedeniyle sigortalının uğradığı gerçek zarar; iş kazası veya meslek hastalığı sonucu işinde geçici olarak çalışamayan sigortalının iyileşinceye kadar çalışamamasından doğan kazanç kaybıdır.
+Bu zarar, sigortalının raporlu olduğu dönemde % 100 işgücü kaybına uğradığı kabul edilerek, bu dönemde işverenden alması gereken ücret tutarı belirlenip, bu tutardan davalı işverenin kusuruna isabet eden tutar bulunup bundan Kurumun ödediği geçici işgöremezlik ödeneğinin indirilmesiyle bulunan miktardır.
+Yapılacak iş, davacı da iş gücü kaybı oluşmamış olsa bile iyileşme süresini kapsayan geçici iş göremezlik döneminde % 100 oranında iş göremez durumda olduğunu değerlendirerek, bu dönemde çalışamaması nedeniyle yoksun kaldığı ücreti kadar bir zararının olduğunun kabulüne göre maddi zararını bilirkişiye hesaplattırmak, hesaplanan bu zararından varsa Kurumca sigortalıya ödenen geçici iş göremezlik ödeneğinin rücuya tabi kısmını düşmek ve çıkacak sonuca göre karar vermekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 26.06.2018 gününde oybirliği ile karar verildi.
