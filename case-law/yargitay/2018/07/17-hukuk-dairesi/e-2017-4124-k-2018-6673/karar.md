@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/4124 E. , 2018/6673 K.
+
+"İçtihat Metni"Davacı ...Ş. ile davalı ... Hizm. Tic. Ltd. Şti aralarındaki dava hakkında ... 10. Asliye Hukuk Mahkemesi’nden verilen 25/02/2014 gün ve 2012/358-2014/139 sayılı kararın Dairemiz’in 30/5/2017 gün ve 2014/12136-2017/6129 sayılı kararı ile hükmün bozulmasına karar verilmiş olup, süresi içinde davacı vekili tarafından karar düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1.maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2017 tarihinden itibaren 13.900,00.-TL olarak belirlenmiştir. Davacı tarafça sigortalısına ödenen 5.207,64-TL’nin rücuen tahsili için başlatılan takibe itirazın iptali talep edilmiş, mahkemece davanın kabulü ile 5.207,64-TL asıl alacak üzerinden itirazın iptaline hükmedilmiştir. Dairemizin bozma ilam tarihi dikkate alındığında, davacı vekilinin karar düzeltme dilekçesinin miktar itibariyle REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davacıya geri verilmesine 3.7.2018 tarihinde oybirliğiyle karar verildi.
