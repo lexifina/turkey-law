@@ -1,0 +1,15 @@
+13. Ceza Dairesi 2016/4285 E. , 2018/10251 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Müşteki vekilinin temyiz talebi yönünden yapılan incelemede;
+Kamu davası açıldıktan sonra usulüne uygun şekilde mahkemeye başvurarak katılan sıfatını kazanmayan müşteki vekilinin kararı temyiz etme hakkı bulunmadığından temyiz isteminin 5320 sayılı yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'un 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II-Sanık ...’ ın temyiz talebi yönünden yapılan incelemeye gelince;
+1-Suç tarihi 02/11/2011 olduğu halde gerekçeli karar başlığında 29/09/2011 olarak gösterilmesi,
+2-02.07.2012 tarihinde kabul edilip 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkındaki Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği hususu gözetilerek dosya içerisinde yer alan 03/04/2015 tarihli bilirkişi raporunda zirai bilirkişinin görüşünün bulunmadığı anlaşılmakla; öncelikle bilirkişiden zirai bilirkişinin görüşleri çerçevesinde normal tarifeye göre (vergiler dahil cezasız) kurum zararının belirlenmesine esas olmak üzere ek rapor aldırılıp ardından sanığa bilirkişi tarafından tespit edilecek vergiler dahil cezasız kaçak kullanım bedeline ilişkin zarar miktarını gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Kabule göre,
+3- 18/06/2014 tarihinde kabul edilip 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesinin “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün, hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki hükmü karşısında, sanık hakkında adli para cezasını ödemediği takdirde ödenmeyen para cezasının hapse çevrilemeyeceğinin gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 03/07/2018 tarihinde oybirliği ile karar verildi.
