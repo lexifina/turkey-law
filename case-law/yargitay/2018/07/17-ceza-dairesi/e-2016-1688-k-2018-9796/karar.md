@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2016/1688 E. , 2018/9796 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Olay yeri inceleme raporunda kapı kilit göbeğinin kırıldığının belirtilmesi karşısında; mala zarar verme suçundan mahallince zamanaşımı içerisinde işlem yapılması olanaklı görülmüştür.
+1-Sanık ... hakkında hırsızlık suçundan kurulan hükmün incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1-Yargılama gideri olarak hesaplanan bedelin sanıklardan ayrı ayrı tahsiline karar verilmesi gerekirken, kanun metninde yazılı olmamasına rağmen 5271 sayılı CMK'nın 326/2. maddesine aykırı olarak müştereken ve müteselsilen tahsiline karar verilmesi,
+2-Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderlerine ilişkin kısım çıkarılarak ''Sanıkların birlikte sebebiyet verdikleri yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden ise eşit olarak sorumlu tutulmalarına'' cümlesinin eklenmesi, yine hüküm fıkrasından TCK'nın 53. maddesinin uygulanmasına ilişkin bölümlerin çıkarılarak yerine "T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının uygulanmasına" cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+2-Sanık ... hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlere yönelik incelemede;
+Karar tarihinde, başka suçtan ... Nolu Kapalı Ceza İnfaz Kurumu'nda hükümlü olan ve duruşmalardan vareste tutulmaya dair bir talebi de bulunmayan sanık ...'nın kısa kararın okunduğu oturuma getirtilmeyerek savunma hakkının kısıtlanması suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ...'nın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, sanık ... hakkındaki hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan diğer yönleri incelenmeyen hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 03.07.2018 tarihinde oybirliği ile karar verildi.
