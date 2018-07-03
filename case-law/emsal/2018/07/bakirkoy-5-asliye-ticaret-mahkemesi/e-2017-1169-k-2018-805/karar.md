@@ -1,0 +1,35 @@
+T.C. BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2017/1169 Esas
+KARAR NO : 2018/805
+
+DAVA : İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 21/12/2017
+KARAR TARİHİ : 03/07/2018
+KARAR YAZIM TARİHİ :05/07/2018
+
+Mahkememizde görülmekte olan İtirazın İptali (Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+DAVA:Davacı vekilinin dava dilekçesinde özetle; müvekkili olduğu şirket tarafından işletilen köprü ve otoyoldan, davalıya ait .... , ... , ... ve ... plakalı araçların çeşitli tarihlerde ihlalli geçişleri nedeniyle doğan ve yasal süresi içerisinde ödenmeyen geçiş tutarları ve yasadan kaynaklı para cezalarının tahsili amacıyla Bakırköy .... İcra Müdürlüğü'nün .... Esas sayılı dosyası ile icra takibi başlattıklarını, yapılan itirazın haksız ve yersiz olduğunu, müvekkil şirketin bazı yatırım ve hizmetlerin yap-işlet-devlet modeli çerçevesinde özel yetkili bir anonim şirketi olarak kurulduğunu, müvekkil şirketi tarafından işletilen otoyolda yer alan tüm gişelerden nakit, kredi kartı/banka kartı tahsilatı yapılabilmesi mümkün olduğunu, ücret toplama sisteminin süresi içerisinde ... bankasından/HGS'den provizyon alınamaması ve bu nedenle OGS ve HGS'den geçiş ücreti tahsilatı yapılamaması halinde geçiş esnasında gişede yer alan bariyerler açılmamakta ve gişe memuru tarafından geçiş ücretinin gişede nakit, kredi kartı/banka kartı ile ödenmesi talep edildiğini, nakit, kredi kartı/banka kartı ile de ödeme de gerçekleşmez ise oluşan ihlalli geçiş kaydına ilişkin ihlalli geçiş bildiriminin yasal bir yükümlülük olmasa da sadece bilgilendirme amaçlı olarak düzenlenerek ihlalli geçiş anında, araç sürücüsüne teslim edildiğini, bildirimde 6001 sayılı kanun uyarınca geçiş tarihini izleyen 15( on beş) gün içinde geçiş ücretini cezasız ödenebileceği aksi halde geçiş ücretinin (10) katı tutarındaki ceza ve oluşacak tebligat, yargılama ve takip masrafları, avukatlık ücreti, işleyecek yasal faiz ve diğer her türlü yasal giderler de takip ve tahsil edilecektir." ifadesinin yer aldığını, kullanıcılar bu süre içerisinde sadece geçiş ücretini ödemekle yükümlü olduğunu, 15 (on beş) günlük cezasız sürenin dolmasına müteakip müvekkil şirket tarafından karayolları genel müdürlüğü'nden, otoyoldan ihlalli geçiş yapan araçların sahiplik bilgilerini talep ettiğini, bu nedenle müvekkil şirket yasal olarak araç sahiplik bilgilerine ceza tahakkuk ettirilmeden erişememekte ve dolayısıyla bu süre içerisinde borçlulara herhangi bir bildirim yapamadığını, bu aşamadan sonra geçiş ücreti ve cezaların genel hükümlerini tahsil edildiğini, ileri sürerek davalının haksız itirazın iptaline, takibin devamına ve aleyhine yüzden yirmiden az olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderlerinin ve vekalet ücretinin davalı üzerinde bırakılmasına karar verilmesini talep ve dava etmiştir.
+Davalı tarafa dava dilekçesinin tebliğine rağmen davaya herhangi bir cevap verilmemiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ ve GEREKÇE:
+Bakırköy ... İcra Müdürlüğü'nün .... Esas sayılı dosyasının incelenmesinde; 13.10.2017 tarihinde 1.210,45-TL geçiş ücreti 12.104,50-TL ceza tutarı olmak üzere toplam; 13.314,95-TL'nin tahsili amacı ile takip başlatıldığı, ödeme emrinin 20.12.2017 tarihinde tebliği üzerine davalı tarafından süresinde 25.10.2017 tarihinde yapılan itiraz sonucu takibin durduğu , dava ve takibin süresinde olduğu anlaşılmıştır.
+Davacı tarafından sunulan belgelere göre davalıya ait ... , ..., ..... ve .... plakalı araçların 21.07.2017, 30.07.2017 , 24.07.2017, 21.07.2017, 24.07.2017, 30.07.2017, 26.07.2017, 22.07.2017, 23.07.2017, 26.07.2017 ve 24.07.2017 tarihlerinde ücret ödemeksizin köprü ve otoyoldan geçtiği anlaşılmıştır.
+Dava. Karayolları Genel Müdürlüğü'nün Teşkilat ve Görevleri Hakkında Kanun'un 30.maddesine istinaden geçiş ücreti ve tahakkuk ettirilen ceza tutarının tahsili istemiyle başlatılan ilamsız icra takibine itirazın iptali istemine ilişkindir.
+Tüm dosya kapsamı birlikte değerlendirildiğinde; dava, davacı şirket tarafından işletilen köprü ve otoyolda bedel ödemeksizin geçerek davacıya ait araçlar için taahhukkuk ettirilen geçiş ücreti ve cezasının tahsili amacı ile başlatılan takibe vaki itirazın iptali istemine ilişkindir. 6001 Sayılı Kanunun 30. Maddesi gereğince işletilen köprü ve otoyalların geçen araçların ücret ödemeden geçmesi halinde durumun tutunak ile sürücüye bildirileceği 15 günlük süre içerisinde geçiş ücretinin ödenmemesi halinde ve yasada belirtilen ceza tutarının uygulanacağı düzenlenmiştir. Yasa maddesinde belirtilen ceza miktarının 7144 Sayılı Kanunun 18. Maddesi ile 10 katından 4 katına düşürüldüğü, yargılama sırasında yasa değişikliği ile meydana gelen azalma nedeni ile bu kısma ilişkin davanın reddi gerektiği ancak değişikliğin yasadan kaynaklanması ve dava açıldığı tarihteki haklılık durumuna göre davacı aleyhine yargılama giderine hükmedilemeyeceği anlaşılmıştır. Davalıya ait araçlarda köprü ve otoyoldan ücretsiz şekilde geçtiği davalı tarafından herhangi bir ödeme olgusu ileri sürülmediği gibi araçlarda tahsilatı sağlamaya yarayacağı OGS ve HGS cihazlarında bulunduğu savunulmaması karşısında yasa değişikliği dikkate alınarak davanın kısmen kabulü ile davalının 1.210,45-TL geçiş ücreti ve 4.841,80-TL ceza tutarı olmak üzere toplam; 6.052,25-TL'ye vaki itirazın iptaline, alacağın likit olması nedeni ile hükmedilen alacağın %20'si oranında icra inkar tazminatının davalıdan tahsiline, fazlaya ilişkin talebin 7144 Sayılı Kanun kapsamında reddine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
+H Ü K Ü M; Yukarıda açıklanan nedenlerle;
+1-Davacının davasının kısmen kabulü ile; davalının Bakırköy .....İcra Müdürlüğü'nün ..... Esas sayılı dosyasına vaki itirazının 1.210,45-TL geçiş ücreti , 4.841,80-TL ceza tutarı olmak üzere toplam; 6.052,25-TL üzerinden iptaline, asıl alacak olan 1.210,45-TL'ye takip tarihinden itibaren %10.25 oranını aşmamak üzere değişen oranlarda avans faizi uygulanarak takipteki diğer koşullar ile devamına, fazlaya ilişkin istemin yasal değişiklik kapsamında reddine,
+2-Hükmedilen alacağın %20'i olan 1.210,45-TL icra inkarın tazminatının, davalıdan alınarak davacıya ödenmesine,
+3-Alınması gereken 413,42-TL harçtan peşin alınan 227,39-TL harcın mahsubu ile 186,03-TL'nin davalıdan tahsili ile hazineye irat kaydına,
+4-Davacı tarafından yatırılan 227,39-TL peşin harç ile 31,40-TL başvuru harcının davalıdan alınarak davacıya ödenmesine,
+5-Davacı tarafından sarf edilen 57,75-TL posta masrafının davalıdan tahsili ile davacıya ödenmesine,
+6-Davalı tarafından yapılan yargılama gideri olmadığından bu konuda karar verilmesine yer olmadığına,
+7-Avukatlık ücret tarifesine göre, hesaplanan 2.180,00-TL vekalet ücretinin davalıdan tahsili ile davacıya verilmesine,
+8-Dosya Kesinleştiğinde ve talep halinde gider avansların taraflara iadesine,
+Dair davacı vekili yüzüne karşı davalı tarafın yokluğunda gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İstinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 03/07/2018
+
+Katip ...
+¸
+
+Hakim ...
+¸
