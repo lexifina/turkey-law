@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/1044 E. , 2018/7372 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11 maddesi gereğince hükmün açıklanması ile
+TCK'nın 179/3-2, 62, 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 18.04.2010 tarihinde işlediği sabit görülen trafik güvenliğini tehlikeye sokma suçundan dolayı TCK'nın 179/3-2, 62. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına ve CMK’nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair Bursa (kapatılan) 1. Sulh Ceza Mahkemesinin 28.06.2011 tarihli, 2010/2071 esas, 2011/1192 sayılı kararının itiraz edilmeden 28.07.2011 tarihinde kesinleşmesinin ve kesinleşme tarihinden itibaren 5 yıllık denetim süresinin başlamasının ardından, Bursa 2. Asliye Ceza Mahkemesinin 31.03.2015 tarihli, 2014/505 esas, 2015/216 sayılı kararı ile 18.06.2014 tarihinde işlediği sabit görülen kasten yaralama suçundan dolayı TCK'nın 86/2, 3-a, 62/1, 51/1-3. maddeleri gereğince 5 ay hapis cezası ile cezalandırılmasına ilişkin mahkumiyet hükmü 04.05.2015 tarihinde kesinleşen sanık hakkında, denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, duruşma açılarak, sanığın savunması alınıp, 28.06.2011 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Bursa 16. Asliye Ceza Mahkemesinin kararını kapsayan dosya incelendi:
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK.nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, suçu işlemediğine yönelik yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 03/07/2018 tarihinde oybirliğiyle karar verildi.
