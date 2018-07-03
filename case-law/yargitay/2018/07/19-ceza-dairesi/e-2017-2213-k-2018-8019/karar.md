@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2017/2213 E. , 2018/8019 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre UYAP sisteminde kayıtlı elektronik dosyadaki belgeler okundu, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Sanığa isnat edilen İİK'nın 332. maddesinde düzenlenen “aczine kendi fiiliyle sebebiyet veren vaziyetinin fenalığını bilerek ağırlaştırma” suçunun oluşabilmesi için, haciz yolu ile takip talebinden sonra veya bu talepten önceki iki yıl için borçlu, adet üzere kabul edilemeyecek bir hafiflikte hareket ederek veya haddinden ziyade masraflar yaparak yahut cüretli talih oyunlarına veya basiretsizce spekülasyonlara girişerek, yahut vaziyetinin fenalığını bildiği halde o gibi hareketlerle bu fenalığı ağırlaştırıyorsa, aleyhine aciz belgesi alınması veya alacaklı alacağını alamadığını ispat etmesinin gerekmesi karşısında, sanık hakkında başka icra takip dosyaları olup olmadığı araştırılıp, sanığın sosyal yaşantısına göre harcamalarının geliri ile orantılı olup olmadığı, bu çerçevede bu duruma düşmesinde kendi fiilinin etkisinin bulunup bulunmadığı, sanığın işinde ağır ihmallerde bulunarak aczine kendi fiiliyle sebebiyet verip vermediği, yahut vaziyetin fenalığına rağmen durumu daha da ağırlaştırıp ağırlaştırmadığı, ağırlaştırmışsa ne şekilde ağırlaştırdığı, talih oyunları oynayıp oynamadığı konusunda usulüne uygun olarak araştırma yapılarak sanığın hukuki durumunun tayini gerekirken yetersiz zabıta araştırmasına dayalı olarak eksik kovuşturma ile yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 03.07.2018 tarihinde oybirliğiyle karar verildi.
