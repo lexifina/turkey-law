@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/20227 E. , 2018/7645 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan ... İdaresi vekilinin temyiz talebi üzerine yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen Gümrük İdaresi'nin davaya katılma ve hükmü temyize yetkisi bulunmadığından, Gümrük İdaresi vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 317. maddesi gereğince REDDİNE, II-Sanığın temyiz talebi üzerine yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Kanuna muhalefet suçu kapsamında kaldığı, bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, Gümrük İdaresi'nin davaya katılma hakkının olmadığı ve mahkemece katılmasına karar verilmesinin de yasa yollarını kullanma hakkını vermeyeceği, bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 14.03.2013 tarihli hükme yönelik Gümrük İdaresi'nin değil, Tütün ve Alkol Piyasası Düzenleme Kurumu'nun itiraz hakkının bulunduğu, mahkemece 14.03.2013 tarihinde verilen hükmün açıklanmasının geriye bırakılması kararının Tütün ve Alkol Piyasası Düzenleme Kurumu'na usulüne uygun olarak tebliğ edildiği ve itiraz edilmediği anlaşılmakla; Gümrük İdaresi vekilinin itirazı üzerine hükmün açıklanmasının geri bırakılması kararı kaldırılamayacağından 15.05.2013 tarihinde hükmün açıklanmasının geri bırakılmasının kaldırılması kararı üzerine mahkemesince hükmün açıklanmasının usul ve yasaya uygun olmadığının gözetilmemesi,
+Kabule göre de;
+1- 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Sanık hakkında verilen ve ertelenen hapis cezasının kanuni sonucu olarak TCK.nun 53/1. maddesinin (c) bendinde yer alan hak yoksunluğunun kendi altsoyu bakımından uygulanmasına yer olmadığına, altsoyu dışında kalan kişiler bakımından ise bu hak ve yetkilerden hükmolunan hapis cezasının infaz tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi gerekirken yazılı şekilde karar verilmesi,
+2-Ele geçen eşyanın niteliğine ve suç tarihine göre TAPDK katılan sıfatı aldığı halde, her iki kurum da katılan kabul edilerek gerekçeli karar başlığında katılan olarak belirtildiğinden ; hükümde hangi kurum lehine takdir edildiği anlaşılamayacak şekilde “vekalet ücretinin sanıktan tahsil edilerek katılan idareye verilmesine" denilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 03.07.2018 tarihinde oybirliğiyle karar verildi.
