@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/6987 E. , 2018/5082 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanık hakkında; TCK'nun 155/2, 43/1, 62/1, 52/2, 53/1. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılanın yetkilisi olduğu fırında ekmek dağıtımı yaptığı ve para tahsil yetkisinin bulunduğu, 2009 yılı içerisinde katılan adına müşterilerden tahsil ettiği toplam 5.494 TL parayı katılana vermeyerek uhdesine geçirdiği, bu şekilde üzerine atılı suçu işlediği iddia edilen olayda; sanığın aşamalardaki istikrarlı savunmasında; çalıştığı süre boyunca tahsil ettiği paraları aynı gün hem ortağı hem muhasebe işlerine bakan Ramazan ...'a verdiğini, teslim ettiğine ilişkin de kendisine herhangi bir belge verilmediğini, işten ayrılınca tazminat davası açacağı için hakkında böyle bir isnatta bulunduklarına ilişkin beyanı, tanık olarak dinlenen ...'ün beyanında; akşam iş yerine dönüldüğünde fırındaki yöneticiye paraların teslim edildiğini, yılda bir defa fırındaki çıkan ekmeklerin kayıt defteri ve ödenilen parayla karşılaştırıldığına ilişkin beyanı, katılan tarafa sanığın eylemine ilişkin belge ve kayıtların sunulması için verilen sürelere rağmen herhangi bir belge ibraz edilmemesi ve tüm dosya kapsamı birlikte değerlendirildiğinde; sanığın üzerine atılı suçu işlediğine yönelik mahkumiyete yeter, her türlü şüpheden uzak kesin delil elde edilemediği anlaşılmakla; bu nedenle tebliğnamedeki onama yönündeki görüşe iştirak edilmemiş olup; sanığın beraati yerine yazılı şekilde mahkumiyetine hükmedilmesi,
+Kabule göre de;
+İddianamede sanık hakkında TCK'nun 43. maddesinin uygulanması talep edilmediği halde 5271 sayılı CMK'nın 226. maddesi uyarınca ek savunma hakkı tanınmadan, belirtilen maddenin uygulanması suretiyle savunma hakkının kısıtlanması,
+Kanuna aykırı olup, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 04/07/2018 tarihinde oybirliğiyle karar verildi.
