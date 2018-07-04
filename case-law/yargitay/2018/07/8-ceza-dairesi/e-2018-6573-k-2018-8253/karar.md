@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/6573 E. , 2018/8253 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 09.12.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine TCK.nun 197/1. madde ve fıkrası uyarınca mahkumiyetine dair; ÇANKIRI Ağır Ceza Mahkemesinin 12.04.2018 gün ve 2018/29 esas, 2018/126 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin eksik inceleme yapıldığına yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 04.07.2018 gününde oybirliğiyle karar verildi.
