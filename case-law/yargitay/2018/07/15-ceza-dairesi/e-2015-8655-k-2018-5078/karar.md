@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/8655 E. , 2018/5078 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+KATILANLAR : ..., ...
+SUÇ : Nitelikli dolandırıcılık, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Beraat
+
+Sanıklar hakkında nitelikli dolandırıcılık suçundan verilen beraat hükümleri ve sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçlarından verilen beraat hükmü katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında dolandırıcılık suçundan dolayı hüküm kurulmuş ise de dava açılan suç eşyasının satın alınması veya kabul edilmesi suçundan zamanaşımı süresi içerisinde hüküm kurulması mümkün görülmüştür.
+Sanık ...’nın 20/07/2011 keşide tarih ve 11.500 TL bedelli nasıl ele geçirildiği tespit edilemeyen çeki; borcuna karşılık sanık ...'e verdiği, sanık ...'in de söz konusu çeki, cürüm mahsulü olduğunu bilerek ticari işleri nedeniyle ...'e, ...'in de ...'e cirolayarak verdiği, sanık ... ve sanık ...'in üzerinde herhangi bir değişiklik yapmaksızın suç ürünü olan söz konusu çeki cürüm mahsulü olduğunu bilerek kabul edip, ticari ilişkilerinde kullanarak devretmek suretiyle, karşılığında menfaat elde ederek, üzerlerine atılı suçları işlediklerinin iddia edildiği olayda; suça konu çekin sanık ... tarafından sanık ...’e araba alım satımı sebebiyle ve önceden doğan borca karşılık verildiği, bu hususun sanık ... ve ...'nın alınan beyanları ile sabit olduğu, suçun mağdurunun ... tarafından sahte çekin verildiği ... olduğu anlaşılmakla; sanıklar hakkında nitelikli dolandırıcılık suçunun yasal unsurlarının oluşmadığı ve sanık....hakında suç eşyasının satın alınması veya kabul edilmesi suçunu işlediğine dair mahkumiyetine yeterli delil elde edilemediği gerekçelerine dayanan mahkemenin beraat hükümlerinde bir isabetsizlik görülmemiş olup bu nedenle tebliğnamedeki sanık ... hakkında eksik inceleme sebebiyle bozma isteyen düşünceye sonuca etkili olmayacağından iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin eksik inceleme ile hukuka aykırı karar verildiğine ilişkin temyiz itirazlarının reddiyle sanıklar hakkında verilen beraat hükümlerinin ONANMASINA, 04/07/2018 tarihinde oybirliğiyle karar verildi.
