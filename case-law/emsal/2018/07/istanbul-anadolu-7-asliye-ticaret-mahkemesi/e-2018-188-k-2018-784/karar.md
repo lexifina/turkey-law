@@ -1,0 +1,25 @@
+T.C. İstanbul Anadolu 7. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+
+ESAS NO : 2018/188
+KARAR NO : 2018/78
+
+DAVA : Zayi Belgesi Verilmesi
+KARAR TARİHİ : 04/07/2018
+
+Davacı tarafça mahkememizde hasımsız olarak açılan zayi nedeniyle çek iptali davasının yapılan yargılaması sonucunda verilen karar uyarınca,
+DAVA : Davacı vekili dava dilekçesinde, davacının ... ait ve .... tarihli .... çek nolu ...TL bedelli çekin kaybedildiğini, bu nedenle iptaline karar verilmesini talep ve dava etmiştir.
+İNCELEME ve GEREKÇE : Dava hukuki niteliği itibariyle TTK. 818/s. maddesi yollamasıyla aynı Yasanın 757-765. maddelerine göre açılmış bir zayi nedeniyle çek iptali davasıdır.
+Davanın hasımsız olması nedeniyle deliller res'en belirlenmiş ve bu deliller toplanarak incelenmiştir.
+6102 sayılı TTK nun 818 (1-s) maddesi hükmü delaletiyle aynı kanunun 762. Maddesi uyarınca Ticaret Sicil Gazetesinde birer hafta arayla olmak üzere üç kez ilan yapılmış ve ilanlara ilişkin her üç gazete nüshası dosya içine gelmiştir.
+Muhatap banka şubesine de müzekkere yazılarak davaya konu edilen çekle ilgili olarak ödemekten men kararı verildiği belirtilerek, çekin üçüncü şahıslar tarafından ibrazı halinde ödemede bulunulmaması ayrıca çek hesabının kime ait olduğunun, çekin banka şubesine ibraz edilip edilmediğinin, edilmiş ise kim tarafından ve hangi tarihte ibraz edildiğinin mahkememize bildirilmesi ayrıca ibraz eden şahsın çek aslı ile birlikte mahkememize müracaatının sağlanması istenilmiştir.
+Muhatap banka şubesinden yazımıza yanıt verilmiş ve çekin bankaya ibraz edilmediği bildirilerek çek bilgileri teyit edilmiştir.
+Davacı vekili de son celse beyanında, çekin halen bulunamadığını belirterek zayi nedeniyle iptaline karar verilmesini istemiştir.
+Toplanan delillerin incelenmesi ve değerlendirilmesi sonucunda, davaya konu çekin üç aylık süre içerisinde gerek bankaya gerekse de mahkememize ibraz edilmediği anlaşıldığından, davanın kabulüne ve dava konusu çekin zayi nedeniyle iptaline dair aşağıda yazılı şekilde karar vermek gerekmiştir.
+H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere:
+1-DAVANIN KABULÜNE,
+... Şubesine ait ve ... tarihli ... çek nolu .... TL bedelli çekin ZAYİ NEDENİYLE İPTALİNE,
+2-Harçlar kanunu uyarınca alınması gereken harç dava açılırken peşin alındığından başkaca harç alınmasına yer olmadığına,
+3-Davacı tarafça yapılan yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-HMK 333 ve gider avansı tarifesinin 5. Maddesi gereğince gider avansının kullanılmayan kısmının kararın kesinleştiğinde, teminat var ise kesinleşmeden bir ay sonra ve talebi halinde davacı tarafa iadesine,
+Dair karar, davacı vekilinin yüzüne karşı, karar gerekçesinin tebliğinden itibaren 2 hafta içinde İstanbul Bölge Adliye Mahkemesinde İstinaf yolu açık olarak verildi, açıkça okundu usulen tefhim olundu.
