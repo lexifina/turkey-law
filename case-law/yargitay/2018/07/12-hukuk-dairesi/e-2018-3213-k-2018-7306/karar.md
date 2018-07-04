@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2018/3213 E. , 2018/7306 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+... İş Mahkemesi'nin 2013/194 E. - 2014/1199 K. sayılı ilamının, ... 1. İcra Müdürlüğü'nün 2015/549 E. ve 2015/550 E. sayılı dosyaları ile ilama dayalı olarak ilam gereğince hüküm altına alınan borçlarından dolayı ayrı ayrı kişiler hakkında takibe konulduğunun anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04.07.2018 gününde oybirliğiyle karar verildi.
