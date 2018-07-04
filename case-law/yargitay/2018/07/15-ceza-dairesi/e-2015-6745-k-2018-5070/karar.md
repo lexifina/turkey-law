@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/6745 E. , 2018/5070 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik
+HÜKÜM : 1-TCK’nın 204/1, 62/1. maddeleri gereğince mahkumiyet
+2-TCK’nın 157/1, 62/1, 52, 50. maddeleri gereğince mahkumiyet
+
+Sanık hakkında resmi belgede sahtecilik suçundan verilen hükmün açıklanmasının geri bırakılmasına yönelik karara karşı itiraz yoluna başvurulması sonucu ilgili mercii tarafından itirazın reddine karar verilmiş ve bu karara karşı da herhangi bir şekilde temyiz yasa yoluna başvurulmadığı anlaşılmakla, sanığın temyiz talebi sonucunda, dolandırıcılık suçundan verilen hükümlerle sınırlı olarak yapılan temyiz incelemesi sonucunda, dosya incelenerek gereği düşünüldü;
+Sanığın aldığı para karşılığında muayenesini yaptırmak üzere katılanın araç ruhsat belgesini ve 250 TL para aldığı ve resmi olarak muayenesini yaptırmış gibi ruhsatın muayene işlemleri kısmında sahtecilik yapıp sahte hologram ile katılana iade ettiği, muayene işlemi sırasında durumun ortaya çıktığı iddia edilen olayda; eylemin, kamu kurumlarından olan Emniyet Müdürlüğü Trafik Tescil Büro Amirliği'nin maddi varlıklarından sayılan motorlu araç tescil belgesi kullanılmak suretiyle gerçekleştirdiğinin anlaşılması karşısında, 5237 sayılı TCK'nun 158/1-d maddesinde öngörülen “kamu kurumunun vasıta olarak kullanılması suretiyle dolandırıcılık” suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesi'ne ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle sair yönleri incelenmeksizin 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 04/07/2018 tarihinde oybirliğiyle karar verildi.
