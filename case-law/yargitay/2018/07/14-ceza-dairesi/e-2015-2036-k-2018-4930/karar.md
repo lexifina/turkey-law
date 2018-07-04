@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2015/2036 E. , 2018/4930 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit (iki kez)
+HÜKÜM : Tehdit (bir kez) ve kişiyi hürriyetinden yoksun kılma suçlarından mahkûmiyet
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Cumhuriyet Başsavcılığınca düzenlenen 28.09.2012 günlü iddianamede suç tarihinde sanığın, katılan ...'ya karşı tarlada işlediği silahla tehdit suçunun ardından köy muhtarının araya girmesi üzerine bıraktığı...'nın evine gitmesi ve bir süre sonra sanığın, evin önüne gelerek silahla evde bulunan katılanlar ... ile... ve müşteki...'i zincirleme şekilde tehdit etmesi eylemleri ile ilgili olarak olay anlatımıyla örtüşmeyecek şekilde sevk maddelerinin uygulanmasının talep edildiği ve her ne kadar mahkemece katılan ...'ya karşı tarlada gerçekleştirilen eylemin kişiyi hürriyetinden yoksun kılma suçunu oluşturduğu kabul edilerek hüküm kurulmuş ise de 5271 sayılı CMK'nın 225/1. maddesindeki "Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir" şeklindeki düzenleme gözetildiğinde sanık hakkında kişiyi hürriyetinden yoksun kılma suçundan usulüne uygun şekilde açılmış dava bulunmadığı nazara alınarak, iddianameye konu eylemlerle ilgili olarak sanık hakkında uygun sevk maddeleri de belirtilmek kaydıyla dava açılması için ihbarda bulunulmasının ardından açılacak yeni dava eldeki dosya ile birleştirildikten sonra yapılacak yargılama neticesinde sanığın hukuki durumunun tayin ve takdiri gerekirken yazılı şekilde hükümler kurulması,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 04.07.2018 tarihinde oybirliğiyle karar verildi.
