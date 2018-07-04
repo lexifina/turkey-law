@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2018/10573 E. , 2018/7315 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak genel haciz yoluyla başlatılan ilamsız icra takibinde, borçlunun borca ve ferilerine itirazı ile birlikte takibin durduğu, alacaklının icra mahkemesine başvurusunda, itirazın kaldırılmasını talep ettiği, borçlunun ise verdiği cevap dilekçesinde zamanaşımı itirazında bulunduğu, mahkemece, takibe dayanak bononun ibraz tarihine göre 6 aylık zamanaşımı süresine tâbi olduğu, zamanaşımı süresinden sonra takip başlatıldığı anlaşılmakla, itirazın kaldırılması talebiyle açılan davanın reddine karar verildiği görülmektedir.
+İİK'nun 63. maddesinde; "İtiraz eden borçlu, itirazın kaldırılması duruşmasında, alacaklının dayandığı senet metninden anlaşılanlar dışında, itiraz sebeplerini değiştiremez ve genişletemez" hükmü yer almakta olup, borçlunun anılan yasa hükmü gereğince cevap dilekçesi ile zamanaşımı itirazında bulunduğu görülmektedir.
+Takip dayanağı bono olup, 6102 sayılı TTK'nun 778/h maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanunun 749/1. maddesi gereğince; poliçeyi kabul eden muhataba (bonoyu düzenleyene) karşı başlatılacak takiplerde zamanaşımı süresi vadeden itibaren üç yıldır.
+Somut olayda, takibe konu bononun vade tarihi 18/07/2007 olup alacaklı tarafça 3 yıllık süre geçirilmeden 08/08/2008 tarihinde takibe başlandığına göre, borçlunun zamanaşımı itirazının yerinde olmadığı anlaşılmaktadır.
+O halde, mahkemece, borçlunun icra dosyasına sunduğu diğer itirazları incelenerek alacaklının itirazın kaldırılması talebinin değerlendirilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/07/2018 gününde oybirliğiyle karar verildi.
