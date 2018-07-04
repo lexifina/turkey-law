@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2018/2107 E. , 2018/3215 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye kalkışma
+HÜKÜM : TCK'nun 81/1, 35, 29/1, 62, 53/1. maddeleri uyarınca 5 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Hükmolunan ceza miktarı dikkate alınarak ve süresinden sonra olduğundan, sanık müdafiinin duruşmalı inceleme talebinin CMUK'nun 318. maddesi uyarınca REDDİNE karar verilmiştir.
+Sanık ...'nin mağdur ...'a av tüfeği ile ateş etmek suretiyle mağdurun batın sol kısımda 3 adet, sağ sırt bölgesinde 2 adet ve sol dirsekte 1 adet mermi deliği oluşturarak, splenektomiye ve ince barsak rezeksyonuna neden olacak, kişinin yaşamını tehlikeye sokacak ve duyularından veya organlarından birinin işlevinin sürekli yitirilmesi sonucunu doğuracak biçimde öldürmeye teşebbüs ettiği gözetilerek; teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK.nun 35. maddesinin uygulanması sırasında üst sınıra yakın bir ceza belirlenmesi yerine, yazılı biçimde ceza tayin edilmesi suretiyle eksik cezaya hükmolunması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...'nin mağdur ...'ı öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, haksız tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları değerlendirilip inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmediğinden, sanık müdafiinin suç vasfına, sanığın öldürme kastı bulunmadığına, öldürmeyi gerektirir bir husumetin olmadığına, suçun unsurlarının oluşmadığına ve sair hususlara yönelen yerinde görülmeyen temyiz itirazlarının reddiyle,
+24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin iptal edilen bölümleri dikkate alındığında, mahkemenin bu madde ile yaptığı uygulama yasaya aykırı ise de, CMUK'nun 322. maddesi gereğince bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yer alan 5237 sayılı TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. maddelerinin tatbikine” şeklinde değiştirilmesi suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, 04.07.2018 gününde oybirliğiyle karar verildi.
