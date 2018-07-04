@@ -1,0 +1,7 @@
+20. Ceza Dairesi 2018/2213 E. , 2018/3087 K.
+
+"İçtihat Metni"
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanık hakkında, Niğde 4. Asliye Ceza Mahkemesi’nin 21.10.2015 tarihli, 2015/347 esas ve 2015/517 sayılı kararı ile “kullanmak için uyuşturucu madde bulundurma” suçunu oluşturduğu gerekçesiyle 6545 sayılı yasa ile değişik 5320 yasanın geçici 7/2 maddesi gereğince Ceza Muhakemesi Kanunu'nun 231. maddesindeki koşullar aranmaksızın hükmün açıklanmasının geri bırakılmasına karar verildiği, bu durum karşısında sanık hakkında verilen hükmün açıklanması koşullarının da 5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesine tabi olmadığı, 5237 sayılı Türk Ceza Kanunu'nun 191/4. maddesinde yer alan düzenlemede belirtilen ‘Tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması veya Uyuşturucu veya uyarıcı madde kullanması’ hallerinde verilen mahkumiyet hükmü nedeniyle hükmün açıklanmasına karar verilebileceği gözetilmeden sanık hakkında Fethiye 3. Asliye Ceza Mahkemesi’nin 06.06.2017 tarihli, 2016/307 esas ve 2017/249 sayılı kararı ile Hükümlü veya tutuklunun kaçması suçundan verilen mahkumiyet hükmünü ihbar kabul ederek Niğde 4. Asliye Ceza Mahkemesi’nin 21.10.2015 tarihli, 2015/347 esas ve 2015/517 sayılı kararı ile hükmün açıklanmasına karar verilmesi,
+Kanuna aykırı olup Cumhuriyet savcısı ile sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün BOZULMASINA, 04.07.2018 tarihinde oybirliğiyle karar verildi.
