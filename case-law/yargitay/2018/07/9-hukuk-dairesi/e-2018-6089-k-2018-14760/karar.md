@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2018/6089 E. , 2018/14760 K.
+
+"İçtihat Metni"
+MAHKEMESİ :İŞ MAHKEMESİ
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+Gerekçeli karar başlığında dava tarihinin 08/02/2010 olmasına karşın 19/07/2011 olarak yazılması mahallinde düzeltilebilecek maddi hata niteliğinde olduğundan bozma sebebi yapılmamıştır.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre, tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edenlerden davalıya yükletilmesine, 04/07/2018 gününde oybirliği ile karar verildi.
