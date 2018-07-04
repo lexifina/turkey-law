@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/423 E. , 2018/7516 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince TCK'nın 179/3-2, 62/1, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, 15.12.2009 tarihli karar ile sanığın TCK'nın 179/2-3, 62/1, 53/1 5271 sayılı CMK'nın 231/5. maddeleri uyarınca 1 ay 20 gün hapis cezası ile cezalandırılmasına, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verildiği, anılan kararın 25.12.2009 tarihinde kesinleştiği, sanığın denetim süresi içerisinde 21.06.2011 tarihinde kasten yangın çıkarma suçunu işlediği sabit kabul edilerek, Antalya 4. Asliye Ceza Mahkemesinin 08.05.2013 tarihli ilamı ile mahkumiyetine karar verildiği, hükmün 24.12.2014 tarihinde kesinleştiği ihbar üzerine yeniden ele alınan dosyada, 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasına karar verildiği anlaşılmakla;
+5271 sayılı CMK'nın 231/11. maddesine göre, hakkında hükmün açıklanmasının geri bırakılması kararı verilen sanığın, ancak denetimli serbestlik tedbiri olarak kendisine yüklenen yükümlülükleri yerine getirememesi halinde mahkemece durumu değerlendirilerek, cezanın kısmen infazı, ertelenmesi ya da seçenek yaptırımlara çevrilmesi yönünde karar verilmek suretiyle yeni bir mahkumiyet hükmü kurulabileceği gözetilmeksizin, denetim süresi içerisinde işlediği kasıtlı suç nedeniyle hakkındaki hüküm açıklanan sanığa verilen hapis cezasının paraya çevrilmesine karar verilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 04.07.2018 tarihinde oybirliğiyle karar verildi.
