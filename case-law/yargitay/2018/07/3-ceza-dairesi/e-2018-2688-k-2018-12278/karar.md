@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2018/2688 E. , 2018/12278 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Dairemizin 15.11.2017 tarih ve 2016/14128 Esas - 2017/14805 Karar sayılı tevdii kararı ile, UYAP sisteminden alınan güncellenmiş nüfus kayıt örneğine göre, katılan ...'in usulüne uygun şekilde katılan sıfatını aldığı yargılama sırasında karar verilmeden önce 13.06.2014 tarihinde vefat ettiğinin anlaşılması karşısında, 5271 sayılı CMK'nin 243. maddesi uyarınca katılmanın hükümsüz kaldığı gözetilerek, gerekçeli kararın CMK'nin 34/2, 35/2. maddeleri uyarınca yasa yolu, süresi ve şekli belirtilerek katılan ...'in mirasçılarına tebliğ edilmesi için dosyanın iade edildiği ancak; yapılan incelemede katılanın mirasçılarından oğlu ...'e gerekçeli kararın tebliğ edilmediği anlaşılmakla, tebliğ evrakına "Katılan ...'in vefatı nedeni ile 5271 sayılı CMK'nin 243. maddesi uyarınca katılmanın hükümsüz kaldığı, hükmün tebliğinden itibaren 1412 sayılı CMUK'un 310. maddesinde öngörülen bir haftalık yasal süre içerisinde, sanıklar hakkında kurulan hükümlerin katılan sıfatıyla aleyhe temyiz edilmesinin mümkün olduğu" hususlarının şerh düşülmesi suretiyle gerekçeli kararın katılanın mirasçılarından oğlu ...'e usulüne uygun şekilde tebliğ edilmesi, hükümlerin temyiz edilmesi halinde temyiz dilekçesi ve buna ilişkin düzenlenecek ek tebliğname ile birlikte, temyiz edilmemesi halinde ise diğer temyiz istemleri yönünden incelenmek üzere yeniden Dairemize gönderilmesi için, dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.07.2018 gününde oybirliğiyle karar verildi.
