@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2018/2967 E. , 2018/8461 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+UYAP sistemindeki sanığın tutukluluk bilgilerine ilişkin kayıtlar ve dosya içerisindeki ilam dosyasındaki bilgilerle, Bafra T Tipi Kapalı Ceza İnfaz Kurumu'nun 13/06/2011 tarih ve 2011/6735 sayılı cevabi yazısında sanığın cezaevine giriş tarihine ilişkin bilgilerin çelişmesi ve sanık ...'ın temyiz isteminin süresinde yapılıp yapılmadığının belirlenebilmesi için sanığa gerekçeli hükmün tebliğ edildiği tarih olan 22/04/2011 tarihinde cezaevinde bulunup bulunmadığının kesin olarak belirlenebilmesi bakımından; Dairemizin 24/01/2018 gün ve 2016/18675 Esas, 2018/194 Karar sayılı kararıyla, Bafra T Tipi Kapalı Ceza İnfaz Kurumu'ndan sanığın cezaevine giriş ve çıkış tarihleri ile ilam bilgilerinin sorulması istendiği halde, mahallince ilgili infaz kurumu ile yazışma yapılmadan ve belirtilen eksiklik giderilmeden dosyanın gönderildiği anlaşıldığından; Dairemizin 24/01/2018 gün ve 2016/18675 Esas, 2018/194 Karar sayılı kararında ayrıntılı olarak izah edildiği üzere, Dairemizin iade kararları da eklenerek Bafra T Tipi Kapalı Ceza İnfaz Kurumu'ndan sanığın cezaevine giriş ve çıkış tarihleri ile ilam bilgileri sorularak, gerekçeli kararın tebliğ edildiği 22/04/2011 tarihinde sanığın cezaevinde olup olmadığının kesin olarak tespitine çalışması ve ilgili infaz kurumunun cevabi yazısı da dosyaya eklenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 04/07/2018 gününde oybirliğiyle karar verildi.
