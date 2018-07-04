@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2016/9965 E. , 2018/7498 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62, 50/4, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, mahalli cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli kararın, sanığın yakalama ile alınan savunmasındaki ev adres olan ... Bulvarı, .... Apartmanı, 292/B Yenişehir Mersin’ adresine tebligat üzerine sanığın taşınması nedeniyle iade edildiği, bunun üzerine hem sanığın yakalama sonucu alınan savunmasında belirtmiş olduğu iş adresine olan ‘... mahallesi, ... Sokak...Apartmanı No:4 iç Kapı Mezitli/Mersin’ hemde sanığın son mernis adresi olan ... Mahallesi, ... Sokak, No:108 Erdemli/Mersin’ adresine yapılan tebligat sonucu her iki tebliğinde sanığın tanınmaması üzerine iade edildiği, bunun üzerine gerekçeli kararın son mernis adresi olan’ .. Mahallesi,..Sokak, No:108 Erdemli/Mersin’ adresine 7201 sayılı Tebligat Kanunu'nun 21/2. maddesi gereğince tebligat yapılması gerekirken sanığın yakalama sonrası belirttiği iş adresi olan .... mahallesi, ..Sokak, Deniz Apartmanı No:4 iç Kapı Mezitli/Mersin’e 7201 sayılı Tebligat Kanun’un 35. maddesine göre tebliği usulsüz olduğundan, gerekçeli kararın 7201 sayılı Tebligat Kanunu hükümlerine göre katılana usulüne uygun olarak tebliğ edilip, verilmesi halinde gerekçeli temyiz dilekçesinin ve bu konudaki ek tebliğnamenin eklenerek iadesinin temini için mahalline gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04/07/2018 tarihinde oybirliğiyle karar verildi.
