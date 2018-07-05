@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2017/29822 E. , 2018/14015 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili dava konusuz kaldığundan karar verilmesine yer olmadığına dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 18/04/2017 gün ve 2016/17938 Esas - 2017/11010 Karar sayılı ilama karşı davacılar vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+- K A R A R -
+Dava kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin olup, konusuz kalan dava hakkında karar verilmesine yerolmadığına dair verilen karar taraf vekillerinin temyizi üzerinde Dairemizce onanmış, bu karara karşı davacılar vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre, davacılar vekilinin aşağıdaki bent kapsamı dışında kalan sair karar düzeltme istekleri HUMK'nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+Hükmün davanın idari yargıda görülmesi gerektiğinden dava dilekcesinin görev yönünden reddi yerine, karar verilmesine yer olmadığına karar verildiğinden bahisle düzeltilerek onanması gerekirken, yazılı şekilde onandığı bu defa yapılan incelemede anlaşıldığından,
+Davacılar vekilinin karar düzeltme isteminin kabulüne, Dairemizin 18.04.2017 gün ve 2016/17938 Esas, 2017/11010 Karar sayılı onama ilamının kaldırılmasına karar verildikten sonra, işin esasının incelenmesinde;
+Dava kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, konusuz kalan davada karar verilmesine yer olmadığına karar verilmiş, hüküm, taraf vekillerince temyiz edilmiştir.
+Mahkemece, ... 3. Asliye Hukuk Mahkemesinin 2015/280 esasında idarece tespit ve tescil davacı açıldığından bahisle yazılı şekilde hüküm kurulmuş ise de; bahsedilen dosyanın 2942 sayılı Yasanın 17. maddesine dayanılarak açılan ve dava konusu taşınmazın tapusunun iptali ile idare adına tesciline ilişkin olup, iş bu davanın açılmasına engel teşkil etmese de, dava dosya içindeki bilgi ve belgelere göre dava konusu taşınmaza davalı idarece fiilen el atılmadığı anlaşılmıştır.
+11.06.2013 tarihinde yürürlüğe giren 6487 sayılı yasanın 21. maddesi ile Kamulaştırma Kanununun geçici 6. maddesinde yapılan değişiklik ile; “Uygulama imar planlarında umumi hizmetlere ve resmî kurumlara ayrılmak suretiyle veya ilgili kanunların uygulamasıyla tasarrufu kısıtlanan taşınmazlar hakkında, 3/5/1985 tarihli ve 3194 sayılı İmar Kanununda öngörülen idari başvuru ve işlemler tamamlandıktan sonra idari yargıda dava açılabilir. Bu madde hükümleri karara bağlanmamış veya kararı kesinleşmemiş tüm davalara uygulanır.” hükmü getirilmiştir.
+Öte yandan Anayasa Mahkemesi’nin 25.09.2013 gün 2013/93 Esas, 2013/101 Karar sayılı ilamında da; “Kamulaştırmasız el atmadan söz edilebilmesi için taşınmaz zilyetliğinin idareye geçmesi ve taşınmazın fiilen kamu hizmetine tahsis edilmiş olması gerektiği; imar kısıtlamalarında taşınmazın zilyetliğinin malikte kalmaya devam etmekte olup, yalnızca malikin tasarruf yetkisinin, ilgili mevzuattan kaynaklanan bazı kısıtlamalara maruz kaldığı, bu nedenle imar kısıtlamalarından kaynaklanan tazminat davalarının idari yargıda açılabileceği” kabul edilmiştir.
+Yukarıda açıklanan nedenlerle, davanın idari yargıda görülmesi gerektiğinden dava dilekcesinin görev yönünden reddi yerine, yazılı şekilde şekilde karar verilmesine yer olmadığına karar verilmesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının 1. bendinin çıkartılmasına, yerine (Davanın yargı yolu nedeniyle reddine) cümlesinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, davacıdan peşin alınan temyiz harcı ile karar düzeltme harcının istenildiğinde iadesine, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve tarafların temyize başvurma harçlarıının Hazineye irad kaydedilmesine, 05/07/2018 gününde oybirliğiyle karar verildi.
