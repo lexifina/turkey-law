@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/171",
+  "karar_no": "2018/779",
+  "decision_date": "2018-07-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=414107400",
+  "source_id": "414107400",
+  "source_sha256": "31431fb51cd5d4221a34deaba22c333dce56f485dea4a5062247302d41ccdedd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:414107400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
