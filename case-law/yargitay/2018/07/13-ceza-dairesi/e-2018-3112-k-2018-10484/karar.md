@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2018/3112 E. , 2018/10484 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıkların mala zarar verme suçundan kurulan hükümlere yönelik temyiz istemlerinin İzmir Bölge Adliye Mahkemesi'nin 23.01.2018 tarih, 2017/1411 esas ve 2017/1797 karar sayılı kararı ile reddine karar verildiği ve anılan kararın sanıklara tebliğine rağmen mala zarar verme suçu yönünden temyiz taleplerinin reddine yönelik ek kararı temyiz etmediklerinin anlaşılması karşısında; sanıkların temyiz istemlerinin hırsızlık suçundan haklarında kurulan hükümlere yönelik olduğu belirlenip ilk derece mahkemesi olan Edremit 4. Asliye Ceza Mahkemesi'nin 07.04.2017 tarih, 2017/21 esas ve 2017/122 karar sayılı kararı ile sanıkların hırsızlık suçundan beraatlerine karar verilip o yer Cumhuriyet Savcısının aleyhe istinaf başvurusu üzerine İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesi'nin 13/12/2017 tarih, 2017/1411-1797 sayılı kararı ile ilk derece mahkemesinin kararının kaldırılarak sanıkların 5237 sayılı TCK'nın 142/2-h, 143/1, 35, 62. maddelerinden 2 yıl 1 ay hapis cezası ile cezalandırılmalarına yönelik kararı 5271 sayılı CMK’nın 286. maddesinin ikinci fıkrasında dokuz bent olarak düzenlenen istisnalar kapsamına girmediğinden sanıklar hakkında hırsızlık suçundan kurulan hükümlerin temyizi kâbil olduğu belirlenerek yapılan incelemede;
+5271 sayılı CMK'nın 294. maddesinde düzenlenen, ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.'' şeklindeki düzenlemede gözetilerek sanıkların temyiz dilekçelerinde herhangi bir sebep göstermediklerinin anlaşılması karşısında; sanıklar ..., ... ve ...'ın temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE, 05/07/2018 tarihinde oybirliği ile karar verildi.
