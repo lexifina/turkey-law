@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2017/3778 E. , 2018/5298 K.
+
+"İçtihat Metni"MAHKEMESİ : Bölge Adliye Mahkemesi 26. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : 9. Asliye Hukuk Mahkemesi
+
+Davacı ... (Küçük ve Orta Ölçekli İşletmeleri Geliştirme ve Destekleme İdaresi Başkanlığı) vekili Avukat tarafından, davalı ... 2. Organize Sanayi Bölge Müdürlüğü aleyhine 03/06/2015 gününde verilen dilekçe ile 3624 sayılı Kanun'dan kaynaklanan alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 17/11/2016 günlü karara karşı davalı tarafın istinaf başvurusu üzerine yapılan incelemede; istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-B.1 maddesi gereğince esastan reddine dair verilen 06/04/2017 günlü ... Bölge Adliye Mahkemesi 26. Hukuk Dairesi kararının Yargıtay’ca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 05/07/2018 gününde kesin olarak oybirliğiyle karar verildi.
