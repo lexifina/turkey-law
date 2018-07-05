@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/4202 E. , 2018/6427 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Uyuşmazlığın, davacı Bakanlık ile davalı işyeri arasındaki "Temizlik Hizmeti Alım" sözleşmesine aykırılıktan kaynaklandığı belirgin olup, bu yönde, davada 5510 sayılı Kanunun uygulama yeri bulunmadığı gibi, uyuşmazlığın 5510 sayılı Kanunun uygulanmasından kaynaklandığını ortaya koyacak yasada başka bir hüküm de mevcut değildir. Aksine, sözleşme hükümlerine aykırılıktan doğan bu davanın yasal dayanağı Borçlar Kanununun maddeleri olduğu, davanın genel görevli asliye hukuk mahkemesinde görülmesi ve Yargıtay Hukuk ve Ceza Daireleri İş Bölümü Onüçüncü Hukuk Dairesi Başlılıklı 1. maddesinde “....diğer dairelerin görevine girmeyen sözleşmeler ile özel kanunlara göre yapılıp diğer dairelerin görevine girmeyen sözleşmelerden kaynaklanan davalar....” belirtildiğinden, konunun sözleşme hukukunu ilgilendirdiğinden, dosyanın 13. Hukuk Dairesinin görev dahilinde bulunduğu anlaşılmakta olup, dosyanın Yargıtay 13. Hukuk Dairesine GÖNDERİLMESİNE, 05/07/2018 gününde oybirliğiyle karar verildi.
