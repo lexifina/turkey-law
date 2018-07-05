@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2015/10884 E. , 2018/6810 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 19.06.2018 Salı günü davalı vekili Av. ... geldi. Davacı tarafından gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı vekili dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıya zorunlu mali sorumluluk sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada müvekkilinin yaralandığını ve malul kaldığını açıklayıp maddi tazminat talebinde bulunmuştur.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kısmen kabulü ile 225.000,00 TL iş göremezlik tazminatı ile 6.814,80 TL bakıcı giderinin tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarara dayalı tazminat istemine ilişkindir.
+Davalı vekili, meydana gelen kaza nedeniyle ... tarafından davacıya yapılan ödemenin hesaplanan tazminattan indirilmesi gerektiğini ileri sürmüş, Sosyal Güvenlik Kurumunca verilen yazı cevabında davacıya 9.218,50 TL geçici iş göremezlik ödemesi yapıldığı bildirilmiş, mahkemece, ...'nca ödenen gelir hesaplanan tazminattan indirilmeksizin talebin kabulüne karar verilmiştir.
+Mükerrer ödeme ve haksız zenginleşmeyi önlemek için ... tarafından davacıya yapılan geçici iş göremezlik ödemesinin hesaplanan geçici iş göremezlik tazminatından indirilmesi gerekmekte olup kararın bu nedenle bozulmasına karar vermek gerekmiştir.
+3-Davalı vekili tarafından davacının emniyet kemeri takmadığı bu nedenle müterafik kusuru olduğu iddiasında bulunmuştur. Mahkemece davacının emniyet kemerlerinin takılı olup olmadığı, takılı değil ise bu durumun davacının yaralanmasında etkili olup olmadığı araştırılarak, davacının müterafik kusurunun tespiti halinde BK.nun 44.maddesi uyarınca tazminattan uygun bir indirim yapılması hususunun tartışılmaması doğru görülmemiştir.
+Kabule göre de; davacının kazaya karışan araç içinde hatır için taşındığı sabittir. Somut uyuşmazlıkta mahkemece Yargıtayca da benimsenen oranlara göre az olacak şekilde %10 oranında indirim uygulanmıştır. Mahkemece Yargıtay İçtihatlarına uygun olarak %20 oranda indirim yapılmak suretiyle hüküm kurulması gerekirken yazılı şekilde hüküm tesisi de doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) ve (3) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 1.630,00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalıya verilmesine, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 5.7.2018 tarihinde oybirliğiyle karar verildi.
