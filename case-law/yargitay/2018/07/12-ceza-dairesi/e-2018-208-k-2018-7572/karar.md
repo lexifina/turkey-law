@@ -1,0 +1,17 @@
+12. Ceza Dairesi 2018/208 E. , 2018/7572 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar tarihi : 02/06/2015
+Suç : Taksirle Yaralama, Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 89/1, 22/3, 62, 53/1-3, 53/6, 179/3-2, 62, 53/1-3, 58/1-6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama ve trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hükümler, sanık ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının. 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+1-Taksirle yaralama suçundan verilen mahkumiyet kararının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Taksirli suçlarda, TCK'nın 53/1. maddesinde düzenlenen hak yoksunluklarının uygulanamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasındaki TCK'nın 53/1-3. maddesinin uygulanmasına ilişkin bölümün çıkarılması suretiyle sair yönleri usul ve Kanuna uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+2-Trafik güvenliğini tehlikeye sokma suçu yönünden verilen mahkumiyet hükmünün incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Sanığın 294 promil alkollü olarak sevk ve idare ettiği araçla yaralamalı trafik kazasına neden olması eyleminde, trafik güvenliğini tehlikeye sokma ve taksirle yaralama suçlarının oluştuğu; ancak, TCK'nın "Trafik güvenliğini tehlikeye sokma" başlıklı 179. maddesinin 3. fıkrasında alkol veya uyuşturucu madde etkisiyle emniyetli bir şekilde araç sevk ve idare edemeyecek olan kişinin araç kullanma hâlinin suç olarak düzenlendiği, anılan maddede belirtilen suçun tehlike suçu olduğu, somut olayda ise şikayeti devam etmekte olan katılanın basit tıbbi müdahale ile giderilemeyecek şekilde yaralanmış olması nedeniyle zarar suçunun oluştuğu, tehlike suçunun meydana gelen netice ile zarar suçuna dönüşmüş olması karşısında, sanığın taksirle yaralama suçundan cezalandırılması, trafik güvenliğini tehlikeye sokma suçundan ise hüküm kurulmasına yer olmadığına karar verilmesi gerekirken, sanık hakkında taksirle yaralama ve trafik güvenliğini tehlikeye sokma suçlarından ayrı ayrı mahkumiyet hükmü kurulması,
+Kanuna aykırı olup, sanığın ve mahalli Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 05/07/2018 tarihinde oybirliğiyle karar verildi.
