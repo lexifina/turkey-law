@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/903",
+  "karar_no": "2018/763",
+  "decision_date": "2018-07-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=418554100",
+  "source_id": "418554100",
+  "source_sha256": "bb8fd2f84577ec8e63b8d28a4e4af0e857d83639dde9e423b6d3bbd182f98a91",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:418554100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
