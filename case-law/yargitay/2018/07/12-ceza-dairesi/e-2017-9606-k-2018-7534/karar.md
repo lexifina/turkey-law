@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/9606 E. , 2018/7534 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK nın 179/2,62,50/1-a,52. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafi tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Olay gecesi katılanın sevk ve idaresindeki otomobille bölünmüş caddede seyirle ışıklı dönel kavşağa girdiği sırada aracının önü ile, kavşağa solundan giren sanık idaresindeki kamyonetin sağ yanının çarpışması şeklinde meydana gelen olayda, her iki araç sürücüsü de kavşağa yeşil ışıkta giriş yaptığını beyan etmekte ve sanığın kardeşi ile aracında bulunan arkadaşı olan tanık, sanığın savunmasını desteklemekte ise de, tarafları tanımayan ve olay yerinden geçmekte olan araç sürücüsü ... ile aracındaki yolcu ...'in aşamalardaki tutarlı beyanlarında, sanığın kırmızı ışık ihlali yapması sebebiyle trafik kazasının meydana geldiğini belirtmeleri karşısında, sanığın kırmızı ışık ihlali yapmak suretiyle sebebiyet verdiği olayda trafik güvenliğini tehlikeye sokma suçunun unsurları itibariyle oluştuğu anlaşıldığından; yine meydana gelen maddi hasarlı kazada, katılanın suçtan doğrudan zarar görmesi ve katılma talebi uyarınca davaya katılan sıfatıyla kabulüne karar verilmiş olması gözetilerek, mahkumiyet hükmünü temyize hak ve yetkisinin olduğu anlaşıldığından, tebliğnamedeki bozma öneren görüşlere iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin eksik incelemeye ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA; 05.07.2018 tarihinde oybirliğiyle karar verildi.
