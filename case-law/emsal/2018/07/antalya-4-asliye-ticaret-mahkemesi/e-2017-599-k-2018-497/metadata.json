@@ -1,0 +1,14 @@
+{
+  "court": "Antalya 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Antalya 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/599",
+  "karar_no": "2018/497",
+  "decision_date": "2018-07-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=683369900",
+  "source_id": "683369900",
+  "source_sha256": "d3a083337971a8dfdb0c87aba2fad834d050697f2a3a4a9546692c53c7348596",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:683369900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
