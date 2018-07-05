@@ -1,0 +1,23 @@
+19. Ceza Dairesi 2017/5698 E. , 2018/8185 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1219 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Beraat, Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+1- O Yer Cumhuriyet savcısının sanık ... hakkında verilen beraat kararına yönelik temyiz talebinin incelenmesinde;
+O Yer Cumhuriyet savcısının 06.01.2015 tarihli kararı, CMUK'nın 310/1. maddesinde öngörülen bir aylık süreden sonra 13.02.2015 tarihinde temyiz etmesi nedeniyle temyiz isteminin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+2- Sanıklar hakkında kurulan mahkumiyet hükümlerine yönelik yapılan incelemede ise;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+a- Sanık ... yönünden;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçun sanık tarafından işlendiğinin kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun’da öngörülen suç tipine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, bu aykırılık yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca, hükümden TCK’nın 53. maddesinin uygulanmasına ilişkin bölümün çıkartılıp, yerine ''24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı iptal kararı da gözetilerek, kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak, TCK’nın 53. maddesinin uygulanmasına," ibaresi yazılmak suretiyle, başkaca yönleri kanuna uygun bulunan hükmün, tebliğnameye uygun olarak, DÜZELTİLEREK ONANMASINA,
+b- Sanık ... yönünden;
+Diş hekimi olan sanık ... hakkında; diğer sanık ...’ın eylemine yardım ettiği gerekçesiyle mahkumiyet kararı verilmiş ise de; 1219 sayılı Kanun'un 46. maddesinde ''diş tabipleri ve dişçilerin muayenehanelerinde çalışan ve dişçilik etmek salahiyeti olmayan eşhasın hastalara tedavi tatbik etmesi ve sair suretlerle müdahale yapması memnudur. Muayenehanelerinde bu gibi salahiyetsiz kimselerin dişçilik sanatını icra etmesine müsaade eyliyen diş tabipleri ve dişçiler hakkında "44" üncü madde ahkamı tatbik edilir.” Aynı Kanun'un 44. maddesine göre de; ''29'uncu maddede hududu gösterilen icrayı sanat salahiyetini tecavüz eden veya 33, 35, 36, 37, 39 ve 40'ıncı maddeler ahkamına riayet etmeyen diş tabipleri veya dişçilere yüz Türk Lirasından bin Türk Lirasına kadar idarî para cezası verilir.'' şeklindeki düzenlemeler karşısında; diş tabibi olan sanık ...’nın eyleminin idari para cezasını gerektirdiği dikkate alınarak, uygulanması gereken 1219 sayılı Kanunun 44. maddesindeki düzenlenen eylem için öngörülen zaman aşımı süresinin gerçekleşip gerçekleşmediği de dikkate alınarak, buna göre uygulama yapılması gerekirken, 1219 sayılı Kanunun 41. maddesinde yazılı bulunan suçun unsurlarının oluşmadığı gözetilmeden yazı madde ile uygulama yapılması,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 05.07.2018 tarihinde oybirliğiyle karar verildi.
