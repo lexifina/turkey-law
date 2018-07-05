@@ -1,0 +1,6 @@
+20. Ceza Dairesi 2018/707 E. , 2018/3161 K.
+
+"İçtihat Metni"Bölge Adliye Mahkemesi'nce verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler dikkate alınarak, CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanık müdafinin suçun sanık tarafından işlendiğinin sabit olmadığını, buna karşın mahkemece delillerin takdirinde sanık aleyhine yanılgıya düşülerek mahkumiyet hükmü kurulduğunu, sanığın isnad edilen suçu işlediğine dair her türlü şüpheden uzak, somut bir delil bulunmamasına rağmen mahkumiyetine dair verilen kararın şüpheden sanık yararlanır ilkesine aykırı olduğunu belirtmesi karşısında temyiz isteminin CMK 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede, sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme ilişkin istinaf isteğinin esastan reddine dair İstanbul Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin kararı hukuka uygun bulunduğundan, sanık müdafinin yerinde görülmeyen temyiz isteğinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE,
+05.07.2018 tarihinde oybirliğiyle karar verildi.
