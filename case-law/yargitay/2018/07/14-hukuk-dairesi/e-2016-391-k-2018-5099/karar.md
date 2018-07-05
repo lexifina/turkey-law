@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2016/391 E. , 2018/5099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 25.02.2014 gününde verilen dilekçe ile satış vaadi sözleşmesinden kaynaklı ... iptali ve tescil veya tazminat talebi üzerine yapılan duruşma sonunda; ... iptali ve tescil isteminin reddine, tazminat isteminin kabulüne dair verilen 15.07.2015 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+
+1-492 sayılı Harçlar Kanunu’na bağlı (I) sayılı tarifenin yargı harçları başlığını taşıyan kısmında, konusu belli bir değerle ilgili bulunan davalarda esas hakkında karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden tarifede gösterilen oranda nispi karar ve ilam harcı alınacağı hükme bağlanmış ve aynı kanunun 16. maddesinde de temyize konu kararla ilgili davanın nispi harca tabi olacağı öngörülmüştür. HUMK’nın 434. maddesinde temyiz dilekçesi verilirken gerekli harcın tamamının ödenmesi gerektiği; 10.05.1965 tarih 1/1 sayılı Yargıtay İçtihadı Birleştirme Kararıyla da peşin ödenmesi gerekli temyiz harcının hüküm altına alınan karar ve ilam harcının dörtte bir olacağı kabul edilmiştir. Ayrıca, HUMK’nın 434/III. maddesinde (6100 sayılı HMK’nın 368 ve 344.maddeleri), dörtte bir oranındaki harcın ödenmemesi halinde yapılacak işlemin usul ve esasları gösterilmiştir.
+Mahkemece hükmedilen 9.547,50 TL karar ve ilam harcının dörtte bir tutarında nisbi harç yatırılması gerekirken, Davalı vekilince maktu harç yatırıldığı anlaşıldığından eksik temyiz harcı davalı vekiline tamamlattırılmalı,
+2- Davalı murisi Hikmet Dugles'a ait mirasçılık belgesine dosya içerisinde rastlanılamamıştır. İlgililerden temin edilmeli,
+3-Dava konusu 341 ada 13 parsel sayılı taşınmazın ilk tesisinden itibaren tedavüllü ... kaydı (geldi-gitti kayıtları denetlenebilir şekilde kütük sayfası) ... müdürlüğünden getirtilmeli,
+4-Dava konusu satış vaadinde bahsi geçen 26.07.2010 tarihli miras taksim sözleşmesi ile davacı tarafça dosyaya sunulan 19.07.2010 tarihli miras taksim sözleşmesinin eksiksiz olarak asılları davalıdan temin edilerek dosyaya eklenmeli, belirtilen eksiklikler giderildikten Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 05.07.2018 tarihinde oybirliğiyle karar verildi.
