@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2017/4983 E. , 2018/7923 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya aykırılık
+HÜKÜM : Sanık ... için beraat; diğer sanıklar için hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I- Katılan Gümrük İdaresi vekilinin sanık ... hakkında verilen hükme yönelik temyiz incelemesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan Gümrük İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II- Sanıklar ... ve .... temyizine göre yapılan incelemede;
+1- 24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Sanık hakkında takdiri indirim uygulama maddesinin ilgili fıkrasının gösterilmemesi suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+3- Sanık ... hakkında daha ağır ceza içeren ve daha sonraki bir tarihte kesinleşen Bursa 5. Sulh Ceza Mahkemesi'nin 2013/1193 E. 2014/494 K. sayılı ilamı yerine yazılı ilamın tekerrüre esas alınması, sanık hakkında hem adli para cezası hem de hapis cezası verildiği ve adli para cezaları için TCK.nun 58. maddeye göre tekerrür hükümleri uygulanamayacağı halde tekerrür hükümleri uygulanmasına karar verilirken hiçbir ayrım yapmaksızın sanığın cezasının TCK.nun 58/6. maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi, ayrıca mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına ilişkin uygulama maddesi olan TCK.nun 58/7. maddesinin gösterilmemesi suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+Yasaya aykırı, sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi uyarınca;
+1- Hükümden TCK.nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK.nun 53/1-2-3. madde ve fıkralarının tatbikine,” ifadesinin eklenmesi,
+2- Hükmün 2. fıkrasından "62. maddesi" ibaresi çıkarılarak yerine "62/1. maddesi" ifadesinin eklenmesi,
+3- Hükmün 3. bendinin 6. fıkrası çıkarılarak yerine ''Sanığın sabıkasına esas daha önce Bursa 5. Sulh Ceza Mahkemesi'nin 2013/1193 E. 2014/494 Karar sayılı ilamı ile suçundan verilen 10 ay hapis cezasına ilişkin hükmü 18/06/2014 tarihinde kesinleştiği, bu ilamın tekerrüre esas olduğu değerlendirilmekle TCK.nun 58/6. maddesi uyarınca sanığın hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve ayrıca TCK.nun 58/7. maddesi gereğince mükerrirlere özgü infaz rejiminin ve hapis cezasının infazından sonra denetimli serbestlik tedbirinin uygulanmasına'' ibaresinin eklenmesi ve diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 05.07.2018 tarihinde oybirliğiyle karar verildi.
