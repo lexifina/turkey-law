@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2018/2681 E. , 2018/5313 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve .... aleyhine 21/01/2014 gününde verilen dilekçe ile yardım sandığı tüzüğüne göre eksik ödemenin tazmini istenmesi üzerine mahkemece yapılan yargılama sonunda; davalı .... aleyhine açılan davanın husumet nedeniyle usulden reddine, davalı ... aleyhine açılan davanın kabulüne dair verilen 22/12/2016 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalılar vekili tarafından ... tarafından süresi içinde istenilmekle davalıların temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Davacı ... vekili, diğer tarafın temyizine cevap verirken hem onun temyiz itirazlarının reddine karar verilmesini istemiş, hem de kendisi yönünden kararın bozulmasını talep etmiştir. Ancak bu dilekçe havale edildikten sonra temyiz peşin harcı alınmamıştır.
+Hukuk Usulü Muhakemeleri Kanunu’nun değişik 434. maddesinin üçüncü fıkrası hükmüne göre temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması aksi halde temyizden vazgeçilmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde mahkeme kararının temyiz edilmemiş sayılmasına karar verilir.
+25/01/1985 gün, 1984/5 esas ve 1985/1 karar sayılı Yargıtay İçtihadı Birleştirme Kararına göre de; harca tabi olmasına rağmen mahkeme kalemince harç hesap edilip ilgilisinden istenilmeden ve dolayısıyla harç alınmadan temyiz defterine kaydedilen temyiz dilekçeleri hakkında da sözü edilen fıkrada öngörülen eksik harç ödenmesi halinde yapılacak işlemle ilgili kuralın kıyasen uygulanması ve bu durumda dilekçenin temyiz defterine kaydedildiği tarihte temyizin yapılmış sayılması gerekir.
+SONUÇ: Dosyanın gösterilen nedenle ve yukarıda bildirilen şekilde işlem yapılmak üzere mahalline GERİ ÇEVRİLMESİNE 05/07/2018 gününde oybirliğiyle karar verildi.
