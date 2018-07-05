@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2017/17954 E. , 2018/12367 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanık ...'ın adli sicil kaydında tekerrüre esas sabıkasının bulunduğu, bu nedenle cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+1) 5271 sayılı CMK'nin 150/3. maddesi gereğince alt sınırı 5 yıldan fazla hapis cezasını gerektiren suçlardan dolayı yapılan soruşturma ve kovuşturmada, sanığın müdafiinin bulunmaması halinde, istemi olmasa dahi müdafii görevlendirilmesi gerektiği, sanığın üzerine atılı 5237 sayılı TCK'nin 86/1, 86/3-e, 87/2-b-son maddelerindeki suçun da bu kapsamda olması nedeniyle sanıklar ...ve...'a zorunlu müdafii görevlendirilerek müdafii huzurunda savunmalarının tespit edilmesi gerektiği gözetilmeden, yargılama yapılarak hüküm kurulması suretiyle savunma haklarının kısıtlanması,
+2)... Devlet Hastanesi tarafından 11.03.2013 tarihinde düzenlenen rapor içeriğine göre; müştekinin sol baş parmağının total ampute ( kökten ) olduğu göz önünde bulundurulduğunda, mevcut yaralanmasının duyularından veya organlarından birinin işlev zayıflaması yada işlev yitirilmesine neden olup olmadığına dair en yakın Adli Tıp Kurumu Şube Müdürlüğünden rapor alınması gerektiği gözetilmeden eksik araştırma ile hüküm kurulması,
+3)... Üniversitesi Tıp Fakültesi Hastanesi Başhekimliği tarafından 30.04.2013 tarihinde düzenlenen rapor içeriğine göre; müştekinin mevcut yaralanmasının duyularından veya organlarından birinin işlevinin sürekli zayıflamasına neden olduğunun belirtilmesi karşısında, sanıklar hakkında 5237 sayılı TCK'nin 87/2-b-son maddesi gereğince hüküm kurularak fazla ceza tayini,
+4) 5237 sayılı TCK'nin 87/2-b-son maddesi uyarınca hükmolunacak sonuç hapis cezasının 8 yıldan fazla olamayacağı gözetilmeyerek, müştekide ayrıca kemik kırığı olduğu gerekçesiyle kanunda belirtilen ceza sınırının üzerinde 9 yıl hapis cezası tayin edilerek, sanıklar hakkında fazla ceza tayini,
+Kabule göre de;
+5) Sanıklar hakkında 5237 sayılı TCK'nin 86/1 ve 86/3-e maddeleri uyarınca belirlenen 1 yıl 6 ay hapis cezasının, TCK'nin 87/2-b maddesi uyarınca iki kat artırılmasıyla 3 yıl 18 ay hapis cezası olarak belirlenmesinden sonra, aynı maddenin son fıkrası uyarınca 8 yıl hapis cezasına hükmedilmesi yerine, denetime imkan vermeyecek şekilde TCK'nin 87/2-b-son maddesi uyarınca doğrudan 9 yıl hapis cezası verilmesi,
+6) 5237 sayılı TCK'nin 53. maddesi gereğince hak yoksunları uygulanırken, Anayasa Mahkemesinin 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08.10.2015 gün ve 2014/140 Esas - 2015/85 Kararının gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ile sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerle 1412 sayılı CMUK'un 326/son maddesi uyarınca kazanılmış hakkın saklı tutulması kaydıyla 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 05.07.2018 gününde oybirliğiyle karar verildi.
