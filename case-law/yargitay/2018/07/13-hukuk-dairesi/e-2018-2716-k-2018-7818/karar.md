@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2018/2716 E. , 2018/7818 K.
+
+"İçtihat Metni". vekili avukat ... ile 1-...Ve Turizm A.Ş. vekilleri avukat ... aralarındaki dava hakkında ... 8. Tüketici Mahkemesinden verilen 18/01/2016 tarih ve 2015/410-2016/95 sayılı hükmün Dairemizin 22/02/2018 tarih ve 2018/695-2018/2332 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalılar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442 maddesi hükmünce 310,00 (üçyüzon) TL para cezasının karar düzeltme isteyene yükletilmesine, 05/07/2018 gününde oybirliğiyle karar verildi.
