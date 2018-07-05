@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2018/1914 E. , 2018/5072 K.
+
+"İçtihat Metni"Hakaret ve hukuki alacağın tahsili amacıyla tehdit ve yaralama suçlarından şüpheli ... hakkında yapılan soruşturma evresi sonunda İzmir Cumhuriyet Başsavcılığınca düzenlenen 24.01.2018 tarihli ve 2018/5697 soruşturma, 2018/4197 esas, 2018/669 sayılı iddianamenin iadesine dair İZMİR 11. Ağır Ceza Mahkemesinin 01.02.2018 tarihli ve 2018/16 sayılı iddianame değerlendirme kararına yapılan itirazın reddine ilişkin İzmir 12. Ağır Ceza Mahkemesinin 07.02.2018 tarihli ve 2018/151 değişik iş sayılı kararına karşı Adalet Bakanlığının 17.05.2018 gün ve 2574-2018/Kyb sayılı kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının 24.05.2018 gün ve KYB/2018/43785 sayılı ihbar yazısı Dairemize gönderilmekle incelendi:
+
+Anılan yazıda;
+
+(Dosya kapsamına göre, merciince iddianame tanzim edilen tüm suçların uzlaştırmaya tâbi olduğundan bahisle iddianamenin iadesine ilişkin karara karşı yapılan itirazın reddine yönelik karar verilmiş ise de, 5271 sayılı Ceza Muhakemesi Kanunu'nun 253/3-2. cümlesinde yer alan "Uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suçla birlikte işlenmiş olması hâlinde de uzlaşma hükümleri uygulanmaz." şeklindeki hüküm gereğince şüphelinin uzlaşmaya tâbi olan hakaret, tehdit ve kasten yaralama suçlarını uzlaşmaya tâbi olmayan hukuki alacağın tahsili amacıyla yağma suçu ile birlikte işlendiğinin iddia edilmesi karşında, uzlaştırma işlemlerinin gerçekleştirilmediği gerekçesiyle iddianamenin iade edilemeyeceği gözetilmeksizin, itirazın bu yönüyle kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK’nun 309. maddesi uyarınca anılan kararın bozulması) Dairemizden istenilmiştir.
+
+TÜ R K M İ L L E T İ A D I N A
+
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı'nın ihbar yazısı ve incelenen dosya içeriğine göre; yerinde görüldüğünden kabulü ile İzmir 11. Ağır Ceza Mahkemesinin 01.02.2018 tarihli ve 2018/16 iddianame değerlendirme nolu kararının 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, yerel Mahkemece kanun yararına bozma kararı doğrultusunda işlem yapılmak üzere dosyanın mahalline gönderilmesine, 05.07.2018 tarihinde oybirliğiyle karar verildi.
