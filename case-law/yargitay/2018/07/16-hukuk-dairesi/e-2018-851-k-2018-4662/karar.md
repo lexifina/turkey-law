@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/851 E. , 2018/4662 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen kararın reddine ve onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay kararı ve davalı ... vekilinin karar düzeltme dilekçesi, davacı ... ve müşterekleri vekiline 18.08.2017 tarihinde tebliğ edilmiş, davacılar vekili tarafından 13.09.2017 tarihinde karar düzeltme talep edilmiş. 3402 sayılı ... Kanunu'nun 29/son maddesi hükmü uyarınca ... Mahkemeleri adli tatile tabi değildir. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi hükmüne göre 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun temyiz ve karar düzeltmeye ilişkin hükümleri yürürlükte olup Hukuk Usulü Muhakemeleri Kanunu'nun 440/1. maddesi gereğince ... Mahkemelerinde karar düzeltme süresi 15 gündür. Davacılar vekili Av. ...'e Yargıtay kararın tebliğ tarihi ile karar düzeltme isteminde bulunma tarihi arasında 15 günlük sürenin geçmiş olduğundan karar düzeltme isteminin süre yönünden REDDİNE,
+Davalı ... vekilinin karar düzeltme istemine gelince; karar düzeltme isteminin incelenmesinde, dosya içeriğine, mahkeme kararında belirtilip, Yargıtay ilamında benimsenen gerektirici sebeplere göre Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442. maddesi uyarınca 314,48 TL para cezası ile aşağıda yazılı bakiye red karar düzeltme harcının düzeltme isteminde bulunan davalı ...'ndan alınmasına, 05.07.2018 gününde oybirliğiyle karar verildi.
