@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/1430 E. , 2018/7535 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Karar Tarihi : 11.06.2015
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2,62,53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Olay günü saat 19.15 sıralarında sanığın sevk ve idaresindeki otomobille cadde üzerinde seyir halinde iken trafiği tehlikeye düşürecek şekilde şerit değiştirmesi ve zik zak yaparak seyretmesi sonucu kendisinden şikayetçi olmayan ... idaresindeki kamyonete çarparak maddi hasarlı trafik kazasına sebebiyet verdiği olay sonrası saat 21.52 de yapılan ölçümde sanığın 0.40 promil alkollü olduğunun tespit edildiği, olay saati ile ölçüm saati arasında geçen süre itibariyle sanığın olay anında yaklaşık 0.80 promil alkollü olduğunun kolluk tutanaklarında belirtildiği, sanığın tespit edilen alkol promil miktarı ve maddi hasarlı trafik kazasına karıştığı göz önüne alındığında, TCK'nın 61/1 ve 3/1. maddesindeki ölçütlere uygun olarak takdir edilen temel ceza miktarında; yine hüküm tarihi itibariyle 5271 sayılı CMK’nın 5728 sayılı yasa ile değişik 231/5. maddesinin yürürlükte olduğu, mahkemece takdir hakkı kullanılmak suretiyle ve gerekçeleri de tartışılarak hükmün açıklanmasının geri bırakılmasına karar verilmemesinde bir isabetsizlik görülmediğinden tebliğnamedeki bozma öneren görüşlere iştirak edilmemiş; 14.09.2014 olan suç tarihinin gerekçeli karar başlığında yanlış yazılması mahallinde düzeltilmesi mümkün görülerek bozma nedeni yapılmamıştır.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hükmün bozulması istemine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA; 05.07.2018 tarihinde oybirliğiyle karar verildi.
