@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/1095 E. , 2018/6873 K.
+
+"İçtihat Metni"Davacılar ..., ... ile davalılar ..., ... Uluslararası Nakliyat Ve Dış Tic. Ltd. Şti., ... Sigorta A.Ş., ... A.Ş aralarındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinden verilen 16.12.2014 gün ve 2010/196 2014/717 sayılı hükmün Dairenin 18.10.2017 gün ve 2015/3472 2017/9248 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı ...Uluslararası Nak ve Dış Tic. Ltd. Şti vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2017 tarihinden itibaren 13.924,00.-TL olarak belirlenmiştir. Mahkeme hükmü anılan tarihten sonra incelenmekle, davalı ... Uluslararası Nak ve Dış Tic. Ltd. Şti vekilinin karar düzeltme dilekçesinin REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davalı ... Uluslararası Nak ve Dış Tic. Ltd. Şti'ne geri verilmesine 5.7.2018 tarihinde oybirliğiyle karar verildi.
