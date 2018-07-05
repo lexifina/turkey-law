@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2016/4030 E. , 2018/6287 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında verilen mahkumiyet hükümlerine yönelik Cumhuriyet savcısının temyiz itirazlarının incelenmesinde;
+Cumhuriyet savcısının, 23.11.2011 tarihinde verilen hükmü 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 310. maddesinde belirlenen bir aylık yasal süresinden sonra 15.02.2012 tarihinde temyiz ettiği anlaşıldığından vaki temyiz isteminin aynı Kanunun 317. maddesi uyarınca REDDİNE,
+2-Sanık hakkında 2004 ve 2005 takvim yılında sahte fatura düzenlemek suçundan verilen mahkumiyet hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “2004 ve 2005 takvim yıllarında sahte fatura düzenlemek” suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre, 5237 sayılı TCK'nın 66/1-e, 67/4 maddelerinde öngörülen dava zamanaşımının, en aleyhe kabulle suçun işlendiği 31.12.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen, bu hususta aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nın 66/1-e, 67/4 ve 5271 sayılı CMK'nın 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE,
+3-Sanık hakkında defter, belge ibraz etmeme suçundan verilen mahkumiyet hükmüne yönelik katılan vekilinin temyiz itirazlarına gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1-Defter ve belgeleri ibraz etmeme suçunun temel cezasının alt sınırının, suç tarihi itibarıyla yürürlükte bulunan 5904 sayılı Yasanın 23. maddesi ile değişik 213 sayılı VUK’nın 359/a-2. maddesi gereğince 18 ay olduğu gözetilmeden, temel cezanın 1 yıl olarak belirlenmesi suretiyle eksik ceza tayini,
+2-Suç tarihi itibariyle adli sicil kaydında engel sabıkası bulunmayan ve mahkemece, bir daha suç işlemeyeceği kanaati ile erteleme hükümleri uygulanan sanık hakkında "kişiliği ve duruşmada gözlenen davranışları itibariyle tekrar suç işlemekten çekineceği yolunda mahkememize olumlu kanaat gelmediğinden" biçimindeki çelişkili gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 05.07.2018 tarihinde oybirliğiyle karar verildi.
