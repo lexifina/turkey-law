@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/19348 E. , 2018/10043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+7201 sayılı Tebligat Kanunu'nun 10/1-2. maddesi "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır" ve aynı Kanun'un 21/2. maddesi" gösterilen adres muhatabın adres kayıt sistemindeki adres olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." hükümlerini içermektedir.
+Somut olayda, sanığın yokluğunda verilen hükmün, beyanının alındığı celse dosyada en son bildirdiği adresi yerine doğrudan MERNİS adreslerine tebliğe çıkarıldığı ve Tebligat Kanunu'nun 21. maddesine göre tebliğ edildiğinin anlaşılması karşısında; sanığın yokluğunda verilen hükmün tebliği için doğrudan mernis adresine çıkarılan ve Tebligat Kanunu'nun 21. maddesine göre tebliğ edilen tebligatın usulsüz olduğu ve sanık ...’nın 22/11/2011 tarih, 2011/151 Esas ve 2011/831 Karar sayılı asıl hükme yönelik olarak verdiği 17/12/2014 tarihli temyiz dilekçesinin süresinde olduğunun kabulü ile yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; sanık ...’nın yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 05.07.2018 tarihinde oybirliğiyle karar verildi.
