@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/922 E. , 2018/6883 K.
+
+"İçtihat Metni"Davacılar ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ile davalılar ..., ... A.Ş, ... Nak. İnş. Tic. Ltd. Şti. aralarındaki dava hakkında ... 1.Asliye Hukuk Mahkemesinden verilen 5.11.2014 gün ve 2008/31 2014/366 sayılı hükmün Dairenin 16.11.2017 gün ve 2015/5118 2017/10618 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... Nak. İnş. Tic. Ltd. Şti vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, Gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davalı Uzunoğulları Nak. İnş. Tic. Ltd. Şti'nden alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 74,80 TL peşin harcın karar düzeltme harcına mahsubuna 5.7.2018 tarihinde oybirliğiyle karar verildi.
