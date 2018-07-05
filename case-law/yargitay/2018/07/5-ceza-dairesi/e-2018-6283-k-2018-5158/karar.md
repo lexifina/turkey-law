@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/6283 E. , 2018/5158 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; ... 8. Ağır Ceza Mahkemesiyle... 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve daha önce... 45. Asliye Ceza Mahkemesiyle ... 19. Asliye Ceza Mahkemesi arasında doğan yetki uyuşmazlığının çözümüne ilişkin Dairemizin 08/09/2016 tarihli, 2016/6898 Esas, 2016/7612 Karar sayılı merci tayini kararının, halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı uyarınca kesin ve uyulmasının zorunlu bulunmasına göre yetki hususu tekrar değerlendirme konusu yapılamayacağından, yerinde görülmeyen... 5. Ağır Ceza Mahkemesinin 28/12/2017 gün ve 2017/142 Esas, 2017/414 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 05/07/2018 tarihinde oybirliğiyle karar verildi.
