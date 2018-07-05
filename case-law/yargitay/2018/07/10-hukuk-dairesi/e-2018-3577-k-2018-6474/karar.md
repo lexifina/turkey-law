@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2018/3577 E. , 2018/6474 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, yapılan yargılamada ilamında belirtilen gerekçelerle, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, taraf vekillerince temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 11.03.2012 tarihinde gerçekleşen iş kazasında sürekli iş göremezlik durumuna giren sigortalıya bağlanan peşin sermaye değerli gelirler ve yapılan tedavi giderinden oluşan Kurum zararının 5510 sayılı Kanun'un 21. maddesi uyarınca davalıdan rücuan tahsili talebine ilişkindir.
+1) Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre, taraf vekillerinin sair temyiz itirazlarının reddi gerekir.
+2) Sigortalının %16 olarak belirlenen iş göremezlik oranına davalı işverenin itiraz ettiği, ancak mahkemece bu itirazın ilgili prosedür çerçevesinde incelenmediği anlaşılmıştır.
+Sürekli iş göremezlik ve malullük halinin belirlenmesinde izlenecek yol; 5510 sayılı Kanun'un “Sağlık Raporlarının Usul ve Esasları”na dair 95. maddesinde (506 sayılı Kanun'un 109. maddesinde) hükme bağlanmıştır. Buna göre, Kurum sağlık tesisleri tarafından raporlara dayanılarak verilen kararlara karşı ilgililerin S.S. Yüksek Sağlık Kurulu'na itiraz hakları mevcuttur. Söz konusu kurulun raporlarının Kurumu bağlayacağı diğer ilgililer yönünden bağlayıcı olmayıp, Adli Tıp Başkanlığı veya Tıp Fakülteleri'nin ilgili ana bilim dalı konseylerinden Sosyal Sigorta Sağlık İşlemleri Tüzüğü çerçevesinde inceleme ve araştırma yapılmasını isteyebilecekleri 28.06.1976 tarih ve 6/4 sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu kararının gereğidir. Öte yandan; Yargıtay Hukuk Genel Kurulu’nun 17.02.2010 gün ve 2010/21-60 Esas, 2010/90 Karar sayılı ilamı ile 06.10.2010 gün ve 2010/10-390 Esas, 2010/448 Karar sayılı ilamların da belirtildiği üzere Adli Tıp Kurumu Başkanlığı’nın ilgili ihtisas kurulu ile üniversitelerin tıp fakülteleri ilgili bilim dalı başkanlıklarınca ya ...S. Yüksek Sağlık Kurulu'nca düzenlenen raporlar arasında çelişkinin mevcut olması halinde, çelişkinin Adlî Tıp Kurumu Başkanlığı Adli Tıp Üst Kurulu tarafından giderilerek, sigortalının sürekli iş göremezlik oranı ve başlangıç tarihi kesin olarak karara bağlanması da zorunludur.
+Bu çerçevede, mahkemece anılan prosedür kapsamında irdeleme yapılmaksızın yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 05.07.2018 gününde oybirliğiyle karar verildi.
