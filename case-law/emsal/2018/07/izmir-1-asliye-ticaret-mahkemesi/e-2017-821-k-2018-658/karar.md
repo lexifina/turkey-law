@@ -1,0 +1,35 @@
+T.C.
+İZMİR
+1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2017/821 Esas
+KARAR NO : 2018/658
+DAVA : İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan)
+DAVA TARİHİ : 17/07/2017
+KARAR TARİHİ : 06/07/2018
+Mahkememizde görülmekte olan İtirazın İptali (Bankacılık İşlemlerinden Kaynaklanan) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; davalı şirketin müvekkili banka şubesi ile kredi borçlusu .... Plas Mob Doğ Teks San ve Tic Ltd Şti ile imzalanan muhtelif tarihli genel kredi sözleşmelerini müşterek borçlu ve müteselsil kefil sıfatı imzaladıklarını, kredi borçlarını ödemeyen borçluların hesabı kat edilerek ihtarname gönderildiğini, İzmir ...ATM'nin ... D.İş sayılı dosyasından ihtiyati haciz kararı alındığını ve İzmir... İcra Müdürlüğünün... sayılı dosyası ile ilamsız takip başlatıldığını, kredinin teminatında da kredili firma lehine verilen 400.000,00 TL ipoteğin paraya çevrilmesi için de tahsilde tekerrür olmamak kaydı ile İzmir...cra Müdürlüğünün ... sayılı dosyası ile ayrıca takip yapıldığını, davalıların borcun 120.500,00 TL'sini kabul ettiklerini, davalıların İzmir... İcra Müdürlüğünün ... E sayılı dosyasına vaki 120.500,00 TL anapara dışındaki itirazlarının iptaline, alacağın % 20'si oranında icra inkar tazminatına hükmedilmesini talep etmiştir.
+Davalı taraflar davaya cevap vermemiş, 13/03/2018 tarihli duruşmadaki beyanlarında icra dosyasındaki itirazlarını tekrarlamışlardır.
+İzmir ...İcra Müdürlüğü'nün... sayılı dosyasındaki takibin davacı tarafça davalılar ..., ... ve dava dışı ... aleyhine kredi sözleşmeleri, ek süreler, ihtarname ve ihtiyati haciz kararına dayalı olarak 153.420,81TL asıl alacak, 23.429,39TL akdi/temerrüt faiz toplamı 1.171,47TL %5 BSMV 0,01TL Bizka kredisi 648,24TL ihtarname masrafı toplamı 178.669,92TL ve 17.880TL gayri nakit alacak nedeniyle ilamsız takip yoluyla yapıldığı, davalıların itiraz dilekçelerinde asıl alacak miktarı kadar borcun bulunmadığı, 120.500,00TL asıl alacak kısmı yönünden borcu kabul ettikleri bunun üzerinde belirtilen miktara itiraz ettiklerini bildirerek, bu nedenle takibe, borca, ödeme emrine, faiz oranına, işlemiş ve işleyecek faize açıkça itiraz ettiklerini bildirdikleri görülmüştür.
+İncelenen İzmir...İcra Müdürlüğünün ... sayılı dosyasındaki icra takibinin davacı tarafça dava dışı... Alü. Plas .. San ve Tic. Ltd. Şti aleyhine 153.420,81TL asıl alacak ve ferileri toplamı 178.669,92TL üzerinden tahsilde tekerrür etmemek koşuluyla ipoteğin paraya çevrilmesi yoluyla yapıldığı belirlenmiştir.
+Mahkememizce alacağın varlığı ve miktarına yönelik olarak yaptırılan bilirkişi incelemesi sonucu dosyaya verilen 29/05/2018 tarihli bilirkişi raporunda davalılar hakkında yapılan takipte asıl alacağın 153.000,00TL faizin 23.429,39TL, %5 BSMV 1.171,47TL, masrafın 648,24TL olarak belirlendiği ayrıca 17.880,00TL gayri nakdi kredi/çek sorumluluk bedelinin talep edilebileceği, kabul edilen 120.500,00TL asıl alacakla ilgili yapılan hesaplamada 16.922,49TL faiz, 846,12TL %5 BSMV toplamının 138.268,61TL olduğu, kabul dışında kalan 32.500,00TL ile ilgili hesaplamada faizin 4.564,15TL, %5 BSMV'nin 228,21TL, toplam miktarın 37.292,36TL olduğu bildirilmiştir.
+Dosyaya gelen İzmir Ticaret Sicil Müdürlüğünün 31/03/2018 tarihli yazı cevabında Dava dışı... Alüminyum Plastik Mobilya İnş. Doğ. Teks. San ve Tic Ltd Şti temsilcilerini...ve ..., hissedarlarının ... ve ... oldukları bildirilmiştir.
+Davalılar 26/06/2018 tarihli duruşmadaki beyanlarında icra dosyasında kabul ettikleri 120.500,00TL dışında kalan itirazlarını tekrarladıklarını, bunun dışında kalan bölümlere itiraz ettiklerini bildirmişlerdir.
+Dosyaya toplanan deliller ve tüm dosya kapsamının değerlendirilmesinde davacı tarafça davalılar aleyhine İzmir ...cra Müdürlüğü'nün ... sayılı dosyasında 120.500,00 TL anapara dışındaki davalıların itirazlarının iptaline yönelik 58.169,92 TL nakdi - 17.880,00 TL gayri nakdi alacak üzerinden açıldığı, davacı ile dava dışı...San ve Tic. Ltd. Şti arasında düzenlenen 03/10/2013 tarihli Genel Kredi Sözleşmesinde davalıların müşterek borçlu ve müteselsil kefil oldukları, takip tarihi itibariyle asıl alacağın davacı banka alacağının 153.000,00 TL asıl alacak, 33.198,62 TL faiz, 1.659,93 TL toplamı 187.858,55 TL olduğu, takipteki talebin 153.000,00 TL asıl alacak 23.429,39 TL faiz, 1.171,47 TL %5 BSMV ve 648,24TL masrafa ilişkin olarak belirtildiği, davalıların takip dosyasındaki itirazlarında 120.500,00 TL asıl alacak kısmı yönünden borcu kabul ederek bunun üzerinde belirtilen miktara, faiz oranına, işlemiş ve işleyecek faize itiraz ettikleri, duruşmadaki beyanlarında da 120.000,00 TL dışında kalan bölümlere de itiraz ettiklerini belirttikleri, bu durumda bilirkişi raporunda belirlenen asıl alacak 153.000,00 TL'den kabul edilen 120.500,00 TL'nin mahsubu ile takip tarihi itibariyle 32.500,00 TL asıl alacak, 23.429,39 TL işlemiş faiz ve 1.171,47 TL toplamı 57.100,86 TL nakdi ve takip tarihi itibariyle çek sorumluluk bedeline ilişkin 17.880,00 TL, gayri nakdi alacağa ilişkin davanın subut bulduğu sonucuna ulaşılarak davanın kısmen kabulüne, talep konusu 648,24 TL ihtarname giderinin icra müdürlüğünce nazara alınmasına ilişkin aşağıdaki karar verilmiştir.
+HÜKÜM: Yukarıda açıklanan nedenlerle:
+1-Davanın kısmen kabulü ile davalıların İzmir... İcra Müdürlüğünün... sayılı dosyasındaki itirazlarının 32.500,00 TL asıl alacak, 23.429,39 TL işlemiş faiz, 1.171,47 TL % 5 BSMV ki toplam 57.100,86 TL nakdi alacak ve 17.880,00 TL gayri nakdi alacak üzerinden iptali ile takibin taraflar yönünden ve İzmir ... İcra Müdürlüğünün ...Sayılı dosyası ile tahsilde tekerrür etmemek koşulu ile devamına,
+2-648,24 TL ihtarname giderinin icra müdürlüğünce takip giderlerinde nazara alınmasına,
+3-Fazlaya ilişkin talebin reddine,
+4-Alacak likit nitelikte olduğundan % 20 icra inkar tazminatı 11.420,17 TL'nin davalılardan müştereken ve müteselsilen tahsili ile davacı tarafa verilmesine,
+5-Alınması gerekli 3.900,55TL harçtan peşin alınan 31,40-TL ile 1.267,34 TL'nin mahsubuyla bakiye 2.601,81-TL'nin davalılardan müştereken ve müteselsilen tahsiliyle Hazineye gelir kaydına,
+6-Davacı tarafça peşin ve tamamlama harcı olarak yatırılan toplam 1.298,74-TL'nin davalılardan müştereken ve müteselsilen tahsiliyle davacı tarafa verilmesine,
+7-Kabul edilen miktar üzerinden Avukatlık Asgari Ücret Tarifesine göre belirlenen 6.631,00-TL vekalet ücretinin davalılardan müştereken ve müteselsilen tahsiliyle davacı tarafa verilmesine,
+8-Davacı tarafça yapılan ilk masraf 36,00-TL, 11 tebligat ve 1 müzekkere gideri toplamı 153,00-TL, 1 bilirkişi ücreti 350,00-TL toplamı 539,00-TL yargılama giderinden kabul ve ret oranına göre 531,42-TL'sinin davalılardan müştereken ve müteselsilen tahsili ile davacı tarafa verilmesine, bakiye giderin davacı üzerinde bırakılmasına,
+9-Davacı tarafça yatırılan gider avansının bakiyesinin karar kesinleştiğinde ve talep halinde davacı tarafa iadesine,
+İlişkin davacı vekilinin yüzüne karşı davalı tarafların yokluğunda verilen karar tebliğden itibaren iki haftalık süre içinde İstinaf yolu açık olmak üzere açıkça okunup usulen anlatıldı.06/07/2018
+
+Katip ...
+E imza
+
+Hakim ...
+eimza
