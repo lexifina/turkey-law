@@ -1,0 +1,19 @@
+19. Ceza Dairesi 2016/11315 E. , 2018/8347 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 7258 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığın eylemiyle ilgili 7258 sayılı yasadaki değişiklikler gözetilerek, değişiklikten önceki mi, sonraki yasanın mı uygulandığı açıklanmadan, teşdiden ceza tayin edildiği de belirtilmeden yazılı şekilde mahkumiyet hükmü tesisi, önceki yasanın uygulanmasıyla teşdiden ceza tayin ve takdir edildiğinin kabulü halinde ise,
+1)Çağdaş ceza hukukunun temel ilkelerinden biri, cezanın bireyselleştirilmesidir. TCK'nın 61. maddesinde cezanın belirlenmesinde izlenecek yöntem düzenlenmiştir. Temel ceza belirlenirken söz konusu maddenin 1. fıkrasında yedi bent halinde sayılan suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı, failin kast veya taksire dayalı kusurunun ağırlığı ile failin güttüğü amaç ve saik göz önünde bulundurulacak, aynı Kanun'un 3/1. maddesindeki "suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur." şeklindeki düzenleme de gözetilerek ilgili kanun maddesinde yer alan cezanın alt ve üst sınırları arasında bir ceza takdir edilecektir.
+Alt ve üst sınırlar arasında temel cezayı belirleme yetkisi, yargılama süreci boyunca adaleti sağlamaya çalışan, sanığı bazende suçun niteliğine göre mağduru gözlemleyen, görevinde bağımsız olup, Anayasaya, kanuna ve hukuka uygun olarak vicdani kanaatlerine göre hüküm veren mahkemeye/hakime tanınmıştır.
+Mahkeme/hakim, takdir hakkını kullanarak alt ve üst sınır arasında temel ceza belirlerken, Anayasanın 141/3, 5271 sayılı CMK'nın 34/1 ve 230. maddeleri gereğince gerekçe göstermek zorundadır. Gösterilen gerekçe de objektif, dosya içeriği ile uyumlu, fiilen ve faile uygun, adil ve tatmin edici olmalıdır.
+Hapis veya adli para cezasını seçenek yaptırım olarak öngören hallerde de suçlunun kişliği dikkate alınacak ve bu bakımdan da failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri ve ekonomik durumu göz önünde bulundurularak cezalardan hangisinin tercih edildiği belirtilecektir.
+Avrupa İnsan Hakları Mahkemesinin süreklilik arz eden kararlarında vurgulandığı gibi kanun koyucu tarafından öngörülen yaptırım ile ulaşılmak istenen amaç arasında da "ölçülülük ilkesi" gereğince makul bir dengenin bulunması gözetilecektir.
+Yukarıdaki ilkelerin ne şekilde gözetildiği karar gerekçesinde açıklanıp tartışılmadan asgari haddinin üzerinde temel ceza tayini,
+2)Suçtan doğrudan zarar görmeyen ...'nün dava ve duruşmalara katılmasına karar verilerek heline vekalet ücretine hükmedilmesi,
+3)Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nın 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı kararı ile anılan maddelerin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye aykırı olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 09/07/2018 tarihinde oybirliğiyle karar verildi.
