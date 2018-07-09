@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/25214 E. , 2018/8526 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme, kasten yaralama ve görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri uyarınca; mahkumiyet kararlarındaki nitelendirmeye, tebliğname tarihi ve temyizin kapsamına göre, yargı görevini yaptırmamak için direnme suçunun alt ve üst sınırına göre temyize konu edilen suçlardan en ağırı olması ve Yargıtay Kanununun 14. maddesi uyarınca muhtelif suçlara ait temyiz incelemesinin suçlardan en ağırını incelemeye yetkili Daireye ait bulunması,
+Ceza Daireleri Başkanlar Kurulu'nun 13.07.2017 gün, 2017/120-140 sayılı emsal kararına göre de ''Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır. Ayrıca İlkeleri Yargıtay Ceza Daireleri Başkanlar Kurulunun 13.11.2014 gün ve 295-331 sayılı kararı başta olmak üzere diğer birçok kararında açıklandığı üzere; temyiz incelemesine konu suçların yaptırım miktarlarında suç tarihinden sonra, tebliğname tarihine kadar yapılan değişikliklerin dikkate alınması ve tebliğname tarihindeki yaptırım miktarları gözönüne alınarak görevli ceza dairesinin belirlenmesi gerekmektedir.''
+Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 gün ve 2015/8 sayılı kararına göre, temyiz inceleme görevi Yargıtay Yüksek (18.) Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, görev uyuşmazlığının çözümlenmesi için dosyanın Yüksek Yargıtay Ceza Daireleri Başkanlar Kuruluna gönderilmesine, 09.07.2018 gününde oybirliğiyle karar verildi.
