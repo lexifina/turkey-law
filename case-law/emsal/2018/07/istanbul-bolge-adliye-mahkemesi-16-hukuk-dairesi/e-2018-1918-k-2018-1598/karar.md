@@ -1,0 +1,33 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+16. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+DOSYA NO : 2018/1918 Esas
+KARAR NO : 2018/1598
+İNCELENEN KARARIN
+MAHKEMESİ : İSTANBUL 6. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 13/03/2017
+NUMARASI : 2017/247 2017/326
+DAVANIN KONUSU : İhtiyati Haciz
+KARAR TARİHİ : 09/07/2018
+İstinaf incelemesi için dairemize gönderilen dosyanın ilk incelemesi tamamlanmış olmakla, HMK 353. Maddesi gereğince dosya içeriğine göre duruşma yapılmasına gerek görülmeden dosya üzerinde yapılan inceleme sonucu;
+GEREĞİ DÜŞÜNÜLDÜ:
+İhtiyati haciz isteyen vekili, müvekkili ile karşı tarafta bulunan ... arasında 29/05/2014 tarihli finansal kiralama sözleşmesi düzenlendiğini, sözleşmeyi diğer konsept ...A.Ş, ... ve ...'nun müteselsil kefil sıfatıyla imzaladığını, 30 Mayıs 2015 - 29 Ağustos 2016 tarihleri arasındaki taksitler ödenmiş ise de, 30 Eylül 2016 vade tarihli taksidin ödenmediğini, ayrıca borçlu ve müteselsil kefillerin ödeme güçlüğü içine düştüklerini, aleylerinde icra takibi yapıldığının haricen öğrenildiğini, borçlu ve kefillere ulaşamadıklarını, basında çıkan haberlerin de bu durumu doğruladığını, tarfalar arasındaki sözleşmenin 36.maddesi uyarınca karşı tarafın ödeme güçlüğü içine düşmesi halinde derhal fesih hakkının doğduğunu, bu nedenle 27 Ekim 2016 tarihli ihtarname ile sözleşmenin feshedildiğini ve durumun borçlu ile kefil konsept ...ı A.Ş'ye tebliğ edildiğini, bugüne kadar oluşan borcun 894.708,84 EURO olduğunu beliterek bu tutar için ihtiyati haciz kararı verilmesini istemiştir.
+Mahkemece, finansal kiralama sözleşmesinin haklı nedenle feshedildiği, kira alacağının varlığı, miktarı, muaccel olup olmadığının yapılacak yargılama ile belirlenebileceğinden İİK'nun 257.maddesi koşullarına uygun bulunmayan ihtiyati haciz isteminin reddine karar verilmiş, kararı ihtiyati haciz isteyen vekili istinaf etmiştir.
+İhtiyati haciz isteyen vekili istinaf sebebi olarak; talep dilekçesindeki iddialarını tekrar etmiş, ayrıca dosyaya mübrez evraklar incelendiğinde taraflar arasında geçerli bir finansal kiralama sözleşmesi bulunduğunu, 30 Eylül 2016 vade tarihli taksidin ödenmediğini, borçlu ve kefillerin finans kurumlarından yüklü miktarda kredi kullandığını ve birçok finansal kiralama şirketini dolandırarak yurt dışına kaçtığının anlaşılacağını, başvurunun 20 gün gibi uzun bir sürede değerlendirildiğini bildirmiştir.
+Talepte bulunan tarafından sunulan 27/10/2016 tarihli ihtarname fotokopisinin incelenmesinde; talepte bulunanın 30/09/2016 tarihli kira borcunun ödenmediğini, ayrıca muhatapların hakkında birçok icra takibi ve haciz işleninin yapıldığını ve muhatapların yurt dışına kaçtığı haberlerini aldıklarını, bu durumun kiracı firmanın ödeme güçlüğü içine düştüğünü ve sözleşmeden kaynaklanan edimlerini yerine getiremediğini açıkça gösterdiğini, sözleşmenin 36.maddesi uyarınca fesih haklarının doğduğunu, yine sigorta pirimlerinin kiracı tarafından ödenmediğini, bu nedenle sigorta poliçesinin iptal edildiğini ve bu durumun da sözleşmenin 37.maddesi uyarınca 6361 Sayılı Kanunun 31/2'de sayılan hallerden olup kiralayana sözleşmeyi ek süre tanımadan tek yanlı fesih hakkı tanıdığını, bu nedenle sözleşmeyi feshettiklerini belirterek toplam 894.708,84 EURO 'nun ödenmesi ve finansal kiralama konusu deniz aracının tesliminin üç gün içinde istendiği, ihtarnamenin borçlu şirkete 31/10/2016, müteselsil kefil ... A.Ş'ye 31/10/2016 tarihinde tebliğ edildiği, diğer kefillere ise tebligatın yapılamadığı görülmüştür.
+Taraflar arasındaki sözleşmenin 36.maddesinde kiralayanın derhal tazminatsız sözleşmeyi sona erdirme hakkının düzenlendiği, buna göre kiracının hakkındaki icra takibinin semeresiz kalması veya aciz vesikası alınması, ödeme güçlüğü içine düşmesi gibi hallerin sayıldığı, bu durumda herhangi bir süre verilmeksizin sözleşmeyi fesih hakkı tanındığı ve kiracının ödeme planında kalan borçlarını tebliğden itibaren derhal ve nakden ödeyeceğinin hüküm altına alındığı görülmüştür.
+Talep dilekçesine ekli olarak sunulan gazetelerin internet çıktılarında ...'ye ulaşılamadığı, ...'nin müşterilerini 20 milyon dolar dolandırdığını, yurt dışına kaçtığı, durumun ...'nin ortağı ... tarafından doğrulandığı şeklinde bilgilerin yer aldığı görülmüştür.
+GEREKÇE:
+Talep, ihtiyati haciz kararı verilmesine ilişkindir. Dairemiz önüne gelen uyuşmazlık ise ihtiyati haciz talebinin reddi kararına yöneliktir. İhtiyati haciz isteyen tarafından karşı tarafın ödeme güçlüğü içine düştüğü iddiası ile finansal kiralama sözleşmesinin feshedildiği ve kira alacakları yönünden ihtiyati haciz kararı verilmesi istenmiş ise de, ihtiyati haciz isteyen tarafından sunulan delillerin taraflar arasındaki sözleşmenin 36.maddesi anlamında ihtiyati haciz isteyene derhal fesih hakkı verip vermediği hususu yargılamayı gerektirmekte olup, bu itibarla fesihten sonraki kira alacağının talep edilip edilemeyeceği yönünden uyuşmazlık yargılamayı gerektirdiğinden bu kısımla ilgili ihtiyati tedbir haciz talebinin reddi kararı doğru olmakla birlikte dosya içeriğinden Eylül 2016 dönemin kira parasının ödenmediği ve ihtarnamede bu hususa açıkça yer verildiği anlaşıldığından, bu kısım yönünden ihtiyati haciz talebinin kısmen kabulü gerekirken yanılgılı değerlendirme sonucu yazılı şekilde karar verilmesi usul ve yasaya aykırı olup ihtiyati haciz isteyen vekilinin istinaf talebinin kısmen kabulü gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-İhtiyati haciz isteyen vekilinin istinaf talebinin KISMEN KABULÜNE,
+2-İstanbul Anadolu 6.Asliye Ticaret Mahkemesi'nin 13/03/2017 gün, 2017/247 D.İş, 2017/326 Karar sayılı kararının KALDIRILMASINA,
+3-İhtiyati haciz isteyen vekilinin ihtiyati haciz talebinin kısmen kabulü ile; 31.018,08 EURO alacağın takdiren %15'i oranında nakdi ya da banka teminat mektubu sunulduğunda, İİK'nun 257/1 maddesi uyarınca 31.018,08 EURO miktarındaki (bunu aşmayacak şekilde) alacağını karşılayacak şekilde aleyhine ihtiyati haciz istenenlerin taşınır ve taşınmaz malları ile 3.şahıslar nezdindeki hak ve alacaklar üzerine İHTİYATİ HACİZ KONULMASINA,
+4-İhtiyati haciz isteyen tarafından yatırılan istinaf peşin harcının isteği halinde kendisine iadesine,
+5-İhtiyati haciz isteyen tarafından yapılan 85,70 TL istinaf yoluna başvurma harcı ile 23,50 TL posta ve tebligat gideri olmak üzere toplam 109,20 TL'nin aleyhine ihtiyati haciz istenenlerden alınarak ihtiyati haciz isteyene verilmesine,
+6-İstinaf incelemesi duruşmalı yapılmadığından vekalet ücreti takdirine yer olmadığına,
+7-Tedbir kararının tebliği ve infaz işlemlerinin ilk derece mahkemesince yerine getirilmesine,
+Dosya üzerinden yapılan inceleme sonucu oy birliği ile 6100 sayılı HMK'nın 362/1-f maddesi gereğince kesin olarak karar verildi.09/07/2018
