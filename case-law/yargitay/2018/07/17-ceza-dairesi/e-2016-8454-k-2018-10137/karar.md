@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2016/8454 E. , 2018/10137 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanığın atılı suçu aşamalarda kabul etmediği anlaşılmakla, sanığın aracı sattığını gören, aracın satışına aracılık eden ve aracı getiren soruşturma aşamasında dinlenen görgü tanıkları ..., ... ve ...'ın kovuşturma aşamasında beyanları alınmadan, 5271 sayılı CMK'nın 210/1. maddesine aykırı olarak eksik kovuşturma ile yazılı şekilde karar verilmesi,
+Kabule göre de;
+2-5237 sayılı TCK'nın "Adalet ve kanun önünde eşitlik ilkesi" başlıklı 3. maddesinin 1. Fıkrasındaki, "Suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur" biçimindeki hüküm ile de, işlenen fiil ile hükmolunan ceza ve güvenlik tedbirleri arasında "orantı" bulunması gerektiği vurgulanmıştır.
+Kanun koyucu, cezaların kişiselleştirilmesinin sağlanması bakımından hakime, olayın özelliği ve işlenen fiilin ağırlığıyla orantılı bir şekilde gerekçesini göstererek iki sınır arasında temel cezayı belirleme yetki ve görevi yüklemiştir. Hakimin temel cezayı belirlerken dayandığı gerekçenin, TCK'nın 61/1. maddesine uygun olarak, suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, suç konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı, failin kast veya taksire dayalı kusurunun ağırlığı, failin güttüğü amaç ve saiki ile ilgili, dosyaya yansıyan bilgi ve belgelerin isabetle değerlendirildiğini gösterir biçimde yasal ve yeterli olmalıdır.
+Öte yandan, sanığın sabıka kaydında geçmiş hükümlülüklerinin bulunması, koşullarının varlığı halinde tekerrür uygulamasında dikkate alınabilecek bir husus olup, TCK'nın 61. maddesinde sayılan temel cezanın belirlenmesi ölçütleri arasında bulunmadığından alt sınırdan uzaklaşma gerekçesi olarak kullanılamayacaktır. Bununla birlikte sabıka kaydındaki geçmiş hükümlülükler ile bu hükümlülüklerin niteliği ve sayısının, aynı Kanun'un 61/1-f maddesinde yer alan "failin kastının ağırlığı"nın belirlenmesi sırasında hakim tarafından gözönüne alınabilmesinde de yasal bir engel bulunmamaktadır.
+Müştekiye yönelik hırsızlık suçuna konu otomobilin değeri gözönüne alınarak TCK'nın 61. maddesi gereğince hüküm kurulurken, temel cezanın belirlenmesinde alt sınırın aşılması gerektiğinin gözetilmemesi suretiyle eksik ceza tayini,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, sanık hakkında CMUK'nun 326/son maddesi hükmünün gözetilmesine, 09/07/2018 tarihinde oybirliğiyle karar verildi.
