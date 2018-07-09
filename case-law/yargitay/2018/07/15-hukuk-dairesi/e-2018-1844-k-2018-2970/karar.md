@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/1844 E. , 2018/2970 K.
+
+"İçtihat Metni"
+Davacı Tasfiye... Kooperatifi ile davalılar 1-... 2-... ihbar olunan... Ltd. Şti. arasındaki davadan dolayı ...4. Asliye Ticaret Mahkemesince verilen 25.03.2015 gün ve 2014/637-2015/271 sayılı hükmü bozan 23. Hukuk Dairesi'nin 09.03.2017 gün ve 2015/9944-2017/733 sayılı ilâmı aleyhinde davacı ve ihbar olunan ... Ltd. Şti. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilâmında belirtilen gerektirici nedenler karşısında ve özellikle sözleşmede aksine hüküm bulunmaması halinde yüklenici kendisine ait bağımsız bölümlerde yapmış olsa dahi arsa sahiplerinin bağımsız bölümlerinde yaptığı sözleşme dışı fazla imalât bedellerini talep edebilir ise de davacının devraldığı dava dışı yüklenici ile arsa sahipleri arasında imzalanan ... 4. Noterliği'nin 23.01.1998 gün 06283 yevmiye numaralı Düzenleme Şekline Gayrimenkul Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi'nin Teknik Şartname bölümünün 21. maddesinde gerek müteahhit uhdesinde ve gerekse arsa malikleri uhdesinde kalan daireler ve iş yerinde nefaset farkı olmayacağı kabul edilmiş olup, sözleşmede arsa sahibi ile yükleniciye kalacak dairelerin aynı nitelikte yapılacağının kararlaştırıldığının anlaşılmış olmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davacı ile ihbar olunan'a yükletilmesine, 09.07.2018 gününde oybirliğiyle karar verildi.
