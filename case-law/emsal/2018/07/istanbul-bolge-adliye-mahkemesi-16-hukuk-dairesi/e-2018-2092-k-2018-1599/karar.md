@@ -1,0 +1,35 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+16. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+DOSYA NO : 2018/2092 Esas
+KARAR NO : 2018/1599
+İNCELENEN KARARIN
+MAHKEMESİ : İSTANBUL ANADOLU 2. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 14/11/2017
+NUMARASI : 2017/6126 2017/6094
+DAVANIN KONUSU : İhtiyati Haciz
+KARAR TARİHİ : 09/07/2018
+İstinaf incelemesi için dairemize gönderilen dosyanın ilk incelemesi tamamlanmış olmakla, HMK 353. Maddesi gereğince dosya içeriğine göre duruşma yapılmasına gerek görülmeden dosya üzerinde yapılan inceleme sonucu;
+GEREĞİ DÜŞÜNÜLDÜ:
+İhtiyati haciz isteyen vekili; borçlu şirket hakkında faturaya dayalı takip yaptıklarını, ancak ödeme emrinin tebliğ edilemediğini, ödeme emrinin tebliğe çıkarıldığı adresin boçlu şirketin ticaret sicilinde kayıtlı adresi olduğunu, ayrıca borçlu şirket tarafından müvekkiline gönderilen ihtarnamede de ödeme emrinin çıkarıldığı adresin gösterildiğini ve bu ihtarnamede borcun varlığının kabul edildiğini, borçlu şirketin sırf takibin kesinleşmesini önlemek amacıyla ödeme emrini tebliğ almadığını, mal kaçırma hazırlığında olduğu duyumunu aldıklarını, alacağın rehinle de teminat altına alınmadığını belirterek 119.506,24 TL alacağın tahsilinin temini için ihtiyati haciz kararı verilmesini istemiş, mahkeme talep kabul edilerek 14/11/2017 tarihinde %15 teminat mukabilinde ihtiyati haciz kararı verilmiştir.
+İhtiyati hacize itiraz eden vekili, müvekkilinin alacaklı olduğunu iddia eden firmanın bayiliğini yapmakta olduğunu, alacaklı olduğunu iddia eden şirketin bir otopark zemini yapım işini aldığını ve bu işin de yapılmasını müvekkilinden istediğini, müvekkilinin bu işleri bilmemesi nedeniyle yapmak istemediğini, ancak teknik destek verileceğini söylemesi üzerine müvekkilinin bu işi yapmaya başladığını, zemin kaplama işinde kullanılan malzemelerin alacaklı tarafından gönderildiğini, ancak bu malzemelerin hatalı olduğunu, bunun üzerine durumun alacaklı şirkete bildirildiğini, alacaklının yeniden gönderdiği malların da hatalı olduğunu, işi yaptıran firmanın bunun üzerine müvekkilini kapı dışarı ettiğini, böylece müvekkilinin hem emeğinin boşa gittiğini , hem de itibarının zedelendiğini, zarara uğradığını, yanlış gönderilen malzemelerin bedeli ile ödenen işçilik ve diğer giderlerin toplamının 37.285,52 TL olup, bu bedelin müvekkilinin borcundan düşülmesi gerektiğini, müvekkilinin borcunu ödemek istemesine rağmen alacaklının dosyayı avukata verdiklerini ve avukatla görüşün dediğini, avukatların da ödemeyi kabul etmediklerini, ayrıca ihtiyati haciz kararında belirtilen tutarda borçları bulunmadığını, zira 10/10/2017 tarihinde yaptıkları 27.500,00 TL'lik ödemenin borçtan düşülmediğini, tahsilat makbuzunu sunduklarını, yine kendilerinin sunduğu cari hesapta müvekkilinin borç toplamının 60.220,39 TL olduğunu, ayrıca teminat miktarının daha yüksek olması gerektiğini bildirmiştir.
+Mahkemece duruşma açılarak açılan inceleme sonucunda; faturalara dayalı ihtiyati haciz istendiği, itiraz dilekçesine ekli dilekçe ile cari hesap dökümünü ve ihtarname sureti birlikte değerlendirildiğinde itirazın kabulü gerektiği gerekçeleriyle itirazın kabulüne, ihtiyati haciz kararının kaldırılmasına karar verilmiş, kararı ihtiyati haciz isteyen vekili istinaf etmiştir.
+İhtiyati haciz isteyen vekili istinaf sebebi olarak; itiraz edenin kendisinin alacaklı olduğuna dair iddialar ileri sürmüş ise de, bu konuda delil sunmadığını, ayrıca icra dosyasında borcun tamamına itiraz ettiğini, borçlu firmanın sırf hacizlerin önüne geçmek amacıyla ödeme emrini almadığını, borçlu şirketin gönderdiği ihtarnamede borcunu kabul ettiği halde icra dosyasına itiraz etmesinin anlaşılamadığını, itirazın kabulü kararının doğru olmadığını bildirmiştir.
+İhtiyati hacizin dayanağının 24/11/2016 'dan 26/08/2017 tarihine kadar olan çeşitli tarihlerdeki malzeme satışına ilişkin faturalar olduğu görülmüştür.
+İtiraz eden tarafından ihtiyati haciz isteyene gönderilen 24/10/2017 tarihli ihtarnamede kendilerine gönderilen malzemelerin yanlış malzeme olduğu, bu malzemelerin bedelinin 20.785,85 TL olduğunu, ayrıca yapılan işçilik ve genel giderler nedeniyle 11.000,00 TL ödeme zorunda olduklarını, bu tutarların cari hesaptan düşülmesini ve yapmak istedikleri ödemelerin kabul edilmesini istemiştir.
+İtiraz eden tarafından ihtiyati haciz isteyen tarafa 10/10/2017 tarihli tahsilat makbuzu ile 17/01/2018 tarihli 27.500,00 TL bedelli çekin verildiği görülmüş olup, ihtiyati hacize itiraz eden tarafından itirazın 27/11/2017 tarihinde yapıldığı, bu çekin ödendiğine dair bir belge sunmadığı, ihtiyati hacize itirazın ise 10/01/2018 tarihinde karara bağlandığı görülmüştür.
+İtiraz dilekçesi ekinde sunulan cari hesap dökümünde 20/10/2017 tarihi itibariyle borçlu şirketin 60.220,39 TL borçlu olduğu belirtilmiştir.
+GEREKÇE:
+Talep, ihtiyati hacize ilişkindir. Dairemiz önüne gelen uyuşmazlık ise ihtiyati haciz kararına itiraz üzerine itirazın kabulü ile ihtiyati haczin kaldırılması kararına yöneliktir. İhtiyati haciz İİK'nun 257 vd maddelerinde düzenlenmiştir. Aleyhine ihtiyati haciz istenen taraf itiraz dilekçesinde kendi cari hesabına göre 60.220,39 TL borçlu olduğunu savunmuş ve itiraz dilekçesi ekinde sunduğu ve kendisi tarafından imzalı cari hesap dökümünde 60.220,39 TL borçlu olduğu gözükmektedir. Her ne kadar taraflar arasında belirtilen bu tutarın üzerindeki alacak yönünden alacağın varlığı yargılamayı gerektirmekte ise de söz konusu tutar bir anlamda aleyhine ihtiyati haciz istenen tarafın kabulünde olduğundan en azından bu miktar yönünden talebin kabulü gerekirken yanılgılı değerlendirme sonucu yazılı şekilde karar verilmesi usul ve yasaya aykırı olup ihtiyati haciz isteyen vekilin istinaf talebinin kısmen kabulü gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-İhtiyati haciz isteyen vekilinin istinaf talebinin KISMEN KABULÜNE,
+2-İstanbul Anadolu 2.Asliye Ticaret Mahkemesi'nin 10/01/2018 gün, 2017/6126 D.İş 2017/6094 Karar sayılı kararının KALDIRILMASINA,
+3-İhtiyati haciz isteyen vekilinin ihtiyati haciz talebinin kısmen kabulü ile; 60.220,39 TL alacağın takdiren %15'i oranında nakdi ya da banka teminat mektubu sunulduğunda İİK'nun 257/1 maddesi uyarınca 60.220,39 TL miktarındaki (bunu aşmayacak şekilde) alacağını karşılayacak şekilde aleyhine ihtiyati haciz istenenin taşınır ve taşınmaz malları ile 3.şahıslar nezdindeki hak ve alacaklar üzerine İHTİYATİ HACİZ KONULMASINA,
+4-İhtiyati haciz isteyen tarafından yatırılan istinaf peşin harcının isteği halinde kendisine iadesine,
+5-İhtiyati haciz isteyen tarafından yapılan 98,10 TL istinaf yoluna başvurma harcı ile 23,50 TL posta ve tebligat gideri olmak üzere toplam 121,60 TL'nin aleyhine ihtiyati haciz istenenden alınarak ihtiyati haciz isteyene verilmesine,
+6-İstinaf incelemesi duruşmalı yapılmadığından vekalet ücreti takdirine yer olmadığına
+7-İhtiyati haciz kararının tebliği ve infaz işlemlerinin ilk derece mahkemesince yerine getirilmesine,
+Dosya üzerinden yapılan inceleme sonucu oy birliği ile 6100 sayılı HMK'nın 362/1-f maddesi gereğince kesin olarak karar verildi.09/07/2018
