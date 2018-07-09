@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/10824 E. , 2018/5203 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın Yazıhan İlçesi Durucasu Beldesi'nde 503 nolu parselinde 54.873 dönüm kayısı bahçesi olduğunu beyan ederek, don afeti desteği almak amacıyla Yazıhan İlçe Tarım Müdürlüğü'ne başvurduğu, ancak yapılan araştırmada söz konusu parselin 20 dönümünün boş tarla, geri kalan kısmının kayısı bahçesi olduğu tespit edildiği, sanığın 8.230,95TL destekleme parası alarak nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda; sanığın savunmalarında, birden fazla kayısı bahçesinin bulunduğunu, bunlardan sadece 10 dönümünün sergi yeri olarak kullanıldığını, geri kalan kısmının kayısı bahçesi olduğunu, bize kayısı bahçelerinin tapusunu götürdüğünde tapu miktarı kadar don afeti desteği verildiğini beyan ettiği, katılan idare tarafından Çiftçi Kayıt Sistemi üzerinden yapılacak basit bir araştırma ile sanığın tarlasının ne kadarlık kısmının kayısı bahçesi olduğunun belirlenebileceği ve yerinde yapılacak tespit ile sanığın destekleme talebinin reddedilebileceği, sanığın eyleminin basit yalan niteliğinde olduğu ve hile boyutuna ulaşmadığı hususları birlikte değerlendirildiğinde; dolandırıcılık suçunun yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükmünün kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 09/07/2018 tarihinde oybirliğiyle karar verildi.
