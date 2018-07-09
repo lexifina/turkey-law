@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/7014 E. , 2018/5190 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Sanıklar hakkında TCK'nın 204/1, 62, 53 ve 158/1-d, 168/1, 62, 52 maddeleri gereğince mahkumiyet
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıkların mahkumiyetlerine ilişkin hükümler sanık ... müdafii, sanık ... müdafii ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklare ...'un, sanık ...'un sahibi olduğu şirkete ait iki ayrı kamyona sanık ...'in talimatıyla sahte plakalar takıp isimli şirketin deposuna gittikleri, sahte nüfus cüzdanlarını kullanıp kendilerini sahte isimlerle tanıtarak yük taşımak istediklerini söyledikleri, toplam 66 ton gübreyi Konya ili Yunak ilçesine teslim etmek üzere anlaşarak kamyonlara yükledikten sonra Gölbaşı ilçesinde bulunan kendilerinin ayarladığı depoya naklettikleri, daha sonra sanıkların söz konusu gübrelerin piyasanın altında bir fiyata satma konusunda anlaştıkları şahıslara teslim etmek istedikleri sırada yakalandıkları, bu şekilde sanıkların iştirak halinde resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediklerinin iddia edildiği olayda, sanık savunmaları, bilirkişi raporları ile dosya kapsamına göre mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanıklar tarafından suça konu gübreler kamyondan indirildiği sırada kolluk kuvvetlerince yakalanarak gübrelere el konulmasına ve bu nedenle olayda rızai teslim bulunmamasına rağmen sanıklar hakkında 5237 sayılı TCK'nın 168/1. maddesi uyarınca etkin pişmanlık hükümleri uygulanmak suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafii, sanık ... müdafii ve sanık ...'in temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 09/07/2018 tarihinde oybirliğiyle karar verildi.
