@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2018/275 E. , 2018/10087 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, başkasına ait kimlik bilgilerini kullanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanıklar ..., ... ve ... hakkında hırsızlık suçundan kurulan hükümler yönünden; sanıkların, gündüz vakti, müştekiye ait ikamete giriş kapısına zarar vererek girerek evdeki bir kısım eşyayı ve müştekiye ait oto anahtarını alıp otomobili çaldıkları olayda, eylemlerine uyan 765 sayılı TCK'nın 493/1-son, 522, 102/4. maddesi ile 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın aynı suça uyan 142/2-d, 116/1, 119/1-c, 151/1, 66/1-e maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, 765 sayılı Yasanın zamanaşımı bakımından sanıkların yararına olduğu ve aynı Yasa'nın 102/3. maddesinde belirtilen 10 yıllık zamanaşımı süresinin, mahkumiyet tarihi olan 06/04/2007 tarihinden sonra zamanaşımını kesen işlem olmadığından inceleme tarihine kadar geçmiş bulunması,
+2-Sanıklar ... ve ... hakkında başkasına ait kimlik bilgilerini kullanma suçundan kurulan hükümler yönünden; sanıkların yakalandıklarında, haklarında soruşturma yapılmasını engellemek amacıyla başkalarına ait kimlik bilgilerini kullandıkları olayda, sanıklara yüklenen suçun gerektirdiği cezanın, türü ve süresine göre, 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık zamanaşımının suç tarihi olan 09/07/2004 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin, sanık ... ve müdafiinin, sanık ... müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye kısmen uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak sanıklar hakkındaki kamu davalarının 5271 sayılı CMK'nın 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 09.07.2018 tarihinde oybirliğiyle karar verildi.
