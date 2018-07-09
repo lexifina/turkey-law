@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/7530 E. , 2018/5189 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 51 ve 52 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Ankara barosuna kayıtlı serbest avukat olarak çalışan sanığın, katılan ...'ın vekili sıfatıyla Ankara 6. İcra Müdürlüğü'nün 2006/9808 sayılı dosyası üzerinden yaptığı takibe istinaden ASKİ Genel Müdürlüğü'nden 27/05/2010 tarihinde haricen tahsil ettiği 14.745,52 Türk Lirasını katılana vermeyip uhdesinde tutmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda, sanık savunması, katılan beyanı ile tüm dosya kapsamına göre mahkemenin mahkumiyet kararına ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ve katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+Hükmolunan hapis cezası ertelenen sanık hakkında, TCK'nın 51/7-8 maddesi uyarınca denetim süresi içinde sanığın kasıtlı bir suç işlemesi halinde cezasının kısmen veya tamamen infazına karar verileceğinin ve denetim süresini iyi halli olarak geçirdiği takdirde cezanın infaz edilmiş sayılacağının belirtilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hapis cezasının ertelenmesine ilişkin paragraftan sonra gelmek üzere "5237 sayılı 51/7-8. maddesi uyarınca cezası ertelenen sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde cezasının kısmen veya tamamen infazına karar verileceği ve denetim süresini iyi halli olarak geçirdiği takdirde cezanın infaz edilmiş sayılacağının sanığa ihtarına” ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 09/07/2018 tarihinde oybirliğiyle karar verildi.
