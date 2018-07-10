@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/3120 E. , 2018/4688 K.
+
+"İçtihat Metni" MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 SY'NIN 41.MD.Sİ UYARINCA YAPILAN DÜZELTME İŞLEMİNİN İPTALİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... Müdürlüğü'nce, aplikasyon işlemi yapılamadığı ihbarı üzerine 3402 sayılı ... Kanunu'nun 41. maddesi uyarınca yapılan düzeltme işlemi sırasında...Köyü çalışma alanında bulunan ve tapuda davacı ... ve paydaşları adına kayıtlı olan 104 ada 25 parsel sayılı 1.500,00 metrekare yüzölçümündeki taşınmaz, 1.143,45 metrekare yüzölçümlü olarak; davalı ... adına kayıtlı olan 104 ada 26 parsel sayılı 1.600,90 metrekare yüzölçümündeki taşınmaz, 855.16 metrekare yüzölçümlü olarak ve davalı ... adına kayıtlı olan 104 ada 24 parsel sayılı 8.204,65 metrekare yüzölçümündeki taşınmaz, 8.409,73 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacı ..., yapılan düzeltme işleminin hatalı olduğu iddiasına dayanarak düzeltme işleminin iptali için dava açmıştır. Mahkemece yapılan yargılama sonunda; davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 10.07.2018 gününde oybirliği ile karar verildi.
