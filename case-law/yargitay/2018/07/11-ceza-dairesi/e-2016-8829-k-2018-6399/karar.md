@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/8829 E. , 2018/6399 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı kanuna aykırılık
+HÜKÜM : Mahkumiyet
+
+01.01.2011 tarihinde yürürlüğe giren, 23.07.2010 tarih ve 6009 sayılı Kanun'un 13. maddesi ile değişik 213 sayılı Vergi Usul Kanunu'nun 367. maddesinin birinci fıkrasında bulunan "Yaptıkları inceleme sırasında 359 ve 360. maddelerde yazılı suçların işlendiğini tespit eden vergi müfettişleri ve vergi müfettiş yardımcıları tarafından ilgili rapor değerlendirme komisyonunun mütalaasıyla doğrudan doğruya ve vergi incelemesine yetkili olan diğer memurlar tarafından ilgili rapor değerlendirme komisyonunun mütalaasıyla vergi dairesi başkanlığı veya defterdarlık tarafından keyfiyetin Cumhuriyet Başsavcılığına bildirilmesi mecburidir." hükmü karşısında; sanıklardan ... hakkında “2007 takvim yılında sahte fatura kullanma” suçu ile ilgili olarak düzenlenen 21.01.2012 tarihli vergi suçu raporuna istinaden, ... Mükellef Hizmetleri Grup Müdürlüğü’nün 28.03.2012 tarihli mütalaası ile doğrudan doğruya suç duyurusunda bulunulduğunun; diğer sanık ... hakkında ise herhangi bir mütalaa bulunmadığının anlaşılması karşısında; mütalaa verilmesi gereken tarih itibarıyla Rapor Değerlendirme Komisyonu'nun mütalaasının zorunlu olduğu dikkate alınarak, sanıklar hakkında 213 sayılı VUK'nın 367. maddesi gereğince usulüne uygun şekilde mütalaa istenmesi ve dava şartı yerine getirildikten sonra yargılamaya devamla hüküm kurulması gerektiğinin gözetilmemesi,
+
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 10.07.2018 tarihinde oybirliğiyle karar verildi.
