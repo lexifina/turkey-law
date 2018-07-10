@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2017/2576 E. , 2018/2344 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etme ve silahlı terör örgütüne yardım etmeye teşebbüs etmek
+Hüküm : 1-Sanıklar ..., ... ve ... hakkında; TCK'nın 314/3 ve 220/7 maddeleri yollamasıyla TCK'nın 314/2, 220/7, 62, 53, 58/9, 63, 3713 sayılı Kanunun 5/1. maddeleri uyarınca mahkumiyet,
+2-Sanık ... hakkında; TCK'nın 314/3 ve 220/7 maddeleri yollamasıyla TCK'nın 314/2, 220/7,
+35, 62, 53, 58/9, 63, 3713 sayılı Kanunun 5/1. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasıfları tayin edilmiş, cezaları azaltıcı sebebin niteliği takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde aşağıdaki hususlar dışında bir isabetsizlik görülmemiş olduğundan, sanıklar müdafiilerinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararının gözetilmesi lüzumu,
+2-Silahlı terör örgütüne yardım suçundan mahkumiyetine hükmolunan sanıkların cezalarının 3713 sayılı Kanunun 17. maddesi uyarınca 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 107'nci maddesinin dördüncü fıkrası ile 108'inci maddesi hükümlerine göre infaz edileceği gözetilmeden, sadece örgüt mensubu suçlular hakkında uygulama imkanı bulunan TCK'nın 58/9. maddesinin örgüt mensubu olmayan sanıklar bakımından tatbikine karar verilmesi,
+Bozmayı gerektirmiş, bu itibarla hükümlerin 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümden TCK'nın 53. maddesinin uygulanmasına ilişkin kısmın bütünüyle çıkarılarak "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanıklar hakkında uygulanmasına" ibaresinin eklenmesi ve TCK'nın 58/9. maddesinin uygulanmasına ilişkin kısmın bütünüyle çıkarılması suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 10.07.2018 tarihinde oybirliğiyle karar verildi.
