@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/12394 E. , 2018/6402 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Mahkumiyet
+
+Bozma üzerine yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçların uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddine; ancak:
+Yargıtay Ceza Genel Kurulunun 2007/10-108 esas, 2007/152 karar sayılı ilamında da belirtildiği üzere, kanun koyucunun ayrıca adlî para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adlî para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, alt sınırdan uzaklaşmanın gerekçelerinin gösterilmesi, dayanılan gerekçelerin de yasal olması ve dosya içeriğiyle örtüşmesi gerektiği halde; sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun 154/1. maddesi uyarınca hüküm kurulurken, hapis cezasının alt sınır olan 6 ay olarak belirlendiği halde, adlî para cezasının gerekçe gösterilmeden alt sınır olan 5 gün yerine 180 gün olarak belirlenmesi suretiyle fazla ceza tayini,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün B bendinin 1. fıkrasındaki "180" ibaresiyle, 10. fıkrasındaki "3.600" ibarelerinin hüküm fıkrasından çıkartılarak yerlerine sırasıyla "5" ve "100" ibarelerinin yazılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 10.07.2018 tarihinde oybirliğiyle karar verildi.
