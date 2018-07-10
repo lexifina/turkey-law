@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/1107 E. , 2018/7019 K.
+
+"İçtihat Metni"Asıl-birleşen dava davacısı ... ile asıl dava davalıları ... Sigorta A.Ş., ... Sigorta A.Ş., ..., ..., ... ve ..., asıl-birleşen dava davalıları ... ve ... aralarındaki dava hakkında ... ... 1. Asliye Hukuk Mahkemesi’nden verilen 09/10/2014 gün ve 2009/211-2014/347 sayılı hükmün Dairemizin 12.9.2017 gün ve 2015/1411-2017/7598 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde asıl-birleşen dava davacısı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının asıl-birleşen dava davacısı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 74,80 TL peşin harcın karar düzeltme harcına mahsubuna 10/07/2018 tarihinde oybirliğiyle karar verildi.
