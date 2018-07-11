@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2016/7317 E. , 2018/8138 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 5411 sayılı Kanuna muhalefet
+HÜKÜM : Sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., hakkında suç örgütü kurmak, yönetmek, üye olmak, zimmet ve sahtecilik suçundan beraat; sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...,..., ... ..., ..., ..., ..., ..., ..., ..., ... hakkında hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Temyiz incelemesi için dairemizde bulunan İstanbul 8. Ağır Ceza Mahkemesi’nin 2010/22 Esas ve 2015/12 Karar sayılı dosya hakkında arşivi su basması sonucu 05.09.2016 tarihli tutanak tutulduğu ve dosyaya ilişkin Yapıkredi ve Finansbank'a ait suç duyuruları ve banka soruşturma raporları, taraflara ait imza kartonetleri, sanıklar müdafiilerine ilişkin baro görevlendirme yazıları, birleşen 2011/53 Esas sayılı dosyaya ait iddianame, duruşma zabıtları, soruşturma evrakları ve gerekçeli karar olmak üzere tüm belgelerin ve taraflara ait sunulan dilekçelerin, sanıklar tarafından yapılan ödemelere ait banka cevap yazılarının temyiz denetimine olanak verecek şekilde onaylı örneklerinin dosyaya eklenmesinden sonra iade edilmek üzere mahalline gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 11.07.2018 tarihinde oybirliğiyle karar verildi.
