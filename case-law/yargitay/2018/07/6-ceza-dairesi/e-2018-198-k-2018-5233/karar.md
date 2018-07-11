@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2018/198 E. , 2018/5233 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+İzmir 9. Ağır Ceza Mahkemesi'nin 08.06.2017 gün, 2017/40 Esas ve 2017/195 sayılı kararı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının, CMK.nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesi'nin başkan ve üyelerinin isim ve soy isimlerinin karar başlığında gösterilmeyerek CMK.nun 232. maddesinin 2. fıkrasının (b) bendine aykırı davranılması kanuna aykırı ise de, bu hususun yerinde eklenerek giderilmesi olanaklı görülmekle; İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 14.09.2017 gün, 2017/1658 Esas ve 2017/1345 Karar sayılı "İstinaf başvurusunun esastan reddine'' dair kararına karşı, sanık ... savunmanı tarafından ''... kararın bozulmasına karar verilmesi '' şeklinde dilekçe ile açılan temyiz davası CMK'nın 288 ve 289. maddelerince öngörülen hukuka aykırılıklar yönünden ele alınıp görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nın 302/1. maddesi gereğince reddiyle, İzmir Bölge Adliye Mahkemesi 5. Ceza Dairesinin 2017/1658 Esas ve 2017/1345 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 11/07/2018 tarihinde oybirliğiyle karar verildi.
