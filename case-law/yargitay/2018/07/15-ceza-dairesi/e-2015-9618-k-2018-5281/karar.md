@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/9618 E. , 2018/5281 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Şirket veya kooperatif hakkında yanlış bilgi vermek
+HÜKÜM : Beraat
+
+Şirket veya kooperatif hakkında yanlış bilgi vermek suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'nin suç tarihinde Ankara Ticaret Siciline kayıtlıHayvancılık Gıda San. Tic. Ltd. Şti'yi temsil ve ilzama münferiden yetkili müdürü olduğu, şirketin suç tarihinden önce Adana Çukurova Tarımsal Araştırma Enstitüsü Müdürlüğü Döner Sermaye İşletmesi tarafından gerçekleştirilen ihale ile ilgili olarak Tarım ve Köyişleri Bakanlığı İdari ve Mali İşler Dairesi Başkanlığına ''2 yıl süreyle tarımsal alanda kamu ihalelerine girmekten'' yasaklanması ve yasaklama kararının kamu ihale kurumunca 08/10/2005 tarihli ve 25960 sayılı Resmi Gazete'de ilan edilmesine rağmen 26/07/2007 tarihinde yapılan Kayseri İli Sarız İlçesi S. S Sarız Merkez Kuşçu- Yaylacı Tarımsal Kalkınma Kooperatifi ihalesine girdiği, Ankara 26. Noterliğinin 20/09/2004 tarih ve 20087 nolu vekaletnamesine istinaden vekaleten yetkilendirdiği ...'a şirketi adına başvuruyu yaptırıp '' 2886, 4734 sayılı ve diğer kanunlara dayalı olarak herhangi bir şekilde geçici veya sürekli ihaleye girmeme yasağının bulunmadığı yönünde beyanname'' verdirdiği olayda; Danıştay 13. Daire'nin kararı ve Kamu İhale Kurumu Hukuk Danışmanlığı'nın görüşü birlikte değerlendirildiğinde kooperatiflerin 4734 sayılı Kanun Kapsamında değerlendirilemeyeceği bu nedenle sanığın üzerine atılı suçun unsurlarının oluşmayacağına yönelik kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 11/07/2018 tarihinde oybirliği ile karar verildi.
