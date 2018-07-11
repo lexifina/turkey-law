@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/9512 E. , 2018/8232 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya Muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarih ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK.nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelemesine konu Dairemizin 2015/9512 esas sayılı dosyasında kayıtlı, Batman 2. Asliye Ceza Mahkemesi'nin 2013/335 E., 2013/642 K., sayılı dosyasında sanığa atılı eylem ile ilgili olarak suç tarihinin 25.07.2012, iddianame düzenleme tarihinin ise 30.04.2013 olduğu,
+Temyiz incelemesinden geçerek kesinleşen Batman 2.Asliye Ceza Mahkemesi'nin 2012/1014 E., 2013/307 K., sayılı dosyasında sanığa atılı eylem ile ilgili olarak suç tarihinin 11.08.2012, iddianame düzenleme tarihinin ise 14.11.2012 olduğu,
+UYAP kayıtlarının tetkikinden, sanık hakkında, 2013/935 Esas nolu iddianamede belirtilen 2 nolu olay kapsamındaki eylemleri yönünden cezalandırılması istemi ile dava açıldığı, davanın Batman 2.Asliye Ceza Mahkemesi'nin 2013/214 esas sayılı dosyasında görüldüğü, bu dosyadaki suç tarihinin 11.08.2012, iddianame düzenleme tarihinin 08.03.2013 olduğu, dolayısıyla sanık hakkında açılmış derdest davanın olduğu, anılan dosyanın celp edilerek sanık hakkında mükerrer dava açılıp açılmadığı ile temyize konu dava dosyasının aralarındaki fiili ve hukuki irtibat nedeniyle delillerin birlikte değerlendirilmesi bakımından incelenerek gerek görülürse birleştirilerek sonucuna göre sanığın hukuki durumunun tayin ve takdiri yerine eksik inceleme ile hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, sair hususları incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.07.2018 tarihinde oybirliğiyle karar verildi.
