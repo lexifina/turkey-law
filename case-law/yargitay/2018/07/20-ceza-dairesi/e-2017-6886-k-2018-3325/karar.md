@@ -1,0 +1,13 @@
+20. Ceza Dairesi 2017/6886 E. , 2018/3325 K.
+
+"İçtihat Metni"
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanıklar hakkında TCK'nın 188/3 ve 188/4-a-b fıkraları uyarınca belirlenen “15 yıl 9 ay” hapis cezası üzerinden TCK'nın 62/1. maddesi uyarınca 1/6 oranında takdiri indirim uygulandığında "13 yıl 1 ay 15 gün" hapis cezası yerine, hesap hatası sonucu "12 yıl 13 ay 15 gün" hapis cezasına hükmedilmesi, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+1- Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile artırma ve indirme nedenleri tartışılarak yaptırımların eleştiri dışında doğru biçimde belirlendiği anlaşıldığından; sanık ve müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2- Sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde ise;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile eleştiri ve aşağıda belirtilenler dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan hükümlülüğün “kullanmak için uyuşturucu madde bulundurma” suçuna ilişkin olduğu, 6545 sayılı Kanunla getirilen TCK'nın 191. maddesindeki değişiklikler ile koşullarının oluşması durumunda, "hükmün açıklanmasının geri bırakılması" ve “davanın düşmesi” seçeneklerine de yer verilmesi nedeniyle, bu ilamın tekerrüre esas alınamayacağının gözetilmemesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin CMUK’nın 321. maddesi gereğince BOZULMASINA; ancak bu durumun yeniden duruşma yapılmaksızın aynı Kanun’un 322. maddesi uyarınca düzeltilmesi ve eksikliğin giderilmesi mümkün bulunduğundan; sanık hakkında TCK'nın 58. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkartılması suretiyle hükmün DÜZELTİLEREK ONANMASINA,
+11.07.2018 tarihinde oybirliğiyle karar verildi.
