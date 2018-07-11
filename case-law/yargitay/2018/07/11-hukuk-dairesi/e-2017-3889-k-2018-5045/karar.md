@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2017/3889 E. , 2018/5045 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ ... HUKUK DAİRESİ
+
+Dava, davalı şirket ortaklığından haklı nedenlerle çıkma ve çıkma payının tahsili istemine ilişkindir. Davanın açıldığı ... ... 1. Asliye Ticaret Mahkemesi'nce davanın kabulüne karar verilmiş, bu karara karşı davalı vekilince istinaf başvurusunda bulunulması üzerine dosyanın gönderildiği ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi, yukarda tarih ve numarası yazılı kararla istinaf başvurusunun esastan reddine karar vermiş olup, bu kararın davalı yan vekilince temyizi üzerine dosya Dairemize gönderilmiş olup mümeyyiz davalı vekilinin 5.7.2018 tarihli dilekçesi ile temyiz isteminden feragat ettiğini bildirmiş olduğu anlaşılmakla dosya re’sen ele alındı, gereği görüşülüp düşünüldü.
+Feragat, HMK’nın 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesi olup hüküm kesinleşinceye değin yapılabileceği gibi karşı tarafın kabulüne de bağlı değildir. Mümeyyiz davalı vekilinin yukarda sözü edilen dilekçesi, temyiz isteminden vazgeçme (feragat) mahiyetinde olup HMK'nın 74. maddesi de gözetildiğinde sonuç doğurucu nitelikte bulunduğundan Bölge Adliye Mahkemesi'nin istinaf başvurusunun esastan reddine dair kararına yönelik temyiz isteminin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddine, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 11/07/2018 tarihinde kesin olarak oybirliğiyle karar verildi.
