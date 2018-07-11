@@ -1,0 +1,20 @@
+16. Ceza Dairesi 2018/1474 E. , 2018/2372 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : Tüm sanıklar hakkında; 3713 sayılı Kanunun 7/1, TCK’nın 314/2, 53, 58/9, 63 ve 3713 sayılı Kanunun 5.maddesi uyarınca hükmedilen mahkumiyet kararlarına ilişkin istinaf başvurusunun düzeltilerek esastan reddine
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I- Sanıklar ... ve ... hakkında kurulan hükümlere yönelik temyiz taleplerinin incelenmesinde;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanıklar müdafilerinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+Silahlı terör örgütü üyesi olduğu kabul edilen sanıklar hakkında ceza hükmü tesis edilirken delalet maddesi olarak 3713 sayılı Kanunun 7/1. maddesinin gösterilmeyeceğinin düşünülmemesi,
+Kanuna aykırı olup, sanıklar müdafilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMK'nın 303/1 maddesi uyarınca düzeltilmesi mümkün bulunduğundan 1 nolu hüküm fıkrasındaki “3713 sayılı Terörle Mücadele Kanunun 7/1;” ifadesinin çıkarılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+II- Sanık ... hakkında kurulan hükümlere yönelik temyiz taleplerinin incelenmesinde;
+Sanık ... hakkında tayin olunan cezanın süresi itibariyle yasal şartları oluşmadığından, sanık ve sanık müdafiinin duruşma isteminin CMK'nın 299. maddesi gereğince REDDİNE,
+1-Yapılan UYAP sorgulamasında, sanığın Gaziantep İl Emniyet istihbarat şube müdürlüğünde çalışırken 25.01.2010-21.03.2013 tarihleri arasında iletişimin tespiti, dinlenilmesi, kayda alınması ve sinyal bilgilerinin değerlendirilmesi tedbiri uygularken Kanuna aykırı hareket edip usulsüzlük yaptığı iddiası ile Gaziantep 4. Ağır Ceza Mahkemesinin 2018/195 E. sayılı dosyasında suç işlemek amacıyla örgüt kurmak ve yönetmek, haberleşmenin gizliliğini ihlal, özel hayatın gizliliğini ihlal, kişisel verilerin kaydedilmesi ve belgede sahtecilik suçlarından yargılandığı ve dosyanın halen derdest olduğunun anlaşılması karşısında; anılan dosyadaki yargılamaya konu eylemlerin FETÖ/PDY terör örgütünün eylem ve faaliyetleri çerçevesinde işlenip işlenmediğinin tespiti bakımından, mümkünse anılan dosyanın temyize konu dosya ile birleştirilmesi, karar verilip kesinleşmiş olması durumunda ise aslı veya onaylı örneklerinin Yargıtay denetime olanak verecek şekilde dosyaya konulmasından sonra delillerin bir bütün halinde değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2- Kabul ve uygulamaya göre de;
+Silahlı terör örgütü üyesi olduğu kabul edilen sanık hakkında ceza hükmü tesis edilirken delalet maddesi olarak 3713 sayılı Kanunun 7/1. maddesinin gösterilmeyeceğinin düşünülmemesi,
+Kanuna aykırı, sanık ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, sanığın tutuklulukta geçirdiği süreler mevcut delil durumu ve suç vasfı da dikkate alınarak tahliye talebinin reddiyle tutukluluk halinin devamına, 11.07.2018 tarihinde oybirliğiyle karar verildi.
