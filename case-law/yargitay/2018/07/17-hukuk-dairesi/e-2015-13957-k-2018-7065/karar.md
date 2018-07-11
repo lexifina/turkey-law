@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2015/13957 E. , 2018/7065 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi ve manevi tazminat davası üzerine yapılan yargılama sonunda maddi tazminat davasının kısmen kabulüne, manevi tazminat davasının reddine ilişkin verilen hüküm davacı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davacıya ait olan araca 15/03/2014 tarihinde kırmızı ışıkta beklerken davalının sürücüsü olduğu aracın arkadan çarptığını, davacının aracının da öndeki duran araca çarptığını, aracın değer kaybettiğini ve kaza nedeniyle yaşadığı üzüntü ve travma nedeniyle manevi sıkıntı çektiğini beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla davacının aracında meydana gelen 2.500,00 TL değer kaybı ile 500,00 TL manevi tazminatın davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece; iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre; davacının manevi tazminat talebinin reddine, davacının maddi tazminat talebinin kısmen kabulü ile 1.921,90 TL maddi tazminatın kaza tarihi olan 15/03/2014 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+1-6100 sayılı HMK geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK 427. maddesinde öngörülen kesinlik sınırı 1.1.2015 tarihinden itibaren 2.080,00 TL’ye çıkarılmıştır.
+Temyize konu karar, davacı için 500,00 TL olarak reddedilen manevi tazminat tutarı yönünden kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 1.6.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebileceğinden davacılar vekilinin davacı bakımından reddedilen manevi tazminata ilişkin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+2-Dava trafik kazasından kaynaklanan hasar nedeniyle değer kaybı, istemine ilişkindir.
+Mahkemece benimsenen bilirkişi raporu içeriğine göre 1.921,00 TL değer kaybı tazminatına hükmolunmuş ise de, mahkemenin hükme esas aldığı bilirkişi raporunda araç değer kaybı hesaplaması Dairemiz ilkelerine uygun değildir.
+Dairemizce değer kaybının belirlenmesi hususunda aracın kaza tarihindeki hasar görmemiş piyasa değeri ile onarılmış haldeki piyasa değeri arasındaki fark kriteri esas alınmaktadır. Hükme esas alınan raporda bu kritere göre hesaplama yapılmadığı anlaşılmakla, dosyadaki fotoğraflar, kaza tespit tutanağı ve tüm belgeler incelenerek, aracın modeli, yaşı, hasarın ağırlığı, boyanmış olan yerler ve hasarlı bölgelerin özelliği nazara alınıp, aracın kaza öncesi ikinci el piyasa rayiç değeri ile tamir edildikten sonraki ikinci el piyasa rayiç değeri arasındaki farkın değer kaybını göstereceği ilkesine göre değer kaybının tespiti için yeniden rapor alınarak sonucuna göre karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin manevi tazminata ilişkin temyiz dilekçesinin mahkeme hükmünün miktar itibariyle kesin olması nedeniyle REDDİNE, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 11/07/2018 gününde oybirliğiyle karar verildi.
