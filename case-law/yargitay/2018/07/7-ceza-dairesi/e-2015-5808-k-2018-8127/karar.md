@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/5808 E. , 2018/8127 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna Muhalefet
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gönderici ve alıcı kısmında ... yazan kargo kolisinden 150 karton kaçak sigaranın ele geçirildiği olayda, suça konu koliyi kargo şubesinden elinde ...'a ait kimlik belgesi ile almaya gelen ... ve ...'i aracı ile kargo şubesine getiren ... ile kargonun alıcısı olan ... hakkında Küçükçekmece 11. Asliye Ceza Mahkemesi'nin 2013/367 Esas 2014/118 karar sayılı dosyasında yargılama yapılarak hüküm kurulduğu anlaşılmakla,
+Maddi gerçeğin ortaya çıkartılması bakımından fayda ve gerek bulunduğundan, Küçükçekmece 11. Asliye Ceza Mahkemesi'nin 2013/367 Esas 2014/118 karar sayılı dosyasının celp edilerek kesinleşmemiş ise her iki dosyanın birleştirilmesi; kesinleşmiş ise dosya getirtilip özetinin duruşma tutanağına geçirilmesi ve bu davayı ilgilendiren belgelerin onaylı örneklerinin denetime olanak verecek biçimde dosyaya konulması ile tüm deliller birlikte değerlendirilmek suretiyle ulaşılan sonuca göre sanık hakkında karar verilmesi gerektiği gözetilmeden eksik araştırma sonucu yazılı şekilde hüküm kurulması,
+Kabule göre ise;
+1-Aras Kargo şirketinin Doğubeyazıt Şubesi'nden suça konu kargo kolisine ait kargo kabul belgelerinin celbi ile bu belgeleri düzenleyen ve kargoyu teslim alan görevliler dinlenilerek söz konusu olayla ilgili bilgilerinin tespit edilmesi, anılan kargoyu teslim edenin sanık olup olmadığının dinlenen bu kişilere teşhis ettirilmesi, ilgili kargo şubesinde teşhise imkan verecek kamera kayıtlarının olup olmadığının araştırılması ve gerekirse sanıktan tatbik imza örneği alınıp ayrıca kamu kurum ve kuruluşlarında imzaladığı belgelerin olması halinde bunlar da celp edilerek bu imzalar ile kargo paketine ait belgeler üzerinde koliyi gönderen kişiye ait imzalar arasında imza mukayesesi yaptırıldıktan sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik incelemeye dayalı olarak hüküm tesisi,
+2-24.11.2015 günlü 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK.nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.07.2018 tarihinde oybirliğiyle karar verildi.
