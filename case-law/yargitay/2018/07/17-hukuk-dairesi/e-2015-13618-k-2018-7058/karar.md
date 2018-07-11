@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2015/13618 E. , 2018/7058 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davası üzerine yapılan yargılama sonunda davanın kabulüne ilişkin verilen hüküm davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, destek ... sevk ve idaresindeki davalı şirkete zorunlu mali sorumluluk sigortalı aracın 10/05/2007 tarihinde tek taraflı kaza yaptığını ve sürücünün vefat ettiğini, davacı eşin destekten yoksun kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 5.000,00 TL destekten yoksun kalma tazminatının olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesiyle talebini artırmıştır.
+Davalı vekili, zamanaşımı definde bulunarak davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre; Davanın kabulüne, 60.000,00 TL'nin 30/06/2008 tarihinden itibaren işleyecek değişik oranlarda avans faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava niteliği itibarıyla trafik kazasından kaynaklanan ölüm nedeniyle araç zorunlu mali sorumluluk sigortacısından destekten yoksun kalma tazminatı istemine ilişkindir.
+Davacı vekilince olay tarihinden itibaren ticari faiz (avans faizi) istenilmiş, mahkemece sigortacıya başvuru tarihinden 8 iş günü sonrası 30.06.2008 tarihinden itibaren avans faize hükmedilmiştir. Oysa, zarara neden olan aracın kullanım amacı hususidir. Bu halde davacı lehine yasal faize hükmedilmesi gerekirken ticari faize hükmedilmesi doğru değil, bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden 6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 438/7.maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile, hükmün 1. bendinde yer alan "avans" ibaresinin silinerek yerine "yasal" ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 11.07.2018 gününde oybirliğiyle karar verildi.
