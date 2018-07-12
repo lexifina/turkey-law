@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/10252 E. , 2018/5333 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, suç tarihi itibari ile .. Hilal Spor Kulübünün başkanı olduğu, suça konu yerin Kadıköy Belediyesi tarafından 20 yıl süre ile söz konusu kulübe kiraya verildiği, daha sonradan 23/01/1996 tarihli encümen kararıyla tahsisin iptal edildiği, taşınmaza Kadıköy 2. Sulh Hukuk Mahkemesi'nin 2001/892 E. sayılı dosyası ile kayyum atandığı, buna rağmen sanığın katılan ile 07/11/2009 tarihinde yapılan kira sözleşmesi ile halen kulübün kullanımında ve işletmesinde olan lokalin işletme hakkının devredildiği, bu durumdan haberdar olan kayyumun sözleşmeye icazet vermediği, katılana ecrimisil ihbarnamesi gönderdiği, bunun üzerine katılanın kayyum ile tekrardan kira kontratı düzenleyerek, sanığa ödemiş olduğu geçmişe yönelik kira paralarını da ödemek zorunda kaldığı, sanığın buna rağmen kiraların kendisine ödenmesini istediği, ödenmeyince katılan hakkında tahliye ve kira alacağı davası açtığı, sanığın devlete ait olduğunu bildiği taşınmazı kiralamak suretiyle haksız menfaat temin ettiği iddia olunan somut olayda,
+Sanık savunması, katılan beyanı ile tüm dosya kapsamına göre, sanığın kiralanan yerin Göztepe Hilal Spor Kulübüne ait olduğunu kabul ederek hareket ettiği, katılanın da kira sözleşmesini Hilal Spor Kulübü ile yapmış olması, katılanın kiralanan yerin kime ait olduğu ve hukuki durumunun Belediyeden sorulması ve araştırması halinde gerçek durumunu bilebileceği, bu nedenle dolandırıcılık suçunun unsurları itibariyle oluşmayacağı anlaşılmakla, bu gerekçelere dayanan mahkemenin beraat kararında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin suçun sübutuna yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 12/07/2018 tarihinde oybirliğiyle karar verildi.
