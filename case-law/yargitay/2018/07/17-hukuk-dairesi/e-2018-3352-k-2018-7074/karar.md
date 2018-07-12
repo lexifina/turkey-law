@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/3352 E. , 2018/7074 K.
+
+"İçtihat Metni"Davacılar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ile davalılar ..., ... Sigorta A.Ş., ... Birleşik Mağazalar A.Ş. arasındaki tazminat davası hakkında ... 2. Asliye Hukuk Mahkemesi'nden verilen 30/03/2016 gün ve 2010/1063-2016/304 sayılı hükmün Dairenin 22.03.2018 gün ve 2018/1085-2018/3170 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ...Ş. vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK'nin geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nin HUMK’nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davalı ...Ş.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 74,80 TL peşin harcın karar düzeltme harcına mahsubuna 12/07/2018 gününde oybirliğiyle karar verildi.
