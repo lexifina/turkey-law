@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/10375 E. , 2018/5313 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Babacanlar Özel Eğitim Öğretim San. Tic. Ltd. Şti'nin yetkilisi olan sanığın, şahsi ihtiyaçlarında kullanmak amacıyla şirketin banka hesaplarındaki paraları çektiği, şirket adına çekler keşide edip krediler çektiğinin iddia edildiği somut olayda, dosya kapsamında düzenlenen bilirkişi raporunda şirketin kredi çekme ihtiyacının olmadığını, ayrıca keşide edilen 6.000 TL ve 15.000 TL bedelli iki tane çekin verildiği işyeri ile şirket arasında ticari ilişki bulunmadığını, bu paraların şahsi ihtiyaçlar için kullanılmış olabileceğinin belirtilmesi karşısında sanığın, çekilen kredileri diğer ortaklarla birlikte çekip şirkete taşınmaz aldıklarını savunması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde tespiti amacıyla iddiaya konu kredi sözleşme asılları veya onaylı örneklerinin dosya arasında alınarak bu sözleşmelerin kim tarafından imzalandığının tespit edilmesi, ayrıca satın alındığı belirtilen taşınmaz bedelinin nasıl ödendiğinin araştırılması, ayrıca çeklerin verildiği işyeri sahibi ... isimli kişinin dosya kapsamında ifadesinin alınması, sonucuna göre tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 12/07/2018 tarihinde oybirliğiyle karar verildi.
