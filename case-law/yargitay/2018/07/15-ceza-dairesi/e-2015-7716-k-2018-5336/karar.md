@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/7716 E. , 2018/5336 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniye güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2, 50/1-a ve 52/2-4 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanığın katılana ait nakliye firmasında şoför olarak çalıştığı, olay günü katılana ait plaka sayılı kamyon ile İstanbul Maltepe ilçesinden aldığı yükü İstanbul Halkalı'ya teslim etmek üzere görevlendirildiği, sanığın yükü teslim ettiği Halkalı'da nakliye ücreti olarak 2.500 TL para aldığı, sonra da kamyonu Halkalı'da terkederek parayla birlikte ortadan kaybolduğu, sanığın bu surette hizmet nedeniyle güveni kötüye kullanma suçunu işlediği, sanığın ikrar içeren savunması, katılan beyanı ile tüm dosya kapsamından anlaşıldığından, sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet kabul kararında her hangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz başvuruları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "125 Gün", “104 Gün”, ve “2.080.TL” terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 Gün", “4 Gün” ve “80 TL” ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12/07/2018 tarihinde oybirliğiyle karar verildi.
