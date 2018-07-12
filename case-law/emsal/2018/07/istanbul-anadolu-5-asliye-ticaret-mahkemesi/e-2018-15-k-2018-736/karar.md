@@ -1,0 +1,21 @@
+T.C. İstanbul Anadolu 5. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/15 Esas
+KARAR NO : 2018/736
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 04/01/2018
+KARAR TARİHİ : 12/07/2018
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+İDDİA :Davacı dava dilekçesinde özetle: müvekkilinin bir alacağına mahsuben ......... nin keşidecisi olduğu,T..... Şubesinden verilme, keşide yeri İzmir, keşide tarihi........ TL bedelli ........... numaralı çekin çalınarak zayi olduğunu belirterek, iş bu çekin zayi nedeniyle iptaline karar verilmesini istemiştir.
+DELİLLER ve GEREKÇE : Dava hukuki niteliği itibariyle TTK. 818/s. maddesi yollamasıyla aynı Yasanın 757-765. maddelerine göre açılmış bir zayi nedeniyle çek iptali davasıdır.
+TTK.757-765.maddelerinde yer alan yasal düzenlemeye, yerleşik uygulamaya ve ilmi açıklamalara göre zayi nedeniyle kıymetli evrakın iptalini isteme hakkı TTK.651/2.maddesi uyarınca hamile aittir. Kıymetli evrakta hakkın senede bağlı olması nedeniyle, senedin zayi olması halinde hak sahibine iptal kararı alarak, hakkını senetsiz olarak ileri sürme ya da yeni bir kıymetli evrak tanzimini isteme olanağı tanınmak istenmiştir.(TTK.652.m.)
+Talep TTK.760-762.maddeleri uyarınca ilan edilmiş, çek mahkememize ibraz edilmemiştir. Bankayla yapılan yazışmaya göre dava konusu çekin muhatap bankaya da ibraz edilmediği anlaşılmıştır. Tüm dosya kapsamına göre, dava konusu bir adet çekin davacı yedinde iken zayi olduğu sonucuna varıldığından davanın kabulüne dair aşağıdaki karar verilmiştir
+HÜKÜM :
+1-Davanın KABULÜ ile,
+................ Şubesinden verilme, keşidecisi ...........olan keşide yeri İzmir, keşide tarihi ....... ve 6.000,00 TL bedelli .... numaralı çekin zayi nedeniyle İPTALİNE,
+2-Harç tam alındığından başkaca harç alınmasına yer olmadığına,
+3-Davacının yaptığı yargılama giderinin kendi üzerinde bırakılmasına,
+4-Davacı tarafça yatırılmış olan gider avansı bakiyesinin, karar kesinleştiğinde HMK.333.maddesi uyarınca davacıya iadesine ,
+Dair; davacı vekilinin yüzüne karşı, gerekçeli kararın tebliğinden itibaren 2 haftalık yasal süre içinde İstanbul Bölge Mahkemeleri istinaf yasa yolu açık olmak üzere karar verildi. .
