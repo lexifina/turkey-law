@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2016/3540 E. , 2018/8948 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, banka ve kredi kartlarının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Banka ve kredi kartlarının kötüye kullanılması suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Sanığın adli sicil kaydında yer alan, Antalya 14. Asliye Ceza Mahkemesinin 17.05.2010 tarih, 2010/53 Esas ve 2010/333 Karar sayılı ilamına konu pek az sayıda mermi bulundurma suçundan doğrudan verilen 500 TL adli para cezası ve hapisten çevrili 500 TL adli para cezasının hüküm tarihinde miktarı itibariyle 1412 sayılı CMUK'nın 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 305. maddesi gereğince kesin nitelikte olduğu, sanığın suç tarihi itibari ile de adli sicil kaydında tekerrüre esas nitelikte başkaca bir mahkumiyet kaydının bulunmadığının anlaşılması karşısında; kesin nitelikte olan hükümlülüğün tekerrüre esas alınamayacağı gözetilmeden, sanık hakkında tekerrüre esas mahkumiyeti bulunduğu gerekçesiyle, TCK’nın 58. maddesi uyarınca cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları, bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanık hakkında kurulan hükümdeki tekerrür uygulamasına ilişkin bölümün çıkarılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+
+II- Hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+1- Sanığın bankamatikte para çeken yabancı uyruklu müştekiyi yardım edeceği bahanesiyle oyaladıktan sonra müştekiye ait kredi kartını bankamatikten alıp uzaklaşması biçimindeki eyleminin 5237 sayılı TCK'nın 141/1.maddesine uyan suçu oluşturduğu gözetilmeden, aynı Kanun'un 142/2-b maddesi ile uygulama yapılarak yazılı şekilde hüküm kurulması ve sanığın eylemine uyan TCK'nın 141/1. maddesinde düzenlenen suçun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+2- Sanığın adli sicil kaydında yer alan, Antalya 14. Asliye Ceza Mahkemesinin 17.05.2010 tarih, 2010/53 Esas ve 2010/333 Karar sayılı ilamına konu pek az sayıda mermi bulundurma suçundan doğrudan verilen 500 TL adli para cezası ve hapisten çevrili 500 TL adli para cezasının hüküm tarihinde miktarı itibariyle 1412 sayılı CMUK'nın 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 305. maddesi gereğince kesin nitelikte olduğu gözetilmeden, sanık hakkında tekerrüre esas mahkumiyeti bulunduğu gerekçesiyle, TCK’nın 58. maddesi uyarınca cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, 12/07/2018 gününde oybirliğiyle karar verildi.
