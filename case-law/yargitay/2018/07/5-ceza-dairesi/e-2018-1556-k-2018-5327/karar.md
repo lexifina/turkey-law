@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2018/1556 E. , 2018/5327 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Kesintisiz suçlarda kesintinin gerçekleştiği anda suçun işlendiği kabul edilmekle birlikte 5237 sayılı Yasanın 241. maddesinde düzenlenen tefecilik suçunun maddede yazılı tipik hareketin bir kez işlenmesiyle oluşan sırf hareket suçu niteliğinde bulunduğu, bu suçun kazanç karşılığında ödünç paranın borç alana verilmesiyle tamamlandığı, suçun tamamlanması için kazancın temin edilmiş olmasının şart olmadığı, hatta ödünç olarak alınan paranın vadesinde geri ödemesinin yapılmamış olmasının da suçun oluşması üzerinde bir etkisinin bulunmadığı, 5237 sayılı Yasa ile getirilen yeni düzenlemenin suçun unsurları bakımından sanık aleyhine olması karşısında 01 Haziran 2005 tarihi öncesi ve sonrasındaki eylemlerin ayrı değerlendirilmesinde zorunluluk bulunduğu, dosyaya yansıyan delillerden katılan ...'in soruşturma aşamasında sanıktan 2005 yılı başlarında para aldığını, 19/09/2006 tarihli celsedeki beyanında ise 2005 yılının ortalarında %30 faizle 700 TL para aldığını, katılan ...'un soruşturma aşamasında sanıktan 2004 yılının 9. ayında %25 faizle 500 TL aldığını, 19/09/2006 tarihli celsede 2004-2005 yılı öğretim yılı başlarken İsmail Fidan'dan %25 faizle 500 TL para aldığını beyan etmesi karşısında, katılanların yeniden dinlenerek sanıktan borç para aldıkları tarihin kesin olarak tespiti ve buna bağlı olarak zamanaşımı ve zincirleme suç hükümlerinin uygulanma koşullarının değerlendirilmesi gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçelerle yazılı şekilde mahkumiyet hükmü kurulması,
+Kanuna aykırı ve sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca hükümlerin BOZULMASINA, 12/07/2018 tarihinde oybirliğiyle karar verildi.
