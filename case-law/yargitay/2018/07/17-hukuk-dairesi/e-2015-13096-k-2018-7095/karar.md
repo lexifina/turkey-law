@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2015/13096 E. , 2018/7095 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalıya zorunlu mali sorumluluk sigortalı araç sürücüsünün kusurlu hareketi ile kazada müvekkilinin yaralandığını ve malul kaldığını açıklayıp 94.842,90 TL maddi tazminatın tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, kaza ile zarar arasında illiyet bağı bulunmadığını ileri sürerek davanın reddini savunmuştur.
+Mahkemece, toplanan delillere göre; davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, ihbar olunanın karar başlığında ismen yer almamasının yerinde düzeltilebilir bir hata olmasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle tazminat istemine ilişkindir.
+Davacı vekili, müvekkilinin davalıya zorunlu mali sorumluluk sigortalı araçta yolcu iken gerçekleşen kazada yaralandığını ve malul kaldığını açıklayıp iş göremezlik tazminatı talebinde bulunmuştur.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir.
+Söz konusu belirlemenin ise ... Kurumu İhtisas Dairesi, ... Kurumu Şube Müdürlükleri veya Üniversite Hastanelerinin ... Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda mahkemece yargılama aşamasında usulüne uygun şekilde bir maluliyet raporu alınmamıştır. Aktüer hesabına ve hükme esas alınan maluliyet raporu ise; davacı tarafça bizzat ... Üniversitesine müracat sonucu alınan maluliyet raporu olup mahkeme aracılığı ile alınmayan bu maluliyet raporunun hükme esas alınması doğru değildir. Bu durumda mahkemece yapılacak iş, ... Kurumu 3. İhtisas Kurulundan, ... Şube Müdürlüklerinden veya üniversitelerin ... kürsülerinden olay tarihinde yürürlükte olan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğine uygun rapor alınarak sonucuna göre aktüerya uzmanından ek rapor alınarak karar verilmesi gerekmekte olup kararın bu nedenle bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 12/07/2018 gününde oybirliğiyle karar verildi.
