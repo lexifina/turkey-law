@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/7502 E. , 2018/5367 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : 1-)Sanık hakkında mağdur ...'a yönelik eylemi nedeniyle TCK'nın 157/1, 62/1, 52/2 ve 51/1. maddeleri uyarınca mahkumiyet 2-)Sanık hakkında mağdur ...'a yönelik eylemi nedeniyle TCK'nın 207/1, 62/1 ve 51/1. maddeleri uyarınca mahkumiyet.
+
+Dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın mahkûmiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Tebliğnamede her ne kadar katılan ... A.Ş.vekilinin hükmü temyiz ettiği belirtilmiş ise de; UYAP kayıtlarında ve dosyanın fiziken tetkikinde katılana ait temyiz dilekçesine rastlanılmadığı, katılan yönünden verilen beraat kararının daha önce Yargıtay 23. Ceza Dairesi'nin 19/04/2016 tarih ve 2015/6683 E. 2016/4839 K. sayılı ilamı ile onanmak suretiyle kesinleştiği, bu nedenle katılanın temyizin olmadığı değerlendirilerek yapılan incelemede,
+Katılan ... şirket ile imzaladığı acentalık sözleşmesine istinaden Batman ilinde faaliyet gösteren sanığın, katılan şirket adına düzenlediği poliçeler üzerinde elektronik ortamda değişiklik yaparak, sistemde kayıtlı olan primlerden farklı olarak mağdur ...'dan daha yüksek prim tahsil ederek kendisine haksız menfaat elde ettiği, sanığın suçtan kurtulmaya yönelik soyut savunması, mağdur ve katılan beyanları ile tanık anlatımları, karşısında, sanık hakkında mağdur ... Selim’e yönelik özel belgede sahtecilik ve dolandırıcılık suçlarının oluştuğuna yönelik mahkumiyet hükmünde her hangi bir isabetsizlik görülmemiş olup, mağdurun kandırılarak ödemesi gereken poliçe bedelinden daha fazla bedel tahsil edilmiş olması karşısında tebliğnamede suç vasfına yönelik bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin suçun sübut bulmadığına yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 12/07/2018 tarihinde oybirliğiyle karar verildi.
