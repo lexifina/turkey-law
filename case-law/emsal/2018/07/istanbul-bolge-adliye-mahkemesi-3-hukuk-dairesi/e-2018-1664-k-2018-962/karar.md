@@ -1,0 +1,33 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+3. HUKUK DAİRESİ
+ESAS NO : 2018/1664
+KARAR NO : 2018/962
+T Ü R K M İ L L E T İ A D I N A
+K A R A R
+İNCELENEN KARARIN
+MAHKEMESİ : BAKIRKÖY 5. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 15/03/2018
+NUMARASI : 2017/1131 E - 2018/247 K
+DAVANIN KONUSU : Alacak (Abonelik Sözleşmesinden Kaynaklanan)
+KARAR TARİHİ : 12/07/2018
+Yukarıda tarafları ve konusu yazılı bulunan dava ile ilgili olarak, ilk derece mahkemesince verilen kararın istinaf edilmesi sebebiyle , dava dosyası üzerinde yapılan inceleme sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkilinin davalının abonesi olduğunu, davalı elektrik enerjisi şirketinin düzenlemiş olduğu faturalar ile müvekkilinden kayıp kaçak, iletim, dağıtım vb. adı altında haksız bedeller tahsil ettiklerini bildirmek suretiyle fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00 TL'nin yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özetle; kayıp kaçak bedellerin ilgili mevzuat çerçevesinde abonelere yansıtıldığını ve uygulamanın yasal bir zorunluluk olduğunu bildirmek suretiyle davanın reddine karar verilmesini talep etmiştir.
+İlk derece mahkemesince, 6446 sayılı Elektrik Piyasası Kanunun 17. maddesine 6719 sayılı Kanunun 21. maddesi ile eklenen 10. fıkra hükmü ve 6719 sayılı Kanunla eklenen geçici 20. madde hükmü esas olmak üzere davanın konusu kalmadığından karar verilmesine yer olmadığına karar verilmiş, hükme karşı davacı vekili tarafından süresi içinde, karar şekli ve nedenine göre lehine vekalet ücreti verilmesi gerektiğinden dolayı istinaf yoluna başvurulmuştur.
+Davacı istinaf sebepleriyle sınırlı olarak ilk derece mahkeme kararının incelemesiyle; 6719 sayılı Kanunun 26. maddesi ile 6446 sayılı Elektrik Piyasası Kanunu'na eklenen; 6719 sayılı Kanunun 26. maddesi ile 6446 sayılı Elektrik Piyasası Kanunu'na eklenen; geçici madde 19; "Bu maddeyi ihdas eden Kanunla öngörülen düzenlemeler yürürlüğe konuluncaya kadar, kurul tarafından yürürlüğe konulan mevcut yönetmelik, tebliğ ve kurul kararlarının bu Kanuna aykırı olmayan hükümlerinin uygulanmasına devam olunur." hükmünü, geçici madde 20; "Kurul kararlarına uygun şekilde tahakkuk ettirilmiş dağıtım, sayaç okuma, perakende satış hizmeti, iletim ve kayıp-kaçak bedelleri ile ilgili olarak açılmış olan her türlü ilamsız icra takibi, dava ve başvurular hakkında 17. madde hükümleri uygulanır," hükmünü içermektedir. Hal böyle olunca, dava tarihinden sonra yürürlüğe girmiş bulunan bu yasa değişiklikleri, yürürlük tarihi öncesi dönemde geçerli olan EPDK kararlarına dayanılarak alınmış olan ve dava konusu yapılan kayıp-kaçak, dağıtım, sayaç okuma, perakende satış hizmeti ve iletim bedelleri ile ilgili olarak açılan ve halen devam eden davalarda da geçmişe etkili olacak şekilde (bu yasa değişikliği öncesinde açılan ve halen görülmekte olan davalarda) uygulanması gereken hükümler içerdiğinden 6446 sayılı Elektrik Piyasası Kanunu'nun 17. geçici 19. ile 20. maddeleri, iptal edilmedikleri veya yürürlükten kaldırılmadıkları sürece uygulanacaktır. O halde, davalı dağıtıcı şirket, mevcut yasal düzenleme ile dava konusu bedelleri abonelerinden tahsil edebileceği anlaşılmaktadır.
+Somut olayda; davacı taraf dava açıldığı tarihinde yürürlükte olan mevzuat, Yargıtay Hukuk Genel Kurulunun 21.05.2014 tarih ve 2013/7-2454 E. 2014/679 K. sayılı kararı ve Yargıtay 3. Hukuk Dairesinin kararları gereği içtihat durumuna göre dava açmakta haklı olduğu, dava açıldıktan sonra yürürlüğe giren geçmişe etkili yasa değişikliği nedeniyle, davanın konusunun kalmadığı kuşkusuzdur. İlke olarak her dava, açıldığı tarihteki fiili ve hukuki sebeplere göre hükme bağlanır. Ne var ki, dava açıldıktan sonra tarafların, davanın esası hakkında karar verilmesinde hukuki yararının kalmaması hâlinde bu durumun hükümde göz önüne alınması ve böyle bir hâlde mahkemenin, davanın konusuz kalması sebebiyle esas hakkında karar verilmesine yer olmadığına karar vermesi gerektiği de her türlü duraksamadan uzaktır. Dava açıldıktan sonra ortaya çıkan bir durum nedeniyle artık dava konusu edilen talep hakkında olumlu ya da olumsuz bir karar verilmesine gerek ya da neden kalmıyorsa, burada davanın konusuz kalmasından söz edilecektir. Dolayısıyla, mahkemece davacı tarafça davalıdan kayıp-kaçak, dağıtım, iletim, perakende satış hizmeti ve sayaç okuma bedellerinin tahsilinin talep edildiği davada, 6719 sayılı yasanın yürürlüğe girmesi ile birlikte “konusuz kalan dava hakkında karar verilmesine yer olmadığına” dair karar verildiği, HMK 331/1. maddesi gereğince davacı tarafın dava tarihi itibariyle uygulamanın haksız olduğu iddiası ile açmış olduğu ve haksız tahsil edilen kayıp kaçak ve diğer bedellerin tahsilini talep edebileceği dikkate alındığında, davaya konu bedelleri tahsil eden davalının, davanın açılmasına sebebiyet verdiği ve bu nedenle davacının dava açmasında haksız sayılmayacağı gözetilerek, davacının yapmış olduğu yargılama giderinin davalıdan tahsili ile yararına 2.180,00 TL maktu vekalet ücreti takdir edilmemesi usul ve yasaya aykırı bulunmuş, ancak bu yanlışlığın düzeltilmesi yeniden yargılama gerektirmediğinden davacının bu yöndeki istinaf başvurusunun kabulü ile, HMK 353/1-b-2 maddesi gereğince mahkeme kararı düzeltilerek, davacının yapmış olduğu yargılama giderinin davalıdan tahsili ile davacı yararına 2.180,00 TL maktu vekalet ücreti hükmedilmesine karar vermek gerekmiştir.
+K A R A R : Yukarıda açıklanan nedenlerle;
+Davacının istinaf talebinin kabulü ile HMK 353/1-b-2 maddesi uyarınca ilk derece mahkeme kararı düzeltilerek, yeniden esas hakkında;
+1-Davanın konusuz kalması nedeniyle karar verilmesine yer olmadığına,
+2-Alınması gereken 31,40 TL karar ve ilam harcı peşin alındığından, yeniden alınmasına
+yer olmadığına,
+3-Davacının yapmış olduğu 627,50 TL yargılama giderinin davalıdan tahsil edilerek, davacıya verilmesine,
+4-Davacı kendisini vekille temsil ettirdiğinden AAÜT'ye göre 2.180,00 TL maktu vekalet ücretinin davalıdan tahsil edilerek, davacıya verilmesine,
+5-Sarf edilmeyen gider avanslarının karar kesinleştiğinde ve talep halinde taraflara iadesine,
+Peşin alınan istinaf karar harcının istinaf edene isteği halinde iadesine,
+Davacının yapmış olduğu 95,00 TL istinaf yargılama giderinin davalıdan tahsil edilerek, davacıya verilmesine,
+İstinaf sebebiyle yatırılan gider avansı bakiyesi varsa istinaf edene ilk derece mahkemesince iadesine,
+Dosya üzerinde yapılan inceleme sonunda gerekçeli kararın taraflara tebliğinden itibaren 2 hafta içerisinde Yargıtay'da temyiz yolu açık olmak üzere oybirliği ile karar verildi. 12/07/2018
