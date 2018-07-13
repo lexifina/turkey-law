@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/438 E. , 2018/7151 K.
+
+"İçtihat Metni"Davacılar ..., ... ile davalılar ..., ..., ... aralarındaki dava hakkında ... 2.Asliye Hukuk Mahkemesinden verilen 13.2.2014 gün ve 2012/515 2014/82 sayılı hükmün Dairenin 24.10.2017 gün ve 2017/405 2017/9538 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalılar ... ve ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3. maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00'er TL para cezasının davalı ... ve ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda yazılı 56,00 TL tashihi karar peşin harcının karar düzeltme isteyen davalılar ... ve ...'a geri verilmesine 13.7.2018 tarihinde oybirliğiyle karar verildi.
