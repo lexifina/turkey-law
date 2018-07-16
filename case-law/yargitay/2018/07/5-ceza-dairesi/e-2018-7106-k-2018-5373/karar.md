@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2018/7106 E. , 2018/5373 K.
+
+"İçtihat Metni"
+
+Sanıklar Ahmet Gültekin, ...,... ... ve ... hakkında kasten öldürmeye teşebbüs suçundan ... Ağır Ceza Mahkemesinde görülmekte olan 2018/8 Esas sayılı kamu davasının CMK'nın 19/2. maddesi uyarınca kamu güvenliği gerekçesi ile başka bir yer Ağır Ceza Mahkemesine nakli istemini içeren Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 06/07/2018 günlü ve 35601974-104-0233-2018-E.1097/49435 sayılı yazısı ve ekindeki evrak Yargıtay C.Başsavcılığının 10/07/2018 günlü ve ND-2018/60254 sayılı yazısı ile Dairemize gönderilmekle incelenerek gereği düşünüldü:
+...Valiliğinin 21/05/2018 tarihli ve 67077976-249 sayılı yazısında; ... Ağır Ceza Mahkemesinin 2018/8 esas sayısında kayıtlı kamu davasının kamu güvenliği nedeniyle naklinin uygun olacağı şeklinde görüş belirtildiği,
+... Cumhuriyet Başsavcılığının 21/05/2018 tarihli ve 2018/800 B. M. sayılı yazısında, yaşanması muhtemel kargaşa, ölüm ve yaralama gibi üzücü olayların önüne geçilmesi bakımından, ... Ağır Ceza Mahkemesinin 2018/8 esas sayılı davasının başka bir yere naklinin uygun olacağının bildirildiği gözetilerek yapılan incelemede;
+Davanın kamu güvenliği nedeniyle naklinin CMK'nın 19/2. maddesinde düzenlendiği, Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 01/01/2006 tarih ve 19 no.lu genelgesi ile de kamu güvenliği nedeniyle davanın naklinin istenmesi durumunda yapılacak işlemlerin izah edildiği,
+Davanın başka bir yere naklinin uygun olacağı yolundaki yukarıda belirtilen görüşler ve Adalet Bakanlığının bu husustaki istemi nazara alındığında devletin sorumluların belirlenip cezalandırılmasını sağlayarak etkili bir soruşturma yürütme sorumluluğunun bulunduğu, yargılamanın adil, etkili ve tarafların katılımına açık bir şekilde esas yetkili mahkemesinde yapılması gerektiği, ancak güvenlik önlemleri alınsa bile toplumsal olaylar çıkabileceği ve tarafların ciddi tehditler altında kalabileceği, buna bağlı olarak yargılamanın düzenli yapılamayacağı, kamu güvenliği yönünden açık ve yakın tehlikenin söz konusu olabileceği anlaşılmakla, CMK'nın 19/2. maddesi uyarınca ... Ağır Ceza Mahkemesinin 2018/8 Esasında kayıtlı kamu davasının Erzurum Ağır Ceza Mahkemesine NAKLİNE, dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 16/07/2018 tarihinde oybirliğiyle karar verildi.
+
+Yzl. İşl. Md. Y/Ç
