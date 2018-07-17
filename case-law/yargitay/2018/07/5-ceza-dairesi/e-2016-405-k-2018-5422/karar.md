@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2016/405 E. , 2018/5422 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, resmi belgede sahtecilik
+HÜKÜM : Zimmet suçundan hükmün açıklanmasının geri bırakılması, resmi belgede sahtecilik suçundan mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında zimmet suçundan verilen hükmün açıklanmasının geri bırakılmasına dair kararın, CMK'nın 231/12. maddesi uyarınca itirazı kabil olup temyizi mümkün bulunmadığından, aynı Kanunun 264. maddesi uyarınca temyiz isteği itiraz mahiyetinde kabul edilip merciince değerlendirilerek gerekli kararın verildiği ve temyiz isteminin resmi belgede sahtecilik suçundan kurulan hükme yönelik olduğunun anlaşılması karşısında;
+İddianame içeriğine, sevke, temyizin kapsamına, 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. madde uyarınca oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından hazırlanan ve Resmi Gazete'de yayımlanarak yürürlüğe girip 01/03/2016 tarihi itibariyle uygulanmaya başlanan 12/01/2016 tarih ve 2016/1 sayılı iş bölümü kararına ve bu kararda Yargıtay Ceza Daireleri iş bölümünü düzenleyen ortak hükümlerde yer alan ''İtiraz yoluna tabi olan hükmün açıklanmasının geri bırakılması ve benzeri kararların mercide yanılma suretiyle ya da sehven temyizi halinde inceleme, bu suçlara bakmakla görevli dairece yapılır. Ancak aynı dosyada itiraz yoluna tabi olan hükmün açıklanmasının geri bırakılması ve benzeri kararlar, diğer suçlarla birlikte temyiz edilmiş olsa bile görevli dairenin belirlenmesinde göz önünde bulundurulmaz.'' düzenlemesine ve tebliğnamenin düzenlendiği tarihte yürürlükte bulunan Yargıtay Kanununun 14. maddesine göre, temyiz incelemesi yapma görevinin Yüksek .... Ceza Dairesine ait bulunduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye GÖNDERİLMESİNE, 17/07/2018 tarihinde oybirliğiyle karar verildi.
