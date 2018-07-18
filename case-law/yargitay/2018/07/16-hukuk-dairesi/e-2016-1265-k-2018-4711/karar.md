@@ -1,0 +1,12 @@
+16. Hukuk Dairesi 2016/1265 E. , 2018/4711 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : ...
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosya içinde, hakkında hüküm kurulan 154 ada 64, 65, 66, 67, 68, 69, 70, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135,136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 150, 151, 152, 153, 154, 150 ada 134 ve 137 parsel sayılı taşınmazlara ait ... tespit tutanağı aslı bulunmamaktadır. ... davalarında tutanak aslının dosyada bulunması zorunludur. Bu nedenle çekişmeli taşınmaza ait ... tutanağı aslının, başka bir dosyada davalı ise dava dosyasının,
+2- ... Mahkemesinin 2007/172 Esas sayılı dava dosyasının,
+3- ... Asliye Hukuk Mahkemesi'nin 1998/157 Esas sayılı (... Asliye Ceza Mahkemesi'nin 2003/64 Esas dava dosyasının içine de bakılmak suretiyle) dava dosyasının,
+4- Çekişmeli taşınmazları dıştan çevreleyen tüm taşınmazların ada ve parsel numaralarının belirlenerek, ... tespit tutanaklarının onaylı suretleri ile ... tespitinde uygulanan kayıtların, ... tespitleri kesinleşmişse ... sonucunda oluşan tapu kayıtlarının, taşınmazlar ... dışında başka bir nedenle (hükmen, ihdasen) tapuya kayıt edilmiş iseler buna ilişkin tüm bilgi ve belgenin getirilerek dosyasına konulması,
+5- Dosya arasında kararın davalı ... ... vekili Av. ..., davalı ..., ..., ..., davalı ... Kömür mirasçısı ... ve ... ... mirasçısı ...'a tebliğ edildiğine dair bir bilgi ve belge yer almamaktadır. Karar adı geçenlere tebliğ edilmişse buna ilişkin tebliğ belgelerinin dosyaya eklenmesi veya kayıtlara dayanılarak tebliğ gününün açıklanması; tebliğ edilmemişse kararın, adı geçenlere 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilmesi, temyiz süresini beklenmesi,
+6- Çekişmeli taşınmazlarla ilgili olarak Toprak Tevzi Komisyonunca yapılan çalışmalar sonucu oluşturulan bu tevzi parsellerine ait tevzi haritası, tevzi parsellerinin dayanağı olan belirtmelik tutanaklarının okunaklı ve onaylı örnekleri ile belirtmelik tutanaklarında taşınmazlara uygulanan tapu ve vergi kayıtları var ise bu kayıtların tesisinden itibaren tüm tedavüllerinin ve varsa haritalarının eksiksiz olarak getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmek üzere dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 18.07.2018 gününde oybirliğiyle karar verildi.
