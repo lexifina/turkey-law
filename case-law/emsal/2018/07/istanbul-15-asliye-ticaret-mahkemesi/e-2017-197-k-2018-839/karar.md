@@ -1,0 +1,26 @@
+T.C.
+İSTANBUL
+ESAS NO : 2017/197
+KARAR NO: 2018/839
+DAVA : Alacak (Acentelik Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 25/04/2013
+KARAR TARİHİ: 18/07/2018
+Mahkememizde görülmekte olan Alacak (Acentelik Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+DAVA:
+Davacı vekili dava dilekçesinde özetle; müvekkili şirket ile davalı arasında 02/04/2010 tarihinde imzalanan sözleşme gereğince, davalının müvekkili şirket ürünlerini satmayı taahhüt ettiğini, sözleşme gereğince davalının sözleşme konusu malların muadili sayılan, aynı nitelikteki veya bunların yerine ikame edebilir rapor ürünlerin dağıtım ve ticaretini yapmapamayacağını, ayrıca sözleşmede doğrudan veya dolaylı olarak rakip firma ürünlerinin ticaretini yapan bayii sözleşmesinin haklı nedenle fesh edileceğinin hükme bağlandığını, ancak davalı şirket tarafından rakip firmalara ait ürünlerin satıldığının haricen tespit edildiğini, bunun üzerine ... 5. Noterliğinin 21/11/2012 tarih ve ... yevmiye nolu ihtarnamesi ile sözleşmeye aykırılıkların giderilmesi için ihtar çekildiğini, İstanbul .. Sulh Hukuk Mahkemesi ... D.iş sayılı dosyası ile davalının rakip firma ürünlerini satmakta olduğunun tespit edildiğini, davalının yapılan ihtara rağmen sözleşmeye aykırı olarak hareket etmesi üzerinde bahsi geçen sözleşmenin 08/03/2013 tarihinde haklı olarak feshedildiğini, bu nedenlerle davalının sabit olan akde aykırı davranışları nedeniyle 09/05/2008 tarihli sözleşmenin davacı açısından haklı nedenlerle reddine, sözleşmenin 11. Maddesinden kaynaklanan 13.500 USD cezai şartın dava tarihinden itibaren işleyecek devlet bankalarınca 1 yıl vadeli dolar bazında açılmış mevduat hesaplarına uygulanan faiz oranı uygulanmak suretiyle fiili tahsil günündeki TL karşılığının davalılardan tahsiline, davacı şirketin cezai şart dışında oluşan ve oluşacak diğer zararlarına ilişkin talep hakkının saklı tutulması, yargılama gideri ve vekalet ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
+CEVAP :
+Davalı cevap dilekçesinde sunmadığı gibi duruşmalara da katılmamıştır.
+GEREKÇE:
+Dava sözleşmenin feshi nedeniyle cezai şart istemine ilişkindir.
+Mahkememizce yapılan yargılama sonunda 11/05/2015 tarih ... e. ... karar sayılı karar ile davanın kısmen kabulü ile 13.500 USD cezai şartın davalının ekonomik durumu dikkate alınarak %80 oranında indirilerek 2.700,00 USD' nin dava tarihinden itibaren 3095 sayılı Kanunun 4/a maddesi gereğince uygulanacak faizi ile birlikte davalıdan alınarak davacıya verilmesi yönündeki kararın davacı vekilinin temyizi üzerine temyiz incelemesi sonucu Yargıtay ... Hukuk Dairesinin ... e. ... karar sayılı ile "... Dava, cezai şart alacağına ilişkindir. Dava tarihinde yürürlükte bulunan 6102 sayılı TTK’nun 22. maddesi uyarınca tacir sıfatını haiz borçlu cezai şartın aşırı olduğu iddiasıyla cezai şarttan indirim yapılmasını mahkemeden isteyemez ise de taraflar arasında kararlaştırılan cezai şart miktarının tacirin ekonomik yönden mahvına sebep olacak şekilde fahiş olduğundan uygun bir miktar indirim yapılabileceği Yargıtay’ca kabul edilmektedir. Mahkemece belirtilen Yargıtay uygulaması gözetilerek bilirkişi tarafından saptanan cezai şart miktarından indirim yapılmış ise de dosyadaki bilgi ve belgeler gözetildiğinde indirim oranının fazla olduğu görülmüştür. Bu itibarla mahkemece somut olay bakımından makul düzeyde bir indirim yapılarak sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiştir" gerekçesi ile bozularak gönderilmiş, mahkememizce bozma kararına uyularak yargılamaya Mahkememizin ... Esas sayısı ile devam edilmiştir.
+Yargıtay bozma kararı doğrultusunda Yargıtay bozması nazara alınarak taraflar arasında kararlaştırılan cezai şart miktarının tacirin ekonomik yönden mahvına sebep olacak şekilde fahiş olduğundan takdiren kararlaştırılan cezai şartın %30 oranında indirilmesine karar vermek gerekmiş olup, aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davanın kısmen KABULÜNE, 13.500,00 USD cezai şartın davalının ekonomik durumu ve yargıtay bozması nazara alınarak %30 oranında indirilerek 9450 USD nin dava tarihinden itibaren 3095 sayılı yasanın 4/a maddesi gereğince uygulanacak faizi ile birlikte davalıdan alınarak davacıya verilmesine
+2-Fazlaya ilişkin istemin REDDİNE,
+3-Karar tarihinde yürürlükte bulunan harçlar tarifesi uyarınca alınması gereken 1.168,41- TL. Harçtan peşin alınan 415-TL. harcın mahsubu ile bakiye 753,41-TL. harcın davalıdan tahisili ile hazineye gelir kaydına,
+4-Karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesi uyarınca 2.180-TL. nispi vekalet ücretinin davalıdan tahsili ile davacıya ödenmesine,
+5-Davacı tarafından yapılan 439,30-TL ilk gider, 495,70TL tebligat ve müzekkere gideri ile 1.400-TL bilirkişi ücreti olmak üzere toplam 2.335-TL. yargılama giderinin red ve kabul durumu nazara alınarak takdiren 1.766,29-TL sinin davalıdan tahsili davacıya verilmesine,
+6-HMK 333. md. uyarınca davacı tarafından yatırılan ve bakiye kalan gider avansının kararın kesinleşmesi sonrası talebi halinde davacıya iadesine,
+Dair, davacı vekilinin yüzünekarşı davalının yokluğunda, kararın taraflara tebliğinden itibaren yasal süresi içeresinde Yargıtay ilgili dairesinden temyiz yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı.18/07/2018
+
+Katip e-imzalıdır Hakim e-imzalıdır
