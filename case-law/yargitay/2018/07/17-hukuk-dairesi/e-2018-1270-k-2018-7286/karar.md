@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/1270 E. , 2018/7286 K.
+
+"İçtihat Metni"Davacı ... ile davalı TC Ziraat Bankası AŞ ve ... Sigorta AŞ arasındaki dava hakkında ... 1. Asliye Hukuk(Tüketici Mahkemesi Sıfatı) Mahkemesince verilen 02.06.2015 tarih, 2014/278 E- 2015/451 K sayılı hüküm Dairemizin 29.11.2017 gün 2015/ 3741 E- 2017/ 11164 K sayılı ilamı ile onanmasına karar verilmiş olup bu kez süresi içinde davacı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK. nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 74,80 TL peşin harcın karar düzeltme harcına mahsubuna 18/07/2018 tarihinde oybirliğiyle karar verildi.
