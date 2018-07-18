@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/1236 E. , 2018/7284 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ... Sigorta AŞ ve TC Ziraat Bankası ... Şubesi arasındaki dava hakkında ... 4 Asliye Hukuk (Tüketici Mahkemesi Sıfatı) Mahkemesince verilen 21.10.2014 tarih, 2012/39 E- 2014/246 K sayılı hüküm Dairemizin 29.11.2017 gün 2015/3743 E- 2017/11127 K sayılı ilamı ile onanmasına karar verilmiş olup bu kez süresi içinde davacı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 sayılı HMK. nun geçici 3. maddesinin 2. fıkrası delaletiyle 1086 sayılı HUMK.nun 440.maddesinde sayılan nedenlerden hiç birisine uygun bulunmamasına, sigorta süresinin 26.8.2009'da sona ermesine depremin 23.10.2011-09.11.2011 tarihlerinde meydana gelmesine göre karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 74,80 TL peşin harcın karar düzeltme harcına mahsubuna 18/07/2018 tarihinde oybirliğiyle karar verildi.
