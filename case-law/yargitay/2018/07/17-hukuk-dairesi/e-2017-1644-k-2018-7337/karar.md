@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/1644 E. , 2018/7337 K.
+
+"İçtihat Metni"Davacı ... mirasçıları; ..., ..., ... ile davalılar ..., ..., ... mirasçıları; ..., ..., ... ..., ..., ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 01/12/2010 gün ve 2008/216-2010/354 sayılı hükmün Dairenin 02.04.2012 gün ve 2011/11059-2012/3986 sayılı kararı ile düzeltilerek onanmasına karar verilmiş olup, süresi içinde davacı ... mirasçıları vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davacı ... mirasçılarından alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 9,40 TL kalan red harcının karar düzeltme isteyen davacı ... mirasçılarından alınmasına 19/07/2018 tarihinde oybirliğiyle karar verildi.
