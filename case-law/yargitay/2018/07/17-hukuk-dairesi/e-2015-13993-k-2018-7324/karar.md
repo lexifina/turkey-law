@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2015/13993 E. , 2018/7324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, 01/05/2010 tarihinde dava dışı ...'in sevk ve idaresindeki ... plakalı aracın, müvekkili ...'a çarpması sonucu yaralandığını, ... 1. Asliye Hukuk Mahkemesi'nin 2011/861 Esas ve 2014/1063 Karar sayılı dosyasına sunulan raporda maddi kaybın 10.131,70 TL'sinden Siirt Belediyesinin sorumlu olduğunun sabit olduğunu belirterek, davacının sakatlanmasından kaynaklı işgücü kaybı için 10.131,70 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, ... 1. Asliye Hukuk Mahkemesinin 2011/861 Esas ve 2014/1063 Karar sayılı dosyasındaki kusur oranını kabul etmediklerini, bilirkişi raporunun kendilerine tebliğ edilmediğini savunarak, davanın reddine karar verilmesini istemiştir.
+Mahkemece iddia, savunma, toplanan delillere göre, davanın kabulüne, 10.131,70 TL maddi tazminatın 01/05/2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazasından kaynaklanan cismani zarar nedeni ile maddi tazminat istemine ilişkindir.
+Davalı ... kamu tüzel kişisi olup görmekle yükümlü bulunduğu kamu hizmeti sırasında verdiği iddia olunan zararlardan dolayı sorumluluğu özel hukuk hükümlerine tabi değildir. Kamu tüzel kişilerinin yasalar tarafından kendilerine verilen görev ve yetkileri kullanırken oluşan zararlar niteliği itibariyle hizmet kusurundan kaynaklanmakta olup bu zararların tazmini amacıyla anılan idarelere karşı hizmet kusurlarına dayanılarak İdari Yargılama Usul Kanunu 2. madde hükmü uyarınca idari yargı yerinde tam yargı davası ikamesi gerekmektedir. (11.2.1959 günlü ve 17/15 sayılı Yargıtay İçtihadı Birleştirme Kararı)
+Somut olayda, davacı vekili, hizmet kusuru bulunduğunu ileri sürerek davalı ... yönünden hizmet kusuruna dayalı olarak dava açmıştır.
+Buna göre, görev-yargı yolu yargılamanın her aşamasında resen dikkate alınacak hususlardan olduğundan, mahkemece davalı ... yönünden idari yargının görev alanına giren uyuşmazlıkta yargı yolu caiz olmadığından HMK'nın 115/2. maddesi gereğince dava şartı yokluğundan davanın usulden reddine karar verilmesi gerekirken, yazılı şekilde davalı ... yönünden esasa girilerek hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün HUMK'nun 428.maddesi gereğince davalı ... yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...'na geri verilmesine, 19/07/2018 gününde oybirliğiyle karar verildi.
