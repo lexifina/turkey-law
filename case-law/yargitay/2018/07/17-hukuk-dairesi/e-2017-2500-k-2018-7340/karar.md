@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/2500 E. , 2018/7340 K.
+
+"İçtihat Metni"Davacı ... ile davalılar ..., ..., ..., ..., ... İnşaat Emlak Medikal Tic.San.Ltd.Şti aralarındaki dava hakkında ... 8. Asliye Hukuk Mahkemesinden verilen 22.10.2014 gün ve 2014/39-2014/395 sayılı hükmün Dairenin 16.01.2017 gün ve 2015/2533-2017/120 sayılı kararı ile düzletilerek onanmasına karar verilmiş olup, süresi içinde davalı ... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davalı ...'ndan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 9,40 TL kalan red harcının karar düzeltme isteyen davalı ...'ndan alınmasına 19/07/2018 tarihinde oybirliğiyle karar verildi.
