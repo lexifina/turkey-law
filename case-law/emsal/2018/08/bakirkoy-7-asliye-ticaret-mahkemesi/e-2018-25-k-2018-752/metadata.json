@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/25",
+  "karar_no": "2018/752",
+  "decision_date": "2018-08-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=419290200",
+  "source_id": "419290200",
+  "source_sha256": "1a4782771fb1e7f5e26148453f9b41e491f4d34dc4e024d2b14517e2c5b6d8a9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:419290200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
