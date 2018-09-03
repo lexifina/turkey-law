@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2018/3779 E. , 2018/5801 K.
+
+"İçtihat Metni"
+Mahkeme : DİYARBAKIR 3. Ağır Ceza Mahkemesi
+Hüküm Tarihi- Numarası : 27/03/2018 - 2017/358 esas ve 2018/209 karar
+Suç : Kenevir ekme
+Hüküm : Hükmün açıklanması sonucu mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+19/12/2006 tarihinde yürürlüğe giren 5560 sayılı Kanun'un 14. maddesi ile değişik 5252 sayılı Kanun'un 6. maddesinin 2/b fıkrası ile 01/06/2005 tarihinden önce yürürlüğe girmiş kanunlarda ''Hapis cezalarında kanunlarda aksine bir hüküm yoksa alt sınır 1 ay, üst sınır 5 yıl olarak uygulanır'' düzenlemesi gözetilerek yapılan incelemede;
+Hükmün açıklanmasına neden olan suçun işlendiği 09/04/2009 tarihinden itibaren, karar tarihine kadar 5237 sayılı TCK’nın 66. maddesinin 1. fıkrasının (e) bendinde öngörülen 8 yıllık asli dava zamanaşımı süresinin dolduğu anlaşıldığından; diğer yönleri incelenmeksizin hükmün BOZULMASINA; 5320 sayılı Kanun’un 8. maddesinin 1. fıkrası ve 1412 sayılı CMUK’nın 322. maddelerinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223. maddesinin 8. fıkrası gereğince sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 03/09/2018 tarihinde oybirliğiyle karar verildi.
