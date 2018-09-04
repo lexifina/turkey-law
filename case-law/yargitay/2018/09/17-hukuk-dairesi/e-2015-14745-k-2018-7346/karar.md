@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2015/14745 E. , 2018/7346 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki, ölümlü trafik kazası nedeniyle maddi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kabulüne ilişkin verilen hüküm, davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalının trafik sigortacısı olduğu aracı sevk ve idare eden davacının oğlu ...'ın yaptığı tek taraflı kazada öldüğünü, davacının ölen oğlunun desteğinden yoksun kaldığını, davalının zarardan sorumlu olduğunu, yapılan başvuruya rağmen ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL. maddi tazminatın temerrüt tarihinden işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; 12.08.2014 tarihli ıslah dilekçesiyle, taleplerini 45.076,50 TL'ye yükseltmiştir.
+Davalı vekili, davaya konu kazada davacı desteği sürücü tam kusurlu olduğu ve bu kusur davacıya da yansıyacağı için davacının tazminat talep hakkının bulunmadığını, ticari faiz isteminin yersiz olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davanın kabulü ile 45.076,50 TL. maddi tazminatın 01.11.2012 tarihinden işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön
+bulunmamasına; özellikle, davacının talebinin doğrudan kendisi üzerinde doğan destekten yoksunluk zararına ilişkin olması, bu zararın oluşumundaki desteğin kusurunun davacıya yansıtılamayacağına ilişkin HGK'nun 15.6.2011 gün ve 2011/17-142 Esas-411 Karar, HGK'nun 22.2.2012 gün 2011/17-787 Esas- 2012/92 Karar, HGK'nun 16.1.2013 gün ve 2012/17-1491 Esas- 2013/74 Karar sayılı ilamları uyarınca, davalının tazminattan sorumluluğuna hükmedilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre; davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, ölümlü trafik kazası nedeniyle, ölenin yakınının maddi tazminat istemine ilişkindir.
+Davalı sigortacı tarafından zorunlu trafik sigortalı ... plakalı araç, kullanım amacı yolcu nakli olan hususi araç olup dava dışı ...'a aittir. O halde, temerrüt faizi olarak yasal faize hükmedilmesi gerekirken, ticari faize hükmedilmesi doğru değil bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK'nun geçici 3. Maddesi yollamasıyla, 1086 sayılı HUMK'nun 438/7. maddesi gereğince düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 1. bendindeki "avans faizi ile" ibaresinin hükümden çıkartılarak, yerine "yasal faiziyle birlikte" ibaresinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA; peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 04/09/2018 gününde oybirliğiyle karar verildi.
