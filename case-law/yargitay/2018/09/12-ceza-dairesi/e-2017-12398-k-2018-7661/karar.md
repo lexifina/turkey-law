@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/12398 E. , 2018/7661 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereği açıklanan TCK'nın 179/3-2, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü 526 promil alkollü halde araç kullanarak kaza yapan sanık hakkında temel ceza tayin edilirken, suçun işleniş şekli, failin kastının yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı da nazara alınmak suretiyle, adalet ve hakkaniyet kuralları uyarınca asgari hadden uzaklaşılarak ceza tayini yerine, asgari hadden ceza tayin edilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62, 53/1. maddeleri gereğince 25 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Antalya 12. Sulh Ceza Mahkemesinin 01.07.2013 tarih, 2013/270 esas, 2013/476 karar sayılı kararının 10.07.2013 tarihinde kesinleşmesini müteakip sanığın, deneme süresi içerisinde 13/11/2014 tarihinde işlediği trafik güvenliğini tehlikeye sokma suçu nedeniyle, Antalya 24. Asliye Ceza Mahkemesinin 20/03/2015 tarihli ve 2014/1804 esas 2015/480 karar sayılı kararı sayılı kararı ile 500 TL adli para cezasına ilişkin mahkumiyetin kesinleşmesi üzerine ihbarda bulunulmasını müteakip, 01.07.2013 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Antalya 28. Asliye Ceza Mahkemesi'nin 03.07.2015 tarih, 2015/583 – 2015/1024 sayılı kararını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, sanığın, sair temyiz itirazlarının reddine, ancak;
+Daha önce hapis cezasına mahkum edilmemiş bulunan sanık hakkında tayin edilen 25 gün hapis cezasının TCK’nın 50/3. maddesi uyarınca maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesinin zorunlu olduğunun gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 04.09.2018 tarihinde oybirliğiyle karar verildi.
