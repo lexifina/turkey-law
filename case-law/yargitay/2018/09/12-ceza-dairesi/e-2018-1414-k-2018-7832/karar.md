@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/1414 E. , 2018/7832 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK 179/3179/2, 62, 50/1-a, 52/4. mad. uyarınca mahkumiyet
+
+Trafik güvenliğinin tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, verilen kararın usul ve yasaya aykırı olup, bozulması gerektiğine yönelik yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrilmesi sırasında adli para cezasına esas alınan tam gün sayısının ve bir gün karşılığı miktarın belirlenmesine dayanak teşkil eden yasa maddesinin gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı davranılması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 3. fıkrasının hükümden çıkarılarak yerine “sanığın kişilik ve sosyal özellikleri nazara alınarak, sanığa verilen hapis cezasının TCK'nın 50/1-a. maddesi gereğince adli para cezasına çevrilmesine, sanığa verilen adli para cezasının TCK'nın 52/3. maddesi gereğince 75 tam gün karşılığı adli para cezası olarak belirlenmesine, TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve şahsi halleri gözönünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20,00 TL olarak hesabıyla 1.500,00 TL adli para cezası ile cezalandırılmasına” ibaresinin eklenmek suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.09.2018 tarihinde oybirliğiyle karar verildi.
