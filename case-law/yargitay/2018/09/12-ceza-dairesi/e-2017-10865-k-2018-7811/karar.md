@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/10865 E. , 2018/7811 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Görüntü veya seslerin kayda alınması suretiyle özel hayatın gizliliğini ihlal, verileri hukuka aykırı olarak verme veya ele geçirme, şantaj
+Hükümler : 1- Görüntü veya seslerin kayda alınması suretiyle özel hayatın gizliliğini ihlal ve verileri hukuka aykırı olarak verme veya ele geçirme suçlarından dolayı ayrı ayrı beraat
+2- Şantaj suçundan dolayı TCK'nın 107/1-2, 62/1-2, 52/2, 53/1, 58/6-7, 63. maddeleri gereğince mahkumiyet
+
+Görüntü veya seslerin kayda alınması suretiyle özel hayatın gizliliğini ihlal ve verileri hukuka aykırı olarak verme veya ele geçirme suçlarından sanığın beraatine ilişkin hükümler, katılan vekili, şantaj suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükümler katılan vekili Avukat ...tarafından yetki belgesi ile yetkilendirilen Av. ...'a tefhim edilmiş olup, adı geçen avukatla beraber gerekçeli karar başlığına ismi yazılan ve hükümleri katılan adına temyiz eden Avukat ...'ün katılanın hazır bulunduğu herhangi bir duruşmaya vekili sıfatıyla katılan ile birlikte katılmadığı gibi, dosyada katılan tarafından Avukat ...'e verilmiş bir vekaletname ya da dosyaya vekaletname sunmuş olan Avukat ... tarafından verilen bir yetki belgesi bulunmadığı anlaşıldığından, Avukat ...'ün katılan adına düzenlenmiş ve dava ile temyiz tarihini de kapsayan vekaletnamesinin ya da yetki belgesinin olup olmadığı araştırılarak, tespiti halinde dosya içerisine konulması, tespit edilememesi halinde katılana hükümleri temyiz etmesi için Avukat ...'e sözlü muvafakat verip vermediğinin ve yapılan temyize rızasının olup olmadığının sorulması,
+Ayrıca, Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamede sanık hakkında şantaj suçundan kurulan mahkumiyet hükmüne yönelik katılan vekilinin temyizi ile ilgili olarak görüş belirtilmediği anlaşıldığından; bu konuda Yargıtay Cumhuriyet Başsavcılığınca ek tebliğname düzenlenmesi,
+Açıklanan eksikliklerin tamamlanmasından sonra gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.09.2018 tarihinde oybirliğiyle karar verildi.
