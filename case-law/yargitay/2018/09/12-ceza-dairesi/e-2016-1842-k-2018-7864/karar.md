@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/1842 E. , 2018/7864 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 2863 sayılı Kanunun 74/1...TCK'nın 62...53...maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanıkların mahkumiyetlerine ilişkin hüküm...sanıklar tarafından temyiz edilmekle...dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya...toplanıp karar yerinde gösterilen delillere...mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine...incelenen dosya kapsamına göre...sanıkların atılı suçu işlemediklerine...eksik inceleme ile hüküm tesis edildiğine ilişkin temyiz itirazlarının reddine...ancak;
+1-Sanıkların...fikir ve eylem birliği içerisinde hareket ederek...Antalya Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'nun 23/12/2004 tarihli ve 179 sayılı kararı ile arkeolojik sit alanı olarak tescilli Gedefi Mağarası'nın iç kısmında yer alan apsis ve fresklerin...dosya kapsamındaki 15/09/2014 tarihli bilirkişi raporuna göre tahribata uğratılması...vaftiz havuzunun tamamen yok edilmesi...sanıklar hakkında düzenlenen 17/04/2014 tarihli iddianamenin içeriğinde de kaçak kazı nedeniyle mağaranın tahrip edildiğinin belirtilmesi karşısında...sanıkların eylemlerinin “korunması gerekli taşınmaz kültür varlığının zarar görmesine kasten sebebiyet verme...suçunu oluşturduğu kabul edilerek...2863 sayılı Kanunun 6498 sayılı Kanun ile değişik 65/1...maddesi uyarınca mahkumiyet hükmü tesisi gerektiği gözetilmeksizin...hatalı nitelendirme ile aynı Kanunun 74/1...maddesine göre sanıkların mahkumiyetlerine hükmedilmesi,
+2-Sanıklar hakkında 5237 sayılı TCK'nın 53...maddesi tatbik edilirken...Anayasa Mahkemesinin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli...2014/140 Esas...2015/85 Karar sayılı iptal kararının gözetilmesinde zorunluluk bulunması,
+Kanuna aykırı olup...sanıkların temyiz itirazları bu nedenlerle yerinde görüldüğünden...5320 sayılı Kanunun 8...maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321...maddesi gereğince hükmün isteme aykırı olarak BOZULMASINA...aynı Kanunun 326/son maddesi gereğince ceza miktarı yönünden sanıkların kazanılmış haklarının saklı tutulmasına...06/09/2018 tarihinde oy birliğiyle karar verildi.
