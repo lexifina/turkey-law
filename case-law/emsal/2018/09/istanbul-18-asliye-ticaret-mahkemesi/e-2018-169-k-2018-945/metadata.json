@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 18. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 18. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/169",
+  "karar_no": "2018/945",
+  "decision_date": "2018-09-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=457544300",
+  "source_id": "457544300",
+  "source_sha256": "3d800fa47f36e3631589fc223f32814db0a21aad62ad336e4dce0158a10db415",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:457544300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
