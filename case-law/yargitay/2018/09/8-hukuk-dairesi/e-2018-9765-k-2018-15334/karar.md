@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2018/9765 E. , 2018/15334 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi, Yıkım Ve Ecrimisil
+
+KARAR
+Dava ve talep, çaplı taşınmaza elatmanın önlenmesi, kal ve ecrimisil isteğine ilişkin kesinleşen karara karşı,Yargıtay 1. Hukuk Dairesi kararının tavzihi isteğine yöneliktir.
+Yargıtay Başkanlar Kurulu'nun 13.01.2018 tarih ve 1 sayılı kararı ile hazırlanan, 09.02.2018 günlü ve 2018/1 sayılı Yargıtay Büyük Genel Kurulunca kabul edilip 21.02.2018 tarihli ve 30339 sayılı Resmi Gazete'de yayımlanarak 01.03.2018 günü yürürlüğe giren Hukuk Daireleri'ne ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi her ne kadar Dairemize verilmişse de dava dosyası incelendiğinde; Davaya ilişkin olarak esas mahkemesi olan Bitlis Asliye Hukuk Mahkemesince davanın açılmamış sayılmasına karar verilmiş olup, hükmün davacı vekili tarafından temyiz edilmesi üzerine Yargıtay 1. Hukuk Dairesi tarafından 14.04.2016 gün 2016/3807 esas ve 2016/4512 karar sayılı ilamıyla yerel mahkeme kararı onanmıştır. Onama kararı taraflarca karar düzeltme yoluna getirilmemekle yerel mahkeme kararı 22.09.2016 tarihinde kesinleştirilmiş olup, Yargıtay 1. Hukuk Dairesinin vermiş olduğu kararın davacı vekilinin 10.11.2017 havale tarihli dilekçesi ile tavzihi istenilmiştir. Davacı vekilinin talebi, Yargıtay 1. Hukuk Dairesinin kararının düzeltilmesine ilişkin olmayıp, Yargıtay 1. Hukuk Dairesinin Onama kararının tavzihine ilişkin olduğuna göre talebin değerlendirilmesi görevi Yargıtay (1.) Hukuk Dairesine ait olmakla, dosyanın anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 10.09.2018 tarihinde oybirliğiyle karar verildi.
