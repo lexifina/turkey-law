@@ -1,0 +1,26 @@
+3. Hukuk Dairesi 2016/20991 E. , 2018/8212 K.
+
+"İçtihat Metni"....
+
+Taraflar arasındaki geçici abonelik verilmesi davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, ....adresinde bulunan konutuna elektrik aboneliği için davalı kuruma başvurduğunu,ancak davalı kurumca binanın statik raporunun olmaması nedeniyle abonelik işleminin yapılmadığını belirterek mağduriyetinin giderilmesi ve öncelikle tedbiren elektrik aboneliğinin sağlanmasına karar verilmesini talep ve dava etmiştir.
+Davalı, davaya konu yerin fenni gereklere uygun tamamlandığına ilişkin yapı denetim firmasınca verilmiş uygunluk belgesinin olmadığını, bu belgelerin tamamlanması halinde aboneliğin tesis edileceğini belirterek davanın reddini istemiştir.
+Mahkemece, binanın statik raporunun bulunmadığı gerekçesiyle davanın reddine karar verilmiş,hüküm davacı vekili tarafından temyiz edilmiştir.
+Temyiz incelemesini yapan Yargıtay 3. Hukuk Dairesi 2012/23224 esas, 2013/8624 karar sayılı ilamı ile 3194 sayılı İmar Kanunu’na eklenen geçici 11.maddesi uyarınca dosyada dava konusu binanın yapı ruhsatının bulunduğu,ayrıca davacının aynı daireye doğalgaz abonesi olduğu bununla birlikte aynı binadaki diğer kat maliklerine ilişkin doğalgaz hizmetinden yararlanıldığı yönünde faturaların bulunduğu bu durumda davanın kabulüne karar verilmesi gerekirken reddine karar verilmesinin doğru görülmediği” belirtilerek bozulmuştur.
+Mahkemece, yeniden yargılama sonunda önceki kararda direnilmiş,hüküm davacı vekili tarafından temyiz edilmiştir.
+.....
+
+Hukuk genel kurulunca,yerel mahkemenin , geçici abonelik için gereken en önemli koşulun abonelik istenilen binanın statik raporunun bulunması olup, davaya konu binanın statik raporunun olmadığı gerekçesiyle davanın reddine karar verilmesine rağmen; direnme kararında, mahkemenin bozma öncesi kararında hiç tartışmadığı 3194 sayılı İmar Kanunu'na eklenen geçici 11. madde hükmünün; aynı Yasa'nın 31. maddesindeki istisnalardan yararlanabilmek için yapı ruhsatının 26.07.2008 tarihinden önce alınmış olması şartını getirdiği, somut olayda davaya konu konutun bulunduğu binanın yapı ruhsat tarihinin 28.08.2009 olduğu gerekçesiyle davanın reddine karar verilmiş olup,kurulan bu yeni hükmün temyizen incelenmesi görevinin Hukuk Genel Kuruluna değil, Özel Daireye ait olduğu,açıklanan nedenle, yeni hükme yönelik temyiz itirazlarının incelenmesi için dosyanın Özel Daireye gönderilmesi gerektiği belirtilmiştir.
+Dava ,geçici abonelik tesisi istemine ilişkindir.
+3194 sayılı İmar Yasası'na, geçici 16. maddenin eklenmesine dair, 7143 sayılı yasanın 16. maddesinde “Afet risklerine hazırlık kapsamında ruhsatsız veya ruhsat ve eklerine aykırı yapıların kayıt altına alınması ve imar barışının sağlanması amacıyla, 31/12/2017 tarihinden önce yapılmış yapılar için ......ve yetkilendireceği kurum ve kuruluşlara 31/10/2018 tarihine kadar başvurulması, bu maddedeki şartların yerine getirilmesi ve 31/12/2018 tarihine kadar kayıt bedelinin ödenmesi halinde Yapı Kayıt Belgesi verilebilir. Başvuruya konu yapının ve arsasının mülkiyet durumu, yapı sınıf ve grubu ve diğer hususlar Bakanlık tarafından hazırlanan Yapı Kayıt Sistemine yapı sahibinin beyanına göre kaydedilir.
+Yapının bulunduğu arsanın 29/7/1970 tarihli ve 1319 sayılı Emlak Vergisi Kanununa göre belirlenen emlak vergi değeri ile yapının ...... belirlenen yaklaşık maliyet bedelinin toplamı üzerinden konutlarda yüzde üç, ticari kullanımlarda yüzde beş oranında alınacak kayıt bedeli başvuru sahibi tarafından genel bütçenin (B) işaretli cetveline gelir kaydedilmek üzere merkez muhasebe birimi hesabına yatırılır. 6306 sayılı Kanun kapsamında kullanılmak üzere kaydedilen gelirler karşılığı Bakanlık bütçesine ödenek eklemeye.....yetkilidir. Bu ödenek, dönüşüm projeleri özel hesabına aktarılarak kullanılır. Kayıt bedeline ilişkin oranı iki katına kadar artırmaya, yarısına kadar azaltmaya, yapının niteliğine ve bölgelere göre kademelendirmeye, ayrıca başvuru ve ödeme süresini bir yıla kadar uzatmaya Bakanlar Kurulu yetkilidir.
+Yapı Kayıt Belgesi yapının kullanım amacına yöneliktir. Yapı Kayıt Belgesi alan yapılara, talep halinde ilgili mevzuatta tanımlanan ait olduğu abone grubu dikkate alınarak geçici olarak su, elektrik ve doğalgaz bağlanabilir.”denilmektedir.
+Ancak, hükümden sonra geçmişe etkili sonuçlar doğuran ve usuli kazanılmış hakkın istisnasını oluşturan; 3194 sayılı İmar Yasası'na, geçici 16. maddenin eklenmesine dair, 7143 sayılı yasanın 16. maddesinde düzenlenen imar barışı yasası 18.05.2018 tarihinde yürürlüğe girmiştir. Bu durumda davacının bu kapsamda başvuruda bulunup bulunmadığı saptanarak, davacının var ise talebinin mahkemece değerlendirilmek suretiyle sonucuna uygun bir karar verilmesi gerekmektedir. Açıklanan nedenlerle kararın davacı yararına bozulması gerekmiştir.
+......
+
+SONUÇ; Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, HUMK’nun 440/1 maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 10.09.2018 gününde oy birliğiyle karar verildi
+
+......
