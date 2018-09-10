@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2018/2631 E. , 2018/3954 K.
+
+"İçtihat Metni"
+Asıl ve birleşen davada davacı ...Ş. vek. Av. ... ile asıl ve birleşen davada davalılar 1-... 2-... 3-... vek. Av. ... 4-Tasfiye Halinde ... İmalat Nakliyat Otomotiv San. ve Tic. Ltd. Şti. arasında görülen davalar hakkında ... . Asliye Ticaret Mahkemesi’nden verilen 19.04.2017 gün, 2014/498 E.-2017/481 K. sayılı hükmün asıl ve birleşen dosya davacısı vekilince duruşmalı, bir kısım asıl ve birleşen dosya davalıları vekilince duruşmasız olarak temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü.
+- K A R A R -
+1- Dairemizin 26.04.2018 tarihli geri çevirme kararından sonra mahkemece yapılan araştırma sonucu davalılardan Tasfiye Halinde ... İmalat Nakliyat Otomotiv San. ve Tic. Ltd. Şti.'nin iflasına karar verildiği tasfiye işlemleri yapılarak ticaret sicilinden terkin edildiği anlaşılmıştır. Bu durumda davalı şirketin tüzel kişiliği sona erdiğinden davacı vekiline yetki ve mehil verilerek davalı şirketin dava yoluyla ihyası istenerek ihya kararı verildikten sonra davalı şirkete gerekli tebliğlerin yapılması gerekmektedir.
+2- Dairemizce geri çevirme kararı ile asıl ve birleşen davaya konu alacakların davacı ...Ş. tarafından temlik alan ... Yönetimi A.Ş.’ne temlikine ilişkin belgelerin ve eki listelerin (dava dosyası veya icra takip dosyasını gösterir şekilde) eklenmesi istenilmiş ise de iki nolu geri çevirme kararı yerine getirilmediği anlaşılmıştır.
+SONUÇ: Yukarıda belirtilen eksiklikler giderildikten sonra temyiz incelemesi için gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10/09/2018 gününde oybirliğiyle karar verildi.
