@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "9. Hukuk Dairesi",
+  "chamber_as_listed": "9. Hukuk Dairesi",
+  "esas_no": "2017/28337",
+  "karar_no": "2018/15378",
+  "decision_date": "2018-09-10",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=431846400",
+  "source_id": "431846400",
+  "source_sha256": "26317c5b43e4f116382ed584adf3d7b8dc17557a62da54f2c0ef0e85fb90661d",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:431846400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
