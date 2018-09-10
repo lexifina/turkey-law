@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2017/6518 E. , 2018/8383 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tarihinde Diyarbakır Kriminal Polis Laboratuvarı Şube Müdürlüğünün sanığın işlettiği ... ... Petrol istasyonundan satın alınan ve...plaka sayılı akaryakıt tankeri ile taşınan motorin üzerinde yaptığı ulusal marker ölçümünün geçersiz çıkması üzerine söz konusu tankerden yeniden numune alındığı ve marker seviyesinin yine geçersiz çıkması üzerine 1640 kg kaçak motorine el konulduğu, akabinde sanığa ait petrol istasyonunda yer alan yer altı tankları ve bunlara bağlı pompalar üzerinde yapılan denetim sonucunda istasyondaki 3 ve 4 nolu tanklarda 17.600 kg markersız motorin olmak üzere toplamda 19.240 kg kaçak akaryakıt ele geçirildiği olayda;
+Sanığın aşamalardaki savunmasında kaçak akaryakıtı faturalı olarak aldığını iddia ettiği .... Petrolcülük San. ve Tic. A.Ş.nin 25.05.2015 tarihli yazısına göre, olaydan önce 01.09.2014 tarihinde 25.947 kg motorin cinsi akaryakıtın sanığa ait ... plakalı tankere doldurularak teslim edildiğinin ve motorinin %99 seviyesinde marker değerine sahip olduğunun bildirildiği ve olaydan sonra düzenlenen 30.09.2014 tarihli tutanak içeriğine göre suça konu akaryakıtın alındığı belirtilen Mersin/... dolum tesislerinde yapılan denetimde dağıtım şirketine ait akaryakıt tankındaki motorinin marker seviyesinin geçerli çıktığının anlaşılması karşısında suça konu kaçak motorinin dağıtıcı firmadan alınan motorinle uyuşmadığı cihetle, oluş ve dosya içeriğine göre atılı suçun sübuta erdiği gözetilmeden mahkumiyeti yerine yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi maddesi uyarınca BOZULMASINA, 10.09.2018 tarihinde oy birliğiyle karar verildi.
