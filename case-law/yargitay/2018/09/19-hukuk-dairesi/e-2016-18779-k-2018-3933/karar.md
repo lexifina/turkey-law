@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2016/18779 E. , 2018/3933 K.
+
+"İçtihat Metni"
+Davacı ... vek. Av. ... ile davalıları 1- ... 2- ... 3- ... 4- ... 5- ... vek. Av. ... aralarındaki itirazın iptali davası hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 02/06/2016 gün ve 2015/139 E. - 2016/332 K. sayılı hükmün davacı vekili ve katılma yoluyla davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- KARAR -
+(1) Hükmü katılma yoluyla temyiz eden davalı ... vekili adli yardım talebinde bulunarak temyiz başvuru harcını ve maktu temyiz harcını yatırmadan temyiz talebinde bulunmuş ise de, HMK'nun 336/2. maddesinde öngörülen müvekkilinin gelir kaynaklarına ve zorunlu giderlerine ilişkin dayanak belgeleri mahkemeye sunmadığından dayanaksız olan adli yardım talebinin reddine karar vermek gerekmiştir.
+Temyiz eden davalı ... vekilinin adli yardım talebi reddedildiğinden Dairemizin bu kararına karşı itiraz edilmez veya itiraz reddedilirse temyiz incelemesi yapılabilmesi için temyiz başvuru harcı ile maktu temyiz harcının yatırılması gerektiğinden, bunların ikmali için 6100 sayılı HMK'nun geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 434/3. maddesi uyarınca temyiz eden davalı ... vekiline usulüne uygun muhtıra tebliğ edilerek, sonucuna göre işlem yapılması,
+(2) Heyetçe incelenmesine gerek görülen ... İcra Müdürlüğünün 2014/12480 esas sayılı icra takip dosyasında borçlular ..., ..., ..., ...’e gönderilen ödeme emrinin tebliğine ilişkin tebligat parçalarının aslı ya da onaylı örneklerinin eklenmesi,
+SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle davalılar vekilinin adli yardım isteminin reddine, Dairemizin bu kararına karşı Yargıtay 20. Hukuk Dairesi nezdinde itiraz edilebileceğine, (1) ve (2) no’lu bentte açıklanan nedenlerle dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10/09/2018 gününde oybirliğiyle karar verildi.
