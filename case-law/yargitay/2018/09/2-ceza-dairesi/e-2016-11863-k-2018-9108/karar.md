@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/11863 E. , 2018/9108 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan İzmir 26. Asliye Ceza Mahkemesinin 2008/380 Esas ve 2008/574 Karar sayılı ilamında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması ve 5271 sayılı CMK'nın 150/3. maddesi uyarınca, sanığa soruşturma ve kovuşturma aşamalarında avukat görevlendirilmesi nedeniyle, zorunlu müdafii için ödenen avukatlık ücretinin, dosyadaki bilgilerden mali olanaklardan yoksun olduğu anlaşılan sanığa, Avrupa İnsan Hakları Sözleşmesi’nin 6/3-c maddesindeki düzenlemeye açıkça aykırı biçimde yargılama gideri olarak yükletilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları, bu itibarla yerinde görüldüğünden hükümlerin 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılıkların aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanık hakkında İzmir 26. Asliye Ceza Mahkemesinin 2008/380 Esas ve 2008/574 Karar sayılı ilamındaki hırsızlık suçundan verilen cezanın tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına ve “ soruşturma ve kovuşturma aşamalarında görevlendirilen müdafii ücreti 310,00 TL yargılama giderinin sanıktan tahsiline ” ilişkin bölümün hüküm fıkrasından çıkarılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 10.09.2018 gününde oybirliğiyle karar verildi.
