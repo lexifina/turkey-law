@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/21779 E. , 2018/8582 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 12.07.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca mahkumiyetine dair; ESKİŞEHİR 3. Asliye Ceza Mahkemesinin 24.02.2015 gün ve 2014/894 esas, 2015/180 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Deneme süresi içerisinde kasten yeni suç işleyen sanık hakkında CMK.nun 231/11. maddesine aykırı olarak eksik ceza tayini ve tayin edilen hapis cezasının paraya çevrilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun unsurlarının oluşmadığına, suç kastı bulunmadığına,cezanın ertelenmesi gerektiğine yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 10.09.2018 gününde oybirliğiyle karar verildi.
