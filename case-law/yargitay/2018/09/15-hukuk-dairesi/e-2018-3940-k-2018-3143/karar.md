@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/3940 E. , 2018/3143 K.
+
+"İçtihat Metni"Davacı-karşı davalı ... İnş. Tur. ve Tic. A.Ş. ile davalı-karşı davacılar 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-..., ihbar olunan... İnş. Gıd. Teks. Mad. İşl. İth. İhr. San. ve Ltd. Şti. arasındaki davadan dolayı ...6. Asliye Hukuk Hakimliğince verilen 20.10.2015 gün ve 2012/284-2015/353 sayılı hükmü düzelterek onayan 23. Hukuk Dairesinin 01.03.2018 gün ve 2016/2026-2018/2005 sayılı ilâmı aleyhinde davalı-karşı davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay 23. Hukuk Dairesinin, 01.03.2018 gün 2016/2026 Esas 2018/2005 Karar sayılı ilâmı karar düzeltme isteyen tarafa 26.04.2018 gününde tebliğ edilmiş ve karar düzeltme dilekçesinin 14.05.2018 gününde kaydedilmiş olmasına göre HUMK'nın 440. maddesindeki 15 günlük sürenin geçmiş bulunması nedeniyle dilekçenin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalı-karşı davacılara geri verilmesine, 10.09.2018 gününde oybirliğiyle karar verildi.
