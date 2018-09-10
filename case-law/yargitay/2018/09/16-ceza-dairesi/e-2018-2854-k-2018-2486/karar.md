@@ -1,0 +1,15 @@
+16. Ceza Dairesi 2018/2854 E. , 2018/2486 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Silahlı terör örgütüne yardım etme
+Hüküm : TCK'nın 314/3 ve 220/7. maddeleri yollamasıyla
+TCK'nın 314/2, 220/7, 62, 53, 58/9, 63, 3713 sayılı
+Kanunun 5/1. maddeleri uyarınca mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Tayin olunan temel cezanın TCK'nın 220. maddesi 7. fıkrasının 2. cümlesi uyarınca indirilmesinden sonra devamında 3713 sayılı Kanunun 5. maddesi gereğince artırım yapılması gerekirken yazılı şekilde uygulama yapılması, sonuç ceza değişmediğinden bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılama sonunda toplanan deliller karar yerinde incelenip, sanığın suçunun sübutu kabul, olay niteliğine ve kovuşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri nedeni ile aşağıdaki hususlar dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Gerekçeli karar başlığında suç adının “Silahlı terör örgütüne yardım etme” yerine "Silahlı terör örgütüne üye olma" olarak yazılması,
+2-Ancak örgüt mensubu suçlu hakkında uygulanabilen ve 5237 sayılı TCK'nın 6/1-j maddesinde tanımlanıp tahdidi olarak sayılan; suç örgütü kuran, yöneten, örgüte katılan/üye olan veya örgüt adına suç işleyenlerden olmadığı için örgüt mensubu sayılmayan, hiyerarşik yapıya dahil olmamakla birlikte örgüte bilerek ve isteyerek yardım eden sanık hakkında verilen cezanın 3713 sayılı Kanunun 17/1. maddesi delaleti ile 5275 sayılı Kanunun 107/4 ve 108. maddeleri gereğince infaz edilmesi gerekirken şartları oluşmayan TCK'nın 58/9. maddesinin tatbik edilmesi,
+3-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 esas, 2015/85 karar sayılı iptal kararı ile TCK'nın 53/1. maddesindeki bazı düzenlemelerin iptal edilmiş olması nedeniyle bu karar doğrultusunda hüküm kurulmasında zorunluluk bulunması,
+Bozmayı gerektirmiş olup hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, gerekçeli karar başlığının suç adı kısmındaki "Silahlı terör örgütüne üye olma" ibaresi çıkarılarak yerine "Silahlı terör örgütüne yardım etme" ibaresinin yazılması; TCK'nın 58/9. maddesinin uygulanmasına ilişkin kısmın hükümden bütünüyle çıkarılması ve ayrıca TCK'nın 53. maddesinin uygulanmasına ilişkin kısım hükümden çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas 2015/85 Karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53/1. maddesinin sanık hakkında uygulanmasına" ibaresinin yazılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.09.2018 tarihinde oybirliğiyle karar verildi.
