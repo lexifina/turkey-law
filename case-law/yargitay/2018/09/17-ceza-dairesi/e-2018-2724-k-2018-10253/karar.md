@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2018/2724 E. , 2018/10253 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+7201 sayılı Tebligat Kanunu’nun 10. maddesine göre tebligatın, öncelikle sanığın beyan ettiği, en son adrese yapılması, bu adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilip, bu adrese tebligatın yapılması gerekir. Bir adrese ilk defa tebligat yapılacaksa 7201 sayılı Kanunu'nun 21, daha önce tebligat yapılmış adrese tekrar tebligat yapılacaksa da aynı Kanunu'n 35. maddesine göre tebliğ işlemi gerçekleştirilecektir.
+Sanığın yokluğunda verilen hükme ait gerekçeli kararın, sanığın duruşmada bildirdiği ve bilinen son adresi olan "Esenyalı Mah. Cumhuriyet Cad. ...." adresi yerine "Esenyalı Mah. Cumhuriyet ......Pendik" adresine tebliğe çıkarıldığı, tebligatın bila tebliğ iade edilmesi üzerine, bu kez daha önce usulüne uygun tebligat işlemi icra olunmayan aynı adrese, 7201 sayılı Tebligat Kanununun 35. maddesine aykırı şekilde tebliğ edildiği anlaşılmakla, eski hale getirme isteminin kabulü ile temyiz isteminin süresinde olduğu belirlenerek yapılan incelemede;
+Sanığın eylemine uyan 765 sayılı TCK'nın 493/2, 102/3 ve 104/2. maddelerine göre, 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK'nın aynı suça uyan 142/2-d, 66/1-d, 67/4. maddelerinin ayrı ayrı ve bir bütün olarak uygulanması sonucu, anılan Yasa'nın 7/2, 5252 sayılı Yasa'nın 9/3. maddeleri ışığında, zamanaşımı bakımından 765 sayılı Yasa hükümlerinin sanık yararına olması ve 10 yıllık zamanaşımının mahkumiyet kararın verildiği 29.11.2005 tarihinden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 10.09.2018 tarihinde oybirliğiyle karar verildi.
