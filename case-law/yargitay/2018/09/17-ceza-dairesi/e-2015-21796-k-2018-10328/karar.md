@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2015/21796 E. , 2018/10328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I)Sanık ... hakkında müşteki ...’a yönelik konut dokunulmazlığının ihlali ve müşteki ...’ya yönelik hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlerin incelemesinde;
+Sanık ... hakkında müşteki ...'a yönelik konut dokunulmazlığının ihlali ve müşteki ...'ya yönelik hırsızlık ve konut dokunulmazlığının ihlali suçlarından hükmün açıklanmasının geri bırakılması kararları verildiğinden, 5271 sayılı CMK'nın 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ilişkin kararın temyizi olanaklı bulunmayıp aynı maddenin 12. fıkrası uyarınca itirazı olanaklı kararlardan olduğu anlaşılmakla, 5271 sayılı CMK'nın 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda ya da merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmayacağından, sanık ...’nın temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için mahalline İADESİNE,
+II)Sanıklar ... ve ... hakkında müşteki ...'a yönelik hırsızlık, sanık ... hakkında müşteki ...'a yönelik konut dokunulmazlığının ihlali ile müştekiler ..., ..., ... ve ...'a yönelik hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan hükümlerin incelenmesinde;
+Sanık ...'in müştekiler ... ve ...'ya karşı konut dokunulmazlığının ihlali suçlarını birden fazla kişi olarak işlediğinin anlaşılması karşısında, konut dokunulmazlığının ihlali suçu yönünden TCK'nın 119/1-(c) maddesi uyarınca cezalarında artırım yapılmayarak eksik ceza tayin edilmiş ise de; bu hususta aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ...’in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 10/09/2018 tarihinde oybirliğiyle karar verildi.
