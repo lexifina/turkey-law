@@ -1,0 +1,8 @@
+20. Ceza Dairesi 2018/1351 E. , 2018/3385 K.
+
+"İçtihat Metni"
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Hükmedilen cezanın miktarı dikkate alınarak 5320 sayılı Kanun’un 8/1, 1412 sayılı CMUK’nın 318 ve CMK'nın 299. maddeleri uyarınca reddine karar verilerek sanık hakkındaki inceleme duruşmasız olarak yapılmıştır.
+Bölge Adliye Mahkemesince verilen hükmün sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler dikkate alınarak, CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanık müdafinin dilekçesinde belirttiği, dosya içerisinde bilirkişi raporu ve rapor içeriği hiç bir şekilde değerlendirilmediği, müvekkilin savunma hakkı kısıtlandığı, ... hakkında uyuşturucu ticareti yapma suçu ile ilgili işlem yapılıp yapılmadığı yönünde bilgiler gelmeden karar verildiğine, müvekkilin suç işleme kastı ve iradesinin bulunmadığına ilişkin temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede, sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme ilişkin yapılan istinaf başvurularının esastan reddine dair Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık müdafiinin temyiz istemi yerinde görülmediğinden CMK'nın 302/1. maddesi uyarınca temyiz isteminin ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanığın tahliye talebinin reddine, 10/09/2018 tarihinde oybirliğiyle karar verildi.
