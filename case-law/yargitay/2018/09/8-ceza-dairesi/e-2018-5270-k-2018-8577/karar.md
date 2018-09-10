@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/5270 E. , 2018/8577 K.
+
+"İçtihat Metni" Görevi yaptırmamak için direnme ve nitelikli mala zarar verme suçlarından sanık ... hakkında 29.03.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 265/1, 152/1-a madde ve fıkraları uyarınca mahkumiyetine dair; ANKARA 13. Asliye Ceza Mahkemesinin 17.02.2017 gün ve 2017/167 esas, 2017/81 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, zamanaşımının dolduğuna, sanığın suçu işlemediğine yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 10.09.2018 gününde oybirliğiyle karar verildi.
