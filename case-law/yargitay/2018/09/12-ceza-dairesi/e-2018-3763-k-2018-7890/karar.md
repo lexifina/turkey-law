@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2018/3763 E. , 2018/7890 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava: Koruma tedbirleri nedeniyle tazminat
+Hüküm: 4.981,15 TL maddi ve 3500 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekili ve davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+Dosya içeriğine göre; tazminat talebinin dayanağı olan ceza dava dosyasında davacının (sanığın) üzerine atılı silahlı terör örgütüne üye olma suçundan beraatine karar verilmiş ise de, aynı ceza yargılaması kapsamında terör örgütü propagandası yapma suçundan kovuşturmanın ertelenmesine karar verildiğinin anlaşılması karşısında, gözaltı, tutuklama ve tahliyeye ilişkin tüm müzekkere ve belgelerin Yargıtay denetimine olanak verecek şekilde aslı ya da onaylı örnekleri dosya içerisine alınıp davacının hangi suç ya da suçlardan tutuklandığı belirlenerek ve tutuklama müzekkeresinin infaz edilip edilmediği, infaz edilmiş olması halinde, infaz tarihleri ceza infaz kurumundan sorulup infaz edilen süre tereddüde mahal vermeyecek şekilde tespit edilerek sonucuna göre karar verilmesi gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde karar verilmesi,
+Kabule göre de;
+1- CMK'nın 144/1-a maddesinin yürürlükten kaldırılması nedeniyle mahsup durumu tazminata engel oluşturmamakla birlikte, haklarında mahsup işlemi yapılmayan kişilerle tutukluluğu başka mahkumiyetinden mahsup edilenler arasındaki dengenin, hak ve nesafetin sağlanması gerektiği dikkate alınarak, davacının gözaltında ve tutuklu kaldığı sürelerin başka mahkumiyetinden mahsup edilip edilmediğinin araştırılması gerektiğinin gözetilmemesi,
+2- 29.05.1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında belirtildiği üzere, ait olduğu davada hüküm altına alınması gereken vekalet ücretinin, yargılama giderleri kapsamında olduğu ve asıl davadan bağımsız olarak dava konusu yapılamayacağı ve davacı tarafça ibraz edilen serbest meslek makbuzu üzerindeki vekalet ücreti miktarının beraat kararının verildiği tarihte geçerli olan Avukatlık Asgari Ücret Tarifesinde belirlenen maktu vekalet ücreti miktarından yüksek olmadığı dikkate alınarak maddi tazminat hesabında nazara alınamayacağının gözetilmemesi,
+3- CMK’nın 324/2. maddesine aykırı olacak şekilde yargılama giderleri konusunda hüküm kurulmaması,
+4- Gerekçeli karar başlığında, ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''TAZMİNAT'' olarak yazılması ile ''Davacı: K.H.'' ibaresine yer verilmesi,
+Kanuna aykırı olup, davalı vekili ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 10.09.2018 tarihinde oybirliğiyle karar verildi.
