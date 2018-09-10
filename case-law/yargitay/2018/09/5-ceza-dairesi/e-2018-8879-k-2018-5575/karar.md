@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8879 E. , 2018/5575 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; İstanbul 18. Ağır Ceza Mahkemesiyle Ereğli (Konya) Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul 18. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ereğli (Konya) Ağır Ceza Mahkemesinin 29/12/2017 gün ve 2017/158 E. 2017/133 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2018 tarihinde oybirliğiyle karar verildi.
