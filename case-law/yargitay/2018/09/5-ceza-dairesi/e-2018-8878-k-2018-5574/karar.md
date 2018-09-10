@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8878 E. , 2018/5574 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İzmir 10. Ağır Ceza Mahkemesiyle İstanbul 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 10. Ağır Ceza Mahkemesi kararındaki gerekçeye ve CMK'nın 18/2. maddesi hükmüne göre yerinde görülmeyen İstanbul 3. Ağır Ceza Mahkemesinin 08/03/2018 gün ve 2018/99 E. 2018/85 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2018 tarihinde oybirliğiyle karar verildi.
