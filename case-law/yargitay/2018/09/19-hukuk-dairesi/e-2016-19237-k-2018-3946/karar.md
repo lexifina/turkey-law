@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/19237 E. , 2018/3946 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Tük.Mah.Sıf.)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davacının hamili olduğu kredi kartı borcu nedeniyle davalı tarafından icra takibi başlatılmadan maaş hesabına bloke konularak haksız kesintiler yapıldığını ileri sürerek, şimdilik 2000 TL’nin her biri için tahsilat tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalıdan alınarak davacıya verilmesine hesaptan kesinti yapılmamasına karar verilmesini talep ve dava etmiş, yargılama sırasında talebini 3.414,61 TL olarak ıslah etmiştir.
+Davalı vekili, davacı ile akdedilen sözleşme hükümlerine göre davalının rehin hakkı ve borçlunun rızası olmaksızın alacağını takas ve mahsup yolu ile tahsil etme hakkı olduğunu belirterek, davanın reddini istemiştir.
+Mahkemece yapılan yargılama ve benimsenen bilirkişi raporuna göre, davalı tarafından sunulan sözleşmede yer alan hapis,takas ve rehin hakkına ilişkin maddenin tüketici ile ayrıca müzakere edildiği ispat edilemediğinden haksız şart niteliğinde olduğu, davalının bu maddeye dayanarak davacının maaşından talimatı olmaksızın kesinti yapamayacağı gerekçesiyle davanın kabulü ile 3.414,61 TL’nin kesinti tarihlerinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsili ile davacıya verilmesine, davacının maaş hesabından dava konusu kredi kartı borcu nedeniyle otomatik kesinti yapılmamasına karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere göre, davalı vekilinin yerinde görülmeyen ve sebepleri bildirilmeyen temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davalıdan alınmasına, 10/09/2018 gününde oybirliğiyle karar verildi.
