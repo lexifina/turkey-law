@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8892 E. , 2018/5586 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Zonguldak 1. Ağır Ceza Mahkemesiyle Şanlıurfa 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, Zonguldak 1. Ağır Ceza Mahkemesi kararındaki gerekçeye ve CMK'nın 18/2. maddesi hükmüne göre yerinde görülmeyen Şanlıurfa 4. Ağır Ceza Mahkemesinin 16/01/2018 gün ve 2018/74 E. 2018/40 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2018 tarihinde oybirliğiyle karar verildi.
