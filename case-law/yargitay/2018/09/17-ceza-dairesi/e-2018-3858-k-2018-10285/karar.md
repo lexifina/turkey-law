@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2018/3858 E. , 2018/10285 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, basit yaralama
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+İstanbul Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık hakkında basit yaralama suçundan kurulan hükmün temyiz incelenmesinde;
+Hükmolunan cezanın miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizleri mümkün olmadığından, sanık ... müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+II-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelenmesine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanun'un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık müdafiinin temyiz isteminin sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesi ve TCK'nın 145 ve TCK'nın 62. maddelerinin uygulanması gerektiğine yönelik olduğu belirlenerek anılan sebeplere yönelik yapılan incelemede;
+Dosya içeriğine göre, sanığın katılana ait cep telefonunu çaldığı, telefonun değeri dikkate alındığından TCK'nın 145. maddesinin uygulanmamasının isabetli olduğu, TCK'nın 62. maddesinin uygulanmama gerekçesinin yeterli olduğu, sanık hakkında hükmedilen ceza dikkate alındığından CMK'nın 231. maddesinin uygulanma koşulunun oluşmadığı, sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık ... müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 10.09.2018 tarihinde oybirliğiyle karar verildi.
