@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2016/1685 E. , 2018/6647 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+Sanıkların suça konu 25.04.2006 düzenleme tarihli ve 30.000 EUR bedelli bonoyu sahte olarak düzenlemek suretiyle üzerlerine atılı resmi belgede sahtecilik suçunu işlediklerinin iddia olunduğu somut olayda; sanık ...’in suça konu bononun katılan tarafından kendisine verildiğini savunması; Adli Belge İnceleme ve Adli Tıp Uzmanı tarafından düzenlenen 04.07.2011 tarihli raporda suça konu bono üzerindeki borçlu imzasının katılana ait olmadığının bildirilmesine rağmen, Adli Tıp Kurumu Başkanlığı tarafından düzenlenen 27.03.2014 tarihli raporda ise borçlu imzasının katılanın eli ürünü olduğunun bildirilmesi karşısında; ceza yargılamasının amacının hiçbir duraksamaya ve kuşkuya yer bırakmayacak biçimde maddi gerçeğin saptanması olduğu dikkate alınarak; 04.07.2011 ve 27.03.2014 tarihli raporlar arasındaki aykırılığın giderilmesi bakımından içlerinde grafoloji uzmanı da bulunan resmi bir kurum veya kuruluştan rapor alınarak çelişkinin giderilmesi ve sonucuna göre hüküm kurulması gerektiği gözetilmeden yazılı biçimde karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 10.09.2018 tarihinde oybirliği ile karar verildi.
