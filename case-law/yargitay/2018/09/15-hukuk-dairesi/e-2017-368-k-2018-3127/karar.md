@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/368 E. , 2018/3127 K.
+
+"İçtihat Metni"Davacı ... İnş. Tic. Ltd. Şti. ile davalı ... Koop. arasındaki davadan dolayı ...1. Asliye Ticaret Mahkemesince verilen 21.04.2016 gün ve 2013/480-2016/325 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davalı, geri çevirme kararı üzerine 1086 sayılı HUMK'nın 434/III. maddesi uyarınca verilen sürede noksan harcı tamamlamadığı ve bu halde kararın temyiz edilmemiş sayılmasına karar verme yetkisi Yargıtay İçtihadı Birleştirme Kurulu'nun 05.01.1949 gün 32-1 sayılı kararına göre Yargıtay'a değil yerel mahkemeye ait olduğundan mahkemece bu konuda karar verilip davalı vekilince tebliğ edilerek temyiz süresinin geçmesi beklendikten ve temyiz halinde gerekli işlemler tamamlandıktan sonra dosyanın Dairemize gönderilmesi için 2. kez mahalline GERİ ÇEVRİLMESİNE, 10.09.2018 gününde oybirliğiyle karar verildi.
