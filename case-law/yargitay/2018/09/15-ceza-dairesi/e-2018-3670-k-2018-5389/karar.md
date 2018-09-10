@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/3670 E. , 2018/5389 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan şüpheliler ... ve ... haklarında yapılan soruşturma evresi sonucunda Diyarbakır Cumhuriyet Başsavcılığınca verilen 19.07.2017 tarih ve 2014/35808-2017/16280 sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın kabulüne, söz konusu kararın kaldırılmasına ve soruşturmanın genişletilmesine ilişkin mercii Diyarbakır 4. Sulh Ceza Hâkimliğinin 06.12.2017 tarih ve 2017/3927 değişik iş sayılı kararı aleyhine yüksek Adalet Bakanlığınca verilen 17.05.2018 gün ve 94660652-105-21-232-2018 sayılı kanun yararına bozma talebine dayanılarak dava dosyası Yargıtay Cumhuriyet Başsavcılığının 24.05.2018 gün ve 2018/43829 sayılı tebliğnamesiyle dairemize gönderilmekle okundu.
+Kanun yararına bozma isteyen tebliğnamede;
+Dosya kapsamına göre, ...'in müracaatı üzerine, Diyarbakır Cumhuriyet Başsavcılığınca yapılan soruşturma sonucunda, şüpheliler hakkında daha önceden kovuşturmaya yer olmadığına dair karar verildiği anlaşıldığından mükerrer soruşturma nedeniyle kovuşturmaya yer olmadığına dair karar verilmiş olması karşısında, itiraz üzerine, mercii Diyarbakır 4. Sulh Ceza Hâkimliğince soruşturma dosyasının mükerrer olup olmadığı yönüyle dosyanın incelenmesi gerektiği, eksik soruşturma yapılıp yapılmayacağı yönüyle incelenemeyeceği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden, 5271 sayılı CMK’nın 309. maddesi uyarınca anılan kararın bozulması lüzumu kanun yararına bozma talebine dayanılarak ihbar olunmuştur.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozmaya atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden, Diyarbakır 4. Sulh Ceza Hâkimliğinin 06.12.2017 tarih ve 2017/3927 değişik iş sayılı kararının, 5271 sayılı CMK'nın 309. maddesi gereğince BOZULMASINA, aynı maddenin 4. fıkrasının (a) bendi uyarınca müteakip işlemlerin mahallinde merciince yerine getirilmesine, 10.09.2018 tarihinde oybirliğiyle karar verildi.
