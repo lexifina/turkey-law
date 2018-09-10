@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2017/2650 E. , 2018/3971 K.
+
+"İçtihat Metni"
+Davacı ... Bankası A.Ş vek. Av. ... ile davalı ... (...) vek. Av. ... aralarındaki itirazın iptali davası hakkında ... . Tüketici Mahkemesi'nden verilen 19/06/2015 gün ve 2015/400 E. - 2015/1308 K. sayılı hükmün taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü. - KARAR -
+Dava dosyası takip dosyasının geri çevrilmesi için gönderilmiş ise de kararda belirtilen ... . icra müdürlüğünün 2010/7897 esas sayılı takip dosyasının incelenmesinde taraflarla ilgisinin olmadığı,öte yandan dava konusu takibinde kararda belirtilen ve dairemize getirtilen bu dosya olmayıp,dava dilekçesinin baş kısmında ... .icra müdürlüğü 2010/7897 esas sayılı takip dosyasının dava konusu gösterildiğinden bu dosyanın temin edilerek gönderilmesi ve ayrıca kararı temyiz eden taraflardan temyiz harcı alınmadığı anlaşıldığından harçların tamamlanması için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10/09/2018 gününde oybirliğiyle karar verildi.
