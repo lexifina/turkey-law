@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8709 E. , 2018/5526 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Malatya 1. Ağır Ceza Mahkemesiyle Ankara 29. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 29. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Malatya 1. Ağır Ceza Mahkemesinin 20/06/2018 gün ve 2018/198 E. 2018/379 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2018 tarihinde oybirliğiyle karar verildi.
