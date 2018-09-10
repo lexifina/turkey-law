@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2018/8694 E. , 2018/5514 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Malatya 1. Ağır Ceza Mahkemesiyle İstanbul 23. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle gereği düşünüldü:
+Sanık ... ile ilgili olarak mahkemeler arasında bir yetki ihtilafının doğmadığı gözetilerek ve tebliğnamede sanık ...'ın ismi yerine sanık ...'ın adının iki defa yazılmasının maddi hata olduğu değerlendirilerek yapılan incelemede;
+Dosya içeriğine, sanık ...'ın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Malatya 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 23. Ağır Ceza Mahkemesinin 09/04/2018 gün ve 2018/84 E. 2018/82 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/09/2018 tarihinde oybirliğiyle karar verildi.
