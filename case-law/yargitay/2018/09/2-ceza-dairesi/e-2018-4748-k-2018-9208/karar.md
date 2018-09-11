@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2018/4748 E. , 2018/9208 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Mahkemenin 26/12/2008 günlü, 2007/662 - 2008/406 E-K. sayılı kararı ile sanık ... hakkında konut dokunulmazlığını bozma ve hırsızlık suçlarından hükmün açıklanmasının geri bırakılmasına karar verildiği, sanık ... hakkında hırsızlık ve konut dokunulmazlığını bozma suçlarında hapis cezası verildiği ve bu karar o yer Cumhuriyet savcısının temyizi üzerine, Yargıtay 2. Ceza Dairesinin 01.10.2013 gün, 2011/33259 esas, 2013/22297 E-K. sayılı ilamı sanık ... hakkında konut dokunulmazlığını bozma suçundan kurulan hükmün bozulmasına karar verildiği, daha sonra mahkeme tarafından 11.09.2014 tarih, 2013/778 esas sayılı kararı ile ... hakkında konut dokunulmazlığını bozma suçundan tekrar hüküm kurulduğu ve bu hükmü de sanığın temyiz etmesi üzerine, Yargıtay 18. Ceza Dairesinin 19.12.2017 gün, 2016/6470 esas, 2017/15171 E-K. sayılı ilamı ile onanmasına karar verildiği, bu süreçte diğer sanık ...’ın denetim süresi içerisinde tekrar suç işlediği, mahkemenin 30.01.2014 tarihli ek kararı ile açıklanması geri bırakılan hükümlerin açıklanmasına karar verildiği ve sanık ...’ın bu kararı temyiz ettiği, sanık ...’in de 26.12.2008 tarihli ilk hükümde temyiz edilmeyen hırsızlık suçundan kurulan hükmü temyiz ettiği anlaşılmakla, bu dosyanın temyiz incelemesinin dosyayı en son inceleyen aynı dairece yapılması uygun olacağından dairemizin görevsizliğine ve dosyanın Yüksek 18. Ceza Dairesine GÖNDERİLMESİNE, 11/09/2018 tarihinde oybirliğiyle karar verildi.
