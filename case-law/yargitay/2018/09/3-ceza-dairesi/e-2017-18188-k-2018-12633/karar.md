@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2017/18188 E. , 2018/12633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Sanığın mahkumiyetine dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Anayasa Mahkemesinin, TCK'nin 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete’de yayımlanan 08.10.2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararı infaz aşamasında gözetilebileceğinden;
+Yargılama gideri miktarının 6183 sayılı Kanunun 106. maddesindeki terkin sınırları içinde kalması nedeniyle, bu giderin 6352 sayılı Kanunun 100. maddesi ile değişik 5271 sayılı CMK'nin 324/4. maddesi uyarınca Devlet Hazinesine yüklenmesine karar verilmesi gerektiği gözetilmemiş ise de, bu hususun kararın kesinleştirilmesi aşamasında mahkemesince dikkate alınabileceği anlaşıldığından bozma nedeni yapılmamıştır.
+Yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1) Sanık hakkında tekerrür hükümleri uygulanırken, 5275 sayılı Kanunun 108/2 ve 5237 sayılı TCK'nin 58/7. maddeleri dikkate alınarak, tekerrüre esas mahkûmiyetlerden en ağır cezayı içeren ... Ağır Ceza Mahkemesine ait, 2009/281 (E), 2009/334 (K) sayılı, 15.09.2009 tarihinde kesinleşip, 01.05.2013 tarihinde infaz edilen ilamın tekerrüre esas alınması gerektiği gözetilmeksizin, Reyhanlı (Kapatılan) Sulh Ceza Mahkemesinin 2007/71 (E) ve 2007/278 (K) sayılı ilamının tekerrüre esas alınması,
+2) TCK'nin 58. maddesi gereği hakkında tekerrür hükümleri uygulanan sanık hakkında, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılama gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasında yer alan tekerrür uygulamasına ilişkin (8) numaralı bent hükümden çıkarılmak ve yerine "Sanığın sabıka kaydına esas ... Ağır Ceza Mahkemesine ait, 2009/281 (E), 2009/334 (K) sayılı ilamının tekerrüre esas olduğu anlaşılmakla, sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” ibaresi eklenmek ve mahkemece tekerrüre esas alınan ilamda mevcut ceza miktarı açısından sanığın kazanılmış hakkı dikkate alınmak suretiyle hükmün istem gibi DÜZELTİLEREK ONANMASINA, 11.09.2018 gününde oybirliğiyle karar verildi.
