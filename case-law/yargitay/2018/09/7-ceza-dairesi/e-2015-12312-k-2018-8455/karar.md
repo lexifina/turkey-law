@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/12312 E. , 2018/8455 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Sanık ... hakkında beraat, müsadere (Asıl Karar), sanık ... hakkında beraat (Ek Karar)
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan ... İdaresi Adına Hazine Vekilinin Sanık ... Hakkındaki 07/03/2014 Tarihli Asıl Karar ile Sanık ... Hakkındaki 08/04/2014 Tarihli Ek Karara Yönelik 24/03/2014 ve 30/04/2014 Tarihli Temyiz Layihaları Nazara Alınarak Yapılan İncelemede;
+Olay tutanağına göre sanık ...'nın daha önceden meydana gelen sigara kaçakçılığında kullanılan tekneden gizlice almış olduğu kaçak sigaraları evinde depolayarak satışa sunduğuna ilişkin telefon ihbarı üzerine Cumhuriyet savcısının yazılı emri ile sanık ...'ya ait ikamette yapılan aramada ikametin 1. katında yatak odasında çuval içerisinde 435 paket ve ikametin 2. katında oturma odasındaki çekyatın altında 3 paket olmak üzere toplam 438 paket kaçak sigara ele geçirildiği, sanık ...'nın savunmasında; kayınbiraderi olan diğer sanık ...'in batan gemiden dökülen sigaraları toplayıp sigara kullanan oğlunun görmemesi maksadıyla kendisine ait boş evin alt katına koymuş olduğunu, suçlamaları kabul etmediğini belirttiği, sanık ...'in savunmasında ise; sigaraları deniz kenarından içmek amaçlı topladığını, suçlamayı kabul etmediğini belirttiği, sigaraların yakalanış şekli ile miktar ve niteliği nazara alındığında ticari mahiyette olduğu, eylemin 5607 sayılı Kanun'un 3/18. maddesi kapsamında bulunduğu, sanık ...'nın eyleminin asli iştirak olduğu anlaşılmakla, sanıkların atılı suçtan mahkumiyetleri yerine yazılı şekilde beraatlerine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi adına Hazine vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, 11/09/2018 tarihinde oy birliğiyle karar verildi.
