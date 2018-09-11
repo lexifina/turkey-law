@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/2154 E. , 2018/8028 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231. maddesi uyarınca açıklanan TCK'nın 179/3 yollamasıyla 179/2, 62, 50/3, 50/1-a, 52/2. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 08/04/2010 tarihinde işlediği sabit görülen trafik güvenliğini tehlikeye sokma suçundan dolayı TCK'nın 179/3 yollamasıyla 179/2, 62. maddeleri uyarınca 25 gün hapis cezası ile cezalandırılmasına ve CMK’nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair Çavdır (Kapatılan) Sulh Ceza Mahkemesinin 30/11/2010 tarih ve 2010/74 Esas 2010/115 Karar sayılı ilamının itiraz edilmeden 11/01/2011 tarihinde kesinleşmesinin ve kesinleşme tarihinden itibaren 5 yıllık denetim süresinin başlamasının ardından, Gölhisar Asliye Ceza Mahkemesi'nin 18/02/2015 tarih 2014/290 Esas 2015/55 Karar sayılı ilamı ile 13/04/2014 tarihinde işlediği sabit görülen eeş karşı kasten yaralama suçundan dolayı TCK'nın 86/2,3-a, 62, 52. maddeleri gereğince 3.000 TL adli para cezası ile cezalandırılmasına karar verilerek kararın 18/02/2015 tarihinde kesinleştiği, sanık hakkında denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, duruşma açılıp sanığın savunması tespit edilerek 30/11/2010 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Gölhisar Asliye Ceza Mahkemesinin yukarıda numarası yazılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 11/09/2018 tarihinde oybirliğiyle karar verildi.
