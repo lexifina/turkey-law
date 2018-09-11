@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/4808 E. , 2018/8908 K.
+
+"İçtihat Metni" Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan sanık ... hakkında 15.04.2014 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 268/1. madde ve fıkrası uyarınca mahkumiyetine dair; ADANA 15. Asliye Ceza Mahkemesinin 31.10.2017 gün ve 2017/420 esas, 2017/752 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozma üzerine, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir nedene dayanmayan temyiz itirazının reddiyle hükmün ONANMASINA, 11.09.2018 gününde oybirliğiyle karar verildi.
