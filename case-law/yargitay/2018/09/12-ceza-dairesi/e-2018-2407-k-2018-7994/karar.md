@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2018/2407 E. , 2018/7994 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2-3, 62, 58. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin suçun sübutuna yönelik yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında tekerrüre esas alınan Kemalpaşa 1. Asliye Ceza Mahkemesinin 2008/620 esas 2008/836 karar sayılı ilamındaki mahkumiyet hükmü TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçuna ilişkin olup, hükümden sonra 02.12.2016 tarihli, 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve TCK'nın 141/1. maddesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; TCK'nın 7/2. madde ve fıkrası uyarınca; “Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.” hükmü de gözetilerek, 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirilerek, sonucuna göre sanığın hukuki durumu mahkemesince değerlendirileceğinden, bu husus araştırılıp, sanık hakkında tekerrür hükümlerinin uygulanıp uygulanamayacağının yeniden değerlendirilmesinde zaruret bulunması,
+Kabule göre de;
+2-Sanık hakkında temel ceza tayin edilirken, uygulanan kanun maddesinin, “TCK'nın 179/3. maddesi yollamasıyla aynı Kanun'un 179/2. maddesi” yerine, “TCK’nın 179/2-3 maddesi” şeklinde gösterilmesi,
+3-T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak, BOZULMASINA, 11/09/2018 tarihinde oybirliğiyle karar verildi.
