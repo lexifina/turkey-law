@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/9485 E. , 2018/5440 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK 158/1-f-son, 168/2, 52 ve 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanık tarafından www.sahibinden.com sitesine verilen satılık araba ilanını gören katılan Tuncay’ın, ilanda belirtilen cep telefonu numarası üzerinden sanık ile irtibata geçerek araba satımı hususunda anlaşmaları üzerine, katılanın kapora bedeli olarak 250 TL'yi, sanığın posta çeki hesabına gönderdiği, paranın da aynı gün sanık tarafından çekilmesine rağmen, katılanın sanığa bir daha ulaşamadığı, sanığın bu surette hileli eylemlerle haksız menfaat temin ettiği, sanığın tevil yollu ikrar içeren savunması, katılan beyanı, banka yazısı ve tüm dosya kapsamından anlaşıldığından, sanık hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmünde herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin olunduğu halde ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle fazla adli para cezası tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan sanık hakkında nitelikli dolandırıcılık suçundan adli para cezasına mahkumiyete ilişkin hüküm fıkrasından adli para cezasına ilişkin sırasıyla "30 Gün", "15 Gün" ve “300 TL” terimlerinin çıkartılarak yerine, sırasıyla "25 Gün", "12 Gün" ve “240 TL” ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 11/09/2018 tarihinde oybirliğiyle karar verildi.
