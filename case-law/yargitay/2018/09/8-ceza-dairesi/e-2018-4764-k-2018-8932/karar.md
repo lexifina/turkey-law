@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/4764 E. , 2018/8932 K.
+
+"İçtihat Metni" İftira suçundan hükümlü ... hakkında 08.04.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; ALANYA 1. Asliye Ceza Mahkemesinin 13.01.2015 gün ve 2014/126 esas, 2015/17 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi hükümlü tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hükümlü hakkında 5728 sayılı Yasaya ilişkin uyarlama yargılaması sonucunda verilen karar 5275 sayılı Yasanın 98, 101. maddeleri uyarınca itiraza tabi olup temyiz olanağı bulunmadığından hükümlünün temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 317. maddesi uyarınca REDDİNE, CMK.nun 264. maddesine göre kanun yolunun belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından gereğinin mahallinde takdir ve ifasına, 11.09.2018 gününde oybirliğiyle karar verildi.
