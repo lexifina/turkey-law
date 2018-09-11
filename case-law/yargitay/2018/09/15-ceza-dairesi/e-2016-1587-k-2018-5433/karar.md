@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/1587 E. , 2018/5433 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahteciliği, nitelikli dolandırıcılık
+HÜKÜM : Beraat (her sanık hakkında)
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanıklar hakkında verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+2006-2007 yılları arasında İzmir ili Çeşme ilçesinde bulunan Hastanesinde sanık ...'in genel cerrah, sanık ...'nin ortopedi, sanık ...'in kadın doğum, sanık ...'ın ise kulak burun boğaz bölümünde uzman doktor olarak görev yaptıkları, sanıkların dosya kapsamında dinlenen tanık hastaları muayene etmemelerine karşın bu kişiler hakkında muayene fişi düzenlenip Sosyal Güvenlik Kurumuna fatura ederek resmi belgede sahtecilik ve nitelikli dolandırıcılık eylemlerini gerçekleştirdikleri iddia olunan olayda; dosya kapsamında dinlenen tanıkların beyanlarından söz konusu hastaneye gittiklerini ve muayene olduklarını ifade etmeleri, sanık uzman doktorların hasta ve evrak kaydı yapmak faturalandırma işlemi görevlerinin bulunmaması bu görevlerin hastanenin sekreterlik ve muhasebe birimlerinin görevleri dahilinde olması karşısında, eylemin hastane kayıtlarının düzgün tutulmamasından meydana geldiği ve bu itibarla sanıkların atılı suçları işlediklerine dair cezalandırılmalarına yeter her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığı oluş ve dosya kapsamından anlaşılmakla, sanıkların ayrı ayrı beraatlerine karar verilmesi yönündeki mahkemenin kabulünde isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçların yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, sanıkların beraatlerine ilişkin hükümlerin ONANMASINA, 11/09/2018 tarihinde oybirliğiyle karar verildi.
