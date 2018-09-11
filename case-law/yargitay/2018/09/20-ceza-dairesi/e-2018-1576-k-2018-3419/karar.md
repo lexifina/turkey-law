@@ -1,0 +1,13 @@
+20. Ceza Dairesi 2018/1576 E. , 2018/3419 K.
+
+"İçtihat Metni"
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdani kanının dosya içerisindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-5237 sayılı TCK'nın 53. maddesinin uygulanması açısından 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararının gözetilmemesi,
+2- Adli emanetin 2015/14017 sırasına kayıtlı bulunan 4.440,00 TL, 410,00 Dolar ve 20,00 Euro'nun suçtan elde edildiğine dair her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı halde iadesi yerine TCK'nın 55. maddesi uyarınca müsaderesine karar verilmesi, ele geçirilen uyuşturucu maddelerin, “üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı” suç oluşturduğundan, TCK’nın 54/4. fıkrası uyarınca, suç işlenmesinde kullanılan ambalajların ve hassas terazinin ise TCK'nın 54/1. Fıkrası uyarında müsaderesine karar verilmesi gerekirken, uygulama fıkralarının karar yerinde gösterilmemesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 1412 sayılı CMUK'nın 321. maddesi gereğince hükmün BOZULMASINA; ancak bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan;
+1-Sanık hakkında TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesi'nin 08.10.2015 tarihli iptal kararından sonra oluşan durumuna göre, sanık hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına,” ibaresinin yazılması,
+
+2-Hüküm fıkrasının müsadere ile ilgili bölümün çıkarılarak yerine, “Küçükçekmece adli emanetinin 2015/37113 soruşturma ve 2015/3912 emanet sırasına kayıtlı uyuşturucu maddelerinin ve polis laboratuvarında alınan şahit numunenin TCK 'nun 54/4. maddesi, suç işlenmesinde kullanılan ambalajlarının ve hassas terazinin ise TCK'nın 54/1. maddesi uyarınca MÜSADERESİNE, adli emanetin 2015/14017 sırasına kayıtlı bulunan 4.440,00 TL, 410,00 Dolar ve 20,00 Euro'nun sanığa İADESİNE, ” ibarelerinin yazılması,
+Suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 11.09.2018 tarihinde oybirliğiyle karar verildi.
