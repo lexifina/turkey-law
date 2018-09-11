@@ -1,0 +1,8 @@
+20. Ceza Dairesi 2018/828 E. , 2018/3427 K.
+
+"İçtihat Metni"
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlere uyan suç tipi ile aşağıda belirtilenler dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan suça konu uyuşturucu maddenin TCK'nın 54/4. maddesi yerine, fıkrası belirtilmeden TCK'nın 54. maddesi uyarınca müsaderesine karar verilmesi,
+Kanuna aykırı, sanıklar ve müdafiilerinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, CMUK'nın 321. maddesi gereğince hükümlerin BOZULMASINA; ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanun'un 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının müsadere ile ilgili bölümünde yer alan “uyuşturucu maddelerin ve kriminalde şahit olarak alınan numunelerin '' ibaresinden sonraki kısmın hüküm fıkrasından çıkartılarak yerine " 5237 sayılı TCK'nın 54. maddesinin 4. fıkrası gereğince MÜSADERESİNE" ibaresinin eklenmesi suretiyle, hükümlerin DÜZELTİLEREK ONANMASINA, sanıklar hakkında hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak, tahliye taleplerinin reddine,11/09/2018 tarihinde oybirliğiyle karar verildi.
