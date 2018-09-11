@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/6263 E. , 2018/8843 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 19.11.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; Karşıyaka 6. Asliye Ceza Mahkemesinin 01.02.2018 gün ve 2017/790 esas, 2018/45 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, mahkumiyete yeter delil bulunmadığına yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 11.09.2018 gününde oybirliğiyle karar verildi.
