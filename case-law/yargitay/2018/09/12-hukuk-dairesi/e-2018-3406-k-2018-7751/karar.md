@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2018/3406 E. , 2018/7751 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu vasisi ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından borçlu ... hakkında başlatılan ilamlı takipte borçlunun vasisi ...'ın vekili aracılığıyla mahkemeye başvurarak, gayrimenkulüne konulan hacizden 23.06.2015 tarihinde haberdar olduğunu belirterek meskeniyet şikayetinde bulunduğu; mahkemece, davacıya 103 davetiyesinin 28.11.2014 tarihinde tebliğ edildiğinden 7 günlük hakdüşürücü sürede yapılmayan şikayetin reddine karar verildiği anlaşılmaktadır.
+İİK'nun 82. maddesinin birinci fıkrasının 12. bendi gereğince meskeniyet iddiasına dayalı haczedilmezlik şikayeti, aynı kanun'un 16/1. maddesine göre 7 günlük süreye tâbidir. Şikayet süresi haczin öğrenildiği tarihten itibaren başlar.
+Somut olayda, şikayete konu ... Mah. 790 Ada, 341 Parsel sayılı taşınmazın tapu kaydına takip dosyası sebebiyle 29.05.2014 tarihinde haczin işlendiği görülmekle birlikte, mahkemece hükme esas alınan 28.11.2014 tebliğ tarihli 103 davet kağıdında, şikayet konusu taşınmazın ada, parsel numarası ve diğer belirleyici özelliklerinin belirtilmediği gibi, alacaklı vekilinin 24.11.2014 tarihli talebi üzerine borçluya gönderilen tebligatın araç haczine ilişkin olduğu anlaşılmıştır.
+Taşınmaza ilişkin 103 davetiyesinin borçlu vasisine tebliğ tarihinin 22.06.2015 olduğu anlaşıldığından bu tarihe göre icra mahkemesine 26.06.2015 tarihinde yapılan başvurunun İİK'nun 16/1. maddesinde öngörülen yasal yedi günlük sürede gerçekleştiği açıktır.
+O halde, mahkemece, meskeniyet şikayetinin esasının incelenmesi suretiyle oluşacak sonuca göre bir karar verilmesi gerekirken, istemin süre aşımı nedeniyle reddi yönünde hüküm tesisi isabetsizdir.
+Öte yandan, şikayette bulunan borçlu ... vasisi ...'ın karar başlığında gösterilmemesi mahallinde düzeltilmesi mümkün maddi hata niteliğinde görüldüğünden bozma nedeni yapılmamıştır.
+SONUÇ : Borçlu vasisi ...'ın temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 11/09/2018 gününde oybirliğiyle karar verildi.
