@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2018/3314 E. , 2018/10397 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Her ne kadar Yargıtay 6. Ceza Dairesi'nin 08.07.2014 tarih, 2012/7663 Esas ve 2014/15460 Karar sayılı bozma ilamında yakınana, 5237 sayılı TCK'nın 168/4. maddesi uyarınca kısmi iadeye rızası olup olmadığı sorularak 5237 sayılı TCK'nın 168/1. maddesinde düzenlenen etkin pişmanlık hükümlerinin uygulama olanağının değerlendirilmesi gerektiği gözetilmediği bahsiyle bozma kararı verilmişse de mahkemece yakınana kısmi iadeye sebebi ile muvafakatı sorulmadan 5237 sayılı TCK'nın 168/1. maddesinin uygulanmış oluşu aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-T.C. Anayasa Mahkemesi'nin hükümlerden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının değerlendirilmesinde zorunluluk bulunması,
+2-Sanık hakkında yapılan bozma lehe olması nedeniyle bozma sonrası yapılan yargılama giderlerinin sanığa yüklenemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hükümlerdeki 5237 sayılı TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine "T.C. Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas ve 2015/85 sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına", hükümler fıkrasından yargılama giderine ilişkin kısım çıkarılarak "Sanık hakkında bozma sonrası yapılan yargılama gideri düştükten sonra bozma öncesi yapılan yargılam giderinin sanıkdan tahsiline cümleleri yazılmak suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 11/09/2018 tarihinde oybirliğiyle karar verildi.
