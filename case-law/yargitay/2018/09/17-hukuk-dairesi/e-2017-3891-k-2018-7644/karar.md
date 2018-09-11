@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2017/3891 E. , 2018/7644 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+
+Dairemizin 2017/2633 Esas, 2017/5893 karar sayılı geri çevirme ilamıyla temyiz dilekçesinde temyizin, Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 04.12.2016 tarih, 2016/İHK-3265 sayılı karara yönelik olmasına karşın dosyadaki evrakın 23.03.2016 gün ve 2016/K.9073 sayılı Uyuşmazlık Hakem Heyeti Kararına ilişkin olduğu anlaşıldığından yapılan yanlışlık düzeltilerek temyiz dilekçesinde belirtilen 04.12.2016 gün ve 2016/İHK-3265 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına yönelik evrakın dosya içine konulması istenilmiş ve 04.12.2016 gün ve 2016/İHK-3265 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti karar sureti dosya içerisine alınarak dairemize gönderilmiş ise de, bu kez de İtiraz Hakem Heyeti Kararına konu Uyuşmazlık Hakem Heyeti Kararının dosya içerisinde bulunan 23.03.2016 gün ve 2016/K.9073 sayılı Uyuşmazlık Hakem Heyeti Kararına yönelik değil de, 16.09.2016 tarih ve 2016/İ.25996 sayılı Uyuşmazlık Hakem Heyeti Kararına yönelik olduğu anlaşılmakla, 04.12.2016 gün ve 2016/İHK-3265 sayılı Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti kararına konu dosyanın aslı veya tasdikli suretinin ilgili yerden getirtilerek eksiksiz olarak dosya içerisine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 11/09/2018 tarihinde oybirliğiyle karar verildi.
