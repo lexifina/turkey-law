@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2016/143 E. , 2018/15467 K.
+
+"İçtihat Metni"MAHKEMESİ :...... Hukuk Mahkemesi
+
+KARAR
+
+1-Temyiz harcının kaynağı, 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla uygulanması gereken HUMK'nin 434/2 maddesi ve 10.05.1965 tarih 1965/1-1 sayılı Yargıtay ......... Kurulu kararıdır. Bu ......... Kurulu kararına göre, temyiz yoluna başvurmada maktu ilam harcının tamamının ya da nispi ilam harcının 1/4'ünün peşin olarak alınması gerekir. Kabul ile sonuçlanan davada hükmü temyiz eden davalı vekilinin nispi temyiz karar harcını eksik yatırdığı anlaşıldığından, nispi harca tabi davalarda hükmü temyiz eden davalının, Mahkemece hüküm altına alınan karar ve ilam harcının dörtte birini peşin olarak yatırması gerektiğinden 25.01.1985 gün 5/1 sayılı Yargıtay ......... Kurulu Kararı ve 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla uygulanması gereken HUMK'nin 434/3. maddesi gereğince, temyiz karar harcını tamamlaması için adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcını tamamlaması aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde temyiz harcının tamamlanmaması halinde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenmesi, verilen kesin süre içinde harcın tamamlanması halinde dosyanın temyiz incelemesi için gönderilmesi, tamamlanmaması halinde ise, Mahkemece, kararın temyiz edilmemiş sayılmasına karar verilerek, yedi günlük temyiz süresinin beklenilmesi,
+2-İncelenmesi gerekli bulunduğundan; ...... 4. ...... Müdürlüğü'nün 2015/854 Esas sayılı takip dosyasının aslının ya da okunaklı onaylı örneğinin tüm belgeleri ile noksansız ve sıralı olarak temin edilip eklenmesinden,
+Sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahal Mahkemesine GERİ ÇEVRİLMESİNE, 11.09.2018 tarihinde oybirliğiyle karar verildi.
