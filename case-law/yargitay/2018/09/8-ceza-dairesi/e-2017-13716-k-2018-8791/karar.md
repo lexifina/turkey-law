@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/13716 E. , 2018/8791 K.
+
+"İçtihat Metni" Kumar oynanması için yer ve imkan sağlama suçundan sanık ... hakkında 26.09.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı Yasanın 228/1. madde ve fıkrası uyarınca mahkumiyetine dair; MALATYA (Kapatılan) 3. Sulh Ceza Mahkemesinin 13.06.2014 gün ve 2014/455 esas, 2014/498 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçu işlemediğine ve lehe hükümlere yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 11.09 2018 gününde oybirliğiyle karar verildi.
