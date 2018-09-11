@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1203 E. , 2018/3154 K.
+
+"İçtihat Metni"Yargılamanın yenilenmesini talep eden davalı ... İnş. Med. Elekt. Dan. Gıda San. ve Tic. Ltd. Şti. ile karşı taraf davacı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 10.03.2016 gün ve 2016/101-401 sayılı hükmü onayan Dairemizin 13.12.2016 gün ve 2016/6104-5118 sayılı ilâmı aleyhinde yargılamanın yenilenmesini talep eden davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen yargılamanın yenilenmesini talep eden davalıya yükletilmesine, 11.09.2018 gününde oybirliğiyle karar verildi.
