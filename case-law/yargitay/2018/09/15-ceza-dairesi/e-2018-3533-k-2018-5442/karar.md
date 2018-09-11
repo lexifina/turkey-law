@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/3533 E. , 2018/5442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık hakkında TCK 157/1, 52 ve 53 maddeleri gereğince ve TCK 157/1, 43, 52 ve 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Suç tarihinin, sanığın en son yaptığı eylem olan 10/06/2005 tarihi olmasına rağmen, kararda suç tarihinin ilk eylem tarihi olan 07/06/2005 olarak yazılması, mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Sanığa yüklenen “dolandırıcılık” suçunun, 5237 sayılı TCK’nın 157/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibarıyla tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen 12 yıl olağanüstü dava zamanaşımı süresi ile hükmün açıklanmasının geri bırakılmasına ilişkin kararın kesinleştiği 09/06/2009 tarihi ile ikinci suçun işlendiği tarih olan 31/07/2010 tarihine kadar duran 1 yıl 1 ay 22 günlük zamanaşımı süresi ve 5271 sayılı CMK 253/21. maddesi gereğince “şüpheli, mağdur veya suçtan zarar görenden birine ilk uzlaşma teklifinde bulunulduğu” tarih olan 26/05/2017 tarihi ile uzlaştırma raporunun uzlaştırma bürosuna verildiği tarih olan 23/06/2017 tarihine kadar duran 27 günlük zamanaşımı süresi de eklenerek dikkate alındığında, suç tarihinden inceleme tarihine kadar olağanüstü dava zamanaşımının gerçekleştiği anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca DÜŞMESİNE, 11/09/2018 tarihinde oybirliğiyle karar verildi.
