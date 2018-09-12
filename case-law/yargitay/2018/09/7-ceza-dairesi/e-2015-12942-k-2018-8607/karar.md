@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/12942 E. , 2018/8607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Müşteki ... Vekilinin Temyiz Talebinin İncelenmesinde;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen EPDK'nin davaya katılma ve hükmü temyize yetkisi bulunmadığından, müşteki EPDK vekilinin vaki temyiz talebinin 5320 sayılı Yasa'nın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi gereğince REDDİNE,
+II. Katılan ... İdaresi Adına Hazine Vekilinin Temyiz Talebinin İncelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre Katılan ... İdaresi adına Hazine vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 12.09.2018 tarihinde oy birliğiyle karar verildi.
