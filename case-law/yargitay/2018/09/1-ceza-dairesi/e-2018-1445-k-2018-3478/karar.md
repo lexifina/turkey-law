@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2018/1445 E. , 2018/3478 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜM : Siirt Ağır Ceza Mahkemesinin 23/08/2016 gün ve 2015/460 esas-2016/350 karar sayılı, kasten öldürme suçundan TCK'nun 81, 29, 62, 53. maddeleri uyarınca 12 yıl 6 ay hapis cezası ile cezalandırılmasına ilişkin hükmün, katılan vekilinin yasal süresi içinde istinafı üzerine, istinaf başvurusunun esastan reddi.
+
+TÜRK MİLLETİ ADINA
+
+Katılan ...’e yapılan Gaziantep Bölge Adliye Mahkemesi 2. Ceza Dairesi 2016/13E, 2016/19K sayılı gerekçeli karar tebliginde katılanın dosyaya sunmuş olduğu adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olduğu hususunun kesin olarak tespit edilememesi sebebiyle katılanın belirtilen adresten geçici olarak ayrıldığının kabulüyle sözkonusu tebligatın 7201 sayılı Tebligat Kanunu 21/1. maddesinde belirtilen usul ve esaslara göre yapılması gerektiği, bu bağlamda tebliğ olunacak evrakı katılanın adres kayıt sistemindeki mahallenin muhtarına o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim edip tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilmesi gerektiği hususu gözetilmeden yapılan tebligatın geçersiz olduğu anlaşılmakla; var ise usulüne uygun tebliğ evrakının dosyadan alınıp koyulmasına yok ise; sözkonusu tebligatın Tebligat Kanunu 21/1. maddesine göre usulüne uygun olarak tebliği, tebliğ evrakı ve verilirse temyiz dilekçesi ile birlikte bu durumda ek tebliğname düzenlendikten sonra dairemize iadesi için mahkemesine gönderilmek üzere incelenmeksizin dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12/09/2018 gününde oybirliği ile karar verildi.
