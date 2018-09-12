@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8749 E. , 2018/5622 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi evrakta sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Bursa 5. Ağır Ceza Mahkemesiyle Turgutlu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Turgutlu Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bursa 5. Ağır Ceza Mahkemesinin 27/02/2018 gün ve 2018/118 E. 2018/45 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/09/2018 tarihinde oybirliğiyle karar verildi.
