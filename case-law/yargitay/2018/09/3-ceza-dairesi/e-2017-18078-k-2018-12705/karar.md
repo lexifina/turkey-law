@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2017/18078 E. , 2018/12705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Dairemizin 20.09.2017 tarih ve 2016/17426 Esas - 2017/11290 Karar sayılı ilamı ile “Müşteki sanık ...'nun, 09.07.2014 tarihli talimat duruşmasında, sanıktan şikayetçi olduğunu ve kamu davasına katılmak istediğini bildirdiği ancak; bu konuda herhangi bir karar verilmediği; 5271 sayılı CMK'nin 260/1. ve 237/2. maddeleri uyarınca hükümleri temyize hakkı bulunan müşteki sanığın yokluğunda verilen kararın; talimat duruşmasında bildirdiği ve dosyada bilinen son adresi olan "..... adresi yerine, doğrudan mernis adresine tebliğe çıkartıldığı ve Tebligat Kanununun 21/2. maddesine göre tebliğ edildiği; müşteki sanığın bilinen son adresine tebligat çıkartılmadan doğrudan mernis adresine çıkartılan tebligatın usulüne uygun olmadığı anlaşılmakla gerekçeli karar müşteki sanık ...'ya usulüne uygun şekilde tebliğ edilerek, süresi içerisinde hükmü temyiz etmesi halinde temyiz dilekçesi ve buna ilişkin düzenlenecek ek tebliğname ile birlikte, temyiz isteminde bulunmaması halinde sanık ... müdafiinin temyiz istemi yönünden incelenmek üzere yeniden Dairemize gönderilmesi için, dosyanın incelenmeksizin tevdiine” karar verildiği halde mahkemece belirtilen eksikliğin ikmal edilmeden dosyanın Dairemize geri gönderildiğinin anlaşılması karşısında, tevdii kararındaki eksikliklerin ikmal edilmesinden sonra temyiz incelemesi yapılmak üzere yeniden Dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 12.09.2018 gününde oy birliğiyle karar verildi.
