@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8752 E. , 2018/5625 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Bartın 1. Asliye Ceza Mahkemesiyle Göynük Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Bartın 1. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine Göynük Asliye Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, Göynük Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 12/09/2018 tarihinde oybirliğiyle karar verildi.
