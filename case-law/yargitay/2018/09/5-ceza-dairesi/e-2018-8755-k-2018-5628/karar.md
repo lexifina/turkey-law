@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8755 E. , 2018/5628 K.
+
+"İçtihat Metni"Haksız yakalama ve gözaltına alma nedeniyle tazminat talebine ilişkin yapılan yargılama sırasında; Antalya 7. Ağır Ceza Mahkemesiyle Ankara 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, iddianamede olayın anlatılış biçimine ve Antalya 7. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 6. Ağır Ceza Mahkemesinin 15/02/2018 gün ve 2017/556 E. 2018/42 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/09/2018 tarihinde oybirliğiyle karar verildi.
