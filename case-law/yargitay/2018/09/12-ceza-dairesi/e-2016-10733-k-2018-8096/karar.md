@@ -1,0 +1,18 @@
+12. Ceza Dairesi 2016/10733 E. , 2018/8096 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Sanık ... hakkında; TCK'nın 85/1, 62, 51, 53/6. maddeleri gereğince mahkûmiyet
+
+Taksirle öldürme suçundan sanık ...'un beraatine ilişkin hüküm katılan vekili, sanıklar ... ve ...'nin mahkumiyetine ilişkin hükümler ise katılan vekili ve sanık ... vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1)Sanık ...'un beraatine ilişkin hükmün temyizen incelenmesinde;
+Yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, kusura ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme uygun olarak ONANMASINA,
+2)Sanık ...'nin mahkumiyetine ilişkin hükmün temyizen incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin ceza miktarına ve bilinçli taksire ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA,
+3)Sanık ...'ın mahkumiyetine ilişkin hükmün temyizen incelenmesine gelince ise;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ile katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+a) Taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen cezanın alt ve üst sınırları arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken; sanığın meydana gelen iş kazasında asli kusurlu olduğunun tespit ve kabul edilmesi karşısında taksirinin yoğunluğu ve meydana gelen zararın ağırlığı gözetilerek, alt sınırdan daha fazla uzaklaşılıp, hak ve nasafete uygun bir ceza tayini yerine, alt sınırdan eksik ceza tayini,
+b) TCK'nın 53/6. maddesinde "belirli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet halinde 3 aydan 3 yıla kadar bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceğinin düzenlendiği, bir mesleğin icrasının yasaklanabilmesi için ruhsatnameye bağlı olarak yürütülmesi gerekmekte olup, sanığın özel şirket sahibi ve yetkilisi olup, işini yapmasının ruhsatnameye bağlı olarak yürütülen bir meslek olmadığı nazara alınmadan çalışma hürriyetlerini kısıtlayacak şekilde sanıkların 1 yıl süreyle mesleklerini yapmaktan yasaklanmasına karar verilmesi,
+3)Kendisini vekil ile temsil ettiren katılan lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+4)5271 sayılı CMK'nın 326/2. maddesi uyarınca yargılama giderlerinin sanıklardan “sebebiyet verdikleri oranda” alınması gerektiği gözetilmeksizin, “müştereken ve müteselsilen” tahsiline karar verilmesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 12/09/2018 tarihinde oybirliğiyle karar verildi.
