@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2018/2419 E. , 2018/15597 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Ecrimisil
+
+KARAR
+Yargıtay 1. Hukuk Dairesinin 04.10.2017 tarih ve 2015/1896 Esas, 2017/4980 Karar sayılı kararında “Mahkeme kararının taraflara tebliğine ilişkin tebliğ mazbataları ile asıl ve birleştirilen davada davalı ... vekilinin temyiz dilekçesinin asıl ve birleştirilen davada davacı vekiline tebliğine ilişkin tebliğ mazbatasının dosyasına eklenilmesi ve geri çevirmeye konu hususun eksiksiz yerine getirilip getirilmediği mahkeme hakimince bizzat denetlendikten sonra dosyanın gönderilmesi için yerel mahkemesine geri çevrilmesine” karar verilmesine rağmen geri çevirme üzeri gönderilen dava dosyasında gerekçeli kararın davalılara tebliğine ilişkin belgeye dosyada rastlanılamamıştır.
+Hal böyle olunca; gerekçeli kararın davalılara tebliğine ilişkin tebligat parçaları dosya içerisinde bulunmadığından, gerekçeli kararda adı geçen davalılara yapılan tebligata ilişkin tebliğ belgelerinin araştırılarak dosyaya konulması, bulunmadığı takdirde tebligatın yapılıp yapılmadığının PTT'den sorgulanarak buna ilişkin belgenin dosyaya eklenmesi, hiç tebliğe çıkarılmamış ise adı geçenlere 7201 sayılı Tebligat Kanunu hükümleri uyarınca yöntemine uygun bir biçimde tebligat çıkarılması, 7201 sayılı Tebligat Kanunu'nun ilgili hükümleri uyarınca tebliğ edilerek kanun yolu sürelerinin beklenilmesi, yeni bir yazışmaya neden olunmaması için dosyanın Yargıtay'a gönderilmesinden önce getirtilen kayıtların Mahkeme Hakiminin denetiminden geçtikten sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 12.09.2018 tarihinde oybirliğiyle karar verildi.
