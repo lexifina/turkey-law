@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/2296 E. , 2018/8103 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, sair temyiz itirazlarının reddine, ancak;
+Olay tarihinde, sanığın idaresindeki aracı ile seyir halindeyken olay mahalli virajda direksiyon hakimiyetini kaybederek kaza yaptığı olayda, sanık hakkında her ne kadar alkollü araç kullanarak trafiği tehlikeye sokma suçundan dava açılmış ve mahkemece sanık hakkında TCK'nın 179/3-2. maddesi gereğince alkollü araç kullanma suçundan ceza verilmiş ise de, sanıktaki alkol miktarına ilişkin ölçüm yapılmadığı, yalnızca sanığa ait 22/10/2013 tarihli adli muayene raporunda, ''koklamakla alkollü olduğunun'' belirtildiği, ancak sanığın ve mağdurun duruşmadaki beyanlarında "olay günü alkol kullanmadıklarını ve sanığın alkollü olmadığını" beyan ettikleri, düzenlenen adli muayene raporundaki tespitin olay anında sanığın alkollün etkisi ile güvenli sürüş yeteneğini kaybettiğine dair kesin delil teşkil etmeyeceği ve sanığın olay anında güvenli sürüş yeteneğini kaybettirecek derecede alkollü olduğuna dair bir bulgu ya da sanığın dışa yansıyan davranışları ile ilgili bir tespitin bulunmaması karşısında; trafik güvenliğini tehlikeye sokma suçunun yasal unsurları oluşmadığından sanığın beraatine karar verilmesi gerekirken, oluşa ve dosya kapsamına uygun düşmeyen gerekçelere dayanılarak yazılı şekilde mahkûmiyet hükmü kurulması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca, hükmün isteme aykırı olarak BOZULMASINA, 12/09/2018 tarihinde oybirliğiyle karar verildi.
