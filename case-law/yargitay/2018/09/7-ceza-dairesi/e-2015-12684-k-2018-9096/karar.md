@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/12684 E. , 2018/9096 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Sanık ...'nin sürücülüğünü yaptığı araçta 500 kg.pirincin ele geçirildiği ve çuvallarda "... ..." yazılarının olduğu, sanıklardan ...'nin satıcı, ...'ın alıcı olduğu, sanık ...'nin savunmasında "...'ın yabancılara satmak üzere satmak üzere İngiliz ve Arapça yazılı paketler içinde pirinç sipariş ettiğini ve pirinçleri teslim aldığını ancak bunları satamadığı için geri alın dediğini, geri getirirken yakalandığını, suçu kabul etmediğini" beyan ettiği, diğer sanık ...'ın da aynı yönde savunmada bulunduğu olayda, öncelikle pirinçler üzerinde bilirkişi incelemesi yapılarak yerli veya yabancı üretim olup olmadıklarının belirlenmesinden sonra, yabancı menşeli olması halinde dosya içinde satıcı ... ... Kuruyemiş Sanayi (...), Alıcı ... olan 04.03.2013 tarihli faturanın olay tarihi ile aynı günlü olduğu, sanıkların savunmalarına göre bu tarihten önce aralarında alım- satımın olduğu, ... ... Kuruyemiş Sanayi'ye ait ticari defterlerin incelenerek önceye ilişkin taraflar arasında alım-satımın sanıklardan, sunulan faturanın tarihinin 04.03.2013 olmasına göre önceye ilişkin fatura ve bu faturanın deftere kaydının olup olmadığının açıklatılması, ithale kadar menşei araştırmasının tamamlanması, suçun sübutu halinde sanıkların eyleminin 5607 sayılı Kanunun 3/5. maddesi kapsamında değerlendirmesi yapılarak hüküm kurulması yerine dosya kapsamına uygun düşmeyen gerekçe ile 5607 sayılı Kanunun 3/1. maddesinden beraat kararı verilmesi,
+2. Suça konu 500 kg. pirincin kararın kesinleşmesi beklenmeden sanığa iadesine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, 12.09.2018 tarihinde oy birliğiyle karar verildi.
