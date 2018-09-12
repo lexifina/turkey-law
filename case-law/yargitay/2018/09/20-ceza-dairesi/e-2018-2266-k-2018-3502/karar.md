@@ -1,0 +1,7 @@
+20. Ceza Dairesi 2018/2266 E. , 2018/3502 K.
+
+"İçtihat Metni"
+Dosya incelendi.
+Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesi'nce verilen hüküm, sanık müdafii ve Bölge Adliye Mahkemesi Cumhuriyet savcısı tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler dikkate alınarak, CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile Cumhuriyet savcısının temyiz dilekçesinde ilk derece mahkemesinin takdirine müdahale edilerek TCK'nın 62.maddesinin uygulandığına ilişkin, sanık müdafinin ise sanığın uyuşturucu kullanıcısı olduğuna ilişkin temyiz isteminin CMK 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede sanık hakkında uyuşturucu madde ticareti yapma suçundan ilk derece mahkemesince kurulan hükümlerin CMK’nın 280/2. maddesi uyarınca kaldırılarak, yeniden kurulan mahkûmiyet hükümlerine dair Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanık müdafinin ve Bölge Adliye Mahkemesi Cumhuriyet savcısının yerinde görülmeyen temyiz istemlerinin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme taleplerinin reddine, 12.09.2018 tarihinde oybirliğiyle karar verildi.
