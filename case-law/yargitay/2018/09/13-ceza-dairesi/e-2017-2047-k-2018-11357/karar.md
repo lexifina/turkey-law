@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2017/2047 E. , 2018/11357 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, işyeri dokunulmazlığını ihlal
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Olay gecesi müştekiye ait tekel bayiinin kilidi kesilip kapı zorlanmak suretiyle içeri girilerek sigara ve tekel maddelerinin çalındığı, olay yerinde yapılan parmak izi araştırmasında iş yeri kapısı üzerinden sanığın parmak izi çıktığı, ancak olay yeri inceleme tutanağına göre hırsız veya hırsızlarca poşetlere konularak tezgah altına konulmuş olduğu belirtilen sigara paketleri üzerindeki izlerin sanığınki ile uyuşmadığı ve veri tabanında da bulunmadığı, etrafa saçılan sigara paketlerinde de elverişli iz bulunamadığı, hırsızlıkla ilintili olduğu değerlendirilen ve kamera kayıtlarına takılan aracın sanıkla bağlantısının kurulamadığı; araç içerisinde veya dosya içeriğinde suçun birlikte işlendiği ikinci bir kişi olduğuna dair emare de bulunmadığı, şu halde herkesin girip çıktığı bir iş yeri niteliğindeki tekel bayisinin pimapen kapısı üzerinde sanığın parmak izinin bulunmasının, hırsızlarca poşetlendiği belirtilen diğer sigara paketlerindeki parmak izlerinin sanığınki ile uyuşmaması göz önünde bulundurulduğunda, olaydan üç ay sonra ilk ifadesi alınan sanığın tekel bayisini hatırlamamış olmasının tek başına delil sayılamayacağı, sanığın tekel bayine girerken kapıya dokunmuş herhangi biri olabileceği ihtimalinden hareketle sanığın hükümlülüğüne yeterli hukuka uygun, kuşkudan uzak, kesin ve inandırıcı deliller bulunmadığı gözetilmeden sanık hakkında anılan suçlardan beraati yerine yetersiz gerekçe ile mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle isteme uygun olarak BOZULMASINA, 12.09.2018 gününde oy birliğiyle karar verildi.
