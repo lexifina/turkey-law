@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8750 E. , 2018/5623 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 34. Asliye Ceza Mahkemesiyle Afyonkarahisar 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve İstanbul 34. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 6. Asliye Ceza Mahkemesinin 23/11/2017 gün ve 2017/440 E. 2017/854 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/09/2018 tarihinde oybirliğiyle karar verildi.
