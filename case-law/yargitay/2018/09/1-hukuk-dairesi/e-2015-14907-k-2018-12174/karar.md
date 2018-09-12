@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2015/14907 E. , 2018/12174 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakanları ...... Berber’in kayden maliki olduğu 721, 860, 1626 ve 1497 parsel sayılı taşınmazları davalı çocuklarına aracı kişiler kullanmak suretiyle satış yoluyla temlik ettiğini, yapılan işlemin kız çocuklarından mal kaçırma amaçlı ve muvazaalı olduğunu, buna dair kesinleşmiş mahkeme kararı bulunduğunu ileri sürerek, tapu kaydının iptaliyle miras payları oranında adlarına tescilini istemişler, yargılama sırasında 3. kişiye devredilen 721 ve 860 parsel sayılı taşınmazlar yönünden tazminat talep etmişlerdir.
+Davalılar, davanın reddini savunmuşlardır.
+Davanın kabulüne ilişkin olarak verilen karar Dairece, " Ne var ki, dava konusu 721 ve 860 parsel sayılı taşınmazların davalı ... tarafından, eldeki dava açıldıktan sonra 25/04/2012 tarih 5028 yevmiye nolu resmi senetle dava dışı ...... Duran’a satış yoluyla devredildiği anlaşılmaktadır....O halde, kendiliğinden (resen) gözetilmesi zorunlu bulunan anılan yasal düzenlemeler gözetilmek suretiyle, mahkemece davacı tarafa seçimlik hakkının hatırlatılması, bu yöndeki usuli eksikliğin giderilmesi ve sonucuna göre işlem yapılarak ondan sonra bir karar verilmesi gerekirken, yazılı olduğu üzere hüküm kurulmuş olması doğru değildir" gerekçesiyle bozulmuş olup, hükmüne uyulan bozma ilamı doğrultusunda yapılan yargılama neticesinde mahkemece işlemlerin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğunun sabit olduğu gerekçesi ile 721 ve 860 parsel sayılı taşınmazlar yönünden tazminata hükmedilmiş, diğer taşınmazlar bakımından ise tapu iptali ve tescile karar verilmiştir.
+Karar, davalılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’nin raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+
+-KARAR-
+
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle diğer mirasçılar ...... tarafından açılan ... 2. Asliye Hukuk Mahkemesinin 2006/238 Esas, 2011/106 Karar sayılı ilamıyla muvazaa olgusunun saptandığı gözetilerek ve Dairenin 2014/1656 Esas, 2014/19612 Karar sayılı 15.12.2014 günlü bozma ilamının gereği de yerine getirilerek 721 ve 860 parsel sayılı taşınmazlar yönünden bedele, 1497 ve 1626 parsel sayılı taşınmazlar yönünden ise iptal tescile karar verilmesinde bir isabetsizlik bulunmadığından davalıların yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı 1.280.75 TL. bakiye onama harcının temyiz eden davalılardan alınmasına, 12.09.2018 tarihinde oybirliğiyle karar verildi.
