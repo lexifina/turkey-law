@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8765 E. , 2018/5638 K.
+
+"İçtihat Metni"Atatürk'ün hatırasına alanen hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Konya 15. Asliye Ceza Mahkemesiyle Çorum 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorum 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 15. Asliye Ceza Mahkemesinin 11/04/2018 gün ve 2018/316 E. 2018/269 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 12/09/2018 tarihinde oybirliğiyle karar verildi.
