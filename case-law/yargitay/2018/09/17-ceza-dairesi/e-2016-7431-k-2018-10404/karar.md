@@ -1,0 +1,18 @@
+17. Ceza Dairesi 2016/7431 E. , 2018/10404 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık hakkında konut dokunulmazlığının ihlali suçu yönünden kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+Sanık hakkında tekerrür hükümlerinin uygulanmasına esas alınan ilamında 5237 sayılı TCK'nın 58. maddesi uygulaması karşısında ikinci kez, mükerrer olan sanık hakkında şartlar oluştuğu halde, ikinci defa tekerrür hükümlerinin uygulanmaması aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Hak yoksunluklarına hükmedilirken yanılgılı hüküm kurulmuş ise de, mahkumiyetin kanuni sonucu olarak infaz evresinde re'sen ve doğru olarak, TCK'nın 53. maddesinin 1 ila 3. fıkralarında öngörüldüğü biçimde uygulanması mümkün görüldüğünden ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibari ile infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında hırsızlık suçu yönünden kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir. Ancak;
+1-Sanığın kimliğinin kamera görüntüleri ile tespit edilmesi üzerine eylemi ikrar ederek çaldığı eşyaların kaldığı barakada bulunduğunu söyleyerek kısmî iadeyi sağladığının anlaşılması karşısında, katılanın kısmi iadeye muvafakat edip etmeyeceği sorulduktan sonra sanık hakkında TCK'nın 168/1. maddesinin uygulanıp uygulanmayacağının tartışılıp değerlendirilmesi gerektiği gözetilmeden eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+2-Suç tarihi itibarıyla 5237 sayılı TCK'nın 143. maddesi uyarınca artırım oranının en fazla 1/3 olduğu gözetilmeden, cezadan ½ oranında artırım yapılarak sanık hakkında fazla ceza tayin edilmesi,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+4-Sanık hakkında tekerrür uygulamasına esas alınan ilamında TCK'nın 58. maddesinin uygulanması karşısında, ikinci kez mükerrer olan sanık hakkında şartları oluştuğu halde ikinci defa tekerrür hükümlerinin uygulanmaması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerlerle tebliğnameye uygun olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca tekerrür açısından sanığın kazanılmış hakkının korunmasına, 12.09.2018 tarihinde oybirliği ile karar verildi.
