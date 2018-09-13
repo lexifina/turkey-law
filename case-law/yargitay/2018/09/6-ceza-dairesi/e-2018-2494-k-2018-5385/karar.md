@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/2494 E. , 2018/5385 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : Temyiz isteminin reddine
+
+... 8. Ağır Ceza Mahkemesinin 2017/205 esas ve 2017/195 karar sayılı ilamı ile yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savumanının CMK 272 ve müteakip maddeleri uyarınca 09.06.2017 tarihinde İstinaf kanun yoluna başvurduğu, sanık ...’ın Elmadağ Kapalı Ceza İnfaz Kurumu aracılığıyla gönderdiği 13/06/2017 tarihli dilekçesinde "... dosya kapsamında almış olduğu 6 yıl hapis cezasının onanması istediğini..." belirtmesi karşısında istinaftan vazgeçme iradesini taşıdığı kabul edildiğinden bahisle ... Bölge Adliye Mahkemesi 14.Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 18.01.2018 gün, 2018/138 esas ve 2018/80 sayılı ‘incelenmeksizin mahaline iadesine’ kararına karşı, sanık ... savunmanı tarafından açılan temyiz davası üzerine, ... Bölge Adliye Mahkemesi 14.Ceza Dairesince 2018/138 esas ve 2018/80 sayılı ‘incelenmeksizin mahaline iade’ kararının 5271 sayılı CMK’nın 286/2-b maddesi gereğince kesin nitelik arz ettiği ve temyizinin kabil olmadığı gerekçesiyle temyiz isteminin reddine 08.03.2018 tarihinde karar verildiği, bu karara karşı da sanık ... savunmanı tarafından açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re'sen incelenmesi gereken konular CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Dosya ve duruşma tutanakları içeriğine, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında temyiz isteminin reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz isteminin CMK 302/1. maddesi uyarınca reddi ile ... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 2018/138 esas ve 2018/80 karar sayılı red hükmünün tebliğnameye uygun olarak ONANMASINA, 13.09.2018 tarihinde oybirliğiyle karar verildi.
