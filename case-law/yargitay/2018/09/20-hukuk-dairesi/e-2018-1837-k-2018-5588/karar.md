@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2018/1837 E. , 2018/5588 K.
+
+"İçtihat Metni"...........
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili dava dilekçesinde özetle; müvekkilinin.........parsel sayılı taşınmazı tapu kayıtlarının tutulmasındaki Devletin sorumluluğuna ve güvencesine dayanarak, iyi niyetli olarak 20 yıldan fazla bir süre önce satın aldığını, yıllarca taşınmazın davacının mülkiyetinde ve tapu kayıtlarında herhangi bir kısıtlayıcı belirtme yok iken, davacının taşınmazının bulunduğu yerin orman olduğu iddiası ile Orman Yönetimi tarafından tapu iptali ve tescil davası açıldığını,.......... ve 2014/148 Karar sayılı ilamı ile tapusunun iptaliyle orman olarak Hazine adına tesciline karar verildiğini ve verilen kararın Yargıtay denetiminden geçerek onayladığını belirterek, TMK'nın 1007. maddesi uyarınca müvekkilinin oluşan zararından dolayı 150.000 TL'nin yasal faiziyle birlikte davalı Hazineden tahsiline karar verilmesini talep etmiş, 22/05/2015 tarihli harçlandırılmış ıslah dilekçesiyle talebini 177.879,33 TL'ye yükselterek, iptal kararının kesinleşme tarihinden itibaren yasal faiziyle davalı Hazineden tahsilini talep etmiştir.
+Mahkemece açılan davanın kabulüne, 177.879,33 TL tazminatın 09/09/2014 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı Hazineden alınarak davacıya verilmesine, davacının fazlaya ilişkin haklarının saklı tutulmasına karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava TMK'nın 1007. maddesi uyarınca tazminat istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, davacının, adına kayıtlı bulunan taşınmazının tapu kaydının iptaline ilişkin mahkeme kararının kesinleşmesinden itibaren 10 yıllık zamanaşımı süresi içerisinde eldeki davayı açmasına ve arsa niteliğindeki taşınmaza emsal metodu kullanılarak değer belirlenmesinde bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 13/09/2018 gününde oy birliği ile karar verildi.
