@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/3737 E. , 2018/9475 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında konut dokunulmazlığı bozma suçu açısından; 5237 sayılı TCK'nın 116/1 maddesi uyarınca alt sınır 6 ay hapis cezası olduğu halde 4 ay hapis cezasından başlanmak suretiyle eksik ceza tayini aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın tekerrüre esas alınan İstanbul 52. Asliye Ceza Mahkemesinin 29.11.2012 tarih ve 2012/728 Esas 2012/1024 Karar sayılı ilamında iki ayrı suçtan hükümlülük kararı bulunması karşısında; 5275 sayılı Yasa'nın 108/2. maddesi gözetilerek, en ağır cezaya ilişkin hükümlülüğün tekerrüre esas alınması gerekirken, ilamın tamamının tekerrüre esas alınması ile yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından TCK’nın 58. maddesinin uygulanmasına ilişkin bölüm çıkartılarak yerine "sanığın adli sicil kaydına esas İstanbul 52. Asliye Ceza Mahkemesinin 29.11.2012 tarih ve 2012/728 Esas 2012/1024 Karar sayılı ilamına hırsızlık suçu nedeniyle hükmolunan 1 yıl 11 ay 10 gün hapis cezasına ilişkin mahkumiyet hükmünün tekerrüre esas alınarak sanık hakkında hükmolunan hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestik tedbirinin uygulanmasına" ibaresinin eklenmesine karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13/09/2018 gününde oybirliğiyle karar verildi.
