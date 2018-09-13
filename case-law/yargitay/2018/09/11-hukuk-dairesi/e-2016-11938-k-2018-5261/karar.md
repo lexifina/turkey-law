@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/11938 E. , 2018/5261 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... .... Asliye Ticaret Mahkemesi’nce verilen 18/06/2014 gün ve 2013/213-2014/203 sayılı kararı bozan Daire’nin 02/06/2016 gün ve 2015/14687-2016/6153 sayılı kararı aleyhinde davacı vekili ve davalı ... Uluslararası .... San. ve Tic. A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tuta...ları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin “tencere, tava ve sapları” niteliğindeki 57 koli ...'da... firmasına 9.120 Euro bedelle mal mukabili ödeme koşulu ile sattığını, teslim şeklinin ... olarak belirtilen emtianın alıcısına teslim işinin 400,00 Euro navlun ücreti karşılığında davalı firma tarafından üstlenildiğini, emtianın taşımacı firma tarafından alıcısına teslim edilmediğini ileri sürerek, alıcısına teslim edilmeyen mal bedeli olan 9.120,00 Euro karşılığı ....185,00 TL'nin dava tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Davacı vekili ve davalı ... Uluslararası ...liyat San. ve Tic A.Ş. vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekili ve davalı ... Uluslararası .... San. ve Tic. A.Ş. vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekili ve davalı ... Uluslararası .... San. ve Tic. A.Ş. vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/.... maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyen davacı ve davalı ... Uluslararası .... San. ve Tic. A.Ş'den ayrı ayrı alınarak Hazine'ye gelir kaydedilmesine, .../09/2018 tarihinde oybirliğiyle karar verildi.
