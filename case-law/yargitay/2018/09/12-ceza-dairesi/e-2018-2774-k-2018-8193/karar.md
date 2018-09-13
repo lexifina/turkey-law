@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/2774 E. , 2018/8193 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2,62,50,52. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında 5237 sayılı Türk Ceza Kanununun 179/3. yollamasıyla 179/2 maddesi uyarınca doğrudan 30 gün hapis cezasına hükmedilmiş ise de; TCK'nın 179/2-3. maddelerinde yer alan "(2) Kara, deniz, hava veya demiryolu ulaşım araçlarını kişilerin hayat, sağlık veya malvarlığı açısından tehlikeli olabilecek şekilde sevk ve idare eden kişi, iki yıla kadar hapis cezası ile cezalandırılır. (3) Alkol veya uyuşturucu madde etkisiyle ya da başka bir nedenle emniyetli bir şekilde araç sevk ve idare edemeyecek hâlde olmasına rağmen araç kullanan kişi yukarıdaki fıkra hükmüne göre cezalandırılır." şeklindeki düzenlemeye göre, sonuç cezaya etkili olmamakla birlikte, temel cezanın 1 ay hapis cezası olduğunun gözetilmemesi; yine temel ceza alt sınırdan tayin edilmesine rağmen temel cezanın tayini sırasında gösterilen gerekçeler arasında ''teşdiden'' ibaresine yer verilmesi;
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının temel cezanın belirlendiği ilk bendindeki "ve teşdiden 30 gün'' ibaresinin ''1 ay'' olarak değiştirilmesi suretiyle, eleştirilen husus dışında sair yönleri usul ve Kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 13.09.2018 tarihinde oybirliğiyle karar verildi.
