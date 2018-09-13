@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2017/5198 E. , 2018/7751 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+-K A R A R-
+
+Dairemizce, 25.01.1985 gün ve 5/1 sayılı İ.B.K. gözönünde tutularak, davalı ... vekiline harcı ikmal etmesi için 6100 Sayılı HMK'nun geçici 3/2 maddesi delaletiyle, 1086 Sayılı HUMK'nun 434. maddesi gereğince süre verilmesi, süresi içerisinde harç yatırılmadığı takdirde aynı madde gereğince işlem yapılması, süresi içerisinde harç yatırıldığı takdirde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine geri çevrilmesine karar verilmiş, mahkemece 15/06/2017 tarihli ara karar ile eksik harcın ikmali için davalı ... vekiline “...7 günlük kesin süre içinde mahkeme veznesine yatırılması, aksi halde dosyanın bu hali ile Yargıtay’a gönderileceği” ihtar edilmiştir. Anılan ara kararda, muhtıra gereğinin yerine getirilmemesinin yaptırımı, “temyiz isteminden vazgeçmiş sayılmasına” olarak değil, “dosyanın bu hali ile Yargıtay'a gönderileceği” şeklinde gösterilmiştir. O halde, davalı ... vekiline usulüne uygun yeni bir muhtıra çıkarılarak, davalı ... vekilinin süresi içinde harcı ikmal etmemesi halinde mahkemece temyiz isteminden vazgeçilmiş sayılacağına dair bir karar verilmesi, süresi içerisinde harç yatırıldığı takdirde dosyanın temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 13/09/2017 gününde oybirliğiyle karar verildi.
