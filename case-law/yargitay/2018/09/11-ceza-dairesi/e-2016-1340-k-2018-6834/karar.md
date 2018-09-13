@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2016/1340 E. , 2018/6834 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Başkasının kimlik veya kimlik bilgilerini kullanmak suretiyle iftira
+HÜKÜM : Mahkumiyet
+
+A- Sanık hakkında resmi belgede sahtecilik suçundan kurulan mahkumiyet hükmü yönünden sanığın temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK’nın 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanıp karar yerinde gösterilen delillere göre sanığa atılı suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, sanığın savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+B- Sanık hakkında "başkasının kimlik veya kimlik bilgilerini kullanmak suretiyle iftira" suçundan verilen mahkumiyet hükümlerine yönelik sanığın temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı cihetle; somut olayda sanığın, adam öldürme suçundan hükümlü iken infaz kurumundan firar etmesi nedeniyle gelen ihbar üzerine, 17.04.2013 suç tarihinde Asayiş Büro Amirliğine bağlı görevlilerce kimliğinin sorulması sırasında ...'ye ait kimlik bilgilerini içeren, kendi fotoğrafı yapıştırılmış sahte nüfus cüzdanını ibraz ettiği; İstanbul Cumhuriyet Başsavcılığı‘nın 24.07.2013 tarih ve 2013/41380 Esas sayılı iddianamesi ile bu fiilden dava açıldığı, 04.11.2012 ve 14.04.2013 tarihlerinde işlediği iddia edilen "başkasının kimlik veya kimlik bilgilerini kullanmak suretiyle iftira" suçlarından açılmış bir dava bulunmadığı gözetilmeden, iddianame dışına çıkılarak sanık hakkında "04.11.2012 ve 14.04.2013 tarihlerinde işlediği iddia edilen eylemler nedeniyle "başkasının kimlik veya kimlik bilgilerini kullanmak suretiyle iftira" suçlarından mahkumiyet hükümleri kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 13.09.2018 tarihinde oy birliğiyle karar verildi.
