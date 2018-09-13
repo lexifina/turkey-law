@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8845 E. , 2018/5677 K.
+
+"İçtihat Metni"Nitelik dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kayseri 5. Ağır Ceza Mahkemesiyle Mersin 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Kayseri 5. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Mersin 5. Ağır Ceza Mahkemesinin 23/01/2018 gün ve 2018/36 E. 2018/33 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/09/2018 tarihinde oybirliğiyle karar verildi.
