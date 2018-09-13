@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/3676 E. , 2018/9414 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1) Hüküm tarihinde başka bir suçtan aynı yargı çevresi içerisinde yer alan ... T Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olarak bulunan sanığın duruşmada hazır bulunmaktan bağışık tutulma istemi bulunmadığı halde, yokluğunda yapılan yargılama ile mahkumiyetine karar verilmek suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılıp savunma hakkının kısıtlanması,
+2) Sanığın adli sicil kaydında yer alan, Ilgın Asliye Ceza Mahkemesince verilmiş 13.09.2012 tarih, 2011/233 esas, 2012/199 karar sayılı ilamına konu mala zarar verme suçundan doğrudan verilen 2000 TL adli para cezasının, hüküm tarihinde miktarı itibariyle, 1412 sayılı CMUK'nın 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 305. maddesi gereğince kesin nitelikte olduğu, adli sicil kaydında tekerrüre esas alınabilecek olan, Konya 7. Asliye Ceza Mahkemesinin 20.09.2012 tarih, 2012/386 esas, 2012/1366 karar sayılı ilamı uyarınca verilen 10 ay hapis cezasının TCK'nın 141/1 maddesi uyarınca verilmiş olduğu, bahse konu suçun 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi uyarınca uzlaşma kapsamına alındığı nazara alınarak, yapılacak uyarlama yargılaması sonucunda uzlaşmanın sağlanması halinde artık sanık hakkında tekerrür hükümlerinin uygulanamayacağı, uzlaşma sağlanamadığı takdirde ise aleyhe temyiz bulunmaması nedeniyle bozma sonrası kurulacak hükümde sanık hakkında mala zarar verme suçundan doğrudan verilen 2000 TL adli para cezasının tekerrüre esas alınarak, tekerrürden dolayı arttırım miktarının bu ceza üzerinden dikkate alınmasında 1412 sayılı CMUK'nun 326/son maddesi uyarınca zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebeplerden dolayı diğer yönleri incelenmeyen hükmün BOZULMASINA, 13.09.2018 gününde oy birliğiyle karar verildi.
