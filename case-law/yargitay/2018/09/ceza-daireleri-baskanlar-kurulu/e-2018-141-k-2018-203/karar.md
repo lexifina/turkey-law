@@ -1,0 +1,27 @@
+Ceza Daireleri Başkanlar Kurulu 2018/141 E. , 2018/203 K.
+
+"İçtihat Metni"2018/Bşk-141 2018/203 2013/90688
+Görevsizlik Kararı Veren
+Yargıtay Daireleri : 15 ve 16. Ceza Daireleri
+
+Sanık ... hakkında dolandırıcılık ve suç işlemek amacıyla kurulan örgüte üye olma suçlarından ayrı ayrı açılan kamu davaları ile sanık ... hakkında dolandırıcılık suçundan açılan kamu davasının birleştirilerek yapılan yargılaması sonucunda aynı suçlardan sanıkların mahkûmiyetlerine karar verilmiştir.
+Hükümlerin sanık ... müdafisi ve sanık ... tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 15. Ceza Dairesince 14.11.2017 tarih ve 2182-23117 sayı ile;
+"Suç işlemek amacıyla kurulan örgüte üye olma ve dolandırıcılık suçlarından sanık ... hakkında verilen mahkûmiyet hükümleri sanık ... müdafii ve dolandırıcılık suçundan sanık ... hakkında verilen mahkûmiyet hükmü sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yargıtay Birinci Başkanlık Kurulu'nun 19/01/2015 tarih ve 2015/8 sayılı kararının Yargıtay Ceza Daireleri İşbölümünü düzenleyen II numaralı bölümün ortak hükümler başlığının 3. bendinde, 'Daireler arasındaki işbölümünün belirlenmesinde, 28/06/2014 tarihinden önce düzenlenen tebliğnameler bakımından iddianame veya iddianame yerine geçen belgedeki nitelendirmeye göre görevli daire belirlenir. Bu tarihten sonra düzenlenen tebliğnameler bakımından ise mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda da iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır.' hükmüne yer verilmiştir.
+İncelenen dosya içeriğine göre; tebliğnamenin 28.06.2014 tarihinden sonra düzenlenmiş olması karşısında, 20/12/2012 tarihli mahkûmiyet hükmünde nitelendirilmesi yapılan ve temyiz kapsamındaki suçlar da dikkate alındığında 'dolandırıcılık' suçunun cezası TCK'nın 157/1 maddesinde bir yıldan beş yıla kadar hapis; 'suç işlemek amacıyla örgüt kurma' suçunun cezası ise aynı Kanun'un 220/1 maddesi uyarınca iki yıldan altı yıla kadar hapis cezasından ibaret olduğu gözetildiğinde;
+Mahkeme kararındaki nitelendirme, temyiz kapsamı ve Yargıtay Kanunu'nun 6545 sayılı Kanun'la Değişik 14. maddesi gereğince temyiz incelemesinin (16.) Ceza Dairesinin görevi dahilinde olduğu",
+Dosyanın gönderildiği Yargıtay 16. Ceza Dairesince 22.05.2018 tarih ve 3534-1727 sayı ile;
+“Mahkûmiyet hükmündeki nitelendirmeye, nitelendirmedeki ağırlığa, tebliğnamenin düzenlendiği tarihe, Yargıtay Kanununun 14. maddesi hükmüne, 29.01.2014 tarih ve 28897 sayılı Resmi Gazete'de yayımlanan Yargıtay Büyük Genel Kurulunun 24.01.2014 tarih ve 2014/1 sayılı kararına göre, işin incelenmesi Yüksek 15. Ceza Dairesinin görevine girdiği"
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Olumsuz görev uyuşmazlığının çözümü için Birinci Başkanlığa gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçelerle karara bağlanmıştır.
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 15 ve 16. Ceza Daireleri arasında oluşan ve çözülmesi gereken uyuşmazlık, temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+Yargıtay Kanunu'nun Ceza Dairelerinin görevini düzenleyen 6545 sayılı Kanun'un 31. maddesi ile değişik 14/3. maddesinin a bendinde; "Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianame veya iddianame yerine geçen belgedeki nitelendirme esas alınır", b bendinde ise "çeşitli suçlara ait davalarda suçların en ağırını incelemeye yetkili olan daire görevlidir" hükmüne yer verilmiştir.
+Yargıtay Ceza Daireleri Başkanlar Kurulunun istikrarlı kararlarıyla sürdürülen uygulamaya göre, çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır olarak kabul edilmeli, üst sınırların eşit olması hâlinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adlî para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması hâlinde dikkate alınmalıdır.
+18.07.2014 olan tebliğname tarihi itibarıyla temyiz taleplerinin kapsamı karşısında ceza dairelerinin görevinin belirlenmesinde esas alınması gereken hükümler sanıklar hakkkında dolandırıcılık ve sanık ... hakkında suç işlemek amacıyla kurulan örgüte üye olma suçlarından kurulan mahkûmiyet kararlarıdır.
+Somut olayda tebliğname tarihinin 18.07.2014 olduğu göz önüne alındığında, temyiz incelemesine konu olan suçlardan tebliğname tarihi itibarıyla dolandırıcılık suçunun cezası bir yıldan beş yıla kadar hapis ve beş bin güne kadar adli para cezası, suç işlemek amacıyla kurulan örgüte üye olma suçunun cezasının ise bir yıldan üç yıla kadar hapis cezasından ibaret olduğu göz önüne alındığında, dolandırıcılık suçunun cezası daha ağır olduğundan, hükmü temyizen inceleme görevi bu suça bakmakla görevli olan Yargıtay 15. Ceza Dairesine aittir.
+Bu itibarla, Yargıtay 16. Ceza Dairesinin görevsizlik kararı isabetli bulunduğundan, Yargıtay 15. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın anılan daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle,
+1-Yargıtay 15. Ceza Dairesinin 14.11.2017 tarih ve 2182-23117 sayılı görevsizlik kararının KALDIRILMASINA,
+2-Dosyanın, Yargıtay 15. Ceza Dairesine GÖNDERİLMESİNE, 13.09.2018 tarihinde oybirliğiyle karar verildi.
