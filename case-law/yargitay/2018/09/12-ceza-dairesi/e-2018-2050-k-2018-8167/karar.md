@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2018/2050 E. , 2018/8167 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : 5271 sayılı CMK'nın 231/11 maddesi uyarınca hükmün
+açıklanması ile, TCK'nın 85/1, 62, 53/6. maddeleri gereğince
+mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılama sonunda, 27/11/2012 tarihli karar ile sanığın, 5237 sayılı TCK'nın 85/1, 62/1, 5271 sayılı CMK'nın 231/5. maddeleri uyarınca 1 yıl 8 ay hapis cezası ile cezalandırılmasına, sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verildiği, anılan kararın, 20/02/2013 tarihinde itiraz edilmeksizin kesinleştirildiği, daha sonra sanığın 06/08/2013 tarihinde “basit yaralama” suçunu işlediği sabit kabul edilerek, Denizli 8. Asliye Ceza Mahkemesinin 08/04/2014 tarihli ilamı ile mahkumiyetine hükmedildiği, anılan hükmün kesinleşmesi ile ihbar üzerine yeniden ele alınan dosyada, 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasına karar verildiği anlaşılmakla;
+CMK'nın 231/11. maddesinde yer alan düzenlemeye aykırı olarak, mahkemece kendisine herhangi bir yükümlülük yüklenmeyen ve fakat denetim süresi içerisinde kasıtlı suç işleyen sanık hakkında, önceki hükmün aynen açıklanması ile yetinilmesi gerekirken, yeniden değerlendirme sonucu sanık hakkında ilaveten TCK'nın 53/6 maddesi uyarınca otogaz montaj işine yönelik meslek ve sanatlarının 6 ay süreyle yasaklanmasına karar verilmesi,
+Kabule göre de;
+TCK'nın 53/6. maddesinde “belirli bir meslek veya sanatın ya da trafik düzeninin gerektirdiği dikkat ve özen yükümlülüğüne aykırılık dolayısıyla işlenen taksirli suçtan mahkumiyet halinde 3 aydan 3 yıla kadar bu meslek veya sanatın icrasının yasaklanmasına ya da sürücü belgesinin geri alınmasına karar verilebileceği ve bir mesleğin icrasının yasaklanabilmesi için ruhsatnameye bağlı olarak yürütülmesi gerektiği gözetilmeksizin, otogaz işletmeciliği yaptığını beyan eden sanık hakkında, ruhsatnameye bağlı olmamasına karşın, çalışma hürriyetini de kısıtlayacak şekilde genel bir ifade ile sanığın 6 ay süre ile otogaz ve montaj işine yönelik meslek ve sanatlarının icrasının yasaklanmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükmün TCK'nın 53/6 maddesinin uygulanmasına ilişkin paragrafının hükümden çıkarılması suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 13/09/2018 tarihinde oybirliğiyle karar verildi.
