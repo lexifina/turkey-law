@@ -1,0 +1,25 @@
+Ceza Daireleri Başkanlar Kurulu 2018/126 E. , 2018/188 K.
+
+"İçtihat Metni"2018/Bşk-126 2018/188 2017/52467
+Görevsizlik Kararı Veren
+Yargıtay Daireleri : 6 ve 13. Ceza
+
+Sanıklar hakkında nitelikli yağma suçundan açılan kamu davasında yapılan yargılama sonucunda Adana 3. Ağır Ceza Mahkemesince 24.02.2015 tarih ve 21-89 sayı ile, sanıkların eyleminin nitelikli hırsızlık suçunu oluşturduğu kabul edilerek bu suçtan mahkûmiyetlerine karar verilmiştir.
+Hükümlerin Cumhuriyet savcısı ve sanıklar müdafileri tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 13. Ceza Dairesince 03.04.2017 tarih ve 15353-3493 sayı ile bozulmasına karar verilmiştir.
+Bozmaya uyularak yapılan yargılama sonucunda Adana 3. Ağır Ceza Mahkemesince 11.07.2017 tarih ve 242-289 sayı ile, sanıkların nitelikli yağma suçundan mahkûmiyetlerine karar verilmiştir.
+Bu hükümlerin de sanıklar müdafileri tarafından temyiz edilmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 26.09.2017 tarihli tebliğnamesiyle dosyanın gönderildiği Yargıtay 6. Ceza Dairesince 28.11.2017 tarih ve 2758-5151 sayı ile;
+"Yargıtay Büyük Genel Kurulu'nun 12/02/2016 tarih ve 2016/1 sayılı iş bölümüne ilişkin kararında 'Ceza Daireleri yürürlük tarihinden önce kendisine gelen ve daha önce gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır' şeklinde düzenlemeye yer verildiği, Yargıtay 13. Ceza Dairesi'nin 03/04/2017 gün ve 2015/15353 esas, 2017/3493 karar sayılı kararı ile dosya hakkında görüş belirttiğinin anlaşılması karşında; tebliğname tarihine ve Yargıtay Kanununun 14. maddesine göre; işin incelenmesi Yüksek 13. Ceza Dairesinin görevine girdiği",
+Dosyanın gönderildiği Yargıtay 13. Ceza Dairesince de 21.05.2018 tarih ve 6114-7694 sayı ile;
+"İddianamedeki sevk ve nitelendirmeye, temyizin kapsamına, Yargıtay Kanununun 6545 sayılı Kanun’un 31. maddesi ile değişik 14. maddesi ile Yargıtay Birinci Başkanlık Kurulunun 20.01.2017 gün ve 2017/1 sayılı iş bölümüne göre, temyiz incelemesinin Yargıtay 6. Ceza Dairesine ait olduğu",
+Gerekçesiyle karşılıklı görevsizlik kararları verilmiştir.
+Yargıtay Birinci Başkanlığına gönderilen dosya, Ceza Daireleri Başkanlar Kurulunca değerlendirilmiş ve açıklanan gerekçe ile karara bağlanmıştır.
+CEZA DAİRELERİ BAŞKANLAR KURULU KARARI
+Yargıtay 6 ve 13. Ceza Daireleri arasında oluşan ve çözülmesi gereken uyuşmazlık, temyiz incelemesinin hangi Özel Dairece yapılması gerektiğinin belirlenmesine ilişkindir.
+2797 sayılı Yargıtay Kanunu'nun 6110 sayılı Kanun'la değişik 14. maddesi uyarınca hazırlanıp 01.02.2017 tarihinde yürürlüğe giren ve tebliğname tarihi itibarıyla uygulanması gereken 20.01.2017 tarihli ve 2017/1 sayılı iş bölümünün; "Yargıtay Ceza Daireleri iş bölümü Ortak Hükümler" kısmının ikinci maddesinde; "Bu işbölümündeki düzenlemeler, yürürlüğe girdiği tarih dahil olmak üzere tebliğnamesi bu tarihten sonra tanzim olunan işler için geçerli olup, temyiz incelemesi bu işbölümüne göre görevli bulunan ceza dairesi tarafından yapılır." denildikten sonra, dördüncü maddesinde; "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına gönderen dairece yapılır. Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut hâlleriyle ilgili daireye/dairelere gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olan dosyaların, tekrar Yargıtay’a gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire/daireler tarafından yapılır" hükmü getirilmiştir.
+2017/1 sayılı iş bölümüne göre bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu, bu suçun dairenin temyizen inceleme görevine giren suç ile birlikte geri gelmesi durumunda söz konusu olacaktır.
+İncelemeye konu dosyada, yerel mahkemece kurulan ilk hükümlerin, Yargıtay 13. Ceza Dairesince incelenerek 03.04.2017 tarih ve 15353-3493 sayı ile bozulmasına karar verilmiş ise de; bozma sonrası yapılan yargılama sonucunda sanıklar hakkında nitelikli yağma suçundan mahkûmiyet hükümleri kurulduğu ve bu suça yönelik hükümlerin temyize konu olduğu anlaşıldığından, hükümleri temyizen inceleme görevi, 26.09.2017 olan tebliğname tarihi itibarıyla uygulanması gereken 20.01.2017 tarihli ve 2017/1 sayılı iş bölümü kararı uyarınca Yargıtay 6. Ceza Dairesine aittir.
+Bu itibarla, Yargıtay 13. Ceza Dairesinin görevsizlik kararı isabetli bulunduğundan, Yargıtay 6. Ceza Dairesinin görevsizlik kararının kaldırılmasına ve dosyanın temyiz incelemesi yapılmak üzere anılan daireye gönderilmesine karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle,
+1- Yargıtay 6. Ceza Dairesinin 28.11.2017 tarihli ve 2758-5151 sayılı görevsizlik kararının KALDIRILMASINA,
+2- Dosyanın, temyiz incelemesi yapılması için Yargıtay 6. Ceza Dairesine GÖNDERİLMESİNE, 13.09.2018 tarihinde oy birliğiyle karar verildi.
