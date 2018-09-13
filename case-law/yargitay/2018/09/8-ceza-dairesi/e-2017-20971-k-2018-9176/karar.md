@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/20971 E. , 2018/9176 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 20.09.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; İSTANBUL ANADOLU 36. Asliye Ceza Mahkemesinin 30.05.2017 gün ve 2017/171 esas, 2017/367 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın eksik incelemeye yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 13.09.2018 gününde oybirliğiyle karar verildi.
