@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2018/1446 E. , 2018/7998 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının reddini/onanmasını mutazammın 13/12/2017 tarih, 2016/24874 Esas - 2017/15500 Karar sayılı daire ilamının tashihen tetkikinin ... Varlık Yönetim A.Ş.(... Varlık Yönetim A.Ş.) tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mahkemenin, usulsüz tebligat şikayetinin kabulü ile borca itirazın reddi yönündeki kararı, ... Varlık Yönetim A.Ş. tarafından temyiz edilmiş, Dairemizin 13.12.2017 tarih ve 2016/24874 E., 2017/15500 K. sayılı kararı ile adı geçenin dosyada taraf olmadığı, aleyhine de hüküm kurulmadığından bahisle temyiz dilekçesinin reddine karar verilmiş, temyiz dilekçesi reddedilen ... Varlık Yönetim A.Ş.'nin şirket birleşmesinden sonraki yeni ünvanı olan ... Varlık Yönetim A.Ş. tarafından kararın bozulması talebi ile karar düzeltme talebinde bulunulmuştur.
+Bu durumda, temyiz yoluna başvurma hakkı bulunmayan ... Varlık Yönetim A.Ş. (birleşmeden önceki ... Varlık Yönetim A.Ş.)'nin karar düzeltme talebinde bulunması mümkün olmadığından adı geçenin karar düzeltme dilekçesinin (REDDİNE), 13/09/2018 gününde oybirliğiyle karar verildi.
