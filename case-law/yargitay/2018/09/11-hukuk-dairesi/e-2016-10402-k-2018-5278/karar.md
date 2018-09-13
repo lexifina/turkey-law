@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2016/10402 E. , 2018/5278 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 4. Asliye Ticaret Mahkemesi’nce verilen 02.06.2015 gün ve 2015/315-2015/399 sayılı kararı onayan Daire’nin 22.06.2016 gün ve 2015/11329-2016/6923 sayılı kararı aleyhinde ihbar olunan ..., davalı ... A.Ş vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davalı yanında fer'i müdahale talebi mahkemece reddedilen ... ... San. ve Tic. A.Ş vekiline Dairemizin 22/06/2016 tarihli 2015/11329 Esas 2016/6923 Karar sayılı onama ilamının tebliğine ilişkin tebligat parçasına dosyada rastlanmamıştır. Bu suretle, Dairemiz onama ilamının fer'i müdahale talep eden şirket vekiline tebliğine ilişkin tebligat parçasının dosyasına eklenmesinin ya da onama ilamının adı geçen şirket vekiline tebliğinin sağlanması, karar düzeltme süresinin beklenmesi ve her halükarda davalı ile fer'i müdahil ... vekillerinin karar düzeltme dilekçelerinin incelenmesi için iade edilmek üzere dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, dosyanın mahalline GERİ ÇEVRİLMESİNE, ....09.2018 tarihinde oybirliğiyle karar verildi.
