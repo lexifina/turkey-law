@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2015/30917 E. , 2018/8829 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Şikayet Hakkının Düşürülmesi
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+1) Anayasa'nın 141, CMK'nın 34 ve 230. maddeleri uyarınca mahkeme kararlarının sanıkları, mağdurları, Cumhuriyet Savcısı ile herkesi ikna edecek ve denetim muhakemesine imkan tanıyacak biçimde gerekçeli olması gerekir.
+Yargıtay’ın gerekçelerde tutarlılık denetimini yapabilmesi için; kararın dayandığı tüm olguların, bu olgular değerlenirilerek mahkemenin ulaştığı sonuçların, iddia, savunma ile mağdur ve tanık anlatımlarına ilişkin değerlendirmelerin, hangi beyanın ne gerekçeyle diğerine üstün tutulduğunun açık olarak hükmün gerekçesinde gösterilmesi ve mahkemece ulaşılan vicdani kanı sonucunda sanığın hangi fiillerinin suç olarak kabul edildiği açıklandıktan sonra kabul edilen bu fiillerin hukuki nitelendirmesinin yapılması, cezada artırım ve indirim gerektiren nedenlerin kanuni bağlamda tartışılması gerekirken, açıklanan hususlara uyulmayarak gerekçesiz hüküm kurulması,
+2) İİK’nın 345/a maddesindeki suçun oluşabilmesi için, aynı kanunun 179 ve 6762 sayılı TTK.'nun 324. maddesinde öngörülen koşullarda şirketin aktif ve pasif durumunun belirlenerek sonucuna göre şirketin iflasının istenmesi şartlarının bulunup bulunmadığının tespit edilmesi gerektiği cihetle, borçlu şirket hakkındaki kesinleşmiş icra takip dosyalarında bunlarla belirlenecek mevcut borçlarda getirtilerek, şirketin pasifine eklendikten sonra ticari defterler, bilançolar ve banka hesapları da esas alınarak karşılaştırılmalı bilirkişi incelemesi yaptırılıp, şikayet tarihi olan 07.06.2013 tarihi itibariyle şirketin iflasının istenmesi şartlarının oluşup oluşmadığı saptanıp, sonucuna göre hukuki durumunun takdiri gerekirken, İİK'nın 347. maddesinde belirtilen 3 aylık sürenin ne şekilde geçtiği de açıklanmadan, eksik kovuşturma ile yazılı şekilde şikayet hakkının düşürülmesine karar verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 13/09/2018 tarihinde oybirliğiyle karar verildi.
