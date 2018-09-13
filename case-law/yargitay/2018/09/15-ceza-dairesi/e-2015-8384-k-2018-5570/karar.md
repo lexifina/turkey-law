@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/8384 E. , 2018/5570 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 52, 53 ve 51 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü.
+Katılan vekilinin, sanık hakkında verilen mahkumiyet hükmünü temyiz ettikten sonra 29/04/2014 tarihli dilekçe ile temyizden feragat ettiklerini bildirmesi nedeniyle, sanığın temyiz talebi ile sınırlı olarak yapılan incelemede,
+Ankara Barosuna kayıtlı avukat olan sanığın, katılanın sahibi olduğu şirketin vekili sıfatıyla, 17.000,00.TL alacağın tahsili amacıyla borçlu Global Sondaj şirketi aleyhinde Ankara 32.İcra Müdürlüğü'nün 2009/12463 sayılı dosyası üzerinden icra takibi başlattığı, icra takibi sırasında borçlu şirketten haricen 10.000,00.TL tahsil ettiği; ancak ödenen miktarı icra takip dosyasına bildirmediği gibi katılan şirkete de ödemeyerek uhdesinde tuttuğu, sanığın bu surette hizmet nedeni ile güveni kötüye kullanma suçunu işlediği, sanık savunması, katılan beyanları, tanık anlatımları, icra takip dosyası ve tüm dosya kapsamından anlaşıldığından, sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet yönündeki hükmün kabulünde herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK 53/4 maddesi uyarınca 53/1 maddesinin uygulanamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanuancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hükümde yer alan TCK'nın 53. maddesinin uygulanmasına ilişkin bölümün çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13/09/2018 tarihinde oybirliğiyle karar verildi.
