@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2017/2147 E. , 2018/5579 K.
+
+"İçtihat Metni"......
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili dava dilekçesinde özetle.........de, zemin kattaki davalı adına kayıtlı bağımsız bölümün, balkon kısmından bahçe duvarına kadar çıkma balkon ve teras ilavesi yapılmak suretiyle genişletildiğini, apartmanın ortak alanı olan bahçeye proje harici müdahale edilerek söz konusu yerin cafe-bar olarak işletildiğini, bu konuda tüm kat maliklerinin izninin alınmasının gerektiğini beyan ederek; söz konusu bağımsız bölümde ortak alana genişletme şekilde yapılan ve mimari projesinde olmayan ve keşfen saptanacak aykırılıkların eski hale iadesine karar verilmesini talep etmiştir.
+Mahkemece; davalının ortak yere müdahale niteliğindeki projeye aykırı imalatlarının kaldırılması ve eski hale getirilmesi gerektiği gerekçesiyle; açılan davanın kabulü ile; dava konusu....... parsel sayılı, 1 nolu bağımsız bölümdeki taşınmazın ön bahçe mesafesi içerisinde oluşturulan platformun ve 1. katın ön yol cephesine bakan balkon ve kapalı çıkmaların kolon aksına kadar alınması ile eski hale getirilmesi için ilgili yapıların yerinden kal'ine, eski hale getirilmesi için davalıya 634 sayılı Kat Mülkiyeti Kanununun 33. maddesi gereği 30 gün süre verilmesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava, Kat Mülkiyeti Kanunu uyarınca projeye aykırı yapıldığı bildirilen imalatların eski hale getirilmesi, müdahalenin önlenmesi istemine ilişkindir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre; mahkemece dava konusu taşınmazdaki projeye aykırılıklar bilirkişi raporu ile belirlenip ortak alan olduğu anlaşılan yerlere davalı tarafından yapılan müdahale tespit edilerek müdahalenin önlenmesine ve tayin edilen süre içerisinde eski hale getirilmesine karar verildiğine göre, yazılı olduğu şekilde davanın kabulüne karar verilmesinde bir isabetsizlik bulunmadığından, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 13/09/2018 günü oy birliği ile karar verildi.
