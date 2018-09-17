@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2018/4771 E. , 2018/5226 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kişiyi hürriyetinden yoksun kılma (sanık ... hakkında mağdure ...'a yönelik bir kez); kasten yaralama (sanık ... hakkında mağdurlar ...,...'e yönelik yedi kez); görevi kötüye kullanma (sanık ...); tehdit (sanık ... hakkında mağdur ...'e yönelik bir kez, sanık ... hakkında mağdurlar ...,...'ye yönelik zincirleme şekilde bir kez), iftira (sanık ... hakkında bir kez), kötü muamele (sanık ... hakkında mağdurlar ..., ...,...'e yönelik on bir kez), hakaret (mağdurlar ...,...'ye yönelik dokuz kez)
+HÜKÜM : Sanık ...'nın kötü muamele suçundan (onbir kez) beraatine; hakaret suçundan (sekiz kez) ceza verilmesine yer olmadığına; kasten yaralama suçundan (altı kez), iftira (bir kez), kişiyi hürriyetinden yoksun kılma (bir kez), tehdit (bir kez) suçlarından beraatine; görevi kötüye kullanma ve mağdure ...'ye yönelik hakaret suçundan kurulan hükümlerin açıklanmasının geri bırakılmasına; sanık ...'in zincirleme şekilde tehdit suçundan mahkumiyetine
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanıklar haklarında atılı suçlardan yapılan yargılama sonucunda kurulan hükümlerin katılan mağdurlar vekilleri, katılan ... vekili ile katılan Bakanlık vekili tarafından süresinde temyiz edilmesi üzerine düzenlenen 02.02.2018 günlü tebliğname ile 06.04.2018 tarihli ek tebliğnamede görüş bildirilirken sanık ... hakkında katılan ...'e yönelik iftira suçundan
+kurulan beraat hükmüne ilişkin katılan ... vekilinin temyiziyle ilgili herhangi bir görüş belirtilmediği anlaşıldığından, sanık ... hakkında iftira suçundan kurulan hükme yönelik temyizle ilgili ek tebliğname düzenlendikten sonra Dairemize iade edilmek üzere esası incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 17.09.2018 tarihinde oybirliğiyle karar verildi.
