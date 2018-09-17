@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2015/14764 E. , 2018/7790 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki, ölümlü trafik kazası nedeniyle maddi ve manevi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kısmen kabulüne ilişkin verilen hüküm, davacılar vekili ve davalı ... vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalıların işleteni ve sürücüsü olduğu aracın, davacıların annesi ...'ya çarpmasıyla ölümlü kaza meydana geldiğini, davacıların ölen annelerinin desteğinden yoksun kaldıklarını ve manevi zarara uğradıklarını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL. maddi ve 98.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsilini talep etmiştir.
+Davalılar vekili, davacılar murisinin asli kusuruyla kazanın gerçekleştiğini ve davalı sürücünün kazada kusuru olmadığını, ölüm ile kaza arasında illiyet bağı bulunmadığından davalıların zarardan sorumlu olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davacıların yaşı ve ölen annelerinden destek almalarını gerektiren özel durumları bulunmadığı gözetilerek destekten yoksun kalma zararlarının oluşmadığı gerekçesiyle, davacıların maddi tazminat isteminin reddine; davacıların manevi tazminat isteminin kısmen kabulü ile herbir davacı için 12.000,00 TL'nin kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmiş; hüküm, davacılar vekili ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; davaya konu kaza ile davacıların annesi müteveffanın ölümü arasında illiyet bağı bulunduğunun ve ölümün kazadaki yaralanmadan kaynaklandığının, otopsi tutanağı ve ceza dava dosyası ile saptanmış olmasına; manevi tazminatın takdirinde TBK'nun 56. (BK'nun 47.) maddesindeki özel haller dikkate alınarak hak ve nasafet kuralları çerçevesinde hüküm kurulmuş olmasına göre; davacılar vekili ve davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA; aşağıda dökümü yazılı 374,00 TL fazla alınan peşin harcın temyiz eden davacılara geri verilmesine, aşağıda dökümü yazılı 409,72 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına 17/09/2018 gününde oybirliğiyle karar verildi.
