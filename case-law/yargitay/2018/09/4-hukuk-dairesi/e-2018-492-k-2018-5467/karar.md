@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2018/492 E. , 2018/5467 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasından dolayı yerel mahkemece verilen gün ve sayısı yukarıda yazılı kararın; Dairemizin 12/10/2015 gün ve 2015/8716-2015/11164 sayılı ilamıyla onanmasına karar verilmiştir. Süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla HUMK’un 440-442. maddeleri uyarınca dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dairemizce verilen 17/04/2017 tarihli, 2017/1364 esas ve 2017/1994 karar sayılı ilamda; dava dilekçesi, cevap dilekçeleri ve icra dosyasının dosya içinde bulunmadığı belirtilerek, uyuşmazlığın çözümünde incelenmesi gerekli görülen belgelerin dosya içerisine alınmak üzere dosyanın yerel mahkemesine geri çevrilmesine karar verilmiştir. Buna karşın mahkemece, talebe esas ... 4. İcra Müdürlüğü 2005/2899 sayılı icra dosyası yerine ... 4. İcra Müdürlüğü 2015/2899 sayılı icra dosyası dosya içerisine eklenmiş, geri çevirmenin gereği tam olarak yerine getirilmemiştir.
+Şu halde; mahkemece talebe esas ... 4. İcra Müdürlüğü 2005/2899 sayılı icra dosyasının geri çevirme gereğine uygun olarak aslının veya onaylı suretinin dosya içerisine alınması, mahkemece yargılamanın uzamasına sebebiyet verilmeksizin hakim denetim ve gözetimi altında eksikliğin giderilmesi için dosyanın ikinci kez geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 17/09/2018 gününde oybirliğiyle karar verildi.
