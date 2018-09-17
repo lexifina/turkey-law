@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/9371 E. , 2018/5634 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+1- 26.11.2014 günlü fen bilirkişi raporunda (A) harfi ile gösterilen dava konusu taşınmazın imar uygulamasına konu edilip edilmediği, nazım veya uygulamalı imar planları kapsamında kalıp kalmadıkları ve imar uygulamasının kesinleşip kesinleşmediği ilgili belediyeden sorulmalı, imar planı, ada dağıtım cetveli ve haritası getirtilmeli, çekişmeli yer için imar parselleri oluşturulmuş ve tapuya kayıt edilmişse, bu parsellerin tapu kayıtları, ilgili imar planları ve haritalarının bu dosyaya konulması,
+2- 6360 sayılı Kanun uyarınca ...... belediyesi sınırları il idari sınırları olarak belirlenmiş; bu sınırlar içinde yer alan köylerin tüzel kişilikleri kaldırılmış ve mahalle olarak bağlı bulunduğu ilçe belediyesi sınırlarına katılmıştır. Tüzel kişiliği kaldırılan belediye ve köylerin taraf oldukları davalarda, 6360 sayılı Kanunun geçici 1/13. maddesi uyarınca, katıldıkları ilçe belediyeleri taraf haline gelir. Aynı Kanunun 1/1. maddesi hükmüyle ...... ilinde, ...... belediyesi kurulduğundan; davalı ... Kasabasının tüzel kişiliği sona ermiş ve ... İlçe Belediyesine mahalle olarak katılmıştır. Bu nedenle, gerekçeli kararın usûlünce, 6360 sayılı Kanun uyarınca davanın tarafı haline gelen ... Belediye Başkanlığı ve ...... ...... Belediye Başkanlığı'na tebliğ edilerek yasal temyiz süresinin beklenmesi,
+3- 3402 sayılı Kanunun 14. maddesi uyarınca, davacı Şevki Kısa'nın mirasçıları ... ve arkadaşları yönünden tapu ve ilgili kadastro müdürlükleri ile mahkeme yazı işleri müdürlüğünden araştırma yapılıp kanunun getirdiği sınırlamanın aşılıp aşılmadığının saptanması açısından alınacak cevabî yazıların dosyaya eklenmesi,
+İade kararı ile istenen belgeler ve alınan cevabî yazı ve varsa ekindeki belgeler bizzat mahkeme hâkimi tarafından titizlikle incelenerek dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin yukarıda belirtilen eksikliklerin bütünü ile yerine getirilmesinin sağlanması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 17/09/2018 günü oybirliğiyle karar verildi.
