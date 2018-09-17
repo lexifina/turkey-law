@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/18828 E. , 2018/4192 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın konusuz kaldığından karar verilmesine yer olmadığına yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü. - KARAR -
+Davacı vekili, davacının havale ile borç olarak gönderdiği paranın davalı tarafından geri ödemesinin yapılmaması üzerine icra takibi başlatıldığını, davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına ve %20 oranında tazminata karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının talep ettiği parayı ortağının borcuna karşılık gönderdiğini belirterek davanın reddini istemiştir.
+Mahkemece, tüm dosya kapsamına göre, davalı dava açıldıktan sonra borcu ödemiş olup, dava konusuz kaldığından itirazın iptali talebi yönünden karar verilmesine yer olmadığına, davalı ödeme ile birlikte borcu kabul etmiş olup haksız olarak davanın açılmasına sebebiyet verdiğinden ve alacak da likit olduğundan asıl alacağın %20’si oranında tazminatın davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Mahkemece karar verilen miktar üzerinden kendisini vekille temsil ettiren davacı vekiline nispi vekalet ücretine hükmedilmesi gerekirken maktu vekalet ücretine hükmedilmesi doğru olmayıp hükmün bozulması gerekirse de bu husus yeniden yargılamayı gerektirmediğinden 6100 sayılı HMK’nun geçici 3. maddesi ve 5236 sayılı Kanunun geçici 2. maddesi yollamasıyla 1086 sayılı HUMK’nun 5236 sayılı Kanunun 16.maddesiyle değiştirilmeden önceki 438/7 maddesi gereğince mahkeme kararının düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle hüküm fıkrasının 4. maddesindeki “1.800” rakamının çıkartılarak yerine “6.948,9 TL nispi” ibaresi yazılarak hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin harcın istek halinde temyiz eden davacıya iadesine, 17/09/2018 gününde oybirliğiyle karar verildi.
