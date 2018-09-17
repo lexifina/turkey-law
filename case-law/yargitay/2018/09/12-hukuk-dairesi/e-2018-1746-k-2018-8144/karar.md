@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/1746 E. , 2018/8144 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 10/10/2017 tarih, 2016/20455 Esas - 2017/12262 Karar sayılı daire ilamının müddeti içinde tashihen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-İşin niteliği bakımından karar düzeltme tetkikatının murafaalı olarak yapılmasına HUMK'nun 438. ve İİK'nun 366. maddeleri hükümleri müsait bulunmadığından bu yoldaki isteğin reddi oybirliğiyle kararlaştırıldıktan sonra işin esası incelendi:
+2-Sair karar düzeltme istemleri yerinde değil ise de;
+Borçlunun imzaya itirazının kabulü halinde 4949 sayılı Kanunla değişik İİK'nun 170/3. maddesi uyarınca, mahkemece takibin "durması" yerine "iptaline" karar verilmesi isabetsiz olup, kararın bu nedenlerle bozulması gerekmiş ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, kararın düzeltilerek onanması cihetine gidilmesi yerine onanması doğru olmadığından, alacaklının karar düzeltme isteminin kısmen kabulüne karar verilmek gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme talebinin kısmen kabulü ile Dairemizin 10.10.2017 tarih 2016/20455 E. 2017/12262 K. sayılı onama kararının kaldırılmasına, ... İcra Hukuk Mahkemesi'nin 10.05.2016 tarih 2016/48 E.- 104 K. sayılı kararının hüküm bölümünün 2. paragrafında yazılı "takibin iptaline" sözcüklerinin karar metninden çıkartılmasına, yerine "takibin durdurulmasına" sözcüklerinin yazılmasına, mahkeme kararının düzeltilmiş bu şekliyle İİK'nun 366 ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), 17/09/2018 gününde oybirliğiyle karar verildi.
