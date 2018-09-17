@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2018/4460 E. , 2018/5684 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Hakem heyeti kararına itiraza ilişkin olarak açılan davada ...... 12. Tüketici ve ...... 7.Tüketici Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar ...... Adliye Mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı ...... Adliye Mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince ...... Adliye Mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, ...... Tüketici İlçe Hakem Heyeti kararına itirazına ilişkindir.
+...... 12. Tüketici Mahkemesince Yenimahalle Kaymakamlığı Tüketici sorunları hakem heyetinin bağlı bulunduğu yerdeki tüketici mahkemesine itiraz edilmemesi ve 6502 sayılı Kanunun 70/3. maddesi gereğince yetkisizlik karar verilmiştir.
+...... 7. Tüketici Mahkemesi ise iptali istenen kararın ...... Tüketici İlçe Hakem Heyeti kararı olduğu, bu haliyle davanın ...... 12. Tüketici Mahkemesine açılması gerektiği gerekçesiyle karşı yetkisizlik kararı vermiş ve karar kesinleşmiştir.
+6502 sayılı Tüketicinin Korunması Hakkında Kanunun 70. maddesinin üçüncü fıkrasında "Taraflar, tüketici hakem heyeti kararlarına karşı tebliğ tarihinden itibaren on beş gün içinde tüketici hakem heyetinin bulunduğu yerdeki tüketici mahkemesine itiraz edebilir." şeklinde tüketici hakem heyeti kararlarına karşı itiraz yolunda özel bir düzenleme öngörülmüştür.
+Somut olayda, davanın 28/06/2017 tarihinde açıldığı, davacının ...... Kaymakamlığı İlçe Tüketici Hakem Heyeti Başkanlığının 25/04/2017 tarih 057020170006021 sayılı kararına itiraz ettiği anlaşılmıştır. Bu durumda uyuşmazlığın, ...... 12. Tüketici Mahkemesince çözümlenmesi gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ...... 12. Tüketici Mahkemesince Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 17/09/2018 gününde oy birliği ile karar verildi.
