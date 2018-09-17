@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/3987 E. , 2018/3208 K.
+
+"İçtihat Metni"Davacı ... İnş. A.Ş. ile davalı T.C. Ulaştırma Bakanlığı Karayolları Genel Müdürlüğü arasındaki davadan dolayı ... 12. Asliye Ticaret Mahkemesince verilen 02.11.2016 gün ve 2016/403-2016/501 sayılı hükmü bozan Dairemizin 11.10.2010 gün ve 2014/2994-2014/6592 sayılı ilâmı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizce 15.05.2018 tarih 2017/2681 Esas 2018/1951 Karar sayılı onama ilamına karşı davacı vekili tarafından karar düzeltme isteminde bulunulmuş ise de; dosya kapağında eklerin 27.04.2016 tarihinde mahzene alındığı belirtilmiş olup; dosya gönderme formu ve dosya kapsamında ekler bulunmamaktadır. Bu durumda mahkemece dosyanın bütün ekleri ile birlikte temin edilerek bir bütün halinde ikmâlinden sonra Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.09.2018 gününde oybirliğiyle karar verildi.
