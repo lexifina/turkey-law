@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2018/4175 E. , 2018/10550 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+Bursa Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanun'un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanığın temyiz isteminin suç kastının olmadığına, suçun unsurlarının oluşmadığına, alkollü olması sebebiyle bilinçli hareket etmediğine, zararı karşılamak için süre verilmediğine yönelik olduğu belirlenerek maddi vakıa denetimi gerektiren nedenler dışındaki sebeplere yönelik yapılan incelemede;
+TCK'nın 34/2. maddesine göre, iradi olarak alınan alkolün cezai ehliyeti etkilemediği ve suç kastını ortadan kaldırmadığı, ikinci celse sanığın katılanların zararını gidermek istediğini, ancak ödeme durumunun olmadığını, tahliye olması durumunda çalışıp zararı gidereceğini belirttiği, bu nedenle mahkeme uygulamasının isabetli olduğu, sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık ...'ın yerinde görülmeyen temyiz nedenlerinin reddiyle, CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 17.09.2018 tarihinde oybirliğiyle karar verildi.
