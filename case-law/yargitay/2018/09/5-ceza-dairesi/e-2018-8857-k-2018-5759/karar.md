@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8857 E. , 2018/5759 K.
+
+"İçtihat Metni"Yakalama veya tutuklama sonrası kovuşturmaya yer olmadığına veya beraat kararı verilmesi halinde tazminat talebine ilişkin yapılan yargılama sırasında; Ankara Batı 3. Ağır Ceza Mahkemesiyle Gaziantep 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, iddianamede olayın anlatılış biçimine ve Gaziantep 1. Ağır Ceza mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara Batı 3. Ağır Ceza Mahkemesinin 08/03/2018 gün ve 2018/22 E. 2018/110 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/09/2018 tarihinde oybirliğiyle karar verildi.
