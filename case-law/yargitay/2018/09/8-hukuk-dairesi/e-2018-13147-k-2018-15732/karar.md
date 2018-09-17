@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2018/13147 E. , 2018/15732 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+DAVA TÜRÜ : İtirazın Kaldırılması Ve Tahliye
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+Alacaklı vekili. 22.09.2014 tarihinde başlattığı icra takibi ile ödenmediği iddia edilen haziran, temmuz, ağustos ve eylül ayları kiralarının tahsili ile tahliye talebinde bulunmuştur. Ödeme emrinin borçluya tebliği üzerine borçlu borcu olmadığından bahisle takibe itiraz etmiştir. İtiraz üzerine alacaklı icra mahkemesine başvurarak itirazın kaldırılması ve tahliye talep etmiş, mahkemece davanın kabulü ile davalının taşınmazdan temerrüt nedeniyle tahliyesine karar verilmiş, karar davalı vekilince temyiz edilmiştir.
+Dava icra takibine vaki itirazın kaldırılması ve tahliye istemine ilişkindir.
+Davalıya gönderilen örnek 13 ödeme emri 29.09.2014 tarihinde tebliğ edilmiştir. Davalı ödeme emrinin tebliğinin usulsüz olduğu iddiasıyla ... 2. İcra Hukuk Mahkemesi'nin 2014/727 Esasına kayıtlı dosyasında şikayet yoluna başvurmuş, yapılan yargılama ile ödeme emri tebligat tarihinin 21.11.2014 tarihi olarak düzeltilmesine karar verilmiştir. Ne var ki dosya kapsamından usulsüz tebligata ilişkin şikayet dosyasının kesinleşmediği anlaşılmaktadır. Bu durumda, mahkemece ... 2. İcra Hukuk Mahkemesi'nin 28.01.2015 günlü 2014/727 Esas 2015/67 Karar sayılı şikayet dosyasının kesinleşmesinin beklenmesi ve kesinleşmiş karar örneği dosyaya eklendikten sonra neticesine göre bir karar verilmesi gerekirken, bu husus üzerinde durulmadan işin esasının incelenerek karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen Geçici 3. madde hükmü gözetilerek HUMK.nin 428 ve İİK.nin 366.maddesi uyarınca kararın BOZULMASINA ve sair temyiz itirazlarının incelenmesine bozma nedenine göre şimdilik yer olmadığına, taraflarca İİK'nin 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine, 17.09.2018 tarihinde oybirliği ile karar verildi.
