@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2018/3551 E. , 2018/10597 K.
+
+"İçtihat Metni"MAHKEMESİ :Çocuk Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+İddianamedeki nitelendirmeye, sevke, temyizin kapsamına, incelemenin daha önce Yargıtay Yüksek 13. Ceza Dairesi tarafından 08/12/2014 tarih, 2014/13953 Esas ve 2014/34848 Karar sayılı kararı ile hükmün bozulmasına karar verildiğinin anlaşılması ve dosyanın incelemeyi yapan dairece neticelendirilmesinin gerekmesi sebepleriyle, işin incelenmesi Yargıtay Yüksek 13. Ceza Dairesinin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın 13. Ceza Dairesine GÖNDERİLMESİNE, 17.09.2018 tarihinde oybirliğiyle karar verildi.
