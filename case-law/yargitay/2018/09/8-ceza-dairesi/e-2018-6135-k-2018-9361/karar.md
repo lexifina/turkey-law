@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/6135 E. , 2018/9361 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 14.10.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı Yasanın 197/1. madde ve fıkrası uyarınca mahkumiyetine dair; ISPARTA 1. Ağır Ceza Mahkemesinin 03.04.2018 gün ve 2017/430 esas, 2018/130 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+T.C. Merkez Bankası Banknot Matbaası Genel Müdürlüğü'nün 07.08.2009 tarihli raporunda suça konu paraların 28.02.2002 tarihinde tedavülden kalkmış olduğunun belirtilmesi karşısında; İtalyan Lireti'nin suç tarihi itibariyle memlekette veya yabancı ülkelerde kanunen tedavülde bulunmadığı anlaşılmakla atılı suçun unsurlarının oluşmadığı gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 17.09.2018 gününde oybirliğiyle karar verildi.
