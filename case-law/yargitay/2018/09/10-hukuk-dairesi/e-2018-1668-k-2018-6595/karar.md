@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2018/1668 E. , 2018/6595 K.
+
+"İçtihat Metni"... adına Av. ... ile 1- Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2- .... Ltd. Şti. adına Av. ... Öğe aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 21.11.2017 günlü ve 2016/396-2017/294 sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davalı Kurum avukatının temyiz dilekçesinde davalı ... Tic. Ltd. Şti.'ye usulüne uygun tebliğ edilmediği anlaşılmakla; temyiz dilekçesinin, bizzat mahkeme kaleminde yapılması halinde ise ilgili mevzuat hükümleri uyarınca usule uygun bir şekilde tebliğ edilerek temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Ususü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 17.09.2018 gününde oybirliğiyle karar verildi.
