@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/938 E. , 2018/5495 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... Enerji San. ve Tic. A.Ş. vekili Avukat ... tarafından, davalı ... Ürünleri Tic. ve San. Ltd. Şti. aleyhine 12/10/2009 gününde verilen dilekçe ile haksız ihtiyati tedbir nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 02/11/2017 günlü kararın Yargıtay’ca duruşmalı olarak incelenmesi davacı vekilince tarafından süresi içinde istenilmekle daha önceden belirlenen 18/09/2018 duruşma günü için yapılan tebligat üzerine temyiz eden davacı vekili Avukat ... geldi, karşı taraftan davalı adına gelen olmadı. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanın sözlü açıklaması dinlendikten sonra tarafa duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 18/09/2018 gününde oybirliğiyle karar verildi.
