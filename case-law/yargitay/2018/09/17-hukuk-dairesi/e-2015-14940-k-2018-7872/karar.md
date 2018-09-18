@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2015/14940 E. , 2018/7872 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki cismani zarar nedeniyle maddi tazminat davası üzerine yapılan yargılama sonunda davanın kabulüne ilişkin verilen hüküm davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, 18/03/2013 tarihinde sürücüsü ... yolcular davacı eşi ... ve oğlu ... ile seyir halinde iken meydana gelen tek taraflı trafik kazasında davacı yolcuların yaralandığını, sürücünün tam kusurlu olduğunu, aracın davalı ... şirketine zorunlu mali sorumluluk sigortası ile sigortalı olduğunu beyanla fazlaya ilişkin hakları saklı kalmak kaydıyla; davacı ... için 500,00 TL sürekli işgöremezlik, 500,00 TL geçici işgöremezlik, küçük ... için 500,00 TL sürekli işgöremezlik tazminatının dava tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece; iddia, savunma toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kabulü ile davacı ... için 3.366,00 TL geçici, 85.983,10 TL sürekli maluliyet olmak üzere 89.349,10 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte poliçe limiti ile sınırlı olmak kaydıyla davalıdan alınarak davacıya verilmesine, davacı ... ... için 160.452,80 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte poliçe limiti ile sınırlı olmak kaydıyla davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+Mahkemece hükme esas alınan aktüerya bilirkişi raporunda, davacıların muhtemel bakiye yaşam süresinin TRH 2010 Yaşam Tablosu'na göre tespiti suretiyle hesaplama yapıldığı görülmektedir. ... ...'nun 1989/4-586 esas,
+1990/199 sayılı kararı ve Dairemizin yerleşik içtihatları gereği, Population Masculine Et– Feminine (PMF 1931) Tablosu esas alınarak davacıların muhtemel yaşam süresinin belirlenmesi gerekirken, anılan biçimdeki tespite göre hesap yapan bilirkişi raporu, hükme esas almaya elverişli bir rapor değildir.
+Yine, anılan bilirkişi raporunda, davacıların işlemiş döneme ilişkin tazminatının hesaplanmasında herhangi bir iskontoya tabi tutulmayan geliri üzerinden doğru biçimde hesaplama yapılmış olmasına rağmen; işleyecek (bilinmeyen) dönem tazminatının hesabında, hesaba esas gelirin belirlenmesi bakımından gelirin her yıl %10 oranında artırılması ve %10 oranında iskonto edilmesi suretiyle hesaplama yapılması gerekirken, yerleşik uygulamalara aykırı şekilde, artırım ve iskonto oranının % 5 olarak kabulü de hatalı hesaplama niteliği taşımaktadır.
+Bu durumda mahkemece; davacıların muhtemel bakiye yaşam süresinin PMF 1931 Yaşam Tablosu'na göre belirlenmesi ve işleyecek (bilinmeyen) devre hesabının yukarıda ifade edilen biçimde yapılması suretiyle, davacıların talep edebileceği tazminat miktarının hesaplanması için, konusunda uzman başka bir aktüerya uzmanı bilirkişiden rapor alınarak oluşacak sonuca göre karar verilmesi gerekirken, eksik incelemeyle, yazılı şekilde hüküm tesisi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 18.09.2018 tarihinde oybirliğiyle karar verildi.
