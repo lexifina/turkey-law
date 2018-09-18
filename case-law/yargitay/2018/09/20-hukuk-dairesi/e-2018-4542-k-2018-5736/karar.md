@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2018/4542 E. , 2018/5736 K.
+
+"İçtihat Metni"............
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı dava dilekçesi ile davanın kat mülkiyetine tabi taşınmaza ait toplu yapı ortak gider avansının tahsili için yürütülen icra takibine vaki itirazın iptaline ilişkin olduğunu, davalı ...'in mülkiyetinde bulunan ........ mahallesi,........... 65 bağımsız bölüm .........villanın sahibi olduğunu, müvekkil ........ yönetiminin gerçekleştirdiği kat malikleri temsilciler kurulu toplantısında davalının takipte gösterilen tarihler arasındaki aidat borcunu ödemediği ve yapılmayan ödemelere aylık % 5 gecikme cezası uygulanacağı belirtilmiş olduğunu, söz konusu bildirimlere davalının uymaması üzerine davalı hakkında .........sayılı dosyası ile icra takibi başlatıldığını, davalı hakkında başlatılan icra takibine itiraz ettiğini ve bu itirazın haksız olduğunu, ayrıca davalı tarafın senelerce aidatlarını düzenli şekilde ödemiş olup 2014 ve 2015 yıllarına ait aidatlarını ödemeden imtina ettiğini, bu nedenle icra inkar tazminatı ile mahkeme masraflarının ve vekalet ücretinin davalı tarafa yüklenmesine karar verilmesini talep ve dava etmiştir.
+Mahkemece dava konusu sitenin birden fazla parsel üzerine kurulu bulunduğu ve bu sitede 5711 sayılı Kanun ile ...... yapılan değişiklikten sonra toplu yapı uygulamasına geçilmediği, dolayısıyla dava konusu uyuşmazlığa KMK hükümlerinin uygulanamayacağı, hukuksal uyuşmazlıklarda asliye hukuk mahkemesinin görevinin asıl bulunduğu anlaşılmakla, görev yönünden reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava; ortak gider alacağının tahsiline ilişkin icra takibine yapılan itirazın iptali, takibin devamı ve icra ve inkar tazminatı ödenmesi talebine ilişkindir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 18/09/2018 günü oy birliği ile karar verildi.
