@@ -1,0 +1,37 @@
+T.C.
+İSTANBUL
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2017/963 Esas
+KARAR NO : 2018/911
+
+DAVA : Alacak (Ticari Satıma Konu Malın İadesi)
+DAVA TARİHİ : 06/11/2017
+KARAR TARİHİ : 18/09/2018
+
+Davacı vekilinin mahkememize verdiği dava dilekçesinin yapılan açık yargılamasında
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı tarafın iddiasının ve dayanaklarının özetle; Şirketi ile davalı ... TİC. LTD. ŞTİ. Arasında ... sayılı finansal kiralama, Faktoing ve Finansman şirketleri kanunu çerçevesinde Finansal Kurumlar Birliği 25/04/2016 tarih, ... Tescil No, ... Sayılı Finansal Kiralama sözleşmesinde 1 Adet 2016 Model, ... Marka, ... Tipli,... Plakalı ... Şasi Seri Nolu, ... Motor Seri Nolu, Paletli Ekskavatör ekipmanın mülkiyeti müvekkil şirket ait olarak, finansal kiralama yoluyla kiralandığını ve kiracaya teslim edildiğini, söz konusu finansal kiralama sözleşmesi 6361 sayılı Finansal kiralama, Faktoring ve Finansman Şirketleri kanun sözleşmenin tescili ve şekli başlıklı 22. Maddesi gereğince yazılı şekilde yapılıp, özel sicile ve Finansal Kiralama Birliğine tescil edildiğini, özel sicil ve finansal kurumlar birliğine tescil kurucu unsur olmayıp iyi niyetli 3. Kişilerin aynı hak iktisabını engellemek için getirildiğini, yine dilekçenin ekindeki finansal kurumlar birliği tarafından tescil belgesi dilekçesine eklendiğini, kamu kurumu niteliğinde meslek kuruluşu olan Finansal Kurumlar Birliği tarafından verilen yazı finansal kiralama sözleşmesine resmiyet kazandırmakta Noter de imzalanan sözleşmenin etkisini sağladığını, mahkeme tarafından yapılacak değerlendirmede bu hususların dikkate alınmasını, davalı ile şirketimiz arasında akdedilen söz konusu finansal kiralama sözleşmesinden kaynaklanan 11/07/2017 tarihi itibarı ile toplam 8.965,48 EURO ve 464,62-TL ihtarnamede yazılı Kira, Masraf ve Sigorta borçlarını ödemeyerek temerrüde düşmüş ve müvekkilinin şirketçe davalıya ... 27. Noterliğinden ... tarih ve ... yevmiye numaralı ihtarname gönderilerek, borçların 60 gün içinde ödenmesi ve ödenmediği takdirde sözleşmenin feshedileceği ihtar edildiğini, sözü geçen ihtarname davalının adresine gönderilmiş olup 14/07/2017 tarihinde tebliğ edilip verilen kanuni süre içinde ihtarnamede belirtilen borç ödenmediğinden sözleşme feshedildiğini, finansal kiralama sözleşmesine konu mülkiyeti müvekkilin şirkete ait tüm ekipman ve aksesuarlarının aynen teslimini, aynen teslimde fiili imkansızlık oluştuğu takdirde, fiili imkansızlığın oluştuğu tarihten itibaren işleyecek akdi faizi ile birlikte ekipmanların değerinin davalıdan tahsilini, mahkeme masrafları ve ücreti vekaletin davalıya yükletilmesini talep ve dava etmiştir.
+Davalıya usulüne uygun olarak dava dilekçesi ve tensip zaptının tebliğ edildiği fakat herhangi bir cevap dilekçesi sunmadığı anlaşılmıştır.
+GEREKÇE:
+Taraflar arasında finansal kiralama sözleşmesi imzalandığı, sözleşme gereğince sözleşme kapsamındaki malların davalıya teslim edildiği, kira borcunun ödememesi üzerine sözleşmenin feshedilerek davalıya ihtar gönderildiği, ihtarın davalı şirkete usulüne uygun olarak tebliğ edildiği, malların davacıya teslim edilmediği hususları sabittir.
+Dava, kira bedelinin ödenmemesi sebebiyle finansal kiralamaya konu malın davalıdan istirdadı istemi ile ilgilidir.
+6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu'nun düzenlemesine göre; Kiracı, sözleşme süresince finansal kiralama konusu malın zilyedi olup, sözleşmenin amacına uygun olarak her türlü faydayı elde etme hakkına sahiptir. (madde 24/1) Kiralayan, finansal kiralama bedelini ödemede temerrüde düşen kiracıya verdiği otuz günlük süre içinde de bu bedelin ödenmemesi hâlinde, sözleşmeyi feshedebilir. Ancak, sözleşmede, süre sonunda mülkiyetin kiracıya geçeceği kararlaştırılmış ise, bu süre altmış günden az olamaz. Bir yıl içinde sözleşmede yer alan kira bedellerinden üçünü veya üst üste ikisini zamanında ödememesi nedeniyle ihtara muhatap olan kiracılarla yapılan sözleşmeler kiralayan tarafından feshedilebilir. (Madde 31/1) Sözleşme sona erdiğinde, sözleşmeden doğan satın alma hakkını kullanmayan veya bu hakkı bulunmayan kiracı finansal kiralama konusu malı derhâl geri vermekle mükelleftir. (Madde 32/1) Sözleşmenin kiralayan tarafından feshi ile 30 uncu maddenin ikinci fıkrası uyarınca kiracı tarafından feshi hâllerinde, kiracı malı iade ile yükümlüdür. İade edilen malın üçüncü kişilere satılması hâlinde sözleşmede aksi bir değer kararlaştırılmadıkça satış bedelinin, vadesi gelmemiş finansal kiralama bedelleri ile varsa kiralayanın bunu aşan zararı toplamından düşük olması durumunda aradaki fark kiracı tarafından kiralayana ödenir. Sözleşmede aksi bir değer kararlaştırılmadıkça iade edilen malın satış bedelinin, vadesi gelmemiş finansal kiralama bedelleri ile varsa kiralayanın bunu aşan zararı toplamından yüksek olması durumunda aradaki fark kiralayan tarafından kiracıya ödenir. İade alınan malın üçüncü kişilere finansal kiralama yöntemiyle kiralanması hâlinde de aynı esaslar uygulanır. (Madde 33/1)
+Toplanan delillere ve yukarıda özetlenen yasal düzenlemelere göre; taraflar arasında finansal kiralama sözleşmesi imzalandığı, bu kapsamda davalıya dava dilekçesinde belirtilen malların teslim edildiği, davalının kira borçlarını ödemediği, 11/07/2017 tarihinde gönderilen ihtarname ile sözleşmenin feshedileceğinin ihtar edildiği, ihtarnamenin davalıya 14/07/2017 tarihinde tebliğ edildiği, ihtarın tebliğine rağmen borç ödenmediği gibi kiralananın da teslim edilmediği anlaşıldığından finansal kiralamaya konu malın davacıya iadesine karar vermek gerekmiştir.
+Davadan önce kiralanan mahkememizin 2017/1092 D.İş sayılı dosyasında 16/10/2017 tarihli ihtiyati tedbir kararı ile tedbiren yediemin sıfatıyla davacı kiralayana teslimine karar verilmiştir.
+HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere;
+1-Davanın kabulü ile, taraflar arasında akdedilen 25/04/2016 tarihli Finansal Kiralama sözleşmesine konu mülkiyeti davacıya ait olan"1 ADET 2016 MODEL, ... MARKA, ... TİPLİ, ... PLAKALI, ... ŞASİ SERİ NOLU, ... MOTOR SERİ NOLU, PALETLİ EKSKAVATÖR" tüm ekipmanları ile birlikte davalıdan alınarak davacıya verilmesine,
+2-Mahkememizin ... D.İş sayılı dosyasında verilen 16/10/2017 ihtiyati tedbirin karar kesinleşinceye kadar devamına,
+3-Alınması gereken harç 6.831,00-TL olup, peşin alınan 1.707,75-TL'nin mahsubu ile bakiye 5.123,25-TL karar ve ilâm harcının davalıdan alınarak Hazineye gelir kaydına,
+4-Davacı tarafça yapılan ilk dava açma gideri 1.743,75-TL, posta ve tebligat masrafı 76,20-TL, olmak üzere toplam 1.819,95-TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+5-Davacı kendisini vekil ile temsil ettirdiğinden AAÜT gereğince taktir olunan 10.750,00-TL nispi vekâlet ücretinin davalıdan alınarak davacıya verilmesine,
+6-Davalı tarafından yapılan yargılama giderlerinin davalı üzerinde bırakılmasına, lehine vekalet ücreti takdirine yer olmadığına,
+7-Davacı tarafından yatırılan gider avansından yargılama sırasında yapılan masraflar ile karar tebliğ giderlerinden geriye kalan avansın karar kesinleştiğinde ve istek halinde davacıya iadesine,
+8- Davalı tarafından yatırılan delil avansından yargılama sırasında yapılan masraflardan geriye kalan avansın karar kesinleştiğinde ve istek halinde davalıya iadesine,
+Dair, davacı vekilinin yüzüne karşı, davalının yokluğunda, kararın tebliğ tarihinden itibaren 2 HAFTA içerisinde mahkememize ve bulunulan yer Asliye Hukuk mahkemesine dilekçe ile başvurmak koşuluyla İSTİNAF yasa yolu açık olmak üzere verilen karar açıkça okunup anlatıldı. 18/09/2018
+
+Katip ...
+¸E-İmza
+
+Hakim ...
+¸E-İmza
