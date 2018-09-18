@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2017/19479 E. , 2018/13120 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Suç tarihinde 71 yaşında ve yatalak hasta olan müştekinin beden veya ruh bakımından kendisini savunamayacak durumda olup olmadığı belirlenerek sanık hakkında TCK’nin 86/3-b maddesinin uygulanıp uygulanmayacağının tartışılması gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından ve yine Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken, 5275 sayılı Kanun'un 108/2 ve 5237 sayılı TCK'nin 58/7. maddeleri dikkate alınarak, tekerrüre esas mahkûmiyetlerden en ağır cezayı içeren .... 20. Asliye Ceza Mahkemesinin 16/12/2011 tarihinde yerine getirilen 13/11/2007 tarih ve 2007/66 Esas-2007/13 Karar sayılı ilamı ile 5237 sayılı TCK'nin 142. maddesi gereğince hükmolunan 4 yıl hapis cezasına ilişkin mahkûmiyet hükmünün tekerrüre esas alınması gerektiği gözetilmeden, .... 8. Asliye Ceza Mahkemesinin 22/11/2012 tarihinde kesinleşen, 06/12/2007 tarih ve 2007/567 Esas-2007/872 Karar sayılı ilamı ile 5237 sayılı Kanun'un 141. maddesi gereğince hükmolunan 10 ay hapis cezasının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeple 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, hüküm fıkrasında tekerrüre ilişkin kısımda “.... 8. Asliye Ceza Mahkemesinin 22/11/2012 tarihinde kesinleşen, 06/12/2007 tarih ve 2007/567 Esas-2007/872 Karar sayılı ilamı ile verilen 10 ay hapis cezası nedeniyle mükerrir olduğu” cümlesinin çıkartılarak yerine “.... 20. Asliye Ceza Mahkemesinin
+
+16.12.2011 tarihinde yerine getirilen 13.11.2007 tarih ve 2007/66 Esas-2007/13 Karar sayılı ilamı ile verilen 4 yıl hapis cezası nedeniyle mükerrir olduğu” cümlesinin eklenmesi ve tekerrüre esas alınan cezanın miktarı infaz yönünden CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 18.09.2018 gününde oy birliğiyle karar verildi.
