@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/7237 E. , 2018/7017 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanık hakkında, yetkilisi bulunduğu ... Petrol Kâğıt ve Ambalaj San. Tic. A.Ş.’nin cam ambalaj atıklarının belgelendirilmesinde usulsüzlük yaparak mükerrer belgelendirme yaptığının iddia edildiği olayda; Çevre ve Orman Bakanlığı Müfettişliği tarafından yapılan incelemede şirketle ilgili olarak “cam atığının belgelendirmeye ilişkin giriş-çıkış kayıtlarında gösterilmesi ve başka firmalara çıkışının/satışının yapılması suretiyle mükerrer belgelendirmede kullandığı anlaşıldığından...” tespitlerinin yapıldığı, “piyasaya ambalajlı ürünler süren şirketler adına hareket eden ve bakanlık tarafından yetkilendirilmiş olan ÇEVKO-Çevre Koruma ve Ambalaj Atıkları Değerlendirme Vakfı’nın yılın sonunda sadece geri kazanım sorumluluğunun yerine getirildiğine ilişkin belgelendirme bildiriminin gönderilmesiyle yetinildiği, belgelendirmelere ilişkin döküm ve dosyaların ne Bakanlığa ne de il müdürlüklerine gönderilmediği, bakanlık ve il müdürlüklerinde gerekli kontrollerin yapılmadığı”nın tespit olunması karşısında; yönetmeliklere uygun şekilde gerekli bildirimleri bakanlığa göndermediği anlaşılan Çevko Vakfı’nın sadece 2009 yılında Akbaşlar A.Ş. ile Ak Geri Dönüşüm ltd. Şti. Arasındaki alışverişinden söz edilen, Akbaşlar A.Ş.’nin müfettiş raporunda belirtilen diğer firmalarla alışverişleri konusunda bilgi verilmeyen 12.04.2012 tarihli 2012/1925 sayılı yazısına dayanarak eksik inceleme ile beraat kararı verilmesi;
+
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,18.09.2018 tarihinde oybirliğiyle karar verildi.
