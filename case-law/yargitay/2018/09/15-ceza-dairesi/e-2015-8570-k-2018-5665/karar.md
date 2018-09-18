@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/8570 E. , 2018/5665 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2, 53, 51 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın masör olduğu ve şikayetçi Etimesgut Şekerspor Spor Faaliyetleri A.Ş. de masör olarak çalışmaya başladığı, olay günü tesis revirinin kapısının kilitli olması üzerine sanığa ulaşılaması nedeniyle kapı kırılarak içeri girilmesi sonucu içerde bulunan yaklaşık 9.000 Dolar değerindeki Katanoga marka KombineUltrason ve bakım cihazını sanığın alarak götürdüğünün anlaşılması ve sanığın bir daha iş yerine gelmemesi üzerine hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia olunduğu olayda;
+Olaya ilişkin kamera kaydının olmaması, dosyada bulunan cep telefonu mesaj dökümlerinden sanığın makineyi aldığına dair bir beyanının bulunmaması ve sanığın atılı suçu kabul etmemesi karşısında; sanığın savunmasında, olay günü valizini alarak gittiğini, anahtarı televizyonun üzerine bıraktığını, makineyi götürmediğini, bu durumu futbolcu in gördüğünü belirtmesi nedeniyle, in tespit edilerek olayla ilgili beyanının alınması, ayrıca olaya tanık başka şahıslar olup olmadığının araştırılması, bununla birlikte suça konu makinenin ebatının tespit edilerek valize sığıp sığmayacağı hususunun değerlendirilmesi, revirin anahtarının başka bir kişide bulunup bulunmadığının belirlenmesi ve toplanan tüm delillerin sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkın gözetilmesine, 18/09/2018 tarihinde oybirliğiyle karar verildi.
