@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2017/1963 E. , 2018/4236 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit ve istirdat davasının bozma kararına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+1-Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar verilmesi gerekmiştir.
+2-Davacı tarafından açılan menfi tespit davasında takibinin durdurulmasına yönelik ihtiyati tedbir kararı verilmediğinden davacı aleyhine tazminata hükmedilmesi doğru olmayıp hükmün bu yönden bozulması gerekmekte ise de bu husus yeniden yargılamayı gerektirmediğinden hüküm fıkrasındaki "2-İİK.nun72/4 maddesi uyarınca koşulları oluştuğundan 6.280,00 TL tazminatın davacıdan tahsili ile davalıya verilmesine," şeklindeki 2 nolu bendin hükümden tamamen çıkarılarak 6100 sayılı HMK'nın geçici 3. maddesi ve 5236 sayılı Kanun'un geçici 2. maddesi yollamasıyla 1086 sayılı HUMK.'nun 5236 sayılı Kanun'un 16. maddesiyle değiştirilmeden önceki 438/7. maddesi gereğince mahkeme kararının düzelterek onanmasına karar verilmesi uygun görülmüştür.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte belirlenen sebeplerle hüküm fıkrasının "İİK'nun 72/4 maddesi uyarınca koşulları oluştuğundan 6.280,00 TL tazminatın davacıdan tahsili ile davalıya verilmesine," şeklindeki 2. bendinin tamamen çıkarılmak suretiyle hükmün düzeltilerek ONANMASINA, peşin harcın istek halinde temyiz eden davacıya iadesine, 18/09/2018 gününde oybirliğiyle karar verildi.
