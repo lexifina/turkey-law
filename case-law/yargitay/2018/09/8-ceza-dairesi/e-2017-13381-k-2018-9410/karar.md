@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/13381 E. , 2018/9410 K.
+
+"İçtihat Metni" Muhafaza görevini kötüye kullanma suçundan sanık ... hakkında 10.07.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 289/1-2. madde ve fıkrası uyarınca mahkumiyetine dair; KAVAK Asliye Ceza Mahkemesinin 09.09.2014 gün ve 2014/150 esas, 2014/241 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanık ve tanıkların, yediemin olarak teslim edilen malların halen aynı adreste mevcut bulunduğunu beyan etmeleri karşısında, sanık savunması ve tanık beyanlarının doğruluğunun araştırılarak mahcuzların suç tarihi itibariyle mevcut olup olmadığı, sanığın yediemin olarak teslim edilen mallar üzerinde teslim amacı dışında tasarrufta bulunup bulunmadığı, dikkat ve özen yükümlülüğüne aykırı davranması nedeniyle kaybolmasına veya bozulmasına neden olup olmadığı araştırılıp belirlendikten sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 18.09.2018 gününde oybirliğiyle karar verildi.
