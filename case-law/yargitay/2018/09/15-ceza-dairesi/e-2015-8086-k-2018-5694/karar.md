@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2015/8086 E. , 2018/5694 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik
+HÜKÜM : Sanık hakkında ...nın 158/1-j-son, 62, 52/2-4, 53, 204/1, 62, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1)Resmi belgede sahtecilik suçundan sanığın mahkumiyetine ilişkin hükme dair yapılan temyiz talebinin incelenmesinde;
+5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanığa yüklenen “sahtecilik ” suçunun 01.06.2005 tarihinde yürürlüğe giren 5237 sayılı TCK’nın 204/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibarıyla tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 15/09/2005 tarihten temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nın 223/8. maddeleri uyarınca DÜŞMESİNE,
+2)Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükme dair yapılan temyiz taleplerinin incelenmesinde;
+Sanığın, tamamen sahte olarak oluşturulmuş kimden aldığını açıklayamadığı ve yapılan bilirkişi raporuna göre keşideci imzası sanığa ait çıkan 15/10/2005 tarihli 3200 TL bedelli çeki yaptıkları alışveriş karşılığında temyiz dışı sanık ...’a verdiği şeklinde gerçekleşen eyleminin dolandırıcılık suçunu oluşturduğuna dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre;sanığın sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında kurulan hükümde sanığın eylemine uyan ve açılan kamu davasının sevk maddesi olan 158/1-f yerine sanık hakkında 158/1-j maddesi uyarınca hüküm kurulması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8.maddesi gereğince halen uygulanmakta olan1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasından uygulama maddesi olarak “158/1-j“ tamamen çıkartılarak yerine sonuç cezayı etkilemeyen “158/1-f“ ibaresi eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 18/09/2018 tarihinde oybirliğiyle karar verildi.
