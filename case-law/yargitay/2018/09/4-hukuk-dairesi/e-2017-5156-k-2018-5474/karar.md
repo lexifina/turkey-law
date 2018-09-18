@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2017/5156 E. , 2018/5474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı .... vekili Avukat ... tarafından, davalı ... aleyhine 19/12/2012 gününde verilen dilekçe ile 2011 yılı ... kurum katkı payına ilişkin menfi tespit ve istirdat istenmesi üzerine mahkemece bozma sonrası yapılan yargılama sonucunda; davanın kabulüne dair verilen 01/06/2017 günlü kararın Yargıtayca incelenmesi davalı vekili ve katılma yolu ile davacı vekili tarafından faiz başlangıcı ve vekalet ücretine yönelik olarak süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından, ... 7. İdare Mahkemesinin 30/09/2015 tarih ve 2015/1619 karar sayılı ilamı ile Danıştay 8. Dairesinin 2014/6378 esas 2014/8346 sayılı ilamına uyulmayarak 2011/1262 esas, 2012/297 sayılı kararında direnilmesine karar verildiği ancak dosyamız içerisinde bu dosyalara ilişkin bilgi ve belgelerin bulunmadığı anlaşıldığından, belirtilen dosyalara ait ilamların, tüm temyiz inceleme sonuçları ve kesinleşme şerhleri ile birlikte Mahkemesinden istenerek gönderilmesi için geri çevirme kararı verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 18/09/2018 gününde oybirliğiyle karar verildi.
