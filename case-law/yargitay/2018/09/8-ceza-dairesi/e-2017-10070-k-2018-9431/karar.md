@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/10070 E. , 2018/9431 K.
+
+"İçtihat Metni" Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçundan sanık ... hakkında 03.03.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 170/1-c madde ve fıkrası uyarınca mahkumiyetine dair; YENİCE (ÇANAKKALE) Asliye Ceza Mahkemesinin 29.01.2015 gün ve 2014/324 esas, 2015/59 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına göre; olay tarihinde ... 'ın, sanığın işlettiği restaurantta içki içip alkolün etkisiyle çevreye rahatsızlık verdiği, sanığa küfür ettiği ve masadaki bardakları kırdığı, bunun üzerine dışarı çıkarıldığı ancak dışarıda da sakinleşmeyince sanığın lokantadan av tüfeğini alarak korkutmak amacıyla havaya doğru ateş etmesi şeklindeki eylemin, TCK.nun 106/2-a maddesine uyan silahla tehdit suçunu oluşturduğu gözetilmeden yazılı biçimde genel güvenliğin kasten tehlikeye sokulması suçundan hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/l. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. ve 326/son maddeleri uyarınca BOZULMASINA, 18.09.2018 gününde oybirliğiyle karar verildi.
