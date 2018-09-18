@@ -1,0 +1,6 @@
+20. Ceza Dairesi 2018/2034 E. , 2018/3573 K.
+
+"İçtihat Metni"
+Bölge Adliye Mahkemesi’nce verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurusu süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler dikkate alınarak, CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile sanık müdafiinin, sanığın uyuşturucu madde ticareti yaptığına dair herhangi bir teknik takip, görüntü kaydı, telefon dinlemesi ve görgü tanığı bulunmadığına ve ele geçirilen uyuşturucu maddelerin kişisel kullanım sınırları içerisinde kaldığına ilişkin temyiz isteminin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede, sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme ilişkin yapılan istinaf başvurularının esastan reddine dair Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesi'nin kararı hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz isteminin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine, 18.09.2018 tarihinde oybirliğiyle karar verildi.
