@@ -1,0 +1,9 @@
+14. Hukuk Dairesi 2016/695 E. , 2018/5754 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 19.03.2003 gününde verilen dilekçe ile yaylaya elatmanın önlenmesi ve kal talebi üzerine yapılan duruşma sonunda; davanın kısmen kabulüne dair verilen 13.01.2015 günlü hükmün Yargıtayca incelenmesi davalılar ..., ... ve ... vekili, davalı ... vekili, davalı ..., davalı ... ve davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+
+K A R A R
+
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 18.09.2018 tarihinde oybirliği ile karar verildi.
