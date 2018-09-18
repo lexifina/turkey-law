@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2015/6587 E. , 2018/4270 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetvelindeki sıraya şikayet davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin kabulüne yönelik olarak verilen hükmün süresi içinde şikayet olunanlar vekillerince ayrı ayrı temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+-K A R A R-
+Şikayetçi vekili, sıra cetvelinin yetkili olmayan İcra Müdürlüğünce ve müvekkili bankanın alacaklı olduğu icra dosyasından İİK'nın 100. maddesine yarar bilgiler usulüne uygun olarak alınmadan düzenlendiğini ileri sürerek sıra cetvelinin iptalini istemiştir.
+Şikayet olunanlar vekilleri, şikayetin reddini istemişlerdir.
+İcra Mahkemesince şikayetin reddine dair verilen karar, şikayetçi vekilinin temyiz itirazı üzerine Dairemizin 27.09.2013 gün ve 4460 Esas, 5835 Karar sayılı ilamıyla bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, İİK'nın 106 ve 110. madde hükümleri alacaklının takibi sürüncemede bırakmaması amacıyla getirilmiş olup bu amaca uygun olarak şikayetçi tarafından İİK'nın 106. maddesindeki 2 yıllık süre içerisinde İİK'nın 59. maddesine uygun olarak satış talep edilerek avansı yatırılmış olmakla, bir daha satış istemesine gerek kalmaksızın, haczi ve satışının ayakta olduğunun kabulünün gerektiği, satışın da aynı iki yıl içinde yapılmasının zorunlu olduğu, aksi halde haczin düşeceği yönünde yasada bir hüküm bulunmadığı, alacaklıya yüklenen görev, süresinde satış isteyerek avansı yatırmak olup,. İİK'nın 123. maddesinde satış görevi, icra dairesine yüklenmiş olmakla satış ne zaman yapılırsa yapılsın, haciz ve satış talebinin ayakta kalacağı gerekçesiyle şikayetin kabulüne karar verilmiştir.
+Kararı şikayet olunanlar vekilleri temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, şikayet olunanlar vekillerinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayet olunanlar vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 492 sayılı Harçlar Yasasının 13/J maddesi gereğince harç alınmamasına, 18.09.2018 tarihinde oy birliğiyle karar verildi.
