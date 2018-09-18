@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8940 E. , 2018/5827 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 8. Asliye Ceza Mahkemesiyle Muğla 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 8. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Muğla 1. Asliye Ceza Mahkemesinin 21/02/2018 gün ve 2018/157 E. 2018/95 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2018 tarihinde oybirliğiyle karar verildi.
