@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/5075 E. , 2018/7012 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 Sayılı Yasaya Muhalefet
+HÜKÜM : Mahkumiyet
+
+08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun ile değiştirilmeden önce 213 sayılı Kanun'un 359/a-2 maddesindeki suçun cezası 6 aydan 3 yıla kadar hapis olup, hükmolunan hapis cezasının para cezasına çevrilmesinde 16 yaşından büyük sanayi sektöründe çalışan işçilerin bir aylık brüt tutarın yarısının esas olduğu, 5728 sayılı Kanun ile yapılan değişiklikle hapis cezasının asgari haddinin 1 yıla çıkarılıp, hapsin adli para cezasına çevrilmesinde asgari ücret esasından vazgeçildiği, hapis cezası para cezasına çevrilecekse, 5237 sayılı TCK'nın 5. maddesi uyarınca aynı Kanun'un 50 ve 52. maddelerine göre çevrilmesi gerektiğinden, sonuç ceza miktarı itibariyle daha lehe olacağı hususunun gerekçeli kararda değerlendirildiğinin ve sanığın yeniden suç işlemeyeceği konusunda kanaat hasıl olmadığı gerekçesiyle hükmün açıklanmasının geri bırakılması kurumunun uygulanmadığının belirtilmesi karşısında tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Bozma üzerine yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hükmolunan temel cezadan takdiri indirim yapılırken, suç tarihi itibariyle yürürlükte bulunan 5237 sayılı TCK'nın 62. maddesinin uygulanması gerektiği halde mülga 765 sayılı TCK’nın 59. maddesinin uygulanması,
+Yasaya aykırı, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından takdiri indirimin uygulanmasına ilişkin bölümdeki "765 sayılı Türk Ceza Kanunun 59. maddesi gereğince" kısmının çıkartılarak, yerine "5237 sayılı TCK'nın 62. maddesi gereğince" ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.09.2018 tarihinde oy birliğiyle karar verildi.
