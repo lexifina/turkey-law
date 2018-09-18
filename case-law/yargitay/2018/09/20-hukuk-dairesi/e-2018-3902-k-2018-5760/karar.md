@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2018/3902 E. , 2018/5760 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kurulan hükmün Yargıtayca duruşmalı olarak incelenmesi davacı ... vekili Av. ... tarafından istenilmekle, tayin olunan 18/09/2018 günü için yapılan tebligat üzerine, davacı ... vekili Av. ... ile davalı Hazine vekili Av. ......... Yeğenoğlu geldiler, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1- Bilirkişilerce somut emsal olarak alınan Kapısuyu 11 ada 175 parsel sayılı taşınmazın değerlendirmeye esas alınan satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi olduklarının ilgili ...... İmar Müdürlüğünden sorulduğu, ...... ......sinin 26.3.2018 tarihli yazısı ile bu hususun kadastro müdürlüğünden sorulması gerektiği bildirildiği halde mahkemece bu yönde bir araştırma yapılmadığı anlaşıldığından, bilirkişilerce somut emsal olarak incelenen Kapısuyu 11 ada 175 parsel sayılı taşınmazın değerlendirmeye esas alınan satış tarihi (17/05/2001) itibariyle fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi olduğu, DOP kesintisi yapıldı ise hangi oranda yapıldığı hususunun İmar Müdürlüğü, Kadastro Müdürlüğü ve tapu müdürlüğünden ayrı ayrı sorulduktan,
+2- Dava konusu ...... mahallesi 32 ada 5 parsel sayılı taşınmaz ile bilirkişi raporunda somut emsal olarak esas alınan Kapısuyu 11 ada 175 parsel sayılı taşınmazın, aynı zamanda daha önce tazminat davasına konu olup Yargıtay incelemesinden geçerek kesinleşen ...... mahallesi 1194, 1140, 1187 ve 1239 parsellerin ...... binası, hükümet konağı, adliye, ...... binası, vb. merkezi yerlere ve birbirlerine olan uzaklıklarının halihazır şehir haritası üzerinde fen bilirkişisine işaretlettirildikten sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE 18/09/2018 gününde oybirliğiyle karar verildi.
