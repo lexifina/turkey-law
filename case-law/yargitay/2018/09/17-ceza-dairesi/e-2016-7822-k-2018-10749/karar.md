@@ -1,0 +1,17 @@
+17. Ceza Dairesi 2016/7822 E. , 2018/10749 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+İşyeri dokunulmazlığını ihlal suçundan zamanaşımı süresinde işlem yapılabileceği düşünülerek yapılan incelemede;
+A-Sanıklar hakkında kamu malına zarar verme suçundan kurulan hükümlerin temyiz incelemesi neticesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ...’ın temyiz talebi yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+B-Sanıklar hakkında hırsızlık suçundan kurulan hükümlerin temyiz incelemesi neticesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1- TCK'nın 142/1-a ve 143 maddeleri ile yapılan uygulama ile tayin olunan 2 yıl 12 ay hapis cezası üzerinden aynı Kanunun 62. maddesi ile yapılan 1/6 oranında indirim ile sonuç cezanın 2 yıl 6 ay hapis yerine, hatalı hesaplama yapılması suretiyle yazılı şekilde 1 yıl 18 ay olarak belirlenmesi,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+3-Sanıkların birlikte sebebiyet verdikleri yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden ise eşit olarak sorumlu tutulmalarına karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar ... ve ... ile o yer Cumhuriyet Savcısının temyiz talebi bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenlari yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında hırsızlık suçundan verilen hapis cezalarının “ 2 yıl 6 ay hapis cezası” olarak düzeltilmesi, hüküm fıkrasından TCK'nın 53. Maddesinin uygulanmasına ilişkin bölümlerin çıkarılarak yerine "T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının uygulanmasına" cümlesinin eklenmesi ve hüküm fıkrasından " CMK 325/2 maddesi gereğince soruşturma ve kovuşturma aşamasında yapılan 7,00 TL tebligat gideri, 20,40 TL posta gideri olmak üzere toplam 27,40 TL yargılama giderinin sanıklardan eşit oranda tahsili ile hazineye irat kaydına," cümlesinin çıkarılarak yerine "Sanıkların birlikte sebebiyet verdikleri yargılama giderlerinden ayrı ayrı, ortak yargılama giderlerinden ise eşit olarak sorumlu tutulmalarına" cümlesinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 18.09.2018 tarihinde oybirliği ile karar verildi.
