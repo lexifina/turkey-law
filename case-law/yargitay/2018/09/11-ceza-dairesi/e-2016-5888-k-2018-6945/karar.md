@@ -1,0 +1,21 @@
+11. Ceza Dairesi 2016/5888 E. , 2018/6945 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanıklar ... ve ... hakkında “2007 takvim yılında sahte fatura düzenleme” suçundan; sanıklar ... ve ... hakkında “2007 ve 2008 takvim yıllarında sahte fatura düzenleme” suçlarından açılan kamu davasında, yüklenen suçun unsurlarının ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için;
+1. Sahte fatura düzenleme suçunun maddi konusunun fatura olması; 213 sayılı Vergi Usul Kanunu'nun 230. maddesinin 1. fıkrasında, faturalarda bulunması zorunlu olan bilgilerin neler olduğunun belirtilmesi, aynı Kanun’un 227. maddesinin 3. fıkrasında ''Bu Kanuna göre kullanılan veya bu Kanunun Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak, kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır.'' hükmünün yer alması karşısında; 2007 ve 2008 takvim yıllarında sahte olarak düzenlendiği iddia olunan faturalardan, her takvim yılına ait kanaat oluşturacak sayıdaki asıllarının veya onaylı örneklerinin getirtilerek incelenmesi ve 213 sayılı Kanun’un 230. maddesinde öngörülen zorunlu bilgileri içerip içermediğinin tespit edilmesi,
+2. Faturaların zorunlu bilgileri içerdiğinin tespit edilmesi durumunda;
+a) Faturaların sanıklara gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması, kendilerine ait olmadığını söylemeleri halinde; faturalardaki yazı ve imzaların sanıklara ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+b) Faturalardaki yazı ve imzaların sanıklara ait olmadığının anlaşılması halinde ise;
+aa) Vergi tekniği raporunda sahte fatura ticareti faaliyetine ortak olduğu belirtilen Serbest Muhasebeci Mali Müşavir Vedat Uçar hakkında sahte fatura düzenleme suçundan vergi inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorulması ve düzenlenmiş ise onaylı örneğinin getirtilmesi,
+bb) Aynı kişi hakkında dava açılıp açılmadığını araştırılması; dava açılmış ise, dosyasının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+cc) Vedat Uçar ile suç tarihlerinde Vedat Uçar’ın yanında çalışan ve vergi tekniği raporunda adı geçen Nuri Dere’nin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak, tanık sıfatıyla dinlenmeleri; şirketin idari ve mali işlemleri ile kimin ilgilendiğinin, faturaların kim tarafından düzenlendiğinin, faturaların düzenlenmesi konusunda sanıkların bir iştirakinin bulunup bulunmadığının sorulması,
+dd) Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak, tanık sıfatıyla dinlenmeleri; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanıkları tanıyıp tanımadıklarının ve faturaların alınması konusunda sanıkların bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanıkların hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+3- Kabule göre de;
+a) Her takvim yılı içinde düzenlenen faturaların ayrı suçları oluşturması, ancak aynı takvim yılına ait birden fazla fatura düzenlenmesi halinde zincirleme suç hükümlerinin uygulanması gerektiği dikkate alınarak, sanıklar hakkında TCK'nin 43. maddesinin 1. fıkrasının uygulanması gerektiğinin gözetilmemesi,
+b) Katılan lehine hükmedilen vekalet ücretinden sanıkların sorumlu oldukları miktar gösterilmeden vekalet ücretinin tahsiline karar verilmesi,
+c) Hükümden sonra 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08/10/2015 tarihli 2014/140 E. ve 2015/85 K. sayılı kararı ile, 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ... müdafii ile Cumhuriyet savcısının temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 18.09.2018 tarihinde oy birliği ile karar verildi.
