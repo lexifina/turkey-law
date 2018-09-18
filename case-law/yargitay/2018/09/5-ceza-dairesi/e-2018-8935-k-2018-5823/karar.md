@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8935 E. , 2018/5823 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Gebze 1. Ağır Ceza Mahkemesiyle Yalova Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gebze 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Yalova Ağır Ceza Mahkemesinin 20/03/2018 gün ve 2017/912 E. 2018/237 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2018 tarihinde oybirliğiyle karar verildi.
