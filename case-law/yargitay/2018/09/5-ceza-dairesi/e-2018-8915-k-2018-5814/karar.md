@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8915 E. , 2018/5814 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Kırkağaç Asliye Ceza Mahkemesiyle Kayseri 12. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kayseri 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırkağaç Asliye Ceza Mahkemesinin 01/02/2018 gün ve 2017/242 E. 2018/116 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/09/2018 tarihinde oybirliğiyle karar verildi.
