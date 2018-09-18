@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2017/9801 E. , 2018/14602 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki ... Mahallesi, 3180 ada 1 parsel yönünden; taşınmazın zeminine emsal karşılaştırması yapılarak, üzerindeki yapıya ise resmi birim fiyatları esas alınıp, yıpranma payı düşülerek değer biçilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak;
+1) Dava konusu taşınmazlardan ... Mahallesi 70 ada 6 parsele dosya arasında bulunan kıymet takdir komisyonu raporuna göre taşınmazın metrekarasine 2011 yılında idarece 107 TL verildiği halde aradan geçen zamanda dikkate alındığında 76,85 TL değer belirlenmesi nedeniyle bilirkişi raporu inandırıcı bulunmamıştır.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2)İdarece, kıymet taktir komisyonu raporunda 2/A grubu, % 90 yıpranma payı olan yığma yapı için 12.180,78 TL bedel takdir edildiği gözetilerek dava konusu taşınmaz üzerindeki yapıya, ... Bakanlığınca yayınlanan ve değerlendirme tarihi olan 2014 yılına ait Yapı Yaklaşık Birim Maliyetleri Hakkındaki Tebliğe göre yapı sınıfı, bu yapı sınıflarına uygun birim fiyatları ve yaşları belirlenip buna göre yıpranma payı düşülerek değer biçilmesi gerektiğinin düşünülmemesi,
+Doğru görülmemiştir.
+Davalı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 18/09/2018 gününde oybirliğiyle karar verildi.
