@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "15. Daire",
+  "chamber_as_listed": "15. Daire",
+  "esas_no": "2014/6577",
+  "karar_no": "2018/6283",
+  "decision_date": "2018-09-18",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=513322700",
+  "source_id": "513322700",
+  "source_sha256": "540f75a2148a2b2ede579366c4d303a64fb5b275fc77d891b15355ad1ff8e3e6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:513322700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
