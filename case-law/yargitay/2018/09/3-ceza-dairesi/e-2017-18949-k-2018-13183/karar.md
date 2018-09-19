@@ -1,0 +1,29 @@
+3. Ceza Dairesi 2017/18949 E. , 2018/13183 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Sanık ... hakkında katılanlar ... ve ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik sanık müdafiin temyiz itirazlarının incelenmesinde;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanık müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+2)Sanık ... hakkında katılan ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiin temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a)Katılan hakkında düzenlenen adli rapora göre; sanığın eylemi nedeniyle katılanın, yaşamını tehlikeye sokan bir duruma ve hayat fonksiyonlarını orta (3.) derecede etkileyen kemik kırığına neden olacak şekilde yaralandığı olayda, birden fazla nitelikli halin ihlali ile atılı suçu işleyen sanık hakkında, meydana gelen zararın ağırlığı dikkate alınarak 5237 sayılı TCK'nin 86/1. maddesi gereğince temel cezaya hükmedilirken, TCK'nin 3. maddesindeki orantılılık ilkesi gereğince, sonuca etkili ve hakkaniyete uygun şekilde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi,
+b)Katılan hakkında düzenlenen adli rapora göre; sanığın eylemi nedeniyle katılanın, yaşamını tehlikeye sokan bir duruma ve hayat fonksiyonlarını orta (3.) derecede etkileyen kemik kırığına neden olacak şekilde yaralandığı olayda, sanık hakkında hüküm kurulurken, yalnızca en ağır cezayı gerektiren 5237 sayılı TCK'nin 87/1-d-son maddesi gereğince artırım yapılması gerektiği gözetilmeden, TCK'nin 87/3. maddesi gereğince ayrıca artırım yapılarak fazla ceza tayini,
+c)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+d)Sanık hakkında hüküm kurulurken, TCK'nin 86/1, 86/3-e, 87/1-d-son, 87/3, 29. maddeleri gereğince belirlenen "2 yıl 11 ay" hapis cezası üzerinden 5237 sayılı TCK'nin 62. maddesi gereğince (1/6) oranında indirim yapıldığında, sonuç cezanın "2 yıl 5 ay 5 gün" hapis cezası yerine "1 yıl 17 ay 5 gün" olarak hatalı hesaplanması suretiyle eksik ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, ceza miktarı açısından CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, sanık ... hakkında kurulan hükümler yönünden oy çokluğuyla, sanık ... hakkında kurulan hüküm yönünden oy birliğiyle, 19.09.2018 gününde karar verildi.
+MUHALEFET ŞERHİ
+
+Oluşa ve tüm dosya içeriğine göre, meydana gelen kavga sırasında sanık ...'in, katılanlar... ye yumruk ve tekme ile vurarak basit tıbbi müdahale ile giderilebilir şekilde yaraladığı, aynı zamanda elindeki bıçağı da birden fazla kez savurduğu ancak isabet ettiremediği olayda,
+TCK'nin 86. maddesinde kasten yaralama suçu düzenlenmiştir.
+Bu maddenin 3. fıkrasının e bendinde kasten yaralama suçunun silahla işlenmesi halinde verilecek cezanın yarı oranında artırılacağı belirtilmiştir.
+Kasten yaralama suçunun maddi unsuru bir başkasının vücuduna acı veren yahut sağlığının veya algılama yeteneğinin bozulmasına neden olan seçimlik hareketlerden birinin işlenmesi ile gerçekleşecektir. Suçun maddi unsurunu oluşturan hareket bu seçimlik hareketlerden biridir. Buna da mağdurun bedenine yönelik maddi hareketlerin yapılması aranmıştır.
+Kasten yaralama suçunun silahla işlenmesi nitelikli hal olarak kabul edilmiştir. Suçun silahla işlenmesinin nitelikli hal olarak sayılmasının nedeni suçta araç olarak kullanılan silahın mağdurun beden bütünlüğü bakımından ortaya çıkardığı potansiyel tehlikeden dolayıdır.
+TCK'nin 86/3-e maddesinin uygulanabilmesi için failin, mağdurun bedenine yönelik olan ve suçun maddi unsurunu oluşturan hareketi bu kapsamda da yaralama eylemini silahla gerçekleştirmesi gerekir. Diğer bir deyişle mağdurun vücudunda meydana gelen yaralamanın silahtan sayılan bir aletle meydana getirilmesi durumunda TCK'nin 86/3-e maddesi uygulanacaktır.
+Olayımızda sanığın yumruk ve tekme vurmak suretiyle katılanları yaralaması TCK'nin 86/2. maddesindeki yaralama suçunu oluşturmaktadır. Bunun dışında tamamlanmış başka bir eylem söz konusu değildir.
+Tamamlanmış suçun gerçekleştiği olayda artık teşebbüs aşamasında kalan ikinci bir yaralama suçundan bahsedilemez. Sanık tarafından yapılan tüm bedeni hareketler sonucunda yaralama suçu gerçekleştiğinden sadece bu suçtan hüküm kurulmalıdır.
+Somut olayda sanık, katılanlara yumruk ve tekme vurmak suretiyle yaraladıktan sonra bıçak savurmuş ancak isabet etmemiş ise de katılanlarda meydana gelen yaralama silahtan sayılan bir aletle gerçekleşmiş olmadığından mahkemece sanık hakkında TCK'nin 86/2, 86/3-e maddeleri gereğince verilen mahkumiyet kararlarının onanmasına ilişkin çoğunluk görüşüne kararın bozulması gerektiği düşüncesiyle katılmıyorum.
