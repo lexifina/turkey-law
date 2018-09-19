@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/4244 E. , 2018/7042 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın sahte nüfus cüzdanı talep belgesi düzenletip bununla nüfus müdürlüğünden nüfus cüzdanı aldığının anlaşılması karşısında, sahtecilik suçunun zincirleme olarak işlendiği dikkate alınarak hakkında 5237 sayılı TCK'nin 43. maddesinin uygulanmaması isabetsizliği aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamada toplanan deliller karar yerinde incelenip yüklenen suçun sübutu kabul, soruşturma ve kovuşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre verilen hükümde eleştiriler dışında bir isabetsizlik görülmemiş olduğundan sanığın yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+Emanete kayıtlı bulunan sahte nüfus cüzdanının dosyada delil olarak saklanması yerine, 5237 sayılı TCK'nin 54. maddesi gereğince müsaderesine karar verilmesi,
+Yasaya aykırı olup sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, sanık hakkında kurulan hüküm fıkrasından, "Emanetin 2015/410 sırasında kayıtlı bulunan nüfus cüzdanının TCK'nin 54. maddesi gereğince müsaderesine" ilişkin cümlenin çıkartılarak yerine, "Emanetin 2015/410 sırasında kayıtlı bulunan nüfus cüzdanının dosyada delil olarak saklanmasına" cümlesinin eklenmesi suretiyle eleştiri dışında sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.09.2018 tarihinde oy birliği ile karar verildi.
