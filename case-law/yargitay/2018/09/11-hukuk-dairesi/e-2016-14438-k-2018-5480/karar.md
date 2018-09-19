@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2016/14438 E. , 2018/5480 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+... olarak görülen davada ... .... Asliye Ticaret Mahkemesi’nce verilen 22/03/2016 gün ve 2015/86-2016/116 sayılı hükmün Yargıtayca incelenmesi müdahil Serhat Seygıdeğer vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Dava, zayi nedeniyle çek iptali istemine ilişkindir. Çek iptali davaları, özelliği itibari ile ... açılan davalardan olup, yapılan yargılama sırasında çek hamilinin ortaya çıkması durumunda, çek iptali davasını açan davacıya, mevcut çek hamiline karşı çek istirdadı davası açması konusunda süre verilmeli, istirdat davasının açılması halinde, çek iptali davasının konusuz kaldığından bahisle karar verilmesine yer olmadığına, açılmaması halinde ise çek iptali davasının reddi yönünde hüküm kurulmalıdır. ... olarak açılan davalarda, üçüncü kişilerin davaya müdahaleleri halinde davanın çekişmeli duruma gelmesi mümkün ve gerekliyse de, çek iptali davalarında yukarıda açıklanan prosedür gereğince, kararda üçüncü kişilerin hakkı zedeleyen hükümler bulunsa dahi karar onun bakımından kesin hüküm teşkil etmeyeceğinden, ... açılan davaya üçüncü kişilerin asli ya da fer'i müdahale imkanı yoktur.
+Somut olayda, mahkemece görülüp sonuçlandırılan davada verilen hükmün müdahil çek hamili sıfatı ile üçüncü kişi tarafından temyiz edildiği, bu hali ile değinilen ilkeler ışığında, mümeyyiz çek hamilinin davada taraf sıfatlarının olmadığı ve esasen eldeki davanın tarafı olma imkanlarının da bulunmadığı anlaşılmakla, temyiz istemlerinin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, müdahil...vekilinin temyiz istemlerinin REDDİNE, .../09/2018 tarihinde oybirliğiyle karar verildi.
