@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2018/4997 E. , 2018/13177 K.
+
+"İçtihat Metni"
+Tehdit suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu’nun 106/1-2. cümle, 62/1 ve 52/2. maddeleri uyarınca 500,00 Türk lirası adli para cezası ile kasten yaralama suçundan sanık ... ...nün, 5237 sayılı Kanun’un 86/2,62 ve 52/2. maddeleri uyarınca 2.000,00 Türk lirası adli para cezası ile cezalandırılmalarına dair.... 10. Asliye Ceza Mahkemesinin 07/11/2017 tarihli ve 2017/241 Esas, 2017/728 sayılı kararına karşı Adalet Bakanlığının 18.04.2018 tarih ve 2018/736 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 03.05.2018 tarih ve 2018/37119 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre; sanıkların adli sicil kayıtlarında herhangi bir mahkumiyet kaydı bulunmaması karşısında, haklarında mahkumiyet hükmü kurulması halinde hükmün açıklanmasının geri bırakılmasını isteyip istemedikleri sorulmadan, yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığının kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden;.... 10. Asliye Ceza Mahkemesinin 07/11/2017 tarihli ve 2017/241 Esas, 2017/728 sayılı kararının 5271 sayılı CMK'nin 309/4. maddesi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.09.2018 gününde oybirliğiyle karar verildi.
