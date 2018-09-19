@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2017/6008 E. , 2018/10814 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık hakkında tekerrür uygulamasına esas alınan ilamda birden fazla hapis cezası ile mahkumiyet hükmü bulunduğu ve en ağır cezayı içeren hükümlülüğün tekerrüre esas alınması gerektiği hususunun; infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir. Ancak;
+1-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Mükerrir olan sanık hakkında TCK’nın 58/6-7. maddesi gereğince “Mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” karar verilmesi gerekirken, mükerrir sanık hakkında almış olduğu ceza göz önünde bulundurularak cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan kısmın çıkarılması ile yerine “TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına” ibareleri yazılması, tekerrüre ilişkin hüküm fıkrasından "Cezanın infazından sonra denetimli serbestlik uygulanmasına yer olmadığına" ilişkin kısım çıkarılarak yerine
+"Cezanın infazından sonra mükerrir sanık hakkında denetimli serbestlik tedbirinin uygulanmasına" yazılması sureti ile, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19.09.2018 gününde oybirliğiyle karar verildi.
