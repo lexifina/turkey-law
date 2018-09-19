@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/19223 E. , 2018/4310 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, müvekkili şirketin davalıya yaptığı hazır beton satışı karşılığında kestiği fatura bedellerinin tamamının ödenmediğini, cari hesaptan kaynaklanan 69.355,10 TL’nin tahsili amacıyla ... . İcra Müdürlüğü’nün 2014/9009 Es. sayılı dosyası ile icra takibi başlatıldığını, davalının takibe haksız şekilde itiraz ettiğini ileri sürerek itirazın iptaline ve %20’den aşağı olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, takibe konu faturaların ödendiğini, bunun yanı sıra davacının teslim ettiği bir kısım malzemenin de ayıplı olduğunun ... Sulh Hukuk Mahkemesi’nin 2014/7 D.iş sayılı dosyası ile tespit edildiğini, tespit sonucu müvekkili şirket zararının davacı alacağından mahsup edilmesi gerektiğini belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece yapılan yargılama, toplanan deliller ve benimsenen bilirkişi raporlarına göre, davacıya ödenmesi gereken bedelin her iki tarafın ticari defterlerinde 69.355,10 TL olarak kayıtlı olduğu, ancak satışa konu hazır betondaki kil topakları nedeniyle % 3 oranında nesafet kesintisi yapılması gerektiği gerekçesiyle davanın kısmen kabulü ile ... . İcra Müdürlüğü’nün 2014/9009 Es. sayılı takip dosyasında davalı borçlunun yaptığı itirazın iptaline, icra takibinin 59.414,45 TL üzerinden devamı ile icra inkar tazminatı isteminin kabulüne karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davalıdan alınmasına, 19/09/2018 gününde oybirliğiyle karar verildi.
