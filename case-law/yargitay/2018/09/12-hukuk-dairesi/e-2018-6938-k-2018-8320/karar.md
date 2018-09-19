@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/6938 E. , 2018/8320 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine başlatılan ilamlı takipte borçlu icra mahkemesine başvurusunda; icra emrinde hesaplamanın hatalı olduğunu, kesinleşmemiş takipte haksız yere tahsil harcı miktarının da icra emrindeki hesaba eklendiğini ve borçlunun rızası dışında takas mahsup yapıldığını açıklayarak icra emrinin iptaline karar verilmesini talep etmiştir. Mahkemece şikayetin reddine karar verilmesi üzerine; hüküm borçlu tarafından temyiz edilmiştir.
+Sair temyiz itirazları yerinde değil ise de;
+İİK'nun 17/1. maddesinde; "Şikayet, icra mahkemesince kabul edilirse şikayet olunan muamele ya bozulur yahut düzeltilir" hükmü yer almaktadır.
+Somut olayda; mahkemece yaptırılan bilirkişi incelemesinde şikayete konu takip tarihi olan 18.12.2014 tarihi itibari ile icra emrinde talep edilebilecek asıl alacak ve işlemiş faiz miktarı toplamının 39.427,23TL olacağı belirlenmiştir. Mahkemece de benimsenen bu rapor kapsamında borçlunun icra emrinde talep edilen ilam vekalet ücreti ile yargılama giderine ilişkin bir itirazının olmadığı da dikkate alınarak asıl alacak ve işlemiş faiz miktarı toplamı olan 39.427,23 TL üzerinden icra emrinin düzeltilmesi gerekirken şikayetin tümden reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/09/2018 gününde oybirliğiyle karar verildi.
