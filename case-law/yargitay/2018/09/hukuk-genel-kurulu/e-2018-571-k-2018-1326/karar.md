@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/571 E. , 2018/1326 K.
+
+"İçtihat Metni"MAHKEMESİ : Yargıtay 4. Hukuk Dairesi (İlk Derece Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki “tazminat” davasından dolayı, ilk derece mahkemesi sıfatıyla Yargıtay 4. Hukuk Dairesinden verilen 03.05.2016 gün ve 2015/82 E.- 2016/29 K. sayılı kararın onanmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 28.02.2018 gün ve 2016/4-2258 E., 2018/329 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacılar vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu kararında yer alan açıklamalara göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 492 sayılı Harçlar Kanunu uyarınca karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına,19.09.2018 gününde oy birliğiyle kesin olarak karar verildi.
