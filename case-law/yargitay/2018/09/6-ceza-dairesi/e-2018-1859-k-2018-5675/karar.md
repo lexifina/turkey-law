@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2018/1859 E. , 2018/5675 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+... ... 8.Ağır Ceza Mahkemesinin 25/01/2018 gün 2017/178 Esas ve 2018/41 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 9. Ceza Dairesince dosya üzerinde inceleme sonucu verilen 15.03.2018 gün, 2018/631 Esas ve 2018/592 Karar sayılı istinaf başvurusunun eleştirerek esastan reddine dair kararına karşı, sanık ... savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde ileri sürülen hukuka aykırılıklar CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Sanığın, mağdur ...’ı dükkanın dışına çağırıp 5.-TL para istediği, olumsuz yanıt üzerine ayrılıp tahminen 15 dakika sonra bu kere mağdurlara ait işyerine elinde bıçak olduğu halde gelip, kasayı açtırıp kasada bulduğu paranın tamamını aldığı olayda; sanığın sonradan gelişerek değişen, iş yerindeki tüm parayı almaya özgülenen kastı dikkate alındığında, yerel mahkemenin TCK.nın 150/2.maddesi ile ilgili değerlendirmesinde; istinaf mahkemesinin TCK.nın 58.maddesinin infazda değerlendirilmesinin olanaklı görmesi hususunda da bir isabetsizlik görülmediğinden, tebliğnamedeki bozma düşüncesine iştirak edilmemiş; ... Bölge Adliye Mahkemesi 9. Ceza Dairesi’nin başkan ve üyelerinin isim ve soyisimleri karar başlığında gösterilmeyerek CMK.nın 232.maddesinin 2.fıkrasının b bendine aykırı davranılmış ise de anılan husus mahallinde eklenerek düzeltilmesi mümkün görülmekle bozma nedeni yapılmamıştır.
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık hakkında ... Bölge Adliye Mahkemesi 9.Ceza Dairesi tarafından kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, sanık ... savunmanının temyiz itirazlarının CMK'nın 302/1. maddesi gereğince reddiyle, eleştiri dışında ... Bölge Adliye Mahkemesi 9. Ceza Dairesinin 15.03.2018 gün, 2018/631 Esas ve 2018/592 Karar sayılı istinaf başvurusunun esastan reddi hükmünün tebliğnameye aykırı olarak, ONANMASINA, 19.09.2018 tarihinde oy birliğiyle karar verildi.
