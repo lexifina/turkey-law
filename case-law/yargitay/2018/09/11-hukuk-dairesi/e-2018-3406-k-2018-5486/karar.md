@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2018/3406 E. , 2018/5486 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ .... HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... Bölge Adliye Mahkemesi .... Hukuk Dairesi’nce verilen .../05/2018 tarih ve 2018/778-2018/612 sayılı kararın Yargıtayca incelenmesi davalı tasfiye memuru vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, ihyası istenen.... İşletmeciliği ve Madencilik Ltd. Şti. ile davacı arasında işçi alacakları nedeniyle ... 1. Asliye Hukuk Mahkemesi(İş Mahkemesi Sıfatıyla)'nde dava görüldüğünü, bu mahkemeden alınan kararın icra takibine konu edildiğini, ancak bu arada şirketin sicilden terkin edildiğini öğrendiklerini, takibin devam edebilmesi için ihyanın gerekli olduğunu ileri sürerek söz konusu şirketin ihyasını talep ve dava etmiştir.
+Davalı ... vekili, ... m.32 ve Ticaret Sicili Yönetmeliği m.34 hükmü çerçevesinde işlem yapıldığını, tasfiye sürecindeki yetki ve sorumluluğun şirket tasfiye memurunda olduğunu, müvekkilinin davanın açılmasına sebep olmadığından yargılama gideri ve vekalet ücretinden sorumlu tutulamayacağını belirterek davanın reddine karar verilmesini talep etmiştir.
+Davalı ... davaya cevap vermemiştir.
+İlk derece mahkemesince, tüm dosya kapsamına göre, tasfiye halinde ... ... İşletmeciliği ve Madencilik Ltd. Şti.'nin tasfiye sonucu 30/06/2014 tarihinde sicilden terkin edildiği, ancak bu şirket aleyhine davacının açtığı dava ve icra takibinin bulunduğu, bu dava ve takipler yönünden ihyanın gerekli olduğu gerekçesiyle davanın kabulüne, Tasfiye Halinde ... İşletmeciliği ve Madencilik Ticaret Limited Şirketi'nin aleyhine açılan dava ve icra takipleri yönünden ihyası ile ek tasfiye için yeniden tesciline, bu işlemleri yapması için son tasfiye memuru olan ...'in tasfiye memuru olarak atanmasına ve bu hususun tescil ve ilanına karar verilmiştir.
+Karara karşı, davalı tasfiye memuru vekilince istinaf yoluna başvurulmuştur.
+... Bölge Adliye Mahkemesince, tüm dosya kapsamına göre, istinaf başvurusunun esastan reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi kararı, davalı tasfiye memuru vekili tarafından temyiz edilmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre davalı tasfiye memuru vekili tarafınca yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davalı tasfiye memuru vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. madddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, temyiz harcı peşin alındığından başkaca harç alınmasına mahal olmadığına, .../09/2018 tarihinde kesin olarak oybirliğiyle karar verildi.
