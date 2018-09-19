@@ -1,0 +1,7 @@
+3. Ceza Dairesi 2018/4498 E. , 2018/13159 K.
+
+"İçtihat Metni"
+Dairemizin 28.02.2018 tarih ve 2018/1575 Esas, 2018/3397 sayılı kararına karşı Yargıtay Cumhuriyet Başsavcılığı tarafından 12.06.2018 tarih ve 2018/41524 KD sayılı itiraznamesi ile, sanık ... hakkındaki kanun yararına bozma yasa yoluna konu olan karar,...2. Ağır Ceza Mahkemesinin 21.04.2017 tarih ve 2017/415 D.İş sayılı kararı olduğu halde, dairemizin ilamında mahkeme isminin ve numarasının sehven...1. Ağır Ceza Mahkemesinin 28.02.2017 tarih ve 2017/170 Esas, 2017/76 sayılı kararı olarak gösterildiği belirtilmek suretiyle Dairemiz kararındaki maddi hatanın düzeltilmesi için, 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 8. maddesinin 1.fıkrasının ikinci cümlesi uyarınca dosyanın Dairemize gönderilmesi üzerine yapılan incelemede;
+Gereği görüşülüp düşünüldü:
+1) Yerinde görülen Yargıtay Cumhuriyet Başsavcılığının maddi hatanın düzeltilmesi talebinin KABULÜNE,
+2) Dairemizin 28.02.2018 tarih ve 2018/1575 Esas, 2018/3397 sayılı kararının hüküm kısmında bulunan “...1. Ağır Ceza Mahkemesinin 28.02.2017 tarih ve 2017/170 Esas, 2017/76” ibaresi çıkartılarak yerine “...2. Ağır Ceza Mahkemesinin 21.04.2017 tarih ve 2017/415 D.İş” ibaresinin eklenmesine, diğer hususların aynen bırakılmasına, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19.09.2018 gününde oybirliğiyle karar verildi.
