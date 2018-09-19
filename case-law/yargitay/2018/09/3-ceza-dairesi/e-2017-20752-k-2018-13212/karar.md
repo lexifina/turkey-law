@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2017/20752 E. , 2018/13212 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanığın üzerine atılı suçu eşine karşı silahtan sayılan kablo ile işlediği olayda, birden fazla nitelikli halin ihlali ile atılı suçu işleyen sanık hakkında, 5237 sayılı TCK'nin 86/2. maddesi gereğince temel cezaya hükmedilirken, TCK'nin 3. maddesindeki orantılılık ilkesi de gözetilerek hakkaniyete uygun şekilde alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi,
+2) Sanık hakkında 22.10.2007 tarih ve 2007/435 Esas - 2007/553 sayılı karar ile 5237 sayılı TCK'nin 86/2, 86/3-a maddeleri gereğince verilen "6 ay" hapis cezasının TCK'nin 50/1-d maddesi gereğince "alkol almaktan ve alkollü içki servisi yapılan bar, restoran, pavyon, gazino gibi yerlere gitmekten yasaklanması" seçenek yaptırımına çevrildiği, hükmün sanık tarafından temyizi üzerine 5271 sayılı CMK'nin 231. maddesi yönünden değerlendirilmesi gerekçesi ile bozulduğu, bozma sonrası yapılan yargılama sonucunda sanık hakkındaki hükmün açıklanmasının geri bırakılmasına karar verildiği, sanığın denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle mahkemece açıklanması geri bırakılan hükmün aynen açıklanmasına karar verilmiş ise de; Yargıtay Ceza Genel Kurulunun 09/02/2016 tarih, 2014/71 Esas - 2016/42 sayılı kararı gereğince, sanığın 1412 sayılı CMUK'un 326/son maddesi gereğince kazanılmış hakkı nedeniyle hapis cezasının 5237 sayılı TCK'nin 50/1-d maddesi gereğince seçenek yaptırıma çevrilmesine karar verilmesi gerektiğinin gözetilmemesi,
+Kabule göre de;
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ceza miktarı yönünden CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 19.09.2018 gününde oy birliğiyle karar verildi.
