@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/2550 E. , 2018/8421 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince TCK'nın 179/2-3, 62/1, 50/3, 50/1-a, 52/2-4.maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 06/11/2013 tarihinde işlediği sabit görülen trafik güvenliğini tehlikeye sokma suçundan dolayı TCK'nın 179/2-3, 62/1. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına ve CMK’nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair Beykoz 2. Sulh Ceza Mahkemesinin 18.02.2014 tarihli, 2013/900 Esas - 2014/134 sayılı kararının itiraz edilmeden 11.03.2014 tarihinde kesinleşmesinin ve kesinleşme tarihinden itibaren 5 yıllık denetim süresinin başlamasının ardından, İstanbul Anadolu 15.Asliye Ceza Mahkemesinin 12.02.2015 tarihli, 2014/659 esas, 2015/61 sayılı kararı ile 18.10.2014 tarihinde işlediği sabit görülen trafik güvenliğini tehlikeye sokma suçundan dolayı TCK'nın 179/3-2, 62, 52/1 maddeleri gereğince 500 TL adli para cezası ile cezalandırılmasına ilişkin mahkumiyet hükmü 25.02.2015 tarihinde kesinleşen sanık hakkında, denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, duruşma açılarak, sanığın savunması alınıp, 18.02.2014 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Beykoz 4. Asliye Ceza Mahkemesinin 15.09.2015 tarihli, 2015/341-2015/690 sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın cezanın ertelenmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 19.09.2018 tarihinde oybirliğiyle karar verildi.
