@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2016/19076 E. , 2018/4348 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, davalı şirketin davacıdan faturalar karşılığı 10.883,13 TL. tutarında mal aldığını, fatura bedellerini ödemediğini, alacağın tahsili için ... İcra Müdürlüğünün 2014/11334 esas nolu dosyası ile icra takibi yapıldığını, davalının takibe itiraz ettiğini ileri sürerek, itirazın iptaline ve davalının icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davalının davacı şirkete faturadan kaynaklı borcunun bulunmadığını belirterek, davanın reddini ve davacının kötü niyet tazminatına mahkum edilmesine karar verilmesini istemiştir.
+Mahkemece, yapılan yargılama ve benimsenen bilirkişi raporuna göre, taraflar arasında ticari ilişkinin bulunduğu, davalının ticari defterlerini verilen kesin süreye rağmen ibraz etmediği, davacı defterlerinde davacının alacaklı olduğuna ilişkin kayıt bulunduğu bu haliyle davacının aradaki ticari ilişkinin varlığını kanıtlamış olduğu gerekçesiyle, davanın kabulüne ve davalının icra inkar tazminatına mahkum edilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Davacı defterleri üzerinde yapılan bilirkişi incelemesi neticesinde, davacı kayıtlarına göre davacının alacaklı olduğu miktar saptanarak hüküm altına alınmış ise de yalnızca davacı ticari defterlerine dayanılarak karar verilmesi doğru olmayıp, davacının ticari defter ve kayıtlarını usulüne uygun dayanak belgelerle doğrulaması, kanıtlaması gerekir. Bu durumda davacının ticari defterlerine kayıtlı fatura konusu malların davalıya teslim edildiğinin davacı tarafından ispatı gerekir. Davacıya bu yöndeki delillerini ibraz imkânı sağlanıp, ibraz edilen irsaliyelerle ilgili davalının beyanı alınarak, toplanacak tüm deliller birlikte değerlendirilip sonucuna göre bir karar verilmesi gerekirken sadece davacı ticari defterlerine göre karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde temyiz eden davalıya iadesine, 20/09/2018 gününde oybirliğiyle karar verildi.
