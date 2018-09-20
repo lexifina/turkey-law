@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/21475 E. , 2018/9589 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 20/02/2014 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; Konya 7. Asliye Ceza Mahkemesinin 18/04/2017 gün ve 2017/118 esas, 2017/320 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+
+Oluşa, dosya kapsamına ve dosyada mevcut Kriminal Polis Laboratuvarının ve Adli Tıp Kurumu Başkanlığı'nın raporlarında; sanığa ait kuru-sıkı tabancanın, namlusu içerisinde dairesel bir gaz ayırıcı parçasının mevcut olduğunu ancak bu haliyle özel nitelikteki ateşli silah fişeği durumuna dönüştürülmüş fişekleri atabildiğinin belirtilmesi, buna karşın sanıkta özel nitelikte tadil edilmiş mermi ele geçirilememiş olması ve sanığın savunmasının aksine ele geçen tabancanın vasıflarını bilerek bulundurduğuna veya sonradan değişiklik yaptığına dair her türlü şüpheden uzak kesin ve inandırıcı delil bulunmadığından, sanığın atılı suçtan beraati ve bizatihi suç teşkil eden 6136 sayılı Yasa kapsamındaki tabancanın müsaderesi yerine, yazılı gerekçeyle mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 20/09/2018 gününde oybirliğiyle karar verildi.
