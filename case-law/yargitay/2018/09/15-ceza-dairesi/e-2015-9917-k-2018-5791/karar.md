@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/9917 E. , 2018/5791 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1- Resmi belgede sahtecilik suçundan TCK.nın 204/1, 62/1, 53. maddeleri gereğince mahkumiyet
+2-Nitelikli dolandırıcılık suçundan TCK.nın 158/1-f-son, 62, 52/2-4, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılandan satın aldığı tekstil malzemeleri karşılığında yetkilisi olduğu ....Tekstil San. Ve Ticaret Limited Şirketi. adına düzenleyip üçüncü bir kişiye imzalattığı 31.10.2009 keşide tarihli ve 6.500 TL bedelli çeki ciro ederek verdiği, bahse konu çekin katılan tarafından bankaya ibraz edildiğinde karşılıksız çıktığı, katılan tarafından sanık hakkında karşılıksız çek keşide etme suçundan suç duyurusunda bulunulması üzerine başlatılan soruşturma sırasında sanığın alınan ifadesinde, bahse konu çekin bilgi ve rızası dışında düzenlenmiş olduğunu savunduğunun iddia edildiği somut olayda, sanığın suç işleme kastıyla hareket edip etmediğinin belirlenmesi amacıyla, bahse konu çek nedeniyle katılan tarafından sanık veya yetkilisi olduğu şirket aleyhine icra takibi başlatılıp başlatılmadığı, eğer başlatıldıysa sanığın bu icra takibine itiraz edip etmediğinin, bu çekin önceden doğan borç nedeniyle veya borcun yenilenmesi suretiyle verilip verilmediğinin araştırılması, ayrıca sanığın zararı gidereceğini belirtmesi karşısında, zararın giderilip giderilmediğinin katılan ve sanıktan sorulması, sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi uyarınca BOZULMASINA, 20/09/2018 tarihinde oybirliğiyle karar verildi.
