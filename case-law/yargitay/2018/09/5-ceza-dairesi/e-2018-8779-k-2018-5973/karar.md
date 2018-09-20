@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8779 E. , 2018/5973 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Burhaniye Ağır Ceza Mahkemesiyle Balıkesir 1. Ağır Ceza Mahkemesi ve Şanlıurfa 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK 18/2. maddesi hükmüne göre, yerinde görülmeyen Şanlıurfa 3. Ağır Ceza Mahkemesinin 12/10/2017 gün ve 2017/565 E. 2017/519 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2018 tarihinde oybirliğiyle karar verildi.
