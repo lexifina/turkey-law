@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2018/5179 E. , 2018/5919 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İhaleye fesat karıştırma
+HÜKÜM : Mahkumiyet (sanıklar ..., ... ve... hakkında), beraat (diğer sanıklar hakkında)
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-) Sanıklardan ... ve ... hakkında verilen mahkumiyet, ..., ..., ... ve ... hakkında verilen beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Bozmaya uyularak gereği yerine getirilmiş, delillerle iddia ve savunma, yapılan yargılama göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan kurulan mahkumiyet hükümleri ile delilleri takdir ve gerekçesi gösterilmek suretiyle verilen beraat hükümleri usul ve kanuna uygun olduğundan yerinde görülmeyen sanıklar ... ve ... müdafiileri ile katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2-) Sanık ... hakkında verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde ise;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+TCK'nın 235. maddesinde ihaleye fesat karıştırma halleri yasa koyucu tarafından tahdidi olarak sayılmış olup, maddede sayılan seçimlik hareketlerin ya da faillik durumunun genişletilmesinin anılan Yasanın 2. maddesindeki kanunilik ilkesine aykırılık teşkil edeceğinde bir kuşku bulunmadığı, her ne kadar bir kısım öğretide özgü suç olarak kabul edilmese de madde metni gerekçesiyle birlikte incelendiğinde; 2. fıkranın “a” ve “b” bentlerinde sayılan hallerde ihale sürecinde görev alan ilgili kamu görevlileri, “d” bendinde belirtilen halde ise ihaleye katılan ya da katılmak isteyen kişilerin suçun faili olabileceği, dolayısıyla söz konusu suçun özel faillik niteliği taşıyan kimselerce işlenebileceğinde bir tereddüt bulunmadığının kabulü gerektiği, bu itibarla 5237 sayılı TCK'nın 40/2. maddesine göre özgü suç niteliğinde olan TCK'nın 235/2-d maddelerinde düzenlenen ihaleye fesat karıştırma suçlarına iştirak eden diğer kişilerin azmettiren veya yardım eden olarak sorumlu tutulabilecekleri dikkate alındığında; diğer sanıkları azmettirdiğine dair delil bulunmayan şirket çalışanı sanığın konumu ile şahsi ve sosyal durumu nazara alındığında TCK'nın 40/2. maddesi kapsamında ihaleye fesat karıştırma suçuna yardım eden sıfatıyla cezalandırılması gerektiği gözetilmeden asli fail olarak kabulüyle yazılı şekilde ceza tayini,
+Kanuna aykırı, katılan vekili ile sanık ...'ın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 20/09/2018 tarihinde oybirliğiyle karar verildi.
