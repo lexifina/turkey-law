@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2015/13739 E. , 2018/4907 K.
+
+"İçtihat Metni"MAHKEMESİ:KADASTRO MAHKEMESİ
+DAVATÜRÜ: KADASTRO TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki tarihli geri çevirme ilamının gerekleri tam olarak yerine getirilmemiştir. Şöyle ki; hükmün davacı mirasçılarından ... ve ..., ...'e tebliğine ilişkin tebligat belgesi bulunmakta ise de ... şeklinde belirtilen adreslerine çıkartılan tebligatların, 28.11.2012 tarihinde anılan köyde oturmadıklarından bahisle iade edildiği; bundan sonra yine aynı adrese çıkartılan tebligatların ise bu kez de adresi kapalı olduğundan bahisle 15.01.2015 tarihinde köy azasına tebliğ edildiği, kaldı ki ... yönünden UYAP üzerinden yapılan sorgulamada yerleşim yeri adresinin .../... olduğu, yine mirasçılardan ... adına aynı adrese çıkartılan tebligatın ise adresin kapalı olduğu belirtilerek matbu şekilde azaya tebliğ edildiği, yapılan tebligatların bu nedenle Tebligat Kanunu'nun 21. maddesine uygun bulunmadığı anlaşıldığı gibi ayrıca dosya arasında davacı mirasçılarından ... ve ...'ye gerekçeli kararın tebliğine dair tebligat belgesine rastlanmamıştır. Bu nedenle gerekçeli kararın, adı geçen davacı ... mirasçıları ..., ..., ... ve ...'ye 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi; temyiz süresi geçtikten sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.09.2018 gününde oybirliğiyle karar verildi.
