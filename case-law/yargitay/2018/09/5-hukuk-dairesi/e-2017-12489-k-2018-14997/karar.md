@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2017/12489 E. , 2018/14997 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün duruşmalı olarak Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş ise de; dava değeri 22.400,00 TL'nin altında olduğundan, duruşma isteminin reddi ile incelemenin evrak üzerinden yapılmasına karar verilerek, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Sulu tarım arazisi niteliğindeki ... köyü, 1387 parsel (eski 401 parsel) sayılı taşınmaza gelir metoduna göre değer biçilmesinde yöntem itibari ile üzerinde bulunan ve taşınmaz mala bahçe niteliği vermeyen ağaçlara ise maktuen değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1)Aynı bölgeden intikal eden ve Yargıtay (Kapatılan) 18. Hukuk Dairesinin 2014/609E. sayılı ilamı ile denetimden geçen ... 1. Asliye Hukuk Mahkemesinin 2012/275E. sayılı dosyasında Teiaş tarafından açılan kamulaştırma bedelinin tespiti ve tescili istemli davada 21.06.2012 değerlendirme tarihi itibariyle buğday, marul ve patlıcan münavebesi uygulanarak ve ... ile çevre il ve ilçelerin... Gıda Tarım ve Hayvancılık Müdürlüğü resmi verilerinin ortalaması alınarak metrekaresine 25,21-TL değer biçildiği halde, 03.06.2015 değerlendirme tarihli eldeki davada aynı münavebeyle ve 2015 yılı ... İlçe Tarım Müdürlüğü resmi verileri esas alınarak taşınmaza 23,61-TL/m2 değer biçildiğinden, 2015 yılı ... ilçe tarım Müdürlüğü verilerine göre belirlenen bedelin gerçeği yansıtmadığı anlaşılmaktadır.
+Bu nedenle, dava konusu taşınmaza ... il ve ilçelerinin 2015 yılı Gıda Tarım ve Hayvancılık Müdürlüğü resmi verilerinin ortalaması esas alınarak değer biçilmesi için bilirkişi kurulundan ek rapor alınması gerektiği gözetilmeden, yazılı şekilde hesap yapan bilirkişi raporu hükme esas alınmak suretiyle aza hükmedilmesi,
+2)Sulu tarım arazisi niteliğindeki taşınmazın değeri belirlenirken Dairemizin yerleşmiş uygulamalarına göre %4 oranında kapitalizasyon faizi uygulanması gerekirken bu oranın %5 olarak kabulü ile az bedel tespiti,
+3)Dava konusu taşınmazın konumu ve bilirkişi kurulu raporunda belirtilen özellikleri dikkate alınarak, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun % 100 oranında olacağı gözetilmeden, daha düşük objektif değer artış oranı kabul edilmek suretiyle az bedele hükmedilmesi,
+4)Dava konusu taşınmazın damlama sulama sistemi ile sulandığı belirlendiğinden, sulama masrafının araştırılarak üretim masraflarına ilave edilmesi gerektiği halde, 2015 yılı Gıda Tarım ve Hayvancılık Bakanlığı İlçe Tarım Müdürlüğünün resmi verilerine göre belirlenen sulama masrafı % 50 arttırılarak hesap yapan bilirkişi kurulu raporu hükme esas alınmak suretiyle yazılı şekilde karar verilmesi,
+5)Taşınmazın değeri belirlenirken bilirkişi raporunda ambalajlama ve ambalajlama işçiliği üretim masraflarına dahil edilmek suretiyle eksik bedel tespiti,
+Doğru olmadığı gibi;
+6)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz isteminin kabulü ile BOZULMASINA, davalılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 20/09/2018 gününde oybirliğiyle karar verildi.
