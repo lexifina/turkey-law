@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2018/159 E. , 2018/3314 K.
+
+"İçtihat Metni"Mahkemesi:... Bölge Adliye Mahkemesi 15. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesi’nce verilen kararın temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Mahkeme kararı davalı ... vekili Av. ... tarafından da temyiz edilmiş ise de; temyiz harcının eksik yatırılması nedeniyle tamamlanmasına dair muhtıra davalı vekilinin adresine 20.12.2017 tarihinde usulüne uygun olarak tebliğ edilmiş, ancak muhtırada belirtilen eksik temyiz harç ve giderleri yatırılmadan dosya temyiz incelemesi için Dairemize gönderilmiştir.Temyiz eden davalı vekili tarafından verilen süre içerisinde temyiz harç ve giderlerinin tamamlanıp tamamlanmadığı ve bu duruma göre mahkeme kararının temyiz edilmemiş sayılmasına karar verilip verilmeyeceği konusunda karar verme yetkisi 05.04.1949 gün 32/1 sayılı İçtihadı Birleştirme Kararı'na göre Yargıtay'a değil mahkemeye ait olduğundan mahkemece 6100 sayılı HMK'nın 366/I maddesi delaletiyle uygulanması gereken 346. maddesi uyarınca Bölge Adliye Mahkemesince, kararın temyizi konusunda bir karar verilip temyiz eden davalıya usulüne uygun olarak tebliğ edilmesi, bu ek kararın temyiz edilmesi halinde dosyanın Daire'mize gönderilmesi için dosyanın ... Bölge Adliye Mahkemesi 15. Hukuk Dairesi'ne GERİ ÇEVRİLMESİNE, 20.09.2018 gününde kesin olmak üzere oybirliğiyle karar verildi.
