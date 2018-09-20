@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8896 E. , 2018/5923 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Mersin 1. Ağır Ceza Mahkemesiyle Zonguldak 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Zonguldak 1. Ağır Ceza Mahkemesinin gerekçesine göre, yerinde görülmeyen Mersin 1. Ağır Ceza Mahkemesinin 02/03/2018 gün ve 2018/138 E. 2018/149 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2018 tarihinde oybirliğiyle karar verildi.
