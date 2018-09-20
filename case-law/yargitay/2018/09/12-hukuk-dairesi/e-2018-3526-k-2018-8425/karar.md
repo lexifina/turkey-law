@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2018/3526 E. , 2018/8425 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+25/02/2002 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren Arsa Ofisi Kanunu'nun 11. maddesinin uygulanması hakkında yönetmeliğin 9. maddesi ve geçici 1. maddesi ile 5 yıllık sürenin kaldırılmış olduğunun ve yapılan yeni düzenlemelerin geçmişe yürüyeceğinin anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/09/2018 gününde oybirliğiyle karar verildi.
