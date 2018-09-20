@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2017/1230 E. , 2018/4371 K.
+
+"İçtihat Metni"
+Davacılar 1-... Elektronik ve Dayanıklı Tük. Mal. San. ve Tic. Ltd. Şti. 2-... 3-... vek. Av. ... ile davalılar 1-... ... Ev Aletleri Ev Teks. İnş. San. ve Tic. Ltd. Şti. 2- ... 3-... Mağazacılık Tedarik Hizm. Teks. İnş. İth. ve İhr. Tic. Ltd. Şti. 4- ... İnş. Turizm Tekstil Plas. Gıd. ve San. Dış. Tic. Ltd. Şti. arasında görülen dava hakkında ... . Asliye Ticaret Mahkemesi'nden verilen 24/12/2015 gün ve 2014/271 E. - 2015/1050 K. sayılı hükmün onanmasına ilişkin Dairemizin 26/10/2016 gün ve 2016/5567 E. - 2016/13987 K. sayılı ilamına karşı davacılar vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü. - KARAR -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacılarvekilinin karar düzeltme isteminin REDDİNE, 9,40 TL harç ve takdiren 315,00 TL para cezasının karar düzeltme isteyen davacılardan alınarak Hazineye gelir kaydedilmesine, 20/09/2018 gününde oybirliğiyle karar verildi.
