@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8894 E. , 2018/5921 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Şanlıurfa 1. Ağır Ceza Mahkemesiyle Bartın Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen Şanlıurfa 1. Ağır Ceza Mahkemesinin 07/02/2018 gün ve 2018/139 E. 2018/136 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2018 tarihinde oybirliğiyle karar verildi.
