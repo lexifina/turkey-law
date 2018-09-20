@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2018/4218 E. , 2018/4962 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL
+
+Çekişmeli 387 parsel sayılı taşınmazın kadastro tespiti 1961 yılında yapılmıştır. Davacı ..., murisi ...'ın, kadastro tespitinden sonraki 09.06.1966 tarihli senet ile taşınmazı tespit malikinden satın aldığı ve kendilerinin zilyet oldukları iddiasına dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Davacı kadastro tespitinden sonraki satın alma ve kazandırıcı zamanaşımı zilyetliğine dayandığına göre bu nitelikteki davayı temyizen inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun 09.02.2018 tarih ve 2018/1 sayılı iş bölümü kararı ile 8. Hukuk Dairesi'ne aittir. Yargıtay Hukuk İş Bölümü İnceleme Kurulu'nun 17.12.2015 tarih ve 2015/38830-33211 Esas, Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 8. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken, maddi hata sonucu Dairemize gönderildiği ve esas defterine kaydedildiği anlaşılmakla, dosyanın temyiz incelemesi yapmakla görevli Yargıtay 8. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 20.09.2018 gününde oybirliğiyle karar verildi.
