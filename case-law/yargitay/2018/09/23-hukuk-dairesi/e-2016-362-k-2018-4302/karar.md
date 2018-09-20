@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2016/362 E. , 2018/4302 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik olarak verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Şikayetçi vekili, sıra cetvelide 2. sırada verilen ... Turz. Yatırım. İnş. ve Tic. A.Ş.'nin haczinin düştüğünü ileri sürerek 14.07.2014 tarihli sıra cetvelinin iptalini talep ve şikayet etmiştir.
+Şikayet olunanlar, şikayete cevap vermemiştir.
+Mahkemece, iddia savunma ve dosya kapsamına göre, şikayet olunan ... Turz. Yatırım. İnş. ve Tic. A.Ş. tarafından 16.07.2009 tarihinde haciz uygulandığı, yürürlükteki yasa uyarınca yasal süresi içerisinde 10.01.2011 tarihinde satış talep edildiği ve 19.08.2011 tarihinde satış avansının takip dosyasına yatırıldığı, İcra müdürü tarafından verilen satış talebinin reddi kararı, hakkın özüne zarar verecek nitelikte yorumlanarak, şikayet olunan şirketin haczinin düşmesine neden olarak gösterilemeyeceğinden şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+İİK'nın 142/1. maddesine göre, "Cetvel suretinin tebliğinden yedi gün içinde her alacaklı takibin icra edildiği mahal mahkemesinde alakadarlar aleyhine dava etmek suretiyle cetvel münderecatına itiraz edebilir." Anılan hükümde yer alan "alakadarlar" ifadesi, şikayet eden alacaklıdan sıra itibariyle önce olan ve pay ayrılan alacaklıları ifade eder. Şikayet, kural olarak şikayet edene göre sıra cetvelinde öncelikli olan ya da aynı derecede hacze iştirak eden alacaklılara, diğer bir deyişle, kendisine pay ayrılan ve şikayet sonucundan etkilenecek olan alacaklılara yöneltilmelidir.
+Dosya kapsamından, bedeli paylaşıma konu taşınmazın satışı üzerine düzenlenen dava konusu 14.07.2014 tarihli sıra cetvelinde satış bedelinin vergi dairesine ödendiği, diğer alacaklılara para kalmadığından, 2. sırada yer verilen şikayet olunan ... Turz. Yatırım. İnş. ve Tic. A.Ş‘ye pay ayrılmadığı anlaşılmıştır.
+Bu durumda, mahkemece, şikayetçinin sıra cetvelinde pay ayrılmayan ... Turz. Yatırım. İnş. ve Tic. A.Ş yönelik şikayetinin HMK'nın 114/1-h ve 115/2. maddeleri uyarınca dava şartı noksanlığından reddine karar verilmesi gerekirken, uyuşmazlığın esası incelenerek, yanılgılı gerekçe ile yazılı şekilde hüküm kurulması doğru olmamış ise de, sonucu itibariyle doğru olan kararın, HUMK'nın 438/son maddesi uyarınca gerekçesi değiştirilmek suretiyle onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün gerekçesi değiştirilerek ONANMASINA, aşağda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 10 gün içerisinde karar düzeltme yolu açık olmak üzere, 20.09.2018 tarihinde oybirliğiyle karar verildi.
