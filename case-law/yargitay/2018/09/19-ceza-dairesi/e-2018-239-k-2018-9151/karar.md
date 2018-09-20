@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2018/239 E. , 2018/9151 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Şikayet Hakkının Düşürülmesi
+
+Yerel Mahkemece bozma üzerine verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre;
+1) Gerçeğe aykırı beyanda bulunma suçuna ilişkin kurulan hükme yönelik yapılan incelemede;
+Gebze İcra Ceza Mahkemesinin 18.09.2012 tarih ve 2011/10 Esas ve 2012/283 Karar sayılı kararı ile İİK’nın 338. maddesi uyarınca gerçeğe aykırı beyanda bulunmak suçundan verilen beraat kararının temyizi üzerine, Dairemizin 18.01.2016 tarih ve 2015/3442 Esas, 2016/461 Karar sayılı ilamı ile İİK’nın 338. maddesindeki suç yönünden verilen kararın onandığı, tazminat yönünden de hükmün bozulmasına karar verildiği, yapılan yargılama sonunda Gebze İcra Ceza Mahkemesinin 05.05.2016 tarih ve 2016/48 Esas, 2016/123 Karar sayılı kararı ile İİK’nın 338. maddesindeki suç yönünden, şikayetçi tarafın usulüne uygun mazereti bulunmadığından İİK’nın 349/5. maddesi gereğince şikayet hakkının düşürülmesine kararı verildiği, Dairemizin 18.01.2016 tarih ve 2015/3442 Esas, 2016/461 Karar sayılı ilamı ile İİK.nın 338. maddesindeki suç yönünden verilen kararın onanması nedeniyle, sonradan mahkemece verilen düşme kararı hukuki değerden yoksun olup, şikayetçiye temyiz hakkı vermeyeceğinden, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca, şikayetçi vekilinin TEMYİZ İSTEĞİNİN REDDİNE,
+2- Tazminat talebine yönelik yapılan incelemede,
+İİK’nın 89/4. maddesine göre “üçüncü şahıs, haciz ihbarnamesine müddeti içinde itiraz ederse, alacaklı, üçüncü şahsın verdiği cevabın aksini tetkik merciinde ispat ederek üçüncü şahsın 338/1. maddesi hükmüne göre cezalandırılmasını ve ayrıca tazminata mahkum edilmesini isteyebilir. Tetkik mercii, tazminat hakkındaki davayı genel hükümlere göre halleder.” hükmü karşısında haciz ihbarnamesine verilen cevabın gerçeğe aykırı olduğu ./..
+iddiası nedeniyle üçüncü kişinin cezalandırılması isteği cezanın kişiselliği prensibi de dikkate alınmak suretiyle ayrı bir yargılama usulüne tabi olup, tazminat istemi yönünden davanın genel hükümlere göre çözümlenmesi gerektiği cihetle, şikayetçinin gelmemesi halinde HMK hükümleri uyarınca işlem yapılarak sonucuna göre sanıkların hukuki durumlarının takdiri gerekirken, yazılı şekilde şikayet hakkının düşürülmesine karar verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 20/09/2018 tarihinde oybirliğiyle karar verildi.
