@@ -1,0 +1,28 @@
+1. Hukuk Dairesi 2018/3100 E. , 2018/12614 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın reddine ilişkin olarak verilen karar davacılar tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'in raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, vekalet görevinin kötüye kullanılması hukuksal nedenine dayalı tapu iptali-tescil isteğine ilişkindir.
+Davacılar, 3727 parsel sayılı taşınmazda kardeşleri ile birlikte paydaş olan mirasbırakanları ......'nın ...... yapılması amacıyla davalı kardeşi ......’yi vekil tayin ettiğini, taşınmazda inşa edilen binadan 24 adet bağımsız bölümün paydaşlara kalmasına rağmen 11 adet bağımsız bölümün davalı ... adına, 1 adet bağımsız bölümün ise mirasbırakan ...... adına tescil edildiğini, davalı ...’nin bu suretle vekalet görevini kötüye kullandığını, ayrıca bir kısım taşınmazları da sonradan diğer davalı olan eşine danışıklı şekilde temlik ettiğini ileri sürerek tapu kayıtlarının iptali ile miras payları oranında adlarına tescilini istemişler; birleştirilen davada da, aynı nedenlere dayanarak tereke adına tescil isteğinde bulunmuşlardır.
+Davalılar, kök mirasbırakan......ten kalan taşınmazlarda mirasçılar arsında sözlü olarak taksim anlaşması yapıldığını ve anlaşmaya uygun hareket edildiğini belirterek davanın reddini savunmuşlardır.
+Mahkemece, iddianın kanıtlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
+Bilindiği üzere; Borçlar Kanununun temsil ve vekalet akdini düzenleyen hükümlerine göre, vekalet sözleşmesi büyük ölçüde tarafların karşılıklı güvenine dayanır. Vekilin borçlarının çoğu bu güven unsurundan, onun vekil edenin yararına ve iradesine uygun davranış yükümlülüğünden doğar.
+
+6098 sayılı Türk Borçlar Kanunu'nda(TBK) ...... ve özen borcu vekilin vekil edene karşı en önde gelen borcu kabul edilmiş ve 506. maddesinde (818 sayılı Borçlar Kanununun 390. maddesi) aynen; "Vekil, vekâlet borcunu bizzat ifa etmekle yükümlüdür. Ancak vekile yetki verildiği veya durumun zorunlu ya da teamülün mümkün kıldığı hâllerde vekil, işi başkasına yaptırabilir.
+Vekil üstlendiği iş ve hizmetleri, vekâlet verenin haklı menfaatlerini gözeterek, ...... ve özenle yürütmekle yükümlüdür.
+Vekilin özen borcundan doğan sorumluluğunun belirlenmesinde, benzer alanda iş ve hizmetleri üstlenen basiretli bir vekilin göstermesi gereken davranış esas alınır." hükmüne yer verilmiştir. Bu itibarla vekil, vekil edenin yararına ve iradesine uygun hareket etme, onu zararlandırıcı davranışlardan kaçınma yükümlülüğü altındadır. Vekâletin kapsamı, sözleşmede açıkça gösterilmemişse görülecek işin niteliğine göre belirlenir(TBK'nin 504/1). Sözleşmede vekaletin nasıl yerine getirileceği hakkında açık bir hüküm bulunmasa veya yapılan işlem dış temsil yetkisinin sınırları içerisinde kalsa dahi vekilin bu yükümlülüğü daima mevcuttur. Hatta malik tarafından vekilin bir taşınmazın satışında dilediği bedelle dilediği kimseye satış yapabileceği şeklinde yetkili kılınması, satacağı kimseyi dahi belirtmesi ona dürüstlük kuralını, ...... ve özen borcunu göz ardı etmek suretiyle makul sayılacak ölçüler dışına çıkarak satış yapma hakkını vermez. Vekil edenin yararı ile bağdaşmayacak bir eylem veya işlem yapan vekil, değinilen maddenin son fıkrası uyarınca sorumlu olur. Bu sorumluluk BK'de daha hafif olan işçinin sorumluluğuna kıyasen belirlenirken, TBK'de benzer alanda iş ve hizmetleri üslenen basiretli bir vekilinin sorumluluğu esas alınarak daha da ağırlaştırılmıştır.
+Öte yandan, vekil ile sözleşme yapan kişi 4721 sayılı Türk Medeni Kanunun(TMK) 3. maddesi anlamında iyi niyetli ise yani vekilin vekalet görevini kötüye kullandığını bilmiyor veya kendisinden beklenen özeni göstermesine rağmen bilmesine olanak yoksa, vekil ile yaptığı sözleşme geçerlidir ve vekil edeni bağlar. Vekil vekalet görevini kötüye kullansa dahi bu husus vekil ile vekalet eden arasında bir iç sorun olarak kalır, vekil ile sözleşme yapan kişinin kazandığı haklara etkili olamaz.
+Ancak, üçüncü kişi vekil ile çıkar ve işbirliği içerisinde ise veya kötü niyetli olup vekilin vekalet görevini kötüye kullandığını biliyor veya bilmesi gerekiyorsa, vekil edenin sözleşme ile bağlı sayılmaması TMK'nin 2. maddesinde yazılı dürüstlük kuralının doğal bir sonucu olarak kabul edilmelidir. Söz konusu yasa maddesi buyurucu nitelik taşıdığından hakim tarafından kendiliğinden (re'sen) göz önünde tutulması zorunludur. Aksine düşünce kötüniyeti teşvik etmek, en azından ona göz yummak olur. Oysa bütün çağdaş hukuk sistemlerinde kötüniyet korunmamış daima mahkum edilmiştir. Nitekim uygulama ve bilimsel görüşler bu yönde gelişmiş ve kararlılık kazanmıştır.
+Somut olayda, noksanın tamamlanması yoluyla istenen bir kısım kayıt ve belgeler gönderilmemiş, dosya temyiz denetimine yeterli hale getirilmemiştir.
+Hal böyle olunca, öncelikle: 1- 3727(5) parselle ilgili:
+a) 20.06.1988 tar. 3517 yev. s.,
+b) 20.06.1988 tar. 3518 yev. s.,
+c) 16.11.1989 tar. 2354 yev. s. resmi akit tabloları ile,
+2- 3728(16) parselle ilgili:
+a) 27.07.1992 tar. 1702 yev. s. resmi akit tablosunun tapu müdürlüğünden getirtilmesi; ondan sonra, yukarıda değinilen ilkeler çerçevesinde değerlendirme yapılarak sonucuna göre bir karar verilmesi gerekirken, eksik araştırma ile yetinilip yazılı biçimde hüküm kurulması isabetsizdir.
+
+Davacıların temyiz itirazı açıklanan nedenden ötürü yerindedir. Kabulü ile, hükmün (6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla) 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 428. maddesi uyarınca BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 20/09/2018 tarihinde oybirliğiyle karar verildi.
