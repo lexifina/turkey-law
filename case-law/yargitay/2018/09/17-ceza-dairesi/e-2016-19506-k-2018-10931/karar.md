@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2016/19506 E. , 2018/10931 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+I-Hükümlerden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre, sanıkların hukuki durumlarının yeniden değerlendirilmesinde zorunluluk bulunması,
+II- Kabule göre de;
+1-5237 sayılı TCK'nın 50/1. maddesinde “Kısa süreli hapis cezası, suçlunun kişiliğine, sosyal ve ekonomik durumuna, yargılama sürecinde duyduğu pişmanlığa ve suçun işlenmesindeki özelliklere göre” kanunda belirtilen seçenek yaptırımlara çevrilebileceği hususu gözetilmeden “Yasal şartları oluşmadığından” şeklindeki yetersiz gerekçe ile sanıklar hakkında hükmolunan hapis cezasının seçenek yaptırımlara çevrilmesine yer olmadığına karar verilmesi,
+2-Sanık ... hakkında tekerrür hükümlerinin uygulanmasına ilişkin ilamın esas numarasının “2008/281” yerine “2008/231” olarak yanlış gösterilmesi,
+3-5271 sayılı CMK'nın 324/5. maddesi ile Avrupa İnsan Hakları Sözleşmesi’nin 6/3. maddesinin (a) ve (e) bendleri hükmüne göre, sanık olarak yargılanan kişinin “Kendisine yöneltilen suçlamanın niteliği ve nedeninden en kısa zamanda, anladığı bir dille ve ayrıntılı olarak haberdar edilmek" ve "Duruşmada kullanılan dili anlamadığı veya konuşmadığı takdirde bir tercümanın yardımından para ödemeksizin yararlanmak” hakkına sahip olduğu ve bunun “Mahkeme önünde hak arama” ile “savunma” haklarına ilişkin bulunduğu gözetilmeden, tercüman ücretinin yargılama gideri olarak sanık ...’den tahsiline dair yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafii ile sanık ...’ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 20.09.2018 tarihinde oybirliğiyle karar verildi.
