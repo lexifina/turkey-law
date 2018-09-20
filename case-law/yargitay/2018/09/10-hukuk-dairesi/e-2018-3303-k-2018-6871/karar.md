@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2018/3303 E. , 2018/6871 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Taraflar arasında görülen hak sahibi konumunda yer alan davacıya bağlanan ölüm aylığının 5510 sayılı Kanunun 56. maddesi hükümleri gereğince kesilmesine yönündeki kurum işleminin iptali ve yeniden bağlanması gerektiğinin tespiti davasında mahkemece verilen ihtiyati tedbir isteminin reddine ilişkin karar temyiz edilmiştir.
+Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra Tetkik Hakimi ... tarafından dosyadaki kağıtlar okunup gereği düşünüldü.
+Davacı vekili, 29.03.2018 tarihli celsede "16.12.2014 tarihli celsede aylıkların kesen kurum işleminin tedbiren durdurulmasına karar verildiğini ancak bozma sonrası aylığın yeniden kesildiğini, tedbirin kaldırılmasına ilişkin herhangi bir ara karar verilmediğini bu sebeple kuruma yazılacak müzekerre ile yeniden ihtiyati tedbir kararının yenilenmesini" talep ettiği, Mahkemece, aynı tarihli celsede "16.12.2014 tarihli celsede verilen tedbire ilişkin ara kararın iptaline, bu celsedeki tedbir talebinin yargılamanın esasını ilgilendirdiğinden reddine" karar verildiği, davacı vekili 02.04.2018 tarihli dilekçe ile istinaf yoluna başvurduğu ... Bölge Adliye Mahkemesi 11. Hukuk Dairesi kararın inceleme mercinin Yargıtay olduğu gerekçesi üzerine ilk derece mahkemesine iade edilmesi üzerine, dosyanın temyizen incelenmek üzere Dairemize geldiği anlaşılmaktadır.
+6100 sayılı HMK'nun 341 maddesinde göre; İlk derece mahkemelerinden verilen nihai kararlar ile ihtiyati tedbir, ihtiyati haciz taleplerinin reddi ve bu taleplerin kabulü hâlinde, itiraz üzerine verilecek kararlara karşı istinaf yoluna başvurulabileceği, aynı kanunun 362/1-f) bendine göre "Geçici hukuki korumalar hakkında verilen kararlara" karşı temyiz kanunu yoluna başvuru yapılamayacağı belirtilmiştir
+Bu durumda, HMK 389 ve sonraki maddelerinde düzenlenen tedbir kararları, söz konusu Kanunun 341 vd. maddelerine göre temyiz yolu ile incelenemediğinden, mahkeme kararına yönelik davacı vekilinin temyiz hakkı bulunmadığından temyiz talebinin REDDİNE, 20.09.2018 tarihinde oybirliğiyle karar verildi.
