@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/2259 E. , 2018/6850 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-... ... Sey. Tur. ...Teks. San. Tic. A.Ş. adına Av. ... aralarındaki dava hakkında ... 4. İş Mahkemesinden verilen 25.01.2018 günlü ve 2016/651-2018/161 sayılı hükmün, davalılardan Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+7201 sayılı Tebligat Kanunu'nun 12. maddesine göre, tüzel kişilere tebligat yetkili temsilcilerine yapılır. Eldeki davada davalı “... ... Seyahat Turizm A.Ş’ye” yapılan gıyabi hüküm tebliğinin, davalı şirketin vekilliğinden çekilen avukat adına çıkartıldığı ve ilgili tebliğin usule uygun olmadığı anlaşılmakla, gıyabi hükmün davalı “... ... Seyahat Turizm A.Ş’nin” yetkili vekiline usûlüne uygun olarak tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince, Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.09.2018 gününde oybirliğiyle karar verildi.
