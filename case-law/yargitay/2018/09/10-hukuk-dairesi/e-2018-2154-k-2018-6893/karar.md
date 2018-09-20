@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2018/2154 E. , 2018/6893 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile... San. ve Tic. A.Ş. adına Av. ... İhbar Olunan ... Sigorta A.Ş. aralarındaki dava hakkında ... ... 19. İş Mahkemesi'nden verilen 02/06/2015 günlü ve 2014/295-2015/264 sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Bir önceki geri çevirme kararında istenilen hususların tam anlamıyla yerine getirilmediği anlaşılmakla, eldeki davaya konu kazayla ilgili, ... ... 19. İş Mahkemesinin 2013/399 Esas sayılı dava dosyasıyla, ... ... 5. İş Mahkemesinin 2015/278 Esas sayılı dava dosyasının getirtilip mevcut dava dosyasına eklendikten sonra gönderilmek üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 20.09.2018 gününde oybirliğiyle karar verildi.
