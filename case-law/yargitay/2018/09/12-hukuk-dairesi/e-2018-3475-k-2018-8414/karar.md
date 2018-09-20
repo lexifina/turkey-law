@@ -1,0 +1,17 @@
+12. Hukuk Dairesi 2018/3475 E. , 2018/8414 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin davacılardan ..., ..., ..., ..., ... ile davalılardan ...,... ve ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İşin niteliği bakımından temyiz tetkikatının murafaalı olarak yapılmasına HUMK.nun 438. ve İİK'nun 366. maddeleri hükümleri müsait bulunmadığından bu yoldaki isteğin reddi oybirliğiyle kararlaştırıldıktan sonra işin esası incelendi:
+
+Şikayetçiler tarafından icra mahkemesine yapılan başvuruda, hissedarı oldukları taşınmazla ilgili olarak, borçlu ...'a ait hissenin ihale ile satılması sonucunda ihale alıcısının talebi ile gönderilen tahliye emirlerinin iptali talep edilmiş; mahkemece bir kısım şikayetçilerin başvurusu kabul edilmiş ise de, temyiz eden şikayetçiler yönünden istemin süresinde olmadığından reddine karar verilmiştir.
+İİK'nun 135/2.maddesi “taşınmaz borçlu tarafından veya hacizden evvelki bir tarihte yapıldığı resmi bir belge ile belgelenmiş bir akde dayanmayarak başkaları tarafından işgal edilmekte ise on beş gün içinde tahliyesi için borçluya ve işgal edene bir tahliye emri tebliğ edilir. Bu müddet içinde tahliye edilmezse zorla çıkarılıp taşınmaz alıcıya teslim olunur” hükmünü içermektedir.
+Anılan hükme göre, ihale edilen taşınmaz bir üçüncü kişi tarafından işgal edilmekte ise "ihalenin kesinleşmesi üzerine" alıcı, satış memurluğundan, üçüncü kişinin taşınmazdan çıkarılmasını isteyebilir.
+Diğer taraftan, TMK.’nun 688. maddesine göre; “Paylı mülkiyette birden çok kimse, maddi olarak bölünmüş olmayan bir şeyin tamamına belli paylarla maliktir. Başka türlü belirlenmedikçe, paylar eşit sayılır.
+Paydaşlardan her biri kendi payı bakımından malik hak ve yükümlülüklerine sahip olur. Pay devredilebilir, rehnedilebilir ve alacaklılar tarafından haczettirilebilir” hükmü yer almaktadır.
+Bahse konu madde hükmüne göre de; paylı mülkiyete konu gayrimenkul payı satışa konu edilebilir ise de, paylı mülkiyette, payın, gayrimenkulün hangi bölümüne isabet ettiği belli olmayıp, yalnızca gayrimenkuldeki hissenin miktarına işaret ettiği tartışmasızdır.
+Taşınmazda paylı mülkiyete sahip diğer hissedarlar, üçüncü kişi sayılmayacaklarından İİK'nın 135. maddesine dayalı olarak icra yoluyla tahliyeleri istenemez. Ancak Türk Borçlar Kanunu hükümlerine göre mahkemeden tahliye talebinde bulunulabilir. Bu durum mahkemenin de kabulündedir.
+Bu durumda, İİK'nın 135/2. maddesi, taşınmazda hissesi bulunan paydaşlar açısından uygulanamayacağından, şikayet süresiz kabul edilmelidir.
+O halde mahkemece, yukarıdaki açıklamalar doğrultusunda şikayetin kabulü ile tahliye emirlerinin iptaline karar verilmesi gerekirken, bir kısım paydaşlar yönünden süresinde olmadığı gerekçesi ile reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Davacılar ..., ..., ..., ... ve ...'in temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre davalılar ..., ... ve ...'ın temyiz itirazlarının incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/09/2018 gününde oybirliğiyle karar verildi.
