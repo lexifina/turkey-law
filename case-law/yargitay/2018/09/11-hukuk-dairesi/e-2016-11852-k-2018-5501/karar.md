@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2016/11852 E. , 2018/5501 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... 6. Asliye Ticaret Mahkemesi’nce verilen .../04/2015 gün ve 2015/112-2015/298 sayılı kararı onayan Daire’nin 31/05/2016 gün ve 2015/12406-2016/5987 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin davalı bankanın ... Şubesi'nin müşterisi olup ...'de tekstil alanında uzun yıllardır faaliyet gösteren itibarlı bir şirket olduğunu, anılan şubenin ticari portföy yönetmeni...'in müvekkilinin hiçbir bilgisi ve talimatı olmadan müvekkili adına bir hesap açarak, kredili hesabından kullandığı krediyi bu hesaba aktardığını, bu hesaptan da paraları zimmetine geçirdiğini, söz konusu işlemleri yetkisi olmayan firma çalışanı ...'ın imzalarını taklit ederek yaptığını, davacı şirket sahibi ve yetkilisi ...’ın hukuka aykırı işlemler sebebiyle son derece yıprandığını, müvekkili şirketin şeref ve haysiyeti ile mesleki itibarının hukuka aykırı işlemlerle ihlal edildiğini,...’in usulsüz işlemleri yapmaya 30.06.2008 tarihinde başladığını ve bir yıldan fazla süre ile işlemlerine devam ettiğini, ATM'lerden de ...’ın T.C. kimlik numarası ile paralar çekildiğini, çekilen paraların başka hesaplardan çekilen paralarla kapatıldığını ileri sürerek, şimdilik 100.000 TL maddi ve ....000.000 TL manevi tazminatın temerrüt faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak, 20.000 TL manevi tazminatın faizi ile birlikte davalıdan tahsiline, maddi tazminat talebi hakkında karar verilmesine yer olmadığına dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/.... maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 20/09/2018 tarihinde oybirliğiyle karar verildi.
