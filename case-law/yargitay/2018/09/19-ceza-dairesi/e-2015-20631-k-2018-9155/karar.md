@@ -1,0 +1,21 @@
+19. Ceza Dairesi 2015/20631 E. , 2018/9155 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre,
+1) Sanık ... hakkında İİK’nın 337/a maddesine aykırılık suçundan kurulan hükme yönelik yapılan incelemede,
+Eyleme ve yükletilen suça yönelik şikayetçi vekilinin temyiz nedenleri yerinde görülmediğinden tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+2) İİK’nın 333/a maddesine aykırılık suçundan kurulan hükümlere yönelik yapılan incelemede,
+Sanıkların üzerine atılı “ticari işletme yöneticisinin alacaklıları zarara sokmak kastı ile borcu ödememesi” suçunun takibi şikayete bağlı olup, bu suçta suç tarihi icra takibinin kesinleştiği tarih olup, borçlu şirkete 13.05.2010 tarihinde ödeme emrinin tebliği yapılarak, icra takibinin 21.05.2010 tarihinde kesinleştiği anlaşılmakla, şikayetçi vekilinin İİK'nın 347. maddesinde düzenlenen süreler geçtikten sonra 25.02.2013 tarihinde şikayette bulunması nedeniyle sanıklar hakkında şikayet hakkının düşürülmesi yerine yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin BOZULMASINA, bozma sebebi 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 322. maddesi uyarınca yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, tebliğnameye aykırı olarak İİK’nın 347. maddesi uyarınca şikayet hakkının DÜŞÜRÜLMESİNE,
+3) Sanık ... hakkında İİK’nın 337/a maddesine aykırılık suçundan kurulan hükme yönelik yapılan incelemede,
+Ticareti terk eden tacir açısından; muhatapların haklarını korumaya yönelik olarak İİK'nın 44.maddesi ile, ticareti terk eden bir tacire; 15 gün içerisinde keyfiyeti kayıtlı bulunduğu ticaret siciline bildirme ve bütün aktif ve pasifi ile alacaklılarının isim ve adreslerini gösteren bir mal beyanında bulunma, ticaret sicili memurluğunca ticaret sicili ilanlarının yayınlandığı gazete'de ve alacaklıların bulunduğu yerlerde de mutat ve münasip vasıtalarla ilan etme ve ilan masraflarını da ödeme yükümlülükleri yüklenmiş, bu yükümlülüklere aykırı davranmanın yaptırımı ise İİK’nın 337/a maddesinde düzenlenmiş olup, takibi şikayete bağlı olan seçimlik hareketli bu suçun;
+1- İİK'nın 44. maddesine göre mal beyanında bulunulmaması,
+2- Mal beyanında mevcudun eksik gösterilmiş olması,
+3- Aktifte yer alan malın veya yerine kaim olan değerin haciz veya iflas sırasında gösterilmemesi,
+4- Mal beyanından sonra, beyan edilen bu mallar üzerinde tasarruf edilmesi” şeklinde sıralanan seçimlik hareketlerden herhangi birisinin işlenmesiyle, diğer koşulların da (alacaklının zarar görmesi ve borçlunun tacir olması gibi...) gerçekleşmesi halinde oluşacağı konusunda gerek uygulamada gerek öğretide herhangi bir duraksamanın mevcut olmaması ve somut olayımızda bu eylemden dolayı şikayetçi olan müştekinin zarar gördüğünün dosya içeriğinden anlaşılması karşısında; öncelikle borçlu ticaret şirketinin kayıtlı olduğu Vergi Dairesi Müdürlüğünden, borçlu şirket hakkında resen terk işlemi yapılıp yapılmadığı sorulup şikayet süresinde ise şikayet tarihi itibariyle en son verilen vergi beyanname örnekleri getirtilerek incelenip, mükellefiyetinin devam ettiğinin ve adresin farklı olduğunun bildirilmesi halinde bu adreste zabıta araştırması yaptırılarak delillerin bir bütün halinde değerlendirilmesi suretiyle sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik kovuşturma ile yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 20/09/2018 tarihinde oybirliğiyle karar verildi.
