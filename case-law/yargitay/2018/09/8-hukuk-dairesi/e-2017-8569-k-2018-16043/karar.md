@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2017/8569 E. , 2018/16043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Vakıf Evladı Olduğunun Tespiti
+
+... Vakfı ile ilgili olarak taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalılar vekilleri tarafından ayrı ayrı temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+KARAR
+Dava dilekçesinde, davacıların, ... Vakfının evlatları olduğunun tespiti istenmiş; mahkemece, davanın kabulüne dair verilen karar davalılar vekilleri tarafından temyiz edilmiştir.
+1-Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve mevcut deliller mahkemece takdir edilerek karar verildiğine, takdirde bir isabetsizlik bulunmadığına göre, aşağıdaki bent kapsamı dışında kalan sair temyiz itirazları yerinde görülmemiştir
+2-5737 Vakıflar Kanunu'nun 76. maddesi (2762 sayılı Vakıflar Yasası 40. maddesi) gereğince, vakıf evladı olduğunun tespitine ilişkin olarak açılan davalarda ... ve vakıf mütevellisi yasal hasım olduğundan, davanın kabulü halinde yargılama giderlerinden sorumlu tutulmaması gerektiğinin düşünülmemesi doğru değil ise de; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden bozma nedeni yapılmamış, hükmün yargılama giderine dair hüküm fıkralarının HUMK'nin 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (2) numaralı bentte açıklanan sebeplerle, hükmün 3. paragrafının 2. satırındaki “davalılardan” sözcüğünün metinden çıkarılarak yerine “davacılardan” ve 4. paragrafının 2. satırındaki “davalılardan alınarak davacılara verilmesine” ibaresinin metinden çıkarılarak yerine “davanın niteliği gereği davacıların üzerlerinde bırakılmasına” ibaresinin yazılmak suretiyle mahkeme hükmünün 6100 sayılı HMK'nin geçici 3. maddesi yollaması ile HMK'nin 304. maddesi (1086 sayılı HUMK'nin 438/7. fıkrası) gereğince düzeltilmesine ve düzeltilmiş bu şekli ile ONANMASINA, diğer temyiz itirazlarının yukarıda (1) numaralı bentte gösterilen nedenle reddine, taraflarca HUMK'nin 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine 20.09.2018 tarihinde oybirliğiyle karar verildi.
