@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8848 E. , 2018/5980 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Elmalı Ağır Ceza Mahkemesiyle Şanlıurfa 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Elmalı Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Şanlıurfa 1. Ağır Ceza Mahkemesinin 16/02/2018 gün ve 2018/225 E. 2018/174 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 20/09/2018 tarihinde oybirliğiyle karar verildi.
