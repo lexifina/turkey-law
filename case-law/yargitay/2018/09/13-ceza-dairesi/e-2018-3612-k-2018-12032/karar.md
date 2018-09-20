@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2018/3612 E. , 2018/12032 K.
+
+"İçtihat Metni" KANUN YARARINA BOZMA
+
+Suç eşyasının satın alınması veya kabul edilmesi suçundan sanık ...'in 5237 sayılı Türk Ceza Kanunu'nun 165/1, 43/1 ve 50/1-a maddeleri uyarınca 1 yıl 3 ay hapis ve 1.600,00 Türk lirası adli para cezaları ile cezalandırılmasına, cezasının 5237 sayılı Türk Ceza Kanunu'nun 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine dair Konya 8. Asliye Ceza Mahkemesinin 09/09/2014 tarihli ve 2014/419 esas, 2014/521 sayılı kararına karşı, Adalet Bakanlığı'nın 30.05.2018 gün ve 94660652-105-42-4298-2018-Kyb sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığı'nın 11.06.2018 gün ve 2018/49568 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+Dosya kapsamına göre,
+1-Sanık hakkında 5237 sayılı Türk Ceza Kanunu'nun 165/1. maddesi uyarınca belirlenen 1 yıl hapis ve 60 gün adli para cezasından, aynı Kanun'un 43/1. maddesi uyarınca 1/4 oranında arttırım yapılırken, 75 gün karşılığı adli para cezası yerine 80 gün karşılığı adli para cezasına, 5237 sayılı TCK'nın 50/1-a maddesine göre hükmolunan hapis cezasının günlüğü 20 Türk lirasından paraya çevrilirken 1,500 Türk lirası yerine 1.600 Türk lirası adli para cezasına hükmedilmesi suretiyle sanık hakkında fazla ceza tayin edilmesi,
+2-Tekerrür uygulamasına esas alınan Konya (Kapatılan) 3. Sulh Ceza Mahkemesinin 23/06/2009 tarihli ve 2011/714 esas, 2012/74 sayılı kararına dair mahkûmiyetin, kullanmak için uyuşturucu madde bulundurma suçuna ilişkin olması, hükümden sonra 18/06/2014 tarihli Resmi Gazete'de yayımlanarak 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen 5237 sayılı TCK'nın 191. maddesi uyarınca ve anılan madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılmasına" karar verileceğinin öngörülmesi nedeniyle tekerrüre esas alınamayacağının gözetilmemesinde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Konya 8. Asliye Ceza Mahkemesi'nin 11.07.2017 tarihli kararı ile sanık hakkında süresinde yapılmayan temyiz isteminin reddine dair verilen ek kararın, sanık tarafından temyizi üzerine Yargıtay 2. Ceza Dairesi'nin 25.01.2018 tarih, 2017/6127 esas ve 2018/288 karar sayılı kararı ile incelendiği anlaşılmakla, bu sanık hakkında yapılan kanun yararına bozma talebinin de aynı daire tarafından incelenmesi uygun görüldüğünden Dairemizin GÖREVSİZLİĞİNE, dosyanın Yargıtay 2. Ceza Dairesi'ne gönderilmesine, 20/09/2018 tarihinde oy birliğiyle karar verildi.
