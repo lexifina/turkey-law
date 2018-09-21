@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/4296 E. , 2018/3352 K.
+
+"İçtihat Metni"Davacı ... Kanal İnş. San. ve Tic. Ltd. Şti. ile davalı ...
+arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 19.12.2016 gün ve 2014/1418-2016/1282 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 03.07.2018 tarihli geri çevirme kararının 3. fıkrasında 1086 sayılı HUMK'nın 434/III. maddesi uyarınca yerel mahkemece muhtıra tebliğine rağmen, süresinde harcı tamamlamayan davalı ... Genel Müdürlüğü'nün kararı temyizden vazgeçmiş sayılmasına karar verilip, verilen kararın davalı vekiline tebliği ile bu kararın temyiz edilmesi halinde dosyanın Dairemize gönderilmesi istendiği halde herhangi bir işlem yapılmaksızın 31.08.2018 tarihli gönderme formu ile dosyanın Dairemize gönderildiği ve geri çevirme kararının yerine getirilmediği anlaşıldığından;
+1-Geri çevirme kararını yerine getirmeyip işlemsiz olarak dosyayı iade etmek suretiyle yargılama sürecinin uzamasına neden olan, mahkeme yazı işleri müdürü ve görevli kalem personeli hakkında mahkemesince disiplin yönünden idari işlemler yapılıp Cumhuriyet Başsavcılığına suç duyurusunda bulunulduktan ve;
+2-Dairemizin 03.07.2018 gün 2018/4391 Esas, 2018/2851 Karar sayılı geri çevirme kararının mahkeme hakimince dikkatlice okunup takip edilerek, gözetiminde ve gereği de yerine getirildikten sonra dosyanın Dairemize gönderilmesi için 2. kez mahalline GERİ ÇEVRİLMESİNE, 21.09.2018 gününde oybirliğiyle karar verildi.
