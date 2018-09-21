@@ -1,0 +1,21 @@
+T.C.
+ANTALYA
+2. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2017/722
+KARAR NO : 2018/586
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 13/11/2017
+KARAR TARİHİ: 21/09/2018
+
+Dava dosyasının taraflarca takip edilmemesi üzerine işlemden kaldırıldığı anlaşılmakla;
+GEREĞİ DÜŞÜNÜLDÜ;
+HMK’nun 150/1 maddesi gereğince dosyanın işlemden kaldırıldığı tarihten itibaren 3 aylık yasal süre içinde dava yenilenmemiş olduğundan davanın AÇILMAMIŞ SAYILMASINA,
+Alınması gerekli 35,90-TL harcın, peşin alınan 31,40 TL''den mahsubu ile 4,50 TL'nin davacıdan alınmasına,
+Davacı tarafça yapılan masrafların kendi üzerinde bırakılmasına,
+Dair, dosya üzerinde yapılan inceleme sonucunda tarafların yokluğunda 6100 sayılı HMK'nun 345 maddesi uyarınca gerekçeli kararın tebliğinden itibaren iki haftalık süre içerisinde Bölge Adliye Mahkemesi ilgili hukuk dairesinde istinaf kanun yoluna başvurma haklarının bulunduğuna dair, verilen karar açıkça okunup, anlatıldı.08/10/2018
+
+Katip ...
+*E-imzalıdır.
+
+Hakim ...
+*E-imzalıdır.
