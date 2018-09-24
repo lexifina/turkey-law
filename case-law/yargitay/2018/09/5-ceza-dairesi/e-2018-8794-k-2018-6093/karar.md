@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8794 E. , 2018/6093 K.
+
+"İçtihat Metni"Yakalama veya tutuklama sonrası kovuşturmaya yer olmadığına veya beraat kararı verilmesi halinde tazminat istemi ile ilgili davacı ... hakkında yapılan yargılama sırasında; Silivri Ağır Ceza Mahkemesiyle Eskişehir 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Silivri Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Eskişehir 3. Ağır Ceza Mahkemesinin 05/04/2018 gün ve 2018/249 E. 2018/223 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/09/2018 tarihinde oybirliğiyle karar verildi.
