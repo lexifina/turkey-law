@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2018/3863 E. , 2018/8505 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Dava tarihi : 26/05/2015
+Hüküm : Davanın kısmen kabulü ile 10.250 TL maddi, 5.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekili ve davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-29/05/1957 tarih ve 4-16 sayılı Yargıtay İçtihadı Birleştirme Kararında belirtildiği üzere, ait olduğu davada hüküm altına alınması gereken vekalet ücreti, yargılama giderleri kapsamında olup bu hak asıl davadan bağımsız olarak dava konusu yapılamayacağından ceza davasında ödenmeyen vekalet ücretinin, maddi tazminat kapsamına dahil edilemeyeceği ancak, beraat kararı ile birlikte ödenen veya ödenmesi gereken miktardan daha fazla vekalet ücreti ödenmesi halinde, fazlaya ilişkin bu bedelin davacıya maddi tazminat kapsamında ödenmesi gerektiği, böyle bir durumda da avukata ödenen paranın serbest meslek makbuzu veya geçerli bir belge ile ispatlanıp, ödemenin hüküm tarihinden önce yapılması gerektiği, buna göre somut olay incelendiğinde; 11/03/2015 tarihli kamu adına kovuşturma yapılmasına yer olmadığına dair karardan önce düzenlenen 05/10/2010 tarihli Avukatlık sözleşmesinin konusu olan 10.000 TL'nin davacı tarafından vekiline ödenip ödemediğine ilişkin serbest meslek makbuzu veya buna eşdeğer bir belge bulunup bulunmadığı araştırılmadan, yazılı şekilde hüküm tesisi,
+2-İaşe bedelinin maddi tazminat kapsamında hüküm altına alınamayacağının gözetilmemesi,
+3-Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda çok fazla manevi tazminata hükmolunması,
+
+4-Ayrıntıları Yargıtay Ceza Genel Kurulunun 13.03.2007 gün, 2007/8-2 Esas – 2007/63 Karar sayılı ilamında açıklandığı üzere: koruma tedbirlerine dayalı tazminat davalarında, ancak davanın tamamen reddi halinde davalı hazine lehine vekalet ücretine hükmolunabileceği, davanın kısmen kabul edilmiş olunması karşısında davalı hazine lehine vekalet ücretine hükmolunamayacağının nazara alınmaması,
+5-Kabul edilen maddi ve manevi tazminat miktarının toplamı üzerinden davacı lehine karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesi uyarınca vekalet ücreti takdir edilmesi gerektiği gözetilmeden, maddi ve manevi tazminat miktarları için ayrı ayrı vekalet ücreti takdir edilmesi,
+Kanuna aykırı olup, davalı vekili ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 24/ 09/2018 tarihinde oybirliğiyle karar verildi.
