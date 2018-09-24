@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2018/1274 E. , 2018/6931 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, davacının, 15.01.2009 tarihinden itibaren davalı işveren yanında geçen çalışmaları yönünden fiili hizmet süresi zammının tespiti istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak ilâmında belirtildiği şekilde davanın reddine dair karar verilmiştir.
+Hükmün, davacı vekilince temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki davada, davacı, petrol arama, çıkarma, nakli ile uğraşan davalı işverene ait işyerinde yer altının röntgeninin çekildiği log servisinde çalıştığını beyan ederek 5510 sayılı Kanun ile yürürlüğe giren 40. maddenin (11) numaralı sırasındaki “Kapsamdaki İşler/İşyerleri” başlığı altında “Radyoaktif ve radyoiyonizan maddelerle yapılan işler”, “Kapsamdaki Sigortalılar” başlıklı bölümde de “Doğal ve yapay radyoaktif, radyoiyonizan maddeler veya bütün diğer korpüsküler emanasyon kaynakları ile yapılan işlerde çalışanlar” hükmü gereği 15.01.2009 tarihinden itibaren fiili hizmet süresi zammının tespitini istemiş olup mahkemenin davanın kabulüne yönelik verilen hükmü, dairemizin, 2016/8781 Esas, 2016/12766 Karar sayılı ilamı ile bozulmuş olup bozma sonrası yapılan yargılama neticesinde davanın reddine dair hüküm tesis edilmiştir.
+Davacının, log servisinde operasyon işçisi olarak çalıştığı dosya kapsamındaki belgelerden anlaşılmakla, dosya içine alınan bilirkişi raporundaki tespitler doğrultusunda, davacının radyosyan görevlisi olduğu ve bu kişilerin 5510 sayılı Kanun’un 40. maddesinde yer alan 11. fıkra kapsamına girdikleri belirlenmiştir.
+Mahkemece, 10.10.2017 havale tarihli ek raporda belirlenen, 5510 sayılı Kanunun 40. maddesinde, belirtilen işyerlerinde ve işlerde çalışan sigortalıların prim ödeme gün sayılarına, bu işyerlerinde ve işlerde geçen çalışma sürelerinin her 360 günü için karşılarında gösterilen gün sayılarının, fiili hizmet süresi zammı olarak ekleneceği, 360 günden eksik sürelere ait fiilî hizmet süresi zammı, 360 gün için eklenen fiilî hizmet süresi ile orantılı olarak belirleneceği hususu gözetilerek hesaplanan süreler kabul edilmeliyken hatalı değerlendirme ile yazılı şekilde hüküm tesisi isabetsizdir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 24.09.2018 gününde oybirliğiyle karar verildi.
