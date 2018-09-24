@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2018/2830 E. , 2018/4392 K.
+
+"İçtihat Metni"
+Davacı ... Beton Ür. ve Paz. Ltd. Şti. vek. Av. ... ile davalı ... İnş. Taah. Nakl. Oto. Turz. Ltd. Şti. vek. Av. ... arasında görülen dava hakkında ... 1. Asliye Hukuk Mahkemesi'nden verilen 07.01.2016 gün ve 2014/1151 E. - 2016/3 K. sayılı hükmün bozulmasına ilişkin Dairemizin 25.04.2018 gün ve 2016/17306 E. 2018/2326 K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü. - KARAR -
+Davacı adına karar düzeltme isteminde bulunan Av. ... tarafından dosyaya sunulan vekalet süreli olup süresi 30.06.2016 tarihinde dolmuştur. Hal böyle olunca, Dairemiz bozma ilamının tebliğ tarihini ve karar düzeltme tarihini kapsayacak mahiyetteki vekaletin dosyaya eklenmesi gerekmektedir. Bu konudaki noksanlığın giderildikten sonra yeniden Dairemize gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 24/09/2018 gününde oybirliğiyle karar verildi.
