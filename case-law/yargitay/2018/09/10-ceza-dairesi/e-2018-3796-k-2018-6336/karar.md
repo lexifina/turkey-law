@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2018/3796 E. , 2018/6336 K.
+
+"İçtihat Metni"
+Mahkeme : KAYSERİ 10. Asliye Ceza Mahkemesi
+Karar Tarihi - Numarası : 08/05/2018 - 2017/1025 esas ve 2018/330 karar
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Bozmaya uyulmasına rağmen sanığın adli sicil belgesindeki bilgiler de dikkate alınarak mahkemece bozma kararı doğrultusunda yapılan araştırmanın hüküm kurmaya yeterli olmadığı anlaşılarak yapılan incelemede;
+İddianamede,sanığın bu suçu, Kayseri 1. Sulh Ceza Mahkemesi'nce 2011/476 esas ve 2011/850 karar sayı ile 11/10/2011 tarihinde kullanmak için uyuşturucu madde bulundurma suçundan verilen tedavi ve denetimli serbestlik tedbiri kararının infazı sırasında işlediğinin iddia edilmesi karşısında, hükümden önce 28/06/2014 tarihli Resmi Gazete ile yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkıp kalkmadığının ve TCK'nın 191. maddesinin 5. fıkrasının olaya tatbik kabiliyeti bulunup bulunmadığının tesbiti açısından öncelikle, sanık hakkında kullanmak için uyuşturucu madde bulundurma suçundan dolayı bu suç tarihinden önce açılmış başka bir dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediğinin araştırılması, gerektiğinde Denetimli Serbestlik Müdürlüğünden suç tarihinde sanığın infazda olan başka bir tedavi ve denetimli serbestlik kararının bulunup bulunmadığı sorulup belirlendikten sonra;
+a) Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine”, karar verilmesi
+b) Sanık hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse, bu suç nedeniyle sanık hakkında, Mahkemece 25/04/2017 tarih ve 2016/575 esas; 2017/449 karar sayı ile Yargıtay 9. Ceza Dairesi'nin 24/05/2016 tarihli bozma ilamı doğrultusunda 6545 sayılı Kanun'un 68. maddesi ile değişik TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesinin 2. fıkrası uyarınca, yasal zorunluluktan dolayı, TCK'nın 191.maddesi hükümleri çerçevesinde “hükmün açıklanmasının geri bırakılmasına” karar verildiği için, bu durumda, uyuşturucu madde kullanma suçları için özel bir düzenleme olması nedeniyle, aynı Kanun'un 4.fıkrasında belirtildiği üzere;
+Sanığın erteleme süresi zarfında;
+a) Kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi,
+b) Tekrar kullanmak için uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması,
+c) Uyuşturucu veya uyarıcı madde kullanması,
+Hâllerinde hakkındaki hükmün açıklanmasına karar verilmesi,
+Gerekirken, eksik araştırma ile dava sonuçlandırılıp, denetim süresi içerisinde işlediği "tutuklu veya hükümlünün kaçması" suçundan verilen mahkûmiyet hükmünün kesinleştiği gerekçesiyle, şartları oluşmadan hükmün açıklanması
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 24/09/2018 tarihinde oybirliğiyle karar verildi.
