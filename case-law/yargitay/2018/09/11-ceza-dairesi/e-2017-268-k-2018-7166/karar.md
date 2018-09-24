@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/268 E. , 2018/7166 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Mahkumiyet
+
+Bozmaya uyularak yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Dairemizin 28.05.2014 tarihli 2013/26156 Esas ve 2014/10420 Karar sayılı bozma ilamına uyulmasına karar verilmesine rağmen, bozma gereği yerine getirilmeden hüküm kurulduğunun anlaşılması karşısında; farklı tarihlerde işlenen mühür bozma suçlarının, düzenlenen ilk iddianame tarihine kadar zincirleme olarak işlenen mühür bozma suçunu oluşturabileceği ya da suç tarihleri dikkate alındığında mükerrer dava açılmış olabileceği cihetle; sanık hakkında aynı işyeri ile ilgili açılmış tüm dava dosyaları getirtilip incelenerek, bağlantılı davaların mümkünse birleştirilmesi, değilse gerekli belgelerin onaylı örneklerinin dosya içerisine alınmasından sonra, sanığın mühür bozma eylemleri ile ilgili zincirleme suç hükümlerinin uygulanma olanağının veya mükerrer dava bulunup bulunmadığının tartışılması, kesinleşen hükümler var ise tespit edilerek, sonradan sübutu kabul edilen eylem nedeniyle zincirleme suça ilişkin hükümler de uygulanarak tayin olunacak cezadan kesinleşmiş önceki cezanın mahsup edilmesi gerektiği dikkate alınıp sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+2-Kabule göre de; TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 24.09.2018 tarihinde oybirliğiyle karar verildi.
