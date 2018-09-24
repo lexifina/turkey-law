@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2017/3741 E. , 2018/15146 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi taraf vekillerince incelemenin duruşmalı olarak yapılaması ise davalı vekili tarafından yasal süresi içerisinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan 01/12/2015 temyiz edenlerden davalı vekili Av. ... ve Av. ... geldiler. Gelen vekillerin sözlü açıklamaları dinlenip verilen geri çevirme kararı üzerine gelen dosyadaki bütün kağıtlar okunarak gereği düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor hüküm kurmaya elverişli değildir.
+1)Dava konusu ... köyü 32 parsel sayılı taşınmazın ... tarafından kamulaştırılmasına ilişkin ... 2.Asliye Hukuk Mahkemesinin 2014/172-2014/613 K. sayılı dava dosyasında arsa olarak kabul edildiği ve taşınmazla ilgili ... Organize Sanayi Bölgesinin 12/11/2013 tarihli yazı cevabındaki özellikleri dikkate alındığında, dava konusu taşınmaz arsa vasfında olduğu anlaşılmış olup, taşınmazın bu niteliği gözetilerek kamulaştırma değerinin emsal karşılaştırması suretiyle tespiti gerekir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi
+itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2)Taşınmazın kullanım amacı, yüzölçümü ve geometrik şekli dikkate alındığında kamulaştırmadan arta kalan bölümünde herhangi bir değer kaybı olmayacağı gözetilmeden, kalan alanın bir kısmı için değer azalışı hesaplayan bilirkişi raporu hükme esas alınmak suretiyle fazlaya hükmedilmesi,
+3) Dava konusu taşınmaz üzerindeki kuyunun kamulaştırılan alanda mı yoksa arta kalan alanda mı kaldığıyla ilgili herhangi bir araştırma yapılmaksızın bedele hükmedilmesi
+Doğru olmadığı gibi,
+4) 7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz isteminin kabulü ile BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine, Avukatlık Asgari Ücret Tarifesi gereğince 1.100,00-TL vekalet ücretinin davalıdan alınarak davacıya, 1.100,00-TL vekalet ücretinin de davacıdan alınarak davalıya verilmesine, 24/09/2018 gününde oybirliğiyle karar verildi.
