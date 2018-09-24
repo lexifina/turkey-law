@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2014/30496 E. , 2018/15363 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, kasten yaralama, genel güvenliğin tehlikeye sokulması, mala zarar verme
+HÜKÜMLER : Mahkumiyet, beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+A)Sanıklar ... ve ... hakkında tehdit, kasten yaralama, mala zarar verme ve genel güvenliğin tehlikeye sokulması suçlarından kurulan beraat hükümlerinin incelenmesinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Eylemlere ve yükletilen suçlara yönelik katılan ... vekilinin temyiz iddiaları yerinde görülmediğinden tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA
+B)Sanık ... hakkında tehdit ve kasten yaralama suçlarından kurulan hükümlerin temyizine gelince;
+1)Sanık hakkında tehdit suçundan kurulan mahkumiyet hükmü yönünden; 5271 sayılı CMK'nın 225/1. maddesi gereğince hükmün konusu, iddianamede gösterilen eylem olduğundan iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılması, dolayısıyla davaya konu edilmeyen bir eylemden dolayı yargılama yapılması ve açılmayan davadan hüküm kurulması kanuna aykırıdır. Somut olayda, iddianamenin anlatım kısmında sanık ... hakkında yalnızca katılan ...'ı kasten yaraladığına ilişkin anlatımın olduğu, haklarında beraat kararı verilen diğer sanıklarla beraber silahla katılanı tehdit ettiğine veya diğer sanıkları tehdit suçuna azmettirdiğine dair herhangi bir anlatımın olmadığı gözetilmeden, "Fail ve Fiilde Bağlılık Kuralı"na aykırı olarak uygulama yapılmak suretiyle sanık hakkında tehdit suçundan hüküm kurulmak suretiyle CMK'nın 225. maddesine aykırı hareket edilmesi,
+2)Mahkemece B/1 numaralı bozma gerekçesine uyulması durumunda; 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 86/2 kapsamındaki yaralama suçu önceden de uzlaşma kapsamında ise de, 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+3)Kabule göre de; Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı ile TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının Kanunda öngörülen biçimde uygulanması zorunluluğu,
+Kanuna aykırı ve sanık ... ve katılan ... vekilinin temyiz nedenleri yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 24/09/2018 tarihinde oybirliğiyle karar verildi.
