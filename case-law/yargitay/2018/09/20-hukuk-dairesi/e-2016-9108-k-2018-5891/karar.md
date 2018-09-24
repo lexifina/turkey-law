@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2016/9108 E. , 2018/5891 K.
+
+"İçtihat Metni".....
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı....... tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Dosya kapsamının incelenmesinden....... ilişkin verilen kararın suretinin .......gün ve 2015/7 muhabere sayılı yazısı ekinde dosyaya gönderildiği, yazı ekinde gönderilen karar suretinde kesinleşme şerhi bulunmadığı, ekinde yer alan 05.07.2010 günlü ihtiyati tedbirin kaldırılmasına dair ek kararda ise; mahkemenin 1976/9 E- 1984/138 K. sayılı dosyasının sekaya gittiği, 24.02.1984 günlü kararın 18.09.1984 günü temyiz edildiği, Yargıtay 14. Hukuk Dairesinin 13/06/1985 gün 8153 E-4284 K. ilamı ile onandığının 01.07.1985 günü esas defterine şerh edilmiş olmakla davanın red ile sonuçlandığı ve kesinleştiğinin esas defteri, karar kartonu ve istek dilekçesi eklerinden anlaşıldığından davacı vekilinin ihtiyati tedbirin kaldırılması isteğinin kabulüne, dosyaya mahsus olmak üzere Emirli köyü 640 parsel sayılı taşınmaz (ifraz olmakla 787 ve 788 parseller) hakkındaki mahkemece verilen 13.01.1976 günü 254 yevmiye numara ile infaz edilen ihtiyati tedbirin kaldırılmasına karar verildiği anlaşılmıştır.
+Temyiz incelemesi yapılabilmesi için;
+1-...........24.02.1984 gün 1976/9 E- 1984/138 K. sayılı kararının kesinleşme şerhli örneğinin davanın taraflarından sorulmak ve mahkeme kayıtlarından da incelenmek suretiyle tesbit edilmesi, bulunduğu takdirde ilgili yerlerden getirtilmesi,
+2- Kesinleşme şerhli örneğin tedarik edilememesi halinde yukarıda bahsi geçen 05.07.2010 günlü ihtiyati tedbirin kaldırılmasına dair ek kararda belirtilen ....... 24.02.1984 gün 1976/9 E- 1984/138 K. sayılı kararının kesinleşmesine yarar evrakların tümünün birer suretinin ilgili yerlerden getirtilerek bu dosya bu dosya arasına konulması,
+İade kararının bizzat mahkeme hâkimi tarafından titizlikle incelenerek, dava ekonomisine aykırı düşecek şekilde yeniden yazışma ve yargılama giderlerine meydan verilmeksizin eksikliklerin bütünü ile yerine getirilmesi,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 24/09/2018 günü oybirliğiyle karar verildi.
