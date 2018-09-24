@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2015/14787 E. , 2018/8110 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki, ölümlü trafik kazası nedeniyle maddi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın reddine ilişkin verilen hüküm, davacılar vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalının trafik sigortacısı olduğu aracı sevk ve idare eden davacı ...'in eşi ... ...'nin karıştığı kazada öldüğünü, davacı desteğinin kazada kusurlu bulunduğunu, davacı ...'in ölen eşinin desteğinden yoksun kaldığını, davacı ...'in tazminat alacaklarının % 20'sini devrettiği diğer davacının da tazminat talep hakkı olduğunu, davalıya başvurulduğu halde ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 6.500,00 TL. maddi tazminatın temerrüt tarihinden işleyecek reeskont faiziyle birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, davalıya sigortalı aracın sürücüsü olan davacı desteğinin kazada tam kusurlu olduğunu, bu kusur davacı yana da yansıyacağı için davacı tarafın tazminat talep hakkı olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davalı trafik sigortacısının işletene düşen hukuki sorumluluğu teminat altına aldığı, davaya konu kazada davacı ...'in desteği sürücünün tam kusurlu olduğu, bu nedenle işleten ve onun sigortacısı olan davalıdan tazminat talep edilemeyeceği gerekçesiyle, davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dava, davacı murisinin ölümü nedeniyle, 6098 sayılı TBK'nun 53. maddesi (818 sayılı BK'nun 45/2. md.) gereği, destekten yoksun kalma tazminatı istemine ilişkindir.
+Davacı taraf, davaya konu kazada ölen murisinin desteğinden yoksun kaldığını iddia ederek tazminat isteminde bulunmaktadır. Davacının talebi ve iddia ettiği zarar, ölenin
+mirasçısı sıfatına değil, destekten yoksun kalan üçüncü kişi sıfatına dayanmaktadır. Dolayısıyla, davacının ölenin mirasçısı sıfatına dayanmayan, doğrudan davacı üzerinde doğan destekten yoksunluk zararının oluşumundaki desteğin kusuru davacıya yansıtılamayacak, sürücü desteğin tam kusurlu olması, onun desteğinden yoksun kalan davacıyı etkilemeyecektir (HGK'nun 15.6.2011 gün ve 2011/17-142 Esas-411 Karar, HGK'nun 22.2.2012 gün 2011/17-787 Esas- 2012/92 Karar, HGK'nun 16.1.2013 gün ve 2012/17-1491 Esas- 2013/74 Karar sayılı ilamları uyarınca).
+Bu durum karşısında; davacının, zarar gören 3. kişi sıfatına dayanan zarar giderim talebi nedeniyle, davacının desteğinin kazadaki kusurunun davacıya yansıtılamayacağı, desteğin idaresindeki aracın ... poliçesini düzenleyen davalının zarardan sorumlu olduğu, davalının ödeme yapması halinde de davacıya rücu imkanının bulunmadığı hususları gözetilerek; işin esasının incelenmesi ve davacının tazminat talebinin değerlendirilmesi gerekirken; yanılgılı değerlendirme ve hatalı gerekçeyle yazılı olduğu biçimde karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA; peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 24.9.2018 gününde oybirliğiyle karar verildi.
