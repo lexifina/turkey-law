@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2017/18328 E. , 2018/13522 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanık ile müşteki arasında taksi sırası nedeniyle yaşanan tartışmada, sanığın müştekiye yumruk attıktan hemen sonra bıçak ile müştekiye saldırmaya çalıştığı ancak arkadaşlarının müdahalesi ile elinde olmayan nedenlerle mağdura bıçakla vuramaması şeklinde gerçekleşen olayda; sanığın eyleminin tamamlanmış silahla basit yaralama suçunu oluşturduğu anlaşıldığından mahkemenin kabul ve uygulamasında isabetsizlik görülmemiş ve tebliğnamedeki (2) numaralı bozma düşüncesine iştirak edilmemiştir.
+1) 5271 sayılı CMK'nin 231/5. maddesi uyarınca açıklanması geri bırakılan hükmün, kasten yeni bir suç işlenmesi halinde 5271 sayılı CMK'nin 231/11. maddesi uyarınca açıklanmasına dair kararın, 5271 sayılı CMK'nin 223. maddesi kapsamında mahkumiyet hükmü niteliğinde olup hükmün gerekçesinde, iddia ve savunmada ileri sürülen görüşlerin gösterilmesi, delillerin tartışılıp değerlendirilmesi, hükme esas alınan ve reddedilen delillerin gösterilmesi, ulaşılan kanaat, sanığın suç oluşturduğu sabit görülen fiilinin gösterilerek nitelendirilmesinin yapılması gerekirken, bu ilkelere uyulmadan, gerekçesiz hüküm kurulması suretiyle Anayasanın 141, CMK'nin 34.232.230. maddelerine aykırı davranılması,
+Kabul ve uygulamaya göre;
+2 ) Karşılıklı kavga şeklinde gerçekleşen olayda ilk haksız hareketin hangi taraftan geldiği hususunda taraflar arasında farklı beyanlar bulunduğu, Yargıtay Ceza Genel Kurulu'nun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı uyarınca ve bu kararla uyumlu ceza dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde şüpheli
+kalan bu hal nedeniyle sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanıp uygulanmayacağının karar yerinde tartışılmaması,
+3) Sanık hakkında kasıtlı suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak TCK'nin 53. maddesindeki hak yoksunlukları uygulanmamış ise de; Anayasa Mahkemesinin, TCK'nin 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete’de yayımlanan 08.10.2015 tarihli, 2014/140 Esas - 2015/85 Karar sayılı iptal kararı karşısında, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+4) 6352 sayılı Kanun'un 100. maddesi ile değişik 5271 sayılı CMK'nin 324/4 maddesi gereğince terkin tutarı altında kalan yargılama giderinin hazine üzerinde bırakılması gerektiği gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 24.09.2018 gününde oybirliğiyle karar verildi.
