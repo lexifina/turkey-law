@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/5729 E. , 2018/5887 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar hakkında verilen beraat hükümleri o yer Cumhuriyet savcısı ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...’un isimli şirketi 04/12/2007 tarihinde fiilen kurduktan sonra sanığın, diğer sanık muhasebeci ...’a, sanıkların işyerinde çalıştıklarını SGK’ya bildirmesini istediği, işyerinin 10/09/2009 tarihinden sonra bir faaliyetinin bulunmamasına rağmen diğer sanıkların sigortalılıklarının bir süre daha devam ettiği, böylece sanıkların eylem ve fikir birliği içinde hareket etmek suretiyle haksız sigortalılığa neden olup kurumu zarara uğratarak ve sahte işe giriş bildirgeleri hazırlayarak nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediklerinin iddia edildiği olayda, sanık ve tanık beyanları ile tüm dosya kapsamına göre, sanıkların fiilen söz konusu işyerinde çalıştığının belirlenmiş olması, sanıklara ait primlerin yatırılmış olması, sanık ...’e ait işyerinin paravan olmayıp fiilen çalışan bir işyeri olması, sanıkların sağlık harcamaları yapmamış olmaları, sanıkların, katılan kurumun denetim olanağını ortadan kaldırmamış olmaları ile gerçeğe aykırı olarak hazırlanan bir belge bulunduğunun ispatlanamadığı ve kurum zararının oluşmadığı dikkate alındığında sanıklar üzerine atılı suçların yasal unsurlarının oluşmadığı anlaşılmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır, yapılacak araştırmanın sonuca bir etkisinin bulunmayacağı dikkate alınarak tebliğnamadeki bozma düşüncesine iştirak edilmemiştir.
+
+Yapılan yargılama sonunda, yüklenen suçların unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, o yer Cumhuriyet savcısının ve katılan vekilinin, beraat hükümlerinin kanuna aykırı olduğuna ve eylemlerin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 24/09/2018 tarihinde oybirliği ile karar verildi.
