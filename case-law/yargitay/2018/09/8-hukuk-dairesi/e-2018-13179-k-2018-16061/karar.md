@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2018/13179 E. , 2018/16061 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Ecrimisil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece verilen davanın kabulüne dair kararın davalı vekili tarafından temyiz edilmesi üzerine Dairemiz'in 14.05.2018 gün ve 2018/9031 Esas, 2018/12604 Karar sayılı ilamı ile onanmasına karar verilmişti. Davalı vekili tarafından süresinde kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği düşünüldü:
+KARAR
+Dava, 25.12.2013 günlü dilekçe ile 3.000,00 TL değer gösterilerek açılmış, ıslahla 3.152,09 TL’ye çıkarılmış ve 3.152,59 TL üzerinden 15.07.2014 tarihinde nihai karara bağlanmıştır.
+Yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelenmesi sonucunda Yargıtay Daireleri ya da Hukuk Genel Kurulu'nca verilen kararlara karşı miktar itibariyle karar düzeltme yoluna gidilmesinin mümkün olup olmadığı belirlenirken; temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan Kanun hükmü esas alınmalıdır. (Yargıtay Hukuk Genel Kurulunun 27.04.2005 gün ve 2005/4-295-287 sayılı ilamı) Bu durumda, temyiz veya karar düzeltme incelemesinde kesinlik, dolayısı ile kanun yoluna başvurulabilirlik sınırı belirlenirken talep hangi karara yönelik ise, o karar tarihinin esas alınması gerekir.
+Talep karar düzeltme istemine ilişkin olduğu ve 14.05.2018 günlü Daire kararının düzeltilmesi istendiği için kesinlik sınırı Daire karar tarihine göre belirlenmelidir.
+Bilindiği üzere, 1086 sayılı HUMK'nin 440/III-1. maddesi 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değiştirilmiş, ayrıca 01.04.2005 tarihinde yürürlüğe giren 5236 sayılı Kanunun 19. maddesi ile HUMK.'a ilave edilen Ek Madde 4'e göre de; 01.01.2018 tarihinden itibaren değeri 15.910,00 TL'den az olan davalara ait hükümlerin onanmasına veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna gidilemeyeceği öngörülmüştür.
+Bu nedenle, (6100 sayılı Yasanın geçici 3. maddesi yollaması ile) davalı vekilinin karar düzeltme istemine ilişkin 28.06.2018 günlü dilekçesinin REDDİNE, peşin harcın istek halinde karar düzeltme isteyene iadesine, 24.09.2018 tarihinde oy birliğiyle karar verildi.
