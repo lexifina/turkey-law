@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2018/2457 E. , 2018/8098 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ... 4. Asliye Ticaret Mahkemesi
+
+Taraflar arasındaki Hakem Kararının Tebliğe çıkarılması/saklanması kararının istinafı ile ... Bölge Adliye Mahkemesi 16. Hukuk Dairesi tarafından istinaf başvurusunun esastan reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü.
+
+-K A R A R-
+
+Davacı vekili başvuru dilekçesinde, davalı ... şirketine kasko sigortası ile sigortalı aracın yaptığı kaza sonrasındaki hasarın ödenmesini istedikleri, ancak red cevabının verildiğini, kazadan sonra polis ve sağlık ekibi çağrılmasına rağmen polisin gelmediğini, sürücü ... ...'nın kaza esnasında yanında bulunan kız arkadaşına birşey olmuş endişesi ile kaza mahalini terketmek zorunda kalıp olay yerinden uzaklaştığını, yüzündeki ve vücudunun diğer yerlerindeki yaraların tedavisini yaptırdığını, talep edilen bedelin tahsilinin gerektiğini, ... şirketinin başvuruyu reddetmesinin TTK'na aykırı olduğunu beyan etmiştir.
+Davalı vekili, sigortalı araç sürücüsünün park halindeki araçlara çarptığı ve olay yerinden firar ettiğini, adı geçenlerin hastaneye müracaatları ile kaza saati arasında yaklaşık 13 saatin geçtiği, araç sürücüsü ve yanındaki kişinin ciddi yaralanmasının bulunmadığını, beyanların soyut olduğu ve ispat külfetinin davacıda olduğundan bahisle talebin reddini savunmuştur.
+... Tahkim Komisyonu Uyuşmazlık Hakem Heyeti Kararına göre başvurunun reddine karar verilmiş, itiraz üzerine ... Tahkim Komisyonu İtiraz Hakem Heyetince itirazın reddine karar verilmiş, neticeten dosyanın tevdii ile ... ... 4. Asliye Ticaret Mahkemesi'nce hakem kararının saklanmasına karar verilmiş, kararın istinafı ile ... Bölge Adliye Mahkemesi 16. Hukuk Dairesi'nce istinaf talebinin esastan reddine karar verilmiş ve davacı vekilince hüküm süresinde temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Ticaret Mahkemesi’ne, dairemiz karar örneğinin ise Bölge Adliye Mahkemesine gönderilmesine, aşağıda dökümü yazılı 35,90 TL peşin harcın onama harcına mahsubuna 24/09/2018 gününde oybirliğiyle karar verildi.
