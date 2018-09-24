@@ -1,0 +1,15 @@
+13. Ceza Dairesi 2018/3785 E. , 2018/12147 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi’nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+I-Sanık ... hakkında kurulan hükümlere yönelik yapılan temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre sanık ...’ın temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+I-Sanık ... hakkında kurulan hükümlere yönelik yapılan temyiz incelemesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık ... hakkında tekerrüre esas alınan, Nazilli 1. Asliye Ceza Mahkemesi'nin 2002/1447-1028 sayılı ilamı ile sanığın hırsızlık suçundan 765 sayılı TCY'nin 493/1, 81/2-3 maddeleri uyarınca 3 yıl 1 gün hapis cezası ile cezalandırıldığı ve bu mahkumiyetin tekerrüre esas olduğu, tekerrürün, hükümleri bakımından, 765 sayılı TCY ile 5237 sayılı TCY'de koşulları ve sonuçları itibariyle farklı düzenlendiği, 765 sayılı TCY'de "cezanın artırım nedeni" olarak öngörülmüş iken, 5237 sayılı yasada koşullu salıverilme süresini de etkileyecek şekilde bir "infaz rejimi kurumu" olarak düzenlendiği. 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yasa'nın 108. maddesinin 3. fıkrasındaki “İkinci defa tekerrür hükümlerinin uygulanması durumunda, hükümlünün koşullu salıverilmeyeceğine” ilişkin hükmün uygulanabilmesi için, sanık hakkında kesinleşen bir hüküm için 5237 sayılı TCY'nin 58. maddesi uyarınca tekerrür hükümleri uygulanıp, tekrar TCY'nin 58. maddesinin uygulanmasını gerektirir bir suç işlemesinin gerektiği, bu itibarla 765 sayılı TCY'nin 81. maddesinin uygulandığı hüküm birinci kez mükerrerliğe esas alınabilir ise de ikinci kez mükerrirliğe esas alınamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkralarından TCY'nin 58. maddesinin uygulanmasına ilişkin bölümlerden "ikinci kere" ibarelerinin, çıkarılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 24.09.2018 tarihinde oy birliği ile karar verildi.
