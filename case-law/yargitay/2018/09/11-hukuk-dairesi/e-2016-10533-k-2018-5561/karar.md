@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2016/10533 E. , 2018/5561 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 02/04/2015 gün ve 2013/312-2015/58 sayılı kararı onayan Daire’nin .../04/2016 gün ve 2015/9131-2016/4077 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili; müvekkilinin Türkiye'de marka başvurusunda bulunduğunu, ancak davalı adına tescilli 2003/37893 ve 2004/23333 sayılı “...” ibareli markalar gerekçe gösterilerek başvurularının reddedildiğini, oysa markaların tescil tarihinden bu yana davalı tarafça hiç kullanılmadığını ileri sürerek davalı adına tescilli 2003/37893 ve 2004/23333 sayılı markaların 556 sayılı KHK'nın 14 ve 42/1-c maddeleri uyarınca hükümsüzlüğü ile sicilden terkinini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, davanın kabulü ile davalıya ait markaların kullanmama nedeniyle iptaline dair verilen kararın davalılar vekilince temyizi üzerine karar, Dairemizce onanmıştır.
+Davalılar vekili bu kez karar düzeltme isteminde bulunmuştur.
+1- Dava, kullanmama sebebiyle marka hükümsüzlüğü istemine ilişkin olup, mahkemece verilen kabul kararı davalı vekilinin temyizi üzerine Dairemizce onanmıştır. Ancak karar tarihinden sonra 06.01.2017 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 14.....2016 gün ve 2016/148 Esas ve 2016/189 Karar sayılı kararı ile 556 sayılı KHK'nın 14. maddesi iptal edilmiştir. Anayasa Mahkemesi'nin sözü geçen iptali kararı, kazanılmış hakları etkilememek kaydı ile derdest davalarda da dikkate alınacağından anılan iptal kararı değerlendirilerek sonucuna göre bir karar verilmesi için yerel mahkeme hükmünün bozulması gerektiğinden Dairemizin ....04.2016 tarihli 2015/9131 Esas 2016/4077 Karar sayılı onama ilamının kaldırılarak, yukarıda anılan gerekçeyle mahkeme kararının davalı yararına bozulmasına karar vermek gerekmiştir.
+...- Bozma sebep ve şekline göre davalı vekilinin sair karar düzeltme isteklerinin bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle Dairemizin ....04.2016 tarihli 2015/9131 Esas 2016/4077 Karar sayılı onama ilamının kaldırılarak, yerel mahkeme hükmünün davalı yararına BOZULMASINA, (...) bozma sebep ve şekline göre davalı vekilinin sair karar düzeltme isteklerinin bu aşamada incelenmesine yer olmadığına, ödedikleri temyiz peşin, temyiz ilam ve karar düzeltme harcının istekleri halinde karar düzeltme isteyenlere iadesine, .../09/2018 tarihinde oybirliğiyle karar verildi.
