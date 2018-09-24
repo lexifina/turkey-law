@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/9693 E. , 2018/6066 K.
+
+"İçtihat Metni"5607 sayılı Yasaya muhalefet suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Silopi 2. Asliye Ceza Mahkemesiyle Büyükçekmece 1. Asliyle Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Büyükçekmece 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Silopi 2. Asliye Ceza Mahkemesinin 17/10/2017 gün ve 2017/715 E. 2017/660 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/09/2018 tarihinde oybirliğiyle karar verildi.
