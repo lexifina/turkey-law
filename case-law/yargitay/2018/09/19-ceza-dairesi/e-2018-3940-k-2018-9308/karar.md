@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2018/3940 E. , 2018/9308 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, sanık hakkında aynı suç sebebiyle açılıp beraat hükmü kurulduğu Antalya İcra Ceza Mahkemesinin 2015/529 Esas, 2015/1102 Karar sayılı dosyası getirtilip incelenerek,
+Sanık müdafiinin, sanığın eşi Hakan Şentürk'ün bazı kişiler tarafından işlendiği iddia olunan tehdit ve yağma suçunun mağduru olduğu, bu nedenle şikayetçi olduğu, can güvenliklerinden endişe ettikleri için sanık ve eşinin Manavgat ilçesini terk ettikleri, ticareti terk kasıtlarının bulunmadığı, buna ilişkin ifade tutanağını sunduğu anlaşıldığından, Manavgat Cumhuriyet Başsavcılığından 2015/1543 soruşturma sayılı dosyasının akıbeti sorulup araştırılarak delillerin bütün olarak değerlendirilmesi gerekirken yazılı gerekçeyle eksik incelemeyle sanığın mahkumiyetine karar verilmesi,
+Kabule göre de;
+1)02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu'nun 253. maddesinde değişiklik yapılarak madde içeriğinden "etkin pişmanlık hükümlerine yer verilen suçlar ile" ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan 2004 sayılı İcra ve İflas Kanunu'nun 354. maddesinin aynı Kanun'un 337/a maddesinde düzenlenen suç yönünden uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, suçun işlenmesinden sonra fail ile mağdur arasındaki çekişmeyi bir uzlaştırmacının girişimiyle kısa zamanda tarafların özgür iradeleriyle ve adli merciler daha fazla meşgul edilmeden sonuçlandırmayı amaçlayan uzlaştırmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza ve ceza muhakemesi hukuku kurumu olması ve İcra ve İflas Kanunu'nun 354. maddesinin yerine geçip anılan maddenin uygulanmasını ortadan kaldırmaması karşısında, sanık hakkında 6763 sayılı Kanun'un 34. maddesiyle değişik CMK'nın 253, 254. maddelerinin uygulanması zorunluluğu,
+2)Sanık hakkında verilen hapis cezasının adli para cezasına çevrilmesi sırasında 5237 sayılı TCK'nın 50/1-a maddesi yerine 50/2. maddesi yazılması ve bu adli para cezasının bir gün karşılığının belirlenmesi sırasında 5237 sayılı TCK'nın 52/2. maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine aykırı davranılması,
+3)Gerekçeli karar başlığında suç tarihinin 01.04.2015 yerine 06.04.2015 olarak yazılması,
+Bozmayı gerektirmiş ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 24/09/2018 tarihinde oybirliğiyle karar verildi.
