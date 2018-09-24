@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/4080 E. , 2018/8564 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeni ile tazminat
+Hüküm : Davanın kısmen kabulü ile 9.792,54 TL maddi, 20.000,00 TL manevi tazminatın davalı hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Bozma ilamına uyularak yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Hüküm tarihi itibariyle yürürlükte bulunan 694 sayılı KHK'nın 144 maddesi ile değişik 5271 sayılı CMK'nın 142/9. maddesine göre, davacı lehine tayin olunan maddi ve manevi tazminat miktarlarının toplamı üzerinden karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesinin üçüncü kısmında yer verilen oranlar üzerinden nispi vekalet ücretine hükmedilmesi gerektiği ancak ödenecek miktarın tarifede sulh ceza hâkimliklerinde takip edilen işler için belirlenen maktu ücretten az, ağır ceza mahkemelerinde takip edilen davalar için belirlenen maktu ücretten fazla olamayacağı gözetilmeden eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün vekalet ücretine ilişkin c bendinin ''Yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 3.575,10 TL nispi vekalet ücretinin davalı Maliye Hazinesinden alınarak davacıya verilmesine'' şeklinde değiştirilmesi suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 24/09/2018 tarihinde oybirliğiyle karar verildi.
