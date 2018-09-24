@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/730",
+  "karar_no": "2018/843",
+  "decision_date": "2018-09-24",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=429664000",
+  "source_id": "429664000",
+  "source_sha256": "c5dcc32d3f55b5589b660bbafd62ded75462c67d95b96c0efbaa46390a9f6d5a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:429664000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
