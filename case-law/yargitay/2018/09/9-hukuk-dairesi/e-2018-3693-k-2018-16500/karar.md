@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2018/3693 E. , 2018/16500 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 28. HUKUK DAİRESİ
+
+DAVA : Davacı, feshin geçersizliğine, işe iadesine ve yasal sonuçlarına hükmedilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kabulüne karar verilmiştir.
+İlk Derece Mahkemesinin kabul kararına karşı davalı avukatı istinaf başvurusunda bulunmuştur.
+... Bölge Adliye Mahkemesi 28. Hukuk Dairesi davalı avukatının istinaf başvurusunu esastan reddetmiştir.
+... Bölge Adliye Mahkemesi 28. Hukuk Dairesi 'nin kararı davalı avukatınca temyiz edilmiş, 20/02/2018 tarihli ek kararla davalının temyiz talebinin süre geçtiğinden reddine karar verilmiştir.
+... Bölge Adliye Mahkemesi 28. Hukuk Dairesi 'nin 20/02/2018 tarihli ek kararı davalı avukatı tarafından temyiz edilmiş olmakla, ek karara yönelik temyiz açısından Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:... Bölge Adliye Mahkemesi 28. Hukuk Dairesi’nce davalı vekilinin temyiz talebinin; gerekçeli kararın davalı vekiline 05/12/2017 tarihinde tebliğ edildiği, bu kararın davalı vekili tarafından sekiz günlük kanuni süre geçtikten sonra 17/01/2018 tarihinde temyiz edildiği gerekçesiyle davalının temyiz dilekçesinin reddine karar verilmişse de ... Bölge Adliye Mahkemesi 28. Hukuk Dairesi’nin davalı ... vekilinin istinaf başvurusunun esastan reddine dair 02/11/2017 tarihli kararının davalı vekili Av. ...’e tebliğinin Tebligat Kanunu’nun 21. Maddesindeki usule uygun olarak yapılmadığı ve usulsüz olduğu anlaşılmakla ... Bölge Adliye Mahkemesi 28. Hukuk Dairesi’nin dairesinin davalı ... vekilinin temyiz talebinin reddine dair 20/02/2018 tarihli EK KARARININ KALDIRILMASINA karar verilerek, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, esasa yönelik temyiz açısından gereği konuşulup düşünüldü:
+YARGITAY KARARI
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, uyuşmazlığa uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre davalı avukatının yerinde bulunmayan tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nun 370. maddesi uyarınca ONANMASINA, dava dosyasının İlk Derece Mahkemesine, kararın bir örneğinin ... Bölge Adliye Mahkemesi 28. Hukuk Dairesi'ne gönderilmesine, 24/09/2018 gününde oybirliği ile karar verildi.
