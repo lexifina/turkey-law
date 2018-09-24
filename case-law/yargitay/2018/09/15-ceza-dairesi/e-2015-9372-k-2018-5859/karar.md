@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/9372 E. , 2018/5859 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nun 155/2, 62/1, 52/2, 53, 58. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Katılanın kendisine ait hisseli tapunun satımı ve tapudaki pürüzlerin giderilmesi için emlakçılık yapan sanığa Karşıyaka 2. Noterliğinin 17/10/2012 gün 35917 yevmiye numarası ile vekaletname verdiği ayrıca katılanın, sanığa tapudaki işlemler nedeni ile 500 TL para verdiği, sanığın, parayı almasına rağmen herhangi bir işlem yapmadığı, katılana parasını iade etmediği, sanığın aranmasına rağmen telefonlara çıkmadığı bu şekilde sanığın hizmet nedeni ile güveni kötüye kullanma suçunu işlediği iddia olunan olayda;
+Sanığın alınan savunmasında; söz konusu 500 TL’yi aldığını ancak bu bedelin 125 TL’sini vekaletname çıkartırken verdiğini, kalan 385 TL’sini taşınmazın vergi borcu olması nedeniyle Çiğli Belediyesi Gelirler Müdürlüğüne yatırdığını beyan etmiş olup bu husustaki belgelerin resmi kurumlarda olması nedeniyle süre verilmesi halinde sunacağını belirtmesi karşısında, gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkartılması açısından, sanığın savunmasında belirtmiş olduğu hususlar konusunda kendisine süre verilerek ödemiş olduğu bedellere ilişkin makbuz vb. belgelerin istenmesi bu mümkün olmaması halinde mahkemece ilgili kurumlardan sorularak sanığın taşınmazın vergi borcunu ödeyip ödemediğinin tespit edilmesi ile toplanan deliller hep birlikte değerlendirilerek sanığın suç kastıyla hareket edip etmediğinin değerlendirilmesi gerekirken eksik incelemeyle yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 24/09/2018 tarihinde oybirliğiyle karar verildi.
