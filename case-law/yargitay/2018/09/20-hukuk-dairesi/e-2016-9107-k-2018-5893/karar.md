@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/9107 E. , 2018/5893 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacılar ... ve Arkadaşları tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Dosya kapsamının incelenmesinde birleşen dosyanın ...... Andıç vekili tarafından ...... Asliye Hukuk Mahkemesine sunulan 31/12/1987 tarihli dava dilekçesi ile açıldığı, davacının 1992 yılında ölümü ile geriye çocukları olan ............, .........’yi mirasçı bıraktığı, eldeki dosyada ise davacıların ..., ..., ..., ... Kırmızı, .........Selçuk’un vekilleri vasıtasıyla eldeki davayı açtıkları, dosya kapsamındaki belgelerin incelenmesinde; gerekçeli karar başlığında davacı olarak gösterilen kişiler ile her iki dosyada yukarıda isimleri zikredilen davacılar arasında bağlantı kurulamamış, karar başlığında davacı olarak gösterilen kişilerin vekili olarak görülen avukatların tamamının vekaletnamesi tespit edilememiş, kararı temyiz eden avukatların dilekçelerinde vekili olduklarını belirttikleri davacıların bir kısmının gerekçeli karar başlığında gösterilmediği gibi vekaletnamelerinin de dosya arasında bulunmadığı görülmüştür.
+Temyiz incelemesi yapılabilmesi için;
+1- Asıl ve birleşen dosyada yukarıda ismi zikredilen davacıların ...... aile kayıt tablolarının istenmesi, ya da veraset ilamı varsa davacılar vekillerinden alınarak dosyaya konulması,
+2- Temyiz dilekçelerinde adı geçenlerin davacıların mirasçısı olduğunun belirlenmesi halinde davacıların vekili olduğuna dair vekaletnameler var ise, kararı temyiz eden avukatlardan alınarak dosyaya konulması, yok ise adı geçenlere gerekçeli kararın tebliğ edilerek tebliğ belgesinin dosyaya eklenmesi ve gerekli sürenin beklenmesi,
+3- Getirtilecek ...... kayıt tablosu ya da ibraz edilecek veraset ilamlarına göre dosyada yer alanlardan başka mirasçı var ise, bunlara ait vekaletname örneklerinin dosyada yer alan vekillerden alınıp dosyaya konulması, yok ise yine adı geçenlere gerekçeli karar tebliğ edilerek, tebliğ belgesinin dosyaya eklenmesi ve gerekli sürenin beklenmesi,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 24/09/2018 günü oybirliğiyle karar verildi.
