@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2018/3212 E. , 2018/12704 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+-KARAR-
+Asıl ve birleşen davalar mükerrer kayıt nedeniyle ...... ......... ve mülkiyetin tespiti isteklerine ilişkin olup, 13.12.2011 tarihinde asıl ve birleşen davaların reddine dair verilen karar, Daire’nin , 17.12.2012 tarih, 2012/16263 Esas, 2012/15308 sayılı kararı ile; davanın kabulüne, davacı ... bakımından davanın reddine karar verilmesi gerektiği gerekçesiyle bozulmuş, mahkemece bozmaya uyularak 04.11.2014 tarihinde asıl ve birleşen davaların kabulü ile davacı ... yönünden usulden reddine karar verilmiş, anılan bu karar da Daire’nin 14.09.2017 tarih, 2015/1062 Esas, 2017/4292 sayılı kararı ile ; dava kaydı iptal edilmesi istenen 846 parsel sayılı taşınmaz maliklerine değil, ...... Sicili Müdürlüğü hasım gösterilmek suretiyle açıldığı, asıl ve birleşen davaların husumet yönünden reddine karar verilmesi gerektiği gerekçesi ile bozulmuş, mahkemece anılan son bozma kararına uyularak yapılan yargılama sonunda 15.03.2018 tarihinde asıl ve birleşen davaların husumet yönünden reddine karar verilmiştir.
+Bilindiği üzere, 17.04.2013 günlü ve 6460 sayılı yasa ile eklenen HMK'nun 373. maddesinin 6., 1086 sayılı HUMK'nun 26.09.2004 tarihli 5236 sayılı kanun ile yapılan değişiklikten önceki 439. maddesinin 6. ve değişiklikten sonraki 429. maddesinin 4. fıkrası gereğince “Davanın esastan reddi veya kabulünü içeren bozmaya uyularak tesis olunan kararın önceki bozmayı ortadan kaldıracak şekilde yeniden bozulması üzerine alt mahkemece verilen kararın temyiz incelemesi her hâlde Yargıtay Hukuk Genel Kurulunca yapılır” hükmü getirilmiştir.
+Usûle ilişkin bu düzenlemenin mevcut dava dosyalarına da uygulanması gerekir.
+Bu düzenleme uyarınca yerel mahkeme kararının temyiz incelemesi Yargıtay Hukuk Genel Kuruluna ait bulunmaktadır.
+Dosyanın gereğinin takdiri için 6763 sayılı Kanunun 43.maddesi ile değişik 6100 sayılı HMK.' nın 373.maddesinin 6.fıkrası uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kuruluna Gönderilmesine, 24.09.2018 tarihinde oybirliğiyle karar verildi.
