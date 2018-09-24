@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/8792 E. , 2018/6092 K.
+
+"İçtihat Metni"Resmi belgenin düzenlenmesinde yalan beyan suçundan sanıklar ... ve ...hakkında yapılan yargılama sırasında; Suluova Asliye Ceza Mahkemesiyle Bakırköy 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Suluova Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 7. Asliye Ceza Mahkemesinin 01/03/2018 gün ve 2017/822 E. 2018/151 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/09/2018 tarihinde oybirliğiyle karar verildi.
