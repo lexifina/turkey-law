@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2018/1042 E. , 2018/9647 K.
+
+"İçtihat Metni" Silahla tehdit suçundan sanık ... hakkında 29.07.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 106/2-a madde ve fıkrası uyarınca mahkumiyetine dair; TRABZON 2. Asliye Ceza Mahkemesinin 31.10.2017 gün ve 2017/190 esas, 2017/517 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya göre sanığın, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında CMUK.nun 326/son maddesi uyarınca kazanılmış hak nedeniyle cezasının 10 ay hapis cezası üzerinden infazına karar verilmesi gerekirken, sonuç cezanın 10 ay hapis cezası olarak belirlenmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün 3. paragrafı çıkarılarak yerine “CMUK.nun 326/son maddesi uyarınca kazanılmış hak nedeniyle sanığın cezasının 10 ay hapis cezası üzerinden infazına” ibaresi yazılması sureti ile sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 24.09.2018 gününde oybirliğiyle karar verildi.
