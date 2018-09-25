@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/4982 E. , 2018/5645 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 06/07/2007 gününde verilen dilekçe ile mala zarar verme ve yaralanma nedeni ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın davalılardan ..., ..., ... ve ... hakkında reddine, ... hakkında açılan davanın ise maddi ve manevi tazminat yönünden kısmen kabulüne dair verilen 21/10/2015 günlü kararın Yargıtay’ca incelenmesi davacı vekili ve davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 35,90 TL'sinin davacıya, 238,00 TL'sinin de davalı ...'a yükletilmesine, peşin alınan harçların bundan mahsubuna 25/09/2018 gününde oybirliğiyle karar verildi.
