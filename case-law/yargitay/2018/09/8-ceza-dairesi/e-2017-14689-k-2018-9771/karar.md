@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/14689 E. , 2018/9771 K.
+
+"İçtihat Metni" Muhafaza görevini kötüye kullanma suçundan sanık ... hakkında 27.11.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 289/1-1 madde ve fıkrası uyarınca mahkumiyetine dair; HENDEK 1. Asliye Ceza Mahkemesinin 09.09.2014 gün ve 2012/486 esas, 2012/326 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+04.09.2009 tarihli haciz tutanağı ile sanığa teslim edilen hacizli malların 24.06.2011 tarihli haciz ve tespit tutanağı ile tespit edilemediğinin iddia ve kabulü karşısında, haciz tarihinden itibaren süresinde satış istenip istenmediği hususunun araştırılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile sanık hakkında yazılı şekilde mahkumiyet hükmü verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.09.2018 gününde oybirliğiyle karar verildi.
