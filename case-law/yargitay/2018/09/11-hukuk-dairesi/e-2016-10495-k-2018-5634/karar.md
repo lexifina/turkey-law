@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2016/10495 E. , 2018/5634 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... 11. Asliye Ticaret Mahkemesi’nce verilen 07/05/2015 gün ve 2014/1218-2015/393 sayılı kararı bozan Daire’nin .../04/2016 gün ve 2015/8998-2016/4567 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, taraflar arasında .../01/2011 tarihinde 1 yıl süreli opsiyon sözleşmesi imzalandığını, sözleşme içeriğine göre bu sözleşmenin davalı bankanın tek yanlı iradesiyle oluşturulduğunu, müvekkilinin talebine karşın sözleşmenin banka tarafından iptal edilmediğini, esas olarak müvekkilinin sözleşme imzalanırken hataya düşürüldüğünü, bu hatanın davalı bankanın hileli davranışlarıyla ortaya çıktığını, sözleşmenin imzalanması aşamasında gerekli aydınlatıcı bilginin verilmediğini ileri sürerek, .../01/2011 tarihli opsiyon sözleşmesinin iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacının banka nezdinde bireysel müşteri sıfatını taşıdığı ve satıcı konumunda bulunduğu ancak yapılan işlem niteliğine ilişkin davacının SPK kurulunun işlem yapılması için ön gördüğü ileri düzeyde türev ürünler lisansına sahip olmadığı ve ayrıca bu konuda eğitim almadığı, bu olgulara göre aksine oluşan risk düzeyini algılama durumunun gerçekleşmediği, bir telefon görüşmesiyle davacının bilgilendirilme işleminin yapılmasının davacının konu hakkında tam bilgi sahibi olduğunu gösteremeyeceği, bu haliyle düzenlenen opsiyon sözleşmesinin davacıyı yeterli şekilde aydınlatmaktan uzak olduğu gerekçesiyle, davanın kabulüne dair verilen kararın davalı vekili tarafından temyizi üzerine karar Dairemizce bozulmuştur.
+Davacı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/.... maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, .../09/2018 tarihinde oybirliğiyle karar verildi.
