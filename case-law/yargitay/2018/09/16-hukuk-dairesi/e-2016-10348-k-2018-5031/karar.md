@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/10348 E. , 2018/5031 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay 8. Hukuk Dairesi'nin 18.02.2008 tarih, 2008/600-895 Esas, Karar sayılı ilamı ile yapılan temyiz incelemesi içeriğinde, "mahkemece verilen hüküm, davacı ... vekili tarafından yalnızca tapu iptal ve tescil davası bakımından temyiz edilmiştir." denilmiş ise de; dosyanın yapılan incelemesinde, temyize konu davada davacı ... vekili tapu iptal ve tescil istemli dava açmış, birleşen dosya davacısı ... ise "Tapuda İsim Tashihi" davası açmıştır. Tapuda isim tashihi davasının davacısının ise vekili bulunmamaktadır. Buna rağmen, tapuda isim davası ile tapu iptal ve tescil davasının ayrı ayrı reddine dair verilen önceki tarihli hükmün gerekçeli karar tebliğ evrakı incelendiğinde, hükmün "davacı ... ve ... vekili Avukat ...'e" tebliğ edildiği anlaşılmaktadır. Açıklanan bu duruma göre, gerekçeli kararın davacı ...'a usulüne uygun olarak tebliğ edilmediği ve 8. Hukuk Dairesi'nin bozma ilamında yukarıda belirtilen hususun maddi hataya dayalı olduğu anlaşılmaktadır. Bu sebeple, Mahkemece tapuda isim tashihi davasının reddine dair verilen önceki tarihli hükmün, tapuda isim tashihi davası davacısına, ölmüş ise mirasçılarına 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz ve temyize cevap sürelerinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 25.09.2018 oybirliğiyle karar verildi.
