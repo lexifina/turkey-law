@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/11480 E. , 2018/9753 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 06.04.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; KULA Asliye Ceza Mahkemesinin 24.01.2017 gün ve 2016/230 Esas, 2017/31 Karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazının reddine, ancak;
+Sanık hakkında hükmedilen adli para cezası taksitlendirilirken 5237 sayılı TCK.nun 52/4, 5275 sayılı Yasanın 109 ve bu maddeye dayanılarak çıkarılan Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Tüzüğün 51. maddelerine aykırı olarak sanığın aleyhine ve infaz yetkisini kısıtlar şekilde para cezasının kararın kesinleşmesinden itibaren takside bağlanmasına karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, TCK.nun 52/4 maddesinin uygulandığı bölümünden “hükmün kesinleşme tarihinden itibaren” ibaresi çıkartılmak suretiyle, diğer yönleri usul ve yasaya uygun hükmün DÜZELTİLEREK ONANMASINA, 25.09.2018 günü oybirliğiyle karar verildi.
