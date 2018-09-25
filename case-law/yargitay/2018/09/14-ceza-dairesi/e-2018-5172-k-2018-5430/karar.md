@@ -1,0 +1,8 @@
+14. Ceza Dairesi 2018/5172 E. , 2018/5430 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Şantaj suçundan mahkumiyet
+
+İlk derece mahkemesince bozma üzerine verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Delillerle iddia ve savunma; duruşma göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, sanıklar müdafileri ile katılan mağdure vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 25.09.2018 tarihinde oybirliğiyle karar verildi.
