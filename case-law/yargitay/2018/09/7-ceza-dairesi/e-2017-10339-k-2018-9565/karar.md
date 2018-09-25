@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2017/10339 E. , 2018/9565 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Davanın düşmesi, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+29.06.2009 tarihli karar ile sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verildikten sonra, kararın kesinleştiği 25.09.2009 tarihi üzerinden denetim süresi olan 5 yıl içerisinde kasten yeni bir suç işlemediği gerekçesiyle 07.01.2015 tarihli ek karar ile 5271 sayılı CMK'nun 231/10. maddesi uyarınca açıklanması geri bırakılan hükmün ortadan kaldırılarak davanın düşmesine karar verilmiş ise de, duruşma açılmaksızın dosya üzerinden yazılı şekilde karar verilmesi usul ve yasaya aykırı olup ;
+Suç tarihinin 25.04.2005 olduğu, sanığın eyleminin 4926 sayılı Kanunun 4/a-2 maddesindeki cezasının türü ve üst sınırına göre, lehe olan 765 sayılı TCK'nun 102/4, 104/2. maddelerine göre asli zamanaşımının 5 yıl, olağanüstü zamanaşımının 7,5 yıl olduğu, hükmün açıklanmasının geri bırakılmasına ilişkin kararın kesinleştiği 25.02.2009 tarihinden itibaren 5 yıllık denetim süresince zamanaşımının durduğu da dikkate alınarak suç tarihi itibarıyla temyiz inceleme tarihinde 765 sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen 7,5 yıllık olağanüstü zamanaşımı süresi gerçekleşmiş bulunduğundan 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, dava konusu kaçak mama, bobin iplik, çay, şeker ve mazotun 5607 sayılı Kanunun 13/1. maddesi delaletiyle TCK'nun 54/4. maddesi uyarınca MÜSADERESİNE 25.09.2018 tarihinde oy birliğiyle karar verildi.
