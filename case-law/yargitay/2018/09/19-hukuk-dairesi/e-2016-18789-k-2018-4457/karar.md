@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2016/18789 E. , 2018/4457 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, davacı tarafından kabzımal olan davalıya yöre çiftçilerinden aldığı sebzelerin gönderildiğini, karşılığında 2 adet 25.000 TL bedelli çek alındığını, çeklerin bankaya ibrazında keşide yeri yazılmadığından dolayı işleme alınmadığını, çek bedellerinin tahsili için ilamsız icra takibi başlatıldığını, davalının açılan bu takibe haksız olarak itiraz ettiğini belirterek itirazın iptali ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının gönderdiği sebzeler için davalının gerekli ödemeleri banka aracılığıyla yaptığını, kendisiyle yapılan işlemlerin hiçbirinde çek kullanılmadığını, davacının icraya konu ettiği çeklerin 10 yıl önce davalının rızası dışında elinden çıktığını, buna ilişkin Cumhuriyet Savcılığına başvurulduğunu, taraflar arasında uzun yıllara dayanan ticari ilişki mevcut olduğunu, ancak bu ticari ilişkide halen alacaklı tarafın davalı olduğunu savunarak davanın reddini istemiştir.
+Mahkemece yapılan yargılama ve toplanan delillere göre, davalı vekilinin çeklerin çalınmasına dair Cumhuriyet Savcılığına başvuru yapıldığı iddia olunmuş ise de, bu konuda delil sunulmadığı, sebze satışı konusunda aralarındaki ilişkinin de inkar edilmemiş olduğu, alacağın delili olarak sunulan çeklerin çalıntı olduğu davalı tarafça ispatlanamadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davalıdan alınmasına, 25/09/2018 gününde oybirliğiyle karar verildi.
