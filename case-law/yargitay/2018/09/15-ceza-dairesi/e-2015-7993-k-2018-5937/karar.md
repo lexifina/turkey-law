@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/7993 E. , 2018/5937 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+İstanbul ili Beykoz ilçesi Anadolu Hisarı Ticaret Meslek Lisesi'nde hizmetli olarak çalışan sanıkların, okulda yapılan deprem güçlendirmesi çalışmaları kapsamında sökülen elektrik kablolarını ve su bataryalarını üçüncü şahıslara satarak menfaat temin etmek suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerinin iddia edildiği olayda, suç tarihinde okul müdür yardımcıları olan 'ın Milli Eğitim Müdürlüğü denetmenlerine verdiği beyanlarda sanıkların üzerlerine atılı suçları işlediklerine dair iddialarının bulunması karşısında, gerçeğin kuşkuya yer verilmeyecek şekilde açığa çıkarılabilmesi amacıyla, söz konusu kişilerin tanık olarak dinlenmesi, bizzat görgüye dayalı bilgilerinin olup olmadığının sorulması, görgü dışında bilgilerinin olması halinde buna ilişkin delillerinin sorulması, duyuma dayalı bilgileri varsa kimden ne şekilde duyduklarının sorulup bu kişilere de ulaşılarak tanık olarak beyanlarının alınması, suça konu eşyaların bizzat sanıklara teslim edilip edilmediğinin belirlenmesi, ayrıca sanıkların suç tarihinde kamu görevlisi olup olmadıklarının tespit edilmesi, kamu görevlisi ise usuli işlemlerin yapılarak varsa kast ve ihmallerine yönelik olarak bu yönde bir değerlendirmenin yapılması, sonucuna göre sanıkların hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 25/09/2018 tarihinde oybirliğiyle karar verildi.
