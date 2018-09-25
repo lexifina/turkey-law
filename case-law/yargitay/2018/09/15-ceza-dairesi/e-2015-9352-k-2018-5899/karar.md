@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/9352 E. , 2018/5899 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Sanık ... hakkında, TCK’nın 155/2, 62, 52 ve 53 maddeleri gereğince mahkumiyet
+EK KARAR : Sanıklar ... temyiz taleplerinin reddine
+
+Sanık ... hakkında, hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet hükmü sanık ... tarafından, sanıklar... ve ... hakkında temyiz talebinin reddine dair verilen ek karar ise, sanıklar Hasan Hüseyin ve Mehmet Emin tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Tanık Ömer’e ait tırı kiralayarak, nakliye işi ile uğraşan sanıklar Hayati ve Hasan Hüseyin’in, suç tarihinde, nakliyesini gerçekleştirmek üzere, teslim aldıkları 27.120 kg salçayı, götürmeleri gereken yer olan Gaziantep’de bulunan Altunkaya Gıda şirketine teslim etmeyerek, hizmet ilişkisinin gereği olarak kendisine teslim edilmiş olan eşya üzerinde zilyetliğin devri amacı dışında tasarrufta bulunarak, diğer sanık ...’e sattıkları, bu surette sanıklar Hayati ve Hasan Hüseyin’in hizmet nedeniyle güveni kötüye kullanma, sanık ...’in ise suç eşyasının satın alınması veya kabul edilmesi suçlarını işlediği iddia olunan somut olayda,
+Sanık savunmaları, katılan ve tanık beyanları, sevk irsaliyesi ve tüm dosya kapsamı karşısında, sanık ... hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet hükmünde,
+Ayrıca sanıklar ....’in yokluğunda verilen 02/12/2014 tarihli mahkumiyet hükmünün, 08/01/2015 tarihinde sanıklara usulüne uygun olarak tebliğ edildiği, sanıklarında yasal süresi geçtikten sonra 19/01/2015 tarihinde temyiz inceleme başvurusunda bulunduğu anlaşılmakla; temyiz isteminin reddine dair 27/01/2015 gün ve 2013/4 E.- 2014/475 K. sayılı ek kararında, her hangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık ...’nin suçun sübut bulmadığına yönelik, diğer sanıklar Hasan Hüseyin ve Mehmet Emin’in her hangi bir nedene dayanmayan ek karara yönelik temyiz itirazlarının reddiyle, sanık ... hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet hükmü ile sanıklar Hasan Hüseyin ve Mehmet Emin hakkında temyiz talebinin süre yönünden reddine dair ek kararın ONANMASINA, 25/09/2018 tarihinde oybirliğiyle karar verildi.
