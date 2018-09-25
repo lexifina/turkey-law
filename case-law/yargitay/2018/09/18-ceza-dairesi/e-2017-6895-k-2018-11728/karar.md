@@ -1,0 +1,14 @@
+18. Ceza Dairesi 2017/6895 E. , 2018/11728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Beraat
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-TCK'nın 184/1. maddesinde "yapı ruhsatiyesi alınmadan veya ruhsata aykırı olarak bina yapan ve yaptıran" kişilerin cezalandırılması öngörülmüş olup, İmar Kanunu'nun 5. maddesinde de bina kavramının "Bina; kendi başına kullanılabilen, üstü örtülü ve insanların içine girebilecekleri ve insanların oturma, çalışma, eğlenme veya dinlenmelerine veya ibadet etmelerine yarayan, hayvanların ve eşyaların korunmasına yarayan yapılardır." şeklinde açıklanmıştır.
+10/11/2016 tarihli ek bilirkişi raporuna göre teras çatısını yıkarak yeniden yaptığı sırada çatıyı yükseltmek suretiyle, ilave kullanma alanı sağladığı anlaşılan sanığın atılı suçtan mahkumiyeti yerine yazılı biçimde beraatine karar verilmesi,
+2- Hükümden sonra 18 Mayıs 2018 tarihinde 30425 sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 7143 sayılı Kanun'un 16. maddesi ile 3194 sayılı İmar Kanunu'na eklenen geçici 16. maddesi de gözetilerek sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş ve katılan ... vekilinin temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 25.09.2018 tarihinde oy birliğiyle karar verildi.
