@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2018/939 E. , 2018/5650 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı ... Dış Tic. Ltd. Şti. vekili Avukat ... tarafından, davalı ...Ş. aleyhine 05/08/2014 gününde verilen dilekçe ile haksız eylem nedeni ile maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 26/05/2015 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava; yargılamanın uzamasına sebebiyet verilmesi sonucunda uğranılan zarar nedeni ile maddi tazminat istemine ilişkindir. Mahkemece davanın reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+Yargıtay 4. Hukuk Dairesinin 07/12/2017 gün ve 2015/13354 esas, 2017/8076 karar sayılı ilamı ile; "şirket tasfiye memurunun adresinin araştırılması, gerekçeli kararın ve davacının temyiz dilekçesinin tasfiye memuruna tebliği ile temyiz süresinin dolması beklenildikten sonra dosyanın gönderilmesi gerekmektedir." kararı verilmiştir.
+Yerel mahkemece, geri çevirme kararı üzerine eksikliklerin giderilmesi için ... Ticaret Sicil Müdürlüğünden yapılan araştırma sonucunda nüfus kayıt ilamından da anlaşılacağı üzere davalı şirket adına atanan tasfiye memurunun vefat etmesi nedeni ile dosya tekrar Yargıtay'a gönderilmiştir.
+Yerel mahkemece, davalı şirketin tasfiye memuruna tebligat yapılmasına ilişkin geri çevirme kararı gereğinin yerine getirilmesi husunda gerekli özenin gösterilmediği anlaşılmaktadır. Mahkemece davalı şirket adına tasfiye işlemlerine kimin devam ettiği, yeni bir tasfiye memurunun atanıp atanmadığı hususu araştırılarak yeni bir tasfiye memuru atanmış ise gerekçeli karar ve davacı tarafın temyiz başvuru dilekçesinin usulüne uygun tebliği yapılarak temyiz süresi dolduktan sonra dosyanın gönderilmesi gerekmektedir.
+Şu halde, geri çevirme kararında belirtilen şekilde ve bir daha geri çevirmeye sebep olunmaksızın işlem yapılmak üzere dosyanın mahalline geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda belirtilen şekilde işlem yapılmak üzere dosyanın yeniden mahkemesine GERİ ÇEVRİLMESİNE 25/09/2018 gününde oybirliğiyle karar verildi.
