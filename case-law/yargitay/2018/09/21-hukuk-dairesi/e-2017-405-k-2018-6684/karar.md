@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2017/405 E. , 2018/6684 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+TÜRK MİLLETİ ADINA
+Davacılar murisinin, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, 28.982,55 TL maddi tazminatın yasal faiziyle birlikte davalılardan müştereken ve müteselsilen alınarak davacı ...'a verilmesine, diğer davacıların maddi ve manevi tazminat isteminin reddine ilişkin hükmün süresi içinde temyizen incelenmesi davacılar vekilince istenilmesi ve de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 25/09/2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacılardan ... ve vekilleri Avukat ... ile davalılardan ... ve ... İnşaat Sanayi A.Ş.vekilleri Avukat ..., ... vekili Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan davacı asil ile Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine, temyiz edenin sıfatına, temyiz kapsam ve nedenlerine göre, davacılar vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davalılar yararına takdir edilen 1.630,00TL duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının davacılara yükletilmesine, 25/09/2018 gününde oybirliğiyle karar verildi.
