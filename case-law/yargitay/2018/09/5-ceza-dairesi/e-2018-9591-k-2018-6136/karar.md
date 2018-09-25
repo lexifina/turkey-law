@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/9591 E. , 2018/6136 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Adana 14. Asliye Ceza Mahkemesiyle Van 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Van 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 14. Asliye Ceza Mahkemesinin 18/05/2018 gün ve 2018/374 E. 2018/449 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2018 tarihinde oybirliğiyle karar verildi.
