@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/9554 E. , 2018/6148 K.
+
+"İçtihat Metni"Çocuğun kaçırılması ve alıkonulması suçundan sanık ... hakkında yapılan yargılama sırasında; Gelibolu 1. Asliye Ceza Mahkemesiyle Adana 24. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gelibolu 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Adana 24. Asliye Ceza Mahkemesinin 19/03/2018 gün ve 2018/197 E. 2018/225 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2018 tarihinde oybirliğiyle karar verildi.
