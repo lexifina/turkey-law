@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2018/2717 E. , 2018/3754 K.
+
+"İçtihat Metni"GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1-Sanıklar Ömer ve Mehmet Ali hakkındaki hükümlerin incelenmesinde;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemlerin sanıklar tarafından gerçekleştirildiğinin saptandığı, eylemlere uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanıklar müdafilerinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2-Sanık ... hakkındaki hükmün incelenmesinde;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Zincirleme suça ilişkin TCK'nın 43. maddesiyle uygulama yapılabilmesi için cezalandırılabilir nitelikte birden fazla eylemin bulunması gerektiği, dosyadaki bilgi ve belgelere göre ise ; sanığın hakkında kullanmak için uyuşturucu madde bulundurma suçundan ayrı soruşturma yapılan ...’da 07/09/2014 tarihinde ele geçen uyuşturucu maddeyi temin ettiği sabit ise de; 19/09/2014 tarihli eylemde hakkında kullanmak için uyuşturucu
+madde bulundurma suçundan ayrı soruşturma yapılan ...’e uyuşturucu madde temin ettiğine ilişkin ...’in sonradan döndüğü müdafii olmaksızın verdiği kolluk beyanı ve içeriğine değişik anlamlar yüklenebilecek soyut iletişim tespit ve çözüm tutanakları dışında sanığın savunmasının aksine kesin ve inandırıcı delil bulunmadığı gözetilmeden, sanık hakkında hükmolunan cezanın TCK'nın 43/1. maddesi uyarınca arttırılması suretiyle fazla ceza tayin edilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+3-Sanık ... hakkındaki hükmün incelenmesinde;
+Kendisinde herhangi bir uyuşturucu ya da uyarıcı madde ele geçmeyen sanığın savunmasının aksine, hakkında kullanmak için uyuşturucu madde bulundurma suçundan işlem yapılan ...’da ele geçirilen uyuşturucu maddelerle ilgisi bulunduğuna veya diğer sanıkların suçlarına iştirak ettiğine ilişkin, içeriğine farklı anlam yüklenilebilecek soyut telefon görüşmeleri dışında her türlü şüpheden uzak, kesin ve yeterli delil bulunmadığı gözetilmeden, sanığın beraati yerine mahkûmiyetine karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA,
+25/09/2018 tarihinde oybirliğiyle karar verildi.
