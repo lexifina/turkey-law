@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2016/18637 E. , 2018/8968 K.
+
+"İçtihat Metni"....
+
+Taraflar arasındaki tazminat davasının mahkemece yapılan yargılaması sonucunda; davanın kısmen kabulüne yönelik olarak verilen hüküm, davacılar vekili tarafından duruşma istemli, davalı vekili tarafından duruşmasız olarak temyiz edilmekle; duruşma günü olarak belirlenen 25.09.2018 tarihinde davacılar vekil....geldi. Başka gelen olmadı. Açık duruşmaya başlandı ve hazır bulunan vekilin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere, delillerin takdirinde bir isabetsizlik görülmemesine ve özellikle ergin olmayan davacılar...........ve ...'ın yasal temsilcileri vasıtasıyla temsil edilmelerine rağmen mahkeme kararının karar başlığında küçüklerin isimlerinin yazılması maddi hataya dayalı olup, mahallinde her zaman düzeltilebileceğinin anlaşılmış olmasına göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 1.630 TL Yargıtay duruşması vekalet ücretinin davalıdan alınıp davacılara verilmesine, 6.70 TL bakiye temyiz harcının temyiz eden davacıya yükletilmesine, 11.663.00 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 25.09.2018 gününde oybirliğiyle karar verildi.
+,....
