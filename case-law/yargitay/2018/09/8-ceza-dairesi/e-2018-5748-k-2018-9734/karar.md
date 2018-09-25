@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/5748 E. , 2018/9734 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 16.10.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; SELENDİ Asliye Ceza Mahkemesinin 25.12.2014 gün ve 2014/90 Esas, 2014/265 Karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak, hapis cezasının adli para cezasına çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, mahkumiyete yeterli delil bulunmadığına ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 25.09.2018 gününde oybirliğiyle karar verildi.
