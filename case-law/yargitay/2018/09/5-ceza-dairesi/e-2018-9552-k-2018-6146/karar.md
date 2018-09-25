@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/9552 E. , 2018/6146 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Konya 3. Ağır Ceza Mahkemesiyle Yalova Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Yalova Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Konya 3. Ağır Ceza Mahkemesinin 26/03/2018 gün ve 2018/116 E. 2018/130 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 25/09/2018 tarihinde oybirliğiyle karar verildi.
