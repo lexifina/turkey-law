@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2017/20271 E. , 2018/13640 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanık hakkında 5237 sayılı TCK'nin 86/2. maddesi gereğince kamu davası açıldığı, söz konusu kasten yaralama suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile 5271 sayılı CMK'nin 253. ve 254. maddelerinde yapılan değişiklikten önce de uzlaşma kapsamında bulunduğu, müştekinin, usulüne uygun şekilde tarafına yöneltilen uzlaşma teklifini kabul etmediği, düzenlemenin yürürlüğe girdiği tarihten önce usulüne uygun olarak yapılan uzlaşma tekliflerinin geçerli olduğu ve bu nedenle uzlaşma teklifi yapılmış ve kabul edilmemiş olan dosyalarda yeniden uzlaşma teklifi yapılmasına gerek bulunmadığı anlaşılmakla, tebliğnamenin (2) numaralı bozma görüşüne iştirak edilmemiştir.
+Yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1) Sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına dair karardan sonra sanığın denetim süresi içinde yeni bir suç işlemesi sebebiyle dosya yeniden ele alınıp bir hüküm kurulurken, Türkiye Cumhuriyeti Anayasası'nın 141/3, 5271 sayılı CMK'nin 34, 230 ve 289. maddeleri ile Yargıtay Ceza Genel Kurulunun 05/05/2015 tarih ve 2014/145 Esas sayılı kararı uyarınca, mahkeme kararlarının Yargıtay denetimine olanak sağlayacak şekilde açık olması ve Yargıtayın bu işlevini yerine getirebilmesi için kararın dayandığı tüm kanıtların, bu kanıtlara göre mahkemenin ulaştığı sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin açık olarak gerekçeye yansıtılması gerekirken bu ilkelere uyulmadan gerekçeden yoksun olarak yazılı şekilde hüküm kurulması,
+2) Kovuşturması şikayete bağlı suçtan yapılan yargılamada, hazırlık aşamasında şikayetçi olduğunu beyan eden Hakan’a yargılama aşamasında şikayet ve katılma hakları hatırlatılmamak suretiyle 5271 sayılı CMK’nin 234. maddesine muhalefet edilmesi,
+3) Gerekçeli karar başlığında mağdurun adı, soyadı ve açık kimlik bilgilerinin gösterilmemesi suretiyle, 5271 sayılı CMK'nin 232/2-b maddesine aykırı davranılması,
+4) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 25.09.2018 gününde oy birliğiyle karar verildi.
