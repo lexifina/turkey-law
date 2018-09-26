@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2016/2296 E. , 2018/6027 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 09.06.2014 gününde verilen dilekçe ile satış vaadi sözleşmesine dayalı ... iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 29.09.2015 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, satış vaadi sözleşmesine dayalı ... iptali ve tescil istemine ilişkindir.
+Davacı vekili, müvekkili ile davalı arasında noterde yapılan 08.05.1990 tarihli satış vaadi sözleşmesi ile davalının tarafların müşterek murisi ...'den kendisine intikal edecek taşınmaz hak ve hisselerinin tamamını 2.000 TL bedelle müvekkiline satmayı vadettiğini, satış bedelinin nakden ve peşinen ödenmiş olup dava konusu 921 ada 9 parsel sayılı taşınmazın müvekkilinin zilyetliğinde bulunduğunu; ancak, davalının taşınmazdaki payını devretmeye yanaşmadığını ileri sürerek dava konusu taşınmazda davalı adına kayıtlı payın iptali ile müvekkili adına tescilini talep etmiştir.
+Davalı vasisi, zamanaşımı itirazında bulunmuş; davaya konu sözleşmede belirlenen bedelin ödenmediğini belirterek reddini savunmuştur.
+Mahkemece, dava konusu taşınmazda satış vaadine konu payın iştirak halinde mülkiyete tabi olup satış vaadi sözleşmesinin bu nedenle ifa olanağının bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Satış vaadi sözleşmesinden kaynaklanan ... iptal ve tescil davalarının kabulü için aranacak ilk husus, sözleşmenin ifa olanağının bulunup bulunmadığıdır. Elbirliği ortaklığına (iştirak halinde mülkiyete) konu bir taşınmazda elbirliği ortaklarından birinin miras payını, ortaklık dışı bir kişiye satmayı vaat etmesi halinde sözleşme bir taahhüt muamelesi olarak geçerlidir. Ancak elbirliği ortaklığı çözülünceye kadar sözleşmenin ifa olanağının varlığından söz edilemez. Fakat elbirliği ortaklığına dahil paydaşlar arasında gayrimenkul satış vaadi sözleşmesi yapılmışsa, iştirak bozulmamak kaydıyla, satıcı elbirliği ortağının payının alıcı elbirliği ortağının payına ilave edilmek suretiyle yapılan satış vaadi sözleşmesinin ifa olanağı vardır.
+Somut olaya gelince, dava konusu 921 ada 9 parsel sayılı taşınmazda davacı ve davalının 1/6 oranındaki paya dava dışı kişilerle birlikte elbirliği halinde malik olduğu, bunun dışında davacının taşınmazda 1/3 payının daha bulunduğu dosya kapsamında yer alan ... kaydından anlaşılmaktadır. O halde, davaya konu gayrimenkul satış vaadi sözleşmesi elbirliği ortaklığına dahil paydaşlar arasında yapılmış olduğundan sözleşmenin ifa olanağının bulunmadığından söz edilemez.
+Bu durumda mahkemece, işin esasına girilerek oluşacak sonuca göre bir karar verilmesi gerekirken dava konusu satış vaadi sözleşmesinin ifa olanağının bulunmadığı gerekçesiyle davanın reddine karar verilmesi doğru görülmemiş, bu nedenle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere 26.09.2018 tarihinde oybirliği ile karar verildi.
