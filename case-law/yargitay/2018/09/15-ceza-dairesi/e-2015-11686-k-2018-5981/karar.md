@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/11686 E. , 2018/5981 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : 5237 sayılı TCK’nın 158/1-k, 35, 62 ve 53.maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmü sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanık 'in Yavuztürk mahallesi, Karadeniz caddesi, No:85 Üsküdar adresinde bulunan yerde 2007 yılında deri ve ayakkabı satan iş yeri açtığı, bu iş yerini katılan firmaya sigortalattığı, sonrasında işyerinde 04/10/2007 günü gecesi kepenk ve camlar kırılarak hırsızlık yapıldığı, iş yerinden toplamda 126.400 TL bedelli; 95 adet bayan deri çantası, 45 adet bayan deri kaban, 350 adet erkek ve bayan karışık deri mont ve 800 çift erkek ve bayan karışık deri ayakkabı çalındığından bahisle sigorta bedelini almak için katılan firmaya başvurduğu, ancak yapılan araştırmada gerçekte hırsızlık olayının olmadığının anlaşıldığı, sanığın bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, dosya kapsamına göre, kolluk ekipleri tarafından düzenlenen 05/10/2007 tarihli olay yeri inceleme ve görgü tespit tutanağında iş yeri kepenk kilidinin kesilmiş, kepengin açılmış, camın kırılmış, alttaki deponun demir kapısının kilidinin arkadan sökülmüş olduğunun belirtildiği, sanığın çalındığı iddiasında bulunduğu mallara ilişkin faturaların dosya içerisinde bulunduğu ve bu faturalara ilişkin bir usulsüzlük olduğunun belirlenemediğinin anlaşılması karşısında, sanığın atılı suçtan beraati yerine mahkûmiyetine hükmedilmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 26/09/2018 tarihinde oybirliğiyle karar verildi.
