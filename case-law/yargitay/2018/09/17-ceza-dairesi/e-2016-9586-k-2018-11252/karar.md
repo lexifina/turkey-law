@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2016/9586 E. , 2018/11252 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık için; mahkemenin 05/09/2007 tarihinde işlenen suç için 27.11.2008 tarihinde 5271 sayılı CMK'nın 231/6-son cümlesi hükmü uyarınca hükmün açıklanmasının geri bırakılmasına karar verdiği ve bu kararın 19.02.2009 tarihinde kesinleştiği, hükmün açıklanmasının geri bırakılmasına dair kararın kesinleşmesinden itibaren ve denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve kesinleşen mahkumiyet hükmü nedeniyle 28/10/2014 tarihinde hükmün açıklandığı; böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 19.02.2009 ila deneme süresi içinde ikinci suçu işlediği 02.06.2013 tarihleri arasında dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-5271 sayılı Ceza Muhakemesi Kanunu'nun 231. maddesi uyarınca açıklanması geri bırakılan hükmün, sanığın denetim süresi içinde yeni bir suç işlemesi sebebiyle yeniden ele alınıp hükmün açıklanmasına karar verildiğinde, aynı Kanun'un 231/11. maddesi hükmü uyarınca önceki hükümde değişiklik yapılmadan aynen açıklanması gerektiği, hükmün değiştirilemeyeceği gözetilmeden, denetim süresi içerisinde suç işlediği kabul edilen sanık hakkında hükmün aynen açıklanması ile yetinilmesi gerekirken, önceki kararda TCK'nın 142/1-b, 143, 35, 59/2. maddeleri uyarınca 6 ay 3 gün hapis cezası verildiği halde yazılı şekilde TCK'nın 142/1-b, 143, 35, 62. maddeleri gereğince 6 ay 20 gün hapis cezası cezalandırılmasına karar vermek suretiyle hükmü değiştirerek uygulama yapılması,
+Kabule göre de;
+2-Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla değerlendirilmesinde zorunluluk bulunması,
+3-Sanığın dosya arasında bulunan adli sicil kaydına göre, Gaziosmanpaşa 3. Asliye Ceza Mahkemesi'nin 2004/265 Esas ve 2005/354 Karar numaralı, 04.04.2006 tarihinde kesinleşen, nitelikli hırsızlık suçundan verilen 2 yıl hapis cezası ile mahkumiyete ilişkin ilamın tekerrüre esas olmasına karşın, sanık hakkında TCK'nın 58. maddesi uyarınca tekerrür hükümlerinin uygulanmaması,
+Bozmayı gerektirmiş, sanık ...’ün temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca sanığın kazanılmış hakkının gözetilmesine, 26.09.2018 gününde oybirliğiyle karar verildi.
