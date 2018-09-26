@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2016/1884 E. , 2018/7070 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, menfi tespit istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosya kapsamı incelendiğinde, dava dışı limited şirketin borçlarından sorumlu olmadığı yönünde davalı Kuruma başvuran davacının, şirket müdürü olması nedeni ile borçlardan sorumlu olduğuna dair kurum yazısı üzerine, 2000/4-10 dönem ve arasını içeren prim borçlarına ilişkin 2014/43922 takip nolu ödeme emrindeki borçtan sorumlu olmadığının tespiti için işbu davanın açıldığı, mahkemece, davacıya gönderilen bir ödeme emri bulunmadığından, davacının söz konusu borçlardan sorumlu olmadığının tespiti talebinde hukuki yarar olmadığı gerekçesiyle, davanın reddine karar verildiği anlaşılmış ise de, söz konusu hüküm yanılgılı değerlendirmeye dayalıdır.
+Yargıtay Hukuk Genel Kurulu'nun 23.06.2010 günlü, 2010/314 Esas ve 2010/342 Karar sayılı ilamında benimsendiği üzere; Uyuşmazlığın çözümü için davanın niteliğinin belirlenmesi ve yargı yoluna ilişkin düzenlemelerin açıklanmasında yarar vardır:
+Bilindiği üzere, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu (HUMK)’nun 76. maddesi (Hukuk Muhakemeleri Kanunu (HMK)'nın 33. maddesi) ve 4/6/1958 tarih ve 15/6 sayılı Yargıtay İçtihadı Birleştirme Kararı gereğince, bir davada ileri sürülen olayları izah davacıya, maddi olayların hukuki tavsifi, uygulanacak yasa maddelerini bulmak ve uygulamak mahkemeye ait olup bu husus aynı zamanda hakimin doğrudan görevidir. Hakim, tarafların hukuki nitelendirmesi ile bağlı olmayıp maddi vakıalarla bağlıdır. Dayanılan maddi olguların salt ilgili tarafça bildirilen içeriğine ve o tarafın bunlara yönelik hukuki nitelendirmesine bağlı kalınarak bir sonuca ulaşılması, yukarıda belirtilen usul kanunu düzenlemelerine uygun olmaz.
+Mahkeme, önüne gelen uyuşmazlığın çözümüne yönelik olarak, hukuki nitelendirmeyi yaptıktan sonra, davaya konu edilen talebin dinlenilirliğini ve yasal koşullarını irdeleyecek, ortaya konulan deliller çerçevesinde yargılama yaparak, hukuka uygun olmak üzere nihai kararını verecektir.
+Yapılan açıklamalar çerçevesinde somut olaya bakıldığında, ödeme emri niteliğinde olmamakla birlikte 27.07.2015 günlü davaya esas kurum yazısının borç bildirimi niteliğinde olduğu dikkate alınarak, iş bu eldeki davanın menfi tespit istemli dava olduğu gözetilmek suretiyle, esasa girilip yapılacak yargılama sonuca göre karar verilmesi gerekirken yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup bozma nedenidir
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 26.09.2018 gününde oybirliğiyle karar verildi.
