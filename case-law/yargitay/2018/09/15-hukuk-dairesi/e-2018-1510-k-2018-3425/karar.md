@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/1510 E. , 2018/3425 K.
+
+"İçtihat Metni"Davacı ... Konut Yapı Kooperatifi Temsilen ... ile davalılar 1-... 2-... 3-... 4-..., dahili davalılar 1-... 2-... arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 15.04.2014 gün ve 2011/1072-2014/208 sayılı hükmü onayan 23. Hukuk Dairesi'nin 09.03.2017 gün ve 2016/6104-2017/738 sayılı ilâmı aleyhinde davalı ... ile dahili davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre davalı ... ile dahili davalıların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davalı ... ile dahili davalılara yükletilmesine, 26.09.2018 gününde oybirliğiyle karar verildi.
