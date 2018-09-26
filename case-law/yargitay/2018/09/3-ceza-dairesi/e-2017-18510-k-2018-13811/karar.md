@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2017/18510 E. , 2018/13811 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+02.12.2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 6763 sayılı Kanun’un 35. maddesi ile değişik 5271 sayılı Kanun’un 254. maddesinin 1.fıkrasında yapılan değişiklikle ilgili olarak 5237 sayılı TCK'nin 86/2. maddesindeki kasten yaralama suçu yeni düzenleme ile uzlaşma kapsamına alınan bir suç olmayıp değişiklik öncesinde de uzlaşma kapsamında olduğundan, katılanın soruşturma aşamasında uzlaşmak istemediğini beyan etmesi ve adli kolluk görevlisince uzlaşma teklifinde bulunularak buna ilişkin formda uzlaşma teklifini kabul etmediğine ilişkin tutanağı imzalaması ve haricen de uzlaşmanın gerçekleştiğine ilişkin bir belirleme bulunmaması nedeniyle tebliğnamenin 02.12.2016 tarihli ve 29906 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanun'u ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 35. maddesi ile değişik 5271 sayılı CMK'nin 254. maddesinin 1. fıkrası gereğince uzlaştırma işlemlerinin aynı Kanun'un 253. maddesinde belirtilen esas ve usûle göre yerine getirilmesi için dosyanın uzlaştırma bürosuna gönderilmesine karar verilmek suretiyle hükmün bozulmasını öneren (1) nolu görüşüne; mükerrir olan sanık hakkında kurulan hükümde 5237 sayılı TCK’nın 58/7 maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına ve 5275 sayılı Ceza ve Güvenlik ve Tedbirlerinin İnfazı Hakkında Kanun’un 108. maddesinin 4,5 ve 6. fıkralarına göre, denetim süresini belirleme ve gerektiğinde uzatma görevinin, hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan mahkemeye ait olduğunun belirtilmesi karşısında hükümde denetimli serbestlik süresinin belirlendiğine dair tebliğnamenin (2) nolu bozma görüşüne iştirak edilmemiştir.
+
+-1-
+
+Anayasa Mahkemesinin 24.11.2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarihli ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 26.09.2018 gününde oy birliğiyle karar verildi.
