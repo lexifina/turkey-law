@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2016/3213 E. , 2018/7097 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, ödeme emirlerinin iptali istemine ilişkindir.
+Mahkemece davanın kısmen kabulü ile kısmen reddine karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Çekişmeli yargıda kural olarak, “tasarruf ilkesi” geçerlidir ve taraflar dava konusu üzerinde serbestçe tasarrufta bulunabilirler. Bu suretle davaya son verilebilmesinin bir yöntemi davadan feragattir ve anılan kurum 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 307 ila 312. maddelerinde (mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 91 ila 94. maddelerinde) düzenlenmiştir.
+Hükmün kesinleşmesinden önceki herhangi bir aşamada davadan feragat edilebilir. Temyiz edilen ve fakat henüz temyiz Dairesince görüşülmeyen bir karar, usul hukuku çerçevesinde kesinleşmiş olmadığından, bu aşamada davadan feragat mümkündür.
+Hakim, gördüğü davada tahkikatı bitirip hüküm kurduktan sonra davadan elini çekmiş olur ve kural olarak dava sonunda verilen karar temyiz edilip bozulmadan ve bu suretle yargılamaya yeniden başlanmadan davanın esası ile ilgili hiç bir karar veremez.
+Feragat, davayı kesin olarak sonuçlandıran bir hukuki neden olduğundan, hakim karar verdikten sonra dahi belgelendirilen feragat üzerine davanın bu nedenle reddine karar verebilir ise de, Yargıtay uygulamalarında (örneğin Hukuk Genel Kurulunun 21.10.1981 gün 1981/2-551, 1981/683 ve 02.06.1982 günlü 1982/376-547 sayılı kararları ile 11.04.1940 gün ve 1939/15-1940/70 sayılı tevhidi içtihat kararının gerekçesinden esinlenen uygulama) hüküm temyiz edildikten sonra vaki feragat üzerine mahkemece kendiliğinden bir karar verilmeyerek Yargıtay'ın bu konuda (feragat konusunda) mahkemece bir karar verilmek üzere hükmün bozulmasına dair verilecek kararından sonra ancak dosyayı ele alabilir ve feragate dayanarak davayı reddedebilir.
+Bu itibarla; somut olayda temyiz aşamasında davadan feragat edildiği (davacılar vekilinin 01.08.2018 havale tarihli feragat dilekçesi ile) açıkça ve koşulsuz olarak bildirdiğinden, hükümden sonra ortaya çıkan ve temyiz incelenmesine usulen engel oluşturan bu hukuki olgu çerçevesinde, yeniden inceleme yapılmak üzere Mahkeme hükmünün bozulmasına karar verilmesi gerekmektedir.
+O halde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün sair hususlar incelenmeksizin yukarıda açıklanan nedenlerle BOZULMASINA, 26.09.2018 gününde oybirliğiyle karar verildi.
