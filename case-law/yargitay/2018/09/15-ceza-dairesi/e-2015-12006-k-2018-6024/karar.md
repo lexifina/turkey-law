@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/12006 E. , 2018/6024 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından beraatına ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın Türk Diyanet Vakfı 29 Mayıs Hastanesi'nde başhekim olarak görev yaptığı, Hacettepe Üniversitesi Tıp Fakültesinde öğretim üyesi olarak görev yapan Prof. Dr. ile Türkiye Diyanet Vakfı Özel 29 Mayıs Hastanesi yönetimi arasında imzalanan protokole istinaden, hasta'ın doktoru olan Prof. Dr. tarafından Özel 29 Mayıs Hastanesi'nde ameliyat edildiği, hastanede ameliyatın kurum ile anlaşması bulunmayan başka bir doktor tarafından yapılmış olmasına rağmen, sanığın hastane kayıtlarında ve katılan kuruma gönderilen belgelerde ameliyatın hastanede görevli Dr. tarafından yapıldığını belirten belgeleri düzenleyerek bu belgeler ile ameliyat bedelini kuruma fatura edip 1.235,63 TL tahsil etmek suretiyle kurumu zarara uğrattığı iddia edilen olayda; söz konusu ameliyata ilişkin belgelerin hastanenin fatura müdürlüğü tarafından sehven faturalandırılarak katılan kuruma gönderildiği, daha sonra bu yanlışlığın bizzat hastane yönetimi tarafından fark edildiği ve SGK ile yapılan yazışmalar sonucu alınan paranın SGK'ya iade edildiği anlaşılmakla; sanığın suç işleme kastıyla hareket etmediği gerekçesiyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun işlendiğinin sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin atılı suçların sübut bulduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin ONANMASINA, 26/09/2018 tarihinde oy birliğiyle karar verildi.
