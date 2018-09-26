@@ -1,0 +1,27 @@
+9. Hukuk Dairesi 2018/7885 E. , 2018/16717 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, davacının ... İl Müdürlüğünde çalışmaktayken 4046 sayılı Kanun ile özelleştirme sonucunda 10/05/2010 tarihinde ... il ... İlçe Devlet Hastanesine nakledildiğini, 4046 sayılı Kanuna göre ataması gerçekleştirilen davacının özlük haklarının ihlal edildiğini, 2006 yılında ödenen yılın ilk ayı için 40 TL ikinci altı ayı için 40 TL denge tazminatı zammının müvekkilinin maaşına yansıtılmadığını ve bu haliyle müvekkilinin maaş ilmühaberinin kuruma bildirilmediğini, bu işlemden dolayı müvekkilinin 2006 yılından bu yana yılın ilk altı ayı için 40 TL ikinci altı ayı için 40 TL ücret kaybı olduğu gibi 2006 yılından sonra verilen maaş zammının yansımasının da bu 80 TL'nin ödenmemesinden dolayı zararı doğduğunu, söz konusu işlemle müvekkilinin maddi kaybı söz konusu olduğunu belirterek, maaş nakil ilmühaberine artışın yansıtılması gerektiğinin tespitine ve ... ücretin tahsiline karar verilmesini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili, 375 Sayılı KHK ile hangi kurumların bu ek ödemeden faydalanacağının belirlenip Yüksek Planlama Kurulu'nun 40+40 TL zammı ek 3. madde çerçevesinde yararlanacak kurumları ek (2) sayılı cetvelde belirlediğini ve davacının çalıştığı kurumun bu cetvelde yer almadığını, ayrıca T.C.Maliye Bakanlığı'nın 08/05/2006 tarih ve 8021 sayılı yazısı ile ek ödemenin geçiş ücretine ilavenin mümkün olmadığı yönünde görüş bildirdiğini savunarak davanın reddini istemiştir.
+C) Bozma İlamı ve Yerel Mahkeme Kararının Özeti:
+Yerel Mahkemenin davanın reddine ilişkin kararı Dairemizin 02/04/2012 tarih, 2011/42794 Esas ve 2012/10960 Karar sayılı ilamı ile;"...Sonuç olarak davacı ile ilgili davalı işyerinde tüm bordrolar, ücret ve mali haklarına ilişkin işverence alınan tüm işletmesel kararlar getirtilmeli, davacının kapsamdışı nakle tabi olarak çalıştığı dönemde 406 Sayılı Kanunun Ek. 29 ve sözleşmenin 7. maddeleri uyarınca aynı statüde kamuda çalışan ve 399 sayılı KHK.’un ek II. cetveline tabi çalışanlara uygulanan artışlardan yararlandırılıp yararlandırılmadığı, artış yapılıp yapılmadığı, yapılan artışın tebliğlerle getirilen artışların altında kalıp kalmadığı, buna göre ... ücret alacağı olup olmadığı ve tebliğlere göre yapılacak artışları kapsayacak şekilde maaş nakil ilmühaberinin düzenlenip düzenlenmediği konusunda uzman bilirkişiden rapor alınmalı ve sonucuna göre karar verilmelidir." gerekçesiyle bozulmuş, Mahkemece yargılama sonucunda davanın HMK'nın 114/1-b maddesi uyarınca yargı yolu caiz olmadığından reddine ilişkin karar verilmiş, Uyuşmazlık Mahkemesine giden dosyada ... İş Mahkemesinin görevsizlik kararının kaldırılmasına karar verilmesi üzerine Mahkemece yeniden bilirkişi raporu alınarak davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı taraflar temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının tüm davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Dairemizin 02/04/2012 tarih, 2011/42794 Esas ve 2012/10960 Karar sayılı bozma ilamından sonra alınan bilirkişi raporuna göre davacı vekili tarafından ıslah yoluna gidilerek ücret farkı alacağı ıslah edilmiş, Mahkemece bozmadan sonra yapılan ıslaha itibar edilerek hüküm kurulmuştur.
+Dairemizin önceki uygulamalarında usulü bozmalar ile hesap raporu alınmadan reddedilen alacaklara ilişkin olarak bozmadan sonra ıslah yapılabileceği kabul edilmekteydi.
+Bozmadan sonra ıslah yapılıp, yapılamayacağı hususunda Yargıtay Hukuk Daireleri arasındaki içtihat uyuşmazlığının giderilmesi amacı ile içtihatların birleştirilmesi gündeme gelmiş, konu Yargıtay İçtihatları Birleştirme Genel Kurulunda değerlendirilmiş ve Yargıtay İçtihatları Birleştirme Genel Kurulu' nun 06/05/2016 tarih ve 2015/1 E. 2016/1 K. sayılı kararı ile “ Her ne sebeple verilirse verilsin bozmadan sonra ıslah yapılamayacağına dair 04/02/1948 tarih ve 1944/10 E. 1948/3 K. sayılı YİBK. nın değiştirilmesine gerek olmadığına” karar verilmiştir.
+Yargıtay Kanunu' nun 45/5. maddesi “İçtihadı birleştirme kararlarının benzer hukuki konularda Yargıtay Genel Kurullarını, Dairelerine ve Adliye Mahkemelerini bağlayacağı “ hükmünü içermektedir.
+Yargıtay Kanunu'nun 45/5. maddesi karşısında Dairemizce “Yargıtay İçtihatları Birleştirme Genel Kurulu'nun bozmadan sonra ıslah yapılamayacağına ilişkin 06/05/2016 tarih ve 2015/1 E. 2016/1 K. sayılı kararına uygun karar verilmesi gerekmiştir.
+Somut uyuşmazlıkta, Mahkemece bozma kararından sonra yapılan ıslaha değer verilerek karar verilmesi HMK.nun 177/1. maddesinin “Islah tahkikatın sona ermesine kadar yapılabilir” hükmü ile “ Her ne sebeple verilirse verilsin bozmadan sonra ıslah yapılamayacağına dair 04/02/1948 tarih ve 1944/10 E. 1948/3 K. sayılı YİBK. nın değiştirilmesine gerek olmadığına ilişkin 06.05.2016 tarih ve 2015/1 E. 2016/1 K. sayılı YİBK” karşısında isabetsiz olup, bozmayı gerektirmiştir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 26.09.2018 tarihinde oybirliğiyle karar verildi.
