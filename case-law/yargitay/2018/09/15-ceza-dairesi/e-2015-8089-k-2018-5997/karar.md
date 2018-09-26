@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/8089 E. , 2018/5997 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 204/1, 53, TCK'nın 158/1-f, 52/2, 158/1-f-son, 168/1, 52/4, 53 maddeleri uyarınca ayrı ayrı mahkumiyet
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, 30/11/2009 keşide tarihli 5500 TL bedelli sahte çeki, aldığı helva karşılığında mağdur Atilla'ya verdiği, mağdurun çeki teyit etmek için katılan ...'ın işyerine gittiği, katılan ...'ın çeki incelediğinde, çekteki yazıların kendilerine ait olmadığını ve daha önce başka bir ticari ilişkide kullandıkları 2000 TL'lik çekle numarasının aynı olduğunu anladığı, mağdur Atilla ve tanık Hakan'ın sanığın işyerine gidip durumu anlattıkları, sanığın fotokopisini almak istediğini söylediği çeki yırttığı, bu suretle resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediğinin iddia edildiği olayda; sanık savunması, katılan, mağdur ve tanık beyanı, bilirkişi raporları ve tüm dosya kapsamından sanığın atılı suçları işlediğinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet yönünde kabulünde bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f) (j) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanun'un 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin yazılı şekilde hüküm kurulması, netice cezanın doğru hesaplanması karşısında sonuca etkili görülmediğinden; bozma nedeni yapılmamıştır.
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 26/09/2018 tarihinde oybirliğiyle karar verildi.
