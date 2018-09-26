@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/8699 E. , 2018/11244 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+7201 sayılı Tebligat Kanunu'nun 10/1-2. maddesi "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır" ve aynı Kanun'un 21/2. maddesi" gösterilen adres muhatabın adres kayıt sistemindeki adres olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." hükümlerini içermektedir.
+Somut olayda, katılanın yokluğunda verilen hükmün, beyanının alındığı celse dosyada en son bildirdiği adresi yerine doğrudan MERNİS adresine tebliğe çıkarıldığı ve tebligatın iade edildiği; bu nedenle tebliğ işleminin 7201 sayılı Tebligat Kanunu'nun 21/1. ve 23/7. maddeleri ile Tebligat Yönetmeliği'nin 30 ve 35. maddeleri hükümlerine aykırı olarak yapıldığından usulsüz olduğunun anlaşılması karşısında; katılana gerekçeli kararın başvurulabilecek kanun yolu, süresi, mercii ve şekli de belirtilmek suretiyle yöntemine uygun olarak tebliğ edilip, tebellüğ belgesi ile verilmesi halinde temyiz dilekçelerinin eklenmesi ve bu konuda ek tebliğname düzenlenmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 26/09/2018 tarihinde oybirliğiyle karar verildi.
