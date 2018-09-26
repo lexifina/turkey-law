@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/7804 E. , 2018/6025 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : 1-TCK'nın 207/1, 43/1, 62 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+2-TCK'nın 157/1, 43/1, 62, 52/2-4 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Sanığın dolandırıcılık ve özel belgede sahtecilik suçlarından mahkumiyetine ilişkin hükümler, o yer Cumhuriyet savcısı, katılan vekili ve sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, bir şekilde elde ettiği ve ülkemizde anlaşmalı bazı bankalara ibraz edildiğinde bozdurulabilenEkspress şirketine ait sahte seyahat çeklerini 05/10/2011, 14/10/2011 ve 17/10/2011 tarihlerinde HSBC Bank Çanakkale şubesine ibraz ederek sırası ile 8.851,17 TL, 17.417,50 TL ve 6.825,25 TL tahsil ettiği, bu şekilde 38 adet sahte seyahat çekini bozdurmuş olduğu, katılan bankanın bu çekleri yurt dışında anlaşmalı olduğu şirkete gönderdiğinde seyahat çeklerinin sahte olduğunun tespit edildiği anlaşılmakla; sanığın, TTK kapsamında çek ve kıymetli evrak niteliğinde bulunmayıp, bankanın maddi varlıklarından da sayılmayan ve sadece bir havale emri niteliği taşıyan sahte seyahat çeklerini değişik tarihlerde katılan bankaya ibraz etmek suretiyle haksız menfaat temin etmesi şeklindeki eylemlerinin zincirleme şekilde özel belgede sahtecilik ve zincirleme şekilde basit dolandırıcılık suçlarını oluşturduğuna yönelik kabul ve uygulamada bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; o yer Cumhuriyet savcısı ve katılan vekilinin, eylemin bankanın araç olarak kullanılması suretiyle dolandırıcılık suçunu oluşturduğuna; sanık müdafiinin ise, eksik inceleme ve araştırma sonucu delillerin değerlendirilmesinde hataya düşülerek hukuka aykırı şekilde karar verildiğine ve atılı suçların unsurlarının oluşmadığına ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 26/09/2018 tarihinde oybirliğiyle karar verildi.
