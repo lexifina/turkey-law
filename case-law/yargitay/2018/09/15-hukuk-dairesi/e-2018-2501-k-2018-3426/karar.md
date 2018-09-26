@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/2501 E. , 2018/3426 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... 6. Asliye Hukuk Hakimliğince verilen 05.04.2016 gün ve 2014/263-2016/156 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava konusu olan ... 3. Noterliği'nin 08.04.2003 gün 8344 yevmiye nolu Düzenleme Şeklinde Daire Karşılığı Satış Vaadi ve İnşaat Sözleşmesi'nde vekâleten taraf olan ... oğlu ... 'den olma 23.01.1952 doğumlu ...'nın sözleşmeye ekli ... Büyükelçiliği'nden düzenlenen vekâletnamede yazılı adresine, bu adrese tebligat yapılamaması halinde adı geçenin adres kayıt sistemindeki adresine dava dilekçesi ve mahkeme kararının usulüne uygun olarak tebliği sağlanıp temyiz süresinin geçmesi beklendikten ve temyiz halinde gerekli işlemler tamamlandıktan sonra dosyanın Dairemize gönderilmesi için 2. kez mahalline GERİ ÇEVRİLMESİNE, 26.09.2018 gününde oybirliğiyle karar verildi.
