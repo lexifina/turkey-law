@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/9003 E. , 2018/7330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın temyiz talebinin süresinde olduğu anlaşıldığından, usul ve yasaya aykırı bulunan temyiz talebinin reddine dair 16.04.2014 tarihli ek karar kaldırılarak, yapılan incelemede;
+Sanığın sahte çek düzenlemek suretiyle resmi belgede sahtecilik suçunu işlediğinin iddia olunduğu olayda; sanığın aşamalarda değişmeyen savunmalarında suça konu Akbank Dörtyol şubesine ait 30.000,00TL'lik çeki ... adlı şahıstan aldığını beyan etmesi, bu şahsın kimlik bilgilerini araştırarak mahkemeye sunması, yapılan kolluk araştırmasında ... isimli kişinin anne ve babası olduğu iddia edilen kişilerin TC kimlik numaralarının tespit edilmesi ve ...'in borçlarından dolayı İstanbul iline kaçtığının belirtilmesi, Kriminal incelemede çekin üzerindeki yazı ve imzaların sanığa ait olmadığının belirlenmesi karşısında, maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; kolluk araştırmasında tespit edilen anne baba TC kimlik numaralarından faydalanmak suretiyle ...'in kimlik bilgileri ve adresinin tespit edilerek CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak tanık olarak dinlenilmesi, gerekirse bu kişi yönünden de imza ve yazı incelemesi yaptırılmasından sonra sanığın sahtecilik yaptığı iddia olunan çeki gerçek kimlik bilgileri ile hayvan alımına karşılık olarak ...'a vermesinin hayatın olağan akışına uygun düşmediği de gözetilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 26/09/2018 tarihinde oy birliği ile karar verildi.
