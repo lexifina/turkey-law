@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2018/1237 E. , 2018/3710 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Töre saikiyle kardeşini öldürme; töre saikiyle öldürme, ruhsatsız silah taşıma
+HÜKÜM : a ) Kardeşi ...'i Töre Saikiyle Öldürme Suçu: Adana 3. Ağır Ceza Mahkemesinin 26/09/2016 gün ve 2016/187 esas-2016/342 karar sayılı, sanığın töre saikiyle kardeşini öldürme suçundan TCK'nun 82/1-d-k, 62, 53, 58. maddeleri uyarınca müebbet hapis cezası ile cezalandırılmasına ilişkin hükmün, sanık müdafii ve Cumhuriyet savcısının yasal süresi içinde istinafı üzerine, istinaf başvurusunun esastan reddi.
+b) Maktul ...'ı Töre Saikiyle Öldürme Suçu: Adana 3. Ağır Ceza Mahkemesinin 26/09/2016 gün ve 2016/187 esas-2016/342 karar sayılı, sanığın töre saikiyle kardeşini öldürme suçundan TCK'nın 82/1-d-k, 62, 53, 58. maddeleri uyarınca müebbet hapis cezası ile cezalandırılmasına ilişkin hükmün, sanık müdafii ve Cumhuriyet savcısının yasal süresi içinde istinafı üzerine, istinaf başvurusunun,TCK'nun 82. maddesinin 1. Fıkrasının "a" bendinin çıkartılarak düzeltilerek esastan reddi,
+c) Ruhsatsız Silah Taşıma Suçu: Adana 3. Ağır Ceza Mahkemesinin 26/09/2016 gün ve 2016/187 esas-2016/342 karar sayılı, sanığın ruhsatsız silah taşıma suçundan 6136 sayılı Kanunun 13/1, TCK'nun
+62, 52, 53, 58. maddeleri uyarınca 10 ay hapis ve 500 TL adli para cezası ile, sanık müdafiinin yasal süresi içinde istinafı üzerine, istinaf başvurusunun esastan reddi.
+
+TÜRK MİLLETİ ADINA
+
+Sanık müdafii ve o yer Cumhuriyet savcısının yerel mahkemece verilen hükmü istinaf etmeleri üzerine Gaziantep Bölge Adliye Mahkemesi 2.Ceza Dairesi tarafından verilen 10.01.2017 tarih ve 2016/151 Esas, 2017/43 sayılı Kararın ve hükmü temyiz eden sanık müdafiinin temyiz başvuru dilekçesinin katılan ...'a tebliğ edildiğine dair tebliğat parçalarının dosya içerisinde ve UYAP sisteminde bulunmadığı anlaşıldığından, bu eksikliklerin giderilmesi kapsamında; varsa Gaziantep Bölge Adliye Mahkemesi 2.Ceza Dairesi tarafından verilen 10.01.2017 tarih ve 2016/151 Esas, 2017/43 sayılı Kararın ve hükmü temyiz eden sanık müdafiinin temyiz başvuru dilekçesinin katılan ...'a tebliğ edildiğine dair tebligat parçasının dosyasına eklenmesi, yok ise söz konusu karar ve temyiz başvuru dilekçesinin usulüne uygun olarak katılana tebliği ile katılanın hükmü temyiz etmesi halinde ek tebliğname düzenlenerek dosyanın incelenmek üzere dairemize gönderilmesi için incelenmeyen dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.09.2018 gününde oybirliği ile karar verildi.
