@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2018/1988 E. , 2018/16365 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi Ve Eski Hale Getirme
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup, hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davalı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 26.09.2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı vekili Av. ... ve karşı taraftan davacı vekili Av. ... geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+KARAR
+Dosya kapsamından, karar başlığında adı yer almayan ve Mahkemenin 25.05.2015 tarihli ara kararı ile feri müdahale talebinin reddine karar verilen Nihat Akbaş'a gerekçeli kararın tebliğine ilişkin tebligat parçasının dosya arasında bulunmadığı anlaşılmıştır.
+Adı geçene gerekçeli karar ve temyiz dilekçesi tebliğ edilmiş ise tebligat parçalarının bulunduğu yerden alınarak dosya arasına konulması veya kayıtlara dayanılarak tebliğ tarihlerinin açıklanması, gerekçeli karar ve temyiz dilekçesi adı geçene hiç tebliğe çıkarılmamış ise, 7201 sayılı Tebligat Kanunu hükümleri uyarınca yöntemine uygun bir biçimde tebliğ edilerek bu noksanlığın yerine getirilmesi (vefat etmişse nüfus kayıtlarına yahut veraset belgesine göre tespit edilecek mirasçılarına tebligat çıkartılması), temyiz süresinin beklenmesi, yeni bir yazışmaya neden olunmaması için getirtilen kayıtların mahkeme hakiminin denetiminden geçtikten sonra temyiz incelemesi yapılmak üzere dosyanın gönderilmesi için Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 26.09.2018 tarihinde oybirliğiyle karar verildi.
