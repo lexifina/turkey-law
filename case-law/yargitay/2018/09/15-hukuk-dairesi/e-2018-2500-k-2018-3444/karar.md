@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/2500 E. , 2018/3444 K.
+
+"İçtihat Metni"Davacı ... İnş. San. Turz. San. ve Tic. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 4. Asliye Ticaret Mahkemesince verilen 20.01.2016 gün ve 2014/1141-2016/17 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin 05.12.2017 günlü geri çevirme kararında ... 3. İdare Mahkemesi'nin 2014/1138 Esas sayılı dava dosyasının kesinleşme şerhi bulunan karar örneğinin ilgili mahkemesinden getirtilmesi istenmişse de mahkemece kesinleşme şerhi bulunan karar örneği getirtilmemiştir. Bu nedenle mahkemece ... 3. İdare Mahkemesi'nin kararının kesinleşmesi beklenerek kesinleştiğinde bir örneğinin gönderilmesi için mahkemesine yazı yazılarak temininden sonra Dairemize gönderilmesi için dosyanın mahalli mahkemesine ikinci kez GERİ ÇEVRİLMESİNE, 26.09.2018 gününde oybirliğiyle karar verildi.
