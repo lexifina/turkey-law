@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2018/4457 E. , 2018/13751 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanıklar hakkında verilen 31.03.2011 tarihli ve 2009/78 Esas - 2011/68 Karar sayılı hükümlerin sanıklar müdafiileri tarafından temyizi üzerine Yüksek Yargıtay 8. Ceza Dairesi'nin 29.11.2012 tarihli ve 2011/14052 Esas - 2012/36569 Karar sayılı ilamı ile sanıklar hakkında 6136 sayılı Kanun'a aykırılık ve şikayetçi ...'a yönelik kasten yaralama suçundan kurulan mahkumiyet hükümlerinin onanmasına ve şikayetçi ...'a yönelik yaralama suçundan kurulan mahkumiyet hükümlerinin düzeltilerek onanmasına karar verildiği,
+Hükümlerin kesinleşmesini müteakip sanık ... müdafiinin yargılanmasının yenilenmesi ve infazın durdurulması taleplerinde bulunduğu, taleplerin mahkemece reddi ve ret kararının itiraz merci kararı ile kesinleşmesi üzerine Kanun Yararına Bozma talebinde bulunulduğu ve Yüksek Yargıtay .... Ceza Dairesi'nin 26.12.2013 tarihli ve 2013/17835 Esas - 2013/30100 Karar sayılı ilamı ile....2.Ağır Ceza Mahkemesi'nin 02.04.2013 tarihli ve 2013/375 (D. İş) sayılı kararının CMK’nin 309.maddesi uyarınca bozulmasına karar verilerek dosyanın mahkemesine gönderildiği anlaşılmakla, mahkemece bozma sonrası verilen 08.11.2016 tarihli hükümlere ait temyizen inceleme görevi, 28.06.2014 tarihinde Resmi Gazete’de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 31. maddesi ile değişik Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Birinci Başkanlık Kurulu'nun 21.02.2018 tarihli Resmi Gazete’de yayımlanarak 01.03.2018 tarihinde yürürlüğe giren 09.02.2018 tarih ve 1 sayılı kararı uyarınca Yüksek Yargıtay 8. Ceza Dairesi'ne ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE ve dosyanın ilgili Daireye GÖNDERİLMESİNE, 26.09.2018 tarihinde oybirliğiyle karar verildi.
