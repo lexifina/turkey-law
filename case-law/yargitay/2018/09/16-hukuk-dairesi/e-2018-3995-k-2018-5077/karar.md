@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2018/3995 E. , 2018/5077 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan çekişmeli 129 ada 190 parsel sayılı 2.602.625,97 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altındaki yerlerden olması nedeniyle davalı Hazine adına tespit ve tescil edilmiştir. Davacı ..., kadastro sırasında 129 ada 162 parsel sayılı taşınmazın adına tespit ve tescil edildiği, ancak kendisinin kullandığı taşınmazın aslında çekişmeli 129 ada 190 parsel sayılı taşınmaz içinde bırakıldığı ve kadastro sırasında hata yapıldığı iddiasına dayanarak çekişmeli taşınmazın bir bölümünün tapu kaydının iptali ve adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, davacı adına kayıtlı 129 ada 162 parsel sayılı taşınmazın tapu kaydının iptali ile çekişmeli 129 ada 190 parsel sayılı Hazine arazisine eklenmesine, Hazine arazisinin bu ekleme sonucu yüzölçümünün 2.617.724,39 metrekare olarak tesciline, çekişmeli 129 ada 190 parsel sayılı taşınmazdan ayrılan ve bilirkişi raporunda (A) ile gösterilen 10.079,93 metrekarelik taşınmazın davacı adına tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 26.09.2018 gününde oybirliği ile karar verildi.
