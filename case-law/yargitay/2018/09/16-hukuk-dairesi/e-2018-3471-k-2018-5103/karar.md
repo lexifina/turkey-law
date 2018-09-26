@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/3471 E. , 2018/5103 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ: TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan ve tescil harici bırakılan 4348 parsel sayılı taşınmaz, 14.10.1985 tarihinde idari yoldan Hazine adına tescil edilmiş, 02.08.2002 tarihinde yapılan imar uygulaması sonucu ifraz ile 309.737,38 metrekare yüzölçümünde 4626 parsel oluşturularak Hazine adına tescil edilmiş, 13.02.2006 tarihinde ise ...'ye bedelsiz devredilmiştir. Davacılar ... ve arkadaşları, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın tapusunun iptali ile adlarına tapuya tescili, olmadığı takdirde bedelinin ödenmesine karar verilmesi istemiyle dava açmışlardır. Usule ilişkin bozma sonrası ... ve arkadaşları da, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak davaya müdahil olmuşlardır. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davacılar ve müdahillerin davasının reddine karar verilmiş; hüküm, davacılar vekili ve müdahiller vekili tarafından temyiz edilmiştir. Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılar ve müdahillerden ayrı ayrı alınmasına, 26.09.2018 gününde oybirliği ile karar verildi.
