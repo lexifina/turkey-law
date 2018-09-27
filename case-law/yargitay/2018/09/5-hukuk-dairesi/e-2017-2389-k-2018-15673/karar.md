@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2017/2389 E. , 2018/15673 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile davalılardan ... vd. vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davacı idare ile davalılardan ... vd. vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Arsa niteliğindeki ... mahallesi 111 ada 24 parsel sayılı taşınmazın zeminine emsal karşılaştırması yapılarak değer biçilmesi yöntem itibariyle doğru olduğu gibi, üzerinde bulunan yapılara resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1)Dava konusu taşınmazın değerlendirme tarihi itibariyle; fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi olduğu ilgili Belediye İmar Müdürülüğü ile Tapu Müdürlüğünden ayrı ayrı sorulup, İmar Kanunu 15 ve 16. maddeleri uyarınca bir kısmı kamuya terk edilen taşınmazların Dairemizin yerleşik uygulamalarına göre imar parseli olarak değerlendirilmesi gerektiği de gözetilerek alınacak cevaplara göre taşınmazın niteliğinin belirlenmesi, kadastro parseli olduğunun kabulü halinde ise içinde bulunduğu bölgenin ileride imar uygulamasına tabi tutulması halinde kesilmesi gereken düzenleme ortaklık payı oranının ve dava konusu taşınmazın çevresinde düzenleme görmüş parseller var ise bunlardan kesilen düzenleme ortaklık payı oranları ile bunlara ilişkin bilgi ve belgeler Belediye İmar Müdürlüğünden sorularak ve alınacak cevaba göre bilirkişi kurulu raporu denetlenmeden dava konusu taşınmazın emsal karşılaştırması sonucu tespit edilen metrekare birim fiyatından % 40 oranında düzenleme ortaklık payı düşülmek suretiyle hesap yapan rapor doğrultusunda eksik inceleme ile hüküm kurulması,
+2)Taşınmazın 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca arsa olarak tespit edilen bedeline hükmedilmesi gerekirken bu bedelden taşınmazın SİT alanında kaldığı gerekçesiyle indirim yapılarak değer biçen bilirkişi kurulu raporu hükme esas alınmak suretiyle aza hükmedilmesi,
+Doğru olmadığı gibi;
+3)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince; bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davacı idare ile davalılardan ... vd. temyiz isteminin kabulü ile BOZULMASINA, temyiz eden davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 27/09/2018 gününde oybirliğiyle karar verildi.
