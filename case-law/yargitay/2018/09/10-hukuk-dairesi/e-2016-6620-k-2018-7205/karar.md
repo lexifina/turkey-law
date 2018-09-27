@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/6620 E. , 2018/7205 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... 3. İş Mahkemesi'nden verilen 16.02.2016 günlü ve 2013/249-2016/31 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Eldeki davada davalı vekili adına yapılan gerekçeli karar tebligatının usule uygun olmadığı anlaşılmakla gıyabi hükmün davalı vekiline Tebligat Kanunu hükümleri uyarınca usule uygun bir şekilde tebliği sağlanıp temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Ususü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.09.2018 gününde oybirliğiyle karar verildi.
