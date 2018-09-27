@@ -1,0 +1,5 @@
+19. Hukuk Dairesi 2017/1315 E. , 2018/4593 K.
+
+"İçtihat Metni"
+Davacı ... Kaplama San. ve Tic. Ltd. Şti. vek. Av. ... ile davalılar 1-... Tic. ve San. A.Ş vek. Av. ... 2-... Saç Taşımacılık San. ve Tic A.Ş. vek. Av. ... 3- ... ve Dış Tic. Ltd. Şti. vek. Av. ... arasında görülen dava hakkında ... . Asliye Ticaret Mahkemesi'nden verilen 07/12/2015 gün ve 2014/314 E. - 2015/931 K. sayılı hükmün bozulmasına ilişkin Dairemizin 26/10/2016 gün ve 2016/ 4878 E. - 2016/13996 K. sayılı ilamına karşı davalı ... Tic. ve San. A.Ş vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü. - KARAR -
+Yargıtay ilamında belirtilen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı ... Tic. ve San. A.Ş vekilinin karar düzeltme isteminin REDDİNE, 9,40 TL harç ve takdiren 315.00 TL para cezasının karar düzeltme isteyen davalı ... Tic. ve San. A.Ş'den alınarak Hazineye gelir kaydedilmesine, 27/09/2018 gününde oybirliğiyle karar verildi.
