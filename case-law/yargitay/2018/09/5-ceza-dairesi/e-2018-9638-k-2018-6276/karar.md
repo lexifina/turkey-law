@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/9638 E. , 2018/6276 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Balıkesir 5. Asliye Ceza Mahkemesiyle Bergama 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Balıkesir 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bergama 3. Asliye Ceza Mahkemesinin 26/01/2018 gün ve 2018/82 E. 2018/75 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2018 tarihinde oybirliğiyle karar verildi.
