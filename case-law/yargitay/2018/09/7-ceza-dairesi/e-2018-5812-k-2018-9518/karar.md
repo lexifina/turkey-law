@@ -1,0 +1,17 @@
+7. Ceza Dairesi 2018/5812 E. , 2018/9518 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Müşteki ... adına Hazine vekilinin temyiz istemi yönünden yapılan incelemede;
+Sanığın eylemlerinin suç tarihi ve ele geçen eşyanın niteliği itibariyle 5752 sayılı Yasa ile değişik 4733 sayılı Yasa kapsamında kaldığı cihetle, suçtan doğrudan zarar görmeyen ... adına Hazine vekilinin temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+II) Sanığın temyiz talebinin incelenmesinde ise;
+1. Sanık hakkında 4733 sayılı Yasa uyarınca temel ceza belirlendikten ve TCK'nun 43. maddesi uyarınca gerekli artırım ve takdiri indirim nedenleri uygulandıktan sonra belirlenen ceza üzerinden Dairemizin 2013/183 E., 2013/22323 K. sayılı ilamıyla düzeltilerek onama suretiyle kesinleşen 7 ay hapis ve 500,00TL adli para cezasının mahsubuna karar verilmesi ile yetinilmesi gerekirken söz konusu cezanın netice cezadan düşülmesi suretiyle sonuç olarak 1 ay 22 gün hapis ve 125,00TL adli para cezası ile cezalandırılmasına karar verilmesi ,
+2. Temel gün adli para cezası tayin edilip, artırım ve indirim nedenleri uygulandıktan sonra gün adli para cezasının paraya çevrilmesi gerektiği kuralının gözetilmemesi,
+3. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK.nun 322. maddesi gereğince;
+1. Hükmün kesinleşen cezanın mahsup edildiği bendinde bulunan ''cezadan çıkartılarak sonuç olarak sanığın sadece TCK 43.madde gereğince yapılan artırım miktarı olan 1 AY 22 GÜN HAPİS VE 125,00-TL ADLİ PARA CEZASI İLE CEZALANDIRILMASINA'' ibaresinin çıkarılarak yerine "cezanın neticeten verilen cezasından mahsubuna" ibaresinin eklenmesi,
+2. Sanık hakkında temel ceza tayinine ilişkin hükmün hükmün 2. bendinde yer alan ''7 ay hapis ve'' ifadesinden sonra gelen ''TCK 52/2. Madde gereğince Günlüğü 25.00 TL 'DEN olmak üzere'' ifadesinin çıkartılması, aynı bentte yer alan “...TCK 52/2.Maddesi gereğince GÜNLÜĞÜ 25,00-TL DEN OLMAK ÜZERE 25 GÜN ÜZERİNDEN 625.00-TL...” ibaresinin çıkartılarak, yerine gelmek üzere ''Sanık hakkında hükmedilen 25 gün adli para cezasının, 5237 sayılı TCK'nun 52/2. maddesi gereğince günlüğü 25,00TL'den paraya çevrilmek suretiyle sanığın 625.00TL adli para cezası ile cezalandırılmasına,” ibaresinin eklenmesi,
+3. Hükmün TCK'nun 53. maddesinin uygulanmasına ilişkin bendinden sonra gelecek şekilde "24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. madde ve fıkralarının tatbikine," ifadesinin eklenmesi ile diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 27/09/2018 tarihinde oy birliğiyle karar verildi.
