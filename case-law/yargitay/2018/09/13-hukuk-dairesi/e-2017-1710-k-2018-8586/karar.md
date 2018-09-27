@@ -1,0 +1,11 @@
+13. Hukuk Dairesi 2017/1710 E. , 2018/8586 K.
+
+"İçtihat Metni"... ile ... Öğrenci Yurt Kreş Hastane İşletmesi İnşaat Nak. Turz. Şti. vekili avukat ... aralarındaki dava hakkında ... 3. Tüketici Mahkemesinden verilen 24/06/2015 gün ve 2014/1614-2015/1122 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+K A R A R
+
+Davacı, davalı şirkete ait yurtta kalmak için 4.400,00 TL bedelli sözleşme imzaladıklarını, bir kısım ödeme yaptığını ve dava dışı üçüncü kişi tarafından 4.400,00 TL bedelli senet imzalanarak ve davalıya verildiğini ancak vaat edilen hizmetlerin yerine getirilmemesi nedeniyle ayrıldığını ileri sürerek sözleşmenin iptaline, senedin tarafına iadesine ile 3.520,00 TL’nin davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın açılmamış sayılmasına karar verilmiş; hüküm, davalı vekilince vekalet ücreti yönünden temyiz edilmiştir.
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2015 tarihinden itibaren 2.080,00 TL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davalı tarafından vekalet ücreti yönünden temyiz edilen miktar karar tarihindeki (24.06.2015) ...Ü.T.’ne göre 1.500,00 TL olup, 2.080,00 TL.yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle temyiz dilekçesinin REDDİNE, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 27/09/2018 gününde oybirliğiyle karar verildi.
