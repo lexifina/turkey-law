@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/8644 E. , 2018/9915 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 23.02.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. ve 5237 sayılı TCK.nun 86/2 maddeleri ve fıkraları uyarınca mahkumiyetine dair; KONYA 2. Ağır Ceza Mahkemesinin 06.03.2015 gün ve 2015/94 esas, 2015/59 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hükmün açıklanmasının geri bırakılmasına dair karar kesinleştikten sonra denetim süresi içinde başka suç işlenmesi üzerine CMUK.nun 231/11. maddesi uyarınca duruşma açılıp sanığın haberdar edilmesi gerektiği gözetilmeden, dosya üzerinden hüküm tesisi, suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA 27.09.2018 gününde oybirliğiyle karar verildi
