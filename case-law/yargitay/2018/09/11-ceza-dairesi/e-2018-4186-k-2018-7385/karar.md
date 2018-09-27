@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2018/4186 E. , 2018/7385 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+I-Sanık hakkında 2006 ve 2008 takvim yıllarında sahte fatura düzenlemek suçundan verilen hükme yönelik katılan vekilinin temyiz itirazlarının incelenmesinde:
+Elde edilen delillerin hükümlülüğe yeter nitelik ve derecede bulunmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+II-Sanık hakkında 2004 ve 2005 takvim yıllarında sahte fatura düzenlemek suçundan verilen hükme yönelik katılan vekilinin temyiz itirazlarının incelenmesine gelince;
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü karşısında; sanığa ''2004 takvim yılında sahte fatura düzenlemek'' suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nin 102/4 ve 104/2. maddelerinde öngörülen dava zamanaşımının, suç tarihinden hüküm tarihine kadar; ''2005 takvim yılında sahte fatura düzenlemek'' suçu yönünden ise, suçun yasada gerektirdiği cezasının üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nin 66/1-e ve 67/4 maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları üzerine, sair yönleri incelenmeyen hükmün 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321.maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının 765 sayılı TCK'nin 102/4, 104/2, 5237 sayılı TCK'nin 66/1-e, 67/4 ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 27.09.2018 tarihinde oy birliği ile karar verildi.
