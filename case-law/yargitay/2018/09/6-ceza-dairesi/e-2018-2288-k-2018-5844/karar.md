@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/2288 E. , 2018/5844 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+... 6. Ağır Ceza Mahkemesinin 2016/277 Esas ve 2017/77 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 18.04.2017 gün, 2017/841 Esas ve 2017/805 Karar sayılı "esastan red" kararına karşı, sanık ... ve savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, Dairemizin 22/01/2018 tarih, 2017/3645 esas ve 2018/285 karar sayılı ilamı ile, sanık hakkında TCK 168. maddesinin uygulanma koşullarının değerlendirilmesi gerektiğinin gözetilmemesi gerekçesi ile hükmün bozulduğu; bozma kararı üzerine ... Bölge Adliye Mahkemesi 8. Ceza Dairesinin duruşma açarak yaptığı inceleme sonucu, ... 6. Ağır Ceza Mahkemesinin 2016/277 Esas ve 2017/77 Karar sayılı hükmünün kaldırılarak, sanığın TCK 149/1-a, 168/3, 62. maddeleri uyarınca cezalandırılmasına karar verildiği; sanık ... tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında ilk derece mahkemesinin hükmü kaldırılarak, sanık hakkında nitelikle yağma suçundan verilen mahkumiyet kararında hukuka aykırılık bulunmadığından, sanık ...’un temyiz itirazlarının CMK'nın 302/1. maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 8. Ceza Dairesinin 21/03/2018 tarih, 2018/284 esas ve 2018/543 Karar sayılı hükmünün tebliğnameye uygun olarak ONANMASINA, 27/09/2018 tarihinde oy birliğiyle karar verildi.
