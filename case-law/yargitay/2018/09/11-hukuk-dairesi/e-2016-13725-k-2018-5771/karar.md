@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2016/13725 E. , 2018/5771 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... .... Asliye Ticaret Mahkemesi’nce verilen .../05/2015gün ve 2014/1146-2015/464 sayılı kararı onayan Daire’nin .../06/2016 gün ve 2016/2262-2016/3732 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, taraflar arasında 11.06.2010 tarihli “Sistem Kullanım Anlaşması" imzalandığını, davalı tarafça "Sistem Kullanım Anlaşması'na" dayanılarak, her bir trafo merkezi için reaktif sınırların aşıldığı gerekçesiyle müvekkiline Şubat 2011 dönemi için cezai şart faturası düzenlendiğini,“Sistem Kullanma Anlaşmasının" cezai şartlar başlıklı .... maddesine göre ihlalin...’ın uyarısına rağmen uyarıda belirtilen süre içinde sona erdirilmemesi halinde ceza tahakkuk ettirilebileceğini, cezai şart uygulanması şartlarının bulunmadığını, geriye dönük cezai şart faturası düzenlenemeyeceğini, müvekkilince ihtirazi kayıtla faturanın ödendiğini ileri sürerek, Şubat 2011 dönemine ait 29.04.2013 tarihli 134.037,16 TL bedelli faturadan dolayı davalıya borçlu olmadığının tespitine ve ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan istirdadına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, yargı yolu itirazında bulunmuş, davanın esasına ilişkin olarak da müvekkilince yapılan işlemlerin mevzuata uygun olduğunu, müvekkilinin ihbar yükümlülüğü bulunmadığını savunarak, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davanın kabulüne dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/.... maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 27/09/2018 tarihinde oybirliğiyle karar verildi.
