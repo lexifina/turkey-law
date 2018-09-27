@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/21371 E. , 2018/9955 K.
+
+"İçtihat Metni" Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etmek suçundan sanık ... hakkında 24.11.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 170/1-c madde ve fıkrası uyarınca mahkumiyetine dair; FİNİKE Asliye Ceza Mahkemesinin 21.02.2017 gün ve 2016/449 esas, 2017/150 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın sübuta yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 27.09.2018 gününde oybirliğiyle karar verildi.
