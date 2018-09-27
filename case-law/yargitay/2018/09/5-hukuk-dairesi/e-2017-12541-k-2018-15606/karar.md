@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2017/12541 E. , 2018/15606 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescilidavasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi davacı idare ve davalı ... vd. vekillerince verilen dilekçelerle istenilmiş; davalı ... vd vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 27/09/2018 günü temyiz eden davalı ... vd vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden diğer tarafların yokluklarında duruşmaya başlanarak davalı ... vd vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davacı idare vekili ile bir kısım davalı vekilince temyiz edilmiştir.
+Arsa niteliğindeki ... mahallesi, 456 parsel sayılı taşınmazın zeminine emsal karşılaştırması yapılarak, üzerinde bulunan yapılara resmi birim fiyatları esas alınıp yıpranma payı düşülerek, ağaçlara ise maktuen değer biçilmesi de yöntem itibariyle doğrudur. Ancak;
+1)Hükme esas alınan bilirkişi kurulu raporunda dava konusu taşınmaz ile emsalin eksik ve üstün yönlerinin karşılaştırılması sonucu emsalin dava konusu taşınmazdan % 45 daha değerli olduğu kabul edildiği ve bu orana göre taşınmazın m2 birim fiyatının 157,77-TL olması gerektiği halde, maddi hata sonucu 125,82-TL/M2 birim fiyatı üzerinden hesap yapan rapor esas alınmak suretiyle aza hükmedilmesi,
+2)Dava konusu taşınmaz üzerindeki tek katlı kargir taş bina ve depo vasfındaki yapıların 2011 olan değerlendirme tarihine ait ... Bakanlığınca yayımlanan resmi birim fiyatları esas alınıp yıpranma payı düşülerek tespit edilen bedeline hükmedilmesi gerekirken, bu bedelden ayrıca yüklenici karı düşülmek suretiyle eksik bedel tespiti,
+3)Taşınmaz üzerinde bulunan meyveli ve meyvesiz ağaçların değerlendirme tarihi olan 2011 yılı itibariyle yaş, cins ve verim durumlarına göre maktu değerlerine ilişkin resmi veriler İlçe Gıda Tarım ve Hayvancılık Müdürlüğünden getirtilip bilirkişi raporu denetlenmeden eksik inceleme ile hüküm kurulması,
+4)Kamulaştırılan taşınmazda bulunan enkazın alınması mal sahibinden istenemez. Başka bir ifade ile taşınmaz maliki enkazı almaya zorlanamaz. Yargılama aşamasında davalıların enkazı kabul etmediklerine dair beyanları dikkate alınarak, mahkemece bilirkişi kurulundan bu hususta ek rapor alınması gerekirken, yerinde olmayan gerekçe ile ağaç bedelinden enkaz bedelini düşerek hesap yapan rapor doğrultusunda yazılı şekilde karar verilmesi,
+Doğru olmadığı gibi,
+5)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davacı idare vekilinin temyiz isteminin kabulü ile BOZULMASINA, davacı idare ve bir kısım davalılardan peşin alınan temiz harçlarının istenildiğinde iadesine, davalı ... vd. yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 1.630,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 27/09/2018 gününde oybirliğiyle karar verildi.
