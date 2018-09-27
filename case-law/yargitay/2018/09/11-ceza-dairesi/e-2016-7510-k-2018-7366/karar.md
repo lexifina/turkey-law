@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/7510 E. , 2018/7366 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık ve müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-5237 sayılı TCK'nin 58/7. maddesi gereğince "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" karar verilmesi ile yetinilmesi gerekirken, infaz yetkisini kısıtlayacak şekilde denetimli serbestlik tedbirinin süresinin de belirlenmesi,
+2-5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasında yer alan "ayrıca 5275 sayılı Yasa'nın 108/4.maddesi de dikkate alınarak mükerrir hakkında cezanın infazından sonra 1 YIL SÜRE İLE DENETİMLİ SERBESTLİK TEDBİRİNİN UYGULANMASINA" cümlesi çıkartılıp yerine “cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ibaresinin yazılması; TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ile yerine ''Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararından sonra oluşan duruma göre, sanık hakkında, TCK'nin 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına'' ibaresinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.09.2018 tarihinde oy birliği ile karar verildi.
