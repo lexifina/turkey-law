@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/7815 E. , 2018/7360 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya muhalefet
+HÜKÜM : Beraat
+Sanığın 2005 ve 2006 takvim yıllarına ait defter ve belgeleri ibraz etmemek suçunu işlediğinin iddia olunduğu olayda; sanığın savunmasında şirketini 2005 yılında...'ya sattığını, şirkete ait evrakların da onda kaldığını belirtmesi, dosyada onaylı sureti bulunan Kartal 13. Noterliği'nin 23.05.2006 tarih, 07011 yevmiye nolu limited şirket hisse devir sözleşmesine göre sanığın 23.05.2006 tarihi itibari ile şirketteki hissesini...'ya devrettiğinin tespit edilmesi ve tanık olarak dinlenen...'nın ifadesinde 2006 yılında şirket hisselerini sanıktan devraldıktan sonra sanığın şirkette hissesinin kalmadığını ve hissedar olduktan sonra şirket müdürlüğüne getirildiğini belirtmesi karşısında, sanığın suç tarihinde şirketi temsile yetkili kişi olmadığı anlaşılmakla, atılı suçun yasal unsurlarının oluşmadığına karar veren mahkemenin kabulünde isabetsizlik görülmediğinden tebliğnamede bu hususta bozma isteyen düşünceye iştirak olunmamıştır.
+Yapılan yargılama sonucunda sanığın suç işleme kastı bulunmadığı ve yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA, 27.09.2018 tarihinde oy birliği ile karar verildi.
