@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2017/3669 E. , 2018/4586 K.
+
+"İçtihat Metni"
+Davacı ... Çevre Teknolojileri …LTD. ŞTİ. ile davalı ... Teknoloji Su ve Sis San. ve Tic. Ltd. Şti. arasında görülen dava hakkında ... . Asliye Ticaret Mahkemesi’nden verilen 11.11.2014 gün, 2014/936 E.-2014/469 K. sayılı hükmün onanmasına ilişkin Dairemizin 16.11.2015 gün, 2015/3001 E.-2015/14863 K. sayılı ilamına karşı davacı vekilince süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı vekilinin karar düzeltme isteminin REDDİNE, ancak Dairemizin 16.11.2015 gün, 2015/3001 E.-2015/14863 K. sayılı onama ilamında, onama karar harcının maddi hataya dayalı olarak yanlış hesaplanmış olduğu anlaşılmakla, bu bölümün tümüyle kaldırılarak, temyiz yoluna başvurma harcı olarak alınan 1.835,75 TL harçtan, onama harcı olarak 27,70 TL’nin mahsubu ile bakiye kalan miktar 1.808,05 TL’nin davacıya iadesine, 14,00 -TL harç ve takdiren 315,00-TL. para cezasının karar düzeltme isteyen davacıdan alınarak Hazineye gelir kaydedilmesine, 27/09/2018 gününde oybirliğiyle karar verildi.
