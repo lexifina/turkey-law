@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2016/9427 E. , 2018/11367 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+TCK'nın 142 ve 143. maddelerinin birbirinden bağımsız maddeler oldukları, her iki maddeye göre belirlenen cezanın birbirinden farklı nitelikte olabileceği, TCK'nın 142. maddesi uyarınca temel ceza belirlenirken TCK'nın 61. maddesindeki koşullar dikkate alınacağı, TCK'nın 143. maddesinin uygulanmasında olayın koşullarına göre hakime takdir yetkisi tanındığı, takdir yetkisinin de temel cezaya bağlı bir yetkiyi içermediği dikkate alınarak, suçun işlenmesindeki özellikler nazara alındığında, temel ceza alt sınırdan belirlenirken TCK'nın 143. maddesi uyarınca üst oranda artırım yapılmasında yasaya aykırılık bulunmadığından tebliğnamedeki bozma isteyen (2) nolu düşünceye iştirak edilmemiştir.
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+1-Sanığın, mesaj atma bahanesiyle katılan ...’nun telefonunu alarak kaçtığının anlaşılması karşısında; eylemin 5237 sayılı TCK'nın 141/1. maddesine uyduğu gözetilmeden, yazılı şekilde aynı Yasanın 142/1-b maddesinden uygulama yapılması,
+2-Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanık ...’ın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+3-Sanık ...’ın, adli sicil kaydına göre tekerrüre esas eski hükümlülüğü bulunmadığı halde, sanık hakkında TCK’nın 58. maddesinin uygulanması,
+4-6183 sayılı Kanun'un 106/1. maddesinde belirlenen 20,00 TL’den az gerçekleşen yargılama masrafının, 6352 sayılı Kanun'un 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4. maddesi gereğince devlet hazinesine yüklenmesine karar verilmesi gerektiğinin düşünülmemesi,
+5-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 27.09.2018 tarihinde oybirliğiyle karar verildi.
