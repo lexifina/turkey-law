@@ -1,0 +1,28 @@
+11. Ceza Dairesi 2017/15517 E. , 2018/7355 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Sanık ... hakkında; beraat
+Sanık ... hakkında; mahkûmiyet
+
+A) Sanık ... hakkında kurulan beraat hükmü yönünden katılan kurum vekilinin temyiz itirazlarının incelenmesinde;
+Yüklenen suçun sanık tarafından işlendiği sabit olmadığından CMK'nin 223/2-e madde ve bendi uyarınca beraati gerektiği mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, katılan kurum vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+B) Sanık ... hakkında defter ve belge ibraz etmeme suçundan verilen mahkûmiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı cihetle, somut olayda sanık hakkında "defter ve belge ibraz etmeme" suçundan açılmış bir dava bulunmadığı gözetilmeden, iddianame dışına çıkılarak sanık hakkında "defter ve belge ibraz etmeme" suçundan mahkûmiyet hükmü kurulması,
+C) Sanık ... hakkında 2006, 2007 ve 2008 takvim yıllarında sahte fatura düzenleme suçundan verilen mahkûmiyet hükümleri yönünden sanık müdafinin temyiz itirazlarının incelenmesinde;
+Sanığın, suç konusu faturaları düzenleyen Milas Reklamcılık isimli işyerinin eşi ... adına kayıtlı olduğunu, ancak eşinin kendisine genel vekalet verdiğini ve her türlü işleri ile kendisinin ilgilendiğini, sahte fatura düzenlemediğini savunması nedeniyle, suçların unsurlarının ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için;
+1- Sahte fatura düzenleme suçunda, suçun maddi konusunun fatura olması; 213 sayılı Vergi Usul Kanunu'nun 230. maddesinin 1. fıkrasında, faturalarda bulunması zorunlu olan bilgilerin neler olduğunun belirtilmesi, aynı Kanunun 227. maddesinin 3. fıkrasında ''Bu Kanuna göre kullanılan veya bu Kanunun Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır'' hükmünün yer alması; suç konusu faturaların dosya içinde bulunmadığının ve getirtilip duruşmada incelenmediğinin anlaşılması karşısında; sanığın 2006, 2007 ve 2008 takvim yıllarında düzenlendiği iddia olunan faturalardan, her takvim yılına ait kanaat oluşturacak sayıdaki asıllarının veya onaylı örneklerinin getirtilerek incelenmesi ve 213 sayılı VUK'nin 230. maddesinde öngörülen zorunlu bilgileri içerip içermediğinin tespit edilmesi,
+2- Faturaların zorunlu bilgileri içerdiğinin tespit edilmesi durumunda;
+a) Faturaların sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını, söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+b) Faturalardaki yazı ve imzaların sanığa ait olmadığının anlaşılması halinde ise;
+aa) Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+bb) Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+cc) Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+c) Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+aa) Faturayı düzenleyen şirkete ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin olup olmadığının araştırılması,
+bb) Daha sonra, faturaları düzenleyen şirket ile kullanan şirket ve kişilerin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+3- Kabule göre de;
+a) Her takvim yılı içinde düzenlenen faturaların ayrı suçları oluşturması, ancak aynı takvim yılına ait birden fazla fatura düzenlenmesi halinde zincirleme suç hükümlerinin uygulanması gerektiği dikkate alınarak, sanık hakkında 2006 ve 2007 takvim yıllarından zincirleme ayrı hüküm kurulması gerekirken, yazılı şekilde zincirleme tek hüküm kurulması,
+b) Hükümden sonra 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08/10/2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 27.09.2018 tarihinde oy birliği ile karar verildi.
