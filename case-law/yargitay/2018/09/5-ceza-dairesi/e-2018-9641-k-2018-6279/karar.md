@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/9641 E. , 2018/6279 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kemalpaşa 3. Asliye Ceza Mahkemesiyle Çivril Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çivril Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kemalpaşa 3. Asliye Ceza Mahkemesinin 09/04/2018 gün ve 2018/219 E. 2018/239 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 27/09/2018 tarihinde oybirliğiyle karar verildi.
