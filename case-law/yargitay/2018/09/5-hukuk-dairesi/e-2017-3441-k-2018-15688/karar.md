@@ -1,0 +1,25 @@
+5. Hukuk Dairesi 2017/3441 E. , 2018/15688 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın ... adına tescili davasının kabulüne karar verilmiş, hükmün temyiz incelemesinin duruşmalı olarak yapılması davalı vekili tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan günde temyiz eden davalı vekili Av.... ve aleyhine temyizolunan davacı vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlenip verilen geri çevirme kararı üzerine gelen dosyadaki bütün kağıtlar okunarak, gereği düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın ... adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor ve yapılan inceleme hüküm kurmaya elverişli değildir. Şöyle ki;
+1- Dava konusu ... köyü 1844 parsel sayılı taşınmazın değerlendirme tarihi olan 02.05.2013 günü itibariyle Kemalpaşa Organize Sanayi Bölgesi 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı içinde olup olmadığı KOSBİ'den sorulduktan sonra,
+1-a)Dava konusu taşınmazın kısmen yada tamamen değerlendirme tarihi olan 02.05.2013 tarihi itibarıyla düzenlenen imar planı içinde olması halinde; dava konusu taşınmazın arsa vasfında olduğunun kabul ile;
+Kamulaştırma Kanunu'nun kıymet takdir esaslarını belirten 11.maddesinin 1.fıkrasının arsalara ilişkin (g) bendi uyarınca, arsaların bedelinin değerlendirme gününden önceki özel amacı olmayan emsal satışlara göre hesaplanması zorunludur.
+Bu itibarla, emsal satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekir.
+Hükme esas alınan bilirkişi raporunda bu yönde bir inceleme yapılmadan taşınmaza arazi olarak değer belirleyen, bu rapora göre hüküm kurulması mümkün değildir.
+Dava konusu taşınmazın imar planı içinde olup olmadığı kesin olarak tespit edilip imar planı içinde olması halinde ; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması,
+1-b)Dava konusu taşınmazın kısmen yada tamamen değerlendirme tarihi olan 02.05.2013 tarihi itibarıyla düzenlenen imar planı içinde olmaması durumunda ise dava konusu taşınmazın arazi niteliğinde olduğunun kabulü ile;
+2)Taşınmazın kuru tarım arazisi niteliği, konumu ve yüzölçümü dikkate alındığında değeri belirlenirken kapitalizasyon faiz oranının % 5 uygulanması gerekirken, bu oranın % 6 kabulü ile az bedel tespiti,
+3)Dava konusu taşınmazların konumu ve bilirkişi kurulu raporunda belirtilen özellikleri dikkate alınarak, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun % 300 oranında olacağı gözetilmeden, daha düşük objektif değer artış oranı kabul eden bilirkişi raporuna göre eksik bedel tespiti,
+4)Davacı idare tarafından acele el koyma kararı ile fazla bloke edilen bedelden tespit edilen kamulaştırma bedelinin mahsubu ile davacı idareye iade edilecek miktara faiz işletilmemesi gerektiğinin düşünülmemesi,
+5)Dava konusu taşınmaz 1844 parsel sayılı taşınmaz olmasına rağmen, 1884 parsel sayılı taşınmaz bakımından tapu kaydının iptali ile ... adına tesciline karar verilmesi,
+Doğru olmadığı gibi;
+6)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davalı vekilinin temyiz isteminin kabulü ile BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine, temyiz eden davalı yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 1.100,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 27/09/2018 gününde oybirliğiyle karar verildi.
