@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/2957 E. , 2018/3453 K.
+
+"İçtihat Metni"Davacı ... İnş. Tur. San. Tic. Ltd. Şti. ile davalılar 1-... 2-... 3-... 4-... 5-... 6-... 7-..., üçüncü şahıslar 1-... 2-... 3-... 4-... 5-... ve fer'i müdahil ... arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 04.11.2014 gün ve 2013/261-2014/528 sayılı hükmü onayan 23. Hukuk Dairesi'nin 17.01.2018 gün ve 2015/3339-2018/66 sayılı ilâmı aleyhinde davalılar ..., ..., ... ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilâmında benimsenen gerektirici sebeplere göre davalılar ..., ..., ... ve ...'in HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezasının karar düzeltme isteyen davalılar davalılar ..., ..., ... ve ...'e yükletilmesine, 27.09.2018 gününde oybirliğiyle karar verildi.
