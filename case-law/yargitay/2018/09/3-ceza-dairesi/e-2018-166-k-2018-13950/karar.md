@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2018/166 E. , 2018/13950 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+İlk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde, şüpheli kalan bu halin sanık lehine değerlendirilerek, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 sayılı Kararı uyarınca ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, 5237 sayılı TCK'nin 29. maddesi gereğince asgari seviyede haksız tahrik hükümlerinin uygulanmasını gerektirdiği gözetilmeden (1/2) oranında indirim yapılması suretiyle eksik ceza tayini aleyhe temyiz olmadığından; TCK'nin 86/1 maddesi gereği belirlenen 1 yıl hapis cezası üzerinden TCK'nin 87/1-c maddesi uyarınca 1 kat arttırım uygulandığında "2 yıl 12 ay" hapis cezası yerine "3 yıl" hapis cezası bulunması sonuç cezaya etki etmediğinden; uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nin 53/1. maddesi uygulanmamış ise de, hak yoksunluğu kasıtlı suçtan verilen hapis cezasının kanuni sonucu olup, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı iptal kararı da gözetilerek infaz aşamasında dikkate alınabileceğinden bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA, 27.09.2018 gününde oy birliğiyle karar verildi.
