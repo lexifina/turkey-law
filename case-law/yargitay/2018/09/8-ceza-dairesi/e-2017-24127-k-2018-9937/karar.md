@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2017/24127 E. , 2018/9937 K.
+
+"İçtihat Metni" 6136 sayılı Ateşli Silahlar ve Bıçaklar İle Diğer Aletler Hakkında Kanunu'na muhalefet suçundan sanık ...'ın, anılan Kanun'un 13/4, 5237 sayılı Türk Ceza Kanunu'nun 50 ve 52/2. maddeleri gereğince 600,00 ve 100,00 Türk Lirası adlî para cezaları ile cezalandırılmasına dair İSTANBUL 15. Asliye Ceza Mahkemesinin 04.07.2017 tarihli ve 2016/335 esas, 2017/292 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, sanığın üzerine atılı suçun cezasının adlî para cezası olması ve uygulanan kanun maddesi nazara alındığında, 5237 sayılı Kanunun 75. maddesi kapsamına girip ön ödemeye tabi bulunduğu, mahkemece sanığa usulüne uygun şekilde ön ödeme ihtarı yapılıp sonucuna göre sanığın hukuki durumunun takdir ve değerlendirilmesi gerekirken yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 09.11.2017 gün ve 11010 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 16.11.2017 gün ve KYB/2017-63991 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Hükümden önce 02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile değişik 5237 sayılı TCK.nun 75. maddesi uyarınca sanığa yüklenen yasak niteliğe haiz mermi bulundurma suçunun temas ettiği, 6136 sayılı Yasanın 13/4. maddesinde düzenlenen suçun ön ödeme kapsamına alındığı nazara alınarak, mahkemece sanığa usulüne uygun şekilde ön ödeme ihtarı yapılıp sonucuna göre hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm kurulması,
+Yasaya aykırı ve Adalet Bakanlığı'nın Kanun Yararına Bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden İstanbul 15. Asliye Ceza Mahkemesinin 04.07.2017 gün, 2016/335 esas 2017/292 sayılı kararının CMK.nun 309. maddesi gereğince BOZULMASINA,
+müteakip işlemlerin mahkemesince yapılmasına, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına tevdiine, 27.09.2018 gününde oybirliğiyle karar verildi.
