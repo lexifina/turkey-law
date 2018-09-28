@@ -1,0 +1,24 @@
+T.C. İstanbul Anadolu 2. ASLİYE TİCARET MAHKEMESİ
+
+GEREKÇELİ KARAR
+ESAS NO : 2018/1131 Esas
+KARAR NO : 2018/941
+
+DAVA : Tazminat
+DAVA TARİHİ : 09/05/2018
+KARAR TARİHİ : 28/09/2018 - (Yazılma Tarihi) 01/10/2018
+
+Mahkememizde görülmekte olan davanın yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili Ankara Nöbetçi Asliye Ticaret Mahkemesi'ne hitaben verdiği dava dilekçesinde özetle; 16/03/2017 tarihinde meydana gelen yaralanmalı ve maddi hasarlı trafik kazası nedeniyle maddi ve manevi tazminat taleplerine ilişkin fazlaya dair talep ve dava hakları saklı kalmak kaydıyla şimdilik davacının sürekli iş göremezliği için 100 TL ve alınan sağlık kurulu raporu için yapılmış olan 1200 TL ödeme olmak üzere toplamda 1300 TL maddi tazminatın davalının temerrüte düştüğü tarihten itibaren işlemiş yasal faiziyle birlikte davalı tarafından müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
+Davalı vekili cevap dilekçesinde özetle; yetki itirazında bulunmuş, yetkili mahkemenin İstanbul Anadolu Asliye Ticaret Mahkemeleri olduğunu bildirmiş ve davanın reddini talep etmiştir.
+Dava dilekçesinin tevzi edildiği Ankara ...... Asliye Ticaret Mahkemesi'nce yapılan yargılama neticesinde 02/07/2018 tarihli .... Esas ve 2018/454 Karar sayılı ilamı ile; her ne kadar davalı şirketin Ankara ilinde Bölge müdürlüğü bulunmakta ise de, bölge müdürlüklerinin tüzel kişiliği bulunmadığı ve ilgili Kanunda bölge müdürlüğünün bulunduğu yerin yetkili olduğuna dair herhangi bir düzenleme bulunmadığı, davacının ikametgahının Muğla olduğu, kazanın Muğla'da meydana geldiği, poliçenin Muğla'da imzalandığı, davalının şirket merkezinin ise Ümraniye olduğundan bahisle yetki itirazının kabulüne karar verildiği, Mahkeme ilamının kanun yoluna başvurulmaksızın kesinleşmek suretiyle Mahkememize tevzi edildiği anlaşılmıştır.
+Tüm dosya kapsamı birlikte değerlendirildiğinde; talebin trafik kazası nedeniyle doğan maddi zararın tazmini talebi olduğu, davalı tarafça yetki ilk itirazında bulunulduğu ve Ankara ... Asliye Ticaret Mahkemesince yetkisizlik kararı verilerek dosyanın Mahkememize gönderilidği anlaşılmıştır. HMK'nın 6 ve devamı maddelerinde davanın konusuna göre yetkili olan Mahkemeler belirlenmiş, 16.maddesinde de "Haksız fiilden doğan davalarda, haksız fiilin işlendiği veya zararın meydana geldiği yahut gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesi de yetkilidir." düzenlemesine yer verilmek suretiyle, haksız fiiller bakımından birden fazla yer Mahkemesi yetkili olarak kabul edilmiştir. Bununla birlikte haksız fiilin trafik kazasından kaynaklandığı görülmekle 2918 sayılı KTK'nın 110/2.madde ve fıkrasında yetkili Mahkemeye ilişkin olarak "Motorlu araç kazalarından dolayı hukuki sorumluluğa ilişkin davalar, sigortacının merkez veya şubesinin veya sigorta sözleşmesini yapan acentenin bulunduğu yer mahkemelerinden birinde açılabileceği gibi kazanın vuku bulduğu yer mahkemesinde de açılabilir." düzenlemesine yer verilmiştir. Yetkili Mahkemenin birden fazla olduğu hallerde seçimlik hak davacıya aittir. HMK'nın 16. Maddesi bakımından değerlendirilme yapıldığında her ne kadar davanın ilk açıldığı Ankara mahkemeleri yetkisiz gibi görünmekte ise de; davalı ... şirketinin Ankara Bölge Müdürlüğü'nün Ankara ilinde bulunduğu, bu hali ile yetkisizlik kararı veren Ankara .... ATM'nin yargılama bakımından yetkili olduğu, Yargıtay .... Hukuk Dairesi'nin 12/06/2017 tarihli 2016/5765 Esas ve 2017/6653 Karar sayılı ilamında ve benzer nitelikteki 18/09/2017 tarihli 2016/5782 Esas ve 2017/7840 Karar sayılı ilamında da belirttiği üzere "Davacı vekilinin davayı, sigortacının bir acenteden daha yetkili organı olan Ankara Bölge Müdürlüğü'nün bulunduğu Ankara'da açtığı gözetilerek (H.G.K. Kararları da bu yöndedir) yetki itirazının reddi..." gerekmekte iken usule aykırı olarak yetkisizlik kararı verildiği, verilen kararın kanun yollarına başvurulmaksızın kesinleştiği ve bu nedenle Mahkememiz için bağlayıcı olmadığı anlaşılmakla yargılamaya davanın ilk açıldığı ve yetkili olan Mahkemede bakılması gerektiği yönünde oluşan tam ve bağımsız vicdani kanaat ile aşağıdaki gibi hüküm kurulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Dosya kapsamı ve davalı ... şirketinin Ankara Bölge Müdürlüğü'nün Ankara ilinde bulunduğu dikkate alınarak Mahkememizin YETKİSİZLİĞİ nedeniyle davanın usulden REDDİNE,
+2- Karar kesinleştiğinde ve talep halinde dosyanın görevli ve yetkili Ankara .... Asliye Ticaret Mahkemesine gönderilmesine,
+3- Yargılama gideri ve vekalet ücretinin yetkili mahkemece hüküm altına alınmasına,
+4- Kararın istinaf yoluna başvurulmaksızın kesinleşmesi halinde yargı yerinin belirlenmesi için dosyanın Yargıtay ilgili Hukuk Dairesi'ne gönderilmesine,
+Dair, tarafların yokluğunda gerekçeli kararın tebliğinden itibaren iki haftalık süre içerisinde İstanbul BAM nezdinde istinaf yolu açık olmak üzere verilen karar açıkça okundu usulen anlatıldı. .
+
+.
