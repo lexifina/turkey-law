@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/9808 E. , 2018/11556 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Oluşa, sanığın aşamalardaki çelişkili savunmalarına, dosyada mevcut 26/11/2013 tarihli ... Emniyet Müdürlüğünün uzmanlık raporuna ve tüm dosya kapsamına göre; sanığın suçları işlediğinin sabit olduğunun anlaşılması karşısında; mahkemenin takdir ve değerlendirmesinde bir isabetsizlik görülmemekle tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Hırsızlık suçuna konu eşyanın önem ve değeri, meydana gelen zararın ağırlığı dikkate alınarak 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken alt sınırdan hüküm kurulması, aleyhe temyiz bulunmadığından, TCK'nın 58. maddesinin uygulanması sırasında adli sicil kaydındaki hangi ilamın hükme esas alındığının karar yerinde gösterilmemesi ve denetim süresinin belirlenmesinin infaza yönelik bir işlem olduğu gözetilerek, 5237 sayılı Yasa'nın 58/6-7. maddesi gereğince mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilmesiyle yetinilmesi yerine, 5275 sayılı Yasa'nın 108/2. maddesine dayanılarak denetimli serbestlik süresinin de belirlenmesi, Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararı kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye aykırı olarak ONANMASINA, 01.10.2018 tarihinde oybirliğiyle karar verildi.
