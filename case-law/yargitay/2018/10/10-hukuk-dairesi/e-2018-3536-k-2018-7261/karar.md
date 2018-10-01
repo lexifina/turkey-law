@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/3536 E. , 2018/7261 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1-... 2-... adına Av.... 3-... adına Av.... arasındaki dava hakkında ... 3.İş Mahkemesinden verilen 12.04.2018 tarih 2017/223 E 2018/120 K sayılı hükmün davacı Kurum ve davalı ... vekilleri tarafından temyiz edilmesi üzerine doysa incelendi, gereği konuşulup düşünüldü.
+Kurum müfettişi tarafından düzenlenen ve dosya kapsamında bulunan raporda; ...ve hissedarları adına kayıtlı ... sicil nolu işyerinde saptanan hususlar olarak belirtilen; ödenen brüt ücretlerle sigorta primine esas kazançlar arasında fark olmadığına, inceleme dönemine ait tüm ücret ödeme bodrolarında Sosyal Sigorta İşlemleri Yönetmeliğinin öngördüğü bütün bilgilerin bulunduğuna dair bilgi ve belgelerin ve işyeri dosyasının ve bu işyerinden verilen tüm bodrolar celp edilerek gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 01.10.2018 gününde oybirliğiyle karar verildi.
