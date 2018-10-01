@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/8858 E. , 2018/6430 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık Ayhan Bozan hakkında yapılan yargılama sırasında; Ankara 4. Ağır Ceza Mahkemesiyle Artvin Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yargıtay C.Başsavcılığından gelen 14/08/2018 tarih 5-2018/58457 sayılı tebliğnamede Ankara 4. Ağır Ceza Mahkemesi ile Artvin Ağır Ceza Mahkemesi arasındaki yargı yeri belirleme uyuşmazlığı konusunda sanık ... hakkında tebliğname düzenlendiği, uyap kayıtlarında uyuşmazlığın Ankara 4. Ağır Ceza Mahkemesi ile Mersin 9. Ağır Ceza Mahkemesi arasında çıktığı ve sanığın ... olduğu, fiziki dosyada ise uyuşmazlığın Ankara 4. Ağır Ceza Mahkemesi ile Artvin Ağır Ceza Mahkemesi arasında çıktığı ve sanığın Ayhan Bozan olduğu, bu haliyle tebliğnamenin uyap kayıtlarına uygun olarak düzenlenmesi gerektiği anlaşılmakla, açıklanan noksanlığın giderilip ek tebliğname düzenlenmek üzere, incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 01/10/2018 tarihinde oybirliğiyle karar verildi.
