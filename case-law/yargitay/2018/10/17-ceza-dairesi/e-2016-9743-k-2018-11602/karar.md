@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/9743 E. , 2018/11602 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Kale Cumhuriyet Başsavcılığı tarafından sanık ...'ın 5237 sayılı TCK'nın 116/2, 142/1-b.3, 151/1. maddeleri uyarınca cezalandırılması talebi ile 07/03/2014 tarih, 2014/56 Soruşturma – 2014/84 Esas ve 2014/40 İddianame sayılı iddianamenin düzenlendiği ancak sanık hakkında 5237 sayılı TCK'nın 165. maddesine konu suç eşyasının satın alınması veya kabul edilmesi suçundan cezalandırılması için kamu davası açılmadığı, iddianame içeriğinde bu suçun anlatılmadığı, ayrıntıları Yargıtay Ceza Genel Kurulunun 06/05/2014 tarih, 2012/6-1486 Esas ve 2014/238 Karar sayılı kararında da belirtildiği üzere 5271 sayılı Ceza Muhakemesi Kanunu'nun 225/1. maddesinde yer alan “Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir.” şeklindeki düzenlemeye göre, hakkında açılmış dava bulunmayan ve iddianamede anlatılış tarzına göre unsurları gösterilmeyen 5237 sayılı TCK'nın 165/1. maddesine konu suç eşyasının satın alınması veya kabul edilmesi suçundan birleştirme talepli kamu davası açılması sağlanıp bu dosya ile birleştirildikten sonra hüküm kurulması gerektiğinin gözetilmemesi,
+2-Kabule ve uygulamaya göre de; Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 tarih, 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin 1. fıkrasının b bendine yönelik olarak vermiş olduğu iptal kararı da gözetilerek sanık hakkında 5237 sayılı TCK'nın 53. maddesinde yer alan hak yoksunluklarına hükmedilmesi gerekirken bu konunun gözardı edilmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 01/10/2018 tarihinde oy birliğiyle karar verildi.
