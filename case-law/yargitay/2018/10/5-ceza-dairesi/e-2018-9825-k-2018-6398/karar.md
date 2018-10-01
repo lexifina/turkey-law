@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/9825 E. , 2018/6398 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Erzurum 1. Asliye Ceza Mahkemesiyle Ürgüp Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Erzurum 1. Asliye Ceza Mahkemesinin 2017/787 Esas sayılı dava dosyası ile Ürgüp Asliye Ceza Mahkemesinin 2018/125 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Erzurum 1. Asliye Ceza Mahkemesinin 10/05/2018 tarihli 2017/787 Esas ve 2018/369 Karar sayılı birleştirme kararının kaldırılarak davanın Erzurum 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/10/2018 tarihinde oybirliğiyle karar verildi.
