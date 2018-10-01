@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/9811 E. , 2018/6111 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : a- TCK'nın 204/1, 53. maddeleri gereğince mahkumiyet b- TCK'nın 158/1-f, son, 52/2-4, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, keşidecinin aracından boş olarak çalınan suça konu 11.750 TL bedelli çeki imzalayıp aldığı mal karşılığında katılana vermek suretiyle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda, sanık ve katılan beyanları, kriminal raporu ile dosya kapsamına göre, suçların sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (i) ve (k) bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı Kanun'un 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeden, temel cezanın eksik olarak belirlenmesinden sonra bu cezanın doğrudan haksız menfaat miktarının iki katına çıkartılması suretiyle adli para cezası tayin edilmiş ise de, bir gün karşılığı miktarın belirlenmiş olması ve sonuç cezanın değişmeyecek olması nedeniyle, bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçların sabit olmadığı gerekçesine dayanan temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 01/10/2018 tarihinde oybirliği ile karar verildi.
