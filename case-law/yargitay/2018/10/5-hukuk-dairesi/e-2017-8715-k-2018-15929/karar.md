@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2017/8715 E. , 2018/15929 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanunu’nun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm, davacı idare vekilince temyiz edilmiştir.
+Arazi niteliğindeki ... köyü 105 ada 8 parsel sayılı taşınmaza gelir metodu esas alınarak değer biçilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak;
+1)17.279,29 m² yüzölçümündeki dava konusu taşınmaza Kamulaştırma Kanununun 27.maddesi uyarınca açılan acele el koyma dosyasında alınan bilirkişi raporunda kuru tarım arazisi olarak değer belirlenmiş iken hükme esas alınan bilirkişi raporunda davalıya ait olduğu belirtilen 105 ada 32 parsel sayılı taşınmazda bulunan kuyudan dava konusu taşınmazın sulanabilme imkanın olduğu tespit edilerek sulu tarım arazisi kabulü ile bedeli tespit edilmiş olup, mahkemece bu rapora itibar edilerek hüküm kurulmuştur.
+Mahallinde yeniden keşif yapılarak, taşınmazın halihazırda fiilen sulanıp sulanmadığı, su kaynağının veya mevcut ise sulama tesisinin taşınmazın yüzölçümü dikkate alındığında, taşınmazın tamamını veya bir kısmını sulamaya yetip yetmeyeceği (hakim gözlemi keşif tutanağına yazılmak suretiyle) hususları kesin olarak belirlenip raporlar arasındaki çelişki giderildikten ve 105 ada 32 parselin de davalıya ait olup olmadığı tapu kayıtları getirtilip tespit edildikten sonra münavebe ürünlerinin dekar başına üretim masrafları ile hasat dönemi toptan kg. satış fiyatları Gıda, Tarım ve Hayvancılık İlçe Müdürlüğünden getirtilerek raporların denetlenmesi ve sonucuna göre karar verilmesi gerekirken yazılı şekilde eksik inceleme sonucu hüküm kurulması,
+2)4650 sayılı Yasa ile değişik 2942 sayılı Kanunun 10.maddesi gereğince açılan tespit ve tescil davalarında değerlendirme; aynı kanunun 15.maddesi uyarınca dava tarihindeki resmi verilere göre yapılır.
+Bu nedenle karar tarihi itibariyle resmi verilerin oluştuğu gözetilerek dava konusu taşınmaza değerlendirme tarihi olan 2014 yılı resmi verilerine göre değer biçilmesi gerekirken 2013 yılı resmi verilerine endeks uygulanmak suretiyle yazılı şekilde karar verilmesi,
+3)Davacı idare lehine irtifak hakkı tesisine karar verildiği halde tapuya tesciline ilişkin hüküm tesis edilmemesi,
+4)2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dört ay içerisinde sonuçlandırılamayan davada, tespit edilen kamulaştırma bedelinden acele el koyma bedelinin mahsubundan sonra kalan fark bedele yasaya uygun şekilde 14.07.2014 tarihinden karar tarihine kadar faiz uygulanmasına karar verildiği halde fark bedele 11.09.2014 tarihine kadar işlemiş olan yasal faizinin de depo edildiği anlaşıldığından fazla depo edilen 324,39 TL bedelin iadesine karar verilmesi gerektiğinin düşünülmemesi,
+Doğru olmadığı gibi;
+5)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davacı idare vekilinin temyiz isteminin kabulü ile BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 01/10/2018 gününde oybirliğiyle karar verildi.
