@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2018/4451 E. , 2018/6362 K.
+
+"İçtihat Metni"MAHKEMESİ : Mahkemesi 1. Hukuk Dairesi
+
+Davacı vekili tarafından, 04.12.2015 tarihinde verilen dilekçeyle elatmanın önlenmesi ve ecrimisil talep edilmesi üzerine yapılan duruşma sonunda davanın kısmen kabulüne dair verilen 15.12.2017 tarihli hükmün ... Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davalılar vekili katılma yoluyla davacılar vekili tarafından talep edilmiştir. Bölge adliye mahkemesince davalılar vekilinin istinaf talebinin HMK 352. maddesi gereğince usulden reddine, davacılar vekilinin katılma yoluyla yaptığı istinaf talebinin HMK 348/2 maddesi gereğince reddine dair verilen kararın davalılar vekili tarafından temyiz edilmesi üzerine .... Bölge Adliye Mahkemesince 04.07.2018 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davalılar vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü.
+K A R A R
+Yapilan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olanan kararda yazılı gerekçelerle ve özellikle dava değeri ve hükme esas alınan miktar itibariyle geçerli olan 47.530,00 TL'lik temyiz sınırının altında kaldığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun Bölge Adliye Mahkemesi ek kararının ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 01.10.2018 tarihinde oybirliği ile karar verildi.
