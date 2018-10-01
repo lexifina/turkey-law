@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2018/4780 E. , 2018/10521 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığı
+
+Dosya incelenerek gereği düşünüldü;
+5271 sayılı CMK’nın 231. maddesinin 8. fıkrasında, hükmün açıklanmasının geri bırakılması halinde, denetim süresi içinde dava zamanaşımının duracağı ve maddenin 11. fıkrasında, denetim süresi içinde kasten yeni bîr suç işlenmesi halinde mahkemece hükmün açıklanacağı düzenlenmiş olup, duran zamanaşımının, denetim süresi içinde işlenen suçtan dolayı verilen hükümlülük kararının kesinleşmesi koşuluyla suçun işlendiği tarihte yeniden işlemeye başlayacağı, dosya kapsamına göre hükmün açıklanmasının geri bırakılması kararının kesinleştiği 22.11.2011 tarihi itibariyle duran zamanaşımının kesinleşen sonraki mahkûmiyete konu suçun işlendiği 06.08.2012 günü yeniden işlemeye başladığı belirlenerek yapılan incelemede;
+Sanığın eylemine uyan 5237 sayılı TCK'nın 163/3 maddesinde tanımlanan karşılıksız yararlanma suçu için öngörülen cezanın miktar ve nev'i itibariyle tabi olduğu aynı Kanun'un 66/1-e ve 66/4. maddeleri uyarınca hesaplanan 8 yıllık dava zamanaşımının (hükmün açıklanmasının geri bırakılması nedeniyle oluşan 8 ay 14 günlük durma süresi de çıkartılarak) bozma öncesinde yapılan yargılama sonucunda mahkumiyet hükmünün verildiği 02.06.2006 tarihinden hüküm tarihine kadar geçmesi nedeniyle sanık hakkında açılan kamu davasının düşürülmesi yerine yazılı şekilde ceza verilmesine yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının, 5271 sayılı CMK’nın 223/8. maddesi gereğince DÜŞÜRÜLMESİNE, 01/10/2018 gününde oybirliğiyle karar verildi.
