@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/4816 E. , 2018/7249 K.
+
+"İçtihat Metni" ... adına Av. ... ile 1-... Başkanlığı adına Av. ..., 2-...Tekstil Turizm Org. Gıda İnş. San. ve Tic. Ltd. Şti. adına Av. ... aralarındaki dava hakkında ... ... 8. İş Mahkemesince verilen 25.10.2017 gün ve 2014/535 E. - 2017/496 K. sayılı hükmün, Dairemizin 10.05.2018 tarih ve 2018/513 E. 2018/4615 K. sayılı ilamı ile onanmasına karar verilmiştir. Davacı ... adına Av. ... tarafından bu kez Dairemizin anılan kararının düzeltilmesi istenilmiş bulunmakla, dosya incelendi, gereği konuşulup düşünüldü.
+5521 sayılı İş Mahkemeleri Kanunu'nun 8. maddesinin son fıkrasında, iş mahkemelerinden verilen hükümlerin Yargıtay tarafından incelenip karara bağlanmasından sonra bu kararlara karşı karar düzeltme yoluna başvurulamayacağı öngörülmüş olup, özellikle ilamda herhangi bir maddi hata da bulunmadığından, davacı vekilinin karar düzeltme istemi niteliğini taşıyan başvurusunun reddi gerekmektedir.
+SONUÇ : Yukarıda açıklanan nedenle karar düzeltme isteminin REDDİNE, 01.10.2018 gününde oybirliğiyle karar verildi.
