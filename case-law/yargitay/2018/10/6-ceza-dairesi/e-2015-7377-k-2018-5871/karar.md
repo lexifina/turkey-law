@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2015/7377 E. , 2018/5871 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Yakınan ...'nın aşamalarda değişmeyen istikrarlı anlatımı ve bu iddiasını doğrulayan tanıklar Kemal Kaşıkcı, ... ve ... beyanlarına göre; yakınan ... ve tanık ... tarafından ortak olarak işletilen ... Beldesi D-100 karayolu üzerinde bulunan "Manolya" isimli restauranta gece saat 02:30 sularında şüpheliler ..., ... ve ...'in gelip işyeri çalışanı tanık ...'ya kapalı olan restaurantı zorla açtırıp, işyeri kameralarını kapattırdıktan sonra kahvaltı hazırlamalarını istedikleri, restaurant çalışanlarından tanıklar ... ve ...'nın kahvaltıyı hazırlamaya başladıkları, verilen talimatları yerine getirmelerinden sonra adı geçen şüphelilerin sanık ...'ı arayarak ona gelebileceğini söyledikleri, bir müddet sonra sanık ...'ın yanında ..., ..., ..., ..., ... olduğu halde restauranta geldiği, işyerinin kapalı olduğunu söyleyen yakınan ...'ya "Burayı yakarız, yıkarız" diyerek belinden çıkardığı silahı masaya koyup "Hazırlayın"dediği ve devamında "Bundan sonra bana her hafta 200,00 TL para vereceksin, buranın haracını biz yiyececeğiz" biçiminde sözlerle 3 paket sigarayı alarak olay yerinden ayrılmasından sonra, yakınan ...'nın ruhsal durumunun bozulup konuyu iş ortağı ...'ya aktarması ile konunun kolluk güçlerine intikal ettiği olayda; sanık ...'ın üzerine atılı yağma suçunun sübut bulduğu gözetilmeden, delillerin taktirinde yanılgıya düşelerek yazılı şekilde karar verilmesi;
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, 01.10.2018 tarihinde oy birliği ile karar verildi.
