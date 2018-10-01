@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/9884 E. , 2018/6407 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Muğla 3. Ağır Ceza Mahkemesiyle Denizli 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Muğla 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 5. Ağır Ceza Mahkemesinin 09/07/2018 gün ve 2018/228 E. 2018/310 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, sanığın üzerine atılı suçun silahlı terör örgütüne üye olma suçu olması ve tutuklanma tarihi nazara alındığında 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu ve tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanığın tahliye isteminin REDDİNE, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 01/10/2018 tarihinde oybirliğiyle karar verildi.
