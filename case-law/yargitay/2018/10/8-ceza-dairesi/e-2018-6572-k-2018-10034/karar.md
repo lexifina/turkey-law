@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2018/6572 E. , 2018/10034 K.
+
+"İçtihat Metni" Banka veya kredi kartlarının kötüye kullanılması sanık ... hakkında 28.09.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 245/1. madde ve fıkrası uyarınca mahkumiyetine dair; VEZİRKÖPRÜ Asliye Ceza Mahkemesinin 22.03.2018 gün ve 2018/128 Esas, 2018/291 Karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+1- Mağdur ...'e yönelik eylem nedeniyle kurulan hükmün incelenmesinde;
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA,
+2- Mağdur ...'e yönelik eylem nedeniyle kurulan hükmün incelenmesinde ise;
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazının reddine, ancak:
+CMUK.nun 326/son maddesi uyarınca kazanılmış hak nedeniyle cezanın 10 ay hapis cezası üzerinden infaz olunacağının belirtilmesi ile yetinilmesi gerekirken, yazılı şekilde sonuç ceza olarak hükmedilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden 4. fıkranın çıkartılarak yerine ''CMUK.nun 326. maddesi uyarınca kazanılmış hak nedeniyle hapis cezasının 10 ay hapis cezası üzerinden infazına'' ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 01.10.2018 gününde oybirliğiyle karar verildi.
