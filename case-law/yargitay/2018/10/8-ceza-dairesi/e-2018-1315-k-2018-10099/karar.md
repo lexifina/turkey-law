@@ -1,0 +1,4 @@
+8. Ceza Dairesi 2018/1315 E. , 2018/10099 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 05.05.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; Çorlu 2. Asliye Ceza Mahkemesinin 27.04.2016 gün ve 2016/104 esas, 2016/207 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Yokluğunda hükmolunan ve usulüne uygun 17.06.2016 tarihinde tebliğ edilen hükmü, CMUK'un 310. maddesinde belirtilen bir haftalık yasal süreden sonra 30.10.2017 tarihinde temyiz eden sanığın temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK'nun 317. maddesi gereğince REDDİNE, 01.10.2018 gününde oybirliğiyle karar verildi.
