@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/9655 E. , 2018/6379 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Erzurum 1. Asliye Ceza Mahkemesiyle Ordu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Erzurum 1. Asliye Ceza Mahkemesince 2015/389 Esas sayılı dava dosyasından Ordu 1. Asliye Ceza Mahkemesinin 2015/717 Esas sayılı dava dosyasına birleştirme kararı verilerek dosyanın gönderilmesi talebinde bulunulduğu, Ordu 1. Asliye Ceza Mahkemesinin 09/11/2015 tarih 2015/717 Esas 2015/870 Karar sayılı kararıyla dava dosyasının Erzurum 1. Asliye Ceza Mahkemesinin 2015/389 Esas sayılı dosyası ile birleştirilmesine karar verildiği ve dosyanın sehven Yargıtay'a gönderildiği, bu aşamada ortada çözümü gereken bir birleştirme ihtilafı doğmadığı ancak sanıklardan Hayrettin yönünden Erzurum 1. Asliye Ceza Mahkemesiyle Ordu 1. Asliye Ceza Mahkemesi arasında davaların birleştirilmesi hususunda uyuşmazlık bulunmasına rağmen tebliğnamede bu konuda bir görüş bulunmadığı anlaşılmakla eksikliğin giderilmesi için dosyanın Yargıtay C.Başsavcılığına TEVDİİNE, 01/10/2018 tarihinde oy birliğiyle karar verildi.
