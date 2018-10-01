@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2018/292 E. , 2018/14077 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın gözaltında ve tutuklulukta geçirdiği sürelerin 5237 sayılı TCK'nin 63. maddesi uyarınca cezasından mahsubuna karar verilmemiş ise de bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Sanık hakkında hükmolunan kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK'nin 50/1-d maddesi uyarınca seçenek yaptırıma çevrilmesine karar verilirken, mahkûm olunan cezanın yarısından bir katına kadar süreyle belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklanmaya karar verilebileceği ve cezanın bir katı ibaresinden anlaşılması gerekenin ceza miktarı olduğu gözetilmeden, seçenek yaptırımın süresinin hükmolunan cezadan daha fazla belirlenmesi suretiyle TCK'nin 50/1-d maddesine aykırı davranılması,
+2) Sanık hakkında hükmolunan kısa süreli hürriyeti bağlayıcı cezanın 5237 sayılı TCK'nin 50/1-(d) maddesi uyarınca "belirli yerlere gitmekten veya belirli etkinlikleri yapmaktan yasaklanması tedbiri"ne çevrilmesi ile yetinilmesi gerekirken, infazı kısıtlar şekilde "... İli sınırları içerisinde alkollü içki satışı ve sunumu yapılan yerlere gitmekten yasaklanma cezasına çevrilmesine" karar verilmesi,
+3) Sanığın sebebiyet verdiği Adli Tıp gideri olan 100,00 TL ve 2 adet davetiye gideri olan 18,00 TL olmak üzere toplam 118,00 TL yargılama giderinin, sanıktan tahsili yerine kamu üzerinde bırakılması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, sanık hakkındaki hükmün 5. Paragrafında yer alan " 10 ay" ibaresi çıkartılarak yerine "5 ay" ibaresinin ve yine 5. paragrafta yer alan " ... İli sınırları içerisinde" ibaresi çıkartılarak yerine "alkollü içki satışı ve sunumu yapılan yerlere gitmekten yasaklanma tedbirine çevrilmesine" ibaresinin eklenmesi, hükümden yargılama giderine ilişkin bölümün çıkartılarak "Sanığın sebebiyet verdiği Adli Tıp gideri olan 100,00 TL ve 2 adet davetiye gideri olan 18,00 TL olmak üzere toplam 118,00 TL yargılama giderlerinin, sanıktan tahsili ile hazineye irad kaydına” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 01.10.2018 gününde oy birliğiyle karar verildi.
