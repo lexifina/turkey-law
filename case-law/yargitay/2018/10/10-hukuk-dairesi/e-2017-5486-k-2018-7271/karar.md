@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2017/5486 E. , 2018/7271 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, prime esas kazancın tespiti istemine ilişkindir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama neticesinde ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve her ne kadar davacının talebi; 28/04/2005 tarihinden 01/04/2008 tarihe kadar geçen davalı işveren nezdindeki çalışmalarının gerçek ücret üzerinden Kuruma bildirilmesine ilişkin ise de, davacının, 01.05.2005 tarihinden itibaren yaşlılık aylığı aldığı gözetildiğinde, 506 sayılı Kanunun 63/A bendinde; yaşlılık aylığı almakta iken çalışmaya başlayanların yaşlılık aylıklarının bu çalışma olgusuna dayalı ve onunla sınırlı olarak kesilmesi gerektiği, 63/B bendinde; tekrar sigortalı bir işte çalışma halinde, sigortalı adına sosyal güvenlik destek primi ödenmesi suretiyle, yaşlılık aylığının ödenmesine devam olunacağı hükümlerinin düzenlendiği, söz konusu maddenin son fıkrasında ise, yaşlılık aylığı almakta iken tekrar çalışmaya başlayan sigortalıya, 506 sayılı Kanunun 63. maddesinin A ya da B bendinden yararlanmak için bir tercih hakkı tanındığı buna göre; Sosyal Güvenlik Destek Primine tabi çalışma sürelerinin 506 sayılı Kanuna göre, sigortalılık süresi olarak değerlendirilmeyeceği ve Mahkemenin verdiği red hükmünün sonuç itibariyle doğru olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usûl ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davacıdan tahsiline, 01.10.2018 gününde oybirliğiyle karar verildi.
