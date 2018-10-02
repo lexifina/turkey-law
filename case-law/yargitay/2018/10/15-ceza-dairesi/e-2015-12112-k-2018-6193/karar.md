@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/12112 E. , 2018/6193 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık, sahtecilik
+HÜKÜM : Beraat
+
+Dolandırıcılık ve sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...’ün katılan şirketle yaptığı alışveriş sonrasında verdiği KuveytTürk Bayrampaşa Şubesine ait 15500 TL bedelli , Denizbank Yenibosna Şubesine ait 16000 TL bedelli, Finansbank Bağcılar Şubesine ait 16500 TL bedelli , Garanti Bankası Beylikdüzü Şubesine ait 14700 TL bedelli ve Garanti Bankası Beylikdüzü Şubesine ait 13500 TL bedelli çeklerin keşideci imzası ile yetkili imza kısmının farklılık gösterdiği iddia edilen olayda; KuveytTürk Bayrampaşa Şubesine ait 15500 TL bedelli , Denizbank Yenibosna Şubesine ait 16000 TL bedelli, Finansbank Bağcılar Şubesine ait 16500 TL bedelli , Garanti Bankası Beylikdüzü Şubesine ait 14700 TL bedelli çeklerde yetkili imzası ile keşideci imzasının aynı olduğu sadece Garanti Bankası Beylikdüzü Şubesine ait 13500 TL bedelli çekte yetkili imzası ile keşideci imzasının farklı olduğu bu çekle ilgili de herhangi bir ödemeden men talimatının bulunmadığı,sanık ...’ın diğer sanığın adına olan şirket kira sözleşmesinde kefil olduğu şirkete ilişkin başka ilişkisinin olmadığı ve suça konu çeklere ilişkin sahtecilik iddiasının bulunmadığı gözetilerek sanıkların üzerlerine atılı sahtecilik ve dolandırıcılık suçlarını işlediklerinin sabit olmadığından bahisle mahkemenin beraatlerine dair kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçu işlediklerinin sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sanıkların üzerlerine atılı suçu işlediklerine dair temyiz itirazlarının reddiyle, beraatine ilişkin hükmün ONANMASINA, 02/10/2018 tarihinde oybirliğiyle karar verildi.
