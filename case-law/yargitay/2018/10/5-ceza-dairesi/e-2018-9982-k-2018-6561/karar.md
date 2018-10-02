@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/9982 E. , 2018/6561 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; İstanbul 24. İcra Ceza Mahkemesiyle İstanbul 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158 E.2011/296 sayılı kararına göre merci tayini kararı kesin olup görev hususu tekrar değerlendirme konusu yapılamayacağından, Dairemizce aynı dosya hakkında 17/09/2012 gün ve 2012/9879 Esas, 2012/8859 Karar sayılı ilam ile uyuşmazlık kesin olarak çözülmüş olmakla, yerinde görülmeyen İstanbul 3. Ağır Ceza Mahkemesinin 11/11/2013 gün ve 2012/491 E. 2013/347 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2018 tarihinde oybirliğiyle karar verildi
