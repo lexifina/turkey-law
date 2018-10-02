@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/10060 E. , 2018/6509 K.
+
+"İçtihat Metni"
+
+Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; Gaziosmanpaşa 11. Asliye Ceza Mahkemesiyle Ceylanpınar Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Gaziosmanpaşa 11. Asliye Ceza Mahkemesinin 2018/117 Esas sayılı dava dosyası ile Ceylanpınar Asliye Ceza Mahkemesinin 2017/226 Esas sayılı dava dosyası ile aynı mahkemede daha önceden birleşen 2018/76 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Ceylanpınar Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2018 tarihinde oybirliğiyle karar verildi.
