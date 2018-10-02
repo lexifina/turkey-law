@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/9910 E. , 2018/6469 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma ve silahlı terör örgütü kurmak veya yönetmek suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 27. Ağır Ceza Mahkemesiyle Samsun 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 27. Ağır Ceza Mahkemesinin 2017/187 Esas sayılı dava dosyası ile Samsun 4. Ağır Ceza Mahkemesinin 2017/195 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Samsun 4. Ağır Ceza Mahkemesinin 21/06/2018 tarih ve 2017/195 Esas, 2018/335 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Samsun 4. Ağır Ceza Mahkemesi 2017/195 Esas sayılı dosyası üzerinden yürütülmesine, dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2018 tarihinde oybirliğiyle karar verildi.
