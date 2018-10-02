@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2018/4417 E. , 2018/10160 K.
+
+"İçtihat Metni" Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçundan sanık ... hakkında 06.11.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 170/1-c madde ve fıkrası uyarınca mahkumiyetine dair; ELAZIĞ 3. Asliye Ceza Mahkemesinin 26.12.2017 gün ve 2017/200 esas, 2017/761 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında hükmün aynen açıklanması gerekirken, CMK.nun 231/11. madde ve fıkrasına aykırı olarak hapis cezasının adli para cezasına çevrilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın sübuta, eksik inceleme ile karar verildiğine ve lehe hükümlerin uygulanmadığına ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 02.10.2018 gününde oybirliğiyle karar verildi.
