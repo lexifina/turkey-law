@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/2422 E. , 2018/9012 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11 maddesi gereğince hükmün açıklanması ile TCK'nın 179/3-2, 62, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 23.04.2014 tarihinde işlediği sabit görülen trafik güvenliğini tehlikeye sokma suçundan dolayı TCK'nın 179/3-2, 62 maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, CMK’nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına ve yine aynı Kanunun 231/8-c maddesi gereğince 4 ay süreliğine alkollü içki tüketilen ve satışı yapılan her türlü umuma açık yerlere gitmekten yasaklanmasına dair Didim (Yenihisar) 3. Asliye Ceza Mahkemesi'nin 23.10.2014 tarihli, 2014/586 esas, 2014/171 sayılı kararının itiraz edilmeden 18.12.2014 tarihinde kesinleşmesinin ve kesinleşme tarihinden itibaren 5 yıllık denetim süresinin başlamasının ardından, İzmir Denetimli Serbestlik Müdürlüğü'nün 10.04.2015 tarihli 2015/615 ds sayılı yazısıyla sanığın kendisine yapılan tebligata rağmen yasal süresi içerisinde denetimli serbestlik müdürlüğüne başvurmadığının ve dolayısıyla yükümlülüğe aykırı davrandığının ihbarda bulunulmasını müteakip, duruşma açılarak, sanığın savunması alınıp, 23.10.2014 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Didim (Yenihisar) 3. Asliye Ceza Mahkemesi'nin kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yapılan tebliğin usulüne uygun olmadığına dair yerinde görülmeyen sair temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 02/10/2018 tarihinde oybirliğiyle karar verildi.
