@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2016/73 E. , 2018/4423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sözleşmenin geçersizliğinin tespiti ve feshi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin de bir dairesinin bulunduğu, ... Apartmanının, yıkılıp yeniden inşası için, ... kişi tarafından 04/07/2011 tarihinde davalı müteahhit firmayla arsa payı karşılığı inşaat sözleşmesi imzalandığını, sözleşmenin .... maddesinde ... yıl içinde tüm kat malikleri tarafından sözleşme yapılamaması halinde, imzalanan sözleşmenin fesih edileceğinin kararlaştırıldığın, davalının ... yıl geçmesine rağmen kat maliklerinin tamamı ile sözleşme yapmayı ve diğer aşamalara geçmeyi başaramadığını ileri sürerek arsa payı karşılığı inşaat sözleşmesinin feshinin haklı olduğunun tespitiyle, hukuki ilişkinin yokluğunun belirlenmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini talep etmiştir.
+Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalı yüklenicinin tüm arsa malikleri ile sözleşme imzalamadığı gerekçesiyle kat karşılığı inşaat ve arsa payı satış vaadi sözleşmesinin; TMK 692. madde gereği geçersiz olduğunun tespitiyle, davacının haklı fesih talebinin kabulüne, sözleşmenin feshine karar verilmiştir.
+Kararı davalı vekili temyiz etmiştir.
+...-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen temyiz itirazlarının reddi gerekmiştir.
+...-Taraflar arasındaki sözleşmenin konusu olan taşınmazda davacıdan başka maliklerin bulunması ve bu hissedarlarla makul süre geçmesine rağmen sözleşme yapılamaması nedeniyle sözleşme geçersizdir. Mahkemece sözleşmenin geçersizliğinin tespiti ile yetinilmesi gerekirken ayrıca feshine karar verilmesi doğru görülmemiş ise de yapılan bu yanlışlığın yeniden yargılamayı gerektirmemesi nedeniyle kararın HUMK 438/.... maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (...) no'lu bentte açıklanan nedenle, davalı vekilinin temyiz itirazlarının reddine, (...) no'lu bentte açıklanan nedenle, yerel mahkeme kararının hüküm bölümünde yer alan ‘davacının haklı fesih talebinin kabulüne, sözleşmenin feshine’ bölümünün çıkartılarak hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, 02.....2018 tarihinde oybirliğiyle karar verildi.
