@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/7344 E. , 2018/7555 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Suça konu çekteki Kademoğlu İnşaat.. adına atılan keşideci imzasının katılana ait olmadığından bahisle sanık hakkında resmi belgede sahtecilik suçundan açılan kamu davasında; katılanın, sanıkla beraber iş yaptıkları için ortak hesap açtıklarını, harcama yaptıkları zaman birlikte imza atmak suretiyle çekleri kullandıklarını, suça konu çek karşılığında ortak olarak yaptıkları iş için mal alıp almadıklarından emin olmadığını beyan etmesi; sanığın, katılanla ortak iş yaptıkları için ortak hesap açtırıp çek karnesi aldıklarını, bu hesaptan 30 tane çekin keşide edildiğini, 29 tanesinin ödendiğini, Kademoğlu İnşaat.. adına atılan keşideci imzasının katılana ait olduğunu savunması, tanık ...'nın, sanıkla katılanın kendilerinden beton aldıklarını, fatura bedellerini çek olarak tahsil ettiklerini, suça konu son çekin ise ödenmediğini beyan etmesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, sanık ile katılanın ortak hesabından keşide edilip ödendiği belirtilen diğer çeklerin temini ile söz konusu çeklerdeki Kademoğlu İnşaat.. adına atılan keşideci imzaları ile suça konu çekteki aynı şirket adına atılan imza hakkında bilirkişi incelemesi yapılarak söz konusu imzaların aynı el ürünü olup olmadığının tespitinden sonra, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma ile yazılı şekilde mahkumiyetine hükmedilmesi,
+
+Yasaya aykırı, sanık müdafiinin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 02.10.2018 tarihinde oy birliğiyle karar verildi.
