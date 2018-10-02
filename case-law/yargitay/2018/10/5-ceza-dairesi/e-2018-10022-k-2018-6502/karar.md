@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/10022 E. , 2018/6502 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Osmaniye 1. Asliye Ceza Mahkemesiyle Ankara 8. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Osmaniye 1. Asliye Ceza Mahkemesinin 2016/224 Esas sayılı dava dosyası ile Ankara 8. Asliye Ceza Mahkemesinin 2017/21 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, Osmaniye 1. Asliye Ceza Mahkemesinin 2016/224 Esas, 2018/272 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Osmaniye 1. Asliye Ceza Mahkemesi 2016/224 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 02/10/2018 tarihinde oybirliğiyle karar verildi.
