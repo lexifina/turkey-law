@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/2615 E. , 2018/5818 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 27/03/2008 gününde verilen dilekçe ile kasten öldürme nedeni ile maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davacılar ..., ... ve ...'in maddi tazminat istemlerinin davacı ... yönünden reddine, ... ve ... yönünden kısmen kabulüne; davacıların manevi tazminat istemlerinin ise tüm davacılar yönünden kısmen kabulüne dair verilen 25/12/2015 günlü kararın Yargıtayca incelenmesi davacılar vekilleri tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının davacılara yükletilmesine ve peşin alınan harcın bundan mahsubuna 02/10/2018 gününde oy birliğiyle karar verildi.
