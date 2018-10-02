@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/599 E. , 2018/1389 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasındaki “TPE YİDK Kararının İptali” davasından dolayı, bozma üzerine direnme yoluyla Ankara 3. Fikri ve Sınai Haklar Hukuk Mahkemesinden verilen 05.12.2013 gün ve 2013/193 E., 2013/231 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 14.02.2018 gün ve 2017/11-85 E., 2018/209 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı şirket vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE , aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına, 02.10.2018 gününde oy birliği ile kesin olarak karar verildi.
