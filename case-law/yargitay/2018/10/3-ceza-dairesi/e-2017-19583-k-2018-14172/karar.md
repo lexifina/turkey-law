@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2017/19583 E. , 2018/14172 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1) Sanık ...’ın yargılama konusu eylemi, 5237 sayılı TCK’nin 6/1-f maddesi kapsamında silahtan sayılan taş ile işlemesi karşısında, sanığa 5271 sayılı CMK’nin 226. maddesi gereği ek savunma hakkı tanınarak, TCK’nin 86/2. maddesine göre belirlenen cezada aynı Kanun'un 86/3-e maddesi gereği (½) oranında arttırım yapılmamak suretiyle eksik ceza tayini,
+2) 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile 5275 sayılı Kanun'un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde, sanıklar hakkında verilen adli para cezalarının ödenmemesi durumunda hapse çevrileceğine karar verilmesi,
+Kabule göre de;
+3) Sanık ...’ın üzerine atılı 5237 sayılı TCK'nin 86/2. maddesinde düzenlenen kasten yaralama suçunun uzlaşmaya tabi olduğu, soruşturma aşamasında sanığın usulüne uygun uzlaşma teklifini kabul ettiğini beyan ettiği ancak yaşı küçük katılan ... adına velisine uzlaşmayı kabul edip etmediğinin sorulmadığı anlaşılmakla, taraflar arasında öncelikle 5271 sayılı CMK'nin 6763 sayılı Kanun ile değişik 253 ve 254. maddeleri gereğince uzlaştırma girişiminde bulunulması,uzlaştırma girişiminin başarısızlıkla sonuçlanması üzerine yargılamaya devam olunarak sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği düşünülmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca, CMUK'un 326/son maddesi uyarınca kazanılmış haklar saklı kalmak kaydıyla isteme aykırı olarak BOZULMASINA, 02.10.2018 gününde oy birliğiyle karar verildi.
