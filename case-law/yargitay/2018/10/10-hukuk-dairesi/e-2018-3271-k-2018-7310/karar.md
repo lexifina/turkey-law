@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/3271 E. , 2018/7310 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile 1-... Tablo ve Plastik A.Ş. adına Av. ... 2-... Tic. Ltd. Şti. arasındaki dava hakkında ... 18. İş Mahkemesinden verilen 04.04.2018 günlü ve 2017/301-2018/87 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Eldeki dosyada, davalılar ortak avukatı ...'nın bozma sonrası sunduğu 24.01.2018 tarihli dilekçe ile vekillikten çekildiği anlaşılmakla, dosyaya en son vekaletname sunarak davalıları yargılamada temsil eden Av. ..., Av. ..., Av. ...'dan birine gıyabi hükmün ve temyiz dilekçesinin 7201 sayılı Kanun hükümleri uyarınca yöntemince tebliğ edilmesi ile temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesindeki düzenleme gereği, gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. Maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 02.10.2018 gününde oybirliğiyle karar verildi.
