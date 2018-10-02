@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/9972 E. , 2018/11616 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Yasa'nın 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın, tekerrüre esas alınan cezanın en ağırından fazla olamayacağının anlaşılması karşısında; sanığın adli sicil kaydına göre, önceki ilamlarının içinde tekerrüre esas alınabilecek en ağır mahkumiyetin İstanbul Anadolu 23. Asliye Ceza Mahkemesinin 19/03/2013 kesinleşme tarihli, 2010/240 Esas ve 2010/416 Karar sayılı kararına konu nitelikli hırsızlık suçundan hükmedilen 2 yıl hapis cezası olduğu ve bu hükümlülüğün tekerrüre esas alınması gerektiği gözetilmeden, daha az cezayı içeren Kadıköy 4. Asliye Ceza Mahkemesinin 07/12/2011 kesinleşme tarihli, 2005/980 Esas ve 2005/1282 Karar sayılı ilamı tekerrüre esas alınmış ise de, bu husus aleyhe temyiz bulunmadığından; ayrıca Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'un temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 02.10.2018 günü oybirliğiyle karar verildi.
