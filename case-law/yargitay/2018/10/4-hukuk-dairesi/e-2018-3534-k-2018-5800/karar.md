@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2018/3534 E. , 2018/5800 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı-karşı davalı ... ve diğerleri vekili Avukat ... tarafından, davalı ... aleyhine 15/08/2011 gününde verilen dilekçe ile davalı-karşı davacı ... vekili Avukat ... tarafından davacı-karşı davalı ... aleyhine 21/09/2011 tarihinde verilen dilekçe ile haksız eylem nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın kabulüne, karşı davanın reddine dair verilen 05/05/2015 günlü kararın Yargıtayca incelenmesi davalı-karşı davacı vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; davalı-karşı davacı vekilinin, davacılar ... ve ...'e yönelik temyiz talebinin miktar itibariyle reddine ilişkin 05/01/2016 tarihli ek kararın taraflara tebliğe çıkarılmadığı gerekçesi ile Dairemizin 2016/8219 esas 2018/2862 sayılı kararı ile taraflara usulüne uygun tebliğinin sağlanması için mahal mahkemesine geri çevrilmesine karar verildiği; ancak 05/01/2016 tarihli ek kararın davalı-karşı davacı ... vekiline tebliğ edilmediği ve geri çevirme ilamının gereğinin yerine getirilmediği anlaşılmaktadır.
+Şu durumda, anılan davalı vekiline 05/01/2016 tarihli ek kararın usulüne uygun tebliği sağlanarak, temyiz süresi beklendikten sonra dosyanın gönderilmesi için mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 02/10/2018 gününde oy birliğiyle karar verildi.
