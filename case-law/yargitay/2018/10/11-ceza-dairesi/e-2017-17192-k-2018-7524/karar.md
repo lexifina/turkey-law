@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/17192 E. , 2018/7524 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği ve dolandırıcılık
+HÜKÜM : Beraat
+
+I- Sanıklar hakkında dolandırıcılık suçundan kurulan beraat hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Dairemizin 09.07.2013 tarih ve 2012/3980 E. 2013/11544 sayılı kararı ile sanıklar hakkında dolandırıcılık suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle düşürülmesine karar verildikten sonra 04.04.2017 tarihinde dolandırıcılık suçundan yeniden kurulan hüküm hukuki değerden yoksun olup yok hükmünde olduğundan, katılan vekilinin dolandırıcılık suçundan kurulan hükme yönelik vaki temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 317. maddesi uyarınca REDDİNE,
+II- Sanıklar hakkında kamu görevlisinin resmi belgede sahteciliği suçundan kurulan beraat hükümlerine yönelik temyiz itirazlarının incelenmesine gelince;
+Bozmaya uyularak yapılan yargılamada, 5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü uyarınca; sanıklara yüklenen "memurun resmi belgede sahteciliği" suçunun yasa maddesinde öngörülen cezasının türü ve üst sınırı itibariyle suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nin 102/3. maddesinde öngörülen dava zamanaşımının kesici son işlem olan sanıkların sorgusunun yapıldığı 15.05.2008 ve 25.07.2008 tarihlerinden inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları üzerine sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanıklar hakkındaki kamu davasının gerçekleşen asli zamanaşımı nedeniyle 765 sayılı TCK'nin 102/3 ve 5271 sayılı CMK'nin 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 02.10.2018 tarihinde oy birliği ile karar verildi.
