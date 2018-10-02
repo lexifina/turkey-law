@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/2532 E. , 2018/9011 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62, 58/6 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Kasten işlemiş oldukları suçlardan hapis cezası ile mahkumiyetlerine hükmedilen sanıklar .... ve .... haklarında, TCK'nın 53/1. maddesi gereğince hak yoksunluğuna hükmedilmemesi, Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararı da gözetilmek suretiyle infaz aşamasında nazara alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın herhangi bir nedene dayanmayan sair temyiz itirazlarının reddine ancak;
+Sanık hakkında verilen hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilirken, tekerrüre esas alınan ilamın numarasının ve aynı ilamda birden fazla ceza bulunmasına rağmen hangi cezanın tekerrüre esas alındığının kararda gösterilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün 2 ile numaralandırılan fıkrasının hükümden çıkarılarak yerine “Sanığın sabıkasında bulunan Eskişehir 6. Asliye Ceza Mahkemesinin 15.06.2015 tarihinde kesinleşen 2014/819 esas, 2015/534 karar sayılı ilamı ile verilen 1 yıl 4 ay 20 gün hapis cezası sebebiyle mükerrir olduğundan, sanığa verilen hapis cezasının TCK'nın 58/6 maddesi gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine ve TCK'nın 58/7 maddesi gereğince cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02/10/2018 tarihinde oybirliğiyle karar verildi.
