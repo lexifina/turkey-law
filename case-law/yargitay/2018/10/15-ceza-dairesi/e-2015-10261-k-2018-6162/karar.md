@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/10261 E. , 2018/6162 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanık ... hakkında; beraat (her iki suç yönünden) Sanık ... hakkında; TCK 204/1, 53, 58, TCK 158/1-f-son, 168/1, 52/2-4, 53, 58. maddeleri gereği mahkmiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından; sanık ... hakkında verilen beraat hükümleri katılan vekili tarafından, sanık ... hakkında nitelikli dolandırıcılık suçundan verilen 08.01.2015 tarihli mahkumiyet hükmü katılan vekili tarafından ve sanık ...’in atılı her iki suçtan mahkumiyetine dair temyiz talebinin süreden reddine dair 30.03.2015 tarihli ek karar sanık ... tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanık ...'e gerekçeli kararın usulüne uygun olarak TK 21'inci maddeye göre 26/02/2015 tarihinde tebliğ edilmesine rağmen sanığın 7 günlük yasal süre geçtikten sonra, 09/03/2015 tarihinde temyiz başvurusunda bulunduğu anlaşılmakla, temyiz isteminin reddine dair, 30.03.2015 tarih, 2013/168E, 2015/5K. sayılı Nazilli 2.Ağır Ceza Mahkemesi'nin ek kararında bir isabetsizlik görülmemiş, sanık ...’in, sanık ...’a ait çek defterinden 6949213 ve 6949215 seri numaralı çekleri sahte keşideci imzası ile oluşturup, 10.000TL olarak doldurup, katılan ...’na ait şirketten 20.000TL değerinde mal alırken vermek eylemine sanık ...’ın iştrak ettiği yönünde delil bulunmadığı oluş ve dosya kapsamından anlaşılmakla, 08.01.2015 tarihli karar ve 30.03.2015 tarihli ek karara dair mahkemenin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin ve sanığın temyiz itirazlarının reddi ile sanık ... hakkındaki ek karar ile sanık ... hakkındaki beraat hükümlerinin ONANMASINA, 02.10.2018 tarihinde oybirliğiyle karar verildi.
