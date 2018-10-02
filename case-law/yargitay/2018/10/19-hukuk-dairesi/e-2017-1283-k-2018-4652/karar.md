@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2017/1283 E. , 2018/4652 K.
+
+"İçtihat Metni"
+
+Davacı-birleşen dosya davalıları 1-..... vek.Av. ... (davacı) 2- ... vek.Av. ... 3- ... 4- .... ile davalılar 1- ...... 2- ... 3- ... vek. Av. ... 4-.... (birleşen dosya davalısı) ....al aralarındaki birleşen sözleşmenin iptali-alacak davaları hakkında ... 32. Asliye Ticaret Mahkemesinden verilen 19.07.2013 gün ve 2011/11 E. 2013/194 K. birleşen dosya no 1999/983 E. 1999/466 K. sayılı hükmün davacı-birleşen dosya davalısı .... ve ... vek. Av. ... tarafından duruşmalı olarak temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- KARAR -
+
+Dosya Dairemizin 09.09.2015 tarihli kararı ile ''Hükmü duruşma talepli olarak temyiz eden davacı-birleşen davalılardan 1- .... ...k.Av. ... 2- ... vek. Av. ... 11.06.2014 tarihinde mahkemeye vermiş olduğu dilekçede davacılardan ...'un vefat ettiğini bildirdiklerinden; davacı ...'un mirasçılarını gösterir veraset ilamının ve mirasçılarının tebligat adreslerinin, mirasçıların vekil tayin etmeleri halinde bunların vekaletnamelerinin ve tebligat adreslerinin temin edilmesi ve mahkeme kararı ve temyiz dilekçesinin tebliği eğer sağ ise mahkemenizin gerekçeli kararının ve temyiz dilekçesinin usulüne uygun olarak tebliğ edilmesi ve gerekli sürelerin beklendikten sonra dosyanın duruşmalı temyiz incelemesi yapılmak üzere Dairemize gönderilmesi gerekmektedir.''gerekçesiyle geri çevrilmiş ise de, geri çevirme kararı gereği tam olarak yerine getirilmemiştir. Bu kez geri çevirme karar gereği üzerinde titizlikle durularak, davacı-birleşen davalı .... vekili Av. ... tarafından 30.01.2017 tarihli dilekçe ile dosyaya sunulan davacı ...'un veraset ilamında belirtilen mirasçıların tebligat adreslerinin, mirasçıların vekil tayin etmeleri halinde bunların vekaletnamelerinin ve tebligat adreslerinin temin edilmesi ve mahkeme kararı ve temyiz dilekçesinin usulüne uygun olarak tebliğ edilmesi ve gerekli sürelerin beklendikten sonra dosyanın duruşmalı temyiz incelemesi yapılmak üzere Dairemize gönderilmesi gerekmektedir.
+Yukarıda açıklanan nedenle dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 02/10/2018 gününde oybirliğiyle karar verildi.
