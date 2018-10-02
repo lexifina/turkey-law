@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2016/22787 E. , 2018/8844 K.
+
+"İçtihat Metni"
+
+... vekili avukat ... ile ... vekili avukat ... aralarındaki dava hakkında .... Asliye Hukuk Mahkemesinden verilen 18/11/2014 tarih ve 2012/329-2014/587 sayılı hükmün Dairemizin 01/06/2016 tarih ve 2015/4357-2016/14065 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davacı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+Dairemizin 01.06.2016 günlü 2015/4357 Esas 2016/14065 Karar sayılı onama ilamına karşı davacı tarafça karar düzeltme isteminde bulunulmuştur.
+1-Davacı vekilinin aşağıdaki bendin kapsamı dışında kalan karar düzeltme istemi bakımından; Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin reddi gerekir.
+2-Mahkeme kararının temyiz incelemesi davacının talebi üzerine Dairemizce yapılarak kararın onanmasına karar verilmiştir. Onama ilamının başında ilk derece yargılama makamınca verilen red hükmünün davacı yanca temyiz edilmiş olunmasına rağmen, “...davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi...” tümcesinin yazılı olması maddi hataya dayalıdır. Maddi hata her zaman düzeltilebileceğinden daire ilamında yazılı yukarıda yer verilen tümcenin "davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi..” şeklinde düzeltilerek maddi hatanın bu şekilde giderilmesi gerekmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının karar düzeltme itirazlarının REDDİNE, ikinci bentte açıklanan nedenle Dairemizin 01.06.2016 günlü 2015/4357 Esas 2016/14065 Karar sayılı ilamı başında yer alan “Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.” tümcesinin “Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.” şeklinde yazılmak suretiyle maddi hatanın bu şekilde düzeltilmesine, peşin alınan harcın istek halinde iadesine, 02/10/2018 gününde oybirliğiyle karar verildi.
