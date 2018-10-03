@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2016/8626 E. , 2018/11844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesinde;
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibari ile infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'nun temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında iş yeri dokunulmazlığının ihlali suçundan kurulan hükmün temyiz incelemesine gelince;
+1-Müştekinin kollukta saat 09.00 sıralarında işyerini açarak çantasını giriş kapısı yanındaki askılığa astığını, salondan bölünmüş olan odada temizlik yaptıktan sonra döndüğünde çantasının çalınmış olduğunu fark ettiğini beyan ettiği; sanığın herhangi bir zorlama gerçekleştirmeden işyerine rahatlıkla girmesinden dükkanın açık olduğunun veya girme için izin gerektirmediğinin anlaşıldığı, en azından o sırada işyerinin kapalı olduğuna dair hiç bir bilgi veya beyanın dosyaya yansımadığı, anlaşıldığından girilmesi mutad işyerine giren sanık hakkında işyeri dokunulmazlığının ihlali suçu oluşmayacağı gözetilmeden, beraati yerine TCK'nın 116/2 kapsamında mahkumiyetine karar verilmesi;
+Kabule göre de;
+2-5271 sayılı CMK'nın 231. maddesinin 11. fıkrasında, “Denetim süresi içinde kasten yeni bir suç işlenmesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranılması halinde, mahkemenin hükmü açıklayacağı, ancak mahkemenin, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabileceği” hükmünün yer aldığı; buna göre; somut olayda sanığın denetim süresi içinde kasten yeni bir suç işlemesi nedeniyle hükmün açıklandığı ve bu durumda hükmün değiştirilmeden aynen açıklanması gerektiği gözetilmeden, açıklanması geri bırakılan hükümde verilen hapis cezasının hüküm açıklanırken paraya çevrilmesi,
+3-28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Yasa'nın 81. maddesi ile değişik 106/3. maddesi uyarınca adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma tedbirine de karar verilebileceği gözetilerek, sanığa hükümde infaz yetkisini de kısıtlar şekilde adli para cezasının ödenmemesi halinde hapse çevrileceğinin ihtar edilmesi,
+Bozmayı gerektirmiş, sanık ...'nun temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 03.10.2018 tarihinde oybirliğiyle karar verildi.
