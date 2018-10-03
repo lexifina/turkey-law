@@ -1,0 +1,18 @@
+20. Ceza Dairesi 2018/938 E. , 2018/3955 K.
+
+"İçtihat Metni"
+Mahkeme : İSTANBUL Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : a)Mahkûmiyet; Bakırköy 10. Ağır Ceza Mahkemesi’nin
+
+Bölge Adliye Mahkemesi’nce verilen hüküm sanık müdafiileri tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+5271 sayılı CMK’nın 288. ve 294. maddelerinde yer alan düzenlemeler dikkate alınarak, CMK’nın 289. maddesinde sayılan kesin hukuka aykırılık halleri ile temyiz dilekçesinde;
+Sanık müdafiilerinin; “ele geçen maddeler üzerinde parmak izi incelemesi yapılmadığını, tanıklar ... ile ...’nun mahkemede beyanlarının alınmadığını, sanık ve tanıkların HTS kayıtlarının getirtilmesi gerektiğini, uyuşturucu maddelerin ele geçirildiği yerde keşif yapılmadan karar verildiğini, tutanak tanıklarının dinlenmediğini, sanığın ceza sorumluluğunun var olup olmadığına ilişkin rapor alınmadığını, sanığın başka bir suçtan tutuklu olması nedeniyle duruşmadan bağışık tutulma yönünde bir talebi de olmadığı halde hükmün sanığın yokluğunda verildiğini, TCK’ nın 62. maddesinin uygulanmamasının hakkaniyete ve Yargıtay İçtihatlarına aykırı olduğunu ve İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesi kararının hukuka aykırı olduğunu” belirtmeleri karşısında, temyiz isteminin CMK’nın 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu belirlenerek yapılan incelemede,
+27.03.2015 tarih ve 6638 sayılı Kanunun 11. maddesiyle 5237 sayılı TCK'nın 188. maddesinde yapılan düzenlemeye göre 4. fıkranın a) ve b) bentlerinin aynı fiille ihlal edilmesi durumunda hükmedilen temel cezanın bir kez artırılabileceği, ancak birden çok bentte düzenlenen kuralın ihlal edilmiş olması nedeniyle temel cezanın alt sınırdan uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine,
+Ancak;
+1- Ceza ve İnfaz Kurumunda başka bir suçtan tutuklu olduğu anlaşılan sanığın ve müdafiinin duruşmadan bağışık tutulma hususunda beyanı olmaksızın, son oturumda hazır bulundurulmaksızın yokluğunda yargılamaya devam edilip hükümlülüğüne karar verilerek savunma hakkının kısıtlanması,
+2-Sanığın savunmasında, olay yeri yakınında yerde bulunan uyuşturucu maddenin kendisine ait olmadığını, suç yerine kullanmak için uyuşturucu madde almaya gittiğini, ... ile birlikte uyuşturucu satın alacakları şahsı beklerken yakalandıklarını belirterek tutanak içeriğini kabul etmemesi karşısında; ... ve ... ile olay tutanağında imzası bulunan tutanak tanıklarının usulünce duruşmaya çağrılarak beyanlarının alınması, ... hakkındaki soruşturma dosyasının getirtilerek dosya içine konulması ve tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun belirlenmesi gerekirken eksik araştırma ve yetersiz gerekçeyle hüküm kurulması,
+3- 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararına yanlış anlam verilerek 5237 sayılı TCK'nın 53/b maddesinin uygulanmaması,
+Kanuna aykırı, sanık müdafiilerinin temyiz itirazları bu nedenlerle yerinde olduğundan, İstanbul Bölge Adliye Mahkemesi 5. Ceza Dairesi’nin 07.11.2017 tarihli, 2017/2239 esas ve 2017/1999 karar sayılı istinaf başvurusunun esastan reddine ilişkin kararının 5271 sayılı CMK’nın 302/2. maddesi uyarınca BOZULMASINA; bozma nedenlerine göre sanığın salıverilme isteminin reddine, 03.10.2018 tarihinde oybirliğiyle karar verildi.
