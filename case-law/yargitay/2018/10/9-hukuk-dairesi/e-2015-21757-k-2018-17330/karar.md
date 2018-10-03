@@ -1,0 +1,30 @@
+9. Hukuk Dairesi 2015/21757 E. , 2018/17330 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, davacının davalılardan...Tekstil'in daha önce faaliyette bulunduğu ve halihazırda diğer davalı ... adına görülen işyerinde 01.05.2010-25.03.2013 tarihleri arasında usta triko makineci olarak çalıştığı, 1 numaralı davalının asıl işveren olduğunu, gerçek işyerinde 2 numaralı davalı adına yeni bir işletme kaydı açıldığı, 2 numaralı davalı ...'ın işletmeci olmadığı, 1 numaralı davalı firmanın ortaklarının diğer sektörlerdeki ve diğer adreslerdeki işyerlerinde ücretli olarak çalışan olduğu, müvekkilinin iş akdinin davalı taraflarca hiçbir sebep gösterilmeksizin ve yasal dayanağı olmadan tek taraflı olarak feshedildiği ve yasal haklarının ödenmediğini, aylık net 1.400,00 TL ücret ile çalıştığı ve ücretin elden verildiğini ileri sürerek, kıdem tazminatı, ihbar tazminatı, ulusal bayram ve genel tatil ücreti, izin ücreti, fazla mesai ücreti alacağını talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalılar vekili, davacının 11.06.2010 tarihinde davalılardan ... Teks. Ltd.Şti.'de işe girdiğini, işyeri devri nedeniyle 14.01.2013 tarihinde çıkışının yapılarak 15.01.2013 tarihinde işyerini devralan diğer davalı ...'a ait işyerinde işe girişinin yapıldığını, iş sözleşmesinin 12.03.2013 tarihinden beri haber vermeksizin ve izin almaksızın süregelen devamsızlığı sebebiyle 4857 Sayılı İş Kanunu'nun 25/II. maddesi uyarınca 04.05.2013 tarihinde haklı nedenle feshedildiğini, davacının konfeksiyon işçisi olduğunu, asgari geçim indirimi alacağı dahil 809,70 TL ücret aldığını, davaya konu alacakların zamanaşımına uğramış olduğunu savunarak, davanın reddini istemiştir.
+
+C) Yerel Mahkeme Kararının Özeti ve Yargılama Süreci:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı taraflar temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı vekilinin tüm davacı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında işçiye ödenen aylık ücretin miktarı konusunda uyuşmazlık bulunmaktadır.
+4857 sayılı İş Kanununda 32 nci maddenin ilk fıkrasında, genel anlamda ücret, bir kimseye bir iş karşılığında işveren veya üçüncü kişiler tarafından sağlanan ve para ile ödenen tutar olarak tanımlanmıştır.
+Ücret kural olarak dönemsel (periyodik) bir ödemedir. Kanunun kabul ettiği sınırlar içinde tarafların sözleşme ile tespit ettiği belirli ve sabit aralıklı zaman dilimlerine, dönemlere uyularak ödenmelidir. Yukarıda değinilen Yasa maddesinde bu süre en çok bir ay olarak belirtilmiştir.
+İş sözleşmesinin tarafları, asgarî ücretin altında kalmamak kaydıyla sözleşme özgürlüğü çerçevesinde ücretin miktarını serbestçe kararlaştırabilirler. İş sözleşmesinde ücretin miktarının açıkça belirtilmemiş olması, taraflar arasında iş sözleşmesinin bulunmadığı anlamına gelmez. Böyle bir durumda dahi ücret, Borçlar Kanunun 323 üncü maddesinin ikinci fıkrasına göre tespit olunmalıdır. İş sözleşmesinde ücretin kararlaştırılmadığı hallerde ücretin miktarı, işçinin kişisel özellikleri, işyerindeki ya da meslekteki kıdemi, meslek unvanı, yapılan işin niteliği, iş sözleşmesinin türü, işyerinin özellikleri, emsal işçilere o işyerinde ya da başka işyerlerinde ödenen ücretler, örf ve adetler göz önünde tutularak belirlenir.
+Kural olarak ücretin miktarı ve ekleri gibi konularda ispat yükü işçidedir. Ancak bu noktada, 4857 sayılı Kanunun 8 inci ve 37 nci maddelerinin, bu konuda işveren açısından bazı yükümlülükler getirdiği de göz ardı edilmemelidir. Bahsi geçen kurallar, iş sözleşmesinin taraflarının ispat yükümlülüğüne yardımcı olduğu gibi, ... yaşamındaki kayıt dışılığı önlenmesi amacına da hizmet etmektedir. Bu yönde belgenin verilmiş olması ispat açısından işveren lehine olmakla birlikte, belgenin düzenlenerek işçiye verilmemiş oluşu, işçinin ücret, sigorta pirimi, ... koşulları ve benzeri konularda yasal güvencelerini zedeleyebilecek durumdadır. ... belgesi ile ücret hesap pusulasının düzenlenerek işçiye verilmesi, iş yargısını ağırlıklı olarak meşgul eden, işe giriş tarihi, ücret, ücretin ekleri ve ... koşullarının belirlenmesi bakımından da önemli kolaylıklar sağlayacaktır. Bu bakımdan ücretin ispatı noktasında delillerin değerlendirilmesi sırasında, işverence bu konuda belge düzenlenmiş olup olmamasının da araştırılması gerekir.
+... yaşamında daha az vergi ya da sigorta pirimi ödenmesi amacıyla zaman zaman, iş sözleşmesi veya ücret bordrolarında gösterilen ücretlerin gerçeği yansıtmadığı görülmektedir. Bu durumda gerçek ücretin tespiti önem kazanır. İşçinin kıdemi, meslek unvanı, fiilen yaptığı iş, işyerinin özellikleri ve emsal işçilere ödenen ücretler gibi hususlar dikkate alındığında imzalı bordrolarda yer alan ücretin gerçeği yansıtmadığı şüphesi ortaya çıktığında, bu konuda tanık beyanları gözetilmeli ve işçinin meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek sendikalarla, ilgili işçi ve işveren kuruluşlarından emsal ücretin ne olabileceği araştırılmalı ve tüm deliller birlikte değerlendirilerek bir sonuca gidilmelidir.
+
+Somut uyuşmazlıkta; triko makineci olarak çalıştığı anlaşılan davacının mesleki kıdem ve işyerinde ... şekli dikkate alındığında aylık net 1.400,000 TL ücret aldığını kanıtlamıştır. Buna göre, Mahkemece bilirkişi raporunun net 1.400,00 TL ücrete göre hesaplama yapılan 2. seçeneği dikkate alınarak karar verilmesi gerekirken, raporun 1.seçeneğinin esas alınması hatalı olup bozmayı gerektirmiştir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı nedenden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 03.10.2018 tarihinde oybirliğiyle karar verildi.
