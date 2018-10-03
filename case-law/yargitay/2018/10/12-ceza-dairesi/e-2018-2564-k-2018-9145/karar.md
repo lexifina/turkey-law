@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/2564 E. , 2018/9145 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç :Trafik güvenliğini tehlikeye sokma
+Hüküm :CMK'nın 231/11. maddesi gereğince TCK'nın 179/3-2, 62/1,53/1-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 22.06.2013 tarihinde işlediği sabit görülen trafik güvenliğini tehlikeye sokma suçundan dolayı TCK'nın 179/3-2, 62. maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına ve CMK’nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair Bursa 5. Sulh Ceza Mahkemesinin 09.01.2014 tarihli ve 2013/548 esas, 2014/28 sayılı kararının itiraz edilmeden 11.02.2014 tarihinde kesinleşmesinin ve kesinleşme tarihinden itibaren 5 yıllık denetim süresinin başlamasının ardından, Bursa 1. Asliye Ceza Mahkemesinin 02.04.2015 tarihli, 2014/320 esas, 2015/526 sayılı kararı ile 08.03.2014 tarihinde işlediği sabit görülen kasten yaralama suçundan kesin nitelikte mahkumiyetine hükmedildiği, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, duruşma açılarak, sanığın savunması alınıp, 09.01.2014 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Bursa 20. Asliye Ceza Mahkemesinin 29.09.2015 tarihli, 2015/441 esas, 2015/626 sayılı kararını kapsayan dosya incelendi.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ceza miktarına ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 03.10.2018 tarihinde oybirliğiyle karar verildi.
