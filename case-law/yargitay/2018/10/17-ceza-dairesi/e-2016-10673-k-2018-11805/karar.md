@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2016/10673 E. , 2018/11805 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık hakkında hırsızlık suçuna yönelik kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+Hak yoksunluklarına hükmedilirken yanılgılı hüküm kurulmuş ise de, mahkumiyetin kanuni sonucu olarak infaz evresinde resen ve doğru olarak, TCK'nın 53. maddesinin 1 ila 3. fıkralarında öngörüldüğü biçimde uygulanması mümkün görüldüğünden ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibari ile infaz aşamasında mahallinde gözetilebileceğinden, sanık hakkında tekerrür uygulanmasına esas alınan ilamda birden fazla mahkumiyeti bulunduğu halde, en ağır ilamın esas alınması gerektiğinin gözetilmemesi hususları infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... ve müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında mala zarar verme suçuna yönelik kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir. Ancak;
+1-Katılanın talimat yolu ile 07.02.2014 tarihinde zararının giderilmediğini beyan etmesine karşın, 25.02.2014 tarihli dilekçesi ile sanık ... hakkındaki şikayetinden vazgeçtiğini bildirdiğinin ve sanık ...’ın kovuşturma aşamasında katılanın zararını giderdiğini savunması üzerine hakkında 5237 sayılı TCK'nın 168/2. maddesinin uygulandığının anlaşılmasına göre, katılandan olay nedeni ile uğradığı zararın sanıklar tarafından giderilip giderilmediği sorularak sonucuna göre zararı giderildi ise sanık ... hakkında da uygulanma olanağı bulunan 5237 sayılı TCK'nın 168. maddesi şartlarının tartışılması gerektiğinin gözetilmemesi,
+2-Sanık hakkında tekerrür uygulamasına esas alınan ilamda birden fazla mahkumiyeti bulunduğu halde en ağır ilamın esas alınması gerektiğinin gözetilmemesi,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 03.10.2018 tarihinde oybirliği ile karar verildi.
