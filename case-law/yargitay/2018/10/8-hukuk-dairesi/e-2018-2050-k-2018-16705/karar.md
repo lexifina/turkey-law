@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2018/2050 E. , 2018/16705 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup, hükmün duruşma yapılması suretiyle Yargıtay'ca incelenmesi davalı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 03.10.2018 ... günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden davalı vekili ve karşı taraftan davacı vekili geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü:
+
+KARAR
+
+Davalının hissesi bulunan 64 ada 2 parsel sayılı taşınmazın bulunduğu alanda 2981/3290 sayılı Kanunun 10/c maddesi uyarınca ......... uygulaması yapılmasına ilişkin ...... ...... Encümeninin 29.3.2007 günlü ve 71 sayılı kararının ve dayanağı Islah ......... Planının ...... İdare Mahkemesi’nin 2008/333 Esas, 2008/880 Karar sayılı ilamı ile iptaline karar verildiği, anılan hükmün temyizi üzerine ...... 6. Dairesi’nin 7.6.2010 tarih 2008/9997 Esas, 2010/5654 Karar sayılı kararı ile onanmasına karar verildiği anlaşıldığından,
+1-İdare Mahkemesinin iptal kararı sonrası 64 ada 2 parsel sayılı taşınmazın bulunduğu alan ile ilgili yeni ......... uygulaması yapılıp yapılmadığı, yapılmış ise; ......... uygulaması nedeniyle düzenlenen parselasyon planı, şuyulandırma cetvelleri ve yeni oluşan ...... kayıtlarının, ilgili ...... Başkanlığı ......... Müdürlüğü ile ...... Müdürlüğünden sorulması;
+3)Yeni ......... planı yapıldığının belirlenmesi halinde, davalının 64 da 2 parseldeki 44/2000 payının gittilerinin, davaya konu 64 ada 101 parsel sayılı taşınmazın son durumunun ilgili ...... Başkanlığından sorulduktan sonra, davacı ve davalı tarafa yeni oluşan ......... parsellerinde yer verilmiş ise oluşan ...... kayıtlarının ilgili ...... Müdürlüğünden getirtilerek dosya arasına alınması, yeni bir yazışmaya neden olunmaması için getirtilen kayıtların mahkeme hakiminin denetiminden geçtikten sonra temyiz incelemesi yapılmak üzere dosyanın gönderilmesi için Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 03.10.2018 tarihinde oybirliğiyle karar verildi.
