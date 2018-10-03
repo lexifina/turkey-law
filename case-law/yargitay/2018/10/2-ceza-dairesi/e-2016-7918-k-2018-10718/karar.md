@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2016/7918 E. , 2018/10718 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, 6136 sayılı Kanuna muhalefet
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklar ... ve ...'nin bozmadan sonra istinabe mahkemesinde 01/07/2013 tarihli duruşmada alınan ifadelerinde, müdafii istemediklerini beyan ettikleri gibi, 5271 sayılı CMK'nın 150. maddesinin 2. ve 3. fıkraları gereğince de sanıklara zorunlu müdafi atanmasını gerektirecek bir durum da bulunmadığı halde, sanıklara bozmadan önce atanan müdafiilerinin duruşmaya çağrılması üzerine yüzlerine karşı tefhim edilen 03/07/2015 tarihli karar, sanık ... müdafii Av. ... ve sanık ... müdafii Av. ... tarafından temyiz edilmiş ise de, anılan müdafiilerin sanıklar hakkında verilen kararları temyize yetkilerinin bulunmadığı gözetilerek, yokluklarında verilen mahkumiyet hükümlerinin bizzat sanıklar ... ve ...'ye tebliğinin gerektiği, ancak kararın sanıklara tebliğ edildiğine dair dosyada bir belgeye rastlanmadığından, gerekçeli kararın ve Dairemizin iade kararının sanıklar ... ve ...'ye usulüne uygun şekilde (sanıkların cezaevinde olmaları halinde cezaevinde tebliği, aksi halde ifadelerinde bildirdikleri son bilinen adreslerine kararın tebliği, bu adrese de tebliğ yapılamaması halinde güncel mernis adreslerine tebliğ yapılmak suretiyle) tebliğ edilerek, tebliğ belgeleri ile birlikte verilmesi halinde temyiz dilekçeleri de eklendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 03/10/2018 gününde oy birliğiyle karar verildi.
