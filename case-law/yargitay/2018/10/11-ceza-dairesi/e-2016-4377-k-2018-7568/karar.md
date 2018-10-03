@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/4377 E. , 2018/7568 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+... Döküm İnş.. Ltd. Şti. ortağı ve yetkilisi olan sanığın 2007, 2008 ve 2009 takvim yıllarında sahte fatura düzenlediği iddia ve kabul edilen kamu davasında; sanığın atılı suçlamaları kabul etmediği, kendisinin gerçek ticari faalyeti nedeniyle fatura düzenlediğini iddia ettiği, dosya arasında suça konu sahte olduğu iddia edilen fatura örneklerinin bulunmadığı anlaşılmakla, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakmından suça konu fatura asıllarından her takvim yılı için kanaat oluşturacak sayıda temin edilip dosya arasına konulması ve incelenerek kanunda öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesi, daha sonra ise sahte olduğu iddia olunan faturaları kullanan şirketler ilgili şirket yetkilileri hakkında dava açılıp açılmadığı araştırılıp, açıldığının tespiti halinde birleştirilmesi, mümkün olmadığı takdirde, dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri araştırılıp gerektiğinde karşılaştırmalı bilirkişi incelemesi yaptırılmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hükümler kurulması,
+
+Kabule göre de;
+Sanık hakkında 2007 takvim yılında sahte belge düzenleme suçu nedeniyle hükmedilen cezanın uzun süreli hapis cezası olması karşısında, 5237 sayılı TCK’nin 53/ 3. fıkrası uyarınca TCK'nin 53/1-c bendinde yer alan hak yoksunluğunun sanığın kendi alt soyu üzerindeki yetkileri açısından uygulanmayacağı, diğer kişilere yönelik bu haklardan yoksun bırakılmasına karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekili ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 03.10.2018 tarihinde oy birliği ile karar verildi
