@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2016/9097 E. , 2018/11732 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Suça konu kabloların çalındığı elektrik panosu kapağında zorlama izlerinin bulunması ve şantiyeye ait tel örgülerin bağlı olduğu direklerin devrilmesi karşısında; sanık hakkında mala zarar verme suçundan zamanaşımı süresinde işlem yapılması olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1)Sanık ...’ın soruşturma aşamasındaki beyanında, suçlamayı kabul ederek, temyiz dışı sanıkla birlikte gündüz vakti olay yerinde keşif yaptıkları, sonrasında ise akşam vakti gelerek suça konu kabloları çaldıklarını ifade ettiği ancak suç zamanı konusunda net bilgi vermediği, bunun haricinde de dosyada suç saatine ilişkin herhangi bir delil olmadığı, bu nedenle şüpheli durum sanık lehine değerlendirilerek eylemin gündüz vaktine rastlayan zaman dilimi içerisinde işlendiğinin kabul edilmesi gerekirken 5237 sayılı TCK'nın 143. maddesindeki artırım hükmünün uygulanması suretiyle fazla cezaya hükmolunması,
+2)T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı isteme uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından "TCK'nın 143. maddesinin'' uygulanmasına ilişkin bölüm çıkarılıp sonuç cezanın "1 yıl 8 ay" hapis cezasına indirilmesi ve T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın
+53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibaresi eklenmek suretiyle, diğer yönleri diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03/10/2018 tarihinde oybirliğiyle karar verildi.
