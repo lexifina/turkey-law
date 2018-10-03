@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/10059 E. , 2018/6618 K.
+
+"İçtihat Metni"
+
+5607 sayılı Kanunun 3/5 maddesine aykırı davranmak suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Şırnak Asliye Ceza Mahkemesiyle Çukurca Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında olayları ve suç tarihleri yönünden hukuki ve fiili irtibat bulunup bulunmadığını incelemeksizin birleştirmeye konu Çukurca Asliye Ceza Mahkemesinin 2015/74 Esas sayılı dosyasında 21/03/2018 tarihinde 2018/200 Karar sayısıyla karar verildiği görüldüğünden fiili imkansızlık nedeniyle; Şırnak Asliye Ceza Mahkemesinin 2015/403 Esas sayılı dava dosyası ile Çukurca Asliye Ceza Mahkemesinin 2015/74 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Şırnak Asliye Ceza Mahkemesinin 2015/403 Esas, 2018/411 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahallerine gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2018 tarihinde oybirliğiyle karar verildi.
