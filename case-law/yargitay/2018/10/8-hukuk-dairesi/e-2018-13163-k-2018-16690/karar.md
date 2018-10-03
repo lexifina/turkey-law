@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2018/13163 E. , 2018/16690 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonucunda Mahkemece verilen davanın kabulüne dair kararın davacı vekili taafından temyiz edilmesi üzerine Dairemiz'in 21.05.2018 gün ve 2018/9885 Esas, 2018/12934 Karar sayılı ilamı ile bozulmasına karar verilmişti. Davalı vekili tarafından süresinde kararın düzeltilmesi istenilmiş olmakla dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK'nin 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK'nin 366. ve HUMK'nin 442. maddeleri uyarınca REDDİNE, takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınmasına, 74,80 TL peşin harcın red harcına mahsubuna, 03.10.2018 tarihinde oybirliğiyle karar verildi.
