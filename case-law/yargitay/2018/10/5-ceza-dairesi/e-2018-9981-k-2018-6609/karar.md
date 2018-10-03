@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/9981 E. , 2018/6609 K.
+
+"İçtihat Metni"
+
+Görevi yaptırmamak için direnme, kamu malına zarar verme, silahlı terör örgütüne üye olma, terör örgütü propagandası yapma, toplantı ve yürüyüşlere silah veya 23. maddede belirtilen aletlerle katılma suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 23. Ağır Ceza Mahkemesiyle Hatay 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamede olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 23. Ağır Ceza Mahkemesinin 2016/12 Esas sayılı dava dosyası ile Hatay 2. Ağır Ceza Mahkemesinin 2015/379 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Hatay 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2018 tarihinde oybirliğiyle karar verildi.
