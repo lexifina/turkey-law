@@ -1,0 +1,25 @@
+5. Hukuk Dairesi 2017/13328 E. , 2018/16155 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince tarafından temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor ve yapılan inceleme hüküm kurmaya elverişli değildir. Şöyle ki;
+1)Dava konusu Merkez ... 2947 parsel sayılı taşınmazın değeri tespit edilirken öncelikle arsa mı yoksa arazi mi olduğunun belirlenmesi gerekir. ... Belediyesi'nin 09/09/2015 tarihli yazı cevabında; dava konusu taşınmazın belediye sınırları dışında olduğunun, imar durumunun ... İl Özel İdaresinden sorulması gerektiğinin belirtildiği, Mahkemece alınan bilirkişi raporunda taşınmazın ... TOKİ-1 ve TOKİ-2 konutlarına çok yakın olduğu, Mahkeme gözleminde ise; taşınmazın ... iline çok yakın mesafede olduğunun belirtildiği anlaşılmakla taşınmazın niteliği hususunda çelişki bulunduğu görülmekle;
+Taşınmazın değerlendirme tarihi olan 01.04.2015 gününde belediye 1/1000 ölçekli uygulama imar planı içinde olup olmadığı, değilse belediye veya mücavir alan sınırları dahilinde bulunup bulunmadığı, belediye hizmetlerinden yararlanıp yararlanmadığı ve etrafının meskun mahal olup olmadığı, en yakın yerleşim birimlerine, kamu kurum ve kuruluşlarına olan uzaklığının ne olduğu hususları Belediye Başkanlığından sorulup, alınacak yazı cevabına göre,
+Taşınmazın vasfı belirlendikten sonra taşınmazın niteliğine göre oluşturulacak bilirkişi eşliğinde mahallinde yapılacak keşifte;
+1-a) Arsa olduğunun tespiti halinde; Kamulaştırma Kanununun 11/1-g maddesi
+uyarınca bedelinin değerlendirme gününden önceki yakın tarihte yapılan emsal satışlara göre hesaplanması zorunludur.
+Bu itibarla, emsal satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması,
+1-b)Tarım arazisi olduğunun belirlenmesi halinde ise, aynı Yasanın 11/1-f maddesi uyarınca; o yörede mutad olarak ekilen münavebeli ürünleri ve münavebeye alınan ürünlerin dekar başına verim miktarları Tarım ve Orman Bakanlığı İlçe Müdürlüğünden, değerlendirme tarihi olan 2015 yılı dekar başına üretim masrafları ile hasat dönemindeki ortalama toptan kg. satış fiyatlarının da ilgili resmi kuruluşlardan sorulmasından sonra taşınmazın olduğu gibi kullanılması halinde getireceği net gelirine göre bedel tespiti,
+Gerekirken, eksik inceleme ile açıklanan hususlarda değerlendirme yapılmadan soyut ifadelerle taşınmaza değer biçen rapor doğrultusunda yazılı şekilde hüküm kurulması,
+Kabule göre ise;
+2-Bilirkişi raporunda taşınmazın niteliği (sulu-kıraç) hususundaki çelişki giderilerek münavebe ürünleri ve kapitalizasyon faizi yönünden bilirkişi raporunun denetlenmemesi,
+Doğru olmadığı gibi;
+3-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerince temyiz istemlerinin kabulü ile BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine temyize başvurma harcının Hazineye irad kaydedilmesine, 03/10/2018 gününde oybirliğiyle karar verildi.
