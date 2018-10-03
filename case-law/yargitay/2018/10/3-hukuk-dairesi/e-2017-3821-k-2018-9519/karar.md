@@ -1,0 +1,20 @@
+3. Hukuk Dairesi 2017/3821 E. , 2018/9519 K.
+
+"İçtihat Metni"..........
+
+Taraflar arasındaki kira bedelinin tespiti davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı; davalı ile aralarında 12.08.2008 başlangıç tarihli bir yıl süreli konut kira sözleşmesi bulunduğunu, davalının son dönemde ödediği kira bedelinin emsallere göre düşük kaldığını belirterek 12.08.2013 tarihinden itibaren aylık kira bedelinin 1.400.-TL olarak tespitine karar verilmesini istemiştir.
+Davalı; davanın reddini dilemiştir.
+Mahkemece dava konusu taşınmazın 12.08.2013 tarihinden itibaren aylık kira bedelinin 631.38.-TL olarak tespitine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+18.11.1964 gün ve 2/4 sayılı .........ve yerleşik Yargıtay uygulamalarına göre “hak ve nesafet” ilkesi uyarınca hakim bu sınırlamayı yaparken, öncelikle tarafların tüm delilleri varsa emsal kira sözleşmeleri aslı veya onaylı örnekleri dosyaya alınmalı, kiralananın niteliklerine göre üç kişilik (inşaat-mimar, mülk bilirkişileri) bilirkişi kurulu oluşturularak bilirkişi marifetiyle kiralanan taşınmaz ve taraf emsalleri tek tek görülüp incelenmeli, res'en de emsal araştırılmalı, bilirkişilerce gerekli ölçüm ve inceleme yapılıp böylece elde edilen veriler somutlaştırılarak, dava konusu yer ile ayrı ayrı (konumu, çevresi, niteliği, kullanım şekli, kira başlangıç tarihi, kira süreleri vb.) kira parasına etki eden tüm nitelikleri karşılaştırılmalı, emsal kira bedellerinin niçin uygun emsal olup olmadığı somut gerekçelerle açıklanmalı, dava konusu taşınmazın yeniden kiraya verilmesi (boş olarak) halinde getirebileceği kira parası belirlenmeli, hakimce bu kira parası dikkate alınmak suretiyle hak ve nesafete; özellikle tarafların kira sözleşmesinden bekledikleri amaçlarına uygun makul bir kira parasına hükmedilmelidir. Bunun için, dava konusu yerin serbest koşullarda yeniden boş
+./..
+-2-
+
+olarak kiraya verilmesi halinde getirebileceği kira parası bilirkişilerce usulünce saptanmalı, bilirkişi raporu mahkemece somut gerekçeler ışığında res’en değerlendirilmeli, buna göre hak ve nesafete uygun kira parası hakim tarafından saptanmalıdır. Bilirkişilerce bu belirleme yapılırken benzer yerlerin kira sözleşmeleri incelenmeli (re'sen emsal araştırması yapmak ya da taraflardan emsal göstermeleri istenmek suretiyle) dava konusu yerle ayrı ayrı karşılaştırılarak kira parasına etki eden hususlar üzerinde durulmalıdır.
+Somut olayda; Hükme esas alınan 12.08.2008 başlangıç tarihli bir yıl süreli kira sözleşmesi hususunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacı dava dilekçesinde davalının 2014 yılı Temmuz ayında 750.-TL kira bedeli ödediğini bildirmiş, davalı ise cevap dilekçesinde aylık kira bedelinin 600 TL 'den 750.-TL'ye artırılması hususunda anlaştıklarını beyan etmekle davalının talep edilen dönemde kabul edip ödediği kira bedeli dosya kapsamından anlaşılamamıştır. Mahkemece talep edilen dönemde davalının kabul edip ödediği kira bedeli üzerinde durularak istenen döneme ait ödenen kira bedeli tereddüte yer vermeyecek şekilde tespit edilmeli; hüküm altına alınacak kira bedelinin davalı kiracının kabul edip ödediği miktardan az olamayacağı da nazara alınarak kira bedelinin tesbitine karar verilmesi gerekirken eksik araştırma ve inceleme ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davacı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 03.10.2018 tarihinde oy birliğiyle karar verildi.
+
+.........
