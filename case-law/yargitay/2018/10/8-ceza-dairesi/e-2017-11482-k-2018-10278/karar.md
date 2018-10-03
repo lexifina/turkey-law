@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/11482 E. , 2018/10278 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Aynı iş yerinde çalışan sanığın, suça konu kartın katılana teslim edilmek üzere kurye tarafından getirilip hakkında verilen beraat kararı kesinleşen sanık ...'a diğer kartlarla beraber teslim edildiği,daha sonra bu şahsın işten ayrılması sonucu teslim edilemeyen kartların bulunduğu konteynırdan alıp kullandığından bahisle açılan davada; sahibine henüz teslim edilmemiş olan kredi kartını kullanarak yarar sağlama eyleminin mağduru, kredi kartını üreten banka olup aynı bankaya ait birden fazla kart olması halinde ise eylemin ulaştığı aşamaya göre kendi içerisinde zincirleme şekilde işlenmiş kabul edilmesi gerekmesi ve dosya kapsamından Hatay 5.Asliye Ceza Mahkemesi'nin 2013/213 esas sayılı dosyası gibi benzer eylemlerle ilgili olarak başka davaların bulunduğunun anlaşılması karşısında, sanık hakkında Yapı Kredi Bankası tarafından üretilen ve tesliminin sağlanması açısından gönderildiği kurye şirketince teslimi sağlanan ancak kart sahiplerine teslim edilmeden haksız olarak ele geçirilen aynı bankaya ait diğer kartlarla ilgili başka kamu davası açılıp açılmadığı tespit edilerek, açılmış dava veya davaların bulunması halinde mümkünse dosyaların birleştirilmesi, mümkün olmadığında bu davayı ilgilendiren delillerin onaylı örneklerinin dosya içerisine konularak tüm deliller birlikte incelenerek sonucuna göre sanıkların hukuki durumlarının tayin ve takdiri gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 03.10.2018 gününde oybirliğiyle karar verildi.
