@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/12232 E. , 2018/6255 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık
+HÜKÜM : Beraat
+
+Sanık hakkında dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın İTÜ Bilgisayar ve Bilişim Fakültesinden mezunmuş gibi sahte diploma düzenleyerek İskenderun ilçesinde faaliyet gösteren Limak Uluslararası Liman İşletmeciliği A.Ş'de işe girdiği ve 7 ay kadar çalıştığı, daha sonra diplomanın sahte olduğu anlaşılmakla katılan şirketin sanık hakkında şikayetçi olduğu sanık hakkında soruşturma yürütüldüğü ancak İskenderun Cumhuriyet Başsavcılığınca sanık hakkında fotokopiden ibaret bilgisayar çıktısı diploma örneğinin yetkili kamu görevlilerince onaylanmadığı bu nedenle hukuki sonuç doğurmayacağı ve belgenin kanıt gücü taşımadığı dolayısıyla iğfal kabiliyetinin bulunmadığı sanık hakkında resmi belgede sahtecilikten ayrıca dolandırıcılıktan kovuşturmaya yer olmadığına ilişkin karar verildiği, anılan karara katılan tarafından itiraz edildiği ve itiraz sonucu anılan kararın Hatay 2. Ağır Ceza Mahkemesince kaldırılararak İskenderun 2. Asliye Ceza Mahkemesince yargılama yapıldığı somut olayda; suça konu diplomanın fotokopiden ibaret olup iğfal kabiliyeti taşımadığı ve her iki müsnet suçun yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin beraat yönünde kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin eksik inceleme ile hüküm kurulduğuna ilişkin temyiz itirazlarının reddiyle, sanık hakkında kurulan beraat hükümlerinin ONANMASINA, 03/10/2018 tarihinde oybirliğiyle karar verildi.
