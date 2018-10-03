@@ -1,0 +1,28 @@
+T.C.
+ANTALYA
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/533 Esas
+KARAR NO : 2018/617
+DAVA : İflas (İflasın Kapanması (İİK 254))
+DAVA TARİHİ : 16/07/2018
+KARAR TARİHİ: 03/10/2018
+
+.... İcra Müdürlüğünün ... tarih ...iflas sayılı yazısı ile .... Asliye Ticaret Mahkemesine tevzi edilerek ... esas ... karar sayılı dosyasında verilen ... tarihli gönderme kararı uyarınca mahkememize tevzi edilmesi üzerine mahkememizin ...tarih ... esas ... karar sayılı ilamı ile iflasına karar verilen ... Tarım Gıda Sanayi ve Ticaret Anonim Şirketi'nin İİK'nun 254. maddesi uyarınca iflasının kapatılmasına karar verilmesi talep edilmiş olmakla;
+GEREĞİ GÖRÜŞÜLDÜ:
+Mahkememizin ... esas ... karar sayılı ilamı ile ... Tarım Gıda Sanayi ve Ticaret Anonim Şirketi'nin ... tarih saat 10:39 itibariyle iflasına karar verildiği, iflasın ... İcra ve İflas Müdürlüğünün ... sayılı dosyasında takibe alındığı, iflas dosyasının açılmasına müteakip resmi kurum, kuruluşlara ve gerekli bütün yerlere iflas kararının bildirildiğini, iflasın açılmasına ilişkin ilanlar İİK’nun 166. Maddesi gereğince Türkiye genelinde yayınlanan ... gazetesinin ...tarihli nüshasında, müflis şirketin muamele merkezi olan Antalya'da yayınlanan ... Gazetesinin ... tarihli nüshasında ve Türkiye Ticaret Sicil Gazetesinin ... tarihli nüshasında yayınlanmak suretiyle gerekli ilanlar yapıldığını, müflis şirket hakkında gerekli incelemeler yapıldıktan sonra müflis şirketin aracı, menkul malı ve gayrimenkulü bulunmamasından yani müflis şirkete ait mal bulunmamasından dolayı ... tarihinde tasfiyenin basit tasfiye şeklinde yürütülmesine karar verildiğini, düzenlenen basit tasfiye ilanı İİK’nun 166. maddesi gereğince Türkiye genelinde yayınlanan ...gazetesinin ...tarihli nüshasında, müflis şirketin muamele merkezi olan Antalya'da yayınlanan Antalya ...Gazetesinin ... tarihli nüshasında ve Türkiye Ticaret Sicil Gazetesinin ...tarihli nüshasında yayınlanmak suretiyle yayınlanmak suretiyle gerekli ilanlar yapıldığını, yapılan ilan üzerine müflisten alacaklı olduğunu iddia eden alacaklıların alacak taleplerini iflas dairesi incelendiğini ve ... tarihinde alacaklılar sıra cetveli düzenlendiğini, düzenlenen Sıra Cetveli ilanı, İİK’ nun 166. Maddesi gereğince Türkiye genelinde yayınlanan ... gazetesinin ... tarihli nüshasında, müflis şirketin muamele merkezi olan Antalya'da yayınlanan ... Gazetesinin ... tarihli nüshasında ve Türkiye Ticaret Sicil Gazetesinin ... tarihli nüshasında yayınlanmak suretiyle gerekli ilanlar yapıldığını, sıra cetvelinden sonra, ... Bankası AŞ. ve ...bank TAŞ. tarafından alacak kayıt başvurusunda bulunmasından dolayı, İİK. 236 md. gereğince ilan bedelleri ve posta masraflarının karşılanması gerekliliği kapsamında anılan alacaklılara muhtıra gönderildiğini, muhtıra kapsamında masraf ödemesi yapıldığını, müflisten alacaklı olduğunu iddia eden ek alacaklıların alacak taleplerini iflas dairesi incelendiğini ve ... tarihinde alacaklılar ek sıra cetveli düzenlendiğini, düzenlenen ek sıra cetveli ilanı, İİK’nun 166. Maddesi gereğince Türkiye genelinde yayınlanan ... gazetesinin ... tarihli nüshasında, müflis şirketin muamele merkezi olan Antalya'da yayınlanan ...Gazetesinin ... tarihli nüshasında ve Türkiye Ticaret Sicil Gazetesinin ... tarihli nüshasında yayınlanmak suretiyle gerekli ilanlar yapıldığını, müflis şirket hakkındaki iflas kararının kesinleşmiş suretinin iflas müdürlüğüne ... tarihinde gönderildiğini, müflis şirket hakkındaki işbu iflas dosyasında mevcut paranın ancak iflas kapanış ilan ve posta masraflarına yetecek düzeyde bulunmasından dolayı, alacak başvurusunda ve sıra cetveli kesinleşmiş bulunan kişi ve kuruluşlara başkaca para kalmamasından dolayı ödeme yapılamayacağını, mahkemece iflasın kapatılmasına karar verilmesi üzerine, alacak başvurusunda bulunan kişi ve kuruluşlara İİK. 251. ve 254. Maddeleri gereğince borç ödemeden aciz belgesi tanzim edileceğini, müflis Şirkete ait menkul, gayrimenkul, hak ve alacağı bulunmadığından iflas dosyasının kapatılmasına karar verildiğini bildirmiştir.
+İİK 254 maddesi iflasın kapanmasını düzenlemiş olup, "paralar dağıtıldıktan sonra idare iflasa hükmeden mahkemeye son bir rapor verir. Mahkeme iflasın idaresinde hata ve noksan görürse tetkik merciine bundan haber verir. Mahkeme, tasfiyenin bittiğini anladıktan sonra kapanma kararı verir." şeklinde düzenleme yapılmış olmakla, müflis şirkete ait menkul malın satışının yapıldığı, sıra cetvelinin düzenlenerek, kalan paranın ancak iflas kapanış ilan ve posta masraflarına yetecek düzeyde bulunması ve müflis şirketin başkaca menkul veya gayrimenkul mal varlığı tespit edilememiş olması nedeniyle tasfiye işlemi bittiğinden iflasın kapatılmasına karar vermek gerekmiş, aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M :Neden ve kanıtları yukarıda açıklandığı üzere;
+Mahkememizin ... tarih ... esas ... karar sayılı kesinleşmiş ilamı ile iflasına karar verilen Antalya Ticaret Sicil Memurluğunun ... sicil numarasında kayıtlı davalı ... TARIM GIDA SANAYİ VE TİCARET AŞ'nin ... İcra ve İflas Müdürlüğünün ... iflas esas sayılı dosyasında takip edilen iflas takibinin tasfiye işlemi bittiğinden, İİK nun 254. maddesi gereğince İFLASIN KAPANMASINA,
+İflasın kapandığının İİK nun 254. maddesinin son fıkrası uyarınca İflas Müdürlüğünce İLANINA,
+İflas dosyasının ilgili iflas müdürlüğe İADESİNE,
+Dair, dosya üzerinde yapılan inceleme sonunda, tarafların yokluğunda, İİK'nun 254/4 maddesi uyarınca ilgililerin tebliğ tarihinden itibaren 10 günlük süre içinde Antalya Bölge Adliye Mahkemesi ilgili hukuk dairesine istinaf kanun yoluya başvurma haklarının bulunduğuna oybirliği ile karar verildi.03/10/2018
+
+Başkan ...
+(E-İmzalı)
+Üye ...
+(E-İmzalı)
+Üye ...
+(E-İmzalı)
+Katip ...
+(E-İmzalı)
