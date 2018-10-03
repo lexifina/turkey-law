@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/10184 E. , 2018/6644 K.
+
+"İçtihat Metni"
+
+Devletin birliğini ve ülke bütünlüğünü bozma, kişiyi yerine getirdiği kamu görevi nedeniyle bir kişiyi öldürmeye teşebbüs, tehlikeli maddeleri izinsiz olarak bulundurma ve el değiştirme ve silahlı terör örgütüne üye olma suçlarından sanık ... hakkında yapılan yargılama sırasında; Bursa 9. Ağır Ceza Mahkemesiyle Hakkari 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Bursa 9. Ağır Ceza Mahkemesinin 2017/155 Esas sayılı dava dosyası ile Hakkari 2. Ağır Ceza Mahkemesinin 2018/140 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, davanın Hakkari 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 03/10/2018 tarihinde oybirliğiyle karar verildi.
