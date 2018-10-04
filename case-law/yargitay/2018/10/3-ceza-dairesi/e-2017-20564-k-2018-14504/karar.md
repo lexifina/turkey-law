@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2017/20564 E. , 2018/14504 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyetlerine dair
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ...'in, müştekiler ..., ... ve ...'ı kasten yaralama suçundan kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Hükmolunan adli para cezalarının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanunun 26. maddesi ile 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Ceza Muhakemesi Kanunun'un Yürürlük ve Uygulama Şekli Hakkındaki Kanuna eklenen geçici 2. maddesi uyarınca hükümlerin kesin nitelikte bulunduğundan sanığın temyiz isteminin 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca REDDİNE,
+2)Sanık ...'nin, müşteki ...'ı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a) Sanığın, müştekiye, sırtından bir kez, karın bölgesinden üç kez bıçaklı eylemde bulunarak hayati tehlike geçirmesine neden olacak şekilde yaraladığı, müşteki hakkında düzenlenen Kırıkhan Devlet Hastanesi'nin 14.11.2010 tarihli raporunda, "sağ kostalda 3 cm batına nafiz kesici-delici alet yaralanması, göğüs kafesi sağ yanda üç adet 2 cm, 2,5 cm, 1,5 cm genişlikte göğüse nafiz kesici-delici alet yaralanması" olduğunun belirtildiği, Antakya Devlet Hastanesi Göğüs Cerrahi ve Genel Cerrahi uzmanlarınca ayrı ayrı yapılan değerlendirme neticesinde düzenlenen raporlarda, müştekinin vücudunun birden fazla bölgesinden hayati tehlikeye neden olacak şekilde yaralandığının tespit edilmesi karşısında; sanığın hedef aldığı vücut bölgesi, kullanılan aletin elverişliliği, darbenin şiddeti darbe sayısının çokluğu birlikte değerlendirildiğinde, sanığın eyleme bağlı olarak ortaya çıkan kastının öldürmeye yönelik olup olmadığı hususunda delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesi'ne ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK 326/son maddesi gereğince sanığın kazanılmış hakkının saklı tutulmasına 04.10.2018 gününde oybirliğiyle karar verildi.
