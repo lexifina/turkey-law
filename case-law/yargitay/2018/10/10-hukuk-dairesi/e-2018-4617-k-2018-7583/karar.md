@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2018/4617 E. , 2018/7583 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece,yapılan yargılama neticesinde hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalılardan ...San. A.Ş. ve ... vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 15.09.2003 tarihli iş kazası sonucu sürekli iş göremezlik durumuna giren sigortalıya bağlanan peşin sermaye değerli gelirden oluşan Kurum zararının rücuan tahsili istemine ilişkin olup, davanın yasal dayanağı 506 sayılı kanunun 26. maddesidir.
+Rücu davaları, kusur sorumluluğuna dayanmakta olup, iş kazasında kusuru olanlar davacı Kurumun rücu alacağından kusurları karşılığında sorumludur. Kusurun belirlenmesinde ise; zararlandırıcı sigorta olayının ne şekilde oluştuğunun, dosya içeriğindeki tüm deliller taktir olunarak belirlenmesi ve kabul edilen maddi olgular doğrultusunda, konusunda uzman sayılacak kişilerden oluşturulacak bilirkişi heyetinden, aynı olay nedeni ile daha önce açılmış ve kesinleşmiş tazminat ve ceza davaları varsa, bu davalardaki kusur raporları ile çelişki oluşturmayacak şekilde kusur oran ve aidiyeti konusunda rapor alınması gereklidir. Kusur durumu saptanırken, iş güvenliği mevzuatına göre hangi önlemlerin alınması gerektiğinin, bu önlemlerin işverence alınıp alınmadığının ve alınmış önlemlere sigortalı işçinin uyup uymadığının, 506 sayılı Kanunun 26. maddesi, 4857 sayılı Kanunun 77. maddesi çerçevesinde değerlendirilerek belirlenmesi gerekir.
+Sigortalı veya hak sahipleri tarafından tazmin sorumluları aleyhine açılan tazminat davalarında alınan kusur tespitine ilişkin bilirkişi raporları ile ulaşılan sonuçlar, rücu davasında Kurumun taraf olmaması nedeniyle bağlayıcı nitelikte bulunmamakta, işçi sağlığı ve iş güvenliği kuralları yönünden ayrıntılı irdeleme içermesi halinde güçlü delil olarak kabul edilebilmektedir.
+Dosya kapsamından, bu davada kusur raporu alınmadığı, tazminat dosyasında var olan kusur oranının hükme esas alındığı anlaşılmıştır.
+Yukarıda yapılan açıklamalar ışığında mahkemece, ilgili tazminat ve ceza dosyaları celp edilmeli, kesinleşmesi halinde tazminat davasında verilen kararın güçlü delil oluşturduğu hususu ile ceza davasında belirlenen maddi olguların bağlayıcı olacağı hususu gözetilmek suretiyle davalılar ve dava dışı kişilerin kusur oran ve aidiyetleri; iş kazasının gerçekleştiği iş kolu ile iş güvenliği alanında uzman kişilerden seçilecek bilirkişi kurulundan kusur raporu aldırılmak suretiyle maddi oluşa ve Kanuna uygun olarak belirlenmeli ve sonucuna göre karar verilmelidir.
+Yukarıda açıklanan maddi ve hukuki olgular göz önünde bulundurulmaksızın, eksik inceleme ve araştırma sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılardan ...San. A.Ş. ve ... vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...San. A.Ş. ve ...'na iadesine, 04.10.2018 gününde oybirliğiyle karar verildi.
