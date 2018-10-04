@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/10157 E. , 2018/6789 K.
+
+"İçtihat Metni"Haksız koruma tedbiri nedeniyle tazminat istemi üzerine yapılan yargılama sırasında; Bakırköy 13. Ağır Ceza Mahkemesiyle Van 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine, iddianamede olayın anlatılış biçimine ve Van 3. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 13. Ağır Ceza Mahkemesinin 13/02/2018 gün ve 2017/367 E. 2018/48 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 04/10/2018 tarihinde oy birliğiyle karar verildi.
