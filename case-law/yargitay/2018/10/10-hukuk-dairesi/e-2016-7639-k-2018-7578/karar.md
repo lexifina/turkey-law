@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2016/7639 E. , 2018/7578 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ile davalılardan ...Sigorta A.Ş. vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+2918 sayılı Karayolları Trafik Kanunu'nun 91. maddesine göre, işletenler motorlu taşıtların kullanılmasından doğan, üçüncü kişilere verdikleri zararları karşılamak üzere zorunlu mali mesuliyet sigortası yaptırmak zorundadırlar. Sigorta şirketi, araç sahibinin, gerek müstahdeminin kusurundan ve gerekse, bizzat kendi kusurundan doğacak mali mesuliyetini temin etmektedir. Bu yönden sigorta şirketleri işletenin ya da şoförlerinin, kusurları ile neden oldukları olaydan dolayı doğan mali sorumluluklarının belirli limit dâhilinde kefili durumundadır. Karayolları Trafik Kanuna göre zorunlu mali mesuliyet sigortası yaptırmak zorunlu bulunmakla beraber, bu tür sigorta sözleşmesi de diğer sözleşmeler gibi sigorta ettiren ile sigortacı arasında karşılıklı ve birbirine uygun irade açıklaması ile sigorta sözleşmesi poliçeye bağlanmak suretiyle kurulur.
+Ne var ki, sigorta şirketinin 2918 sayılı Kanun kapsamında poliçeye dayalı akdi sorumluluğu nedeniyle, poliçe limitini teşkil eden miktarın sigortalı ya da hak sahiplerine ödediğinin geçerli belgelerle kanıtlanması durumunda; sigorta şirketlerinin mükerrer ödeme ile karşı karşıya bırakılmaması bakımından ödediği miktar kadar sorumlu tutulmaması, yargılama giderleriyle vekâlet ücretinden sorumluluğun da, poliçe limiti kapsamındaki ödeme yükümlülüğüyle orantılı olarak belirlenmesi gerekir.
+Eldeki davada ise, davalı ... şirketinin kaza tarihinde geçerli poliçe teminat limitini ödeme iddiası ayrıntılı olarak araştırılmalı ve mükerrer ödemeye meydan verilmemesi açısından, ödeme yapılıp yapılmadığı, yapılmışsa tarih ve miktarı yönünden dayanağı belgeler de getirtilerek yöntemince araştırıldıktan sonra, poliçe limitinin ödenmesi halinde hakkındaki davanın reddine karar verilmesi gerekirken yazılı şekilde karar tesisi usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum ile davalılardan ...Sigorta A.Ş. vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...Sigorta A.Ş.'ye iadesine 04/10/2018 gününde oybirliğiyle karar verildi.
