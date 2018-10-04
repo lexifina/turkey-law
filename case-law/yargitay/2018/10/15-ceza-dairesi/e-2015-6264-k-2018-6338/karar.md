@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/6264 E. , 2018/6338 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat (ayrı ayrı)
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların beraatine ilişkin hükümler, katılan kurum vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...’ün, Adana Gençlerbirliği Amatör Sporlar Derneği'nin Başkanı, sanık ...’un başkan yardımcısı, sanık ...’nin sekreter, sanık ...’nin sayman, diğer sanıkların ise yönetim kurulu üyesi oldukları, yapılan denetim sırasında teslimi istenen ancak söz konusu dernek tarafından deprem sırasında kayboldukları gerekçesiyle 06/07/2011 tarihinde Adana 4. Asliye Hukuk Mahkemesi'ne zayi belgesi almak için başvurulan A Serisi 000001'den başlayıp, 000750 'de biten 15 cilt dernek gelirleri alındı belgelerinden, A Serisi 000229 sıra numaralı dernek gelirleri alındı belgesinin 15/07/2011 tarihinde Adana Büyükşehir Belediyesi'ne kesildiğinin ortaya çıktığı, bu haliyle sanıkların kullanmaya devam ettikleri bu makbuzları denetimden gizlediklerinin iddia edildiği somut olayda, kesilen makbuz karşılığında Adana Büyükşehir Belediyesi'nden alınan paranın dernek defterlerine kaydedelip kaydedilmediği şayet harcama yapıldı ise nereye harcandığı araştırılmadan, varsa buna ilişkin deliller toplanmadan Anayasa'nın 141. ve 5271 sayılı CMK'nın 34, 230 ve 289. maddeleri uyarınca denetimine imkan verecek şekilde ve delillerle sonuç arasında bağ kurularak gerekçe gösterilmeden beraat hükümleri verilmesi,
+Kanuna aykırı, katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 04/10/2018 tarihinde oybirliğiyle karar verildi.
