@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2018/6516 E. , 2018/10325 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 04.12.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; GAZİANTEP 10. Asliye Ceza Mahkemesinin 27.02.2018 gün ve 2017/669 esas, 2018/202 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine ve mahkemenin soruşturma sonucunda oluşan inanç ve taktirine göre sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında hapis cezasına hükmedildikten sonra, 1412 sayılı CMUK.nun 326/son maddesi uyarınca kazanılmış hak nedeniyle cezasının “6.000 TL ve 375 TL” üzerinden infaz olunacağının belirtilmesi ile yetinilmesi gerekirken, sonuç cezaların 6.000 TL ve 375 TL adli para cezası olarak belirlenmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün 4. bendinden “sanığın kazanılmış hakkı dikkate alınarak ilk hüküm gibi neticeten 6000,00 tl ve 375,00 tl adli para cezası ile cezalandırılmasına” ibarelerinin çıkartılarak yerine "1412 sayılı CMUK.nun 326/son maddesi uyarınca sanığın cezasının 6.000 TL ve 375 TL adli para cezası üzerinden infazına" ibaresi yazılmak suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04.10.2018 gününde oybirliğiyle karar verildi,
