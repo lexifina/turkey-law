@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/12743 E. , 2018/6286 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılığa teşebbüs ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın olay tarihinde katılanın yetkilisi olduğu ...Petrol Ürünleri Gıda İth İhr. Nak. San. ve Tic. Ltd. Şti.'ne ait Halkbank Yeni Adana şubesinin ... seri numaralı keşide yeri Adana, keşide tarihi 15/03/2010 olan 25.000 TL bedelli,.. Ltd Şti. emrine düzenlenen gerçek çekin kopyasını, 4250 TL bedelli, keşide yeri Adana, keşide tarihi 20/02/2010, hamiline yazılı olarak sahte olarak düzenleyip kendisi lehine haksız menfaat temin etmek amacıyla, 20/02/2010 tarihinde Ziraat Bankası Tut İlçesi Şubesine ibraz etmek suretiyle işleme koyduğu, durumun ortaya çıkması üzerine çek üzerine değiştirilmiş, bozulmuş çek kaşesi vurularak takasta sahte çek olarak işlem gördüğü, Türkiye Halk Bankası ve Ziraat Bankası ile yapılan yazışmalara rağmen söz konusu çek aslının ele geçirilemediği, bu suretle nitelikli dolandırıcılığa teşebbüs ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanı ve tüm dosya kapsamı dikkate alındığında sanığın üzerine atılı suçları işlediği yönünde cezalandırılmasına yeter, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı anlaşılmakla, mahkemenin sanığın beraatine ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 04/10/2018 tarihinde oybirliğiyle karar verildi.
