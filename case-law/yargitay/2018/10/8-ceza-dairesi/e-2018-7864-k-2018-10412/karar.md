@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2018/7864 E. , 2018/10412 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 24.06.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine, 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; ÜNYE Ağır Ceza Mahkemesinin 16.12.2016 gün ve 2016/221 Esas, 2016/267 Karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık ve müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılama sonucunda yerinde görülmeyen diğer temyiz itirazlarının reddine ancak ;
+Ünye Ağır Ceza Mahkemesinin 2007/132 esas 2008/60 sayılı dosyasındaki yargılamaya konu kasten öldürme suçunda kullanılan silahın, anılan dosyada sanık olarak yargılanan ...tarafından temyize konu iş bu dosyada sanık olan...'e saklaması için verildiği, sanık ...'in de bu tabancayı ... İlçesi sınırlarında denize atarak yok ettiği şeklinde iddia ve kabul olunan olayda, sanığın eyleminin TCK.nun 281/1. maddesinde düzenlenen “suç delilini gizleme” suçunu oluşturduğu gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde 6136 sayılı Yasanın 13/1. maddesi uyarınca cezalandırılmasına karar verilmesi,
+Yasaya aykırı, sanık ve müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 04.10.2018 gününde oybirliğiyle karar verildi.
