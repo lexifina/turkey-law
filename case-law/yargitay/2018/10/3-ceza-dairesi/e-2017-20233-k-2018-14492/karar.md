@@ -1,0 +1,12 @@
+(Kapatılan)3. Ceza Dairesi 2017/20233 E. , 2018/14492 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)5271 sayılı Ceza Muhakemesi Kanunun'un 231. maddesi uyarınca açıklanması geri bırakılan hükmün, sanığın denetim süresi içinde yeni bir suç işlemesi sebebiyle yeniden ele alınıp hükmün açıklanmasına karar verildiğinde, aynı Kanun'un 231/11. maddesi hükmü uyarınca önceki hükümde değişiklik yapılmadan aynen açıklanması, ancak kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumu değerlendirilerek; cezanın yarısına kadar belirlenecek bir kısmının infaz edilmemesi ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesi veya seçenek yaptırımlara çevrilmesine dair cezanın bireyselleştirilmesi hükümlerinin tatbik edilebileceği, bunun dışındaki hususlarda hükmün değiştirilemeyeceği gözetilmeden, denetim süresi içerisinde suç işlediği anlaşılan sanık hakkındaki hükmün aynen açıklanması ile yetinilmesi gerekirken, yazılı şekilde kısa süreli hapis cezasının adli para cezasına çevrilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+2)Sanık hakkında kurulan hükümde, 5237 sayılı TCK'nin 86/2. maddesinde belirtilen seçimlik cezalardan tercih edilen hapis cezasının, TCK'nin 50/2. maddesine aykırı olarak adli para cezasına çevrilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+3)Sanığın kardeşini taş fırlatmak suretiyle yaraladığı olayda; birden fazla nitelikli halin bulunması nedeniyle 5237 sayılı TCK'nin 3. maddesindeki orantılılık ilkesi ve TCK'nin 61. maddesi dikkate alınarak asgari hadden ayrılmak suretiyle ceza tayin edilmesi gerekirken, yazılı şekilde alt hadden ceza tayin edilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+4)Mahalli mahkemenin müştekinin haksız hareketleri gerekçe gösterilerek sanık hakkında haksız tahrik hükümleri uygulandığına göre, 5237 sayılı TCK'nin 3. maddesindeki orantılılık ilkesi dikkate alınarak sanığın cezasından makul oranda indirim yapılması gerekirken (3/4) oranında indirim yapılmak suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 04.10.2018 gününde oybirliğiyle karar verildi.
