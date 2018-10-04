@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/5918 E. , 2018/5440 K.
+
+"İçtihat Metni"MAHKEMESİ:KADASTRO MAHKEMESİ
+DAVA TÜRÜ: KADASTRO TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... İli ... İlçesi ... Köyü çalışma alanında bulunan 106 ada 42, 70, 72, 89, 113 ada 7 ve 11 parsel sayılı sırası ile 6.080.79, 310.87, 604.47, 1.535.88, 267.93 ve 31,66 metrekare yüzölçümlü taşınmazlar kazandırıcı zamanaşımı zilyetliğine dayanılarak ... oğlu ... adına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğunu ve ayrıca zilyetlik şartlarının oluşmadığını belirterek taşınmazın davalı adına yapılan tespitinin iptali ve Hazine adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine çekişme konusu taşınmazların tespit gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 04.10.2018 gününde oybirliği ile karar verildi.
