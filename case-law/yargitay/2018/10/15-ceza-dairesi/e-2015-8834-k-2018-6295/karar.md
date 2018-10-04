@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2015/8834 E. , 2018/6295 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-h, 62, 52, 53, 51. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+.. İth. İhr. ... İnş. Tur. Gıda San. ve Tic. Ltd. Şti'nin yetkilisi olan sanığın, 30/03/2008-30/04/2008 tarihli, borçlusu ... ..., alacaklısı SS... Konut Yapı Kooperatifi olan 4000 TL'lik iki bonoyu sahte olarak düzenleyip, ciro edip ticari alışverişi sırasında katılan şirkete verdiği, bu suretle nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, bilirkişi raporları ve tüm dosya kapsamından sanığın dolandırıcılık suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet yönünde kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK’nın 158/1-h maddesinde yer alan suçun oluşabilmesi için, öncelikle bir şirketin olması, failin ise o şirketin yöneticisi veya şirket adına hareket etmeye yetkili temsilcisi, şirket müdürü olması ve suçun, şirketin faaliyeti sırasında ve yine bu faaliyetle ilgili olarak üçüncü kişilere karşı işlenmesinin gerektiğinden hareketle, somut olayda; sanığın, yargılama konusu bonoları, borçlusu ... ..., alacaklısı SS ... Konut Yapı Kooperatifi olarak düzenleyip, aldığı malın bedelini ödemek maksadıyla ciro edip kullandığının anlaşılması, bu kapsamda kambiyo senedi vasfındaki bononun şirket yada şahıs olarak tanzim edilmesinin suçun niteliğine bir etkisinin bulunmaması karşısında, sanığın eyleminin TCK'nın 157/1 maddesindeki basit dolandırıcılık suçunun temel şeklini oluşturacağı gözetilmeden, suç vasfında hataya düşülerek TCK'nın 158/1-h maddesinde düzenlenen nitelikli dolandırıcılık suçundan hüküm kurulması,
+Kabule göre de;
+Hapis cezası alt sınırdan tayin olunduğu halde, ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Kanuna aykırı olup, sanık müdafi ile katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 04/10/2018 tarihinde oybirliğiyle karar verildi.
