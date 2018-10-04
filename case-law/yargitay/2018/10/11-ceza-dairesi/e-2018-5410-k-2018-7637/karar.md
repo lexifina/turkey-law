@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/5410 E. , 2018/7637 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgeyi bozma, yok etme veya gizleme
+HÜKÜM : Mahkumiyet
+
+Gölbaşı (Adıyaman) Asliye Ceza Mahkemesinin 08.04.2008 tarihli 2007/41 Esas ve 2008/54 Karar sayılı mahkumiyet hükmü, Cumhuriyet savcısı tarafından temyizi üzerine, Dairemizin 22.05.2013 tarih ve 2010/8615 Esas, 2013/8474 karar sayılı ilamı ile bozulmuş, ancak mahkeme bozma sonrası yaptığı yargılama sonucunda, 26.11.2013 tarihli 2013/139 Esas ve 2013/242 Karar sayılı kararı ile direnmiştir. Cumhuriyet savcılarının temyizleri üzerine yeniden yapılan inceleme sonucunda mahkemenin direnme kararı yerinde görülmeyerek, Dairemizin 19.01.2017 tarihli 2017/106 Esas ve 2017/388 Karar sayılı ilamı ile dosya Yargıtay Ceza Genel Kuruluna gönderilmiş, Yargıtay Ceza Genel Kurulunun 26.06.2018 tarihli 2017/11-21 Esas ve 2018/311 Karar sayılı ilamıyla, "Katılan sıfatını alabilecek şekilde suçtan zarar gören ...l’ün CMK'nin 260. maddesi uyarınca kanun yollarına başvurma hakkı bulunmasına rağmen, yargılamanın hiçbir aşamasında bu haklarını kullanma imkânı tanınmaması" gerekçesiyle, Dairemizin 22.05.2013 tarih ve 2010/8615 Esas, 2013/8474 karar sayılı ilamının kaldırılmasına karar verilerek dosyanın dairemize gönderildiği anlaşılmakla, Dosya incelenerek gereği görüşüldü;
+
+Suçtan zarar görme ihtimali bulunan ...l, kamu davasından haberdar edilmediğinden ve 5271 sayılı CMK'nin 260/1. maddesi uyarınca kanun yollarına başvurma hakkı bulunduğu cihetle; gerekçeli hükmün ...l'e usulüne uygun olarak tebliğiyle, tebligat ilmühaberi ile temyiz dilekçesi verilmesi halinde ek tebliğname de düzenlenerek incelenmek üzere Dairemize gönderilmesi için; dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 04.10.2018 tarihinde oy birliğiyle karar verildi.
