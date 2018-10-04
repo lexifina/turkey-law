@@ -1,0 +1,6 @@
+15. Hukuk Dairesi 2018/4470 E. , 2018/3612 K.
+
+"İçtihat Metni"Davacı ... Metalurji San. A.Ş. ile davalı Türkiye Elektrik İletim A.Ş. arasındaki davadan dolayı ... 7. Asliye Ticaret Mahkemesi verilen 05.04.2016 gün ve 2014/1059-2016/258 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Taraflar arasındaki uyuşmazlık, tacirler arası hizmet alım sözleşmesinden kaynaklanmakta olup, kararın temyizen incelenmesi görevi Yargıtay Yüksek 23. Hukuk Dairesine aittir. Dosya kendisine gönderilen Yargıtay 19. Hukuk Dairesi 06.09.2018 gün, 2018/2704 Esas 2018/3917 Karar sayılı kararı ile uyuşmazlığın tacirler arası hizmet alım sözleşmesinden kaynaklandığı, temyiz incelemesini yapmakla görevli dairenin, Yargıtay Yüksek 23. Hukuk Dairesi olduğu belirtilip, dosyanın anılan daireye gönderilmesine karar verilmiş olmasına rağmen, dosya sehven Dairemize gönderilerek esasa kaydedilmiştir. Yapılan bu açıklamalara göre dosyanın Yargıtay Yüksek 23. Hukuk Dairesi'ne gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosya sehven dairemize gönderildiğinden temyiz incelemesini yapmakla görevli Yargıtay Yüksek 23. Hukuk Dairesi Başkanlığı'na GÖNDERİLMESİNE, 04.10.2018 gününde oybirliğiyle karar verildi.
