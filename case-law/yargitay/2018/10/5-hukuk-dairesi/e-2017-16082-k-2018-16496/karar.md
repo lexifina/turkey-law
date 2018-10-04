@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2017/16082 E. , 2018/16496 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava; kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmış ise de alınan rapor hüküm kurmaya elverişli değildir. Şöyle ki;
+1-Davanın konusu ... Mahallesi 144 ada 73 parsel sayılı taşınmaz arsa niteliğindedir.
+Kamulaştırma Kanununun kıymet takdir esaslarını belirten 11. maddesinin 1. fıkrasının arsalara ilişkin (g) bendi uyarınca arsaların değerinin değerlendirme gününden önceki özel amacı olmayan emsal satışlara göre hesaplanması zorunludur. Bu itibarla, emsal satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekir.
+Hükme esas alınan bilirkişi raporunda bu yönteme uyulmadan eksik inceleme ile piyasa rayiçlerine göre değer biçen rapora göre hüküm kurulması mümkün değildir.
+Bu durumda; taraflara, dava konusu taşınmazlara yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazların, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazların; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazların değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2- Dava konusu taşınmazından arta kalan ve ifrazla oluşan parsellerin kamulaştırma işlemi sonrasında yapılaşmaya uygun olup olmadığı, taşınmazın imar planındaki durumuna göre inşaat yapımı hususunda herhangi bir kısıtlama olup olmayacağı, olacaksa ne oranda olacağı hususlarının ilgili Belediye Başkanlığı Şehircilik ve İmar Müdürlüğünden sorulmadan eksik inceleme sonucu hüküm kurulması,
+3-Dava konusu taşınmaz üzerinde bulunan ağaçların yaş ve cinsleri belirtilmek suretiyle dava tarihindeki değerinin İl ve İlçe Tarım Müdürlükleri ile bu işle ilgili benzer kuruluşlardan ayrı ayrı sorularak gelecek cevaba göre meyve ağaçlarının fidan niteliğinde olanların fidan değerlerine, verim yaşındakilerin yaş ve cinslerine göre rayiç değerlerine, meyvesiz ağaçların da yine yaş ve cinslerine göre sadece odun değerlerine hükmedilmesi gerektiği gözetilerek bilirkişi kurulunca hazırlanacak ek rapor doğrultusunda sonucuna göre karar verilmesi gerekirken, eksik inceleme ile hüküm kurulması,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 04/10/2018 gününde oybirliğiyle karar verildi.
