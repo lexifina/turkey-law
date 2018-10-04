@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2018/1009 E. , 2018/4782 K.
+
+"İçtihat Metni"
+
+Davacı ...Ş. vek. Av......ile davalılar 1-... Petrol Taşımacılık Otomotiv İnş. Tic. Ltd. Şti. 2- İpaş Petrol Ürünleri A.Ş. vek. Av. ... aralarındaki alacak davası hakkında ... 6. Asliye Ticaret Mahkemesi'nden verilen 15/03/2016 gün ve 2013/191 E. - 2016/204 K. sayılı hükmün taraf vekillerince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Ancak 03.10.2017 tarihi olarak belirtilen duruşma günü tebligatı hükmü temyiz eden davalılar vekiline tebliğ edilmeden dosyanın duruşması ve temyiz incelemesi yapılmış, akabinde Dairemizin 05.10.2017 gün, 2017/128 E.-2017/6665 K. sayılı kararı ile hükmün düzeltilerek onanmasına karar verilmiş ise de, hükmü temyiz eden davalılar vekilince duruşma gününün kendilerine tebliğ edilmediği, maddi hata yapıldığı belirtilerek ... bu maddi hatanın giderilmesi istenilmiştir. Bunun üzerine yapılan incelemede Yargıtay’da yapılan duruşma gün ve saatinin hükmü temyiz eden davalılar vekiline tebliğ edilmediği anlaşıldığından, taraf vekillerine yeniden duruşma günü tebliğ edilmesine karar verilmiştir. Belli günde davacı vek. Av. Ahmet Kavak ile davalılar vek. Av. ... gelmiş olduğundan duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi gereği konuşulup, düşünüldü.
+
+- KARAR -
+
+1-Davalılar vekilinin maddi hatanın düzeltilmesi talebinin kabulü ile, Dairemizin 05.10.2017 gün, 2017/128 E.-2017/6665 K. sayılı ilamının KALDIRILMASINA,
+2-Yeniden yapılacak temyiz incelemesinde değerlendirilmek üzere heyetçe incelenmesine gerek görülen.....Köyü 1454 parselde kayıtlı taşınmaz üzerine 28.02.2007 tarihinde 3005 yevmiye nolu işlem ile ..... lehine konulan intifanın terkinine ilişkin akit tablosu, resmi işleme ilişkin terkin talebi belgesi, intifanın terkinine ilişkin tüm belgeler ile tapu kaydının (dosya içinde bulunan intifanın terkin edildiğine dair yazının imzasız olduğu anlaşılmakla) eklenerek birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 04/10/2018 gününde oybirliğiyle karar verildi.
