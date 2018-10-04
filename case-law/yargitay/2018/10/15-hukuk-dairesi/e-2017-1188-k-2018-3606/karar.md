@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1188 E. , 2018/3606 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 17.05.2016 gün ve 2016/42-2016/471 sayılı hükmü onayan Dairemizin 23.02.2017 gün ve 2016/4168-2017/766 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davacıya, 275,00 TL para cezasının karar düzeltme isteyen davalıya yükletilmesine, 492 sayılı Harçlar Kanunu'nun 13/j maddesi gereğince davalıdan harç alınmasına yer olmadığına, 04.10.2018 gününde oybirliğiyle karar verildi.
