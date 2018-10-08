@@ -1,0 +1,16 @@
+12. Ceza Dairesi 2018/4555 E. , 2018/9317 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı yasa uyarınca tazminat
+Hüküm : Davanın kısmen kabulü ile 1.963,70 TL maddi, 2.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında "466 sayılı yasa uyarınca tazminat" yerine "tazminat" ibaresine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; davacı vekili ve davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Davacı hakkındaki tutuklama müzekkerelerinin infaz edilip edilmediği, infaz edilmiş olması halinde, infaz tarihlerinin ceza infaz kurumundan sorulması suretiyle infaz edilen tutukluluk süresi tereddüde mahal vermeyecek şekilde tespit edilmemesi,
+2- Dosya içeriğine göre; davanın 466 sayılı Kanuna tabi olduğu, yapılan yargılama sonucunda davacı hakkında açılan ceza davasının zamanaşımı nedeniyle düşmesine karar verildiği ve ceza yargılamasının uzun sürmesi nedeniyle makul sürenin aşılması halinin 466 sayılı Kanun’un 1. maddesinde tahdidi şekilde sayılan tazminat istenebilecek haller içinde bulunmadığının anlaşılması karşısında, davanın bu nedenle reddine karar verilmesi gerektiğinin gözetilmemesi,
+Kabule göre;
+1- Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması,
+2- Geliri ve tutuklu kaldığı döneme ilişkin kazanç kaybı miktarı konusunda itibar edilebilecek herhangi bir belge ibraz edemeyen davacının tutuklu kaldığı döneme ilişkin olarak Çalışma ve Sosyal Güvenlik Bakanlığınca 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden hesaplama yapılarak 1.669,40 TL’nin maddi tazminat olarak ödenmesine karar verilmesi gerekirken, 1.963,70 TL belirlenmesi suretiyle maddi tazminatın fazla tayini,
+3- Dairemizce yapılan temyiz incelemesi sırasında davacının İstanbul Anadolu 10. Ağır Ceza Mahkemesi'nin 2015/123 esas sayısında kayıtlı ve davacı sıfatı ile taraf olduğu bir başka dava dosyasının daha olduğu görülmekle; hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, aynı konu ve haksız tutuklama nedenine dayalı açılmış başka davaların olup olmadığının ilgili birimlerden sorulup araştırılarak tespit edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davacı vekili ve davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, isteme uygun olarak, BOZULMASINA, 08/10/2018 tarihinde oybirliğiyle karar verildi.
