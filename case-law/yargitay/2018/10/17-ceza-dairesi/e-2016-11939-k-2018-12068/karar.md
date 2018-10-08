@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/11939 E. , 2018/12068 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ... hakkında TCK'nın 58. maddesinin uygulanmasında, tekerrüre esas alınan ilamda yer alan birden fazla ceza hükmünün hangisinin tekerrüre esas olduğu belirtilmemiş ise de, ilamda yer alan mahkumiyet hükümlerinin en ağırının tekerrüre esas alınması infaz aşamasında mümkün görülmüş ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Ancak;
+1-Soruşturma aşamasında sanık hakkında tutuklama istemi nedeniyle CMK'nın 101/3. maddesi uyarınca atanan zorunlu müdafii ücretinin sanığa yükletilemeyeceğinin gözetilmemesi,
+2-6352 sayılı Yasa'nın 100. maddesi ile CMK'nın 324. maddesinin 4. fıkrasına eklenen cümle gereğince, zorunlu müdafiye ödenen ücretin mahsubundan sonra geriye kalan 9,00 TL yargılama giderinin, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan az olduğu ve bu nedenle sanığa yargılama gideri olarak yükletilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’nın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenlerle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı
+CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hükümler fıkrasından yargılama giderlerine ilişkin bölümün çıkartılarak, yerine '' Hazırlık aşamasında sanık hakkında tutuklama istemi nedeniyle CMK'nın 101/3. maddesi uyarınca atanan zorunlu müdafii ücretinin Devlet Hazinesi üzerinde bırakılmasına; ayrıca geriye kalan 9,00 TL yargılama giderinin de 6183 sayılı Kanun'un 106/1. maddesinde belirlenen miktar dahilinde olması nedeniyle 6352 sayılı Kanun'un 100. maddesi ile eklenen 5271 sayılı CMK'nın 324/4. maddesi gereğince Devlet Hazinesine yüklenmesine,” cümlelerinin yazılması suretiyle, eleştiriler dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 08/10/2018 tarihinde oybirliğiyle karar verildi.
