@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2018/4956 E. , 2018/9318 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeni ile tazminat
+Hüküm : Davanın kısmen kabulü ile 12.000,00 TL maddi,125.000,00 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında "koruma tedbirleri nedeniyle tazminat" yerine "kanun dışı yakalanan veya tutuklanan kişiler için tazminat", "dava yeri" ibaresine yer verilmesi mahallinde düzeltilmesi mümkün yazım yanlışlığı olarak kabul edilmiştir.
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; davalı vekili ve davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1- Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda çok fazla manevi tazminata hükmolunması,
+2- Maddi tazminat olarak kabul edilen vekalet ücreti miktarları için her birinin ait olduğu serbest meslek makbuzunun düzenlenme veya ödeme tarihinden itibaren yasal faize hükmolunması gerekirken, tutuklama tarihinden itibaren yasal faize hükmedilmesi,
+3- Temyiz incelemesi sırasında Dairemizce Uyap sistemi üzerinden yapılan incelemede Ankara 6. Ağır Ceza Mahkemesi'nin 2017/56 esas sayısında kayıtlı davacı sıfatının bulunduğu başka bir davanın da olduğu görülmekle; hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, aynı konu ve haksız tutuklama nedenine dayalı açılmış dava olup olmadığı konusunda duraksamaya neden olunması,İsabetsiz olup, davacı vekili ve davalı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, isteme uygun olarak, BOZULMASINA, 08/10/2018 tarihinde oybirliğiyle karar verildi.
