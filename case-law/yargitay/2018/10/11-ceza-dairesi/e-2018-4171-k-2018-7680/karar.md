@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2018/4171 E. , 2018/7680 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Red
+Uyulmasına karar verilen Dairemizin 2016/796 Esas ve 2017/4719 Karar sayılı bozma ilamında belirtildiği üzere, sanık hakkında İzmir 20. Asliye Ceza Mahkemesinin 2013/125 Esas ve 2013/626 Karar sayılı, İzmir 12. Asliye Ceza Mahkemesinin 2014/852 Esas ve 2015/575 Karar sayılı kararları ile verilmiş ve kesinleşmiş mahkûmiyet hükümlerinin zincirleme suç kapsamında kaldığının kabul edilmesine rağmen, sanığın tüm fiilleri nedeniyle zincirleme suça ilişkin TCK'nin 43/1 maddesine göre artırma oranı belirlenerek tayin olunacak sonuç cezanın kesinleşen hükümlerle belirlenen toplam cezadan daha fazla olması halinde hükmolunacak cezadan kesinleşmiş önceki hükümlerdeki cezaların mahsup edilmesi, aksi durumda sanığa ek ceza verilmesine yer olup olmadığına karar verilmesi gerekirken, “sanık hakkında daha önceden zincirleme suç hükümleri uygulandığı, yeniden mahkûmiyet hükmü kurulmasına yasal olanak bulunmadığı, dolayısıyla aynı fiil nedeniyle sanık hakkında önceden verilmiş hüküm bulunduğu” şeklindeki hatalı gerekçe ile farklı fiil nedeniyle davanın reddine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 08.10.2018 tarihinde oy birliği ile karar verildi.
