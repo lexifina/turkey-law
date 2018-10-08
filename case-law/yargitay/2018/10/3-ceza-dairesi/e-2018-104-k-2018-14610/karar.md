@@ -1,0 +1,23 @@
+3. Ceza Dairesi 2018/104 E. , 2018/14610 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ...'nın, mağdurlar ..., ... ve ...'a yönelik kasten yaralama eylemlerinden kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+5271 sayılı CMK'nin 231/12. maddesi gereğince “Hükmün açıklanmasının geri bırakılması kararına itiraz edilebilir.” hükmü gereğince kararın temyiz kabiliyeti olmadığından ve itiraz merciince 04.06.2015 tarihli karar ile itirazın reddine karar verildiğinden dosyanın incelenmeksizin mahalline İADESİNE,
+2) Sanık ...'nın, mağdur ...'a yönelik kasten yaralama eyleminden kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Hükmolunan adli para cezasının tür ve miktarı, 14/04/2011 tarihinde yürürlüğe giren 31/03/2011 tarih ve 6217 sayılı Kanun'un 26. maddesiyle 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakındaki Kanun'a eklenen geçici 2. madde uyarınca kesin nitelikte bulunduğundan, sanığın temyiz isteminin 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca isteme uygun REDDİNE,
+3) Sanık ...'nın, ...'a yönelik kasten yaralama eylemi ile sanık ...'nın ...'a yönelik eyleminden kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin isteme uygun ONANMASINA,
+4) Sanık ...'nın, mağdurlar ..., ..., ... ve ...'a yönelik kasten yaralama eylemlerinden kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında kurulan hükümlerde tekerrüre esas alınan Erzurum 2. Asliye Ceza Mahkemesinin 01.05.2007 tarih, 2006/566 Esas - 2007/165 Karar sayılı ilamı ile verilen hapisten çevrilmiş adli para cezasının 02.07.2007 tarihinde infaz edildiği ve TCK'nin 58/2.b maddesindeki üç yıllık sürenin suç tarihinden önce dolması nedeniyle bu ilamın tekerrüre esas alınamayacağı, bunun yerine sanığın adli sicil kaydına konu daha ağır ceza içeren başka ilamının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK'un 322. maddesi gereğince, hükümlerin tekerrüre ilişkin fıkralarından "Erzurum 2. Asliye Ceza Mahkemesince verilen 2006/566 Esas, 2007/165 karar sayılı ilamının" ifadesinin çıkartılarak yerine "Erzurum 3. Asliye Ceza Mahkemesinin 28.02.2008 tarih 2007/180 Esas - 2008/138 Karar sayılı ilamının" ifadesinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, tekerrüre esas alınan cezanın miktarı yönünden CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına,
+5) Sanık ...'nın, mağdur ...'a yönelik kasten yaralama eyleminden kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+a) Sanığa isnat edilen 5237 sayılı TCK'nin 86/1, 86/3-e, 87/1-c, 87/1-son maddelerinde öngörülen cezanın alt sınırının beş yıl hapis cezası olması nedeniyle, savunmasının yargılamayı yapan mahkemece alınması gerektiği gözetilmeyerek, savunmasının talimat yoluyla aldırılması suretiyle 5271 sayılı CMK'nin 196/2. maddesine aykırı davranılması,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun BOZULMASINA, 08.10.2018 gününde oy birliğiyle karar verildi.
