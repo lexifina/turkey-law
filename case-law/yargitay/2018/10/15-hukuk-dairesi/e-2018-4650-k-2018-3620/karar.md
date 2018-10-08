@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4650 E. , 2018/3620 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Otomotiv ve Petrol Ürünleri San. Tic. İth. ve İhr. Ltd. Şti. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 09.11.2017 gün ve 2012/301-2017/594 sayılı hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dairemizin, 09.07.2018 tarihli geri çevirme kararı üzerine davalı vekilince 17.09.2018 tarihinde noksan harç tamamlanmış ise de, noksan harcın tamamlatılması için çıkarılan muhtıranın taraflara tebliğine tebliğine ilişkin belge bulunmadığı ve bu halde harcın süresinde tamamlanıp tamamlanmadığı konusunda tereddüt hasıl olduğundan, taraf vekilleri adresine çıkartılan muhtıranın tebliğine ilişkin belgenin kalemce araştırılarak dosyasına konulduktan, bulunamaması halinde kayıtlara göre araştırılarak tespit edildikten sonra, mahkeme hakimince geri çevirme kararlarının yerine getirilmesinde gerekli özenin gösterilerek ve kalem personelinin dikkati çekilerek dosyanın Dairemize gönderilmesi için, ikinci kez mahalline GERİ ÇEVRİLMESİNE, 08.10.2018 gününde oybirliğiyle karar verildi.
