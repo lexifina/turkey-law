@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2018/6888 E. , 2018/9917 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+18.04.2011 tarihinde .... Kargo aktarma merkezinde usulüne uygun arama kararına istinaden yapılan aramada göndericisi ... ve alıcısı ... olan bir adet kargo kolisi içerisinde 30 karton kaçak sigaranın ele geçirildiği olayda, Dairemizin 02.11.2015 tarihli ve 2014/18323 Esas, 2015/21172 Karar sayılı bozma ilamı üzerine yapılan araştırma ve dosyaya celp edilen kayıtlar doğrultusunda, her ne kadar sanık ... ile kararı temyiz etmeyen sanık ...'ın suç tarihindeki adres ve telefon bilgileri ile davaya konu eşyaya ilişkin düzenlenen .... numaralı irsaliye üzerindeki bilgilerin örtüştükleri bildirilmiş ise de, 09.12.2016 tarihli bilirkişi raporuna göre söz konusu irsaliye üzerindeki gönderici ve alıcıya ait imzalar ile sanıklar ... ve ...'a ait imzaların farklı olduklarının anlaşılması ve sanıkların aşamalardaki savunmalarında atılı suçu kabul etmeyerek dava konusu sigaraların bulunduğu kargoyla bir ilgilerinin bulunmadığını beyan etmeleri karşısında, sanığın savunmasının aksini gösteren mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı gözetilmeden beraati yerine yazılı gerekçeyle mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanık ...'un temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, kararı temyiz etmeyen sanık ...'a CMK'nun 306. maddesi uyarınca sirayetine, 08.10.2018 tarihinde oy birliğiyle karar verildi.
