@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2018/4869 E. , 2018/7698 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhafaza görevini kötüye kullanmak, mühür bozma
+HÜKÜM : Mahkumiyet
+
+A)Sanık hakkında mühür bozma suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz itirazlarının incelemesi:
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi’nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı artırıcı nedenin bulunmadığı, azaltıcı sebebin ise nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+B)Sanık hakkında muhafaza görevini kötüye kullanma suçundan kurulan mahkumiyet hükmüne yönelik yapılan temyiz itirazlarının incelemesi:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+
+1-5237 sayılı TCK'nin 61. maddesi uyarınca hakim somut olayda, suçun işleniş biçimini, suç işlenmesinde kullanılan araçları, suçun işlendiği zaman ve yeri, suç konusunun önem ve değerini, meydana gelen zarar veya tehlikenin ağırlığını, failin kast veya taksire dayalı kusurunun ağırlığını ve failin güttüğü amaç ve saiki göz önünde bulundurarak, işlenen suçun kanuni tanımında öngörülen cezanın alt ve üst sınırı arasında temel cezayı belirler. 5237 sayılı TCK'nin "Adalet ve kanun önünde eşitlik ilkesi" başlıklı 3/1. maddesi uyarınca suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur. Kanunda öngörülen alt ve üst sınır arasında temel cezayı belirlemek hakimin takdir ve değerlendirme yetkisi içinde ise de; Anayasanın 141, 5271 sayılı CMK'nin 34, 230 ve 289. maddeleri uyarınca hükümde bu takdirin denetime olanak sağlayacak biçimde, sözü edilen ilke ve hükümlere uygun, dosya içeriği ile uyumlu yasal ve yeterli gerekçesinin gösterilmesi zorunludur. Yasa metinlerdeki ifadelerin tekrarı bu metinlerdeki genel nitelikli ölçütler somut olaya ve failine özgülenmediği takdirde yeterli bir gerekçe değildir.
+Bu açıklamalar ışığında, sanığın muhafaza görevini kötüye kullanma suçunu işlediğinin iddia ve kabul edildiği olayda; somut olarak gerekçeleri açıklanmadan "suçun işlenmesindeki özellikler, suç kastının yoğunluğu, meydana gelen zararın ağırlığı dikkate alınarak" şeklinde bir kısım yasal ibarelerin tekrarı ile yetinilip alt sınırdan uzaklaşılmak suretiyle hüküm kurulması,
+2-5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 08.10.2018 tarihinde oy birliğiyle karar verildi.
