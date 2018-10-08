@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/10485 E. , 2018/6389 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, özel belgede sahtecilik, dolandırıcılık
+HÜKÜM : 1-TCK.nın 204/1, 62/1, 53/1 maddeleri 2-TCK.nın 207/1, 43/1, 62, 53/1. maddeleri 3-TCK'nın 157/1, 168/2, 62, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık, özel belgede sahtecilik ve resmi belgede sahtecilik suçundan sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, müşteki ... adına düzenlenmiş, üzerinde kendi fotoğrafı bulunan sahte nüfus cüzadnını kullanarak, KOSKİ Su-Atık Abone Sözleşmesi, KOSKİ abonelik alındı belgesi, ... ve... hatlarına ait Avea abonelik sözleşmeleri imzalayarak hat aldığı, bu şekilde sanığın dolandırıcılık, özel belgede sahtecilik ve resmi belgede sahtecilik suçunu işlediği iddia edilen olayda; suç işlenirken, nüfus müdürlüğünün maddi varlığı olan nüfus cüzdanının suçta kullanıldığının iddia olunması karşısında, eylemin, 5237 sayılı TCK'nın 158/1-d maddesinde düzenlenen kamu kurumunun araç olarak kullanılması suretiyle dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde sanık hakkında mahkûmiyet hükümlerinin tesisi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 08/10/2018 tarihinde oybirliğiyle karar verildi.
