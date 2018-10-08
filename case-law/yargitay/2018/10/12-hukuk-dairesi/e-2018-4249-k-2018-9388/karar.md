@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2018/4249 E. , 2018/9388 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Alacaklının temyiz itirazlarının incelenmesinde;
+Tarafların iddia ve savunmalarına, dosya içeriğindeki bilgi ve belgelere ve kararın gerekçesine göre alacaklının temyiz itirazlarının REDDİNE;
+2-Borçlunun temyiz itirazlarına gelince;
+Mahkeme kararlarında nelerin yer alması gerektiği, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun "Hükmün kapsamı" başlıklı 297. maddesinde belirtilmiştir. Anılan maddenin 2. fıkrası uyarınca; hükmün sonuç kısmında, gerekçeye ait her hangi bir söz tekrar edilmeksizin, isteklerin her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir. HMK'nun 294. maddesinin 3. fıkrasında ise; “Hükmün tefhimi, herhalde hüküm sonucunun duruşma tutanağına geçirilerek okunması suretiyle olur” hükmüne yer verilmiştir.
+Somut olayda, ‘’davacının şikayetinin kabulü ile, kararın infaz aşamasında bilirkişi raporu doğrultusunda işçi alacaklarından kurumların alması gereken toplam 470,51 TL, damga vergisi, ... işçi payı, işsizlik işçi payı ve gelir vergisi kesintilerinin icra müdürlüğünce davacıdan alınarak ilgili kurumlara ödenmesine’’, şeklinde hüküm kurmakla yetinildiği görülmüştür.
+Bu durumda, yukarıda açıklanan ilkeler çerçevesinde yasanın öngördüğü anlamda oluşturulmuş bir hüküm bulunmadığı için mahkemece yapılacak iş; dilekçedeki istemler dikkate alınarak infazda tereddüt oluşturmayacak şekilde açık ve anlaşılır bir biçimde ve yasanın aradığı nitelikleri haiz bir karar verilmesinden ibaret olup, yazılı şekilde hüküm tesisi bozmayı gerektirmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçlunun sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 08/10/2018 gününde oybirliğiyle karar verildi.
