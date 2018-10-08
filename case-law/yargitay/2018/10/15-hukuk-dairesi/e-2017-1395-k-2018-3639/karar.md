@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1395 E. , 2018/3639 K.
+
+"İçtihat Metni"Davacı ... İnş. Bil. Med. Taah. Tic. Ltd. Şti. ile davalı 1-... Sağlık Hizmetleri A.Ş. 2-... Medikal Sağlık Danışmanlığı San. ve Tic. Ltd. Şti., birleşen 2008/449 Esas sayılı davada davacı ... Medikal Sağlık Danışmanlığı San. ve Tic. Ltd. Şti. ile davalı ... İnş. Bil. Med. Taah. Tic. Ltd. Şti. arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 27.09.2012 gün ve 2008/691-2012/415 sayılı hükmü onayan Dairemizin 26.09.2016 gün ve 2016/2226-4030 sayılı ilamı aleyhinde asıl dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 261,00 TL para cezası ile bakiye 14,00 TL red harcının karar düzeltme isteyen asıl dosya davacısına yükletilmesine, 08.10.2018 gününde oybirliğiyle karar verildi.
