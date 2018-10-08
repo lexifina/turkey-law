@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2018/940 E. , 2018/5953 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 25. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ: ... Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 15/07/2016 gününde verilen dilekçe ile kasten yaralama eylemi nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın zaman aşımı nedeniyle reddine dair verilen 16/02/2017 günlü karara karşı davacı tarafın istinaf başvurusu üerine yapılan incelemede; davacı vekilinin istinaf başvurusunun HMK'nin 353/(1)-b-1 maddesi gereğince esastan reddine dair verilen ... Bölge Adliye Mahkemesi 25. Hukuk Dairesince verilen 14/12/2017 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri re’sen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine GÖNDERİLMESİNE 08/10/2018 gününde kesin olarak oy birliğiyle karar verildi.
