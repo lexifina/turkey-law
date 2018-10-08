@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2018/3065 E. , 2018/5941 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 04/06/2012 gününde verilen dilekçe ile haksız ihtiyati tedbirden kaynaklanan tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 01/10/2015 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; Dairemizin 20/11/2017 gün, 2016/3418 esas ve 2017/7384 sayılı ilamıyla ...2. Asliye Hukuk Mahkemesinin 2007/1149 esas sayılı dosyası ve ... 15 Asliye Hukuk Mahkemesinin 2012/5 (gerekçede yazıldığı şekliyle Şişli 5. Asliye Hukuk Mahkemesinin 2012/5 sayılı) dosyaları dosya içerisine alınmak üzere geri çevirme yapıldığı, geri çevirme sonrasında sadece ... 15. Asliye Hukuk Mahkemesinin 2012/5 sayılı dosyasına ait bazı UYAP belgeleri dosyaya eklenerek dairemize gönderildiği anlaşılmıştır.
+Geri çevirme kararının gereklerinin tereddüt oluşturmayacak şekilde ve eksiksiz olarak yerine getirildiğinin yetkili hakim tarafından denetlenmesi, yargılamanın uzamasına neden olabilecek bu gibi durumların sorumluluğu gerektirdiğinin göz önünde bulundurulması ve temyiz incelemesi yapılmak üzere;
+...2. Asliye Hukuk Mahkemesinin 2007/1149 esas sayılı dosyası ve ... 15. Asliye Hukuk Mahkemesinin 2012/5 esas sayılı dosyası asılları ya da tüm içeriğini kapsar şekilde suretleri dosya içerisine alınarak Dairemize gönderilmesi için dosyanın mahal mahkemesine yeniden geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 08/10/2018 gününde oy birliğiyle karar verildi.
