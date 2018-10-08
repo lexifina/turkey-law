@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 6. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 6. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/751",
+  "karar_no": "2018/935",
+  "decision_date": "2018-10-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=450371100",
+  "source_id": "450371100",
+  "source_sha256": "d0d99675075f8de40ba422091463909e9fc6a5ed153841a1c053668a8515e791",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:450371100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
