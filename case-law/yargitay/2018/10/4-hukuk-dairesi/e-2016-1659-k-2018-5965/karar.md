@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/1659 E. , 2018/5965 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Tabak vekili Avukat ... tarafından, davalı ... aleyhine 02/12/2011 gününde verilen dilekçe ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi ve karşı davada davacı ... vekili Avukat ... tarafından davalı ... Tabak aleyhine 02/01/2012 gününde verilen dilekçe ile hakaret nedeniyle manevi tazminat üzerine mahkemece yapılan yargılama sonunda; davanın ve karşı davanın kısmen kabulüne dair verilen 17/11/2015 günlü kararın Yargıtayca incelenmesi davacı-karşı davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Asıl davaya ilişkin temyiz eden tarafın sıfatı da gözetilerek dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 08/10/2018 gününde oybirliğiyle karar verildi.
