@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2018/377 E. , 2018/14643 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde;
+a) Sanık ...'un katılanın burnuna yumruk atıp sanıkların birlikte tekme ve yumruklarla katılanı yaraladıkları olayda; fikir ve eylem birliği içerisinde hareket eden sanıklar hakkında TCK’nin 37. maddesi gereğince iştirak hükümlerinin uygulanması gerektiği, sanık ...'ın da ... gibi TCK'nin 86/1, 87/3. maddelerine göre cezalandırılması gerektiği gözetilmeden yazılı şekilde hüküm tesisi,
+Kabule göre de;
+b) Katılan hakkında... Adli Tıp Şube Müdürlüğünce düzenlenen 21/03/2014 tarihli raporda, katılanın yaralanmasının yüzde sabit ize veya sürekli değişikliğe neden olup olmadığı hususunda olay tarihinden en az 6 ay sonra yapılacak muayene ile karar verilebileceğinin belirtildiği, ancak bu hususta rapor aldırılmadığı anlaşılmakla, katılanın en yakın adli tıp şube müdürlüğüne sevki ile, yaralanmasının yüzde sabit ize neden olup olmadığı hususunda raporu aldırılıp, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+c) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakları saklı kalmak kaydı ile 6723 sayılı Kanunun 33. maddesi ile değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA,
+2) Sanık ... hakkında kurulan mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde;
+a) Katılan hakkında... Adli Tıp Şube Müdürlüğünce düzenlenen 21/03/2014 tarihli raporda, katılanın yaralanmasının yüzde sabit ize veya sürekli değişikliğe neden olup olmadığı hususunda olay tarihinden en az 6 ay sonra yapılacak muayene ile karar verilebileceğinin belirtildiği, ancak bu hususta rapor aldırılmadığı anlaşılmakla, katılanın en yakın adli tıp şube müdürlüğüne sevki ile, yaralanmasının yüzde sabit ize neden olup olmadığı hususunda raporu aldırılıp, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakları saklı kalmak kaydı ile 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 08.10.2018 gününde oy birliğiyle karar verildi.
