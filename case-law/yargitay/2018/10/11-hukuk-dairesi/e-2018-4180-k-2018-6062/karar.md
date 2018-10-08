@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2018/4180 E. , 2018/6062 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+
+... ... . Asliye Ticaret Mahkemesi’nce verilen 25/12/2017 gün ve 2017/6742-2017/6742 D.İş sayılı kararı ile saklanmasına karar verilen Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti'nin 13/11/2017 gün 2017/İHK-4577 sayılı kararın Yargıtayca incelenmesi davacı tarafından istenilmekle dosyadaki bazı noksanlıkların ikmali için dosya mahalline gönderilmişti. Bu noksanlıkların giderilerek dosyanın gönderildiği anlaşılmakla, kağıtlar okundu gereği konuşulup düşünüldü:
+5684 sayılı Sigortacılık Kanunu'nun 6327 sayılı Yasa ile değişik 30/12. maddesi ''Uyuşmazlığa düşen taraflar arasında daha yüksek bir tutar belirtilmemişse hakemin verdiği Kırkbin Türk Lirası'na kadar olan kararlar her iki taraf için kesindir. Ancak, tahkim süresinin sona ermesinden sonra karar verilmiş olması, talep edilmemiş bir şey hakkında karar verilmiş olması, hakemlerin yetkileri dahilinde olmayan konularda karar vermesi ve hakemlerin, tarafların iddiaları hakkında karar vermemesi durumlarında her halükarda temyiz yolu açıktır.'' hükmünü haiz olup, kırkbin Türk Lirası'nın altındaki alacak ile ilgili davaya konu uyuşmazlıkta hakem kararının temyizen incelenmesini gerektirir anılan nedenlerin hiçbirinin gerçekleşmediği anlaşıldığından, davacı tarafça yapılan temyiz isteminin yukarıda anılan kanun hükümleri uyarınca temyiz sınırının altında kalması nedeniyle temyiz isteminin miktar itibariyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı tarafın temyiz isteminin karar tarihinde yürürlükte bulunan HUMK 432/4. madde hükmü uyarınca REDDİNE, 08/10/2018 tarihinde oybirliğiyle karar verildi.
