@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/10485 E. , 2018/6853 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; İstanbul 16. Ağır Ceza Mahkemesiyle Mersin 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Mersin 3. Ağır Ceza Mahkemesinin 2015/258 Esas sayılı dava dosyası ile İstanbul 16. Ağır Ceza Mahkemesinin 2018/153 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE, İstanbul 16. Ağır Ceza Mahkemesinin 21/05/2018 tarih 2018/153 Esas ve 2018/197 Karar sayılı birleştirme kararının kaldırılarak davanın İstanbul 16. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/10/2018 tarihinde oybirliğiyle karar verildi.
