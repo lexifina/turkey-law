@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2018/4733 E. , 2018/7644 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ..., 2-...Sitesi Yönetim Kurulu, 3-... s Yapı Koop. Tasfiye Memuru ... adına ... aralarındaki dava hakkında ...1. Asliye Hukuk (İş) Mahkemesi'nden verilen 11.04.2018 günlü ve 2014/377-2018/226 sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalı ... Sitesi Yönetim Kuruluna gerekçeli karar tebliği ...Yapı Koop. Tasfiye Memuru ... vekiline yapıldığı bu sebepten usulüne uygun tebliğ edilmediği ve davalı Sosyal Güvenlik Kurumu Başkanlığının temyiz dilekçesi davalılar ...Sitesi Yönetim Kuruluna ile .... Tasfiye Memuru ...'a usulüne uygun tebliğ edilmediği anlaşılmakla; temyiz dilekçesinin, bizzat mahkeme kaleminde yapılması halinde ise ilgili mevzuat hükümleri uyarınca usule uygun bir şekilde tebliğ edilerek temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.10.2018 gününde oybirliğiyle karar verildi.
