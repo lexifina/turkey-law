@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2018/2202 E. , 2018/3953 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Hükümlü veya tutuklunun kaçması ve muhtelif suçlardan ....(Kayseri) Asliye Ceza Mahkemesinin 31/01/2017 tarihli ve 2017/4 değişik iş sayılı içtima kararıyla 1 yıl 40 ay 119 gün hapis cezasına hükümlü ...'in açık ceza infaz kurumuna ayrılma talebinin reddine dair ....Kapalı Ceza İnfaz Kurumunun 27/10/2017 tarihli ve 2017/1423 sayılı kararına karşı hükümlü tarafından yapılan şikâyetin kabulü ile anılan kararın kaldırılmasına ilişkin ....İnfaz Hâkimliğinin 21/11/2017 tarihli ve 2017/3873 esas, 2017/4017 sayılı kararına karşı yapılan itirazın kabulü ile anılan kararın kaldırılmasına dair mercii ....4. Ağır Ceza Mahkemesinin 27/11/2017 tarihli ve 2017/659 değişik iş sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre, mercii tarafından yapılan itiraz incelemesi sonucunda itirazın kabulüne karar verilmesi halinde, 5271 sayılı Ceza Muhakemesi Kanununun 271/2. maddesi hükmü doğrultusunda itirazın esası hakkında da karar verilmesi gerekirken bu konuda herhangi bir karar verilmemesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 26/04/2018 gün ve 94660652-105-38-758-2018-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, ....1. Ağır Ceza Mahkemesinin 19/01/2018 tarihli ve 2018/35 değişik iş sayılı kararının 5271 sayılı CMK'nun 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08/10/2018 gününde oybirliğiyle karar verildi.
