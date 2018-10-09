@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2017/878 E. , 2018/6140 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 21. HUKUK
+
+TÜRK MİLLETİ ADINA
+
+Dava, haklı nedenlerle limited şirket ortaklığından çıkma ve ayrılma akçesinin tespit ve tahsiline ilişkindir. Davanın açıldığı ... 2. Asliye Ticaret Mahkemesince derdestlik nedeniyle davanın usulden reddine karar verilmiş, bu karara karşı davacılar vekili tarafından istinaf başvurusunda bulunulması üzerine ... Bölge Adliye Mahkemesi 21. Hukuk Dairesince verilen yukarda tarih ve numarası yazılı karar ile davacılar vekilinin istinaf başvurusu esastan reddedilmiş, bu kararın davacılar vekilince temyiz olunması sonucunda, dava dosyası Dairemize gönderilmiş olup, bu aşamada davacılar vekilinin 2.10.2018 tarihli dilekçesiyle davadan feragat ettiklerini bildirdiği gözlenmiş olmakla dosya re'sen ele alındı, gereği görüşülüp düşünüldü:
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı yan vekilinin açtıkları davadan feragate ilişkin e-imzalı beyanının, HMK’nın 74 ve 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu anlaşılmış, HMK'nın 311., 371. ve 373/1. maddesi uyarınca Bölge Adliye Mahkemesi'nce verilen kararın bozularak ortadan kaldırılmasına, dava dosyasının feragate ilişkin bir hüküm kurulmak üzere İlk Derece Mahkemesi'ne karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, ... Bölge Adliye Mahkemesi 21. Hukuk Dairesi'nce verilen 03.01.2017 tarih ve 2017/2-2 sayılı kararın BOZULARAK ORTADAN KALDIRILMASINA, davadan feragate ilişkin bir hüküm kurulması için dosyanın ... 2. Asliye Ticaret Mahkemesine gönderilmesine, 09/10/2018 tarihinde kesin olarak oybirliğiyle karar verildi.
