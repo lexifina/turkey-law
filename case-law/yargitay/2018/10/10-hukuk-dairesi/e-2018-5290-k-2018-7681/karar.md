@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/5290 E. , 2018/7681 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 2. İş Mahkemesince verilen 12.09.2017 gün ve 2017/176 Esas-2017/424 Karar sayılı hükmün davacı avukatı tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince verilen 26.06.2018 günlü ve 2017/2317 E. 2018/1620 K. sayılı istinaf isteminin esastan reddine dair verilen kararın temyizen incelenmesi davacı avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Dosya arasından, uyuşmazlığı aydınlatmaya yeterli belgelerin bulunmadığı anlaşılmakla,
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davacının 1121249609 sayılı sicil numarası ile oluşturulan ve kurum nezdinde bulunan 1479 sigortalılığına ilişkin şahsi dosyasının Kurumdan sorulması ile onaylı ve okunaklı bir suretinin dosyaya konulduktan sonra gönderilmek üzere, dosyanın, mahalline GERİ ÇEVRİLMESİNE, 09.10.2018 gününde oybirliğiyle karar verildi.
