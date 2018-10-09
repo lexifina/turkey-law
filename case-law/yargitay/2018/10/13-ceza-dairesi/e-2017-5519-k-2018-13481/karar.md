@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2017/5519 E. , 2018/13481 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın meçhul kişi ile birlikte müştekinin evine gelerek beyaz eşya firmasından hediye kazandığını, bu hediyeyi getireceklerini ancak ilk etapta 380 TL para vermesi gerektiğini söyledikleri, müştekinin çantasından çıkartıp 380 TL parayı verdiği, şüphelilerin müştekiye "sen buzdolabını boşalt, biz biraz sonra hediyeyi getireceğiz" dediği ve bu şekilde müştekiyi oyaladıkları sırada şahıslardan birinin salona gittiği ve orada bulunan çantadan tahminen 8.000TL parayı aldıkları iddiasıyla gerçekleşen olayda müşteki ve olay anında yanında bulunan eşi tarafından 18.10.2011 tarihinde tutulan tutanakta benzer olaylara karışan kişilerin resimleri gösterilmiş, müşteki ve eşi tarafından sanık ve sanığın kardeşi olan Birol'un resimlerini gördüğünde kesin olarak 380 TL parayı alan kişinin sanık olduğunu, kendilerini oyalayan diğer kişinin Birol olduğunu teşhis etmiş iseler de Birol'un olay anında askerde olduğu anlaşılmış ve hakkında kovuşturma yapılmasına yer olmadığı kararı verilmesi de dikkate alınarak, sanığın ısrarlı ve değişmez savunmaları Eskişehir'e hiç gitmediğini belirtmesi, müştekinin kovuşturma aşamasında dinlenilmeden vefat etmiş bulunması ve olayın tek tanığının da mahkemede dinlenemeyecek rahatsızlığının bulunması, sanık hakkında başkaca delil olmaması da değerlendirilerek sanığın yüklenen suçtan beraati yerine yazılı gerekçe ile mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 09.10.2018 tarihinde oybirliği ile karar verildi.
