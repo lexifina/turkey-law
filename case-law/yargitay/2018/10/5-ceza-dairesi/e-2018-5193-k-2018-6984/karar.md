@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2018/5193 E. , 2018/6984 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Katılanlar Kevser ve Ergün'ün duruşmalı inceleme isteme hak ve yetkileri bulunmadığından, vekillerinin bu hususa ilişkin süresinden sonra da vaki bulan isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 318. maddesi uyarınca REDDİYLE, incelemenin duruşmasız olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması, kişiler arasında doğmuş bir alacak borç ilişkisine dayanmayan kazanç elde etme amaçlı ödünç para verme eylemlerinin tefecilik suçu kapsamında bulunması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin hayatın olağan akışına uygun olmaması, bu bağlamda maddi gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, sanıkların tefecilik yapıp yapmadığı hususunda kolluk araştırması yaptırılmasından, ilgili icra dairelerinden sanıkların alacaklı olduğu icra dosyaları olup olmadığının sorulup, var ise aslı veya onaylı suretleri getirtilip, borçlu gözüken kişilerin faiz karşılığı sanıktan para alıp almadıkları konusunda tanıklıklarına başvurulmasından, Vergi Dairesine vergi mükellefi olan sanıklarla ilgili olarak vergi inceleme raporu düzenlenip düzenlenmediğinin sorulup, düzenlenmemiş ise suç tarihlerini kapsayan dönem için düzenlettirilmesinden ve müştekiler ... ile ...'ün duruşmaya çağrılıp dava konusu olayla ilgili olarak şikayet ve delillerinin belirlenmesinden sonra hasıl olacak sonuca göre sanıkların hukuki durumlarının tayin ve takdiri gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hükümler kurulması,
+
+Kanuna aykırı, katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 09/10/2018 tarihinde oybirliğiyle karar verildi.
