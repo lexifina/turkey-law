@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2017/3897 E. , 2018/7691 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 4. İş Mahkemesinden verilen 20.04.2017 gün ve 2016/380 E -2017/217 K sayılı hükmün temyiz yolu ile incelenmesi, davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacının yaşlılık aylığı talebine yönelik 3201 sayılı Kanunun 6. maddesi kapsamında kesin dönüş şartının gerçekleşip gerçekleşmediğinin tespit edilebilmesi için; Kurumdan ya da davacı taraftan, davacının Hollanda ülkesinde çalışıp çalışmadığı ve ikamete dayalı bir sosyal sigorta veya sosyal yardım ödeneği alıp almadığını gösterir, (son) yeni tarihli, ilgili Hollanda sosyal güvenlik kurumu tarafından düzenlenmiş belge ve tercümesinin celbedilip, dosya içerisine alındıktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.10.2018 günü oybirliğiyle karar verildi.
