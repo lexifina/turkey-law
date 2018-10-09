@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2017/20689 E. , 2018/14727 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1-Sanık hakkında yaralama suçundan verilen hükmün açıklanmasının geri bırakılmasına dair kararın kesinleşmesinden sonra, denetim süresi içinde işlediği kasıtlı bir suçtan dolayı mahkum olması üzerine, dosyayı ele alan mahkemece öncelikle duruşma açılarak ve sanığın usulüne uygun yokluğundan karar verileceği ihtarını da muhtevi davetiye ile duruşmaya çağrılarak, sonucuna göre sanık hakkında yeniden yapılacak değerlendirme sonucu 5271 sayılı CMK'nin 231. maddesine uygun olarak hükmün aynen açıklanması gerektiği gözetilmeden, yazılı şekilde duruşma açılmaksızın ve davetiye ile çağrılmaksızın dosya üzerinden hüküm verilmesi suretiyle sanığın savunma hakkının kısıtlanması,
+2-Tarafların ve tanıkların aşamalardaki beyanlarına göre karşılıklı kavga şeklinde gerçekleştiği anlaşılan ilk haksız hareketin kimden kaynaklandığının belirlenemediği, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı uyarınca ve bu kararla uyumlu Dairemizin yerleşmiş ve süreklilik gösteren kararlarında da kabul edildiği üzere, ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde şüpheli kalan bu halin sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükmünün asgari oranda uygulanmasını gerektirdiğinin gözetilmemesi,
+3-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebeple, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 09.10.2018 gününde oy birliğiyle karar verildi.
