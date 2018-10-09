@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/3405 E. , 2018/7679 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 3. İş Mahkemesince verilen 17.01.2017 gün ve 2015/140 E-2017/17 Karar sayılı Hükmün davalı avukatı tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen 18.04.2017 günlü ve 2017/674 E. 2017/648 K. Sayılı istinaf isteminin esastan reddine dair verilen kararın temyizen incelenmesi davalı avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+Dosya arasından, uyuşmazlığı aydınlatmaya yeterli belgelerin bulunmadığı anlaşılmakla,
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davacının aylık için yurda kesin dönüş şartlarının denetimine imkan verecek şekilde Danimarka’daki sigortalılık durumunun tamamını gösterir yeni tarihli (yurtdışı çalışma) belgesi getirtilip, dosyaya konulduktan sonra, gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 09.10.2018 gününde oybirliğiyle karar verildi.
