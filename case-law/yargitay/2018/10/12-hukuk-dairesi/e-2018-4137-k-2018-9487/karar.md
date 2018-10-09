@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2018/4137 E. , 2018/9487 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Müdahalenin meni ile 400,45 TL yargılama gideri ve 550,00 TL vekalet ücretine ilişkin ilamın yargılama gideri ve vekalet ücretine ilişkin ferileri yönünden başlatılan ... icra takibine ilişkin takip talebinin haciz ve tahliye talepli olarak düzenlendiği, ilamın ferileri yanında takibin tahliye talepli açılmış olması nedeni ile mahkeme kararının miktar itibari ile kesin kararlardan olmadığı anlaşılmakla ... İcra Hukuk Mahkemesi’nin 2015/7 E-2015/14 K. sayılı 19.10.2015 tarihli temyiz isteminin reddine ilişkin ek kararın kaldırılmasına oybirliği ile karar verildi. İşin esasının incelenmesine geçildi:
+Borçlunun temyiz itirazları yönünden;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca ONANMASINA, alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 09/10/2018 gününde oybirliğiyle karar verildi.
