@@ -1,0 +1,12 @@
+14. Hukuk Dairesi 2018/3100 E. , 2018/6624 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki tapu iptali ve tescil ikinci kademede tazminat davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 10.04.2018 gün ve 2018/912 Esas, 2018/2873 Karar sayılı ilamı ile davalının adli yardım talebinin reddine karar verilmişti. Süresi içinde davalı tarafından adli yardım talebinin reddine itiraz edilmiş olmakla, Yargıtay 15. Hukuk Dairesinin 20.09.2018 tarihli ilamı ile davalının itirazlarının reddine karar verilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+_ K A R A R _
+Davacı vekili tarafından davalı ... vd. aleyhine açılan tapu iptali ve tescil ikinci kademede tazminat davasının yargılaması sonucu 11.10.2016 tarihinde tapu iptali ve tescil isteminin reddine, tazminat isteminin kabulüne karar verilmiş, hüküm adli yardım talebi ile birlikte davalı ... vekili tarafından temyiz edilmiştir. Dairemizin 10.04.2018 tarihli Kararı ile adli yardım talebinin reddine karar verilmiş, davalı tarafından itiraz edilmesi üzerine Yargıtay 15. Hukuk Dairesi tarafından itirazın reddine karar verilmiştir.
+492 sayılı Harçlar Kanunu'na bağlı (I) sayılı tarifenin yargı harçları başlığını taşıyan kısmında, konusu belli bir değerle ilgili bulunan davalarda esas hakkında karar verilmesi halinde hüküm altına alınan anlaşmazlık konusu değer üzerinden tarifede gösterilen oranda nispi karar ve ilam harcı alınacağı hükme bağlanmış ve aynı Kanunun 16. maddesi düzenlemesi ile de, temyize konu kararla ilgili davanın nispi harca tabi olacağı öngörülmüştür.
+Öte yandan, HUMK'nın 434. maddesinde (6100 sayılı HMK'n 366. maddesi yollamasıyla 344. maddesi), temyiz dilekçesi verilirken gerekli harcın tamamının ödenmesi gerektiği; 10.05.1965 tarih 1/1 sayılı İçtihadı Birleştirme Kararıyla da, peşin ödenmesi gerekli temyiz harcının hüküm altına alınan karar ve ilam harcının dörtte biri olacağı kabul edilmiştir.
+Ayrıca, HUMK'nın 434/III. maddesinde (6100 sayılı HMK'nın 368. ve 344. maddeleri), dörtte bir oranındaki harcın ödenmemesi halinde yapılacak işlemin usul ve esasları gösterilmiş bulunmaktadır.
+Açıklanan nedenlerden ötürü:
+Karar ve ilam harcı tutarının dörtte biri oranındaki nispi temyiz harcının tamamlanması bakımından HUMK'nın 434/III. maddesi uyarınca işlem yapılabilmesi için dosyanın MAHALLİNE İADESİNE, 09.10.2018 tarihinde oybirliği ile karar verildi.
