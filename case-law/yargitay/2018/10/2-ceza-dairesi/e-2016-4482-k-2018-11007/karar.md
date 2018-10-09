@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2016/4482 E. , 2018/11007 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+14.04.2011 tarihli Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'a eklenen geçici 2. maddesi gereğince doğrudan hükmolunan 3000 TL dahil adli para cezasına mahkumiyet hükmünün temyizi mümkün olmadığından sanığın temyiz isteminin CMUK'nın 317. maddesi gereğince istem gibi REDDİNE,
+2-Sanık hakkında hırsızlık ve konut dokunulmazlığını bozma suçlarından kurulan hükümlere yönelik temyiz isteminin incelenmesine gelince;
+5271 sayılı CMK'nın 231/8. maddesine, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 72. maddesi ile eklenen "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanması geri bırakılmasına karar verilemez." şeklindeki hükmün ancak yürürlük tarihinden sonra işlenen suçlar bakımından uygulanabileceği gözetilmeden, sanık hakkında CMK'nın 231. maddesinin uygulanmasına yer olmadığına karar verilmesi hukuka aykırı ise de; sanık hakkında erteleme hükümleri değerlendirilirken, tekrar suç işlemeyeceği yönünde olumlu kanaat oluşmadığı gerekçesiyle hükümlerin ertelenmesine yer olmadığına karar verildiği, aynı gerekçenin hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK'nın 231/6-b maddesi uyarınca da aranan subjektif şartlardan olduğu dikkate alındığında, 5271 sayılı CMK'nın 231.maddesinin uygulama olanağı bulunmadığı belirlenerek yapılan incelemede;
+Mağdurun kovuşturma aşamasında alınan beyanında suça konu eşyaların evinin altında bulunan ve kapısı kilitli olan ambarından çalındığını belirtmesi karşısında; mahkemenin konut dokunulmazlığını bozma suçu yönünden kabul ve değerlendirmesinde bir isabetsizlik görülmediğinden tebliğnamenin bu hususu içeren bozma düşüncesine iştirak edilmemiş, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin kısmen istem gibi ONANMASINA, 09.10.2018 gününde oybirliğiyle karar verildi.
