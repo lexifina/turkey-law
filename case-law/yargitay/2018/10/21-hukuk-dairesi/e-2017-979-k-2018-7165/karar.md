@@ -1,0 +1,20 @@
+21. Hukuk Dairesi 2017/979 E. , 2018/7165 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+TÜRK MİLLETİ ADINA
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; ilamda yazılı nedenlerle, 66.594,96 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalı vekilince istenilmesi ve de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 09/10/2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat ... geldi. Davacı adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatın sözlü açıklaması dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+1- Dosyadaki yazılara, kararın dayandığı delillerle, kanuni gerektirici sebeplere, temyiz edenin sıfatına, temyiz kapsam ve nedenlerine göre davalı vekilinin aşağıdaki bendin kapsamı dışındaki sair temyiz itirazlarının reddine,
+2- Dava, sigortalının 06/01/2005 tarihinde gerçekleşen iş kazasından sürekli iş göremezliğe uğraması nedeniyle, maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davacı lehine 37.594,96 TL maddi, 29.000 TL manevi tazminatın kaza tarihi olan 06/01/2005 tarihinden itibaren yasal faiz işletilecek şekilde davalıdan alınarak davacıya verilmesine karar verilmiştir.
+Dosyadaki kayıt ve belgelerin incelenmesinden; davacı vekilinin 21/12/2005 tarihli dava dilekçesiyle 30.000 TL tazminat talebinde bulunduğu ve yargılamanın devamında tazminat talebinin 1.000 TL’sinin maddi, 29.000 TL’sinin ise manevi tazminat ilişkin olduğunu açıkladığı, 20/10/2015 tarihli ıslah dilekçesiyle maddi tazminat istemini 37.594,56 TL’ye arttırdığı anlaşılmıştır. Islah dilekçesinin davalı vekiline 04/11/2015 tarihinde tebliği üzerine davalı vekilinin 05/11/2015 tarihinde verdiği ıslaha karşı cevap dilekçesinde zamanaşımı def’inde bulunulduğu anlaşılmaktadır.
+İş kazası sonucu sürekli iş göremezlik nedeniyle uğranılan zararın giderilmesi amacıyla açılan maddi ve manevi tazminat davalarında; zamanaşımı süresi gerek olay tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun 125. maddesi ve gerekse yürürlükteki 6098 sayılı Türk Borçlar Kanunun 146. maddesi gereğince iş kazasının meydana geldiği tarihten itibaren 10 yıldır.
+Uyuşmazlık bu tür davalarda uygulanmakta olan 10 yıllık zaman aşımı süresinin hangi tarihte başlatılması gerektiği noktasında toplanmaktadır.
+Uygulama ve öğretide kabul edildiği üzere, zamanaşımı failin ve zararın öğrenildiği tarihten başlatılmalıdır. Zarar görenin zararı öğrenmesi demek, zararın varlığı, mahiyeti ve esaslı unsurları hakkında bir dava açma ve davanın gerekçelerini göstermeye elverişli bütün hal ve şartları öğrenmiş olması demektir. Bedensel zararın gelişim, gösterdiği durumlarda zamanaşımına başlangıç olarak hastalık seyrinin yani gelişimin tamamlandığı tarihin esas alınması gerekir.
+Dava konusu olayda, davacı bakımından değişen ve gelişen bir durumun söz konusu olmadığı, giderek olayla birlikte zararın öğrenildiği ve zamanaşımının başlangıç tarihinin olay tarihi olduğu ortadadır. Hal böyle olunca, ıslaha karşı davalı vekili tarafından süresi içerisinde ileri sürülen zamanaşımı def'i nin kabul edilerek, ıslah dilekçesi ile istenilen maddi tazminat talebinin reddine karar verilmesi gerekirken, yazılı şekilde ıslaha itibar edilmek suretiyle karar verilmesi hatalı olmuştur.
+O halde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve temyiz itirazlarının bu aşamada sair yönleri incelenmeksizin hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, davalı yararına takdir edilen 1.630,00TL duruşma Avukatlık parasının karşı tarafa yükletilmesine, temyiz harcının istek halinde temyiz edenlerden davalıya iadesine, 09/10/2018 gününde oybirliğiyle karar verildi.
