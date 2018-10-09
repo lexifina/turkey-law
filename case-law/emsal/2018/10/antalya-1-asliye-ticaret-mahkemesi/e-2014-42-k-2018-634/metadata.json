@@ -1,0 +1,14 @@
+{
+  "court": "Antalya 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Antalya 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2014/42",
+  "karar_no": "2018/634",
+  "decision_date": "2018-10-09",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=683540600",
+  "source_id": "683540600",
+  "source_sha256": "87fbf28b3637ad6e48f66b61089ae0a42f2fa99b2d214eab2bc0a83f321064e9",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:683540600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
