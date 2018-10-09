@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2017/17557 E. , 2018/16864 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanığın, tehdit suçunu uzlaşma kapsamında bulunmayan eşe yönelik yaralama suçuyla birlikte işlediğinin kabul edilmesi karşısında, CMK'nın 253/3. maddesindeki düzenleme nedeniyle sanığın 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CKMK'nın 253. maddesinde yapılan değişiklikten faydalanamayacağı belirlenerek dosya görüşüldü:
+1-Yaralama suçuna ilişkin kararda öngörülen cezanın nitelik ve niceliğine göre, verildiği tarih itibariyle hükmün temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca üst Cumhuriyet savcısının tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+2-Tehdit suçundan kurulan hükmün temyizine gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+a-Sanığa ait mahkumiyet kararı, açıklandığı tarihten itibaren hukuki sonuç doğurmaya başlayacağı için, açıklanması CMK'nın 231/1-4 maddesinde öngörülen yönteme bağlıdır. Deneme süresi içerisinde suç işlenmiş olması nedeniyle yeniden duruşmu açılmasının amacı, oluşan yeni durum karşısında duruşma açıldığından ve yargılamaya devam olunduğundan sanığın bir şekilde haberdar edilmesini ve bu şekilde savunma hakkının kısıtlanmasını önlemektir. Bununla birlikte, duruşmanın usulüne uygun olarak sanığa bildirilmesine karşın duruşmaya katılmaması halinde, önceki savunması ile yetinilerek, hüküm kurulabilecektir. Bu itibarla, denetim süresi içerisinde suç işleyen sanığın, duruşmadan haberdar edilmesinin sağlanması ve sonucuna göre hüküm kurulması gerekirken, hiç duruşma açılmadan ve sanık duruşmaya çağrılmadan, dosya üzerinden hükmün açıklanmasına karar verilmesi suretiyle savunma hakkının kısıtlanması,
+
+../..
+-2-
+
+b-Hükmün açıklanmasına neden olan kasıtlı suçların, TCK'nın 125/1. maddesi ve TCK'nın 106/1-2. cümlesi uyarınca hükmolunan hakaret ve tehdit olması, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş hakaret ve basit tehdit suçları önceden de uzlaşma kapsamında ise de, 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması karşısında, hakaret ve tehdit suçları yönünden, uyarlama yargılaması yapılıp yapılmadığı araştırılarak, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, üst Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 09.10.2018 tarihinde oybirliğiyle karar verildi.
