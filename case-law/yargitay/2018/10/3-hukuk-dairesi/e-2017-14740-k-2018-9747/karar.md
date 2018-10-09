@@ -1,0 +1,21 @@
+3. Hukuk Dairesi 2017/14740 E. , 2018/9747 K.
+
+"İçtihat Metni"......
+Taraflar arasındaki vasiyetnamenin açılması davasının mahkemece yapılan yargılaması sonucunda, vasiyetnamenin açılıp okdunduğuna yönelik olarak verilen hükmün, süresi içinde mirasçı ... tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Davada; müteveffa .......ait ........ Noterliği tarafından düzenlenen 19.10.2007 tarihli ...... yevmiye numaralı vasiyetnamenin mahkemeye bildirilmesi sonucu; mahkemece vasiyetnamenin açılıp okunduğunun tespitine karar verilmiş; hüküm mirasçı ... tarafından temyiz edilmiştir.
+1) Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, mirasçının sair temyiz itirazları yerinde değildir.
+2- Dava; vasiyetnamenin açılması istemine ilişkindir.
+Vasiyetnamenin açılması; vasiyetname ile ilgili işlemlerden biri olup; vasiyetnamede bulunan tasarrufların içeriğinin anlaşılabilmesi ancak vasiyetnamenin açılması ile mümkündür.
+TMK'nın 596. maddesinde, vasiyetnamenin mirasbırakanın yerleşim yeri sulh hakimi tarafından açılıp, ilgililere okunacağı, 597.maddesinde de, mirasta hak sahibi olanların her birine gideri terekeye ait olmak üzere vasiyetnamenin kendilerine ilişkin kısımlarının onaylı bir örneğinin tebliğ edileceği hükme bağlanmıştır.
+Bu bağlamda mirasbırakanın ölümünden sonra ele geçen vasiyetnamenin sulh hukuk mahkemesine teslimi zorunludur. Vasiyetname geçersiz bile olsa Sulh Hukuk Mahkemesine teslim edilmelidir. Vasiyetnameyi teslim alan sulh hukuk hakimi; teslim edilen vasiyetnameyi derhal incelemek; gerekli koruma tedbirlerini derhal almakla yükümlüdür. Vasiyetname, geçerli olup olmadığına bakılmaksızın tesliminden başlayarak bir ay içinde mirasbırakanın yerleşim yeri Sulh Hukuk Mahkemesi Hakimi tarafından açılır ve ilgililere tebliğ olunur. Bilinen mirasçılar ve diğer ilgililer vasiyetnamenin açılması sırasında diledikleri takdirde hazır bulunmak üzere çağrılır. Miras bırakanın sonradan ortaya çıkan vasiyetnameleri için de aynı işlemler yapılır.
+
+......
+
+O halde sulh hakiminin görevi, vasiyetnameyi belirlenen günde açarak, açılıp okunduğunu tutanağa geçirilmesini ve tutanağın altının hazır bulunanlar tarafından imzalanmasını sağlamak ve böylece açılma ve okunma işleminin tespitine karar vermek ve kararla birlikte açılan vasiyetnamenin örneğini ilgililere tebliğ etmek, mirasçılara istekleri halinde bir mirasçılık belgesi vermek ve terekeye dahil malları yasal mirasçılara geçici olarak teslim etmek yahut resmi yönetimi emretmekten ibarettir.
+Vasiyetname ile ilgili olan çekişmeler ait olduğu mahkemede ayrıca dava konusu olacağından vasiyetnamenin açılmasına engel oluşturmaz. Vasiyetnamenin itiraza uğramadığının tespitine vasiyetnamenin açılması davasına bakan mahkeme değil vasiyetnamenin tenfizine bakan mahkeme tarafından karar verilir.
+Somut olayda; mahkemece vasiyetnamenin açılıp okunduğunun tespitin karar verilmiş ise de, 21.10.2010 tarihli duruşma zabtında ...... 2. Noterliğince mahkememize gönderilen 19.10.2007 tarih ve 8160y. nolu vasiyetname yazılı beyaz renkli zarf mirasçılar ve hazır bulunanlar huzurunda açıldı. İçerisinden çıkan 8160 yevmiye numarasıyla 19.10.2007 tarihinde düzenlenen muris ...'e ait vasiyetname okundu." denmekle vasiyetnamenin hazır bulunan mirasçılara okunduğu ancak yukarıda da açıklandığı üzere TMK 595,596 ve özellikle 597. madde hükümleri gereğince vasiyetnamenin onaylı örneğinin mirasçılara kararla birlikte tebliğ edilmediği anlaşılmış olup, vasiyetnamenin açılmasına ilişkin gerekli usulü işlemler yapılmaksızın eksik inceleme ile yazılı şekilde hüküm tesisi doğru görülmemiş ve bu husus bozmayı gerektirmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 09.10.2018 tarihinde oybirliğiyle karar verildi.
+
+........
