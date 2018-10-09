@@ -1,0 +1,20 @@
+11. Ceza Dairesi 2016/1830 E. , 2018/7724 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Sanıklar ... ve ... hakkında: Beraat
+Sanıklar ... ve ... hakkında: Mahkumiyet
+
+Katılan vekilinin temyizinin sanıklar ... ve ... hakkında kurulan beraat hükümlerine yönelik olduğu kabul edilerek yapılan incelemede:
+Sanık ... hakkında “2007, 2008, 2009 ve 2010 takvim yıllarında sahte fatura düzenleme” suçlarından; sanıklar ... ve ... hakkında “2007, 2008, 2009 ve 2010 takvim yıllarında sahte fatura düzenleme fiillerine iştirak” suçlarından; sanık ... hakkında “2007 ve 2008 takvim yıllarında sahte fatura düzenleme fiillerine iştirak” suçlarından açılan kamu davasında, yüklenen suçun unsurlarının ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için;
+1. Sahte fatura düzenleme suçunun maddi konusunun fatura olması; 213 sayılı Vergi Usul Kanunu'nun 230. maddesinin 1. fıkrasında, faturalarda bulunması zorunlu olan bilgilerin neler olduğunun belirtilmesi, aynı Kanun’un 227. maddesinin 3. fıkrasında ''Bu Kanuna göre kullanılan veya bu Kanunun Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak, kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır.'' hükmünün yer alması karşısında; 2007, 2008, 2009 ve 2010 takvim yıllarında sahte olarak düzenlendiği iddia olunan faturalardan, her takvim yılına ait kanaat oluşturacak sayıdaki asıllarının veya onaylı örneklerinin getirtilerek incelenmesi ve 213 sayılı Kanun’un 230. maddesinde öngörülen zorunlu bilgileri içerip içermediğinin tespit edilmesi,
+2. Faturaların zorunlu bilgileri içerdiğinin tespit edilmesi durumunda;
+a) Faturaların sanıklara gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması, kendilerine ait olmadığını söylemeleri halinde; sanık ...’ın savunmasında adı geçen ...’ın, CMK’nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenmesi ve faturalar kendisine gösterilerek faturalardaki yazı ve imzaların kendisine ait olup olmadığının sorulması,
+b) ... da faturalardaki yazı ve imzaların kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanıklara veya ...’a ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+c) Faturalardaki yazı ve imzaların, ...’a ait olduğunun belirlenmesi halinde, bu kişi hakkında suç duyurusunda bulunulması ve dava açıldığı taktirde bu dava ile birleştirilmesi,
+d) Faturaları kullanan şirket yetkilileri veya kişilerin, CMK’nin 48. maddesi uyarınca çekinme hakları hatırlatılarak, tanık sıfatıyla dinlenmeleri; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanıkları tanıyıp tanımadıklarının ve faturaların alınması konusunda sanıkların bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanıkların hukuki durumlarının belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+3. Kabule göre de;
+a) Sahte fatura düzenleme suçunda her takvim yılının birbirinden bağımsız ve ayrı suçları oluşturduğu gözetilmeden, sanıklar ... ve ...n hakkında tek suçtan hüküm kurulması,
+b) Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140-2015/85 sayılı kararı ile, 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanıklar ... ve ...n’ın durumlarının yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekili ile sanıklar ... ve ...’ın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükümlerin BOZULMASINA, sanıklar ... ve ...’ın kazanılmış haklarının saklı tutulmasına, 09.10.2018 tarihinde oy birliği ile karar verildi.
