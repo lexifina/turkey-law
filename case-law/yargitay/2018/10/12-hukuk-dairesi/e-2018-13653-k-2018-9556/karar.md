@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2018/13653 E. , 2018/9556 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayete konu ...Mah. ... Ada 6 Parselde kayıtlı taşınmazın tapu kaydında ... A.Ş. lehine ipoteğin mevcut olduğu görülmekle, anılan ipotek borcunun haciz tarihi olan 19/03/2015 tarihi itibariyle tamamının ödenip ödenmediğinin ve ipoteğin hangi sebeple konulduğunun ...'nın ilgili şubesinden sorularak alınacak cevabın temin edilerek birlikte gönderilmesi için dosyanın mahalline geri çevrilmesine karar verilmiş ise de, bankanın verdiği cevabın yeterli olmadığı görülmekle, çok ivedi bir şekilde ilgili bankaya tekrar müzekkere yazılarak şikayete konu ... Mah. ... Ada 6 Parselde kayıtlı taşınmazın tapu kaydında mevcut ve ... A.Ş. lehine konulan ipotek borcunun haciz tarihi olan 19/03/2015 tarihi itibariyle tamamının ödenip ödenmediği ve ipoteğin hangi sebeple konulduğunun (kredinin türü), sorulup tespit edilerek birlikte gönderilmesi için dosyanın mahalline İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 10/10/2018 gününde oybirliğiyle karar verildi.
