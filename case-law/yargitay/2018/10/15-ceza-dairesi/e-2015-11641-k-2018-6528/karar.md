@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/11641 E. , 2018/6528 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Beraat
+
+Kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarından sanıkların beraatlerine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Suç tarihinin gerekçeli kararda 12/09/2010 olması gerekirken 12/09/2011 olarak hatalı gösterilmesi mahallinde düzeltilebilir hata olarak görülmüştür.
+Sosyal güvencesi olmayan sanık ...'ın rahatsızlanması üzerine sanık ...'in yeşil kartını ...'a verdiği ve ...'ın da sanık ...'a ait araçla yanında sanık ... bulunduğu halde hastaneye getirildiği, ...'ın yeşil kartı ...'a, onun da ...'a verdiği ve bu yeşil kartla hastaneye giriş işlemlerinin yapıldığı ve muayene olduğu, böylelikle tüm sanıkların atılı suçu birlikte işledikleri iddia edilen olayda; dosya kapsamından sanıkların üzerine atılı suçların unsurlarının oluşmadığına yönelik mahkemece verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, isnat edilen suçların unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin beraat hükümlerinin kanuna aykırı olduğuna ve eylemlerin suç teşkil ettiğine, eksik incelemeye, delillerin takdirine ilişkin temyiz itirazlarının reddine, ancak;
+Verilen beraat hükmünde kanun maddelerinin gösterilmemesi,
+Kanuna aykırı olup, hükümlerin bu nedenlerle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, fakat bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasındaki "1-Her ne kadar sanıklar ..., ..., ... ve ... hakkında iştirak halinde nitelikli dolandırıcılık suçundan kamu davası açılmış ise de; sanıkların üzerine atılı suçun unsurları itibariyle oluşmaması nedeni ile sanıkların atılı suçtan ayrı ayrı beraatine," kısmının çıkartılarak "1-Her ne kadar sanıklar ..., ..., ... ve ... hakkında TCK' nun 37, 157/1, 158/1-e. maddeleri gereğince iştirak halinde nitelikli dolandırıcılık suçundan cezalandırılmaları için kamu davası açılmış ise de; sanıkların üzerilerine atılı suçun unsurları itibariyle oluşmaması nedeni ile CMK' nun 223/2-a maddesi gereğince sanıkların atılı suçtan ayrı ayrı beraatlerine," şeklinde değiştirilmesi suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 10/10/2018 tarihinde oybirliğiyle karar verildi.
