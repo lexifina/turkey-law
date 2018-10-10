@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1476 E. , 2018/3719 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Üniversal Sağlık Hizmetleri A.Ş. arasındaki davadan dolayı ... 18. Asliye Ticaret Mahkemesince verilen 20.04.2015 gün ve 2014/840-2015/247 sayılı hükmü onayan Dairemizin 25.04.2017 gün ve 2017/64-1762 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davalı ... ... Üniversal Sağlık Hizmetleri A.Ş. vekilleri Avukat ..., Avukat ..., Avukat ... ve Avukat ... adına ... 33 Noterliği'nin 05 Temmuz 2013 gün, 04348 yevmiye nosu ile düzenlenen vekâletnamenin süreli olduğu ve sürenin 05.07.2015 tarihi mesai bitimi ile sona erdiği, karar düzeltme istemi tarihi itibari ile de usulüne uygun, geçerli vekâletnamenin bulunmadığı anlaşıldığından varsa yeniden düzenlenen vekâletname örneğinin ibraz ettirilmesi, aksi takdirde mahkeme kararının asıla tebliği ile temyiz süresinin dolması da beklenerek, temyiz isteminde bulunulduğunda gerekli işlemler ikmâl edildikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.10.2018 gününde oybirliğiyle karar verildi.
