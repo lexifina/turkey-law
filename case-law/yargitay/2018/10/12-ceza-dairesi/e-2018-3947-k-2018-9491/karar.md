@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/3947 E. , 2018/9491 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suçlar : Özel hayatın gizliliğini ihlal, Verileri hukuka aykırı olarak verme veya ele geçirme, Hakaret, Şantaj
+Hüküm : 1- Özel hayatın gizliliğini ihlal, Verileri hukuka aykırı olarak verme veya ele geçirme suçlarından sanıkların beraatine
+2- Şantaj suçundan sanıklar hakkında TCK'nın 107/1-2, 43, 62, 52/2, 53/1, 51/1, 54. maddeleri gereğince mahkumiyet
+3- Hakaret suçundan sanık ... hakkında TCK’nın 125/1,43, 62, 51/1. maddeleri gereğince mahkumiyet
+
+Özel hayatın gizliliğini ihlal, verileri hukuka aykırı olarak verme veya ele geçirme suşlarından sanıkların beraatine, şantaj ve hakaret suçlarından sanıkların mahkumiyetine ilişkin hükümler, sanıklar ..., ... ve katılan ... vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar hakkında düzenlenen iddianame ile sanıkların fikir ve eylem birliği içinde katılanın internet üzerinden görüntülü konuşma sırasında soyunmasını kaydettikleri ve bu görüntüleri kullanarak katılandan haksız menfaat temin etmek istedikleri ve katılana ait email hesabının şifresini kırarak adres defterine girdikleri ve sanık ...’in katılana sinkaflı küfür ettiği iddialarının TCK’nın 134/1. madde ve fıkrasında düzenlenen özel hayatın gizliliğini ihlal suçunu, TCK’nın 244/2. madde ve fıkrasında düzenlenen sistemi engelleme, bozma, verileri yok etme veya değiştirme suçunu, TCK’nın 107/2-1. madde ve fıkrasında düzenlenen şantaj suçunu ve aynı Kanunun 125/1. madde ve fıkrasında düzenlenen hakaret suçlarını işlediğinin iddia edilmesi karşısından en ağır yaptırımı düzenleyen şantaj suçuna bakma görevinin ait olduğu Yargıtay 4. Ceza Dairesinin diğer suçlarıda incelemeye yetkili bulunması nedeniyle
+İddianamedeki anlatıma, Yargıtay Kanunu'nun 14. maddesi uyarınca hazırlanan 24.01.2014 tarih ve 2014/1 sayılı Yargıtay Büyük Genel Kurulu kararı gereğince temyize konu hükümlerin incelenmesi Yargıtay Yüksek 4. Ceza Dairesi'ne ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın aynı Kanunun 17. maddesi uyarınca görev uyuşmazlığının çözümü için Ceza Daireleri Başkanlar Kurulu'na GÖNDERİLMESİNE; 10.10.2018 tarihinde oybirliği ile karar verildi.
