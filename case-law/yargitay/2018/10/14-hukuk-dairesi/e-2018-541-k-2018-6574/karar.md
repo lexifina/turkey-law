@@ -1,0 +1,11 @@
+14. Hukuk Dairesi 2018/541 E. , 2018/6574 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+
+Taraflar arasındaki geçit hakkı davasından dolayı mahal mahkemesinden verilen yukarıda gün ve sayısı yazılı hükmün; Dairemizin 10.11.2017 gün ve 2017/5181 Esas- 2017/8334 Karar sayılı ilamı ile temyiz isteminin reddine karar verilmişti. Süresi içinde davalılar tarafından kararın düzeltilmesi istenilmiş olmakla, dosya içerisindeki bütün evrak incelenerek gereği düşünüldü:
+K A R A R
+Dava, TMK'nın 747. maddesi gereğince geçit hakkı kurulması isteğine ilişkindir.
+... Asliye Hukuk Mahkemesince davanın kabulüne karar verilmiş, dahili davalılar vekilince istinaf yoluna başvurulması sonucu ... Bölge Adliye Mahkemesinin 17. Hukuk Dairesi'nce istinaf talebinin reddine dair verilen karar davacı vekilince temyiz edilmiş, ... Bölge Adliye Mahkemesi 17. Hukuk Dairesi'nce 07.07.2017 tarihli ek karar ile temyiz dilekçesinin reddine karar verilmiş olup bu ek kararın dahili davalılar vekili tarafından temyiz edilmesi üzerine, Dairemizin 10.11.2017 tarih ve 2017/5181-8334 E-K sayılı ilamı ile dahili davalılar vekilinin temyiz talebinin reddine karar verilmiştir.
+Dairemizin bu ilamına karşı dahili davalılar vekili karar düzeltme isteminde bulunmuştur.
+HMK geçici madde 3'te, "Bölge adliye mahkemelerinin, 26/09/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2'nci maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur." hükmü yer almaktadır. Dolayısıyla, karar düzeltme yolu 1086 s. HUMK ile düzenlenen bir kanun yolu olup Bölge Adliye Mahkemelerinin göreve başlaması ile yürürlükten kalkmıştır. Bölge Adliye Mahkemelerince verilmiş ve Yargıtay tarafından onanmış kararlar, şekli anlamda kesinleşmiş olduğundan karar düzeltmeye tabi değildir. Bu nedenle dahili davalılar vekilinin karar düzeltme istemi incelenemez.
+SONUÇ: Yukarıda açıklanan nedenlerle, karar düzeltme isteğini içeren dilekçenin REDDİNE, gereksiz yatırılan harcın istek halinde yatırana iadesine, 10.10.2018 tarihinde oybirliği ile karar verildi.
