@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/4615 E. , 2018/9489 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : Beraat
+
+Özel hayatın gizliliğini ihlal suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya kapsamına göre; sanığın, katılana ait olan adının yazılı olduğu ödeme belegesini kendi facebook hesabından yayınlaması eyleminin TCK’nın 136. maddesinde düzenlenen verileri hukuka aykırı olarak verme veya ele geçirme suçu kapsamında değerlendirilebilir isede; sanığın genel müdürü olduğu yapı kooperatifine üye olan katılana ücreti alınmadan haksız olarak daire verildiği yönünde ithamların artması üzerine, sanığın kendisini haksız ithamlardan kurtarmak için katılanın kooperatife ödeme yaptığına ilişkin belgeyi yayınlaması eyleminde hukuka aykırı hareket etme bilinciyle davranmadığı gözetilerek yerel mahkemenin beraate ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin sanığın cezalandırılması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Beraat eden ve kendisini vekaletnameli vekil ile temsil ettiren sanık lehine hükmedilen maktu vekalet ücretinin, devlet hazinesi yerine, katılandan alınmasına karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 2. paragrafının, “Kendisini vekil ile temsil ettiren ve beraat eden sanık lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan 1.500,00 TL vekalet ücretinin hazineden alınarak sanık ... ’a verilmesine” şeklinde değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan beraat hükmünün DÜZELTİLEREK ONANMASINA, 10.10.2018 tarihinde oybirliğiyle karar verildi.
