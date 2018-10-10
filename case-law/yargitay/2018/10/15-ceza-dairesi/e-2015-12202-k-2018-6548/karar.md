@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2015/12202 E. , 2018/6548 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62/1, 52/1-2, 53/1. maddeleri uyarınca mahkumiyet
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan hükmün açıklanmasının geri bırakılmasına ilişkin karar verildiği, denetim süresi içinde sanığın yeniden suç işlemesi üzerine dosya yeniden ele alınarak sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet hükmü sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, müştekiye ait 50.000 TL değerinde kabloyu Ankara İl’ine götürmek amacı ile... plakalı kamyona yüklediği, ancak teslim etmesi gereken yere teslim etmediği, kamyonun ve içindeki malzemelerin 28/07/2007 günü Çiğlide terk edilmiş vaziyette ele geçirildiği ve bu şekilde sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda;
+1-Sanığın tüm aşamalarda suçu kabul etmemesi karşısında, müştekiden sanığa malları teslim ettiği esnada düzenlediği sözleşme veya sevk irsaliyesi istenilerek, sanık adına atılı yazı ve imzaların sanığın el ürünü olup olmadığı hususunda bilirkişi incelemesi yaptırılmaması,
+2-Müşteki ve tanık ......i'nin, sanığı tanıdığı ve kamyonun bulunmasına yardımcı olduğunu söylediği tanık ... Albayrak'ın duruşmada dinlenilmeksizin eksik inceleme ile karar verilmesi,
+Kabule göre ;
+A) Sanık hakkında 5271 sayılı CMK’nın 231. maddesi gereğince hükmün açıklanmasının geri bırakılması kararının verildiği olayda, kararın kesinleşmesinden sonra sanığın deneme süresi içinde kasıtlı bir suç işlemesi nedeniyle duruşma açılmak suretiyle ve Kanun’un 231/11. maddesi gereğince açıklanması geri bırakılan hükmün aynen açıklanması ile yetinilmesi gerektiği gözetilmeden, sanık hakkında ilk hükümde TCK'nın 155/2 maddesi uyarınca 600 gün adli para cezası üzerinden aynı Kanun'un 62. Maddesi ile 1/6 oranında indirim yapıldıktan sonra sonuç olarak 10.000 TL adli para cezasına hükmedilirken ikinci hükümde 5 gün adli para cezası üzerinden indirim uygulanarak 80 TL adli para cezasına hükmedilerek sanığa eksik ceza tayini,
+B) 5237 sayılı TCK'nın 53. maddesinin (1), (2) ve (4) numaralı fıkralarıyla ilgili olarak Anayasa Mahkemesi'nin verdiği 08.10.2015 tarihli ve E.2014/140, K.2015/85 sayılı kısmi iptal kararının, 24.11.2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdiğinden bu yönde değerlendirme yapılmaması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkının saklı tutulmasına, 10/10/2018 tarihinde oybirliğiyle karar verildi.
