@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2017/20818 E. , 2018/14929 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Anayasa Mahkemesinin 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı kararı ile TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen sair itirazların reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken, ikinci kez mükerrirliğe esas alınan Hatay 1. Asliye Ceza Mahkemesinin 2009/140 Esas, 2010/315 Karar sayılı ilamındaki tekerrüre esas alınan Adana 5. Ağır Ceza Mahkemesinin 2005/245 Esas, 2006/063 Karar sayılı ilamının, sanığın çocuk yaştaki mahkumiyeti olduğu ve tekerrüre esas alınamayacağı bu nedenle ikinci kez mükerrerliğe karar verilemeyeceği, ayrıca 5275 sayılı Kanun'un 108/2. maddesi dikkate alınarak tekerrüre esas sabıkalardan en ağır cezayı içeren mahkûmiyetin tekerrüre esas alınması gerektiği halde sanığın adli sicil kaydında yer alan ve daha az cezayı içeren mahkûmiyetinin tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak sanığın tekerrüre esas daha ağır bir ilamı bulunduğu anlaşılmakla ve bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasında yer alan "Sanık hakkında 5237 sayılı TCK'nin 58. maddesi gereğince ikinci kez mükerrirliğe ve mükerrirlere özgü infaz rejiminin uygulamasına" ilişkin paragrafların hükümden çıkartılarak yerine "Sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nin 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına, sanığın, tekerrüre esas mahkumiyetlerinden en ağır ceza hükmünü içeren Adana Ağır Ceza Mahkemesinin 27.11.2007 tarih 2007/217 Esas 2007/323 Karar sayılı ilamı ile silahla yağma suçundan verilen 8 yıl 4 ay hapis cezasına ilişkin mahkumiyetinin
+tekerrüre esas alınmasına," ibaresinin eklenmesine, tekerrüre esas ceza yönünden CMUK'un 326/son maddesi uyarınca da, kazanılmış hakkının dikkate alınmasına, hükmün bu nedenle DÜZELTİLEREK ONANMASINA, 10/10/2018 gününde oy birliğiyle karar verildi.
