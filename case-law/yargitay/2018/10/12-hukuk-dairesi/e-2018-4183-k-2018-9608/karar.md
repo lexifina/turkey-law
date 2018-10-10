@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/4183 E. , 2018/9608 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından ilama dayalı alacak bakımından takip başlatıldığı, borçlunun icra mahkemesine başvurusunda; ilama dayalı alacak kalemlerinin brüt şekilde icraya konu edildiği ve nete çevrilmesi gerektiği, ayrıca faiz oranlarına da itiraz edilerek icra emrinin iptaline karar verilmesini talep ettiği, mahkemece icra dosyasına dosya borcunun ödendiğinden bahisle davanın konusuz kaldığından esas hakkında hüküm verilmesine yer olmadığına karar verildiği, kararın borçlu tarafından temyiz edildiği anlaşılmaktadır.
+23.12.1976 tarih ve 7/6 sayılı İçtihadı Birleştirme Kararında, her davanın (takibin), dava tarihindeki (takip tarihindeki) koşullara göre çözümleneceği ifade edilmiştir.
+Somut olayda icra takibine konu edilen ilamın brüt şekilde verildiği görülmüş, faize ve nete çevirmeye ilişkin herhangi bir işlem yapılmamış, sadece icra müdürlüğü yazılan müzekkere cevabında dosya borcunun ödendiğinden dolayı icra dosyasının infazen kapatılmış olması gerekçesine dayalı olarak dava hakkında karar verilmesine yer olmadığına karar verilmesi isabetsizdir. Her dava açıldığı tarihteki koşullara göre sonuçlandırılır.
+Bu durumda mahkemece yukarıda açıklanan içtihadı birleştirme kararı gereğince, şikayet tarihindeki takip dosyası kapsamına göre şikayetin esası incelenerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca BOZULMASINA, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/10/2018 gününde oybirliğiyle karar verildi.
