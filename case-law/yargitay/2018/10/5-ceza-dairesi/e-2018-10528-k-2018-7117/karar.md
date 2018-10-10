@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/10528 E. , 2018/7117 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; İstanbul Anadolu 3. Sulh Ceza Hakimliğiyle Şanlıurfa 4. Sulh Ceza Hakimliği ve Ceyhan Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Şanlıurfa 4. Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen İstanbul Anadolu 3. Sulh Ceza Hakimliğinin 27/12/2017 gün ve 2016/5628 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/10/2018 tarihinde oy birliğiyle karar verildi.
