@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2018/7636 E. , 2018/10651 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme, işyeri dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1- Yapılan yargılamaya,dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, gece vakti işyeri dokunulmazlığını ihlal suçunun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanıkların bir sebebe dayanmayan sübuta ve lehe hükümlerin uygulanması gerektiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA,
+2- Sanıkların kamu malına zarar verme suçundan kurulan hükme yönelik temyizlerine gelince:
+6545 sayılı Kanun'un 65. maddesiyle, 5237 sayılı TCK.nun 152. maddesinde yapılan değişikliğin, 28.06.2014 tarih ve 29044 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girdiği dikkate alınarak ve söz konusu Kanun değişikliğine göre, 5237 sayılı Kanunun 152. maddesinin birinci fıkrasında yer alan “altı” ibaresinin “dört” şeklinde değiştirildiği, buna göre 5237 sayılı Türk Ceza Kanunu’nun 7, 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri karşısında; Sanıklara yüklenen suçun yasa maddesinde öngörülen cezanın türü ve üst sınırı itibariyle suç tarihi olan 01.03.2006’dan temyiz inceleme gününe kadar 5237 sayılı TCK.nun 66/1-e, 67/4. maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımı süresinin dolduğu anlaşıldığından; sanıkların temyiz itirazları bu nedenle yerinde görülmekle, sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK.nun 66/1-e, 67/4. ve CMK.nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 10.10.2018 gününde oybirliğiyle karar verildi.
