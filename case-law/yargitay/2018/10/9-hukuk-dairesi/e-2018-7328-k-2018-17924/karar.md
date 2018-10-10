@@ -1,0 +1,17 @@
+9. Hukuk Dairesi 2018/7328 E. , 2018/17924 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İŞ MAHKEMESİ
+
+Davacı, kıdem tazminatı, ihbar tazminatı ile fazla mesai ücreti, ulusal bayram ve resmi tatil ücreti alacaklarının ödetilmesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Yerel mahkeme kararının davalılar avukatı tarafından temyizi üzerine, Dairemizin 01.10.2015 gün 2014/14066 Esas ve 2015/27172 Karar sayılı kararı ile hükmün bozulmasına karar verilmiştir.
+Mahkemece, bozma ilamının ikinci ve üçüncü bendindeki bozma nedeni yönünden bozmaya uyulmuş, ancak dört numaralı bentte hükmedilen alacakların miktarlarının net mi yoksa brüt mü olduğunun kararda gösterilememesinin infazda tereddüte yol açacağı yönündeki bozma nedeni yönünden mahkemece 14 seneden beri işçi alacakları ile ilgili davaların tümünde hükmedilen alacakların net mi brüt mü olduğu belirtilmeden binlerce karar verildiği, şimdiye kadar hiçbir kararla ilgili ne taraflardan ne avukatlardan ne de verilen kararın infazı için icraya konulmasından sonra icra müdürlüklerinden bu kararınızdaki alacaklar net mi brüt mü tereddüde düştük kararınızı açıklar mısınız talebinin gelmediğini, hükme dayanak yapılan bilirkişi raporunda alacakların net olarak hesaplandığının ortada olduğu, iş mahkemelerinden verilen kararlarda hükmedilen alacağın diğer hukuk mahkemelerinde olduğu gibi net mi brüt mü olduğunun belirtilmesine gerek olmadığı alacağın net olduğunun anlaşılması gerektiği bozmanın buna dair kısmına uyulmayıp önceki kararda ısrar edildiği gerekçesi ile bozmaya karşı kısmi direnme kararı verilmiştir.
+Yerel mahkemenin kısmi direnme kararının davacı vekili tarafından temyizi üzerine Yargıtay Hukuk Genel Kurulu’nun 17.01.2018 gün, 2016/9-2414 Esas, 2018/54 Karar sayılı kararıyla direnmeye esas kısa karar ile direnme kararının hüküm fıkrası arasında çelişki bulunduğundan yerel mahkemece usule uygun direnme hükmü kurulması için, işin esasına yönelik temyiz itirazları incelenmeksizin direnme kararının usulden bozulmasına karar verilmiştir.
+Yerel Mahkemece Hukuk Genel Kurulu’nun bozma ilamına uyularak, Dairemizin 01.10.2015 gün 2014/14066 Esas ve 2015/27172 Karar sayılı ilamının dört numaralı bendindeki hükmedilen alacakların miktarlarının net mi yoksa brüt mü olduğunun kararda gösterilememesinin infazda tereddüte yol açacağı yönündeki bozma nedenine karşı tekrar kısmi direnme kararı vermiştir.
+Direnme kararı davacı vekilince temyiz edilmiş olup, Dairemizin 6763 sayılı Kanunun 45. maddesi ile eklenen 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici dördüncü maddesi uyarınca öncelikle inceleme yetkisi olduğu anlaşılmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+YARGITAY KARARI
+
+Dairemizin “Hükmedilen miktarların net mi yoksa brüt mü olduğunun hükümde belirtilmemesinin infazda tereddüde yol açacağının düşünülmemesi hatalı olup bozmayı gerektirmiştir.” gerekçesi ile verilen bozma kararının kısmi direnmeye ilişkin bölümünün yasal dayanağının HMK.nun ''taraflara yüklenen borç ve tanınan haklar açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmelidir. “ şeklindeki emredici 297/2. maddesi olup, direnme gerekçelerinin hukuki olmadığı, Dairemizin HMK. nun 297/2. maddesine dayanan bozma kararının yerinde olduğu anlaşıldığından, temyiz incelemesinin yapılmak üzere dosyanın 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 4. maddesinin birinci ve dördüncü fıkraları uyarınca yetkili ve görevli Yargıtay Hukuk Genel Kurulu’na GÖNDERİLMESİNE, 10.10.2018 tarihinde oy birliği ile karar verildi.
