@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2018/7359 E. , 2018/10666 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Engel sabıkası bulunmayan ve suç tarihinde 65 yaşından büyük olan sanığa verilen kısa süreli hapis cezasının TCK.nun 50/3. maddesi uyarınca 50/1. maddesinde belirtilen seçenek yaptırım ya da tedbirlerinden birine çevrilmesinin zorunlu olduğunun gözetilmemesi,
+Yasaya aykırı, sanık müdafii ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 10.10.2018 gününde oybirliğiyle karar verildi.
