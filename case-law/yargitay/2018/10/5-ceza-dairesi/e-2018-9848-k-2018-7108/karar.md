@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/9848 E. , 2018/7108 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve 5607 sayılı Yasaya muhalefet suçlarından sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Yayladağı Asliye Ceza Mahkemesiyle Hatay 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Yayladağı Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Hatay 1. Ağır Ceza Mahkemesinin 26/01/2016 gün ve 2015/130 E. 2016/23 K. sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 10/10/2018 tarihinde oy birliğiyle karar verildi.
