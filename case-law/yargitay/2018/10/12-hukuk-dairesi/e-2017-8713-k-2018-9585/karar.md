@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2017/8713 E. , 2018/9585 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+İcra takibinin kesinleşmesinden önceki döneme ilişkin zamanaşımı itirazının kabulü halinde İİK'nun 169/a-5. maddesi uyarınca takibin durdurulmasına karar verilmesi gerekirken, icranın geri bırakılması yönünde hüküm tesisi isabetsiz olup, hükmün bu nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... 24. İcra Hukuk Mahkemesi'nin 13.07.2017 tarih ve 2014/434 E.-2017/592 K. sayılı kararının hüküm bölümünün 1. bendinde bulunan “ davacı borçlular aleyhine yapılan takipte zamanaşımı sebebiyle icranın geri bırakılmasına” sözcüklerinin karar metninden çıkartılmasına, yerine “İİK'nun 169/a-5. maddesi uyarınca davacı borçlular hakkındaki takibin durdurulmasına” sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca ONANMASINA, mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 10/10/2018 gününde oybirliğiyle karar verildi.
