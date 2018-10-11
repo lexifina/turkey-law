@@ -1,0 +1,9 @@
+14. Ceza Dairesi 2018/884 E. , 2018/5915 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret (katılan sanık ...), kasten yaralama (katılan sanık ..., ... ve ... ile sanık ...); kişiyi hürriyetinden yoksun kılma (sanıklar ... ve ... ile katılan sanık ...)
+HÜKÜM : Sanık ... ve katılan sanık ...'in atılı suçtan beraatlerine; katılan sanık ... hakkında hakaret suçundan ceza verilmesine yer olmadığına, katılan sanıklar ... ile ...'ın kasten yaralama ve sanıklar ..., ... ile katılan sanık ...'nın kişiyi hürriyetinden yoksun kılma suçlarından mahkumiyetlerine
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Hükümlerden sonra 5237 sayılı TCK'nın 53. maddesi ile ilgili olarak 24.11.2015 tarihli, 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı ilamıyla verilen iptal kararının mahkumiyet hükümleri yönünden infaz aşamasında nazara alınması mümkün görülmüştür.
+Delillerle iddia ve savunma; duruşma göz önünde tutularak tahlil ve takdir edilmiş, ceza verilmesine yer olmadığı, beraati ve sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatları yapılmış bulunduğundan, katılan mağdure ... vekili, katılan sanıklar ... ve ... ile sanıklar ... ve ... müdafiin yerinde görülmeyen temyiz itirazlarının reddiyle, katılan sanık ... hakkında hakaret suçundan kurulan ceza verilmesine yer olmadığı ve sanık ... ile katılan sanık ... haklarında kasten yaralama suçundan verilen beraat kararları ve katılan sanıklar ...'le ... haklarında kasten yaralama, katılan sanık ... ve sanıklar ... ile ... haklarında ise kişiyi hürriyetinden yoksun kılma suçlarından kurulan mahkumiyet hükümlerinin ONANMASINA, 11.10.2018 tarihinde oybirliğiyle karar verildi.
