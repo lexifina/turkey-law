@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2017/3691 E. , 2018/17263 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne karar verilmiş, hükmün temyiz incelemesi taraf vekillerince, incelemenin duruşmalı olarak yapılması ise davalı idare vekilleri tarafından yasal süresi içinde verilen temyiz dilekçesi ile istenilmekle taraflara yapılan tebligat üzerine duruşma için tayin olunan 21.06.2016 gününde temyiz edenlerden davalı vekili Av.... ile davacılar vekili Av.... geldiler. Gelen vekillerin sözlü açıklamaları dinlenip verilen geri çevirme kararı üzerine gelen dosyadaki bütün kağıtlar okunarak, gereği düşünüldü:
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor hüküm kurmaya elverişli değildir. Şöyle ki;
+1)... ili ... ilçesi ... Mahallesi 1586 ada 17 parsel sayılı taşınmaz arsa niteliğindedir. Kamulaştırma Kanunu'nun kıymet takdir esaslarını belirten 11.maddesinin 1.fıkrasının arsalara ilişkin (g) bendi uyarınca, arsaların bedelinin değerlendirme gününden önceki özel amacı olmayan emsal satışlara göre hesaplanması zorunludur.
+Bu itibarla, emsal satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekir.
+Hükme esas alınan bilirkişi raporunda dava konusu taşınmazın değerlendirme tarihi olan 2014 yılı itibariyle Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan metrekare değeri 488.00-TL/m2 olduğu belirtildiği halde taşınmaza bu değerin bile altında kalacak şekilde birim fiyatı takdir edildiğinden, bu rapora göre hüküm kurulması mümkün değildir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2) Dava konusu taşınmazdan geçen ... ve ... Caddelerinin ana arter niteliğinde olup olmadıkları, genişlikleri ile bu yollardan sorumluluğun İlçe Belediyesine mi yoksa Büyükşehir Belediyesine mi ait olduğu tespit edilmeden, eksik inceleme ile bedelin davalı ... Belediye Başkanlığından tahsiline karar verilmesi,
+3) Değerlendirme dava tarihine göre yapıldığından, hükmedilen bedelin tamamına dava tarihinden faiz yürütülmesi gerekirken, ıslah edilen bölüme ıslah tarihinden faize hükmedilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde görüldüğünden, hükmün açıklanan nedenlerle HUMK'nun 428.maddesi gereğince BOZULMASINA, taraflardan peşin alınan harçların istenildiğinde iadesine, Avukatlık Asgari Ücret Tarifesi gereğince 1.350,00-TL vekalet ücretinin davalıdan alınarak davacıya, 1.350,00-TL vekalet ücretinin de davacıdan alınarak davalıya verilmesine, 11/10/2018 gününde oybirliğiyle karar verildi.
