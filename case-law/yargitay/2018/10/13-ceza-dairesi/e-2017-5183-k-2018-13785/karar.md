@@ -1,0 +1,28 @@
+13. Ceza Dairesi 2017/5183 E. , 2018/13785 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanık ... hakkında mala zarar verme suçundan kurulan hükmün incelenmesinde;
+14/04/2011 tarihinde yayınlanarak yürürlüğe giren 6217 sayılı Kanun'un 26. maddesi ile 5320 sayılı Kanuna eklenen ek 2. madde uyarınca doğrudan verilen 3.000. TL'ye kadar olan adli para cezalarından ibaret mahkumiyet hükümleri kesin olup, sanık hakkında mala zarar verme suçundan dolayı tayin edilen 2.000 TL adli para cezasına ilişkin hükmün, cezanın türü ve miktarı itibariyle temyizi mümkün bulunmadığından, 5320 sayılı Yasanın 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 317. maddesi gereğince temyiz itirazlarının tebliğnameye uygun olarak REDDİNE,
+II-Sanık ... hakkında hırsızlık suçundan kurulan hükmün incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin verilen kararın 5271 sayılı Yasanın 231/12. maddesi uyarınca itiraz yolu açık olup temyizi olanaklı olmadığından, itiraz merciince karar verilmek üzere, dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+III-Sanık ... hakkında mala zarar verme suçundan kurulan hükmün incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanığın tekerrüre esas alınan ilamının infaz tarihinin 02/09/2012 olması nedeniyle TCK’nun 58.maddesinin uygulanmasında bir isabetsizlik görülmemiş ve tebliğnamede ki düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ... ve üst Cumhuriyet Savcısının temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA,
+IV-Sanık ... hakkında hırsızlık suçundan kurulan hükmün incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanığın tekerrüre esas alınan ilamının infaz tarihinin 02/09/2012 olması nedeniyle TCK’nun 58.maddesinin uygulanmasında bir isabetsizlik görülmemiş ve tebliğnamede ki düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Olay günü güneşin saat 17:39'da battığı, TCK 6/1-e maddesi uyarınca gece vaktinin güneşin batışından bir saat sonra başlayacağı ve suç saati olan 18:30'da gündüz vakti olduğundan sanık hakkında TCK’nun 143/1.maddesinin uygulanması suretiyle fazla ceza tayin edilmesi,
+Bozmayı gerektirmiş, sanık ... ve üst Cumhuriyet Savcısının temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “TCK'nın 143.ve devamında ki 35 ve 62. maddelerinin uygulanmasına ilişkin bölümler” çıkartılarak yerlerine “TCK’nun 35.maddesinin tatbiki ile sanığın cezasından ½ oranında indirim yapılarak 1 yıl hapis cezası ile cezalandırılmasına, TCK’nun 62.maddesinin tatbiki ile 1/6 oranında indirim yapılarak 10 ay hapis cezası ile cezalandırılmasına” cümlelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+V-Sanık ... hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlerin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık ...'e ait sabıka kaydında Ankara 6. Asliye Ceza Mahkemesinin 2007/ 199 Esas 2008/ 638 Karar sayılı ve 26/06/2008 tarihli kararı ile TCK 142/1-a, 35, 152/1-a, 142/1-b, 35/2, 62.maddeleri gereğince verilen 1'er yıl toplam 2 ay hapis cezasında Niğde 2. Asliye Ceza Mahkemesinin 2010/ 226 müteferrik sayılı kararı ile 25/07/2010 tarihinde şartla tahliye edildiğinin anlaşıldığına göre, Ankara 6. Asliye Ceza Mahkemesinden hapis cezalarının bihakkın tahliye tarihlerinin sorularak mükerrirlere özgü infaz rejiminin uygulanıp uygulanmayacağı hususunun araştırılmaması,
+Bozmayı gerektirmiş, üst Cumhuriyet Savcısının temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 11/10/2018 tarihinde oybirliği ile karar verildi.
