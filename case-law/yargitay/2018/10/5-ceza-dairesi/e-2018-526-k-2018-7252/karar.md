@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2018/526 E. , 2018/7252 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma, sahte seçim tutanakları düzenleme
+HÜKÜM : Görevi kötüye kullanma ve sahte seçim tutanakları düzenleme suçlarından açılan kamu davalarında eylemlerin bir bütün halinde kamu görevlisinin resmi belgede sahteciliği suçunu oluşturduğunun kabulüyle mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+07/02/2006 tarihli kararda sanık ... hakkında zimmet suçundan verilen beraat hükmünün katılan Hazine vekilinin temyizi üzerine Dairemizin 12/12/2012 günlü ilamı ile bozulmasına karar verildiği halde, anılan bozma kararı sonrası kurulan 30/04/2013 ve 08/06/2017 tarihli hükümlerde bu hususta bir karar verilmediği anlaşılmakla, bu konuda mahallinde bir karar verilmesi mümkün görülmüş, hüküm fıkrasında TCK'nın 43/1 maddesi yerine aynı Kanunun 43/2 maddesine yer verilmesi, karar başlığında ''24/09/2005- 29/09/2005'' olan suç tarihinin ''29/09/2005'' olarak gösterilmesi, ''sahte seçim tutanakları düzenleme'' suçundan kamu davası açıldığı halde, suç isminin ''Oy kullanmayanlar adına sahte imza ve benzeri hileli hareketler ile oy kullanma'' şeklinde belirtilmesi mahallinde düzeltilmesi olanaklı yazım hataları olarak kabul edilmiş, TCK'nın 62. maddesi uyarınca indirim yapılması sırasında hesap hatası sonucu sonuç cezanın 3 yıl 1 ay 15 gün yerine 2 yıl 13 ay 15 gün olarak eksik tayini ise aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak gereği yerine getirilmiş, delillerle iddia ve savunma, yapılan yargılama gözönünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanıklar ve sanık ... müdafiin temyiz itirazlarının reddiyle eleştirilen hususlar dışında usul ve kanuna uygun olan hükümlerin ONANMASINA, 11/10/2018 tarihinde oy birliğiyle karar verildi.
