@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2016/5850 E. , 2018/11212 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında hırsızlık suçundan hükmolunan adli para cezasının “sanığın sabıka kaydına yansıyan geçmişinde kasıtlı suçtan mahkumiyeti bulunduğundan ve sanığın ileride yeniden suç işlemekten çekineceğine dair mahkemeye olumlu kanaat gelmediğinden 5271 sayılı CMK'nın 231/6-a,b maddesindeki koşullar oluşmadığından biçimindeki gerekçe ile aynı Kanun’un 231.maddesinin uygulanmasına yer olmadığına ilişkin mahkemenin kabul ve değerlendirmesinde isabetsizlik bulunmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-İddianamede 5237 sayılı TCK'nın 142/2-b maddesi uyarınca cezalandırılması talep edilen sanık hakkında, hırsızlık suçundan hüküm kurulurken ek savunma hakkı verilmeden TCK'nın 142/1-b. maddesi uygulanmak suretiyle 5271 sayılı CMK'nın 226. maddesine aykırı davranılması,
+2-18/06/2014 tarihinde kabul edilip 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi gereğince “ Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün, hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” hükmü gözetilmeden, sanık hakkında adli para cezasını ödemediği takdirde ödenmeyen para cezasının hapse çevrileceği şeklinde hüküm kurulması,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince istem gibi BOZULMASINA, 11/10/2018 gününde oybirliğiyle karar verildi.
