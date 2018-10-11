@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/7550 E. , 2018/7878 K.
+
+"İçtihat Metni"1-... Temizlik Güvenlik Gıda İnş. Bilgisayar ve İletişim San. Tic. Ltd. Şti., 2-... Temizlik Teks.Gıda ve Day. Tük. San. ve Tic. Ltd. Şti. adlarına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... 8. İş Mahkemesinden verilen 05/11/2015 günlü ve 2014/32 E. - 2015/1284 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava konusu döneme ilişkin prim tahakkuk ve ödeme belgelerinin kurumdan ve ücret bordolarının ve dava konusu yol yardımı ödeme belgeleri ve prim tahakkuklarının davacı işverenlerden celp edildikten sonra aynen gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 11/10/2018 gününde oybirliğiyle karar verildi.
