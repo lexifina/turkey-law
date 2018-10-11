@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/7243 E. , 2018/10792 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 01.03.2012 tarihli hükmün açıklanmasına ilişkin karar kaldırılarak hükmün açıklanmasına, 6136 sayılı Yasanın 13/1., 5237 sayılı TCK.nun 86/2-3e maddeleri ve fıkraları uyarınca mahkumiyetine dair; BARTIN Ağır Ceza Mahkemesinin 15.02.2018 gün ve 2017/313 esas, 2018/24 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii ve katılan vekili tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, haksız tahrik hükümlerinin uygulanması gerektiğine, katılan vekilinin adam öldürmeye teşebbüs niteliğinde olduğuna yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 11.10.2018 gününde oybirliğiyle karar verildi.
