@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2016/12230 E. , 2018/7897 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Dolandırıcılık suçundan beraat
+Resmi belgede sahtecilik suçundan mahkumiyet
+
+A-Sanık hakkında "dolandırıcılık" suçundan verilen beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Yüklenen suçun yasal unsurları itibariyle oluşmadığı dosya içeriğine uygun şekilde gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan katılan vekilinin temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+B-Sanık hakkında "resmi belgede sahtecilik" suçundan verilen mahkumiyet hükmüne yönelik sanığın temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Yargıtay İçtihadı Birleştirme Kurulu'nun 14.12.1992 tarih ve 1/5 ve Ceza Genel Kurulu'nun 24.03.1998 gün ve 51/106 sayılı kararlarında açıklandığı üzere; kambiyo senetlerinde yapılan sahteciliğin resmi belgede yapılmış sayılabilmesi için, ilgili kambiyo senedinin Türk Ticaret Kanunu'nda öngörülen bütün unsurları taşıması gerekir. Aksi takdirde yasal unsurları taşımayan bir kambiyo senedinde sahtecilik yapılması halinde fiil, özel belgede sahtecilik suçunu oluşturacaktır. 6762 sayılı Türk Ticaret Kanununun 688. (6102 sayılı Kanunun 776.) maddesinin 6. fıkrası uyarınca senet metninde bulunması gerekli zorunlu unsurlardan olan "tanzim yerinin" bulunmaması halinde senedin özel belge niteliğinde olacağı, dosyada mevcut suça konu senet fotokopisi üzerinde heyetimizce yapılan incelemede senet üzerinde keşideci ve kefil olarak görünen kişilerin yanında idari birim sayılacak bir adresin bulunmadığının anlaşılması karşısında, suça konu senet aslının duruşmaya getirtilip incelenerek, zorunlu unsurları taşıyıp taşımadığı değerlendirilip, zorunlu unsurları taşımaması halinde eylemin 5237 sayılı TCK'nin 207. maddesi uyarınca özel belgede sahtecilik suçunu oluşturacağı gözetilmeden ve denetime olanak verecek biçimde senet aslı dosya içerisinde bulundurulmadan yazılı şekilde resmi belgede sahtecilik suçundan mahkumiyet kararı verilmesi,
+2-Kabule göre de; uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nin 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasının c bendinde yer alan hak yoksunluğunun sanığın kendi alt soyu üzerindeki yetkileri açısından hiçbir şekilde uygulanamayacağının gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 11.10.2018 tarihinde oybirliği ile karar verildi.
