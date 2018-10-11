@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2017/10176 E. , 2018/17164 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Galleye Müstehak Vakıf Evladı Olduğunun Tespiti
+
+KARAR
+
+Davacı vekili tarafından ... ...... 21. Asliye Hukuk Mahkemesine açılan galle fazlasına müstehak olduğunun tespiti davası sonunda 25.12.2014 tarihinde verilen yetkisizlik kararının temyizi üzerine (Kapatılan) Yargıtay 18. Hukuk Dairesinin 08.12.2015 tarihli ilamıyla onama kararı verildiği, bundan sonra yetkili ... 14. Asliye Hukuk Mahkemesince 10.11.2016 tarihinde verilen esasa ilişkin kararın temyiz edildiği görülmektedir.
+6100 sayılı HMK'nin 373/4. maddesi; "Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü, geçici 3/2. maddesi ise; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.09.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır. Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi amaçlanmıştır.
+... ...... 21. Asliye Hukuk Mahkemesinin yetkisizlik kararı temyiz edilmeksizin kesinleşmiş, bu aşamadan sonra yetkili ... 14. Hukuk Mahkemesi tarafından yeni bir karar verilmiş olup aleyhine kanun yoluna başvurulan karar ... 14 Hukuk Mahkemesinin kararı olduğundan ve Yargıtay'ın bozma kararı bulunmadığından son karar tarihi ve 6100 sayılı HMK'nin 373/4. maddesi karşısında başvurulması gereken kanun yolu istinaftır. Buna göre incelemenin Bölge Adliye Mahkemesi tarafından yapılması gerektiğinden dosyanın kanun yolu incelemesi yapılabilmesi için ilgili Bölge Adliye Mahkemesine gönderilmek üzere dosyanın Yerel Mahkeme'ye geri çevrilmesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın ... Bölge Adliye Mahkemesi ilgili Hukuk Dairesine gönderilmek üzere Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE, 11.10.2018 tarihinde oy birliğiyle karar verilmiştir.
