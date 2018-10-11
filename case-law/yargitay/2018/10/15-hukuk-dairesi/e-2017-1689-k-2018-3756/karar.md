@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1689 E. , 2018/3756 K.
+
+"İçtihat Metni"Davacı ... Basım San. ve Tic. A.Ş. ile davalı ... Mobilya Dek. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... ... 1. Asliye Ticaret Mahkemesince verilen 29.09.2015 gün ve 2014/134-2015/842 sayılı hükmü onayan Dairemizin 11.04.2017 gün ve 2016/3047-2017/1659 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davacı vekili Avukat ...'ın ibraz etmiş olduğu vekâletname süreli olup 31.12.2015 tarihi itibariyle karar düzeltme aşamasında süresi dolduğundan karar düzeltme talebinde bulunan, Avukat ... ve Avukat ...'nün vekâleti bulunmadığından davacı tarafa vekâletnamesinin sunulması için muhtıra çıkartılmak, verilen süre içerisinde usulüne uygun vekâletname sunulmadığı takdirde Dairemizin onama ilamının davacı asıla tebliği ile karar düzeltme süresinin beklenerek karar düzeltme talebinde bulunduğu takdirde gerekli işlemlerin ikmâli ile dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 11.10.2018 gününde oybirliğiyle karar verildi.
