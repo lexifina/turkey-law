@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2015/10406 E. , 2018/10192 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜM : Düşme
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık yargılama sırasında vefat etmiş olmakla, davanın, sanığın mirasçılarına ihbarından sonra dava konusu orman sınırları içinde kalan sabit tesislerin müsadere edilip edilmeyeceğine dair olumlu ya da olumsuz bir karar verilmesi gerektiği gözetilmeden, eksik kovuşturmayla yazılı şekilde karar verilmesi,
+Kanuna aykırı ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca tebliğnameye uygun olarak BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 11/10/2018 tarihinde oy birliğiyle karar verildi.
