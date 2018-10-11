@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/12849 E. , 2018/6615 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların madeni yağ satışı yaptıkları, katılana ucuz yağ verecekleri vaadinde bulunmaları üzerine, katılanın iki farklı tarihte toplam 75.000 TL parayı sanıklara gönderdiği, halde sanıkların katılanı oyalayarak madeni yağları katılana teslim etmedikleri, daha sonra da dükkanı kapatıp ortadan kaybolduklarının iddia edildiği somut olayda, katılan vekilinin, bahse konu paraların gönderildiği dönemde sanıkların ticari faaliyetlerinin borca batık olup, ellerinde satışa konu olacak yağlar bulunmadığı halde katılana satış vaadinde bulunularak para aldıklarını iddia etmesi, soruşturma aşamasında tanık olarak dinlenen... ve ... isimli kişilerin bu iddiayı doğrular şekilde ifade vermiş olması karşısında, sanıkların suç işleme kastıyla hareket edip etmediklerinin tespiti amacıyla, adı geçen kişilerin mahkemeye tanık olarak celbi ile dosya kapsamında ifadelerinin alınması, ayrıca sanıkların yetkilisi oldukları şirketin suç dönemine ilişkin defter ve belgeleri temin edilerek katılandan paraların alındığı dönemdeki mali durumu ve vaat edilen malların şirket envanterinde bulunup bulunmadığının tespit edilmesi için bilirkişi incelemesi yaptırılması, sonucuna göre sanıkların hukuki durumunun tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 11/10/2018 tarihinde oybirliğiyle karar verildi.
