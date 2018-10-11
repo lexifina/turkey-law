@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2015/7223 E. , 2018/7258 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+TCK'nın 241. maddesinde tanımlanan tefecilik suçunun oluşabilmesi için kazanç elde etmek amacıyla başkasına ödünç para verilmesinin yeterli oluşu, ayrıca birden fazla kişiye sistemli olarak faiz karşılığı ödünç para verilmesinin suçun unsuru olarak aranmaması, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 12/05/2015 gün ve 2014/4-655 Esas, 2015/152 sayılı Kararında da açıklandığı üzere kişiler arasında doğmuş bir alacak borç ilişkisine dayanmayan kazanç elde etme amaçlı ödünç para verme eylemlerinin tefecilik suçu kapsamında bulunması ve aralarında yakın akrabalık bağı veya iş ilişkisi bulunmayan kişiler arasında günün ekonomik koşulları nazara alındığında yüksek sayılabilecek miktarda paranın karşılıksız verilmesinin de hayatın olağan akışına uygun olmaması, mağdur ...'ın 08/11/2009 tarihli hazırlık anlatımı, işyeri arama tutanağı, İstanbul 6. İcra Müdürlüğünün 2009/1358 esas ve İstanbul 1. İcra Müdürlüğünün 2008/28525 esas sayılı takip dosya içerikleri karşısında; maddi gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması açısından, sanığın vergi kaydının bulunup bulunmadığı tespit edilerek varsa gerektiğinde hakkında vergi incelemesi yaptırılmasından, alacaklı olduğu icra takip dosyası bulunup bulunmadığı araştırılarak varsa incelenmesinden ve takip borçlularının faiz karşılığı sanıktan ödünç para alıp almadıkları hususunda beyanlarının alınmasından, ayrıca tefecilik yapıp yapmadığı hususunda kolluk araştırması yaptırılmasından sonra hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçelerle yazılı şekilde hüküm kurulması,
+
+Kanuna aykırı, katılan Hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 11/10/2018 tarihinde oybirliğiyle karar verildi.
