@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2018/3476 E. , 2018/6086 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı Tevhit Karakaya ve diğerleri aleyhine 29/03/2011 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; eski kararda direnilmesine, davanın kısmen kabulüne dair verilen 06/02/2018 günlü kararın Yargıtay’ca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Taraflar arasındaki dava sonucunda mahkemece kurulan 06/06/2012 gün, 2011/159 esas, 2012/307 karar sayılı hükmün Dairemizce 05/12/2013 gün, 2013/1306 esas, 2013/19226 karar sayılı ilamla bozulması üzerine verilen 10/04/2014 günlü direnme kararına ilişkin dava dosyası, Dairemizin 19/01/2017 gün, 2016/16871 esas, 2017/336 karar sayılı ilamı ile mahkemece verilen direnme kararının yerinde olmadığı gerekçesiyle temyiz incelemesi yapılmak üzere 6763 sayılı Kanunun 43. maddesi ile değişik 6100 sayılı HMK'nın 373. maddesinin 5. fıkrası uyarınca Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmiştir.
+Yargıtay Hukuk Genel Kurulu'nun 07/06/2017 gün, 2017/4-1360 esas, 2017/1092 karar sayılı ilamı ile yerel mahkemece usulüne uygun direnme hükmü kurulması için işin esasına yönelik temyiz itirazları incelenmeksizin kararın usulden bozulmasına karar verilmiştir. Bozma üzerine yerel mahkemece verilen iş bu kararın temyiz inceleme görevi Yargıtay Hukuk Genel Kurulu'na aittir.
+Açıklanan nedenlerle dosyanın görevli Yargıtay Hukuk Genel Kurulu'na gönderilmesine 11/10/2018 gününde oybirliğiyle karar verildi.
