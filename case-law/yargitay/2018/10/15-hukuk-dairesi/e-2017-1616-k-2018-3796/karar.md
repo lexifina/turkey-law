@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1616 E. , 2018/3796 K.
+
+"İçtihat Metni"Davacı ... Köyü Tarımsal Kalkınma Kooperatifi ile davalı ... Çelik Künstrüksiyon İmalat Doğalgaz Sis. Müt. Tic. San. Ltd. Şti. arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 16.10.2015 gün ve 2013/523-2015/542 sayılı hükmü bozan Dairemizin 08.05.2017 gün ve 2017/593-1938 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, taraflarla ilgisi bulunmayan Bismil İcra Mahkemesi'nin 2011/1 Esas 2013/55 Karar sayılı dosyasının yerel mahkemesince ilgili mahkemeye iade edilmesine, HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 15.10.2018 gününde oybirliğiyle karar verildi.
