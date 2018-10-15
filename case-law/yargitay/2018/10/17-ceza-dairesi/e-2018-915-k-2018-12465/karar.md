@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2018/915 E. , 2018/12465 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+14.12.2017 tarihinde sanığa tefhim edilen kararda, başvurunun yapılacağı şekil, usul ve merci belirtilmemek suretiyle bildirimin eksik ve yanıltıcı olduğunun anlaşılması karşısında; sanığın 22.12.2017 tarihli temyiz talebinin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanığın tekerrüre esas alınan Çorlu 1. Sulh Ceza Mahkemesi'nin 2012/847 Esas ve 2013/625 Karar sayılı ilamı olduğu, bu ilamda yer alan hükümlülüğün de “Kullanmak için uyuşturucu madde bulundurma” suçuna ilişkin olduğu ve sanığın başkada tekerrüre esas alınabilecek sabıkası olmadığının anlaşılması karşısında, 6545 sayılı Kanunla getirilen TCK'nın 191. maddesindeki değişiklikler ile koşullarının oluşması durumunda, "Hükmün açıklanmasının geri bırakılması" ve “Davanın düşmesi” seçeneklerine de yer verilmesi nedeniyle, tekerrüre esas alınan ilamla ilgili olarak yasal değişiklik sonrası bir uyarlama işlemi yapılıp yapılmadığının araştırılması, yapılmamışsa uyarlama yargılaması yapıldıktan sonra sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanması ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08.10.2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararı da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'ün temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 15.10.2018 tarihinde oybirliğiyle karar verildi.
