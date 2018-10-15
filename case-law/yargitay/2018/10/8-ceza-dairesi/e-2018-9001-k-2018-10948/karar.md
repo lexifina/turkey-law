@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/9001 E. , 2018/10948 K.
+
+"İçtihat Metni" Silahla tehdit suçundan sanık ... hakkında 28.02.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 106/2-a madde ve fıkrası uyarınca mahkumiyetine dair; URLA 1. Asliye Ceza Mahkemesinin 08.03.2018 gün ve 2018/8 esas, 2018/127 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+2797 sayılı Yargıtay Kanunu'nun 6545 sayılı Kanun'la değişik 14. ve eklenen geçici 13. maddeleri uyarınca; mahkumiyet kararlarındaki nitelendirmeye, tebliğname tarihi ve temyizin kapsamına göre, ve Yargıtay Birinci Başkanlık Kurulu'nun 21.02.2018 günlü Resmi Gazete'de yayımlanan 09.02.2018 gün ve 2018/1 sayılı kararının Ceza Daireleri İşbölümüne ilişkin ortak hükümlerin 4 ve 6. fıkraları uyarınca, temyiz inceleme görevi Yargıtay Yüksek (4.) Ceza Dairesine ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 15.10.2018 gününde oybirliğiyle karar verildi.
