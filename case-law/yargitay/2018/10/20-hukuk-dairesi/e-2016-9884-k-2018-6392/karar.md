@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/9884 E. , 2018/6392 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı ... Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+Çekişmeli ... ili, ... ilçesi, ... köyünde bulunan 204 ada 1 parsel sayılı 9.842.143,20 m² yüzölçümündeki taşınmaz, ... niteliğinde Hazine adına tapuda kayıtlıdır.
+Davacı gerçek kişi 16/04/2013 havale tarihli dilekçesiyle dilekçesinde belirttiği 6498 m² miktarındaki taşınmazın ... vasfında olmadığı halde, ... olarak tescil edildiğini, bu taşınmazda yararına kazandırıcı zamanaşımı zilyetliği yoluyla mülk edinme koşullarının oluştuğunu ileri sürerek tapusunun iptali ile adına tescilini istemiştir. Yargılama sırasında davasını ıslah ederek fen bilirkişi raporunda (A) ve (B) harfleri ile gösterilen dava konusu taşınmazların tapusunun iptal edilerek adına tescili talebinde bulunmuştur.
+Mahkemece davanın kabulü ile; dava konusu 204 ada 1 sayılı parselde tapuya kayıtlı taşınmazın, dosya arasında bulunan 15/12/2015 tanzim ve havale tarihli fen bilirkişisinin, bilirkişi raporuna ekli krokisinde (A) harfi ile belirttiği 6.694.43 m²'lik kısmı ile yine aynı krokide (B) harfi ile belirttiği 2.459.74 m²'lik kısmının tapu kaydının iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı ... Yönetimi tarafından temyiz edilmiştir.
+Dava kadastrodan önceki hukukî sebebe dayalı tapu iptal ve tescil davası olup dava konusu taşınmaz ... niteliğiyle Hazine adına tapuya kayıtlıdır. Bu tür davalarda yasal hasım ... Yönetimi ve kayıt maliki olan Hazinedir. Somut olayda, Hazine kayıt maliki olduğu halde, Hazine davaya dahil edilmeyerek, taraf teşkili sağlanmadan hüküm kurulmuştur. Dava şartlarından olan taraf teşkilinin sağlanmaması 6100 sayılı HKM’nın 371. maddesinin 1. fırkasının (b) bendi uyarınca mutlak bozma nedenidir.
+Bilindiği üzere 6100 sayılı HMK'nın 114/d maddesinde taraf ve dava ehliyeti dava şartları arasında sayılmış ve 115. madde uyarınca da mahkemenin dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştıracağı düzenlenmiştir. Bu sebeple öncelikle dava dilekçesi ve duruşma gününü bildirir davetiyenin davalı Hazineye tebliğ edilerek taraf teşkilinin sağlanması, delil ve belgelerinin istenmesi, oluşacak sonuca göre hüküm kurulması gereklidir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre diğer konuların bu aşamada incelenmesine yer olmadığına, temyiz harcının istek halinde iadesine 15/10/2018 günü oy birliği ile karar verildi.
