@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2018/4772 E. , 2018/9605 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulü ile 3.735 TL maddi, 6000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Davacının, nitelikli olarak konut dokunulmazlığını ihlal etme suçundan aldığı 1 yıl 1 ay 10 gün hapis cezası sebebi ile hükümlü olarak cezaevinde bulunduğu, bu kapsamda kendisine vasi atanmış olup olmadığının araştırılarak, varsa vasisinin dava açma hususunda izin alması için kendisine süre verilemesi, izin alınmaması halinde dava açma ehliyeti bulunmayan davacının tazminat talebine ilişkin dilekçenin reddine karar verilmesi gerekirken davanın kısmen kabulüne karar verilmesi,
+Kabule Göre de;
+1-) Geliri ve tutuklu kaldığı döneme ilişkin kazanç kaybı miktarı konusunda itibar edilebilecek herhangi bir belge ibraz edemeyen davacının, bahse konu döneme ilişkin olarak Çalışma ve Sosyal Güvenlik Bakanlığınca 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden hesaplanacak 3.323.73 TL'nin gelir kaybı olarak ödenmesine karar verilmesi gerekirken, hatalı şekilde bu miktarın üstünde olacak şekilde '' 3.735 '' TL olarak tayin edilmesi suretiyle, davacı lehine fazla maddi tazminata hükmolunması,
+2-) Davacı ile ilgili tutuklama ve tahliyeye ilişkin tüm müzekkere ve belgelerin Yargıtay denetimine olanak verecek şekilde aslı ya da onaylı örnekleri de dosya içine alınarak, tutuklama müzekkeresinin infaz edilip edilmediği, infaz edilmiş olması halinde, infaz tarihlerinin ilgili ceza infaz kurumundan sorulması suretiyle davacının tutuklama ve tahliye tarihleri ile infaz edilen sürenin tereddüde mahal vermeyecek şekilde belirlenmesi gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+3-) Dairemizce yapılan temyiz incelemeleri sırasında aynı konu ve haksız tutuklama nedenine dayalı olarak birden fazla davanın açıldığının tespit edildiğinin anlaşılması karşısında; hazine zararına yol açan mükerrer davalara ilişkin ödemelerin önlenmesinin temini ve kamu kaynaklarının etkili, verimli ve hukuka uygun kullanılması bakımından, aynı konu ve haksız tutuklama nedenine dayalı açılmış dava olup olmadığının ilgili birimlerden sorulup, Ulusal Yargı Ağı Bilişim Sistemi (UYAP) üzerinden de araştırılarak tespit edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 15/10/2018 tarihinde oybirliğiyle karar verildi.
