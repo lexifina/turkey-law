@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/10895 E. , 2018/7286 K.
+
+"İçtihat Metni"Tehdit ve hakaret suçlarından sanık ... hakkında yapılan yargılama sırasında; Denizli 12. Asliye Ceza Mahkemesiyle Balıkesir 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 12. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Balıkesir 5. Asliye Ceza Mahkemesinin 12/03/2018 gün ve 2018/217 E. 2018/372 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/10/2018 tarihinde oybirliğiyle karar verildi.
