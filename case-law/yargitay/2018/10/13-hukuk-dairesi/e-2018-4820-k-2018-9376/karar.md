@@ -1,0 +1,18 @@
+13. Hukuk Dairesi 2018/4820 E. , 2018/9376 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı ... avukatınca temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, oğlu ... ile davalı şirket arasında 30/04/2013 tarihinde imzalanan sözleşme ile kendisine ait olan 2011 model ......
+5 marka traktör ile davalıya ait.... marka traktörün takas edildiğini, oğlu ile davalı arasında yapılan sözleşmeye rızası olmadığını, bu nedenle satış işleminin geçersiz olduğunu ileri sürerek davalının elinde bulunan mülkiyeti kendisine ait olan 58 YE 871 plakalı traktörün teslimine, yapılan satış işleminin geçersizliğine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile dava dışı ...tarafından 30/04/2013 tarihli .... nolu fatura ile davalıya satılan dava konusu ..... plakalı 2011 model, ....marka traktörün davalı tarafından davacı yana iadesine, aynen iadesinin mümkün olmaması halinde traktör bedeli olan 40.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+
+1-Davanın açıldığı tarihte yürürlükte bulunan 4822 sayılı yasa ile değişik 4077 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde “Bu kanun, birinci maddesinde belirtilen amaçlarla mal ve hizmet piyasalarında tüketicinin taraflardan birini oluşturduğu her türlü tüketici işlemini kapsar” hükmüne yer verilmiştir. Yasanın 3. maddesinde mal; alışverişe konu olan taşınır eşyayı, konut ve tatil amaçlı taşınmaz malları ve elektronik ortamda kullanılmak üzere hazırlanan yazılım, ses, görüntü ve benzeri gayri maddi malları ifade eder. Satıcı; kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki faaliyetleri kapsamında tüketiciye mal sunan gerçek veya tüzel kişileri kapsar. Tüketici ise bir mal veya hizmeti ticari veya mesleki olmayan amaçlarla edinen kullanan veya yararlanan gerçek yada tüzel kişiyi ifade eder şeklinde tanımlanmıştır. Bir hukuki işlemin 4077 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir.
+Somut olayda, davacı, traktörü mesleki amaçla edindiğinden, 4077 sayılı Kanunun kapsamında olmadığından davaya bakmaya..... Tüketici Mahkemesi görevli değil, dava tarihi itibariyle genel mahkeme görevlidir....... Tüketici mahkemesi talep hakkında karar veremez. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup, taraflar ileri sürmese dahi yargılamanın her aşamasında re'sen gözetilir. Görevle ilgili hususlarda, kazanılmış hak söz konusu olmaz. O halde, mahkemece, genel mahkeme olan .....Asliye Hukuk Mahkemesi sıfatıyla yargılamaya devam edilerek bu sıfatla bir karar verilmesi gerekirken,....... Tüketici Mahkemesi Sıfatıyla davanın esası hakkında karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre, davalının temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bent gereğince temyiz olunan kararın BOZULMASINA, ikinci bent gereğince davalının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan 683,10 TL harcın istek halinde davalı ...'e iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 15/10/2018 gününde oybirliğiyle karar verildi.
