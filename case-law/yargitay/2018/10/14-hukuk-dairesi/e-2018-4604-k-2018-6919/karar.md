@@ -1,0 +1,7 @@
+14. Hukuk Dairesi 2018/4604 E. , 2018/6919 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+
+Davacılar vekili tarafından, davalı aleyhine 10.12.2014 tarihinde verilen dilekçeyle baz istasyonunun kaldırılması talep edilmesi üzerine yapılan duruşma sonunda: davanın kabulüne dair verilen 18.07.2017 tarihli hükmün ... Bölge Adliye Mahkemesince istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi'nce istinaf talebinin kabulüne, yerel mahkeme kararının kaldırılarak yeniden hüküm kurulmasına dair verilen kararın davacılar vekili tarafından temyiz edilmesi üzerine ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi tarafından 28.05.2018 tarihli ek kararı ile temyiz talebinin reddine karar verilmiştir. Temyiz talebinin reddine dair ek kararın davacılar vekili tarafından temyiz edilmesi üzerine dosya ve içeriği incelenerek gereği görüşülüp düşünüldü:
+-K A R A R-
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, temyiz olunan kararda yazılı gerekçelere ve özellikle dava değeri ve hükme esas alınan miktar itibariyle geçerli olan (47.530.00 TL'lik) temyiz sınırının altında kaldığından, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi'nin ek kararının ONANMASINA, dosyanın ilk derece mahkemesine, kararın bir örneğinin ilgili Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 15.10.2018 tarihinde kesin olarak oybirliği ile karar verildi.
