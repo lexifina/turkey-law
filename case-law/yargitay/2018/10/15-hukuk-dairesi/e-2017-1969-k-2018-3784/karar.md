@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1969 E. , 2018/3784 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... İnş. Harita Prj. Müh. San. Tic. Ltd. Şti. arasındaki davadan dolayı ... 6. Asliye Ticaret Mahkemesince verilen 19.01.2016 gün ve 2015/582-2016/10 sayılı hükmü onayan Dairemizin 12.06.2017 gün ve 2017/336-2509 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davacıya, 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 15.10.2018 gününde oybirliğiyle karar verildi.
