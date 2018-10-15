@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/10880 E. , 2018/7272 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Kastamonu Ağır Ceza Mahkemesiyle İstanbul 31. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Kastamonu Ağır Ceza Mahkemesinin yetkisizlik kararına karşı itiraz edilmiş olduğu, bu itirazın itiraz mercii olan İnebolu Ağır Ceza Mahkemesince usulünce incelenerek kararın kesinleşmesi sağlanmadan dosyanın Yargıtay'a gönderildiği, bu haliyle henüz yetki ihtilafı oluşmadığı anlaşıldığından, gereği için incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/10/2018 tarihinde oy birliğiyle karar verildi.
