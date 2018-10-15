@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2018/3480 E. , 2018/9998 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki Tüketici Hakem Heyeti Kararına itiraz davasının mahkemece yapılan yargılaması sonucunda, davanın açılmamış sayılmasına yönelik olarak verilen kararın, süresi içinde davacı vekili ve davalı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Hüküm davalı tarafından temyiz harcı yatırılmadan ve adli yardım talep edilerek temyiz edilmiştir.Adli yardıma ilişkin usul ve esaslar 6100 sayılı HMK’nun 334 -340 maddelerinde düzenlenmiş olup aynı kanunun 336/3 maddesine göre adli yardım talebi kanun yollarına başvuru sırasında Yargıtay’a da yapılabilir.Somut olayda, dosya kapsamına göre davalının yargılama giderlerini karşılayabilecek durumda olmadığı ve adli yardım talebinin yerinde olduğu anlaşılmış olmakla (HMK'nin m. 336/2.) adli yardım talebinin kabulüne karar verildi.
+Davacı ve davalının temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, hükmü temyiz eden davalı adli müzaharet kararı almış olduğundan harç alınmasına yer olmadığına, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 15.10.2018 tarihinde oy birliğiyle karar verildi.
