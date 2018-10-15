@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1890 E. , 2018/3783 K.
+
+"İçtihat Metni"Davacı ... Post Prodüksiyon Yapım San. ve Tic. Ltd. Şti. ile davalılar 1-... Proje Geliştirme A.Ş. (Eski ünvanı ... İnş. Taah. Tur. San. A.Ş.) 2-... Kardeşler İnş. Taah. A.Ş. arasındaki davadan dolayı ... ... 2. Asliye Ticaret Mahkemesince verilen 10.12.2015 gün ve 2014/1060-2015/1034 sayılı hükmü bozan Dairemizin 02.05.2017 gün ve 2016/2110-2017/1862 sayılı ilamı aleyhinde davalı ... Proje Geliştirme A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davalı ... Proje Geliştirme A.Ş.'ye yükletilmesine, 15.10.2018 gününde oybirliğiyle karar verildi.
