@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/12475 E. , 2018/6656 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK’nın 158/1-f,62/1,52/2-4,53. maddeleri gereğince mahkumiyet (iki kez)
+TCK’nın 158/1-f,168/2,62/1,52/2-4,53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hükümler, sanık müdafi tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanık ... ile mahkumiyet hükümleri kesinleşen temyiz dışı sanık ...'in birlikte, 25.05.2010 tarihinde sahibinden.com. isimli internet sitesine Sony marka laptop'a ilişkin satış ilanı verdikleri,... nolu telefonu irtibat numarası olarak yazdıkları, katılan ...’ın ilanda belirtilen numara üzerinden görüşerek anlaşması üzerine 550,00TL'yi kartsız işlem yolu ile sanık tarafından bildirilen hesaba gönderdiği, 25.10.2010 günü Mavişehirde İş Bankası Bankamatiğinden bu paranın çekildiği, daha sonra da ...'a Laptopu göndermeyerek bildirdiği irtibat telefonunu kapattığı, yine sanığın sahibinden.com internet sitesine Wolksvagen Scirocco marka otomobil için 35.000.00 TL bedelle satlık ilanı verdiği, ilanda belirtilen cep telefonu numarası üzerinden katılan ...’in sanığı arayarak anlaştıkları ve katılanın 750,00 TL kaporayı sanığın bildirdiği İş Bankası Mavişehir şubesine ait.... numaralı hesaba kartsız işlem yolu ile gönderdiği, daha sonra katılan ile sanığın irtibatının kesildiği, yine sanığın sahibinden.com isimli site üzerinden İphoe 4 marka cep telefonu satış ilanı verdiği bunun üzerine katılan ...’ün ilanda belirtilen numarayı arayarak 1.000 TL’ye anlaştıkları ve katılanın sanığın bildirmiş olduğu hesap numarasına 1.000 TL’yi gönderdiği, daha sonra irtibatın kesildiği, bu şekilde sanığın ayrı ayrı üç kez nitelikli dolandırıcılık suçunu işlediği iddia ve kabul olunan olayda;
+Sanığın savunması, katılanların beyanları, kamera kayıtları ile dosya kapsamından mahkemece sanığın üzerine atılı suçu işlediğine ilişkin verilen mahkumiyet hükümleri ve uygulamalarında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin hükümlerin usul ve yasaya aykırı olduğuna yönelik temyiz itirazının reddiyle hükümlerin ONANMASINA, 15/10/2018 tarihinde oybirliğiyle karar verildi.
