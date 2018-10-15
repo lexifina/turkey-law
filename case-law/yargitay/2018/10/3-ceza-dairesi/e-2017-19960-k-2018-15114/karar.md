@@ -1,0 +1,17 @@
+3. Ceza Dairesi 2017/19960 E. , 2018/15114 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Gerekçeli karar başlığına suç tarihinin "29/03/2014 ve 16/05/2014" yerine "16/05/2014" olarak yazılması, mahallinde düzeltilmesi mümkün maddi hata olarak görülerek ve her iki suçun birlikte işlenmeyip kasten yaralama suçunun tarihinin 29.03.2014, tehdit suçunun tarihinin ise 16.05.2014 olduğu belirlenerek yapılan incelemede:
+1) Sanık hakkında 29.03.2014 tarihinde işlenen kasten yaralama suçu yönünden kurulan hükmün temyiz itirazlarının incelemesi neticesinde;
+a) Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ila ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında arttırılması öngörülmüş olması karşısında, müştekinin adli raporunda vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin hafif (1) derece olduğunun belirtilmesine rağmen, TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak sanığın cezasında (1/4) oranında arttırım yapılması suretiyle fazla ceza verilmesi,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA,
+2) Sanık hakkında 16.05.2014 tarihinde işlenen tehdit suçu yönünden kurulan hükmün temyiz itirazlarının incelemesi neticesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a) 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenerek sanığa isnat edilen TCK'nin 106/1-1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamına alındığı, sanık ile mağdur arasında 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. ve 254. maddeleri gereğince uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması gerektiğinin gözetilmemesi,
+b)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA,15.10.2018 gününde oy birliğiyle karar verildi.
