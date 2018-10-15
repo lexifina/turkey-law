@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2018/2283 E. , 2018/6161 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+İstanbul 17. Ağır Ceza Mahkemesi'nin 18/01/2018 gün, 2017/123 Esas – 2018/33 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanıkların savunmanlarının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 7.Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 14.03.2018 gün, 2018/756 E-2018/542 K. sayılı "istinaf başvurusunun esastan reddine'' dair kararına karşı, sanıkların savunmanlarınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+I-) Sanık ... hakkında mağdur ...'ya yönelik yağma suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Sanık ...'in mahkumiyetine ilişkin hükme, sanık savunmanının 13.04.2018 günlü dilekçesi ile yasal süre içerisinde temyiz ettiği, ancak sanık ...'in cezaevi aracılığıyla göndermiş olduğu 02.08.2018 ve 20.09.2018 tarihli dilekçelerinde "... cezamın onaylanmasını arz ve talep ederim." şeklinde beyanda bulunması karşısında; temyizden vazgeçme iradesini taşıdığı kabul edildiğinden, 5271 sayılı CMK’nın 266/1. maddesi uyarınca vazgeçme nedeniyle dosyanın inceleme yapılmaksızın İstanbul Bölge Adliye Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+II-) Sanıklar ... ve ... hakkında mağdur ...'ya yönelik yağma suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+15-18 yaş grubunda bulunan sanıklar hakkında 1/3 oranında indirim yapılırken yasa maddesinin belirtilmemesi yerinde giderilmesi olanaklı maddi hata olarak kabul edilmiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ... ve ... savunmanlarının, temyiz itirazlarının CMK'nın 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 7.Ceza Dairesi'nin 14.03.2018 gün, 2018/756 Esas, 2018/542 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 15/10/2018 tarihinde oy birliğiyle karar verildi.
