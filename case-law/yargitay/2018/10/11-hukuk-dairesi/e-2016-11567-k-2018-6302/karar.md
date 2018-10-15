@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/11567 E. , 2018/6302 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... . Asliye Hukuk Mahkemesi’nce verilen 23/12/2014 gün ve 2013/319-2014/741 sayılı kararı bozan Daire’nin 27/04/2016 gün ve 2015/15637-2016/4723 sayılı kararı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin birikimlerini davalı bankada değerlendirdiğini, herhangi bir kayba uğramaksızın gerekli yatırımların yapmasını banka yetkililerinin insiyatifine bıraktığını, 24.05.2013 tarihinde davalı banka temsilcileri ile görüştüğünde 210.000 TL'lik ve 822.856,49 TL'lik hesaplarının %30'unun dinamik fonda, %70'inin mevduatta 1 aylık değerlendirmesinin uygun olacağının söylendiğini, 1 aylık süre sonunda hesaplarını kontrol ettiğinde ana parasında 22.040,23 TL'lik eksik olduğunu gördüğünü, yatırılan fon borsa ile doğrudan bağlantılı olduğundan borsadaki düşüş nedeniyle bu kaybın yaşandığının müvekkiline ifade edildiğini, müvekkilinin yatırımının borsa ile bağlantılı bir fonda değerlendirmesi yoluna gidilirken bu işlemin riskleri konusunda hiçbir surette uyarılmadığını, bilgilendirme gereği dahi duyulmadığını, müvekkilinin bu şekilde zarara uğradığını ileri sürerek 24.575,23 TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davanın reddine dair verilen kararın davacı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Bu kez davalılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalılar vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyen davalılardan alınarak Hazine'ye gelir kaydedilmesine, 15/10/2018 tarihinde oybirliğiyle karar verildi.
