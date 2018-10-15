@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/11057 E. , 2018/7333 K.
+
+"İçtihat Metni"Karşılıksız çek düzenleme suçundan sanık ... hakkında yapılan yargılama sırasında; Konya 2. İcra Ceza Mahkemesiyle İstanbul 18. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, 5941 sayılı Yasanın 5/1. maddesine ve Konya 2. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 18. İcra Ceza Mahkemesinin 01/03/2018 gün ve 2017/380 E. 2018/88 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 15/10/2018 tarihinde oy birliğiyle karar verildi.
