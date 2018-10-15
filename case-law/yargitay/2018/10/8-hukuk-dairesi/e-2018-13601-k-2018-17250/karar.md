@@ -1,0 +1,13 @@
+8. Hukuk Dairesi 2018/13601 E. , 2018/17250 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Dava, kira alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın kaldırılması istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş, karar davacı vekilince temyiz edilmiştir.
+Mahkeme kararlarında nelerin yazılacağı yürürlükten kaldırılan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 388. maddesi ile bunun karşılığı olarak düzenlenen ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 297/2. maddesinde belirtilmiştir. Buna göre hüküm, tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri kapsar. Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.
+Ödenmeyen 91.748,73 TL kira bedeli ile 33.379,64 TL faizin tahsili için davalı hakkında başlatılan icra takibine borçlunun itiraz etmesi üzerine davalı borçlu aleyhine açılan itirazın kaldırılması davasının yargılaması sonunda mahkemece, davanın kısmen kabulüne, ödeme emrinde yazan toplam alacağın 24.867,94 TLsi üzerinden itirazın kaldırılmasına, 24.867,94 TL'lik miktar için itirazın kaldırılması isteminin reddine hüküm kurulmuştur. Anılan yasa hükmü gözetilmeksizin taraflara yüklenen borç ve tanınan hakkın infazda güçlük çıkarmayacak biçimde belirtilmesi gerekirken infazda tereddüt oluşturacak şekilde karar verilmesi usul ve yasaya aykırı olduğundan hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüne, 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3. madde hükmü gözetilerek İİK'nin 366 ve 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nin 428. maddesi uyarınca
+BOZULMASINA, taraflarca İİK'nin 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine, peşin harcın istek halinde temyiz edene iadesine, 15.10.2018 tarihinde oy birliğiyle karar verildi.
