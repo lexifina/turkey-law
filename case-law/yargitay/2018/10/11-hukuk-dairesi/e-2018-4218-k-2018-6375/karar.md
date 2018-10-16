@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2018/4218 E. , 2018/6375 K.
+
+"İçtihat Metni"MAHKEMESİ : ... FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+TÜRK MİLLETİ ADINA
+
+Asıl dava, tescilli tasarım ve faydalı modele tecavüzün men'i, maddi ve manevi tazminat istemlerine, birleşen dava ise tescilli tasarım ve faydalı modelin hükümsüz kılınması istemine ilişkindir. Mahkemece bozmaya uyularak yukarda tarih ve numarası verilen karar ile birleşen davada konusu kalmayan faydalı modelin hükümsüzlüğü istemi bakımından konusu kalmayan davanın esası hakkında karar verilmesine yer olmadığına, tasarım hükümsüzlüğü istemi yönünden kesinleşen yönler itibariyle yeniden karar verilmesine yer olmadığına; asıl dava bakımından daha önce verilen red kararı kesinleşmiş olmakla yeniden karar verilmesine yer olmadığına karar verilmiş, kararın asıl davada davacı vekilince temyiz edilmesi üzerine dosya Dairemize gönderilmiş olup bu aşamada davacı vekilinin 24.9.2018 tarihli dilekçe ile temyiz isteminden feragat ettiğini bildirdiği anlaşılmakla dosya re’sen ele alındı, gereği görüşülüp düşünüldü.
+Feragat, HMK’nun 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesidir. Mümeyyiz davacı vekilinin yukarda sözü edilen dilekçesi temyiz talebinden vazgeçme mahiyetinde ve HMK’nın 74. maddesi uyarınca sonuç doğurucu niteliktedir. Bu itibarla, asıl davada davacı, birleşen davada davalı yanın temyiz isteminin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davacı, birleşen davada davalı yanın temyiz isteminin feragat nedeniyle REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 16/10/2018 tarihinde oybirliğiyle karar verildi.
