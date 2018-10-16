@@ -1,0 +1,6 @@
+15. Ceza Dairesi 2018/5215 E. , 2018/6746 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ...'nın mahkumiyetine dair Bolvadin Ağır Ceza Mahkemesi'nin 02/04/2010 tarihli ve 2009/89 esas, 2010/51 sayılı kararına yönelik sanığın vaki temyiz istemi üzerine dava dosyası Yargıtay Cumhuriyet Başsavcılığının 29/01/2013 gün ve 2011/43174 sayılı tebliğnamesiyle hükmün onanması talebi ile dairemize gönderilmiş, Dairemizin 03/11/2014 gün ve 2009/89 Esas 2010/51 sayılı kararıyla hükmün onanmasına karar verilmiştir.
+6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında Kanunun yürürlüğe girmesi üzerine anılan kanunun 99. maddesiyle değişik 5271 sayılı CMK'nın 308. maddesi uyarınca Yargıtay Cumhuriyet Başsavcılığından yapılan itiraz üzerine dosya incelenerek gereği düşünüldü.
+Yargıtay Cumhuriyet Başsavcılığının itiraz dilekçesinde ileri sürülen düşünce yerinde görülmediğinden REDDİNE,
+Dairemizin 23/11/2016 gün ve 2014/11939 Esas 2016/8898 sayılı kararının KALDIRILMASINA YER OLMADIĞINA, itirazın incelenmesi için dosyanın Yargıtay Ceza Genel Kurul Başkanlığı’na GÖNDERİLMESİNE, 16/10/2018 tarihinde oybirliğiyle karar verildi.
