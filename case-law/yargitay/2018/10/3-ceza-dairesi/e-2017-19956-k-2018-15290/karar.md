@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2017/19956 E. , 2018/15290 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Temyiz talebinin reddine, mahkumiyete dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında müşteki ...'e yönelik kasten yaralama suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Sanığa 5237 sayılı TCK'nin 86/1. maddesi uyarınca temel ceza olarak verilen 1 yıl 6 ay hapis cezasının, TCK'nin uyarınca 87/1-d maddesi gereğince bir kat artırılması ile 2 yıl 12 ay hapis cezasına çıkartılması, akabinde TCK’nin 87/1-son maddesi gereğince hapis cezasının 3 yıla çıkartılması gerektiği gözetilmemesi, sonuca etkili olmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2) Sanık hakkında müşteki ...'e yönelik hakaret suçundan verilen mahkumiyet kararının temyizinin reddine ilişkin ek karara yönelik temyiz talebinin incelenmesinde;
+Sanık hakkında "hakaret" suçundan doğrudan takdir ve tayin olunan 1160,00 TL adli para cezası, karar tarihinde yürürlükte bulunan 6217 sayılı Kanun'un 26. maddesi ile değişik 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un geçici 2. maddesi uyarınca miktar itibariyle kesin nitelikte olup temyizi mümkün bulunmadığından, sanığın temyiz isteminin reddine karar verilmesinde
+bir isabetsizlik görülmememekte ise de, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 315. maddesi yerine, henüz yürürlükte bulunmayan 5271 sayılı CMK'nin 296. maddesine göre temyiz isteminin reddine karar verilerek uygulama maddesinin yanlış gösterilmesi suretiyle 5271 sayılı CMK'nin 232/6. maddesine muhalefet edilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeple, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, ek kararın hüküm fıkrasının birinci paragrafındaki "CMK'nin 296. maddesi" ibaresinin çıkarılarak yerine, "6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte olan 1412 sayılı CMUK'un 315. maddesi" ibaresinin eklenmesi suretiyle usul ve yasaya uygun ek kararın DÜZELTİLEREK ONANMASINA, 16.10.2018 gününde oy birliğiyle karar verildi.
