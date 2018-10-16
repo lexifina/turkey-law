@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/331 E. , 2018/9790 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nun 85/1, 62/1, 50/4, 50/1-a, 52/2-3, 63, 53/6.maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafiileri ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiileri ve katılanlar vekilinin sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında belirlenen 4 yıl 6 ay temel hapis cezasından, TCK'nun 62. maddesi gereğince 1/6 oranında indirim yapılırak verilen 3 yıl 9 ay hapis cezası adli para cezasına çevrilirken, hesap hatası sonucu 27.300 TL adli para cezasına hükmedilmesi gerekirken 40.950 TL adli para cezasına hükmedilmek suretiyle fazla ceza tayini,
+3-Sanık hakkında hükmedilen hapis cezasının adli para cezasına çevrilmesi esnasında, adli para cezasının belirlenmesine esas tam gün sayısının belirlenmemesi suretiyle TCK‘nun 52/3.maddesine aykırı davranılması,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 3. paragrafının çıkarılarak yerine ‘‘Sanığa verilen 3 yıl 9 ay hapis cezasının sanığın kişiliği, sosyal ve ekonomik durumu ve suçun işlenmesindeki özellikler nazara alınarak TCK‘nun 50/4.maddesi yollamasıyla 50/1-a.maddesi gereğince adli para cezasına çevrilmesine; TCK‘nun 52/3.maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 1.365 tam gün olarak belirlenmesine, TCK‘nun 52/2.maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL hesabıyla 27.300 TLadli para cezası ile cezalandırılmasına‘‘ ibarelerinin eklenmesi suretiyle sair yönleri usul ve Kanuna uygun bulunan hükmün isteme uygun DÜZELTİLEREK ONANMASINA, 16/10/2018 tarihinde oybirliğiyle karar verildi.
