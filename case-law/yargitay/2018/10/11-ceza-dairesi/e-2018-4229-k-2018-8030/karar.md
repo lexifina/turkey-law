@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2018/4229 E. , 2018/8030 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+I- Sanık hakkında 2005 takvim yılında sahte belge düzenlemek suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Sanığa yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla tabi olduğu, suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nin 66/1-e ve 67/4 maddelerinde öngörülen zamanaşımının suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarıca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nin 66/1-e, 67/4 ve 5271 sayılı CMK’nin 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE,
+II- Sanık hakkında 2006 takvim yılında sahte belge düzenlemek suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesine gelince;
+1- Bozmaya uyularak yapılan yargılamada, 2015 yılında vergi suçlarının temyiz incelemesini yapan Yargıtay 19. Ceza Dairesi’nce benimsenip Dairemizce de devam ettirilen uygulamaya göre; sahte fatura düzenlemek ve kullanmak suçlarında suçun maddi konusunun fatura olması, faturaların da Vergi Usul Kanununun 230. maddesinde öngörülen zorunlu bilgileri içermesinin gerekmesi ayrıca sanığın savunmasında defter ve belgelerinin Kadıköy Vergi Dairesi’nde olduğunu savunması karşısında; suça konu faturaların asılları ya da onaylı örneklerinden kanaat oluşturacak sayıda temin edilerek kanunda öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesinden sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+2- Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 16.10.2018 tarihinde oy birliği ile karar verildi.
