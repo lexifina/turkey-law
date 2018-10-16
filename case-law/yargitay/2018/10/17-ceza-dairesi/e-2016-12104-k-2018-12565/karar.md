@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/12104 E. , 2018/12565 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+13.02.2009 tarihli olay, yakalama ve teslim tutanağında, suça konu tıra ait deponun altında yere dökülmüş vaziyette mazot artıklarının bulunduğunun belirtilmesi karşısında, suçun tamamlandığı gözetilmeden, sanık hakkında hırsızlık suçundan kurulan hükümde 5237 sayılı TCK'nın 35. maddesinin uygulanması suretiyle eksik ceza tayini, aleyhe temyiz olmadığından; hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4. maddesine atıfta bulunan 6183 sayılı Amme Alacaklarının Tahsil Usulü hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutar olan 20,00 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin miktarından az olması halinde Devlet Hazinesi üzerinde bırakılması ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve hakimin takdirine göre, sanık ...'in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında usul ve kanuna uygun ve takdire dayalı bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 16.10.2018 günü oybirliğiyle karar verildi.
