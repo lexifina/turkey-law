@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/9396 E. , 2018/6730 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2-4, 51/1-3, 53. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, İstanbul Pendik'te bulunan ... Toplu Tüketim Mağazaları isimli firmaya götürmek üzere şoförlüğünü yaptığı kamyona 1560 koli meşrubat yüklediği ancak yükü götürmesi gereken yere teslim etmemek suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; tüm dosya kapsamına göre sanığın mahkumiyetine yönelik mahkemenin kabulünde isabetsizlik görülmemiştir.
+Yargıtay Ceza Genel Kurulu'nun 06.04.2010 tarih ve 2010/4-71 Esas, 2010/76 Karar sayılı ilamında belirtildiği gibi; 5237 sayılı TCK’nın 51. maddesiyle, bir infaz kurumu haline getirilip, sadece hapis cezasıyla sınırlı olarak kabul edilen ertelemede, maddenin 3. fıkrası uyarınca mahkemece bir deneme süresinin belirlenmesi zorunlu olup, bu sürenin belirlenmemesi veya eksik belirlenmesinin, aleyhe bozma yasağı kapsamında değerlendirilemeyeceği ve denetim süresinin mahkûm olunan hapis cezası süresinden az olamayacak şekilde belirlenmesi gerektiğinden hareketle, somut olayda anılan emredici düzenlemeye aykırı olacak şekilde, mahkemece sonuç olarak 1 yıl 8 ay hapis cezası verilen sanık hakkında 1 yıl denetim süresi belirlenmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının denetim süresi belirlenmesi ile ilgili kısmındaki "1 yıl süre ile" ifadesinin çıkarılarak yerine, "1 yıl 8 ay süre ile" ibaresi yazılmak suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 16/10/2018 tarihinde oybirliğiyle karar verildi.
