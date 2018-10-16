@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2018/6990 E. , 2018/10323 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, dolandırıcılık, kaçakçılık
+HÜKÜM : Dolandırıcılık suçandan tüm sanıklar hakkında kamu davasının düşürülmesine, Resmi belgede sahtecilik suçundan sanık ...'un beraatine, sanık ... hakkında hükümlülük ve erteleme; Kaçakçılık suçundan sanıklar ..., ... ve ... hakkında beraat, sanık ... hakkında kamu davasının düşmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I-Katılan ... İdaresi vekilinin sanıklar hakkında dolandırıcılık suçu yönünden temyiz talebinin incelenmesinde;
+Atılı dolandırıcılık suçundan doğrudan zarar görmeyen katılan ... İdaresi'nin hükmü temyize hakkı bulunmadığı dikkate alınarak, katılan ... İdaresi vekilinin temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II- Katılan ... İdaresi vekilinin sanık ... hakkında kaçakçılık suçundan verilen düşme kararları yönünden temyiz talebinin incelenmesinde;
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre katılan ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+III-Katılan ... İdaresi vekilinin sanıklar ..., ..., ... hakkında kaçakçılık suçundan verilen beraat kararlarına yönelik temyiz isteminin incelenmesinde;
+Sanıklar hakkında teşekkül halinde kaçakçılık suçundan dava açılmış ise de, oluş ve dosya içeriğine göre, sübutu halinde sanıkların eyleminin suç tarihinde yürürlükte bulunan ve lehe olan 4926 sayılı Yasanın 3/a-2. maddesi yollamasıyla 4/a-2. maddesi kapsamında bireysel kaçakçılık suçunu oluşturacağı, buna göre suç tarihinde yürürlükte bulunan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde belirtilen 7 yıl 6 aylık olağanüstü zamanaşımı hüküm tarihi olan 21.11.2013 tarihinde tamamlanmış bulunduğu cihetle katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle 765 sayılı TCK'nun 104/2 ve 5271 sayılı CMK'nun 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE,
+IV-Katılan ... İdaresi vekilinin sanıklar ... ve ... hakkında resmi belgede sahtecilik suçundan verilen hükümlere yönelik temyiz talebinin incelenmesinde;
+Resmi belgede sahtecilik suçu 765 sayılı TCK.nun 342/1. ve 5237 sayılı TCK.nun 204/1. maddelerinde düzenlenmiştir.
+Suç tarihinden sonra yürürlüğe giren ve lehe olan 5237 sayılı TCK.nun 204/1. maddesindeki ceza miktarına göre aynı kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımına tabi olduğu ve 07.11.2003 suç tarihi itibariyle temyiz inceleme gününde 5237 sayılı TCK'nun 66. ve 67. maddeleri uyarınca öngörülen 12 yıllık olağanüstü zamanaşımı gerçekleşmiş bulunduğundan 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, 09.10.2018 tarihinde oy birliğiyle karar verildi.
