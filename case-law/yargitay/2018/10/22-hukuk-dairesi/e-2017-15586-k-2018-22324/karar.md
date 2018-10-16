@@ -1,0 +1,29 @@
+22. Hukuk Dairesi 2017/15586 E. , 2018/22324 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :... Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti
+Davacı vekili, davacının davalıya ait işyerinde taksi şoförü olarak çalıştığını, ... sözleşmesinin işverence haklı bir sebep olmadan feshedildiğini ileri sürerek, kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti ile fazla çalışma ücreti alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davanın reddine karar verilmesini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Temyiz Başvurusu:
+Karar, yasal süresi içinde davalı vekilince temyiz edilmiştir.
+Gerekçe:
+Uyuşmazlık, taraflar arasındaki ilişkinin ... Kanunu kapsamında değerlendirilip değerlendirilemeyeceği noktasında toplanmaktadır.
+4857 sayılı ... Kanunu'nun 1. maddesinin ikinci fıkrası gereğince, 4. maddedeki istisnalar dışında kalan bütün işyerlerine, işverenler ile işveren vekillerine ve işçilerine, çalışma konularına bakılmaksızın bu Kanunun uygulanacağı belirtilmiştir.
+4857 sayılı Yasanın 4. maddesinin birinci fıkrasının (ı) bendi uyarınca, 507 sayılı Esnaf ve Sanatkarlar Kanunu'nun 2. maddesinin tarifine uygun üç kişinin çalıştığı işyerlerinde bu kanun hükümleri uygulanmaz.
+507 sayılı Kanun'un 2. maddesinde “İster gezici olsun ister bir dükkân veya bir sokağın belli yerinde sabit bulunsunlar, ticarî sermayesi ile birlikte vücut çalışmalarına dayanan ve geliri o yer ve gelenek ve teamülüne nazaran tacir niteliğini kazanmasını icap ettirmeyecek miktarda sınırlı olan ve bu bakımdan ticaret sicili ve dolayısıyla ticaret ve sanayi odasına kayıtları gerekmeyen, ayni niteliğe (sermaye unsuru olsun olmasın) sahip olmakla beraber, ayrıca çalıştığı sanat, meslek ve hizmet kolunda bilgi, görgü ve ihtisasını değerlendiren hizmet, meslek ve küçük sanat sahipleriyle bunların yanında çalışanlar ve geçimini sınırlı olarak kamyonculuk, otomobilcilik ve şoförlükle temin eden kimselerin 1inci maddede belirtilen amaçlarla kuracakları dernekler bu kanun hükümlerine tabidir” denilmektedir.
+507 sayılı Kanun, 21.06.2005 tarihinde Resmi Gazetede yayınlanarak yürürlüğe giren 5362 sayılı Esnaf ve Sanatkârlar Meslek Kuruluşları Kanunu'nun 76. maddesi ile yürürlükten kaldırılmış ve maddenin ikinci cümlesi ile diğer yasaların 507 sayılı Yasaya yaptıkları atıfların 5362 sayılı Yasaya yapılmış sayılacağı açıklanmıştır. Bu durumda 4857 sayılı Yasanın 4üncü maddesinde 507 sayılı Yasaya yapılan atıf, 5362 sayılı Yasaya yapılmış sayılmalıdır. Bahsi geçen yeni yasal düzenlemede esnaf ve sanatkâr tanımı değiştirilmiştir. Yeni yasanın 3. maddesine göre esnaf ve sanatkâr, ister gezici ister sabit bir mekânda bulunsun, Esnaf ve Sanatkâr ile Tacir ve Sanayiciyi Belirleme Koordinasyon Kurulunca belirlenen esnaf ve sanatkâr meslek kollarına dâhil olup, ekonomik faaliyetini sermayesi ile birlikte bedenî çalışmasına dayandıran ve kazancı tacir veya sanayici niteliğini kazandırmayacak miktarda olan, basit usulde vergilendirilenler ve işletme hesabı esasına göre deftere tabi olanlar ile vergiden muaf bulunan meslek ve sanat sahibi kimseler olarak belirtilmiştir. 507 sayılı Yasada yazılı olan “geçimini sınırlı olarak kamyonculuk, otomobilcilik ve şoförlükle temin eden kimselerin” sözcüklerine yeni yasada yer verilmemiştir. Yeni yasanın değinilen hükmü karşısında, 21.06.2005 tarihinden sonraki dönem açısından ... Kanununun kapsamı belirlenirken, “geçimini münhasıran bu işten sağlama” ölçütü dikkate alınmamalıdır.
+5362 sayılı Yasadaki düzenleme ile esnaf ve tacir ayrımında başka ölçütlere yer verilmiş olup, kamyonculuk, otomobilcilik ve şoförlük yapanların da ekonomik sermayesi, kazancının tacir sanayici niteliğini aşmaması ve vergilendirme gibi ölçütler çerçevesinde değerlendirilmesi gerekecektir. 507 sayılı Yasa döneminde esnaf sayılan kamyoncu, taksici, dolmuşçu gibi kişilerin de bu yeni ölçütler çerçevesinde esnaf sayılmama ihtimali ortaya çıkmaktadır. Ekonomik faaliyetini daha çok bedeni çalışmasına dayandıran düşük gelirli taksi ve minibüs işletmesi sahiplerinin esnaf olarak değerlendirilmesinin daha doğru olacağını belirtmek gerekir.
+Somut olayda davacı, davalıya ait işyerinde 10/06/2011-31/01/2014 tarihleri arasında çalıştığını iddia ederek işçilik alacaklarının tahsili istemi ile dava açmıştır. Davalı taraf, taksi şoförü olarak çalışan davacının çalıştığı işyerinin ... Kanunu’nun kapsamı dışında olduğunu savunmuştur. Mahkemece 2012 ve 2013 yıllarına ait tahakkuk listelerindeki değişen işçi sayıları dikkate alınarak davalının esnaf olduğu ve uyuşmazlığın ... Kanunu kapsamında olduğuna karar verilmiş ise de, bu konuda yapılan inceleme ve araştırmanın eksik olduğu anlaşılmaktadır. Bu durumda öncelikle, işyerinde çalışan işçi sayısı, davalının hangi usulde vergilendirildiği, hangi esasa göre defter tuttuğu, esnaf sanatkar siciline kayıtlı olup olmadığı gibi konular açıklığa kavuşturulmalıdır. Talebin 5362 sayılı Yasayanın yürürlüğe girdiği 21.06.2005 tarihi sonrasına ilişkin olduğu, bu sebeple geçimini münhasıran bu işten sağlama zorunluluğu bulunmadığı da gözetilerek yukarıda açıklanan ilkeler doğrultusunda davalının esnaf kabul edilip edilmeyeceği, uyuşmazlığın ... kanunu kapsamında değerlendirilip değerlendirilmeyeceği tespit edilmelidir.
+Eksik inceleme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+Sonuç: Temyiz olunan hükmün yukarıda açıklanan sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 16/10/2018 tarihinde oybirliği ile karar verildi.
