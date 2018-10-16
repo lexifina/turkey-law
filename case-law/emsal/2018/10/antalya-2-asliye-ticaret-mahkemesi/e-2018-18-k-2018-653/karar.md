@@ -1,0 +1,34 @@
+T.C.
+ANTALYA
+2. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2018/18
+KARAR NO : 2018/653
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 10/01/2018
+KARAR TARİHİ: 16/10/2018
+
+Mahkememizde görülmekte bulunan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılamasının sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:Davacı vekili mahkememize verdiği dava dilekçesinde özetle;müvekkili şirketin davalıya ait ... plakalı aracın tamir ve bakımını yaptığını, aracın davalıya teslim edildiğini, davalının tamir bedelini ödemediğini, bu nedenle davalı aleyhine faturaya dayalı 950 TL alacağın tahsili için icra takibine giriştiğini, davalının haksız itirazı ile takibin durdurulduğunu, yetki itirazının yerinde olmadığını, borçlunun adresinin Antalya olduğunu belirterek haksız itirazın iptaline, davalının %20 den aşağı olmamak üzere icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiş, bu talebini duruşmada tekrarlamıştır.
+Davalıya usulüne uygun tebligat yapılmış olup, davalı süresinde ibraz ettiği cevap dilekçesinde özetle; ticaret mahkemelerinin görevli olmadığını, arada ticari irtibatın bulunmadığını, kendisinin tüketici olduğunu, sadece su kaçağı arızası ile davacıya başvurduğunu, aracı servislerinde bıraktığını, arabasında başka bir sorun yokken herhangi bir talimat olmadan arabasına genel bakım yaptıklarını söyleyerek bir çok parçayı genel bakıma dayalı değiştirdiklerini buna ilişkin faturalandırma yaptıklarını, yapılan hizmetin de piyasa fiyatının çok üstünde fahiş fiyatlara faturalandırıldığını belirterek davanın reddine karar verilmesini talep etmiştir.
+Dava, eser sözleşmesinden kaynaklı faturaya dayalı alacağın tahsili için başlatılan ilamsız takipte davalı tarafça yapılmış itirazın iptaline ilişkindir.
+Taraflar arasında davalının arabasının tamiri için davacı şirket servisine bıraktığı noktasında uyuşmazlığın bulunmadığı, davalının tüketici olduğunu, mahkememizin görevli olmadığını belirttiği görülmüştür.
+Davalının tacir olup olmadığının tespiti için Antalya Gelir İdaresi Başkanlığı ve Antalya Esnaf ve Sanatkarlar Odasına müzekkereler yazılmış olup, gelen cevaplarda davalının esnaf kaydının bulunmadığı, sadece potansiyel mükellef olup, ticari ve mesleki yönden herhangi bir mükellef kaydının bulunmadığının bildirildiği görülmüştür.
+01.07.2012 tarihinde yürürlüğe giren 6102 Sayılı Türk Ticaret Kanununun 4. maddesinde ticari davalar belirlenmiş olup, 5. Maddede ticari davalara Ticaret Mahkemelerince bakılacağı düzenlenmiştir. Mahkemelerin görevlerini belirleyen usul hukuku kuralları kamu düzenine ilişkin olup, davaya bakan mahkeme görevli olup olmadığı hususunu kendiliğinden değerlendirmelidir.
+Mutlak ticari davalar yanında nisbi ticari davalar da bulunup, TTK'nun 4 maddesi 1 bendine göre, bir davanın nisbi ticari dava sayılabilmesi için her iki tarafın tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesi ile ilgili olması gerekir. Maddedeki ticari işletme kavramının neyi ifade ettiği hususunun değerlendirilmesi gerekmektedir. 6102 Sayılı TTK'nun 11 maddesinde ticari işletme tanımı yapılmış ticari işletme ile esnaf arasındaki sınır Bakanlar Kurulunca çıkartılacak kararnamede gösterilir hükmüne binaen, 21/07/2007 tarih 26589 sayılı resmi gazetede yayınlanan 2007/12362 sayılı Bakanlar Kurulu kararı ile esnaf, sanatkar ve tacir sanayici ayrımı belirlenmiştir.
+Dava tarihinde yürürlükte bulunan 6502 sayılı Tüketicinin Korunması Hakkında Kanunun Amaç başlıklı 1. maddesinde yasanın amacı açıklandıktan sonra kapsam başlıklı 2. maddesinde bu kanunun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsayacağının belirtildiği, aynı kanunun 3. Maddesinde; tüketicinin, ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işleminin ise mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade ettiği, aynı yasanın 73. Maddesinde de tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğabilecek uyuşmazlıklara ilişkin davalarda tüketici mahkemelerinin görevli olduğu belirtilmiştir.
+Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında bir hukuki işlemin olması gerekir.
+6502 sayılı Kanunda görev ve yetkiye ilişkin hükümlerin niteliğine ve zaman bakımından uygulamasına ilişkin hükümlere de yer verilmiş, Yasa'nın 83/2. maddesinde, taraflardan birini tüketicinin oluşturduğu işlemlerle ilgili diğer kanunlarda hüküm olması halinde dahi 6502 Sayılı TKHK'nın görev ve yetkiye ilişkin hükümlerinin uygulanacağı belirtilerek, maddenin özel hüküm niteliğinde olduğu vurgulanmış ve 6502 Sayılı TKHK'nın geçici 1. maddesinde, yasanın yürürlüğü sonrası açılacak davalarda usul kurallarının derhal uygulanması gerektiği hüküm altına alınmıştır.
+Somut olayda TTK 4.maddesi anlamında nispi ticari davanın söz konusu olmadığı, her ticari işin de ticari dava olmayacağı, yine görev hususunun kamu düzenine ilişkin olup yorum yolu ile genişletilemeyeceği, davacı tacir olup, uyuşmazlık kendi işletmesini ilgilendirse de; davalının tacir olmadığı, normal bir tüketici olarak arabasının tamiri için davacı şirkete başvurduğu, mahkememizin görevli bulunmadığı, görevli mahkemenin Tüketici Mahkemeleri olduğu anlaşılmakla, göreve ilişkin dava şartının olayda bulunmaması ve tamamlanmasının da mümkün olmaması sebepleri ile görevsizlik kararı vermek gerekmiştir.
+KARAR : Neden ve kanıtları yukarıda açıklandığı üzere,
+1-Dava dilekçesinin göreve ilişkin dava şartı yokluğu nedeniyle usulden REDDİNE, mahkememizin GÖREVSİZLİĞİNE,
+2-HMK'nın 20. maddesi gereğince karar kesinleştiğinde ve süresinde (iş bu kararın kararın kesinleştiği tarihten; kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren iki hafta içinde) başvurulması halinde dava dosyasının yetkili ve görevli Antalya Nöbetçi Tüketici Mahkemesine GÖNDERİLMESİNE,
+3-HMK'nın 331/2 maddesi gereğince kararın kesinleşmesinden sonra:
+a-Davaya görevli mahkemede devam edilmesi halinde yargılama giderlerinin görevli mahkemece değerlendirilmesine,
+b-Dosyanın görevli mahkemeye gönderilmesi talep edilmezse talep üzerine dosya üzerinden bu durumun tespitine ve davacının yargılama giderlerine mahkum edilmesine ilişkin karar verilmesine,
+Dair, tarafların yüzüne karşı, tarafların 6100 sayılı HMK'nun 345 maddesi uyarınca bu gerekçeli kararın kendilerine tebliğinden itibaren iki haftalık süre içinde kararın Bölge Adliye Mahkemeleri ilgili hukuk dairesince incelenmesi için istinaf kanun yoluna başvurma haklarının bulunduğuna dair, verilen karar, açıkça okunup, anlatıldı.16/10/2018
+
+Katip ...
+*E-imzalıdır.
+
+Hakim ...
+*E-imzalıdır.
