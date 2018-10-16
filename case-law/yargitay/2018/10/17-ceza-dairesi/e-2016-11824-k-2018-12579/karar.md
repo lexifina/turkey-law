@@ -1,0 +1,18 @@
+17. Ceza Dairesi 2016/11824 E. , 2018/12579 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+A-Sanık hakkında iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesi neticesinde;
+Birden fazla tekerrüre esas olabilecek hükümlüğü bulunan sanığın birden fazla ilamının tekerrüre esas alındığı hükümde gösterilmiş ise de, en ağır cezayı içeren ilamın infaz aşamasında tekerrüre esas alınması mümkün görüldüğünden bozma nedeni yapılmamıştır.
+Hak yoksunluklarına hükmedilirken yanılgılı hüküm kurulmuş ise de, mahkumiyetin kanuni sonucu olarak infaz evresinde resen ve doğru olarak, TCK'nın 53. maddesinin 1 ila 3. fıkralarında öngörüldüğü biçimde uygulanması mümkün görüldüğünden ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı Kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’ün temyiz nedeni yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+B-Sanık hakkında hırsızlık suçundan kurulan hükmün temyiz incelemesi neticesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Sanığın atılı suçu aynı zamanda kar maskesi takmak suretiyle işlemiş olması karşısında; hakkında TCK'nın 142/2-f maddesinde düzenlenen hırsızlık suçundan hüküm kurulması gerektiği gözetilmeden, aynı Yasa’nın 142/1-b maddesinden hüküm kurulması,
+2-5275 sayılı Ceza ve Güvenlik Tedbirlerinin infazı Hakkındaki Yasa’nın 108/2. maddesi uyarınca tekerrür nedeniyle koşullu salıverme süresine eklenecek miktarın tekerrüre esas alınan cezanın en ağırından fazla alınacağının anlaşılması karşısında, sanığın adli sicil kaydına göre, önceki suçların içinde tekerrüre esas alınabilecek en ağır mahkumiyetin Bursa 6. Asliye Ceza Mahkemesi’nin 07/05/2013 kesinleşme tarihli, 2010/1201 Esas ve 2011/192 Karar sayılı kararına karşı hırsızlık suçundan hükmedilen 1 yıl 2 ay hapis cezası olduğu ve bu hükümlülüğün tekerrüre esas alınması gerektiği belirtilmeden, ayrıca bu hükmün yanında sanığın Bursa 8. Asliye Ceza Mahkemesi’nin 07/02/2012 kesinleşme tarihli, 2011/219 Esas ve 2012/46 Karar sayılı ilamınında tekerrüre esas olduğu belirtilerek, infazda tereddüde neden olacak şekilde karar verilmesi,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ün temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, sanığın CMUK 326/son maddesi uyarınca kazanılmış haklarının saklı tutulmasına, 16.10.2018 gününde oybirliğiyle karar verildi.
