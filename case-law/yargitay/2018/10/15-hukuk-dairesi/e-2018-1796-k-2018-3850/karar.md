@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/1796 E. , 2018/3850 K.
+
+"İçtihat Metni"Mahkemesi : ... Bölge Adliye Mahkemesi ... Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesince verilen kararın temyizen tetkiki davalı-k.davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dava, Düzenleme Şeklinde Satış Vadi ve Arsa Payı Karşılığı İnşaat Sözleşmeleri'nin feshi, feshe yol açan olaylarda davacının hakkı olduğunun tespiti, karşı dava ise maddi tazminat talebinden ilişkin olup, mahkemece davanın kabulüne, karşı davanın ise reddine karar verilmiş, karar davalı-karşı davacı vekilince temyiz edilmiştir.
+492 sayılı Harçlar Kanunu'nun 16, 30 ve 32. maddeleri uyarınca davalı-karşı davacı yüklenicinin temyiz itirazlarının incelemesinin yapılabilmesi için, temyiz tarihinde geçerli olan 154,30 TL temyiz başvuru harcı ile 6879,90 TL nispi temyiz karar harcının yatırılması zorunludur. Kararı temyiz eden davalı-karşı davacı tarafından sadece reddedilen karşı dava için temyiz başvuru ve karar harcının yatırıldığı anlaşılmıştır. Harçlar Kanunu'nun 32. maddesi uyarınca eksik harçlar ikmâl edilmeden temyiz incelemesi yapılamayacağından, temyiz itirazlarının incelemesinin yapılabilmesi için toplam 7034,20 TL temyiz harçlarının 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nın 434/III. maddesinden gösterilen prosedürün uygulanması suretiyle ikmâlinin sağlanması, ondan sonra dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 16.10.2018 gününde oybirliğiyle karar verildi.
