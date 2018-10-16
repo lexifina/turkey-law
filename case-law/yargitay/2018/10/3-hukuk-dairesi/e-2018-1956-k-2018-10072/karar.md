@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2018/1956 E. , 2018/10072 K.
+
+"İçtihat Metni".....
+
+Taraflar arasında ilk derece mahkemesinde görülen itirazın iptali-alacak davasına dair verilen karar hakkında Bölge Adliye Mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; asıl dava davacı ve davalı tarafın istinaf başvurusunun kabulü ile düzelterek yeniden esas hakkında verilen, birleşen dava yönünden davacı tarafın istinaf başvurusunun esastan reddine yönelik olarak verilen hükmün, duruşmalı olarak incelenmesi davalı- birleşen dosyada davacı vekili tarafından istenilmekle daha önceden belirlenen 16/10/2018 duruşma günü için tebligat üzerine temyiz eden davacı-birleşen dosyada davalı vekili Av. ... ve davalı-birleşen dosyada davacı vekil......geldi. Açık duruşmaya başlandı ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli gün ve saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, özellikle temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı HMK’nun 370/1. maddesi uyarınca ONANMASINA, 1.630’ar TL Yargıtay duruşması vekalet ücretinin yekdiğerinden alınıp yekdiğerine verilmesine, dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 16/10/2018 gününde oy birliğiyle karar verildi.Başkan
+.......
