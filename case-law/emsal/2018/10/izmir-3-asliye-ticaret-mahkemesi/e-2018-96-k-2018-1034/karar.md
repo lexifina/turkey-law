@@ -1,0 +1,29 @@
+T.C.
+İZMİR
+3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2018/96
+KARAR NO : 2018/1034
+No:101/Alsancak Konak/İzmir
+DAVA : İtirazın İptali
+DAVA TARİHİ: 22/01/2018
+KARAR TARİHİ: 16/10/2018
+Mahkememizde görülen İtirazın İptali davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ :
+Davacı vekili dava dilekçesinde özetle; Müvekkili ile davalı...Şti. Arasında kredi çerçeve sözleşmesi imzalandığını, diğer davalılarında müteselsil kefil olduklarını, bu çerçeve sözleşmesi uyarınca davalı şirkete ... üyelik sözleşmesi kapsamında kredi kartı verildiğini, davalı şirket kredi kartı borçlarını gününde ödemediğinden kefillere ve davalı şirkete İzmir ... Noterliğinden kredi borçlarını ödemeleri ihtar edilmiş ise de borcun ödenmediğini, alacağın tahsili için İzmir ... Asliye Ticaret Mahkemesi'nin... D. İş sayılı dosyasından ihtiyati haciz kararı alınmak suretiyle davalı şirket ve kefilleri hakkında İzmir ... İcra Müdürlüğünün... Esas sayılı dosyası ile icra takibi başlatıldığını davalıların takibi itiraz ettiklerini ve takibin durdurulduğunu belirterek, itirazın iptaline, takibin devamına, %20 icra inkar tazminatının davalı borçlulardan alınmasına, yargılama giderleri ve vekalet ücretinin davalılara yükletilmesine karar verilmesini talep etmiştir.
+Davalılara usulüne uygun tebligat yapıldığı ancak cevap dilekçesi sunmadıkları anlaşılmıştır.
+Davacı vekili tarafından, kredi çerçeve sözleşmesi, kefalet sözleşmesi, ...Üyelik sözleşmesi, İzmir ... Noterliği'nin 19 Eylül 2007 tarihli ve ... yevmiye sayılı ihtarnamesi, İzmir...Asliye Ticaret Mahkemesinin... D.iş sayılı ihtiyati haciz kararı, mahkememiz dosyasına sunulmuş, İzmir ... İcra Müdürlüğü'nün ...Esas sayılı icra dosyası dosyamız içerisine alınmış olup incelendiğinde ; ...A. Ş tarafından ... Şti., ..., ...,... aleyhine, 52.560,98.-TL asıl alacak, 3.111,23.-TL işlemiş faiz, 155,56.-TL ..., 440,00.-TL ith. Haciz vekalet ücreti, 88,70.-TL ihtiyati haciz gideri olmak üzere toplam 56.356,47.- TL'nin tahsili amacıyla genel haciz yoluyla takip başlatıldığı, davalının itirazı üzerine takibin durduğu anlaşılmıştır.
+Mahkememizce dosya, banka kayıtları üzerinde inceleme yapılmak üzere rapor alınmasına karar verilmiş, 14/08/2018 tarihli raporda özetle ; davalı borçlunun ödenmeyen kredi kartı borçlarından dolayı 19/09/2017 tarihinde ihtarname ile ihtar edildiği, kat edildiği ve 28/11/2017 tarihinde İzmir ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile takip açıldığı, davalıların temerrüt tarihlerinin farklı olduğunun tespiti ile İzbilsan ... Şti. Firması ile kefiller ..., ... ve... için ayrı ayrı hesaplama yapıldığı, takip tarihi itibariyle borçlulardan ... Şti.nin ödenmeyen borcundan dolayı davacının asıl alacak, işlemiş faiz ve BSMV ile masraf toplamı olmak üzere toplam 56.302,27.-TL alacaklı olduğu, davacı alacaklının kredilerden kaynaklı asıl alacak tutarı olan 51.901,58.-TL sine takip tarihinden tahsil tarihine kadar sözleşme hükümlerine göre %39 temerrüt faizi talep edebileceği, takip tarihi itibariyle borçlulardan ..., ..., ...'in ödenmeyen borcundan dolayı davacının asıl alacak, işlemiş faiz ve ... ile masraf toplamı olmak üzere toplam 56.352,68.-TL alacaklı olduğu, davacı alacaklının kredilerden kaynaklı asıl alacak tutarı olan 51.901,58.-TL sine takip tarihinden tahsil tarihine kadar sözleşme hükümlerine göre %39 temerrüt faiz talep edebileceği belirtilmiştir.
+Dosya içerisindeki tüm delil ve belgeler birlikte değerlendirildiğinde, davalılara usulüne uygun davetiye tebliğ edildiği halde herhangi bir cevap dilekçesi sunmadıkları, dosyanın tevdi edildiği bilirkişiye yerinde inceleme yetkisi verildiği ve alınan bilirkişi raporunun denetime ve hüküm kurmaya elverişli görüldüğü, takip talebindeki tutar ile bilirkişi tarafından hesaplanan tutar arasındaki farklılığın hesap kat ihtarnamesinin tebliğ tarihlerinin farklı olması ve faizin de buna göre hesaplanmasından kaynakladığı anlaşılmış olup davanın kısmen kabulü gerektiği kanaatine varılarak aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM : Yukarıda yazılı bulunan gerekçeye göre;
+Davanın kısmen kabulüne, davalıların İzmir ... İcra Müdürlüğünün ... Esas sayılı dosyasına yapmış oldukları itirazın taleple bağlı kalınarak 51.901,58.-TL asıl alacak , 3.111,23.-TL işlemiş faiz, 155,56.-TL ..., 440,00.-TL ihtiyati haciz vekalet ücreti, 88,70.-TL ihtiyati haciz gideri olmak üzere toplam 55.697,07.-TL üzerinden iptaline, takibin bu bedel üzerinden devamına, fazlaya ilişkin istemin reddine,
+55.697,07.-TL toplam borç üzerinden %20 icra inkar tazminatının davalılardan alınarak davacıya verilmesine,
+Alınması gereken 3.804,67.- TL nispi ilam harcından, peşin alınan 962,43.- TL nispi harcın ve icra dosyasında yatırılan 281,78.-TL harcın mahsubu ile kalan 2.560,46.-TL harcın davalılardan alınarak, Hazineye irat kaydına.
+Davacı tarafından esas dosya ve icra dosyasında yapılan toplam 1.316,11.- TL harcın davalılardan alınarak, davacıya verilmesine.
+Davacının yapmış olduğu 266,00.-TL tebligat-posta gideri, 400,00-TL bilirkişi ücreti olmak üzere toplam 666,00.-TL yargılama giderinin, davanın kabul ve ret oranına göre takdir ve tayin edilen 610,72-TL'sinin davalıdan alınarak, davacıya verilmesine. Kalan kısmın davacı üzerinde bırakılmasına.
+Karar tarihinde yürürlükte bulunan ...'ye göre takdir ve tayin edilen 6.476,68.- TL vekalet ücretinin davalıdan alınarak, davacıya verilmesine,
+Karar tarihinde yürürlükte bulunan ...'ye göre takdir ve tayin edilen 659,40.- TL vekalet ücretinin davacıdan alınarak, davalıya verilmesine,
+Tarafların yatırdığı gider avansından kullanılmayan kısmın, karar kesinleştiğinde talep halinde iadesine.
+Dair, verilen karar taraf vekillerinin yüzlerine karşı, tebliğinden itibaren ... haftalık süre içerisinde Bölge Adliye Mahkemesi nezdinde istinaf yolu açık olmak üzere, açıkça okunup usulen anlatıldı. 16/10/2018
+Katip...
+
+Hakim...
