@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/4757 E. , 2018/8037 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 21. İş Mahkemesi'nden verilen 17.12.2015 günlü ve 2015/11-2015/655 sayılı hükmün, temyizen incelenmesi taraf avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davaya konu olan 2008/16816, 2009/16840, 2009/38628 ve 2009/10058 sayılı ödeme emirlerinin arka sayfalarını da içerir şekilde onaylı ve okunaklı birer suretleri ile davacıya tebliğine ilişkin tebligat belgelerinin tamamının ve ayrıca davacının davalı Kuruma itirazı var ise, bu itirazın ve Kurumca itiraza verilen cevabi yazının tebliğ tarihini de belirtir belgeler ile birlikte Kurum'dan sorularak istenip eklenmesi, yine, davalı ... Tic. Ltd. Şti. hakkında yapılmış dava konusu ödeme emirleri üzerinden takiplerin olması halinde bu takiplere ilişkin bilgi ve belgelerin iş bu dosya arasına alınması için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine 16.10.2018 gününde oybirliğiyle karar verildi.
