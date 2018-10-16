@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/10741 E. , 2018/7515 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Söke 2. Asliye Ceza Mahkemesiyle Sapanca Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Söke 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sapanca Asliye Ceza Mahkemesinin 18/04/2018 gün ve 2017/572 E. 2018/224 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 16/10/2018 tarihinde oybirliğiyle karar verildi.
