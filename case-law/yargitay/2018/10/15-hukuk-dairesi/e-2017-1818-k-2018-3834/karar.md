@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1818 E. , 2018/3834 K.
+
+"İçtihat Metni"Davacı ... ... Konut İmar Plan Tur. Ul. San. ve Tic. A.Ş. ile davalı 1-. ... Peyzaj İnş. San. ve Tic. Ltd. Şti. 2-... İnş. Taah. San. Tic. Ltd. Şti. arasındaki davadan dolayı ... 15. Asliye Ticaret Mahkemesince verilen 04.02.2015 gün ve 2014/417-2015/55 sayılı hükmü bozan Dairemizin 27.04.2017 gün ve 2016/1271-2017/1813 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, 16.10.2018 gününde oybirliğiyle karar verildi.
