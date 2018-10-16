@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2017/4437 E. , 2018/6373 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+
+Taraflar arasındaki alacak davasında mahkemece verilen yukarıda tarih ve numarası yazılı olup davalılardan ... hakkındaki davanın kabulüne, diğer davalılar hakkındaki davanın reddine, davalı ... Kimya A.Ş. hakkındaki dava tefrik edildiğinden bu davalı bakımından bir karar verilmesine yer olmadığına dair kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş olmakla dava dosyası Dairemize gönderilmiş olup, aşamada mahkemenin tarihsiz yazısı ekinde gönderilen ortak imzalı dilekçe ile tarafların sulh olduklarından bahisle davacı vekilinin davadan feragat ettiğini bildirdiği gözlenmiş olmakla dosya re’sen ele alındı, gereği görüşülüp düşünüldü:
+Uyuşmazlık üzerinde serbestçe tasarruf edilebilir niteliktedir. Davadan feragat karar kesinleşinceye değin yapılabilir ve yapıldığı anda kesin hüküm etkisi yaratır. Davacı vekilinin davadan feragate ilişkin beyanının, HMK’nın 74 ve 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu anlaşılmış, Yargıtay İBK’nın 11.4.1940 gün ve 70 sayılı ve HGK’nun 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca, öncelikle, davacının davadan feragatine ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı yanın davasından feragatine yönelik bir karar verilmek üzere yerel mahkeme kararının BOZULMASINA, bozma sebep ve şekline göre davacı vekilinin temyiz isteminin bu aşamada incelenmesine yer olmadığına, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 16/10/2018 tarihinde oybirliğiyle karar verildi.
