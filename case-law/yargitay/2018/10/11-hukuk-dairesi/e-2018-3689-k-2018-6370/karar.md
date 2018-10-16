@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2018/3689 E. , 2018/6370 K.
+
+"İçtihat Metni"MAHKEMESİ :BÖLGE ADLİYE MAHKEMESİ . HUKUK DAİRESİ
+TÜRK MİLLETİ ADINA
+
+Dava, ticari nitelikteki rehin sözleşmesinin geçersizliğinin tespiti ile bu yönde girişilen icra takibinin iptali istemine ilişkindir. Davanın açıldığı ... . Asliye Ticaret Mahkemesi'nce davanın kabulüne karar verilmiş, bu karara davalı ... vekilince istinaf başvurusunda bulunulması üzerine dosyanın gönderildiği ... Bölge Adliye Mahkemesi . Hukuk Dairesi, yukarda tarih ve numarası yazılı kararla istinaf başvurusunun esastan reddine karar vermiş olup, bu kararın davalı yan vekilince duruşma istemli olarak temyizi üzerine dosya Dairemize gönderilmiş olup bu aşamada mümeyyiz davalı vekilinin 7.9.2018 tarihli dilekçesi ile temyiz isteminden vazgeçtiğini bildirmiş olduğu anlaşılmakla dosya re’sen ele alındı, gereği görüşülüp düşünüldü.
+Feragat, HMK’nın 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesi olup hüküm kesinleşinceye değin yapılabileceği gibi karşı tarafın kabulüne de bağlı değildir. Mümeyyiz davalı ... vekilinin yukarda sözü edilen dilekçesi, temyiz isteminden vazgeçme (feragat) mahiyetinde olup usulen tevsik olunmakla sonuç doğurucu nitelikte bulunduğundan Bölge Adliye Mahkemesi'nin istinaf başvurusunun esastan reddine dair kararına yönelik temyiz isteminin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... vekilinin temyiz isteminin feragat nedeniyle REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 16/10/2018 tarihinde oybirliğiyle karar verildi.
