@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2018/2461 E. , 2018/6228 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Sanık ... hakkında nitelikli yağma suçundan verilen cezanın süresine göre, sanık savunmanının duruşmalı olarak temyiz inceleme istemlerinin, 5271 sayılı Yasanın 298 ve 299. maddeleri gereğince REDDİ ile İstanbul 17. Ağır Ceza Mahkemesi'nin 22/02/2018 gün, 2017/249 Esas ve 2018/84 sayılı ilamı ile nitelikli yağma suçundan kurulan mahkumiyet hükümlerine karşı, sanıklar ..., ... ve ... savunmanlarının CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 13/04/2018 gün, 2018/1047 Esas ve 2018/863 sayılı “Esastan Red” kararına karşı, sanıklar ..., ... ve ... savunmanları ile sanık ...’ın temyiz dilekçelerinde ileri sürdükleri hukuka aykırılıklar CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+1-Sanık ... hakkında mağdur ...’a yönelik nitelikli yağma suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Sanık ... savunmanı tarafından anılan kararın süresinde temyiz edilmesi üzerine, 18 yaşından büyük olan adı geçen sanık tarafından 21.06.2018 tarihli dilekçesi ile cezasının onanmasını istediğini belirtmesi karşısında; sanığın temyizden vazgeçme iradesini ortaya koyduğundan, isteme uygun olarak dosyanın bu sanık yönünden incelenmeksizin mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE,
+2-Sanıklar ... ve ... hakkında mağdur ...’a yönelik nitelikli yağma suçundan kurulan mahkumiyet hükmünün incelenmesinde ise;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükümlerde, usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ... ve ... savunmanları ile sanık ...’ın temyiz itirazlarının CMK'nın 302/1. maddesi uyarınca reddiyle, İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesinin 13/04/2018 gün, 2018/1047 Esas ve 2018/863 sayılı “Esastan Red” hükmünün isteme uygun olarak ONANMASINA, 17.10.2018 tarihinde oy birliği ile karar verildi.
