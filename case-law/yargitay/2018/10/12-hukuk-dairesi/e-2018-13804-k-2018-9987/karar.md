@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2018/13804 E. , 2018/9987 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı ... ve ... tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 3. İcra Hukuk Mahkemesi'nin 30/07/2015 tarih ve 2015/523 E. - 2015/751 K. sayılı kararı...ve ... tarafından temyiz edilmiş olup, temyize konu bu kararda ''taşınmazdaki 3. şahıs yönünden de İİK'nun 27.maddesi gereğince işlem yapılmasına" ilişkin hükmün, şikayete konu infaz sırasında 3.kişi olarak bulunan ...Sanayi ve Ticaret Limited Şirketi yönünden olduğunun anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca ONANMASINA, alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/10/2018 gününde oybirliğiyle karar verildi.
