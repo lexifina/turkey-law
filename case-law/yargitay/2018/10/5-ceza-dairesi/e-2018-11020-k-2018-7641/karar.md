@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/11020 E. , 2018/7641 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Tarsus 1. Ağır Ceza Mahkemesiyle Antalya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Antalya 3. Ağır Ceza Mahkemesinin kararındaki gerekçeye göre, yerinde görülmeyen Tarsus 1. Ağır Ceza Mahkemesinin 25/05/2018 gün ve 2018/168 E. 2018/218 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 17/10/2018 tarihinde oy birliğiyle karar verildi.
