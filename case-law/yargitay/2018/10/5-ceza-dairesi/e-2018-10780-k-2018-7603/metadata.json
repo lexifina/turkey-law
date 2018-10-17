@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "5. Ceza Dairesi",
+  "chamber_as_listed": "5. Ceza Dairesi",
+  "esas_no": "2018/10780",
+  "karar_no": "2018/7603",
+  "decision_date": "2018-10-17",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=449481600",
+  "source_id": "449481600",
+  "source_sha256": "c44557de665d9cb9c7828a1e918625d408d657e81eb27e34580022cf51263f75",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:449481600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
