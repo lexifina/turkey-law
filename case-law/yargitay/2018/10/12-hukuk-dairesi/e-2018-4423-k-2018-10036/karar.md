@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/4423 E. , 2018/10036 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine başlatılan örnek 4-5 ... icra takibinde; borçlunun icra mahkemesine başvurusunda, takip talebinde ve icra emrinde alacağın TL karşılığının gösterilmediği gerekçesiyle takibin ve icra emrinin iptalini talep ettiği, mahkemece icra emrinin iptaline karar verildiği anlaşılmaktadır.
+Somut olayda takip talebinde ve icra emrinde, toplam 510.000.00 USD alacağın tahsili istenmekle birlikte yabancı para alacağının TL karşılığı gösterilmemiş olup harca esas değerinin de Türk Lirası olarak yazılı olmadığı görülmektedir. İİK’nun 58. maddesine göre alacağın Türk parası ile tutarının takip talebinde gösterilmesi zorunlu olup, aynı zorunluluk İİK’nun 41. maddesi delaletiyle ... takiplerde çıkartılacak olan icra emri için de geçerlidir. Anılan noksanlık kamu düzeni ile ilgili ve devletin hükümranlık haklarına ilişkin olması nedeniyle takibin her safhasında re'sen göz önünde tutulmalıdır (HGK’nun 12.05.1999 tarih 99/12-271 E, 99/301 K. sayılı kararı).
+O halde, mahkemece takibin açıklanan nedenle iptaline karar verilmesi gerekirken, yazılı şekilde icra emrinin iptali ile yetinilmesi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca BOZULMASINA, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/10/2018 gününde oybirliğiyle karar verildi.
