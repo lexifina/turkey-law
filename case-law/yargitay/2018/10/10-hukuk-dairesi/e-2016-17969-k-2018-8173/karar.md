@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/17969 E. , 2018/8173 K.
+
+"İçtihat Metni"
+... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ve İhbar Olunan ... aralarındaki dava hakkında ... . Asliye Hukuk (İş) Mahkemesi'nden verilen 07/04/2016 günlü ve 2015/787-2016/358 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Her ne kadar, Davalı ... Başkanlığı'nın 20/07/2018 tarih ve 28499508-202.01.01-E.8424541 sayılı yazıları ile davacı ...'nın davadan feragat ettiğine ilişkin taahhütname Dairemize gönderilmiş ise de, söz konusu feragatin, ... İdare Mahkemesinin 2015/1661 Esasına kayıtlı dosyaya ilişkin olduğu anlaşılmış olup, işbu dava dosyasına ilişkin feragat bulunup bulunmadığı (varsa dayanak taahhüt evrakı ile birlikte) davalı Kurumdan sorularak, ikmal olunacak evrakın gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 17.10.2018 gününde oybirliğiyle karar verildi.
