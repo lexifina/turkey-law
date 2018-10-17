@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2015/13186 E. , 2018/6767 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi (Kapatılan) ... 2. Sulh Ceza Mahkemesi
+SUÇ : Bedelsiz senedi kullanma
+HÜKÜM : CMK 223/8 maddesi uyarınca düşme
+
+Bedelsiz senedi kullanma suçundan kamu davasının düşmesine ilişkin hüküm, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklara atılı bedelsiz senedi kullanma suçunun 5237 sayılı TCK'nın 7. ve 5252 sayılı TCK'nın Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. madde hükümleri karşısında; TCK’nın 156/1. maddesi kapsamında kanunun gerektirdiği cezalarının türleri ve üstsınırları itibariyle tabi oldukları zamanaşımı süresi itibariyle 5237 sayılı TCK’nın 66/1-e ,67/2-a ve 67/3 maddelerinde öngörülen zamanaşımını kesen son işlemin sanık ...’ün savunmasının alındığı 14/05/2009 tarihinin olduğu, sorgusu dışında sonraki tarihlerde dava zamanaşımı süresini kesen başkaca bir işlem bulunmadığı, bu işlemden temyiz inceleme gününe kadar 5237 sayılı TCK'nın 66/1-e. maddesinde öngörülen 8 yıllık olağan dava zamanaşımının dolduğu, diğer sanıkların savunmanın bu tarihten önce alındığı anlaşıldığından; katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak; bu husus yeniden yargılama yapılmasını gerektirmediğinden CMUK'nın 322.maddesinde verilen yetkiye dayanılarak sanıklar hakkındaki kamu davasının vâki zamanaşımı nedeniyle DÜŞMESİNE, 17/10/2018 tarihinde oybirliğiyle karar verildi.
