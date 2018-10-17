@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/4436 E. , 2018/10034 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından şikayetçi borçlu aleyhine ilamlı icra takibi başlatıldığı, borçlunun icra mahkemesine başvurusunda takibe dayanak ilamda davalı olmadığını, ilama göre davalının ... & ... Avukatlık ortaklığı olduğunu, borçlu sıfatı bulunmadığından bahisle takibin iptalini talep ettiği, mahkemece, talebin kabulüne karar verilerek icra emrinin iptaline karar verildiği anlaşılmaktadır.
+Takibe dayanak ilamın incelenmesinde borçlu adi ortaklık olup; takip talebinde adi ortaklık gösterildikten sonra alt kısımda adi ortaklığı oluşturan ortakların her birinin adının yazılı olması bir başka deyişle adi ortaklığı oluşturan ortakların borçlu olarak gösterilmesi gerekmektedir. Aksi halde geçerli bir takipten söz edilemez.
+Somut olayda yukarıda belirtilen zorunluluğa riayet edilmeksizin, takipte borçlu olarak, şikayet eden ...'un gösterildiği, usulüne uygun şekilde, ... & ... Avukatlık adi ortaklığı ortakları başlığı altında adi ortaklığı oluşturan tüm ortakların ayrı ayrı gösterilmediği, icra emrinin de bu takip talebine göre sadece ... hakkında düzenlendiği görülmektedir. Bu şekilde başlatılan takip geçerli bir takip değildir.
+O halde mahkemece, takibin iptaline karar verilmesi gerekirken yazılı şekilde icra emrinin iptali ile yetinilmesi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 17/10/2018 gününde oybirliğiyle karar verildi.
