@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2018/6921 E. , 2018/11140 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme suçundan sanık ... hakkında 27.09.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1-a madde ve fıkrası uyarınca mahkumiyetine dair; İZMİR 11. Asliye Ceza Mahkemesinin 09.12.2014 gün ve 2014/721 esas, 2014/805 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii ve şikayetçi kurum vekili tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Duruşmadan usulüne uygun haberdar edilmeyen şikayetçi İçişleri Bakanlığı'na gerekçeli kararın tebliği üzerine hükmü temyiz ettiği anlaşıldığından, şikayetçi Kurumun 5271 sayılı CMK.nun 260/1. madde ve fıkrası uyarınca yasa yollarına başvurma hakkı bulunduğu belirlenerek yapılan incelemede;
+Şikayetçi İçişleri Bakanlığı'nın davadan haberdar edilip delillerini sunma ve davaya katılma olanağı sağlanarak sanığın hukuki durumlarının değerlendirilmesi gerektiği gözetilmeden, yargılamaya devamla hüküm kurulması suretiyle CMK.nun 233/1 ve 234. maddelerine aykırı davranılması,
+Yasaya aykırı, sanık müdafii ve şikayetçi kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 17.10.2018 gününde oybirliğiyle karar verildi.
