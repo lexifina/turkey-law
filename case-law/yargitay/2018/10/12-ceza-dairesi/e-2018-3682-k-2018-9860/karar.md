@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/3682 E. , 2018/9860 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması
+Hüküm : TCK'nın 133/2, 62/1, 52/2. maddeleri gereğince mahkumiyet
+
+Kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 14.03.2018 tarihli tevdi kararı uyarınca; katılan ...'in ve dosyada mevcut 03.12.2013 tarihli vekaletname içeriğine göre katılan ... vekili Av. ...'nın yokluğunda verilen kararın, katılan ... vekili Av. ...'ya tebliğ edildiği belirlenerek yapılan incelemede:
+Sanığa isnat edilen ve daha ağır bir suçu oluşturma ihtimali bulunmayan eylem, TCK'nın 133/2. maddesinde yaptırıma bağlanmış olup, anılan suç aynı kanunun 66/1-e maddesi gereğince 8 yıllık zamanaşımına tabidir. Kesen nedenlerin varlığı halinde süre yeniden işlemekte ise de, bu süre TCK'nın 67/4. maddesi uyarınca en fazla yarı oranında uzayacağından, suç tarihi olan 04.08.2006 tarihinden itibaren TCK'nın 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık zamanaşımı inceleme tarihinden önce gerçekleşmiş olmakla, dosya içeriği itibariyle de CMK'nın 223/9. maddesindeki derhal beraat kararı verilmesini gerektirir şartlar bulunmadığından, sanığın temyiz itirazları bu itibarla yerinde görülmüş olup, hükmün gerçekleşen zamanaşımı nedeniyle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılama gerektirmeyen bu hususta aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; sanık hakkındaki davanın TCK'nın 66/1-e, 67/4 ve CMK'nın 223/8. maddeleri gereğince isteme aykırı olarak DÜŞMESİNE, 17.10.2018 tarihinde oybirliğiyle karar verildi.
