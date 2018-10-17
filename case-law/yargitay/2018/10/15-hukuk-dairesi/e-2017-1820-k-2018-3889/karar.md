@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1820 E. , 2018/3889 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Yapı Malz. İnş. Taah. Ltd. Şti., birleşen 2013/210 esas sayılı davada davacı ... Yapı Malz. İnş. Taah. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 28.05.2015 gün ve 2013/174-2015/433 sayılı hükmü bozan Dairemizin 03.05.2017 gün ve 2016/1442-2017/1887 sayılı ilamı aleyhinde davacı birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davacı birleşen dosya davalısına yükletilmesine, 17.10.2018 gününde oybirliğiyle karar verildi.
