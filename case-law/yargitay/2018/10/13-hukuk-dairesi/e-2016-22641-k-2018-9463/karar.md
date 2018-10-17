@@ -1,0 +1,18 @@
+13. Hukuk Dairesi 2016/22641 E. , 2018/9463 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Asliye Hukuk Mahkemesi (Tüketici Mahkemesi sıfatıyla)
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, sıfır kilometre olarak satın aldığı dava konusu 2013 model aracında henüz garanti kapsamında iken pek çok noktada boya patlamaları olduğunu, aracın tamamen boyanması gerektiğini bu durumun gizli ayıp niteliğinde olup araçta değer kaybına yol açacağını ileri sürerek satım sözleşmesinin iptali ile aracın misli ile değiştirilmesine karar verilmesini istemiştir.
+Davalılar, davanın reddini dilemişlerdir.
+Mahkemece, davalı ...Ş. yönünden davanın reddine, diğer davalılar yönünden davanın kısmen kabulü ile 2400,00 TL değer düşüklüğü bedelinin davalılardan müteselsilen tahsili ile davacıya verilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+3-Davacı, sıfır km satın aldığı araçtaki üretimden kaynaklanan boya hatası nedeniyle aracın ayıpsız misli ile değişimi istemi ile eldeki davayı açmıştır. Hükme esas alınan bilirkişi raporunda araçtaki boya hatasının üretimden kaynaklandığı, araçtan beklenen faydayı azalttığı gibi boyama bedeli hariç 2400,00 TL değer kaybına yol açacağı belirtilmiş ancak aracın değişimine de gerek olmadığı vurgulanmıştır.
+Mahkemece, bu bilirkişi raporunun hükme elverişli olduğu, taraf menfaatleri arasındaki denge ve hakkaniyet ilkesi dikkate alındığında değer düşüklüğüne hükmedilmesi gerektiği belirtilerek 2400,00 TL bedelinin davalılardan tahsiline karar verilmiş ise de; seçimlik haklar noktasında yanılgıya düşülmüştür. 6502 sayılı yasanın 11. maddesinde, malın ayıplı olması durumda tüketicinin seçimlik hakları düzenlenmiştir. Bu seçimlik haklarda tüketici; bedel iadesini de içeren sözleşmeden dönme, malın ayıpsız misliyle değiştirilmesi veya ayıp oranında bedel indirimi ya da ücretsiz onarım isteme haklarına sahiptir. Satıcı, tüketicinin tercih ettiği bu talebi yerine getirmekle yükümlüdür. Açıklandığı şekilde tüketici seçimlik haklarından herhangi birisini kullanabilecektir. Elbette tüketici bu hakkını kullanırken objektif iyi niyet kuralları içerisinde hareket etmek zorundadır.
+Hükme esas alınan bilirkişi incelemesinde, aracın yeniden boyanması gerektiği, bu durumun değer kaybına yola açacağı ve kusurun imalat hatasından kaynaklandığı bildirilmiştir. Hal böyle olunca davacının seçimlik haklarından aracın misliyle değiştirilmesi hakkını kullanması yasal hakkı olup iyi niyet kurallarına aykırılık teşkil etmemektedir. Araçtan beklenen faydanın azaldığı sabit olduğuna göre davacı değer düşüklüğü ile yetinmek mecburiyetinde de değildir. Davacının seçilmiş haklarından misli ile değişim hakkını kullandığı sabit olduğuna göre mahkemece bu doğrultuda karar verilmesi gerekirken, yanılgılı gerekçe ile değer düşüklüğüne hükmedilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle Temyiz eden davacının diğer temyiz itirazlarının reddine, ikinci bent gereğince kararın davacı yararına BOZULMASINA, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 17/10/2018 gününde oybirliğiyle karar verildi.
