@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2018/2278 E. , 2018/17512 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 2. Hukuk Dairesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup, mahkeme hükmüne karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine ......... Adliye Mahkemesi 2. Hukuk Dairesi'nce istinaf başvurusunun esastan reddine karar verilmiş bu kez de hükmün duruşmalı yapılması suretiyle Yargıtay'ca incelenmesi davalı vekili tarafından istenilmiştir. Dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 17.10.2018 ...... günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü temyiz eden taraftan davalı vekili Avukat ... geldi. Karşı taraftan davacılar vekili Avukat......... Köksal geldiler. Duruşmaya başlanarak temyiz isteğinin süresi içinde olduğu anlaşıldıktan ve hazır bulunanların sözlü açıklaması dinlendikten sonra duruşmaya son verilerek; dosya incelendi, gereği düşünüldü.
+
+K A R A R
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, Yargıtay duruşmasının yapıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümleri uyarınca 1.630,00 TL Avukatlık Ücreti'nin davalıdan alınarak Yargıtay duruşmasında avukat marifetiyle temsil olunan davacıya verilmesine, taraflarca HUMK'nin 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 1.930,00 TL peşin harcın onama harcına mahsubu ile kalan 5.788,47 TL'nin temyiz eden davalılardan alınmasına, 17.10.2018 tarihinde oybirliğiyle karar verildi.
