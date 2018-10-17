@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2018/3657 E. , 2018/12709 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dairemizce de benimsenen ve Y.C.G.K.'nın 26.03.2013 günlü, 2012/6-1232 Esas ve 2013/106 Karar sayılı içtihadında belirtildiği üzere, çalınan malın 3. kişiye satılması halinde; 5237 sayılı TCK’nın 168. maddesinin uygulanabilmesi için hırsızlık suçunun failinin, sattığı yeri veya kişiyi söyleyerek çalınan malın, hırsızlık suçunun mağduruna iadesini sağlamasının tek başına yeterli olmadığı, failin bizzat pişmanlık göstererek, satın alan iyiniyetli ise; sattığı yeri veya kişiyi söyleyerek çalınan malın hırsızlık suçunun mağduruna iadesini sağlamasının yanında aynen geri verme veya tazmin suretiyle satın alanın zararını da gidermesi, kötüniyetliyse; satın alandan elde ettiği para veya sağladığı menfaati, kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmesi gerekir. Sanığın suça konu bilgisayarı sattığı iş yerini göstermesi üzerine, iş yerinin sahibi olan ve hakkında suç eşyasının satın alınması suçundan mahkûmiyet kararı verilen ...’ın müştekiye ait bilgisayarı polise teslim etmesiyle iadenin sağlandığı olayda, sanığa, bilgisayarın satışı ile elde ettiği 100,00 TL'yi kazanç müsaderesine konu edilmek üzere soruşturma makamlarına teslim etmediği halde 5237 sayılı TCK'nın 168. maddesiyle uygulama yapılması, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...’in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 17.10.2018 gününde oybirliğiyle karar verildi.
