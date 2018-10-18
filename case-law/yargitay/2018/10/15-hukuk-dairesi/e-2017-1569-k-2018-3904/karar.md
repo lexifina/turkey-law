@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1569 E. , 2018/3904 K.
+
+"İçtihat Metni"Davacı ...Ş. ile davalı tasfiye halinde ... Bilişim Projeleri A.Ş., birleşen 2013/29 esas sayılı davada davacı ...Ş. ile davalı tasfiye halinde ... Bilişim Projeleri A.Ş. arasındaki davadan dolayı ... 10. Asliye Ticaret Mahkemesince verilen 09.11.2015 gün ve 2012/325-2015/655 sayılı hükmü bozan Dairemizin 01.03.2017 gün ve 2016/1569-2017/866 sayılı ilamı aleyhinde asıl ve birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davacısına yükletilmesine, 18.10.2018 gününde oybirliğiyle karar verildi.
