@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2018/4633 E. , 2018/8248 K.
+
+"İçtihat Metni"
+... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... 22. İş Mahkemesinden verilen 17.12.2015 günlü ve 2015/521 E. - 2015/721 K. sayılı hükmün, temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+... Paz. Tic. Ltd. Şti.'nin ortaklarından olan ... San. ve Tic. A.Ş.'nin dava konusu prim borçları dönemini kapsar şekilde yönetim kurulu üyeleri ve temsilcilerinin ilgili ticaret müdürlüğünden sorulduktan ve dayanak belgeleri getirtildikten sonra temyiz incelemesi yapmak üzere, dosyanın mahal mahkemesine geri çevrilmesine karar verildiği, şirketin ... Ticaret Sicil Müdürlüğü'ne kayıtlı olduğu ve belgelerin buradan getirtilmesi gereği ... Ticaret Sicil Müdürlüğü'nün yazı cevabı ile anlaşıldığı, mahkece ... Ticaret Sicil Müdürlüğü'ne müzekkere yazılarak geri çevirmede talep edilen belgelerin temini sağlanmadan geri çevirme kararının gereği yerine getirilmeden dosyanın gönderildiği anlaşılmakla 15.03.2018 tarihli geri çevirme kararının yerine getirilmesi ve mükerrer geri çevirmeye mahal vermemek üzere ... Ticaret Sicil Müdürlüğün'den belgeler getirtildikten sonra dosyanın gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 18/10/2018 gününde oybirliğiyle karar verildi.
