@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2018/3483 E. , 2018/12786 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sayaç kullanmadan veya sayacın doğru ölçüm yapmasını engelleyecek nitelikte müdahale ile yada sayacı devre dışı bırakıp sayaçtan geçmeyecek şekilde doğrudan bağlantı yaparak kullanımlarda karşılıksız yararlanma kastıyla hareket edildiği açık olduğu için bilirkişi tespitinin gerçek kurum zararını göstereceği nazara alınıp; kurum zararının soruşturma aşamasında ödenmesi halinde TCK'nın 168/5. fıkrası gereğince kovuşturmaya yer olmadığına karar verilmesi gerekli olduğu, bu konuda soruşturma aşamasında yapılması gerekip yapılmayan usuli işlemlerin kovuşturma aşamasında tamamlanması sebebiyle bilirkişi tarafından normal tarifeye göre hesaplanan vergili ve cezasız kurum zararının, varsa daha önce yapılan ödemeler kurumdan sorulup mahsup edildikten sonra kalan miktar belirlenip, verilecek makul sürede ödenmesi halinde etkin pişmanlıktan faydalanabileceği, TCK’nın 168/5. ve CMK'nın 223/8. fıkraları uyarınca kovuşturma şartı gerçekleşmediği için suç tarihine göre düşme kararı verileceği, ödenmediği takdirde yargılamaya devamla dosyadaki delillere göre hüküm kurulacağı tebliğ ve ihtar edilip, yüze karşı ise talep etmesi halinde, tebliğ yapılıyor ise makul bir süre verilerek sonucuna göre hüküm kurulması gerektiği halde, gerçek kullanım miktarı bilirkişi tarafından hesaplanmadan, katılan kurum tarafından belirlenen bedel üzerinden sanığa ödeme yapıp yapmayacağı sorulmak suretiyle eksik kovuşturma ile mahkumiyet hükmü kurulması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 18.10.2018 tarihinde oybirliğiyle karar verildi.
