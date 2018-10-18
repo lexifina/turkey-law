@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/11297 E. , 2018/7727 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık....hakkında yapılan yargılama sırasında; İstanbul 22. Ağır Ceza Mahkemesiyle Gümüşhane 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Gümüşhane 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İstanbul 22. Ağır Ceza Mahkemesinin 25/05/2018 gün ve 2018/105 E. 2018/59 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu, tutuklama koşullarında bir değişiklik bulunmadığı ve bu aşamada bir mağduriyet ile hak ihlalinin söz konusu olduğu anlaşılmakla, sanığın tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/10/2018 tarihinde oy birliğiyle karar verildi.
