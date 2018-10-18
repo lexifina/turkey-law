@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2018/11790 E. , 2018/10098 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ... Adliye Mahkemesi 8. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı ... Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+2.3.2005 tarih ve 5311 Sayılı Kanunun 26. maddesi ile değişik 2004 Sayılı İcra ve İflas Kanununun 365/1. maddesinde; “İstinaf yoluna başvurma, yasal süre geçtikten sonra yapılır veya istinaf yoluna başvurulmasına olanak bulunmayan bir karara veya vazgeçme nedeniyle itiraz veya şikâyetin reddine yahut süresi geçmiş bir şikâyete ilişkin olursa, Hukuk Usulü Muhakemeleri Kanununun ilgili hükümleri gereğince istem icra mahkemesince reddedilir” düzenlemesine; aynı Kanunun 365/3. maddesinde ise; “... adliye mahkemesi, birinci fıkra kapsamına girdiği hâlde reddine karar verilmemiş başvuruyu geri çevirmeyip doğrudan kesin karara bağlar” düzenlemesine yer verilmiştir.
+Somut olayda ... Adliye Mahkemesince verilen kararda, ilk derece mahkemesi kararı kaldırılarak, borçlu tarafından meskeniyet şikayetinin yasal süresi geçtikten sonra yapıldığı gerekçesi ile istem süre yönünden reddedilmiştir.
+Yargıtay’ca incelenmesi istenen ... Adliye Mahkemesi kararı, İİK’nun 365/3. maddesinde belirtildiği üzere kesin nitelikte olduğundan, 5311 sayılı Kanunla değişik İİK'nun 364. maddesi ve 6100 sayılı HMK'nun 366.maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352. maddesi uyarınca temyiz başvuru talebinin REDDİNE, 18/10/2018 gününde oybirliğiyle karar verildi.
