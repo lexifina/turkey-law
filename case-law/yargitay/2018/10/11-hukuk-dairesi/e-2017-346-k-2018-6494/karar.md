@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2017/346 E. , 2018/6494 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+(ASLİYE TİCARET MAHKEMESİ SIFATIYLA)
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... . Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 10/11/2016 tarih ve 2016/1105-2016/1589 sayılı kararın Yargıtayca incelenmesinin davalılar vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, davalı şirket ortaklarından davalı ... adına kayıtlı olup iyileştirme projesi kapsamında şirkete ayni sermaye olarak konulan ..., ..., ... Mahallesi, 215 ada, 47 parsel, 1 ve 2 nolu bağımsız bölümler ile ... İli, ... İlçesi, ... Mahallesi, 280 ada, 19 parsel 38 numaralı bağımsız bölüm üzerinde müvekkilleri banka lehine her 3 taşınmaz için toplam 2.320.000 TL bedelli ipotek tesis edildiğini, yaptırılan kıymet takdirlerinde ipotekli her 3 taşınmazın maksimum değerinin 630.000 TL olarak belirlendiğini, bu nedenle satışı yapılması halinde dahi şirket sermayesine ilave edilecek bir bakiye kalmayacağının belli olduğunu, söz konusu taşınmazların şirkete ayni sermaye yapılmasının tamamen müvekkiline olan borçları dolayısıyla satışının engellenmesi amacıyla kötü niyetli olarak yapıldığını ileri sürerek, müvekkil bankaya ipotek verilen taşınmazların davalı ... Şirketine ayni sermaye olarak konulmasına dair 22/03/2013 tarihli ortaklar kurulu kararının iptaline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, uyulan bozma kararı, tüm dosya kapsamına göre; davaya konu her üç taşınmazın üzerinde anılan ortaklar kurulu kararından önce ipotek bulunduğu, bu durumun 6102 sayılı ...’nın 581. hükmüne aykırı olduğu, bununla birlikte taşınmazların toplam değerlerinin ipotek borcunun altında olduğu, taşınmazların şirkete ayni sermaye olarak konulması için gerekli şartların mevcut olmadığı, bu haliyle dava konusu taşınmazların davalı şirkete ayni sermaye olarak konulmasına dair ... . Noterliği'nden onaylı 22 Mart 2013
+tarih ... yevmiye numaralı ortaklar kurulu kararının yasaya aykırı olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Karar, davalılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davalılar vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz eden davalılardan alınmasına, 18/10/2018 tarihinde oybirliğiyle karar verildi.
