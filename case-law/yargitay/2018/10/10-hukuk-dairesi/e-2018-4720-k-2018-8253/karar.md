@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/4720 E. , 2018/8253 K.
+
+"İçtihat Metni"
+... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 23.06.2015 günlü ve 2015/70-2015/227 sayılı hükmün davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davacıya yaşlılık aylığı bağlanmasına ilişkin tahsis dosyasının dosya içine alınması, davacının yaşlılık aylığından yapılan kesintiye ilişkin hangi tarihler arasında aylık ne kadar kesinti yapıldığına ilişkin kayıtların Kurumdan celbi ile dosya arasına alındıktan sonra dosyanın temyiz incelemesi için gönderilmek üzere mahalline geri çevrilmesine 12.04.2018 gününde karar verildiği ancak kurumda gelen yazı cevaplarında borcun sebebine ilişkin belgelerin gönderilmediği alaşılmakla; dava konusu kurum alacağının dayanağı belgeler, borcun sebebi ve varsa kurum müfettiş raporu kurumdan temin edildikten ve ... 1. İdare Mahkemesi'nin 2014/1790 Esas sayılı dosya örneği celp edildikten sonra dosyanın temyiz incelemesi için gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 18.10.2018 gününde oybirliğiyle karar verildi.
