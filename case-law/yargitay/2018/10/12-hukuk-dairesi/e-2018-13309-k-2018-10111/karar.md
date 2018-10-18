@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2018/13309 E. , 2018/10111 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ... Adliye Mahkemesi 19. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı ... Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun ihalenin feshi istemi ile icra mahkemesine başvurduğu, ... İcra Hukuk Mahkemesi'nin 24/01/2018 tarih ve 2017/451 E. 2018/39 K. sayılı kararı ile ihalenin feshine karar verildiği, borçlu tarafından, ihalenin feshine dair ilk derece mahkemesi kararına karşı istinaf yoluna başvurulduğu, ... ... Adliye Mahkemesi 19. Hukuk Dairesi'nin 04/06/2018 tarih ve 2018/1049 E. 2018/1035 K. sayılı kararı ile istinaf başvurusunun reddine karar verildiği anlaşılmaktadır.
+SONUÇ : 1-Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan ... Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun ... Adliye Mahkemesi kararının 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370. maddeleri uyarınca ONANMASINA,
+2-... Adliye Mahkemesi kararının temyiz kabiliyetinin bulunmadığı ve temyiz talebinin kötü niyetle yapıldığı anlaşıldığından HMK'nun 368.maddesi yollaması ile aynı kanunun 329.maddesi uyarınca temyiz eden borçlu vekilinin takdiren 3.000,00 TL disiplin para cezası ile CEZALANDIRILMASINA, 18/10/2018 gününde oybirliğiyle karar verildi.
