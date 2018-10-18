@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2018/427 E. , 2018/5072 K.
+
+"İçtihat Metni"
+
+Asıl ve birleşen davalarda davacı ... Turz Gıda Oto İnş. Tic. Ltd. Şti. vek. Av. ... ile asıl ve birleşen davalarda davalılar 1- .... Taşım. ve Tic. Ltd. Şti. vek. Av. ... 3- T. ........vek. Av. ... arasında görülen davalar hakkında ... 1. Asliye Hukuk Mahkemesi’nden verilen 08.03.2016 gün, 2015/287 E.- 2016/149 K. sayılı hükümlerin asıl ve birleşen dosya davacısı vekilince duruşmalı, birleşen dosya davalısı T.C. ... A.Ş. vekilince duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde asıl ve birleşen dosya davacısı vekili Av. ... ile birleşen dosya davalısı T.C. ... A.Ş. vekili Gülşah Polat Korkmaz gelmiş, başka gelen olmadığından onun yokluğunda duruşmaya başlanarak hazır bulunan avukatların sözlü açıklamaları dinlenildikten ve temyiz dilekçelerinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- KARAR -
+
+(1) Asıl ve birleşen davacı vekilince verilen temyiz dilekçesinin incelenmesinden; hem asıl davanın ve hem de birleşen dört davanın temyiz edildiği anlaşılmaktadır. Birleşen davalar bağımsızlıklarını koruduklarından temyiz incelemesinin yapılabilmesi için her bir dava (asıl ve birleşen) için ayrı ayrı temyiz yoluna başvurma harcı ile temyiz karar harcı (maktu) yatırılması gerekmektedir. Ancak davacı vekilince asıl dava için temyiz harçları yatırılmış ise de, dört birleşen dava için temyiz harçları yatırılmamıştır. Dört birleşen dava için temyiz yoluna başvurma harçları (dört kez) ile temyiz karar harçlarının (maktu) (dört kez) yatırılması için HUMK’nun 434/3. maddesi uyarınca işlem yapılarak,
+(2) Hükmü temyiz eden birleşen davalı T.C. ... A.Ş. vekili tarafından Harçlar Kanununa göre 691,64 TL temyiz karar harcı (nisbi) yatırılması gerekirken, 495,25 TL yatırıldığı anlaşılmış olmakla, eksik yatırılan harcın tamamlanması için muhtıra çıkarılarak HUMK’un 434/3 maddesi uyarınca işlem yapılarak,
+(3) Heyetçe incelenmesine gerek görülen asıl ve birleşen davalara konu senetlerin arkalı-önlü, okunaklı suretleri eklenerek birlikte gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 18/10/2018 gününde oybirliğiyle karar verildi.
