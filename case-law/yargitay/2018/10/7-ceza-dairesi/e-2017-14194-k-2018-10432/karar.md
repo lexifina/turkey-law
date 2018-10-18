@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2017/14194 E. , 2018/10432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere, araç iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Gerekçeli karar başlığında 10.04.2012 olan suç tarihinin gösterilmemesi mahallinde düzeltilebilir maddi hata olarak değerlendirilmiş ve Dairemizce 26.11.2015 tarihinde Erzin Asliye Ceza Mahkemesinin 2013/11 esas ve 2013/259 karar, ... 1. Asliye Ceza Mahkemesi'nin 2012/830 esas ve 2012/1430 karar sayılı dosyaları TCK'nun 43/1. maddesinin uygulanıp uygulanamayacağının belirlenmesi bakımından birleştirilerek sanığın hukuki durumunun takdir ve tayini gerektiğinden bahisle bozma kararı verildiği gözetilmeksizin sanığın 4733 sayılı Yasanın 8/4, TCK'nun 43/1 ve 62/1. maddeleri gereğince 2 yıl 1 ay hapis ve 50.000,00TL adli para cezası ile cezalandırılmasına karar verildikten sonra, ''Sanığın daha önce mahkemeye devri gerçekleştirilen ... 1 Asliye Ceza Mahkemesinin 2012/830 E, 2012/1430 K, sayılı ilamı ile sigara kaçakçılığı eyleminden dolayı 1 yıl 8 ay hapis ve 2000 gün adli para cezası aldığı, bu kararı temyiz etmesi üzerine Yargıtay 7. CD'nin 2014/19375 E, 2015/22405 K. sayılı ilamı ile ilgili kararın bozulduğu, yukarıdaki hükümlerin bozma ilamı doğrultusunda kurulduğu, ancak sanığın önceki cezası nedeniyle kazanılmış hakkı bulunduğu'' şeklindeki yasal olmayan gerekçeyle 1 yıl 8 ay hapis ve 40.000,00 TL adli para cezasına hükmedilmesi ve mümkün olmadığı halde hapis cezasının ertelenmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan duruşmaya, toplanan ve karar yerinde açıklanan delillere, gösterilen gerekçeye ve takdire göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 18.10.2018 tarihinde oy birliğiyle karar verildi.
