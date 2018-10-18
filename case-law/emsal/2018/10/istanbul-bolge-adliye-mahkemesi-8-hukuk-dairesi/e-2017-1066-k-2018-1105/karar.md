@@ -1,0 +1,47 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+8. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F MAHKEMESİ K A R A R I
+DOSYA NO: 2017/1066
+KARAR NO : 2018/1105
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 13. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 03/03/2017
+NUMARASI : 2015/100 E., 2017/138 K.
+DAVANIN KONUSU: Ölüm ve Cismani Zarar Sebebiyle Açılan Tazminat.
+İSTİNAF KARAR TARİHİ: 18/10/2018
+Yukarıda yazılı ilk derece mahkemesi kararına karşı, istinaf yasa yoluna başvurulması üzerine yapılan inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacılar vekili dava dilekçesi ile; 28/05/2011 tarihinde, davalıların sürücüsü/sahibi ve trafik sigortacısı olduğu ... plakalı aracın karşıdan karşıya geçen davacıların murisi ...'e emniyet şeridi içinde çarparak ölümüne neden olduğunu belirterek; fazlaya ilişkin hakları saklı kalması kaydıyla, müteveffanın eşi ... için 5.000,00-TL destekten yoksun kalma tazminatının ... yönünden kaza tarihi 28/05/2011 itibariyle, sigorta şirketi yönünden temerrüt tarihi itibariyle avans faizi ile birlikte müştereken ve müteselsilden tahsiline, müteveffanın eşi ... için 50.000,00-TL ve her bir çocuk için ayrı ayrı 20.000,00-TL olmak üzere toplam 110.000,00-TL manevi tazminatın kaza tarihi 28/05/2011 itibariyle avans faizi ile davalt sürücü/malik ...'tan tahsiline karar verilmesini talep etmiş, 05/12/2016 tarihli ıslah dilekçesi ile maddi tazminat talebini 29.163,50-TL'ye yükseltmiştir.
+Davalı ... vekili cevap dilekçesi ile; kazaya karışan ... plakalı aracın trafik sigortası teminatları altında ve sorumluluklarının teminat limiti ile sınırlı olduğu; gece, karanlıkta davalıların koyu renkli giysiler giymelerinin görülmelerine engel olduğunu, kusurun ve davacının gerçek zararının bilirkişi tarafından belirlenmesi gerektiğini, manevi tazminat talep edilemeyeceğini, müteveffanın murislerine SGK veya herhangi bir sosyal güvenlik tarumu tarafından ödeme yapılıp yapılmadığının belirlenmesi gerektiğini beyanla, davanın reddini talep etmiştir.
+Davalı ... şirketi vekili cevap dilekçesi ile; kazaya karışan aracın Karayolu Taşımacılık Mali Sorumluluk Sigorta Poliçesinin şirketleri tarafından düzenlendiğini, sigorta poliçesi teminat limitinin 200.000,00-TL ile sınırlı olduğunu, müvekkili tarafından davacılara 02/02/2012 tarihinde 17.940,00-TL ve 29/07/2013 tarihinde 20.503,00-TL olmak üzere toplam 38.443,00-TL ödeme yapıldığını, müvekkilinin başka sorumluluğu kalmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece; bilirkişi raporu, toplanan deliller ve tüm dosya kapsamı itibariyle kazanın meydana gelmesinde davalı ...'ın % 85, davacıların murisi...'in % 15 kusurlu olduğu kabul edilerek;
+"Maddi Tazminat Yönünden;
+1-Davacı ...'in maddi tazminat talebinin tam kabulü ile; 29.163,50 TL nin davalı ... ve ...'tan müşterek ve müteselsilen tahsiline, davalı ... yönünden 20/08/2011 temerrüt tarihinden itibaren, davalı ... yönünden 28/05/2011 tarihinden itibaren işleyecek yasal faizi ile tahsiline,
+Manevi Tazminat Yönünden;
+2-Davacı ...'in talep etmiş olduğu manevi tazminat talebinin kısmen kabul kısmen reddi ile 8.000 TL manevi tazminatın kaza tarihi olan28/05/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'tan alınarak davacıya verilmesine,
+3-Davacı ... ..'in talep etmiş olduğu manevi tazminat talebinin kısmen kabul kısmen reddi ile 5.000,00 TL manevi tazminatın kaza tarihi olan 28/05/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'tan alınarak davacıya verilmesine,
+4-Davacı ...'in talep etmiş olduğu manevi tazminat talebinin kısmen kabul kısmen reddi ile 5.000,00 TL manevi tazminatın kaza tarihi olan 28/05/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'tan alınarak davacıya verilmesine,
+5-Davacı ...'in talep etmiş olduğu manevi tazminat talebinin kısmen kabul kısmen reddi ile 5.000,00 TL manevi tazminatın kaza tarihi olan 28/05/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'tan alınarak davacıya verilmesine," karar verilmiş, karara karşı davacılar vekili tarafından istinaf yoluna başvurulmuştur.
+Davacılar vekilinin istinaf sebepleri; belirlenen manevi tazminat miktarlarının az olduğuna ilişkindir.
+Dava, trafik kazası sonucu ölüm nedeniyle maddi ve manevi tazminat talebine ilişkin bulunmaktadır.
+6098 sayılı Türk Borçlar Kanunu’nun 56/1. maddesine göre, hakimin olayın özelliklerini göz önünde tutarak manevi tazminat adı ile hak sahibi yararına takdir edeceği para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek tazminata benzer işlevi olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, malvarlığı hukukuna ilişkin zararın karşılanması da amaç edinilmemiştir. O halde, tazminatın sınırı onun amacına göre belirlenmelidir.
+Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerektiği kadar olmalıdır. 22/06/1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde, takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar açıkça gösterilmiştir. Bunlar, her olaya göre değişebileceğinden; hakim, bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Dava konusu olayda, kazanın meydana geldiği tarih, kusur durumu, kaza sonucu ölüm olayının meydana gelmesi, davacıların murise yakınlıkları, duymuş oldukları acı ve üzüntünün büyüklüğü, tarafların, dosyaya yansıyan ekonomik ve sosyal durumları ile yukarıda açıklanan ilkeler göz önünde tutulduğunda; takdir edilen manevi tazminat miktarı azdır. Bu nedenle davacı tarafın istinaf talebinin kabulü ile, yukarıda belirtilen ilkeler göz önünde tutularak davacı eş ... için 20.000,00-TL, davacı çocuklar için ayrı ayrı 10.000,00'er TL manevi tazminata hükmedilmesi gerektiği sonucuna varılarak, 6100 Sayılı HMK 353/1-b/2 maddesi gereğince Mahkemece verilen kararın düzeltilerek yeniden hüküm kurulması gerektiği kanaatine varılmıştır.
+HÜKÜM: Gerekçe uyarınca;
+1- İstanbul 13. Asliye Ticaret Mahkemesi'nin 03/03/2017 tarih ve 2015/100 E., 2017/138 K. sayılı kararına karşı davacılar vekilince yapılan istinaf talebinin yukarıda gösterilen nedenlerle KISMEN KABULÜNE,
+2/1- Davacılar tarafından peşin olarak yatırılan 31,40-TL maktu istinaf karar ve ilam harcı ile 85,70-TL istinaf yoluna başvurma harcının istek halinde kendilerine İADESİNE,
+2/2- İstinaf aşamasında davacılar tarafından yapılan giderlerin takdiren kendi üzerinde bırakılmasına,
+2/3- İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine YER OLMADIĞINA,
+2- İstinaf talebine konu İstanbul 13. Asliye Ticaret Mahkemesi'nin 03/03/2017 tarih ve 2015/100 E., 2017/138 K. sayılı kararının KALDIRILMASINA,
+2/1- Davacı ...'in maddi tazminat talebinin kabulü ile; 29.163,50-TL maddi tazminatın davalı ... A. Ş. yönünden 20/08/2011 temerrüt tarihinden itibaren, davalı ... yönünden 28/05/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ... Sigorta A. Ş. ve ...'tan müştereken ve müteselsilen tahsiline,
+2/2- Davacılar tarafından açılan manevi tazminat davasının KISMEN KABUL KISMEN REDDİ ile; davacı ... için belirlenen 20.000,00-TL, davacı ... için belirlenen 10.000,00-TL, davacı ... için belirlenen 10.000,00-TL ve davacı ... için belirlenen 10.000,00-TL manevi tazminatın kaza tarihi olan 28/05/2011 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ...'tan alınarak davacılara verilmesine, fazlaya ilişkin talebin REDDİNE,
+2/3- Harçlar Yasası uyarınca alınması gerekli 5.407,65-TL harçtan peşin alınan 392,79-TL karar ve ilam harcı ile 90,00-TL ıslah harcının mahsubu ile bakiye 4.924,86-TL harcın (davalı ... A. Ş.'nin 1.992,15-TL'den sorumlu olmak üzere) davalılardan müştereken ve müteselsilen alınarak Hazineye gelir kaydına,
+2/4- Davacı tarafça yapılan ve dava açılış gideri 424,59-TL, posta/tebligat gideri 234,00-TL, bilirkişi ücreti 1.000,00-TL olmak üzere toplam 1.658,59-TL yargılama giderinin kabul-red oranına göre 943,49-TL'sinin davalılardan (davalı ... A. Ş.'nin 332,47-TL'den sorumlu olmak üzere) davalılardan müştereken ve müteselsilen alınarak davacı tarafa verilmesine, 715,10-TL'nin davacı taraf üzerinde bırakılmasına,
+2/5- Maddi tazminat davasında davacılar kendini vekille temsil ettirdiklerinden karar tarihinde yürürlükte bulunan AAÜT uyarınca belirlenen 3.499,62-TL vekalet ücretinin davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine,
+2/6- Manevi tazminat davasında davacılar kendini vekille temsil ettirdiklerinden karar tarihinde yürürlükte bulunan AAÜT uyarınca davacı ... için belirlenen 2.400,00-TL, davacı ... için belirlenen 2.180,00-TL, davacı ... için belirlenen 2.180,00-TL, davacı ... için belirlenen 2.180,00-TL vekâlet ücretinin davalı ...'dan alınarak davacılara verilmesine,
+2/7- Davalı ... manevi tazminat davasında kendisini vekille temsil ettirdiğinden bu davalı tarafından istinaf yoluna başvurulmaması nedeniyle kesinleşen hususlar da göz önünde bulundurularak karar tarihinde yürürlükte bulunan AAÜT uyarınca belirlenen 1.980,00-TL vekalet ücretinin davacılardan müştereken ve müteselsilen alınarak davalı ...'a verilmesine,
+2/8- Karar kesinleştiğinde ve talep halinde artan gider avansının yatıran tarafa iadesine,
+Dosya üzerinde yapılan inceleme sonucunda 24/11/2016 tarihli ve 6763 sayılı Kanunun 42 nci maddesi ile değişik HMK.m.362/1-a hükmü gereğince kesin olmak üzere, oy birliğiyle karar verildi.18/10/2018
