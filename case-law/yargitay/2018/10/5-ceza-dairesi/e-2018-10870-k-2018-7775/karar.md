@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/10870 E. , 2018/7775 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Kahramankazan (Kazan) Sulh Ceza Hakimliğiyle Adana 2. Sulh Ceza Hakimliği ve Ceyhan Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Ceyhan Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Kahramankazan (Kazan) Sulh Ceza Hakimliğinin 26/09/2018 gün ve 2016/4821 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/10/2018 tarihinde oy birliğiyle karar verildi.
