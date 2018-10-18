@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/2770 E. , 2018/5963 K.
+
+"İçtihat Metni"MAHKEMESİ:KADASTRO MAHKEMESİ
+DAVATÜRÜ: KADASTRO TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi süresinde duruşmalı olarak istenmiştir. Yargıtay duruşması için gerekli tebligat giderlerinin ödenmemesi nedeniyle duruşma isteminin reddine, incelemenin evrak üzerinde yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sırasında Yokuşbağları Köyü çalışma alanında bulunan temyize konu 187 ada 4 ve 5 parsel sayılı 49.672,59 ve 4.025,10 metrekare yüzölçümündeki taşınmazlar tapu kaydı nedeniyle ... ve müşterekleri adına tespit edilmiştir. Davacılar ... ve arkadaşları ile ... ve arkadaşları miras yoluyla gelen hakka ve tapu kaydına dayanarak ayrı ayrı dava açmışlardır. Yargılama sırasında ..., aynı nedenlere dayanarak davaya katılmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların tespit gibi tesciline karar verilmiş; hüküm, davacılar ..., Resul Aslan ve müdahil ... vekili ile davacılar ... ve arkadaşları vekili tarafından temyiz edilmiş, davacılardan ... ve arkadaşları vekilinin 30.08.2015 tarihli temyiz istemi mahkemece 21.10.2015 tarihli ek karar ile reddedilmiş; ek karar ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+1- Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere göre davacılar ... ve arkadaşları vekilinin yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan 21.10.2015 tarihli ek kararın ONANMASINA,
+2- Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacılar ..., Resul Aslan ve müdahil ... vekilinin yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 18.10.2018 gününde oybirliği ile karar verildi.
