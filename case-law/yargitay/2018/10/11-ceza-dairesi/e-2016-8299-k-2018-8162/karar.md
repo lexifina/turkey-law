@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/8299 E. , 2018/8162 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belgeleri ibraz etmeme
+HÜKÜM : Beraat
+
+Sanık hakkında 2008 takvim yılına ait defter ve belgeleri ibraz etmeme suçunu işlediği iddiasıyla açılan kamu davasında; sanığın soruşturma aşamasındaki savunmasında istenilen defter ve belgelerin 2. Sulh Ceza Mahkemesinde olduğunu, bunu vergi denetmenine söylediğini, onun da buna dair belge istediğini, 2. Sulh Ceza Mahkemesi'nin ise vergi dairesince yazı yazılmadan belgeyi vermediğini, bunu da vergi denetmenine söylediğini ancak kendisine inanmadığını, mahkemedeki savunmasında 2006-2007-2008 yıllarına ait defterlerinin Çorum 1. Asliye Ceza Mahkemesindeki yargılaması nedeniyle orada bulunduğunu, mahkemeye bildirdiğinde yazı yazılırsa göndeririz dediklerini, vergi denetmenine bu durumu söylediyse de kabul etmediğini, bu nedenle ibraz edemediğini belirtmesi karşısında, maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; sanıktan ibrazı istenen defter ve belgelerin bulunduğu mahkeme dosyasına ait bilgilerin sorulup ilgili dosyanın duruşmaya getirtilerek incelenmesi ile ibrazı istenen defter ve belgelerin suç tarihinde bu mahkeme dosyasında bulunup bulunmadığının tespit edilerek onaylı suretinin dosya arasına alınmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 18.10.2018 tarihinde oy birliği ile karar verildi.
