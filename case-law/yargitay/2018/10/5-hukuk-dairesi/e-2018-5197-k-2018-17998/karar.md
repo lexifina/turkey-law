@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2018/5197 E. , 2018/17998 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmazlar bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 16/11/2017 gün ve 2016/10309 Esas - 2017/25173 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+
+-K A R A R-
+
+Dava, kamulaştırmasız el atılan taşınmazlar bedelinin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne dair verilen kararın, taraf vekillerinin temyizi üzerine, dairemizce düzeltilerek onanmasına karar verilmiş; davalı idare vekilince süresinde yapılmayan karar düzeltme talebinin mahkemece reddine dair verilen ek karar, davalı idare vekilince süresinde temyiz edilmiştir.
+Yerel mahkemenin yetki ve görevi bulunmadığı halde karar düzeltme isteminin reddine karar vermesi doğru olmadığından ,karar düzeltme talebinin reddine ilişkin kararın kaldırılmasına karar verilerek, yapılan incelenmede;
+Tebligat Kanununun 17.maddesi gereğince; Belli bir yerde devamlı olarak meslek veya sanatını icra edenler, o yerde bulunmadıkları takdirde, tebliğ aynı yerdeki daimi memur veya müstahdemlerinden birine yapılır. Sözü edilen kanunun 20. maddesinde ise; "13,14,16,17 ve 18'inci maddelerde yazılı şahıslar, kendisine tebliğ yapılacak kimsenin muvakkaten başka yere gittiğini belirtirlerse; keyfiyet ve beyanda bulunanın (Değişik ibare: 4829 - 19.3.2003 / m.4) "adı ve soyadı" tebliğ mazbatasına yazılarak altı beyan yapan tarafından imzalanır ve tebliğ memuru tebliğ evrakını bu kişilere verir..."hükümleri düzenlemiş, Tebligat Kanunun Uygulanmasına Dair Yönetmeliğin 26. maddesinde de daimi memur ve müstahdemlere tebligat yapılmasının, muhatabın adreste bulunmaması koşuluna bağlı olduğunu ve aynı yönetmelik 29. maddesi; "21, 22, 23, 25, 26 ve 27 nci maddelerde yazılı kişiler, tebliğ yapılacak olanın geçici olarak başka yere gittiğini belirtirlerse, tebliğ memuru, muhatabın hangi sebeple adresten geçici olarak ayrıldığını, beyanda bulunanın adı ve soyadı ile sıfatını tebliğ tutanağına yazar. Tebliğ tutanağını beyanda bulunana imzalattırır ve tebliğ edilecek evrakı beyanda bulunana verir. Bu kişiler, tebliğ evrakını kabule mecburdurlar." hükümlerini düzenlemiştir.
+Karar düzeltme talep eden vekiline, Yargıtay ilamının iş adresinde çalışanın imzasına 11.12.2017 tarihinde tebliğ edildiği, ancak muhatabın adreste bulunup bulunmadığına, geçici olarak başka yere gittiğine dair bir kaydın mazbataya işlenmediği anlaşılmıştır.
+Bu durumda tebligat usulüne uygun olmadığından, tebliğ tarihi öğrenme tarihi olup, karar düzeltme isteminin süresinde olduğu anlaşılmakla;
+Dosyada bulunan kanıt ve belgelere, Yargıtay kararında yazılı gerekçelere göre karar düzeltme isteği HUMK'nun 440.maddesinde yazılı nedenlerden hiçbirine uymadığından REDDİNE, davacılardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 18/10/2018 gününde oybirliğiyle karar verildi.
