@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/10624 E. , 2018/7659 K.
+
+"İçtihat Metni"Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında yapılan yargılama sırasında; Antalya 13. Asliye Ceza Mahkemesiyle Vakfıkebir Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Vakfıkebir Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Antalya 13. Asliye Ceza Mahkemesinin 04/05/2018 gün ve 2018/73 E. 2018/437 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 18/10/2018 tarihinde oy birliğiyle karar verildi.
