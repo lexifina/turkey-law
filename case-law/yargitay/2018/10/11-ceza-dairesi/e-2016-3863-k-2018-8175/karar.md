@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/3863 E. , 2018/8175 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-5271 sayılı CMK'nin 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada, defter ve belgeleri ibraz etmeme suçu neticesinde oluşan herhangi bir somut maddi zarar bulunmadığı halde, sabıkası bulunmayan ve hakkında takdiri indirim uygulanarak cezası ertelenen sanık hakkında zarar giderilmediğinden bahisle yasal olmayan gerekçeyle yazılı şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmedilmesi,
+2-Kabule göre de; defter ve belgeleri ibraz etmeme suçunda, ibraz için verilen sürenin bitimini izleyen tarihin suç tarihi olduğu cihetle; Vergi Denetim Kurulu Başkanlığı'nın 04.06.2008 tarihli defter ve belge isteme yazısının sanığa 12.06.2008 tarihinde tebliğ edildiği ve ibraz için 15 günlük süre verildiği gözetildiğinde "27.06.2008" olan suç tarihinin gerekçeli kararda "24.09.2008" olarak yanlış yazılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 18.10.2018 tarihinde oy birliği ile karar verildi.
