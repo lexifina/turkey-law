@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2018/8667 E. , 2018/11208 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 11.06.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; KARŞIYAKA 5. Asliye Ceza Mahkemesinin 30.03.2018 gün ve 2017/845 esas, 2018/238 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında "1412 sayılı CMUK.nun 326/son maddesi uyarınca kazanılmış hak nedeniyle cezalarının “6.000 TL ve 375 TL” üzerinden infazına" karar verilmesi gerekirken sonuç hapis cezasının TCK.nun 50/1-a maddesi uyarınca adli para cezasına çevrilerek netice cezanın 6.000 TL ve 375 TL adli para cezası olarak belirlenmesi, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, beraat kararı verilmesi ve lehe hükümlerin uygulanması gerektiğine dair yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 18.10.2018 gününde oybirliğiyle karar verildi.
