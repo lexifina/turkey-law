@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/12462 E. , 2018/10125 K.
+
+"İçtihat Metni"MAHKEMESİ : ... ... Adliye Mahkemesi 3. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı ... adliye mahkemesi kararının dosyası dairemize gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü :
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesinin 2. fıkrasında; ... Adliye Mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz başvurusunda bulunulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 Sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 26/09/2004 tarih ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454. madde hükümlerinin uygulanmasına devam olunacağı düzenlemesine yer verilmiş olup, ... Adliye Mahkemelerinin göreve başladığı 20/07/2016 tarihinden sonra verilen kararlar hakkında karar düzeltme yoluna ilişkin hükümler uygulanamaz.
+... 2. İcra Hukuk Mahkemesi'nin 10/11/2016 tarih ve 2016/214 E. - 2016/216 K. sayılı kararına karşı borçlu tarafından istinaf talebinde bulunulduğu, ... ... Adliye Mahkemesi 3. Hukuk Dairesi'nin 27/01/2017 tarih ve 2017/23 E. - 2017/37 K. sayılı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1.maddesi uyarınca esastan reddi kararına karşı, borçlu tarafından temyiz yoluna başvurulması üzerine, Dairemizin 05/02/2018 tarih ve 2017/3239 E. - 2018/727 K. sayılı ilâmı ile ... Adliye Mahkemesi kararının onamasına karar verildiği anlaşılmaktadır.
+Borçlu tarafından onama kararının tebliği üzerine karar düzeltme talebinde bulunulmuş ise de, yukarıda da açıklandığı üzere ... Adliye Mahkemesi kararlarının temyizi üzerine Dairemizce verilen kararlar aleyhine karar düzeltme yoluna gidilmesi mümkün olmadığından bu yöndeki dilekçenin reddine karar vermek gerekmiştir.
+SONUÇ : Yukarıda yazılı nedenlerle karar düzeltmeye ilişkin dilekçenin REDDİNE, 18/10/2018 gününde oybirliğiyle karar verildi.
