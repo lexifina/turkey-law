@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/521 E. , 2018/8170 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+İstanbul Anadolu 22. Asliye Ceza Mahkemesi'nin 25.06.2013 tarihli 2011/619 Esas ve 2013/948 sayılı kararı ile sanıkların resmi belgede sahtecilik suçundan mahkumiyetlerine karar verildiği, kararların temyiz edilmesi üzerine dosyanın Dairemizin 2015/1059 Esasına kaydedildiği ve 14.06.2016 tarih 2016/5490 Karar sayılı ilamı ile hükmün konusunu oluşturan Kadıköy Cumhuriyet Başsavcılığının 28.07.2011 tarih ve 2011/10148 esas sayılı iddianamesinin CMK'nin 170. ve 225. maddelerine uygun şekilde düzenlenmediği belirtilerek mahkumiyet hükümlerinin bozulmasına karar verildiği, mahkemece bozma ilamına uyulmasına rağmen hakkında usulünce kamu davası açılan sanık ...'a ilişkin bozma ilamında yer alan gerekçeler gösterilerek, sanık ...'e ilişkin ise bozma ilamının gerekleri yerine getirilmeden her iki sanık hakkında da beraat kararı verildiği anlaşılmakla; bozma ilamı uyarınca sanık ... hakkında ilgili yer Cumhuriyet Başsavcılığı'ndan iddianeme tanzimi istenip, dava açılması halinde sanık ...'ın mevcut dosyası ile birleştirilerek toplanan tüm delillerin sonucuna göre sanıkların hukuki durumlarının takdir ve tayini gerekirken bozma ilamının tekrarı ile yetinelerek yazılı şekilde hükümler kurulması,
+Yasaya aykırı, katılan vekillerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 18.10.2018 tarihinde oy birliği ile karar verildi.
