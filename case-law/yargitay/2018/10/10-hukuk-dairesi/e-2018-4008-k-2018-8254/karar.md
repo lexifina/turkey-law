@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2018/4008 E. , 2018/8254 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... arasındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesinden verilen 21.05.2015 günlü ve 2014/718 E. 2015/394 K. sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Geri çevirme kararından sonra gelen belgeler içerisinde davalının sigortalılık bilgilerinin bulunmadığı anlaşıldığından, davalının sigortalılık bilgilerinin ve hizmet döküm cetvelinin ilgili Sosyal Güvenlik Kurumu müdürlüğünden temin edildikten sonra mükerrer geri çevirmeye mahal vermemek üzere dosyanın temyiz incelemesi için gönderilmek üzere dosyanın mahalline geri çevrilmesine karar verildiği, kurumdan gelen yazı cevaplarında geri çevirme kararının yerine getirilmediği, davacının 4/b li olduğunun bildirildiği ancak tescile dayanak belgeler ve hangi tarihten itibaren 4/b li olduğunun bildirilmediği görülmekle, davalının 4/b sigoratalılığına ilişkin tüm belgelerin (sigorta sicil dosyası) ve hangi tarihten itibaren 4/b li sigortalılığının kabul edildiği kurumdan sorulduktan sonra dosyanın temyiz incelemesi için gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, 18.10. 2018 tarihinde oy birliği ile karar verildi.
