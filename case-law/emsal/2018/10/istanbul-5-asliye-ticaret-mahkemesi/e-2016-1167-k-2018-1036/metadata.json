@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 5. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 5. Asliye Ticaret Mahkemesi",
+  "esas_no": "2016/1167",
+  "karar_no": "2018/1036",
+  "decision_date": "2018-10-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=451918700",
+  "source_id": "451918700",
+  "source_sha256": "d09f5154e3e31455b57947fbed61e6cd2f02e2ae81be43bbb219d92320f422ff",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:451918700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
