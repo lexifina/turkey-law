@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2018/5043 E. , 2018/6683 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen davada ... 8. Asliye Hukuk ve ... 3. Asliye Ticaret Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeni ile yargı yerinin belli edilmesi için gönderilen dosya içindeki tüm belgeler incelendi gereği düşünüldü:
+
+K A R A R
+
+Dava, üye sayısının 100'ün altına düşmesi sebebiyle esnaf odasının kendiliğinden sona erdiğinin tespiti isteğine ilişkindir.
+... 8. Asliye Hukuk Mahkemesince 5362 sayılı Kanunun 67. maddesinin 1. fıkrasında " Esnaf ve Sanatkarların sicillerinin sağlıklı ve güvenli bir şekilde bakanlık E-Esnaf ve Sanatkar veri tabanında tutulması ve yayınlanmasını teminen ticaret davalarına bakan asliye hukuk mahkemeleri gözetiminde ve kurulu bulunduğu il idari birimlerinde çalışmak üzere birlik bünyesinde ayrı bir birim olarak esnaf ve sanatkar sicil müdürlüğü kurulur..." dendiği, aynı maddenin 5. fıkrasında TTK'nın "Ticaret siciline ilişkin 26 ile 40. maddelerinin bu kanuna aykırı olmayan hükümlerinin Esnaf ve sanatkar sicil müdürlüğü hakkında da uygulanır" hükmünü taşıdığı, 5362 sayılı Kanunun 15. maddesinin 1. fıkrasının (A) bendinde üye mevcudunun 100'den aşağı düşmesi halinde odaların fesih olunacağı ve odaların yukarıda yazılı sebeplerle bakanlığın teklifi üzerine yetkili asliye hukuk mahkemesi kararı ile fesh edileceğinin belirtildiği, yasada gösterilen "yetkili" asliye hukuk mahkemesinin Kanunun 67. maddesinde belirtilen ticaret davalarına bakan asliye hukuk mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+... 3. Asliye Ticaret Mahkemesince ise 5362 sayılı Kanunun 15. maddesinin 1. fıkrasının (a) bendinde üye mevcudunun 100'den aşağı düşmesi halinde odaların fesih olunacağı ve odaların yukarıda yazılı sebeplerle bakanlığın teklifi üzerine yetkili asliye hukuk mahkemesi kararı ile fesh edileceğinin hüküm altına alındığı, madde metnindeki açık düzenleme nedeni ile görevli mahkemenin asliye hukuk mahkemeleri olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
+Somut olayda, ... üye sayısı 100'ün altına düşen ... ... ... ve ... İmalatçıları ...Odasıyla ilgili fesih kararı verilmesini talep etmiştir. 5362 sayılı Esnaf ve Sanatkarlar Meslek Kuruluşları Kanununun 15/2. maddesinde yer alan “Odalar yukarıda yazılı sebeplerle Bakanlığın teklifi üzerine yetkili asliye hukuk mahkemesi kararıyla fesih olunur.” düzenlemesi gereğince uyuşmazlığın ... 8. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince ... 8. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 22/10/2018 gününde oy birliğiyle karar verildi.
