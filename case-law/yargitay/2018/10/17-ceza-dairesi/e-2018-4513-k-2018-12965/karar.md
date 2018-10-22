@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2018/4513 E. , 2018/12965 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Yargıtay 6. Ceza Dairesinin 22/05/2013 tarihli bozma kararı öncesi, 18/10/2007 tarihli ilk hükümde ve Yargıtay 17. Ceza Dairesinin 30/11/2017 tarihli bozma kararı öncesi 09/12/2014 tarihli ikinci hükümde sanık hakkında 5237 sayılı TCK’nın 51. maddesindeki erteleme hükümleri uygulandığı ve aleyhe temyiz de bulunmadığı anlaşılmakla, CMUK'nun 326/son maddesinde belirtilen kazanılmış hakkın oluşması karşısında, bozma sonrası kurulan hükümde kazanılmış hak gözetilmeden erteleme hükümlerinin uygulanmasına yer olmadığına karar verilmesi,
+2-5237 sayılı TCK’nın 51. maddesi uyarınca mahkum olduğu kısa süreli hapis cezası ertelenen sanık hakkında, aynı Yasa'nın 53. maddesindeki hak yoksunluklarına karar verilmesi suretiyle, anılan Yasa'nın 53/4. maddesine aykırılık oluşacağının gözetilmesi,
+3-Sanık hakkında yapılan bozmanın lehe olması nedeniyle bozma sonrası yapılan yargılama giderlerinin sanığa yüklenemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak 1412 sayılı CMUK’nun 326/son maddesi uyarınca hüküm fıkrasından “5237 sayılı TCK’nın 51. maddesi gereğince ertelenmesine yer olmadığına” ibaresinin çıkartılarak yerine “Sanık hakkında hükmolunan hapis cezasının, TCK’nın 51/1. maddesi uyarınca ertelenmesine, TCK'nın 51/3. maddesi uyarınca sanığın 1 yıl süreyle denetime tabi tutulmasına,
+sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde hükmedilen cezanın TCK’nın 51/7. maddesi uyarınca kısmen veya tamamen ceza infaz kurumunda çektirilmesine, sanığın denetim süresini suç işlemeden geçirmesi halinde TCK’nın 51/8 maddesi uyarınca hükmedilen cezanın infaz edilmiş sayılmasına” fıkraları eklenmek, yine hüküm fıkrasından yargılama giderine ilişkin kısım çıkarılarak "Sanık hakkında bozma sonrası yapılan yargılama gideri düştükten sonra bozma öncesi yapılan yargılama giderinin sanıktan tahsiline” cümlesi eklenmek ve hüküm fıkrasından TCK’nın 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22/10/2018 tarihinde oybirliğiyle karar verildi.
