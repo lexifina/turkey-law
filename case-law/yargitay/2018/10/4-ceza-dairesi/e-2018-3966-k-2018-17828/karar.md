@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2018/3966 E. , 2018/17828 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Bozma üzerine Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi, kararın nitelik ve suç tarihine göre dosya görüşüldü:
+1) Katılan ...'in 08.02.2012 havale tarihli dilekçesinde şikayetinden vazgeçtiğini belirtmesi karşısında, CMK'nın 243. maddesi uyarınca katılma kararının hükümsüz kaldığı ve temyiz edenin buna yetkisi bulunmadığı,
+Anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca mağdur ... vekilinin tebliğnameye uygun olarak, TEMYİZ İSTEĞİNİN REDDİNE,
+2) Tehdit eyleminden kurulan mahkumiyet hükmünün sanık tarafından temyizine gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi,
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Hükmün açıklanmasına neden olan kasıtlı suçun, TCK'nın 106/1-2. maddesi uyarınca sair tehdit olması, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmesi ve sanığa isnat edilen bu suç önceden de uzlaşma kapsamında ise de, 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme yapılması, uzlaştırmanın karma yapısı itibarıyla sadece görülmekte olan davalarda değil, kesinleşen hükümlerde ve sanığın hukuki yararının bulunması halinde, infaz edilmiş hükümlülükler yönünden de uygulanması gerektiğinin anlaşılması karşısında, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilip, hükmün açıklanmasına neden olan suç yönünden uzlaştırma işlemleri için girişimde bulunulması, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, sanığın denetim süresinde işlediği başkaca kasıtlı suçlardan mahkum olup olmadığı tespit edilip sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 22/10/2018 tarihinde oybirliğiyle karar verildi.
