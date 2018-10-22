@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2018/8464 E. , 2018/11346 K.
+
+"İçtihat Metni" Resmi belgede sahtecilik suçundan sanık ... hakkında 24.10.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 204/1. madde ve fıkrası uyarınca mahkumiyetine dair; ŞANLIURFA 3. Asliye Ceza Mahkemesinin 27.03.2018 gün ve 2017/1178 esas, 2018/471 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+CMUK.nun 231/11. maddesi uyarınca duruşma açılıp sanığın haberdar edilmesi ve ayrıca gelmediği taktirde duruşmaya devamla hüküm kurulacağı hususunda bildirim yapılması gerekirken; talimat mahkemesince sanığın bilinen son adresi veya MERNİS adresi yerine farklı bir adrese yapılan duruşma tebligatının adres yetersizliği nedeniyle iade edilmesi üzerine talimat mehkemesine yeniden istinabe talebinde bulunularak sonucuna göre hüküm kurulması gerektiği gözetilmeden, yazılı şekilde hüküm tesisi suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 22.10.2018 gününde oybirliğiyle karar verildi.
