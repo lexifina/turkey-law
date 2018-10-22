@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/10601 E. , 2018/7842 K.
+
+"İçtihat Metni"İftira suçundan sanık ... hakkında yapılan yargılama sırasında; Fethiye 2. Asliye Ceza Mahkemesiyle Isparta 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Fethiye 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Isparta 3. Asliye Ceza Mahkemesinin 13/02/2018 gün ve 2018/156 E. 2018/135 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2018 tarihinde oybirliğiyle karar verildi.
