@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/7815 E. , 2018/11332 K.
+
+"İçtihat Metni" Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında 25.03.2014 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı Yasanın 245/1. madde ve fıkrası uyarınca mahkumiyetine dair; İSTANBUL 42. Asliye Ceza Mahkemesinin 06.02.2018 gün ve 2017/162 esas, 2018/50 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, suçun unsurlarının oluşmadığına yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 22.10.2018 gününde oybirliğiyle karar verildi.
