@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2018/1674 E. , 2018/10359 K.
+
+"İçtihat Metni"Dâvacı ... ile dâvâlı ... aralarındaki itirazın iptali dâvasına dair ... 12. Asliye Hukuk Mahkemesi'nden verilen 13/11/2015 günlü ve 2015/57 E. - 2015/456 K. sayılı hükmün bozulması hakkında dairece verilen, 08.11.2017 günlü ve 2016/9750 E. - 2017/15478 K. sayılı ilâma karşı davalı tarafından yapılan maddi hatanın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kâğıtlar okunup gereği düşünüldü :
+Y A R G I T A Y K A R A R I
+Davalı vekilinin dilekçesi incelendiğinde, Düzeltilmesi istenilen Yargıtay ilamında açıklanan gerekçelere göre düzeltme dileğinde ileri sürülen sebepler H.U.M.K.'nun 440.ncı maddesindeki yazılı hallerden hiç birisine uymadığı, düzeltme dileğinde ileri sürülen sebeplerin maddi hata niteliğinde olmadığı ve dava dilekçesi incelendiğinde dava değerinin 5.000 TL olduğu, Dairemizce verilen 8.11.2017 günlü ve 2016/9750 E. - 2017/15478 K. sayılı ilamında maddi hata bulunmadığı anlaşılmakla, davalı vekilinin talebinin REDDİNE, peşin alınan karar düzeltme harcının istek halinde karar düzeltme isteyene iadesine, 22.10.2018 gününde oybirliğiyle karar verildi.
