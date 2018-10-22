@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/4007 E. , 2018/6093 K.
+
+"İçtihat Metni"MAHKEMESİ:KADASTRO MAHKEMESİ
+DAVATÜRÜ: KADASTRO TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... İlçesi, ... Köyü çalışma alanında bulunan 110 ada 14, 34 ve 37 parsel sayılı sırasıyla 5.501.04, 8.250.01, 41.499.80 metrekare yüzölçümündeki taşınmazlardan 110 ada 14 parsel sayılı taşınmaz devletin hüküm ve tasarrufu altındaki yerlerden olduğu belirtilerek hali arazi vasfıyla Hazine adına, 110 ada 34 ve 337 parsel sayılı taşınmaz ise kazandırıcı zamanaşımı zilyetliği nedeniyle tutanakta gösterilen payları oranında ... ve müşterekleri ile Hazine adına tespit edilmiştir. Davacı ... ve ... tapu kaydına, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak dava açmış, yargılama sırasında ise ... irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın ... ve ... mirasçıları adına miras payları oranında tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 22.10.2018 gününde oybirliği ile karar verildi.
