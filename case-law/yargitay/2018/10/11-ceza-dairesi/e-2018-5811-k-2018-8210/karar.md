@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/5811 E. , 2018/8210 K.
+
+"İçtihat Metni"
+
+Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü’nün 14.09.2018 tarih ve 2018/10716 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığınca düzenlenen 27.09.2018 tarih ve KYB-2018/76865 sayılı ihbarname ile;
+Mühür bozma suçundan sanık ...'nün, 5237 sayılı Türk Ceza Kanunu’nun 203/1 ve 52. maddeleri gereğince 6 ay hapis ve 2.000,00 Türk Lirası adlî para cezaları ile cezalandırılmasına dair Bakırköy 15. Asliye Ceza Mahkemesinin 03/04/2018 tarihli ve 2016/486 esas, 2018/184 sayılı kararının "Dosya kapsamına göre, 5237 sayılı Kanun’un 203. maddesindeki "Kanun veya yetkili makamların emri uyarınca bir şeyin saklanmasını veya varlığının aynen korunmasını sağlamak için konulan mührü kaldıran veya konuluş amacına aykırı hareket eden kişi, altı aydan üç yıla kadar hapis veya adlî para cezası ile cezalandırılır." kanun hükmü gereğince, sanık hakkında hapis veya adli para cezasından birinin seçilmesi gerekirken, hem adli para cezası hem hapis cezası tayin olunmasında isabet görülmediğinden” bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, bozulması istenilmiş olmakla,
+Dosya incelendi, gereği görüşüldü:
+İncelenen dosya içeriğine göre kanun yararına bozma istemine atfen düzenlenen ihbarname içeriği yerinde görüldüğünden, Bakırköy 15. Asliye Ceza Mahkemesi‘nin 03.04.2018 tarih ve 2016/486 Esas-2018/184 Karar sayılı ilamının CMK'nin 309. maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 22.10.2018 tarihinde oy birliği ile karar verildi.
