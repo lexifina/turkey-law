@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/11138 E. , 2018/7882 K.
+
+"İçtihat Metni"Muhafata görevini kötüye kullanma, mala zarar verme suçlarından sanık ... hakkında yapılan yargılama sırasında; Kızıltepe 1. Asliye Ceza Mahkemesiyle Ankara Nöbetçi Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Kızıltepe 1. Asliye Ceza Mahkemesince verilen yetkisizlik kararı ile dosyanın Ankara Nöbetçi Asliye Ceza Mahkemesi yerine Dairemize gönderildiği, Ankara Nöbetçi Asliye Ceza Mahkemesinin usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİİNE, 22/10/2018 tarihinde oybirliğiyle karar verildi.
