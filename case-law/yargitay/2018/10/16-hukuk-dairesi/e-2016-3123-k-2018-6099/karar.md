@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/3123 E. , 2018/6099 K.
+
+"İçtihat Metni"MAHKEMESİ:SULH HUKUK MAHKEMESİ
+DAVATÜRÜ: 3402 SY'NIN 41.MD.Sİ UYARINCA YAPILAN DÜZELTME İŞLEMİNİN İPTALİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu,
+GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğünce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca ... Cumhuriyet Başsavcılığı’nın talebi üzerine yapılan düzeltme işlemi sırasında, ... İli ... Mahallesi çalışma alanında bulunan ve tapuda ... adına 2.740,00 metrekare yüzölçümü ile kayıtlı olan 159 ada 9 parsel sayılı taşınmazın yüzölçümünün 2.816,48 metrekare, Hazine adına 81.271,00 metrekare yüzölçümü ile kayıtlı olan 159 ada 10 parsel sayılı taşınmazın yüzölçümünün 80.971,86 metrekare, 3.816,00 metrekare yüzölçümü ile kayıtlı olan 11 parsel sayılı taşınmazın yüzölçümünün 3.700,00 metrekare, 4.891,00 metrekare yüzölçümü ile kayıtlı olan 12 parsel sayılı taşınmazın yüzölçümünün 4.868,81 metrekare, 166.686,00 metrekare yüzölçümü ile kayıtlı olan 13 parsel sayılı taşınmazın yüzölçümünün 163.618,28 metrekare olarak düzeltilmesine karar verilmiştir. Davacı Hazine, düzeltme işlemi sırasında kendisine ait taşınmazların yüzölçümünün eksildiği ve eksikliğin davalıya ait 159 ada 9 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazların Kadastro Müdürlüğünün düzeltme kararı gibi tapuya tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 22.10.2018 gününde oybirliği ile karar verildi.
