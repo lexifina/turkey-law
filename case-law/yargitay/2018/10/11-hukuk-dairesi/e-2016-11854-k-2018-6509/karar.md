@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/11854 E. , 2018/6509 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... . Asliye Ticaret Mahkemesi’nce verilen 04.11.2014 gün ve 2012/342-2014/268 sayılı kararı bozan Daire’nin 17.02.2016 gün ve 2015/15089-2016/1656 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, taraflar arasındaki sözleşme uyarınca müvekkilinin, davalıya ait emtiayı varma yerine götürdüğünü, ancak, davalı tarafından sağlanması gereken refakat belgesinin bulunmaması nedeniyle ... Devleti Karantina İdaresi tarafından malların iade edildiğini, bu nedenle müvekkilinin eşyayı teslim edemediğini, malların iade edilmesinden dolayı zarara uğradığını, refakat belgelerinin davalı tarafından sağlanmamış olmasının davalının 6102 sayılı ...'nın 860-864 maddeleri ile CMR'nin 11. maddesi uyarınca kusursuz sorumluluğuna yol açacağını, müvekkilinin meydana gelen zararının tazmini için fatura düzenleyip davalıya gönderdiğini, davalının müvekkilinin zararını karşılamadığını ileri sürerek, 9.000 USD'nin 31.12.2011 tarihinden itibaren CMR'nin 6/2 maddesi uyarınca yıllık %5 faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın usul ve esastan reddini istemiştir.
+Mahkemece iddia, savunma, toplanılan deliller, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davanın kısmen kabulü ile 8.000 USD'nin dava tarihinden itibaren yıllık %5 oranında yürütülecek faizi ile birlikte davalıdan tahsiline dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 22/10/2018 tarihinde oybirliğiyle karar verildi.
