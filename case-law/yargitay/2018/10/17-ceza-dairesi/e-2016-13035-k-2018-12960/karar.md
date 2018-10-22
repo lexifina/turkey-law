@@ -1,0 +1,25 @@
+17. Ceza Dairesi 2016/13035 E. , 2018/12960 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Katılan ...’ya yönelik iş yeri dokunulmazlığının ihlali suçundan zamanaşımı süresi içerisinde işlem yapılması olanaklı görülmüştür.
+1)Sanık hakkında katılan ...’a yönelik mala zarar verme ve katılan ...’ya yönelik hırsızlık suçlarından kurulan hükümlerin yapılan temyiz incelemesinde;
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’nun temyiz nedeni yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+2)Sanık hakkında katılan ...’a yönelik hırsızlık suçundan kurulan hükmün yapılan temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı TCK'nın 142/1-b, 143 maddelerine göre tayin edilen 5 yıl 4 ay hapis cezasından, aynı Yasa'nın 35/2. maddesi ile 1/4 oranında indirim yapılırken “4 yıl” olarak belirlenmesi gereken cezanın, hesap hatası sonucu, “4 yıl 9 ay” olarak belirlenmesi suretiyle fazla ceza tayini,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’nun temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında hırsızlık suçundan kurulan hükümde; 5237 sayılı TCK'nın 142/1-b,143 maddesine göre tayin edilen 5 yıl 4 ay hapis cezasından, aynı Yasa'nın 35/2. maddesi ile 1/4 oranında indirim yapılırken hükmolunan hapis cezasının “4 yıl” olarak belirlenmesi, hükümden Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlelerinin eklenmesi ibaresi yazılması suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+3)Sanık hakkında katılan ...’a yönelik iş yeri dokunulmazlığının ihlali suçundan kurulan hükmün yapılan temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında iş yeri dokunulmazlığının ihlali suçunu birden fazla kişi ile gerçekleştirdiğine ilişkin delil olmadığı gözetilmeyerek hakkında TCK'nın 119/1-c maddesinin tatbik edilmesi suretiyle fazla ceza tayini,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+3-5237 sayılı TCK'nın 116/4 maddesine göre tayin edilen 2 yıl 6 ay hapis cezasından, aynı Yasa'nın 119/1-c maddesi ile bir kat oranında artırım yapılırken “4 yıl 12 ay” olarak belirlenmesi gereken cezanın, hesap hatası sonucu, “5 yıl” olarak belirlenmesi suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanık ...’nun temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 22/10/2018 tarihinde oybirliğiyle karar verildi.
