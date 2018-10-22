@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/2157 E. , 2018/3971 K.
+
+"İçtihat Metni"Davacı ... Digital Bilgi Sistemleri Çevre Dan. Müh. Müş. Hiz. İnş. Taah. Paz. Dağ. Elekt. San. ve Tic. İth. İhr. Ltd. Şti. ile davalı ... Süt Ürün. San. Tic. A.Ş. arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 22.06.2015 gün ve 2014/758-2015/598 sayılı hükmü onayan Dairemizin 11.07.2017 gün ve 2016/1510-2017/2837 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, 22.10.2018 gününde oybirliğiyle karar verildi.
