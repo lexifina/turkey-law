@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/1799 E. , 2018/3967 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... ile ... Temsilcisi ... ve davalı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 16.10.2014 gün ve 2010/404-2014/750 sayılı hükmü onayan 23. Hukuk Dairesinin 06.07.2017 gün ve 2016/6243-2017/2024 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle davada talep ve hüküm altına alınan miktara göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan tarafların karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davacıya, 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davalıya, 275,00 TL para cezası ile 74,80 TL red harcının karar düzeltme isteyen tereke temsilcisine yükletilmesine, 22.10.2018 gününde oybirliğiyle karar verildi.
