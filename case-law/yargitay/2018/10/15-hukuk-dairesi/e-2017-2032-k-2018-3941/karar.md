@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/2032 E. , 2018/3941 K.
+
+"İçtihat Metni"Davacı ... Paz. Dağ. İml. San. ve Tic. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 29.12.2015 gün ve 2014/376-2015/658 sayılı hükmü bozan Dairemizin 05.07.2017 gün ve 2016/1665-2017/2766 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle 01.11.2011 tarih 016910 sayılı faturanın sözleşme dışı olarak yapılan imalât bedelinin tamamının ödenmiş olduğu ve sözleşme kapsamına dahil olduğunun yüklenici tarafından kabul edilmiş olduğunu kanıtlayan belge niteliğinde olduğunun kabul edilmesinin mümkün bulunmamasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 22.10.2018 gününde oybirliğiyle karar verildi.
