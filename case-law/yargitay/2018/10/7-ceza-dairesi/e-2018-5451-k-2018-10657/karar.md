@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2018/5451 E. , 2018/10657 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) ... adına Hazine vekilinin temyiz istemi yönünden yapılan incelemede;
+Suç tarihi ve ele geçirilen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen ...'nin davaya katılmasına karar verilmesi hukuken geçersiz olup, hükmü temyize hak vermeyeceğinden, ... adına Hazine vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK’nun 317. maddesi uyarınca REDDİNE,
+II) Sanığın temyizi üzerine yapılan incelemede;
+Sanık hakkında 20.12.2010 tarihinde sanığın kullandığı araçta yapılan aramada 136 karton kaçak sigara ele geçirildiği iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 27.01.2015 tarihinde sanığın zararı taksitler halinde ödemesi koşuluyla hükmün açıklanmasının geri bırakılmasına karar verildiği, anılan kararın sanık ile katılan ...’na tebliğ edildiği, ...'nin itirazının reddi üzerine kesinleştirilmesi sonucunda mahkemece sanığa yapılan ihtara rağmen zararın ödenmediğinden bahisle duruşma açılmaksızın ek karar ile temyize konu 19.06.2015 tarihli ek kararın verildiği anlaşılmakla,
+1) 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanun'un 5. ve Ceza ve İnfaz Kurumlarının Yönetimi ile Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Tüzük'ün 51/2. maddesi uyarınca zararın giderilmesi şartıyla hükmün açıklanmasının geri bırakılmasına dair kararların Cumhuriyet Başsavcılığınca infaz edilmesi gerektiği gözetilmeden, infaz usulüne aykırı olarak mahkemece sanığa kamu zararını gidermesi için ihtarda bulunulması,
+2) Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra hükmün açıklanmasını gerektiren koşulların oluşup oluşmadığının değerlendirilmesi için, duruşma açılıp müdahil kurumun ve sanığın usulüne uygun şekilde duruşmadan haberdar edilmesi gerektiği halde evrak üzerinden hükmün açıklanması ve bu suretle sanığın da savunma hakkının kısıtlanması,
+3) Mahkemelerin her türlü kararlarının gerekçeli olmasının Anayasa’nın 141/3 ve CMK'nun 34, 230 ve 289/9. maddelerinin amir hükmü olduğu dikkate alınarak; iddia, savunma, sanıkların leh ve aleyhindeki kanıtların tartışılması, sanıkların savunmalarına neden itibar edilmediğinin denetime imkan verecek şekilde açıklanması, sübutu kabul edilen ve suç oluşturan eylemlerin belirlenmesi ve yasal öğelerinin gösterilmesi gerektiği gözetilmeden iddianame, mütalaa, ifadeler gibi belgelerin kes kopyala yapıştır yöntemi ile karar oluşturularak gerekçesiz olarak suçun sübutu kabul edilerek hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 22.10.2018 tarihinde oy birliğiyle karar verildi.
