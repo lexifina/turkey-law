@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/11803 E. , 2018/6510 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... . Asliye Ticaret Mahkemesi'nce verilen 04/04/2013 gün ve 2012/605 - 2013/... sayılı kararı bozan Daire'nin 11/05/2016 gün ve 2015/... - 2016/... sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin Türk ve yabancı bayraklı gemilere yedek parça, kumanya ve sarf malzemeleri tedarik ettiğini, müvekkili şirketin bu kapsamda ... bayraklı ... Gemisine 2009 yılı Nisan ve Mayıs aylarında ... Limanı ve ... Bölgesi'nde müteaddit kere çeşitli yedek parça ve sarf malzemeleri tedarik ettiğini, bu hususta gemi kaptanı ve gemi kaptanını temsilen gemi 2. kaptanı imzasını ve gemi mührünü taşıyan faturalar düzenlendiğini, yapılan sipariş ve teslimlerden gemi yöneticisi 2. davalı ile gemi donatanının birlikte sorumlu olduğunu ileri sürerek davalı gemiye teslim edilen sipariş konusu malların bedeli olan 22.938,86 EURO alacağın dava tarihinden itibaren yürütülecek en yüksek mevduat faizi ile birlikte aynen veya fiili ödeme günündeki Türk Lirası karşılığının davalıdan tahsilini, davalı ... isimli gemi üzerinde kanuni gemi alacağı rehin hakkının tanınmasını talep ve dava etmiştir.
+Davalılar vekili, davanın usulden ve esastan reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davanın 21.529,09 EURO üzerinden kısmen kabulüne, davacı şirket lehine gemi üzerinde kanuni rehin hakkı tanınmasına dair verilen kararın davalılar vekili tarafından temyizi üzerine karar Dairemizce davalılar yararına bozulmuştur.
+Bu kez, davacı vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyen davacıdan alınarak Hazine'ye gelir kaydedilmesine, 22/10/2018 tarihinde oybirliğiyle karar verildi.
