@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/229 E. , 2018/10321 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından çeke dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takipte, ..., icra mahkemesine başvurusunda; takip konusu senedin, keşideci şirket yetkilisi olarak şirket adına imzalanması nedeniyle şahsi sorumluluğu bulunmadığını ileri sürerek takibin iptalini talep ettiği, mahkemece, istemin kabulü ile takibin borçlu yönünden iptaline karar verildiği anlaşılmıştır.
+... icra mahkemesine başvurusu, İİK'nun 169 ve 169/a maddeleri kapsamında borca itiraz niteliğinde olmakla, İİK'nun 169/a-5. maddesi uyarınca, ... borca itirazının kabulü halinde takibin "durması" yerine "iptaline" karar verilmesi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... 14. İcra Hukuk Mahkemesi'nin 21.09.2017 tarih ve 2017/810 E. 2017/862 K. sayılı kararının hüküm bölümünde yazılı “... iptaline” sözcüğünün silinerek karar metninden çıkartılmasına, yerine “... durdurulmasına” sözcüğünün yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca ONANMASINA, mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/10/2018 gününde oybirliğiyle karar verildi.
