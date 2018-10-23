@@ -1,0 +1,4 @@
+3. Hukuk Dairesi 2018/5154 E. , 2018/10433 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... aralarındaki itirazın iptali ve tahliye dâvasına dair ... 8. Sulh Hukuk Mahkemesinden verilen 06/10/2015 günlü ve 2015/721 E. - 2015/900 K. sayılı hükmün onanması hakkında dairece verilen, 29.05.2018 günlü ve 2017/5405 E. - 2018/5978 K. sayılı ilâma karşı davacı tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kâğıtlar okunup gereği düşünüldü Y A R G I T A Y K A R A R I
+Düzeltilmesi istenilen Yargıtay ilamında benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK' nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, 300.00 TL para cezasının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 23.10.2018 gününde oy birliğiyle karar verildi.
