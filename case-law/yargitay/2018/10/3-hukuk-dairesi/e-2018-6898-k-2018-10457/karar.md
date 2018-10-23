@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2018/6898 E. , 2018/10457 K.
+
+"İçtihat Metni"......
+Uyuşmazlık; taraflar arasındaki vekalet ve şube sözleşmesine aykırılıktan kaynaklanan tazminat talebine ilişkindir.
+Davanın bu niteliğine göre, inceleme görevi Yargıtay 13. Hukuk Dairesinindir. Bu itibarla dosyanın gerekli inceleme yapılmak üzere Yüksek 13. Hukuk Dairesine gönderilmesine, 23.10.2018 gününde oy birliğiyle karar verildi.
+......
