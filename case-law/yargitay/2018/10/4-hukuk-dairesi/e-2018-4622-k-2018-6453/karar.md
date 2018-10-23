@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2018/4622 E. , 2018/6453 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... 2. Asliye Hukuk Mahkemesi
+
+Davacılar ... ve diğerleri vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 04/08/2017 gününde verilen dilekçe ile hizmet kusuruna dayalı ölüm nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; yargı yolu nedeniyle davanın reddine dair verilen 06/02/2018 günlü karara karşı davacılar vekilinin istinaf başvurusu üzerine yapılan incelemede davacılar vekilinin istinaf başvurusunun değişik gerekçe ile kabulü ile davanın pasif husumet yokluğu nedeniyle reddine dair verilen 05/06/2018 günlü kararın Yargıtayca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine 23/10/2018 gününde kesin olarak oy birliğiyle karar verildi.
