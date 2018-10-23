@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2016/1609 E. , 2018/4887 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalı şirketin, müvekkiline ait şirketten muhtelif zamanlarda aldığı hizmet karşılığında kendisine düzenlenen faturalarda belirtilen toplam 40.822,... TL borcunun ....208,76 TL'sini ödediğini, 35.613,00 TL bakiye borcun ödenmemesi üzerine başlatılan ... takibinde borcun ....218,66 TL'lik kısmına itiraz ettiğini, geriye kalan ....394,86 TL'lik kısmını kabul ederek ödemeyi ... dosyasına yaptığını ileri sürerek ....218,66 TL'lik kısım için itirazın iptali ile % 40 oranında ... inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini ve kötü niyet tazminatı ödenmesini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre; davacının sunmuş olduğu ticari defterlerinin HMK'nın 222. maddesi uyarınca sahibi lehine delil vasfı bulunmadığından, davacının bu alacağının mevcudiyetini dayanak belgeler ile kanıtlaması gerektiğini bu konuda davacı tarafından hizmet çizelgesi cetvelleri delil olarak sunulmuş ise de hizmet çizelgesi cetvellerinin başlı başına fatura alacağını ispatlar bir delil olmadığı, bahse konu faturanın davalı şirkete tebliğ edildiğine dair herhangi bir belge sunulmadığı ve sahibi lehine delil niteliğinde bulunan davalı şirketin 2012 yılı ticari defterlerinde de kayıtlı bulunmayan ....03.2012 tarihli ....218,66 TL bedelli faturadan dolayı davacının alacaklı olduğunu ispat edemediği gerekçesiyle davanın reddine, kötü niyet tazminatı koşulları oluşmadığından davalı tarafın kötü niyet tazminatı talebinin reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere, ........2018 tarihinde oy birliğiyle karar verildi.
