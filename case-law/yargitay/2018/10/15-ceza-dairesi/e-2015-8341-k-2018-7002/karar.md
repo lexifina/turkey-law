@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/8341 E. , 2018/7002 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Dolandırıcılık ve kullanmak için uyuşturucu madde bulundurmak suçlarından sanıkların mahkumiyetine ilişkin hükümler sanıklar müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Başkanlar Kurulunun 13/01/2018 tarih ve (1) sayılı kararı ile hazırlanıp Yargıtay Büyük Genel Kurulunca 09/02/2018 tarihinde onaylanan ve 21/02/2018 tarihli Resmi Gazete'de yayımlanarak 01/03/2018 tarihinde yürürlüğe giren Yargıtay Ceza Dairelerinin görevlerini düzenleyen (II) numaralı bölümün ortak hükümler başlığının 6. bendinde, “Ceza Dairelerinin görevlerinin belirlenmesinde, mahkumiyet kararlarında mahkeme hükmündeki, mahkumiyet dışındaki kararların temyiz incelemesinde ise dava açan belgedeki nitelenen suç esas alınır, çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmüne yer verilmiştir.
+Çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin dava daha ağır kabul edilmeli, üst sınırların eşit olması halinde bu kez alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğu sonucuna varılmalıdır. Hapis cezası ile birlikte öngörülen adli para cezaları ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmalıdır, hükmünü amirdir.
+İncelenen dosya içeriğine göre;
+İddianamede anlatılan ve sevk maddesinde gösterilen, kullanmak için uyuşturucu madde bulundurmak suçunun cezasının 5237 sayılı TCK'nın 191/1 maddesinde iki yıldan beş yıla kadar hapis; dolandırıcılık suçunun cezasının ise, aynı kanunun 157 maddesinde bir yıldan beş yıla kadar hapis olduğu dikkate alındığında;
+İddianamedeki anlatım, nitelendirme ve sevk maddelerine göre, Yargıtay Kanunu’nun Değişik 14. maddesi gereğince temyiz incelemesinin Yüksek (10.) Ceza Dairesi’nin görevi dâhilinde olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye TEVDİİNE, 23/10/2018 tarihinde oybirliğiyle karar verildi.
