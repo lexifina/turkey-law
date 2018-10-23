@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/2045 E. , 2018/4009 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Elektrik Pazarlama İth. İhr. Tic. San. Ltd. Şti., birleşen 2015/319 Esas sayılı davada davacı ...Elektrik Pazarlama İth. İhr. Tic. San. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 17.12.2015 gün ve 2014/506-2015/673 sayılı hükmü bozan Dairemizin 21.06.2017 gün ve 2016/1594-2017/2654 sayılı ilamı aleyhinde davacı-birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davacı-birleşen dosya davalısına yükletilmesine, 23.10.2018 gününde oybirliğiyle karar verildi.
