@@ -1,0 +1,8 @@
+14. Hukuk Dairesi 2016/2977 E. , 2018/7057 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 26.08.2010 gününde verilen dilekçe ile yetki belgesine dayalı olarak açılan ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 13.10.2011 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava İ.İ.K'nın 121. maddesi uyarınca yetki belgesine dayalı olarak alacaklı tarafından açılan, ortaklığın giderilmesi isteğine ilişkindir. Mahkemece 13.10.2011 tarihinde davanın kabulüne ve davaya konu taşınmaz üzerindeki ortaklığın satış yolu ile giderilmesine karar verilmiş; davacı alacaklı vekilince tanzim edilen 07.01.2016 tarihli dilekçe ile mahkeme kararının davalılara tebliğ edilmesi hususu talep edilmiştir. Davalı ..., takip konusu borcu ödediğini beyan ederek hükmü temyiz etmiştir.
+... 1. İcra Hukuk Mahkemesi'nin 2010/531 E., 2010/475 K. sayı ve 25.05.2010 tarihli Kararında, yetki belgesinde dayanak borcun ... 3. İcra Müdürlüğü'nün 2009/8371 Esas sayılı icra takip dosyasına ait olduğu belirtilmiştir. Davalı borçlu aleyhine başlatılmış icra takibinin devam edip etmediği bilgisi ve icra dosyasında yer alan son tarihli kapak hesabı ve dosya kapsamı UYAP siteminde yer almadığından, bu belgelerin icra müdürlüğünden celbi ile dava konusu taşınmaza ait son tapu kaydıyla birlikte Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 23.10.2018 tarihinde oybirliği ile karar verildi.
