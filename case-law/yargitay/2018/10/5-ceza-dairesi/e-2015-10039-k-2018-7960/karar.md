@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2015/10039 E. , 2018/7960 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Zincirleme basit zimmet suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1163 sayılı Kooperatifler Kanununun Ek 2/son maddesi gereğince, ilgili Bakanlığın kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunma hakkına sahip olduğu, ayrıca 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazinenin de zimmet suçunun zarar göreni olduğu, bu sıfatlarının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için Çevre ve Şehircilik Bakanlığı ile ilgili kooperatifin ve Hazinenin dava ve duruşmalardan haberdar edilmeleri gerektiği, ancak dosyada adı geçen Bakanlığın, S.S. Yeşil Yalı Konut Yapı Kooperatifinin ve Hazinenin duruşmadan haberdar edildiklerine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün ilgili Bakanlık, kooperatif ve Hazineye bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulması, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükümlerin temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2018 tarihinde oy birliğiyle karar verildi.
