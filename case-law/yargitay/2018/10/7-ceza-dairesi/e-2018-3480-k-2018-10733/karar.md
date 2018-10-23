@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2018/3480 E. , 2018/10733 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+TALEP : Müsadere
+HÜKÜM : Müsadere talebinin REDDİ, döküm ünitesinin sahibine İADESİNE, vekalet ücretinin ... Hazinesinden alınarak sanığa ödenmesine, yargılama giderinin Hazine üzerinde bırakılmasına,
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıkların...San.A.Ş.(... Döküm San. ve Tic. A.Ş.) ünvanlı firmanın ortağı ve yetkilisi olduğu, firma adına Hazine Müsteşarlığı Teşvik ve Uygulama Genel Müdürlüğünce düzenlenmiş olan 03.04.1996/45153A Yatırım Teşvik Belgesi eki global listede A(1-22) yer alan ''komple döküm ünitesi'' 94/6411 sayılı Yatırımlarda Devlet Yardımları Hakkındaki Kararın 19. maddesine göre kullanılmış makine ve techizatın yatırım teşvik belgesi kapsamına alınmadığı dolayısıyla bu kapsamda yapılacak olan makine ve techizatın kullanılmamış ve yeni olması gerektiği, global listenin A(1-22) sırasında belirtilen makine listesinde kullanılmış olduğuna dair bir kayıt bulunmadığı halde 05.12.1996/12612 tarih-sayılı ... Giriş Beyannamesi ile Ankara TIR ... Müdürlüğünden ''1992 model'' kullanılmış olarak ithal edildiği, Hazine Müsteşarlığı tarafından onaylanan global listeye ve teşvik belgesine herhangi bir kayıt düşülmemesine rağmen ithalatta kullanılan global listede ''1992 model'' kaydının yazıldığı, dolayısıyla
+sonradan ilave edildiği cihetle, eski olan ve yatırım teşvik kapsamında değerlendirilemeyecek ünitenin gerçekte yeni ünite için verilen yatırım teşviki kapsamına dahil edilerek sahte belge tanzim edildiği, bu suretle dava konusu eşyanın kaçak olduğunun cihetle, dava konusu eşyanın müsaderesi yerine yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 23.10.2018 tarihinde oy birliğiyle karar verildi.
