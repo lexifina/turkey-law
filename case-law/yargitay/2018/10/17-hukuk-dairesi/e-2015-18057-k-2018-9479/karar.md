@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2015/18057 E. , 2018/9479 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın maddi tazminat yönünden ... için kabulüne, diğer davalılar için karar verilmesine yer olmadığına; manevi tazminat yönünden kısmen kabulüne dair verilen hükmün süresi içinde davalı ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıların sırasıyla sürücüsü, malik-işleteni ve zorunlu mali mesuliyet sigortacısı oldukları ... plakalı aracın müvekkillerinden Hale ve Ercan'ın öz oğulları davacı ...'e çarparak maluliyetine neden olduğunu, müvekkillerinin olay nedeniyle maddi ve manevi zarar gördüklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla ... için 8.000,00 TL maddi ve 100.000,00 TL manevi, anne Hale için 1.000,00 TL maddi ve 25.000,00 TL manevi, baba Ercan için 1.000,00 TL maddi ve 25.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiş, yargılama sırasında ... yönünden maddi tazminat talebini 25.883,00 TL'ye yükseltmiş, tüm tedavi giderleri ile anne ve baba için maddi tazminat taleplerini atiye bırakmıştır.
+Davalı ... vekili, davanın reddini savunmuştur.
+Davalı ..., davanın reddini savunmuştur.
+Davalı ... davaya cevap vermemiştir.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davanın; ... için maddi tazminat yönünden kabulü ile 25.883,00TL'nin kaza tarihinden işleyecek yasal faizi ile birlikte tüm davalılardan müştereken ve müteselsilen tahsiline, anne ve baba için talep edilen maddi tazminat yönünden karar verilmesine yer olmadığına; manevi tazminat yönünden kısmen kabulü ile, ... için 25.000,00 TL ve anne ve baba için ayrı ayrı 5.000,00'er TL'nin olay tarihinden işleyecek yasal faizi ile birlikte sigorta şirketi dışındaki davalılardan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde ve özellikle, yargılama sırasında alınan bilirkişi raporundaki kusur dağılımının oluşa uygun olması sebebiyle benimsenmesinde ve uzman bilirkişice düzenlenen maddi tazminata ilişkin raporun hükme esas alınmasında, ayrıca manevi tazminatın takdirinde B.K.nun 47.maddesindeki özel haller dikkate alınarak hak ve nasafet kuralları çerçevesinde karar verilmesinde bir usulsüzlük bulunmamasına göre davalı ...'ın tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 3.119,19 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına 23/10/2018 gününde oybirliğiyle karar verildi.
