@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2017/2000 E. , 2018/7683 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+TÜRK MİLLETİ ADINA
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin reddine karar vermiştir.
+Hükmün davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+
+K A R A R
+
+Dava, yurtdışında yapılan çalışma esnasında iş kazasına uğraması sonucu sürekli iş göremezliğe uğradığını iddia eden sigortalının maddi ve manevi zararlarının giderilmesi istemine ilişkindir.
+Mahkemece, davacıyı zarara uğratan ve Kazakistan’da gerçekleştiği iddia edilen eylemin iş kazası olup olmadığının tespit edilememesi, maluliyet oranı ile iş kazasından davalıların kusurunun tespit edilememesi nedeniyle davanın reddine karar verilmiştir.
+Kural olarak sigortalılar,Türkiye’de yaşadıkları ve hizmet akdine göre çalıştıkları takdirde sosyal sigorta haklarından yararlanırlar. Bu kural, Kanunların mülkiliği ilkesinin doğal sonucudur. Ayrıca, Türkiye ile yabancı bir ülke arasında sosyal güvenlik sözleşmesi akdedilmişse istisnaen mülkilik ilkesine değer verilmeyebilir.
+Öte yandan, 5510 sayılı Kanunun 5’inci maddesinin “g” bendinde; “Ülkemiz ile sosyal güvenlik sözleşmesi olmayan ülkelerde iş üstlenen işverenlerce yurt dışındaki işyerlerinde çalıştırılmak üzere götürülen Türk işçilerinin 4 üncü maddenin birinci fıkrasının (a) bendi kapsamında sigortalı sayılacağı, bunlar hakkında kısa vadeli sigorta kolları ile genel sağlık sigortası hükümlerinin uygulanacağı, bu sigortalıların uzun vadeli sigorta kollarına tabi olmak istemeleri halinde, 50 nci maddenin ikinci fıkrasındaki Türkiye'de yasal olarak ikamet etme şartı ile aynı fıkranın (a) bendinde belirtilen şartlar aranmaksızın haklarında isteğe bağlı sigorta hükümlerinin uygulanacağı, bu kapsamda, isteğe bağlı sigorta hükümlerinden yararlananlardan ayrıca genel sağlık sigortası priminin alınmayacağı, bu bent kapsamında yurt dışındaki işyerlerinde çalışan sigortalıların, bu sürede ödedikleri isteğe bağlı sigorta primlerinin 4 üncü maddenin birinci fıkrasının (a) bendi kapsamında sigortalılıktan sayılacağı” belirtilmiştir.
+Bu durumda, 01.10.2008 tarihinden sonra, sosyal güvenlik sözleşmesi olmayan ülkelerde iş üstlenen işverenlerce yurt dışındaki işyerlerinde çalıştırılmak üzere götürülen Türk işçilerinin 5510 sayılı Kanunun 4 üncü maddenin birinci fıkrasının (a) bendi kapsamında sigortalı sayılacağına ilişkin 5510 sayılı Kanunun 5. maddesinin “g” bendi uyarınca davacının kısa vadeli sigortaya tabi olduğu anlaşılmaktadır.
+O halde yapılacak iş; davacıya Kazakistan’da gerçekleştiği iddia edilen iş kazasını Sosyal Güvenlik Kurumuna ihbarda bulundurmak, olayın Kurumca iş kazası olarak kabul edilmemesi halinde ise Sosyal Güvenlik Kurumuna ve hak alanını etkileyeceğinden işveren aleyhine “iş kazasının tespiti” davası açması için önel vermek, tespit davasını bu dava için bekletici sorun yaparak çıkacak sonuca göre, olayın Kurumca iş kazası olduğunun kabul edilmesi halinde ise davacının Kuruma müracaat ederek iş kazası sigorta kolundan gelir bağlanması için önel vermek ve çıkacak sonuca göre bir karar vermekten ibarettir.
+Mahkemece, bu maddi ve hukuki olgular gözetilmeksizin ve özellikle 12.06.2014 tarihli celse ara kararında, davacıya iş kazasını SGK’ya ihbar etmek ve gerektiğinde tespit davası açmak üzere önel verilmişken, celse arasında davacı vekilinin SGK’ya yapılan başvurunun sonuçlanmadığını bildirmiş olmasına karşın; bu durumun SGK’dan araştırılıp, başvurunun kurumdan sonuçlanmasının beklenmesi ve gerektiğinde yukarıda açıklana prosedüre göre davacıya iş kazası tespit davası açmak üzere kesin önel verilmesi gerekirken, HMK’nun 27.maddesince düzenleme altına alınan “hukuki dinlenilme hakkına” aykırı olacak şekilde eksik araştırma sonucu yazılı şekilde red kararı verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+O halde,davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 23/10/2018 gününde oybirliğiyle karar verildi.
