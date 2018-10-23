@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2018/5219 E. , 2018/11896 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Hüküm tarihinde başka yargı çevresi içerisinde bulunan Maltepe 2 Nolu L Tipi Kapalı Ceza İnfaz Kurumunda başka bir suçtan tutuklu olan sanığın savunmasının talimat yoluyla İstanbul 82. Asliye Ceza Mahkemesince alındığı, savunmasının alındığı sırada duruşmadan bağışık tutulmak isteyip istemediği sorulmadan ve bu hususta bir karar alınmadan hüküm verilmiş ise de; sanığın ifade ve savunmalarında duruşmalardan vareste tutulma yönünde bir talebi olmadığı, temyiz dilekçesinde de bu konuya ilişkin bir itirazının bulunmadığı anlaşıldığından, 5271 sayılı CMK'nın 196. maddesine aykırı olarak savunma hakkının kısıtlandığı gerekçesiyle hükmün bozulması gerektiğine dair tebliğnamedeki görüşe iştirak edilmemiş, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+5237 sayılı TCK'nın 145. maddesinde “malın değerinin azlığı” kavramının 765 sayılı Kanun'un 522/1. maddesindeki hafif ve pek hafif ölçütleriyle her iki maddenin de cezadan indirim olanağı sağlaması dışında benzerliğinin bulunmadığı, “değerinin azlığının” 5237 sayılı Kanun'a özgü, ayrı ve yeni bir kavram olduğu, olayın özelliği, sanığın kişiliği ve özgülenen kastı da değerlendirip yasal ve yeterli gerekçelerinin de gösterilerek uygulanabileceği gözetilerek somut olayda; sanığın, müştekiye ait 30 TL değerindeki imitasyon küpeyi çalması şeklindeki olayda, sanık hakkında 5237 sayılı TCK'nın 145. maddesinin uygulanma koşullarının oluşup oluşmadığının değerlendirilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA, 23/10/2018 tarihinde oybirliğiyle karar verildi.
