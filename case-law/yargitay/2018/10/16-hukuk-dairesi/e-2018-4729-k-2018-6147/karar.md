@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2018/4729 E. , 2018/6147 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ: KAMULAŞTIRMA
+
+Dava, kadastro tespiti yapılıp kesinleştikten sonra davacının kayden satın aldığı taşınmazın yapılan imar uygulaması sonucunda yolda bırakıldığı iddiasıyla bu bölümün davacı adına tescili istemine yöneliktir. Yargıtay Büyük Genel Kurulunun 2018/1 sayılı iş bölümü kararının 3 ve 4 numaralı fıkralarında açıklandığı üzere Dairemizin görevi; "Kadastro öncesi nedenlere (zilyetlik, kamu orta malı iddiası dâhil) dayanılarak genel mahkemelerde açılan (3402 Kadastro Kanunu'nun m. 12) tapu iptal ve tescil davaları ile kadastro sırasında tespit harici bırakılan ve hakkında kadastro tutanağı düzenlenmeyen taşınmazlar hakkında açılan tescil davaları sonucu verilen hüküm ve kararlar"a ilişkindir. Yukarıda açıklandığı üzere imar uygulamasından kaynaklanan uyuşmazlıklar Dairemizin görevine girmeyip, verilen kararı inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun 09.02.2018 tarih, 2018/1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca Yargıtay 14. Hukuk Dairesi'ne ait olduğu halde bu husus maddi hata sonucu göz ardı edilerek dosyanın Dairemize gönderilmiş olduğu anlaşılmış olmakla dosyanın Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 23.10.2018 gününde oybirliğiyle karar verildi.
