@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2015/13817 E. , 2018/7012 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık hakkında verilen mahkumiyet hükümleri sanık müdafi tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanık ...’ın katılan ...’dan aldığı televizyon sehpalarına karşılık Fortisbank ... Şubesine ait 25.07.2006 keşide tarihli keşidecisi ... olan 1850 TL.bedelli çeki verdiği, çeki alan katılanın 05.09.2006 da çeki bankaya ibraz ettiğinde çekin tamamen sahte olduğunu öğrendiği, resmi belgede sahtecilik yapmak sureti ile nitelikli dolandırıcılık suçunu işlediği iddia olunan olayda;
+1-Resmi belgede sahtecilik suçu yönünden yapılan temyiz itirazlarının incelenmesinde;
+5237 sayılı TCK'nın 7. ve 5252 sayılı Kanunun 9.madde hükümleri karşısında; sanığa yüklenen "dolandırıcılık" suçunun kanunda gerektirdiği cezanın türü ve üst sınırı itibariyle tâbi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımı süresinin, suçun işlendiği 05.09.2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış olup, temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞMESİNE,
+2- Nitelikli dolandırıcılık suçundan kurulan hüküm yönünden yapılan itirazların incelenmesinde;
+Sanığın sahte olduğunu bildiği çeki katılanla yaptığı alışverişte katılana verip dolandırıcılık suçunu işlediği oluş ve dosya kapsamından anlaşılmakla, mahkemenin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin temyiz itirazlarının reddi ile hükmün ONANMASINA, 23/10/2018 tarihinde oybirliğiyle karar verildi.
