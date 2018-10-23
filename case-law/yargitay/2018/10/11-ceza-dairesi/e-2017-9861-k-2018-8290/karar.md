@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2017/9861 E. , 2018/8290 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Yasal koşulları bulunmadığından sanığın duruşmalı inceleme talebinin 5320 sayılı Yasa'nın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 318. maddesi uyarınca reddine karar verilip incelenerek gereği görüşüldü;
+Sahte olduğu ve mükellefin kullandığı iddia edilen faturaların dosya arasında olduğu anlaşılmakla tebliğnamedeki bu yönde bozma isteyen düşünceye iştirak edilmemiştir.
+I- Sanık hakkında defter belge ibraz etmemek suçundan verilen hükmün açıklanmasının geri bırakılması kararına karşı sanığın temyiz isteminin incelenmesinde;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Kanunla değişik 5271 sayılı CMK’nin 231/12. maddesi uyarınca temyizi mümkün olmayıp itiraz yasa yoluna tabi olduğundan, sanığın 24.03.2014 havale tarihli temyiz talebinin itiraz dilekçesi olarak kabulü ile merciinde incelenmek üzere dosyanın incelenmeksizin mahalline İADESİNE,
+II- Sanık hakkında 2010 takvim yılında sahte fatura kullanmak suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesine gelince;
+1- Sanığın savunmalarında suçlamaları kabul etmediğini, faturalarda yazılı olan emtiayı aldığını ve ödemelerini müşteri çeki ya da senetleri ile yaptığını beyan etmesi ve dosya arasında çek ve senet bilgileri, tahsilat makbuzları, senet tevdi bordrosu fotokopilerinin yer alması ancak bilirkişi raporunda bu belgelerle ilgili herhangi bir inceleme yapılmamış olması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından, sahte olduğu iddia edilen faturaları düzenleyen şirket yetkilileri hakkındaki İzmir 5. Asliye Ceza Mahkemesi'nin 2012/28 E. sayılı dosyasının getirtilerek incelenmesi ve bu dosyayı ilgilendiren delillerin onaylı örneklerinin dosya arasına alınması, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılıp, karşılaştırmalı bilirkişi incelemesi yaptırılmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+2- Kabule göre de;
+a- Aynı takvim yılı içerisinde birden fazla sahte fatura kullanmak eyleminin zincirleme suç oluşturduğu ve sanık hakkında TCK'nin 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+b- 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ceza miktarı bakımından sanığın kazanılmış hakkının saklı tutulmasına, 23.10.2018 tarihinde oy birliği ile karar verildi.
