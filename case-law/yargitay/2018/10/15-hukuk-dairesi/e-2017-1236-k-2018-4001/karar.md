@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1236 E. , 2018/4001 K.
+
+"İçtihat Metni"Davacı ... İnş. Taah. Tur. Teks. ve Tic. Ltd. Şti. ile davalı PTT Genel Müdürlüğü arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 16.04.2010 gün ve 2009/409-2010/198 sayılı hükmü onayan Dairemizin 15.03.2017 gün ve 2016/6499-2017/1125 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davacıya, 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 23.10.2018 gününde oybirliğiyle karar verildi.
