@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/4826 E. , 2018/8302 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında yanlış yazılan suç tarihinin, "27/02/2003, 09/04/2003" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Hükümlere karşı, kural olarak temyiz yasa yolu açıktır. Yasa yolunun kapatılması için açık hüküm bulunmalıdır. Haklara ilişkin kurallar, dar yoruma tabi tutulamaz. Sirayet üzerine yeni bir hüküm kurulduğuna ve aksine bir yasal düzenleme bulunmadığına göre, ilk hükmü temyiz etmemiş ya da temyiz isteği süresinde olmadığı için reddedilmiş olsa bile sanık sirayet üzerine kurulan yeni hükmü temyiz edebileceğinden sanık ... Koyunluoğlu'nun temyiz talebinin reddine ilişkin tebliğnamedeki görüşe iştirak edilmemiştir.
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü uyarınca; sanıklara yüklenen “Kanun hükmü gereği sahteliği sabit oluncaya kadar geçerli resmi belgede sahtecilik” suçunun gerektirdiği cezasının türü ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nin 102/3 ve 104/2. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanıkların temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun'un 322. maddesinde öngörülen yetkiye dayanılara karar verilmesi mümkün olduğundan sanıklar hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nin 102/3, 104/2. ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca DÜŞMESİNE, 23.10.2018 tarihinde oy birliğiyle karar verildi.
