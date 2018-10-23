@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2016/10077 E. , 2018/6441 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 14/05/2012 gününde verilen dilekçe ile haksız fiil nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın esastan reddine dair verilen 25/02/2016 günlü kararın Yargıtayca incelenmesi davacı vekili ile davalılardan ... vekili tarafından vekalet ücretine yönelik olarak istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm temyiz itirazları reddedilmelidir.
+2-Davalılardan ...’ın temyiz itirazlarına gelince;
+Dava, haksız eylem nedeniyle maddi tazminat istemine ilişkindir. Mahkemece, davanın esastan reddine karar verilmiş; hüküm, davacı kurum vekili ile davalılardan ... vekili tarafından vekalet ücretine yönelik temyiz edilmiştir.
+Davacı kurum vekili; 15/02/2012 tarihinde, davalıların da katılmış oldukları terör eylemleri esnasında ...Şube Müdürlüğünde kullanılan ...ve ... plaka sayılı araçların hasar gördüğünü belirterek, araçlarda meydana gelen zararın tazmini isteminde bulunmuştur.
+Davalılar, davanın reddedilmesi gerektiğini savunmuşlardır.
+Mahkemece; davanın ispatlanamadığı gerekçesi ile reddine karar verilmiştir.
+Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesi gereğince, Tarife'nin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarife'nin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla) Tarife'nin üçüncü kısmına göre belirlenir. Ancak hükmedilen ücret kabul veya reddedilen miktarı geçemez.
+Şu durumda, maddi tazminat istemi reddedildiğine göre, Tarife'nin 13. maddesi uyarınca, kendisini vekille temsil ettirmiş olan davalılardan ... yararına reddedilen maddi tazminat istemi yönünden vekalet ücretine hükmedilmesi gerekirken, hiçbir gerekçe gösterilmeksizin davalı yararına vekalet ücretine hükmedilmemiş olması doğru değildir. Bu nedenle kararın davalılardan ... yararına bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) sayılı bentte gösterilen nedenle davalılardan ... yararına BOZULMASINA, davacının tüm temyiz itirazlarının (1) sayılı bentte gösterilen nedenlerle reddine ve temyiz eden davalı ...'tan peşin alınan harcın istek halinde geri verilmesine 23/10/2018 gününde oy birliğiyle karar verildi.
