@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2018/2937 E. , 2018/11945 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+20/03/2007 tarihli karar ile sanığın 765 sayılı Kanun’un 193/2 maddesi uyarınca cezalandırılmasına karar verildiği, dairemizin 24/06/2009 tarihli bozma ilamı üzerine 13/04/2010 tarihli karar ile hükmün açıklanmasının geri bırakılmasına ve 5 yıl denetim süresine tabi tutulmasına karar verildiği, hükmün 16/07/2010 tarihinde kesinleşmesinden sonra 29/08/2012 tarihinde kasten yeni bir suç işlemesi nedeniyle sanığın yargılanarak mahkumiyetine karar verildiği ve mahkumiyet kararının 18/04/2014 tarihinde kesinleştiği belirlenerek yapılan incelemede;
+Suç tarihi itibariyle sanığın eylemine uyan 765 sayılı TCK’nın 193/2 maddesinde tanımlanan konut dokunulmazlığını ihlal etme suçu için öngörülen cezanın türü ve üst sınırına göre, aynı Kanun'un 102/4 maddesine göre hesaplanan 5 yıllık asli dava zamanaşımının; hükmün açıklanmasının geri bırakılması kararının kesinleştiği 16/07/2010 tarihi itibariyle durduğu ve sanığın denetim süresi içerisinde işlediği kasıtlı suçtan verilen hükmün kesinleşmiş olması karşısında, denetim süresi içerisindeki suçun işlendiği 29/08/2012 günü yeniden işlemeye başladığı dikkate alındığında, 20/03/2007 tarihli mahkumiyet hükmü ile karar tarihi arasında gerçekleşmiş olduğu ve bu süre içerisinde zamanaşımını kesen başka bir neden bulunmadığı gözetilmeden, sanık hakkındaki kamu davasının zamanaşımı nedeniyle düşürülmesi yerine yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle istem gibi BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanun'un 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK’nın 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında açılan kamu davasının 5271 sayılı CMK'nın 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 23.10.2018 gününde oybirliğiyle karar verildi.
