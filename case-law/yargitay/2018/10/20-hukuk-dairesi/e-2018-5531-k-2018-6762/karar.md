@@ -1,0 +1,9 @@
+20. Hukuk Dairesi 2018/5531 E. , 2018/6762 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+- K A R A R -
+
+Dosya kapsamına, iddia ve savunmaya, mahkemece kabul edilen hukukî niteliğe göre uyuşmazlık, tapu iptali ve tescil istemine ilişkindir.
+2797 sayılı Yargıtay Kanununun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 09.02.2018 gün ve 2018/1 sayılı kararı uyarınca dava konusu taşınmaz arsa vasfında olup ... ile ilgisi bulunmadığından temyiz incelemesi Yargıtay 16. Hukuk Dairesine ait olup, Dairemizin görevi dışındadır.
+SONUÇ: Yukarıda açıklanan nedenlerle, 2797 sayılı Yargıtay Kanununun 01/07/2016 kabul tarihli ve 6723 sayılı Kanunun 21. maddesiyle değişik 60/3. maddesi uyarınca görevli Dairenin belirlenmesi için dosyanın Hukuk İşbölümü İnceleme Kuruluna gönderilmesine 23/10/2018 gününde oy birliğiyle karar verildi.
