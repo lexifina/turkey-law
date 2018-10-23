@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/13492 E. , 2018/7028 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından, sanık hakkında verilen mahkumiyet hükümleri, sanık ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanığın 05/07/2012 ve 19/07/2012 tarihlerinde, açık kimlik bilgileri tespit edilemeyen ... isimli arkadaşı ile birlikte, katılan ...’na giderek, babası ... adına tüketici kredisi talebinde bulunduğu, babasının bacaklarından rahatsız olması nedeniyle yürüyemediğini, kendisinin banka dışında araç içinde bulunduğunu beyan ederek babasına ait nüfus cüzdanı fotokopisini banka görevlilerine sunduğu, araç içinde bulunan ... isimli şahsı banka görevlisine, babası olarak tanıttığı, kredi sözleşmesini ... isimli arkadaşına imza attırarak, babası adına 40.000 TL ve 20.000 TL kredi çektiği, yine babasının banka şubesine giremediğini söyleyerek kredi bedellerinin sanık tarafından banka gişesinden alındığı, sanığın bu surette nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarını işlediği iddia ve kabul olunan somut olayda,
+1) Katılan vekili tarafından yapılan temyiz başvurusunun incelenmesinde,
+Katılan vekilinin, yüzüne karşı verilen 23/10/2013 tarihli mahkumiyet hükmüne yönelik, yasal süresi geçtikten sonra yaptığı, 12/12/2013 tarihli temyiz inceleme başvurusunun, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE,
+2) Sanık tarafından yapılan temyiz başvurusunun incelenmesinde,
+Sanığın ikrar içeren savunması, tanık beyanı, kriminal rapor ve tüm dosya kapsamı karşısında, sanık hakkında nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından verilen mahkumiyet hükümlerinde her hangi bir isabetsizlik görülmemiştir.
+Mahkeme tarafından, nitelikli dolandırıcılık suçunda hükmolunan cezalardan, TCK 43. maddesi gereğince artırım yapıldığı sırada, adli para cezasında her hangi bir artırım yapılmaması suretiyle, sanık hakkında eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın taksit sayısı artırılmasına ve yeniden kararının incelenmesinde yönelik temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 23/10/2018 tarihinde oybirliğiyle karar verildi.
