@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/9119 E. , 2018/6152 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ:TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; Duruşma için belli edilen gün ve saatte taraflardan gelen olmadığı görülerek evrak üzerinde inceleme yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ... İlçesi, ... Köyü çalışma alanında bulunan 221 ada 18 parsel sayılı 253,26 metrekare yüzölçümündeki taşınmaz satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ... taşınmazı 1997 yılında dava dışı ortağı ... ile birlikte 3.kişiden satın ve zilyetliğini devraldıklarını, kadastro sırasında ortağı tarafından taşınmazın tamamının davalıya satıldığını öne sürerek 1/2 payının adına tescili istemiyle dava açmış, yargılama sırasında 08.05.2019 tarihli harçlandırılmış ıslah dilekçesi ile taşınmazın tamamının adına tescilini talep etmiştir. Mahkemece yapılan yargılama sonunda; davanın kabulüne, taşınmazın davacı adına tapuya tesciline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 23.10.2018 gününde oybirliği ile karar verildi.
