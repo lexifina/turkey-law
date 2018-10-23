@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/11253 E. , 2018/7899 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan sanıklar .... ve ... hakkında yapılan yargılama sırasında; Çorum 1. Ağır Ceza Mahkemesiyle Ağrı 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çorum 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı 1. Ağır Ceza Mahkemesinin 26/06/2018 gün ve 2018/185 E. 2018/172 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, 5271 sayılı CMK'nın 102. maddesinde öngörülen tutuklama sürelerindeki sınırların aşılmadığı, sürdürülen tutuklama tedbirinin orantılı olduğu ve tutuklama koşullarında bir değişiklik bulunmadığı, esasa ilişkin inceleme sırasında tutuklama koşullarının mahkemesince değerlendirilme imkanı mevcut olduğunun anlaşılmasına göre bu aşamada sanık ...'ın tahliye isteminin REDDİNE, karardan bir suretin istemde bulunana tebliğine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 23/10/2018 tarihinde oy birliğiyle karar verildi.
