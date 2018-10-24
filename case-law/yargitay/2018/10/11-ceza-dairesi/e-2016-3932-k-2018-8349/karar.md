@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/3932 E. , 2018/8349 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Ulus Vergi Dairesi Müdürlüğü mükellefi Tasf. Hal. ...Hırd. Ürn. Metal İnş. Tic. Ltd. Şti. yetkilisi olan sanığın 2008-2009 ve 2010 takvim yılında sahte fatura düzenlediği iddia ve kabul edilen kamu davasında, sanığın atılı suçlamayı kabul etmediği ve sahte oldukları iddia edilen fatura örneklerinin dosya arasında bulunmadığı anlaşılmakla gerçeğin kuşkuya yervermeyecek şekilde belirlenmesi bakımından, her takvim yılına ait fatura asıl ya da örneklerinden kanaat oluşturacak sayıda temin edilip dosya arasına konulması, incelenerek kanunda öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesi, suça konu faturaları kullandığı belirlenen şirket ya da şahıslar hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin araştırılması ile düzenlendiğinin tespiti halinde haklarında dava açılmış ise bu dava dosyalarının getirtilip incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya intikal ettirilmesi, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile mükelleflerin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılıp, karşılaştırmalı bilirkişi incelemesi yaptırılmasından sonra sanığın hukuki durumunun takdir ve tayini yerine eksik inceleme ve araştırma ile yazılı şekilde hükümler kurulması,
+Kabule göre de;
+Hükmolunan hapis cezasının kanuni sonucu olarak 5237 sayılı TCK'nin 53. maddesindeki hak yoksunluklarına hükmedilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 24/10/2018 tarihinde oy birliği ile karar verildi.
