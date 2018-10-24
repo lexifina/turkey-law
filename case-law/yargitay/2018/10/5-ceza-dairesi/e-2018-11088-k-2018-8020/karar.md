@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/11088 E. , 2018/8020 K.
+
+"İçtihat Metni"Hakaret ve tehdit suçlarından sanık ... hakkında yapılan yargılama sırasında; Manavgat 2. Asliye Ceza Mahkemesiyle Pazarcık Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Manavgat 2. Asliye Ceza Mahkemesince Pazarcık Asliye Ceza Mahkemesine birleştirme önerisinde bulunulduğu, birleştirme önerisinin kabul edilmemesi üzerine Manavgat 2. Asliye Ceza Mahkemesince herhangi bir birleştirme kararı verilmeden dosyanın Dairemize gönderildiği, bu itibarla henüz ortada çözümü gereken bir birleştirme ihtilafı doğmadığından incelenmeyen dosyanın mahalline iadesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/10/2018 tarihinde oybirliğiyle karar verildi.
