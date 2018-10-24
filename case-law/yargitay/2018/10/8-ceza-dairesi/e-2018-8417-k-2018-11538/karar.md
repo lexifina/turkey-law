@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/8417 E. , 2018/11538 K.
+
+"İçtihat Metni" Hükümlü veya tutuklunun kaçması suçundan sanık ... hakkında 06.04.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 292/1. madde ve fıkrası uyarınca mahkumiyetine dair; FEKE Asliye Ceza Mahkemesinin 27.03.2018 gün ve 2018/53 esas, 2018/124 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, atılı suçu işlemediğine yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 24.10.2018 gününde oybirliğiyle karar verildi.
