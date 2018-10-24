@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/11379 E. , 2018/8056 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Ünye 3. Asliye Ceza Mahkemesiyle İzmir 28. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ünye 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İzmir 28. Asliye Ceza Mahkemesinin 12/07/2018 gün ve 2018/880 E. 2018/646 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/10/2018 tarihinde oy birliğiyle karar verildi.
