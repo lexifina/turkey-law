@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2018/3360 E. , 2018/8043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Silahla tehdit
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dava açan belgedeki nitelenen suça, temyizin kapsamına, 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. madde uyarınca oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından hazırlanan ve Resmi Gazete'de yayımlanarak yürürlüğe girip 01/03/2016 tarihi itibariyle uygulanmaya başlanan 12/02/2016 tarih ve 2016/1 sayılı iş bölümü kararına ve bu kararda Yargıtay Ceza Daireleri iş bölümünü düzenleyen ortak hükümlerin 4. bendinde yer alan “Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları mevcut hâlleriyle ilgili daireye gönderilir. Bu iş bölümünün yürürlüğe girmesinden önce Yargıtay incelemesinden geçmiş ya da geri çevirme kararına konu olmuş bulunan dosyaların, tekrar Yargıtay’a gelmesi halinde ya da olağanüstü yasa yollarından kaynaklanan taleplerde inceleme bu iş bölümüne göre görevli daire tarafından yapılır.” ve 7. bendindeki “Ceza dairelerinin görevlerinin belirlenmesinde, ...mahkumiyet dışındaki kararların temyiz incelemesinde ise dava açan belgedeki nitelenen suç esas alınır.” düzenlemelerine ve tebliğnamenin düzenlendiği tarihte yürürlükte bulunan Yargıtay Kanununun 14. maddesine göre; temyiz incelemesi yapma görevinin Yüksek 4. Ceza Dairesine ait bulunduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, daha önceden görevsizlik kararı veren Yargıtay 4. Ceza Dairesi ile Dairemiz arasında çıkan görev uyuşmazlığının giderilmesi için dosyanın Ceza Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 24/10/2018 tarihinde oy birliğiyle karar verildi.
