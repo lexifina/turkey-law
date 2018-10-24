@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2017/1369 E. , 2018/6654 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... ... 4. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 08/11/2016 tarih 2016/13-2016/831 ve sayılı kararın Yargıtayca incelenmesinin davalılar vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalı şirkete ait hisseyi diğer davalıdan 06.08.2010 tarihinde noter yoluyla devir aldığını, aradan geçen zaman içinde ortaklar kurulunun devri onaylamadığını, 24.09.2012 tarihinde devrin onaylanması için ihtarname düzenlediklerini ileri sürerek, davalı şirkete ait hisselerin davacıya aidiyetinin tespitini, sicile tescilini talep ve dava etmiştir,
+Davalılar vekili, davacının aralarında yaptıkları protokollere uymadığını, bu nedenle ortaklar kurulunun devri onaylamadığını savunarak, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre, 6102 sayılı Türk Ticaret Kanununun 595/2 maddesinde "Şirket sözleşmesinde aksi öngörülmemişse, esas sermaye payının devri için, ortaklar genel kurulunun onayı şarttır." düzenlemesine yer verildiği, davacının ... . Noterliğinin 06 Ağustos 2010 tarihli hisse devir sözleşmesi uyarınca davalı ...'dan devraldığı 150.000 TL kısımlı hissenin devir işleminin 7 gün içerisinde tamamlanması yönünde davalılara ihtar çektiği, ihtarın 27.09.2012 tarihinde davalı şirkete tebliğ edildiği, davalı şirket ortaklar genel kurulunun başvuru tarihinden üç ay içinde genel kurul tarafından reddedilmediği gerekçesiyle davanın kabulüne, davacının ...'dan satın aldığı davalı şirkete ait hisselerin davacıya ait olduğunun tespitine, tespit edilen hususun ticaret siciline tesciline karar verilmiştir.
+Kararı, davalılar vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,50 TL temyiz ilam harcının temyiz eden davalılardan alınmasına, 24/10/2018 tarihinde oybirliğiyle karar verildi.
