@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2018/8084 E. , 2018/17885 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi, Ecrimisil
+
+KARAR
+
+Temyiz incelemesine esas olmak üzere,
+Temyiz harcının kaynağı, 6100 sayılı HMK'nin geçici .... maddesi yollamasıyla uygulanması gereken HUMK'un 434/... maddesi ve ....05.1965 tarih 1965/...-... sayılı ... İçtihadı Birleştirme Kurulu kararıdır. Bu İçtihadi Birleştirme Kurulu kararına göre, temyiz yoluna başvurmada maktu ilam harcının tamamının ya da nispi ilam harcının .../...'nün peşin olarak alınması gerekir. Temyiz karar harcı hiç yatırılmamış ya da eksik yatırılmış ise ....01.1985 gün .../... sayılı ... İçtihadı Birleştirme Kurulu Kararı ve 6100 sayılı HMK'nin Geçici .... maddesi yollamasıyla uygulaması gereken HUMK'un 434/....maddesi gereğince, temyiz karar harcını yatırması (tamamlaması) için adına muhtıra çıkarılması, verilecek ... günlük kesin süre içerisinde temyiz karar harcının yatırılması (tamamlaması) aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde temyiz harcının yatırılmaması (tamamlanmaması) halinde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren ... günlük kesin sürenin dolmasının beklenmesi, verilen kesin süre içinde harcın yatırılması (tamamlanması) halinde dosyanın temyiz incelemesi için gönderilmesi, yatırılmaması (tamamlanmaması) halinde ise, Mahkemece, kararın temyiz edilmemiş sayılmasına karar verilerek, yedi günlük temyiz süresinin beklenmesi, ondan sonra temyiz incelemesi için gönderilmesi gerekir.
+Somut olayda, hükmü temyiz eden davalıdan, mahkemece hükmedilen toplam 58.063,... TL (peşin harç ve tamamlama harcı düşülmeden) karar ve ilam harcının dörtte biri oranında ....515,87 TL nisbi temyiz karar harcı alınması gerekirken ....989,00 TL nisbi temyiz karar harcı alınmak suretiyle dosyanın temyiz incelemesine gönderildiği anlaşılmaktadır.
+Bu durumda, eksik kalan ....556,87 TL nisbi temyiz karar harcının 1086 sayılı HUMK'un 434. maddesi gözetilmek suretiyle hükmü temyiz eden davalıdan tahsil edilmesi edilmesi gerkir.
+Bu durumsa yukarıda açıklanan ilkeler doğrultusunda, Mahkemece yapılacak işlemler tamamlandıktan sonra, temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Mahal Mahkemesi'ne GERİ ÇEVRİLMESİNE, ........2018 tarihinde oy birliğiyle karar verildi.
