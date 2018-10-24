@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/3922 E. , 2018/8353 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında 2008 ve 2009 takvim yıllarında sahte fatura düzenlemek suçundan açılan kamu davasında; sanığın şirket yetkilisi kendisi gözükse de ... ve ... isimli şahısların kendisini kandırarak bu şirketi kurdurup daha sonra ortadan kaybolduklarını, sahte fatura düzenlemediğini savunduğu ve düzenlendiği iddia olunan faturaların dosya içine konulmadığının anlaşılması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; 2008 ve 2009 takvim yıllarına ait fatura asıl ya da onaylı örneklerinden kanaat oluşturacak sayıda temin edilip dosya arasına konulması, incelenerek kanunda öngörülen şekil şartlarını taşıyıp taşımadığının tespit edilmesi, suça konu faturaları kullandığı belirlenen şirket ya da şahıslar hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin araştırılması ile düzenlendiğinin tespiti halinde haklarında dava açılmış ise bu dava dosyalarının getirtilip incelenmesi ve ilgili belgelerin onaylı örneklerinin dosyaya intikal ettirilmesi, faturaları kullanan şirket yetkilileri veya kişiler de dinlenerek sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları ve sanığı tanıyıp tanımadıklarının sorulması, gerektiğinde faturalardaki yazı ve imzaların sanığa aidiyeti hususunda da bilirkişi incelemesi yaptırılmasından sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması yasaya aykırı,
+Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 24.10.2018 tarihinde oy birliğiyle karar verildi.
