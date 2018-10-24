@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/11084 E. , 2018/8016 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Denizli 1. Sulh Ceza Hakimliğiyle Çardak Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Aynı Ağır Ceza Mahkemesi yargı çevresinde bulunan Denizli 1. Sulh Ceza Hakimliğiyle Çardak Sulh Ceza Hakimliği arasında meydana gelen olumsuz yetki uyuşmazlığının çözüm yerinin CMK'nın 17. maddesi uyarınca ortak yüksek görevli Ağır Ceza Mahkemesi olduğundan Dairemizin GÖREVSİZLİĞİNE, gereği yapılmak üzere dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/10/2018 tarihinde oy birliğiyle karar verildi.
