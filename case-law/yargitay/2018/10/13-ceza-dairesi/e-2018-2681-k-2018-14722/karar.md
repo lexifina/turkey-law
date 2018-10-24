@@ -1,0 +1,16 @@
+13. Ceza Dairesi 2018/2681 E. , 2018/14722 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Y.C.G.K.'nın istikrar bulmuş içtihatları( örneğin; 18.06.2013 günlü, 1444-305 ile 1454-312 esas ve karar sayılı kararlarında belirtildiği üzere) uyarınca; kararda “TCK'nın 58. maddesinin uygulanmasına” denilmesinin yeterli olduğu, ayrıca tekerrüre esas teşkil eden ilâmın gösterilmesinin zorunlu olmadığı, 5275 sayılı Kanunun 108/3. maddesi uyarınca, sanığın tekerrüre esas teşkil eden ilâmlarından en ağır olanının infaz aşamasında dikkate alınacağı ve sanığın tekerrüre esas ilâm veya ilâmları bulunmasına rağmen TCK'nın 58. maddesinin uygulanmamasına karar verilmiş veya bu hususta bir karar verilmemiş ya da hatalı biçimde kararda tekerrüre esas olan en ağır cezayı içeren ilâm yerine başka bir ilâm gösterilmiş ve aleyhe temyiz de yok ise, 1412 sayılı CMUK'nun 326/son maddesi uyarınca aleyhe bozma yasağı bulunduğu kabul edildiğinden, birden fazla tekerrüre esas olabilecek hükümlülüğü bulunan sanık hakkında TCK'nın 58. maddesinin uygulanması sırasında, en ağır cezayı içeren ilâm (Bursa 3.Asliye Ceza Mahkemesinin 02.05.2006 tarihinde kesinleşen 2005/30-126 E-K. sayılı ilâmı) yerine, yazılı şekilde daha az ceza içeren başka bir ilâm tekerrüre esas alınmış ise de; aleyhe temyiz bulunmadığından sanığın kazanılmış hakkı gözetilerek kararda gösterilen ilâmdaki ceza miktarı infazda dikkate alınacağından, bu husus bozma nedeni yapılmamıştır.
+I-Sanık hakkında mala zarar verme suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre sanık ...'ın temyiz itirazı yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+Sanığın, müştekiye ait aracının depo kapağını kırarak mazot çalma eyleminin, 5237 sayılı TCK'nın 142/2-h maddesinde düzenlenen suçu oluşturduğu gözetilmeden aynı Kanun'un 142/1-e maddesinden hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, ceza süresi bakımından 5320 sayılı Yasanın 8/1. maddesinin yollamasıyla 1412 sayılı CMUK'un 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış hakkının gözetilmesine, 24.10.2018 tarihinde oybirliği ile karar verildi.
