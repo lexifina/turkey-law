@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/11394 E. , 2018/8069 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak suçlarından sanık ... hakkında yapılan yargılama sırasında; Amasya Ağır Ceza Mahkemesiyle Tarsus 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen Amasya Ağır Ceza Mahkemesinin 23/05/2018 gün ve 2018/382 E. 2018/432 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 24/10/2018 tarihinde oy birliğiyle karar verildi.
