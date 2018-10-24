@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2015/11705 E. , 2018/8042 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İcrai davranışla görevi kötüye kullanma (32 kez)
+HÜKÜM : Zincirleme biçimde icrai davranışla görevi kötüye kullanma suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Katılanlardan ..., ..., ..., ..., ... ve ...'ın CMUK'nın 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra hükmü temyiz ettikleri anlaşılmakla, aynı Kanunun 317. maddesi uyarınca temyiz istemlerinin REDDİNE, Yargıtay Ceza Genel Kurulunun Dairemizce de benimsenen 13/03/2012 tarih ve 2011/6-386 Esas, 2012/99 sayılı Kararında da belirtildiği üzere, kararda başvurulacak yasa yollarına ilişkin bildirimde sürenin başlangıcının “tefhim veya tebliğ” şeklinde gösterilmesi nedeniyle bildirim eksik ve yanıltıcı olduğundan, bu durumun eski hale getirme nedeni olarak kabulü ile katılan ...'ın temyizinin süresinde olduğu gözetilerek incelemenin sanık ... ile katılanlardan ..., ..., ..., ... ve ...'ın temyiz itirazları ile sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Avukat olan sanığın, katılanların vekili sıfatıyla devletten tahsil etmiş olduğu tazminat bedellerini katılanlara eksik ödediği iddia ve kabul edilen somut olayda, suçlamayı kabul etmeyen sanığın ibraz ettiği katılanların eli ürünü olan imza ve parmak izlerini taşıyan, tazminat bedellerinin hak sahiplerine ödendiğini gösteren ibranameler karşısında, mahkumiyetine yeterli, her türlü kuşkudan uzak, kesin ve inandırıcı delil bulunmadığı gözetilerek beraatine karar verilmesi gerekirken, yetersiz gerekçe ile yazılı şekilde mahkumiyet hükmü kurulması,
+Kabule göre de;
+Sanığın, katılanlar adına 26/12/2006 tarihinde devletten tahsil ettiği tazminatı katılanlara eksik olarak ödemesi eyleminin TCK'nın 155/2. maddesinde tanımlanan hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu nazara alınmadan icrai davranışla görevi kötüye kullanma suçundan mahkumiyetine karar verilmesi,
+CMK'nın 226/1. maddesine aykırı biçimde iddianamede yer almadığı ve ek savunma hakkı tanınmadığı halde sanık hakkında TCK'nın 43. maddesinin uygulanması suretiyle savunma hakkının kısıtlanması,
+TCK'nın 53/1-e madde ve bendindeki hak ve yetkileri kötüye kullanmak suretiyle atılı suçu işlediği kabul edilen sanık hakkında aynı Kanunun 53/5. maddesi gereğince hak ve yetkilerin kullanımının yasaklanmasına karar verilirken hangi hak ve yetkiye ilişkin olduğu gösterilmeksizin maddenin tümünü kapsayacak ve infazda tereddüt oluşturacak biçimde hüküm kurulması,
+Anayasa Mahkemesinin 08/10/2015 tarih ve E. 2014/140, K. 2015/85 sayılı iptal Kararının 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş olması nedeniyle TCK'nın 53. maddesiyle ilgili olarak yeniden değerlendirme yapılmasında zorunluluk bulunması,
+Kanuna aykırı, sanık ile katılanlardan ..., ..., ..., ... ve ...'ın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 24/10/2018 tarihinde oy birliğiyle karar verildi.
