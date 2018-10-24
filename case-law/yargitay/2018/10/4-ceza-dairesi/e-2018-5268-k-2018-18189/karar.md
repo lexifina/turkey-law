@@ -1,0 +1,21 @@
+4. Ceza Dairesi 2018/5268 E. , 2018/18189 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Silahla tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre sanık tarafından mahkemeye sunulan dilekçede eski hale getirme istemi ile birlikte temyiz talebinde de bulunulduğu anlaşılmakla; CMK’nın 42. maddesi gereğince temyiz hakkını elde etmeye yönelik eski hale getirme istemi hakkında karar vermeye temyiz incelemesini yapacak olan Yargıtay'ın yetkili olması karşısında, yerel mahkemenin sanığın temyiz talebinin reddine ilişkin 09/04/2013 tarihli ek kararının hukuki değerden yoksun olduğunun tespitiyle, 7201 sayılı Tebligat Kanununun 35. maddesine göre aynı adrese daha önceden tebligat yapılmış olması koşuluyla sonraki tebligatların yapılabileceği gözetilmeden, doğrudan aynı madde uyarınca tebligat yapılması nedeniyle Tebligat Kanunu’nun 35. maddesine göre yapılan tebligatın geçersiz olduğu belirlenerek ve sanığın temyizinin süresinde olduğu kabul edilerek; temyiz aşamasında bulunan dosyanın 6545 Sayılı Yasa’nın 34. maddesi ile CMK madde 253. maddesinde yapılan yasal değişikliğe binaen yeniden ele alınarak uzlaştırma bürosuna gönderildiği ve tarafların uzlaşması üzerine, sanığın üzerine atılı hakaret suçu yönünden açılan kamu davasının 29/06/2017 tarihli ek karar ile düşürülmesine karar verildiği görülmüş ise de; temyiz aşamasında bulunan dosya ile ilgili karar verme yetkisinin Yargıtay'a ait olduğu konusunda herhangi bir duraksamanın mevcut olmaması karşısında; yerel mahkemece verilen 29/06/2017 tarihli kamu davasının düşürülmesine dair ek kararın hukuki değerden yoksun olduğunun tespitiyle, dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, sanığın uzlaşmaya tabi olan hakaret suçunu, uzlaşmaya tabi olmayan silahla tehdit suçundan farklı bir zamanda işlediği belirlenerek, yapılan incelemede;
+1-Sanığa yükletilen silahla tehdit eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+
+./..
+.2.
+
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı,
+Anayasa Mahkemesi’nin karar tarihinden sonra 24/11/2015 günlü Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararın ve TCK'nın 53/1-c maddesinde düzenlenen hak yoksunluğunun uygulanma süresi ve şeklinin Kanunda öngörülen biçimde infaz aşamasında gözetilebileceği,
+Anlaşıldığından sanık ...'nın ileri sürdüğü nedenler yerinde görülmemiş olmakla, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+2-Sanığa yükletilen hakaret suçundan kurulan mahkumiyet hükmünün temyiz incelemesinde ise;
+02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 125/1. madde kapsamındaki hakaret suçu önceden de uzlaşma kapsamında ise de, 6763 sayılı Kanun'un 34. maddesiyle, 5271 sayılı CMK'nın 253. maddesinin 24 ve 25. fıkralarındaki uzlaştırma bürosuna ilişkin düzenleme dikkate alınıp, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'nın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 24/10/2018 tarihinde oybirliğiyle karar verildi.
