@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2018/2055 E. , 2018/8449 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, eksik işçilik sonucu tahakkuk ettirilen fark prim borcunun iptali, kuruma borçlu olmadığının tespiti ile ihtirazi kayıtla yapılan ödemenin yasal faiziyle iadesi istemine ilişkindir.
+Mahkemece, uyulan bozma ilamı sonrasında davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemenin Yargıtay Dairesince verilen bozma kararına uyması sonunda, kendisi için o kararda gösterilen şekilde inceleme ve araştırma yaparak, yine o kararda belirtilen hukuki esaslar gereğince hüküm verme yükümlülüğü doğar.
+“Usuli kazanılmış hak” olarak tanımlayacağımız bu olgu mahkemeye, hükmüne uyduğu Yargıtay bozma kararında belirtilen çerçevede işlem yapma ve hüküm kurma zorunluluğu getirdiği gibi, mahkemenin kararını bozmuş olan Yargıtay Hukuk Dairesince de, sonradan, ilk bozma kararı ile benimsemiş olduğu esaslara usuli kazanılmış hakka aykırı bir şekilde ikinci bir bozma kararı verilememektedir (09.05.1960 gün ve 21/9 sayılı Yargıtay İçtihadı Birleştirme Kararı, Hukuk Genel Kurulu’nun 12.07.2006 gün, 2006/9-508 E., 2006/521 sayılı kararı).
+Mahkemenin, Yargıtay’ın bozma kararına uyması ile bozma kararı lehine olan taraf yararına bir usuli kazanılmış hak doğabileceği gibi, bazı konuların bozma kararı kapsamı dışında kalması yolu ile de usuli kazanılmış hak gerçekleşebilir. (Prof. Dr. Baki KURU, Usuli Müktesep Hak (Usule İlişkin Kazanılmış Hak) Dr. A. Recai Seçkin’e Armağan, ... Üniversitesi Hukuk Fakültesi Yayınları No. 351 ..., 1974, sayfa 395 vd.)
+Belirtilen açıklamalar ışığında dosya kapsamı incelendiğinde, mahkemece uyulan bir önceki bozma ilamımızda, söz konusu inşaatın metrekare birim fiyatı yönünden dosya kapsamında bir uyuşmazlık olmadığının belirtildiği, uyuşmazlığın asgari işçilik oranına ilişkin olduğu hususlarına değinilmiş, bozma sonrası yapılan araştırmaya göre asgari işçilik oranının %9 olduğu belirtilip, metrekare birim fiyatının 283,00 TL olduğundan hareketle hesaplama yapıldığı, ne varki, bir önceki uyulan bozma ilamımızda da belirtildiği üzere metrekare birim fiyatı üzerinde anlaşmazlık olmadığından, kurum işlemindeki metrekare birim fiyatı üzerinden hesaplama yapılması gerektiği ile asgari işçilik oranın da %9 olduğu tüm dosya kapsamına göre belirgin olduğundan, kurum işleminin yerinde olduğu ve giderek davanın reddine karar verilmesi gerektiğinin gözetilmemesi usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 24.10.2018 gününde oybirliğiyle karar verildi.
