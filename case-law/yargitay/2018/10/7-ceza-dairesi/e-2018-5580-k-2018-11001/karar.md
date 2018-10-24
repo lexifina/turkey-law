@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2018/5580 E. , 2018/11001 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere, nakil aracının iadesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Sanığın aşamalarda hakkında hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasını talep ettiği, sanığın mahallinde savunmasının alındığı 15.12.2011 tarihli celsede sanığa kurum zararı olarak Gümrük Müdürlüğünce "kaçakçılık olayından dolayı gümrük vergileri hariç, yazışma depolama, taşıma, imha giderleri vs giderleri olarak" belirlenen miktarın bildirildiği, sanığın 310-TL olan bu miktarı yatırmış olduğu, bozma ilamından sonra mahallinde savunmasının alındığı 10.06.2015 tarihli celsede sanığa kurum zararı olarak bildirilen gümrük vergileri toplamı 1.590,00-TL taksitlendirilmesi durumunda sanığın ödemek istediğini belirtmesi karşısında, talebi hususunda bir değerlendirme yapılmaksızın hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmasına engel durumunun bulunmaması da nazara alınarak "sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden 5271 sayılı CMK'nun 231/8. madde koşulu oluşmadığından" şeklindeki suç tarihi itibarıyla yasal olmayan ve yetersiz gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2. Hükmün 8. fıkrasının (d) bendinde 5237 sayılı TCK'nun 51/7. maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği hususunun gözetilmemesi,
+3. Hükmün 10. fıkrasında suça konu kaçak sigaraların TCK'nun 54/4. maddesi yerine TCK'nun 54. maddesinden müsaderesine karar verilmesi ve ayrıca hüküm fıkrasında müsadere hükmüne atıf yapan 5607 sayılı Yasanın 13/1. maddesinin gösterilmemesi,
+Yasaya aykırı, Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 24.10.2018 tarihinde oybirliğiyle karar verildi.
