@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2018/550 E. , 2018/10484 K.
+
+"İçtihat Metni"Davacı Orman Genel Müdürlüğüne izafeten ... Orman İşlt. Müd. ile davalılar 1-... Elektrik İnş. San. Tic. Ltd. Şti., 2-... aralarındaki alacak davasına dair ... 4. Asliye Hukuk Mahkemesinden verilen 03/07/2015 günlü ve 2013/263 E - 2015/164 K sayılı hükmün Bozulması hakkında dairece verilen 18/11/2017 günlü ve 2016/4766 E - 2017/14140 K sayılı ilama karşı davalı ... tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Düzeltilmesi istenilen Yargıtay ilamında açıklanan gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK’nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, 300.00 TL para cezası ile 9.40 TL bakiye karar düzeltme harcının mahallinde düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 24/10/2018 gününde oy birliğiyle karar verildi.
