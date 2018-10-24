@@ -1,0 +1,18 @@
+17. Ceza Dairesi 2016/12308 E. , 2018/13284 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1)Sanıklar ... ve ... hakkında mala zarar verme ve iş yeri dokunulmazlığının ihlali suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+Bu dava sebebiyle yapılan toplam 30,00 TL yargılama gideri açısından, suçu birlikte işleyen sanıklardan neden oldukları yargılama giderlerinin ''ayrı ayrı'' yerine, "eşit olarak'' alınmasına hükmedilmesi suretiyle 5271 sayılı CMK’nın 326/2. maddesine aykırı davranılması ve sanıkların payına düşen oranın 6352 sayılı Yasa'nın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. Maddesindeki terkin edilmesi gereken tutardan az olduğunun ve bu nedenle sanıklara yargılama gideri olarak yükletilmeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar ..., ... ve müdafiilerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükümlerin açıklanan nedenlerle tebliğnameye kısmen aykırı olarak BOZULMASINA, ancak bu aykırılıklar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak ''Her bir sanığa düşecek yargılama gideri 20,00 TL’nin altında bulunması nedeniyle CMK'nın 324/4. maddesine 6352 sayılı Kanun'un 100. maddesiyle eklenen değişiklik gözetilerek Hazineye yükletilmesine'' cümlelerinin eklenmesi suretiyle, usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+2)Sanıklar ... ve ... hakkında hırsızlık suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteminin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz itirazları yerinde görülmemiştir.
+Ancak ;
+1-Müştekinin hırsızlık suçu nedeniyle henüz müracaatı bulunmadan, şüphe üzerine yakalanan sanıkların üzerlerinden çıkan suça konu eşyaları çaldıkları yeri göstermek suretiyle müştekiye iadesinin sağlandığının anlaşılması karşısında; sanıklar hakkında 5237 sayılı Yasanın 168/1. maddesinin uygulanması gerektiğinin gözetilmemesi,
+2-Bu dava sebebiyle yapılan toplam 30,00 TL yargılama gideri açısından, suçu birlikte işleyen sanıklardan neden oldukları yargılama giderlerinin ''ayrı ayrı'' yerine, "eşit olarak'' alınmasına hükmedilmesi suretiyle 5271 sayılı CMK’nın 326/2. maddesine aykırı davranılması ve sanıkların payına düşen oranın 6352 sayılı Yasa'nın 100. maddesi ile CMK'nın 324. maddesinin dördüncü fıkrasına eklenen cümle gereğince, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutardan az olduğunun ve bu nedenle sanıklara yargılama gideri olarak yükletilmeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar ..., ... ve müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 24.10.2018 tarihinde oybirliği ile karar verildi.
