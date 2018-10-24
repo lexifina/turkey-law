@@ -1,0 +1,17 @@
+19. Ceza Dairesi 2018/5628 E. , 2018/10784 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Sanık hakkında, 07.06.2007 suç tarihli eylemiyle ilgili olarak mahkemece verilen hükmün açıklanmasının geri bırakılmasına dair kararın 12.12.2008 tarihinde kesinleştiği, sanığın denetim süresi içinde 08.02.2011 tarihinde işlediği 5846 sayılı Kanun’a aykırılık suçundan kurulan hükmün kesinleşmesi ve ihbar üzerine hükmün açıklandığı, CMK'nun 231/8-c maddesi uyarınca hükmün açıklanmasının geri bırakılması kararının kesinleştiği 12.12.2008 tarihi ile sanığın denetim süresi içinde yeni suç işlediği 08.02.2011 tarihleri arasında zamanaşımının durduğu ve zamanaşımını kesen son işlemin sanığın savunmasının alındığı 18.03.2008 tarihi olmayıp, 14.05.2015 tarihli temyize konu mahkumiyet hükmü olduğu anlaşılmakla, tebliğnamedeki görüşe iştirak edilmemiş ve hükmün açıklanmasının geri bırakılması kararlarının infazı kabil kesinleşmiş mahkumiyet kararı niteliğinde olmadığı gözetildiğinde, müsadere hususunda mahallinde her zaman karar verilmesi olanaklı görülmüştür.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçun sanık tarafından işlendiğinin kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanun'da öngörülen suç tipine uyduğu,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+1- Sanık hakkında takdiri indirim nedeni uygulanırken 5237 sayılı TCK'nun 62/1. maddesi yerine, suç tarihinde yürürlükte bulunmayan 765 sayılı TCK'nun 59/2. maddesinin uygulanması,
+2- Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nun 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden hükmün BOZULMASINA, bozma sebebi 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi uyarınca, hükümden ''765 sayılı TCK’nun 59/2'' ibaresi çıkartılıp yerine, "5237 sayılı TCK'nun 62/1" ibaresinin yazılması ve TCK’nun 53. maddesinin uygulanmasına ilişkin bölümün çıkartılıp, yerine ''24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı iptal kararı da gözetilerek, kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak, TCK’nun 53. maddesinin uygulanmasına," ibaresinin yazılması suretiyle başkaca yönleri kanuna uygun bulunan hükmün tebliğnameye aykırı olarak DÜZELTİLEREK ONANMASINA, 24.10.2018 tarihinde oy birliğiyle karar verildi.
