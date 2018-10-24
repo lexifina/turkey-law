@@ -1,0 +1,17 @@
+17. Ceza Dairesi 2016/13927 E. , 2018/13271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında iş yeri dokunulmazlığının ihlali suçundan verilen hükmün incelenmesinde,
+Anayasa Mahkemesi’nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete’de yayımlanan 08/10/2015 tarih. 2014/140 Esas ve 2015/85 Karar sayılı TCK’nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararı kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’nın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, diğer yönleri usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+2- Sanık hakkında hırsızlık suçundan verilen hükmün incelenmesinde,
+Dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+5237 sayılı TCK'nın 61/1. maddesine göre malın değerinin az ya da çok olması, temel cezanın belirlenmesinde alt sınırdan uzaklaşmak için bir kriter olup, hırsızlık suçuna konu malın değerinin az olmasının TCK'nın 145. maddesinde ayrı olarak düzenlenmesi, kanun koyucunun hırsızlık suçunda malın değerinin az olmasına verdiği önemi göstermektedir. Yargıtay Ceza Genel Kurulu'nun 15.12.2009 gün ve 6/242-291 sayılı içtihadında belirtildiği üzere, "...daha çoğunu alabilme olanağı varken yalnızca gereksinimi kadar ve değer olarak az olan şeyi alma" görüşünün, TCK'nın 145. madde uygulamasında bütünüyle reddedilmesi mümkün değil ise de, maddenin yalnızca bu tanımlamayla sınırlandırılması da olanaklı değildir. TCK 145. maddenin gerek ilk şekli, gerekse değiştirilmiş biçimi; ortak tanımlama ile, hırsızlık suçunun konusunu oluşturan değerin az olmasını temel almaktadır. TCK'nın 145. maddesine göre, faile verilen cezada indirim yapılabilmesi için malın değerinin az olması yeterli olup, hâkim indirim oranını TCK'nın 3. maddesinde öngörüldüğü üzere “işlenilen fiilin ağırlığıyla orantılı” olacak şekilde saptamalıdır. Değer azlığı nedeniyle ceza vermekten vazgeçme kararı verilecek ise; malın değerinin azlığı yanında “suçun işleniş şekli ve özellikleri” de dikkate alınmalıdır. TCK'nın 145. maddesinin uygulanmasında hâkime takdir hakkı tanınmış olup, hâkim takdir hakkını kullanırken keyfiliğe kaçmadan, her somut olaya uygun, yasal ve yeterli gerekçe göstermek suretiyle uygulama yapmalıdır.
+Somut olayda ise; sanığın müştekiye ait iş yerindeki kasadan 7,00 TL çaldığı, sanık hakkında suçun işleniş şekli ve özellikleri itibarıyla ceza vermekten vazgeçilemeyecek ise de, TCK'nın 145. maddesi gereğince verilen cezadan belirlenecek oranda indirim yapılması gerektiğinin gözetilmemesi,
+T.C. Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’nın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnamaye aykırı olarak BOZULMASINA, 24/10/2018 tarihinde oy birliğiyle karar verildi.
