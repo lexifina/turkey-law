@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2016/12204 E. , 2018/13151 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Beraat, mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1)Sanık ... hakkında hırsızlık ve mala zarar verme suçlarından kurulan beraat hükümlerinin temyiz incelemelerinde:
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve takdire göre, katılan ... Turizm Servis ve Tic. Ltd. Şirketi vekilinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun ve de takdire dayalı bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+2)Sanık ... hakkında hırsızlık ve mala zarar verme suçlarından kurulan mahkumiyet hükümlerinin temyiz incelemelerinde:
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık ... tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1)Sanık ...’un adli sicil kaydında yer alan ve en ağır ilam niteliğinde bulunan Küçükçekmece 6. Asliye Ceza Mahkemesi’nin 2004/849 Esas ve 2009/1512 Karar sayılı 19/11/2015 infaz tarihli 1 yıl 6 ay hapis cezasına ilişkin ilamı yerine, Küçükçekmece 6. Sulh Ceza Mahkemesi’nin 2014/42 Esas ve 2014/675 Karar sayılı 6.000,00 TL adli para cezasına ilişkin ilamının TCK'nın 58. maddesi uyarınca tekerrür uygulamasına esas alınması,
+2)T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve katılan ... Turizm Servis ve Tic. Ltd. Şirketi temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği, yetkiye dayanılarak, T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nın 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümlerden çıkartılması ile yerlerine "TCK'nın 53. maddesinin Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" ibareleri eklenmesi; hükümlerden sanık hakkında TCK'nın 58. maddesinin uygulanmasına ilişkin kısım çıkarılarak yerine "Küçükçekmece 6. Asliye Ceza Mahkemesi’nin 2004/849 Esas ve 2009/1512 Karar sayılı 19/11/2015 infaz tarihli 1 yıl 6 ay hapis cezasına ilişkin ilamının tekerrüre esas alınması" cümlesinin eklenmesi suretiyle, usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 24/10/2018 tarihinde oy birliğiyle karar verildi.
