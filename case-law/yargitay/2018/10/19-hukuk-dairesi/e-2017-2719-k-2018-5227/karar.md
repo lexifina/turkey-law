@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2017/2719 E. , 2018/5227 K.
+
+"İçtihat Metni"
+
+Davacı ..... vek. Av. ... ile davalı ....... vek. Av. ... arasında görülen dava hakkında ... ... 5. Asliye Ticaret Mahkemesi'nden verilen 05.11.2015 gün ve 2014/572-2015/903 K. sayılı hükmün onanmasına yönelik Dairemizin 23.01.2017 tarih ve 2016/3623 E.-2017/298 K. sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+-KARAR-
+
+(1)Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair karar düzeltme itirazlarının reddine karar vermek gerekmiştir.
+(2)Dava kısmen reddedildiği halde reddedilen kısım üzerinden davalı lehine vekalet ücreti verilmesi gerekirken yerel mahkemece bu konuda herhangi bir karar verilmediği, bu hususu temyiz sebebi olarak ileri sürdüğü Dairemizce temyiz incelemesi sırasında davalının bu talebi incelenmediğinden davalının karar düzeltme talebinin bu yönden kabulü ile hükmün bu nedenle bozulması gerekmiş ise de bu yanlışlığın giderilmesi tek başına yeniden yargılamayı gerektirmediğinden hüküm bendinin 8. fıkrasından sonra gelmek kaydıyla ''9-Davalının kendisini vekil marifetiyle temsil ettirdiği görülmekle reddolunan miktar üzerinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 1.500,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine ''cümlesinin eklenerek düzeltilmiş haliyle onanması gerekmiştir
+SONUÇ: Yukarıdaki (1) nolu bend uyarınca davalı vekilinin sair karar düzeltme itirazlarının reddine,(2) nolu bentte açıklanan nedenlerle kararın hüküm bendinin 8. fıkrasından sonra gelmek kaydıyla ''9- Davalının kendisini vekil marifetiyle temsil ettirdiği görülmekle reddolunan miktar üzerinden hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre belirlenen 1.500,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine ''cümlesinin eklenmesi ve hükmün düzeltilmiş bu şekliyle ONANMASINA, 9,40-TL harç ve takdiren 315,00-TL para cezasının karar düzeltme isteyen davalıdan alınarak Hazineye gelir kaydedilmesine, 24/10/2018 gününde oybirliğiyle karar verildi.
