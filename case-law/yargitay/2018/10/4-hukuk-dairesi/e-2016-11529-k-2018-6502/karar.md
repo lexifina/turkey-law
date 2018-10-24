@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2016/11529 E. , 2018/6502 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 28/11/2014 gününde verilen dilekçe ile 2330 sayılı nakdi tazminat ve aylık bağlanması hakkında kanun gereği rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 21/01/2016 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından; davalı tarafa gerekçeli kararın 7201 sayılı Tebligat Kanunu'nun 35. maddesi hükümlerine göre tebliğ edildiği ancak bu tebligatların usulüne uygun olmadığı anlaşılmaktadır.
+Tebligat Kanunu'nun 10. Maddesine, 19/01/2011 tarihinde yürürlüğe giren 6099 sayılı yasa ile eklenen 2. fıkraya göre; bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır. Yine Tebligat Kanunu'nun aynı yasa ile değişik 35/2. maddesine göre; adresini değiştiren kimse yenisini bildirmediği "ve" adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde bu maddeye göre tebligat yapılır.
+Yukarıda belirtilen düzenlemeler uyarınca, davalının mernis adresi tespit edilerek, gerekçeli karar ve davacının temyiz dilekçesinin bu adrese usulünce tebliğ edilip (önce normal tebligat çıkartılıp, iade halinde "mernis adresi" olduğu belirtilerek Tebligat Kanunu 21/2 maddesi uyarınca tebligat yapılması) temyiz süresi beklendikten sonra gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Dosyanın yukarıda belirtilen eksiklik giderildikten sonra temyiz incelemesi için iade edilmek üzere mahkemesine GERİ ÇEVRİLMESİNE 24/10/2018 gününde oy birliğiyle karar verildi.
