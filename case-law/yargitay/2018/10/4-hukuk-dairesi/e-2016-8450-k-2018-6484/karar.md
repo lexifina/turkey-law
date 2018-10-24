@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2016/8450 E. , 2018/6484 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... ve ... aleyhine 04/11/2014 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 16/02/2016 günlü kararın Yargıtayca incelenmesi davalılar vekilleri tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalı ...'nin temyiz itirazları reddedilmelidir.
+2-Davalı ... Kurumunun temyiz itirazlarının incelenmesinde; Dava, haksız eylem nedeniyle maddi tazminat istemine ilişkindir. Mahkemece davanın kabulüne karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+Davacı, ... üzerine inşa edilmiş olan ... II HES'in davalılardan ... Yenilenebilir Enerji Üretim Ticaret A.Ş tarafından işletildiğini, barajın su tutması nedeniyle davaya konu 103 ada 25 parsel sayılı taşınmazının sular altında kaldığını belirterek 2014 yılına ilişkin ürün zararının tazminini talep etmiştir.
+Davalılar, davanın reddine karar verilmesini istemişlerdir.
+Mahkemece, yapılan keşif sonrası düzenlenen bilirkişi raporu uyarınca istem kabul edilmiştir.
+Davalı kamu kurumu olup; kural olarak, işlem ve eylemleri kamusal nitelik taşır. Somut olayda, davalı idare tarafından diğer davalı şirkete verilen üretim lisansı ile yapılan çalışma sırasında zarara sebebiyet verildiği iddia edildiğine göre; istemin idare hukuku kuralları çerçevesinde ve idari yargı yerinde değerlendirilmesi gerekmektedir.
+İdarenin hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zararlardan dolayı; İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince idareye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu kamu düzenine ilişkin olup, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece, davalılardan ... yönünden yargı yolu bakımından mahkemenin görevli olmaması nedeniyle davanın usulden reddine karar verilmesi gerekirken, işin esasının incelenmesi doğru görülmemiş ve bu yön bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenle davalı ... yararına BOZULMASINA, davalı ...'nin temyiz itirazlarının (1) nolu bentte açıklanan nedenlerle reddine ve davalı ... Kurumundan peşin alınan harcın istek halinde geri verilmesine 24/10/2018 gününde oy birliğiyle karar verildi.
