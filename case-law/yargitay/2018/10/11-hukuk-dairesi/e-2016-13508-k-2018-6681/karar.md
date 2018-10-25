@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2016/13508 E. , 2018/6681 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+(ASLİYE TİCARET MAHKEMESİ SIFATIYLA)
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... 1. Asliye Hukuk Mahkemesi’nce verilen 27/05/2016 tarih ve 2015/537-2016/457 sayılı kararın duruşmalı olarak incelenmesi asıl ve birleşen davada davacı vekili tarafından istenmiş olduğu anlaşılmakla, duruşma için belirlenen 23.10.2018 günü tebligata rağmen gelen olmadığı yoklama ile anlaşıldı, duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, asıl ve birleşen davada, müvekkili şirket yetkilisi ... 'ın aracından çalınan çekler için açtıkları çek iptali davasında, çekleri elinde bulunduran davalının mahkemeye başvurması üzerine mahkemece kendilerine çek istirdatı davası açmak üzere süre verildiğini, müvekkili ile çekin keşidecisi olan kişilerin yetkilisi oldukları firmalar arasında ticari ilişki olduğunu ve bu ilişkiye istinaden dava konusu çeklerin müvekkiline verildiğini ileri sürerek, çeklerin istirdatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davaya konu çekte davacı şirketin isminin bulunmadığı, çekte adı geçmeyen davacının çekten dolayı sorumluluğunun olmayacağı gerekçesi ile asıl ve birleşen davanın aktif dava ehliyeti yokluğundan reddine karar verilmiştir.
+Kararı asıl ve birleşen davada davacı vekili temyiz etmiştir.
+Dava, 6102 sayılı ...’nın 792. maddesi (6762 sayılı ... m.704) uyarınca açılan çekin istirdadı istemine ilişkindir. 6102 sayılı ...'nın 792. maddesinde "Çek, herhangi bir suretle hamilin elinden çıkmış bulunursa, ister hamile yazılı, ister ciro yoluyla devredilebilen bir çek söz konusu olup da hamil hakkını 790'ıncı maddeye göre ispat etsin, çek eline geçmiş bulunan yeni hamil ancak çeki kötüniyetle iktisap etmiş olduğu veya iktisapta ağır bir kusuru bulunduğu takdirde
+o çeki geri vermekle yükümlüdür.'' denilmiştir. Belirtilen kanun hükmü uyarınca davacının, kendisinin yetkili hamili olduğunu ve yeni hamilin çeki kötü niyetle iktisap etmiş olduğunu veya iktisapta ağır kusurlu bulunduğunu kanıtlaması gerekmektedir.
+Buna göre, zayi olan çekin istirdadı istemine ilişkin işbu davada ispat yükü davacıda olup, davacının, kendisinin yetkili hamil olduğunu, senedin rızası hilafına elinden çıktığını ve senedi elinde bulunduran davalının kötüniyetli ve iktisabında ağır kusurlu olduğunu ispat etmesi gerekir. Bu durumda, mahkemece, ...'nın 792. maddesi uyarınca değerlendirme yapılması gerekirken, yazılı gerekçe ile davanın usulden reddine karar verilmesi doğru olmamış, kararın davacı yararına bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 25/10/2018 tarihinde oybirliğiyle karar verildi.
