@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2018/725 E. , 2018/8581 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ...2-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... 19. İş Mahkemesinden verilen 13.12.2016 günlü ve 2013/799-2016/856 sayılı hükmün, davacı ve davalı Kurum avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece 21/04/2010 tarihinde tefrikine karar verilen ve bu dosya ile bağlantılı olan, dava dışı ...Un Sanayi ve Tİcaret Ltd. Şti.'ne karşı açılmış bulunan ... 19. İş Mahkemesinin 2010/382 Esas 2011/20 Karar sayılı dosyası getirtilip dosyaya konulduktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 25.10.2018 gününde oybirliğiyle karar verildi.
