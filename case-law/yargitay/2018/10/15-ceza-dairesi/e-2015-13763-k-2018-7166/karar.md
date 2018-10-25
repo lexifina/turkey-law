@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2015/13763 E. , 2018/7166 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+... A.Ş. isimli şirketin nakliye işlerini yapan şirkette şoför olarak çalışan ve dolum tesislerinden LPG yakıtı yüklenip tartım yapıldıktan sonra aracı mühürlenen sanığın, araçla Irak ülkesine yükü götürüp tesliminden sonra dönüşünde ... Gümrük Müdürlüğü'ne geldiğinde, gümrük memurları tarafından yapılan tartımda aracın boş ağırlığının 559 kg. eksik olduğunun tespit edildiği, sanığın bu haliyle 517 litre LPG yükünü satarak sarf ettiğinin iddia edildiği somut olayda, LPG yüklü takın mühürlerinde oynama yapılıp yapılmadığının tespit edilememesi ve yükleme ve boşaltım sırasındaki tartım sistemlerinin karşılaştırılıp farkların değerlendirilememesi nedeniyle tartım farkının neden kaynaklandığının tam olarak tespit edilememesi karşısında, sanığın üzerine atılı suçu işlediğine dair savunmasının aksine, her türlü şüpheden uzak, mahkumiyetine yeterli, somut delil elde edilemediği gözetilmeden beraati yerine yazılı şekilde mahkumiyetine hükmedilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321.maddesi uyarınca BOZULMASINA, 25/10/2018 tarihinde oybirliğiyle karar verildi.
