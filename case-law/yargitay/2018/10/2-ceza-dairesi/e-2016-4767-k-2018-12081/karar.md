@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/4767 E. , 2018/12081 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+10/10/2013 tarihli Yakalama Tutanağına göre, ekiplerin ring görevini ifa ettikleri sırada haber merkezinin Kaptan Paşa Mahallesi, ... Sokak içerisinde hırsızlık amaçlı şahıslar olduğunu anons etmesi üzerine bahse konu adrese giden ekipler tarafından çevrede yapılan araştırma sonucu, ... Sokak no... Plaza C blok garaj girişinde bulunan havalandırma mazgallarının etrafı tel örgü ile çevrili binanın tel örgülerinden üzerinden aşırmak suretiyle çalındığının tespiti üzerine, çevrede yapılan araştırmada...Mahallesi Darülaceze Caddesi ... Blokları Sokağı girişinde 2 adet el arası ile birlikte 2 şahsın kaçmaya başladığı görülmesi üzerine el arabaları ve suça konu mazgallarla birlikte sanıkların yakalandığının ve kesintisiz bir takibin olmadığının anlaşılması karşısında; hırsızlık eyleminin tamamlandığı gözetilmeden sanık hakkında TCK'nın 35. maddesi uyarınca teşebbüs hükümleri uygulanmak suretiyle eksik ceza tayini ve dosya kapsamına göre; kolluk güçlerine saat 00.45 sıralarında suç işlendiğine dair ihbar yapıldığının, şikayetçinin saat 00.30 sıralarında arkadaşının kendisini telefondan arayarak polis ekiplerinin olay yerinde olduğunu söylediği, 10.10.2013 tarihli Yakalama Tunağında tutanak saatinin 01.45 olduğunun anlaşılması karşısında eyleminin gece gerçekleştirildiğinin kabulü gerektiği gözetilmeden, sanık hakkında 5237 sayılı TCK'nın 143. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve taktirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA, 25/10/2018 gününde oybirliğiyle karar verildi.
