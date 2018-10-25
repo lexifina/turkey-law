@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2018/2335 E. , 2018/14989 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya kapsamından sanığın müştekiye ait 1.350 Euro, 100 TL ve cep telefonunu çaldığının anlaşılması karşısında, hırsızlık suçuna konu eşyanın önem ve değeri, meydana gelen zararın ağırlığı dikkate alınarak TCK'nın 61. maddesi uyarınca temel ceza belirlenirken alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi, sanık hakkında tekerrüre esas alınan İzmir 25. Asliye Ceza Mahkemesi'nin 23.02.2012 tarih, 2010/396 Esas ve 2012/57 Karar sayılı ilamında, TCK'nın 58. maddesinin uygulandığı anlaşılmakla, sanığın ikinci kez mükerrir olduğunun tespiti ile cezasının 2. kez mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiğinin düşünülmemesi aleyhe temyiz bulunmadığından, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görüldüğünden bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Mahkumiyet hükmünde, mükerrir olan sanık hakkında TCK'nın 58/6-7. maddesi gereğince "mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" karar verilmesi ile yetinilmesi gerekirken, 2 yıl denetim süresi belirlenmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, hüküm fırkasının tekerrür ile ilgili kısımlarında yer alan "2 yıl müddetle denetimli serbestlik tedbirinin uygulanmasına" ibaresinin çıkarılarak yerine, "cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" ibaresinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25/10/2018 tarihinde oybirliği ile karar verildi.
