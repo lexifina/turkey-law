@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2018/5663 E. , 2018/8601 K.
+
+"İçtihat Metni"
+... Başkanlığı adına Av. ... ile ... . Tic. Ltd.Şti. adına Av. ... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 22.09.2015 günlü ve 2010/365 E.-2015/366 K. sayılı hükmün, temyizen incelenmesi davacı vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava ile 26.10.2004 tarihli iş kazası sonucu % 54 oranında sürekli işgöremezlik durumuna giren sigortalı ...’a bağlanan ilk peşin sermaye değerli gelirden oluşan Kurum zararının tazmini talep edilmekte olup, dosyanın Dairemizin 07.06.2018 tarihli Geri Çevirme Kararı ile sürekli iş göremezliğe esas raporun temini için iade edildiği, ancak Kurum tarafından iş kazasının soruşturulmasına ilişkin daha önce de dosyada bulunan 17.02.2005 tarihli soruşturma Raporunun gönderildiği ve mahkemece eksiklik tamamlanmadan dosyanın gönderildiği anlaşılmıştır.
+Yeni bir geri çevirme kararına mahal verilmeksizin, sigortalı ...’ın % 54 sürekli iş göremezlik derecesinin tespit formu ile bu tespite esas ilgili sağlık kurulu raporunun celp edilmesi ve anılan eksiklik tamamlandıktan sonra iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 25.10.2018 gününde oybirliğiyle karar verildi
