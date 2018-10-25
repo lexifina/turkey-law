@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/9602 E. , 2018/10899 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08/04/2014 tarih ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+İncelemeye konu dosyaya ilişkin suç tarihinin 16/02/2013, iddianame düzenleme tarihinin 18/04/2013 olduğu,
+Sanık ... hakkında UYAP kayıtlarının incelenmesi sonunda, Dairemizce daha önce incelenip düzeltilerek onama ile sonuçlanan 2015/6901 Esas sayılı dosyada İzmir 1. Asliye Ceza Mahkemesi'nin 2013/768 Esas, 2013/1577 Karar sayılı dosyasında suç tarihinin 12/02/2013, iddianame düzenleme tarihinin ise 12/04/2013 olduğu anlaşılmakla; sanığın eylemlerinin benzer mahiyette olduğu dikkate alınarak, anılan dosyanın incelenip sanığın bu eylemi bir suç işleme kararı icrası kapsamında işleyip işlemediği ve hakkında TCK'nun 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanıp uygulanamayacağı hususu tartışıldıktan sonra eylemin TCK'nun 43. maddesi kapsamında değerlendirilmesi halinde kesinleşen cezanın mahsubunun düşünülmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 25.10.2018 tarihinde oy birliğiyle karar verildi.
