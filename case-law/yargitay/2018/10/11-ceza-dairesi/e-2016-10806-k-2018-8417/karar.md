@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2016/10806 E. , 2018/8417 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek, defter ve belge ibraz etmemek
+HÜKÜM : Sahte fatura düzenlemek suçundan düşme,
+Defter ve belgeleri ibraz etmemek suçundan mahkumiyet
+
+1-Sanık hakkında "2004 takvim yılında sahte fatura düzenlemek"suçundan verilen düşme hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Gerekçeli karar başlığına yanlış yazılan suç tarihinin "24.11.2004" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamada, sanığa yüklenen suçun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, suç tarihi itibariyle yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nin 102/4, 104/2. maddelerinde öngörülen zamanaşımı, 24.11.2004 suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının düşürüldüğü, gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık hakkında "defter ve belge ibraz etmemek" suçundan verilen mahkumiyet hükmüne yönelik sanık müdafiinin ve katılan vekilinin temyiz itirazlarının incelenmesinde;
+Sanık hakkında defter ve belge ibraz etmemek suçunu işlediği iddiasıyla açılan kamu davasında; dosyada mevcut 21.12.2009 tarih, VDENR-2009-1140/91 sayılı Vergi İnceleme Raporunda Manisa ... Denetim Grup Müdürlüğü'nün 2004 yılı defter ve belgelerinin ibrazına ilişkin 02.11.2009 tarih VDENY-2009-1140/100 sayılı yazısının sanığa 05.11.2009 tarihinde tebliğ edildiğinin belirtildiği ancak bu defter belge isteme yazısının ve bu yazının tebliğine ilişkin tebliğ belgesinin dosya arasında bulunmadığının anlaşılması karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından; dosya kapsamından varlığı anlaşılan ancak dosya arasında bulunmayan 02.11.2009 tarih VDENY-2009-1140/100 sayılı defter ve belge isteme yazısı ve tebliğ belgesi asıllarının ya da onaylı suretlerinin ilgili vergi dairesinden getirtilerek dosya arasına konulması, söz konusu yazıda hangi belgelerin hangi amaçla istendiğinin tespit edilmesinden sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+3-Kabule göre de ;
+a-Defter ve belge ibraz etmeme suçunda 03.07.2009 tarihinde yürürlüğe giren 5904 sayılı yasa ile yapılan en son değişiklikle 213 sayılı Vergi Usul Kanununun 359/a-2 maddesi gereğince temel cezanın alt sınırının 18 ay olarak düzenlendiği gözetilmeksizin, sanık hakkında temel cezanın 6 ay hapis cezası olarak takdir edilmesi suretiyle eksik ceza tayini,
+b-Defter ve belge ibraz etmeme suçunda, ibraz için verilen sürenin bitimini izleyen tarihin suç tarihi olduğu cihetle; Vergi Denetim Kurulu Başkanlığı'nın 02.11.2009 tarihli defter ve belge isteme yazısının sanığa 05.11.2009 tarihinde tebliğ edildiği ve ibraz için 15 günlük süre verildiği gözetildiğinde "20.11.2009" olan suç tarihinin gerekçeli kararda "01.04.2005" olarak yanlış gösterilmesi,
+Yasaya aykırı, sanık müdafiinin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 25.10.2018 tarihinde oybirliği ile karar verildi.
