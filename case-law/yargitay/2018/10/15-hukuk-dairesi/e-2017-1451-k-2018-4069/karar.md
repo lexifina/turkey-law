@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1451 E. , 2018/4069 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... 4-... 5-... ile davalılar 1-... 2-... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 10.11.2015 gün ve 2009/265-2015/684 sayılı hükmü bozan Dairemizin 21.03.2017 gün ve 2016/3412-2017/1262 sayılı ilamı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 40.500,00 TL'nin tahsili talep edilmiş, talep aynen kabul edilmiştir. 14.07.2004 gün ve 5219 sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2017 tarihinden itibaren miktar ve değeri 13.900,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından ve her bir davacıya isabet eden tutar 13.900,00 TL'nin altında kaldığından miktar itibariyle karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davacılara geri verilmesine, 25.10.2018 gününde oybirliğiyle karar verildi.
