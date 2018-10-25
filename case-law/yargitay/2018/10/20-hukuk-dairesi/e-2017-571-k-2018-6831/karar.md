@@ -1,0 +1,17 @@
+20. Hukuk Dairesi 2017/571 E. , 2018/6831 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacılar vekili 04/09/2015 tarihli dava dilekçesinde özetle, müvekkili adına tapuda kayıtlı bulunan ... ili, ...ilçesi, ... mahallesi 153 ada 2, 144 ada 2 ve 33, 149 ada 10 parsel sayılı taşınmazların tapularının ...Asliye Hukuk Mahkemesince ... vasfında olduğu gerekçesi ile iptal edildiğini ve kararın kesinleştiğinin belirterek, TMK'nın 1007. maddesi uyarınca uğradıkları zararın tazmini için şimdilik fazlaya dair haklarını saklı tutarak 5.000,00.-TL tazminatın dava tarihinden itibaren yasal faiziyle ödetilmesine karar verilmesini talep etmiştir.
+Davacılar vekili 29/08/2016 tarihli ıslah dilekçesi ile bilirkişi raporları doğrultusunda toplam tazminat talebini 185.747,15.-TL olarak ıslah etmiş, tapu iptal tarihinden işleyecek yasal faizle birlikte davalıdan tahsiline karar verilmesini istemiştir.
+Mahkemece yapılan yargılama sonucu; davanın kabülüne,
+1- ... ili, ...ilçesi, ... mahallesi 149 ada 10 parsel yönünden 2.116,48.-TL tazminatın taşınmaza ilişkin tapu iptali ve tescili davasının kesinleştiği 14/09/2007 tarihinden itibaren işleyecek yasal faiziyle davalıdan tahsili ile davacı tarafa ödenmesine,
+2- ... ili, ...ilçesi, ... mahallesi 144 ada 33 parsel yönünden 22.559,50.-TL tazminatın taşınmaza ilişkin tapu iptali ve tescili davasının kesinleştiği 27/03/2007 tarihinden itibaren işleyecek yasal faiziyle davalıdan tahsili ile davacı tarafa ödenmesine,
+3- ... ili, ...ilçesi, ... mahallesi 143 ada 2 parsel yönünden 139.633,87.-TL tazminatın taşınmaza ilişkin tapu iptali ve tescili davasının kesinleştiği 21/05/2007 tarihinden itibaren işleyecek yasal faiziyle davalıdan tahsili ile davacı tarafa ödenmesine,
+4- ... ili, ...ilçesi, ... mahallesi 153 ada 2 parsel yönünden 21.437,30.-TL tazminatın taşınmaza ilişkin tapu iptali ve tescili davasının kesinleştiği 21/05/2007 tarihinden itibaren işleyecek yasal faiziyle davalıdan alınarak davacıya ödenmesine karar verilmiş, hüküm davalı Hazine tarafından istinaf edilmiştir.
+Bölge adliye mahkemesince; ...Asliye Hukuk Mahkemesi 09/09/2016 tarih 2015/126 E. - 2016/190 K. sayılı kararında, mahkemenin, vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davalı tarafın istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b.1 maddesi gereğince esastan reddine karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir. 2017/571 - 2018/6831 Dava dilekçesindeki açıklamaya göre dava, 4721 sayılı TMK'nın 1007. maddesi gereğince tapu sicilinin tutulmasından kaynaklı tazminat davasıdır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, tapu iptal kararlarının kesinleşmesinden itibaren 10 yıl içinde eldeki dava açıldığına ve arazi niteliğindeki taşınmazlara gelir metodu ile değer belirlenerek hüküm kurulduğuna göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, HMK'nın 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 25/10/2018 gününde oy birliği ile karar verildi.
