@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/8348 E. , 2018/11628 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 16.06.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nun 86/2. maddeleri ve fıkraları uyarınca mahkumiyetine dair; ÇORLU 1. Ağır Ceza Mahkemesinin 30.11.2016 gün ve 2016/317 esas, 2016/454 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık müdafinin 30.11.2016 havale tarihli mazeret dilekçesinde müvekkili olan sanığın ... mah. ... cad. No: 20 K:4 D: 8 .../İstanbul adresinde bulunduğunu ve bu adrese talimat yazılarak savunmasının alınması talep etmesine rağmen belirtilen adrese talimat yazılmadan ve müdafinin mazereti hakkında olumlu veya olumsuz bir karar verilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı sair hususlar incelenmeksizin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.10.2018 gününde oybirliğiyle karar verildi.
