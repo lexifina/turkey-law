@@ -1,0 +1,15 @@
+13. Ceza Dairesi 2018/4086 E. , 2018/14964 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-)Sanık hakkında konut dokunulmazlığının ihlali suçundan kurulan hükme yönelik incelemede:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanık ...’ın temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+2-)Sanık hakkında hırsızlık suçundan kurulan hükme yönelik incelemede:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Bozma öncesi hükümde sanık hakkında tekerrür hükmü uygulanırken Kadıköy 4. Asliye Ceza Mahkemesi'nin 2006/134 - 249 E-K sayılı 1 yıl 2 ay hapis cezasına ilişkin ilamının esas alındığı, kararı sanık ve o yer Cumhuriyet Savcısı temyiz etmekle birlikte söz konusu karara karşı bozma ilamında da belirtildiği üzere Cumhuriyet Savcısının hırsızlık suçu yönünden aleyhe temyiz istemi bulunmadığından, bozma sonrası kurulan hükümde CMUK 326/son maddesinde belirtilen kazanılmış hak gözetilmeden sanık hakkında Kadıköy 4. Asliye Ceza Mahkemesi'nin 2006/164- 2006/295 E-K sayılı hırsızlık suçundan verilen 3 yıl 6 ay hapis cezasına ilişkin ilamının esas alınmasına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında TCK'nın 58. maddesinin uygulanmasına ilişkin bölümden sonuna gelmek üzere ‘5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK.nın 326/son maddesi uyarınca sanığın aleyhe değiştirmeme ilkesi gözetilerek 5275 sayılı Yasanın 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın Kadıköy 4. Asliye Ceza Mahkemesi'nin 2006/134 - 239 E-K sayılı 1 yıl 2 ay hapis cezası esas alınarak belirlenmesine” cümlesinin eklenmesi suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.10.2018 tarihinde oybirliği ile karar verildi.
