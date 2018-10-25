@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/2916 E. , 2018/6491 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+İstanbul Anadolu 7. Ağır Ceza Mahkemesi'nin 2017/508 Esas ve 2018/68 Karar sayılı ilamı ile nitelikli yağma, kişiyi hürriyetinden yoksun kılma suçlarından verilen mahkumiyet hükümlerine karşı, sanıklar ..., ..., ... savunmanlarının CMK'nın 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 15.05.2018 gün, 2018/1205 Esas ve 2018/1239 Karar sayılı "esastan red" kararına karşı, sanıklar ..., ..., ... savunmanları tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Katılan ...’a karşı nitelikli yağma suçunu kendilerine ait konutta işleyen sanıklar hakkında 5237 sayılı TCK’nın 149. maddesinin 1. fıkrasının (a-c) bentlerinin yanı sıra (d-h) bentleri ile de uygulama yapılması gerektiğinin gözetilmemesi, karşı temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanıklar ..., ..., ... hakkında kurulan hükümlerin usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda eleştiri dışında hukuka aykırılık bulunmadığından, sanıklar ..., ..., ... savunmanlarının temyiz itirazlarının CMK'nın 302/1. maddesi gereğince reddiyle İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesinin 2018/1205 Esas ve 2018/1239 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 25.10.2018 tarihinde oy birliğiyle karar verildi.
