@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2017/16718 E. , 2018/11712 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kullanmak için uyuşturucu ve uyarıcı madde satın almak, 6136 sayılı Yasaya aykırılık
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1- Sanık hakkında 6136 sayılı Yasaya muhalefet suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Sanık hakkında 6136 sayılı Yasanın 13/1. maddesi uyarınca ceza tayin edilirken hapis cezası yanında adli para cezasına hükmedilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın bir sebebe dayanmayan temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA,
+2- Sanık hakkında uyuşturucu kullanmak ve satın almak suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Yapılan duruşmaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın yerinde görülmeyen temyiz itirazının reddine, ancak;
+Hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK.nun 191. maddesi ve aynı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 2. fıkrası uyarınca, hakkında daha önce müstakil şekilde doğrudan tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında, CMK.nun 231. maddesindeki şartlar aranmaksızın, hükmün açıklanmasının geri bırakılmasına karar verilmesi zorunlu olup, Mahkemenin 02.05.2013 tarihli 3. celsesinde, Denetimli Serbestlik Şube Müdürlüğü'ne müzekkere yazılan sanık hakkında TCK.nun 191/2. maddesince verilen usulüne uygun ve geçerli bir tedavi ve denetimli serbestlik tedbiri uygulanması kararı bulunmaması nazara alındığında, yok hükmünde olan tedavi ve denetimli serbestlik tedbiri kararı, bu geçici maddenin uygulanmasına engel teşkil etmeyeceğinden, bu suç nedeniyle mahkûmiyete bağlı olmaksızın doğrudan tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakkında 6545 sayılı Kanun'un 68. maddesi ile değişik TCK.nun 191. maddesi ve aynı Kanun'un 85. maddesi ile eklenen 5320 sayılı Kanun'un geçici 7. maddesinin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde “hükmün açıklanmasının geri bırakılmasına", karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazı bu nedenle yerinde olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1 maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321 maddesi gereğince BOZULMASINA, 25.10.2018 gününde oybirliğiyle karar verildi.
