@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/5368 E. , 2018/8438 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın, aleyhine başlatılan icra takibi kapsamında adına kayıtlı araç üzerindeki haczin kaldırılması için Manavgat İcra Müdürlüğünce düzenlenmiş gibi görünen suça konu haczin kaldırılmasına dair yazıyı sahte olarak düzenlediğinin iddia olunduğu olayda, sanığın savunmalarında, suça konu belgenin icra dosyasının asıl borçlusu olan Yasemin Yerli tarafından kendisine verilmesi üzerine de sahte olduğunu bilmeden kullandığını ifade etmesi, katılanın ise asıl takip borçlunun Yasemin Yerli olup sanığın borca kefil olduğunu belirterek bu hususta savunmayı doğrulaması ve mahkemece bozma ilamının gerekleri kısmen yerine getirilerek Yasemin Yerli'ye ulaşılamaması nedeniyle dinlenemeyip suç duyurusunda bulunulmasına karar verildiğinin anlaşılması karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi ve sanığın sahtecilik kastı ile hareket edip etmediğinin belirlenmesi bakımından, Yasemin Yerli hakkında başlatılan soruşturma sonucunun akıbeti araştırılarak dava açıldığının tespiti halinde dava dosyalarının birleştirilmesi ve suça konu belge üzerinde atılı bulunan imzanın sanık ve adı geçen Yasemin Yerli'ye aidiyeti hususunda bilirkişi incelemesi yaptırılmasından sonra, sanığın hukuki durumun belirlenmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi aracılığıyla uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, 25.10.2018 tarihinde oybirliği ile karar verildi.
