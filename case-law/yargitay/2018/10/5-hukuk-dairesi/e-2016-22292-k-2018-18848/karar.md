@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2016/22292 E. , 2018/18848 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş; davacı idare vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 23/10/2018 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmış ise de; alınan rapor, hüküm kurmaya elverişli değildir. Şöyle ki;
+1)Dava konusu taşınmaz mal arsa niteliğindedir. Kamulaştırma Kanunu'nun kıymet takdir esaslarını belirten 11.maddesinin 1.fıkrasının arsalara ilişkin (g) bendi uyarınca, arsaların bedelinin değerlendirme gününden önceki özel amacı olmayan emsal satışlara göre hesaplanması zorunludur.
+Bu itibarla, emsal satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekir.
+Hükme esas alınan bilirkişi raporunda kesinleşen mahkeme kararlarından bahsedilerek bedel belirlenmesi nedeniyle, rapor geçerli değildir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2)Davacı idare vekilinin dava dilekçesinde el atmanın ne kadar olduğu hususunun mahkemece ayrıca tespiti ile fazlaya dair hakkının saklı tutularak davasını açtığı, 14/04/2015 havale tarihli ıslah dilekçesi, 10/02/2015 tarihli celsede beyanını imzası ile tasdik etmemesi ve temyiz dilekçesi birlikte gözetildiğinde, davacı idare vekilinin dava konusu taşınmazın tamamının bedelini talep ettiği anlaşılmaktadır. Dosya içindeki fen bilirkişisi raporu, imar planı tamamının yol ve park alanında olması nedeniyle dava konusu taşınmazın tamamının bedeline hükmedilmesi gerekirken, yazılı gerekçeli ile kısmen kabulüne karar verilmesi,
+3)Davalı idarece el atılan dava konusu taşınmazdaki davacı idare tapusunun iptali ile yol olarak el atılan kısımların yol olarak terkinine, yeşil alan olarak el atılan kısımların davalı idare adına tesciline karar verilmemesi,
+4)Tapu kaydındaki takyidatların bedele yansıtılmasına karar verilmemesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HUMK’nun 428.maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine, Avukatlık Asgari Ücret Tarifesi gereğince 1.630,00-TL vekalet ücretinin davalı idareden alınarak davacı idareye, 1.630,00-TL vekalet ücretinin de davacı idareden alınarak davalı idareye verilmesine, 25/10/2018 gününde oybirliğiyle karar verildi.
