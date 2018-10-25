@@ -1,0 +1,18 @@
+1. Hukuk Dairesi 2015/18636 E. , 2018/13913 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESPİT
+
+Taraflar arasında görülen tespit davası sonunda, yerel mahkemece davanın usulden reddine ilişkin olarak verilen karar davacı tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'un raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, tapu maliki ile davacının aynı kişi olduğunun tespiti istemine ilişkindir.
+Mahkemece; öncelikle Tapu Müdürlüğüne başvuruyu zorunlu kılan yasal prosedür izlenmeden eldeki davanın açıldığı, davacının dava açmakta hukuki yararının bulunmadığı gerekçesiyle dava şartı yokluğundan davanın usulden reddine karar verilmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 382/1 maddesinde; “Çekişmesiz yargı, hukukun, mahkemelerce, aşağıdaki üç ölçütten birine veya birkaçına göre bu yargıya giren işlere uygulanmasıdır” hükmüne yer verilmiş; bu ölçütler ise ilgililer arasında uyuşmazlık olmayan haller, ilgililerin ileri sürebileceği herhangi bir hakkın bulunmadığı haller ve hakimin re’sen harekete geçtiği haller olarak ifade edilmiştir.
+Kanunda çekişmesiz yargı işlerinin neler olduğu önce genel çerçevesi belirlenerek, daha sonra da mümkün olduğunca sayılarak belirtilmiştir. Ancak bu sayma sınırlı olmadığından yasa maddesinde sayılmayan fakat çekişmesiz yargı ölçütlerini taşıyan diğer işlerin de çekişmesiz yargı işi olarak kabulü gerekir. Yani, 382. maddede sayılmamakla beraber çekişmesiz yargının ölçütlerinden birini veya birkaçını taşıyan bir iş de çekişmesiz yargı işi olarak değerlendirilebilir.
+Tapu kayıt maliki ile davacının aynı kişi olduğunun tespiti davaları da 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 382. maddesinde belirtilen çekişmesiz yargı işlerinden sayılmalıdır. Kaldı ki, 382. maddenin 2-ç/1 fıkrasında “Taşınmaz üzerinde taraf oluşturulmasına ve hak ihlaline sebebiyet vermeyecek düzeltmelerin yapılması” çekişmesiz yargı işi sayılmış olup, niteliği itibariyle tespit taleplerinden başka bu tarife uyacak bir dava türü de bulunmamaktadır.
+Talep tarihi itibariyle yürürlükte bulunan HMK’nun 383. maddesi uyarınca, çekişmesiz yargı işlerinde görevli mahkeme, aksine bir düzenleme bulunmadığı sürece sulh hukuk mahkemesidir. Bu itibarla, çekişmesiz yargı işi olan tespit taleplerine de sulh hukuk mahkemelerince bakılması gerekir. Anılan Kanunun 114/1-c ve 115. maddeleri gereğince, görev dava şartlarından olup mahkeme, dava şartlarının mevcut olup olmadığını davanın her aşamasında kendiliğinden araştırmalıdır.
+Somut uyuşmazlıkta davacı; 6100 sayılı HMK'nun yürürlük tarihinden sonra, 27.10.2014 tarihinde, 1432 ada 13, 1435 ada 4, 1405 ada 7 ve 1407 ada 32 parsel sayılı taşınmazların tapu kaydının malik hanesinde yer alan ... ile kendisinin (Emriye Fidan) aynı kişi olduğunun tespitine karar verilmesi isteği ile eldeki davayı açmıştır. Bu itibarla, çekişmesiz yargı işi olan tapu kayıt maliki ile aynı kişi olunduğunun tespiti taleplerine sulh hukuk mahkemelerince bakılması gerekmekte olup, bu tür işlerin asliye hukuk mahkemesinde görülmesi mümkün değildir.
+Hâl böyle olunca, anılan isteğin asliye hukuk mahkemesinde yazılı yargılama usulüne göre görülmesi mümkün olmadığından, görevsizlik kararı verilmesi gerekirken aksi düşünce ile yazılı şekilde davanın hukuki yarar yokluğu nedeniyle usulden reddine karar verilmesi doğru değildir.
+Davacının yerinde bulunan temyiz itirazlarının kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 25.10.2018 tarihinde oybirliğiyle karar verildi.
