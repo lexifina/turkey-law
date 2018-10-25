@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2018/8466 E. , 2018/11688 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hükümlü veya tutuklunun kaçması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Tekerrüre esas alınan mahkumiyetin, hükümden sonra 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile 5271 sayılı CMK.nun 253. maddesinde yapılan lehe değişiklik ile uzlaşmaya tabi hale getirildiğinin infaz aşamasında gözetilmesi mümkün görüldüğünden tebliğnamedeki düşünceye iştirak edilmemiş;
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sanığın bir nedene dayanmayan sair temyiz itirazının reddine, ancak:
+Sanığın adli sicil kaydında yer alan ve en ağır ilam niteliğinde bulunan 11.05.2012 tarihinde kesinleşen 1 yıl 1 ay 10 gün hapis cezası ile mahkumiyete ilişkin Çorlu 2. Asliye Ceza Mahkemesi'nin 2011/507 esas 2012/130 karar sayılı ilamı yerine, 1 yıl hapis cezası ile mahkumiyete dair Çorlu 2. Asliye Ceza Mahkemesinin 2012/148 esas- 2013/240 karar sayılı ilamın TCK.nun 58. maddesi uyarınca tekerrür uygulamasına esas alınması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümden 58. madde uygulamasına ilişkin bölümlerin çıkartılarak yerine "Çorlu 2. Asliye Ceza Mahkemesinin 11.05.2012 tarihinde kesinleşmiş, 2011/507 esas - 2012/130 karar sayılı ilamı ile 5237 sayılı TCK.nun 142/1-b. maddesi uyarınca 1 yıl 1 ay 10 gün hapis cezasından dolayı sanığın cezasının 5237 sayılı TCK.nun 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra sanık hakkında denetimlik serbestlik tedbiri uygulanmasına, kazanılmış hak nedeniyle 5275 sayılı Kanunun 108/2. maddesi yönünden Çorlu 2. Asliye Ceza Mahkemesinin 01.06.2013 tarihinde kesinleşmiş, 2012/148 esas - 2013/240 karar sayılı ilamının dikkate alınmasına" ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 25.10.2018 gününde oybirliğiyle karar verildi.
