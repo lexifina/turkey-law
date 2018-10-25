@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/11356 E. , 2018/8152 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğerleri hakkında yapılan yargılama sırasında; ... 6. Ağır Ceza Mahkemesiyle ... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen ... 3. Ağır Ceza Mahkemesinin 25/04/2018 gün ve 2018/51 E. 2018/167 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 25/10/2018 tarihinde oy birliğiyle karar verildi.
