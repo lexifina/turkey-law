@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2018/1551 E. , 2018/4959 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen alacak davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin ....04.2018 gün ve 2017/795 Esas, 2018/2763 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekili tarafından istenilmekle, dosya incelendi, gereği görüşüldü.
+
+- KARAR -
+
+Davacı vekili, müvekkilinin 07...1995 ila 08.07.2001 tarihleri arasında müdürlüğünü yapan davalının, aynı zamanda dava dışı ... İnşaat Ltd. Şti’nin de temsilcisi olduğunu, davacı ile dava dışı arsa sahipleri arasında arsa payı karşılığı inşaat sözleşmesi bulunduğunu, bu sözleşme gereği yapılacak inşaatın dava dışı olan ve davalının temsilcisi olduğu ... İnşaat Ltd. Şti. tarafından yapılması konusunda eser sözleşmesi yapıldığını, davalının anılan şirkete aylık hak edişe göre ödeme yapması gerekirken, hak ediş olmaksızın ödeme yaptığını, arsa sahiplerine teslim edilecek kısmın zamanında imal edilmemesi nedeniyle arsa sahiplerine ödeme yapmak zorunda kaldıklarını, zamanında temsilcisi olduğu şirketi ikaz etmeyen davalının bu zarardan sorumlu olduğunu, davacı kooperatif ile dava dışı anılan şirket arasındaki sözleşme gereğince ödenmesi gereken vergi ve sigorta prim borçlarının ödenmemesi nedeniyle gecikme cezası ödenmesi zorunda kalındığını, davalının imalat yapılmamasına rağmen ... İnşaat Ltd. Şti’ne ödeme yaptığını ileri sürerek şimdilik 200.000,00 TL’nin davalıdan tahsiline karar verilmesini istemiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, davanın reddine dair verilen karar, davacı vekilinin temyizi üzerine, Dairemizin ....07.2013 tarih, 2013/3750 Esas, 2013/4866 Karar sayılı ilamıyla bozulmuş, mahkemece bozma yönünde yapılan inceleme neticesinde, davalının müdürlük görevinin sona erdiği 08.07.2001 tarihine kadar dahi yüklenici şirket hakkında kira tazminatı veya gecikmeden kaynaklı cezai şart istemi ile takip veya dava yoluna başvurmayarak kooperatifin zarara uğramasına ve zararın artmasına sebep olduğu, bu hali ile kooperatifin ortaya çıkan 220.000,00 TL zararından sorumlu olduğu ve kooperatifin kayıtlarına göre ödeme imkanı olan primleri ödeme yükümlülüğünü yerine getirmeyerek kooperatifin zararına
+Bu kez, davalı vekili karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme isteminin REDDİNE, davalıdan alınması gereken harç peşin olarak yatırıldığından yeniden harç alınmasına yer olmadığına, takdiren 315,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, ...... 2018 tarihinde oy birliğiyle karar verildi.
