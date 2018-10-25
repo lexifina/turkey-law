@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2018/3826 E. , 2018/6563 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... 2. Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 27/12/2016 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; 'yargı yolunun caiz olmaması' nedeni ile usulden reddine dair verilen 28/03/2017 günlü karara karşı davacı tarafın istinaf başvurusu üzerine yapılan incelemede; davacının istinaf başvurusunun kısmen kabulüne, ... 2. Asliye Hukuk Mahkemesinin 2016/676 esas 2017/149 karar sayılı kararının HMK'nın 353/1-b-2 maddesi uyarınca kaldırılarak, dava dilekçesinin reddine dair verilen 07/02/2018 günlü kararın Yargıtayca incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş olmasına, dava şartları, delillerin toplanması ve hukukun uygulanması bakımından da hükmün bozulmasını gerektirir bir neden bulunmamasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK’nun 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine 25/10/2018 gününde kesin olarak oybirliğiyle karar verildi.
