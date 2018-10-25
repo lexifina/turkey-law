@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/1763 E. , 2018/4062 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... ile davalılar 1-... 2-... İnşaat Taah. Emlak San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince (Tic.Mah.Sıf.) verilen 09.12.2014 gün ve 2014/22-2014/464 sayılı hükmü bozan 23. Hukuk Dairesi'nin 12.06.2017 gün ve 2016/3428-2017/1761 sayılı ilamı aleyhinde davalılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle davacı tacir olmayıp ara karar ile genel mahkeme sıfatıyla bakılıp sonuçlandırılacağının tabi bulunmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davalılara yükletilmesine, 25.10.2018 gününde oybirliğiyle karar verildi.
