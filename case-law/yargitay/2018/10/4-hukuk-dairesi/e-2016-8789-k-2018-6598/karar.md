@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/8789 E. , 2018/6598 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 12/01/2004 gününde verilen dilekçe ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 07/07/2015 günlü kararın Yargıtayca incelenmesi davalı ... ve davalı ... tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; gerekçeli kararın davalılar ...'a ve ...'e cezaevinde bizzat tebliğ edildiği dolayısıyla tebliğin usulüne uygun olmadığı anlaşılmaktadır. Ayrıca adı geçen davalıların UYAP sisteminde bulunan cezaevi kayıtlarına göre cezaevinden tahliye oldukları, başkaca hükümlülüklerinin bulunmadığı görülmektedir. TMK 471. maddesi gereğince özgürlüğü bağlayıcı cezaya mahkumiyet sebebiyle kısıtlı bulunan kişi üzerindeki vesayet, hapis halinin sona ermesiyle kendiliğinden ortadan kalkar. Bu durumda; mahkemece, gerekçeli kararın bizzat adı geçen davalılara usulüne uygun olarak tebliği ile, temyiz süresi beklenildikten sonra dosyanın gönderilmesi gerekmektedir. Açıklanan nedenle dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a tekrar gönderilmesi için dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE 25/10/2018 gününde oy birliğiyle karar verildi.
