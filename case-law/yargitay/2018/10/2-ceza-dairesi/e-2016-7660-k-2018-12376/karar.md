@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/7660 E. , 2018/12376 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Soruşturma evraklarının UYAP’ta bulunması nedeniyle tebliğnamedeki 1 no’lu bozma düşüncesine iştirak edilmemiş; 5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi’nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında mağdur ...’a ait mağazadan 23.10.2011 tarihinde hırsızlık yaptığı iddiasıyla Karşıyaka 1. Asliye Ceza Mahkemesi’nin 2011/451 Esas, 2012/5 Karar sayılı dosyasında 27.10.2011 tarihli iddianame ile açılan kamu davasında 18.01.2012 günü hırsızlık suçundan mahkûmiyet kararı verildiği ve bu kararın Dairemiz tarafından 16/04/2014 tarihinde onanarak kesinleştiği, temyiz incelemesine konu iş bu dosyadaki hırsızlık eyleminde de yine aynı işyerinin söz konusu olduğu ve suç tarihinin de 02.10.2011 olduğu, oluşa ve dosya kapsamına göre sanığın bir suç işleme kararının icrası kapsamında 21 gün aralıkla aynı işyerinden gerçekleştirdiği hırsızlık eylemleri nedeniyle tek hüküm kurulup kurulan bu hükümde zincirleme suç hükümlerinin uygulanması gerektiği anlaşılmakla; öncelikle Karşıyaka 1. Asliye Ceza Mahkemesi’nin 2011/451 Esas sayılı dosyasının aslı ya da onaylı örneği getirtilip dosya arasına alınarak, sanığın 21 gün aralıkla aynı işyerinden gerçekleştirdiği eylemlerinden dolayı TCK'nın 43. maddesi de uygulanarak mahkumiyet hükmü kurulup bu şekilde tayin edilen ceza üzerinden Karşıyaka 1. Asliye Ceza Mahkemesi’nin 2011/451 Esas sayılı dosyasındaki ceza süreleri mahsup edilerek infaz edilmesi gereken cezaların belirlenmesi gerektiği gözetilmeden, eksik ve yetersiz inceleme ile yazılı biçimde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı istem gibi BOZULMASINA, 30/10/2018 gününde oybirliğiyle karar verildi.
