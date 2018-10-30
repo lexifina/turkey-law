@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2017/4486 E. , 2018/9768 K.
+
+"İçtihat Metni"Davacı Vergi İdaresi ile davalı ... İnşaat İnş. San. Tic. Ltd. Şti., ... Unlu Mam. San. Tic. Ltd. Şti. aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 16.10.2014 gün ve 2012/733-2014/398 sayılı hükmün Dairenin 15.05.2017 gün ve 2015/4713-2017/5471 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere ve 1136 sayılı Avukatlık Kanunu’nun 168. maddesinde 16/06/2009 tarihinde ve 5904 sayılı Kanun’un 35. maddesi ile yapılan değişiklik sonucu hazırlanan Avukatlık Asgari Ücret Tarifesinde 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun uygulanmasından doğan her türlü davalar için avukatlık ücreti tutarının maktu olarak belirlenmesi gerekmesine göre davacı vekilinin 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3.maddesi 2.fıkrası delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı yasanın 442.maddesi uyarınca 315,00 TL para cezasının davacıdan alınarak Hazineye gelir kaydettirilmesine, 492 sayılı Harçlar Yasasının 13/J maddesi uyarınca davacıdan harç alınmamasına, 30.10.2018 tarihinde oybirliği ile karar verildi.
