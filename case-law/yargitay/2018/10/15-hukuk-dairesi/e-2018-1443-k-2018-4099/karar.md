@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/1443 E. , 2018/4099 K.
+
+"İçtihat Metni"Davacılar 1-... 2-... 3-... 4-... 5-... 6-... ile davalı ... arasındaki davadan dolayı ... Asliye Hukuk Hakimliğince verilen 02.12.2014 gün ve 2009/59-2014/626 sayılı hükmü bozan 23. Hukuk Dairesinin 29.05.2017 gün ve 2015/1636-2017/1597 sayılı ilamı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Davada 21.600,00 TL'nin tahsili talep edilmiş, 11.800,00 TL'ye hükmedilmiştir. Her bir davacıya isabet eden miktar da gözetildiğinde hükmedilen miktar 13.900,00 TL'den az olduğundan 14.07.2004 gün ve 5219 sayılı Yasa'nın 2 A-e maddesiyle değiştirilen HUMK'nın 440. maddesi uyarınca 01.01.2017 tarihinden itibaren miktar ve değeri 13.900,00 TL'den az olan davalara ait hükümlerin onanması veya bozulmasına ilişkin Yargıtay Kararlarına karşı “karar düzeltme” yoluna başvurulamayacağından karar düzeltme dilekçesinin REDDİNE, istek halinde karar düzeltme peşin harcının karar düzeltme isteyen davacılara geri verilmesine, 30.10.2018 gününde oybirliğiyle karar verildi.
