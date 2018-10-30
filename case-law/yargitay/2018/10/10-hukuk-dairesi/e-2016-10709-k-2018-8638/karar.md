@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2016/10709 E. , 2018/8638 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, silahla kasten öldürülen sigortalının hak sahiplerine bağlanan gelirin tazmini istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili ile davalı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davalının, kasten adam öldürme suçundan cezalandırılmasına yönelik ... 1. Ağır Ceza Mahkemesi'nin 31.03.2016 tarih ve 2016/65 Esas ve 2016/108 sayılı Kararında; sigortalıdan kaynaklanan haksız tahrik altında sanığın (davalının) atılı kasten adam öldürme suçunu işlediğinden bahisle cezasından 5237 sayılı Kanun'un 29'uncu maddesi uyarınca indirim yapılmış, karar Yargıtay 1. Ceza Dairesinin 21.11.2017 tarih ve 2016/4623 Esas ve 2016/4278 Karar sayılı ilamı ile onanmak suretiyle kesinleşmiştir.
+Dava; davalının haksız fiili sonucu sigortalının ölümünden kaynaklanan sigortalının haksahiplerine bağlanan peşin değerli ölüm aylığı ve cenaze giderinin davalıdan rücuan tahsiline ilişkin olup, yasal dayanağı 5510 sayılı Yasanın 39. maddesidir.
+5237 sayılı Kanun'un 29'uncu maddesi haksız tahrik indirimini düzenlemiş olup; "haksız bir fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi altında suç işleyen kimseye, ağırlaştırılmış müebbet hapis cezası yerine onsekiz yıldan yirmi dört yıla ve müebbet hapis cezası yerine oniki yıldan onsekiz yıla kadar hapis cezası verilir. Diğer hâllerde verilecek cezanın dörtte birinden dörtte üçüne kadarı indirilir." hükmünü içermektedir.
+Davalının mahkûmiyetine ilişkin ... 1. Ağır Ceza Mahkemesinin anılan ilamında; davalının, kasten adam öldürme eyleminin cezası Sigortalıdan kaynaklanan haksız fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi ile cezası müebbet hapis cezasından 13 yıla indirilmiştir.
+Mahkemece, davalının ağır tahrik altında suç işlediği ve bu nedenle davalının kusur ve sorumluluk oranının, 2/4 indirim yapılmak suretiyle 2/4 olduğu sonucu hatalıdır.
+Kurumun rücu hakkının, kanundan doğan kendine özgü ve bağımsız rücu hakkı niteliğinde olması nedeniyle, tahrik indirim hadlerinin TCK 29. maddede 3/4 ile 1/4 arasında olduğu, müebbet hapis cezası yerine oniki yıldan onsekiz yıla kadar hapis cezası öngörüldüğü, asgari hadden ceza verilmesi % 75 oranında, üst hadden ceza verilmesi ise, % 25 oranında indirim olduğu gözetilerek, rücu alacağından Borçlar Kanununun 43 ve 44. maddelerine göre indirim yapılarak, orantı kurma yöntemi ile 13 yıl hapis cezasının asgari ve azami had arasında % 66 orana isabet edeceği tespit edilerek karar verilmesi gerekirken, yazılı şekilde karar verilmesi, usul ve yasaya aykırıdır.
+Davanın yasal dayanağı 5510 sayılı Yasanın 39. maddesi olup cenaze gideri istenemez.
+Mahkemece, açıklanan maddi ve hukuki esaslar gözetilmeksizin, eksik araştırma, inceleme ve yanılgılı değerlendirme sonucu yazılı biçimde hüküm kurulması, usule ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı Kurum avukatı ile davalının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukanda açıklanan nedenlerle hükmün BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 30/10/2018 gününde oybirliği ile karar verildi.
