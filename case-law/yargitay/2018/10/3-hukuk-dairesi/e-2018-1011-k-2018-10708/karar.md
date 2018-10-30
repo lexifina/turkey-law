@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2018/1011 E. , 2018/10708 K.
+
+"İçtihat Metni"Davacı (birleşen davada davalı) ... ile davalı (birleşen davada davacı) ... mirasçıları aralarındaki alacak ve tazminat davalarına dair ... 2. Asliye Hukuk Mahkemesinden verilen 19/01/2016 günlü ve 2015/418 E - 2016/5 K sayılı hükmün düzeltilerek onanması hakkında dairece verilen 07/11/2017 günlü ve 2016/9447 E - 2017/15414 K sayılı ilama karşı davacı (k. Davalı) vekili tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Düzeltilmesi istenilen Yargıtay ilamında açıklanan ve benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK' nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, 300.00 TL para cezasının düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 30/10/2018 gününde oy birliğiyle karar verildi.
