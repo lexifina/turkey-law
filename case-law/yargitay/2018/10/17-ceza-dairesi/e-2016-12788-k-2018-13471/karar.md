@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2016/12788 E. , 2018/13471 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunlumazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlere yönelik yapılan temyiz isteminin incelemesinde;
+Konut dokunulmazlığının ihlali suçunun birden fazla kişi ile birlikte gerçekleştirildiğinin anlaşılması karşısında, sanığa hükmedilen cezada TCK’nın 119/1-c maddesine göre artırım yapılması gerektiği halde bu maddeden uygulama yapılmayarak eksik ceza tayin edilmiş ise de; bu hususta aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’nin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II-Sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlere yönelik yapılan temyiz istemlerinin incelemesinde;
+1-Görgü tanığı ...’nın müştekiye ait evden çıkan iki şüpheli şahsın da erkek olduğunu beyan ettiği, sanık ...’nin de aşamalarda suçlamaları kabul etmediği, sadece suçun işlenmesinde kullanılan ...plakalı aracı harici satış sözleşmesi ile satın almış olması dışında sanığın atılı suçun işlenmesine iştirak ettiğine dair mahkumiyetine yeterli her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı anlaşıldığından sanığın atılı hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından beraatine karar verilmesi gerekirken yetersiz ve eksik gerekçe ile yazılı şekilde sanığın mahkumiyetine karar verilmiş olması,
+2-Kabule göre de; görgü tanığı ...’nın müştekiye ait evden çıkan iki şüpheli şahıs bulunduğunu beyan etmesi karşısında konut dokunulmazlığının ihlali suçunun birden fazla kişi ile birlikte gerçekleştirildiğinin anlaşılması karşısında, sanığa hükmedilen cezada TCK’nın 119/1-c maddesine göre artırım yapılması gerektiği halde bu maddeden uygulama yapılmayarak eksik ceza tayin edilmesi,
+3-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’nin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 30/10/2018 tarihinde oy birliğiyle karar verildi.
