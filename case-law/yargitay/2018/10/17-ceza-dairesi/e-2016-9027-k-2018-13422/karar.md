@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2016/9027 E. , 2018/13422 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık ... hakkında konut dokunulmazlığının ihlali suçlarından kurulan hükümlerin temyiz incelemelerinde;
+Sanık hakkında verilen “Hükmün açıklanmasının geri bırakılmasına” ilişkin kararlara karşı, aynı Yasa'nın 231/12. maddesi uyarınca itiraz yolu açık olup, temyiz olanağı bulunmadığından, 5271 sayılı CMK'nın 264/1. maddesi uyarınca sanığın yasa yolu merciinde yanılması, haklarını ortadan kaldırmayacağından, aynı maddenin 2. fıkrasına göre itirazı incelemeye yetkili ve görevli mahkemeye iletilmek üzere, dosyanın bu suç bakımından incelenmeksizin İADESİNE,
+2-Sanıklar ... ve ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından, sanık ... hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemelerinde;
+Konut dokunulmazlığının ihlali suçlarından kurulan hükümlerde TCK'nın 119/1-c maddesi uyarınca artırım yapılırken "12 ay" hapis cezası yerine "1 yıl" hapis cezasına hükmedilmesi, netice ceza değişmediğinden, Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararı kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+25.07.2014 tarihinde sanık ...'a usulüne uygun şekilde tebliğ edilen kararda, temyiz yasa yol ve süresinin yöntemine uygun şekilde gösterildiği, ancak sanığın, CMUK'nun 310. maddesinde öngörülen bir haftalık süre geçtikten sonra 11.12.2014 günü hükümleri temyiz ettiği anlaşılmakla, sanık ...'ın temyiz talebinin reddine ilişkin 30.12.2014 tarihli ek karar usul ve kanuna uygun bulunduğundan, yerel mahkemenin temyizin reddine ilişkin kararının ve dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafiiin ve sanık ...'in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 30.10.2018 tarihinde oybirliğiyle karar verildi.
