@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2017/6238 E. , 2018/13390 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Yargıtay Ceza Genel Kurulu'nun 01.03.2016 tarih, 2015-2-832 Esas ve 2016/102 Karar sayılı ilamında da belirtildiği gibi "Mağdur ve katılanın zararı soruşturma aşamasında giderildiğinden ceza adaletinin sağlanması, hak ve nesafet kuralları ve TCK'nın 168. maddesinde belirtilen indirim oranları gözetilerek mahkemece sanıkların cezasının 1/2 oranından daha fazla olmak koşuluyla indirilmesi gerekirken, 1/2 oranında indirim yapılması isabetsizdir" şeklinde gerçekleşen kabul ile 5237 sayılı TCK'nın 168. maddesinin 1. fıkrasında etkin pişmanlık nedeniyle 2/3 oranına kadar indirim yapılacağının ifade edilmesi, aynı maddenin 2. fıkrasında ise indirim oranının 1/2 olarak öngörüldüğünün anlaşılması karşısında; sanıklar hakkında 1/2'den daha fazla oranda indirim yapılması gerektiğinin gözetilmemesi,
+2-18/06/2014 tarihinde kabul edilip 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi gereğince “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün, hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” hükmü gözetilmeksizin hüküm kurulması,
+Bozmayı gerektirmiş, sanıklar ... ve ...’ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 30.10.2018 tarihinde oybirliği ile karar verildi.
