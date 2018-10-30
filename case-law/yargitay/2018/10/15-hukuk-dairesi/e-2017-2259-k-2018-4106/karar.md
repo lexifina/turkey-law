@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/2259 E. , 2018/4106 K.
+
+"İçtihat Metni"Davacı ... İskele Liman Yapımı İnş. ... Beton Ponton Zemin Fore Kazık Eml. Taş. Tur. İhr. İth. San. Tic. Ltd. Şti. ile davalı ... İnş. Tic. A.Ş. arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 10.03.2016 gün ve 2010/553-2016/85 sayılı hükmü onayan Dairemizin 22.05.2017 gün ve 2016/2854-2017/2155 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, 30.10.2018 gününde oybirliğiyle karar verildi.
