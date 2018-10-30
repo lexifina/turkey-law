@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2015/21063 E. , 2018/11300 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Temel cezada TCK’nun 61. maddesi uyarınca teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulduğu, buna göre hükümden sonra 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile 5607 sayılı Kanunun 3/18. maddesinde değişiklik yapıldığı, sanığın kaçakçılık fiiline iştirak etmeksizin kaçak olarak ülkeye sokulan suça konu eşyayı ticari maksatla bulundurmak eyleminden dolayı 5607 sayılı Kanunun 3/10. maddesindeki "Kaçakçılık suçunun konusunu oluşturan eşyanın akaryakıt ile tütün, tütün mamulleri, etil alkol metanol ve alkollü içkiler olması halinde, yukarıdaki fıkralara göre verilecek cezalar yarısından iki katına kadar artırılır, ancak bu fıkranın uygulanması suretiyle verilecek ceza üç yıldan az olamaz." şeklindeki düzenlemeye nazaran 6545 sayılı Kanun ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/5-10-22. maddeleri ile 6455 sayılı Kanun ile değişik 5607 sayılı Kanunun 3/18. maddelerinin ilgili tüm hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe yasanın belirlenmesinin gerekmesi,
+Kabule göre de;
+1. Soruşturma aşamasında tefrik edilen, aynı gün incelenen Dairemizin 2016/1396 Esas sırasında kayıtlı aynı mahkemenin 2014/67 Esas sayılı dava dosyası sanığı ...’un savunmaları gözetilerek, aralarında hukuki ve fiili irtibat bulunması nedeniyle her iki davanın birleştirilip tüm delillerin birlikte takdir edilerek sanıkların hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ve soruşturma sonucu yazılı şekilde hüküm kurulmasında,
+2. Sanık hakkında verilen gün adli para cezasının bir gün karşılığı 20,00 TL üzerinden hesaplanması sırasında uygulama maddesinin TCK'nun 52/2. maddesi yerine, aynı Yasanın 50/1-a maddesi olarak gösterilmesi suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+3. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4. Suça konu kaçak eşyaların müsaderesi sırasında uygulama maddesinin TCK’nun 54/4. maddesi yerine TCK’nun 54/1. maddesi olarak gösterilmesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+5. İddianamede müsaderesi talep edildiği halde nakil aracının müsadere talebi ile ilgili olumlu ya da olumsuz hüküm kurulmaması,
+6. Suçtan zarar görmeyen ve katılma hakkı bulunmayan ...'nun davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+Yasaya aykırı, sanığın ve katılan ... İdaresi adına Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 30.10.2018 tarihinde oy birliğiyle karar verildi.
