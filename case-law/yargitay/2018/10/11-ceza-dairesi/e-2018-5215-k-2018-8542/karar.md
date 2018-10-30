@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/5215 E. , 2018/8542 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu Kurum ve Kuruluşlarının Zararına Dolandırıcılık, Özel Belgede Sahtecilik
+HÜKÜM : Beraat
+1-Sanıklar hakkında “Kamu Kurum ve Kuruluşlarının Zararına Dolandırıcılık“ suçundan verilen beraat hükümlerine yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Sanıklara yüklenen suçun yasal unsurlarının oluşmadığı mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+2-Sanıklar hakkında “Özel Belgede Sahtecilik“ suçundan verilen beraat hükümlerine yönelik katılan vekilinin temyiz itirazlarının incelenmesinde ise;
+Sanıklara yüklenen “özel belgede sahtecilik” suçunun 5237 sayılı TCK’nin 207/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibarıyla tabi olduğu aynı Kanun'un 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, en aleyhe kabulle suça konu faturalara istinaden katılan kurumca yapılan ödeme tarihleri esas alındığında, sanık ... yönünden 14.06.2006, sanıklar ... ve ... yönünden 23.06.2006 olan suç tarihlerinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle 5237 sayılı TCK’nin 66/1-e, 67/4 ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 30.10.2018 tarihinde oy birliği ile karar verildi.
