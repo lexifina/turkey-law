@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2018/8406 E. , 2018/11805 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve silahla tehdit suçlarından sanık ... hakkında 24.02.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 106/2-a, 6136 sayılı Yasanın 13/1. maddeleri ve fıkraları uyarınca mahkumiyetine dair; ZONGULDAK 2. Asliye Ceza Mahkemesinin 17.01.2013 gün ve 2012/471 esas, 2013/34 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında hükmün aynen açıklanması gerekirken, CMK.nun 231/11. madde ve fıkrasına aykırı olarak hapis cezasının paraya çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, suç kastının bulunmadığına ve eksik inceleme ile hüküm kurulduğuna ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 30.10.2018 gününde oybirliğiyle karar verildi.
