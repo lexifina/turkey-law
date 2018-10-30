@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2016/13003 E. , 2018/13423 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanığın sabıka kaydına göre, Keşan Asliye Ceza Mahkemesi'nin 2005/239 Esas ve 2005/430 Karar sayılı ilamının tekerrüre esas alınması gerektiği gözetilmeden, uygulama koşulu bulunmayan TCK'nın 31/3. maddesinin uygulandığı Edirne 2. Ağır Ceza Mahkemesinin 1998/100 Esas ve 2000/86 Karar sayılı mahkumiyet ilamının tekerrüre esas alınması,
+2-T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'nın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, ancak bu hususların yeniden duruşma yapılmaksızın CMUK'nun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, tekerrüre ilişkin bölümlerin hükümlerden çıkarılarak yerine "Sanığın Keşan Asliye Ceza Mahkemesi'nin 2005/239 Esas ve 2005/430 Karar sayılı ilamı ile mükerrir olduğu anlaşıldığından TCK'nın 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" cümlelerinin yazılmasına, hükümlerdeki TCK'nın 53. maddesinin uygulanmasına ilişkin kısımlarının bütünüyle çıkarılarak yerine "Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı doğrultusunda yürürlükte bulunan TCK'nın 53. maddesinin sanık hakkında uygulanmasına" cümlesi yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 30.10.2018 tarihinde oybirliğiyle karar verildi.
