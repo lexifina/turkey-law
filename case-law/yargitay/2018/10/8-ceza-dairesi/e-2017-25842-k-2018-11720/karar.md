@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/25842 E. , 2018/11720 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçlarından sanık ... hakkında 03.04.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce Bozulması üzerine 6136 sayılı Yasanın 13/1. ve 5237 sayılı TCK.nun 170/1-c maddeleri ve fıkraları uyarınca mahkumiyetine dair; BURSA 4. Asliye Ceza Mahkemesinin 08.11.2017 gün ve 2017/564 esas, 2017/580 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, bir sebebe dayanmayan temyiz itirazı yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 30.10.2018 gününde oybirliğiyle karar verildi.
