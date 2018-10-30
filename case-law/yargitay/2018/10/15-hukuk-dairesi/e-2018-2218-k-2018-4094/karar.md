@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/2218 E. , 2018/4094 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... 3-... 4-... 5-..., birleşen 2014/304 Esas sayılı davada davacı ... ile davalılar 1-... 2-... 3-... 4-... arasındaki davadan dolayı ... 4. Asliye Hukuk Hakimliğince verilen 08.04.2015 gün ve 2013/877-2015/175 sayılı hükmü onayan 23. Hukuk Dairesinin 27.03.2017 gün ve 2016/251-2017/927 sayılı ilamı aleyhinde asıl ve birleşen dosya davalıları ..., ... ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davalıları ..., ... ve ...'e yükletilmesine, 30.10.2018 gününde oybirliğiyle karar verildi.
