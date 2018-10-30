@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2018/5114 E. , 2018/8496 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü karşısında; sanıklara yüklenen “2004 ve 2005 takvim yıllarında Defterlere Kaydı Gereken Hesap ve İşlemleri Vergi Matrahının Azalması Sonucunu Doğuracak Şekilde Tamamen veya Kısmen Başka Defter, Belge veya Diğer Kayıt Ortamlarına Kaydetmek” suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre, 765 sayılı TCK’nin 102/4 ve 104/2, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihlerinden hüküm tarihine kadar gerçekleştiği ve "derhal beraat" kararı verilmesinin koşullarının bulunmadığı gözetilmeden yargılamaya devamla yazılı şekilde hükümler kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükümlerin BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkında açılan kamu davasının 765 sayılı TCK’nin 102/4, 104/2, 5237 sayılı TCK’nin 66/1-e, 67/4 ve 5271 sayılı Kanun'un 223/8. maddeleri uyarınca DÜŞMESİNE, 30.10.2018 tarihinde oy birliğiyle karar verildi.
