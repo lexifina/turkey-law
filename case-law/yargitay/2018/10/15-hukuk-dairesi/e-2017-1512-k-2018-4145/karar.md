@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2017/1512 E. , 2018/4145 K.
+
+"İçtihat Metni"Davacı müflis ... İnş. San. ve Tic. Ltd. Şti. iflas masası ile davalılar 1-... İnş. San. ve Tic. A.Ş.&... Tur. ve İnş. San. ve Tic. Ltd. Şti. Ortak Girişimi 2-... İnş. San. ve Tic. A.Ş. 3-... Tur. ve İnş. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 14.10.2015 gün ve 2014/416-2015/894 sayılı hükmü onayan Dairemizin 13.04.2017 gün ve 2016/1575-2017/1690 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davacıya, 275,00 TL para cezası ile bakiye 9,40 TL red harcının davalılara yükletilmesine, 30.10.2018 gününde oybirliğiyle karar verildi.
