@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2016/9810 E. , 2018/8506 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Sahte fatura düzenleme suçunda, suçun maddi konusunun fatura olması; 213 sayılı Vergi Usul Kanunu'nun 230. maddesinin 1. fıkrasında, faturalarda bulunması zorunlu olan bilgilerin neler olduğunun belirtilmesi, aynı Kanun'un 227. maddesinin 3. fıkrasında ''Bu Kanuna göre kullanılan veya bu Kanun'un Maliye ve Gümrük Bakanlığına verdiği yetkiye dayanılarak kullanma mecburiyeti getirilen belgelerin, öngörülen zorunlu bilgileri taşımaması halinde bu belgeler vergi kanunları bakımından hiç düzenlenmemiş sayılır'' hükmünün yer alması; suç konusu faturaların dosya içinde bulunmadığının ve getirtilip duruşmada incelenmediğinin anlaşılması karşısında; sanığın 2007 takvim yılında düzenlendiği iddia olunan faturalardan kanaat oluşturacak sayıdaki asıllarının veya onaylı örneklerinin vergi tekniği raporunda belirtilen faturaları kullanan şirketlerden temin edilip getirtilerek incelenmesi ve 213 sayılı Kanunun 230. maddesinde öngörülen zorunlu bilgileri içerip içermediğinin tespit edilmesi, sonucuna göre, sanığın hukuki durumunun belirlenmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+
+2- Kabule göre de;
+a)Sahte fatura düzenlemek suçu bakımından, suç tarihinde yürürlükte bulunan 213 sayılı Vergi Usul Kanunu’nun 4369 sayılı Yasa ile değişik 359/b-1. maddesinde onsekiz aydan üç yıla kadar hapis cezası, 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun'la değişik 213 sayılı Vergi Usul Kanunu'nun 359/b maddesinde ise üç yıldan beş yıla kadar hapis cezası öngörüldüğü nazara alındığında; belirtilen suç tarihinde sahte fatura düzenlemek suçunun temel cezasının asgari haddinin 18 ay hapis olduğu ve bu haliyle sanığın lehine olduğu gözetilmeden, temel cezanın alt sınırdan tayin edildiği belirtilmesine rağmen 3 yıl hapis cezası olarak fazla ceza tayin edilmesi,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 30.10.2018 tarihinde oy birliği ile karar verildi.
