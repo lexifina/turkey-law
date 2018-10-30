@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/9420 E. , 2018/11809 K.
+
+"İçtihat Metni" Kasten yaralama suçundan sanık ... hakkında 03.11.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 86/1. madde ve fıkrası uyarınca mahkumiyetine dair; İZMİR 2. Asliye Ceza Mahkemesinin 07.05.2018 gün ve 2018/244 esas, 2018/459 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın beraat kararı verilmesi gerektiğine ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 30.10.2018 gününde oybirliğiyle karar verildi.
