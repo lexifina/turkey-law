@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/13355 E. , 2018/13605 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Katılanın ikametinden çalınan cep telefonunun ilk kez 02.09.2012 tarihinde, sanık ...’a ait ... numaralı cep telefonu hattı ile kullanıldığı ve bu hatta...’dan da 02.09.2012 tarihinde mesaj geldiği; sanık ...’tan sonra da ...’nun kendi hattını takarak bu telefonu kullandığı olayda; sanık ...'un savunmasında, üzerine kayıtlı olan telefon numarasını kardeşi ...'un ve ...’un birlikte kullandıklarını, kendisinin kullanmadığını beyan etmesi karşısında; mahkemede tanık olarak dinlenilen ...'un ve ...’un bu hususu doğruladıkları, çalıntı telefona mesaj atan ...'nın ve oğlu ...'nın soruşturma aşamasında alınan beyanlarında, mesaj atan hattın... tarafından kullanıldığını ifade ettikleri olayda; ismi geçen ... ve çalınan bu telefonu ikinci kez 22/09/2012 tarihinde kullanan ...'nun beyanları mahkemece tespit edilerek, iletişimin tespiti çizelgelerinde belirtilen numaralar ve abonelik bilgileri daha kapsamlı araştırılarak sanık ... adına olan sim kartı kullandığı ifade edilen ... ve ... hakkında da dava açılması sağlanıp, bu dava ile birleştirilip deliller birlikte değerlendirilip sonucuna göre hüküm kurulması gerekirken, eksik kovuşturma ile sanığın üzerine atılı hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan ... vekili’nin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 31.10.2018 tarihinde oy birliğiyle karar verildi.
