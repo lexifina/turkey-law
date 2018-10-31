@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/11457 E. , 2018/8324 K.
+
+"İçtihat Metni"
+
+Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Afyonkarahisar 1. Asliye Ceza Mahkemesiyle Erzincan 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Afyonkarahisar 1. Asliye Ceza Mahkemesinin 2016/523 Esas sayılı dava ile Erzincan 3. Asliye Ceza Mahkemesinin 2015/796 Esas sayılı davanın BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Afyonkarahisar 1. Asliye Ceza Mahkemesinin 2016/523 Esas 2018/566 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 31/10/2018 tarihinde oy birliğiyle karar verildi.
