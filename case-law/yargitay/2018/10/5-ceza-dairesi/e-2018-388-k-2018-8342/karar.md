@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2018/388 E. , 2018/8342 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+KATILANLAR : ..., ..., ..., ...
+SUÇ : Zincirleme biçimde icrai davranışla görevi kötüye kullanma
+HÜKÜM : Zincirleme biçimde görevinin gereklerine uygun davranmak için çıkar sağlama suçundan mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç tarihlerinde Çamyazı Köyü Sağlık Ocağında ebe olarak çalışan sanığın köyde yaptırdığı bazı doğumlardan ve bir kısım küçük tıbbi müdahalelerden almaması gerektiği halde ücret talep edip hastalardan para aldığı ve bu şekilde görevini kötüye kullandığı iddia olunan somut olayda; 5237 sayılı TCK'da 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı Kanun ile değişiklik yapılıncaya kadar sadece nitelikli rüşvete yer verildiği, kamu görevlisinin yapması gereken bir işi yapması ya da yapmaması gereken bir işi yapmaması için yarar sağlamasının rüşvet suçu kapsamından çıkarıldığı, sanığın eyleminin sübutu halinde 5237 sayılı TCK'nın 257/3. maddesinde düzenlenen görevinin gereklerine uygun davranmak için çıkar sağlama suçu niteliğinde olduğu, 6352 sayılı Kanunun 105/5-b maddesi ile TCK'nın 257/3. maddesinin yürürlükten kaldırılmasıyla sanığın eyleminin 6352 sayılı Kanunun 87. maddesi ile değiştirilen TCK'nın 252/2. maddesinde düzenlenen suça dönüştüğü gözetilerek, delillerin takdir ve tartışmasının, davaya bakmanın 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 12. maddesi uyarınca Ağır Ceza Mahkemesinin görevi kapsamında bulunduğu ve görevsizlik kararı verilmesi gerektiği gözetilmeden, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden sonuç ceza miktarı itibarıyla kazanılmış hakkı saklı kalmak kaydıyla sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek 1412 sayılı CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 31/10/2018 tarihinde oy birliğiyle karar verildi.
