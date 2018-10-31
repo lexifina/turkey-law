@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/12508 E. , 2018/12398 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma, mala zarar verme, suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Tüm dosya içeriğine göre; işlemiş olduğu başka bir suç nedeniyle kolluk görevlileri tarafından yakalanan sanık ...’ın anlatımı sonucu suça konu çalınan bilgisayar sanık ...'in işyerinde bulunarak müştekiye teslim edilmiş ise de; Yargıtay Ceza Genel Kurulunun 26.03.2013 gün ve 2012/6-1232 Esas - 2013/106 Karar sayılı kararında da açıklandığı üzere; 4721 sayılı Türk Medeni Kanunu'nun 763. maddesi uyarınca suça konu eşyayı bir üçüncü kişiye satmak suretiyle zilyetliği devreden sanığın, satıştan elde ettiği menfaati iade etmeden üzerinde tasarruf yetkisi bulunmayan eşyayı sattığı yeri göstermesi, etkin pişmanlık olarak değerlendirilemeyeceği gibi, eşyanın, satın alan kişiden alınarak mağdura iade edilmiş olması da 5237 sayılı TCK'nın 168. maddesi kapsamında sanık tarafından gerçekleştirilmiş bir iade veya tazmin olarak kabulünün mümkün olmaması nedeniyle, sanıklar ..., ... ve ... hakkında koşulları bulunmayan TCK'nın 168/1. maddesindeki etkin pişmanlık hükümlerinin uygulanamayacağının gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış; TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma sonrası yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 31/10/2018 tarihinde oybirliğiyle karar verildi.
