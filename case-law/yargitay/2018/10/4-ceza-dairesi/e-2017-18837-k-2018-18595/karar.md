@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2017/18837 E. , 2018/18595 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+Bozmaya uyularak, yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1)02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+2) Kabule göre de;
+a-Sanığın, tehdit eylemini katılanlar ..., ... ... ve ...'un gerçekleştirmiş olduğu kasten yaralama eylemi sonrasında gerçekleştirdiğinin mahkemece kabul edilmesi karşısında, olayın çıkış nedeni ve gelişimi üzerinde durularak, sanık hakkında TCK'nın 29.maddesi gereğince haksız tahrik hükmünün uygulanması gerektiği gözetilmeden, sanık hakkında " Sanığın üzerine atılı suçu işlemediğini beyan ettiğinden" şeklinde yasal olmayan gerekçeyle haksız tahrik hükmünün uygulanmasına yer olmadığına karar verilmesi,
+b-CMK'nın 231/8. maddesine 6545 sayılı Yasanın 28/06/2014 tarihinde yürürlüğe giren 72. maddesiyle "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." cümlesi eklenmiş ise de; adli sicil kaydında yer alan hükmün açıklanmasının geri bırakılmasına dair kararların 6545 sayılı Yasanın 72. maddesinin yürürlük tarihinden önce kesinleştiği gözetilmeden sanık hakkında "Daha önce Mahkememizin 2008/373 Esas, 2008/452 Karar sayılı ilamıyla mahkumiyetine ilişkin hükmün CMK 231 gereğince açıklanmasının geri bırakılmasına karar verildiğinden denetim süresini iyi halli geçirmediği" şeklinde yasal olmayan gerekçeyle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, ikinci madde hariç diğer yönleri incelenmeksizin HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 31/10/2018 tarihinde oybirliğiyle karar verildi.
