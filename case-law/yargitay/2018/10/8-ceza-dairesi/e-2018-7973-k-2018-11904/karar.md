@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/7973 E. , 2018/11904 K.
+
+"İçtihat Metni" Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan sanık ... hakkında 31.03.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 268/1. madde ve fıkrası uyarınca mahkumiyetine dair; TARSUS 1. Asliye Ceza Mahkemesinin 03.04.2018 gün ve 2017/692 esas, 2018/340 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak, yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin lehe hükümlerin uygulanması gerektiğine ve zamanaşımına ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 31.10.2018 gününde oybirliğiyle karar verildi.
