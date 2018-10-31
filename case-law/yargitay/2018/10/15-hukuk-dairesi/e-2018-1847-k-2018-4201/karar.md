@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/1847 E. , 2018/4201 K.
+
+"İçtihat Metni"Davacı ... İnş. Oto. Gıda San. ve Tic. Ltd. Şti. ile davalı ..., birleşen 2012/90 Esas sayılı davada davacı ... ile davalılar 1-... İnş. Oto. Gıda San. ve Tic. Ltd. Şti. 2-... arasındaki davadan dolayı ... 8. Asliye Hukuk Hakimliğince verilen 26.03.2015 gün ve 2012/99-2015/133 sayılı hükmü onayan 23. Hukuk Dairesi'nin 06.07.2017 gün ve 2016/6644-2017/2029 sayılı ilamı aleyhinde davalı-birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davalı-birleşen dosya davacısına yükletilmesine, 31.10.2018 gününde oybirliğiyle karar verildi.
