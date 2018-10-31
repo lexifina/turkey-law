@@ -1,0 +1,8 @@
+16. Ceza Dairesi 2015/3189 E. , 2018/4036 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Suç işlemek için örgüt kurmak ve yönetmek, Kaçakçılık
+Hüküm : Suç işlemek amacıyla örgüt kurmak suçundan sanıkların beraatlerine, Suç örgütünün faaliyeti kapsamında kaçakçılık suçundan sanık ...'un beraatine, sanık ...’un 5607 sayılı Kanunun 3/1-1. cümle, 3/1-2. cümle, 4/2, TCK'nın 43, 62/1, 52, 52/4, 53/1, 63'ncü maddeleri gereğince mahkumiyetine, sanıklar ..., ..., ...’un 5607 sayılı Kanunun 3/1-1. cümle, 3/1-2. cümle, 4/2, TCK'nın 43,62/1, 52, 52/4, 53/1, 63'ncü maddeleri gereğince mahkumiyetlerine, sanıklar ..., ..., ..., ..., ..., ...'un 5607 sayılı Kanunun 3/1-1. cümle, 3/1-2. cümle, 4/2, TCK'nın 62/1, 52, 52/4, 53/1, 63'üncü maddeleri gereğince mahkumiyetlerine, suçta kullanılan araçlar ile kaçak eşyalar ve suçta kullanılan adli emanetteki diğer eşyaların zoralımına
+
+Dosya incelenerek gereği düşünüldü:
+Mahkeme kararındaki nitelendirmeye, iddianame içeriğine, temyizin kapsamına, 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. maddesi hükmüne, dosyada mevcut tevdi kararı ve Yargıtay Büyük Genel Kurulunun 09.02.2018 tarih ve 2018/1 sayılı kararındaki iş bölümünde yer alan "Ceza Daireleri Yürürlük tarihinden önce kendisine gelip bozma veya başka nedenlerle Daire dışına gönderdiği işlerden kendisine geri gelenlere bakar" hükmüne göre, işin incelenmesi Yüksek 7. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, ilgili Dairenin de görevsizlik kararı bulunduğundan, dosyanın görevli dairenin belirlenmesi için Yargıtay Ceza Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 07.11.2018 tarihinde oybirliğiyle karar verildi.
