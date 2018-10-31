@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/11446 E. , 2018/8313 K.
+
+"İçtihat Metni"Görevi kötüye kullanma suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; ... Batı 3. Ağır Ceza Mahkemesiyle ... 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin 23/02/2018 gün ve 2018/108 E. 2018/84 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 31/10/2018 tarihinde oy birliğiyle karar verildi.
