@@ -1,0 +1,7 @@
+15. Ceza Dairesi 2016/2921 E. , 2018/7439 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen beraat hükmü katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü
+Sanığın, ... Kargo Taşımacılık Anonim Şirket'inin ... Argıncık Şubesine 13/08/1007 tarihinde yönetmen olarak atandığı, buradaki görevinin; personeli yönetmek, idare etmek ve gün içinde toplanan tahsilatı banka aracılığıyla şirketin hesabına aktarmak olduğu, sanığın 26/11/2007 tarihinde kimseye bilgi vermeden işten ayrıldığı, mali müşavir aracılığıyla yapılan kontrolde 39.197.68 TL kasa açığının bulunduğunun belirlendiği, yapılan noter ihtarnamesine rağmen sanığın kasa teslimi için şirkete gelmediği, böylece sanığın, kendisine görevi nedeniyle teslim edilen parayı uhdesinde tutarak hizmet nedeniyle güveni kötüye kullanmak suçunu işlediğinin iddia edildiği olayda, sanık, katılan ve tanık beyanları ile alınan bilirkişi raporuna göre, sanığın üzerine atılı suçu işlediğine dair mahkumiyete yeter kesin ve inandırıcı delil bulunmadığı anlaşılmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılama sonunda, yüklenen suçun sanık tarafından işlendiğinin sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, beraat hükmünün kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 31/10/2018 tarihinde oybirliğiyle karar verildi.
