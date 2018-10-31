@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2018/9146 E. , 2018/11945 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 23.12.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; İSTANBUL ANADOLU 8. Asliye Ceza Mahkemesinin 28.05.2015 gün ve 2014/658 esas, 2015/59 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sanığın, lehe hükümlerin uygulanmasına yönelik temyiz itirazları yerinde görülmediğinden reddine, ancak;
+Bozma öncesi verilen 22.11.2007 tarihli ilk hükümde hükmolunan hapis cezasının paraya çevrilmesine karar verildiği ve hüküm sanık tarafından temyiz edildiği halde bozmadan sonra kurulan son hükümde CMUK.nun 326/son maddesi uyarınca infazın 6375 TL adli para cezası üzerinden yapılmasına karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün -d- parağrafından sonra gelmek üzere "CMUK.nun 326/son maddesi gereğince infazın 6375 TL adli para cezası üzerinden yapılmasına'' ibaresi yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 31.10.2018 tarihinde oybirliğiyle karar verildi.
