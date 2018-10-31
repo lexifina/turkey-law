@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2015/8984 E. , 2018/7443 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Müşteki ...'e ait otomobilin diğer müşteki Yalçın'a 1 yıllığına kiralanması için protokol yapıldığı, ancak otomobilin aynı şirkette çalışan ve görevi gereği teslim edilen sanık tarafından teslim edilmeyerek atılı suçu işlediği iddia edilen olayda; sanığın savunması, mağdur ve tanık beyanları, araç kiralama protokolü, tutanaklar ile dosya kapsamından sanığın üzerine atılı suçu işlediğine yönelik mahkemece verilen kabulde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında temel ceza tayini sırasında hürriyeti bağlayıcı ceza alt sınırdan belirlendiği halde yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle adli para cezası tam gün sayısının asgari hadden uzaklaşılmak suretiyle tespit edilerek fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasının 1. bendindeki "30 GÜN" ibaresinin çıkartılarak "5 GÜN" olarak, 4. bendindeki "600 TL" ibaresinin çıkartılarak "100 TL" olarak değiştirilmesine karar verilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 31/10/2018 tarihinde oybirliğiyle karar verildi.
