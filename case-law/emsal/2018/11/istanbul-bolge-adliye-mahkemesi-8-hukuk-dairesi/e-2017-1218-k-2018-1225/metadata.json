@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi",
+  "esas_no": "2017/1218",
+  "karar_no": "2018/1225",
+  "decision_date": "2018-11-01",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=447203400",
+  "source_id": "447203400",
+  "source_sha256": "69debdbc0024a5af9c7b9d162a5f7fb6b463deb2206c3d7f5c62d994fd88d32e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:447203400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
