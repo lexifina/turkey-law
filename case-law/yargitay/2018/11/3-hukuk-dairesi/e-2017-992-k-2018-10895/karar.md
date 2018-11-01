@@ -1,0 +1,20 @@
+3. Hukuk Dairesi 2017/992 E. , 2018/10895 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki istirdat davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içindeki kağıtlar okunup gereği düşünüldü.
+
+Y A R G I T A Y K A R A R I
+
+Davacı; murisi ...’den kalan taşınmazların intikal ve satışını yapmak istediğinde tapu kaydında ...şerhi nedeni ile vakıf ilişiğinin kesilmesi gerektiğinin kendisine bildirilmesi üzerine 13.179,00 TL taviz bedelini 06/05/2014 tarihinde davalı tarafa ödediğini beyanla haksız olarak alınan taviz bedelinin dava tarihinden itibaren faizi ile birlikte tahsilini talep ve dava etmiştir.
+Davalı; davaya cevap vermemiştir.
+Mahkemece; taşınmaz üzerinde bulunan "... Vakfı"nın gayrisahih vakıflardan olduğu ve Vakıflar Kanunun 18. Maddesine göre taviz bedeli istenemeyeceği gerekçesi ile davanın kabulüne karar verilmiş, hüküm süresi içinde davalı vekili tarafından temyiz edilmiştir.
+Dava; vakıf taviz bedelinden kaynaklı istirdat istemine ilişkindir.
+5737 sayılı Vakıflar Kanunu 27.02.2008 tarihli Resmi Gazete de yayımlanmış ve aynı tarihte yürürlüğe girmiştir. Sözü edilen 5737 sayılı Vakıflar Kanununun 18.maddesi hükmüne göre; icareteyn ve mukataalı vakıf şerhi bulunan gerçek ve tüzel kişilerin mülkiyetinde veya tasarrufundaki taşınmazlar taviz bedeline tabiidir.
+Kanunun 3.maddesinde yapılan tanıma göre de; Mukataalı vakıf, zemini vakfa, üzerindeki yapı ve ağaçlar tasarruf edene ait olan ve kirası yıllık olarak alınan vakıf taşınmazlarını, icareteynli vakıf ise, değerine yakın peşin ücret ve ayrıca yıllık kira alınmak suretiyle süresiz olarak kiralanan vakıf taşınmazlarını ifade eder.
+Bu halde somut uyuşmazlığın çözümü için “... Vakfı”nın mukataalı veya icareteynli vakıf olup olmadığının veya miri arazilerden mukataalı hayrata tahsis edilmeyenler ile aşar ve rüsumu vakfedilen taşınmazlardan bulunup bulunmadığının yöntemince araştırılması gerekir.
+Vakfiye kapsamındaki her taşınmazın coğrafi konumu ve hukuki durumu farklı olacağından bu taşınmazların kadim köy, kasaba ya da şehir içindeki mülk topraklar içinde olup olmadığı keşfen ve uzman bilirkişiler marifetiyle saptanmalıdır.
+Bütün bunlardan anlaşılacağı üzere vakıf türünün belirlenmesi ve belirlenen vakıf türüne göre çekişmeli taşınmazda vakfın bir hakkının kalıp kalmadığının, taviz bedeli ödenip ödenmeyeceğinin hiçbir kuşkuya yer bırakmadan saptanması bu tür davalarda önem kazanmaktadır.
+HMK'nın 266 ve devamı maddeleri uyarınca, çözümü özel ve teknik bilgiyi gerektiren hallerde hakim, bilirkişinin oy ve görüşünün alınmasına karar verir. Bilirkişi raporunu hazırlarken, raporun dayanağı olan somut ve özel nedenleri bilimsel verilere uygun olarak göstermek zorundadır. Bilirkişi raporu Yargıtay denetimine elverişli olacak şekilde bilgi ve belgelere dayanan gerekçe ihtiva etmelidir. Ancak, bu şekilde hazırlanmış raporun denetimi mümkün olup, hükme dayanak yapılabilir.
+Somut olaya gelince; mahkemece hükme esas alınan bilirkişi raporu dosya üzerinde yapılan inceleme neticesinde hazırlanmıştır. Bu durumda mahkemece, dava konusu taşınmaza ait vakfıye getirtilerek ve mahallinde keşif yapılarak; tapu kaydı ve dayanakları(kadastro tutanağı vd.) ile vakfiye örneği bu konuda uzman üniversite (Hukuk Fakültelerinin Medeni Hukuk kürsülerinde görevli) öğretim üyeleri arasından oluşturulacak üçlü bir bilirkişi heyeti aracılığı ile mahalline uygulanmalı ve akabinde HMK.nun 266. maddesi uyarınca yukarıdaki ilkeleri kapsar biçimde uzman bilirkişi kurulundan rapor aldırılarak sonucuna uygun bir hüküm kurulması gerekirken, eksik inceleme sonucu yazılı şekilde hüküm tesisi doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davalı yararına BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 01.11.2018 gününde oybirliğiyle karar verildi.
