@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2016/13858 E. , 2018/13706 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık hakkında iş yeri dokunulmazlığının ihlali suçundan kurulan hükmün temyiz incelemesinde
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Kanun'un 23. maddesi ile değişik 5271 sayılı Kanun'un 231/12. maddesi uyarınca itiraza tabi olduğu, Yargıtay'ca incelenmesini gerektiren temyiz yolu bulunmadığından, yasal süre içerisinde yapılan itiraz için gereğinin itiraz merciince yerine getirilmesi için dosyanın incelenmeksizin mahalline İADESİNE,
+II-Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesine gelince;
+Yargıtay Ceza Genel Kurulu'nun 2016/939 Esas ve 2016/465 Karar ve 06.12.2016 tarihli kararında belirtildiği üzere; savunmasını bizzat yapacağını beyan eden ve kendisine müdafii atanması talebinde bulunmayan sanığın, gece vakti işlediği iddia olunan, bina veya eklentileri içinde muhafaza altına alınmış olan eşya hakkında hırsızlık suçu için 5237 sayılı TCK'nın 6545 sayılı Kanun'un 62. maddesiyle değişik 142/2-h maddesinde temel cezanın alt sınırının beş yıl hapis olarak öngörülmesi ve cezanın belirli bir oranda artırılmasına ilişkin TCK'nın 143. maddesinde düzenlenen nitelikli halin, 5271 sayılı CMK'nın 150/3. maddesi uyarınca zorunlu müdafii görevlendirilmesinde esas alınması gereken hapis cezasının hesaplanmasında dikkate alınamayacağı cihetle, yerel mahkemece sanığa zorunlu müdafii görevlendirmeksizin yargılamaya devam edilip hüküm kurulmasında bir isabetsizlik bulunmadığından, sanığa zorunlu müdafii atanması gerektiğinden bahisle tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Sanık hakkında 5237 sayılı TCK’nın 142/2-h maddesi uyarınca hükmolunan cezadan aynı Yasa'nın 143. maddesi gereğince yarı oranında artırım yapılmasına rağmen cezanın 1/6 oranında artırıldığının belirtilmiş olması mahallinde düzeltilebilecek maddi hata olarak değerlendirilmiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna aykırı bulunan hükümlerin tebliğnameye aykırı olarak ONANMASINA, 01.11.2018 tarihinde oy birliğiyle karar verildi.
