@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2018/7076 E. , 2018/11497 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın 28.07.2012 suç tarihli ana dosyada seyyar tezgahta 54 karton kaçak sigara, Dairemizin 2014/3494 E- 2015/734 K. sayılı ilamıyla, 21.01.2015 tarihinde düzeltilerek onanmak suretiyle kesinleşen Ankara 1. Asliye Ceza Mahkemesi'nin 2012/1787 E-2012/2053 K. sayılı ve 20.05.2012 suç tarihli dosyasında ise elindeki poşette 150 paket kaçak sigara ile yakalanması şeklinde gerçekleşen olayda; 5237 sayılı TCK.nun 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup, dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz etmeyen fiili, eylem ile ceza arasındaki dengeyi bozacak şekilde teşdidi gerektirmediği halde, hakkaniyet ölçüleri ile bağdaşmayacak biçimde alt sınırdan uzaklaşılarak hakkında fazla ceza tayini,
+Kabule göre ise;
+1-Sanık hakkında 4733 sayılı Yasa uyarınca alt sınırdan temel ceza belirlendikten ve TCK.nun 43. maddesi uyarınca gerekli artırım ve takdiri indirim nedenleri uygulandıktan sonra Dairemizin 2014/3494 E- 2015/734 K. sayılı ilamıyla 21.01.2015 tarihinde düzeltilerek onanmak suretiyle kesinleşen Ankara 1.Asliye Ceza Mahkemesi'nin 2012/1787 E-2012/2053 K. sayılı ilamında belirtilen 1 yıl 8 ay hapis ve 100,00 TL adli para cezasının mahsubuna karar verilmesi ile yetinilmesi gerekirken, teşdiden hükmedilen ceza üzerinden TCK'nun 43. maddesi gereğince artırım yapılarak bu miktar üzerinden cezalandırılmasına karar verilmesi,
+2-24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3- Dava konusu sigaraların müsaderesine karar verilirken 4733 sayılı Yasanın 8/4. maddesinin de hükme katılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sanığın cezada kazanılmış hakkı saklı tutularak BOZULMASINA, 01/11/2018 tarihinde oy birliğiyle karar verildi.
