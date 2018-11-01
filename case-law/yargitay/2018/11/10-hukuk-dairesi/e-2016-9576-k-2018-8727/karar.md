@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2016/9576 E. , 2018/8727 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... adına Av. ... 2-... İnş. Tur. San. ve Dış. Tic. Ltd. Şti. 3-..., ihbar olunan ... Sigorta A.Ş. arasındaki dava hakkında ... İş Mahkemesi'nden verilen 24.11.2015 günlü ve 2012/212 E. - 2015/493 K. sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Somut davada; gerekçeli kararın ... İnş. Tur. San. ve Dış. Tic. Ltd. Şti.'nin dosyada bulunan adresine tebliğ edildiği, tebligatın şirketin tanınmaması nedeniyle iade gelmesi üzerine gerekçeli kararın şirketin tebligat yapılan adresine Tebligat Kanunu madde 35. göre tebliğ edildiği anlaşılmaktadır.
+Tebligat Kanunu 35/4 madde de "Daha önce tebligat yapılmamış olsa bile tüzel kişiler bakımından resmi kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır." hükmü düzenlenmiştir.
+Buna göre ilgili ticaret sicili müdürlüğünden davalı şirketin adresi sorularak bildirilecek adrese Tebligat Kanunu 35. madde gereğince gerekçeli karar tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince, Hukuk Usûlü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 01/11/2018 gününde oybirliğiyle karar verildi.
