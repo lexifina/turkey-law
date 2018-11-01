@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2016/4005 E. , 2018/7535 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nun 155/2, 62/1, 52/2-4 ve 53. maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Sanığın, “...adlı işyerinin bulunduğu, müştekinin suç tarihinden iki hafta kadar önce adına kayıtlı 06 Y 4197 plakalı aracını tamir için sanığa teslim ettiği, sanığın ise aynı işyerinde beraber çalıştığı temyiz kapsamı dışında bulunan diğer sanık ... ile birlikte hareket ederek, Ankara Yenimahalle Demetevlerde bulunan bir kamyondan mazot hırsızlığı yapmak üzere aracı işyerinden aldıkları, hırsızlık yaparken suçüstü yakalandıkları, polisin haber vermesi üzerine müştekinin aracını Karşıyaka Polis Merkezinden teslim aldığı, bu surette sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği, sanık ikrarı, müşteki beyanları ve tüm dosya kapsamından anlaşılmakla, sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçunun oluştuğuna yönelik mahkemenin kabulünde herhangi bir isabetsizlik görülmemiştir.
+Sanık hakkında adli para cezası yönünden temel ceza belirlendikten sonra, aynı Kanun'un 62. maddesi gereğince 1/6 oranında indirim yapılarak netice adli para cezasının 4 gün karşılığı 80.TL olarak belirlenmesi gerekirken, hesap hatası yapılarak 3 gün karşılığı 60.TL olarak adli para cezasına hükmedilmesi suretiyle eksik ceza tayini, ayrıca tekerrüre esas mahkumiyeti bulunan sanık hakkında 5237 sayılı TCK'nın 58. maddesinin uygulanmaması aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçun yasal unsurlarının oluşmadığına ve lehe hükümlerin uygulanmamasına yönelik temyiz itirazlarının reddiyle, hükmün ONANMASINA, 01/11/2018 tarihinde oybirliğiyle karar verildi.
