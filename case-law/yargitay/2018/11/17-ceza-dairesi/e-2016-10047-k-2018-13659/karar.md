@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2016/10047 E. , 2018/13659 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın yokluğunda verilen Nazilli 2. Asliye Ceza Mahkemesi'nin 14/07/2014 tarih, 2014/353 Esas, 2014/615 Karar sayılı kararının sanık ...’in 30/05/2014 tarihli celsede alınan beyanı sırasında bildirdiği adresi olan ''...'' adresi yerine MERNİS adresi olan ''...'' adresine tebliğe çıkartılarak Tebligat Kanunu'nun 21/2. maddesine göre 18/09/2014 tarihinde tebligat yapıldığı, bu itibarla yapılan tebligat işleminin geçersiz olduğu anlaşılmakla; sanığın kalemde yapılan 21/10/2014 tarihli tebligat üzerine yine aynı gün havale tarihli temyiz isteminin, süresinde olduğu kabul edilerek yapılan incelemede;
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden bozma nedeni yapılmamış ve hüküm tarihine kadar yapılan yargılama gideri toplamı, 5271 sayılı CMK'nın 324/4. maddesine atıfta bulunan 6183 sayılı Amme Alacaklarının Tahsil Usulü hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20,00 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin miktarından az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... ...’in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, diğer yönleri usul ve kanuna uygun bulunan hükümlerin tebliğnameye aykırı olarak ONANMASINA, 01/11/2018 tarihinde oy birliğiyle karar verildi.
