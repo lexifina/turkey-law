@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/4630 E. , 2018/7568 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : CMK 223/2-a maddesi uyarınca beraatine
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatına ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanığın, katılanın benzinlik istasyonunda pompacı olarak çalıştığı, benzinlik istasyonu müşterileri adına çıkartılan...Card'ları müşterilerinin adına ancak haberleri olmadan çıkartıp, yapmış oldukları alış verişleri, adlarına çıkarmış olduğu karta okutup, karta puan yüklediği, daha sonra topladığı puanların karşılığını istasyondan akaryakıt alarak kendisine menfaat temin ettiği ve bu şekilde üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen somut olayda; mahkemece sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunun ön koşulu olan mal zilyetliğinin sanığa devredilmiş olması, sanığın da malikmiş gibi kendisinin veya başkasının yararına olarak zilyetliğin devri amacı dışında tasarrufta bulunması veya devir olgusunu inkar etmesi gerektiği, sanığa shell kartın zilyetliğinin devredilmediği, olayda fazladan bir zararın meydana gelmediği, böylece suçun yasal unsurlarının oluşmadığı, olayın işçi-işveren ilişkisi içerisinde kalan hukuki ihtilaf niteliğinde olduğu gerekçelerine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin eksik incelemeyle karar verildiğine, suçun unsurlarının oluştuğuna, sanığın mahkumiyetine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 01.11.2018 tarihinde oy birliğiyle karar verildi.
