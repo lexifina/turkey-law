@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/4692 E. , 2018/8671 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında, müdürü olduğu... Otogaz Ticaret Limited Şirketine ait 2004 yılı defter ve belgelerini, kendisine usulüne uygun olarak yapılan 26.03.2009 tarihli tebligata rağmen on beş günlük yasal süresi içerisinde ibraz etmemesi nedeniyle "defter ve belge ibraz etmeme" suçundan açılan kamu davasında; sanığın, ... Otogaz Ticaret Limited Şirketine 02.07.2002 tarihinden itibaren 10 yıllığına şirket müdürü olarak atandığı, şirket hisselerini 15.07.2005 tarihinde devretmekle birlikte şirketin yeni ortakları tarafından başka bir kişinin müdür seçildiğine veya sanığın müdürlüğünün sona erdiğine dair ticaret siciline tescil edilmiş bir kararın bulunmadığı, sanığın defter ve belgelerin ibrazına ilişkin yazının kendisine tebliğ edildiği 26.03.2009 tarihinden sonra, 17.06.2009 tarih ve 2009/28901 yevmiye numaralı noter belgesi ile şirket müdürlüğünden istifa ettiğini şirket tüzel kişiliğine bildirdiği anlaşılmış olduğundan; gerçeğin kuşkuya yer vermeyecek şekilde tespiti için şirket ortakları ...ve ...'in tanık olarak dinlenmeleri ve sanığın hisse devrinden sonra da şirket müdürlüğüne devam edip etmediğinin veya başka bir kişinin şirkete müdür olarak atanıp atanmadığının sorulması, sonucuna göre, sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 01.11.2018 tarihinde oy birliğiyle karar verildi.
