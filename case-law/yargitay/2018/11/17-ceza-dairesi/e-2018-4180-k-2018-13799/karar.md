@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2018/4180 E. , 2018/13799 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Beraat
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Her ne kadar 30/09/2016 tarihli önceki hükümde direnilerek beraat kararı verilmiş ise de; söz konusu direnme kararında gerekçenin genişletilmesi ve değiştirilmesi suretiyle hüküm kurulduğu, ayrıca sanık ve müdafinin bozma ilamına karşı diyeceklerinin tespiti için sanık ve müdafi dinlenerek bozma kararımız doğrultusunda yeni işlem tesis ettiği, bu durumun Yüksek Yargıtay Ceza Genel Kurulu' nun istikrar bulmuş içtihatları uyarınca (Örneğin, Yüksek Yargıtay Ceza Genel Kurulu'nun 25/10/2016 gün 2015/783 Esas ve 2016/377 Karar sayılı kararı) yeni hüküm mahiyetinde olduğu anlaşılmakla, dosyanın Dairemizce yapılan incelemesinde;
+Olay yerine ilişkin kamera kayıtları, sanığın suç tarih ve saatlerinde olay yeri çevresinde olması, bilirkişi raporu, sanığın çelişkili savunmaları ve kendi beyanları ile diğer mahkum olan sanık ...'ın beyanlarının kısmen çelişmesi, sanığın, mahkumiyeti kesinleşen ve güvenlik kamerasının görüntü açısını değiştiren abisi sanık ... ile birlikte suça konu evin önüne gelmiş olması, olay yerine gelen başka bir şahsın bulunmaması, suça konu çelik kasanın ebatları itibarıyla hayatın olağan akışı içerisinde bir kişi tarafından evden çalınıp dışarı çıkartılıp ...'ın kullandığı araca yüklenmesinin mümkün olmaması hususları ve tüm dosya kapsamı itibarıyla sanığın üzerine atılı suçlardan cezalandırılmasına ilişkin yeterli, inandırıcı deliller bulunduğu gözetilmeden, kanıtların takdirinde yanılgıya düşülerek yazılı biçimde hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme atılı suçlarından beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 05.11.2018 tarihinde oybirliğiyle karar verildi.
