@@ -1,0 +1,10 @@
+10. Ceza Dairesi 2017/4700 E. , 2018/7659 K.
+
+"İçtihat Metni"Mahkeme : AMASYA 1. Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama yapılmasına engel olup, davayı düşüren hallerden biri olan dava zamanaşımının yargılama sırasında gerçekleşmesi durumunda, gerek yerel mahkeme gerekse Yargıtay'ca re’sen zamanaşımı kuralı uygulanarak, kamu davasının düşmesine karar verilmesi gerektiğinden, sanığın temyizinin kendisine usulüne uygun şekilde tebliğ edilmiş olan 18/02/2010 tarihli mahkûmiyet hükmüne yönelik olduğu ve sanık lehine zamanaşımı süresinin de dolmuş olduğu dikkate alınarak yapılan incelemede;
+Mahkûmiyet hükmünün verildiği 18/02/2010 tarihinden, temyiz incelemesinin yapıldığı tarihe kadar 5237 sayılı TCK’nın 66. maddesinin 1. fıkrasının (e) bendinde öngörülen 8 yıllık asli dava zamanaşımı süresinin dolduğu anlaşıldığından; diğer yönleri incelenmeksizin hükmün BOZULMASINA; 5320 sayılı Kanun’un 8. maddesinin 1. fıkrası ve 1412 sayılı CMUK’nın 322. maddelerinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223. maddesinin 8. fıkrası gereğince sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 05/11/2018 tarihinde oybirliğiyle karar verildi.
