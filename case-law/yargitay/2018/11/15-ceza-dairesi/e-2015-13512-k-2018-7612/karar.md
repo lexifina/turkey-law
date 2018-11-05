@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2015/13512 E. , 2018/7612 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, iftira
+HÜKÜM : 1- TCK'nın 157/1, 52/2-4, 53, 58/6 (2 KEZ) maddeleri
+2- TCK'nın 267/1, 53, 58/6 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve iftira suçundan sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında sahte sözleşme düzenlemesi nedeniyle TCK'nın 207. maddesi uyarınca özel belgede sahtecilik suçundan zamanaşımı içerisinde işlem yapılması mümkün görülmüştür.
+Sanığın, akrabası olan katılan ...'ın kimlik bilgilerini kullanarak Afyonkarahisar 2. Noterliği’nde düzenlenen 27/09/2012 tarih ve 6563 yevmiye numaralı vekaletnameyle katılanlar ... ve ...’ya ait mermer fabrikasının içerisinde bulunan makineleri çalışır hale getirmesi karşılığında 2 yıl süre ile kiraladığı, daha sonra kendisini katılan ... olarak tanıtarak, müşteki ...'e 16.500-TL karşılığında sattığı ve aralarında 27/09/2012 tarihli sözleşmenin düzenlendiği, müşteki ...'in makineleri teslim almaya gittiğinde; katılan ...’nın makinelerin kendilerine ait olduğunu ve satmadıklarını bildirmesi üzerine durumun güvenlik güçlerine bildirildiği, sanığın katılan ...'ın nüfus cüzdanı fotokopisi üzerine kendi fotoğrafını çekmek suretiyle yeniden fotokopisini çektiği nüfus cüzdanı ile kollukta ve Cumhuriyet Savcılığı’ında ifade verdiği, yürütülen soruşturma sonucu katılan ... hakkında hizmet nedeniyle güveni kötüye kullanma suçundan sanık sıfatıyla dava açıldığı, gerçek durumun katılan ...'ın sorgusunda anlaşıldığı, bu şekilde sanığın dolandırıcılık ve iftira suçunu işlediği iddia edilen olayda; sanığın savunması, katılanların sanığı teşhisi ile beyanları ve dosya kapsamına göre; sanığın eylemlerinin dolandırıcılık ve iftira suçunu oluşturduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanığın gözaltında geçirdiği sürelerin cezasından mahsubuna ilişkin olarak 5237 sayılı TCK.nın 63. maddesinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın eksik inceleme ve mahkumiyetlerin kanuna aykırı olduğu gerekçesine ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 05/11/2018 tarihinde oybirliğiyle karar verildi.
