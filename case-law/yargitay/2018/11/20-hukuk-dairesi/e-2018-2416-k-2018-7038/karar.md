@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2018/2416 E. , 2018/7038 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalı Hazine tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Dava konusu taşınmaz hakkında 29/06/2015 havale tarihli uzman orman ve ziraat bilirkişilerinin müşterek imzalı raporlarının “SONUÇ VE KANAAT” başlıklı bölümünde “kesinleşmiş orman kadastro tahdidine göre orman sınırları dışında” kaldığı belirtilmiş olması ve bununla birlikte taşınmazın orman kadastrosu ve 2/B madde uygulaması haritası ile irtibatlı krokide gösterilmemiş olması karşısında bilirkişi raporlarındaki eksikliğin giderilmesi ve taşınmazın orman kadastroları ve 2/B madde uygulamasına göre konumu bakımından hükmün denetlenebilmesi için;
+İncelenmesine gerek görülen ve çekişmeli taşınmazın bulunduğu yörede yapılan (dosyadaki belgelerden 1945 tarihli orman tahditi ve 2008 ilan tarihli evvelce sınırlaması yapılmamış yerlerde orman kadastrosu ve 2/B madde uygulaması yapıldığı anlaşılmakla birlikte bunların dışında yörede başka çalışma bulunup bulunmadığı da sorularak varsa bunlara dair)tüm orman tahditleri, 2/B madde uygulamasına ve varsa aplikasyon çalışmasına ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit haritaları ve 2/B madde uygulama haritası örneği dosyaya getirtilerek,
+Dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; kesinleşmiş orman kadastrosu ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve 2/B hattına göre konumunu tereddüte yer bırakmayacak şekilde gösterir orman kadastro haritasındaki sınır noktaları ile 2/B haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle kendilerinden müşterek imzalı krokili ek rapor alınıp dosyaya konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 05/11/2018 günü oybirliğiyle karar verildi.
