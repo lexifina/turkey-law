@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2018/4844 E. , 2018/6332 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "Dava konusu taşınmazın 1942 yılında yapılıp kesinleşen ... tahdit çalışmaları kapsamında ... sınırları içerisinde kaldığı, 1976 yılında 1744 sayılı Yasa ile değişik 6831 sayılı Yasa'nın 2.maddesi kapsamında yapılan çalışmalarda ise ... sınırları dışarısına çıkartıldığı gözetildiğinde, taşınmazın tapu kaydına 6831 sayılı Yasa'nın 2/B maddesi gereğince ... sınırları dışarısına çıkartıldığına ilişkin şerh verilmesinde bir isabetsizlik bulunmadığı ancak taşınmazda 5831 sayılı Yasa'nın 8.maddesi ile 3402 sayılı Yasa'ya eklenen Ek-4.maddesi kapsamında 2/B alanlarında yapılan kullanım veya güncelleme kadastrosu çalışması yapılmadığı, bu tür bir çalışma yapılmadan 2/B alanlarında zilyetlik şerhi verilmesinin mümkün bulunmadığı belirtilerek, mahkemece zilyetlik şerhine ilişkin talebin reddine karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, dava konusu 28133 ada 52 parsel sayılı taşınmazın 6831 sayılı ... Kanunu'nun 2/B maddesi uygulamasıyla ... sınırları dışına çıkartılan alanda kaldığının tapunun beyanlar hanesine şerhine, zilyetlik şerhine yönelik talebin reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına,
+05.11.2018 gününde oybirliği ile karar verildi.
