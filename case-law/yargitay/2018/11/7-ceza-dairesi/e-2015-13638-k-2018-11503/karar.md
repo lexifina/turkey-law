@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/13638 E. , 2018/11503 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, 4926 sayılı Kanuna muhalefet
+HÜKÜM : Müsadere talebinin reddi
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Yurtdışında çalışan ve ikamet eden yurttaşlarımızın yurda dönüşlerinde 21.11.1997 tarihinden önce bulundukları ülkede kendi adlarına kayıtlı olan araçlarını gümrüksüz olarak ithal etmelerini sağlayan muafiyetten faydalanarak;
+Sanık ...'in, adına tescilli 6500/09.1998 sayılı serbest dolaşıma giriş beyannamesi ile .... şase numaralı mercedes marka otomobili ithal ettiği, ithalat sırasında aracın 07.10.1997 tarihinden bu yana adına kayıtlı olduğunu gösteren belge ibraz ettiği, ancak Özbekistan makamlarıyla yapılan yazışmalardan söz konusu aracın 05.10.1998 tarihinde Özbekistan'a getirildiğinin bildirildiği, böylelikle sanığın ''Bedelsiz İthalata İlişkin Bakanlar Kurulu Kararı''nın şartlarını taşımadığı,
+Sanık ...'in, adına tescilli 231/03.02.1998 sayılı serbest dolaşıma giriş beyannamesi ile .... şase numaralı mercedes marka otomobili ithal ettiği, ithalat sırasında aracın 22.11.1997 tarihinden bu yana adına kayıtlı olduğunu gösteren belge ibraz ettiği, ancak Özbekistan makamlarıyla yapılan yazışmalardan söz konusu aracın 30.06.1998 tarihinde Özbekistan'a getirildiğinin bildirildiği, böylelikle sanığın ''Bedelsiz İthalata İlişkin Bakanlar Kurulu Kararı''nın şartlarını taşımadığı,
+Sanık ...'ın, adına tescilli 231/03.02.1998 sayılı serbest dolaşıma giriş beyannamesi ile .... şase numaralı mercedes marka otomobili ithal ettiği, ithalat sırasında Özbekistan'da oturduğunu gösteren belge ibraz ettiği, ancak Özbekistan makamlarıyla yapılan yazışmalardan sanık adına ikamet belgesi düzenlenmediğinin bildirildiği, böylelikle sanığın ''Bedelsiz İthalata İlişkin Bakanlar Kurulu Kararı'nın şartlarını taşımadığı,
+Dosya kapsamından dava konusu .... şase numaralı kaçak mercedes marka otomobilin 5237 sayılı TCK'nun 54/4. maddesi gereğince müsadere edilmesi; Hükümden önce tasfiye edildiği anlaşılan .... ve .... şase numaralı mercedes marka otomobillerin ise tasfiye bedelinin Hâzineye gelir kaydına karar verilmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan ... İdaresi adına Hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 05.11.2018 tarihinde oy birliğiyle karar verildi.
