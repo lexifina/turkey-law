@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2016/10684 E. , 2018/7042 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVALILAR : ... ve Ark.
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalılardan ... ve ... vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Çekişmeli ..., ... ilçesi, Kargakekeç köyü 147 ada 1 parsel sayılı 6.284,00 m² yüzölçümündeki taşınmaz, arsa niteliğiyle davalılar adına tapuda kayıtlıdır.
+Davacı ... Yönetimi, 27/03/2014 tarihli dava dilekçesiyle, yörede yapılan orman kadastrosunda dava konusu taşınmazın 760 m²’lik bölümünün orman sınırları içine alındığını ileri sürerek bu kısmının tapusunun iptali ile orman vasfıyla Hazine adına tescilini, davalıların müdahalesinin önlenmesine karar verilmesini istemiştir.
+Mahkemece davanın kısmen kabulü ile dava konusu taşınmazın 08/03/2015 tarihli bilirkişi kurulu rapor ve ekindeki krokinin (A) harfi ile gösterilen 685,08 m² kısmının tapusunun iptali ile orman vasfıyla Hazine adına tapu kayıt ve tesciline, fazlaya ilişkin isteminin reddine, davacının elatmanın önlenmesine yönelik talebinin reddine karar verilmiş, hüküm davalılardan ...ve ... vekili tarafından temyiz edilmiştir.
+Dava, kesinleşmiş orman tahdidine dayalı tapu iptali ve tescil istemine ilişkindir.
+Çekişmeli taşınmazların bulunduğu yerde dava tarihinden önce 12.05.2000 tarihinde ilan edilen orman kadastrosu ve 2/B madde uygulaması bulunmaktadır. Genel arazi kadastrosu işlemi ise 1954 yılında kesinleşmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada çekişmeli taşınmazın (A) harfi ile gösterilen 685,08 m²’lik kısmının orman tahdidi içinde kalan yerlerden olduğu anlaşıldığına göre yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmamaktadır. Mamafih karar tarihinden sonra, 28.04.2018 tarihinde yürürlüğe giren 7139 sayılı Kanunun 33. maddesi ile ..., 2/7/1964 tarihli ve 492 sayılı Harçlar Kanununa göre alınan harçlardan, bu Kanunda belirtilen görevleri kapsamında düzenlenen kâğıtlar sebebiyle damga vergisinden ve tapu ve kadastro işlemlerinden kaynaklanan döner sermaye hizmet bedellerinden muaftır, hükmü gereğince Orman Yönetiminin açtığı dava nedeniyle aleyhine harçlara hükmedilmesi ve ayrıca davacı ... Yönetiminin davasının müdahalenin men'i talebi yönünden reddedilmesine rağmen, kendisini vekille temsil ettiren davalılar lehine vekalet ücretine hükmedilmemesi doğru değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalılardan Şerife Sipahi ve ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, temyiz harcının istek halinde iadesine 05/11/2018 günü oy birliği ile karar verildi.
