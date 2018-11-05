@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/4778 E. , 2018/8740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+1- Defter ve belgeleri gizlemek suçunun oluşması için, "varlığı noter tasdik kayıtları veya sair suretlerle sabit..." olan defter ve belgelerin, saklama zorunluluğu bulunan 5 yıllık süre içerisinde usulüne uygun olarak yapılan tebligata rağmen vergi incelemesi için yetkili memura ibraz edilmemesinin yeterli olduğu; defter ve belgeleri isteme yazısının sanığa tebliğinden önce iş yeri terk edildiği takdirde, hesapların dairede incelenmesine imkan veren 213 sayılı VUK'nin 139/2. maddesindeki istisnanın bulunduğu; iş yerini, defter ve belgelerin istenmesinden önce terk eden sanıktan, 2004 takvim yılına ait yasal defter ve belgeleri ibraz etmesine ilişkin yazının sanığın ikamet adresinde 30.09.2009 tarihinde bizzat kendisine tebliği edilmesine rağmen defter ve belgeleri sunmadığı anlaşılmış ise de; defter ve belgeleri gizlemek suçunun oluşabilmesi için, bunların vergi incelemesi amacıyla ibrazının istenmesi gerektiğinden, varlığı anlaşılan 24.07.2009 tarihli, VDENY-2009-1913/91 sayılı "defter ve belgeleri isteme yazısı" temin edilip defter ve belgelerin hangi amaçla istendiğinin belirlenmesi, sonuçuna göre sanığın hukuki durumun takdir ve tayini gerekirken, eksik araştırma ve hatalı değerlendirme ile yazılı şekilde hüküm kurulması,
+2- Suç tarihinin, sanığa defter belge ibraz edilmek üzere tebligatın yapıldığı tarih ve belgeleri ibraz etmesi için tanınan 15 günlük süre dikkate alınarak 16.10.2009 tarihi olarak yazılması gerekirken gerekçeli karar başlığında 14.12.2009 olarak hatalı yazılması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğine uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 05.11.2018 tarihinde oy birliği ile karar verildi.
