@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/3331 E. , 2018/6352 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sonucunda, ... İlçesi ... Köyü çalışma alanında bulunan 191 ada 12 parsel sayılı 8.196,83 metrekare yüzölçümündeki taşınmaz, tapu kaydı ve taksime dayanılarak ... adına tespit ve tescil edilmiş, 14.09.2010 tarihinde gerçekleşen satış işlemiyle de davalı ...’e kayden devredilmiştir. Davacı ..., tapu kaydı, taksim, hibe ve miras yoluyla gelen hakka dayanarak çekişmeli taşınmazın 1/2 payı hakkında tapu iptali ve tescil istemiyle dava açmıştır. Asli müdahiller ... ve arkadaşları, aynı gerekçelerle davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, dava konusu 191 ada 12 parsel sayılı taşınmazın fen bilirkişi raporunda (A) ve (C) harfleriyle gösterilen 2.554,93 ve 742,63 metrekare yüzölçümündeki kısımlarının tapu kayıtlarının iptali ile davacılar adına tapuya tesciline, fazlaya ilişkin istemin ise reddine karar verilmiş; hüküm, davacı ve asli müdahiller vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 05.11.2018 gününde oybirliği ile karar verildi.
