@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2018/5708 E. , 2018/11431 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Temel gün adli para cezası tayin edilip, artırım ve indirim nedenleri uygulandıktan sonra gün adli para cezasının paraya çevrilmesi gerektiği kuralının gözetilmemesi ve tayin olunan adli para cezasının 1 gününün 20,00 TL'den hesabı sırasında uygulama maddesi olan TCK'nun 52/2. maddesinin gösterilmemesi suretiyle CMK'nun 232/6. madde ve fıkrasına aykırı davranılması,
+2. Sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen hapis cezasının kısmen veya tamamen infaz kurumunda çektirileceğine, denetim süresini iyi halli olarak geçirdiği takdirde ertelenmiş bulunan hapis cezasının infaz edilmiş sayılacağına karar verilirken uygulanan kanun ve maddelerinin gösterilmemesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+3. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi gereğince;
+1. Sanık hakkında temel ceza tayinine ilişkin hükmün 1. bendinde yer alan "...ADLİ PARA CEZASININ BİR GÜN KARŞILIĞI 20.00 TL OLMAK ÜZERE 100 TL...” ibaresinin ve hükmün 2. bendinde yer alan “...ADLİ PARA CEZASININ BİR GÜN KARŞILIĞI 20.00 TL OLMAK ÜZERE 80 TL...” ibaresinin çıkartılması ve sonraki bent olarak da “Sanık hakkında hükmedilen 4 gün adli para cezasının, 5237 sayılı TCK'nun 52/2. maddesi gereğince günlüğü 20,00 TL'den paraya çevrilmek suretiyle sanığın 80,00 TL adli para cezası ile cezalandırılmasına,” ibaresinin eklenmesi,
+2. Hükmün (3.) fıkrasının (d.) bendinin başına "TCK'nun 51/7. maddesi gereğince" aynı fıkranın (e.) bendinin başına ise, "TCK'nun 51/8. maddesi gereğince" ibarelerinin eklenmesi,
+3. Hükmün TCK'nun 53. maddesinin uygulanmasına ilişkin (4.) fıkrasının (c.) bendinden sonra gelecek şekilde "24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. madde ve fıkralarının (“e” bendi dışında) tatbikine" ifadesinin eklenmesi ile diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 05.11.2018 tarihinde oy birliği ile karar verildi.
