@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2018/1769 E. , 2018/12196 K.
+
+"İçtihat Metni" Mala zarar verme suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu'nun 151/1. maddesi gereğince 4 ay hapis cezası ile cezalandırılmasına dair İstanbul 50. Asliye Ceza Mahkemesinin 17/09/2013 tarihli ve 2012/1120 esas, 2013/624 sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre; benzer bir olaya ilişkin Yargıtay 2. Ceza Dairesinin 29.05.2017 tarihli ve 2014/37005 esas, 2017/6168 sayılı ilâmında da belirtildiği üzere, hırsızlık suçunun konusunu çalınmak istenen aracın kendisinin oluşturması durumunda, malın çalınması sırasında araca verilen zarardan dolayı ayrıca mala zarar verme suçundan ceza verilemeyeceği, bu nedenle sanığın aracı çalmak amacıyla araca zarar vermesi eyleminin suç oluşturmayacağı gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 10.01.2018 gün ve 9269 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 25.01.2018 gün ve KYB/2018-6587 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Hırsızlık suçunun konusunu oluşturan aracın çalınması sırasında araca verilen zarardan dolayı, ayrıca mala zarar verme suçundan ceza verilemeyeceği gözetilmeden TCK.nun 151/1. maddesi uyarınca hükümlünün mahkumiyetine karar verilmesi,
+Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığınca düzenlenen ihbarname içeriği bu nedenle yerinde görüldüğünden, İstanbul 50. Asliye Ceza Mahkemesinin 17.09.2013 tarih ve 2012/1120-2013/624 esas-karar sayılı kararının 5271 sayılı Kanunun CMK.nun 309/4-d maddesi uyarınca BOZULMASINA, sanığa yüklenen fiilin kanunda suç olarak tanımlanmaması nedeniyle sanığın mala zarar verme suçundan CMK.nun 223/2-a maddesi uyarınca beraatine, hükmedilen cezanın infaz edilmemesine, dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.11.2018 gününde oybirliğiyle karar verildi.
