@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2017/1418 E. , 2018/4421 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, 6136 sayılı Kanuna muhalefet
+HÜKÜM : 1-TCK'nin 81/1, 29, 53/1-3, 58/6-7, 63 ve 54. maddeleri uyarınca 18 yıl hapis cezası,
+2-6136 sayılı Kanunun 13/1, TCK'nin 52/2, 53/1-3, 58/6-7, 63 ve 54. maddeleri uyarınca 2 yıl hapis, 2000TL adli para cezası.
+
+Toplanan deliller karar yerinde incelenip, sanık ...'ın, maktul ...'ı kasten öldürme ve 6136 sayılı Yasaya muhalefet suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç nitelikleri tayin, kasten öldürme suçu yönünden haksız tahrike ilişkin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları değerlendirilip inandırıcı gerekçelerle reddedilmiş, verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmediğinden, katılan ...'ın kasten öldürme suçunun tasarlanarak işlendiğine ilişkin ve sanık ile müdafinin duruşmalı incelemede ve temyiz dilekçesinde ileri sürdükleri, yerinde görülmeyen temyiz itirazlarının reddiyle,
+24.11.2015 günlü Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK'nin 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasında yer alan 5237 sayılı TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nin 53/1-2-3 maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, kısmen re'sen de temyize tabi hükümlerin tebliğnamedeki düşünce gibi ONANMASINA, 05/11/2018 gününde oy birliği ile karar verildi.
+05/11/2018 gününde verilen işbu karar Yargıtay Cumhuriyet savcısı ...'ın huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'ın yokluğunda 08/11/2018 gününde usulen ve açık olarak anlatıldı.
