@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2018/1522 E. , 2018/16566 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+7201 sayılı Tebligat Kanunu'nun 10/1. maddesi uyarınca öncelikle katılan ...'in bilinen son adresine gerekçeli kararın tebliğe çıkarılması, aynı Kanun'un 10/2. maddesi uyarınca bilinen son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresinin bilinen son adresi olarak kabul edilip tebligatın bu adrese yapılması gerektiği ve yine Tebligat Kanunu'nun 35. maddesinin 1, 2 ve 3. fıkraları uyarınca yapılan tebliğin geçerli olabilmesi için, ilgilinin kendisine veya adına tebliğ yapılabilecek kimselere bu adreste kanunun gösterdiği usullere göre tebliğ yapılmış olması, ilgilinin adresini değiştirmesine karşın yeni adresini yargı yerine bildirmemesi ve yeni adresin tebliğ memurunca da tespit edilememesinin gerektiği, ancak katılanın bozma öncesi kovuşturma aşamasında 27.12.2011 tarihli celsede bildirdiği, bilinen son adresi olan "Sağır Mahallesi ... adresine tebligat çıkartılmadan, "..... adresine Tebligat Kanunu'nun 35. maddesi uyarınca yapılan karar tebliğinin usulsüz olduğu anlaşılmakla, gerekçeli karar ve temyiz dilekçesi katılana usulüne uygun şekilde tebliğ edilerek, temyiz süresi beklenip, verilirse gerekçeli temyiz dilekçesi ile birlikte ve katılanın temyizi hakkında ek tebliğname düzenlenerek temyiz incelemesi için Dairemize tekrar gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.11.2018 gününde oy birliğiyle karar verildi.
