@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2018/4049 E. , 2018/8765 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Düşme
+
+A)Sanık hakkında nitelikli dolandırıcılık suçundan verilen düşme hükmüne yönelik temyiz itirazlarının incelenmesi:
+Sanığa atılı suçun yasada gerektirdiği cezasının türü ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nin 102/4, 104/2 maddelerinde öngörülen dava zamanaşımı süresi, 27.06.2003 olan suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının düşürülmesi gerektiği gerekçeleri gösterilerek Mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+B)Sanık hakkında resmi belgede sahtecilik suçundan verilen düşme hükmüne yönelik temyiz itirazlarının incelenmesi:
+Sanığa yüklenen 765 sayılı TCK’nin 339/1, (5237 sayılı TCK’nin 204/2) maddelerinde düzenlenen resmi belgede sahtecilik suçunun, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nin 102/3 ve 104/2 maddelerinde öngörülen zamanaşımı süresinin, 22.02.2000 olan suç tarihinden hüküm tarihine kadar gerçekleşmediği gözetilmeden yazılı şekilde düşme kararı verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA; 5237 sayılı Türk Ceza Kanununun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen resmi belgede sahtecilik suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK’nin 102/3, 104/2 maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve aynı 1412 sayılı CMUK’nin 322. maddesindeki yetkiye dayanılarak bu hususta karar verilmesi mümkün olduğundan, sanık hakkında resmi belgede sahtecilik suçundan açılan kamu davasının 765 sayılı TCK'nin 102/3, 104/2 ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞMESİNE, 05.11.2018 tarihinde oy birliği ile karar verildi.
