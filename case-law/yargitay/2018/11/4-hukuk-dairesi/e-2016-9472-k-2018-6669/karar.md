@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2016/9472 E. , 2018/6669 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ... vekilleri Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 11/05/2015 gününde verilen dilekçe ile hakaret nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 04/05/2016 günlü kararın Yargıtayca duruşmalı olarak incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne ve miktar itibariyle duruşma isteminin reddine karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalıların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalıların diğer temyiz itirazlarının incelenmesinde;
+Dava, hakaret nedeni ile manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm davalılar vekili tarafından temyiz edilmiştir.
+Davacı, dava dilekçesinde hükmedilecek tazminata dava tarihinden itibaren faiz yürütülmesi isteminde bulunmuştur. Mahkemece, gerekçe gösterilmeksizin olay tarihinden itibaren faiz yürütülmesine karar verilmiştir. Davacı, dava tarihinden itibaren faiz talep ettiği halde mahkemece talep aşılarak olay tarihinden itibaren faize hükmedilmiş olması doğru değildir.
+Bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden, 6217 sayılı Kanun'un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 438/7. maddesi gereğince kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) nolu bentte gösterilen nedenle hüküm bölümünün 1. bendinde yer alan “olay tarihi olan 10/02/2009’’ söz ve rakamları ifadesinin çıkarılarak yerine "dava tarihi olan 11/05/2015 " ifadesinin yazılmasına; davalıların diğer temyiz itirazlarının (1) nolu bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 05/11/2018 gününde oy birliğiyle karar verildi.
