@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/18605 E. , 2018/10093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Nispi harca tabi davalarda, hükmü temyiz eden davalının temyiz ilam harcının 1/4'nü peşin olarak yatırması gerekir (10.5.1965 gün ve 1/1 sayılı İçtihadı Birleştirme Kararı). Karar, davalılar ... ve ... tarafından imzalı ortak dilekçe ile temyiz edilmiş ve davalı ... tarafından harç yatırıldığına dair makbuza rastlanılmamış olup, temyiz eden davalı ...'ın yatırması gereken nispi temyiz harcı ve temyiz yoluna başvurma harcını yatırmadığı anlaşılmaktadır. Bu durumda temyiz talebinde bulunan davalı ...'a harcı yatırması için HUMK'nun 434. maddesi uyarınca mehil verilmesi, süresi içinde harç yatırıldığı takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi, yine kararın ... tarafından temyiz edildiği gözetilerek her halde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 05/11/2018 tarihinde oybirliğiyle karar verildi.
