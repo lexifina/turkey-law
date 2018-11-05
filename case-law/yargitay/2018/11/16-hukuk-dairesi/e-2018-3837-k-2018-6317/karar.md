@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/3837 E. , 2018/6317 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda ... Mahallesi çalışma alanında bulunan 2386 ada 3 parsel sayılı 415,00 metrekare yüzölçümündeki taşınmaz, ... tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca ... sınırları dışına çıkarıldığı, taşınmazın üzerindeki subasmanın ...’a ait olduğu şerhi yazılarak ... adına tespit ve hükmen tescil edilmiş, bilahare 23.06.2010 tarihinde yapılan güncelleme çalışması ile taşınmazın beyanlar hanesi "taşınmazın üzerindeki subasmanı ...'a aittir" şeklinde değiştirilmiş, yine yargılama sırasında taşınmaz, 6292 sayılı Yasa uyarınca satılarak ... adına tescil edilmiştir. Davacı ... vekili, taşınmazla ilgili güncelleme çalışmaları yapılırken Belediye'nin haberdar edilmediği, taşınmazın imar planı kapsamında kaldığı iddiasıyla taşınmazın beyanlar hanesine Belediye lehine kullanıcı şerhi verilmesi istemiyle dava açmıştır. Mahkemece Dairemizin usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... Belediye Başkanlığı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacı Belediyeden alınmasına, 05.11.2018 gününde oybirliği ile karar verildi.
