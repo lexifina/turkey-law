@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2015/17313 E. , 2018/10059 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, müvekkillerinin desteğinin trafik kazası sonucu vefat etmesi nedeniyle müvekkilleri için ... için 11.000,00 TL, ... ve ... için 2.000,00’er TL destekten yoksun kalma tazminatının olay tarihinden itibaren işleyecek yasal faizle tahsilini talep ve dava etmiş, ıslah ...çesiyle talebini ... için 39.476,97, ... için 4.735,21 TL, ... 5.787,82 TL’ye yükseltmiştir.
+Davalı vekili, kaza yapan aracın dava dışı ...’a sigortalı olduğunu, sorumluluklarının poliçe limiti ile sınırlı olduğunu, ölenin kusurunun tazminatın tayininde göz önünde bulundurulmasını, davacıların taleplerinin hukuki dayanaktan yoksun olduğunu, emniyet kemeri takmaması nedeniyle müterafik kusurlu olduğunu, hatır taşıması nedeniyle tazminattan indirim yapılması gerektiğini savunarak davanın reddini istemiştir.
+Mahkemece, toplanan deliller ve tüm dosya kapsamına göre, davacının davasının kabulüne, davacı ... için 39.476,97 TL, ... ... için 4.735,21 TL, ... ... için 5.787,82 TL destekten yoksun kalma tazminatının kaza tarihi olan 28/06/2005 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1)Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere göre, davalı vekilinin aşağıdaki bent
+kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2)2918 sayılı Karayolları Trafik Kanunun 99/1 maddesi ile Zorunlu Mali Mesuliyet Sigortasının Genel Şartlarının B-2 maddelerinde sigortacının zarar giderim yükümlülüğünün zararın ihbarı ve gerekli belgelerin sigortacıya bildirildiği tarihten itibaren 8 iş günü içinde zorunlu mali sorumluluk sigortasının poliçe limiti dâhilinde tazminatı ödemek olduğu, bu sürenin sonunda ödeme yapılmadığı takdirde temerrüt gerçekleşeceği öngörülmüştür.
+O halde, davalı ... şirketine davacılar tarafından dava tarihinden önce yapılmış bir ihbar bulunup bulunmadığının tespiti ile yukarıda açıklanan ilkeler doğrultusunda temerrüt tarihinin belirlenmesi, ihbar bulunmadığı takdirde dava tarihinde temerrüde düşürülmüş olduğunun kabulü gerekirken yazılı olduğu şekilde davalı ... şirketinin kaza tarihinden itibaren işleyecek yasal faizden sorumlu tutulması doğru değil bozma nedeni ise de; bu yanılgıların giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı HMK’nun geçici 3/2 maddesi delaletiyle 1086 sayılı HMUK’nun 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün 1 nolu bendinde yer alan ‘kaza tarihi olan 28.06.2005’ ibaresinin çıkarılarak yerine ‘dava’ ibaresinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 05/11/2018 gününde oybirliğiyle karar verildi.
