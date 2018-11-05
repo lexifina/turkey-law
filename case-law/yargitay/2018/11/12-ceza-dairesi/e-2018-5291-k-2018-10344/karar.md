@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/5291 E. , 2018/10344 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 1.886,16 TL maddi ve 5.200 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Temyiz incelemesi sırasında Dairemizce Uyap sistemi üzerinden yapılan incelemede, davacının tutuklu kaldığı sürenin Diyarbakır (Kapatılan) 5. Ağır Ceza Mahkemesinin 08.06.2017 tarihli kararıyla aynı mahkemenin 2010/190 Esas – 2011/121 Karar sayılı ceza dava dosyasındaki mahkumiyetinden mahsubuna karar verildiğinin anlaşılması karşısında, bu husus araştırılarak, davacının tutuklu kaldığı sürenin ne kadarının mahsup edildiği hususu kuşkuya yer vermeyecek şekilde açıklığa kavuşturulup CMK'nın 144/1-a maddesinin yürürlükten kaldırılması nedeniyle mahsup durumu tazminata engel oluşturmayacak ise de, haklarında mahsup işlemi yapılmayan kişilerle tutukluluğu başka mahkumiyetinden mahsup edilenler arasındaki dengenin, hak ve nesafetin sağlanması gerektiği göz önünde bulundurularak tutuklu kalınan sürenin tamamının mahsup edildiğinin tespit edilmesi halinde davacı lehine makul bir miktar maddi ve manevi tazminata hükmolunması, bir kısmının mahsup edildiğinin tespiti halinde ise tutuklu kalınan sürenin mahsup edilmeyen kısmına ilişkin olarak maddi ve manevi zarar dikkate alınıp, mahsup edilen kısım için ise makul bir miktar maddi ve manevi tazminata hükmedilmesinin lüzumu,
+Bozmayı gerektirmiş olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün sair yönleri incelenmeksizin bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 05.11.2018 tarihinde oybirliğiyle karar verildi.
