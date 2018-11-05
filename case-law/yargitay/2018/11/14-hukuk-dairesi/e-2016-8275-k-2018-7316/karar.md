@@ -1,0 +1,39 @@
+14. Hukuk Dairesi 2016/8275 E. , 2018/7316 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 26.11.2014 gününde verilen dilekçe ile tapu iptali ve tescil olmazsa tazminat talebi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 15.12.2015 günlü hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün evrak incelenerek gereği düşünüldü:
+
+K A R A R
+
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 05.11.2018 tarihinde oy çokluğu ile karar verildi.
+
+KARŞI OY
+
+Dava, davacıların murisi ... ile kardeşi davalı ... arasında yapıldığı iddia olunan inanç sözleşmesi çerçevesinde, parası davacıların murisi tarafından karşılanan ve davalı ile davalının oğlu ... adına tapuda kayıtlı dava konusu taşınmazların tapu kaydının iptali ile davacılar adına tesciline yöneliktir.
+Mahkeme, davanın reddine karar vermiştir.
+Yerel mahkeme gerekçesinde; davanın inanç sözleşmesine dayalı tapu iptal ve tescil olduğunu, 05.02.1947 tarihli ve 20/6 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca inanç sözleşmesinin ancak yazılı delille kanıtlanabileceğini, bu nedenle davacı tanıklarının dinlenmediğini ve davacının yazılı bir belge ile davasını ispatlayamadığını, bu nedenle davanın reddine karar verildiğini belirtmiştir.
+Hüküm, davacı tarafından temyiz edilmiştir.
+Bilindiği gibi, 12.01.2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununun;
+1)"İspat hakkı" kenar başlıklı 189. maddesinin üçüncü fıkrasında, "(3) Kanunun belirli delillerle ispatını emrettiği hususlar, başka delillerle ispat olunamaz.",
+2)"Kanunda düzenlenmemiş deliller" kenar başlıklı 192. maddesinde, "(1) Kanunun belirli bir delille ispat zorunluluğunu öngörmediği hâllerde, Kanunda düzenlenmemiş olan diğer delillere de başvurulabilir.",
+3)"Senetle ispat zorunluluğu" kenar başlıklı 200. maddesinde, "(1) Bir hakkın doğumu, düşürülmesi, devri, değiştirilmesi, yenilenmesi, ertelenmesi, ikrarı ve itfası amacıyla yapılan hukuki işlemlerin, yapıldıkları zamanki miktar veya değerleri ikibinbeşyüz Türk Lirasını geçtiği takdirde senetle ispat olunması gerekir. Bu hukuki işlemlerin miktar veya değeri ödeme veya borçtan kurtarma gibi bir nedenle ikibinbeşyüz Türk Lirasından aşağı düşse bile senetsiz ispat olunamaz.
+(2) Bu madde uyarınca senetle ispatı gereken hususlarda birinci fıkradaki düzenleme hatırlatılarak karşı tarafın açık muvafakati hâlinde tanık dinlenebilir.",
+4)"Senede karşı tanıkla ispat yasağı" kenar başlıklı 201. maddesinde, "(1) Senede bağlı her çeşit iddiaya karşı ileri sürülen ve senedin hüküm ve kuvvetini ortadan kaldıracak veya azaltacak nitelikte bulunan hukuki işlemler ikibinbeşyüz Türk Lirasından az bir miktara ait olsa bile tanıkla ispat olunamaz.",
+5)"Delil başlangıcı" kenar başlıklı 202. maddesinde, "(1) Senetle ispat zorunluluğu bulunan hâllerde delil başlangıcı bulunursa tanık dinlenebilir.
+(2) Delil başlangıcı, iddia konusu hukuki işlemin tamamen ispatına yeterli olmamakla birlikte, söz konusu hukuki işlemi muhtemel gösteren ve kendisine karşı ileri sürülen kimse veya temsilcisi tarafından verilmiş veya gönderilmiş belgedir.",
+6)"Senetle ispat zorunluluğunun istisnaları" kenar başlıklı 203. maddesinin birinci fıkrasının "a" bendinde "(1) Aşağıdaki hâllerde tanık dinlenebilir:
+a)Altsoy ve üstsoy, kardeşler, eşler, kayınbaba, kaynana ile gelin ve damat arasındaki işlemler.",
+Hükümlerine yer verilmiştir.
+Kanunlarımızda, gerek inançlı işlemi gerekse inanç sözleşmesini doğrudan düzenleyen bir hüküm bulunmamaktadır.
+İnanç sözleşmesinden kaynaklanan uyuşmazlıkların çözümünde dayanak yapılan 05.02.1947 tarihli ve 20/6 sayılı Yargıtay İçtihadı Birleştirme Kararında, inançlı işlemin ispatı için yazılı delil aranmış olup, inançlı işlemin geçerliliği için şekil şartı aranmamıştır.
+6100 sayılı Kanunun 189. maddesinin üçüncü fıkrası uyarınca, bir hususun belirli delillerle ispatını ancak kanun emredebilir. İnançlı işlemi doğrudan düzenleyen bir kanun hükmü bulunmamaktadır. İspatı hakkında ise yine kanunlarımızda belirli delillerle ispatını emreden bir hüküm de yer almış değildir. Bu hüküm uyarınca, içtihadı birleştirme kararı ile dahi bir hususun belirli bir delille ispatı şart koşulamaz, yargılama ispat konusundaki kanun hükümlerine göre yapılmalıdır.
+Öte yandan, uyuşmazlığın çözümünde dayanak yapılan İçtihadı Birleştirme Kararı, konusuyla sınırlı, gerekçesiyle açıklayıcı ve sonuçlarıyla görülmekte olan benzer davalar için bağlayıcıdır.
+Davacının “mülkiyet hakkına” dayanarak, inançlı işlem iddiasıyla açtığı tapu iptal davası ile “şahsi hakka” dayanarak, inançlı işlem iddiasıyla açtığı tapu iptali davası arasında farklılık bulunmaktadır. Şöyle ki, mülkiyet hakkına dayalı tapu iptal davasında, davaya konu taşınmazın mülkiyetinin önceden davacıda bulunduğu, teminat amacıyla veya başka bir sebeple davalıya devredildiği ve yapılan inanç sözlemesi gereğince taşınmazın mülkiyetinin davacıya iadesi gerekirken, davalı tarafın bu inanç sözleşmesine aykırı davranması nedeniyle iadeye yanaşmadığından tapunun iptali ile davacı adına tescili talep edilmektedir.
+Davacı taraf, mülkiyetinde bulunan taşınmazı resmi akit ile davalıya devrettiğinden senede karşı tanıkla ispat yasağını düzenleyen HMK'nın 201. maddesi nazara alınarak, taraflar kardeş olsa bile tanıkla ispatın mümkün olamayacağı 1947 tarihli İBK gerekçe gösterilerek, ancak yazılı delille ispatlanabileceği konusunda Yargıtayın istikrarlı kararlı bulunmaktadır.
+Davaya konu olay, “mülkiyet hakkına” dayanmayıp, “şahsi hakka” dayalı tapu iptal ve tescil davasıdır. Davacılar, mülkiyeti başkasına ait bulunan taşınmazın bedelinin murisleri tarafından karşılanmak suretiyle alındığını, bu durumun murisin kardeşi ve yeğeni olan davalılar tarafından da bilinmesine rağmen dava konusu taşınmazların tapusunun kendilerine devredilmediğini belirterek, tapunun iptali ile adlarına tescilini talep etmiştir.
+05.02.1947 tarihli ve 20/6 sayılı Yargıtay İçtihadı Birleştirme Kararının, mülkiyet hakkına dayanılarak, inançlı işlem nedeniyle açılan tapu iptal davalarında uygulanabileceği; tapu iptal davasının şahsi hakka dayanması halinde, davalı tarafın iddianın aksini ispat amacıyla senet ileri sürmemesi halinde, bir senedin varlığından ve senede karşı tanıkla ispat yasağından söz edilemeyecektir.
+Mahkemece, inançlı işlem nedeniyle mülkiyeti davalıya devredilen ve yine bu sözleşme hükümleri uyarınca mülkiyet hakkına dayanılarak taşınmazın iadesinin talep edildiği davalarda uygulanması gereken İçtihadı Birleştirme Kararının, yanlış anlam verilmek suretiyle, şahsi hakka dayalı inançlı işlem gerekçe gösterilerek açılan bu davada da uygulandığı, ispat hukukuna ilişkin hükümlerin ise nazara alınmadığı ve yazılı belge bulunmadığı gerekçesiyle davanın reddedildiği anlaşılmıştır.
+Davaya konu inançlı işlemin kardeşler arasında yapıldığı ve bu taraflar arasında mülkiyetin nakline yönelik resmi bir senedin varlığı ileri sürülmediğine göre, davanın ispat hukukuna ilişkin genel hükümler çerçevesinde ve özellikle 6100 sayılı Kanunun senetle ispatın istisnasını düzenleyen 203. maddesi nazara alınarak davacı tarafın tanıkları da dinlenmek suretiyle çözülmesi gerekirken; mahkemece, davacının tanık deliline dayanamayacağına yönelik değerlendirmeleriyle, ispatlamadığı gerekçesiyle davanın reddine karar verilmesi doğru değildir.
+Açıklanan gerekçelerle, yerel mahkemenin hukuka aykırı hükmünün bozulması gerekirken, onanmasına yönelik Sayın çoğunluğun kararına katılamıyorum.
