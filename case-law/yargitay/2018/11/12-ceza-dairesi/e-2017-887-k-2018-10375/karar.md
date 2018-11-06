@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/887 E. , 2018/10375 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62/1, 50/1-a-4, 52/2-4.maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı, sanık müdafii ve müştekiler vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olayda oğulları ...’ın ölümü nedeniyle suçtan doğrudan zarar gördüğü anlaşılan müştekiler ... ve ...’ın şikayetçi olduğunu beyan etmesine rağmen katılma kararı verilmediği, 5271 sayılı CMK'nın 260. maddesi uyarınca katılan sıfatını alabilecek surette suçtan zarar gören sıfatıyla temyiz hakkının bulunduğu kabul edilerek, vekili aracılığı ile hükmü temyiz etmek suretiyle katılma iradesini ortaya koyan müştekilerin 5271 sayılı CMK'nın 237/2. maddesi uyarınca davaya katılmasına, vekilinin de katılan vekili olarak kabulüne karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, müştekiler vekilinin bilirkişi raporları arasındaki çelişkinin giderilmediğine ve iş ekipmanları malzemelerin teslim edildiğine dair evraklar ile diğer evrakların iş kazası olduktan sonra düzenlendiğine, sanık müdafinin ise sanığın kusuru bulunmadığına ilişkin temyiz itirazlarının reddine,ancak;
+1- CMK’nın 231. maddesindeki “hükmün açıklanmasının geri bırakılması” düzenlemesi için öngörülen koşulların, dosyaya yansıyan bilgi ve kanıtlarla birlikte, denetime olanak verecek şekilde, somut gerekçeler gösterilmek suretiyle değerlendirildikten sonra, sanık hakkında “hükmün açıklanmasının geri bırakılması”na ilişkin düzenlemenin uygulanıp uygulanmayacağına karar verilmesi gerektiği halde; mahkemece “şartları oluşmadığından” şeklindeki yasal ve yeterli olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- Kendisini vekil ile temsil ettiren şikayetçi ... lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1500 TL vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, mahalli Cumhuriyet savcısı, sanık müdafii ve müştekiler vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA; 06.11.2018 tarihinde oybirliğiyle karar verildi.
