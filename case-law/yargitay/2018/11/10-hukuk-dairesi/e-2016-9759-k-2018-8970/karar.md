@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/9759 E. , 2018/8970 K.
+
+"İçtihat Metni".....
+Dava, yersiz ödenen ölüm aylıklarının tahsiline yönelik itirazın iptali takibin devamı ve icra inkar tazminatı istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Davacı Kurumca, davalıya babasından dolayı bağlanan ölüm aylığının, davacının 4/a kapsamında sigortalı çalışmalarının tespit edilmesi üzerine kesilerek borç kaydedildiği anlaşılmaktadır.
+Davalıya yersiz ödendiği ileri sürülen ölüm aylıklarının yasal faiziyle birlikte kendisinden geri alınması için başlatılan icra takibine yönelik itiraz üzerine açılan davanın yasal dayanaklarından olan 2004 sayılı İcra ve İflas Kanununun icra takip tarihinde yürürlükte olan 67. maddesinin ikinci fıkrasına göre, hüküm altına alınan tutarın %20’sinden aşağı olmamak üzere uygun bir tazminata karar verileceği yönünde düzenleme öngörülmüştür. İtirazın iptali davalarında icra inkâr tazminatına hükmedilebilmesi için, diğer koşulların yanında takibe konu alacağın likit olması da zorunludur. Anılan tür bir alacaktan söz edilebilmesi için ise gerçek tutarın belli ve sabit olması veya borçlu tarafından belirlenebilmesi için alacağın tüm unsurlarının bilinmesi ya da bilinebilecek durumda bulunması gereklidir. Buna göre, alacağın likit nitelikte olduğunun kabulü için borçlu tarafından tutarın araştırılarak belirlenmesi olanağının varlığı yeterlidir.
+Yukarıdaki açıklamalar ışığında dava değerlendirildiğinde, asıl alacak niteliğindeki yersiz ödenen ve icra takibine konu yapılan aylığın, takip ve dava tarihi itibarıyla varlığı ve tutarının belli ve sabit dolayısıyla, likit nitelikte olduğu belirgin bulunduğundan, davacı alacaklı Kurum yararına, davalının icra inkar tazminatıyla sorumluluğuna hükmedilmesi gerekirken, mahkemece bu husus da karar verilmemesi usûl ve yasaya aykırı olup, bozma nedenidir.
+
+Ne var ki; bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 01.10.2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ : Hüküm fıkrasının 1. bendinin b. paragrafındaki “İcra inkar tazminatı talebinin reddine” ibaresinin silinerek yerine, “Takip tarihi dikkate alınarak, hüküm altına alınan tutarın %20’si oranında icra inkâr tazminatının davalıdan alınarak davacı Kuruma verilmesine” sözcüklerinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 06.11.2018 gününde oybirliğiyle karar verildi.
+
+.......
