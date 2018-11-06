@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2016/3396 E. , 2018/7659 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Sanıklar hakkında ayrı ayrı TCK'nın 158/1-f son,
+52/2-4, 53 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların, ıphonesatınal.com.tr isimli internet sitesine telefon satış vermeleri üzerine, ilanı görerek sanıklarla irtibata geçen katılanın sanık ... hesabına 1.400 TL para gönderdiği ancak sanıklar tarafından telefonun katılana gönderilmediği, bu suretle sanıkların nitelikli dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; tüm dosya kapsamına göre sanıkların mahkumiyetlerine yönelik kabulde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 158. maddesinin 1. fıkrasının (e), (f), (j) ve (k )bentlerinde sayılan hallerde adli para cezasının tayininde tespit olunacak temel gün, suçtan elde olunan haksız menfaatin iki katından az olmayacak şekilde asgari ve bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç gün sayısı ile bir gün karşılığı aynı kanunun 52. maddesi uyarınca, 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezasının belirlenmesi gerektiği gözetilmeksizin TCK'nın 158/1-f. son maddesi gereğince temel ceza belirlenirken doğrudan haksız elde olunan yararın iki katının esas alınması suretiyle fazla adli para cezası tayini,
+Kanuna aykırı olup, hükümlerin bu nedenlerle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkralarından adli para cezasına ilişkin sırasıyla “50 gün”, “1000 TL” ve “3.000 TL” adli para cezası terimlerinin tamamen çıkartılarak yerine sırasıyla “140 gün” ve “2.800 TL" ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 06/11/2018 tarihinde oy birliğiyle karar verildi.
