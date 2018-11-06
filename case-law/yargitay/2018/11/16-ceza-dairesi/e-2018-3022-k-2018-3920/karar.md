@@ -1,0 +1,18 @@
+16. Ceza Dairesi 2018/3022 E. , 2018/3920 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 53, 58/9, 63, 3713 sayılı Kanunun 5/1 maddeleri uyarınca mahkumiyet kararına yönelikistinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+I-Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 Esas ve 2017/970 sayılı kararı ile onanarak kesinleşen, Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; "Bylock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağının kabul edildiği gözetilmekle,
+Bylock kullanıcısı olduğunu kabul etmeyen sanığın, bylock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, bylock kullanıcısı olduğuna dair delilin atılı suçun sübutu tayini açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ayrıntılı bylock tespit ve değerlendirme raporu getirtilip, değerlendirilerek duruşmada sanık ve müdafiine okunup diyecekleri
+sorulduktan sonra; bylock tespit ve değerlendirme raporunun teminin mümkün olmaması halinde dosyada mevcut başka dosya sanıkları, ..., ..., ... hakkındaki bylock tespit ve değerlendirme tutanaklarındaki ismi geçen "..." adlı kişinin sanık olup olmadığı sorulup araştırılarak sonuca göre hukuki durumun tayin ve takdiri gerekirken eksik araştırma ve inceleme ile yazılı şekilde hüküm verilmesi,
+II-Kabul ve uygulamaya göre de;
+1-Anayasanın 138/1. maddesi hükmü, TCK'nın 61/1. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle aynı Kanunun 3/1. maddesi uyarınca; suçun işleniş biçimi, işlendiği yer ve zaman, meydana gelen tehlikenin ağırlığı göz önünde bulundurularak, hakkaniyete uygun bir ceza tayini gerekirken, yazılı şekilde fazla ceza tayini,
+2-Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failinin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden geçmişte hakkında herhangi bir suç kaydı ve sabıkası bulunmayan, dosyaya yansıyan olumsuz bir davranışı tespit edilemeyen ve savunması dikkate alındığında mahkemeye yardımcı olduğu anlaşılan sanık hakkında yerinde olmayan gerekçe ile TCK’nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+3-TCK'nın 53. maddesinde düzenlenen hak yoksunluklarının uygulanması bakımından, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih, 2014/140 E. 2015/85 sayılı iptal kararının gözetilmemesi
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan bu sebepten dolayı hükmün BOZULMASINA, sanığın tutuklulukta geçirdiği süre, mevcut delil durumu atılı suç için kanun maddelerinde ön görülen ceza miktarı gözetilerek tahliye talebinin reddine, 06.11.2018 tarihinde oybirliğiyle karar verildi.
