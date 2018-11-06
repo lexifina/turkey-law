@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2018/1749 E. , 2018/15215 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-5237 sayılı TCK'nın 61. maddesine göre "suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suç konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı, failin kast veya taksire dayalı kusurunun ağırlığı, failin güttüğü amaç ve saik" göz önünde bulundurularak temel cezanın belirlenmesi gerektiği; sanığın adli sicil kaydına göre, aynı neviden suçlardan sabıkasının bulunduğu anlaşılmakla beraber, bu hususun 5237 sayılı TCK'nın 50., 51. ve 62. maddeleri ile 5271 sayılı CMK'nın 231. maddesinde düzenlenmiş cezanın kişiselleştirilmesi normlarının tatbiki sırasında değerlendirilebileceği, temyize gelen sanık ...'ın temyiz dışı sanık ... ile suç işlemek için önceden anlaşarak TCK'nın 37/1. maddesi kapsamında suça doğrudan katıldığının anlaşılması karşısında, benzer gerekçeler ile sanık ... hakkında alt sınırdan hüküm kurulmasına karşın, sanık ... hakkında TCK'nın 61. maddesinde yer almayan "bu suçlara eğilimli yaşam biçimi, cezanın caydırıcı özelliği" de gerekçe gösterilmek suretiyle alt sınırdan uzaklaşılarak ceza tayin edilmesi,
+2-Müştekinin hazırlık aşamasında alınan ifadesine göre; çalınan iki paket kaşar peynirin değerinin 30 TL olduğunun anlaşılması karşısında, sanık hakkında suçun işleniş şekli ve özellikleri itibariyle ceza vermekten vazgeçilemeyecek ise de, hırsızlık konusunu oluşturan malın değerinin az olması nedeniyle, TCK'nın 145. maddesi gereğince verilen cezadan belirlenecek oranda indirim yapılması gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz istemi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 5320 sayılı Kanun'un 8/1. maddesi aracılığı ile 1412 sayılı CMUK'un 325. maddesi uyarınca bozmanın hükmü temyiz etmeyen sanık ...'a SİRAYETİNE, 06.11.2018 gününde oy birliğiyle karar verildi.
