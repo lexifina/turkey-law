@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/2512 E. , 2018/6603 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma, nitelikli yağmaya teşebbüs
+HÜKÜM : İstinaf isteminin esastan reddine
+
+Adana 9. Ağır Ceza Mahkemesinin 09/02/2017 gün, 2016/328 Esas ve 2017/40 Karar sayılı ilamı ile nitelikli yağma ve nitelikli yağmaya teşebbüs suçlarından verilen mahkumiyet hükümlerine karşı, sanık ... ve savunmanının, CMK.nın 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 02/05/2017 gün, 2017/934 Esas ve 2017/881 Karar sayılı "esastan red" kararına karşı, sanık ... ve savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, Dairemizin 22/02/2018 tarih, 2017/3720 Esas ve 2018/1365 Karar sayılı ilamı ile bozulduğu; bozma kararı üzerine Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesince duruşmalı olarak yapılan inceleme sonucu verilen 18/04/2018 gün, 2018/805 Esas, 2018/916 Karar sayılı karara karşı, sanık ... tarafından 19/04/2018, sanık savunmanı Av. ... tarafından 24/04/2018 tarihinde açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında nitelikli yağma ve nitelikli yağmaya teşebbüs suçlarından verilen mahkumiyet kararlarında hukuka aykırılık bulunmadığından, sanık ... ve savunmanının temyiz itirazlarının CMK'nın 302/1. maddesi gereğince reddiyle, Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesinin 18/04/2018 tarih, 2018/805 Esas ve 2018/916 Karar sayılı hükmünün tebliğnameye uygun olarak ONANMASINA, 06/11/2018 tarihinde oy birliğiyle karar verildi.
