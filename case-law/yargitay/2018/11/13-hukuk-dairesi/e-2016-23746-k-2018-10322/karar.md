@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2016/23746 E. , 2018/10322 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 9. Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca, davalı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı banka, davalı ile imzalanan Bireysel Kredi Sözleşmesi uyarınca bankanın davalıdan alacağının temini için ... 28. İcra Müdürlüğü'nün 2014/19607 Esasa sayılı dosyası ile icra takibi başlatıldığını, davalının takibe itiraz etmesi nedeniyle takibin durduğunu ileri sürerek itirazın iptali ile takibin devamına, %20 icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı, davaya cevap vermiştir.
+Mahkemece, davanın kısmen kabulüne, ... 28. İcra Müdürlüğü'nün 2014/19607 esas sayılı dosyasında davalı tarafça yapılan itirazın kısmen iptaline, takibin 367,42 TL üzerinden devamına, fazlaya ilişkin talebin reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının temyiz itirazlarının reddi gerekir.
+2-14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2016 tarihinden itibaren 2.190,00 TL'ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davalı tarafından temyiz edilen parasal değer, davanın kısmen kabulüne dair 367,42 TL'ye ilişkin olup, bu miktar karar tarihi itibariyle 2.190,00 TL'yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2. fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle davalının miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenle davacının temyiz itirazların reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 2.bentte açıklanan nedenle davalı tarafın temyiz dilekçesinin REDDİNE, aşağıda dökümü yazılı 6,70 TL. kalan harcın davacıdan alınmasına, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 06/11/2018 gününde oybirliğiyle karar verildi.
