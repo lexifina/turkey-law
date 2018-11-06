@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/4631 E. , 2018/10422 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11 maddesi uyarınca açıklanması ile TCK'nın 179/2, 62, 50/3-1-a, 52/1-2 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, 01.06.2012 tarihinde işlediği sabit görülen trafik güvenliğini tehlikeye sokma suçundan dolayı TCK'nın 179/2, 62/1 maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına ve CMK’nın 231/5. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına dair Antalya 28. Asliye Ceza Mahkemesinin 28.05.2015 tarihli, 2014/289 esas, 2015/859 sayılı kararının itiraz edilmeden 07.07.2015 tarihinde kesinleşmesinin ve kesinleşme tarihinden itibaren 5 yıllık denetim süresinin başlamasının ardından, Aydıncık (Mersin) Asliye Ceza Mahkemesinin 24.05.2017 tarihli, 2016/46 esas, 2017/75 sayılı kararı ile 23.03.2016 tarihinde işlediği sabit görülen 6136 sayılı yasaya muhalefet suçundan dolayı 6136 sayılı yasanın 13/1, 62/1, 52, 52/4 maddeleri gereğince 10 ay hapis ve 500 TL adli para cezası ile cezalandırılmasına ilişkin mahkumiyet hükmü 24.05.2017 tarihinde kesinleşen sanık hakkında, denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle ihbarda bulunulmasını müteakip, duruşma açılarak, sanığın savunması alınıp, 28.05.2015 tarihli hükmün CMK'nın 231/11. maddesi gereğince açıklanmasına ilişkin Antalya 8. Asliye Ceza Mahkemesinin kararını kapsayan dosya incelendi.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sübuta yönelik yerinde görülmeyen sair temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 06/11/2018 tarihinde oybirliğiyle karar verildi.
