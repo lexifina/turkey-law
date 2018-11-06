@@ -1,0 +1,43 @@
+T.C.
+İZMİR
+3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2017/1231
+KARAR NO : 2018/1160
+DAVA : Tazminat (Trafik Sigorta Sözleşmesi Kaynaklı Rücuen)
+DAVA TARİHİ: 07/11/2017
+KARAR TARİHİ: 06/11/2018
+Mahkememizde görülmekte olan Tazminat (Trafik Sigorta Sözleşmesi Kaynaklı Rücuen) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekilinin dava dilekçesinde özetle; Müvekkiline ait ... plakalı araca, 23.09.2017 tarihinde İzmir ili, Konak İlçesi, Bornova-Karşıyaka yol ayrımında davalı sigortaca sigortalı ... plakalı, sürücüsü ..., maliki ... olan aracın çarptığını, kaza sonucu davacının aracında maddi hasar oluştuğunu, kazada kusurlu aracın kaza tarihi itibariyle davalı... şirketi tarafından ... poliçe nolu trafik sigortası ile sigortalı olduğunu, davalı sigortaya başvurulduğunu, hasar dosyası açıldığını, davacının aracında meydana gelen zararın karşılanmadığını beyanla fazlaya ilişkin hak ve alacakları saklı kalmak kaydıyla 200,00 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili ile yargılama giderleri ve vekalet ücretinin davalı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekilinin davaya cevap dilekçesinde özetle; Davayı kabul anlamına gelmemek kaydıyla poliçeden dolayı maddi zarar halinde araç başına azami sorumluluk limitinin 33.000,00 TL olup sigortalı araç sürücüsünün kusuru oranında ve zarar nispetinde olduğunu, davacı aracının pert olup olmadığını, eğer pert ise sovtaj değerinin tespit edilmesi gerektiğini, kazaya karışan araçların kusurunun tespit edilmesini, davacıya at araçta meydana gelen gerçek zararının mahkemece tespitini, sigortacı yönünden bedeli ödeme yükümlülüğünün belgelerin ibrazından itibaren (8) işgünü içinde, başvuru olmadığı tarihte dava tarihinde muaccel hale geldiğinden bu tarihlerden öncesi için faiz sorumlulukları bulunmadığını beyanla davanın reddine karar verilmesini, yargılama giderleri ve vekalet ücretinin davacı tarafa yükletilmesine karar verilmesini talep ve beyan etmiştir.
+Taraflar arasında uyuşmazlık bulunan hususların:
+Davalı sigortaya sigortalı... plaka sayılı araç ile davacıya ait ... plaka sayılı araçlar arasında meydana gelen kazada tarafların kusur oranları, davacı aracında hasar ve değer kaybı oluşup oluşmadığı, oluşmuş ise miktarı, noktalarında toplandığı tespit edilmiştir.
+DELİLLER:
+Trafik kaza tespit tutanağı, davacı aracına ilişkin fotoğraflar, sürücülere ait ruhsat ve ehliyet fotokopileri, ekspertiz raporu, faturalar dosyamız içerisindedir.
+Davalı sigortaya müzekkere yazılarak celp edilen ZMMS poliçesi ve hasar dosyası dosyamız içerisine alınmıştır.
+Araçlara ait trafik kayıtları ilgili Trafik Tescil Şube Müdürlüğüne müzekkere yazılarak celp edilmiş ve dosyamız içerisine alınmıştır.
+Mahkememizce dosya kusur ve hasar uzmanı bir bilirkişiye tevdi edilerek tarafların kazadaki kusur oranları, davacı aracında hasar ve değer kaybı oluşup oluşmadığı, oluşmuş ise miktarı hususlarında rapor düzenlenmesi istenilmiş, bilirkişi tarafından düzenlenen raporda özetle; Sigortalı araç Sürücüsü ..., sevk ve idaresindeki ...plakalı aracı ile, kazaya sebebiyet verdiğinden ... sayılı Karayolları Trafik Kanunun ...ve asli kusurlardan ... kurallarını ihlal etmesi neticesinde, kazanın oluşumunda % 100 asli ve tam kusurlu olduğu, davacıya ait olan...plakalı aracın sürücüsü ...; aracıyla kendi şeridinde kurallara uygun şekilde seyir halinde olduğundan kaza esnasında kurallara aykırı bir davranışı olmadığından, kazanın oluşumunda kusursuz olduğu, dava dışı sürücü ... plakalı araç sürücüsü ..., idaresindeki, kendi şeridinde kurallara uygun şekilde seyir halinde olduğundan kaza esnasında kurallara aykırı bir davranışı olmadığından, kazanın oluşumunda kusursuz olduğu,
+23/09/2017 tarihli kaza neticesinde davacıya ait olan ... plakalı araçta hasar ve değer kaybı oluştuğu, ancak;...plakalı araçta oluşan hasar miktarının eksper raporuna göre 26.987,82 TL+...olduğu, aracın Sovtaj değerinin 24.326,00 TL olduğu, aracın hasar onarım miktarı (26.987,82 TL+...) ile Sovtaj değeri (24.326,00 TL) toplamının, aracın rayiç değerini (45.000 TL) aştığı, bu nedenle aracın onarımının ekonomik olmayacağı, pert-total işlemine tabi tutulması gerektiği, Pert-Total işlemi uygulandığında gerçek zararın yerleşik Yargıtay kararlarına göre rayiç değer (45.000 TL) ile sovtaj değer (24.326 tl) farkı 20.674,00 TL olduğu, aracın onarımının ekonomik olmayacağı, Pert-Total işlemine tabi tutulması gerektiği için, araç ağır hasarlı olarak perte ayrılacağından değer kaybı oluşmayacağı yönünde görüşlerini belirtmiştir.
+Davacı vekili 08/06/2018 tarihli dilekçesi ile; Dava dilekçesinde talep ettikleri hasar bedeli için 50,00.-TL olan taleplerini, 20.524,00.-TL artırarak 20.674,00.-TL'ye çıkardıklarını beyan etmiştir.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:
+Dava, trafik kazasından kaynaklı hasar bedeli ve değer kaybı bedelinin tahsiline ilişkin maddi tazminat davasıdır.
+Davalı sigortaya ZMMM sigortasıyla sigortalı olan ve dava dışı sürücü ... sevk ve idaresinde bulunan...plaka sayılı aracın 23/09/2017 tarihinde saat 03:45 sıralarında Alsancak' dan Bornova yönüne doğru seyir halinde iken Bornova -Karşıyaka ayrımına yaklaşık... üzerindeki yolun virajlı kısmında direksiyon hakimiyetini kaybederek aracın sol ön kısmı ile önünde orta şeritte seyir halinde bulunan davacıya ait sürücü ...' ın sevk ve idaresindeki ... plakalı araca çarptığı, davacıya ait ... plakalı aracın çarpmanın etkisiyle hakimiyetini kaybederek aracın ön kısımları ile yolun sağındaki demir bariyerlere çarptığı, meydana gelen kaza neticesinde ... plaka sayılı araçta kaza nedeni ile hasar oluştuğu anlaşılmıştır.
+Mahkememizce kusur ve otomotiv uzmanı bilirkişi ...' den aldırılan raporun denetime elverişli ve açık olması nedeniyle itibar edildiği, buna göre davalı araç sürücüsünün kazanın oluşumunda %100 kusurlu olduğu, davacı aracında meydana gelen hasarın 20.674,00 TL olduğu, değer kaybına ilişkin olarak aracın hasar onarım miktarı ile Sovtaj değeri toplamının, aracın rayiç değerini aştığı, pert-total işlemine tabi tutulması gerektiği, araç ağır hasarlı olarak perte ayrılacağından değer kaybı oluşmayacağı kanaatine varılmıştır.
+Tüm bu bilgiler ışığında; davalı sigortanın ... plaka sayılı aracın ZMM sigortacısı olması nedeniyle poliçe kapsamında sorumlu olduğu kanaatine varılmış, davacının talep edebileceği hasar bedelinin 20.674,00-TL olduğu, davacı vekilince hasar bedelinin ıslah yoluyla 20.674,00 TL na çıkarıldığı, ıslah harcının tamamlandığı, mahkememizce davacı tarafın hasar bedeli ve değer kaybı taleplerine ilişkin hasar bedeli yönünden ıslah edilen miktarlar üzerinden davanın kabulüne karar verilmiş, ... plaka sayılı araçta, kazaya bağlı olarak değer kaybı meydana gelmediği anlaşılmakla değer kaybına ilişkin talebin reddine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1) DAVANIN KISMEN KABULÜ İLE;
+20.674,00 TL hasar tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine,
+Davacının değer kaybı istemine ilişkin talebinin reddine,
+2) Alınması gereken 1.412,24.-TL harçtan peşin alınan 31,40.-TL harcın ve tamamlama harcı olan 351,00-TL' nın mahsubu ile bakiye 1.029,84.-TL harcın davalıdan alınarak hazineye gelir kaydına,
+3) Peşin harç için yapılan 62,80.-TL harç ile tamamlama harcı için yapılan 351,00-TL harç olmak üzere toplam 413,80-TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+4) Davanın red ve kabul edilen bölümleri orantılı olarak nazara alınıp bir kısım yargılama giderleri davacı üzerinde bırakılarak davacı tarafından yapılan 544,70.-TL yargılama giderinden 543,38.-TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+5) Davacı kendisini bir vekil ile temsil ettirdiğinden hüküm tarihindeki ... gereğince davanın kabul edilen bölümü üzerinden hesaplanan 2.480,88.-TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+6) Davalı kendisini bir vekil ile temsil ettirdiğinden hüküm tarihindeki ... gereğince davanın reddedilen bölümü üzerinden hesaplanan 50,00.-TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+7) Karar kesinleştiğinde ayrıca karar yazılmaya gerek görülmeden artan gider avansının derhal taraflara iadesine,
+Dair; davacı vekilinin yüzüne karşı, gerekçeli kararın tebliğinden itibaren ... haftalık süre içerisinde mahkememize yahut başka bir yer mahkemesine dilekçe ile başvurmak ve istinaf harcı ile gerekli giderlerin tamamını ödemek suretiyle İzmir Bölge Adliye Mahkemesi nezdinde istinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.06/11/2018
+
+Katip ...
+¸
+
+Hakim ...
+¸
