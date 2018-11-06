@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/9488 E. , 2018/12882 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi’nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydına göre Edremit 3. Asliye Ceza Mahkemesinin 15/06/2011 tarih, 2009/115 E. 2011/293 K. sayılı ilamı ile verilmiş 18.10.2011 tarihinde kesinleşen 2 yıl 1 ay hapis cezasının daha ağır olması sebebiyle tekerrüre esas alınması gerekirken, Burhaniye Ağır Ceza Mahkemesinin 12/06/2001 tarih ve 1998/25 E. 2001/154 K. sayılı adli para cezasına ilişkin ilamın tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından sanık hakkında Burhaniye Ağır Ceza Mahkemesinin 12/06/2001 tarih ve 1998/25 E. 2001/154 K. sayılı kararının tekerrüre esas alınmasına ilişkin bölümün çıkartılarak yerine Edremit 3. Asliye Ceza Mahkemesinin 15/06/2011 tarih, 2009/115 E. 2011/293 K. sayılı kararına konu 2 yıl 1 ay hapis cezasına ilişkin kararın mükerrirliğe esas alınmasına, ancak karşı temyiz bulunmaması nedeniyle 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın kazanılmış hakkı korunarak, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek sürenin, Burhaniye Ağır Ceza Mahkemesinin 12/06/2001 tarih ve 1998/25 E. 2001/154 K. sayılı kararındaki ceza süresine göre belirlenmesine karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 06.11.2018 gününde oybirliğiyle karar verildi.
