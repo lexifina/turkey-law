@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2018/485 E. , 2018/10133 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dairemiz 20/06/2017 gün ve 2015/689-2017/6983 E-K sayılı ilamı ile; hükmü maktu harçla temyiz eden davalı ...Ş.'ye eksik harcı ikmal etmesi için HUMK'un 434. maddesi uyarınca mehil verilmesi, süresi içinde harç ikmal edildiği takdirde dosyanın temyiz incelemesi yapılmak üzere geri gönderilmesi, süresi içinde harç yatırılmadığı takdirde kararın temyiz edilmemiş sayılmasına karar verilmesi için dosyanın mahkemesine geri çevrilmesine karar verilmiştir.
+Ancak mahkemece geri çevirme ilam gereği olarak, "hükmü temyiz eden davalı vekiline süre verilmesi, süresi içerisinde harç yatırılmadığı takdirde aynı madde gereğince işlem yapılması, süresi içerisinde harç yatırıldığı takdirde dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi" gerekirken, eksik harcın tamamlanmasına ilişkin 01.08.2017 tarihli müzekere, (hükmü temyiz etmemiş olan) davacılar vekiline tebliğ edilmiş, sonuç olarak geri çevirme ilamı gereği yerine getirilmeden dosya Dairemize gönderilmiş olup, belirtilen hususun yerine getirilmesi için gerekli özenin gösterilmesi hatırlatılarak mahalline İKİNCİ KEZ GERİ ÇEVRİLMESİNE, 06/11/2018 tarihinde oybirliğiyle karar verildi.
