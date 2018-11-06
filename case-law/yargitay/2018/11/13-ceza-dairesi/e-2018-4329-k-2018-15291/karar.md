@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2018/4329 E. , 2018/15291 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+A-Sanık ... hakkında kurulan hükme yönelik temyiz incelemesinde:
+16.01.2014 tarihli 2013/81 E, 2014/2 K sayılı ilamı ile Mahkemesince kurulan hükmün diğer sanıklar ... ve ... tarafından temyizi üzerine yapılan inceleme sonucu, Yargıtay 13. Ceza Dairesinin 18.10.2016 tarihli ilâmı ile verilen bozma kararının, süresinde kararı temyiz etmeyen sanık ...'a da teşmiline karar verildiği, Bozma kararına uygun olarak Mahkemesince kurulan hükmün sanık ... tarafından da temyiz edildiğinin anlaşılması karşısında; Yargıtay Ceza Genel Kurulunun 31.01.2017 tarihli ve 2016/982 K, 2017/29 K. sayılı Dairemizce benimsenen kararıda dikkate alınarak daha önce süresinde kararı temyiz etmeyen sanığın anılan karara ilişkin olarak temyiz hakkı bulunmadığından, sanık ...'ın temyiz isteminin tebliğnameye aykırı olarak REDDİNE
+B-Sanıklar ... ve ... hakkında kurulan hükümlere yönelik temyiz incelemesine gelince;
+Bölge adliye mahkemelerinin, 26.9.2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2 nci maddesi uyarınca Resmi Gazetede ilan edilecek göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322 nci maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326 ncı maddeleri uygulanacağı... ” hususu nazara alındığında temyiz süresinin 1412 sayılı Ceza Muhakemeleri Usulü Kanununun 310/1. maddesi uyarınca bir hafta olduğu, ancak 7035 sayılı kanunla değişik 5271 sayılı Ceza Muhakemesi Kanununun 291. maddesine göre ise bir hafta olan temyiz süresinin on beş güne çıkarıldığı, bu itibarla 05.08.2017 ve bu tarihten sonra verilen kararlar yönünden sanık lehine değerlendirme ile temyiz süresinin on beş gün olarak kabul edilmesi gerektiği belirlenmekle, sanık ...'ın temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar ... ve ...'ın temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 06.11.2018 tarihinde oybirliği ile karar verildi.
