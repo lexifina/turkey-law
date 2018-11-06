@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/12063 E. , 2018/8634 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Sakarya 3. Ağır Ceza Mahkemesiyle Şanlıurfa 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve daha önce Sakarya 1. Asliye Ceza Mahkemesiyle Şanlıurfa 1. Asliye Ceza Mahkemesi arasında doğan yetki uyuşmazlığının çözümüne ilişkin Dairemizin 25/03/2013 tarihli, 2013/2379 Esas, 2013/2256 Karar sayılı merci tayini kararının, halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayıl Yargıtay İçtihadı Birleştirme Kurulu Kararı uyarınca kesin ve uyulmasının zorunlu bulunmasına göre yetki hususu tekrar değerlendirme konusu yapılamayacağından, yerinde görülmeyen Şanlıurfa 4. Ağır Ceza Mahkemesinin 23/01/2018 gün ve 2018/75 E. 2018/77 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 06/11/2018 tarihinde oy birliğiyle karar verildi.
