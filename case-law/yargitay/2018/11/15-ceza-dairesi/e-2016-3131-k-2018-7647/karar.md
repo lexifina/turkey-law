@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/3131 E. , 2018/7647 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Dolandırıcılık ve özel belgede sahtecilik suçundan sanığın beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılan kurum yetkililerinin sanığın iş yerinde yaptıkları olağan denetimde, sayaç üst kapağında açık olduğunu ve sayacın imal tarihinin tutmaması nedeniyle sayacı değiştirilmesine ve laboratuvarda incelenmesine karar verdikleri, ancak sanık tarafından sayaç panosuna takılı asma kilit anahtarının temin edilememesi nedeniyle tutanak düzenlenerek sanığa anahtar temini için iki gün süre tanındığı, 28/03/2011 günü görevlilerce sayaç değişimi için gidildiğinde, sanığın iş yerine ait önceki sayacın habersizce söküldüğü, var olan sayacın ise kurumun mutat kırmızı mührü yerine mavi mühürle mühürlendiğinin görüldüğü, sanığın bu şekilde yapmış olduğu usulsüzlüğü gizlemek ve muhtemel kaçak elektrik cezasından kurtulabilmek amacıyla iş yerine kendisini ... görevlisi olarak tanıtan iki kişinin gelip asma kilidi kestikten sonra sayacı değiştirdiklerini, kendisinden 250 TL sayaç parası aldıklarını iddia edip bu kişiler tarafından düzenlendiğini beyan ettiği bir adet sahte tutanak suretini ibraz etmek suretiyle dolandırıcılık ve özel belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda; sanık savunması, tanık beyanı, bilirkişi raporu ile dosya kapsamından, mahkemenin delil yetersizliği ve suçun unsurları itibariyle oluşmaması gerekçelerine dayanan beraat kararlarlarına ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 06/11/2018 tarihinde oybirliğiyle karar verildi.
