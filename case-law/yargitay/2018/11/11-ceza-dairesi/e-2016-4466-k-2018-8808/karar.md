@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/4466 E. , 2018/8808 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanığın adli sicil kaydında yer alan ilamın, hükmün açıklanmasının geri bırakılmasına engel teşkil ettiği cihetle tebliğnamedeki bu yönde bozma isteyen düşünceye iştirak edilmemiş, aynı ilam TCK'nin 51. maddesinde düzenlenen hapis cezasının ertelenmesine de engel teşkil ettiğinden sanığın cezasının ertelenmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, defter belge ibraz etme istem yazısının sanığa 15.08.2011 tarihinde tebliğ edilmesinden itibaren 15 günlük sürenin bitimi olan “30.08.2011” tarihinin, defter ve belge ibraz etmeme suçunun işlendiği tarih olduğu gözetilmeden, gerekçeli karar başlığında suç tarihinin “05.09.2011” olarak yanlış gösterilmesinin mahallinde düzeltilmesi ve kasıtlı suçtan mahkumiyetin kanuni sonucu olan ve kazanılmış hak kapsamına girmeyen 5237 sayılı TCK'nin 53. maddesinin, Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 karar sayılı iptal kararı ile birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 06.11.2018 tarihinde oy birliği ile karar verildi.
