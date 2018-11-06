@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2018/2033 E. , 2018/16704 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanığın cezasından kemik kırığı nedeniyle artırım yapılması esnasında uygulanan kanun maddesi olan TCK'nin 87/3. maddesinin gösterilmemesi, mahallinde düzeltilebilir yazım hatası olarak kabul edilmiştir.
+5237 sayılı TCK'nin 86/1. maddesi uyarınca belirlenen 1 yıl hapis cezası üzerinden TCK'nin 86/3-a maddesi gereği (1/2) oranında artırım uygulanırken hesap hatası yapılarak "1 yıl 6 ay" hapis cezası yerine "2 yıl" bulunması, devamında TCK'nin 87/3. maddesi gereği (2/12) oranında artırım yapılırken sonuç cezanın "1 yıl 9 ay" hapis cezası yerine "2 yıl 4 ay" olarak tespit edilmesi, devamında TCK'nin 62. maddesi gereği (1/6) oranında indirim yapılırken sonuç cezanın "1 yıl 5 ay 15 gün" hapis cezası yerine "1 yıl 11 ay 10 gün" olarak tespit edilmesi suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasında TCK'nin 86/3-a maddesinin uygulandığı kısımdan "2 yıl" ibaresi çıkartılarak yerine "1 yıl 6 ay" ibaresinin eklenmesi, devamında TCK'nin 87/3. maddesinin uygulandığı kısımdan "2 yıl 4 ay" ibaresi çıkartılarak yerine "1 yıl 9 ay" ibaresinin eklenmesi, devamında TCK'nin 62. maddesinin uygulandığı kısımdan "1 yıl 11 ay 10 gün" ibaresi çıkartılarak yerine "1 yıl 5 ay 15 gün" ibaresi eklenmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 06.11.2018 gününde oy birliğiyle karar verildi.
