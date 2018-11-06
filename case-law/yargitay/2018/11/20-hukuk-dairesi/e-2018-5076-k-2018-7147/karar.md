@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2018/5076 E. , 2018/7147 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Adliye Mahkemesi 8. Hukuk Dairesi
+DAVALILAR : ... ve Ark.
+
+Taraflar arasındaki davanın yapılan yargılaması sonunda kurulan hükmün Yargıtayca duruşmalı olarak incelenmesi davalılar ... ve ... vekili tarafından istenilmekle, tayin olunan 06/11/2018 günü için yapılan tebligat üzerine, temyiz eden ve duruşma talebinde bulunan davalılar ... ve ... vekili Av.... ile karşı taraftan davacı Hazine vekili Av.... geldiler, başka gelen olmadı, açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra, gelenlerin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi. İş karara bırakıldı. Bilahare dosya içindeki tüm belgeler incelenip gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1-Çekişmeli taşınmazların bulunduğu alanı kapsayan 1958 tarihli memleket haritasının yapımına esas alınan en eski tarihli hava fotoğrafları ile 1963 yılına ait ve yine 1985-1990 yıllarına ait hava fotoğrafları bulunduğu yerlerden getirtildikten sonra; dava dosyasının yapılan 3. keşif sonucu hazırlanan raporları düzenleyen fen ve orman bilirkişilerine tevdi ile hava fotoğrafları ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritalar komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların çevre parsellerle birlikte hava fotoğrafları üzerinde gösterilmeli, hava fotoğraflarının stereoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak, temyize konu taşınmazın niteliği ve kullanım durumu ile tasarruf sınırlarının belirgin olarak görünüp görünmediği belirlenmeli, taşınmazın üzerindeki bitki örtüsünün cinsi, yaşı, dağılımı, kapalılık oranının açıklandığı müşterek imzalı, açıklamalı ve krokili ek rapor alınması,
+2-Çekişmeli taşınmazın bulunduğu yörede 07/06/2002 tarihinde ilan edildiği anlaşılan aplikasyon ve 2/B madde uygulamasına ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin temin edilerek alınacak bütün cevabi yazıların bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 06/11/2018 günü oybirliğiyle karar verildi.
