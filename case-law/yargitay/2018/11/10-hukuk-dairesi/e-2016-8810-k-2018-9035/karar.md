@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2016/8810 E. , 2018/9035 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı ... vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 17.02.2008 tarihinde geçirdiği trafik- iş kazası sonucu ölen sigortalının hak sahiplerine bağlanan gelir nedeniyle uğranılan Kurum zararının 506 sayılı Yasa'nın 26. maddeleri uyarınca teselsülen tahsili istemine ilişkin olup, mahkemece davanın kabulüne karar verilmiştir.
+Dosyadaki yazılara toplanan delillere göre, davacının tüm, davalının sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+İnceleme konusu davada; Dosyada alınan 25.08.2014 tarihli kusur raporu ile davalı işveren ... kusursuz, sigortalı sürücü Tamer Başol %60, diğer sürücü ... %40 oranında kusurlu bulunduğu, kusur raporu esas alınarak hüküm kurulduğu, ancak dosyadaki gelir tablosundan 506 sayılı yasanın 92. maddesi uygulaması yapıldığı, mahkemece bu husus değerlendirilmeden gelir miktarı üzerinden hüküm kurulduğu anlaşılmaktadır.
+506 sayılı Yasa'nın 92. maddesi, “Malûllük, yaşlılık ve ölüm sigortaları ile iş kazalarıyla meslek hastalıkları sigortasından hak kazanılan aylık ve gelirler birleşirse, sigortalıya veya hak sahibine bu aylık ve gelirlerden yüksek olanın tümü, eksik olanın da yarısı bağlanır. Bu aylık ve gelirler eşitse, iş kazalarıyla meslek hastalıkları sigortasından bağlanan gelirin tümü, malûllük, yaşlılık ve ölüm sigortalarından bağlanan aylığın da yarısı verilir.” düzenlemesini içermektedir.
+Kurumun, sigortalıya bağladığı ilk peşin sermaye değerli gelirden fazlasını isteme hakkı bulunmadığı gibi; bağlanan gelirin kesildiği veya kesilmesi gereğinin, yargılama sürecinde ortaya çıktığı durumlarda; Kurumun ödemediği veya ödemeyecek olduğu gelir kesimini rücuan isteyemeyeceği yönü de, tazmine yönelik davada gözetilmesi gereken genel ilkeler arasında bulunmaktadır.
+Dava konusu edilen gelirlerin, 506 sayılı Yasa'nın 92. maddesi (5510 sayılı Yasa’nın 54. madde) uyarınca indirildiğinin anlaşılması halinde; davalının tazminle sorumlu olduğu ilk peşin sermaye değerli gelir miktarının; gelirin başladığı tarih itibariyle 506 sayılı Yasa'nın 92. maddesi (5510 sayılı Yasa’nın 54. madde) uyarınca indirilmiş hâli üzerinden hesaplanan ilk peşin sermaye değerli gelir miktarına, indirme tarihine kadar yapılan fiili ödeme miktarının yarısı da eklenmesi suretiyle belirlenmelidir.
+Eldeki davada öncelikle sigortalının hak sahiplerine bağlanan gelire 506 sayılı Kanunun 92. maddesinin uygulanıp uygulanmadığı, 92. madde uygulanmış ise gelirin başladığı tarih itibariyle 506 sayılı Yasa'nın 92. maddesi uyarınca indirilmiş hâli üzerinden hesaplanan ilk peşin sermaye değerli gelir miktarları ve indirme tarihine kadar yapılan fiili ödeme miktarları kurumdan sorulmalı, bütün eksik hususlar tamamlandıktan sonra yukarıda belirtildiği üzere değerlendirme yapılarak hasıl olacak sonuca göre hüküm kurulmalıdır.
+Mahkemece, bu maddi ve hukuki esaslar göz önünde tutulmaksızın, eksik inceleme ve yanılgılı değerlendirme sonucunda yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı ... vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...'ya iadesine, 07.11.2018 gününde oybirliğiyle karar verildi.
