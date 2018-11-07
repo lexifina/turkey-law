@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/5172 E. , 2018/10278 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+İncelenmesine gerek duyulan, dosya içerisinde bulunmayan, ... 4. İcra Müdürlüğünün 2014/2671, Gönen İcra Müdürlüğünün 2013/2893 ve Gönen İcra Müdürlüğünün 2013/2219 sayılı dosyalarının ilgili birimden istenilmesi (tebligatlar, haciz tutanakları, menkul haczine dair evraklar vs dosya içerisinde olduğu kontrol edilerek), ayrıca davalı borçlunun devrettiği ve dava dilekçesinde tasarrufun iptali talep edilen ... Mah. 963 ada 1 nolu parselde kayıtlı Zemin kat C Blok 1 nolu taşınmaz ve 1486 ada 4 nolu parselde kayıtlı 3. Kat A Blok 15 nolu bağımsız bölümün ilk tesisinden itibaren gösterir tapu kayıtları, tapu kütüğü fotokopileri ve tüm devirlere ilişkin resmi senetler tapu müdürlüğünden getirtilerek eklendikten ve talep edilen hususlarda eksiklik olmadığı anlaşıldıktan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 07/11/2018 tarihinde oybirliğiyle karar verildi.
