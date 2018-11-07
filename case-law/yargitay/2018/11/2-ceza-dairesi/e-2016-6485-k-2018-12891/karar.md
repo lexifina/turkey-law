@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2016/6485 E. , 2018/12891 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Tekerrüre esas alınan Şanlıurfa 4.Asliye Ceza Mahkemesinin 23/12/2013 kesinleşme tarihli 2013/725 esas 2013/1994 karar sayılı kararında iki ayrı suçtan mahkumiyet kararı bulunması nedeniyle, 5275 sayılı Yasa'nın 108/2. maddesi gereğince, en ağır cezaya ilişkin hükümlülüğün tekerrüre esas alınması gerekirken, hangisinin tekerrüre esas alındığı belirtilmeden yazılı şekilde karar verilmesi,
+2- Mükerrirlere özgü infaz rejimi ve denetimli serbestlik tedbirinin ne şekilde uygulanacağı, süresi ve bu hususta karar verecek merci 5275 sayılı CGTİHK'nun 108. maddesinde düzenlenmiş olup, aynı maddenin 5. fıkrası ile tekerrür dolayısıyla belirlenen denetim süresinde koşullu salıverilmeye ilişkin hükümlerin uygulanacağı belirtilmiştir. Bu nedenle, denetimli serbestlik tedbirinin süresinin infaz aşamasında 5275 sayılı Kanun hükümleri uyarınca belirlenmesinin gerektiği gözetilerek, 5237 sayılı TCK'nın 58/7. maddesi gereğince sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının belirtilmesiyle yetinilmesi gerekirken, infazı kısıtlar biçimde sanık hakkında bir yıl süreyle denetimli serbestlik tedbirinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı CMUK’nin 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, "Şanlıurfa 4.Asliye Ceza Mahkemesinin 23/12/2013 kesinleşme tarihli 2013/725 esas 2013/1994 karar sayılı kararına konu hırsızlık suçu nedeniyle hükmolunan 8 ay hapis cezasına ilişkin mahkumiyet kararının tekerrüre esas alınmasına” ve hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasıyla ilgili kısımda yer alan ''1 yıl süre ile" ibaresinin çıkartılmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 07/11/2018 gününde oybirliğiyle karar verildi.
