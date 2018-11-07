@@ -1,0 +1,13 @@
+4. Hukuk Dairesi 2016/10657 E. , 2018/6735 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 18/02/2015 gününde verilen dilekçe ile haksız haciz sebebiyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 09/05/2016 günlü kararın Yargıtayca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının tüm temyiz itirazları reddedilmelidir.
+2-Davalının manevi tazminata yönelik temyiz itirazlarının incelenmesinde;
+Dava, haksız haciz sebebiyle maddi ve manevi tazminat istemine ilişkindir. Mahkemece; davanın kısmen kabulüne karar verilmiş hüküm, taraf vekilleri tarafından temyiz edilmiştir.
+Davacı vekili, müvekkiline ait işyerinde, dava dışı borçlular ... ve ... aleyhine yapılan icra takibi sebebiyle haciz işlemi yapılarak müvekkiline ait olan eşyaların haczedildiğini, haczedilen malların müvekkiline ait olduğundan istihkak davası açtıklarını ve davanın kabul edilmesi üzerine haczedilen malların müvekkiline iade edildiğini fakat haczedilen eşyalara zarar verildiğini, ticari hayatının bu sebeple son bulduğunu ve yapılan haczin haksız olduğunu belirterek maddi ve manevi tazminat isteminde bulunmuştur.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, maddi zararın ispatlanamadığından maddi tazminat talebinin reddine ve yapılan haczin haksız olduğu gerekçesiyle manevi tazminat isteminin kısmen kabulüne karar verilmiştir.
+Haksız haciz nedeniyle manevi tazminata hükmedilebilmesi için davalının kötü niyetinin ve ağır kusurunun varlığı ile buna bağlı olarak zararının oluşması gereklidir. Olayların dosya içerisindeki gelişimi dikkate alındığında salt davacıya zarar vermek amacıyla haciz işleminin yapıldığı başka bir ifade ile takibin haksız ve kötü niyetli olduğu söylenemez. Şu durumda, manevi tazminat isteminin tümden reddine karar verilmesi gerekirken, hatalı değerlendirme ile kısmen kabulüne karar verilmiş olması yerinde değildir; kararın bu nedenle bozulması gerekmiştir.
+SONUÇ : Temyiz edilen kararın yukarıda (2) no'lu bentte gösterilen nedenle davalı yararına BOZULMASINA; davalının diğer temyiz itirazlarının incelenmesine yer olmadığına, davacının tüm temyiz itirazlarının ilk bentte açıklanan nedenlerle reddine ve davalıdan peşin alınan harcın istek halinde geri verilmesine 07/11/2018 gününde oy birliğiyle karar verildi.
