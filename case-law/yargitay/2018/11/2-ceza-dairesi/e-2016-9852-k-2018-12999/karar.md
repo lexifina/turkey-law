@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/9852 E. , 2018/12999 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+7201 sayılı Tebligat Kanunu'nun bilinen adreste tebligatı düzenleyen 10.maddesinin 1.fıkrasına göre tebligat, muhatabın bilinen en son adresinde yapılır. 6099 sayılı Kanun'un 3.maddesi ile eklenen aynı maddenin 2.fıkrasına göre ise bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
+Katılan ... ,...’ün yokluğunda verilen kararın, 7201 sayılı Tebligat Kanunu'nun bilinen adrese tebligatı düzenleyen 10. maddesine göre öncelikle katılanın kovuşturma aşamasındaki ifadesinde bilinen adresi olan “..../ İzmir ” adresine tebliğe çıkartılması, ancak bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilerek tebligatın bu adrese yapılması, katılanın, adres kayıt sistemindeki ‘’.... Mahallesi .... Bulvarı No: 50 İç Kapı No:16 ....’’ adresine Tebligat Kanunu'nun 21/2. maddesi uyarınca 10.11.2014 tarihinde yapılan karar tebliğinin geçersiz olduğunun anlaşılması karşısında; Katılan ... ,...’ün bilinen son adresine (cezaevinde ise cezaevi adresine, cezaevinde olmaması halinde sorguda verdiği bilinen en son adresine, adreste tebligat yapılmaması halinde de MERNİS adresine olacak şekilde) gerekçeli hükmün tebliğ edilerek, sunması halinde temyiz dilekçesi de eklenerek ve ek tebliğname de düzenlenerek incelenmek üzere Dairemize gönderilmesi için dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 07.11.2018 tarihinde oy birliğiyle karar verildi.
