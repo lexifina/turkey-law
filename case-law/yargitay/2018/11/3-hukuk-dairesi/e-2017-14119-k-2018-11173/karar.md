@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2017/14119 E. , 2018/11173 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Uyuşmazlık; üst hakkı tesisinden kaynaklanan tazminat istemine ilişkin olup, mahkemece verilen 14.11.2008 günlü ve 2004/16 E.-2008/625 K. sayılı ilk hüküm, Yargıtay 14.Hukuk Dairesi Başkanlığı tarafından incelenmiş olup, mahkemece Yargıtay 14.Hukuk Dairesi Başkanlığının bozma ilamına uyularak 29.01.2013 günlü ve 2011/34 E.-2013/6891 K. sayılı hüküm tesis edilmiştir. İş bu ikinci hüküm yine aynı daire tarafından incelenerek ikinci kez bozulmuş, mahkemece bozma ilamına uyularak yeniden yapılan yargılama neticesinde yeniden kurulan hüküm davacının temyizi üzerine Yargıtay 14.Hukuk Dairesine gönderilmiştir.
+Aynı mahiyetteki davaların temyiz inceleme görevi, Hukuk İşbölümü İnceleme Kurulu'nun 2016/31157 E.-2016/34493 K. sayılı ilamı ile Yargıtay 14.Hukuk Dairesine verilmiştir.
+Davanın açıklanan niteliğine göre inceleme görevi Yargıtay 14. Hukuk Dairesinindir. Ne var ki dosya, Yargıtay 14. Hukuk Dairesinin 14.06.2017 günlü ve 2016/15353 E.- 2017/5099 K.sayılı görevsizlik kararı ile Dairemize gönderilmiş olup, 23.07.2016 tarihinde yürürlüğe giren 6723 sayılı Yasanın 21.maddesi ile değiştirilen 2797 sayılı Yargıtay Kanununun 60/3 maddesi uyarınca temyiz incelemesini yapacak daire belirtilmek üzere dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesine, 07.11.2018 gününde oybirliğiyle karar verildi.
