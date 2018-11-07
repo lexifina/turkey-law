@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2016/2963 E. , 2018/7765 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 5237 TCK'nın 155/2, 43/1, 62, 52/2, 51, 51/3 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü sanık müdafii tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın katılana ait şirkette 15/02/2007 tarihinde 10/02/2012 tarihine kadar elektrikçi olarak çalıştığı, daha sonra iş yerinden ayrıldığı, katılan firmanın kullandığı kalıpların başka bir firmaca da kullanıldığının görülmesi üzerine iş yerinde yapılan tespitte sanığın firmada çalışırken firmaya ait bazı kalıpları belirli aralıklarla götürdüğü ve geri getirmediği iddia edilen olayda, sanığın mahkumiyetine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiş olup, sonuca etkili bulunmadığından tebliğnamedeki eksik araştırmaya ilişkin görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 51/3. maddesi uyarınca; cezası ertelenen hükümlü hakkında, bir yıldan az, üç yıldan fazla olmamak üzere bir denetim süresinin belirleneceği ve belirlenecek sürenin alt sınırının mahkûm olunan ceza süresinden az olamayacağı gözetilmeden; sanığın hizmet nedeniyle güveni kötüye kullanma suçundan 1 yıl 15 gün hapis cezası ile cezalandırılmasına karar verildiği halde, denetim süresinin 1 yıl olarak belirlenmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının TCK’nun 51/3 maddesinin uygulanmasına ilişkin bendindeki '' 1 yıl " ibaresinin çıkartılarak yerine " 1 yıl 15 gün " ibaresi eklenmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 07.11.2018 tarihinde oybirliği ile karar verildi.
