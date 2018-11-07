@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2016/8128 E. , 2018/8689 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : İhmali davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Taşköprü Tapu Müdürlüğünde görevli olan sanıkların olay tarihinde ... mirasçılarının intikal talebi üzerine yeterli kimlik araştırması yapmadan gerçek arsa sahibi olmayan murisin mirasçıları adına intikal işlemi yaparak katılanın mağduriyetine neden oldukları somut olayda, sübutu kabul edilen eylemin TCK'nın 257/1. maddesi kapsamında icrai davranışla görevi kötüye kullanma suçunu oluşturduğunun gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, hüküm fıkrasının B-1 no.lu bendinde sanıklardan Erdoğan'ın soyadının nüfus kaydına aykırı olarak "Ahmedoğlu" şeklinde yazılması mahallinde düzeltilmesi olanaklı yazım hatası kabul edilmiş, dosya kapsamı ve mevcut delil durumuna göre eksik araştırma ile karar verildiği yönündeki tebliğnamede bozma isteyen düşünceye iştirak edilmemiş, yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre sair temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+TCK'nın 51/7. madde ve fıkrasındaki düzenlemeye aykırı ve infazı kısıtlayacak şekilde sanığın denetim süresi içerisinde suç işlemesi halinde ertelenen cezasının tamamen infazına karar verilmesi,
+Suçu birlikte işleyen sanıkların kendisini vekille temsil ettiren katılan yararına hükmolunacak vekalet ücretinden "eşit" olarak sorumlu tutulmaları yerine, "müştereken ve müteselsilen" tahsiline hükmedilmesi suretiyle 5271 sayılı CMK'nın 326/2. maddesine aykırı davranılması,
+Kanuna aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA, ancak bu cihetlerin yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının A-9 ve B-9 no.lu bentlerinde yer alan "tamamen" ibaresinden önce gelmek üzere "kısmen veya" ibaresinin eklenmesi, hüküm fıkrasından katılan lehine vekalet ücreti hükmedilmesine ilişkin bölümden "müştereken ve müteselsilen" kelimelerinin çıkartılarak yerine "eşit olarak" ibaresinin eklenmesi suretiyle eleştirilen hususlar dışında sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 07/11/2018 tarihinde oy birliğiyle karar verildi.
