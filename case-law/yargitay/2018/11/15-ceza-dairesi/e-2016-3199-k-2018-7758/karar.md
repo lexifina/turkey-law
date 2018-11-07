@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2016/3199 E. , 2018/7758 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, kamu kurum ve kuruluşları, vb.tüzel kişiliklerin araç olarak kullanılması suretiyle dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından, sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın A.Ş.'nin yönetim kurulu başkanı olduğu, sanık ...'ın kardeşi olduğu, sanık ...'ın şirketin yetkilisi iken 14.08.2006 tarihinde şirket yetkisinin sona ermesine rağmen geriye yönelik olarak suça konu alacaklısı sanık ... borçlusu katılanın yetkilisi olduğu şirket A.Ş. olan 25.01.2006 tanzim tarihli 05.11.2009 ödeme tarihli 95.000 TL bedelli senet ile, 10.01.2006 tanzim tarihli 20.11.2009 ödeme tarihli 60.000 TL bedelli senetleri düzenleyerek sanık ...'e verdiği, onun da cirolayarak sanık ...'a verdiği, sanık ... vekili tarafından katılanın yetkilisi olduğu şirket aleyhine İzmir 25. İcra Müdürlüğünün 2009/20265 esas sayılı dosyası üzerinden icra takibi başlatmak suretiyle sanıkların üzerilerine atılı sahtecilik ve dolandırıcılık suçlarını işledikleri iddia edilen olayda; sanık savunmaları, katılan beyanı, tanık ifadeleri, bilirkişi raporu ve dosya kapsamından; sanıkların üzerilerine atılı suçları işlediklerine yönelik mahkumiyete yeter, her türlü şüpheden uzak kesin delil elde edilemediği gerekçesiyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin beraat kararının eksik inceleme sonucu verildiğine ve kararın bozulması gerektiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin ONANMASINA, 07.11.2018 tarihinde oybirliğiyle karar verildi.
