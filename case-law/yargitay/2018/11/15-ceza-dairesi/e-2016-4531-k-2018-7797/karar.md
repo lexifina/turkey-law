@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2016/4531 E. , 2018/7797 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : CMK'nın 223/2-e maddesi uyarınca beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Katılan şirkette geçici şoför olarak çalışan sanığın, şirkete ait ..ve .. plaka sayılı araçları 22/08/2006-21/10/2006 tarihleri arasında şirket işleri için kullandığı, sanığın işten ayrıldıktan sonra yapılan hesap denetiminde sanığın tespit edilemeyen şekilde taşıt tanıma kartını devre dışı bırakarak, kendisine teslim edilen taşıtlara çeşitli benzin istasyonlarında kapasitelerinin çok üzerinde ve sarf edilmesi imkansız ölçüde toplam 14.993,94 litre yakıt aldığı ve alınan bu yakıtlar için 33.654, 88.TL fatura bedeli çıktığı, sanığın işinin gerektirdiği kullanım kapasitesinin çok üzerinde yakıt alıp bu yakıtları da paraya çevirip mal edindiği, bu surette hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda,
+Sanığın inkara dayalı savunması ve şirket yetkilisi tanık 'nın alınan beyanında araçları takip eden ekip mobil sisteminin bulunduğunun belirtilmesi karşısında, maddi gerçeğin hiçbir kuşkuya yer bırakmayacak şekilde tespiti bakımından, sanığın katılan şirkette kullanımına verilen ... plaka sayılı araçların, sanığın kullandığı süre içerisinde yaptığı kilometre belirlenip, buna göre araç tanıma kartı ile aldığı akaryakıtın kullanılıp kullanılamayacağının gerekirse bilirkişi aracılığıyla tespit edilerek sonucuna göre sanığın hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle yazılı şekilde beraat hükmü verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı istem gibi 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 08/11/2018 tarihinde oybirliğiyle karar verildi.
