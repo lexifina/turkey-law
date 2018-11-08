@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2015/19065 E. , 2018/10363 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Mahkemece verilen karar davalı ... tarafından temyiz edilmiştir. Davalıya gerekçeli karar 08.05.2015 tarihinde tebliğ edilmiş, davalı kararı 21.05.2015 tarihinde maktu harç yatırmak suretiyle temyiz etmiş Mahkemece 02.10.2015 tarihli ek karar ile davalı ... tarafından temyiz harç ve masrafları süresinde tamamlanmadığından kararın temyiz edilmemiş sayılmasına karar verilmiş bu karar davalı ...'ya 14.10.2015 tarihinde tebliğ edilmiş, davalı tarafından 16.10.2015 tarihinde bu ek karar temyiz edilmiştir.
+1086 sayılı HUMK'nın 434/son maddesi “Temyiz dilekçesi verilirken gerekli harç ve giderlerin tamamı ödenir. Bunların eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren hakim veya mahkeme başkanı tarafından verilecek yedi günlük kesin süre içinde tamamlanması, aksi halde temyizden vazgeçmiş sayılacağı hususu temyiz edene yazılı olarak bildirilir. Verilen süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme kararın temyiz edilmemiş sayılmasına karar verir.
+Bu kararın da temyiz edilmesi halinde 432'nci maddenin son fıkrası hükmü kıyasen uygulanır.” hükmündedir. Dosyanın tetkikinden davalının ek kararı temyiz ederken temyiz harç ve masraflarını yatırmadığı anlaşıldığından 6100 Sayılı HMK'nun geçici 3/2 maddesi delaletiyle, 1086 Sayılı HUMK'nun 434. maddesi gereğince işlem yapılması için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 08/11/2018 tarihinde oybirliğiyle karar verildi.
