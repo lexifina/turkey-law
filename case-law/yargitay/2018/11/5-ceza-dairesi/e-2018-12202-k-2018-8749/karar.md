@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2018/12202 E. , 2018/8749 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Kocaeli 4. Ağır Ceza Mahkemesiyle Elazığ 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Kocaeli 4. Ağır Ceza Mahkemesinin 30/09/2018 gün ve 2018/403 Esas, 2018/427 Karar sayılı yetkisizlik kararının mahiyeti itibariyle birleştirme uyuşmazlığı niteliğinde olduğu gözetilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunmadığı, suç tarihleri ve olayların farklı olduğu görülmekle, davaların birlikte yürütülmesinde yarar görülmediğinden, Kocaeli 4. Ağır Ceza Mahkemesinin 2018/167 Esas sayılı davası ile Elazığ 2. Ağır Ceza Mahkemesinin 2018/315 Esas sayılı davanın BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Elazığ 2. Ağır Ceza Mahkemesinin 13/09/2018 gün ve 2018/315 E. 2018/327 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/11/2018 tarihinde oybirliğiyle karar verildi.
