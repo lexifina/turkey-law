@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/882 E. , 2018/1665 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Hukuk Mahkemesi
+
+Taraflar arasındaki “TPE-YİDK kararının iptali, marka tescil edilmiş ise markanın hükümsüzlüğü” davasından dolayı bozma üzerine direnme yoluyla Ankara 4. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 16.07.2014 tarihli ve 2014/235 E., 2014/196 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 09.05.2018 tarihli ve 2017/11-95 E., 2018/1042 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı .... vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici Madde 3 atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440'ncı maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanun'un 442/3'üncü ve 4421 sayılı Kanun'un 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına, 08.11.2018 gününde oy birliğiyle kesin olarak karar verildi.
