@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2017/8881 E. , 2018/20006 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacılar vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+1)Dava konusu ... ili, ... ilçesi, ... ... mahallesi 131 parsel sayılı taşınmazın 6830 sayılı Kanunun 17. maddesi uyarınca tescili istemi ile açılan ... 2. Asliye Hukuk Mahkemesinin 1976/625E-266K.sayılı dava dosyası ile aynı mahkemenin 1974/533E.-1975/43K. sayılı dosyası mahkemesinden getirtilip dosya içerisine konulduktan, dosya bulunamadığı takdirde mahkeme kararlarının kesinleşme şerhli tasdikli birer örneği karar kartonundan veyahut taraflardan istenildikten,
+2)Dava konusu taşınmaza ilişkin olarak açılmış olan tenkisi bedel veyahut tezyidi bedel davası bulunup bulunmadığı davalı idareden sorularak, var ise bu davalara ilişkin dosyalar mahkemesinden getirtilip dosya içerisine konulduktan, dosya bulunamadığı takdirde mahkeme kararlarının kesinleşme şerhli tasdikli birer örneği karar kartonundan veyahut taraflardan temin edildikten,
+3)Kamulaştırma işleminin tebliğine ilişkin olarak davacılar murisi ... adına çıkartılan ... 14. Noterliğinin 06.06.1974 tarihli 17794 yevmiye sayılı noter tebligatının 17.06.1974 tarihinde ...sahili Kat:6 .../... adresinde beraber oturan oğlu ...imzasına tebliğ edildiği, davacılar vekilinin muris ...’nın bu isimde bir oğlu olmadığını ve tebligatın yapıldığı adreste hiç oturmadığını ileri sürdüğü anlaşıldığından muris ...’nın ... isminde bir oğlunun olup olmadığı var ise tebligatın yapıldığı 17.06.1974 tarihinde aynı çatı altında birlikte oturup oturmadıkları ilgili mercilerden araştırıldıktan,
+4)Bankaya bloke edilen bedel var ise bu bedelin davacılar murisine veyahut mirasçılarına ödenip ödenmediği davalı idare ile ilgili banka şubesinden sorulduktan,
+5)Kök muris .... ile davacıların murisi ... arasındaki hukuki ilişkiyi gösteren veraset ilamı taraflardan istenildikten,
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08/11/2018 gününde oybirliğiyle karar verildi.
