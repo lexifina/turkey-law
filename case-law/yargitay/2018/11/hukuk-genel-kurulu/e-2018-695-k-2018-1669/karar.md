@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/695 E. , 2018/1669 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki "istirdat" davasından dolayı, bozma üzerine direnme yoluyla Konya 4.Asliye Hukuk Mahkemesince verilen 12.11.2013 tarihli ve 2013/499 E., 2013/694 K. sayılı kararın onanmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 04.04.2018 tarihli ve 2017/3-437 E., 2018/669 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun onama kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici madde 3 atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440.maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanun'un 442/3. ve 4421 sayılı Kanun'un 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına, 08.11.2018 tarihinde oy çokluğu ile kesin olarak karar verildi.
