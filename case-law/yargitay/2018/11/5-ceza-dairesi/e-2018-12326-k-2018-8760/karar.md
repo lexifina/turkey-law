@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/12326 E. , 2018/8760 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Bakırköy 34. Asliye Ceza Mahkemesiyle Aksaray 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Bakırköy 34. Asliye Ceza Mahkemesinin 2015/26 Esas sayılı dava ile Aksaray 1. Asliye Ceza Mahkemesinin 2016/269 Esas sayılı davanın BİRLEŞTİRİLMESİNE, Aksaray 1. Asliye Ceza Mahkemesinin 06/03/2018 gün ve 2016/269 E. 2018/403 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Aksaray 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 08/11/2018 tarihinde oy birliğiyle karar verildi.
