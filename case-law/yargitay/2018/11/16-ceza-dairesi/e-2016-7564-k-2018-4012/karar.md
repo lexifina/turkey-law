@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2016/7564 E. , 2018/4012 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Terör örgütünün propagandasını yapma
+Hüküm : 3713 sayılı Kanunun 7/2, TCK’nın 62/1, 51, 58/6 maddeleri gereğince mahkumiyet-erteleme
+
+Dosya incelenerek gereği düşünüldü:
+1-T.C. Anayasasının 34. İnsan Hakları Evrensel Beyannamesinin 20, Birleşmiş Milletler Medeni Siyasal Haklar Sözleşmesinin 21, İnsan Hakları Avrupa Sözleşmesinin 11, Çocuk Hakları Sözleşmesinin 15 ve 2911 sayılı Kanunun 3. maddesi ile teminat altına alınan ve istikrar kazanmış uygulamaya göre ifade özgürlüğü kapsamında, ifadenin açıklanma yöntemlerinden biri olarak kabul edilen (Yargıtay Ceza Genel Kurulunun 16.09.2014 tarih, 147-376 sayılı ve 10.11.2015 tarih 2015/9-111-381 sayılı kararları vb.) "silahsız ve saldırısız toplanma hakkı", demokratik toplumun gelişmesinde temel değerlerden biriyse de, amacı suç teşkil eden bir toplantı ya da gösteri yürüyüşünün koruma alanı dışında kalacağında (2911 sayılı Kanunun 3. maddesi) ve bir nispi hak olması nedeniyle zorunlu hale geldiğinde meşru amaçlar için (Anayasa madde 34/2, AİHS madde 11/2) müdahaleye tabi tutulacağında kuşku yoktur.
+Olay tutanağı, görüntü tespit tutanağı, bilirkişi raporu ve tüm dosya kapsamına göre; BDP ... ilçe teşkilatı tarafından düzenlenen ve basın açıklamasından sonra olaysız dağılan, şiddet içermeyen gösteri yürüyüşüne katılarak “serok Apo ve biji serok Apo” şeklinde slogan attığı anlaşılan sanığın eyleminin, ayrıntıları Dairemizin 09.02.2016 tarih, 2015/7466 E. 2016/1025 K. sayılı kararında açıklandığı üzere, olay tarihi ve yeri, sanığın muhatap kitle üzerindeki etkisi ve norm ile korunan değerler üzerinde yakın ve açık bir tehlike riski nazara alındığında, atılan sloganın terör örgütünün cebir, şiddet ve tehdit içeren yöntemlerini öven, meşru gösteren ya da bu yöntemlere başvurulmasını teşvik eden bir muhteva da içermediğinin anlaşılması karşısında; unsurları itibari ile oluşmayan müsnet suçtan beraatine karar vermek gerekirken yazılı şekilde mahkumiyetine karar verilmesi,
+2-Kabul ve uygulamaya göre ise;
+a)Sanığın daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkum edilmesi nedeniyle hakkında verilen cezanın ertelenemeyeceği hususunun gözetilmemesi,
+b)Bozma ilamından önce suçu ve suçluyu övme suçundan kurulan hükmün sadece sanık tarafından temyiz edilmiş olmasına göre, ilk hükümde verilen cezanın kazanılmış hak oluşturduğu gözetilmeden, CMUK'nın 326/son maddesine muhalefetle fazla cezaya hükmedilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı BOZULMASINA, 08.11.2018 tarihinde oybirliğiyle karar verildi.
