@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2018/410 E. , 2018/10304 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dairemizin 23/11/2017 gün ve 2015/5205-2017/10922 Sayılı geri çevirme ilamında “Gerekçeli kararın davalı Sigortacılık Genel Müdürlüğü Türkiye Sigorta Ve ... Şirketleri... Trafik ... Sigortası vekiline tebliğ edildiğine ilişkin herhangi bir tebligat parçası dosya arasında bulunmamaktadır. Hal böyle olunca; anılan tarafa hükmün tebliğ edilip edilmediğinin araştırılması, tebliğ edilmiş ise tebligat parçasının dosya arasına konulması; tebliğ edilmemiş ise, 7201 sayılı Tebligat Kanunu'nun ilgili hükümleri uyarınca tebliğ edilerek temyiz sürelerinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE” karar verilmiş, mahkemece geri çevirme ilamı gerekleri yerine getirilmemiştir.
+Gerekçeli kararın davalı ... Ve ... Şirketleri Birliği Karayolu Trafik ... Sigortası Hesabı vekili Av. ...’a 7201 sayılı Tebligat Kanunu'nun ilgili hükümleri uyarınca tebliğ edilerek temyiz sürelerinin beklenilmesi, ondan sonra İVEDİLİKLE VE GECİKMEYE MAHAL VERMEKSİZİN temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 08/11/2018 tarihinde oybirliğiyle karar verildi.
