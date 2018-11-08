@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2018/1214 E. , 2018/15512 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-)Sanıklar hakkında hırsızlık ve konut dokunulmazlığının ihlali suçundan kurulan hükümlere yönelik incelemede:
+5237 sayılı TCK'nın 142. maddesinde 6545 sayılı Kanunun 62. maddesiyle yapılan ve 28/06/2014 tarihinde yürürlüğe giren değişiklik uyarınca, sanığın üzerine atılı 5237 sayılı TCK'nın 142/2-d, maddesinde düzenlenen hırsızlık suçu için öngörülen ceza miktarının alt sınırının 5 yıl olduğu gözetilmeden yazılı şekilde temel cezanın 3 yıl olarak belirlenmek suretiyle sanıklar hakkında eksik ceza tayini, hırsızlık suçuna konu eşyanın önem ve değeri, meydana gelen zararın ağırlığı dikkate alınarak 5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken alt sınırdan hüküm kurulması ve konut dokunulmazlığını ihlal etme suçunun birden fazla kişi tarafından birlikte işlendiğinin anlaşılması karşısında, sanıklar hakkında TCK'nın 119/1-c maddesi gereğince uygulama yapılması gerektiğinin gözetilmemesi hususları aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar ... ve ...’in temyiz itirazları yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+2-)Sanıklar hakkında mala zarar verme suçundan kurulan hükümlere yönelik incelemede:
+Müşteki ...’ın yargılama aşamasında vermiş olduğu beyanda aracını sanıkların garaj kapısını zorlamak suretiyle çalmadıklarını, hırsızlık eylemine konu kendisine ait araca verilen zarar dışında herhangi bir zararının bulunmadığını belirtmiş olması karşısında mala zarar verme suçunun konusunun hırsızlık suçunun konusu ile aynı olduğu ve yasal unsurlarının oluşmadığı gözetilmeden, sanıkların atılı suçtan beraatleri yerine yazılı biçimde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ... ve ...’ın itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle istem gibi BOZULMASINA, bozmanın, kararı temyiz etmeyen sanık ...'e sirayetine 08.11.2018 tarihinde oybirliğiyle karar verildi.
