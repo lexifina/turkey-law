@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2018/9445 E. , 2018/11098 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkikinin davalı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... İcra Hukuk Mahkemesi'nin 21/04/2017 tarih ve 2016/38 E. 2017/24 K. sayılı kararına karşı davacılar tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin 12/01/2018 tarih ve ... E. 2018/95 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davalı tarafından temyiz yoluna başvurulduktan sonra, davacı ...’ın 18/07/2018 tarihli dilekçesi ile davadan feragat ettiği anlaşıldığından, davadan feragat hakkında Bölge Adliye Mahkemesince bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Davacının davadan feragati hakkında Bölge Adliye Mahkemesince bir karar verilmek üzere Bölge Adliyesi Mahkemesi kararının, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA), 08/11/2018 gününde oybirliğiyle karar verildi.
