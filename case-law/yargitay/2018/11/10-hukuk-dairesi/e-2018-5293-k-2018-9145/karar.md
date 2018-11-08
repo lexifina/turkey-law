@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/5293 E. , 2018/9145 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- ... adına Av. ... 2- .... 3- ... 4- ... Turizm Taşımacılık İnş. Otomotiv Gıda Temizlik San. Tic. Ltd. Şti. ile İhbar Olunan: 1-... Sigorta A.Ş. adına Av. ... 2- ... A.Ş. aralarındaki dava hakkında.. İş Mahkemesi'nden verilen 18.06.2015 günlü ve 2012/603-2015/333 sayılı hükmün, davalılardan ... avukatı ile .... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davalı ...Ltd. Şti'nin açık ünvanın ''... Turizm Taşımacılık İnş. Otomotiv Gıda Temizlik San. Tic. Ltd. Şti.'' olduğu görülmekle, açık ünvanı yazılmak suretiyle ticaret sicil kayıtları ve adresi ilgili ticaret sicil müdürlüğünden temin edilip hukuki varlığı ve ticaret sicil adresi tespit edilip bildirilen adrese gıyabi hükmün yöntemince tebliği ile temyiz süresi geçtikten sonra temyiz incelemesi için gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 08.11.2018 gününde oybirliğiyle karar verildi.
