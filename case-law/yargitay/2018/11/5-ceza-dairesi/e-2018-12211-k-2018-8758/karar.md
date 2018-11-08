@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/12211 E. , 2018/8758 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Van 5. Ağır Ceza Mahkemesiyle İstanbul 29. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı, suç tarihleri ve olayların farklı olduğu görülmekle, davaların birlikte yürütülmesinde yarar görülmediğinden, Van 5. Ağır Ceza Mahkemesinin 2017/121 Esas sayılı dava dosyası ile İstanbul 29. Ağır Ceza Mahkemesinin 2017/89 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, İstanbul 29. Ağır Ceza Mahkemesinin 20/09/2018 gün ve 2017/89 E. 2018/254 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 08/11/2018 tarihinde oy birliğiyle karar verildi.
