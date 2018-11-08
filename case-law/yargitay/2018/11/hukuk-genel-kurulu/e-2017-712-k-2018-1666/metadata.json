@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "Hukuk Genel Kurulu",
+  "chamber_as_listed": "Hukuk Genel Kurulu",
+  "esas_no": "2017/712",
+  "karar_no": "2018/1666",
+  "decision_date": "2018-11-08",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=456651700",
+  "source_id": "456651700",
+  "source_sha256": "4107058dc1941f51a78c634132c8ab9de3c3e79451696eb367b73780e02d9c37",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:456651700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
