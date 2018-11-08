@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2015/19308 E. , 2018/10355 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı ...'a ait, davalı ... yönetimindeki, davalı ... şirketi tarafından sigortalı bulunan aracın davacının kullanmakta olduğu araca çarpması neticesinde davacının yaralandığını olayda davalı sürücünün kusurlu olduğunu belirterek fazlaya ilişkin hakların saklı kalmak kaydıyla 1.000,00 TL maddi tazminatın tüm davalılardan, 7.000,00 TL manevi tazminatın ise davalılar ... ve ...'dan tahsilini talep etmiş, 29.03.2013 tarihli ıslah dilekçesiyle talebini 81.464.46 TL ye yükseltmiştir.
+Davalılar ayrı ayrı davanın reddini talep etmiştir.
+Mahkemece; iddia, savunma ve toplanan delillere göre davanın kısmen kabulüne 61.098,35 TL maddi tazminatın davalılar ... ve ...'dan kaza tarihi olan 01/10/2009 tarihinden, davalı ... şirketinden poliçedeki limitle sorumlu olmak ve dava tarihinden hesap edilecek yasal faiziyle tahsili ile davacı tarafa verilmesine, 5.000,00 TL manevi tazminatın kaza tarihi olan 01/10/2009 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılar ... ve ...'dan tahsili ile davacıya verilmesine, karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Mahkemece toplanıp değerlendirilen delillere, özellikle, oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve hesap raporunun hükme esas alınmasında bir usulsüzlük bulunmamasına ve manevi tazminatın takdirinde B.K.'nın 47.maddesindeki özel haller dikkate alınarak hak ve nasafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalı ... vekililnin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 3.043,65 TL kalan onama harcının temyiz eden ...'tan alınmasına 08/11/2018 gününde oybirliğiyle karar verildi.
