@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/5399 E. , 2018/9143 K.
+
+"İçtihat Metni"
+... Kurumu Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-... 3-... 4-... aralarındaki dava hakkında .... Asliye Hukuk (İş) Mahkemesi'nden verilen 14/01/2016 günlü ve 2014/109-2016/3 sayılı hükmün, davacı Kurum ve davalılardan ... avukatları ile ... ve ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılar ... ve ...'ın kararı temyiz ettikleri ancak temyiz harcını yatırmadıkları, temyiz harcının tamamlanmasına ilişkin muhtıranın davalı ...'a 07.08.2018 de, ...'a ise 07.08.2018 tarihinde tebliğ edildiği, harcın tamamlamasına dair muhtıranın usulüne uygun tebliğine rağmen temyiz harcının tamamlanmadığı, dosyanın doğrudan temyiz incelemesi için gönderildiği anlaşılmakla; temyiz isteğinin reddi hususunda bir karar verilerek yöntemince tebliğ edildikten ve bu karar yönünden temyiz süresi geçtikten sonra dosyanın gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.11.2018 gününde oybirliğiyle karar verildi.
