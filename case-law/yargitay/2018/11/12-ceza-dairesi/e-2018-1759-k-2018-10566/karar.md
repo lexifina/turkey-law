@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/1759 E. , 2018/10566 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesinin
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK’nın 179/3-2, 62, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararı da gözetilmek suretiyle infaz aşamasında nazara alınabileceği değerlendirilerek yapılan incelemede;
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanununun 179/3-2, 62. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Kızılcahamam Sulh Ceza Mahkemesinin 22/01/2011 tarihli ve 2011/226 esas 2011/229 karar sayılı kararının 12/10/2011 tarihinde kesinleşmesini müteakip sanığın deneme süresi içerisinde 26/10/2014 tarihinde “trafik güvenliğini tehlikeye sokma” suçunu işlediği ve Kızılcahamam Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 11/03/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Kızılcahamam Asliye Ceza Mahkemesinin 09.07.2015 tarihli, 2015/298 esas, 2015/463 sayılı kararını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın fazla ceza verildiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA 08.11.2018 tarihinde oybirliğiyle karar verildi.
