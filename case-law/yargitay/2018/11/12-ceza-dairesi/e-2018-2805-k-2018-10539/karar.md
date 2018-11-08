@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/2805 E. , 2018/10539 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Olay günü gece saat 01:07 sıralarında 1.16 promil alkollü olduğu tespit edilen sanığın duruşmadaki savunmasında, uygulama yapan polis memurlarını gördüğünü ve selam verdiğini, alkollü araç kullanmadığını, alkolü daha sonra evinin garajında aldığını; 09/04/2015 havale tarihli yazılı savunmasında da, eve geldikten sonra yarım saat içinde 2 duble alkol aldığını, annesinin polisin anons ettiğini söylemesi üzerine kontrol noktasına yürüyerek geldiğini beyan ettiği, tutanak mümzii tanık ...'nun beyanında, nöbetçi amirin, sanığın kullandığı aracın durdurulmasını istediğini, ekip aracının içinde cezai işlem uyguladığından aracı durduramadıklarını, sanığın 15-20 dakika sonra kontrol noktasına yürüyerek geldiğini beyan ettiği; açıklanan oluş karşısında, sanığın alkollü vaziyette araç kullandığına dair dosya kapsamında mahkumiyetine yeter her türlü kuşkudan uzak delil bulunmadığı, mahkemece dinlenilmeyen diğer tutanak mümzilerinin beyanlarının da sonuca etkili olmayacağı anlaşıldığından, tebliğnamede bu hususta bozma öneren düşünceye iştirak edilmemiştir.
+Yapılan yargılama sonunda, sanığın üzerine atılı suçu işlediğine ve cezalandırılmasına yeter, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, mahalli Cumhuriyet savcısının, sanığın mahkumiyetine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme aykırı olarak ONANMASINA, 08/11/2018 tarihinde oybirliğiyle karar verildi.
