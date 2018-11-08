@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/912 E. , 2018/6484 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : MÜKERRER KADASTRODAN KAYNAKLANAN TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+.../.... Köyü’nde yapılan tapulama çalışmaları sırasında 739 parsel sayılı 9.200,00 metrekare yüzölçümündeki taşınmaz 18.06.1977 tarihinde, .../... Köyü’nde yapılan tapulama çalışmaları sırasında ise 315 parsel sayılı taşınmaz 12.10.1976 tarihinde tespit edilmiş; tespitlerin hükmen kesinleşmesi üzerine de taşınmazlar tescil edilmiştir. ... Tapu Müdürlüğü'nce, mülkiyeti davacı ...’e ait 739 parsel ile mera olarak sınırlandırılması yapılan 315 sayılı parsel sayılı taşınmazlarda mükerrerlik olduğunun tebliği üzerine davacı ... vekili, 739 parsel sayılı taşınmazının yüzölçümü olan 9.200,00 metrekarenin 315 parselden ifraz edilerek vekil edenin adına tescili istemi ile dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve davanın niteliği itibariyle, taşınmazın kaydındaki mükerrerlik şerhinin iptali istemine ilişkin olduğuna göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 08.11.2018 gününde oybirliği ile karar verildi.
