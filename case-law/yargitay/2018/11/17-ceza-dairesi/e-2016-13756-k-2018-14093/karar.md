@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/13756 E. , 2018/14093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Suç eşyasının satın alınması veya kabul edilmesi (Değişen suç vasfı sebebiyle hırsızlık)
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın şahsi durumu ve 5237 sayılı TCK'nın 61. maddesi gözetilerek hapis ve adli para cezasından oluşan temel cezanın takdir hakkı kapsamında tayin edildiği, 5237 sayılı TCK'nın 49. maddesinde tanımlanan süreli hapis cezası ile 52. maddesinde düzenlenen adli para cezasının suçun özelliği ve failin durumu dikkate alınarak uygulanan ve 1. maddesinde gösterilen suçun önlenmesi amacına hizmet eden birbirlerinden farklı yaptırımlar oldukları, bu yüzden her iki yaptırımın tıpatıp aynı şekilde uygulanamayacakları, kaldı ki suçun karşılığı olan 165. maddesinde uygulanabilecek üst sınırın (alt sınır gösterilmeksizin) on bin gün olarak belirlendiği, dolayısıyla mahkemenin temel adli para cezasını (52. maddede beş gün olarak gösterilen alt sınır yerine) 12 gün olarak belirlemesinin anılan maddeler gözetildiğinde bütünüyle takdir hakkı kapsamında kaldığı T.C. Anayasası'nın 138/1. maddesinde aranan şekilde hukuki ve vicdani kanaate göre verilen hükmün çelişki içermediği anlaşıldığından tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1)Sanığın müştekinin cep telefonu çalındıktan sonra ilk kullanan kişi olması, aşamalardaki beyanında cep telefonunu kimden, nasıl ve ne kadara aldığını açıklayamaması karşısında; sanığın eyleminin TCK'nın 142/1-b fıkrasında düzenlenen hırsızlık suçuna uyduğu gözetilmeden, sanık hakkında TCK'nın 165. maddesinden hüküm kurulması,
+2)T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazetede yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı uygun olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. maddesi aracılığı ile 1412 sayılı CMUK’nun 326/son maddesi uyarınca sanığın kazanılmış haklarının korunmasına, 08.11.2018 gününde oy birliğiyle karar verildi.
