@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2017/13988 E. , 2018/11633 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında verilen 18.11.2008 tarihli Hükmün Açıklanmasının Geri Bırakılması kararının 06.05.2009 tarihinde kesinleştiği ve sanığın beş yıllık denetim süresi içerisinde suç işlemesi nedeniyle hükmün açıklanmasının geri bırakılması kararı yönünden mahkemesine bu durumun ihbar olunduğu, denetim süresinde işlenen suç tarihi 10.03.2013 olup, verilen mahkumiyet kararının 24.12.2014 tarihinde kesinleştiği, 06.05.2009 ve 10.03.2013 tarihleri arasında 5271 sayılı CMK'nun 231/8. maddesi gereğince zamanaşımının durduğu ve zamanaşımı süresinin sanık lehine olan hükmün açıklanmasının geri bırakılması kararının kaldırılmasına esas teşkil eden kasıtlı suçtan mahkumiyet kararının kesinleşme tarihinden itibaren yeniden başlayacağı anlaşılmakla; suç tarihi olan 17.04.2004 tarihinden itibaren temyiz inceleme gününde sanık lehine olan 765 sayılı TCK'nun 102/4 ve 104/2. maddelerinde öngörülen zamanaşımı süresi dolmuş bulunduğundan hükmün BOZULMASINA, 5320 sayılı Yasanın 8. maddesi ile yürürlükte bulunan CMUK'nun 322/1. maddesinin verdiği yetkiye dayanılarak sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE, suça konu gümrük kaçağı 650 Lt. akaryakıtın 5607 sayılı yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, suçta kullanılan aracın sahibine İADESİNE, trafik kaydındaki şerhin KALDIRILMASINA, 08.11.2018 tarihinde oy birliğiyle karar verildi.
