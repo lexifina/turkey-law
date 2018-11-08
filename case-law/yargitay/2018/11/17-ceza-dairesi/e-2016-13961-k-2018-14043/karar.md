@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/13961 E. , 2018/14043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ... hakkında, konut dokunulmazlığının ihlali suçundan kurulan hükümde TCK'nın 116/1, 119/1-c. maddeleri uygulaması ile 16 ay hapis cezasına hükmedildikten sonra TCK'nın 43/1. maddesinden 2/4 arttırım yapıldığında netice cezanın 24 ay yerine hatalı hesaplama yapılarak 20 ay hapis cezasına hükmedilmek suretiyle eksik ceza tayin edilmesi ve sanık ... hakkında tekerrüre esas alınacak Manisa 1. Ağır Ceza Mahkemesi'nin 08.03.2010 tarihinde kesinleşen ve 18.07.2013 tarihinde infazı gerçekleşen, 12.02.2008 tarih, 2008/16 Esas ve 2008/37 Karar sayılı ilamı ve sanık ... hakkında tekerrüre esas alınacak Manisa 1. Ağır Ceza Mahkemesi'nin 21.04.2011 tarihinde kesinleşen , 14.04.2011 tarih, 2009/567 Esas ve 2011/115 Karar sayılı ilamı olmasına rağmen 5237 sayılı TCK'nın 58. maddesinin uygulanmaması, karşı temyiz olmadığından ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ve ...'in temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiriler dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 08.11.2018 tarihinde oy birliğiyle karar verildi.
