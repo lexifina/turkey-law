@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2015/19384 E. , 2018/10367 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davalıya zorunlu mali sorumluluk sigortalı araç sürücüsünün kusurlu hareketi ile gerçekleşen kazada müvekkilinin yaralandığını ve malul kaldığını açıklayıp fazlaya dair haklarını saklı tutarak 20.000,00 TL maddi tazminatın dava tarihinden itibaren işleyecek faiz ile birlikte davalıdan tahsilini talep etmiş, ıslah ile toplam 73.692,46 TL'nin dava tarihinden itibaren ticari temerrüt faiz ile tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kabulü ile 73.692,46 TL maddi tazminatın 20.000,00 TL'sine dava tarihinden (06/05/2013) itibaren, bakiye 53.692,46 TL'sine ıslah tarihinden (14/04/2015) itibaren işleyecek temerrüt faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+2918 sayılı KTK.’nun 99/1. maddesi ve Zorunlu Mali Sorumluluk Sigortası Genel Şartları’nın B.2.b. maddesi uyarınca, rizikonun bilgi ve belgeleri ile birlikte sigortacıya ihbar edildiği tarihten itibaren 8 iş günü içinde sigortanın tazminatı ödeme yükümlülüğü bulunmakta, bu sürenin sonunda ödememe halinde temerrüt gerçekleşmektedir.
+Sigortaya başvurulmadan dava açılması veya icra takibi başlatılması halinde ise bu tarihlerde temerrüt gerçekleşir. Zarar gören, gerek kısmi davaya, gerekse sonradan açtığı ek davaya veya ıslaha konu ettiği kısma ilişkin olarak temerrüt tarihinden itibaren temerrüt faizi isteme hakkına sahiptir.
+Somut olayda uyuşmazlık, haksız eylemden kaynaklanmaktadır. Davalıya davadan önce başvuru yapılmadığı anlaşılmakla, davalı, dava tarihinden itibaren zararın tamamı için temerrüde düşmüş sayılır. Dolayısıyla, davacı, gerek kısmi davaya, gerekse ıslaha konu ettiği kısma ilişkin olarak dava tarihinden itibaren temerrüt faizi isteme hakkına sahiptir. O halde, davalı yönünden faiz başlangıcının asıl ve ıslah edilen kısım yönünden dava tarihi olarak kabulü gerekirken yazılı şekilde yazılı şekilde karar verilmesi doğru değil bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) geçici 3/II. maddesi delaletiyle 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (HUMK) 438/7. maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 2. bendindeki “ ...20.000,00 TL'sine dava tarihinden (06/05/2013) itibaren, bakiye 53.692,46 TL'sine ıslah tarihinden (14/04/2015)...” ibaresinin hükümden çıkarılarak yerine “ ...dava tarihinden (06/05/2013)...” ibaresinin eklenmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 08/11/2018 gününde oybirliğiyle karar verildi.
