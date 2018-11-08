@@ -1,0 +1,11 @@
+13. Ceza Dairesi 2018/4644 E. , 2018/15509 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Bozma kararı sonrası yapılan yargılamada, 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alınmasından ötürü mahkemesince iş bu temyiz incelemesine konu dosyanın uzlaştırma bürosuna gönderildiği, dosya içerisinde yer alan uzlaştırma raporuna göre, müştekinin mahkemede bildirdiği adresine tebligat çıkarılarak davetiye gönderildiği ancak müştekinin tanınmadığından bahisle tebligatın iade edildiği ve bu nedenle uzlaşma gerçekleşmediğinden bahisle sanıklar hakkında mahkumiyet hükümleri kurulduğu ancak Uzlaştırma yönetmeliğinin 29. madde 6.fıkrasına göre ''Uzlaştırmacının uzlaşma teklifinde bulunacağı şüpheli, sanık, katılan, mağdur veya suçtan zarar gören ya da kanunî temsilcilerine iletişim araçlarıyla ulaşılamaması hâlinde açıklamalı uzlaşma teklifi büro aracılığıyla yapılır. Bu işlem uzlaştırmacının, büroya başvurarak teklif formunu vermesi üzerine gerçekleştirilir '' hükmü gereği uzlaştırma bürosunca mağdura uzlaşma teklifi ve usulüne uygun uzlaşma işleminin yapılmadığının anlaşılması karşısında; Uzlaştırma yönetmeliği de gözetilerek, usulüne uygun uzlaştırma işlemi yapılarak sonucuna göre sanıkların hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ...., ..., ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, istem gibi BOZULMASINA, 08/11/2018 gününde oy birliğiyle karar verildi.
