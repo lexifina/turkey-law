@@ -1,0 +1,19 @@
+15. Hukuk Dairesi 2018/5083 E. , 2018/4359 K.
+
+"İçtihat Metni"Davacı ... İnş. San ve Tic. Ltd. Şti. ile davalı ... arasındaki davadan dolayı ... 2. Asliye Hukuk Hakimliğince verilen 17.07.2018 gün ve 2016/83-2018/248 sayılı bozmaya uyularak hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, arsa payı karşılığı inşaat sözleşmesi gereğince hakedilen bağımsız bölümlerin tapularının verilmesi istemine ilişkin olup, mahkemece bağımsız bölümlerin tapularının iptâliyle davacı şirket adına tesciline dair verilen karar, davalı arsa sahibi tarafından temyiz edilmiştir.
+Davalı ... vekili, mahkemeye verdiği 12.08.2018 tarihli temyiz dilekçesiyle adli yardım talebinde bulunarak, müvekkilinin nispi temyiz harcından muaf tutulmasını istemiş, bu nedenle de sadece maktu temyiz harçlarını yatırmış ancak temyiz dilekçesi ekinde de müvekkilinin ödeme gücünden yoksun olduğunu gösteren bir belge ibraz etmemiştir.
+Adli yardım talebi kanun yoluna başvuru sırasında istendiğinden 6100 sayılı HMK'nın 336/3. maddesi uyarınca davalının adli yardım talebini inceleme görevi Yargıtay'a aittir.
+Adli yardım 6100 sayılı HMK'nın 334 ve devamı maddelerinde düzenlenmiştir. Anılan maddeleri göre adli yardımın şartları "ödeme gücünden yoksun olma" ve "talebin açıkca dayanaktan yoksun olmaması"dır. Adli yardım isteğinde bulunan kimsenin, kendisi ve ailesinin geçimine önemli ölçüde zor duruma düşürmeksizin gereken yargılama giderlerinin kısmen veya tamamen ödeme gücünden yoksun olması gerekir (madde 334/1). Adli yardım talebinde bulunan kimsenin yargılama giderlerini karşılayabilecek durumda olmadığını gösteren mali durmuna ilişkin belgeleri de mahkemeye ibraz etmesi gerekir (madde 336/2). Adli yardım talebinde bulunanın ödeme gücünden yoksun olup olmadığı bu belgeler incelenerek belirlenecektir.
+Somut olay incelendiğinde; adli yardım talebinde bulunan davalı ... vekilince davalının temyiz harcının ödeme gücünden yoksun olduğunu ve adli yardım koşullarının oluştuğunu kanıtlayarak, soyut beyandan başka bir delil sunulmadığından, adli yardım isteminin kabulü mümkün olmayıp, reddi gerekmiştir.
+6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla uygulanması gereken 1086 sayılı HUMK'nın 434/III. maddesinde temyiz dilekçesi verilirken gerekli harç ve giderlerin
+tamamının ödeneceği, bunların eksik ödenmiş olduğu sonradan anlaşılırsa kararı veren hakim veya mahkeme başkanı tarafından verilecek 7 günlük kesin süre içinde tamamlanması gerektiği, aksi halde temyizden vazgeçmiş sayılacağı hususunun temyiz edene yazılı olarak bildirileceği, verilen süre içinde harç ve giderler tamamlandığı takirde kararın temyiz edilmemiş sayılmasına karar verileceği düzenlenmiştir. Adli yardım talebinin reddine dair Yargıtay kararının kesinleşmesi halinde davalı ...'un temyiz itirazlarının incelenebilmesi için HUMK'nın 434/III. maddesine göre işlem yapılarak temyiz ve harçlarının tamamlatılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle;
+Davalı ... vekilinin adli yardım talebinin reddine,
+Kararın davalı ... vekiline tebliğine,
+HMK'nın 6459 sayılı Yasa'yla değişik 337/2. maddesi uyarınca bir hafta içinde mahkemeye dilekçe vermek suretiyle karara itiraz edilebileceğine,
+İtiraz dilekçesi verilmesi halinde dosyanın HMK'nın 6459 sayılı Yasa'yla değişik 337/2. maddesi uyarınca itirazı incelemekle görevli Yargıtay 16. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Başkanlığımıza gönderilmesi,
+Kararın kesinleşmesi halinde temyiz harç ve giderlerinin tamamlatılması için 6100 sayılı HMK'nın geçici 3. maddesinin yollamasıyla uygulanması gereken 1086 sayılı HUMK'nın 434/III. maddesi uyarınca işlem yapılması bakımından dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 09.11.2018 gününde oybirliğiyle karar verildi.
