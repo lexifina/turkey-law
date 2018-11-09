@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/4934 E. , 2018/4361 K.
+
+"İçtihat Metni"Davacı-birleşen dosya davalısı ... ile davalı-birleşen dosya davacısı ... arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 15.09.2015 gün ve 2014/176-2015/316 sayılı hükmün Yargıtayca incelenmesi davalı-birleşen dosya davacısı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Taraflar arasındaki uyuşmazlık, Arsa Payı Karşılığı İnşaat Sözleşmesi'nden kaynaklanmakta olup, Yargıtay Büyük Genel Kurulu'nun 09.02.2018 gün, 2018/1 sayılı iş bölümü kararına göre 01.07.2016 tarihinden önce Arsa Payı Karşılığı İnşaat Yapım Sözleşmesi'nden kaynaklanan davalar sonucunda verilen karar üzerine temyizen Yargıtay'a gelen dosyalardaki temyiz incelemesini yapma görevi Yargıtay 23. Hukuk Dairesi'ne aittir. Aynı iş bölümü kararı ile 01.07.2016 tarihinden sonra gelen dosyalarla ilgili inceleme görevi Dairemize verilmiştir. Eksiklik sebebiyle dosyanın geri çevrilmesi halinde görevli dairenin dosyanın Yargıtay'a ilk geldiği tarihteki iş bölümüne göre tesbiti gerekmektedir. Eldeki dava dosyası 2015 yılı Kasım ayında Yargıtay 23. Hukuk Dairesine gelmiştir ve bu tarih itibariyle temyizen inceleme görevi Yargıtay 23. Hukuk Dairesine aittir. Ancak anılan Dairece gönderme kararı verildiğinden görevli Dairenin belirlenmesi için dosyanın Yargıtay Hukuk İşbölümü İnceleme Kurulu'na gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle görevli dairenin belirlenmesi için dosyanın Yargıtay Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 09.11.2018 gününde oybirliğiyle karar verildi.
