@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2018/2676 E. , 2018/6915 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+TÜRK MİLLETİ ADINA
+
+Dava, eser sahipliğinin tespiti ile manevi tazminat istemine ilişkindir. Davanın açıldığı ... 2. Fikri ve Sınai Haklar Hukuk Mahkemesi'nce davanın kısmen kabulüne karar verilmiş, bu karara karşı davalılar vekilince istinaf başvurusunda bulunulması üzerine dosyanın gönderildiği ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi, yukarda tarih ve numarası yazılı kararla istinaf başvurusunun esastan reddine karar vermiş olup, bu kararın davalılar vekilince temyizi üzerine dosya Dairemize gönderilmiş olup bu aşamada mümeyyiz davalılar vekilinin 25.10.2018 havale tarihli dilekçesi ile her bir müvekkili bakımından ayrı ayrı olmak üzere temyiz isteminden vazgeçtiğini bildirmiş olduğu anlaşılmakla dosya re’sen ele alındı, gereği görüşülüp düşünüldü.
+Feragat, HMK’nın 307. maddesi uyarınca istemde bulunanın talep sonucundan vazgeçmesi olup hüküm kesinleşinceye değin yapılabileceği gibi karşı tarafın kabulüne de bağlı değildir. Mümeyyiz davalılar vekilinin yukarda sözü edilen dilekçesi, temyiz isteminden vazgeçme (feragat) mahiyetinde olup usulen tevsik olunmakla sonuç doğurucu nitelikte bulunduğundan Bölge Adliye Mahkemesi'nin istinaf başvurusunun esastan reddine dair kararına yönelik temyiz isteminin feragat nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekilinin temyiz isteminin REDDİNE, ödedikleri peşin temyiz harcının istekleri halinde temyiz eden davalılara iadesine, 09/11/2018 tarihinde oybirliğiyle karar verildi.
