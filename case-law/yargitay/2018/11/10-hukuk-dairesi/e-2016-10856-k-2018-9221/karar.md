@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/10856 E. , 2018/9221 K.
+
+"İçtihat Metni"
+SGK Başkanlığı adına Av. ... ile ... İnş. Mak. San. ve Tic. Ltd. Şti. arasındaki dava hakkında .... İş Mahkemesinden verilen 24.03.2016 tarihli ve 2016/265-2016/98 sayılı hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı şirket adına çıkartılan davacı vekilinin temyiz dilekçesini içerir tebligatın tebliğ memurunun binanın yıkıldığı ve boş arsa olduğuna ilişkin yazılı beyanı doğrultusunda bila tebliğ iade edilmesi üzerine, davalı şirketin ticaret sicil adres değişikliği olup olmadığı araştırılmaksızın dosyanın Dairemize gönderildiği anlaşılmakla, davalı şirketin güncel ticaret sicil adresinin ilgili ticaret sicil müdürlüğünden celbi ile farklı adres gelmesi halinde bildirilen adrese yöntemince tebligat çıkartılarak, tebligat yapılan adres gelmesi halinde ise dosyanın aynen gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 12.11.2018 gününde oybirliğiyle karar verildi.
