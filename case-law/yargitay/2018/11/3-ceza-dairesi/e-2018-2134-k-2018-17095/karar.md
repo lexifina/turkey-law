@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2018/2134 E. , 2018/17095 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Katılan hakkında... Adli Tıp Şube Müdürlüğünce düzenlenen 13.11.2013 tarihli rapor içeriği ve katılanın anlatımları ile dosya kapsamına göre, sanığın üzerine atılı suçun sübut bulduğu ve mahkumiyetine karar verilmesi gerektiği gözetilmeden, delillerin takdir ve değerlendirilmesinde hataya düşülerek yerinde olmayan gerekçeyle yazılı şekilde beraat karar verilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanunun 33. maddesiyle değişik 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, 12.11.2018 gününde oybirliğiyle karar verildi.
