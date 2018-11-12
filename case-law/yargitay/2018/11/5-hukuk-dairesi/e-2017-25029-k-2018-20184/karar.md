@@ -1,0 +1,21 @@
+5. Hukuk Dairesi 2017/25029 E. , 2018/20184 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Mahkemece, bilirkişi incelemesi yaptırılmıştır. Alınan rapor geçersizdir. Şöyle ki;
+1-Kamulaştırma Kanununun kıymet takdir esaslarını belirten 11. maddesinin 1. fıkrasının arsalara ilişkin (g) bendi uyarınca arsaların değerinin, değerlendirme gününden önceki özel amacı olmayan, zaruret olmadıkça yakın bölgelerde bulunan ve değerlendirme tarihine yakın emsal satışlara göre hesaplanması zorunludur. Bu itibarla, emsal satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra emsal ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekir.
+Dava konusu taşınmazın değerlendirme tarihi olan 2012 yılı itibariyle Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan metrekare değeri 90,46 TL olup, emsal taşınmazlarınkinin ise 11,46 TL olduğu gözetildiğinde 1.ve 2. bilirkişi raporlarının ortalaması alınarak taşınmaza 2.970,76 TL metrekare birim fiyatı takdir eden rapor inandırıcı bulunmamıştır.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi
+itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve Tapu Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2- Dava konusu taşınmaz üzerinde bulunan binanın kıymet takdir raporunda, 1.bilirkişi raporunda, 2.bilirkişi raporunda ve davacının yaptırdığı 2012/19 Esaslı tespit dosyasında yüzölçümünün her defasında farklı hesaplandığından, bu çelişki giderilmeden 1. ve 2. bilirkişi raporunun ortalaması alınarak karar verilmesi,
+3-Davalı ...'in tapudaki payı ¼ olmasına ragmen, 1/8 hisse kabul edilmesi,
+4-Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasa ile eklenen hüküm uyarınca, davanın dört ay içinde sonuçlandırılamaması nedeniyle kamulaştırma bedeli olarak tespit edilen miktara faiz uygulanması sırasında faiz başlangıç tarihinin, tespit edilen bedele dava tarihinden 4 ay sonrasından karar tarihine kadar faiz uygulanması gerekirken dava tarihinden faiz işletilmesi,
+Doğru olmadığı gibi;
+5-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz isteminin kabul ile BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 12/11/2018 gününde oybirliğiyle karar verildi.
