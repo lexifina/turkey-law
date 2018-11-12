@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2016/9130 E. , 2018/6847 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 26/08/2015 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 03/05/2016 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, itirazın iptali istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; karar, davacı vekili tarafından temyiz edilmiştir.
+Davacı, dava dışı ... Eczanesi ile ilgili olarak düzenlenen 22/03/2013 tarih ve 133419-İNC-3 sayılı denetim ve inceleme raporuna göre, eczane çalışanı ve yakınları adına aslında kullanılmayan ilaçlara dair reçete düzenlendiğini, bu reçetelerin... Eczanesi tarafından davacı kuruma fatura edilerek kurum zararı oluşturulduğunun ve bir kısmının da davalı doktor tarafından düzenlendiğinin tespit edildiğini, bu nedenle yazmış olduğu reçete bedelleri yönünden davalıya karşı icra takibi başlatıldığını ve itiraz üzerine takibin durduğunu belirterek, itirazın iptali ile takibin devamına karar verilmesi isteminde bulunmuştur.
+Davalı, dava konusu olayda, hasta adına uzman doktor tarafından öncesinde düzenlenen rapora göre ilaç yazmış olduğunu, raporun geçersizliğine dair davacının bir iddiası da bulunmadığına göre davanın reddi gerektiğini savunmuştur.
+Mahkemece, davalıya atfedilebilecek bir kusurun bulunmadığı, aynı şekilde ceza yargılaması sırasında davalı doktorun beraatine karar verildiği gerekçesiyle davanın reddine karar verilmiştir.
+Dosyadaki bilgi ve belgelerden, davalı hakkında açılan kamu davasında ... 2. Ağır Ceza Mahkemesinin 2015/49 esas sayılı ilamıyla, davalının üzerine atılı suçu işlediği sabit olmadığından beraatine karar verildiği ve kararın henüz kesinleşmediği anlaşılmıştır.
+6098 sayılı Türk Borçlar Kanunu'nun 74. maddesi (818 sayılı mülga BK'nın 53.) uyarınca hukuk hâkimi, ceza mahkemesinin beraat kararı ile bağlı değil ise de hukuk hâkiminin bu bağımsızlığı sınırsız değildir. Doktrinde ve kökleşmiş yargı kararlarında ceza mahkemesince belirlenen maddi olgunun hukuk hâkimini bağlayacağı kabul edilmektedir.
+Dava konusu olayın özelliği nedeniyle ceza mahkemesindeki davanın sonuçlanıp kesinleşmesi beklenmeli ve tüm kanıtlar birlikte değerlendirilerek varılacak sonuca uygun bir karar verilmelidir. Mahkemece açıklanan yönler gözetilmeyerek yerinde olmayan gerekçeyle yazılı biçimde karar verilmiş olması, usul ve yasaya uygun düşmediğinden kararın bozulması gerekmiştir.
+
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle davacı yararına BOZULMASINA 12/11/2018 gününde oy birliğiyle karar verildi.
