@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2018/4479 E. , 2018/14242 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanığın adli sicil kaydına esas Küçükçekmece 2. Asliye Ceza Mahkemesi'nin 26/12/2006 tarih, 2006/382 Esas ve 2006/1294 Karar sayılı ilamının tekerrüre esas alınması gerekirken, suç tarihinden sonra kesinleşen ve bu nedenle tekerrüre esas alınmaması gereken Bakırköy 30. Asliye Ceza Mahkemesi'nin 2009/237 Esas ve 2009/618 Karar sayılı ilamının yazılı şekilde tekerrüre esas alınması,
+2-Kabule göre de; Anayasa Mahkemesi'nin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayınlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK'nın 53. maddesi 1. fıkra b bendinde düzenlenen “seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle, uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında kurulan hüküm fıkralarından hak yoksunluğu ve tekerrüre ilişkin esas alınan ilam kısmı çıkarılarak, TCK 53. madde uygulaması yerine "Sanık hakkında TCK'nın 53. maddesindeki hak yoksunluklarının Anayasa Mahkemesi'nin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına", tekerrüre esas alınan ilama ilişkin kısma da “Küçükçekmece 2. Asliye Ceza Mahkemesi'nin 26/12/2006 tarih, 2006/382 Esas ve 2006/1294 Karar sayılı ilamının tekerrüre esas alınması” ibarelerinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 12/11/2018 tarihinde oy birliğiyle karar verildi.
