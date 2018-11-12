@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/5240 E. , 2018/10640 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/2, 62/1, 50/4,50/1-a, 52/2, 53/6, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, katılanlar vekilinin sanığa verilen cezanın fazla olduğuna, sanık müdafiin, sanığın kusur durumuna göre fazla ceza verildiğine dair temyiz itirazlarının reddine; ancak;
+Sanığa verilen hapis cezasının adli para cezasına çevrilmesinde ve taksitlendirme yapılırken uygulanan kanun maddesinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6 maddesine muhalefet edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasının 1-d bendi çıkarılarak yerine “Sanığa verilen uzun süreli hapis cezasının sanığın kişiliği ve sosyal özellikleri nazara alınarak, TCK'nın 50/4 delaletiyle 50/1-a. maddesi gereğince adli para cezasına çevrilmesine, adli para cezasına esas alınan tam gün sayısının TCK'nın 52/3. maddesine göre 910 gün olarak belirlenmesine, TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve şahsi halleri gözönünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 18200 TL adli para cezası ile cezalandırılmasına” ibaresinin getirilmesi, hükmün 1-e bendinde “ birer ay arayla 24 eşit taksit” ibaresinden önce gelmek üzere “TCK'nın 52/4 maddesi uyarınca ” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.11.2018 tarihinde oybirliğiyle karar verildi.
