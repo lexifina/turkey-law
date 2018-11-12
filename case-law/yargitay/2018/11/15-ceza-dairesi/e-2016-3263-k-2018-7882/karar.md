@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2016/3263 E. , 2018/7882 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-f-son, 62/1, 52/2-4, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında Yalova Cumhuriyet Başsavcılığı’nın 15/05/2012 tarih ve 2010/2194 soruşturma numaralı iddianamesi ile müştekiler ... ve ...’e karşı sanık hakkında TCK’nın 158/1-f maddesi uyarınca 2 kez cezalandırılması yönünde kamu davası açılmasına rağmen bu suçlarla ilgili hüküm kurulmadığı anlaşıldığından, zamanaşımı süresi içerisinde bu yönde her zaman bir karar verilmesi mümkün görülmüştür.
+Sanığın, 0... numaralı telefondan katılan ...'e ait 0... numaralı telefonu arayarak, kendisini "Buket" olarak tanıttığı ve jigoloajansı.com internet sitesinden aradığını söyleyerek, para kazanmak isteyip istemediğini sorduğu, "siz sadece bayanlarla yemeğe çıkacaksınız, 3 saat boyunca onlar ne isterse yapacaksınız ve sonunda size 570 TL ödenecek" dediği, katılan ...'in kabul etmesi üzerine de 250 TL parayı suç tarihinde evli olduğu eşi adına yatırmasını istediği, katılan ...'in söz konusu parayı belirtilen banka hesabına yatırdığı, ancak daha sonra bir daha sanığın telefonuna ulaşılamadığı; sanık savunmaları, katılan beyanları ve dosya kapsamına göre; katılan ...’in internet üzerindeki iş arama ilanını doldurması sonucunda, sanığın telefonla ulaşıp, hile eylemini gerçekleştirdiği dikkate alındığında, tebliğnamedeki eylemin basit dolandırıcılık suçunu oluşturduğu yönündeki düşünceye iştirak edilmeksizin, sanığın eylemleri nedeniyle nitelikli dolandırıcılık suçunun sübuta erdiği gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin herhangi bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün ONANMASINA, 12/11/2018 tarihinde oybirliğiyle karar verildi.
