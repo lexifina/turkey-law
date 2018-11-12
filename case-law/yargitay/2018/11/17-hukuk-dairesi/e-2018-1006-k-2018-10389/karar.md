@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2018/1006 E. , 2018/10389 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki, ölümlü trafik kazası nedeniyle maddi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kabulüne ilişkin verilen hüküm, davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalının trafik sigortacısı olduğu aracı sevk ve idare eden davacıların eşi/ babası ... yaptığı kazada öldüğünü, davacıların ölenin desteğinden yoksun kaldığını ve davalının zarardan sorumlu olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 12.000,00 TL. tazminatın dava tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiş; 28.05.2014 tarihli ıslah dilekçesiyle, toplam taleplerini 60.000,00 TL'ye yükseltmiştir.
+Davalı vekili, davacılar murisinin tam kusuruyla kaza gerçekleştiği ve bu kusur davacılara da yansıyacağı için davacıların tazminat talep hakkının bulunmadığını, ... tarafından yapılmış ödemelerin tazminattan düşülmesi gerektiğini belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davanın kabulü ile davacı ... için 40.000,00 TL, ... için 9.000,00 TL. ve Rojbin için 11.000,00 TL. tazminatın yasal faiziyle birlikte davalıdan tahsiline, herbir davacı için hükmedilen tazminatın 4.000,00 TL'lik kısmına dava ve bakiye kısmına ıslah tarihinden faiz işletilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; davacıların talebinin doğrudan kendileri üzerinde doğan destekten yoksunluk zararına ilişkin olması, bu zararın oluşumundaki desteğin kusurunun davacılara yansıtılamayacağı, sürücü desteğin tam kusurlu olmasının, onun desteğinden yoksun kalan davacıları etkilemeyeceğine ilişkin HGK'nun 15.6.2011 gün ve 2011/17-142 Esas-411 Karar, HGK'nun 22.2.2012 gün 2011/17-787 Esas- 2012/92 Karar, HGK'nun 16.1.2013 gün ve 2012/17-1491 Esas- 2013/74 Karar sayılı ilamları uyarınca, davalının tazminattan sorumluluğuna hükmedilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre; davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA ve aşağıda dökümü yazılı 3.101,20 TL kalan onama harcının temyiz eden davalıdan alınmasına 12/11/2018 gününde oybirliğiyle karar verildi.
