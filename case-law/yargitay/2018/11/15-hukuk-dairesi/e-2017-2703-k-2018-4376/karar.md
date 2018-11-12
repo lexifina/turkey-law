@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2017/2703 E. , 2018/4376 K.
+
+"İçtihat Metni"Davacı ... Mim. İth. İhr. Hed. Eşya San. ve Tic. Ltd. Şti. ile davalı ... Eml. İnş. ve Tic. A.Ş., birleşen 2012/43 Esas sayılı davada davacı ... Mim. İth. İhr. Hed. Eşya San. ve Tic. Ltd. Şti. ile davalı ... Eml. İnş. ve Tic. A.Ş., birleşen 2012/218 Esas sayılı davada davacı ... Mim. İth. İhr. Hed. Eşya San. ve Tic. Ltd. Şti. ile davalı ... İnş. Tic. A.Ş. arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 21.11.2016 gün ve 2016/637-901 sayılı hükmü bozan Dairemizin 02.10.2017 gün ve 2017/999-3214 sayılı ilamı aleyhinde asıl ve birleşen dosya davalısı ... Eml. İnş. ve Tic. A.Ş. vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle ... 8. İcra Müdürlüğü'nün 2011/9834 sayılı icra takip dosyasında takip dayanağı faturanın 05.07.2011 tarihli olup, bozma ilamında takip tarihi olan 10.07.2011'in maddi hata sonucu fatura tarihi olarak yazıldığının anlaşılmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davalısı ... Eml. İnş. ve Tic. A.Ş.'ye yükletilmesine, 12.11.2018 gününde oybirliğiyle karar verildi.
