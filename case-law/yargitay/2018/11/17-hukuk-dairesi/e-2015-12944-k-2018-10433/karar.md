@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2015/12944 E. , 2018/10433 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Tasarrufun iptaline ilişkin işbu davaya dayanak olan ... takip dosyalarına emsal olabilecek nitelikte; davacı ... tarafından davalı ... aleyhine yapılan dava konusunun dışında başkaca ... takip dosyalarında takip borçlusu ... tarafından alacaklı ... aleyhine ödeme emrinin usulsüzlüğü nedeniyle iptaline ilişkin dava açıldığı ve bu davalarda ... 12. Hukuk Dairesi'nin bozması üzerine şikayetin kabulü ile ödeme emri tebliğinin usulsüzlüğüne karar verildiği anlaşılmakta ise de bu davaların kesinleşip kesinleşmediği ve işbu davaya konu ... takipleri bakımından açılmış bir şikayet davası olup olmadığı anlaşılamamaktadır. Buna göre; emsal olabilcek dosyaların ilgililerininden de sorularak, ... 2. ... Hukuk Mahkemesi 2014/266-2014/489 sayılı dosyasında verilen kararın kesinleşip kesinleşmediği araştırılarak kesinleşmiş ise kesinleşme şerhli karar örneğinin ilgili yerlerden getirtilip eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE 12/11/2018 tarihinde oybirliğiyle karar verildi.
