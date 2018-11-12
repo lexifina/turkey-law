@@ -1,0 +1,11 @@
+19. Hukuk Dairesi 2017/42 E. , 2018/5700 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+
+Davacı vekili, davacı aleyhine ... 10. İcra Müdürlüğünün 2012/6116 esas sayılı dosyası ile başlatılan icra takibinde takibe dayanak teşkil eden tediye makbuzlarında hiçbir açıklama bulunmadığını, davalının şirket yetkilisi olan ... ...’nun aynı zamanda ... İnş. Taah. Tic. San A.Ş.’nin ortağı olduğunu, bu şirket ile davacının arasında rödovans sözleşmesi bulunduğunu, takip konusu ödemelerin rödovans sözleşmesinden kaynaklanan kira borçlarına ilişkin olduğunu, rödovans sözleşmesi nedeniyle dava dışı şirket adına davacıya ödenen meblağın davalı tarafından icra takibine konu edildiğini ileri sürerek, söz konusu icra takibinden dolayı davacının davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
+Davalı vekili, makbuz asıllarının ödemeye karine teşkil edeceğini, icra takibine konu olan borcun, davacı ile davalı arasındaki hukuki ilişki nedeniyle düzenlenmiş makbuz ve çeklerden kaynaklandığını, ibraz edilen rödovans sözleşmesinin taraflarıyla icra takibine konu borcun taraflarının farklı olduğunu belirterek, davanın reddini istemiştir.
+Mahkemece yapılan yargılama ve toplanan delillere göre, davalı alacaklı tarafından ibraz edilen tediye makbuzlarına göre davalının yaptığı ödemeleri davacıdan tahsili için başlatılan takipte davacıdan hangi sebeple alacaklı olduğunu ve alacağının varlığını ispatlaması gerekirken alacağın varlığını ispata yönelik delil bildirilmediği, açıkça yemin deliline de dayanılmadığı, bu haliyle davalı alacaklının alacağını ispatlayamadığı gerekçesiyle davanın kabulüne karar verilmiş hüküm davalı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davalıdan alınmasına, 12/11/2018 gününde oybirliğiyle karar verildi.
