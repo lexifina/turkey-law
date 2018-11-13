@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2017/3614 E. , 2018/8216 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+TÜRK MİLLETİ ADINA
+Davacı, iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, davalılardan ... aleyhine açılan maddi ve manevi tazminat davalarının reddine, toplam 147.274,22 maddi ve manevi tazminatın yasal faiziyle birlikte (hükmedilen toplam 52.274,22TL maddi tazminatın davalı ... Sigorta A.Ş.'nin sorumluluğunun poliçe limitleri ile sınırlı olmak üzere) diğer davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalılardan...San. Tic.A.Ş. ve ... vekillerince istenilmesi üzerine dosya incelenerek duruşma için 13/11/2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalılardan ...San.Tic. A.Ş. vekili Avukat ..., ...San. Tic.A.Ş. vekili Avukat ..., ... vekili Avukat ... ile davacı vekili Avukat ...geldiler. Diğer davalılar adına kimse gelmedi. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılardan...San. Tic.A.Ş. ve ... vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davacı, yararına takdir edilen 1.630,00 TL duruşma Avukatlık parasının temyiz eden davalılara yükletilmesine, aşağıda yazılı temyiz harcının temyiz eden davalılara yükletilmesine, 13 11//2018 gününde oybirliğiyle karar verildi.
