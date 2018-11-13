@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2016/4159 E. , 2018/13289 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, kamu malına zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanıklar hakkında hırsızlık suçundan verilen hükümlere yönelik temyiz isteminin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infazda nazara alınması mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin ONANMASINA,
+2-Sanıklar hakkında kamu malına zarar verme suçundan verilen hükümlere yönelik temyiz isteminin incelenmesinde;
+Yargıtay Ceza Genel Kurulu'nun 21/01/2014 tarihli ve 2013/2-686 Esas, 2014/19 Karar sayılı kararında belirtildiği gibi hırsızlık ve mala zarar verme suçları 5237 sayılı TCK'nın onuncu bölümünde “mal varlığına karşı suçlar” başlığı altında düzenlenmiş olup her iki suçun koruduğu hukuki değer kişinin mal varlığıdır. Hırsızlık eyleminde fail zilyedinin rızası olmadan başkasına ait taşınır bir malı, kendisine veya başkasına yarar sağlamak maksadıyla bulunduğu yerden tamamını veya bir kısmını almak suretiyle, mağdurun mal varlığına zarar vermektedir. Mala zarar verme suçunda ise başkasının taşınır veya taşınmaz malını kısmen veya tamamen yıkıp, tahrip etmek ya da yok edip bozmak suretiyle kullanılamaz hâle getirip veya kirleterek zarar vermektedir. Her iki suç tipinde de mağdur mal varlığı itibarıyla zarar görmektedir. Hırsızlık suçunda suça konu mal, alıp götürülmek suretiyle mağdurun zilyetliği tamamen ortadan kaldırılmaktadır. Mala zarar verme suçunda ise malın mutlaka alınması gerekli olmayıp, çoğunlukla malın tamamı ortadan kaldırılmamakta, zarar verilerek kısmen veya tamamen kullanılmaz hale getirilmektedir. İki suçu bir birinden ayıran önemli özellik ise; hırsızlıkta fail faydalanma amacıyla eylemini gerçekleştirdiği halde, mala zarar verme suçunda mağdura zarar verme düşüncesiyle hareket etmektedir. Mala zarar verme suçunun konusu ile hırsızlık suçunun konusunun aynı taşınır mal olması halinde, ayrıca mala zarar verme suçundan da ceza verilmemesi gerekmektedir. Ancak hırsızlık eylemi gerçekleştirilirken suça konu mal dışında bir başka eşyaya zarar verilmiş ise, mala zarar verme suçu ayrıca gerçekleşecektir.
+Bu açıklamalar ışığında somut olay değerlendirildiğinde;
+Mala zarar verme suçunun konusunun hırsızlığa konu kablolar olduğunun anlaşılması karşısında, eylemin bir bütün olarak hırsızlık suçunu oluşturduğu ayrıca mala zarar verme suçunu oluşturmayacağı gözetilmeden bu suçtan beraatleri yerine mahkumiyetlerine karar verilmesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı istem gibi BOZULMASINA, 13/11/2018 tarihinde oybirliğiyle karar verildi.
