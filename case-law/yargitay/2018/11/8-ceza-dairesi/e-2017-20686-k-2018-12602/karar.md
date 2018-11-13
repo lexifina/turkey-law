@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/20686 E. , 2018/12602 K.
+
+"İçtihat Metni"
+Silahla tehdit suçundan sanık ... hakkında 05.04.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 106/2-a madde ve fıkrası uyarınca mahkumiyetine dair; ÇAY Asliye Ceza Mahkemesinin 07.02.2017 gün ve 2016/850 esas, 2017/141 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, incelenen dosya kapsamına göre sanığın, yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+CMUK.nun 326/son maddesi uyarınca kazanılmış hak nedeniyle cezanın 5 ay hapis cezası üzerinden infaz olunacağının belirtilmesi ile yetinilmesi gerekirken, yazılı şekilde sonuç ceza olarak hükmedilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün 6. paragrafının çıkartılarak yerine ''CMUK.nun 326. maddesi uyarınca kazanılmış hak nedeniyle cezanın 5 ay hapis cezası üzerinden infazına'' ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 13.11.2018 gününde oybirliğiyle karar verildi.
