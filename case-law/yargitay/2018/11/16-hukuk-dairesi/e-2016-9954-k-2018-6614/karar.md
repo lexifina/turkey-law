@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/9954 E. , 2018/6614 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 13.11.2018 gün ve saatte temyiz eden ... vd. vekili Avukat ... ile aleyhine temyiz istenilen ... vd. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamlarında özetle; "Mahkeme kararlarının gerekçeli olması zorunluluğu belirtilerek; hüküm kurulurken mahallinde icra edilen keşifte alınan yerel bilirkişi ve tanık beyanları arasındaki çelişki gözetilmek suretiyle yeniden keşif yapılması, taşınmazın evvelce kimlere ait olduğu, ... veya...'nin haklarının bulunup bulunmadığı, var ise kimlere ne şekilde intikal ettiği hususlarında ayrıntılı beyanların alınması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 109 ada 3 parsel sayılı taşınmazın tapu kaydının iptali ile 1/3 payının ..., 1/3 payının ..., 1/6 payının ... ve 1/6 payının ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... ve ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.630,00 TL vekalet ücretinin davalıdan alınarak, duruşmada kendisini vekil ile temsil ettiren davacı tarafa verilmesine, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz eden davalılardan alınmasına,
+13.11.2018 gününde oybirliği ile karar verildi.
