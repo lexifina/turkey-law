@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2016/15268 E. , 2018/14327 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ... hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan açılan kamu davası yönünden, suçtan zarar gören ve davaya katılma hakkı bulunan müşteki ...'in kovuşturma aşamasında 5271 sayılı CMK'nın 234/b maddesinde belirtilen davaya katılma ve diğer haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği, dosya arasında bulunan ve UYAP'tan alınan adres araştırması formuna göre müşteki ...'in adresinin .... olmasına rağmen, duruşma gününü bildiren davetiyenin hatalı olarak .... adresine tebliğe çıkarıldığı ve bu tebligatın da 7201 sayılı Kanun'un 21. maddesinin 1. fıkrasına göre yapılması gerekirken, aynı maddenin 2. fıkrasına göre yapıldığı, bu tebligatın usulsüz olduğu ve müştekiye usulüne uygun olarak duruşma gününü bildiren davetiye ve gerekçeli kararın tebliğ edilmediğinin anlaşılması karşısında; müşteki ...'in temyiz hakkını kullanabilmesi için 07/01/2014 günlü gerekçeli kararın, hükmü temyiz etme yetkisi olduğu, nereye, nasıl ve ne şekilde başvurabileceği, temyiz süresi de gösterilmek suretiyle, açıklamalı davetiye ile usulüne uygun olarak müştekiye tebliğ edilerek, sunarsa temyiz dilekçesi eklendikten ve bu hususta ek tebliğname de düzenlendikten sonra incelenmek üzere dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 13/11/2018 günü oy birliğiyle karar verildi.
