@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/3315 E. , 2018/10549 K.
+
+"İçtihat Metni"Davacı ...Ş. ile Davalılar ..., ..., Akd ... ve Tic. Ltd. Şti.,... ve San. Ltd. Şti. aralarındaki dava hakkında ... 2. Asliye Ticaret Mahkemesinden verilen 19/11/2013 gün ve 2012/228-2013/318 sayılı hükmün Dairemizin 21.02.2017 gün ve 2014/7862-2017/1740 sayılı kararı ile Bozulmasına karar verilmiş olup, süresi içinde davalılar Şahinoğlulları ...Ve San. Ltd. Şti., ... vekilleri tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00' er TL para cezasının davalılar ...ve ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 56.00 TL red harcının karar düzeltme isteyen davalılar .. ve San. Ltd. Şti., ... geri verilmesine 13/11/2018 tarihinde oybirliğiyle karar verildi.
