@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2018/2782 E. , 2018/6942 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 18/06/2013 gününde verilen dilekçe ile mahkeme kararının yerine getirilmemesi nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalı TMSF yönünden konusuz kalan dava hakkında karar verilmesine yer olmadığına, diğer davalılar hakkında açılan davanın husumet nedeniyle reddine dair verilen 25/01/2018 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davalı ... vekili tarafından istenilmekle daha önceden belirlenen 13/11/2018 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davalı vekili Avukat ... ile karşı taraftan davacı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA
+ve davacı yararına takdir olunan 1.630,00 TL duruşma avukatlık ücretinin temyiz eden davalıya yükletilmesine 13/11/2018 gününde oy birliğiyle karar verildi.
