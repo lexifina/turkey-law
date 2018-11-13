@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2018/1226 E. , 2018/5750 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki menfi tespit davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacılar vekili, davalının davacılar aleyhine takibe koyduğu senet sebebiyle davacıların borcunun bulunmadığını, davalılardan ...’in ... Cumhuriyet Savcılığının 2015/287 sor. sayılı dosyasındaki ifadesinde davalılardan kendisinin alacağı olmadığını, Bademli Köyü Sulama Kooperatifinin alacaklı olduğunu beyan ettiğini savunarak, davacıların söz konusu senet sebebiyle davalıya borçlu olmadıklarının tespitine karar verilmesini dava ve talep etmiştir.
+Davalı vekili, davacıların ... Köyü Sulama Kooperatifine olan üyeliklerinden ve buraya olan borçlarından ötürü senet vermek istediklerini, o an itibari ile kooperatifin muhasebe işlemlerini takip eden meslek erbabı bir muhasebecinin senette alacaklı olarak kooperatif başkanının isminin olması gerektiğini bildirmesi üzerine senet alacaklısı olarak kooperatifin başkanı olan davalı ...'in yazıldığını savunarak, davanın reddini talep etmiştir.
+Mahkemece, yapılan yargılama ve benimsenen bilirkişi raporu uyarınca, kooperatif kayıtlarında davaya konu senetten söz edilmediği gibi kooperatifin böyle bir alacağı olduğu ve tahsili için işlem yapılmasına dair karar ve kaydın da mevcut olmadığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı ... vekili tarafından temyiz edilmiştir.
+Mahkemece alınan bilirkişi raporu davalı vekiline 01.04.2016 tarihinde tebliğ edilmiş, HMK.nın 281. maddesi gereğince bilirkişi raporuna karşı 2 haftalık beyan süresi beklenilmeden 05.04.2016 tarihinde yapılan duruşmada davalı vekilinin mazereti reddedilerek dava hakkında karar verilmiştir. Ayrıca tahkikat tamamlandıktan sonra sözlü yargılama yapılarak hükmün tefhimi için HMK'nın 184. madde gereğince yeni bir duruşma günü de tayin edilmemiştir. Böylece davalının hukuki dinlenilme hakkı ihlal edildiğinden yerel mahkeme kararının bozulması gerekmiştir.
+Kabule göre de, davacı ... davaya konu bonoda avalist olup TTK'nun 702/2. maddesi uyarınca avalistin bononun şekle aykırılık dışındaki sebepler nedeniyle borçlu olmadığını ileri süremeyeceği hususunun gözönüne alınmaması ve HMK'da dahili davalı şeklinde düzenleme bulunmadığı halde Bademli Köyü Sulama Kooperatifi’nin davada taraf yapılması doğru görülmemiştir.
+SONUÇ : Yukarıda açıklanan sebeplerle hükmün BOZULMASINA, bozma nedenine göre davalı ... vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde temyiz eden davalı ...'e iadesine, 13/11/2018 gününde oybirliğiyle karar verildi.
