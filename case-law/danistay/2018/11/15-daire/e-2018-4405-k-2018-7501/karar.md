@@ -1,0 +1,22 @@
+Danıştay 15. Daire Başkanlığı 2018/4405 E. , 2018/7501 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ON BEŞİNCİ DAİRE
+Esas No : 2018/4405
+Karar No : 2018/7501
+
+Temyiz Eden (Davalı) :
+Vekili :
+Karşı Taraf (Davacı) :
+Vekili :
+İstemin Özeti : Davacının 25/12/2016 tarihinde girdiği Gümrük ve Ticaret Bakanlığı Gümrük Müşavir Yardımcılığı yazılı sınavı sonucunda 59.494 puan ile başarısız sayılmasına ilişkin işlem ile sınavda hatalı olduğu tespit edilen soruların değerlendirme dışı bırakılarak puan hesaplaması yapılmasının iptali istemiyle açılan dava sonucunda; .... İdare Mahkemesince dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddi yolunda verilen ve temyiz incelemesinden geçerek kesinleşmiş bulunan ...tarih ve E:..., K.... sayılı kararının 25.12.2016 tarihinde yapılan Gümrük Müşavirliği Yazılı Sınavı (A) Kitapçığı 20 - (B) Kitapçığı 15 numaralı sorunun, 25.12.2016 tarihinde yapılan ve işbu davaya konu Gümrük Müşavirliği Yardımcılığı Sınavının (A) Kitapçığı 41 - (B) Kitapçığı 33 numaralı sorusu ile aynı olduğu ve söz konusu sorunun Gümrük Müşavirliği Yazılı Sınavı ile ilgili olarak açılan davalar kapsamında yaptırılan bilirkişi incelemeleri sonucunda ... İdare Mahkemesi'nin, ... tarih ve E...., K.... sayılı kararı ile iptal edildiği, bu kararın Danıştay Onbeşinci Dairesi'nin 18.10.2017 tarih ve E. 2017/2690, K. 2017/5759 sayılı kararı ile onanarak kesinleştiği, Gümrük Müşavirliği Yardımcılığı Sınavının (A) Kitapçığı 41 - (B) Kitapçığı 33. sorusunu yanlış yapan davacının, anılan sorunun iptali nedeniyle doğru sayısı sabit kalmakla birlikte her bir doğru yanıtın taban puanı artacağından toplamda 60,256 puan alarak başarılı sayılması gerektiği ileri sürülerek yapılan yargılamanın yenilenmesi isteminin, davacının yargılanmasının yenilenmesi sebebi olarak ileri sürdüğü hususların 2577 sayılı Kanun'un 53. maddesinde belirtilen sebeplere uymadığı gerekçesiyle reddi yolunda verilen ... İdare Mahkemesi'nin, ... tarih ve E:..., K:... sayılı kararının davalı idare lehine vekalet ücretine hükmedilmemesi nedeniyle hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
+Savunmanın Özeti : Savunma verilmemiştir.
+Düşüncesi : Temyiz isteminin reddi gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+
+Karar veren Danıştay Onbeşinci Dairesi'nce, tetkik hakiminin açıklamaları dinlenip, dosyadaki belgeler incelenerek gereği görüşüldü:
+2577 sayılı İdari Yargılama Usulü Kanunu'nun "Kararın Bozulması" başlıklı 49. maddesinin 2. fıkrasında; temyiz incelemesi sonucu Danıştayın; a) Görev ve yetki dışında bir işe bakılmış olması, b) Hukuka aykırı karar verilmesi, c) Usul hükümlerinin uygulanmasında kararı etkileyebilecek nitelikte hata veya eksikliklerin bulunması sebeplerinden dolayı incelenen kararı bozacağı kuralına yer verilmiştir.
+Dosyadaki belgeler ile temyiz dilekçelerindeki iddiaların incelenmesinden, temyiz istemlerine konu kararın hukuka ve usule uygun olduğu, kararın bozulmasını gerektirecek yasal bir sebebin bulunmadığı sonucuna varılmıştır.
+Açıklanan nedenlerle; temyiz isteminin reddine, ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının ONANMASINA, dosyanın Mahkemesine gönderilmesine, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 20/B-h bendi uyarınca KESİN olarak, 13/11/2018 tarihinde oybirliğiyle karar verildi.
