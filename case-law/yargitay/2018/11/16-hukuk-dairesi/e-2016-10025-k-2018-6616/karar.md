@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/10025 E. , 2018/6616 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 13.11.2018 gün ve saatte temyiz eden ... ve diğerleri vekili Avukat ... ile aleyhine temyiz istenilen ... ve diğerleri vekili Avukat... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+... sonucunda ... Köyü çalışma alanında bulunan 141 ada 7 ve 118 ada 38 parsel sayılı 3.338,58 ve 3.091,90 metrekare yüzölçümündeki taşınmazlar miras yoluyla gelen hak, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle eşit payla davalı ... ve davalılar murisi ... ... ... adına tespit ve tescil edilmiştir. Davacı ..., ..., ... ve ... miras yoluyla gelen hakka ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların tapu kayıtlarının iptali ile tüm mirasçılar adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların tapu kayıtlarının iptali ile dosyada bulunan veraset ilamına göre...mirasçıları adına tapuya tesciline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.630,00 TL vekalet ücretinin davalılardan alınarak, duruşmada kendisini vekil ile temsil ettiren davacı tarafa verilmesine, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına,
+13.11.2018 gününde oybirliği ile karar verildi.
