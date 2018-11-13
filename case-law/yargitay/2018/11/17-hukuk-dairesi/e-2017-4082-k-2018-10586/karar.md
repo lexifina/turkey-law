@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2017/4082 E. , 2018/10586 K.
+
+"İçtihat Metni" Davacı ... ile davalılar ... A.Ş.,...İç Ve Dış Ticaret San. A.Ş.,..Ltd.Şti.,...Ltd.Şti.,... Ltd.Şti., ..., T.C. İçişleri Bakanlığı ...A.Ş. aralarındaki dava hakkında ... 4. Asliye Hukuk Mahkemesi’nden verilen 18/11/2015 gün ve 2006/169-2015/799 sayılı kararın Dairemiz’in 19/06/2017 gün ve 2016/11058-2017/6926 sayılı kararı ile hükmün onanmasına karar verilmiş olup, süresi içinde davalı ...Ş. vekili tarafından karar düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2017 tarihinden itibaren 13.900,00 TL olarak belirlenmiştir. Mahkemece davalı ...Ş. aleyhine davanın kısmen kabulü ile toplam 8.350,00 TL tazminata hükmedilmiştir. Dairemizin onama ilam tarihi dikkate alındığında, davalı ...Ş. vekilinin karar düzeltme dilekçesinin miktar itibariyle REDDİNE, peşin alınan harcın istek halinde karar düzeltme isteyen davalı ...Ş.'ye geri verilmesine, 13.11.2018 tarihinde oybirliğiyle karar verildi.
