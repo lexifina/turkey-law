@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/891",
+  "karar_no": "2018/1146",
+  "decision_date": "2018-11-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=452194800",
+  "source_id": "452194800",
+  "source_sha256": "8845390e359bcfd81e4579e9b6e12b2846739c82e0872cc13dd36d19d43a9f46",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:452194800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
