@@ -1,0 +1,23 @@
+T.C. İstanbul Anadolu 1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2018/220 Esas
+KARAR NO : 2018/1255
+DAVA : İtirazın İptali (Kooperatif Aidat Borcundan Kaynaklanan)
+DAVA TARİHİ : 21/02/2018
+KARAR TARİHİ : 04/12/2018
+Mahkememizde görülmekte olan İtirazın İptali (Kooperatif Aidat Borcundan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; davalının aidat borcunu ödememesi üzerine aleyhine İstanbul Anadolu 15. İcra Müdürlüğü'nün ------Esas sayılı dosyası ile başlatılan takibin davalının itirazı üzerine durduğunu beyan ederek itirazın 1.803,00 Tl asıl alacak ve 150,84 TL işlemiş faiz yönünden iptaline, takibin devamına, davalı aleyhine %20 den aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı cevap dilekçesinde özetle; davacı kooperatifte bulunan----- daireyi---- tarihinde borçsuz olarak satın aldığını, daha sonra kooperatifin tasfiyesini sağlamak adına bir kısım ödemeler talep edildiğini, bir kısım ödemeler yaptığını, kooperatif yönetiminin değiştiğini ve önceki yönetim hakkında hukuk dışı eylemleri nedeniyle davalar açıldığını, yeni yönetimin aldığı kararlar doğrultusunda da ödemeler yaptıklarını, ayrıca yeni yönetimin telkinleri ile icra takiplerine itiraz ettiklerini, davanın kötü niyetli olarak açıldığını, alacak talebinin haksız olduğunu, borcunun bulunmadığını belirkerek davanın reddine, davacı aleyhine kötü niyet tazminatına karar verilmesini talep etmiştir.
+İstanbul Anadolu 15. İcra Müdürlüğü'nün ----------------- Esas sayılı takip dosyası celp edilerek incelendiğinde; davacı/alacaklı tarafından, davalı/borçlu aleyhine 2012 yılı genel kurul kararına göre belirlenen ve ödenmeyen kooperatif aidatı olarak 1.803,00 TL asıl alacak ve 301,69 TL işlemiş faiz olmak üzere toplam 2.104,69 TL alacağın tahsili için başlatılan adi takip olduğu, davalının itirazı üzerine takibin durduğu, yasal süre içerisinde bu davanın açıldığı anlaşılmıştır.
+Kooperatifin genel kurul toplantı tutanağı ------l müdürlüğünden celp edilmiş, taahhütnameler, ihtarlar, karar defteri, defter dökümleri dosyaya ibraz edilmiş, kooperatif kayıtları üzerinde bilirkişi incelemesi yapılmıştır.
+Davalının davacı kooperatif üyesi olduğu ve------ nolu dairenin kendisine tahsis edildiği hususunda bir uyuşmazlık yoktur.
+Genel kurul kararlarında alınan aidat kararlarının davacının takip konusu yaptığı miktarla uyumlu olduğu, kooperatifin ticari defter ve kayıtlarının usulüne uygun tutulduğu, davalı adına 10/09/2013 tarihinde genel kurul kararına göre 2.500,0 0TL. borç kaydedildiği, davalının Eylül 2013 tarihli 500,00 TL. Lik borcun 247,00 TL. Sini ödediği, bakiye 253,00 TL. borcun ödenmediği ve genel kurulda alınan diğer aylardaki aidat ödemelerinin de tahsil edlmediği ve takip tarihi itibariyle kooperatifin davalı üyeden 2.253,00 TL. Aidat alacağı bulunduğu, ancak taleple bağlı kalınması gerektiği kanaatine varılarak asıl alacak yönünden davacının 1.803,00 TL. Aidat alacağı bulunduğu, TBK'nun 120/2 maddesine göre belirlenen sınırlar dahilinde davacı kooperatifin yasal faizin iki katını geçecek şekilde temerrüt faizi isteyemeyeceği anlaşılmakla, yıllık %18 üzerinden yapılan hesaplamaya göre toplam 136.92 TL. işlemiş faiz talep edebileceği kanaatine varılmakla, davanın ksımen kabulüne dair aşağıdaki şekilde karar verilmiştir.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+1-Davanın kısmen kabulü ile davalının İstanbul Anadolu 15.icra müdürlüğü'nün -------- esas sayılı dosyasında takibe itirazının kısmen iptali ile takibin 1.803,00 TL asıl alacak, 136,92 TL. İşlemiş faiz olmak üzere 1.939,92 TL. Alacak yönünden devamına, takipten itibaren asıl alacağa yıllık %18 oranında faiz uygulanmasına,
+2-Alacak likit olmadığından icra inkar tazminatı talebinin reddine,
+3-Alınması gereken 132,52 TL karar harcından peşin alınan 35,90 TL harç ve icra dosyasında alınan 10,50 TL harcın mahsubu ile bakiye 86,12 TL harcın davalıdan tahsiliyle hazineye irad kaydına,
+4-Davacı tarafından yapılan 750,00 TL bilirkişi gideri, 104,50 TL posta gideri olmak üzere toplam 854,50 TL nin davanın kabul edilen kısmına isabet eden 848,41 TL si ile 71,80 TL harç gideri toplamı olan 920,21 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+5-Davalı tarafından yargılama gideri yapılmadığından bu konuda karar vermeye yer olmadığına,
+6-Davacı lehine AAÜT uyarınca taktir edilen 1.939,92 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+7-Bakiye gider avanslarının karar kesinleştiğinde yatıran tarafa iadesine,
+Dair, davacı vekilinin yüzüne karşı, davalı tarafın yokluğunda kesin olmak üzere verilen karar açıkça okunup, usulen anlatıldı. 04/12/2018
