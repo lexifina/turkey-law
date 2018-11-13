@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2016/17423 E. , 2018/14318 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Yokluğunda verilen 08/05/2014 tarihli kararın, sanık ... için tebliğ imkansızlığı sebebiyle 7201 sayılı Tebliğat Kanunu'nun 21/2. maddesi uyarınca ... Mahallesi Muhtarına "18/07/2014 tarihinde ve 18/02/2014 tarihinde müdafiilik görevinin sona erdiğini bildiren dilekçeyi mahkemeye ibraz etmesine rağmen sanığın eski müdafii Av. .... a 10/06/2014 tarihinde tebliğ edildiği, sanığın 13/02/2014 tarihinde dava konusu suç açısından tahliyesi talep edildiğinde başka bir yargılama dolayısıyla tutuklu bulunduğundan salıverilmediğinin ve...Kapalı Ceza İnfaz Kurumunda bulunduğunun bildirildiği, sanığın UYAP'tan yapılan incelemesinde 30/05/2014 tarihleri ile 18/07/2014 tarihleri arasında... Kadın Kapalı Ceza İnfaz Kurumunda hükümlü bulunduğunun anlaşıldığı, yapılacak tebligatta 7201 sayılı Tebligat Kanunu'nun 19. maddesinde "Mevkuf ve mahkümlara ait tebliğlerin yapılmasını, bunların bulunduğu müessese müdür veya memuru temin eder." şeklinde düzenlenen hükümlerin uygulanması gerektiğinden tebligat usulsüzdür. Sanık ...'a temyiz etme yetkisi olduğu, nereye, nasıl ve ne şekilde başvurabileceği ve temyiz etme süresi de gösterilmek suretiyle, açıklamalı davetiyeyle usulüne uygun olarak gerekçeli kararın tebliği ile bunu gösterir belgeler ve sunması halinde temyiz dilekçesi ve bu konuda düzenlenecek olan ek tebliğname de eklendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 13/11/2018 günü oy birliğiyle karar verildi.
