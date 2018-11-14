@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/5789 E. , 2018/8020 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Bilişim sistemleri banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık, resmi belgede sahtecilik, suç uydurma
+HÜKÜM : 1- Sanık ... hakkında; nitelikli dolandırıcılık, resmi belgede sahtecilik, suç uydurma suçlarından beraat
+2- Sanık ... hakkında; nitelikli dolandırıcılık, resmi belgede sahtecilik suçlarından beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ...'ın, suç uydurma suçundan sanık ...'ın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ... ın Türk Ekonomi Bankası Düzce / Çarşı Şubesi'nde "... - ... Servis" ismi ile çek hesabının bulunduğu, sanık ...'ın bilgisi dahilinde babası olan diğer sanık ...'ın suça konu " 31/10/2011 keşide tarihli, 76.050 TL bedelli çeki keşide ederek alışveriş yaptığı ve çekte lehtar gösterdiği ...Petrol Nak. San. Tic. Ltd. Şti" yetkilisi olan katılan ...' a verdiği, katılan tarafından bankaya ibraz edildiğinde çekin karşılıksız çıktığı ve çek keşide etmeye yetkili olan sanık ...'ın da 31/10/2011 tarihinde Bolu Cumhuriyet Başsavcılığına başvurarak; tahkikata konu çekteki keşideci imzasının kendisine ait olmadığını, çekin sahte düzenlendiğini iddia ederek davacı ve şikayetçi olduğu, dolayısıyla sanık ...'ın suç uydurma mahiyetindeki bu şikayeti ile ilgili olarak katılan ... hakkında resmi belgede sahtecilik ve nitelikli dolandırıcılığa teşebbüs suçlarından tahkikat yapılmasına sebebiyet verdiği, böylece sanık ...'ın suç uydurma suçunu işlediği, ayrıca her iki sanığında iştirak halinde resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediği iddia edilen olayda; sanık savunmaları, katılan beyanı, bilirkişi raporları ve dosya kapsamından; mahkemece atılı suçlardan sanıkların beraatlerine ilişkin kabulünde bir isabetsizlik görülmemiştir.
+
+Yapılan yargılama sonunda, yüklenen suçlar yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin ONANMASINA, 14/11/2018 tarihinde oybirliğiyle karar verildi.
