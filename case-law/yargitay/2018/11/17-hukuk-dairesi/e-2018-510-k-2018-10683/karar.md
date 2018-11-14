@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2018/510 E. , 2018/10683 K.
+
+"İçtihat Metni"Davacılar ...ve ... ile davalılar ..., ... Tic.Ltd.Şti., ..., ..., ..., ..., ..., ... arasındaki dava hakkında ... 6. Asliye Hukuk Mahkemesinden verilen 29.12.2015 günlü, 2014/337 E- 2015/575 K hükmün Dairemizin 03.10.2017 gün 2016/19565 E- 2017/ 8532 K sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalılar ..., ... ve... ve İnşaat ... Tic. Ltd. Şti vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+HMUK'nun 91. (HMK 309) maddesinde düzenlendiği üzere; feragat, iki taraftan birinin netice-i talebinden vazgeçmesidir.
+Davacı ... kendi adına, ...ve Tic. Ltd. Şti adına da asaleten davadan feragat ettiğini bildirdiği vekaletnamesinde feragate yetkisi bulunduğundan, öncelikle davadan feragat nedeniyle karar düzeltme isteminin kabulü ile yerel mahkeme kararının bozulmasına ve Dairemiz ilamındaki onama sebeplerinin ortadan kaldırılmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davadan feragat nedeniyle Dairemizin 03.10.2017 gün, 2016/19565 E.- 2017/8532 K. sayılı onama ilamının ORTADAN KALDIRILMASINA ve davadan feragat nedeniyle bir karar verilmek üzere yerel mahkeme kararının BOZULMASINA, tashihi karar ve temyiz peşin harçlarının istek halinde davalılar ..., ... ve ...ve İnşaat ... Tic. Ltd. Şti. geri verilmesine 14/11/2018 gününde oybirliğiyle karar verildi.
