@@ -1,0 +1,19 @@
+3. Hukuk Dairesi 2017/1143 E. , 2018/11509 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, adına kayıtlı taşınmazını eski malik ... adına olan eski tapuyu ibraz ederek davalının kontrat düzenlendiğini ve üçüncü bir kişiye kiraya verdiğini, kira bedellerini de elden tahsil ettiğini, davalıya yönelik başlatılan ilamsız icra takibi de, davalının borca ve yetkiye itiraz ettiğini belirterek davalının itirazının iptal edilmesini, en az %40 oranında inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece; davacı tarafça yetkili olmayan icra dairesinde icra takibi yapılmakla geçerli bir takip olmadığından davanın dava şartı yokluğundan usulden reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+Dava, itirazın iptali ve icra inkâr tazminatı istemine ilişkindir.
+İtirazın iptali davasında usulüne uygun olarak başlatılmış ve itirazla durmuş bir takibin varlığı dava şartı olup, 6100 sayılı HMK'nın 115. maddesi uyarınca dava şartının varlığı yargılamanın her aşamasında mahkemece re'sen gözetilmelidir.
+İtirazın iptali davasını gören mahkemenin, icra takibinin yapıldığı icra dairesinin yetkisine yönelik itirazı öncelikle incelemesi gerekir. Mahkemenin yetkisine yönelik bir itirazın var olup olmaması, bu sonuca etkili değildir. Eş söyleyişle, itirazın iptali davasında, mahkemenin yetkisine itiraz edilmiş olsun veya olmasın mahkeme öncelikle, icra dairesinin yetkisine yönelik itirazı inceleyerek kesin olarak sonuçlandırmalıdır ( HGK’nın 28.03.2001 gün ve 2001/19-267 E. 2001/311 K.; 20.03.2002 gün ve 2002/13-241 E.,2002/208 K. ).
+Kaldı ki itirazın iptali davasını görme yetkisi, takibin yapıldığı yer mahkemesine aittir. O nedenle mahkemenin, icra dairesinin yetkisine yönelik itirazı incelemesi doğaldır. Bu yetki itirazının incelenmesi sonucunda mahkeme, kendisinin yetkili olup olmadığını da belirlemiş olacaktır.(Üstündağ, S: İcra Hukukunun Esasları, ... 1995, 6. Bası, s. 101-102)” (Yargıtay Hukuk Genel Kurulu’ nun 27.11.2013 gün ve 2013/13-372 E., 2013/1606 K. sayılı kararı)
+İlamsız bir takipte yetkili icra dairesi de İİK 50. maddesinin yollaması ile HMK genel hükümlerine göre belirlenecektir. HMK'nın 6. maddesine göre genel yetkili icra dairesi, davalı gerçek veya tüzel kişinin takibin yapıldığı tarihteki yerleşim yeri icra dairesidir. Takibin konusu para borcu olduğunda ise, davanın açıldığı tarihte yürürlükte bulunan 6098 sayılı TBK 89. maddesine göre, aksi kararlaştırılmadıkça para borçları alacaklının ödeme zamanındaki yerleşim yerinde ifa edilecektir. Davanın dayanağı icra takibine konu para alacağı olup, talep edilen borç TBK 89. maddesi uyarınca götürülecek borçlardandır.
+O halde; davacı alacaklının seçimlik hakkı gereği yerleşim yeri olan ... İcra Dairelerinin de yetkili olduğu gözetilerek, icra takibinin yetkili icra dairesinde yapıldığının kabulü ile mahkemece icra dairesinin yetkisine yapılan itiraz reddedilerek, uyuşmazlığın esastan incelenip, sonuca göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi doğru görülmemiş, bu husus bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile 6100 sayılı HMK'ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK'un 428.maddesi uyarınca hükmün BOZULMASINA, peşin alınan temyiz harcının istek halinde temyiz eden davacıya iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK'nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere,
+14.11.2018 tarihinde oy birliğiyle karar verildi.
