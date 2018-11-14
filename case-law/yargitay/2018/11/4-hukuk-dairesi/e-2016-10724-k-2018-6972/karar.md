@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/10724 E. , 2018/6972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalılar ... ve ... aleyhine 01/11/2013 gününde verilen dilekçe ile cismani zarar sebebiyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 03/03/2016 günlü karar ve temyiz talebinin reddine dair verilen 07/06/2016 günlü ek kararın Yargıtayca incelenmesi davalılar tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü 29/04/2016 tarihinde temyiz eden davalılar ... ve ...’a kararın tebliğ edildiği 11/04/2016 tarihi ile temyiz dilekçesinin mahkemeye verildiği 29/04/2016 tarihi arasında yasada öngörülen temyiz süresi geçmiştir. Mahkemece bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin 07/06/2016 tarihli ek kararda bir isabetsizlik bulunmamaktadır. Bu nedenle davalılar ... ve ...’ın yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin ek kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edenlere yükletilmesine 14/11/2018 gününde oy birliğiyle karar verildi.
