@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2016/3277 E. , 2018/8026 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+KATILANLAR : ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ...
+SUÇ : Hizmet nedeniyle i kötüye kullanma
+HÜKÜM : Beraat
+Hizmet nedeniyle i kötüye kullanma suçundan, sanığın beraatine ilişkin hüküm, katılan vekili ve vekalet ücreti ile sınırlı olarak sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın İstanbul Barosuna bağlı olarak avukatlık yaptığı, alacaklı katılanlar vekili sıfatıyla borçlular İnş Elektrik Tur. Gıda San. Tic. Ltd. Şti ve Sigorta A.Ş. aleyhine toplam 238.635,62 TL alacağın tahsili için Bakırköy 8 inci İcra Müdürlüğünün 2006/6490 sayılı dosyası ile icra takibi başlattığı, 11/07/2006 tarihinde 156.203,68 TL tahsil ettiği halde katılanlara 49.800,00 TL verip kalan miktarı uhdesinde tutmak suretiyle üzerine atılı suçu işlediği iddia edilen olayda; sanık savunması,katılan beyanları, bilirkişi raporu ve dosya kapsamından; sanığın üzerine atılı suçu işlediğine yönelik mahkumiyete yeter, her türlü şüpheden uzak kesin delil elde edilemediği gerekçesiyle verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddine,ancak;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan "avukatlık asgari ücret tarifesinin" 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekille temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına "sanığın kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan "avukatlık asgari ücret tarifesi" hükümlerine göre belirlenen 3.000 TL vekalet ücretinin hazineden alınarak sanıklara verilmesine" fıkrasının eklenmesi suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 14/11/2018 tarihinde oybirliğiyle karar verildi.
