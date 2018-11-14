@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/11487 E. , 2018/9093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 311. maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde, inceleme merciinin Yargıtay’ın ilgili dairesi olduğundan, katılan ... vekilinin yüzüne karşı 25.02.2016 tarihinde tefhim olunan hükmü, bir haftalık yasal süresinden sonra 07.03.2016 tarihinde temyiz ettiği anlaşılmış ise de; temyiz dilekçesine ekli rapordan sağlık mazereti nedeniyle kusuru olmaksızın süreyi geçirdiği anlaşılmakla, eski hale getirme isteminin kabulüyle temyizinin süresinde olduğuna karar verilerek yapılan incelemede gereği görüşüldü;
+Bozmaya uyularak yapılan yargılama sonunda, sanığa yüklenen "resmi belgede sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, 5237 sayılı Kanun'un 66/1-e maddesinde öngörülen 8 yıllık asli dava zamanaşımının kesici en son işlem olan sanığın sorgusunun yapıldığı 15.02.2010 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan ... vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nin 66/1-e ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 14.11.2018 tarihinde oy birliğiyle ile karar verildi.
