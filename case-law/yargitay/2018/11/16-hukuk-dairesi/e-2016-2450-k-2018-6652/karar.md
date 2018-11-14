@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/2450 E. , 2018/6652 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : ... TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında, ... İlçesi, ... ... Köyü çalışma alanında bulunan temyize konu 114 ada 118 ve 122 parsel sayılı 1.249,30 ve 342,36 metrekare yüzölçümündeki taşınmazlar satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ..., miras yolu ile gelen hakka dayanarak çekişmeli taşınmazların payları oranında mirasçılar adına tescili istemi ile dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine, çekişmeli 114 ada 118 ve 122 parsel sayılı taşınmazların tespit gibi tapuya tescillerine karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Hükmü temyiz etme hakkı, temyizde hukuki yararı bulunmak kaydıyla davanın taraflarına ve aleyhine hüküm kurulan üçüncü kişilere aittir. Hükmü temyiz eden davalı ... temyize konu 114 ada 118 ve 122 parsel sayılı taşınmazların tespit maliki olmayıp temyize konu taşınmazlara ilişkin davada taraf da değildir. Ayrıca, çekişmeli taşınmazlar hakkında bağımsız hak talebi ile açılmış bir davası ya da eldeki davaya müdahalesi bulunmadığı gibi, mahkemece aleyhine bir hüküm de kurulmamıştır. Bu nedenlerle, hükmü temyizde hukuki yararı bulunmayan davalı ...'un temyiz inceleme isteğinin REDDİNE, 14.11.2018 gününde oybirliğiyle karar verildi.
