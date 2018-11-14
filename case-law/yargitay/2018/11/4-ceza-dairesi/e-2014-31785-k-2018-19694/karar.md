@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2014/31785 E. , 2018/19694 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, 6136 sayılı Yasaya muhalefet
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Katılan ...’nın bilinen en son adresinin aynı zamanda MERNİS adresi olduğunun, yokluğunda verilen gerekçeli kararın katılan adına MERNİS adresine tebliğe çıkartıldığının ve 15.02.2013 tarihinde tebliğ imkansızlığı nedeniyle muhtara tebliğ edildiğinin anlaşılması karşısında; 7201 sayılı Tebligat Kanunu'nun 21/1. maddesine göre katılanın adreste bulunmaması halinde, tebliğ memurunun tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim ederek ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirmesi gerekirken; bu işlemler yapılmadan, katılanın MERNİS adresinde oturup oturmadığı veya MERNİS adresinden sürekli olarak ayrılıp ayrılmadığı tespit edilmeden doğrudan aynı Kanun'un 21/2. maddesine göre işlem yapılarak tebliğ evrakının muhtara teslim edilmesi nedeniyle tebligatın usulsüz olduğu,
+Anlaşıldığından, sanık ... müdafiinin temyiz davası isteği hakkında şimdilik bir KARAR VERMEYE YER OLMADIĞINA ve dosyanın, tebliğ işlemi gerçekleştirildikten sonra tebliğ edildiğine dair evrak, verilmesi halinde temyiz dilekçesi de eklenmek ve EK TEBLİĞNAME DÜZENLENDİKTEN sonra Dairemize yollanılmak üzere, incelenmeksizin karar mahkemesine GERİ GÖNDERİLMESİNE, 14/11/2018 tarihinde oybirliğiyle karar verildi.
