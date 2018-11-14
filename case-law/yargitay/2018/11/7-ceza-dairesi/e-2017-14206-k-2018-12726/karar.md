@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2017/14206 E. , 2018/12726 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Temel ceza belirlenirken sanık hakkında 5237 sayılı TCK'nun 43/1. maddesi gereğince 2/4 oranında arttırım yapılırken hapis cezasının 3 yıl hapis ve 45 gün adli para cezası yerine 4 yıl hapis ve 45 gün adli para cezası olarak belirlenmek, yine sanık hakkında takdiri indirim uygulanırken cezada 1/6 oranında indirim yapıldığı sırada netice cezanın 2 yıl 6 ay hapis ve 37 gün karşılığı adli para cezası olarak belirlenmesi yerine yazılı şekilde hüküm kurulması suretiyle sanık hakkında fazla ceza tayini,
+2. Tekerrüre esas sabıkası bulunan sanık hakkında 5237 sayılı TCK'nun 58/7. maddesi gereğince cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmemesi,
+3. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322.maddesi uyarınca,
+1.Hükümden sanık hakkında TCK'nun 43/1.maddesi uyarınca cezada arttırım uygulanan bentte yer alan "... 4 YIL HAPİS ve 60 GÜN ADLİ PARA CEZASI İLE CEZALANDIRILMASINA" ilişkin kısmın çıkarılması, yerine "... 3 yıl hapis ve 45 gün karşılığı adli para cezası ile cezalandırılmasına" ifadesinin eklenilmesi, yine sanığın cezasından takdiri indirim uygulanan bentte yer alan "... 3 yıl 4 ay hapis ve 50 gün adli para cezası karşılığı 1.000 TL. adli para cezası ile cezalandırılmasına," ifadesinin çıkarılması ile yerine "2 yıl 6 ay hapis ve 37 gün karşılığı 740,00 TL. adli para cezası ile cezalandırılmasına," ifadesinin eklenilmesi,
+2. Hüküm fıkrasından sanık hakkında tekerrür hükümlerinin uygulanmasına ilişkin bendin sonuna, "sanık mükerrir olduğundan 5237 sayılı TCK'nun 58/6-7. madde ve fıkraları uyarınca cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ifadesinin eklenmesi,
+3. Hükümden TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine "24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. madde ve fıkralarının tatbikine," ifadesinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 14.11.2018 tarihinde oy birliğiyle karar verildi.
