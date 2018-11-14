@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/4582 E. , 2018/6648 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin 16.05.2018 tarihli geri çevirme kararı ile davacıya ait 23 ada 67 parsel sayılı taşınmazın ... sonucu tapuya hükmen tesciline esas ... ... Mahkemesi’nin 1988/159 Esas ve 1990/70 Karar sayılı (Yargılamanın yenilenmesi sonucu 1994/1 Esas, 1994/73 Karar) dava dosyası aslının kül halinde gönderilmesi istendiği halde yargılamanın yenilenmesine ilişkin 1994/1 Esas, 1994/73 Karar sayılı dava dosyası gönderilmiş, ... ... Mahkemesi’nin 1988/159 Esas ve 1990/70 Karar sayılı dava dosyası gönderilmemiş, böylelikle; geri çevirme kararının gereği tam olarak yerine getirilmemiştir. Bu nedenle; Davacıya ait 23 ada 67 parsel sayılı taşınmazın tapuya hükmen tesciline esas ... ... Mahkemesi’nin 1988/159 Esas ve 1990/70 Karar sayılı dava dosyası aslının kül halinde bulunduğu yerden getirtilerek dosyasına konulması, geri çevirme kararında sözü edilen eksikliklerin titizlikle takip edilmesi, geri çevirme kararının yerine getirilmemesinde ihmali ya da kusuru bulunanlar hakkında yasal sorumluluğun doğacağı hususunun unutulmaması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 14.11.2018 gününde oybirliğiyle karar verildi.
