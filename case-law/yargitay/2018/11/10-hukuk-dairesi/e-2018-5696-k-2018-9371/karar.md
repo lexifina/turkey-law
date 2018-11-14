@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/5696 E. , 2018/9371 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... ve Boya San.Tic.Ltd.Şti adına Av. ... arasındaki dava hakkında .... İş Mahkemesi’nden verilen 22.03.2018 gün ve 2015/631 E. - 2018/187 K.sayılı hükmün temyiz yolu ile incelenmesi davalı vekili tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Görülmekte olan davada karara kaynak teşkil eden ... İş Mahkemesi 2010/348 Esas sayılı tazminat dosyasının (karar verilmiş ve kesinleşmişse buna ilişkin belgeler de eklenmek suretiyle) ve de anılan dosyada 3. Adli Tıp İhtisas Kurulu’ndan maluliyete ilişkin alınan rapor öncesi bozma ilamında belirtilen prosedür gereği S.S.Yüksek Sağlık Kurulu’na başvuru olup olmadığı kurumdan sorularak, gelecek cevabi yazı da eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 14.11.2018 gününde oybirliğiyle karar verildi.
