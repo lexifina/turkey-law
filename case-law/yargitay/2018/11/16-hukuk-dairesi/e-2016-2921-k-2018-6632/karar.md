@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/2921 E. , 2018/6632 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL, EL ATMANIN ÖNLENMESİ
+...
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sonucu ... Köyü çalışma alanında bulunan 107 ada 25 ve 26 parsel sayılı 332.78 ve 1.352,70 metrekare yüzölçümündeki taşınmazlardan kazandırıcı zamanaşımı zilyetliği nedeniyle 107 ada 25 parsel ... adına, 107 ada 26 parsel ise ... adına tespit ve tescil edilmiştir. Dava dışı 107 ada 27 parsel maliki ... irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli 107 ada 25 ve 26 parsel sayılı taşınmazların tapu kayıtlarının 1/2 oranında iptali ve adına tescili istemiyle dava açmıştır. Çekişmeli 107 ada 25 parsel maliki ... ise ...’un kendisine ait taşınmaza haksız el attığı iddiasına dayanarak ... ve oğlu ... aleyhine el atmanın önlenmesi ve kal istemiyle dava açmıştır. Mahkemece dava dosyaları birleştirilerek yapılan yargılama sonunda davacı/davalı ...’un davasının reddine, davacı/davalı ... ...’un davasının ise kabulü ile 107 ada 25 parsel sayılı taşınmaza müdahalenin önlenilmesi ile taşınmazdaki duvarın yıkılmasına karar verilmiş; hüküm, davacı/davalı ... ve davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan bakiye temyiz karar harcının temyiz eden davacı/davalıya iadesine, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalıdan alınmasına, 14.11.2018 gününde oybirliği ile karar verildi.
