@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2018/10050 E. , 2018/20711 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın ön koşul nedeniyle reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın idare adına tescili istemine ilişkindir.
+Mahkemece davanın ön koşul nedeniyle reddine karar verilmiş; hüküm, davacı idare vekilince temyiz edilmiştir.
+1-Dava konusu taşınmazın tapu maliklerine davacı idarece dava dilekçesi ve eklerinin usulüne uygun olarak tebliğ edilmediği, taraf teşkilinin sağlanmadığı anlaşılmıştır. Davanın taraflarına tebligat yapılarak taraf teşkilinin sağlanması gerekir.
+Mahkemece, Yargıtay Hukuk Genel Kurulu’nun 02.02.2011 gün 2010/5-546 esas 2011/11 sayılı kararı da dikkate alınarak, davalıların açık adresi Kamulaştırma Kanunu’nun 7. maddesinde belirtilen tapu, vergi ve nüfus kayıtları üzerinden ve Tebligat Kanunu’nun 21/2. maddesi uyarınca adres kayıt sistemindeki kayıtlardan belirlenip kendilerine; şayet maliklerin ölü olduğu tespit edilirse, sunulacak veraset belgesi esas alınarak mirasçıları Kamulaştırma Kanunu’nun 14/5. maddesi uyarınca davaya dahil edildikten ve aynı şekilde adresleri tespit edildikten sonra mirasçılarına Tebligat Kanunu hükümlerine göre dava dilekçesi ve ekleri tebliğ edilerek taraf teşkili sağlanarak sonucuna göre karar verilmesi gerekirken, yazılı gerekçe ile davanın reddine karar verilmesi doğru olmadığı gibi;
+2-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davacı idare vekilinin temyiz isteminin kabulü ile BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 14/11/2018 gününde oybirliğiyle karar verildi.
