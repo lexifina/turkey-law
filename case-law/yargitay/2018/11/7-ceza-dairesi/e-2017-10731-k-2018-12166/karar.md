@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2017/10731 E. , 2018/12166 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Adli sicil bilgilerinde taksirli suçtan hapis cezasına mahkumiyetine ilişkin kaydı bulunan, tutanaklara olumsuz herhangi bir davranışı yansımayan ve talimatla ifadesi alınmış olması nedeniyle mahkemece görülmeyen sanık hakkında, "Sanığın adli sicil kaydından anlaşılan olumsuz kişiliği dikkate alınarak" şeklindeki dosya kapsamıyla uyuşmayan gerekçeyle TCK’nun 62/1. maddesinde yer alan takdir indirimin uygulanmasına yer olmadığına karar verilmesi,
+2. 5237 sayılı TCK’nun 51. maddesinin 1. fıkrasının (a) bendinde; sanığın daha önce üç aydan fazla hapis cezası ile cezalandırılmamış olması koşulu ve (b) bendinde; suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşması hükmü getirilmiş olmakla; sanığın adli sicil bilgilerinde taksirli suçtan hapis cezasına mahkumiyetine ilişkin kaydının bulunduğu, adli sicil kaydına göre ertelemeye engel sabıkası olmayan, dosyaya yansıyan olumsuz bir kişiliği tespit edilemeyen sanık hakkında, "Sanığın adli sicil kaydından anlaşılan olumsuz kişiliği nedeniyle tekrar suç işlemeyeceğine dair mahkemede olumlu kanaat oluşmaması nedeniyle” şeklinde dosya kapsamına uygun düşmeyen yetersiz gerekçe ile hürriyeti bağlayıcı cezanın ertelenmesine yer olmadığına karar verilmesi,
+3. Sanık hakkında 5237 Sayılı TCK'nun 53/1. maddesinin c bendinde yer alan hak yoksunluğunun sanığın altsoyu bakımından koşullu salıverilme tarihine kadar altsoyu dışında kalan kişiler bakımından ise infaz tamamlanıncaya kadar uygulanması gerektiğinin gözetilmemesi,
+24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK’nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4. Müsaderesine yer olmadığına karar verilen nakil aracının orijinal olmayan depolarının sökülerek iadesine karar verilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafinin ve katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürülükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 14.11.2018 tarihinde oybirliğiyle karar verildi.
