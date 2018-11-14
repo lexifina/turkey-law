@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2018/1422 E. , 2018/17470 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM :Mahkumiyet
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas olduğu kabul edilen ... Asliye Ceza Mahkemesinin 2012/79 Esas ve 2013/172 Karar sayılı ilamı ile hükmolunan 3.000 TL adli para cezasının karar tarihi itibariyle kesin nitelikte olması nedeniyle tekerrüre esas alınamayacağı, bunun yerine sanığın adli sicil kaydında yer alan Kumru Sulh Ceza Mahkemesinin 2009/92 Esas 2010/60 Karar sayılı ilamı ile hakaret suçu gereğince verilen 3 ay hapis cezasına ilişkin ilamın tekerrüre esas olduğunun gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, TCK'nin 58. maddesinin uygulanmasına ilişkin fıkradan "Kumru Asliye Ceza Mahkemesinin 2012/79 Esas ve 2013/172 Karar sayılı ilamı ile almış olduğu cezanın 14.05.2013 tarihinde kesinleşmesinden" cümlesi çıkartılarak yerine, "Kumru Sulh Ceza Mahkemesinin 2009/92 Esas 2010/60 Karar sayılı ilamı ile hakaret suçundan sanığa verilen 3 ay hapis cezasının 12.08.2014 tarihinde yerine getirilmesinden" cümlesinin eklenmesi suretiyle, tekerrüre esas alınan cezanın miktarı yönünden CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkı dikkate alınarak hükmün DÜZELTİLEREK ONANMASINA, 14.11.2018 gününde oy birliğiyle karar verildi.
