@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2015/11844 E. , 2018/8009 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Sanığın nitelikli dolandırıcılık suçundan beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılana ait Eczanesinde eczacı kalfası olarak çalıştığı, eczaneden ilaç almak için müracaat eden şahısların reçetelerinin veri girişlerini, Sosyal Güvenlik Kurumunun internet sitesine katılanın şifresini kullanarak yaptığı ve ilaç verebileceğine dair onay aldıktan sonra müşterilere bu ilaçları verdiği, ay sonunda reçetelerin faturalandırılması yapılmadan tekrar katılanın şifresini kullanarak reçete iptal işlemini gerçekleştirdikten sonra, müşterilere verilen ilaç küpürlerinin özellikle yüksek fiyatlı olanlarını kimliği meçhul şahıslara vererek katılanı kamu kurumu niteliğindeki SGK'yı araç olarak kullanmak suretiyle dolandırdığı iddia edilen olayda;
+Sanığın savunmalarında atılı suçlamayı kabul etmediği, alanında uzman bilirkişi heyetinden alınan 26/07/2013 tarihli rapora göre, katılanın işlettiği Eczanesinden silinen tüm reçetelerin (iki tanesi hariç) yine Eczanesi tarafından kuruma fatura edildiğinin, iki tanesinin ise hiçbir eczane tarafından fatura edilmediğinin tespit edildiği, ayrıca eczacının sorumluluğunda bulunan sisteme giriş şifresinin olay tarihleri itibariyle eczanede çalışmakta olan diğer şahıslar ve katılanın oğlu tarafından bilinmekte olması nazara alındığında, sanığın atılı suçu işlediğine dair mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği anlaşılmakla; sanık hakkında verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun işlendiğinin sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, eksik inceleme ve araştırma sonucunda hatalı karar verildiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 14/11/2018 tarihinde oybirliğiyle karar verildi.
