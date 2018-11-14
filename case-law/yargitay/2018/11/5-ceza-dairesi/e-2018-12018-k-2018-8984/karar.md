@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/12018 E. , 2018/8984 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, kamu kurum ve kuruluşları zararına dolandırıcılık, resmi belgede sahtecilik ve terör örgütü kurma ve yönetme suçlarından sanık ... hakkında yapılan yargılama sırasında; Balıkesir 2. Ağır Ceza Mahkemesiyle Ankara 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Balıkesir 2. Ağır Ceza Mahkemesinin 2018/455 Esas sayılı dava ile Ankara 2. Ağır Ceza Mahkemesinin 2018/292 Esas sayılı davanın BİRLEŞTİRİLMESİNE, Balıkesir 2. Ağır Ceza Mahkemesinin 26/09/2018 gün ve 2018/455 Esas, 2018/438 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Balıkesir 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 14/11/2018 tarihinde oy birliğiyle karar verildi.
