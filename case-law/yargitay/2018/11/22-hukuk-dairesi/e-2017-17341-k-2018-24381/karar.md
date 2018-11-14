@@ -1,0 +1,14 @@
+22. Hukuk Dairesi 2017/17341 E. , 2018/24381 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraf vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. maddesine göre, “(1) Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirlenir. (2) Ancak hükmedilen ücret kabul veya reddedilen miktarı geçemez. ” hükmüne yer verilmiştir.
+Somut olayda, takdiri indirim miktarı hariç reddedilen toplam alacak tutarı 377,61 TL olup yargılamada kendisini vekille temsil ettirmiş bulunan davalı lehine reddedilen kısım yönünden vekalet ücretinin ret miktarını aşamayacağı kuralı dikkate alınarak 377,61 TL taktir edilmesi gerekirken, 1.049,04 TL vekalet ücreti hükmedilmesi hatalı olup, bozma sebebi ise de bu husus yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Yukarıda yazılı sebeplerden;
+1-Temyiz olunan kararın hüküm sonucunun “10” numaralı bendinin silinerek yerine “10-Davalı taraf kendini vekille temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi gereğince reddedilen değer üzerinden hesaplanan 377,61 TL vekalet ücretinin davacıdan alınarak davalı tarafa verilmesine,” cümlesini içerir bendin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 14.11.2018 tarihinde oybirliği ile karar verildi.
