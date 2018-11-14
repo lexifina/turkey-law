@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "17. Hukuk Dairesi",
+  "chamber_as_listed": "17. Hukuk Dairesi",
+  "esas_no": "2018/1668",
+  "karar_no": "2018/10673",
+  "decision_date": "2018-11-14",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=460493700",
+  "source_id": "460493700",
+  "source_sha256": "cc8e7b6ab1d79beeb60b10f5dc98072d70f86407af735062681e0b3a6ea3fb6e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:460493700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
