@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2017/10775 E. , 2018/11555 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, dava dilekçesinde; tarafların aralarında düzenledikleri 01.09.2010 tarihli yazılı sözleşmeye istinaden ödenmeyen 25.000,00 TL alacağı ile işlemiş 6.398,63TL miktarlı faiz alacağı olmak üzere toplam 31.398,63 TL ödenmesi için davalı aleyhinde ... 21. İcra Müdürlüğü’nün 2014/15023 E. sayılı dosyası ile icra takibi başlattıklarını; ancak, takibe davalı-borçlunun haksız ve kötü niyetli olarak itiraz ettğini ileri sürerek davalının itirazın iptali ile takibin devamına ve davalı-borçlunun %20’den az olmamak üzere icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
+Davalı cevap dilekçesinde; açılan davayı kabul etmediğini, davacıya hiçbir borcu olmadığını, 2009 yılında borcunu ödediğini, şahitlerinin olduğunu belirterek; davanın reddini istemiştir.
+Mahkemece; taraflar arasında yapılan sözleşmenin geçerli bir sözleşme olmadığı, geçersiz bir sözleşmeye dayanılarak cezai şart istenemeyeceği gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Mahkeme ön inceleme duruşmasında; dava şartlarını ve ilk itirazları inceler, uyuşmazlık konularını tam olarak belirler, hazırlık işlemleri ile tarafların delillerini sunmaları ve delillerin toplanması için gereken işlemleri yapar, tarafların üzerinde serbestçe tasarruf edebileceği davalarda onları sulhe veya arabuluculuğa teşvik eder ve bu hususları tutanağa geçirir. Ön inceleme tamamlanmadan ve gerekli kararlar alınmadan tahkikata geçilemez (HMK m. 137). Yargıtay Hukuk Genel Kurulunca da ön inceleme duruşması ve duruşmada yapılması gerekli olan işlemler yapılmadan tahkikat duruşmasına geçilemeyeceği, bu düzenlemenin emredici nitelikte olduğu benimsenmiştir (HGK. 13.03.2013. E- 2012/14-802. K. 2013/347).
+Yukarıda açıklanan ilke ve esaslar karşısında mahkemece ön inceleme duruşması yapılmadan tahkikat aşamasına geçilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+2-Bozma nedenine göre, davacı vekilinin sair temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davacı yararına BOZULMASINA, ikinci bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 14.11.2018 gününde oy birliğiyle karar verildi.
