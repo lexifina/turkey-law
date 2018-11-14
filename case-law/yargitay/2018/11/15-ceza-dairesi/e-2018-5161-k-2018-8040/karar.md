@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/5161 E. , 2018/8040 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Beraat
+
+Özel belgede sahtecilik, kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarından sanıkların beraatlerine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...' a ait iş yerinde aslında çalışmadıkları halde belirsiz süreli iş sözleşmesi düzenleyerek diğer sanıklar Nurten ve Kudret'in iş yerinde çalışıyor gibi göstermek suretiyle atılı suçları işledikleri iddia edilen olayda;
+Suça konu iş yerinin gerçek bir iş yeri olması, sanıkların Sosyal Güvenlik Kurumunun denetim imkanını ortadan kaldıracak mahiyette hileli bir hareketinin bulunmaması, kurumun; kendisine bildirilen işyerlerini ve işe giriş bildirgelerini, belirtilen iş yerlerinde sigortalı çalışan olarak gösterilen kişilerin gerçekte bu iş yerlerinde çalışıp çalışmadığını, işyeri sahibinin bilgisi dahilinde olup olmadığını denetleme yetkisinin her zaman bulunması karşısında; sanıklar hakkında atılı nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarının yasal unsurları itibariyle oluşmadığı gerekçesiyle beraat kararı verilmesi gerekirken atılı suçlar sabit olmadığından beraat kararı verilmesi ve kabule göre de uygulama maddesinin gösterilmemesi,
+Bozmayı gerektirmiş olduğundan hükümlerin, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK 'un 321.maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322.maddesi gereğince yeniden yargılamayı gerektirmediğinden, hüküm fıkrasındaki "Sanıkların üzerlerine atılı suçlar sabit olmadığından ayrı ayrı BERAATLERİNE," kısmının çıkartılarak "Sanıkların üzerilerine atılı suçların yasal unsurlarının oluşmaması nedeniyle ayrı ayrı CMK' nun 223/2-a.maddesi gereğince BERAATLERİNE," şeklinde değiştirilmek suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 14/11/2018 tarihinde oybirliğiyle karar verildi.
