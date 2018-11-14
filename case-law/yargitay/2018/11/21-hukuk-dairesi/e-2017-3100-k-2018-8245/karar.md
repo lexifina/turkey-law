@@ -1,0 +1,16 @@
+21. Hukuk Dairesi 2017/3100 E. , 2018/8245 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : ... 15. İş Mahkemesi
+
+TÜRK MİLLETİ ADINA
+KARAR
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-(a) maddesi uyarınca temyiz edilemez.
+Kesinlik sınırı kamu düzeni ile ilgilidir.
+6100 sayılı Hukuk Muhakemeleri Kanununun 362/2 maddesinde ''Birinci fıkranın (a) bendindeki kararlarda alacağın bir kısmının dava edilmiş olması durumunda, kırk bin Türk Liralık kesinlik sınırı alacağın tamamına göre belirlenir. Alacağın tamamının dava edilmiş olması hâlinde, kararda asıl talebinin kabul edilmeyen bölümü kırk bin Türk Lirasını geçmeyen tarafın temyiz hakkı yoktur. Ancak, karşı taraf temyiz yoluna başvurduğu takdirde, diğer taraf da düzenleyeceği cevap dilekçesiyle kararı temyiz edebilir '' denilmektedir.6100 sayılı Hukuk Muhakemeleri Kanununun 362/2 maddesinde ''Birinci fıkranın (a) bendindeki kararlarda alacağın bir kısmının dava edilmiş olması durumunda, kırk bin Türk Liralık kesinlik sınırı alacağın tamamına göre belirlenir. Alacağın tamamının dava edilmiş olması hâlinde, kararda asıl talebinin kabul edilmeyen bölümü kırk bin Türk Lirasını geçmeyen tarafın temyiz hakkı yoktur. Ancak, karşı taraf temyiz yoluna başvurduğu takdirde, diğer taraf da düzenleyeceği cevap dilekçesiyle kararı temyiz edebilir '' denilmektedir.
+Bölge Adliye Mahkemesince verilen kararlar için kesinlik sınırı, karar tarihi 02.12.2016-31.12.2016 tarihleri arasında 40.000TL, 01.01.2017-31.12.2017 tarihleri arasında 41.530,00TL, 01.01.2018 tarihinden sonra verilen kararlar için 47.530,00TL'dir.
+Dava dilekçesinde, fazlaya ilişkin haklar saklı kalmak üzere 1.000TL maddi, ıslah dilekçesinde ayrıca 50.000TL manevi tazminat talebinde bulunulduğu, ıslah başvuru ve ıslah nispi harçlarının yatırıldığı, mahkemece verilen 27.09.2016 tarihli kararda maddi tazminat talebinin reddedildiği, 20.000TL manevi tazminatın davalıdan tahsil edilerek davacıya ödenmesine karar verildiği, davalının istinaf itirazı üzerine ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince verilen 13.02.2017 tarihli kararda davalı vekiline ait istinaf başvurusunun kısmen yerinde görülmesi ile manevi tazminat yönünden düzeltilerek hüküm kurulmak üzere ilk derece mahkemesine ait kararın kaldırılmasına, yerine 5.000TL manevi tazminatın davalıdan tahsiline karar verildiği ve söz konusu kararın davalı vekilince bu defa temyize getirildiği anlaşılmaktadır.
+Davacı için hüküm altına alınan ve reddedilen miktarlar yönüyle maddi ve manevi tazminat tutarlarının, karar tarihi itibariyle ayrı ayrı 41.530,00TL’lik temyiz sınırının altında kaldığı açıktır.
+O halde, Bölge Adliye Mahkemesi kararının temyiz kabiliyeti olmayıp, davalı vekilinin temyiz itirazlarının 6100 sayılı HMK.'nın 362/1-a ve (2), 366 ve 352. maddeleri uyarınca reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davalı vekilinin temyiz dilekçesinin, temyiz edilen miktar temyiz kesinlik sınırı kapsamında kaldığından REDDİNE, kararın bir örneğinin Bölge Adliye Mahkemesi'ne, dosyanın ilk derece mahkemesine gönderilmesine, temyiz harcının istek halinde davalıya iadesine, 14.11.2018 gününde oybirliğiyle karar verildi.
