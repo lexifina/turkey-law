@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "15. Ceza Dairesi",
+  "chamber_as_listed": "15. Ceza Dairesi",
+  "esas_no": "2016/5033",
+  "karar_no": "2018/7987",
+  "decision_date": "2018-11-14",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=464339800",
+  "source_id": "464339800",
+  "source_sha256": "9cb0f61e1878c119af7d9b597f3859256be83279b0c6188ac75ad346778839d4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:464339800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
