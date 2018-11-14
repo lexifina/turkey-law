@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2018/4445 E. , 2018/10685 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, maliki bulunduğu binayı ... Kentsel Dönüşüm Projesi Kanunu ve buna bağlı yönetmelik ve belediye meclis kararına dayanarak davalıya devrettiğini, 2534 analiz numaralı kıymet taktir komisyonu raporunda bina, müştemilat ve ağaç bedelinin 14.132,78 TL olarak belirlenmesine rağmen davalının tüm yapı bedelini değil sadece enkaz bedelini ödediğini, oysa tüm yapı bedelinin ödenmesi gerektiğini ileri sürerek bakiye 11.317,00 TL’nin tahsili için yaptığı icra takibine vaki itirazın iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, sözleşme ve yönetmelik hükümleri birlikte değerlendirildiğinde mülkiyeti belirleyici belge olmadan edinilen yerde enkaz bedeli dışında dışında yapı bedelinin istenemeyeceği gerekçesiyle davanın reddine karar verilmiş; hüküm, davalı tarafça temyiz edilmiştir.
+Dava Kuzey-... kentsel dönüşüm projesi kapsamında yapılan sözleşmeden kaynaklanan alacak istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş olmasına rağmen dava tarihinden sonra meydana gelen içtihad değişikliği yapıldığı gerekçesiyle red edilen kısım üzerinden kendisini vekille temsil ettiren davalı lehine vekalet ücretine hükmedilmemiştir. Bilindiği gibi içtihat değişikliği bir mevzuat değişikliği değildir. Dolayısıyla içtihadın değişmiş olması başlangıçta davacının dava açmakta haklı olduğunu göstermez. O halde mahkemece, red edilen kısım üzerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca kendisini vekil ile temsil ettiren davalı lehine vekalet ücretine hükmedilmesi gerekirken, hükmedilmemesi usul ve yasaya aykırı olup hükmün bozulmasını gerektirir. Ne var ki; bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden hükmün düzeltilerek onanması HMUK'un 438/7. maddesi gereğidir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının hükmün 3. fıkrasının vekalet ücretine ilişkin kısmının çıkartılarak yerine “...Davalı kendisini vekille temsil ettirdiğinden kararın verildiği tarihte yürürlükte bulunan ... 13. maddesi gereğince 1.500,00 TL maktu vekalet ücretinin davacıdan alınarak davalıya verilmesine,” söz ve rakamlarının yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 14/11/2018 gününde oybirliğiyle karar verildi.
