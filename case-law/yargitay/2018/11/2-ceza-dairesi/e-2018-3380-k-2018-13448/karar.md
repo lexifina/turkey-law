@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2018/3380 E. , 2018/13448 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+7201 sayılı Tebligat Kanunu'nun 21/1 maddesinde "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır." şeklindeki düzenleme karşısında; somut olayda sanık ...’e gönderilen gerekçeli kararın anılan Kanun'un 21. maddesine göre tebliğine ilişkin tebligat parçasında “hazır olmadığından mahalle muhtarına tebliğ edilmiştir.”şeklinde belirtilmiş olmasına rağmen, en yakın komşularından birine, varsa yönetici veya kapıcıya herhangi bir bildirimin yapılmadığı, bu kişilere bildirim yapılmamasının gerekçelerinin gösterilmediği anlaşılmakla Tebligat Kanunu'nun işlem tarihinde yürürlükte bulunan 21. maddesine de uygun olmayan usulsüz tebligat nedeniyle sanık ...’in öğrenme üzerine hükmü süresinde temyiz ettiği kabul edilerek yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının sanıklar ..., ... ve ... hakkında uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA, 14.11.2018 gününde oybirliğiyle karar verildi.
