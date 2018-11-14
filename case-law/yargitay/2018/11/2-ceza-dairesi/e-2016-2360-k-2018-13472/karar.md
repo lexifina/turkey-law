@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2016/2360 E. , 2018/13472 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçu yönünden katılan sıfatını alabilecek surette suçtan zarar gördüğü anlaşılan mağdur ...'in 5271 sayılı CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, mağdurun sanık hakkında açılan davadan usulüne uygun olarak haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşıldığı, UYAP'tan yapılan incelemede de mağdurun cezaevinden gönderdiği 12/04/2016 tarihli dilekçesi ile gerekçeli kararın kendisine tebliğini istediği ancak dosya arasında ve UYAP'ta gerekçeli kararın mağdura tebliğ edildiğine dair herhangi bir tebligat belgesine rastlanmadığından; yokluğunda hüküm verilen mağdur ...'e gerekçeli kararın daha önce tebliğ edilip edilmediği araştırılıp tebliğ edilmişse tebligat belgesinin dosyaya eklenmesi, aksi halde gerekçeli kararın mağdur ...'e usulüne uygun olarak (mağdurun cezaevinde olması halinde cezaevinde tebliği, aksi halde son bilinen adresi olan “.... (....l Mah.) 9. Sokak 12/39 ....” adresine tebliğ yapılması, bu adrese de tebligat yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğ edilmesi, tebligat belgesi ve sunması halinde temyiz dilekçesi eklenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 14/11/2018 gününde oy birliğiyle karar verildi.
