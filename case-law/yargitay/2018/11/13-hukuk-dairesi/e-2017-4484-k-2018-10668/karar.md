@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2017/4484 E. , 2018/10668 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliğine dair verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalı ... şirketi tarafından üretilmiş olan ... marka aracı 04.09.2015 tarihinde satın aldığını, ekim ayında davalı tarafından üretilen bu araçlarda egzos emisyonunu düşüren bir yazılım kullandığının ortaya çıktığını, kendisininde kullanım kılavuzunda yazan miktarlardan daha fazla yakıt harcandığını farkettiğini, gizli ayıp nedeniyle aracın ayıpsız bir yenisi ile değiştirilmesine karar verilmesini istemiştir.
+Davalılar, davanın reddini dilemişlerdir.
+Mahkemece, dava dilekçesinin görev yönünden reddine karar verilmiş; verilen karar, davacı tarafından temyiz edilmiştir.
+Dava tarihi olan 27/11/2015 tarihinde yürürlükte bulunan 6502 sayılı Tüketicinin Korunması Hakkında Kanun'un 3.maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dahil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekalet, bankacılık ve benzeri sözleşmeler de dahil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73.maddesi, bu Kanun'un uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağı öngörülmüştür.
+Bir hukuki işlemin sadece 6502 sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir. Somut uyuşmazlıkta, aracın hususi araç vasfında olduğu sabit olup davacı araç sahibinin daha önce bu aracı ikinci el olarak satın almış olması, davacının tüketici vasfını ortadan kaldırmamaktadır. Davacı, üretim nedeni ile ayıp iddiasına dayanarak tazminat isteminde bulunmaktadır ve uyuşmazlığın bu noktada çözümü 6502 sayılı yasa kapsamında kalmaktadır. Bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılır ve görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. Hal böyle olunca, davaya bakmaya Tüketici Mahkemesinin görevli olduğunun kabulü gerekir. O halde, mahkemece, işin esasına girilerek hasıl olacak sonuca uygun bir karar verilmesi gerekirken, yazılı şekilde davanın görevsizlik nedeniyle reddine karar verilmesi bozma nedenidir.
+SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA, HUMK’nun 440/III-3 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 14/11/2018 gününde oybirliğiyle karar verildi.
