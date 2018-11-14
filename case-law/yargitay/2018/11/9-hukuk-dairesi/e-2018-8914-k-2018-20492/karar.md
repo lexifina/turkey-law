@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2018/8914 E. , 2018/20492 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 29. HUKUK DAİRESİ
+
+DAVA : Davacı, olumlu yetki tespitine itirazın iptaline karar verilmesini istemiştir.
+Yerel mahkemece, davanın kabulüne karar verilmiştir.
+İlk Derece Mahkemesinin kabul kararına karşı davalı T.C. ... avukatı istinaf başvurusunda bulunmuştur.
+... Bölge Adliye Mahkemesi 29. Hukuk Dairesi davalı T.C. ... avukatının istinaf başvurusunu reddetmiş, İlk Derece Mahkemesi'nin kararını ortadan kaldırarak yeniden hüküm kurmuştur.
+... Bölge Adliye Mahkemesi 29. Hukuk Dairesi'nin kararı süresi içinde davalılardan T.C. ... avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, uyuşmazlığa uygulanması gereken hukuk kuralları ile temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre, davalı T.C. ...'nın yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı HMK'nun 370. maddesi uyarınca ONANMASINA, dava dosyasının İlk Derece Mahkemesi'ne, kararın bir örneğinin Bölge Adliye Mahkemesi'ne gönderilmesine, 14/11/2018 gününde oybirliği ile karar verildi.
