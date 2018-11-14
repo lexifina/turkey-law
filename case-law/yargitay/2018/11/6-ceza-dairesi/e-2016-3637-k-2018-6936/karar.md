@@ -1,0 +1,17 @@
+6. Ceza Dairesi 2016/3637 E. , 2018/6936 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Sanık ... hakkında uygulama yapılırken, TCK'nin 61. maddesine aykırı olarak, aynı Yasanın 168/3. maddesinin, 31/3. maddesinden önce uygulanması, sonuç cezaya etkili görülmediğinden; anılan husus bozma nedeni yapılmamıştır.
+
+Diğer temyiz itirazları yerinde görülmemiştir.
+
+Ancak;
+
+Suçu birlikte işleyen sanıkların neden oldukları yargılama giderlerinden ayrı ayrı sorumlu tutulmaları yerine 5271 sayılı CMK'nin 326/2. maddesine aykırı olarak "Eşit olarak tahsiline" şeklinde karar verilmesi,
+
+Bozmayı gerektirmiş, sanıklar ..., ... ve ... savunmanlarının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK’un 322.maddesinin verdiği yetkiye dayanılarak, hükmün yargılama giderleri ile ilgili fıkrasından ''Sanıklardan eşit olarak tahsiline” ilişkin bölüm çıkarılarak, yerine “Sanıklardan neden oldukları yargılama giderinin ayrı ayrı alınmasına” cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14/11/2018 tarihinde oy birliğiyle karar verildi.
