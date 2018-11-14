@@ -1,0 +1,18 @@
+10. Hukuk Dairesi 2018/5953 E. , 2018/9366 K.
+
+"İçtihat Metni"......
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ve davalı ... avukatları tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava; 03.01.2012 tarihli iş kazasında sürekli iş göremez durumuna giren sigortalıya bağlanan pesin sermaye değerli gelirin rücuan tahsili istemine ilişkindir.
+Dava konusu Kurum zararına neden olan kaza, davalılarda.........kurulu ....... enerji sistemleri iş yerinde sigortalısı olarak çalışan kazalının, davalı ...'in görevlendirmesi ile diğer davalı ...'e ....... ait zeytin bahçesinde çalışmakta iken 03/01/2012 tarihinde ağaçtan düşmek suretiyle geçirdiği iş kazası nedeniyle meslekte kazanma gücünü %100 kaybetmesi şeklinde gerçekleşmiş olup mahkemece, davanın kabulüne karar verilmiştir.
+5510 sayılı Kanunun 21/4. maddesi hükmüne göre; iş kazası, meslek hastalığı ve hastalık, üçüncü bir kişinin kusuru nedeniyle meydana gelmişse, sigortalıya ve hak sahiplerine yapılan veya ileride yapılması gereken ödemeler ile bağlanan gelirin başladığı tarihteki ilk peşin sermaye değerinin yarısı, zarara sebep olan üçüncü kişilere ve şayet kusuru varsa bunları çalıştıranlara rücû edilir.
+5510 sayılı Kanunun 13. maddesinde iş kazası "... sigortalı kendi adına ve hesabına bağımsız çalışıyorsa yürütmekte olduğu iş nedeniyle, ... meydana gelen ve sigortalıyı hemen veya sonradan bedenen ya da ruhen özüre uğratan olay" olarak tanımlanmıştır.
+5510 sayılı Kanunun 39. maddesi hükmüne göre; Kurumun rücu hakkı, üçüncü kişinin sadece kasıtlı fiili haline özgülenmiştir. Yasanın açık ve buyurucu hükmüne göre; üçüncü kişi, kasta dayanmayan fiili sonucunda sigortalının malül kalmasına veya ölümüne neden olmuş ise, sigortalıya veya hak sahiplerine bağlanan aylıkların ilk peşin değerinin yarısından sorumlu tutulması mümkün değildir. Aynı kanunun 21/4. maddesi hükmüne göre ise, üçüncü kişinin kusurunun olması Kurumun rücu hakkının oluşması için yeterlidir.
+
+Yapılan açıklamalar çerçevesinde somut olayda; Sigortalıya iş kazası geliri bağlanmış ise de; olayın iş kazası olup olmadığı konusunun kuşku ve duraksamaya yer kalmayacak şekilde tespiti cihetine gidilmeli, gerekirse HMK nın 165. maddesindeki "Bir davanın incelenmesi ve sonuçlandırılması başka bir davanın veya idari makamın çözümüne bağlı ise mahkeme, ilgili tarafa görevli mahkemeye veya idari makama başvurması için uygun bir süre verir. Bu süre içinde görevli mahkemeye idari makama başvurulmadığı takdirde, ilgili taraf bu husustaki iddiasından vazgeçmiş sayılarak esas hakkında karar verilir." hükmü gözetilerek hak alanlarını ilgilendirdiğinden sigortalıyı ve ......... Başkanlığı aleyhine eldeki davaya konu sigortalı ölümünün işkazası sonucu olmadığının tespitine ilişkin dava açması için davalıya uygun bir süre verilerek, bunun sonucuna göre değerlendirme yapılıp karar verilmesi gerekir.
+Mahkemece; yukarıda açıklanan maddi ve hukuki ilkeler uyarınca eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, hükmü temyiz eden davacı Kurum ve davalı ... avukatlarının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ...'ya iadesine, 14.11.2018 tarihinde oybirliğiyle karar verildi.
+
+.......
