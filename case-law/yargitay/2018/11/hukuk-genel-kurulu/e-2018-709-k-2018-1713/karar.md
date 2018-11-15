@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/709 E. , 2018/1713 K.
+
+"İçtihat Metni"MAHKEMESİ : Yargıtay 4. Hukuk Dairesi (İlk Derece)
+
+Taraflar arasındaki “tazminat” davasından dolayı, ilk derece mahkemesi sıfatıyla Yargıtay 4. Hukuk Dairesinden verilen 08.03.2016 tarihli ve 2015/15 E.- 2016/17 K. sayılı kararın onanmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 14.03.2018 tarihli ve 2016/4-1640 E., 2018/460 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu kararında yer alan açıklamalara ve davacının taleplerinin tümünün HMK’nın 46. maddesi kapsamında yerinde görülmemesine göre 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE,aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına, 15.11.2018 tarihinde oy birliği ile kesin olarak karar verildi.
