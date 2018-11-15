@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/2477 E. , 2018/10605 K.
+
+"İçtihat Metni"Davacı .... İle davalı ...ve ...Tic. Ltd. Şti. aralarındaki dava hakkında ... 4. Sulh Hukuk Mahkemesinden verilen 16.10.2014 gün ve 2013/2317-2014/1938 sayılı hükmün Dairenin 31.10.2017 gün ve 2015/1438-2017/9834 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı... San. Tic. Ltd. Şti. adına iflas Müdürü ... tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, Gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.'nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.'nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davalı ...ve ... Tic. Ltd. Şti.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 74,80 TL peşin harcın karar düzeltme harcına mahsubuna 15/11/2018 tarihinde oybirliğiyle karar verildi.
