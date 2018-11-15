@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2015/12750 E. , 2018/12189 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Sanık ... müdafiinin temyiz talebinin incelenmesinde;
+Sanık müdafiinin temyizi hükmün gerekçesine yönelik olmayıp beraat kararını temyizde hukuki yararı bulunmadığından, temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) Katılan ... İdaresi adına Hazine vekilinin temyiz talebine yönelik yapılan incelemede;
+Sanıklar hakkında ihracat gerçekleşmediği halde gerçekleşmiş gibi göstermek suretiyle 5607 sayılı Yasanın 3/14. maddesi uyarınca cezalandırılmaları istemiyle kamu davası açılmış ise de, somut olayda .... Tic. A.Ş. firması adına kayıtlı XK68731191 seri nolu tır karne muhteviyatı ile aracın 13.05.2012 tarihinde Ipsala Gümrük Kapısından çıkış yapmak üzere geldiği, araca ait kantar fişi ile ruhsatlarda yapılan kontrolde aracın yükünün bulunması gereken ağrılığından 1448 kg. Noksan olduğunun tespit edilmesi üzerine araçta yapılan fiziki kontrolde, Halkalı Gümrük Müdürlüğünce tescilli 12.05.2012 tarihli ihracaat beyannamesi ile 157 karton 3140 adet Denim Mont beyan edilen eşyanın .... Tic. A.Ş. tarafından Indurstrıas .... S.A şirkete dahilde işleme rejimi kapsamında ihraç edileceğine dair beyanda bulunulmasına rağmen araçta bulunmadığının tespit edildiği cihetle;
+Dosyada mevcut 15.05.2012 tarihli olay yeri tespit tutanağı ile suça konu 12.05.2012 tarihli ihracat beyannamesi içeriğinde eşyanın dahilde işleme rejimi kapsamında ihraç edildiği belirtilmesine rağmen sanıklar hakkında 5607 sayılı Yasanın 3/14. maddesi uyarınca yargılama yapıldığı anlaşılmakla; gönderici firma olan .... Tekstil
+şirketine ait Dahilde İşleme Rejimi belgesi ile Geçici İthalat Belgesinin celb edilerek geçerlilik sürelerinin, işlenmek üzere ithal edilen eşyanın cinsi, niteliği ve ithal kapsamının, bu eşyaların izin belgesine uygun olarak ihraç edilip edilmediklerinin, ihraç edilmiş iseler ihraç tarihlerinin suç tarihinden önce olup olmadıklarının tespiti ile dahilde izin belgesinin kapanıp-kapanmadığı, kapanmış ise tarihi ve 12.05.2012/EX251842 sayılı beyannamede belirtilen eşyaların, bu kapsamda üretilen eşya cinsi olup olmadığı hususlarının araştırılmasından sonra sanıkların hukuki durumlarının ayrı ayrı belirlenmesi yerine eksik inceleme ile beraatlerine karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi adına Hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15.11.2018 tarihinde oy birliğiyle karar verildi.
