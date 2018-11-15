@@ -1,0 +1,9 @@
+9. Hukuk Dairesi 2018/9270 E. , 2018/20728 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+Dosyadaki yazılara, delillerin takdirinde bir isabetsizlik bulunmamasına ve kararın bozmaya uygun olmasına göre, tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edenlerden davalıya yükletilmesine, 15/11/2018 gününde oybirliği ile karar verildi.
