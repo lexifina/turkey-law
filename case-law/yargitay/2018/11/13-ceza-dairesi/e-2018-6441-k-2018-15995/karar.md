@@ -1,0 +1,13 @@
+13. Ceza Dairesi 2018/6441 E. , 2018/15995 K.
+
+"İçtihat Metni"
+KANUN YARARINA BOZMA
+
+Karşılıksız yararlanma suçundan şüpheli ... hakkında yapılan soruşturma evresi sonunda İstanbul Anadolu Cumhuriyet Başsavcılığınca verilen 15/12/2017 tarihli ve 2017/104903 soruşturma, 2017/112754 sayılı kovuşturmaya yer olmadığına dair karara yönelik itirazın kabulüne ve kovuşturmaya yer olmadığına dair kararın kaldırılmasına ilişkin mercii İstanbul Anadolu 4. Sulh Ceza Hâkimliğinin 21/03/2018 tarihli ve 2018/1857 değişik iş sayılı kararına karşı, Adalet Bakanlığı'nın 14.09.2018 gün ve 94660652-105-34-8921-2018-Kyb sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığı'nın 26.09.2018 gün ve 2018/75858 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+
+5237 sayılı Türk Ceza Kanunu'nun 168/5. maddesindeki “Karşılıksız yararlanma suçunda, fail, azmettiren veya yardım edenin pişmanlık göstererek mağdurun, kamunun veya özel hukuk tüzel kişisinin uğradığı zararı, soruşturma tamamlanmadan önce tamamen tazmin etmesi halinde kamu davası açılmaz; zararın hüküm verilinceye kadar tamamen tazmin edilmesi halinde ise, verilecek ceza üçte birine kadar indirilir. Ancak kişi, bu fıkra hükmünden iki defadan fazla yararlanamaz.” şeklindeki düzenleme uyarınca, şüphelinin müşteki İstanbul Anadolu Yakası Elektrik Dağıtım A.Ş. tarafından tahakkuk ettirilen kaçak tahakkuk bedelini ödediğinin bildirilmesi karşısında, şüpheli hakkında kovuşturmaya yer olmadığına karar verilmesinde bir isabetsizlik bulunmadığı halde, müşteki tarafından yapılan itirazın reddine karara verilmesi gerekirken, yazılı şekilde itirazın kabulüne ve kovuşturmaya yer olmadığına dair kararın kaldırılmasına karar verilmesinde isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Şüphelinin müşteki kurum tarafından tahakkuk ettirilen kaçak tahakkuk bedelini ödediğinin anlaşılması karşısında, şüpheli hakkında kovuşturmaya yer olmadığına karar verilmesinde bir isabetsizlik bulunmadığı halde, müşteki tarafından yapılan itirazın reddine karara verilmesi gerekirken, yazılı şekilde itirazın kabulüne ve kovuşturmaya yer olmadığına dair kararın kaldırılmasına karar verilmesi nedeniyle kanun yararına bozma istemi yerinde görüldüğünden KABULÜ ile İstanbul Anadolu 4. Sulh Ceza Hâkimliğinin 21/03/2018 tarihli ve 2018/1857 değişik iş sayılı kararının 5271 sayılı CMK'nın 309. maddesinin 4. fıkrasının (a) bendi gereğince
+BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 15/11/2018 tarihinde oy birliğiyle karar verildi.
