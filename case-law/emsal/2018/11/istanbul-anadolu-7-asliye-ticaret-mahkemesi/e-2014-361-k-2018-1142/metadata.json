@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2014/361",
+  "karar_no": "2018/1142",
+  "decision_date": "2018-11-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=452622700",
+  "source_id": "452622700",
+  "source_sha256": "108ae69c457ca1cb1618c900b059dbe3e7d9ab523af4449602a08f1bc13ab29c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:452622700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
