@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2015/3503 E. , 2018/9027 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇTAN ZARAR GÖRENLER : ..., ...
+SUÇ : Tefecilik, tehdit
+HÜKÜM : Tefecilik suçundan beraat, atılı diğer suçtan mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yokluklarında hüküm verilen ve katılan sıfatını alabilecek surette suçtan zarar görüp mahkemece katılma talepleri karara bağlanmayan suçtan zarar görenlerden ...’e gerekçeli kararın kovuşturma evresinde bildirdiği en son adresi yerine doğrudan mernis adresine tebliğe çıkartıldığı ve Tebligat Kanununun 21/2. maddesine göre tebliğ edildiği, yine gerekçeli kararın suçtan zarar gören ...'a kovuşturma evresinde bildirdiği en son adresine tebliğine ilişkin tebligatın adres bırakmadan ayrılma gerekçesiyle çıkış mercine iade edilmesi üzerine mernis adresine Tebligat Kanununun 21/2. maddesine göre tebliği yerine doğrudan aynı Kanunun 35. maddesine göre tebliğ edildiği nazara alındığında, yapılan tebliğ işlemlerinin usulsüz olduğunun anlaşılması karşısında, öncelikle suçtan zarar gören ...'e beyan ettiği bilinen son adresine (Pelitözü Köyü Merkez/BİLECİK) usulüne uygun şekilde gerekçeli kararın tebliğ edilerek, bu adrese tebliğ yapılamaması halinde güncel mernis adresine tebliğ yapılmak suretiyle; suçtan zarar gören ...'un da güncel mernis adresine Tebligat Kanununun 21/2. maddesine göre gerekçeli kararın tebliğ edilerek tebellüğ belgelerinin dosya içine konulmasından, hükümleri temyiz etmeleri durumunda ise temyiz dilekçelerinin ve Yargıtay C.Başsavcılığı tarafından düzenlenecek ek tebliğnamenin eklenmesinden sonra iade edilmesinin temini hususunda esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 15/11/2018 tarihinde oy birliğiyle karar verildi.
