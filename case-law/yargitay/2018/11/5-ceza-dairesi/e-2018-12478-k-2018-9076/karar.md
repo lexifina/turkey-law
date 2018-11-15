@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/12478 E. , 2018/9076 K.
+
+"İçtihat Metni"
+
+5607 sayılı Kanuna muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Mardin 1. Asliye Ceza Mahkemesiyle Yüksekova 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Mardin 1. Asliye Ceza Mahkemesinin 2016/231 Esas sayılı dava ile Yüksekova 1. Asliye Ceza Mahkemesinin 2017/61 Esas sayılı davanın BİRLEŞTİRİLMESİNE, Mardin 1. Asliye Ceza Mahkemesinin 2016/231 Esas 2018/1035 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Mardin 1. Asliye Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 15/11/2018 tarihinde oy birliğiyle karar verildi.
