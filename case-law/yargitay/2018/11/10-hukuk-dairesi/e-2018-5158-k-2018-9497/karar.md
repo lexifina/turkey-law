@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2018/5158 E. , 2018/9497 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtilen gerekçelerle davalı ... hakkında davanın kabulüne, diğer davalılar yönünden davanın reddine karar verilmiştir.
+Hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Mahkemece yapılan yargılamada 23.12.2014 tarihli kararda faiz başlangıcının 21.06.2004 kabul edilmesine ve bu yönde de tarafların bir temyizi bulunmamasına göre, 15.05.2018 tarihli karar ile faiz başlangıcının 02.07.2004 tarihi olarak belirlenmesi isabetsizdir. Faiz başlangıcı yönünden kurum lehine oluşan usuli kazanılmış hak gözetilmeden hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+Ne var ki bu aykırılığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hüküm bozulmamalı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesinin yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438. maddesi gereğince düzeltilerek onanmalıdır.
+SONUÇ: Hükmün gerekçesinin son paragrafında yer alan “2918 sayılı K.T.K.'nın 12, 13 ve 14. maddelerinde öngörüldüğü şekilde güvence hesabına başvurunun kendisine tebliğinden itibaren 8 iş günü sonrası olan 02/07/2004 tarihinden itibaren işleyecek yasal faize hükmedilmiş, aşağıdaki şekilde karar verilmiştir..” cümlesi silinerek yerine " mahkememizin 23/12/2014 tarihli kararındaki faiz başlangıcı yönünden kurum lehine oluşan usuli kazanılmış hak gözetilerek 21/06/2004 tarihinden itibaren işleyecek yasal faize hükmedilmiş, aşağıdaki şekilde karar verilmiştir..” cümlesinin eklenmesine,
+Hükmün ilk fıkrasındaki “Davacının Türkiye Sigorta Reasürans ve Şirketler Birliği (Güvence Hesabı)'ne açmış olduğu davasının kabulü ile 1.500,00 TL'nin 02/07/2004 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ... ve Şirketler Birliği'nden tahsiline,” cümlesinin silinerek yerine “Davacının Türkiye Sigorta Reasürans ve Şirketler Birliği (Güvence Hesabı)'ne açmış olduğu davasının kabulü ile 1.500,00 TL'nin 21/06/2004 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı ... ve Şirketler Birliği'nden tahsiline,” cümlesinin yazılmasına ve bu şekliyle hükmün DÜZELTİLEREK ONANMASINA, 15/11/2018 gününde oybirliğiyle karar verildi.
