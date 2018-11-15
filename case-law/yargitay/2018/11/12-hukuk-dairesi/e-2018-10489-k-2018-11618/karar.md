@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/10489 E. , 2018/11618 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetçi borçlu icra mahkemesine başvurusunda, İİK'nun 133. maddesine göre yapılan ihalenin feshini talep etmiş, ilk derece mahkemesince şikayetin kabulü ile ihalenin feshine karar verilmiş ise de, alacaklının istinaf talebi üzerine Bölge Adliye Mahkemesince, HMK'nın 353/1-b-2 maddesi uyarınca ilk derece mahkemesi kararı kaldırılarak, ihalenin feshi isteminin reddine karar verilerek, şikayetçi borçlu aleyhine toplam ihale bedelleri üzerinden para cezasına hükmolunmuştur.
+İİK'nun 133. maddesine göre yapılan ihalelerde, fesih isteminin reddi halinde para cezası öngörülmemiş olup, bu hususta para cezasının uygulandığı 134. maddeye yapılan bir atıf da bulunmamaktadır.
+O halde, Bölge Adliye Mahkemesinin fesih isteminin reddine dair kararı isabetli olmakla birlikte para cezası tayini yerinde olmayıp kararın belirtilen nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından Bölge Adliye Mahkemesi kararının düzeltilerek onanması gerekmiştir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kısmen kabulü ile ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi'nin 02/03/2018 tarih ve 2017/3107 E. - 2018/506 K. sayılı kararının hüküm bölümünün, para cezasına ilişkin “4” nolu bendinin hüküm fıkrasından tamamen çıkarılmasına, kararın düzeltilmiş bu şekliyle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 370/2. maddesi uyarınca ONANMASINA, karar düzeltilerek onandığından harç alınmasına yer olmadığına, 15/11/2018 gününde oy birliğiyle karar verildi.
