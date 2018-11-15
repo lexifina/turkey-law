@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2018/6120 E. , 2018/20886 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar taraf temyiz edilmiştir.
+Taraf vekillerinin aşağıdaki bentler kapsamı dışındaki sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Ancak;
+1-Dava konusu taşınmazın kısmi kamulaştırılması nedeniyle arta kalan bölümde Karayolları kenarında yapılacak ve açılacak tesisler hakkında yönetmeliğin 41.maddesi uyarınca uygulanacak çekme mesafesinin dava konusu taşınmazın mevcut imar durumu ve konumu dikkate alındığında kaç metre olacağı Karayollari Genel Müdürlüğünden ve ilgili Belediye Başkanlığından araştırılarak çekme mesafesi uygulandıktan sonra taşınmazın kalan bölümünde imar planına göre yapılaşmaya izin verilip verilmeyeceği , izin verilecek ise önceki durumuna göre herhangi bir kısıtlama getirilip getirilmeyeceği hususları ilgili Belediye Başkanlığı İmar Müdürlüğünden sorularak gelen yazı cevapları ışığında dava konusu taşınmazın arta kalan kısmındaki değer kaybına ilişkin bilirkişi kurulundan ek rapor alınması gerektiği düşünülmeden eksik inceleme ile dava konusu taşınmazın arta kalan kısmında %100 değer kaybı öngören bilirkişi kurulu raporu esas alınarak hüküm kurulması doğru olmadığı gibi;
+2-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz istemlerinin kabulü ile BOZULMASINA,
+davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 15/11/2018 gününde oybirliğiyle karar verildi.
