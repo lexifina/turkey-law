@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/3908 E. , 2018/6697 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sonucunda, .../... Mahallesi çalışma alanında bulunan eski 499 ada 35 parsel sayılı 383,44 metrekare yüzölçümündeki taşınmaz 874 ada 4 parsel numarasıyla ve 384,46 metrekare yüzölçümlü olarak; 580 ada 13 parsel sayılı 61,72 metrekare yüzölçümündeki taşınmaz, 874 ada 5 parsel numarasıyla ve 61,70 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı Hazinenin, davalı ... ve ... aleyhine uygulama kadastrosu sırasında kendisine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin 874 ada 4 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak ... Mahkemesinde açtığı davada, ... Mahkemesince davanın görev yönünden reddine, karar kesinleştiğinde dosyanın görevli ve yetkili Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş, daha sonra Asliye Hukuk Mahkemesince davacı Hazinenin ... aleyhine açtığı davanın tefrikine karar verildikten sonra davanın taraf ehliyeti yokluğu nedeniyle reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 15.11.2018 gününde oybirliği ile karar verildi.
