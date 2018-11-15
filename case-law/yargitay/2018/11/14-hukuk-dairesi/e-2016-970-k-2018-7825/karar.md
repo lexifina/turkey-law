@@ -1,0 +1,25 @@
+14. Hukuk Dairesi 2016/970 E. , 2018/7825 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 22/02/2011 gününde verilen dilekçe ile temliken tescil istenmesi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 07/10/2015 günlü hükmün Yargıtayca incelenmesi davacı vekili ve davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+KARAR
+Dava, temliken tescil isteğine ilişkindir.
+Davacı vekili, ... kaydında davalıya ait gözüken 113 ada 1 parsel sayılı taşınmazın geldisinin müvekkilinin kök mirasbırakanına ait olduğunu, davalıya bu arsanın nasıl geçtiğini anlayamadığını, bu arsanın kendisine ait olduğunu düşünerek üzerine bina yaptığını, binanın değerinin arsadan daha fazla olduğunu, taşınmazın tapusunun iptali ile adına tescilini istemiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkeme, davanın reddine karar vermiştir.
+Hükmü, davacı vekili ve davalı vekili temyiz etmiştir.
+TMK’nın 684 ve 718. maddeleri hükümleri gereğince yapı, üzerinde bulunduğu taşınmazın mütemmim cüzü (tamamlayıcı parçası) haline gelir ve o taşınmazın mülkiyetine tabi olur. Ancak, yasa koyucu somut olaydaki taşınmazların durumunu genel hükümlere bırakmamış, bu konumdaki taşınmazların maliki ile yapıyı yapan kişi arasındaki ilişkiyi TMK’nın 722, 723. ve 724. maddelerinde özel olarak düzenlemiştir. Uyuşmazlığın bu kapsamda değerlendirilmesi gerekecektir.
+Bir kimsenin kendi malzemesi ile başkasının tapulu taşınmazına sürekli, esaslı ve mütemmim cüzü (tamamlayıcı parçası) niteliğinde yapı yapması halinde malzeme sahibinin iyiniyetli olması yanında diğer bazı koşullar da mevcutsa malzeme sahibi yapının bulunduğu alan ile yapının kullanılması için zorunlu arazi parçasının tescilini mülkiyet hakkı sahibinden isteyebilir.
+TMK’nın 724. maddesinde yapı sahibine tanınan bu hak, kişisel hak niteliğinde olup, bina sahibi ve onun külli halefleri tarafından, inşaat yapılırken taşınmazın maliki kim ise ona ya da onun külli haleflerine karşı ileri sürülebilir. Hemen belirtmek gerekir ki, taşınmaza sonradan malik olan kişiye karşı da bu kişisel hak ancak yapı sahibini bu haktan mahrum bırakmak amacıyla arsa sahibi ile el ve işbirliği içinde olduğu iddiasıyla ileri sürülebilir.
+Malzeme sahibinin TMK’nın 724. maddesine dayanarak tescil talebinde bulunabilmesi bazı koşulların varlığına bağlıdır;
+a) Birinci koşul, malzeme sahibinin iyiniyetli olmasıdır.
+TMK’nın 724. maddesi hükmünden açıkça anlaşılacağı üzere, taşınmaz mülkiyetinin yapı sahibine verilebilmesi için öncelikli koşul iyiniyettir. Öngörülen iyiniyetin TMK’nın 3. maddesinde hükme bağlanan sübjektif iyiniyet olduğunda da kuşku yoktur. Bu kural, malzeme sahibinin, elattığı taşınmazın başkasının mülkü olduğunu bilmemesini veya beklenen tüm dikkat ve özeni göstermesine karşılık bilebilecek durumda olmamasını ya da yapıyı yapmakta haklı bir sebebinin bulunmasını ifade eder.
+Malzeme sahibinin tescil istemi ile açtığı davada iyiniyetin varlığı iddia ve savunmaya bakılmaksızın mahkemece re’sen araştırılmalıdır. Ne var ki, 14.02.1951 tarihli ve 17/1 sayılı Yargıtay İçtihadı Birleştirme Kararında belirtildiği gibi olay ve karinelerden, durumun özelliklerine göre kendisinden beklenen dikkat ve özeni göstermemiş olduğu açık bulunan malzeme sahibinin temliken tescil talebinde bulunması mümkün değildir. Çünkü bu gibi durumlarda kötüniyet karşı tarafın ispatı gerekmeden belirlenmiş olur. Ayrıca iyiniyet inşaatın başladığı andan tamamlandığı ana kadar devam etmelidir. (Sübjektif koşul)
+İyiniyet koşulunun gerçekleşmediği durumlarda diğer koşulların gerçekleşip gerçekleşmediğinin araştırılmasına gerek bulunmamaktadır.
+b) İkinci koşul, yapı kıymetinin taşınmazın değerinden açıkça fazla olmasıdır. (Objektif koşul)
+c) Üçüncü koşul ise yapıyı yapanın (malzeme sahibinin), taşınmaz malikine uygun bir bedel ödemesidir.
+d) Yukarıda değinilen üç koşulun yanısıra, yapının bulunduğu arazi parçası davalıya ait taşınmazın bir kısmını kapsıyor ise tescile konu olacak yer, inşaat alanı ile zorunlu kullanım alanını kapsayacağından mahkemece iptal ve tescile karar verebilmek için bu kısmın ana taşınmazdan ifrazının da mümkün olması gereklidir.
+Somut olaya gelince; dava devam ederken dava konusu taşınmaza ilişkin olduğu taraflarca kabul edilen 23.12.2013 tarihli harici satım sözleşmesi, davalının davacının yaptığı binaya sonradan muvafakat ettiğini göstermekte olup iyiniyete ilişkin koşul gerçekleşmiştir. Yukarıda açıklanan diğer koşulların da araştırılarak sonucuna göre bir karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma sebebine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin yatırılan harcın istek halinde yatıranlara iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+15.11.2018 tarihinde oybirliği ile karar verildi.
