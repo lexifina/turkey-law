@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/10833 E. , 2018/7075 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... Medya Yayıncılık AŞ ve ... aleyhine 24/10/2014 ve 04/11/2014 günlerinde verilen dilekçeler ile basın yoluyla kişilik haklarına saldırıdan kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl ve birleşen davanın kısmen kabulüne dair verilen 25/12/2015 günlü kararın Yargıtayca incelenmesi taraflar vekillerince süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından, asıl ve birleşen davada davalı .... vekili Avukat ... 'ın, kararı 03/05/2016 tarihinde temyiz ettiği; ancak, adı geçen davalı vekilini yetkili kılan Avukat ... 'in vekaletnamesinin süreli ve 30/01/2015 tarihine kadar geçerli olduğu anlaşılmaktadır. Bu nedenle; davalı tarafından Avukat ... 'e verilmiş yeni tarihli vekaletname ve bu avukat tarafından Avukat ... 'a verilmiş yeni tarihli yetki belgesi olup olmadığının araştırılarak mevcut ise dosya içerisine alınması, şayet mevcut değil ise gerekçeli kararın asıl ve birleşen davada davalı asıla tebliğinin yapılması ve yasal temyiz süresi beklenildikten sonra gönderilmek üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 15/11/2018 gününde oy birliğiyle karar verildi.
