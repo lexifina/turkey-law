@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/8742 E. , 2018/12848 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 19.01.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 765 sayılı TCK.nun 316/3. madde ve fıkrası uyarınca mahkumiyetine dair; ERCİŞ Ağır Ceza Mahkemesinin 03.05.2018 gün ve 2018/25 esas, 2018/152 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin, delil yetersizliğine ve sanığın beraat etmesi gerektiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 15.11.2018 gününde oybirliğiyle karar verildi.
