@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/13845 E. , 2018/7035 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Ticaret Mahkemesi sıfatıyla)
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Nak. Mad. Yağ Gıda İnş. Day. Tük. Mal. Paz. San. Tic. Ltd. Şti. aleyhine 19/08/2014 gününde verilen dilekçe ile araç mülkiyetinin tespiti ve tescilinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 23/02/2016 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, araç mülkiyetinin tespiti ve tescil istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Mahkemece, davaya konu aracın mülkiyetinin davacıya ait olduğunun tespiti ile trafik sicilinde davacı adına tesciline karar verilmiştir. 2918 sayılı yasanın 19. maddesi ve devamı hükümleri uyarınca, araçların trafik tescil işlemleri idari nitelik taşımaktadır. Bu bakımdan, idari makamları belirli bir biçimde işlem tesisine zorlayıcı nitelikte tescil kararı verilmesi doğru görülmemiştir. Ancak, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden HUMK'nun 438. maddesi uyarınca kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte gösterilen nedenle hüküm bölümünün 2. fıkrasında yer alan "....ile aracın davacı adına trafik siciline kayıt ve tesciline" kelimelerinin çıkarılmasına, davalının diğer temyiz itirazlarının ilk bentte açıklanan nedenle reddiyle kararın düzeltilmiş bu biçimi ile ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 15/11/2018 gününde oy birliğiyle karar verildi.
