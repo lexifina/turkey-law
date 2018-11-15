@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/3913 E. , 2018/6702 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sonucunda, .../... Mahallesi çalışma alanında bulunan eski 579 ada 29 parsel sayılı 102,11 metrekare yüzölçümündeki taşınmaz 722 ada 42 parsel sayılı numarasıyla ve 102,13 metrekare yüzölçümlü olarak; 580 ada 1 parsel sayılı 776,31 metrekare yüzölçümündeki taşınmaz 722 ada 41 parsel sayılı numarasıyla ve 776,06 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı ...'nin, davalı ... ve ... aleyhine uygulama kadastrosu sırasında kendisine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin 722 ada 42 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak ... Mahkemesinde açtığı davada, ... Mahkemesince davanın görev yönünden reddine, karar kesinleştiğinde dosyanın görevli ve yetkili Asliye Hukuk Mahkemesine gönderilmesine, karar verilmiş, daha sonra Asliye Hukuk Mahkemesince davacı ...'nin ... aleyhine açtığı davanın tefrikine karar verildikten sonra davanın taraf ehliyeti yokluğu nedeniyle reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 15.11.2018 gününde oybirliği ile karar verildi.
