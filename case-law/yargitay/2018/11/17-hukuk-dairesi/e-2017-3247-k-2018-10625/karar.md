@@ -1,0 +1,8 @@
+17. Hukuk Dairesi 2017/3247 E. , 2018/10625 K.
+
+"İçtihat Metni"Asıl ve Birleşen davada davacı ... ile asıl ve birleşen davada davalılar ... ... A.Ş., ... ... A.Ş.,.. San. Ve San. Tic. Ltd. Şti., ..., dahili davalı ..., ihbar olunan,...San. Ve Tic. Ltd. Şti. aralarındaki dava hakkında ... 8. Asliye Hukuk Mahkemesinden verilen 16.11.2015 gün ve 2018/201-2015/419 sayılı hükmün Dairenin 21.2.2017 gün ve 2016/11525-2017/1729 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+1-Asıl ve Birleşen davacı vekilinin, dahili davalı Sosyal Güvenlik Kurumuna yönelik talepleri yönünden;
+6100 sayılı HMK'nun geçici 3/2.maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2016 tarihinden itibaren 13.416,00 TL olarak belirlenmiştir. Mahkeme hükmü anılan tarihten sonra incelenmekle, davacı vekilinin karar düzeltme dilekçesinin REDDİNE,
+2-Asıl ve Birleşen davacı vekilinin, diğer davalılar yönünden;
+Dosya içeriğine, mahkeme kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.'nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının asıl ve birleşen davada davacıdan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 9,40 TL kalan red harcının karar düzeltme isteyen asıl ve birleşen davada davacıdan alınmasına 15/11/2018 tarihinde oybirliğiyle karar verildi.
