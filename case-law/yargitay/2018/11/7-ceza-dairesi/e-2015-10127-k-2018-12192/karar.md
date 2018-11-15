@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2015/10127 E. , 2018/12192 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Soruşturma aşamasında nakil aracının trafik kaydına şerh konulmuş ise de iddianamede nakil aracının müsaderesi hususunda bir talepte bulunularak dava açılmadığı anlaşıldığından araç sahibi ....'ın 16/01/2014 havale tarihli dilekçesindeki trafik kaydındaki şerhin kaldırılması talebi ile ilgili olarak mahallinde her zaman karar verilmesi mümkün görülmüştür.
+1. 5237 sayılı TCK'nun 3/1. madde fıkrasındaki “Suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur.” düzenlemesi ile aynı Yasanın 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurlarının dikkate alınması gerekmekte olup, sanığın benzer olaylarla karşılaştırıldığında vehamet arzetmeyen fiili ile orantılı olarak asgari hadden hakça oranda uzaklaşılarak ceza tayini gerekirken, yetersiz gerekçe ile ve hakkaniyet ölçüleri ile bağdaşmayacak biçimde fazla miktarda teşdit uygulamak suretiyle ceza tayini,
+2. Hapis cezasına mahkum olan sanıklar hakkında 5237 sayılı TCK'nun 53/1. maddesinin c ve e bendlerinde yer alan hak yoksunluklarının uygulanmasına karar verilmesinden sonra takip eden bentte hapis cezası ertelenmediği halde erteli hapis cezası gözetilerek yazılı şekilde hüküm tesisi,
+24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 esas, 2015/85 karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3. Dava konusu kaçak eşyanın 27.06.2013 tarihli ara karar ile tasfiyesine karar verildiği cihetle, eşyanın tasfiye edilmiş ise tasfiye bedelinin Hazine adına irad kaydına, edilmemiş ise müsaderesine karar verilmesi gerektiğinin gözetilmemesi ile hüküm fıkrasında uygulama yeri olmayan 4733 sayılı Yasanın 8/4. maddesine atıf yapılması,
+4- Suç tarihinin gerekçeli karar başlığında 14.03.2013 yerine 10.03.2013 olarak yazılması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15.11.2018 tarihinde oy birliğiyle karar verildi.
