@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2018/14480 E. , 2018/18702 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+K A R A R
+
+Davada, davacının 07.01.1958 olan doğum tarihinin yılının 1954 olarak düzeltilmesi istenilmiş, mahkemece, davanın reddine karar verilmiştir.
+Doğum tarihinin düzeltilmesine ilişkin davalar diğer kayıt düzeltme davaları gibi kamu düzeni ile yakından ilgili bulunduğundan, hakim taleple bağlı kalmayarak kendiliğinden de yapacağı araştırma ile elde edeceği bulgulara göre ve öteki kayıtlarla çelişki meydana getirmeyecek şekilde karar vermek zorundadır.
+Doğum tarihinin düzeltilmesi istenilen ...'ın davacı tarfından ibraz edilen belgeye göre 07.09.1961 tarihinde okula başlayıp 13.05.1967 tarihili diplomayı aldığı, dosyanın mahkemesine geri çevrilmesi üzerine İlçe Milli Eğitim Müdürlüğü yazısına göre de 13.05.1967 tarihinde ilkokuldan mezun olduğu ... Kaymakamlığı İlçe Milli Eğitim Müdürlüğünün 27.08.2018 gün ve 13783298 sayılı yazısından anlaşılmaktadır. Bu durumda davacının nüfus yaşı itibariyle 3 yaş 8 aylık iken ilkokula başladığının kabulü yaşamın olağan akışına aykırı olduğu gibi 222 sayılı İlköğretim ve Eğitim Yasasının 3. maddesine göre de olanaklı değildir. 1954 ve 1955 doğumlu olduklarını beyan eden davacı tanıkları da davacı ile aynı dönem ilkokulda okuduklarını açıklamışlardır. Açıklanan bu hususlar dikkate alınarak davanın kabulüne karar vermek gerekirken yerinde olmayan gerekçeyle davanın reddi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'un 440/1 maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine, 15/11/2018 tarihinde oy birliğiyle karar verildi.
