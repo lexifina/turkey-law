@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2018/3503 E. , 2018/4771 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜM :TCK.nun 81, 53, 58. maddeleri uyarınca müebbet hapis cezasına yönelik İzmir 5. Ağır Ceza Mahkemesinin 2017/86 Esas 2018/3 sayılı Kararına karşı yapılan istinaf isteminin esastan reddine.
+
+Sanık ... hakkında maktul ...’nu kasten öldürme suçundan kurulan mahkumiyet hükmüne ilişkin, sanık müdafiinin istinaf yoluna başvurması üzerine; İzmir Bölge Adliye Mahkemesi 4. Ceza Dairesinin dosya üzerinden yaptığı inceleme sonucu verdiği 16.04.2018 gün ve 2018/1127 Esas, 2018/982 sayılı "istinaf başvurusunun esastan reddi" Kararının sanık müdafii tarafından suç vasfına, haksız tahrike yönelik sebeplerle temyiz edildiği görülmekle bu sebeplerle sınırlı olarak yapılan temyiz incelemesinde, temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+İzmir Bölge Adliye Mahkemesi 4. Ceza Dairesinin 16.04.2018 gün ve 2018/1127 Esas, 2018/982 sayılı Kararında düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle,
+24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nin 53.maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama yasaya aykırı ise de bu husus yeniden yargılamayı gerektirmediğinden CMUK'nin 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yer alan 5237 sayılı TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nin 53/1-2-3 maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmesi suretiyle DÜZELTİLEN, hükme yönelik temyiz isteminin tebliğnamedeki düşünce gibi ESASTAN REDDİNE, 19/11/2018 günü oy birliği ile karar verildi.
