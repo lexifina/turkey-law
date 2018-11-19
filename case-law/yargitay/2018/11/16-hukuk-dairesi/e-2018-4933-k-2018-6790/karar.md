@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/4933 E. , 2018/6790 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1989 yılında yapılan ... sırasında ... Köyü çalışma alanında bulunan eski 1458 (yeni 28125 ada 104) parsel sayılı 1.154,44 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... kızı ... adına tespit ve hükmen ... adına tescil edilmiş, taşınmaz üzerinde bulunan kargir evin 1986 yılında ... kızı ... tarafından yapıldığına ilişkin, tapu kaydının beyanlar hanesine şerh verilmiştir. Davacı ..., taşınmazın tapu kaydının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi gereğince ... adına ... sınırları dışına çıkarıldığına dair şerh verilmesi istemiyle dava açmıştır. Mahkemece Dairemizin usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda, davanın kabulüne, taşınmazın beyanlar hanesine 6831 sayılı Yasa'nın 2/B maddesi uyarınca ... adına ... sınırı dışına çıkarılan yerlerden olduğunun tapuya şerh verilmesine karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.11.2018 gününde oybirliği ile karar verildi.
