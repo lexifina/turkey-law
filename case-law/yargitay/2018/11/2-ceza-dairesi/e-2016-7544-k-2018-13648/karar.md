@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2016/7544 E. , 2018/13648 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I- Sanıklar hakkında hırsızlık suçundan kurulan hükümlere ilişkin temyiz isteminin incelenmesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+II- Sanıklar hakkında konut dokunulmazlığını bozma suçundan kurulan hükümlere ilişkin temyiz isteminin incelenmesinde ise;
+Dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+1- Sanıklar hakkında verilen sonuç cezanın hapis olması durumunda tekerrür hükümlerinin uygulanacağı, adli para cezalarında tekerrür hükümlerinin uygulanamayacağı nazara alınmadan sanıklar hakkında 5237 sayılı Kanun'un 58. maddesinin uygulanmasına karar verilmesi,
+2- 18/06/2014 tarihinde kabul edilip 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi gereğince “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün, hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” hükmü gözetilmeden, sanıklar hakkında adli para cezasını ödemediği takdirde ödenmeyen para cezasının hapse çevrileceği şeklinde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... ve müdafii ile sanık ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılıkların aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan, “ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” ilişkin bölümün hüküm fıkrasından çıkarılarak, yerine “ödenmeyen adli para cezasının 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi belirtilen yönteme uygun biçimde infazına” ve ''sanıklar hakkında TCK'nın 58. maddesinin uygulanmasına ilişkin paragrafların hükümden çıkarılmasına" karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 19/11/2018 gününde oybirliğiyle karar verildi.
