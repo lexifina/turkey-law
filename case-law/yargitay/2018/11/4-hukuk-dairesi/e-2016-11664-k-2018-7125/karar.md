@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/11664 E. , 2018/7125 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ... vekilleri Avukat ... tarafından, davalılar ... ve ... aleyhine 12/03/2015 gününde verilen dilekçe ile haksız eylem nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 23/03/2016 günlü kararın Yargıtayca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Mahkemece, hükmün 4. paragrafında "1.500,00 TL manevi tazminatın davalı ...'den dava tarihinden itibaren işleyecek yasal faizi ile alınarak davacı ...'ya verilmesine" yerine "1.500,00 TL manevi tazminatın davalı ...'den dava tarihinden itibaren işleyecek yasal faizi ile alınarak davacı ...'ya verilmesine" şeklinde yazılmış olması, mahallinde düzeltilebilir maddi hata olarak görüldüğünden bozma nedeni yapılmamıştır.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının davalılara sorumlulukları oranında yükletilmesine 19/11/2018 gününde oy birliğiyle karar verildi.
