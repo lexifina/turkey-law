@@ -1,0 +1,13 @@
+15. Hukuk Dairesi 2018/1302 E. , 2018/4546 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili gelmedi. Davalılar ..., ..., ... ve ... vekili Avukat Rukiye Ayşen Arlı geldi. Diğer davalı asiller gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalılar avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca tapu iptâli ve tescil istemince ilişkindir. Mahkemece bozmaya uyularak yapılan yargılama sonucunda davanın reddine dair verilen karar, davacı vekilince temyiz edilmiştir.
+1-Dosyadaki yazılara mahkemece uyulan bozma ilamı gereğince inceleme yapılıp hüküm verilmiş olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının yerinde görülmemiş, reddi gerekmiştir.
+2-Yerel mahkeme 18.09.2007 gün 2006/135 Esas 2007/309 Karar sayılı kararı ile tüm davalılar yönünden davanın kabulü ile ... merkez ... köyü 281 ada, 2 ve 3 parsel ile 284 ada, 1 ve 11 parsel sayılı taşınmazların tapu kayıtlarının iptâli ile davacı adına tapuya tesciline karar verilmiş, verilen karar davalılar ..., ..., ... ve ...'ın temyizi üzerine bozulmuştur. Diğer davalıların süresinde yapılmış temyiz itirazları bulunmadığından haklarında verilen karar kesinleşmiştir.
+Bu durumda mahkemece ilk karar temyiz edilmemek üzere aleyhlerine kesinleştiğinden davanın ..., ..., ... ve ... yönünden reddine, diğer davalılar yönünden kabulüyle, bunların hisseleri üzerinden iptâl ve tescile karar verilmesi gerekirken bu husus gözden kaçırılarak tüm davalılar yönünden davanın reddi doğru olmamış, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün davacı yararına BOZULMASINA, 1.630,00 TL duruşma vekâlet ücretinin davacıdan alınarak Yargıtay'daki duruşmada vekille temsil olunan davalı ..., ..., ... ve ...'a verilmesine, Yargıtay duruşmasında vekille temsil edilmediğinden davacı yararına vekâlet ücreti takdirine yer olmadığına, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 19.11.2018 gününde oybirliğiyle karar verildi.
