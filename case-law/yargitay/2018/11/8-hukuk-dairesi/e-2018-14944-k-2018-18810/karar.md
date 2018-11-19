@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2018/14944 E. , 2018/18810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+KARAR
+
+01/10/2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakameleri Kanunu'nun Geçici 3. maddesinde; bölge adliye mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un Geçici 2'nci maddesi uyarınca Resmî Gazetede ilan edilerek göreve başlama tarihi olan 20/07/2016 tarihinden sonra verilen hükümler hakkında HMK'nin 361 ve devamı maddelerinde düzenlenmiş olan temyize dair hükümler uygulanır. Buna göre bölge adliye mahkemeleri hukuk dairelerinden verilen temyiz edilebilir nihai kararlarına karşı temyiz yoluna başvurulabilir. Bölge adliye mahkemelerinin nihai kararlarına karşı temyiz yolunun açık olması kural ise de, bu kuralın istisnaları 362. maddede sayılmıştır.
+Somut olayda; dava dilekçesinde nüfus kayıtlarının düzeltilmesi istenmiş, ilk dereceli ... Asliye Hukuk Mahkemesi’nin 26/05/2017 gün,... Esas ve 2017/122 Karar sayılı davanın reddine dair kararına karşı davacının istinaf kanun yoluna başvurusu üzerine, ... Bölge Adliye Mahkemesi ... Hukuk Dairesi’nin 28/11/2017 gün,... Esas ve ... Karar sayılı ilamı ile istinaf kanun yolu başvurusunun reddine karar verilmiştir. Davacının istinaf kanun yolu kararını temyizi üzerine ise ... Asliye Hukuk Mahkemesince 09/08/2018 tarihli ek karar ile davacının temyiz talebinin reddine karar verildiği anlaşılmıştır.
+Davacı Bölge Adliye Mahkemesi kararına karşı temyiz yoluna başvurmuştur.
+6100 sayılı HMK'nin 365/2. maddesine göre temyiz dilekçesi, kararı veren mahkemeden başka bir mahkemeye verilmiş ise temyiz defterine kaydolunur ve durum derhal kararı temyiz edilen mahkemeye bildirilir.
+Bu durumda dava dosyası temyiz dilekçesiyle ilgili bir karar verilmek üzere Bölge Adliye Mahkemesine gönderilmesi gerekir.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 366. maddesi ile atıf yapılan 346. maddesi uyarınca temyiz dilekçesinin kesin olan karara ilişkin olması halinde kararı veren Bölge Adliye Mahkemesi temyiz dilekçesinin reddine karar verebilir. Bu nedenle ilk dereceli Yusufeli Asliye Hukuk Mahkemesinin 09/08/2018 gün, ... Esas ve ... Karar sayılı EK KARARININ KALDIRILMASINA, davacının temyiz dilekçesi ile ilgili bir karar verilmek üzere dosyanın ... Bölge Adliye Mahkemesi ... Hukuk Dairesi’ne gönderilmek üzere Mahkemesine İADESİNE, peşin harcın istek halinde temyiz edene iadesine, 19/11/2018 tarihinde oybirliği ile karar verildi.
