@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2018/3822 E. , 2018/4312 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 53/1-2-3, 58/9, 63 maddeleri gereğince mahkumiyetine dair istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Hükmolunan cezanın süresine göre şartları bulunmadığından sanık müdafiinin duruşmalı inceleme isteminin CMK’nın 299/1. maddesi uyarınca REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Yargıtay Ceza Genel Kurulu'nun 26.09.2017 tarih, 2017/16-956 Esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih,..... sayılı kararında; "Bylock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağının kabul edildiği” gözetilmekle,
+Bylock kullanıcısı olduğunu kabul etmeyen sanığın, bylock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, bylock kullanıcısı olduğuna dair delilin, dinlenen tanık beyanı da nazara alındığında atılı suçun vasfının tayini açısından belirleyici nitelikte olması karşısında, ilgili birimlerden ayrıntılı bylock tespit ve değerlendirme raporu getirtilerek; temyiz aşamasında Uyap üzerinden gönderildiği görülen ve başka soruşturma dosyasında şüpheli sıfatıyla alınan ifadesinde sanık hakkında beyanda bulunan ...’ye ait ifade ve teşhis tutanakları ile birlikte CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunarak, gerektiği takdirde duruşmada tanık sıfatıyla dinlendikten sonra, yargılamaya devamla bir karar verilmesi gerekirken eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-Kabul ve uygulamaya göre de;
+a.Mahkeme gerekçesinde ve oluşa ilişkin kabulde, duruşmada okunup tartışılmayan sanığa ait cep telefonunun imaj alma ve ön inceleme raporlarına yer verilmesi suretiyle CMK’nın 217/1. maddesine muhalefet edilmesi,
+b.Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden, geçmişte sabıkası bulunmayan ve hakkında olumsuz bir gözlem yer almayan sanık hakkında, hükmolunan cezasında TCK'nın 62. maddesi uyarınca indirim yapılması gerekirken yasal ve yerinde olmayan gerekçelerle takdiri indirim yapılmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca hükmün BOZULMASINA, sanığın tutuklulukta geçirdiği süre, mevcut delil durumu, suç vasfı, atılı suç için kanun maddelerinde ön görülen ceza miktarı gözetilerek tahliye talebinin reddine, 19.11.2018 tarihinde oybirliğiyle karar verildi.
