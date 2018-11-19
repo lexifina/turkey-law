@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2018/2743 E. , 2018/7025 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, kişiyi hürriyetinden yoksun bırakma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+... 4. Ağır Ceza Mahkemesinin 2016/262 Esas 2018/100 Karar sayılı ilamı ile yağma ve kişiyi hürriyetinden yoksun bırakma suçlarından verilen mahkumiyet hükümlerine karşı, sanıklar ..., ... savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; ... Bölge Adliye Mahkemesi 9. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu, 01.06.2018 günlü, 2018/1651 Esas 2018/1259 Karar sayılı "Esastan red" kararına karşı, sanıklar ..., ... savunmanlarının temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+I- Sanık ... hakkında yağma ve kişiyi hürriyetinden yoksun bırakma; Sanık ... hakkında kişiyi hürriyetinden yoksun bırakma suçlarından kurulan mahkumiyet hükümlerinin incelemesinde;
+... Bölge Adliye Mahkemesi 9. Ceza Dairesince verilen hüküm, sanık ... savunmanına 11.06.2018 günü tebliğ edilmiş olup, sanık savunmanının yasal süresinden sonra 26.08.2018 tarihinde temyiz dilekçesi verdiği anlaşılmakla, yasal süresinden sonra yapmış olduğu vaki temyiz istemi ile;
+Hükmün niteliği, tayin olunan cezanın miktarı itibariyle 5271 sayılı CMK’nin 286/2. maddesi uyarınca kişiyi hürriyetinden yoksun bırakma suçundan sanık ...'a verilen mahkumiyet hükmünün kesin ve temyiz edilemez olduğu anlaşılmakla; sanık ... savunmanının temyiz talebinin, CMK’nin 298. maddesi gereğince REDDİNE,
+II- Sanık ... hakkında yağma suçundan kurulan mahkumiyet hükmünün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair (yağma suçunun gece vakti işlenmesi nedeniyle 149/1-a-c-d bentlerinin yanı sıra (h) bendinin de uygulanması gerektiği eleştirisi ile) verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazının CMK'nin 302/1. maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 9. Ceza Dairesinin 2018/1651 Esas 2018/1259 Karar sayılı esastan red hükmünün, tebliğnameye uygun olarak ONANMASINA, 19.11.2018 tarihinde oy birliğiyle karar verildi.
