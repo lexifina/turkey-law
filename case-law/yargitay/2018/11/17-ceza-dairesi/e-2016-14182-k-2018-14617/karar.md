@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2016/14182 E. , 2018/14617 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabul ve nitelendirmede, usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-07/11/2013 tarih ve 2013/38455 Esas sayılı iddianame içeriğine göre, 24/04/2013 tarihinde işlendiği iddia olunan suçtan dolayı dava açıldığı, aynı iş yerinden hırsızlığa teşebbüs ettiği 27/04/2013 tarihinde işlendiği iddia olunan suçtan dolayı dava açılmadığı, sanık hakkında 5237 sayılı TCK'nın 43. maddesinin uygulanması gerekebileceği nazara alınarak bu suçtan dolayı dava açılıp açılmadığı araştırılarak açılmadığının saptanması halinde suç duyurusunda bulunulması, dava açılması halinde öncelikle birleştirme olanağı varsa dosyalar birleştirilerek, birleştirme olanağı mümkün olmadığı taktirde dava dosyalarının bu davayı ilgilendiren delillerin onaylı örneklerinin dosya içine konulması sağlanarak TCK'nın 43. maddesinin uygulanması koşulları tartışılıp değerlendirilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik kovuşturma ile yazılı biçimde hüküm kurulması,
+2-Sanık hakkında tekerrüre esas alınan ilamın, TCK'nın 191/1. maddesi uyarınca hükmolunan kullanmak için uyuşturucu madde bulundurma suçuna ilişkin olduğu, 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'la 5237 sayılı Türk Ceza Kanunu’nun 191. maddesinin değiştirilmiş olması ve anılan Kanun'un 85. maddesi ile 5320 sayılı Kanuna eklenen geçici 7. maddesindeki düzenleme karşısında; bu suç yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılıp tekerrüre esas olmaması halinde adli sicil kaydındaki diğer ilamlar incelenerek tekerrür hükümlerinin uygulanıp uygulanmayacağı hususunun gözetilmemesi,
+3-Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 19.11.2018 tarihinde oybirliğiyle karar verildi.
