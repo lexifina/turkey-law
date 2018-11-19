@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2016/14453 E. , 2018/14638 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+Yerel mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Müştekiye ait Garanti Bankası İnternet Bankacılığı sistemine girilerek hesabından 06.10.2005 tarihinde 4.572 TL paranın sanığın hesabına aktarıldığı, müştekinin şikayeti üzerine, paraya banka tarafından bloke konulduğu ve müştekiye iade edildiği olayda, netice itibariyle paranın sanık tarafından açılmış banka hesaplarına aktarıldığı, yani sanığın fiili hakimiyet alanına geçtiği ve suçun tamamlandığı, bu andan sonra sanığın parayı bankadan çekmekte gecikmesinin suçun tamamlanmış olmasına etki etmeyeceği, sanığın eyleminin tamamlandığının anlaşılması karşısında, sanık hakkında teşebbüs hükümlerinin uygulanması, aleyhe temyiz bulunmadığından, Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararı kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 19.11.2018 tarihinde oy birliğiyle karar verildi.
