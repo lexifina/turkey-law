@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/801 E. , 2018/6769 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; “dava konusu 1471 ada 2 parsel sayılı taşınmazın, yargılama sırasında 6292 sayılı Yasa uyarınca satılarak davalılar... ..., ... ve... adına tescil edildiği, kullanım kadastrosu kesinleşerek tapuya tescil edilen taşınmazın beyanlar hanesindeki şerhe yönelik davanın dinlenebilmesi için 6292 sayılı Yasa uyarınca taşınmazın satış işleminden önceki bir tarihte ve Hazineye yöneltilerek dava açılması gerektiği, taşınmazın 3. şahıs adına tapuya tescil edildikten sonra şerhe yönelik davanın dinlenme olanağı bulunmadığı belirtilerek, davaya zilyetliğin tespiti davası olarak devam edilmesi” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda, ... ile ... aleyhine açılan davanın pasif husumet yokluğu nedeniyle reddine, dahili davalılar ... ve müşterekleri aleyhine açılan davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 19.11.2018 gününde oybirliği ile karar verildi.
