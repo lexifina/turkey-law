@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2018/2827 E. , 2018/17656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Kamuya yararlı bir işte çalıştırma secenek tedbiri
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Sanığın tekerrüre esas sabıkası olduğu, TCK'nin 58/3. maddesi gereğince TCK'nin 86/2. maddesinde belirtilen seçimlik cezalardan hapis cezası seçilmesine rağmen, bu hapis cezasına mükerrirlere özgü infaz rejimi uygulanması gerekirken, sonuç hapis cezasının, TCK'nin 50/1-f maddesindeki tedbire çevrilerek, mükerrirlere özgü infaz rejiminin uygulanamaz hale getirilmesi, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Mağdur hakkında düzenlenen .... Devlet Hastanesinin 02.12.2014 tarihli geçici raporunda; "sol el 5. parmakta kırık- çıkık mevcut" şeklinde tespite yer verildiği kati raporun Ortopedi ve Travmatoloji Uzmanı tarafından verileceğinin bildirildiği ancak aynı hastanenin Ortopedi ve Travmatoloji Uzmanı tarafından düzenlenen 09.01.2015 raporda söz konusu kırıktan bahsedilmediği bu haliyle raporların içeriğinin yetersiz nitelikte olup, Adli Tıp kriterlerine uygun olmadığı anlaşıldığından, mağdurun, tedavi evrakları, geçici ve kesin raporlarıyla birlikte en yakın Adli Tıp Kurumuna sevk edilerek 5237 sayılı TCK'nin 86. ve 87. maddelerinde belirlenen ölçütlere göre rapor alınması gerektiği gözetilmeden, yetersiz rapora dayanılarak eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca, isteme uygun olarak BOZULMASINA, CMUK'un 326/son. maddesi gereğince kazanılmış hakkının dikkate alınmasına, 19.11.2018 gününde oybirliğiyle karar verildi.
