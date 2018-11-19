@@ -1,0 +1,38 @@
+22. Hukuk Dairesi 2017/18025 E. , 2018/24685 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen karar, süresi içinde duruşmalı olarak davalı vekili tarafından temyiz edilmiş ise de; duruşma gününün taraflara tebliği için tebligat gideri verilmediğinden duruşma isteğinin reddine ve incelemenin dosya üzerinden yapılmasına karar verildikten sonra Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, davalı işverenin davacının gündüz mesaisini gece mesaisine çekmek istediğini evli ve çocuk sahibi olan müvekkilin gece vardiyasında çalıştırılmak istenmesinin ailevi psikoljik sıkıntılara neden olacağını rızası alınmadan çalışma koşullarında esaslı değişiklik yapıldığını, davacının iş akdinin başından beri gündüz çalıştığını ve bu değişikliği kabul etmemesi üzerine ve 4 yılı aşkın süredir fazla mesai ücretini alamaması nedeni ile iş sözleşmesinin feshedildiğini iddia ederek kıdem ve ihbar tazminatı ile kötü niyet tazminatı, yıllık izin, fazla mesai ücreti ve ödenmeyen ücret alacaklarının tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili; davacının iş koşullarında yapılan değişikliklerin aleyhine olduğunu belirterek iş sözleşmesini kendisinin feshettiğini, iş yerinde gece gündüz vardiyası ile çalışıldığını, gece vardiyasına geçirildiğinde yazılı olarak kendisine bildirim yapıldığını ancak davacının bir cevap vermeyerek ve neden belirtmeyerek iş yerinden ayrılarak işe gelmediğini belirterek davanın reddini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporu doğrultusunda ücret alacağı talebinin reddi ile davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+
+2-Davacının ihbar tazminatına hak kazanıp kazanmadığı taraflar arasında uyuşmazlık konusudur.
+İhbar tazminatı iş sözleşmesini fesheden tarafın karşı tarafa ödemesi gereken bir tazminat olduğu için, iş sözleşmesini fesheden tarafın feshi haklı bir nedene dayansa dahi, ihbar tazminatına hak kazanması mümkün olmaz. Yine, işçinin mülga 1475 sayılı Kanun'un 14. maddesi hükümleri uyarınca emeklilik, muvazzaf askerlik, evlilik gibi sebeplerle iş sözleşmesini feshetmesi durumunda ihbar tazminatı talep hakkı bulunmamaktadır. Anılan fesihlerde işveren de ihbar tazminatı talep edemez.
+Somut olayda, davacı işçi tarafından dava dilekçesinde işe girdiği tarihten itibaren gündüz mesaisinde çalışırken işverence mesaisinin gece vardiyası olarak değiştirilmek istendiği, ayrıca fazla mesai ücretlerinin de ödenmediği belirterek iş sözleşmesinin feshedildiği beyan edilmiş olup iş akdinin davacı işçi tarafından feshedildiği ve fesih tarihi itibari ile ödenmeyen fazla mesai ücret alacağı sabit olduğuna göre, iş sözleşmesinin işçi tarafından feshinin 4857 sayılı İş Kanunu’nun 24/II-e maddesi uyarınca haklı sebebe dayandığı anlaşılmaktadır. Bu itibarla kıdem tazminatının kabulü doğru ise de mahkemece iş sözleşmesini fesheden tarafın feshi haklı bir nedene dayansa dahi, ihbar tazminatına hak kazanması mümkün olmadığı gözetilmeksizin ihbar tazminatının reddi gerekirken hatalı gerekçe ile yazılı şekilde kabulüne karar verilmesi bozmayı gerektirmiştir.
+3-Taraflar arasında davacının alacaklarının zamanaşımına uğrayıp uğramadığı, ıslaha karşı ileri sürülen zamanaşımı itirazının değerlendirilmesi gerekip gerekmediği konusunda uyuşmazlık bulunmaktadır.
+Zamanaşımı, alacak hakkının belli bir süre kullanılmaması yüzünden dava edilebilme niteliğinden yoksun kalmasını ifade eder. Bu tanımdan da anlaşılacağı üzere zamanaşımı, alacak hakkını sona erdirmeyip sadece onu "eksik bir borç" haline dönüştürür ve "alacağın dava edilebilme özelliğini ortadan kaldırır.
+Bu itibarla zamanaşımı savunması ileri sürüldüğünde, eğer savunma gerçekleşirse hakkın dava edilebilme niteliği ortadan kalkacağından, artık mahkemenin işin esasına girip onu incelemesi mümkün değildir.
+Uygulamada, fazlaya ilişkin hakların saklı tutulması, dava açma tekniği bakımından, tümü ihlal ya da inkâr olunan hakkın ancak bir bölümünün dava edilmesi, diğer bölümüne ait dava ve talep hakkının bazı sebeplerle geleceğe bırakılması anlamına gelir. Yargıtay Hukuk Genel Kurulunca benimsenmiş ilkeye göre, kısmi davada fazlaya ilişkin hakların saklı tutulmuş olması, saklı tutulan kesim için zamanaşımını kesmez, zamanaşımı, alacağın yalnız kısmi dava konusu yapılan miktar için kesilir.
+Somut olayda, dava kısmi alacak davası olarak açılmış ve sonuçlandırılmıştır. 27.05.2014 tarihinde harcı yatırılan ıslah dilekçesi davalı tarafa 17.07.2014 tarihinde tebliğ edilmiş ve davalı vekili, davacının ıslah dilekçesine karşı 31.07.2014 tarihinde kanuni süresi içerisinde zamanaşımı itirazında bulunmuştur. Bu durumda, ıslaha karşı zamanaşımı itirazında bulunan ve kararı temyiz eden davalı yönünden davacının hak kazandığı işçilik alacaklarının yöntemine uygun biçimde ileri sürülen ıslaha karşı zamanaşımı itirazı değerlendirilerek belirlenmesi gerekirken mahkemece ıslaha karşı zamanaşımı itirazının dikkate alınmayarak eksik inceleme ile yazılı şekilde karar verilmesi hatalıdır.
+4-Uyuşmazlık taraflar arasındaki ilişkide kötüniyet tazminatının şartlarının oluşup oluşmadığı noktasında toplanmaktadır.
+Belirsiz süreli iş sözleşmesinin taraflarca ihbar süresi tanınmak suretiyle ya da ihbar tazminatı ödenerek her zaman feshi mümkün ise de, bu hakkın da her hak gibi 4721 sayılı Türk Medeni Kanun'un 2. maddesi uyarınca dürüstlük ve objektif iyiniyet kurallarına uygun biçimde kullanılması gerekir. Aksi taktirde, fesih hakkı kötüye kullanılmış olduğundan söz edilir.
+
+Fesih hakkını kötüye kullanan işveren 4857 sayılı İş Kanunu'nun 17. maddesi uyarınca bildirim sürelerine ait ücretin 3 katı tutarında tazminat ödemek zorundadır. Bahsi geçen tazminata uygulamada kötüniyet tazminatı denilmektedir.
+Kötüniyet tazminatına hak kazanma ve hesabı yönlerinden 4857 sayılı Kanun 17. maddenin 6. fıkrasının açık hükmüne göre, iş güvencesi kapsamında olan işçiler yönünden kötüniyet tazminatına hak kazanılması mümkün değildir.
+4857 sayılı Kanun'da genel anlamda fesih hakkının kötüye kullanılmasından söz edilmiştir. Maddenin gerekçesinde de belirtildiği üzere, işçinin işvereni şikayet etmesi, dava açması veya şahitlikte bulunması sebebine bağlı fesihlerin kötüniyete dayanmaktadır.
+Tazminatın hesabı da 4857 sayılı Kanun'u ile açıklığa kavuşturulmuştur. Kötüniyet tazminatı ihbar sürelerine ait ücretin üç katı tutarı olarak belirlenmiş ve ayrıca ihbar tazminatının ödenmesinin gerektiği kurala bağlanmıştır.
+4857 sayılı Kanun'un 17. maddesinin son fıkrasındaki düzenleme kötü niyet tazminatını da kapsamakta olup, bu tazminatın hesabında da işçiye ücreti dışında sağlanmış para veya para ile ölçülebilir menfaatler dikkate alınmalıdır.
+Dosya içeriğine göre, davacı işçi tarafından haklı nedenle iş akdi feshedilmiş olup işverence yapılan bir fesih durumu söz konusu olmadığından davacı işçi tarafından yukarıda anıldığı şekilde işverence iş akdinin kötü niyetle feshedildiği hususu ispat edilememiştir. Bu durumda davacının kötü niyet tazminatına ilişkin isteğinin reddine ilişkin hüküm kurulması gerekirken yazılı şekilde kabulüne karar verilmiş olması hatalı olmuştur.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 19.11.2018 gününde oybirliği ile karar verildi.
