@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/15015 E. , 2018/11736 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Hükmüne uyulan Dairemizin bozma ilamında; "Öte yandan, borçlunun, 6098 sayılı TBK'nun 584/1. maddesi uyarınca, kefalet konusunda kefilin eşinin rızası bulunmasının geçerlilik şartı olduğu, ancak anılan kefilin eşinin, kefalet akdine muvafakatinin bulunmaması nedeniyle kefilliğin iptali talebine ilişkin şikayeti ile ödeme emrine, takibe, borca, fer'ilerine ve faize gecikmiş itirazları incelenmeksizin, bir başka anlatımla anılan konularda bir değerlendirme yapılmaksızın ve nedeni de belirtilmeksizin takibin davacı ile sınırlı olmak üzere iptaline de hükmedilmesi de isabetsizdir" gerekçesine yer verildiği halde, yerel mahkemece anılan konularda bir inceleme ve değerlendirme yapılmadığı ve karar verilmediği görülmektedir.
+O halde, mahkemece borçlunun kefilliğinin iptali talebine ilişkin şikayeti ile ödeme emrine, takibe borca, fer'ilerine ve faize gecikmiş itirazları incelenip değerlendirilerek anılan konularda karar verilmesi gerekirken, bu husus gözardı edilerek sadece usulsüz tebligat şikayeti ile ilgili hüküm kurulması isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca BOZULMASINA, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/11/2018 gününde oy birliğiyle karar verildi.
