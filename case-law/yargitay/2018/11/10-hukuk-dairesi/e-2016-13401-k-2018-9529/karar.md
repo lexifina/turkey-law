@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2016/13401 E. , 2018/9529 K.
+
+"İçtihat Metni".......
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağı 506 sayılı Yasanın 79/10. maddesi olup bu tür sigortalı hizmetlerin tespitine ilişkin davaların, kamu düzeniyle ilgili olduğu ve bu nedenle de özel bir duyarlılıkla ve özenle yürütülmesinin zorunlu ve gerekli bulunduğu açıktır. Bu çerçevede, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde re’sen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Öte yandan, Yargıtay Hukuk Genel Kurulunun 2003/21 - 43 Esas, 2003/97 Karar ve 26.02.2003 tarihli kararında ayrıntıları açıklandığı üzere; kural olarak işe giriş bildirgeleri ve ücret ödeme bordroları sigortalının imzasını içermelidir. Sigortalı, anılan belgeleri hile, hata veya manevi baskı altında imzaladığını ileri sürmemiş veya imzanın kendisine ait olmadığını ya da kesintisiz çalıştığını söylememiş ise, birden fazla işe giriş bildirgesinin varlığı ve işyerinden yapılan kısmi bildirimler, sigortalının o işyerinde kesintili çalıştığına karine oluşturur. Bu karinenin, aksinin, ancak, eş değer de delillerle kanıtlanması gerekmekte olup tanık sözlerine değer verilemez.
+Belirtilen açıklama nazarında somut olaya dönüldüğünde, davacının kesintisiz çalıştığı kamu işyeri olduğu da gözetilerek çalıştığı her birimde beraber çalıştığı amir ve işçiler araştırılarak tespit edilip görev değişikliklerinde ara verilip verilmediği, davacının raporlu olduğu günler, işyerinden uzaklaştırma aldığı gün ile eksik gün çalıştığı süreler tespit edilmeli, diğer işçilerin de eksik bildirimlerinin olup olmadığı gözetilmelidir. Davacının kesintisiz bir şekilde çalıştığı ortaya konulmadan kurulan hüküm eksik araştırma ve yanılgılı değerlendirmeye dayalıdır.
+Mahkemece, bu maddi ve hukuki olgular gözönünde tutulmaksızın, yazılı şekilde eksik inceleme ve yanılgılı değerlendirme ile hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli hüküm bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, temyiz harcının istek halinde davalılardan ...'na iadesine, 19.11.2018 gününde oy birliğiyle karar verildi.
+......
