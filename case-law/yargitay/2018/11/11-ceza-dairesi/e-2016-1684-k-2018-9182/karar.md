@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/1684 E. , 2018/9182 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+1- 213 sayılı VUK'nin 102/6. maddesinde yer alan “Muhatap tebellüğden imtina ederse tebliğ edilecek evrak önüne bırakılmak suretiyle tebliğ edilir.“ hükmü ile aynı maddenin 7. fıkrasında yer alan “Yukarıdaki fıkralarda yazılı işlemler komşularından bir kişi veya muhtar veya ihtiyar heyeti üyelerinden biri veyahut bir zabıta memuru huzurunda icra ve keyfiyet taahhüt ilmühaberine yazılarak tarih ve imza vaz'edilmek ve hazır bulunanlara da imzalatılmak suretiyle tesbit olunur.“ şeklindeki düzenlemeler karşısında; somut olayda, 19.02.2013 tarih ve 2013-A-4242/3 sayılı vergi suçu raporu ile elindeki tebliğ alındısında yazılı olan bilgilere göre, vergi incelemesine esas olmak üzere 2008 ve 2009 takvim yıllarına ait defter ve belgelerin ibrazına ilişkin istem yazısının, 25.01.2013 tarihinde sanığın ikamet adresinde tebliğden imtina etmesi üzerine 213 sayılı VUK'nin 102/6-7. maddesi uyarınca kapıya yapıştırılarak, keyfiyetin mahalle muhtarına bildirilmesi suretiyle usulüne uygun olarak tebliğ edildiğinin anlaşılması nedeniyle, yapılan usule uygun tebligata rağmen sanık tarafından yasal süresi içerisinde istenen defter ve belgelerin ibraz edilmediği göz önüne alınarak, yüklenen suçun unsurları itibarıyla oluştuğu gözetilmeden, dosya kapsamına uygun olmayan hatalı gerekçe ile yazılı şekilde beraat kararı verilmesi,
+2-Kabule göre de; “09.02.2013“ olan suç tarihinin, gerekçeli karar başlığında “25.01.2013“ olarak yanlış yazılması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 19.11.2018 tarihinde oy birliğiyle karar verildi.
