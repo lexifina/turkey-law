@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2018/6079 E. , 2018/9178 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği, nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” hükmü ile 21.02.2018 tarih ve 30339 sayılı Resmi Gazete’de yayımlanarak 01.3.2018 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 09.02.2018 tarih ve 2018/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümlerin 7. maddesindeki “Temyiz incelemesine konu olan suçların ceza miktarlarında sonradan değişiklik olması halinde tebliğname tarihindeki suçun temel şekline göre ceza miktarları göz önünde bulundurularak görevli ceza dairesi belirlenir.” şeklindeki düzenleme ve 02.12.2016 tarihinde Resmi Gazete’de yaımlanarak yürürlüğe giren 6763 sayılı Kanunun 14. maddesi uyarınca nitelikli dolandırıcılık suçunun ceza miktarının (4-10 yıl) artırılması karşısında; iddinamedeki nitelemeye, hükümlerin konusuna, temyizin kapsamına ve tebliğname tarihindeki nitelikli dolandırıcılık suçunun ceza miktarına göre temyiz inceleme görevi Yüksek 15. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, 19.11.2018 tarihinde oy birliği ile karar verildi.
