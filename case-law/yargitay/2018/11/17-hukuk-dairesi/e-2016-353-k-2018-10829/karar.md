@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2016/353 E. , 2018/10829 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki, ölümlü trafik kazası nedeniyle maddi ve manevi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kısmen kabulüne ilişkin verilen hüküm, davalılar vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalıların işleteni ve sürücüsü olduğu aracın, davacıların eşi/ babası ... idaresindeki araca çarpmasıyla ölümlü kaza meydana geldiğini, davacıların ölenin desteğinden yoksun kaldığını ve manevi zarara uğradıklarını, davalı sürücünün kazada tam kusurlu olduğunu, dava dışı ... şirketinden 58.220,89 TL. destek tazminatı tahsil ettiklerini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL. maddi ve 200.000,00 TL. manevi tazminatın kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan tahsilini talep etmiş; 19.11.2015'te maddi tazminat taleplerini ıslah yoluyla 2.010,77 TL'ye yükseltmiştir.
+Davalılar ... ve ..., kazada kusurlarının bulunmadığını, davacıların maddi zararının ... şirketi tarafından karşılandığını, istenen manevi tazminatların fahiş olduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davacı tarafın maddi tazminat isteminin kabulü ile 2.010,77 TL'nin kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan tahsiline; davacıların manevi tazminat isteminin kısmen kabulü ile davacı ... için 30.000,00 TL. ve diğer davacılar için 20.000,00'er TL. olmak üzere toplam 130.000,00 TL'nin kaza tarihinden işleyecek yasal faiziyle birlikte davalılardan tahsiline, fazla isteğin reddine karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; oluşa ve dosya kapsamına uygun olarak düzenlenen uzman bilirkişi heyeti raporundaki kusur oranlarının benimsenmesinde bir usulsüzlük bulunmamasına; manevi tazminatın takdirinde TBK'nun 56. maddesindeki özel haller dikkate alınarak hak ve nasafet kuralları çerçevesinde hüküm kurulmuş olmasına göre; davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA ve aşağıda dökümü yazılı 6.625,90 TL kalan onama harcının temyiz eden davalılara alınmasına 19/11/2018 gününde oybirliğiyle karar verildi.
