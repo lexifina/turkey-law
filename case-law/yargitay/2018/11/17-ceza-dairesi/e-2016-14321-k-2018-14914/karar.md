@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/14321 E. , 2018/14914 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçunun verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden ve sanık ...'ın tekerrüre esas alınan mahkumiyetinin, kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek veya bulundurmak suçuna ilişkin olup, 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile değişik 5237 sayılı TCK'nın 191. maddesi ile aynı Kanunla 5320 sayılı Kanun'a eklenen geçici 7/2. maddesi uyarınca koşulları oluştuğu takdirde “Davanın düşmesi” ve "Hükmün açıklanmasının geri bırakılması" seçeneklerine de yer verilmesi nedeniyle bu mahkumiyet kararının esas alınamayacağı ve suç tarihi itibariyle de sanık ...'ın adli sicil kaydında başkaca bir mahkumiyet kaydının bulunmadığı, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre, sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görüldüğünden bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 19/11/2018 tarihinde oy birliğiyle karar verildi.
