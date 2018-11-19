@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/1872 E. , 2018/10934 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62, 50/4, 50/1-a, 52/2-4, 53/1-6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiin, sanığın kusurunun olmadığına, beraat etmesi gerektiğine, verilen kararın usul ve yasaya aykırı olduğuna, katılanlar vekilinin verilen cezanın az olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında hükmolunan hapis cezasının adli para cezasına çevrilmesinden sonra, adli para cezasına esas alınan tam gün sayısının gösterilmemesi sureti ile TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+2- Sanığa verilen taksitli adli para cezasında, taksitlerin hangi aralıkta ödeneceğinin belirtilmemesi suretiyle infazda tereddüt yaratılması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, hükmün 3. fıkrasındaki “TCK'nın 50/4 delaletiyle 50/1-a maddesi gereğince adli para cezasına çevrilmesine,” ibaresinden sonra gelmek üzere, “ve TCK'nın 52/3.maddesi gereğince adli para cezasının belirlenmesine esas tam gün sayısının 1215 gün olarak belirlenmesine,” ibaresi ile hükmün 4. fıkrasının hükümden çıkarılarak yerine “Hükmolunan adli para cezasının miktarı ve sanığın ekonomik durumu göz önüne alınarak adli para cezasının TCK'nın 52/4. maddesi gereğince birbirini takip eden birer ay aralıklarla 20 eşit aylık taksitler halinde ödenmesine, taksitlerinden birinin zamanında ödenmemesi halinde, geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapis cezasına çevrileceğinin sanığa ihtarına” ibaresinin eklenmek suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19/11/2018 tarihinde oybirliğiyle karar verildi.
