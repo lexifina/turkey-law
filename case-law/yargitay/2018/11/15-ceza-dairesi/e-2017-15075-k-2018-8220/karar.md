@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/15075 E. , 2018/8220 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : TCK 155/2,43,53,52 md gereği mahkumiyet
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü sanık müdafi tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın katılan .... A.Ş.’de tahsilat işleri ile görevli bulunduğu sırada işyerinden kendisine verilen makbuz koçanın aynısını bir şekilde temin ederek müşterilerden yapmış olduğu tahsilatlarla ilgili gerçek tahsilat miktarını belirten makbuzun bir örneğini tahsilat yaptığı işyerine bırakmasına rağmen, aynı numaralı diğer temin edilen tahsilat makbuzuna daha az miktarda yazıp buna ilişkin düzenlediği makbuzu katılan şirkete teslim edip üzerine yazdığı miktar kadar parayı verdiği, zaman içerisinde müşterilerin şirkete borçlu olarak gözüktüğü müşterilere söylenmesi üzerine müşterilerin ödeme yaptıklarına dair makbuzlarını ibraz ettikleri, yapılan araştırma ve karşılaştırmada aynı seri numaralı iki ayrı makbuz olup aynı numaralı makbuzlardaki müşteriye verilen makbuz ile işyerine teslim edilen makbuzun miktarlarının farklı olduğunun anlaşıldığı, 3 kişilik bilirkişi kurulu tarafından düzenlenen raporda sanığın şirket adına müşteri iş yerlerinden tahsil ettiği toplam 187.892,96 TL parayı çalıştığı şirkete teslim etmeyerek uhdesine geçirdiği oluş ve dosya kapsamından anlaşılmakla, mahkemenin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin temyiz itirazlarının reddi ile hükmün ONANMASINA, 20.11.2018 tarihinde oybirliğiyle karar verildi.
