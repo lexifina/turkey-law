@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2018/6217 E. , 2018/10890 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı... Oto Servis ve Tic. A.Ş.vekili avukat Müveddet Ulaş geldi. Karşı taraftan gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunan avukatın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalıdan 26.02.2013 tarihinde dava konusu otomobili satın almış olduğunu, kısa süre sonra aracın boyasında kabarma, şişme ve bu arızalı kısımlarda boya dökülmesi probleminin ortaya çıktığını, yetkili servis eliyle yapılan inceleme neticesinde bu ayıbın tespitinin yapıldığını ve tampon boyasının ücretsiz boyanmasının teklif edildiğini ileri sürerek, ayıplı aracın davalıya iadesi ile bu araç için ödenmiş olan bedelin faizi ile birlikte tahsiline karar verilmesini dilemiştir.
+Davalı ilk derece yargılama makamına sunmuş olduğu yanıt dilekçesi ile usuli ve esasa ilişkin gerekçelere dayanarak davanın reddi gerektiğini savunmuştur.
+Mahkemece; davanın kabulü ile ...... plaka sayılı..... tipi aracın her türlü takyidattan ari bir şekilde davalıya iadesine, 37.898,41 EURO'nun aracın davalıya teslim tarihinden itibaren başlamak üzere T.C. ... Bankası'nın 1 yıllık vadeli EURO'ya uyguladığı en yüksek faiz oranının uygulanmak sureti ile hesaplanacak işlemiş faizi ile birlikte davalıdan alınarak davacıya verilmesine, karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Dava, davacının satılanı geri vermeye hazır olduğunu bildirerek sözleşmeden dönme ve bedel iadesi talebine ilişkindir. Somut olayda aracın gizli ayıplı olduğu, tüketicinin seçimlik haklarından dilediğini kullanma yetkisi olduğu, seçimini araç ve bedel iadesi yönünden kullandığı açıktır. Mahkemece de bu ilkeler dikkate alınarak davanın kabulüne karar verilmiş ise de; satım tarihinde aracın euro olan fiyatı faturada Türk lirası üzerinden belirlenip buna göre düzenlenmiştir. Hal böyle olunca mahkemece, bu husus değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, bu hususta herhangi bir değerlendirme yapılmaksızın yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASINA, (2) numaralı bentte açıklanan nedenle davalının sair temyiz itirazlarının incelenmesine yer olmadığına, 1.630,00 TL duruşma avukatlık parasının davacıdan alınarak davalıya ödenmesine, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 20/11/2018 gününde oybirliğiyle karar verildi.
