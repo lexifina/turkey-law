@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2016/4465 E. , 2018/9251 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanıktan 2005 ve 2006 yıllarına ait defter ve belgelerin 26.10.2010 tarihli tebligat ile istendiği, sanığın üzerine atılı defter ve belgeleri gizlemek suçunun ilk tebligatın yapıldığı 26.10.2010 tarihinden itibaren 15 günlük sürenin sonu olan 12.11.2010 tarihinde işlenmiş sayılacağı, buna göre de 25.11.2010 tarihli ikinci tebliğin yeni bir suç oluşturmayacağı cihetle, tebliğnamedeki (4) numaralı bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- -5271 sayılı CMK'nin 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada, defter ve belgeleri ibraz etmeme suçu neticesinde oluşan herhangi bir somut maddi zarar bulunmadığı halde, sabıkası bulunmayan ve hakkında takdiri indirim uygulanarak cezası ertelenen sanık hakkında, zarar giderilmediğinden bahisle yasal olmayan gerekçeyle yazılı şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- TCK'nin 51/3. maddesine göre, cezası ertelenen sanık hakkında denetim süresinin alt sınırının hükmolunan ceza miktarından az olamayacağı gözetilmeden, ceza miktarından daha az denetim süresi belirlenmesi,
+3- Mahkum olduğu uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nin 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasındaki yazılı hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 20.11.2018 tarihinde oy birliğiyle karar verildi.
