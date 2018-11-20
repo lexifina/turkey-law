@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2018/2065 E. , 2018/17857 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Sanık ... hakkında mala zarar verme suçundan kurulan hükmün incelenmesinde ;
+Hükmolunan adli para cezasının tür ve miktarı, 14.04.2011 tarihinde yürürlüğe giren 31.03.2011 tarih ve 6217 sayılı Kanun'un 26. maddesi ile 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Ceza Muhakemesi Kanunu'nun Yürürlük ve Uygulama Şekli Hakkındaki Kanun'a eklenen geçici 2. maddesi uyarınca kesin nitelikte bulunduğundan sanığın temyiz isteminin 5320 sayılı Kanun'un 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca istem gibi REDDİNE,
+2)Sanıklar ... ve ... hakkında kasten yaralama suçlarından kurulan hükümlerin incelenmesinde;
+Yargıtay Ceza Genel Kurulunun 28.01.2018 tarih ve 2017/12-463 Esas - 2018/20 Karar Sayılı kararı uyarınca, sanıklar hakkında hükmolunan adli para cezasının ödenmemesi halinde 5237 sayılı TCK'nin 52/4. maddesi gereğince hapse çevrileceği ihtarı yapılmış ise de; 5275 sayılı Kanun'un 106/3. maddesi infaz aşamasında re'sen gözetilebileceğinden tebliğnamenin bu husustaki düşüncesine iştirak edilmemiş ve bu husus bozma nedeni yapılmamıştır.
+Sanık ...'nın adli sicil kaydında .... Ağır Ceza Mahkemesinin 2003/213 Esas ve 2003/34 Karar sayılı ilamı ile verilmiş 1 yıl hapis cezasının tekerrüre esas olduğu gözetilmeksizin sanık hakkında temyiz konusu kararda hükmedilen hapis cezasına 5237 sayılı Kanun'un 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Sanık ...'nın yargılama sırasında ve karar tarihinde, başka suçtan aynı yargı çevresi içinde bulunan Kartal H Tipi Kapalı Ceza İnfaz
+
+Kurumunda hükümlü olan sanığın, duruşmalardan bağışık tutulması yönünde talebinin olmadığı ve bu yönde herhangi bir karar verilmediği halde, duruşmalara getirtilmeden yokluğunda yargılama yapılarak hüküm kurulması suretiyle CMK'nin 194. ve 196/1. maddelerine aykırı davranılarak sanığın savunma hakkının kısıtlanması,
+2-Olayın karşılıklı kavga olarak gerçekleşmesi ile ilk haksız hareketin hangi taraftan geldiği hususunda taraflar arasında farklı beyanlar bulunduğu, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı uyarınca ve bu kararla uyumlu ceza dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde şüpheli kalan bu halde sanık lehine değerlendirilecek 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+3-Adli sicil kaydı itibariyle sabıkasız olan sanık ... hakkında kasten yaralamadan kurulan hükümde, 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 72. maddesi ile 5271 sayılı CMK'nin 231/8. maddesinde "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." şeklinde değişiklik yapılmış ise de; suç tarihinden sonra yapılan söz konusu değişikliğin sanık aleyhine olduğu ve değişiklik tarihinden sonra işlenen suçlar bakımından uygulanabileceği gözetilmeden, sanık hakkında 5271 sayılı CMK'nin 231. maddesinin uygulanıp uygulanmayacağının karar yerinde tartışılmaması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesiyle yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi gereğince, hükümlerin isteme uygun olarak BOZULMASINA, 20.11.2018 gününde oy birliğiyle karar verildi.
