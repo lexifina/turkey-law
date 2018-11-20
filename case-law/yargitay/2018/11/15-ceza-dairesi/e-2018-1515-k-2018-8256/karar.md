@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/1515 E. , 2018/8256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Ayrı ayrı; TCK'nın 157/1, 52, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde sanıkların katılan tarafından satılığa çıkarılan plakalı aracı 3.750 TL bedelle satın almak hususunda anlaştıkları ve 500 TL nakit para verme, geri kalan 3.250 TL için ise senet verilmesini kararlaştırdıkları, senedi düzenledikten sonra sanıkların üzerlerinde 400 TL para olduğunu belirterek katılana 400 TL para verdikleri ve aracı alarak ayrıldıkları, aynı gün sanıkların katılan ile tekrar iletişime geçerek verdikleri 400 TL paraya ihtiyaçları olduklarını, iade etmesi halinde 1.250 TL vereceklerini belirterek 400 TL parayı banka aracılığı ile gönderttikleri, sonrasında sanıkların senet bedelini ve geri aldıkları parayı ödemeyip aracı da üçüncü bir kişiye haricen satarak dolandırıcılık suçunu işlediklerinin iddia olunduğu olayda; Dairemizin 13/06/2017 tarih ve 2017/14018 E-2017/14652 K sayılı bozma ilamı doğrultusunda dosyanın uzlaştırma işlemleri yapılmak üzere uzlaşma bürosuna gönderilmesi neticesinde, uzlaştırmanın gerçekleşmediğine dair 08/08/2017 tarihli rapor, sanıklar savunması, katılan beyanı ile dosya kapsamından sanıkların atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet yönünde kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 20/11/2018 tarihinde oybirliğiyle karar verildi.
