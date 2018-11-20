@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/3663 E. , 2018/8210 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık, hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : Beraat( her üç suç yönünden)
+
+Resmi belgede sahtecilik, nitelikli dolandırıcılık ve güveni kötüye kullanma suçlarından sanık hakkında verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanık ... ve katılan ...’ın 1995 senesinden 2010 yılı Eylül ayına kadar aralarında duygusal ilişki olup birlikte yaşadıkları, 2007 senesinde resmi kayıtlarda katılan ... adına Giyim mağazası adında bir işyeri açıp birlikte işletmeye başladıkları ve bu işlerde kullanılmak üzere katılan adına Akbank Çorum Şubesi’nden bir çek karnesi aldıkları, sanığın katılanın bilgisi ve rızası dışında bu çek defterinden Z0391365 numaralı, 30.09.2010 keşide tarihli 2.000 TL bedelli; numaralı 30.10.2010 keşide tarihli 2,500 TL bedelli; numaralı 30.08.2010 keşide tarihli 5.000 TL bedelli; numaralı 30.11.2011 keşide tarihli 3.000 TL bedelli ve Z0391368 numaralı 30.10.2010 keşide tarihli 2.000 TL bedelli çekleri katılanın imzasını taklit etmek sureti ile keşide edip tedavüle koyduğu, bu şekilde resmi belgede sahtecilik, nitelikli dolandırıcılık ve güveni kötüye kullanma suçlarını işlediği iddia olunan olayda; suça konu çeklerin keşide edilmesinde şikayetçinin rızasının bulunduğu ve atılı suçların yasal unsurlarının oluşmadığı gerekçelerine dayanan mahkemenin kabullerinde isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, sanığın beraatine ilişkin hükümlerin ONANMASINA, 20.11.2018 tarihinde oybirliğiyle karar verildi.
