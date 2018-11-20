@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/2978 E. , 2018/7188 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 05/12/2012 gününde verilen dilekçe ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davacının manevi tazminata yönelik davasının bozma ilamı dışında kalmış olup kesinleşmesi nedeniyle hüküm tesisine yer olmadığına, maddi tazminata yönelik davasının ise reddine dair verilen 05/12/2017 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle daha önceden belirlenen 20/11/2018 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü, davacı vekili Avukat ...'ın mazeret dilekçesi gönderdiği, mazeretinde başka duruşması olduğundan gelemeyeceği, duruşmanın başka bir güne ertelenmesini istediği görüldü. Mazereti reddedildi. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara ve mahkemece uyulan bozma gereğince karar verilmiş olmasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA 20/11/2018 gününde oy birliğiyle karar verildi.
