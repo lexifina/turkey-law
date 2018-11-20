@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2017/24261 E. , 2018/21334 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davacı idare ile davalı ... vd. vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin istinaf isteminin bir kısım davalılar yönünden esastan reddine davalı ... yönünden süreden reddine dair karar ile birlikte ... 1.Asliye Hukuk Mahkemesinin 2015/683 Esas - 2016/584 Karar sayılı kararının Yargıtay'ca incelenmesi davacı idare ile davalı ... vd. vekillerince verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare ile davalı ... vd. vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 6. Hukuk Dairesince, davacı idare ve istinaf isteminde bulunan bir kısım davalılar yönünden esastan reddine, davalı ... yönünden ise süre yönünden reddine karar verilmiş olup; hüküm, davacı idare ile davalı ... vd. vekillerince temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktarı veya her paydaş için değeri 41.530,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Bu nedenle; davalı ... vd.vekilinin temyiz dilekcesinin REDDİNE karar verildikten sonra, davacı idare vekilinin temyiz isteminin incelenmesinde; erine ... Bölge Adliye Mahkemesi 6. Hukuk Dairesinin 06.01.2017 günlü 2017/11 Esas 2017/24 Karar sayılı kararının davacı idare yönünden kesin olduğundan bahisle aynı Dairenin 24.01.2017 tarihli ek kararı ile HMK'nın 362/1-a maddesi gereğince davacı idare vekilinin temyiz talebinin reddine karar verilmiş, bu ek karar, davacı idare vekilince süresi içerisinde temyiz edilmiştir.
+Dosyadaki bilgi ve belgelere göre davacı idarenin temyiz itirazının reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün HMK'nun 370. maddesi gereğince ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, davalı ...'den peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 20/11/2018 gününde oybirliğiyle karar verildi.
