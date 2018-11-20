@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2018/8745 E. , 2018/12966 K.
+
+"İçtihat Metni" Silahla tehdit suçundan sanık ... hakkında 20.12.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 231/11. madde ve fıkrası uyarınca mahkumiyetine dair; ADANA 9. Asliye Ceza Mahkemesinin 08.05.2018 gün ve 2018/7 esas, 2018/326 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sair temyiz itirazlarının reddine, ancak;
+Bozmadan önce verilen 05.03.2015 tarihli kararda sanık hakkında sonuç ceza olarak 5 ay hapis cezasına hükmedildiği, bu kararın da aleyhe temyiz edilmediği gözetilmeden,bozma sonrası kararda CMUK 326/son maddesine aykırı olarak sonuç cezanın 1 yıl 8 ay hapis cezası olarak tayin edilmesi suretiyle kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1.maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında sonuç cezanın belirlendiği bölümden sonra gelmek üzere ''CMUK 326/son maddesi uyarınca kazanılmış hak nedeniyle cezasının 5 ay hapis cezası üzerinden infazına'' ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20.11.2018 gününde oybirliğiyle karar verildi.
