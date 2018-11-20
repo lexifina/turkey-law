@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi",
+  "esas_no": "2018/1970",
+  "karar_no": "2018/1360",
+  "decision_date": "2018-11-20",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=452719400",
+  "source_id": "452719400",
+  "source_sha256": "c5eb747ff2c0ceb483340ce9bd2b39dc17380b24209b6af564ff23afa6c597d4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:452719400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
