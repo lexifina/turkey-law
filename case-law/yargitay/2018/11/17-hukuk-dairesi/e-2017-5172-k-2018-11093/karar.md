@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2017/5172 E. , 2018/11093 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı ... Bakanlığı ile asıl davada davacılar ..., , ..., ..., ..., ..., ..., ..., ...,.Ltd.Şti., birleşen dava davalılar ... Güvenlik İ, ..., ..., ..., ..., ..., , ..., ..., ... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 29.04.2014 gün ve 2008/823-2014/208 sayılı hükmün Dairenin 08.05.2017 gün ve 2015/865-2017/5174 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde asıl ve birleşen davada davacı vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+
+Dosya içeriğine, ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının asıl ve birleşen davada davacı ... Bakanlığı'ndan alınarak Hazineye gelir kaydettirilmesine ve 492 Sayılı Harçlar Yasasının 13/J maddesi uyarınca asıl ve birleşen davada davacı ... Bakanlığı'ndan harç alınmamasına, 21/11/2018 tarihinde oybirliğiyle karar verildi.
