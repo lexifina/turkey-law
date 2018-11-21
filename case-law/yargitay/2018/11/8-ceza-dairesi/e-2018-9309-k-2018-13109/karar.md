@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/9309 E. , 2018/13109 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 31.03.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca mahkumiyetine dair; SARIKAMIŞ Asliye Ceza Mahkemesinin 18.07.2017 gün ve 2017/134 esas, 2017/142 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın suç kastının olmadığına yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 21.11.2018 gününde oybirliğiyle karar verildi.
