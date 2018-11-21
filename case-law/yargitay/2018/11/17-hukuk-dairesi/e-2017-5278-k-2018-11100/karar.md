@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2017/5278 E. , 2018/11100 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı ... ile asıl davada davalılar ...San.Tic. Ltd. Şti., ..., ..., ..., ..., ..., birleşen davada davalılar ..., ... arasındaki dava hakkında ...(Kapatılan) 3. Asliye Ticaret Mahkemesinden verilen 11/02/2014 gün ve 2013/5-2014/32 sayılı hükmün Dairenin 06.12.2014 gün ve 2014/20381-2016/11217 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalılar ... ... San.Tic. Ltd. Şti., ..., ..., ..., ..., ... vekilleri tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, Gereği düşünüldü:
+- K A R A R -
+
+Dosya içeriğine, ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00'er TL para cezasının davalılar ... San.Tic. Ltd. Şti., ..., ..., ..., ..., ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 28,20 TL kalan karar düzeltme red harcının davalılar Horzum Tekstil San.Tic. Ltd. Şti., ..., ..., ..., ..., ...'dan alınmasına, 21/11/2018 tarihinde oybirliğiyle karar verildi.
