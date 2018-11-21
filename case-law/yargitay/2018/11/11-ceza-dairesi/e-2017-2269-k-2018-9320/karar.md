@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/2269 E. , 2018/9320 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Suç tarihi itibarıyla sanığın adli sicil kaydında sadece hükmün açıklanmasının geri bırakılmasına ilişkin bir ilam mevcut olup, ayrıntıları Yargıtay Ceza Genel Kurulunun 19.02.2008 gün ve 346-25 sayılı kararında vurgulandığı üzere, kurulan mahkûmiyet hükmünün hukuki bir sonuç doğurmamasını ifade eden ve doğurduğu sonuçlar itibarıyla karma bir özelliğe sahip bulunan hükmün açıklanmasının geri bırakılması kurumu, davayı sonuçlandıran ve uyuşmazlığı çözen bir hüküm niteliğinde olmadığı, dolayısıyla suç tarihi itibarıyla sanığın kasten işlediği suçtan dolayı kesinleşmiş mahkûmiyet hükmünün bulunmadığı, 5271 sayılı CMK'nin 231. maddesinin 8. fıkrasına eklenen 2. cümle hükmünün suç tarihinden sonra yürürlüğe girdiği gözetilmeden ve sanık hakkında yeniden suç işlemeyeceği kanaati ile cezası 5237 sayılı TCK'nin 51. maddesi uyarınca ertelenmesine rağmen suç işlemekten çekineceği kanaati oluşmadığı gerekçesiyle 5271 sayılı CMK 231. madde uyarınca hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilerek çelişki oluşturulması,
+2- Kabule göre; uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nin 53/1-c maddesindeki hak yoksunluklarının alt soy bakımından uygulanamayacağının gözetilmemesi isabetsizliğinin Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunu'nun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 21.11.2018 tarihinde oy birliğiyle karar verildi.
