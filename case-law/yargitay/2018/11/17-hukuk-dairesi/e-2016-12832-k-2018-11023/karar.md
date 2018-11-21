@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2016/12832 E. , 2018/11023 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı ihtiyati haciz talebinin reddine dair verilen kararın süresi içinde davacı alacaklı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+
+-K A R A R-
+
+Davacı alacaklı vekili, borçlu aleyhinde yürütülen takipte borca yeterli malvarlığının tespit edilemediğini, borçlunun alacaklıdan mal kaçırmak amacıyla 14 adet taşınmazını aynı gün davalı ...'ye devredildiğinin öğrenildiği beyan ederek tasarrufların iptali, cebri ... yetkisi tanınmasına ve İİK'nun 281/2.maddesi uyarınca alacağı teminat altına almak amacıyla davalı ...'nin alacağı karşılayacak miktardaki menkul gayrimenkul malları ile 3.kişilerdeki hak ve alacaklarının yatırılacak teminat mukabilinde ihtiyaten haczine karar verilmesini talep etmiştir.
+Mahkemece 27.05.2016 günlü tensip ara kararıyla dosya kapsamı itibariyle ihtiyati haciz isteminin reddine karar verilmiş, davacının bu karara itiraz üzerine mahkemece 07.06.2016 tarihli ara kararıyla itirazın reddine karar verilmiş; hüküm, davacı alacaklı vekilince temyiz edilmiştir.
+Dava, İİK 277 ve devamı maddeleri gereğince açılmış tasarrufun iptali istemine ilişkindir. Aynı Yasanın 281/2 maddesi “ hakim, iptale tabi tasarrufların konusu olan mallar hakkında alacaklının talebi üzerine ihtiyati haciz kararı verebilir. Teminatın lüzum ve miktarı mahkemece takdir olunur. Şu kadar ki, davanın elden çıkarılmış mallar yerine kaim olan kıymete taalluku halinde, teminat göstermeksizin ihtiyati haciz kararı verilemez” hükmünü içermektedir.
+Davacı vekili dava dilekçesinde davalılardan A ... San ve Tic. Ltd. Şti aleyhinde takip yapıldığını, borçlunun borcuna yetecek haczi kabil malvarlığının bulunmadığını, dava konusu taşınmazların alacaklıdan mal kaçırmak amacıyla davalı 3.kişi ... satıldığını, onun da 4.kişi konumunda olan dava dışı şahsa sattığını öne sürerek tasarrufun iptali ile taşınmazın davalı 3.kişi tarafından elden çıkartılmış olması nedeniyle davalı 3.kişi ...'in taşınmazın elden çıkarıldığı tarihteki bedelinden sorumlu tutulmasını istemiş, böylece davasını bedele dönüştürmüştür.
+Mahkemece, dava konusu takip dosyasındaki alacak miktarının tahsili amacıyla ve uygun görülecek teminat karşılığı davalı üçüncü kişi ...'nin menkul ve gayrimenkulleri ile 3.kişilerdeki hak ve alacaklarına İİK 281/2 madde gereğince ihtiyati haciz konulmasına karar verilmesi gerekirken dosya kapsamına uygun düşmeyen gerekçe ile hüküm tesisi isabetli görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 21/11/2018 gününde oybirliğiyle karar verildi.
