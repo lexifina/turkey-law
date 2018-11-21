@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2018/476 E. , 2018/9215 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+05/08/2017 tarihli ve 30145 mükerrer sayılı Resmi Gazete'de yayımlanan 7035 sayılı Kanunun 21. maddesi ile 5271 sayılı CMK'nın 291. maddesinin 1. fıkrasında düzenlenen ve bölge adliye mahkemeleri kararlarına karşı yedi gün olarak öngörülen temyiz süresinin on beş gün olarak değiştirildiği, ancak bölge adliye mahkemelerinin faaliyete geçtiği 20/07/2016 tarihinden önce verilen kararlar ve Yargıtay'dan geçen dosyalara ilişkin temyiz süresinin 5320 sayılı Kanunun 8/1. maddesi uyarınca uygulanmakta olan 1412 sayılı CMUK'nın 310. maddesine göre 1 hafta olduğu gözetilmeksizin, hüküm fıkrasında temyiz süresinin 15 gün olarak belirtilmesi suretiyle sanıklar ...ve ... müdafileri ile diğer sanıklar ... ve ...'ın yanıltıldığı anlaşıldığından, yokluklarında verilen 20/11/2017 tebliğ tarihli hükme ilişkin sanık ... müdafi ile sanık ...'in 04/12/2017 tarihinde yaptıkları temyiz istemlerinin süresinde olduğu kabul edilerek yapılan incelemede;
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 20/09/2011 günlü ve 2011/5-104 Esas, 2011/183 sayılı Kararında belirtildiği üzere TCK'nın 53/5. maddesinin uygulanmamasının kazanılmış hak niteliğinde olduğu ve 25/10/2011 günlü sanıklar aleyhine temyiz bulunmayan hükmün Dairemizin 24/12/2015 günlü ilamıyla kazanılmış hak saklı kalmak kaydıyla bozulmasına karar verilmesi nedeniyle de sanıklar haklarında 5237 sayılı TCK'nın 53/5. maddesi uyarınca hak yoksunluğuna hükmedilemeyeceğinin gözetilmemesi,
+Kanuna aykırı, sanıklardan ... ve ... müdafileri ile sanıklar ... ve ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi gereğince hükümlerin BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden, aynı Yasanın 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkralarından TCK'nın 53/5. maddesinin uygulanmasına ilişkin "A-6", "B-6", "C-7" ve "D-7" no'lu bentlerin çıkartılması suretiyle sair yönleri usul ve kanuna uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 21/11/2018 tarihinde oy birliğiyle karar verildi.
