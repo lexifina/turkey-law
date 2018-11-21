@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/533 E. , 2018/10988 K.
+
+"İçtihat Metni"Davacı ...San. Tic. Ltd. Şti. ile davalılar ..., klimlendirme ...ve Tic. Ltd. Şti. aralarındaki dava hakkında ... 3.Asliye Ticaret Mahkemesinden verilen 11.2.2016 gün ve 2015/875-2016/107 sayılı hükmün Dairenin 31.10.2017 gün ve 2016/10618 2017/9839 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davacı... San. Tic. Ltd. Şti. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, Gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip ... ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davacı ... Satım San. Tic. Ltd. Şti.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 74,80 TL peşin harcın karar düzeltme harcına mahsubuna 21.11.2018 tarihinde oybirliğiyle karar verildi.
