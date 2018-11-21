@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/2981 E. , 2018/11042 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/4-1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkûmiyetine ilişkin hüküm, sanık müdafii ve müştekiler vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılma isteminde bulunmalarına rağmen, bu konuda herhangi bir karar verilmeyen müştekilerin CMK'nın 260. maddesi uyarınca katılma istemi hakkında karar verilmeyenler sıfatıyla hükmü temyiz hakkının bulunduğu, ...’nın ölmesi nedeniyle suçtan doğrudan zarar gördükleri anlaşılan ve vekilleri aracılığı ile hükmü temyiz etmek suretiyle katılma iradesini ortaya koyan müştekilerin CMK'nın 237/2. maddesi uyarınca davaya katılmasına karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin, cezanın üst hadden tayin edildiğine, kusura, hükmün açıklanmasının geri bırakılması hükümlerinin uygulanması gerektiğine, katılanlar vekilinin, cezanın alt hadden tayin edildiğine, hapis cezasının adli para cezasına çevrilmesine ilişkin hükümlerin uygulanmaması gerektiğine ilişkin temyiz itirazlarının reddine, ancak;
+Kendilerini vekil ile temsil ettiren katılanlar lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.500,00-tl vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hükme yargılama giderlerine ilişkin paragraftan sonra gelmek üzere'' Kendilerini vekil ile temsil ettiren katılanlar lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 1.500,00-tl vekalet ücretinin sanıktan alınarak katılanlara verilmesine'' cümlesinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 21.11.2018 tarihinde oybirliğiyle karar verildi.
