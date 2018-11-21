@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/12562 E. , 2018/9218 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık, resmi belgede sahtecilik ve terör örgütü kurma ve yönetme suçlarından sanık ... hakkında yapılan yargılama sırasında; İstanbul 28. Ağır Ceza Mahkemesiyle Ankara 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, İstanbul 28. Ağır Ceza Mahkemesinin 2018/169 Esas sayılı davası ile Ankara 2. Ağır Ceza Mahkemesinin 2017/714 Esas sayılı davasının BİRLEŞTİRİLMESİNE, İstanbul 28. Ağır Ceza Mahkemesinin 29/05/2018 gün ve 2018/169 Esas 2018/93 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın İstanbul 28. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 21/11/2018 tarihinde oy birliğiyle karar verildi.
