@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2016/5682 E. , 2018/11063 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davalı ... ve ... vekili cevap dilekçesinde takibe konu senedin açık senet şeklinde dava dışı...'a verildiğini, daha sonra hukuka aykırı olarak doldurulup... tarafından davacı ... ciro edildiğini, bu nedenle savcılığa suç duyurusunda bulunulduğunu beyan etmiş olmasına göre, suç duyurusuna ilişkin dosya bilgisi davalı taraftan sorularak, varsa dosyanın akıbetinin araştırılması ve ilgili birimden istenilerek dosya arasına alınması, ... 2. ... Müdürlüğü'nün 2012/1145 (eski 2010/849) sayılı dosyası ilgili birimden eksiksiz olarak (haciz tutanakları, menkul haczine dair evraklar, tebligatlar vs) istenilerek dosya arasına alınması, ayrıca Hükmü temyiz eden dahili davalı ... vekili Av....'un dosyada bu dahili davalı tarafından verilmiş vekaletnamesine rastlanılmadığından anılan eksiklikler giderildikten sonra temyiz incelemesi yapılmak üzere dosyanın gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE 21/11/2018 tarihinde oybirliğiyle karar verildi.
