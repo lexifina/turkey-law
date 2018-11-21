@@ -1,0 +1,13 @@
+9. Hukuk Dairesi 2018/2487 E. , 2018/21148 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 24. HUKUK DAİRESİ
+
+İDAVA : Davacı, feshin geçersizliğine ve işe iadesine karar verilmesini istemiştir.
+Yerel mahkemece, davanın reddine karar verilmiştir.
+İlk Derece Mahkemesinin red kararına karşı davacı avukatı istinaf başvurusunda bulunmuştur.
+... Bölge Adliye Mahkemesi 24. Hukuk Dairesi davacı avukatının istinaf başvurusunu esastan reddetmiştir.
+... Bölge Adliye Mahkemesi 24. Hukuk Dairesi'nin kararı süresi içinde davacı avukatı tarafından temyiz edilmiş olmakla, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+Dosya içeriğine göre davacının, davalı işyerine iş başvurusu yaptığı sırada vermiş olduğu özgeçmişinin öğrenim durumu bölümüne Nazilli Lisesi mezunu olduğunu belirttikten sonra “ ... Radyo TV Bölümü/ İletişim 1999-....” ibaresini eklediği, davalı işverenin bu ibareyi yanlış yorumlayarak davacıyı üniversite mezunu zannederek işe alıp sözleşme imzaladığı, davalı işverenin bu işlemi yaparken davacıdan üniversite diplomasını istemediği gibi esasen davacının da öğrenim durumu için yaptığı açıklamada üniversite mezunu olduğunu yazmadığı sadece belirttiği yere giriş tarihini yazıp mezuniyet tarihi kısmını boş bıraktığı, bu haliyle iş başvurusu esnasında davacının davalı işvereni yanıltmaya yönelik bir davranışının bulunmadığı, hatanın işverenin yanlış anlamasından kaynaklandığı dosyadaki bilgi ve belgelerden anlaşılmaktadır. Ancak ilerleyen süreçte defalarca davacıdan ve diğer çalışanlardan kişisel bilgilerinin güncellenmesi istenildiğinde davacının farkına varmamış olma ihtimali bulunmayan bu hatanın düzeltilmesi bakımından üzerine düşeni yapmadığı, suskun kaldığı anlaşılmaktadır. Son olarak fesih öncesinde davacının güncellemediği kişisel verilerini güncellenmesi bakımından e-posta iletisi ile uyarılması sonrasında davacının üniversite mezunu olmayıp lise mezunu olduğu, buna ilişkin kaydın hatalı olduğu hususunda davalı işvereni uyardığı görülmektedir. Somut olay bakımından davacının işverenini yanıltmaya çalışması, gerçeğe aykırı beyanda bulunması, usulsüzlük yapması gibi bir durum söz konusu olmayıp davalı işverenden kaynaklanan hataya davacının uzun süre davalı aleyhine olacak şekilde sessiz kalması söz konusudur. Bu durum davacı ile davalı arasında olması gereken güven ilişkisini bozmuştur. Artık bu aşamadan sonra birlikte çalışmanın devamı beklenemez. Bu nedenle davalının iş akdini feshinin haklı değil ancak geçerli nedene dayandığı anlaşılmakla sonucu itibariyle doğru olan kararın değiştirilmiş bu gerekçe ile ONANMASINA, 21/11/2018 tarihinde oybirliği ile karar verildi.
