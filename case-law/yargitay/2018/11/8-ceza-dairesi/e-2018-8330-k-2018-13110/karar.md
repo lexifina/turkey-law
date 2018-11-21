@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2018/8330 E. , 2018/13110 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 05.05.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca mahkumiyetine dair; ÇAYIRALAN Asliye Ceza Mahkemesinin 28.03.2018 gün ve 2017/13 esas, 2018/94 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, incelenen dosya kapsamına göre sanığın, yerinde görülmeyen diğer itirazlarının reddine, ancak;
+Hükmolunan hapis cezasından takdiri indirim yapılırken TCK.nun 62/1. Maddesinin karar yerinde gösterilmemesi suretiyle 5271 sayılı CMK.nun 232/6. maddesine aykırı davranılması,
+Kanuna aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun CMUK.nun 322. maddesine göre düzeltilmesi mümkün bulunduğundan hükmün 2. fıkrasında yer alan "...cezasından..." ibaresinden sonra gelmek üzere "TCK.nun 62/1. maddesi uyarınca" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 21.11.2018 günü oybirliğiyle karar verildi.
