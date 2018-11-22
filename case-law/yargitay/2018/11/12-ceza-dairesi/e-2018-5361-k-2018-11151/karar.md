@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2018/5361 E. , 2018/11151 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Taksirle öldürme
+Hüküm : 1-Sanık ... hakkında TCK'nın 85/2, 22/3, 62,
+53/6, 63. maddeleri gereğince mahkumiyet
+2-Sanık ... hakkında TCK'nın 85/2, 62, 50/4, 52/4.maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanık ...'nın mahkumiyetine, sanık ...'nun beraatine ilişkin Manisa 1. Ağır Ceza Mahkemesinin 31.01.2017 tarih 2016/213 esas 2017/23 sayılı hükmüne yönelik olarak İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda, istinaf başvurusunun esastan reddine ilişkin hükmün, katılanlar vekili tarafından temyiz edildiği, Dairemizin 2017/5652 Esas, 2017/9558 Karar sayılı 28.11.2017 tarihli kararı ile bozma kararı üzerine, İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 14/05/2018 tarih, 2018/262 esas, 2018/1018 Karar sayılı kararı katılanlar vekili ve sanıklar müdafiileri tarafından duruşma talebi olmaksızın temyiz edilmekle, sanık hakkında hükmedilen hapis cezasının süresinin on yıldan fazla olması nedeniyle 5271 sayılı CMK'nın 299. maddeleri gereği resen duruşmalı olarak temyiz incelemesi yapılmasına karar verilip, 16/11/2018 tarihinde yapılan duruşmada hazır olan sanık ... müdafii Av...'ün kusur durumuna, bilinçli taksirin koşullarının oluşmadığına, eksik incelemeye ilişkin sözlü açıklamaları üzerine, dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin, sanıklara az ceza verildiğine, sanık ... müdafiinin lehe hükümlerin değerlendirilmediğine, delillerin takdirinde hataya düşüldüğüne ilişkin, sanık ... müdafiinin ise bir nedene dayanmayan temyiz itirazlarının reddiyle, usul ve yasaya uygun İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesinin 14/05/2018 tarih, 2018/262 esas, 2018/1018 Karar sayılı kararına karşı yapılan temyiz istemlerinin isteme uygun olarak CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, 22/11/2018 tarihinde oybirliğiyle karar verildi.
+TEFHİM ŞERHİ:
+22/11/2018 tarihinde verilen iş bu karar Yargıtay Cumhuriyet Savcısı ...’ın huzurunda, duruşmada hazır bulunan sanık ... müdafii Av. ... tarafından yetkilendirilen Av...’ün yüzüne karşı, 22/11/2018 tarihinde usulen ve açık olarak tefhim olundu.
