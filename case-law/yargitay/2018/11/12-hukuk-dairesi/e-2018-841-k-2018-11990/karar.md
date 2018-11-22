@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2018/841 E. , 2018/11990 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (İcra Hukuk)
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı banka tarafından ipoteğin paraya çevrilmesi yolu ile başlatılan ilamlı icra takibine karşı borçlu şirketin icra mahkemesine başvurusunda; sair iddialarının yanında hesap kat ihtarının usulüne uygun tebliğ edilmediğini ileri sürerek takibin iptalini talep etmiştir.
+İpoteğin paraya çevrilmesi yolu ile takipte mahkeme şikayetin reddine karar verilmesi üzerine dairemizce 13/03/2017 tarihli kararı ile; yöntemine uygun hesap kat ihtarı tebliği bulunmadığı, borçlu hakkında ipoteğin paraya çevrilmesi yoluyla icra emri gönderilmek suretiyle takip yapılmasının mümkün olmadığı dolayısıyla takibe konu icra emrinin iptali yönünde bozma kararı verildiği, mahkemece ise bozma ilamına uyulmasına rağmen, bozma kararı doğrultusunda icra emrinin iptaline karar verilmesi gerekirken yazılı şekilde takibin iptaline karar verilmesi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçlunun temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 22/11/2018 gününde oy birliğiyle karar verildi.
