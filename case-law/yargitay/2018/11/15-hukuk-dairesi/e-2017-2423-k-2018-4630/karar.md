@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2017/2423 E. , 2018/4630 K.
+
+"İçtihat Metni"Davacılar 1-...- ...İnş. A.Ş. 2-... Temel Kazıkları İnş. A.Ş. 3-... Teknoloji Tesisleri A.Ş. 4-... S.A. ile davalı Boru Hatları ile Petrol Taşıma A.Ş. (...) arasındaki davadan dolayı ... 12. Asliye Ticaret Mahkemesince verilen 27.05.2015 gün ve 2015/204-444 sayılı hükmü düzelterek onayan Dairemizin 22.02.2017 gün ve 2016/1212-2017/680 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle mahkemenin 18.09.2015 tarihli tashih kararı, hüküm fıkrasının değiştirilmesi sonucunu doğuracak nitelikte olup 6100 sayılı HMK'nın 304. ve devamı maddeleri gereği tashih ve tavzih sureti ile taraflara tanınan haklar ve borçların değiştirilmesi mümkün olmayıp verilen kararın yok hükmünde bulunması nedeni ile Dairemizce düzelterek onama yapıldığının anlaşılmasına göre tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davacılara, 275,00 TL para cezası ile bakiye 9,40 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 22.11.2018 gününde oybirliğiyle karar verildi.
