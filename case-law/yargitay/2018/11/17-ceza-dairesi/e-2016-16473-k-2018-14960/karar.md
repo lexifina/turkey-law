@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2016/16473 E. , 2018/14960 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık ve iş yeri dokunulmazlığının ihlali suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ...'in adli sicil kaydında yazılı olan ve tekerrüre esas alınan ...3. Asliye Ceza Mahkemesi'nin ... Karar sayılı ilamına konu suçun 5237 sayılı TCK'nın 141/1. maddesinde yazılı hırsızlık suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alınan bu suçtan dolayı uyarlama yargılaması yapılıp yapılmadığı araştırılarak, uzlaşma gerçekleştiği takdirde sanığın adli sicil kaydında yer alan ve daha az cezayı içeren ...5. Asliye Ceza Mahkemesi'nin 2011/206 Esas ve 2011/ 291 Karar sayılı mahkumiyetinin tekerrür uygulamasına esas alınması gerektiği, uzlaşma gerçekleşmediği takdirde ...3. Asliye Ceza Mahkemesi'nin 2010/527 Esas ve 2014/774 Karar sayılı mahkumiyetinin tekerrür uygulamasına esas alınması gerektiğinin infaz aşamasında gözetilebileceği nedeniyle ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08.10.2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararları da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... ve sanık ... müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 22.11.2018 tarihinde oy birliğiyle karar verildi.
