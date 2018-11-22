@@ -1,0 +1,41 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+16. HUKUK DAİRESİ
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+DOSYA NO: 2017/488 Esas
+KARAR NO : 2018/2513
+İNCELENEN KARARIN
+MAHKEMESİ: İSTANBUL 9. ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 28/09/2016
+NUMARASI : 2014/936 2016/471
+DAVANIN KONUSU: Menfi Tespit (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+KARAR TARİHİ: 22/11/2018
+İstinaf incelemesi için dairemize gönderilen dosyanın ilk incelemesi tamamlanmış olmakla, HMK 353. Maddesi gereğince dosya içeriğine göre duruşma yapılmasına gerek görülmeden dosya üzerinde yapılan inceleme sonucu;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde; davacı şirket ile davalı ... Ltd. Şti arasında akledilen 23/09/2009 tarihli iş makinesi kira sözleşmesi ve 30/09/2009 tarihli işbirliği protokolü ile taraflar arasında ticari ilişki kurulduğunu, davalılardan ... Ltd. Şti. yetkilisi diğer davalı ..., müvekkili şirket ile yapacakları ticari öncesindeki müvekkili şirketten çek talep ettiklerini, bunun üzerine müvekkili şirket tarafından aralarındaki hukuki ilişkiden kaynaklı imasız olarak sadece bankaya ibraz edip karşılığının olup olmadığının ve müvekkilinin kredibilitesini öğrenmesi amacıyla davalı ... Ltd. Şti yetkilisi ...'a verildiği, ... tarafından emaneten verilen imasız boş çekin müvekkili şirket adına imzalandığını ve 3. Kişilere ciro ettirildiğini, müvekkili şirketin davalılara borcu bulnmaığını, davanın kabulü ile davacı şirketin ileride telafisi imkansız zararlara uğramasını engellemek amacıyla yapılacak olan icra takiplerinin teminatsız olarak durudurulması yönünden tedibr kararı verilmesini, yapılacak yargılama sonunda davalılara hiçbir borcunun blunmadığının tespit edilmesine ve dava konusu sahte imzalı çekin iptaline yargılama giderleri ve vekalet ücretinin %40'dan aşağı olmamak üzere kötü niyet tazminatının davalılara yükletilmesine karar verilmesini talep etmişlerdir.
+Davalı ... Ltd. Şti vekili cevap dilekçesinde; davalının diğer davalılardan olan ve 08/09/2009 tarihinde imzalanan hizmet alım sözleşmesinden kaynaklanan borcuna karşılık olmak üzere İstanbul/Bahçeşehir...Bankası Şubesi'ne ait... seri nolu ve 12/10/20125 kelide tarihli ve 40.000 TL tutarında bir adet çek aldığını, söz konusu çeki bankaya ibraz etmesi üzere karşılığının bulnmadığını, çekin karşılıksız çıkması üzerine Bakırköy 6.Asliye Ticaret Mahkemesi'nin 2012/168 D.iş sayılı kararı ile ihtiyati haciz kararı alındığını ve Bakırköy .. İcra Müdürlüğünün ... esas sayılı dosyası ile işleme konulduğunu, davalının söz konusu olayda iyi niyetli hamil durumunda olduğunu, kambiyo senetlerinden olan çekte sebepten müceretlik ilkesi uyarınca çekin doğumuna neden olan hukuki ilşişkiden kaynaklanan savunmaların iyi niyetli hamile karşı öne sürülememekte olduğu, davacının imza itirazı dışındaki tüm iddialarının hukuken herhangi bir ehemmiyeti söz konusu olmadığını aynı şekilde yine kambiyo senetlerinde imzaların istiklali prensibi gereğince imzanın sahte çıkmış olması ihtimalinde bile diğer imzaların gerçeli sayılmayacağı, açıklanan tüm nedenlerden dolayı davanın reddilmesini ve masraf ve ücreti vekaletin karşı tarafa yükletilmesine karar verilmesini talep etmişlerdir.
+Davalı ... Ltd. Şti'ye dava dilekçesinin tebliğ edildiği ancak herhangi bir cevap verilmediği görüldü.
+Davalı ...'a dava dilekçesinin tebliğ edildiği ancak herhangi bir cevap verilmediği görüldü.
+İstanbul 9. Asliye Ticaret Mahkemesi'nin 28.09.2016 tarih, 2014/936 esas, 2016/471 karar sayılı ilamı ile,
+Davacının davasının kabulü ile davalılara davaya konu çek (Türkiye... Bankası Bahçecik Şubesinin ... nolu hesapta ...numaralı, 12/10/2012 vadeli, ve 40.000 TL bedelli çekten dolayı ) açısından borçlu olmadığının tespitine ile davacı mallar üzerindeki ihtiyati haciz kararının kaldırılmasına,
+Hükmedilen tutarın %40'ı oranındaki kötü niyet tazminatının davalılardan alınarak davacıya verilmesine" şeklinde karar verilmiştir.
+Davalı ... Ltd. Şti vekili istinaf dilekçesinde; davacının ilk derece mahkemesine sunmuş olduğu mail çıktısı ile söz konusu çekin Ürdün Projesi kapsamında nakliye masraflarını temin etmek için verildiğinin yazıldığını, bu dava ile imzaya itiraz ettiğini, çekin bankaya ibraz edildiğinde karşılıksız kaşesi vurularak iade edildiğini, davacının çeki verirken başkasına imzalatarak lehtar ve cirantaları dolandırmak kastıyla hareket ettiğini, davalının iyi niyetli hamil konumunda olduğunu, çek üzerindeki imzanın sahte olduğunu bilmesinin hukuken mümkün olmadığını, davalının iyi niyetli olarak çeki iktisap edip icraya koyduğunu, imzanın sahteliğinin davacının hile ve desisesi sonucu ortaya çıktığını, davalı aleyhine kötü niyet tazminatı hükmedilmesinin usul ve yasaya aykırı olduğunu, bu sebeplerle yerel mahkeme kararının bozulmasına karar verilmesini talep etmiştir.
+GEREKÇE:
+Dava, İİK'nun 72.maddesi uyarınca icra takibinden sonra açılan menfi tespit davasıdır. Davacı taraf takip ve dava konusu çekteki imzanın müvekkili şirket yetkilisine ait olmadığını iddia etmiştir. Davalı ... Ltd. Şti ise müvekkilinin iyi niyetli hamil olduğunu savunmuştur. Mahkemece alınan 07/09/2015 tarihli tek kişilik grafolog bilirkişi tarafından düzenlenen raporda; dava konusu çekteki keşideci imzasının davacı şirketin yetkilisi ...'in eli ürünü olmadığı yolunda görüş bildirildiği görülmüştür. Yine mahkemece Adli Tıp Kurumundan alınan 22/03/2016 günlü raporda inceleme konusu çekteki keşideci imzası ile ...'in mukayese imzaları arasında ilgi ve irtibat tespit edilemediği yolunda görüş bildirildiği görülmüştür. Mahkemece, alınan bu raporlar karşısında yazılı şekilde davanın kabulüne dair karar verilmesinde bir isabetsizlik bulunmadığından davalı ... Ltd. Şti vekilinin bu yöne ilişkin istinaf talepleri yerinde görülmemiştir. Ancak davalı .. . Ltd. Şti dava konusu çeke ciro yoluyla hamil olduğundan aleyhine tazminata hükmedilmesi doğru değildir. Bu yönden davalı vekilinin istinaf talebinin kabulü gerekmiştir. Mahkemece, takibi başlatmayan diğer davalılar aleyhine de kötüniyet tazminatı hükmedilmesi doğru değil ise de (zira kötüniyet tazminatı takibi yapanın takibinde kötüniyetli olması halinde hükmedilir ) bu davalılar istinafa gelmediğinden sadece bu konudaki yanlışlığa değinilmekle yetinilmiş olup bu hususta istinaf bulunmadığından bu konudaki hüküm aynen korunmuştur.
+Yukarıda yapılan açıklamalar doğrultusunda aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davalı ... Ltd. Şti vekilinin istinaf talebinin KABULÜNE,
+2-İstanbul 9.Asliye Ticaret Mahkemesi'nin 28/09/2016 gün, 2014/936 Esas, 2016/471 Karar sayılı kararının KALDIRILMASINA,
+3-Davacının davasının kabulü ile davalılara davaya konu çek (Türkiye..Bankası BahçecikŞubesinin ... nolu hesapta ...numaralı, 12/10/2012 vadeli, ve 40.000 TL bedelli çekten dolayı ) açısından borçlu olmadığının tespitine ile davacı mallar üzerindeki ihtiyati hacizkararının kaldırılmasına,
+4-Davalı .. Ltd. Şti'nin takibinde kötüniyetli olduğu ispatlanamadığından, davacı vekilinin tazminat talebinin bu davalı yönünden reddine,
+5-Hükmedilen tutarın %40'ı oranındaki kötüniyet tazminatının davalılar ... ile ...... Ltd. Şti'nden alınarak davacıya verilmesine,
+6-Alınması gereken 2.732,40 TL karar ve ilam harcından peşin alınan 594,00 TL'nin mahsubu ile bakiye 2.138,40 TL'nin davalılardan alınarak hazineye irad kaydına,
+7- Davacı kendisini vekille temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan AAÜT'ne göre belirlenen 4.650,00 TL vekalet ücretinin davalılardan tahsili ile davacıya ödenmesine,
+8-Davacı tarafından yapılan toplam 1.408,45 TL (ilk masraf 618,45 + tebligat 390 TL Tebligat + Müzekkere + 400 TL Bilirkişi Ücreti ) yargılama giderinin davalılardan alınarak davacıya ödenmesine
+9-İstinaf peşin harcının talebi halinde davalı ...i Ltd. Şti'ne iadesine,
+10- İstinaf aşamasında davalı ....Ltd. Şti tarafından yapılan 79,70 TL istinaf yoluna başvurma harcı ile 18,00 TL posta masrafı olmak üzere toplam 97,70 TL'nin davacılardan alınarak davalı ... Ltd. Şti'ne verilmesine,
+11-İstinaf incelemesi duruşmalı yapılmadığından vekalet ücreti takdirine yer olmadığına,
+12-Gerek ilk derecede gerekse istinaf aşamasında yatırılan gider avanslarından kullanılmayan kısımların karar kesinleştiğinde yatıran tarafa iadesine,
+Dair, dosya üzerinden yapılan inceleme sonunda, oy birliğiyle kesin olarak karar verildi.22/11/2018
