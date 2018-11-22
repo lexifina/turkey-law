@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2017/6889 E. , 2018/9300 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+KATILANLAR : ..., ...
+SUÇ : Şirket veya kooperatifler hakkında yanlış bilgi, görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+İddianame içeriğine, sevklere, temyizin kapsamına, cezası en ağır olan suçun şirket veya kooperatifler hakkında yanlış bilgi suçu olmasına, 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. madde uyarınca oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından hazırlanan ve Resmi Gazete'de yayımlanarak yürürlüğe girip 01/02/2017 tarihi itibarıyla uygulanmaya başlanan 20/01/2017 tarih ve 2017/1 sayılı iş bölümü Kararına ve bu kararda Yargıtay Ceza Daireleri iş bölümünü düzenleyen ortak hükümlerin A/7. bendinde yer alan "Birden fazla suçun yer aldığı hükümlerin temyiz incelemesi, incelemeye konu suçlardan yaptırımı en ağır olanına bakmakla görevli dairece yapılır.", A/4. bendinde yer alan "Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önceden gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır. İşin birden fazla dairece temyiz incelemesinin yapıldığı hallerde ise temyiz incelemesi, işi daire dışına gönderen dairece yapılır." ve A/5. bendindeki "Ceza Dairelerinin görevlerinin belirlenmesinde, ...mahkumiyet dışındaki kararların temyiz incelemesinde ise dava açan belgedeki nitelenen suç esas alınır." şeklindeki düzenlemeler ile tebliğnamenin düzenlendiği tarihte yürürlükte bulunan Yargıtay Kanununun 14. maddesine göre şirket ve kooperatif hakkında yanlış bilgi suçunun cezai müeyyidesinin görevi kötüye kullanma suçuna nazaran daha ağır olması karşısında; temyiz incelemesi yapma görevinin Yüksek 15. Ceza Dairesine ait bulunduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 22/11/2018 tarihinde oy birliğiyle karar verildi.
