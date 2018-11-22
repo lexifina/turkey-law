@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/934 E. , 2018/8387 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2 ve 51/1-3 maddeleri gereğince mahkumiyet
+
+Sanığın hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan ...'e ait galeride işçi olarak çalışan sanığın, katılanın İnegöl ilçesinden traktör alması için kendisine verdiği 6.500 TL'yi traktör bulamaması nedeniyle geri getirerek iş yerindeki çekmeceye koyduğu, katılan ile daha önce araç alım satımı konusunda anlaşan şikayetçi ve onun kayınbiraderi olan şikayetçi ...'ın, satın alacakları araca bakmak için aynı gün katılana ait iş yerine geldikleri, sanığın çekmecede bulunan parayı ihtiyacı olmadığı halde yanına alarak şikayetçiler ile birlikte satın alınacak aracın bulunduğu yere gitmek üzere iş yerine ait başka bir araçla yola çıktığı, şikayetçilerin baktıkları aracı beğenmemeleri üzerine sanıktan ayrılmalarından sonra iş yerine dönen sanığın, yanına aldığı 6.500 TL'yi uhdesine geçirdiği halde, aracın torpido gözüne koyduğunu ve şikayetçiler tarafından paranın çalındığını beyanla polise müracaat ettiği, bu olaydan iki gün sonra da işten ayrılarak ortadan kaybolduğu anlaşılmakla; sanığın eylemin TCK'nın 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğunu takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 22/11/2018 tarihinde oy birliğiyle karar verildi.
