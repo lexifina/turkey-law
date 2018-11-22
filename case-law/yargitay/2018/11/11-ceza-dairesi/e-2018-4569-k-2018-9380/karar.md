@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/4569 E. , 2018/9380 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Zamanaşımı nedeniyle ortadan kaldırma
+
+Bozma üzerine yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 7 ve 5252 sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü karşısında; sanıklara yüklenen “kamu görevlisinin resmi belgede sahteciliği” suçunun gerektirdiği cezasının türü ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve sanıklar lehine olan 765 sayılı TCK'nin 102/3 ve 104/2. maddelerinde öngörülen dava zamanaşımı, 02.06.1999 suç tarihinden hüküm tarihine kadar gerçekleştiğinden kamu davasının 765 sayılı TCK'nin 102/3, 104/2 ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca düşmesi yerine, 765 sayılı TCK'nin 102/3 ve 104/2. maddeleri gereğince ortadan kaldırılmasına hükmolunması,
+Yasaya aykırı, katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Kanun'un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan “....ortadan kaldırılmasına” ibaresi çıkartılarak yerine “...5271 sayılı CMK'nin 223/8. maddeleri uyarınca düşmesine" ibaresi yazılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 22.11.2018 tarihinde oy birliğiyle karar verildi.
