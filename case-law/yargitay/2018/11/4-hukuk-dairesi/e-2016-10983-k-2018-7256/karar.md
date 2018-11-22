@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2016/10983 E. , 2018/7256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 08/07/2014 gününde verilen dilekçe ile rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 28/01/2016 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, rucüen tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili, davalı doktorun dava dışı ... ’e tıbbi işlemlerde bulunduğunu, davalının hatalı tıbbi işlemlerinden dolayı hizmet kusuru iddiasıyla idari yargıda tam yargı davası açıldığını, yargılama sonucunda davanın kısmen kabulüne karar verilerek tazminata hükmedildiğini belirterek ödedikleri tazminatın davalıdan rücuen tazminine karar verilmesini istemiştir.
+Davalı, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, bilirkişi raporu benimsenerek davanın kısmen kabulüne karar verilmiştir.
+25/08/2017 tarihli ve 30165 sayılı Resmi Gazetede yayımlanan 694 sayılı Olağanüstü Hal Kapsamında Bazı Düzenlemeler Yapılması Hakkında Kanun Hükmünde Kararnamenin 193. maddesi ile, 663 sayılı KHK'ye eklenen Geçici 15. maddesinin 3. bendine göre "Bu kanun hükmünde kararname ile kaldırılan Türkiye Halk Sağlığı Kurumu ve Türkiye Kamu Hastaneleri Kurumu Başkanlıklarının üçüncü kişilerle yapmış olduğu veya taraf olduğu her türlü taahhüt, sözleşme, hak, alacak ve borçları ile dava ve icra takipleri, teşkilat bu Kanun Hükmünde Kararname hükümlerine uygun hale getirildiğinde Bakanlığa devredilmiş sayılır" şeklinde düzenlenme mevcuttur. Somut olayda davacı ... Hastaneleri Kurumunun, olağanüstü hal kapsamında çıkarılan Kanun Hükmünde Kararname ile hak ve alacaklarının ... Bakanlığına devredildiği anlaşıldığından, mahkemece bu konuda değerlendirme yapılarak karar verilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenle BOZULMASINA, bozma sebebine göre davacının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına 22/11/2018 gününde oy birliğiyle karar verildi.
