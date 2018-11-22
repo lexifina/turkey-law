@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2016/13952 E. , 2018/7294 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... ... 9. Asliye Ticaret Mahkemesi’nce verilen 09/02/2016 tarih ve 2015/331-2016/79 sayılı kararın duruşmalı olarak incelenmesi davacı vekili tarafından istenmiş olduğu anlaşılmakla, duruşma için belirlenen 20/11/2018 günü tebligata rağmen gelen olmadığı yoklama ile anlaşıldı, duruşmalı işlerin yoğunluğu ve süre darlığından ötürü işin incelenerek karara bağlanması ileriye bırakıldı. Tetkik Hakimi ... tarafından düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Mahkemece davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine dosya Dairemize gönderilmiş olup, bu aşamada davacı vekili Av. ...’ın UYAP sistemi üzerinden gönderilen 28.06.2016 tarihli e-imzalı dilekçesiyle davadan, 11.09.2016 tarihli e-imzalı dilekçesiyle temyizden feragat ettiğini bildirdiği gözlenmiş olmakla, gereği görüşülüp düşünüldü.
+Uyuşmazlık, tarafların üzerinde serbestçe tasarruf edebilecekleri nitelikte olup davadan feragat hüküm kesinleşinceye değin yapılabilir ve karşı tarafın kabulüne bağlı olmadığı gibi yapıldığı anda kesin hükmün sonuçlarını doğurur. Davacı vekilinin HMK'nın 74. maddesi çerçevesinde verilen özel yetkiye istinaden feragata ilişkin beyanı, HMK’nun 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu anlaşılmış, Yargıtay İBK’nun 11.4.1940 gün ve 70 sayılı ve HGK’nun 21.11.1981 gün ve 1981/2-551 sayılı kararları uyarınca, öncelikle, davadan feragate ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme kararının BOZULMASINA, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 22/11/2018 tarihinde oybirliğiyle karar verildi.
