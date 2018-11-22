@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/12300 E. , 2018/7280 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... vekilleri Avukat ... ve Avukat ... tarafından, davalı ... aleyhine 10/07/2012 gününde verilen dilekçe ile haksız eylemden kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 18/04/2016 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; gerekçeli kararın ve davacının temyiz dilekçesinin davalıya cezaevinde bizzat tebliğ edildiği, dolayısıyla tebliğin usulüne uygun olmadığı anlaşılmaktadır. Ayrıca adı geçen davalının UYAP sisteminde bulunan cezaevi kayıtlarına göre, inceleme tarihinde cezaevinden tahliye olduğu, başkaca hükümlülüğünün de bulunmadığı görülmektedir. TMK 471. maddesi gereğince, özgürlüğü bağlayıcı cezaya mahkumiyet sebebiyle kısıtlı bulunan kişi üzerindeki vesayet, hapis halinin sona ermesiyle kendiliğinden ortadan kalkar. Bu durumda; mahkemece, gerekçeli kararın ve davacının temyiz dilekçesinin davalıya usulüne uygun olarak tebliği ile, temyiz süresi beklenildikten sonra dosyanın gönderilmesi gerekmektedir. Açıklanan nedenle dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a tekrar gönderilmesi için dosyanın yerel mahkemeye GERİ ÇEVRİLMESİNE 22/11/2018 gününde oy birliğiyle karar verildi.
