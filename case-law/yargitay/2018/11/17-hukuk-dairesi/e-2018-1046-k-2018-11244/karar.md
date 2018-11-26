@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/1046 E. , 2018/11244 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Dairemizin 04/12/2017 günlü geri çevirme kararı ile dava konusu 11/02/2013 tarihinde davalı sürücü ... yönetiminde bulunan ... plakalı araçla yaptığı kazaya ilişkin ceza davası açıldı ise ceza dava dosyası aslının, ceza davası açılmadı ise Savcılık Soruşturma dosyasının, bulunduğu yerden getirtilerek dosya içine konulması ve bundan sonra temyizen incelenmek üzere gönderilmesi istenilmişse de; dava konusu kazayla ilgisi olmayan davalı sürücü ...’ın yaptığı başka bir kazaya ilişkin savcılık dosyasının gönderildiği anlaşılmakla; bu defa yeniden iade ve gecikmeye mahal bırakmadan davalı sürücü ... yönetiminde bulunan ... plakalı araçla 11/02/2013 tarihinde yaptığı kazaya ilişkin ceza davası açıldı ise ceza dava dosyası aslının, ceza davası açılmadı ise Savcılık Soruşturma dosyasının ilgililerinden de sorulup, bulunduğu yerden getirtilerek dosya içine konulması, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE 26/11/2018 tarihinde oybirliğiyle karar verildi.
