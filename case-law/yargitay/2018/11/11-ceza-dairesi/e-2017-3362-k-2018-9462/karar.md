@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/3362 E. , 2018/9462 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Mahkemenin 15.10.2012 tarih, 2008/423 esas, 2012/2364 karar sayılı ilamıyla sanıklar hakkında resmi belgede sahtecilik suçundan neticeten 2'şer yıl 1'er ay hapis cezasına hükmolunduğu, bu hükmün yalnızca sanıklar müdafi tarafından temyiz edilmesi üzerine, Dairemizin 23.12.2015 tarih ve 2014/10169 esas, 2015/32128 karar sayılı ilamıyla, sanıkların eylemlerinin TCK'nin 204/1 maddesinede düzenlenen tek bir resmi belgede sahtecilik suçunu oluşturacağı, TCK'nin 43/1. maddesinde belirtilen zincirleme suç hükümlerinin uygulanamayacağı gerekçesiyle bozulduğu ve sanıklar lehine ceza miktarı yönünden kazanılmış hak oluştuğu gözetilmeden yazılı şekilde fazla ceza tayini,
+Yasaya aykırı, sanık ... ile sanıklar müdafilerinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hüküm fıkrasının 3. bendinin sonuna, " 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 326/son maddesi uyarınca, kazanılmış hak gözetilerek, resmi belgede sahtecilik suçundan hükmolunan sonuç cezanın 2'şer yıl 1’er ay hapis cezasına indirilmesine” şeklinde bir paragraf eklenmek suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.11.2018 tarihinde oy birliği ile karar verildi.
