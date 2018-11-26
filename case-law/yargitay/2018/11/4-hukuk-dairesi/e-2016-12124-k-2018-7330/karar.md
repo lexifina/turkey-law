@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/12124 E. , 2018/7330 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 04/07/2014 gününde verilen dilekçe ile İİK 5. maddesi uyarınca icra memurunun kusurlu eyleminden kaynaklanan maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 14/04/2016 günlü kararın Yargıtayca incelenmesi davalı vekili ile ihbar olunan tarafından süresi içinde istenilmekle davalının temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1) İhbar olunanın temyiz isteminin incelenmesinde;
+Hükmü temyiz etme hakkı, davada taraf olan kişilere aittir. Kural olarak, kendisine dava ihbar olunan, davaya katılmadıkça kanun yollarına başvurma hakkı yoktur. Ancak mahkemece usul ve yasaya aykırı olarak taraf sıfatını almayan davanın ihbar olunduğu kişi hakkında hüküm kurulmuşsa, ihbar olunan hükmün kendisiyle ilgili bölümünü temyiz edebilir. Somut olayda, davalı Bakanlığın talebiyle dava, icra müdür yardımcısı olan ...’a ihbar edilmiş, ancak ihbar olunan feri müdahale talebinde de bulunmamıştır. Açıklanan nedenlerle; ...’un ihbar olunan sıfatı dışında başkaca bir sıfatı bulunmayıp, aleyhine hüküm de oluşturulmadığı ve bu nedenle hükmü temyiz etmekte hukuki yararı bulunmadığı anlaşılmakla, temyiz hakkı bulunmayan ihbar olunanın temyiz dilekçesinin reddine karar verilmesi gerekmiştir.
+2) Davalı Bakanlığın temyiz itirazına gelince;
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde görülmeyen temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın onanması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle ihbar olunanın temyiz dilekçesinin REDDİNE, davalı Bakanlığın temyiz itirazlarının yukarıda (2) nolu bentte gösterilen nedenlerle reddiyle kararın ONANMASINA 26/11/2018 gününde oy birliğiyle karar verildi.
