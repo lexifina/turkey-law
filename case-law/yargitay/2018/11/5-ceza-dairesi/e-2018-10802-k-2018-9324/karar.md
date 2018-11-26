@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/10802 E. , 2018/9324 K.
+
+"İçtihat Metni"
+
+Uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Elazığ 2. Ağır Ceza Mahkemesiyle Sivas 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, Elazığ 2. Ağır Ceza Mahkemesinin gerekçeli kararının içeriğine göre birleştirmeye muvafakat verilmemesi niteliğinde bulunmasına, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Elazığ 2. Ağır Ceza Mahkemesinin 2018/13 Esas sayılı davası ile Sivas 2. Ağır Ceza Mahkemesinin 2015/162 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Elazığ 2. Ağır Ceza Mahkemesinin 2018/13 Esas 2018/302 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Elazığ 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 26/11/2018 tarihinde oy birliğiyle karar verildi.
