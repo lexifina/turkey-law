@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2018/4159 E. , 2018/15028 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanıklar hakkında hırsızlık ve iş yeri dokunulmazlığının ihlali suçlarından kurulan hükümlerin temyiz incelemelerinde:
+Sanıklar hakkında iş yeri dokunulmazlığının ihlali suçundan kurulan hükümde TCK'nın 119/1-c maddesinin uygulanırken 1 yıl 6 ay hapis cezası bir kat artırılarak 2 yıl 12 ay hapis cezası olarak belirlenmesi gerektiği halde 3 yıl hapis cezası olarak belirlenmesi, sonuç cezaya etkili olmadığından, sanık ...'nin tekerrüre esas alınan Kadıköy 1. Sulh Ceza Mahkemesinin 2001/761 Esas ve 2002/738 Karar sayılı mahkumiyetine konu suçun 765 sayılı Yasa'nın 491/1. maddesinde (5237 sayılı Kanun'un 141/1. mad) yazılı hırsızlık suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alındığının anlaşılması karşısında, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanması ve Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 Karar sayılı TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararı kapsam ve içerik itibarıyla, infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafiinin, sanık ... müdafiinin ve sanık ...'un temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+2-Sanıklar hakkında mala zarar verme suçundan kurulan hükümlerin temyiz incelemelerinde;
+Sanıkların eylemine uyan ve 5237 sayılı TCK'nın 151/1. maddesindeki hırsızlık suçu için öngörülen cezanın türü ve üst sınırına göre, sanıklar hakkında aynı Yasa'nın 66/1-e, 67/4, 67/2. maddelerinde belirtilen 12 yıllık kesintili dava zamanaşımının, suç tarihi olan 22.01.2006 gününden inceleme tarihine kadar geçmiş bulunması,
+
+Bozmayı gerektirmiş, sanık ... müdafiinin, sanık ... müdafiinin ve sanık ...'un temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma sebebi yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 26.11.2018 tarihinde oy birliğiyle karar verildi.
