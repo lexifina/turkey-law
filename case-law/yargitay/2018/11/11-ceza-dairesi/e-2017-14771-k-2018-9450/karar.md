@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/14771 E. , 2018/9450 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerini kullanılması
+HÜKÜM : Mahkumiyet
+
+Gerekçeli karar başlığında “03.08.2008“ şeklinde yanlış gösterilen suç tarihinin, “07.08.2008“ olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafii ve Cumhuriyet Savcısının yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Mahkemenin 08.01.2013 tarihli 2009/179 Esas ve 2013/3 Karar sayılı ilamıyla sanık hakkında resmi belgenin düzenlenmesinde yalan beyan suçundan 1500 TL adli para cezasına hükmolunduğu, bu hükmün yalnızca sanık müdafii tarafından temyiz edilmesi üzerine Yargıtay 21. Ceza Dairesi‘nin 12.05.2016 tarihli 2015/8414 Esas ve 2016/4317 Karar sayılı ilamıyla, sanığın eyleminin başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçunu oluşturduğu gerekçesiyle hükmün bozulduğu ve sanık lehine ceza miktarı yönünden kazanılmış hak oluştuğu gözetilmeden yazılı şekilde fazla ceza tayini,
+Yasaya aykırı, sanık müdafii ve Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun anılan Yasanın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına 5237 sayılı TCK'nin 52. maddesi uyarınca para ceza miktarının belirlendiği bölümden sonra gelmek üzere; “5320 sayılı Kanun‘un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 326/son maddesi uyarınca sanığın kazanılmış hakkı gözetilerek, başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan hükmolunan sonuç cezanın 1500 TL adli para cezasına indirilmesine” ibaresi eklenmek suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün istem gibi DÜZELTİLEREK ONANMASINA, 26.11.2018 tarihinde oy birliği ile karar verildi.
