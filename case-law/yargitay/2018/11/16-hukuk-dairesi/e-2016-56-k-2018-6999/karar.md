@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/56 E. , 2018/6999 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : 3402 SY'NIN 41.MD.Sİ UYARINCA YAPILAN DÜZELTME
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... Müdürlüğünce 3402 sayılı ... Kanunu'nun 41. maddesi uyarınca 739 parsel sayılı taşınmazın malikinin talebi üzerine ... İlçesi ... Köyü çalışma alanında bulunan ve tapuda ... adına kayıtlı iken yargılama sırasında intikal ve pay satışı nedeniyle davalı ... adına tescil edilen 739 parsel sayılı 37.700,00 metrekare yüzölçümündeki taşınmaz, 39.706,35 metrekare yüzölçümlü olarak; tapuda davacılar ... ve ... adına kayıtlı iken yargılama sırasında satılarak ... adına tescil edilen 50 parsel sayılı 39.000,00 metrekare yüzölçümündeki taşınmaz ise 37.561,72 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacılar ... ve ..., ... Müdürlüğü tarafından yapılan düzeltme işleminin hatalı olduğunu ileri sürerek dava açmıştır. Mahkemece usule ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar ... ve ... vekilleri tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 26.11.2018 gününde oybirliği ile karar verildi.
