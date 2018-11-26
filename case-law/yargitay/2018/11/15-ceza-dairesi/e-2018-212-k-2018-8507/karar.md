@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/212 E. , 2018/8507 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK’nın 158/1-d, 168/1, 62, 52/2, 53, maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumuyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, mağdurun çalıştığı Petrol İstasyonu'na sahte plakalı araçla gelerek 70 TL'lik benzin aldığı, mağdura parasının olmadığını söyleyerek bu araca ait sahte ruhsatı bıraktığı, sanığın aynı şekilde sahte belgelerle başka petrol istasyonlarından da benzin alması nedeniyle yapılan şikayet üzerine yakalandığı, alınan ekspertiz raporuna göre, mağdura bırakılan ve sanığın aracında yakalanan trafik ve tescil belgelerinin renkli fotokopi ve bilgisayar yazıcı yardımı ile sahte olarak meydana getirildiğinin belirlendiği, böylece sanığın nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda, sanık, katılan ve tanık beyanları ile dosya kapsamına göre, suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun'un 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla ''120 gün'', ''40 gün'', ''33 gün'' ve ''660 TL'' adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla ''5 gün'' , ''1 gün '', '' 1 gün'' ve ''20 TL'' adli para cezası ibarelerinin eklenmesi hükmün DÜZELTİLEREK ONANMASINA, 26/11/2018 tarihinde oybirliğiyle karar verildi.
