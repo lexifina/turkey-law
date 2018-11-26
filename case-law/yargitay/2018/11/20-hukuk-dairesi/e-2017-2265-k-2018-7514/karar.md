@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2017/2265 E. , 2018/7514 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava dilekçesinde, davacının ... Apartmanının A bloğu yönetimi, davalının ise aynı apartmanın B bloğu yönetiminin olduğunu, binanın 2 bloktan oluşan ayrı yönetimli ayrı girişli tek bir bina olduğunu, binanın kanalizasyon sisteminin ortak olduğunu, kanalizasyon sisteminin sürekli tepmesi, her iki bloğun bodrum katlarını pis su basması ve bu durumun bina için tehlike yaratması nedeniyle, her iki yönetimin söz konusu kanal onarımının ortak olarak yapılmasına karar verildiğini, davacı yönetimin, ortak kanalın kendi bölümünün onarımına derhal başladığını, kanalın tepmemesi için bu bölümü yıktırıp İski'nin de onay verdiği yeni bir rögar yaptırdığını, B blok yönetiminden yapılan masrafların kendi paylarına düşen kısmının talep edilmiş ise de sonuç alınamadığını beyan ederek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 3.692,00.-TL alacaklarının takip tarihi olan 09.12.2013 tarihinden itibaren işleyecek yasal faiziyle tahsili istenilmiştir.
+Mahkemece davanın husumet nedeniyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, ortak gider alacağı istemine ilişkindir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, ilgili taşınmaza ilişkin yönetim planında taşınmazın bloklar bazında ayrı ayrı yönetileceğine ilişkin hüküm bulunmadığı gibi ortak kanalizasyon yapımına ilişkin giderin bu giderleri yapan kat maliklerince ortak yerlerin bakım ve onarım masraflarına katılmayan kat maliklerine yöneltilmesi gerektiği belirlenerek oluşan sonuca göre karar verilmesi usul ve kanuna uygun bulunduğundan ,yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının davacıya yükletilmesine 26/11/2018 günü oy birliğiyle karar verildi.
