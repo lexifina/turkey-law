@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2016/15840 E. , 2018/16791 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık hakkında 26.01.2011 tarihinde düzenlenen tutanakta, sayacın alttan delik olduğunun belirlendi, sanığın ise savunmasında dükkanı 4-5 yıl önce kiraladığını ve kendisinin delmediğini iddia etmesi karşısında, öncelikle sanığın suça konu yerde ne kadar çalıştığının ve ne zaman devir aldığının tespit edilerek, tüketim föyleri getirtilip bilirkişi incelemesi yaptırılarak kayıt dışı elektrik tüketiminin ne zaman başladığı belirlendikten sonra sonucuna göre sanık hakkında hüküm kurulması gerekirken eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmesi,
+2-02.07.2012 tarihinde kabul edilerek, 28344 sayılı Resmi Gazetede yayımlanan ve 05.07.2012 tarihinde yürürlüğe giren 6352 sayılı Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması Ve Basın Yoluyla İşlenen Suçlara İlişkin Dava Ve Cezaların Ertelenmesi Hakkında Kanunun Geçici 2. maddesinin l. fıkrası uyarınca aynı maddenin 2. fıkrası gereğince, şikayetçi kurumun zararını tazmin etmesi halinde sanık hakkında ceza verilmesine yer olmadığına karar verilmesi gerektiği gözetilerek, sanığın kurumun zararını giderip gidermediği sorularak, gidermediğinin tespiti halinde, gerektiğinde keşif yapılarak bilirkişi tarafından belirlenecek normal tarifeye göre vergiler dahil, cezasız kaçak kullanım bedeline ilişkin zararın belirlenmesi, bunun sanığa tebliği ile zararı gidermesi halinde 6352 sayılı Yasanın Geçici 2/2 maddesi gereğince hakkında ceza verilmesine yer olmadığına karar verileceğine dair bildirimde bulunularak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 26.11.2018 gününde oy birliğiyle karar verildi.
