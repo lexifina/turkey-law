@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2018/4982 E. , 2018/13211 K.
+
+"İçtihat Metni" Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında 28.02.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 245/1. madde ve fıkrası uyarınca mahkumiyetine dair; ADANA 4. Asliye Ceza Mahkemesinin 21.11.2017 gün ve 2017/412 esas, 2017/844 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya göre sanığın yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+CMUK.nun 326/son maddesi uyarınca kazanılmış hak nedeniyle hapis cezasının 10 ay hapis cezası üzerinden infaz olunacağının belirtilmesi ile yetinilmesi gerekirken, sonuç cezanın 10 ay hapis cezası olarak tayin edilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün 6. fıkrasının çıkartılarak yerine "CMUK.nun 326/son maddesi uyarınca 1 yıl 15 gün hapis cezasının 10 ay hapis cezası üzerinden infazına" ibaresi yazılmak suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 26.11.2018 gününde oybirliğiyle karar verildi.
