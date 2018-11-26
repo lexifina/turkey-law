@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2018/1110 E. , 2018/9316 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Katılan ...'ın sanıktan 2007 yılında 15.000,00 TL borç aldığı, daha sonra 24.000,00 TL bedelli senet verdiği, katılanın borcunu ödemek için sanığa 2.400 kg yağ vermesine rağmen sanığın bu miktarı borçtan düşmediği ve Milas 1. İcra Müdürlüğünün 2009/893 no'lu dosyası üzerinden icra takibine başladığı, icra dosyasının incelenmesi ve tanık anlatımlarında sanığın kazanç elde etmek amacıyla ödünç para verdiği ve bu suretle tefecilik suçunu işlediği iddia edilen somut olayda; katılanın sanıktan aldığı parayı 08/10/2007 tarihinde bankaya ödemiş olması, sözleşmenin ise bu tarihten sonra yapılmış olması, bir kısım tanıkların sanıktan faiz karşılığı para aldıklarını belirtmesi karşısında, maddi gerçeğin kuşkuya yer bırakmayacak şekilde ortaya çıkarılması bakımından, dosyaya sunulan 17/11/2008 tarihli sözleşmede kefil olarak isim ve imzaları bulunan ... tanık sıfatıyla dinlenilmesinden, sanık hakkında suç tarihini kapsayan dönem için vergi inceleme raporu düzenlettirilmesinden ve icra dairelerinden sanığın alacaklı olduğu icra dosyalarının sorulup var ise aslı veya onaylı suretleri getirtilip borçlu gözüken kişilerin faiz karşılığı sanıktan para alıp almadıkları konusunda tanıklıklarına müracaat edilmesinden sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma sonucu yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı, O yer Cumhuriyet savcısı, katılan Hazine vekili ile katılan ...'ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 26/11/2018 tarihinde oy birliğiyle karar verildi.
