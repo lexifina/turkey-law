@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/5112 E. , 2018/12171 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayet eden borçlu vekili, müvekkili aleyhine başlatılan takibe karşı İcra Mahkemesi'ne yaptığı başvurusunda; alacakların brüt olarak istenildiği, hesaplanan faiz oranı ve miktarının yanlış olduğunu ileri sürerek takip talebi ve ödeme emrinin iptalini talep ettiği, Mahkemece verilen talebin reddine dair kararın şikayetçi vekilince temyiz edildiği, Yargıtay 8. Hukuk Dairesinin ... Esas, ... Karar no ve 29/06/2015 tarihli kararı ile temyiz talebinin kabulü ile kararın bozulduğu mahkemece bozma kararına uyularak ve alınan bilirkişi raporu da gözetilerek, ... İcra Müdürlüğünün 2013/581 Esas sayılı dosyasında borçlu aleyhine gönderilen 29/03/2013 tarihli ödeme emrinin iptaline karar verildiği görülmektedir.
+İİK'nun 17. maddesinin 1. fıkrası; "Şikayet icra mahkemesince kabul edilirse, şikayet olunan muamele ya bozulur, yahut düzeltilir" hükmünü içermektedir.
+Talep edilebilecek alacak miktarının, icra emrinde istenen miktardan daha az olduğu 23/11/2015 tarihli bilirkişi raporu ile tespit edildiğine göre, mahkemece alınan bilirkişi raporu doğrultusunda icra emrinin düzeltilmesine karar verilmesi gerekirken, ödeme emrinin (tümden) iptali yönünde hüküm tesisi isabetsizdir.
+SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/11/2018 gününde oy birliğiyle karar verildi.
