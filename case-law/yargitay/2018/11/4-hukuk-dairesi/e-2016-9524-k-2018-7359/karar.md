@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/9524 E. , 2018/7359 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 26/03/2015 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 04/05/2016 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine göre; özellikle davacının sulama talebi ile davalı Kooperatiften talep ettiği suyun davacıya verildiği, davacının ise kendisine sağlanan suyu mısır tarlasında kullanmayarak karpuz tarlasında kullandığı anlaşılmasına göre davanın reddine dair verilen kararın sonucu itibariyle doğru bulunmasına göre davacının yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 26/11/2018 gününde oy birliğiyle karar verildi.
