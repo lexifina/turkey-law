@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2018/6520 E. , 2018/8557 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat, düşme
+
+Nitelikli dolandırıcılık suçundan sanık ... hakkında ölüm nedeniyle düşmesine, sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar ... ve ...’ın ..r. Tur. Taş. İnş. Tic. Ltd. Şti.’nin yetkilileri, ... ve ...’un bu şirketin muhasebecileri, oldukları, diğer sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ... ve ...'nun Bestat Gıda Tem. Akr. Tur. Taş. İnş. Tic. Ltd. Şti.’de herhangi bir çalışmaları olmamasına rağmen, çalışmış gibi gösterilerek, nitelikli dolandırıcılık suçunu işledikleri iddia edilen olayda;
+1-Nitelikli dolandırıcılık suçundan sanık ... hakkında ölüm nedeniyle düşme, sanıklar ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... beraat hükümlerine yönelik katılan vekilinin temyiz talebinin incelenmesinde;
+Suça konu iş yerinin gerçek bir iş yeri olması, sanıkların kurumun denetim imkanını ortadan kaldıracak mahiyette hileli bir hareketinin bulunmaması, kurumun kendisine bildirilen işyerini ve işe giriş bildirgelerini denetleme yetkisinin her zaman bulunması ve nitekim yapılan denetimle durumun tespit edildiği, bu sebeplerle sanıklara atılı suçların yasal unsurlarının oluşmadığı anlaşılmakla verilen beraat hükümlerinde, ayrıca sanık ...’nin, hükümden önce 01/05/2013 tarihinde öldüğünün UYAP sistemi aracılığıyla MERNİS'ten temin edilen nüfus kaydından anlaşılması karşısında, hakkında açılan kamu davasının 5237 sayılı TCK'nın 64/1. maddesi uyarınca düşmesine karar verilmesine dair mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin beraat hükümlerinin kanuna aykırı olduğu gerekçesine ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+2-Nitelikli dolandırıcılık suçundan sanık ...’ın beraat hükmüne yönelik katılan vekilinin temyiz talebinin incelenmesinde;
+Sanığın hüküm tarihinden sonra 03/09/2016 tarihinde vefat ettiğinin UYAP'tan temin edilen nüfus kaydından anlaşılması karşısında; hakkında açılan kamu davasının 5237 sayılı TCK'nın 64/1 maddesi uyarınca düşmesine karar verilip verilmeyeceğinin mahkemesince değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca uyarınca, hükümlerin BOZULMASINA, 26/11/2018 tarihinde oybirliğiyle karar verildi.
