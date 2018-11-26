@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2016/1861 E. , 2018/9476 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+A)Sanık hakkında “defter ve belge ibraz etmeme” suçundan verilen hükmün açıklanmasının geri bırakılması kararına yönelik kanun yolu talebinin incelenmesi:
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların 5560 sayılı Yasa ile değişik 5271 sayılı CMK’nin 231/12. maddesi uyarınca temyizi mümkün olmayıp, itiraz yasa yoluna tabi olduğu ve bu hususta itiraz merciince karar verildiği anlaşıldığından, dava dosyasının bu yönden incelenmeksizin mahalline İADESİNE,
+B)Sanık hakkında “2009 ve 2010 takvim yıllarında sahte fatura düzenleme ve kullanma” suçlarından kurulan mahkûmiyet hükümlerine yönelik sanığın temyiz isteminin incelenmesi:
+1-Türkiye Cumhuriyeti Anayasası’nın 141/3, 5271 sayılı CMK’nin 34/1, 230, 232 ve 289/1-g. maddeleri gereğince; mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması, Yargıtay'ın bu işlevini yerine getirmesi için gerekçede iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılıp değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi, bu delillere göre ulaşılan sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın fiillerinin ve yüklenen suçların unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması, delillerle sonuç arasında bağ kurulması gerekirken, bu ilkelere uyulmadan gerekçeden yoksun olarak hükümler kurulması,
+2-Vergi suçu raporu ve mütalaaya uygun olarak sanık hakkında “2009 ve 2010 takvim yıllarında sahte fatura düzenleme” suçundan kamu davası açıldığı, “sahte fatura kullanma” suçundan açılmış bir dava bulunmadığı gibi sahte fatura düzenleme ve kullanma suçlarının birbirinden ayrı ve bağımsız suçlar olduğu gözetilmeden, “sahte fatura düzenleme ve sahte fatura kullanma” suçlarından mahkûmiyet hükümleri kurulması suretiyle, CMK'nin 225. maddesine aykırı davranılması,
+3-Kabule göre; 2009 ve 2010 takvim yıllarında birden fazla sahte fatura düzenlemesi nedeniyle, her takvim yılı için zincirleme suçla ilgili TCK'nin 43. maddesi uygulanmayarak eksik ceza tayin edilmesi,
+Yasaya aykırı, sanığın temyiz nedenleri bu nedenlerle yerinde olduğundan, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, sanığın sonuç cezalar yönünden kazanılmış hakkının saklı tutulmasına, 26.11.2018 tarihinde oy birliğiyle karar verildi.
