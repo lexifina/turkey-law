@@ -1,0 +1,14 @@
+20. Hukuk Dairesi 2018/5283 E. , 2018/7550 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki davada... 1. Asliye Hukuk ve ... 1. Tüketici Mahkemelerince ayrı ayrı görevsizlik kararı verilmesi nedeniyle yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+Dava, tazminat istemine ilişkindir.
+Diyarbakır 1. Asliye Hukuk Mahkemesince, dava konusu olaya bakma görevinin tüketici mahkemesine ait olduğu gerekçesiyle görevsizlik kararı verilmiştir.
+... 1. Tüketici Mahkemesi ise Yargıtay 11. Hukuk Dairesinin 2016/7349 E. - 2017/5647 K. sayılı bozma kararına uyulmasına karar verildikten sonra Yargıtay kararı doğrultusunda da taraflar arasında sözleşme ilişkisi bulunmadığından ve uyuşmazlığı doğuran asıl hukuki ilişki "haksız fiil"den kaynaklandığından, eldeki davaya genel hükümlere göre asliye hukuk mahkemesinde bakılması gerektiği gerekçesiyle görevsizlik kararı vermiştir.
+6100 sayılı HMK'nın 22/2. maddesinde “İki mahkemenin aynı dava hakkında göreve veya yetkiye ilişkin olarak verdikleri kararlar kanun yoluna başvurulmaksızın kesinleştiği takdirde, görevli veya yetkili mahkeme, ilgisine göre bölge adliye mahkemesince veya Yargıtayca belirlenir.”
+6100 sayılı HMK'nın 23/2. maddesinde, “Yargıtayca verilen merci tayini kararları ile temyiz incelemesi sonucu kesinleşen göreve ve yetkiye ilişkin kararlar davaya ondan sonra bakacak mahkemeyi bağlar” hükümlerine yer verilmiştir.
+Somut olayda;... 1. Tüketici Mahkemesince verilen davanın reddi kararı Yargıtay 11. Hukuk Dairesince "Görev hususu kamu düzenine ilişkin olduğundan yargılamanın her safhasında re'sen gözetilmelidir. Bu itibarla, asliye hukuk mahkemesine açılan işbu davada, asliye hukuk mahkemesi tarafından davaya bakma görevinin tüketici mahkemesine ait olduğundan bahisle görevsizlik kararı verilmesi doğru olmadığı gibi, anılan görevsizlik kararı üzerine mahkemece, uyuşmazlığın bankacılık işleminden kaynaklanan ticari dava niteliğinde olduğu, 4077 sayılı Tüketicinin Korunması Hakkındaki Kanunun uygulanmasını gerektirir bir hususun bulunmadığı ve dava tarihi itibari ile 6502 sayılı Tüketicinin Korunması Hakkında Kanunun yürürlükte de olmadığı nazara alınarak görevsizlik kararı verilmesi gerekirken, işin esası incelenerek, yazılı şekilde hüküm tesisi doğru olmamış, bozmayı gerektirmiştir." denilerek bozulmuştur. Bu durumda davaya bakma görevinin asliye hukuk mahkemesine ait olduğu özel dairenin kabulündedir. Özel Dairenin bozma kararının mahkemeleri bağlayıcılığı özelliği vardır.
+O halde, uyuşmazlığın... 1. Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda belirtilen nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri gereğince... 1. Asliye Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 26/11/2018 gününde oy birliğiyle karar verildi.
