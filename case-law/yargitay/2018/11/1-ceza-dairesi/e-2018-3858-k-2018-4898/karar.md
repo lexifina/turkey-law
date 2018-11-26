@@ -1,0 +1,7 @@
+1. Ceza Dairesi 2018/3858 E. , 2018/4898 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : Aydın 1. Ağır Ceza Mahkemesinin 2016/337 esas 2017/252 karar sayılı 16/05/2017 tarihli kararı ile, sanık hakkında kasten öldürmeye teşebbüs suçundan 5237 sayılı TCK'nin 81, 35/2, 29, 62/1, 63, 53/1, 54. maddeleri uyarınca hükmedilen 6 yıl 10 ay 15 gün hapis cezası, mahsup, hak yoksunluğu, müsadere, tutukluluk halinin devamına ilişkin hükme yönelik sanık ve sanık müdafiinin istinaf başvurusunun esastan reddi.
+
+Sanık ... hakkında mağdur ...’i kasten öldürmeye teşebbüs suçundan kurulan mahkumiyet hükmüne ilişkin olarak sanık ve sanık müdafiinin süresinde istinaf başvurusunda bulunduğu, İzmir Bölge Adliye Mahkemesi 1. Ceza Dairesi tarafından dosya incelendiğinde, sanık istinaf isteminin esastan reddine karar verildiği, sanık tarafından bu kararın yasal süresi içerisinde temyiz edildiği, daha sonra sanığın, cezaevinden gönderdiği 12/11/2018 tarihli dilekçesi ile hükmün onanmasını talep ettiği, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 05/02/2008 gün ve 2008/1-9-15 sayılı kararı uyarınca, "cezanın onanması" talebinin temyiz isteminden vazgeçme niteliğinde olduğu ve hükmün re'sen temyize tabi olmadığı anlaşılmakla, CMK'nin 298. maddesi gereğince REDDİNE, dosyanın incelenmeksizin mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26/11/2018 tarihinde oy birliğiyle karar verildi.
