@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/200 E. , 2018/7002 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... İlçesi ... (...) Mahallesi çalışma alanında bulunan 120 ada 474 parsel sayılı 5.535,02 metrekare yüzölçümündeki taşınmaz, ... tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca ... sınırları dışına çıkarıldığı ve 1990 yılından beri ..., ... ve ...’nın fiili kullanımında bulunduğu şerhi yazılarak tarla vasfıyla ... adına tespit edilmiştir. Davacılar ... ve müşterekleri, taşınmazın müşterek muristen intikal ettiği ve tüm mirasçıların hak sahibi olduğunu ileri sürerek miras payları oranında adlarına kullanıcı şerhi verilmesi istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 120 ada 474 parsel sayılı taşınmazın tarla vasfıyla ... adına tapuya kayıt ve tesciline, beyanlar hanesine taşınmazın 1990 yılından beri ... ... mirasçılarının elbirliği halinde fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davalılar ..., ..., ... ve ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 26.11.2018 gününde oybirliği ile karar verildi.
