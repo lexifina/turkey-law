@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2018/6959 E. , 2018/12465 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 1163 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-UYAP aracılığıyla elektronik ortamda MERNİS sisteminden alınan nüfus kayıt örneğine göre, sanık ...'un hükümden sonra 03.06.2016 tarihinde vefat ettiği anlaşıldığından, sanığın hukuki durumunun mahkemesince yeniden değerlendirilmesinde zorunluluk bulunması,
+2-1163 sayılı Kanun'un Ek 2/2. maddesinin 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun'un 340. maddesi ile değiştirilerek ''...altı aya kadar hapis ve otuz günden üçyüz güne kadar adlî para cezası... '' şeklinde düzenlenmesine karşın, sanıklar hakkında doğrudan verilen adli para cezasının 450 TL olarak kabul edilmesi suretiyle eksik ceza tayin edilmesi,
+3-1-02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 12. maddesi ile TCK'nın 75. maddesinde yapılan değişiklik sonucu 1163 sayılı Kanun'un Ek 2/2. maddesinde öngörülen suçun önödeme kapsamına alınması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+4-1163 sayılı Kanun'un Ek 1. maddesinde “Bu Kanunda geçen Bakanlık isimleri "İlgili bakanlık" olarak değiştirilmiştir. İlgili bakanlık deyiminden, bu Kanun kapsamındaki tarımsal amaçlı kooperatifler ve üst kuruluşları için Tarım ve Köyişleri Bakanlığı, yapı kooperatifleri ve üst kuruluşları için Bayındırlık ve İskan Bakanlığı ve diğer kooperatifler ve üst kuruluşlar için ise Sanayi ve Ticaret Bakanlığı anlaşılır.” aynı Kanun'un Ek 2/son. maddesinde “İlgili bakanlık, kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunabilir.” hükümleri karşısında Çevre ve Şehircilik Bakanlığının söz konusu davaya katılma hakkının bulunduğu, şikayetçiye kovuşturma evresinde duruşmalardan haberdar edilme ve kovuşturmanın her aşamasında kamu davasına katılma hakkı bulunması karşısında, şikayetçiye duruşma gününü bildirir davetiye çıkartılmadan yargılamaya devam edilerek hüküm kurulmak suretiyle, CMK'nun 234. maddesinin 1. fıkrasının (b) bendine aykırı davranılması,
+5- Gerekçeli karar başlığında suç tarihinin ''01.07.2009'' yerine ''16.09.2009'' olarak gösterilmesi,
+Bozmayı gerektirmiş ve sanık ile suçtan zarar gören vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 27/11/2018 tarihinde oy birliğiyle karar verildi.
