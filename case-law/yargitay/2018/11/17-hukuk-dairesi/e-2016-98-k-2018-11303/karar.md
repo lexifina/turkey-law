@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2016/98 E. , 2018/11303 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... vekilince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davacılardan...'nın okulunun organize ettiği etkinlik nedeniyle 02/12/2003 tarihinde beş araçlık ... ... çıkıldığını, ...'den ... giderken... plakalı tır,... plakalı otobüs ve ...plakalı otobüsün karıştığı kazada sonucunda davacı ...'nin ciddi şekilde yaralandığını, birçok ameliyat geçirdiğini, vücudunda kalıcı hasar oluştuğunu, ... annesi ... ve babası ... da yaşanan süreçte maddi manevi zarar gördüklerini belirterek davacılardan ... için 10.000,00 TL maddi, 25.000,00 TL manevi tazminatın, ... için 10.000,00 TL maddi, 15.000,00 TL manevi tazminatın, ... için 10.000,00 TL maddi, 15.000,00 TL manevi tazminatın faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiş, yargılama sırasında Merve yönünden maddi tazminat talebini yükseltmiştir.
+Davalılar ... ve ... Tic. A.Ş. vekili, ... vekili, ... davanın reddini savunmuştur.
+Mahkemece, davalılar ... ve ... Şirketi açısından davanın reddine, diğer davalılar ... ve ... açısından maddi-manevi tazminat davalarının kısmen kabul, kısmen reddine, davacı ... için toplam 302.083,36 TL
+maddi tazminatın, davacı ... için 2.000,00 TL maddi tazminatın, davacı ... için 2.000,00 TL maddi tazminatın, dava tarihinden işleyecek yasal faizleri ile birlikte davalılar ... ve ...'den alınarak davacılara verilmesine, davacı ... için 20.000,00 TL manevi tazminatın, davacı ... için 10.000,00 TL manevi tazminatın, davacı ... için 10.000,00 TL manevi tazminatın, dava tarihinden işleyecek yasal faizleri ile birlikte davalılar ... ve ...'den alınarak davacılara verilmesine karar verilmiş; hüküm, davalı ... vekilince temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 17.730,71 TL kalan onama harcının temyiz eden davalı ...'den alınmasına 27/11/2018 gününde oybirliğiyle karar verildi.
