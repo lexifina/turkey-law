@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2017/5771 E. , 2018/7051 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : ... TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; Duruşma için belli edilen 24.10.2017 gün ve saatte taraflardan gelen olmadığı görülerek evrak üzerinde inceleme yapılmasına karar verildi. İnceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ... Köyü çalışma alanında bulunan 147 ada 33 ve 34 parsel sayılı 3.482,04 ve 4.075,13 metrekare yüzölçümündeki taşınmazlar miras yoluyla gelen hak, paylaşma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve ... adlarına eşit paylarla tespit edilmiştir. Davacı ... ve müşterekleri vergi kaydı ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Yargılama sırasında ..., dava konusu taşınmazın mera olduğu iddiasına dayanarak yargılamaya katılmıştır. Mahkemece usule ilişin bozma ilamına uyularak yapılan yargılama sonunda davacıların davasının reddine, müdahil ...'nin davasının kabulü ile, çekişmeli taşınmazların ... tespitinin iptali ile mera olarak sınırlandırılarak özel siciline yazılmasına karar verilmiş; hüküm, davacılar vekili ile davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 35.90 TL temyiz karar harcının temyiz eden davalılardan alınmasına, 27.11.2018 gününde oybirliği ile karar verildi.
