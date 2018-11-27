@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2018/2250 E. , 2018/8283 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ... iptali ve tescil davasından dolayı mahal mahkemesinden verilen hüküm davacı vekili, davalı ... vekili ve davalı ... Belediyesi vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+7201 sayılı Tebligat Kanununun;
+1)"Bilinen adreste tebligat" kenar başlıklı 10. maddesinin birinci fıkrasında; "Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır. Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.",
+2)"Tebliğ imkansızlığı ve tebellüğden imtina" kenar başlıklı 21. maddesinde; "Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.
+Muhtar, ihtiyar heyeti azaları, zabıta amir ve memurları yukarıdaki fıkralar uyarınca kendilerine teslim edilen evrakı kabule mecburdurlar.",
+Somut olayda; davalı ...'e yapılan gerekçeli karar tebliğinin, Tebligat Kanununun 21/1. maddesi hükmü doğrultusunda yapılmış ise de, adreste bulunmama sebebi, kendisine sorulan komşunun adı, tebligat parçasında açıkça belirtilmemiş olduğundan usulüne uygun olmadığı anlaşılmakla, adı geçen davalıya 7201 sayılı Tebligat Kanunu ve Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde gerekçeli kararın tebliği sağlanarak ve yeniden yazışmaya sebebiyet vermemek için yapılan gerekçeli karar tebliğinin usulüne uygun olup olmadığı mahkeme hakimince denetlendikten ve yasal temyiz süresi beklenildikten sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 27.11.2018 tarihinde oybirliği ile karar verildi.
