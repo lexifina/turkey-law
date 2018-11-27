@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2017/5876 E. , 2018/7114 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : ... TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemizin önceki tarihli geri çevirme kararı yerine getirilmemiştir. Bu nedenle;
+1- Davacı ...'ın tutunduğu 07.07.1975 tarih 1 sıra numaralı tapu kaydının, (köy, mahalle, mevki, cins, sınırlar, yüzölçümü, malik, hisse, geldi, gitti ve revizyona ilişkin tüm bilgileri içerir ve okunaklı şekilde) tesisinden itirabaren tüm tedavüllerinin, varsa tesis ve ifraz haritalarının, tescil ilamı ile oluşmuşsa, tescil haritası ile onaylı ilam örneğinin getirtilmesi,
+2- Dava konusu taşınmazın batı ve güney sınırındaki komşu parsellerin ada ve parsel numarası tespit edilerek ... tutanak suretleri ve dayanak kayıtlarının ilgili yerlerden getirilmesi,
+3- Davacı... adına tebliğe çıkartılan gerekçeli karar "... Mahallesi ... Caddesi No:154 ... ..." adresinde bulunamaması nedeniyle muhtara tebliğ edilmişse de, dosya kapsamından adı geçen davacının adresinin "... Köyü ... ..." olduğunun anlaşılması nedeni ile yapılan tebligatın usulsüz olduğu belirlenmiştir. Bu nedenle adı geçene gerekçeli kararın 7201 sayılı Tebligat Kanunu ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenilmesi,
+4- Davacı ...'ın vekil ile temsil edildiği, vekili Avukat ....y'ın yetki belgesi ile görevlendirdiği Avukat ...ın vekillikten çekildiği ve gerekçeli kararın davacı ...'a tebliğ edildiği anlaşılmaktadır. Dosya kapsamında davacı ...'ın vekaletname ile görevlendirdiği avukat ...'ın vekalet ilişkisinin sona erdiğini gösterir herhangi bir bilgi ve belge bulunmamaktadır. 7201 sayılı Tebligat Kanunu'nun "Vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır." şeklinde düzenlenen 11. maddesi uyarınca, gerekçeli kararın usulüne uygun olarak davacı ... vekiline tebliğ edilerek temyiz süresinin beklenmesi veya vekalet ilişkisi sona ermiş ise durumun açıklanması, bundan sonra karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 27.11.2018 gününde oybirliğiyle karar verildi.
