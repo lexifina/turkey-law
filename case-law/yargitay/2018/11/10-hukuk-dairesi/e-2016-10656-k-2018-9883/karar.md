@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2016/10656 E. , 2018/9883 K.
+
+"İçtihat Metni"
+... Kurumu Başkanlığı adına Av. ... ile 1-...Mermer İnş. Pet. İnş. Malz. Turz. Otl. İth. İhr. San. Tic. Ltd. Şti. 2-... 3-... adına Av. ... aralarındaki dava hakkında ... İş Mahkemesi'nden verilen 19/04/2016 günlü ve 2014/445-2016/171 sayılı hükmün, davalılardan ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+1-Davalı ...’ı temsilen Av. ... adına yöntemince düzenlenmiş vekaletname aslı veya onaylı örneği eklendikten,
+a-Vekaletname sunulması halinde, davalı ... yönünden yapılan temyiz talebi ek karar ile değerlendirilerek, ilgili ek kararın anılan davalı vekiline tebliği sağlandıktan,
+b-Vekaletname sunulmaması halinde ise, gerekçeli karar ve temyiz dilekçesi davalı asil ...’a tebliği sağlandıktan sonra,
+2-Davalı ... vekilinin temyiz dilekçesinin, davacı Kurum vekiline tebliğ edilmediği anlaşılmaktadır. İş Mahkemeleri Kanunu’nun 15. maddesinde; 5521 sayılı Kanunda sarahat bulunmayan hallerde Hukuk Muhakemeleri Usulü Kanunu hükümlerinin uygulanacağı belirtilmiş iken, 6100 sayılı HMK.'nun 447. maddesi, mevzuatta yürürlükten kaldırılan 18/6/1927 tarihli ve 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’na yapılan yollamaların, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılacağını belirtmiştir.
+Buna göre, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 433/1. maddesi gereğince temyiz dilekçesinin hüküm veren mahkeme aracılığı ile karşı tarafa tebliğ edilmesi ve karşı tarafa cevap verme ve karşı temyiz isteminde bulunmak hakkının da tanınması gereklidir. 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 347. maddesi de aynı düzenlemeyi içermektedir.
+Yukarıdaki açıklamaların ışığında, davalı ... vekilinin temyiz dilekçesinin, davacı Kurum vekiline tebliğ edilmediği görülmekle, öncelikle davacı Kurumun, katılma yoluyla temyiz hakkını kullanabilmesi için anılan davalı avukatının temyiz dilekçesinin davacı Kurum vekiline tebliğ edilmesi ile,
+Temyiz süresi geçtikten ve gerektiğinde Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi gereği, Hukuk Usulü Muhakemeleri Kanunu’nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 27/11/2018 gününde oy birliği ile karar verildi.
