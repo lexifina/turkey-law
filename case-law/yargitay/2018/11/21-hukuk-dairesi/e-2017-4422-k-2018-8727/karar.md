@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2017/4422 E. , 2018/8727 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+TÜRK MİLLETİ ADINA
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesi davasının yapılan yargılaması sonunda; bozmaya uyarak ilamda yazılı nedenlerle, 935.868,95 TL maddi ve manevi tazminatın yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine ilişkin hükmün süresi içinde temyizen incelenmesi davalı tarafından istenilmesi ve de duruşma talep edilmesi üzerine dosya incelenerek işin duruşmaya tabi olduğu anlaşılmış ve duruşma için 27/11/2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davalı vekili Avukat...ile karşı taraf vekili Avukat ... geldiler. Duruşmaya başlanarak hazır bulunan Avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı gün düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği konuşulup düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle, davacı tarafın 02/09/2014 tarihli temyize cevap dilekçesi ile yerel mahkemenin 11/06/2014 tarihli kararının onanmasını istemesi üzerine davalı taraf yararına oluşan usulü kazanılmış hak nedeniyle davacının maddi tazminat açısından fazlaya ilişkin bir hakkı bulunmadığının anlaşılmasına göre, davalı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle, sonucu itibari ile usul ve yasaya uygun olan hükmün ONANMASINA, davacı yararına takdir edilen 1.630,00TL duruşma Avukatlık parasının karşı tarafa yükletilmesine, aşağıda yazılı temyiz harcının temyiz eden davalıya yükletilmesine, 27/11/2018 gününde oybirliğiyle karar verildi.
