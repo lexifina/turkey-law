@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2018/1079 E. , 2018/6120 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tük. Mah. Sıf.)
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, davacı banka ile davalı arasında akdedilen kredi kartı üyelik sözleşmesi gereğince davalıya kredi kartı teslim edildiğini, davalı yanca kullanılan kredi kartından kaynaklı borcun ödenmediğini, hesabın kat edilerek davalı borçluya ihtarname keşide edildiğini, alacağın tahsili için girişilen icra takibinin haksız itiraz üzerine durduğunu ileri sürerek, itirazın iptali ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı, asıl alacak miktarının hatalı olduğunu, haksız faiz işletildiğini, temerrüde düşürülmediğini, istenilen faizin hukuka aykırı olduğunu savunarak davanın reddini istemiştir.
+Mahkemece, toplanan delillere ve benimsenen bilirkişi raporuna göre,davalının itirazının haksız olduğu, davacı bankanın davalıdan takip tarihi 03.01.2014 itibariyle 14.068,29 TL ana para, 1.262,43 TL işlemiş faiz, 60,12 TL faizin BSMV' si olmak üzere 15.330,84 TL alacağı olduğu gerekçesiyle davanın kısmen kabulüne, icra inkar tazminatı talebinin reddine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekmiştir.
+2- Dava kredi kartı sözleşmesinden kaynaklanan alacağın tahsili için yapılan takibe karşı ileri sürülen itirazın iptali istemine ilişkindir. Mahkemece bilirkişiden kök ve ek rapor alınarak ek rapora göre karar verilmiştir. Bilirkişi tarafından banka kayıt ve defterleri üzerinde yerinde inceleme yapılmamış, dosya üzerinden inceleme ve değerlendirme sonucu rapor düzenlenmiştir. O nedenle, düzenlenen ve hükme esas alınan raporlar yetersiz ve denetime elverişli değildir. Bu durumda mahkemece bankacılık konusunda uzman, yeni bir bilirkişiye dosya tevdi edilerek banka kayıt ve defterleri üzerinde de inceleme yaptırılmak suretiyle, tarafların bilirkişi raporuna karşı itirazları dikkate alınmak suretiyle gerekçeli ve denetime elverişli rapor düzenlettirilerek sonucuna göre karar verilmesi gerekirken eksik inceleme sonucu yazılı şekilde karar verilmesi doğru olmamış, hükmün bu yönden bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde temyiz eden davalıya iadesine, 27/11/2018 gününde oybirliğiyle karar verildi.
