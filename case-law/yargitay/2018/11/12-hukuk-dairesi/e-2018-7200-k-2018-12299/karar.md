@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/7200 E. , 2018/12299 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizen tetkiki borçlu, dahili davacı (temlik alan) ve alacaklı (temlik eden) tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1)Alacaklı (temlik eden) ... Yapı Sanayi Turizm ve Ticaret Limited Şirketinin katılma yolu ile temyiz itirazlarının incelenmesinde;
+Mahkemenin kısa kararının alacaklı vekiline 06/04/2017 tarihinde tefhim edildiği, vekilin anılan alacaklı yönünden temyiz süre tutum dilekçesi vermediği, dahili davacı (temlik alan) ... Mobilya Sanayi ve Ticaret Limited Şirketinin temyiz dilekçesinin alacaklı vekiline 11/05/2017 tarihinde tebliğ edildiği, dahili davacı ... Sanayi ve Ticaret Limited Şirketinin ayrıntılı temyiz dilekçesine karşı katılma yolu ile verdiği temyiz dilekçesinin ise yasal süre geçtikten sonra 23/05/2017 tarihinde verilip Uyapa kaydettirildiği anlaşılmıştır.
+Süre aşımı bakımından alacaklının (temlik eden) temyiz dilekçesinin REDDİNE,
+2)Borçlu D.H.M.İ. Genel Müdürlüğü ve dahili davacı (temlik alan) ... Mobilya Sanayi ve Ticaret Limited Şirketinin temyiz itirazlarına gelince;
+Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun mahkeme kararının İİK'nin 366. ve HUMK'nin 438. maddeleri uyarınca ONANMASINA, alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 27/11/2018 gününde oy birliğiyle karar verildi.
