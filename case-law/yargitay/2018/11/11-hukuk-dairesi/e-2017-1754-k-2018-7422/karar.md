@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2017/1754 E. , 2018/7422 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+
+Taraflar arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesi’nce verilen 20/11/2015 gün ve 2015/160-2015/893 sayılı hükmün Yargıtayca incelenmesinin davalı tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Karar tarihinde yürürlükte bulunan HUMK’un 21.07.2004 tarihinde yürürlüğe giren 5219 sayılı Kanun ile değişik 427/2. maddesi hükmüne göre, miktar veya değeri 1.000,00 TL'yi geçmeyen taşınır mal ve alacak davalarına ilişkin nihai kararlar kesindir. Bu miktar, karar tarihi olan 20/11/2015 tarihi itibariyle 2.080,00 TL'dir. Davacı vekili, KTK Zorunlu Mali Sorumluluk Sigorta poliçeleri nedeniyle davalı tarafın 2.812,11 TL borçlu olduğunu, bu alacağın tahsili için yapılan takibe davalı tarafın kötüniyetle itiraz ettiğini ileri sürerek itirazın iptaline karar verilmesini istemiştir. Mahkemece, yapılan yargılama sonunda davanın kısmen kabulüne, itirazın kısmen iptali ile takibin 1.922,11TL üzerinden devamına karar verilmiştir. Bu durumda, kabul edilen dava değeri, yukarıda anılan madde hükmüne göre davalı yönünden temyiz sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün, 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davalı asilin temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı asilin temyiz isteminin REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 27/11/2018 tarihinde oybirliğiyle karar verildi.
