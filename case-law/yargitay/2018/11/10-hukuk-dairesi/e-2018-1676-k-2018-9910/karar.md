@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2018/1676 E. , 2018/9910 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Rücuan tazminat davasının yapılan yargılaması sonunda; ilâmda yazılı nedenlerle gerçekleşen bozmaya uyularak davanın kabulüne ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davalı vekilince istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 27.11.2018 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmiştir. Duruşma günü duruşmalı temyiz eden davalı adına gelen olmadı. Davacı adına Av. Ebru Yeter Sonkaya geldi. Duruşmaya başlanarak, hazır bulunan Avukatın sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek aynı günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz harcının davalıdan alınmasına, davacı avukatı yararına takdir edilen 1.630,00 TL duruşma avukatlık parasının davalıya yükletilmesine, 27.11.2018 gününde oybirliğiyle karar verildi.
