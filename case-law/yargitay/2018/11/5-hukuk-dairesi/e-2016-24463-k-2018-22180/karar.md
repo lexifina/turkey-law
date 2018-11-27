@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2016/24463 E. , 2018/22180 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtayca incelenmesi davalılar vekilleri tarafından verilen dilekçeler ile istenilmiş olmakla, duruşma için belirlenen 27/11/2018 günü temyiz eden davalı ... vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden diğer taraf vekillerinin yokluklarında duruşmaya başlanarak davalı ... vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm davalılar vekillerince temyiz edilmiştir.
+Arsa niteliğindeki ... ilçesi ... Mahallesi ... ada ... parsel sayılı taşınmaza net gelirine göre değer biçilmesinde ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesinde karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Dava konusu taşınmazın konumu, bilirkişi kurulu raporunda belirlenen özellikleri dikkate alınarak tespit edilen metrekare birim fiyatına ilave edilerek objektif değer arttırıcı unsurun % 120 oranında olacağı gözetilmeden daha düşük objektif değer artış oranı kabul eden bilirkişi raporuna göre eksik bedel tespiti doğru olmadığı gibi;
+2-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Mahkeme kararının açıklanan nedenle davalılar vekillerinin temyiz itirazları doğrultusunda BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davalı ... yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 1.630,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 27/11/2018 gününde oybirliğiyle karar verildi.
