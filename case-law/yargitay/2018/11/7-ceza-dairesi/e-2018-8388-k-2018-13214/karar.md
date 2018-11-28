@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2018/8388 E. , 2018/13214 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan ... İdaresi vekilinin 12.08.2016 tarihli dilekçe ile temyiz talebinden vazgeçtiği anlaşıldığından, sanık ... Mustafa Deliyumer'in temyizine göre yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 31.10.2012 tarih, 2011/777 Esas ve 2012/1819 Karar sayılı ilamında da açıklandığı üzere; bozmanın sirayetinin, hükmü temyiz etmeyenlerin veya temyiz isteği reddedilenlerin, temyiz edenlerden daha ağır bir ceza ile cezalandırılmaları adaletsizliğini gidermek amacıyla 5320 sayılı Kanunun 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nun 325 ve 5271 sayılı CMK'nun 306. maddelerinde düzenlendiği, bu suretle hükmü temyiz edenler lehine oluşacak durumdan temyiz etmeyenlerin de yararlandırıldığı, ancak bozmanın sirayetinde yerel mahkeme hükmünün, temyiz etmeyen sanık yönünden bozulmadığı, anılan maddeler uyarınca sanığın bozma kararının sonucundan yararlandırıldığı ve lehe bozmadan yararlanan sanığın, bozmadan sonra yeniden kurulan hükmü temyize yetkisi bulunmadığı gözetilerek; Edirne 1. Asliye Ceza Mahkemesi'nin 2012/128 Esas ve 2012/466 Karar sayılı ilamı ile verilen mahkumiyet hükmünü temyiz etmeyen ancak Dairemizin 09.06.2015 tarihli, 2014/21284 Esas ve 2015/17938 Karar sayılı ilamı ile diğer sanık Mahbule Kasap hakkındaki bozmadan CMUK'nun 325. maddesi uyarınca yararlandırılan sanık hakkında, Mahkemenin Dairemizin bozma kararına uyarak verdiği 21.06.2016 tarihli hükmü sanığın yetkisi bulunmadığından, CMUK'nun 317. maddesi gereğince temyiz isteğinin REDDİNE, 28.11.2018 tarihinde oy birliğiyle karar verildi
