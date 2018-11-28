@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2018/2872 E. , 2018/18430 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetler
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Kurulan hükümler bakımından Anayasa Mahkemesinin 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine,ancak;
+Sanık hakkında kurulan hükümlerde tekerrür hükümleri uygulanırken 5275 sayılı Kanunun 108/2. maddesi dikkate alınarak, en ağır cezayı içeren mahkûmiyetin tekerrüre esas alınması gerektiği gözetilmeden, sanığın adli sicil kaydında yer alan ve daha az ceza içeren mahkûmiyetinin tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, sanık hakkında 5237 sayılı TCK.'nin 58. maddesi gereğince mükerrirlere özgü infaz rejiminin uygulamasına ilişkin paragrafların..... . Asliye Ceza Mahkemesinin 01.11.2006 tarih 2006/719 Esas, 2006/68 Karar sayılı ilamı ile 16.01.2013 tarihinde kesinleşen 1 yıl 4 ay 15 gün hapis cezasına ilişkin mahkumiyetinin tekerrüre esas alınmasına, sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nin 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" ibaresinin eklenmesine, tekerrüre esas alınan ceza yönünden sanığın CMUK 326/son maddesi gereğince kazanılmış hakkının dikkate alınmasına, bu nedenle hükmün DÜZELTİLEREK ONANMASINA, 28/11/2018 gününde oy birliğiyle karar verildi.
