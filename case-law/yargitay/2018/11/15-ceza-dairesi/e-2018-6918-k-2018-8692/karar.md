@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/6918 E. , 2018/8692 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : 765 sayılı TCK'nın 504/7, 61, 65/3, 522 ve 59/2.
+maddeleri gereğince mahkumiyet
+
+Sanığın nitelikli dolandırıcılık suçundan mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Hükümden önce 05/08/2017 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Kanun'un 21. maddesi ile 5271 sayılı CMK'nın 291. maddesinin birinci fıkrasında düzenlenen ve bölge adliye mahkemelerinin kararlarına karşı yedi gün olarak öngörülen temyiz süresinin on beş gün olarak değiştirildiği; ancak bölge adliye mahkemelerinin faaliyete geçtiği 20/07/2016 tarihinden önce verilen ve Yargıtay'dan geçen dosyalar hakkında 5320 sayılı Kanun'un 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'nın 305 ila 326. maddelerinin uygulanması gerektiği ve 1412 sayılı CMUK'nın 310. maddesi uyarınca da temyiz süresinin bir hafta olduğu gözetilmeden, hüküm fıkrasında kanun yoluna başvuru süresinin 15 gün olduğu belirtilmek suretiyle yanıltıcı ifade kullanılmış olması karşısında; sanığın yedi günlük yasal süre geçtikten sonra yaptığı temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararın kesinleştiği 23/07/2009 tarihi ile ikinci suçun işlendiği tarih olan 03/03/2013 tarihine kadar duran zamanaşımı süresi de dikkate alınarak, 09/07/2002 olan suç tarihinden inceleme tarihine kadar lehe olan 765 sayılı TCK’nın 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık dava zamanaşımı süresinin gerçekleştiği anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8. maddesi gereğince sanık hakkında açılan kamu davasının zamanaşımı nedeniyle DÜŞMESİNE, 28/11/2018 tarihinde oybirliğiyle karar verildi.
