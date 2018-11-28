@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/35778 E. , 2018/8712 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 43/1, 52/2, 52/4, 53, maddeleri ve CMK 283. gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın kazanılmış hakkının gözetilmesi sırasında uygulama maddesinin “5320 sayılı Kanun’un 8/1. maddesi delaletiyle uygulanması gereken 1412 sayılı CMUK’un 326/son maddesi” yerine “5271 sayılı CMK’nın 283. maddesi” olarak gösterilmesi mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Sanığın, katılanın kullandığı cep telefonunu arayarak kendisini emekli binbaşı olarak tanıttığı ve evlenmek için bir bayan aradığını söylediği, bekar olan katılanın da tanışmak için sanığı Gebze'ye davet ettiği, sanığın Gebze'ye gelebilmek için para istediği, katılanın PTT yoluyla sanık adına 200 TL gönderdiği, birlikte yüzük bakmaya gittiklerinde sanığın yanında para olmadığını, daha sonra bankaya yatıracağını söyleyerek bedelini katılana ödettiği bir adet yüzüğü aldığı, İstanbul'a orduevine kalmaya gittiğini söyleyerek katılandan borç adı altında 400 TL ile katılanın cep telefonunu aldığı, katılanın sanığa bir daha ulaşamadığının iddia edildiği olayda; 23. Ceza Dairesinin 14/12/2016 tarih ve 2015/10380 E-2016/10694 K sayılı bozma ilamı doğrultusunda uzlaştırma işlemleri yapılmak üzere uzlaşma bürosuna gönderilmesi neticesinde, tarafların uzlaşamadığına dair düzenlenen 20.03.2017 tarihli rapor, sanık savunması, katılan beyanları ve dosya kapsamı birlikte değerlendirildiğinde; sanığın atılı dolandırıcılık suçunu işlediği gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddiyle, hükmün ONANMASINA, 28/11/2018 tarihinde oybirliğiyle karar verildi.
