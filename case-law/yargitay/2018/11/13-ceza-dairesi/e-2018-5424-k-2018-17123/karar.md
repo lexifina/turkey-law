@@ -1,0 +1,12 @@
+13. Ceza Dairesi 2018/5424 E. , 2018/17123 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇLAR : Mala zarar verme, hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I-Sanıkların mağdur ...'ye yönelik mala zarar verme suçu yönünden yapılan temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre sanıklar müdafiinin temyiz itirazı yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II- Sanıkların katılan ...'a yönelik mala zarar verme ve katılan ...'e yönelik hırsızlık suçu yönünden yapılan temyiz incelemesinde,
+Olay tarihinde saat 03:00 sıralarında mağdurların ... ve...'ın yönetimindeki araç seyir halindeyken sanıklar ... ve ...'ün başka bir araçla önlerini kestikleri, sanıklar ... ve ...'ın müştekilerin bulunduğu araca saldırdıkları, ellerindeki sopayla araca vurarak zarar verdikleri, mağdurların aracın içinden çıkarak kaçmaya başladıkları ve yakındaki petrol istasyonuna sığındıkları, katılanlar ... ve...'ın araçlarından çıkıp petrol ofisine sığındıktan sonra sanıkların araç içerisinde bulunan mağdur ...'a ait ve içinde 12 bin TL olan çantayı alarak olay yerinden kaçtıkları olayda; yağma suçunun unsuru olan cebir, gerçekleştirilmiş bir direnmeyi kırmak veya daha sonra gerçekleştirilecek direnmeyi engellemek amacıyla yapılan kişiye yönelik her türlü fiziki zorlama olup, mağdur üzerinde herhangi bir eser veya iz bırakmış olmasının şart olmadığı gibi mağdurda yaratılan bu zorlama etkisinin ciddi, önemli ve malı almaya karşı beklenen mukavemeti kırmaya uygun olması gerekir. Somut olay bu açıdan değerlendirildiğinde, katılanların silah ve sopalar ile aracına zarar verilmesi üzerine korkuyla kaçtıkları anlaşılmakla, katılan ...'in direnci kırılıp malını koruyamayacak hale getirdikten sonra çantanın çalınması eyleminin 5237 sayılı TCK'nun 149/1. a-c-h maddesinde yazılı nitelikli yağma suçunu oluşturduğu gözetilmeksizin yazılı şekilde sanık hakkında hırsızlık ve mala zarar verme suçundan uygulama yapılması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 28.11.2018 tarihinde oybirliği ile karar verildi.
