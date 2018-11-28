@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/1023 E. , 2018/8701 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/1, 62, 52/2, 51 maddeleri gereğince mahkumiyet (her ikisi hakkında)
+
+Güveni kötüye kullanma suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların katılana ait evi eşyalı olarak 06/12/2012 tarihinde kiraladıkları, 3 ay kadar kirayı düzenli olarak ödedikleri, bu tarihten sonra kira parası ve faturaları ödememeleri nedeniyle katılan tarafından su ve elektriğin kesildiği, sanıkların 22/02/2013 tarihinde evi tahliye ettikleri, katılanın 14/05/2013 tarihinde kendisinde bulunan yedek anahtarla kapıyı açarak eve girdiğinde sanıklara teslim etmiş olduğu eşyalar arasından televizyon, dvd ve uydu alıcısının eksik olduğu ve eksik olan eşyaların sanıklar tarafından alındığı iddia olunan olayda;
+Sanıkların aşamalardaki savunmalarında suçlamayı kabul etmediği, sanık ...'ın 12/12/2013 tarihli celsede alınan beyanında ''Biz anahtarları teslim etmek istedik, ancak kendileri kabul etmediler. Biz de mecburiyetten evi terk edip ayrıldık'' demesi karşısında; katılanın da kollukta alınan beyanında işi gereği şehir dışında olduğu ayrıca sanıkları evden tahliye ettirmek ve kira alacağının tahsili amacıyla icra takibine başvurduğu, taraflar arasında aynı zamanda bir hukuki ihtilafın da olduğu anlaşıldığından tüm dosya kapsamı birlikte değerlendirildiğinde katılanın soyut iddiası dışında sanıkların üzerine atılı suçu işlediğine yönelik mahkumiyete yeter, her türlü şüpheden uzak kesin delil elde edilemediği anlaşılmakla sanıkların ayrı ayrı beraati yerine yazılı şekilde mahkumiyetlerine hükmedilmesi,
+Kanuna aykırı olup, sanıkların sübuta dair temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28/11/2018 tarihinde oybirliğiyle karar verildi.
