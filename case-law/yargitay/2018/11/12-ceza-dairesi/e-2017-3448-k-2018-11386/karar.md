@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/3448 E. , 2018/11386 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/4, 22/3, 50/1-a, 52/1-2, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık hakkında hükmedilen hapis cezasının kısa süreli olması karşısında, bilinçli taksirle hareket ettiği mahkemece de kabul edilen sanık hakkında tayin edilen uzun süreli hapis cezasının paraya çevrilmesi nedeniyle tebliğnamede eleştiri öneren görüşe iştirak edilmemiş ancak asli kusurlu olarak meydana getirdiği kaza sonucu üç kişinin yaralanmasına neden olan sanık hakkında adalet ve hakkaniyet kuralları uyarınca alt sınırdan bir miktar daha uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde eksik cezaya hükmolunması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre; sanığın kusur durumuna, takdiri indirim nedenlerinin uygulanmamasına, adli para cezasının ödeme şartlarının belirlenmemesine ilişkin sair temyiz itirazlarının reddine, ancak;
+Yargıtay Ceza Genel Kurulu'nun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (b) bendinde yer alan ''suçun işlenmesinde kullanılan araçlar'', (f) bendinde yer alan “failin kasta dayalı kusurunun ağırlığı” (g) bendinde yer alan "failin güttüğü amaç ve saik" gerekçelerine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, ancak, yeniden yargılama gerektirmeyen bu hususun aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hükmün (1) nolu fıkrasında yer alan “suçta kullanılan araç, sanığın kastının ağırlığı, amaç ve saiki” ibarelerinin hükümden çıkarılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 28.11.2018 tarihinde oybirliğiyle karar verildi.
