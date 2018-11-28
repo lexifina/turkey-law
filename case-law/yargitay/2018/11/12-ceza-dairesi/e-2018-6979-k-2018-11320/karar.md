@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/6979 E. , 2018/11320 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasıyla TCK'nın 179/3-2, 62/1, 53/1. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 179/3-2, 62/1. maddeleri gereğince 6 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Finike (kapatılan) Sulh Ceza Mahkemesinin 18/06/2010 tarihli ve 2009/297 esas, 2010/514 sayılı kararının 14/09/2010 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 27/04/2011 tarihinde kasten yaralama suçunu işlediği ve Finike (kapatılan) Sulh Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 30/04/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Finike Asliye Ceza Mahkemesinin 24/11/2015 tarihli ve 2015/593 esas, 2015/771 sayılı kararını kapsayan dosya incelendi.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 28/11/2018 tarihinde oybirliği ile karar verildi.
