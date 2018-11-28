@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/4872 E. , 2018/11362 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : CMK’nın 231/11. maddesine göre açıklanan TCK'nın 134/1-2. cümle, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Özel hayatın gizliliğini ihlal suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 134/1-2. cümle, 62. maddeleri gereğince 10 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakmesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık debetim süresine tâbi tutulmasına dair Eskişehir 4. Sulh Ceza Mahkemesinin 30.03.2010 tarihli ve 2009/832 esas, 2010/275 karar sayılı kararının 13.04.2010 tarihinde kesinleşmesini müteakip sanığın denetim süresin içerisinde 24.10.2011 tarihinde kasten yaralama suçunu işlediği ve Eskişehir 2. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetien karar verdiği, hükmün 09.04.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakmesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Eskişehir (Kapatılan) 9. Asliye Ceza Mahkemesinin 13.10.2015 tarihli, 2015/332 esas, 2015/723 sayılı kararını kapsayan dosya incelendi:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye dayalı olarak karar verildiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 28.11.2018 tarihinde oybirliğiyle karar verildi.
