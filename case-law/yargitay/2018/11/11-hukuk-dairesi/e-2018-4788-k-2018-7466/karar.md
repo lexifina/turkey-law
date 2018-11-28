@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2018/4788 E. , 2018/7466 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+TÜRK MİLLETİ ADINA
+
+Yukarıda tarih ve numarası yazılı ilk derece mahkemesi dava dosyası, temyiz incelemesi için Dairemize gönderilmiş olup, dosya re'sen ele alındı, içerisindeki tüm belgeler okunup incelendi, gereği görüşülüp düşünüldü.
+Dava, iade-i muhakeme talebine ilişkin olup, dosyanın incelenmesinden, ilk derece mahkemesince, 28.09.2017 tarihinde, temyiz yolu açık olmak üzere ...'nin iade-i muhakeme talebinin reddine karar verildiği, taraf vekilince temyiz başvurusunda bulunulması üzerine dava dosyasının temyiz incelemesi yapılmak üzere Dairemize gönderildiği anlaşılmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun 374 ve devamı maddelerinde düzenlenen yargılamanın yenilenmesi talebi, hukuki niteliği itibariyle ayrı ve bağımsız bir davadır. İBK 23.05.1956 gün ve 8/9 sayılı kararında da yargılamanın yenilenmesi talebinin müstakil bir dava olduğu, bu sebeple harca tabi olduğu ve mutlaka usulüne uygun duruşma daveti yapılmak suretiyle karara bağlanması gerektiği, evrak üzerinden değerlendirme yapılamayacağı hususu vurgulanmıştır.
+İlk derece mahkemesince 28.09.2017 tarihinde verilen nihai nitelikteki kararın, bölge adliye mahkemelerinin faaliyete geçtiği tarihten sonra verildiği açıktır. Keza, dava dosyasında 6100 sayılı Kanun'un Geçici 3. maddesinin ve bu meyanda anılan maddenin 2. fıkrasının uygulanmasını gerektirir nitelikte bir kararın temyiz incelemesinin yapıldığını gösterir bilgi-belgeye de rastlanmamıştır. Bu meyanda, mahkemece evvelce verilen ve Dairemizce onanarak ve karar düzeltme talebinin reddi ile kesinleşmiş olmasının anılan Kanunun Geçici 3/2. maddesinin uygulanmasını gerektirmeyeceği, bir başka söyleyişle, bu durumun 28.09.2017 tarihinde verilen nihai hükmün 1086 sayılı Kanun hükümleri çerçevesinde temyiz incelemesine tabi tutulmasını gerektirici mahiyet taşımadığı anlaşılmaktadır.
+Bu nedenle, mahkemece verilen kararın kanunyolu incelemesi Bölge Adliye Mahkemesine ait olup, yasa gereğinin takdir ve ifası bakımından dava dosyasının ilk derece mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dava dosyasının yerel ilk derece mahkemesine İADESİNE, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 28/11/2018 tarihinde oybirliğiyle karar verildi.
