@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2018/4027 E. , 2018/5037 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜM : 1- Sanık ...: Bakırköy 12. Ağır Ceza Mahkemesinin 20/03/2018 gün ve 2017/254 esas-2018/107 karar sayılı, sanığın kasten öldürme suçundan TCK'nin 37, 81, 62, 53. maddeleri uyarınca 25 yıl hapis cezasına ilişkin istinaf başvurusunun esastan reddi.
+2- Sanık ...: Bakırköy 12. Ağır Ceza Mahkemesinin 20/03/2018 gün ve 2017/254 esas-2018/107 karar sayılı, sanığın kasten öldürme suçundan TCK'nin 37, 81, 62, 53. maddeleri uyarınca 25 yıl hapis cezasına ilişkin istinaf başvurusunun esastan reddi.
+
+5271 sayılı Kanunun 299 uncu maddesinin birinci fıkrasının birinci cümlesinde yer alan “sanığın veya katılanın temyiz başvurusundaki istemi üzerine veya re’sen duruşma yoluyla yapar” ibaresi 24.12.2017 tarih 696 sayılı Kanun Hükmünde Kararnamenin 100. maddesi ile “uygun görmesi halinde duruşma yoluyla yapabilir” şeklinde değiştirildiğinden, sanık ... müdafii duruşmalı inceleme isteminde bulunmuş ise de, incelemenin dosya üzerinden yapılması uygun görülmekle;
+Sanıklar ... ve ... hakkında maktul ...’e karşı kasten öldürme suçundan kurulan mahkumiyet hükmünün, sanıklar ... ve ... müdafileri tarafından temyiz temyiz edilmesi üzerine yapılan incelemede; İstanbul Bölge Adliye Mahkemesi 1.Ceza Dairesinin 18.05.2018 Tarih, 2018/567 Esas, 2018/607 Karar sayılı kararında isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin sübuta, eksik inceleme neticesinde karar verildiğine, delillerin hatalı değerlendirildiğine, sanık ... müdafiinin sübuta yönelen ve yerinde görülmeyen sair temyiz itirazlarının ESASTAN REDDİNE, hükmolunan cezanın miktarı ve temyiz incelemesi dışında tutuklulukta geçen süre göz önüne alınarak sanık ... müdafiinin tahliye talebinin REDDİNE, 28/11/2018 gününde oy birliği ile karar verildi.
