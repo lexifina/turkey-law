@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/15090 E. , 2018/13518 K.
+
+"İçtihat Metni" Suç delillerini yok etme, gizleme ve değiştirme suçundan sanık ... hakkında 09.06.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 281/1. madde ve fıkrası uyarınca mahkumiyetine dair; KASTAMONU 2. Asliye Ceza Mahkemesinin 09.09.2014 gün ve 2014/279 esas, 2014/289 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+6763 sayılı Kanun'un 38. maddesi ile eklenen 5320 sayılı Kanun’un geçici 10/1 madde ve fıkrasının “Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlarla ilgili Yargıtay ceza daireleri tarafından verilen bozma kararları üzerine mahkemelerce verilen direnme kararları, kararına direnilen daireye gönderilir.” şeklindeki hükmü uyarınca ve Ceza Daireleri Başkanlar Kurulu’nun 26.12.2017 gün 2017/280-300 emsal sayılı kararına göre temyiz inceleme görevi daha önce dosyayı inceleyen Yargıtay Yüksek (9.) Ceza Dairesi’ne ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 28.11.2018 gününde oybirliğiyle karar verildi.
