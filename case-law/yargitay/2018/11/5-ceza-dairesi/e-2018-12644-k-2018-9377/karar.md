@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/12644 E. , 2018/9377 K.
+
+"İçtihat Metni"
+
+Parada sahtecilik, iftira, sahteliğini bilmeden kabul ettiği parayı sahte olduğunu bilerek tedavüle koyma, başkalarına ait kimlik ve kimlik bilgilerini kullanma ve dolandırıcılık suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Samsun 1. Ağır Ceza Mahkemesiyle Sakarya 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Samsun 1. Ağır Ceza Mahkemesinin 2015/414 Esas sayılı davası ile Sakarya 3. Ağır Ceza Mahkemesinin 2018/258 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Samsun 1. Ağır Ceza Mahkemesinin 13/07/2018 gün ve 2015/414 Esas 2018/363 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Samsun 1. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 28/11/2018 tarihinde oy birliğiyle karar verildi.
