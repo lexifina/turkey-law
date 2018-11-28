@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/1034 E. , 2018/8719 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 50/1-a, 53, 58/6 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Belirlenen gün para cezası, adli para cezasına çevrilirken, uygulama maddesi olarak 5237 sayılı TCK'nın 52/2 maddesi yerine, uygulama yeri bulunmayan, aynı Kanun'un 50/1-a maddesi yazılmış ise de, söz konusu yanlışlığın mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığın, müştekinin işletmiş olduğu iş yerine gelerek, cep telefonu satın almak istediğini, 100 İsviçre Frangı olduğunu söylemesi üzerine, 100 İsviçre Frangı yerine değeri düşük olan İsveç Kuronu verdiği, müştekinin de 120 TL bakiye ödemede bulunduğu, bu şekilde sanığın dolandırıcılık suçunu işlediği iddia edildiği olayda; Dairemizin 24.05.2017 tarih ve 2015/11374 E- 2017/11604 K sayılı bozma ilamı doğrultusunda uzlaştırma işlemleri yapılmak üzere uzlaşma bürosuna gönderilmesi neticesinde, tarafların uzlaşamadığına dair düzenlenen 05.07.2017 tarihli rapor, sanık savunması, müşteki beyanları ve dosya kapsamı birlikte değerlendirildiğinde; sanığın atılı dolandırıcılık suçunu işlediği gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Hükümden önce 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanun'u ile bazı Kanunlar'da Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri düzenlenmiş ve sanığın tekerrüre esas alınan Konya 8. Asliye Ceza Mahkemesi'nin 2008/1207 esas, 2009/161 karar sayılı ilamına konu dolandırıcılık suçunun uzlaşma kapsamında bulunması karşısında, öncelikle tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddiyle, hükmün ONANMASINA, 28/11/2018 tarihinde oybirliğiyle karar verildi.
