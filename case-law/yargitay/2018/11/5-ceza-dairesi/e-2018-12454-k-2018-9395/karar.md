@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/12454 E. , 2018/9395 K.
+
+"İçtihat Metni"
+
+Kullanmak için uyuşturucu veya uyarıcı madde satın almak, kabul etmek, bulundurmak ve kullanmak suçundan sanık ... hakkında yapılan yargılama sırasında; Bayburt Asliye Ceza Mahkemesiyle Denizli 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Denizli 3. Asliye Ceza Mahkemesinin 2018/656 Esas sayılı davası ile Bayburt Asliye Ceza Mahkemesinin 2018/361 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Bayburt Asliye Ceza Mahkemesinin 2018/361 Esas 2018/503 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 28/11/2018 tarihinde oy birliğiyle karar verildi.
