@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2018/7011 E. , 2018/12931 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dosya kapsamına göre, sanığın gümrük işlemlerine tabi tutulmaksızın kaçak olarak ülkeye sokulan 1000 karton bandolsüz sigarayı ticari maksatla bulundurmak eyleminden ibaret somut olayda, sanığın 5607 sayılı Kanunun 3/18. maddesi uyarınca teşdiden cezalandırılmasına karar verildiği, 16.02.2017 tarihli bozma ilamımız ile hükümden önce 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile 5607 sayılı Kanunun 3/18. maddesinde değişiklik yapıldığı, sanığın kaçakçılık fiiline iştirak etmeksizin kaçak olarak ülkeye sokulan suça konu eşyayı ticari maksatla bulundurmak eyleminden dolayı 5607 sayılı Kanunun 3/10. maddesindeki "Kaçakçılık suçunun konusunu oluşturan eşyanın akaryakıt ile tütün, tütün mamulleri, etil alkol, metanol ve alkollü içkiler olması halinde, yukardaki fıkralara göre verilecek cezalar yarısından iki katına kadar artırılır, ancak bu fıkranın uygulanması suretiyle verilecek ceza üç yıldan az olamaz." şeklindeki düzenlemeye nazaran; 6545 sayılı Yasa ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/5-10 maddeleri ile 6455 sayılı Yasa ile değişik 5607 sayılı Yasanın 3/18. maddelerinin ilgili tüm hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe yasanın belirlenmesi için bozulduğu; bozma sonrası mahkemece ilgili hükümler somut olaya uygulanmadan, olayda teşdit uygulandığı halde lehe aleyhe değerlendirmesinde cezaların kanundaki alt sınırından ceza tatbiki suretiyle karşılaştırma yapılarak yazılı şekilde hüküm kurulması,
+Ayrıca,
+Dava konusu kaçak sigaraların TCK'nun 54/4. maddesi yerine TCK'nun 54. maddesi gereği müsaderesine karar verilmesi,
+Yasaya aykırı, sanık ve katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 28.11.2018 tarihinde oy birliğiyle karar verildi.
