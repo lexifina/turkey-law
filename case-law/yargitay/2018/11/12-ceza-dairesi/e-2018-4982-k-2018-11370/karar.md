@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2018/4982 E. , 2018/11370 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Özel hayatın gizliliğini ihlal
+Hüküm : TCK'nın 134/1, 134/1-2, 35/2, 62, 51/1-3, 53/1-a-b-d, 54/1. maddeleri gereğince mahkumiyet
+
+Özel hayatın gizliliğini ihlal suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin eksik incelemeye dayalı olarak karar verildiğine, sübuta ilişkin sair temyiz itirazlarının reddine, ancak;
+1- 5560 sayılı Kanunun 24. maddesi ile değişik CMK'nın 253/1-a madde, fıkra ve bendi gereğince uzlaşma kapsamında olan özel hayatın gizliliğini ihlal suçundan dolayı soruşturma evresinde CMK'nın 253. maddesi uyarınca sanıkla şikayetçi arasında uzlaştırma işlemi sağlanmadan dava açılması, yargılama aşamasında da aynı kanunun 254. maddesi uyarınca bu eksikliğin giderilmemesi,
+2- Kabul ve uygulamaya göre de:
+a) Dosya kapsamına göre, sanık ...'ın, kadınlar tuvaletine girerek, alt taraftaki boşluktan kameralı cep telefonunu uzatıp, kabindeki mağdur ...'nin görüntüsünü kaydetmek istediği sırada, mağdurun durumu fark etmesi nedeniyle kaydı gerçekleştiremeden yakalandığı iddia ve kabulüne konu olayda;
+Temel ceza belirlenirken, TCK'nın 61/1. madde ve fıkrasında yer alan ölçütler nazara alınarak, dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle, aynı kanunun 3/1. madde ve fıkrası uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerektiği gözetilmeden, alt sınır aşılıp hak ve nasafete uygun bir ceza hükmedilmesi yerine, asgari hadden ceza tayini,
+b) Uzun süreli hapis cezası ertelenen sanık hakkında, kasten işlemiş olduğu suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olarak TCK'nın 53. maddesinin (1) numaralı fıkrasının (c) bendinde yazılı hak yoksunluğuna, aynı kanunun 53/3. madde ve fıkrası da nazara alınarak hükmedilmesi gerektiğinin gözetilmemesi ve TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendindeki hak yoksunlukları açısından Anayasa Mahkemesinin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının dikkate alınmaması,
+Bozmayı gerektirmiş olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, aynı kanunun 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış hakkının saklı tutulmasına, 28.11.2018 tarihinde oybirliğiyle karar verildi.
