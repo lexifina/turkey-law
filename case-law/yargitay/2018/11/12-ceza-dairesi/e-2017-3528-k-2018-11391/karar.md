@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/3528 E. , 2018/11391 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-b, 62, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdaafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin suçun kanuni unsurlarının oluşmadığına, görgü tanığının mahkemede dinlenmeyerek savunma haklarının ihlal edildiğine, eksik inceleme ve yetersiz gerekçeyle mahkumiyet kararı verildiğine, hatalı ve çelişkili bilirkişi raporunun hükme esas alındığına, mağdurun uğradığı zararı gidermek istediğini duruşmada beyan eden sanık hakkında yasal olmayan gerekçeler ile hükmün açıklanmasının geri bırakılması hükümlerinin uygulanmadığına yönelik sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında TCK’nın 89/1 maddesi gereğince verilen 120 gün adli para cezasının TCK'nın 89/2-b maddesi gereğince 1/2 oranında arttırım yapılması sırasında hesaplama hatası yapılarak 180 gün adli para cezası yerine 240 gün adli para cezasına, devamında TCK’nın 62. maddesi gereğince 1/6 oranında indirim yapılırken 150 gün adli para cezası yerine 200 gün adli para cezası olarak hesaplanması suretiyle sonuç cezanın fazla tayin edilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, bu hususun yeniden yargılama yapılmaksızın aynı Kanunun 322. maddesine göre düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının ikinci bendinde yer alan “240 gün” ibaresinin “180 gün” olarak düzeltilmesi, hükmün üçüncü bendinde yer alan “200 gün” ibaresinin “150 gün” olarak yine beşinci bendindeki “200 GÜN KARŞILIĞI 4000 TL” ibaresinin “150 GÜN KARŞILIĞI 3.000TL” olarak değiştirilmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 28.11.2018 tarihinde oybirliğiyle karar verildi.
