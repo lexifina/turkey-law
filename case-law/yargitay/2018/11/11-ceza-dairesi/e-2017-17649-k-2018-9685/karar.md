@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2017/17649 E. , 2018/9685 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik ve dolandırıcılık
+HÜKÜM : Mahkumiyet
+
+"Uzlaştırma kapsamına giren bir suçun, bu kapsama girmeyen bir başka suç ile birlikte işlenmesi halinde uzlaşma hükümleri uygulanmaz." şeklindeki 5271 sayılı CMK'nın 253. maddesinin 3. fıkrasının son cümlesindeki düzenleme karşısında, sanığın dolandırıcılık suçu ile birlikte resmi belgede sahtecilik suçunu da işlediği anlaşıldığından, açıklanan nedenlerden dolayı temyiz kapsamında bulunan dolandırıcılık suçunun uzlaşma kapsamı dışında olduğu değerlendirilerek yapılan incelemede;
+Kasten işlenmiş suçtan dolayı hapis cezasına mahkumiyetin kanuni sonucu olan ve kazanılmış hakka konu edilemeyen 5237 sayılı TCK’nin 53. maddesinin, Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazının reddine, ancak;
+Gebze 4. Asliye Ceza Mahkemesinin 25.01.2010 tarih, 2009/306 Esas, 2010/31 Karar sayılı kararıyla sanık hakkında dolandırıcılık ve resmi belgede sahtecilik suçundan kurulan mahkumiyet hükümlerinin sanık tarafından temyiz edildiği, aleyhe temyiz bulunmadığı ve bu hükümlerde sanık hakkında tekerrür hükmünün uygulanmadığı gözetilmeden, bozma sonrası yapılan yargılamada 1412 sayılı CMUK'nın 326/son maddesinde düzenlenen kazanılmış hak ilkesine aykırı biçimde TCK’nin 58. maddesinin uygulanması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görüldüğünden hükümlerin bu sebepten dolayı, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkralarından tekerrüre ilişkin kısımların çıkartılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 29.11.2018 tarihinde oy birliği ile karar verildi.
