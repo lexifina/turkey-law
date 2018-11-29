@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2017/16074 E. , 2018/22702 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekili ile davalı tarafından verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekili ile davalı tarafından temyiz edilmiştir.
+1-Bilirkişi incelemesi yaptırılmıştır. Alınan rapor geçersizdir. Şöyle ki;
+Dava konusu ... 74 ada 44 parsel sayılı taşınmazın tamamı 632 metrekaredir. Dava konusu taşınmazın tapu kaydında kiraz bahçesi niteliğinde olduğu, kıymet takdir raporuna göre üzerinde 15 kiraz ağacı, 15 badem ağacı bulunduğu, bilirkişi raporuna göre taşınmazın tamamında 35 kiraz ağacı, kamulaştırılan kısmında 3 kiraz ve 1 badem ağacının görüldüğü belirtilmiştir. Taşınmazın tamamının kapama kiraz bahçesi niteliğinde olup olmadığı hususunda bilirkişi kurulundan ek rapor alınarak sonucuna göre hüküm kurulması gerekirken eksik inceleme ile karar verilmesi
+2-Dava konusu taşınmazın kapama kiraz bahçesi olduğunun tespiti halinde niteliği, konumu ve yüzölçümü dikkate alınarak kapitalizasyon faiz oranının %4 taşınmazın kuru tarım arazisi olduğunun tespiti halinde kapitalizasyon faiz oranının % 5 uygulanması gerekirken, bu oranın % 6 kabulü ile az bedel tespiti,
+3-Dava konusu taşınmazın konumu ve bilirkişi kurulu raporunda belirtilen özellikleri dikkate alınarak, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun % 200 gözetilmeden, daha düşük objektif değer artış oranı kabul eden bilirkişi raporuna göre az bedele hükmedilmesi,
+4- Dava konusu taşınmazın kamulaştırmadan arta kalan 230,67 m2 bölümünde %70 oranında değer azalışına hükmedilmiştir.
+Kısmi olarak yapılan kamulaştırmalarda kamulaştırmadan arta kalan kısımdaki değer kaybının % 50 oranını geçmesi halinde, davalıya % 50 oranında değer kaybı ile yetinip yetinemeyeceği sorularak, yetindiği takdirde bu miktara göre hüküm kurulması, yetinmediği takdirde davacı idareye geri kalan taşınmaz bedelinin tamamını ödemek suretiyle taşınmazın tamamının mülkiyet hakkını kazanma imkanı sağlanması ve talebi halinde taşınmaz bedelinin tamamına hükmedilmesi, aksi halde bilirkişi kurullarınca belirlenen değer azalış oranına göre karar verilmesi gerektiği gözetilerek, taraflara yukarıda açıklanan hususlarda beyanda bulunmaları için mehil verilip, sonucuna göre karar verilmesi gerektiği düşünülmeden, yazılı şekilde eksik inceleme ile karar verilmesi,
+5- Tespit edilen bedele dava tarihinden itibaren dört aylık sürenin dolduğu tarihi takip eden 24.04.2014 gününden karar tarihine kadar geçen süre için yasal faiz uygulanmasına karar verilmesi gerektiği halde, faiz başlangıç ve bitiş tarihleri hüküm fıkrasında açıkça gösterilemeyerek infazda tereddüte yol açılması,
+Doğru olmadığı gibi;
+6-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden
+Hükmün yukarıda açıklanan gerekçelerle davalı idare vekili ile davalının temyiz istemlerinin kabulü ile BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 29/11/2018 gününde oybirliğiyle karar verildi.
