@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/14150 E. , 2018/14482 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığa yargılama gideri olarak yükletilen zorunlu müdafiilik ücretinin, 5271 sayılı CMK'nın 101/3. maddesi uyarınca soruşturma aşamasında yapılan sorgusu esnasında mahkemece sanığı savunmak üzere bir avukatın görevlendirilmesinden kaynaklandığı ve yasal zorunluluğa dayanması nedeniyle, bu müdafi için ödenen avukatlık ücretinin sanığa yargılama gideri olarak yükletilemeyeceğinin ve Ceza Muhakemesi Kanunu Gereğince Müdafii ve Vekillerin Görevlendirilmeleri ile Yapılacak Ödemelerin Usul ve Esaslarına İlişkin Yönetmelik'in 5. maddesi uyarınca şüpheli veya sanığın müdafii seçebilecek durumda olmadığını beyan etmesi halinde görevlendirilecek müdafiiye yapılacak ödemelerin yargılama giderlerinden sayılacağı ve mahkûmiyeti halinde kendisinden tahsil edileceği hususunun sanığa hatırlatılmaması nedeniyle soruşturma aşamasında görevlendirilen müdafiiye ödenen ücretin sanıktan tahsiline karar verilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık ve müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322. maddesine göre düzeltilmesi mümkün olduğundan, zorunlu müdafii için ödenen toplam 492,00 TL ücretin yargılama gideri olarak sanığa yükletilmesine ilişkin bölümün hüküm fıkrasından çıkartılmasına karar verilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 29/11/2018 gününde oybirliğiyle karar verildi.
