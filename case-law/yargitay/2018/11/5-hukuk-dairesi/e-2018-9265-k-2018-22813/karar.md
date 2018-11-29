@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2018/9265 E. , 2018/22813 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile bir kısım davalılar vekilleri ve bir kısım davalılar tarafından verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapıldıktan sonrabedel bloke edilmediğinden bahisle davanın reddine karar verilmiş; hüküm, davacı idare ve bir kısım davalılar vekillerince ve bir kısım davalılar ..., ... ve ... tarafından temyiz edilmiştir.
+1)Mahkemenin ilk kararı davacı idare ile bir kısım davalılar vekili Av.... ve bir kısım davalılar ... vd. tarafından temyiz edildiğinden ve kararı temyiz etmeyen diğer davalılar yönünden mahkemece tespit edilen ilk bedel kesinleştiğinden, bozma sonrası alınan rapor doğrultusunda yalnızca ilk kararı temyiz eden davalıların paylarına göre bulunan fark bedelin bloke edilmesi için davacı idareye süre verilmesi gerekirken, davacı idarenin payıda dahil olmak tüm paydaşların payı yönünden belirlenen fazla fark bedelin bloke ettirilmesinin istenmesi sonucunda, bedel bloke edilmediğinden bahisle davanın reddine karar verilmesi,
+2)Mahkemenin ilk kararı davacı idare ile bir kısım davalılar vekili Av.... ve bir kısım davalılar ... vd.tarafından temyiz edildiğinden ilk kararı temyiz etmeyenler yönünden mahkemece tespit edilen ilk bedel kesinleştiğinden, davacı idarenin usuli kazanılmış hakkı gözetilerek bozma ilamı öncesi verilen ilk kararı temyiz etmeyen davalılar adlarına bloke edilen bedelin mükerrer ödemeye sebebiyet vermeyecek şekilde adı geçen davalılara ödenmesine ve bu kişilerin paylarına isabet
+eden hissenin tapu kaydının iptali ile davacı idare adına tesciline karar verilmesi gerekirken yazılı şekilde hüküm kurulması,
+Doğru olmadığı gibi;
+3)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün, yukarıda açıklanan gerekçelerle davacı idare ve bir kısım davalılar vekillerince ve bir kısım davalılar ..., ... ve ...'nın temyiz istemlerinin kabulü ile BOZULMASINA, temyiz edenlerden peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 29/11/2018 gününde oybirliğiyle karar verildi.
