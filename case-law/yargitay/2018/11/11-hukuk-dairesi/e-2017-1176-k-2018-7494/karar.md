@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2017/1176 E. , 2018/7494 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ (TİCARET MAHKEMESİ SIFATIYLA)
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... 2. Asliye Hukuk Mahkemesi’nce verilen 27/01/2016 gün ve 2015/1001-2016/138 sayılı kararı onayan Daire’nin 20/12/2016 gün ve 2016/6096-2016/9729 sayılı kararı aleyhinde taraf vekilleri tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, ... Grubu yöneticilerinin, 1990'lı yıllardan itibaren yatırılan paranın her istendiği an geri ödeneceği ve yüksek faiz verileceği garantileri ile binlerce kişiden para topladıklarını, davacıdan da üzerinde "... Hisse Senedi Devir ve Kabul Sözleşmesi" ibaresi bulunan bir belge karşılığında 19.985 DM tahsil edildiğini ileri sürerek, davacının davalı şirketlerle geçerli bir ortaklık ilişkisinin bulunmadığının tespitine, mevzuata aykırı şekilde kurulan yatırım ilişkisinin hükümsüzlüğüne, 19.985 DM (10.218,17 Euro) karşılığı 22.131,53 TL'nin temerrüt faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüne, davacıyla davalı ...Ş. arasında geçerli bir ortaklık ilişkisi bulunmadığının tespitine, bu nedenle 21.931,25 TL'nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, fazlaya ilişkin istemin reddine dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce onanmıştır.
+Taraf vekilleri bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, taraf vekillerinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 9,40 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyen taraflardan ayrı ayrı alınarak Hazine'ye gelir kaydedilmesine, 29/11/2018 tarihinde oybirliğiyle karar verildi.
