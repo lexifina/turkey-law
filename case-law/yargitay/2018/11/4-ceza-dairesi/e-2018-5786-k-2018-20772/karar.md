@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2018/5786 E. , 2018/20772 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜMLER : Mahkumiyet, direnme
+
+Bozma üzerine Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine, dosya içeriğine göre dosya görüşüldü:
+6763 sayılı Kanunun 38. maddesi ile eklenen 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un geçici 10. maddesindeki, bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlarla ilgili Yargıtay ceza daireleri tarafından verilen bozma kararlan üzerine mahkemelerce verilen direnme kararlarının, kararına direnilen daireye gönderileceğine, dairenin, mümkün olan en kısa sürede direnme kararını inceleyerek yerinde görürse kararını düzelteceğine; görmezse dosyayı Yargıtay Ceza Genel Kurulu'na göndereceğine ilişkin düzenleme karşısında, Dairemizin bozma kararına Yerel Mahkemece verilen direnme kararı üzerine Dairemize gönderilen dosya yeniden okunarak gereği görüşülüp düşünüldü;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve Söke 4. Asliye Ceza Mahkemesinin 07/06/2018 tarih 2018/356 esas ve 2018/424 sayılı direnme kararının kabul ve gerekçesine göre, Dairemizin 29.03.2018 tarihli bozma ilamının 1 nolu bendine ilişkin olduğu ve Yargıtay Ceza Genel Kurulu'nun 25/10/2018 tarih, 2018/394 Esas, 2018/478 Karar sayılı kararı kapsamında bu husustaki direnme kararının usul ve Yasaya uygun olduğu anlaşılmakla yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- Sanık hakkında yaralama suçundan kurulan hükümde; takdiren adli para cezasının seçildiğinin belirtilmesine karşın, hapis cezasından hüküm kurularak çelişkiye yol açılması,
+2-02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, tehdit suçu açısından diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 29/11/2018 tarihinde oybirliğiyle karar verildi.
