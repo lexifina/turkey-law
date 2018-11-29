@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2018/8881 E. , 2018/17170 K.
+
+"İçtihat Metni"KANUN YARARINA BOZMA
+
+Karşılıksız yararlanma suçundan şüpheli ... hakkında yapılan soruşturma evresi esnasında İstanbul Anadolu Cumhuriyet Başsavcılığı tarafından mahallinde keşif yapılması talebinin reddine dair İstanbul Anadolu 5. Sulh Ceza Hâkimliğinin 24/09/2018 tarihli ve 2018/7304 değişik iş sayılı kararına karşı yapılan itirazın reddine ilişkin İstanbul Anadolu 6. Sulh Ceza Hâkimliğinin 25/09/2018 tarihli ve 2018/7781 değişik iş sayılı kararına karşı, Adalet Bakanlığı'nın 25.10.2018 gün ve 94660652-105-34-13978-2018-Kyb sayılı yazısı ile kanun yararına bozma ihbarında bulunulduğundan Yargıtay Cumhuriyet Başsavcılığı'nın 02.11.2018 gün ve 2018/87627 sayılı ihbarnamesiyle Dairemize gönderildiği,
+
+MEZKUR İHBARNAMEDE;
+
+5271 sayılı Ceza Muhakemesi Kanunu'nun 83/1. maddesinde yer alan, "Keşif, hâkim veya mahkeme veya naip hâkim ya da istinabe olunan hâkim veya mahkeme ile gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısı tarafından yapılır." şeklindeki düzenleme nazara alındığında, kural olarak keşfin hâkim veya mahkeme tarafından yapılacağı, ancak gecikmesinde sakınca bulunan hâllerde Cumhuriyet savcısı tarafından da yapılabileceği, benzer bir olay sebebiyle Yargıtay 17. Ceza Dairesinin 12/09/2017 tarihli ve 2016/14702 esas, 2017/9657 karar sayılı ilâmında yer alan, "Şüphelinin işyeri, konut veya arazideki elektrik, su, doğalgaz kullanımını gerektiren tüketim ihtiyacının ve kurulu gücün varsa tüketim föyleri de getirtilmek suretiyle tesbiti ile teknik açıdan bu tüketim ihtiyacı ve kurulu gücün gereği kullanım miktarının bilirkişi marifetiyle belirlenmesi, bu miktarın sayaçtan geçirilerek kullanım halinde sayaç üzerindeki endeks ile de kıyaslanarak karşılıksız yararlanma suçunun kabulünü gerektirecek önemli bir farkın olup olmadığının, uğranılan vergili ve cezasız zarar miktarının tesbiti amacıyla keşif yapılması için Cumhuriyet Başsavcılığı'nca CMK 83, 162 maddelerine istinaden Sulh Ceza Hâkimliği'nden talepte bulunulması gerektiğinden..." şeklindeki açıklamalara nazaran, keşif talebinin kabulüne karar verilmesi gerektiği gözetilmeden, itirazın kabulü yerine yazılı şekilde reddine karar verilmesi isabet görülmediğinden anılan kararın bozulması gerektiğinin ihbar olunduğu anlaşılmıştır.
+
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+
+Kanun yararına bozma istemine dayanan Yargıtay Cumhuriyet Başsavcılığı'nın ihbar yazısı incelenen dosya içeriğine göre yerinde görülmüş olduğundan KABULÜ ile İstanbul Anadolu 6. Sulh Ceza Hâkimliğinin 25/09/2018 tarihli ve 2018/7781 değişik iş sayılı kararının 5271 sayılı
+CMK'nın 309. maddesinin 4. fıkrasının (a) bendi gereğince BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 29/11/2018 tarihinde oy birliğiyle karar verildi.
