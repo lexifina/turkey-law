@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/5698 E. , 2018/9641 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1- Defter ve belgelerini, vergi incelemesine esas olmak üzere istenmesine rağmen merciine teslim etmediği iddia olunarak, 213 sayılı Vergi Usul Kanunu’nun 359/a-2. maddesi uyarınca cezalandırılması istemiyle kamu davası açılan sanık hakkında; düzenlenen vergi inceleme raporunda somut bir zarara yer verilmediği, vergi ve cezaların eylemden doğan zarar niteliğinde olmadığı; sanık hakkında "defter ve belgeleri gizlemek" eylemi nedeniyle CMK'nin 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesinin uygulanmasına engel oluşturabilecek somut bir zararın meydana geldiğinin kanıtlanamadığı gözetilmeden; engel sabıkası bulunmayan, sabıkasız geçmişi nedeniyle hakkında takdiri indirim nedeni uygulanan ve hükmolunan hapis cezası “bir daha suç işlemekten çekineceği” kanaatiyle ertelenen sanık hakkında, hüküm tarihinde yürürlükte bulunan 08.02.2008 günlü Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 5728 sayılı Kanun'un 562. maddesiyle değişik CMK'nin 231. maddesinin uygulanmaması,
+2-Kabule göre; uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nin 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasının (c) bendinde yer alan hak yoksunluğunun, sanığın kendi alt soyu üzerindeki yetkileri açısından uygulanamayacağının gözetilmemesi isabetsizliğinin, hükümden sonra yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 29.11.2018 tarihinde oy birliği ile karar verildi
