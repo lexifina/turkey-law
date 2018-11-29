@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2018/3614 E. , 2018/18492 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Mağdur ile temyiz dışı sanık ... arasında alkol meselesinden çıkan tartışmaya müdahil olan sanığın ele geçmeyen bıçakla mağduru yaraladığı olayda; mağdurdan kaynaklanan sanığa yönelik haksız bir eylem olmadığı anlaşılmakla tebliğnamenin (1) numaralı bozma düşüncesine iştirak edilmemiştir.
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas- 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken 5275 sayılı Kanun'un 108/2. maddesi dikkate alınarak, en ağır cezayı içeren mahkûmiyetin tekerrüre esas alınması gerektiği gözetilmeden, sanığın adli sicil kaydında yer alan ve daha az ceza içeren mahkûmiyetinin tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak sanığın tekerrüre esas daha ağır bir ilamı bulunduğu anlaşılmakla ve bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, sanık hakkında 5237 sayılı TCK.'nin 58. maddesinin uygulandığı paragrafının hükümden çıkartılarak yerine "Sanığın, tekerrüre esas mahkumiyetlerinden en ağır ceza hükmünü içeren 29.01.2012 tarihinde yerine getirilen Samsun 3. Asliye Ceza Mahkemesinin 13.10.2009 karar tarihli, 2008/738 Esas - 2009/820 Karar
+
+sayılı ilamı ile 6136 sayılı Kanuna aykırılık suçundan verilen 1 yıl hapis cezasına ilişkin mahkumiyetinin tekerrüre esas alınmasına, sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nin 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına, CMUK'un 326/son maddesi uyarınca da, Ceza Genel Kurulunun 14/06/2011 tarihli Esas 2011/2-60, Karar 2011/126 sayılı kararında ayrıntıları belirtildiği üzere, 5275 sayılı Kanun'un 108/2. maddesi uyarınca mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktar bakımından, Bakırköy 8.Asliye Ceza Mahkemesinin 2010/628 Esas, 2013/208 Karar sayılı ilamı ile genel güvenliği tehlikeye sokma suçundan verilen 10 ay hapis ceza miktarının esas alınmasına" paragrafı eklenerek, usul ve yasaya uygun hükmün DÜZELTİLEREK ONANMASINA, 29.11.2018 gününde oy birliğiyle karar verildi.
