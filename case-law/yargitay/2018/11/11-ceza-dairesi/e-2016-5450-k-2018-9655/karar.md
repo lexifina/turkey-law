@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/5450 E. , 2018/9655 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1-213 sayılı VUK'nin 359/a-2. maddesinde düzenlenen defter ve belgeleri ibraz etmeme suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine esas olmak üzere istenmesi halinde yetkili kimselere ibraz edilmemesi sonucunda oluştuğu cihetle, yapılan tebligatta varlığı anlaşılan 30.03.2012 tarih ve AGB-A-1715/10-3 defter ve belge isteme yazısının temin edilip, defter ve belgelerin hangi amaçla istendiği belirlendikten sonra, sanığın hukuki durumunun değerlendirilmesi gerektiği gözetilmeden, eksik inceleme ile hüküm kurulması,
+2-Kabul ve uygulamaya göre de;
+a)5271 sayılı CMK'nin 5728 sayılı Yasa ile değişik 231/5. maddesi uyarınca mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada, defter ve belgeleri ibraz etmeme suçu neticesinde oluşan herhangi bir somut maddi zarar bulunmadığı halde, engel sabıkası bulunmayan ve takdiri indirim uygulanarak cezası ertelenen sanık hakkında, zararın giderilmediğinden bahisle hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+b)5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK‘nın 321. maddesi uyarınca BOZULMASINA, 29.11.2018 tarihinde oy birliği ile karar verildi.
