@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/12253 E. , 2018/7432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar ... ve ... Sanayi Tic. Ltd. Şti. vekili Avukat ... tarafından, davalılar ... Yayıncılık AŞ ve ... aleyhine 01/09/2015 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırıdan kaynaklanan manevi tazminat, hukuka aykırılığın tespiti ile kararın yayınlanması istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 31/05/2016 günlü kararın Yargıtayca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; davacılar vekili Avukat ...’a, davacı ... Sanayi Tic. Ltd. Şti. tarafından verilmiş bir vekaletname bulunmadığı anlaşılmaktadır. Şu durumda davacı ... Sanayi Tic. Ltd. Şti. tarafından, Avukat ...’a, usulünce verilmiş vekaletname olup olmadığının araştırılması, var ise aslı ya da onaylı suretinin dosyaya eklenmesi, şayet böyle bir vekalet ilişkisi yok ise o takdirde davacı asıla gerekçeli kararın usulüne uygun tebliğinin yapılması ve yasal temyiz süresi beklenildikten sonra dosyanın temyiz incelemesi yapılmak üzere dairemize gönderilmesi için geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklandığı şekilde işlem yapılıp, eksiklik tamamlandıktan sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 29/11/2018 gününde oy birliğiyle karar verildi.
