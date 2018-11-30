@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2016/14072 E. , 2018/7517 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... 1. Asliye Ticaret Mahkemesi’nce verilen 18.03.2015 gün ve 2013/264-2015/342 sayılı kararı onayan Daire’nin 21.03.2016 gün ve 2015/8441-2016/3065 sayılı kararı aleyhinde asıl davada davacı-birleşen davada davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Asıl davada davacı-birleşen davada davalı vekili; müvekkili ile ...’ün ... Müh. Petrol Ür. İnş. Taah. San. Tic. İth. ve İhr. Ltd. Şti.’ye eşit pay oranıyla ortak olduklarını, ...’ün şirkete ait paraları eşi ve çocuklarına ait hesaplara aktardığını ayrıca eşi ve çocuklarını iş yerinde çalışmadıkları halde çalışmış gibi göstererek şirket hesabından SGK primi ile ücret ödemesi yaptığını, ...’ün şirkete zarar vermeye devam ettiğini ileri sürerek şirketin zarar etmemesi için şirkete yetkili bir kişinin atanmasına, müvekkilinin ayrılma payı ödenerek şirket ortaklığından ayrılmasına izin verilmesine, ayrılma payı dışında cari hesap alacağı nedeni ile oluşan alacağının belirlenip davalılardan tahsiline, olmazsa şirketin feshine karar verilmesini talep ve dava etmiş, birleşen davanın ise reddini istemiştir.
+Davalılar davanın reddini istemişlerdir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre davanın kısmen kabulüne dair verilen karar asıl davada davacı-birleşen davada davalı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Asıl davada davacı-birleşen davada davalı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, asıl davada davacı-birleşen davada davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, asıl davada davacı-birleşen davada davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyen asıl davada davacı-birleşen davada davalıdan alınarak Hazine'ye gelir kaydedilmesine, 30/11/2018 tarihinde oybirliğiyle karar verildi.
