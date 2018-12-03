@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2018/3941 E. , 2018/13697 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması, sahte banka veya kredi kartı kullanmak suretiyle yarar sağlamaya teşebbüs ve resmi belgede sahtecilik
+HÜKÜM : Resmi belgede sahtecilik suçundan beraat, banka veya kredi kartlarının kötüye kullanılması suçundan mahkumiyet, sahte banka veya kredi kartı kullanmak suretiyle yarar sağlamaya teşebbüs suçundan önceden hüküm kurulduğundan yeniden hüküm kurulmasına yer olmadığına,
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında resmi belgede sahtecilik suçundan 02.05.2012 tarihli beraat hükmü, temyiz edilmeden kesinleşmiş olmakla, mahkemece son hükümde tekrar özel belgede sahtecilik suçundan kurulan hükmün hukuki değerden yoksun olduğu belirlenerek ve sanığın yüzüne karşı SEGBİS vasıtası ile verilen kararda, temyiz süresinin başlangıcının, ''tefhim / tebliğ tarihinden itibaren 7 gün içerisinde'' şeklinde belirtilmek ve sanığa gerekçeli karar tebliğ edilmemesi suretiyle duraksamaya neden olunduğu, temyiz süresinin başlangıç tarihi hususunda sanığın yanıltıldığı anlaşılmakla, sanığın 06.02.2018 tarihli temyiz dilekçesi süresinde kabul edilerek yapılan incelemede;
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre katılan banka vekilinin, ceza miktarına, teşdit uygulanması gerektiğine, sanığın suç kastının yenilendiğine, sanığın, eylemin teşebbüs aşamasında kaldığına ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 03.12.2018 gününde oybirliğiyle karar verildi.
