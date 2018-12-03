@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/5258 E. , 2018/9743 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Bozmaya uyularak yapılan yargılamada, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında resmi belgede sahtecilik suçundan kurulan ilk mahkûmiyet hükmünde sanık hakkında Kırıkkale 2. Asliye Ceza Mahkemesinin 14/07/2011 tarihli 2011/218 Esas ve 2011/352 Karar sayılı ilamı ile verilen 4 yıl 2 ay hapis ve 8.320 TL adli para cezasının tekerrüre esas alındığı; hükmün sadece sanık tarafından temyiz edilmesi ve Dairemizce bozulması üzerine, bozmaya uyulduğu halde, ilk hükümde tekerrür yönünden hatalı uygulama sonucu gösterilen mahkûmiyet süresinin kazanılmış hak olacağının gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, TCK'nin 58. maddesinin uygulanmasına ilişkin hüküm fıkrasında yer alan "tedbirinin uygulanmasına" ibaresinden sonra gelmek üzere "sanığın tekerrür uygulaması açısından kazanılmış hakkı gözetilerek 5275 sayılı Kanun’un 108/2. maddesi uyarınca infaza eklenmesi gereken süre yönünden, Kırıkkale 2. Asliye Ceza Mahkemesinin 14/07/2011 tarihli 2011/218 Esas ve 2011/352 Karar sayılı ilamı ile verilen 4 yıl 2 ay hapis cezası miktarının esas alınmasına" ibaresi eklenmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 03.12.2018 tarihinde oy birliği ile karar verildi.
