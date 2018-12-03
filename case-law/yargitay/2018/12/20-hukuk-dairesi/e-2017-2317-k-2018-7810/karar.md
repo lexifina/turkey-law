@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2017/2317 E. , 2018/7810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava dilekçesinde, davalının site aidat borcu nedeniyle davalı hakkında ...1. İcra Müdürlüğünün 2010/2584 Esas sayılı dosyası ile icra takibi yaptığını, takibi alan borçlunun, takip konusunun 2 adet arsaya ilişkin olduğunu arsanın aidat borcu olmasının mümkün olmadığını gerekçe göstererek takip konusu borca itiraz ettiğini davalının aidat borcuna ilişkin itirazının haksız ve mesnetsiz olması nedeniyle itirazın iptali ile takibin devamına ve %40 icra inkar tazminatına hükmedilmesi istenilmiştir.
+Mahkemece davanın kısmen kabul kısmen reddi ile davalının ...1. İcra Müdürlüğünün 2011/2584 Esas sayılı dosyasındaki itirazının kısmen iptali ile takibin 2.980,00.-TL asıl alacak ve 1.217,76.-TL işlemiş faiz üzerinden devamına, asıl alacak miktarı olan 2.980,00.-TL'nin %20'si oranında hesap edilecek icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
+Dava ortak gider alacağına yönelik başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
+Kat Mülkiyeti Kanununun 20. maddesine göre; kat maliklerinden her biri aralarında başka türlü anlaşma olmadıkça kapıcı, kaloriferci, bahçıvan ve bekçi giderlerine ve bunlar için toplanacak avansa eşit olarak katılmakla yükümlüdür. Kat malikleri ortak yer veya tesisler üzerindeki kullanma hakkından vazgeçmek veya kendi bağımsız bölümünün durumu dolayısıyla bunlardan faydalanmaya lüzum ve ihtiyaç bulunmadığını ileri sürmek suretiyle bu gider ve avans payını ödemekten kaçınamaz.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, davacı kat malikinin ödemekle yükümlü olduğu ortak gider alacağının belirlenerek oluşan sonuca göre karar verilmesi usul ve kanuna uygun bulunduğundan, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 03/12/2018 günü oy birliği ile karar verildi.
