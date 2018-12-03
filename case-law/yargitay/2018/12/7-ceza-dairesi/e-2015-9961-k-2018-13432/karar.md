@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2015/9961 E. , 2018/13432 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : 29/04/2013 tarihli karar ile sanıklar hakkında hükümlülük, müsadere, iade; 09/09/2013 ve 17/09/2013 tarihli ek kararlar ile sanıkların temyiz taleplerinin reddine, 18/09/2013 tarihli ek karar ile sanıklar müdafiinin eski hale getirme talebinin kabulüne
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıklar ... ve ...’nin eski hale getirme talebinde bulundukları, mahkeme tarafından 09.09.2013 ve 17.09.2013 tarihli ek kararlar ile eski hale getirme taleplerinin reddine, sanıklar müdafiinin eski hale getirme talebinin 18.09.2013 tarihli ek karar ile kabulüne karar verilmiş ise de; temyiz talebi ile birlikte yapılan eski hale getirme talebi 5271 sayılı CMK’nun 42/1. maddesi gereğince Yargıtayca karara bağlanacağından, sanıklara yapılan gıyabi karar tebliğinin usulsüz olduğu anlaşılmakla, 09.09.2013, 17.09.2013 ve 18.09.2013 tarihli ek kararlar kaldırılmak suretiyle, öğrenme üzerine sanıkların temyizinin süresinde olduğu kabul edilerek yapılan incelemede;
+1. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+2. Dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde “TCK'nun 54. maddesi uyarınca müsaderesine" hükmedilmesi,
+Yasaya aykırı, sanıklar ... ve ... ile sanıklar müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi gereğince;
+1. Hükmün TCK'nun 53. maddesinin uygulanmasına ilişkin bendinden sonra gelecek şekilde “24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK’nun 53/1-2-3. madde ve fıkralarının tatbikine,” ifadesinin eklenmesi,
+2. Hükmün müsadereye ilişkin bendindeki “TCK’nın 54” ibaresinin çıkartılarak, yerine "5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi” ibaresinin yazılması ile diğer hususların aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 03.12.2018 tarihinde oy birliği ile karar verildi.
