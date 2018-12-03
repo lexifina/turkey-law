@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2016/11559 E. , 2018/7561 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 10. Asliye Ticaret Mahkemesi’nce verilen 11/05/2015 gün ve 2013/280-2015/318 sayılı kararı bozan Daire’nin 13/06/2016 gün ve 2015/11432-2016/6506 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacılar vekili, davalı tarafından müvekkillerinin murisi ... hakkında ipoteğin paraya çevrilmesi yoluyla icra takibi yapıldığını, ipotek akit tablosunda kredi faiz oranının % 84 olarak belirlenmesine rağmen, davalı tarafından 18.902,74 TL olan anaparaya muacceliyetten icra takip tarihine kadar % 126 temerrüt faizi işletilmek suretiyle fazla tahsilat yapıldığını, müvekkilleri murisinin 1/4 hissesine isabet eden miktarın ancak icra dosyası üzerinde yapılacak bilirkişi incelemesi ile netleşeceğini ileri sürerek, 1.000 TL belirsiz alacağın davalıdan tahsiline karar verilmesini talep ve dava etmiş, 09.02.2015 harç tarihli ıslah dilekçesi ile talebini 17.841,95 TL'ye çıkarmıştır.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davanın kabulü ile 17.841,95 TL'nin 03.08.2012 ödeme tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline dair verilen kararın davalı vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Bu kez, davacılar vekili karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyenlerden alınarak Hazine'ye gelir kaydedilmesine, 03/12/2018 tarihinde oybirliğiyle karar verildi.
