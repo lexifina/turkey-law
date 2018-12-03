@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/2718 E. , 2018/11489 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-a-b, 62/1, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Soruşturma evresinde 15/06/2011 tarihinde beyanı alınan katılanın CMK'nın 253. maddesi uyarınca uzlaşmak istemediği yönünde beyanda bulunduğu anlaşılmakla, tebliğnamede CMK'nın 254. maddesindeki değişiklikler göz önünde bulundurularak taraflar arasında uzlaştırma işlemlerinin yapılması gerektiği gerekçesiyle bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusur durumuna ve katılanın zararının giderildiğine ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında TCK'nın 89/1. maddesi uyarınca belirlenen 180 gün karşılığı adli para cezasında aynı kanunun 89/2-a-b maddesi uyarınca 1/2 artırım yapıldıktan sonra belirlen 270 gün karşılığı adli para cezasından 1/6 oranında takdiri indirim uygulandıktan sonra sanığın 225 gün karşılığı adli para cezası ile cezalandırılmasına karar verilmesi gerekirken, hesap hatası neticesinde 235 gün karşılığı adli para cezası ile cezalandırılmasına karar verilmesi,
+Kanuna aykırı olup, sanığın ceza miktarının hesaplanmasına ilişkin temyiz itirazı yerinde görülerek hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının "üçüncü" paragrafında bulunan “235" ibaresinin hükümden çıkarılarak yerine “225” ibaresinin eklenmesi, "dördüncü" paragrafında yer alan "235 tam gün karşılığı toplam 4700,00 T.L." ibaresinin hükümden çıkarılarak yerine " 225 tam gün karşılığı toplam 4.500 TL" ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün isteme aykırı olarak DÜZELTİLEREK ONANMASINA, 03/12/2018 tarihinde oybirliğiyle karar verildi.
