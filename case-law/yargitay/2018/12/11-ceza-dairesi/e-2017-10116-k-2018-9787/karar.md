@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/10116 E. , 2018/9787 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık müdafiinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Suç tarihi itibarıyla sanığın adli sicil kaydında yalnızca hükmün açıklanmasının geri bırakılmasına ilişkin karar mevcut olup, ayrıntıları Yargıtay Ceza Genel Kurulu‘nun 19.02.2008 gün ve 346-25 sayılı kararında vurgulandığı üzere, kurulan mahkumiyet hükmünün hukuki bir sonuç doğurmamasını ifade eden ve doğurduğu sonuçlar itibarıyla karma bir özelliğe sahip bulunan hükmün açıklanmasının geri bırakılması kurumunun davayı sonuçlandıran ve uyuşmazlığı çözen bir hüküm niteliğinde olmadığı, dolayısıyla suç tarihi itibarıyla sanığın kasten suç işlediğine dair kesinleşmiş mahkumiyet hükmünün bulunmadığı, 5271 sayılı CMK'nin 231. maddesinin 8. fıkrasına eklenen 2. cümle hükmünün suç tarihinden sonra yürürlüğe girdiği gözetilmeden, hükmolunan hapis cezası yeniden suç işlemeyeceği yönünde olumlu kanaat oluşması nedeniyle ertelenen sanık hakkında ''Sanığın adli sicil sabıka kaydında yer alan hükmün açıklanmasının geri bırakılmasına ilişkin ilam bulunduğu anlaşıldığından sanık hakkında takdiren CMK'nin 231. maddesinin uygulanmasına yer olmadığına'' biçimindeki yasal olmayan gerekçe ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 03.12.2018 tarihinde oy birliğiyle karar verildi.
