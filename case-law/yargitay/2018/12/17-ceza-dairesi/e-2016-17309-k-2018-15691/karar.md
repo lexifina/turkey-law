@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2016/17309 E. , 2018/15691 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme, başkasına ait kimlik veya kimlik bilgilerini kullanmak iftira
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme ve başkasına ait kimlik veya kimlik bilgilerini kullanma suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanığın, olay günü temyiz dışı sanıklar ...r ile birlikte müştekiye ait eve girmeye çalışırken yakalandığı, sanığın bu olayla ilgili aşamalarda ve yargılama sırasında ağabeyi olan müşteki ... ait kimlik bilgilerini kullandığı, ilk yargılamaya konu Tire Asliye Ceza Mahkemesi'nin 16/02/2009 tarih, 2008/259 Esas ve 2009/80 Karar sayılı kararının sanığın kimlik bilgilerini kullandığı ....yönünden 17/07/2009 tarihinde temyiz edilmeden kesinleştiği, bu dosya kapsamındaki sanıklar...r yönünde ise temyiz incelemesinin Yargıtay 13. Ceza Dairesi'nce yapılarak, 27/01/2014 tarih, 2013/36351 Esas ve 2014/2106 sayılı kararla muktezaya bağlandığı, yargılamanın yenilenmesi talebinin kabulü sonunda ... hakkındaki kesinleşmiş hükümlerin iptali ile olayın gerçek faili sanık ... hakkında kurulan sonraki hükmün de temyiz incelemesinin diğer sanıklar hakkındaki önceki hükmü inceleyerek görüş açıklayan dairece yapılması gerekmesine göre, işin incelemesi Yüksek 13. Ceza Dairesi'nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın adı geçen Daireye GÖNDERİLMESİNE, 03/12/2018 tarihinde oy birliğiyle karar verildi.
