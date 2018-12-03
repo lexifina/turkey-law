@@ -1,0 +1,16 @@
+21. Hukuk Dairesi 2017/3710 E. , 2018/8902 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı, davalılardan işverenlere ait iş yerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, asıl ve birleşen davanın ispatlanamadığından reddine karar vermiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen ......la dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dava, davacının davalı işverenlere ait iş yerinde geçen ve davalı Kuruma bildirilmeyen sigortalı çalışmalarının tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasa'nın 79/10. ve 5510 sayılı Yasa'nın 86/9. maddeleri bu tip hizmet tespiti davaları için özel bir ispat yöntemi öngörmemiş ise de, davanın niteliği kamu düzenini ilgilendirdiği ve bu nedenle özel bir duyarlılık ve özenle yürütülmesi gerektiği Yargıtay'ın ve giderek Dairemizin yerleşmiş içtihadı gereğidir.
+Bu tür davalarda öncelikle davacının çalışmasına ilişkin belgelerin işveren tarafından verilip verilmediği yöntemince araştırılmalıdır. Bu koşul oluşmuşsa işyerinin gerçekten var olup olmadığı kanun kapsamında veya kapsama alınacak nitelikte bulunup bulunmadığı eksiksiz bir şekilde belirlenmeli daha sonra çalışma olgusunun varlığı özel bir duyarlılıkla araştırılmalıdır. Çalışma olgusu her türlü delille ispat edilebilirse de çalışmanın konusu niteliği başlangıç ve bitiş tarihleri hususlarında tanık sözleri değerlendirilmeli, dinlenen tanıkların davacı ile aynı dönemlerde işyerinde çalışmış ve işverenin resmi kayıtlara geçmiş bordro tanıkları yada komşu işverenlerin aynı nitelikte işi yapan ve bordrolarına resmi kayıtlarına geçmiş çalışanlardan seçilmesine özen gösterilmelidir. Bu tanıkların ifadeleri ile çalışma olgusu hiçbir kuşku ve duraksamaya yer vermeyecek şekilde belirlenmelidir. Yargıtay Hukuk Genel Kurulunun 16.9.1999 gün 1999/21-510-527, 30.6.1999 gün 1999/21-549-555- 3.11.2004 gün 2004/21- 480-579 sayılı kararları da bu doğrultudadır.
+Somut olayda, işbu davanın hizmet tespiti talebine ilişkin olduğu, davacı ve işverenler arasında görülmekte olan işçilik alacakları istemine ilişkin ...... Asliye Hukuk Mahkemesi’nin 2009/554E sayılı dosyasında 04.06.2014 tarihli celsede dosyanın hizmet tespiti davası ile birleştirilmesine karar verildiği, ancak eldeki dosyada 02.12.2014 tarihli celsede her iki dosyanın tefrikine karar verilmişken, 12.05.2015 tarihli son celsede dosyaların tefrik edildiği göz önünde bulundurulmaksızın her iki dosya bakımından da karar verildiği anlaşılmıştır. Her iki dosyanın tefrik edildiği dikkate alınmadan sadece hizmet tespiti talebi bakımından hüküm kurmak gerekirken işçilik alacakları istemi hakkında da karar verilmiş olması hatalıdır. Mahkemece salt hizmet tespiti istemi hakkında karar verilmesi gerekirken yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine,
+sair yönler incelenmeksizin 03.12.2018 gününde oybirliğiyle karar verildi.
