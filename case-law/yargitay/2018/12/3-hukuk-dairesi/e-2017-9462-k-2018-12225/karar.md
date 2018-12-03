@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2017/9462 E. , 2018/12225 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen ...... tespit davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+...... harca tabi davalarda verilen esasa ilişkin hükümlerin temyizi sırasında, mahkeme kararında gösterilen ...... karar ve ilam harcının dörtte biri, temyiz harcı olarak peşin alınır. Yargıtay Daireleri ve Hukuk Genel Kurulu, yasa uyarınca alınması gereken miktarda temyiz harcının temyiz edenden alınmış olup olmadığını re'sen inceler. Harçlar Kanununun 32.maddesine göre yargı işlemlerinden alınacak harçlar ödenmedikçe müteakip işlemler yapılamaz.
+Somut olayda, Yerel Mahkeme, davanın hukuksal niteliğine uygun şekilde, dava değeri üzerinden ...... karar ve ilam harcına hükmetmiş olmasına rağmen, temyiz eden davalıdan Yargıtay temyiz karar harcı eksik alınmıştır. Davada hüküm altına alınan değer ve harç miktarına göre alınması gereken 666,15 TL ...... temyiz karar harcının, 29,20 TL olarak eksik yatırıldığı anlaşıldığından, 636,95 TL eksik harcın ikmali için HUMK 434/3. (HMK'nun 366. maddesi yollamasıyla aynı Kanun'un 344.) maddesi gereğince ......... çıkarılması, verilecek 7 günlük kesin süre içerisinde eksik temyiz karar harcının yatırılması, aksi halde temyizden vazgeçmiş sayılacağı hususunun .........da belirtilmesi, verilen kesin süre içinde istenen temyiz harcı tamamlanmadığı takdirde Mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde .........da uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenilmesi, bu konuda 25.01.1985 tarih ve 5/1 sayılı Yargıtay......... Kararının kapsamının gözönünde bulundurulması; süresi içerisinde harç yatırıldığı takdirde, temyiz incelemesi yapılmak üzere dosyanın gönderilmesi için Yerel Mahkemeye GERİ ÇEVRİLMESİNE, 03.12.2018 tarihinde oy birliğiyle karar verildi.
