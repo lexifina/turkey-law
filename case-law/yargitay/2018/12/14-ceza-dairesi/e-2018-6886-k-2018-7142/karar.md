@@ -1,0 +1,8 @@
+14. Ceza Dairesi 2018/6886 E. , 2018/7142 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+İlk derece mahkemesince bozma üzerine verilen hüküm temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Dairemizin 07.03.2018 tarihli 2017/798 Esas 2018/1625 Karar sayılı tevdii kararında sanık ... Özmenle ilgili olarak; 11.01.2011 tarih ve 6099 sayılı Kanunla değişik 7201 sayılı Tebligat Kanununun 10/2. maddesi gereğince tebligatın muhatabın bilinen en son adresine yapılması, bilinen en son adresinin tebligata elverişli olmaması veya tebligat yapılamaması halinde adres kayıt sistemindeki adresine tebligat yapılması gerektiği, bu adrese de tebligat yapılamaması durumunda aynı Kanunun 21/2. maddesi gereğince MERNİS adresine tebligat yapılması gerektiği belirtildiği ve dosya kapsamına göre sanık ...'in en son bildirdiği adresin ".. cad. ... sok. No: 27/14 Dikmen ..Ankara" olduğu halde sanık ...'in yargılama sırasında bildirdiği en son adresine yerine MERNİS adresi olduğu anlaşılan adresine tebligatın çıkartılması ve bunun da iade gelmesi üzerine aynı adrese MERNİS adresi olduğu belirtilerek çıkartılması nedeniyle Tebligat Kanunu'nun 21/2. Maddesine göre yapılan tebligatın usulüne uygun olmadığı anlaşıldığından, sanık ...'e usulüne uygun şekilde gerekçeli kararın tebliğiyle verildiği takdirde temyiz ve cevap dilekçelerinin eklenip hüküm temyiz edildiği takdirde bu hususta ek tebliğname düzenlendikten sonra Dairemize iade edilmek üzere esası incelenmeyen dosyanın mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 03.12.2018 tarihinde oy birliğiyle karar verildi.
