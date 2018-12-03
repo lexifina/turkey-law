@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/5485 E. , 2018/11485 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Iğdır 1. Ağır Ceza Mahkemesinin 21/02/2017 tarih, 2017/938- 2017/925 sayılı ilamının kaldırılarak, davacı lehine takdir edilen 75.000 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine, istinaf başvurusunun DÜZELTİLEREKESASTAN REDDİNE
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, Erzurum Bölge Adliye Mahkemesi 3. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 16/06/2017 tarih, 2017/938 – 2017/925 sayılı "istinaf başvurusunun düzeltilerek esastan reddine" ilişkin kararı davalı vekili ve davacı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Davanın niteliğine göre, davacı vekilinin duruşmalı inceleme talebinin 5271 sayılı CMK'nın 299/1. maddesi gereğince reddine karar verilmekle;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerektiği, bu kapsamda düzeltilerek esastan reddine karar verilen Iğdır 1. Ağır Ceza Mahkemesinin 21/02/2017 tarih, 2017/938-2017/925 sayılı ilamındaki manevi tazminat miktarının dosya kapsamına uygun olduğu hususu da gözetilmeden, davacı lehine belirlenen ölçütlere uymayacak miktarda eksik manevi tazminata hükmolunması,
+Bozmayı gerektirmiş, davacı vekilinin temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle istem gibi Erzurum Bölge Adliye Mahkemesi 3 Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 16/06/2017 tarih, 2017/938 – 2017/925 sayılı "istinaf başvurusunun düzeltilerek esastan reddine" dair hükmünün 5271 sayılı CMK'nın 302/2. madde ve fıkrası uyarınca BOZULMASINA, 03/12/2018 tarihinde oybirliğiyle karar verildi.
