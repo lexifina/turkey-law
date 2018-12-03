@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2017/1797 E. , 2018/7577 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Hukuk Mahkemesi’nce bozmaya uyularak verilen 17.02.2017 tarih ve 2016/20-2017/112 sayılı kararın Yargıtayca incelenmesinin davacı tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkiline ait kayısı ürününün, don rizikolarına karşı davalı tarafından sigorta edildiğini, 2010 yılı Mart ayı içinde meydana gelen don olayı nedeniyle kayısı ağaçlarındaki meyvelerin zarar gördüğünü, talep edilmesine rağmen davalı tarafından hasar bedelinin ödenmediğini ileri sürerek, 28.396 TL'nin olay tarihinden itibaren reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, hasarın ağaçların çiçeklenme döneminde meydana geldiğini, don rizikosunun ise meyve bağlama dönemini kapsadığını, bu nedenle rizikonun sigorta teminatı dışında kaldığını, davacının dava konusu olay nedeniyle uğradığı zararın devlet tarafından karşılandığını savunarak, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılama, bilirkişi raporu ve tüm dosya kapsamına göre, taraflar arasında imzalanan poliçelere göre sigorta başlangıç tarihinin 19/03/2010 tarihi olduğu, davaya konu don olayının ise 17/03/2010 gecesi yaşandığı, poliçe döneminden önce meydana gelen düşük sıcaklıklar nedeni ile ağaçlardaki çiçeklerin ölmüş olduğu, poliçenin hasar sonrasında tanzim edildiği bu nedenle sigorta şirketinin tazminat ödemekle yükümlü olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı davacı temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacının bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacının bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 03/12/2018 tarihinde oybirliğiyle karar verildi.
