@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2018/5160 E. , 2018/15472 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet, başvurunun esastan reddi
+
+Antalya Bölge Adliye Mahkemesince; verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanıklar hakkında konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemelerinde;
+Hükmolunan cezaların miktarları ve türleri gözetildiğinde, 5271 sayılı CMK'nın 286/2-a maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezaları ile miktarı ne olursa olsun adli para cezalarına ilişkin istinaf başvurusunun esastan reddine dair Bölge Adliye Mahkemesi kararlarının temyizleri mümkün olmadığından, sanık ... ve müdafii ile sanık ...’ın temyiz istemlerinin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+II-Sanıklar hakkında hırsızlık suçlarından kurulan hükümlerin temyiz incelemelerine gelince;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanun'un 294. maddesinin ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanun'un 301. maddesinin ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlendiği de gözetilerek sanık ... ve müdafiinin ile sanık ...’ın temyiz istemlerinin sanık ...’in suçu işlediğine dair kesin delil olmadığına, cezaların alt sınırdan uzaklaşılarak verildiğine, TCK’nın 62. maddesinin uygulanmadığına, etkin pişmanlık hükümlerinden faydalanmak istediğine olduğu belirlenerek maddi vakıa denetimi gerektiren nedenler dışındaki sebeplere yönelik yapılan incelemede;
+
+Mahkemenin alt sınırdan uzaklaşma ve TCK’nın 62. maddesini uygulamama gerekçelerinin yasal ve yeterli olduğu, sanıkların, katılanın zararını gidermedikleri bu nedenle etkin pişmanlık hükümlerinin uygulanmamasının yerinde olduğu, sanıklar hakkında hırsızlık suçlarından kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık ... ve müdafii ile sanık ...’ın yerinde görülmeyen temyiz nedenlerinin reddiyle, CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 03.12.2018 tarihinde oy birliğiyle karar verildi.
