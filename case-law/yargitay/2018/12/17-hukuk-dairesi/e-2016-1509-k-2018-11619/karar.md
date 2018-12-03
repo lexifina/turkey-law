@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2016/1509 E. , 2018/11619 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yargılaması sonunda; kararda yazılı nedenlerle davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... ve ... A.Ş. vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, 04.12.2009 tarihinde, davalıların sürücü, işleten, malik ve trafik sigortacısı oldukları belediye otobüsünün yaya müvekkiline çarptığını ve yaralanmasına neden olduğunu, öğrenci olan davacının okulunu bir dönem uzatmak zorunda kaldığını belirterek, fazlaya dair hakları saklı kalmak kaydı ile 1.000,00 TL maddi ve 10.000,00 TL manevi tazminatın (sigorta şirketi maddi tazminattan sorumlu) olay tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş, talebini ıslah etmiştir.
+Davalılar vekilleri, davanın reddini savunmuşlardır.
+Mahkemece, maddi tazminat isteminin kabulü ile, 17.281,92 TL'nin dava tarihi olan 25/12/2012 tarihinden işleyecek yasal faiziyle davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, manevi tazminat isteminin kısmen kabulü ile, 3.000,00 TL manevi tazminatın olay tarihi olan 31/08/2010 tarihinden itibaren yasal faizi ile davalılar ..., ... ve ... Genel Müdürlüğün'den müştereken ve müteselsilen alınarak davacıya verilmesine, manevi tazminata ilişkin fazlaya ilişkin talebin
+reddine karar verilmiş; hüküm, davalılar ... ve ... A.Ş. vekilleri tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle, oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve maddi tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına ve manevi tazminatın takdirinde B.K.nun 47.maddesindeki özel haller dikkate alınarak hak ve nesafet kuralları çerçevesinde hüküm kurulmuş olmasına göre, davalılar ... ve ... A.Ş. vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 585,50 TL kalan onama harcının temyiz eden davalılar ... ve ... A.Ş.'den alınmasına 03/12/2018 gününde oybirliğiyle karar verildi.
