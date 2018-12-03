@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/6068 E. , 2018/11500 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasıyla TCK'nın 179/3-2, 62/1, 50/1-a, 52/2-4. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanununun 179/2-3, 62/1. maddeleri gereğince 1 ay gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Selçuk (kapatılan) Sulh Ceza Mahkemesinin 15/05/2012 tarihli ve 2012/59 esas, 2012/227 sayılı kararının 14/06/2012 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 15/02/2015 tarihinde kasten yaralama suçunu işlediği ve Selçuk Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 18/06/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Selçuk Asliye Ceza Mahkemesinin 22/10/2015 tarihli ve 2015/416 esas, 2015/424 sayılı kararını kapsayan dosya incelendi.
+Olay günü 212 promil alkollü olarak araç kullandığı tespit edilen sanık hakkında, tespit edilen alkol düzeyi ve kastının yoğunluğu göz önünde bulundurularak, adalet ve hakkaniyet kurallarına uygun olarak cezanın alt sınırından uzaklaşılmak suretiyle cezanın belirlenmesi gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın verilen kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 03/12/2018 tarihinde oybirliği ile karar verildi.
