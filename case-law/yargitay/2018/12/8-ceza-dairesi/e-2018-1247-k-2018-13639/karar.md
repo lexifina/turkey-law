@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2018/1247 E. , 2018/13639 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu’nun 197/1, 62. ve 52/2. maddeleri gereğince 2 yıl 1 ay hapis ve 1.000,00 Türk lirası adli para cezası ile cezalandırılmasına dair ... 5. Ağır Ceza Mahkemesinin 26.04.2017 tarihli ve 2017/114 esas, 2017/140 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre,
+1-) Hüküm gerekçesinde ve hüküm kısmında cezanın alt sınırdan uzaklaşılarak teşdiden uygulanacağı ve para cezası uygulanırken alt sınırdan uzaklaşıldığı belirtildiği halde, 5237 sayılı Kanun'un 197/1. maddesinde düzenlenen cezanın alt sınırı olan 2 yıl hapis cezasına hükmedilmek suretiyle temel cezanın belirlenmesinde,
+2-) Sanık hakkında parada sahtecilik suçundan, 5237 sayılı Türk Ceza Kanunu’nun 197/1. maddesi uyarınca tayin edilen 2 yıl hapis ve 60 gün adli para cezasından, anılan Kanun’un 62/1. maddesi gereğince 1/6 oranında indirim yapılması neticesinde 1 yıl 8 ay hapis ve 50 gün adli para cezası yerine, 2 yıl 1 ay hapis ve 50 gün adli para cezasına hükmedilmek suretiyle fazla ceza verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 11.01.2018 gün ve 12400 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 17.01.2018 gün ve KYB/2018...4125 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Mahkemenin kabul ve uygulamasında; davaya konu para meblağına, sanığın suç işleme eğilimine ve sanığın kastının yoğunluğuna göre cezanın teşdiden tayin edilmesi, takdiri indirim uygulaması sonucu hapis cezasının da 2 yıl 1 ay hapis olarak belirlenmesi nedeniyle temel hapis cezasının sehven ''2 yıl 6 ay'' yerine ''2 yıl'' olarak yazıldığının anlaşılması ve bu hatanın sonuca etkili olmaması karşısında; maddi hata olarak nitelendirilebilecek hususlarla ilgili olarak kanun yararına bozma yoluna başvurma olanağının bulunmaması nedeniyle Adalet Bakanlığı'nın kanun yararına bozma
+istemine dayalı Yargıtay Cumhuriyet Başsavcılığı'nca düzenlenen kanun yararına bozma isteminin REDDİNE, dosyanın Adalet Bakanlığına gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 03.12.2018 gününde oybirliğiyle karar verildi.
