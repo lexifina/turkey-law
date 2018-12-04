@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/4995 E. , 2018/9826 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, özel belgede sahtecilik
+HÜKÜM : Düşme
+
+5237 sayılı Türk Ceza Kanunu‘nun 7 ve 5252 sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "kanun hükmü gereğince sahteliği sabit oluncaya kadar geçerli olan belgede sahtecilik" suçunun suç tarihinde yürürlükte bulunan 765 sayılı TCK'nin 342/2 ve sonradan yürürlüğe giren 5237 sayılı TCK'nin 204/1-3. maddelerinde düzenlenen suçu oluşturduğu, bu suçun yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla tabi olduğu, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK'nin 102/3, 104/2. maddelerinde öngörülen 15 yıllık olağanüstü dava zaman aşımının, suça konu en son belgenin düzenlendiği 30.06.2003 tarihten hüküm tarihine kadar gerçekleşmediği gözetilmeden, yazılı şekilde kamu davasının düşürülmesine karar verilmesi,
+Yasaya aykırı, katılanın temyiz itirazları bu nedenle yerinde olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak suçun işlendiği tarihten temyiz inceleme tarihine kadar 765 sayılı TCK'nin 102/3, 104/2 maddelerinde öngörülen dava zaman aşımının gerçekleştiği anlaşıldığından ve bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanunun 322. maddesi gereğince sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle 765 sayılı TCK’nin 102/4, 104/2 ve 5271 sayılı CMK’nin 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 04.12.2018 tarihinde oy birliği ile karar verildi.
