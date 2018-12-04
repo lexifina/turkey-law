@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2016/5642 E. , 2018/9799 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+I- Sanık hakkında 2008, 2009, 2010, 2011 ve 2012 takvim yıllarında sahte fatura düzenlemek suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Sanığın her takvim yılı içerisinde farklı tarihlerde birden fazla sahte fatura düzenlemesine karşın, hakkında TCK‘nin 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanmaması, aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip sanığın suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezaları artırıcı nedenin bulunmadığı, azaltıcı sebebin ise nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş incelenen dosyaya göre verilen hükümlerde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin istem gibi ONANMASINA,
+II- Sanık hakkında defter belge ibraz etmemek suçundan kurulan hükme yönelik sanığın temyiz itirazlarının incelenmesine gelince;
+1- 213 sayılı Yasanın 139. maddesinde yazılı istisnalardan birinin bulunmaması halinde vergi incelemesinin mükellefin işyerinde yapılması gerektiği, sanığa vergi denetmeni tarafından defter ve belgelerini ibraz etmesi için çıkarılan tebligatın işyerinde bizzat sanığa 08.05.2012 tarihinde yapıldığı anlaşılmakla, hesapların dairede incelenmesine imkan veren 213 sayılı Yasanın 139/2. maddesindeki istisnalardan birinin varlığının önceden belirlenip belirlenmediğinin incelemeyi yapan vergi denetmeninden sorulması, işyeri dışında inceleme yapılmasına ilişkin bir tespiti varsa belgesinin dosyaya ibrazının istenmesi, aksi takdirde yapılan tebligatın hukuki geçerliliği bulunmadığından sanığın beraatine karar verilmesi gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde hüküm tesisi,
+2- Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 04.12.2018 tarihinde oy birliği ile karar verildi.
