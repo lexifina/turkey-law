@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2018/5845 E. , 2018/17543 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme, resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yokluklarında verilen 04.07.2008 tarihli kararın sanık ...'e 20.08.2008 tarihinde tebliğ edildiği, sanığın tebliğ tarihinde cezaevinde olması sebebiyle temyiz isteminin süresinde olduğunun kabulü gerektiği; yine diğer sanık ...'a 18.08.2008 tarihinde tebliğ edildiği, sanık ...'ın da tebliğ tarihinde cezaevinde olduğu ve mahkemece 22.08.2011 tarihli ek kararla sanığın eski hale getirme talebinin reddine karar verildiği anlaşılmakta ise de temyiz dilekçesi ve eski hale getirme talepli istemin birlikte verilmesi halinde, karar verme yetkisi Yargıtay'ın ilgili dairesine ait olduğundan mahkemenin 22.08.2011 tarih, 2007/502 Esas ve 2008/316 Karar sayılı ek kararının yok hükmünde olduğu ve sanık ...'ın temyiz isteminin de süresinde olduğu kabul edilerek yapılan incelemede;
+Sanıkların eylemlerine uyan 5237 sayılı TCK'nın 142/1-b; 116/1, 119/1-c; 151/1. maddelerinde düzenlenen hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme; ayrıca sanık ...'nın eylemine uyan TCK'nın 268/1. yollamasıyla TCK'nın 267/1. maddesinde düzenlenen başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçları için öngörülen cezaların türü ve üst sınırlarına göre, aynı Kanunun 66/1-e maddesinde öngörülen 8 yıllık asli zamanaşımının, karar tarihi olan 04.07.2008 tarihinden Dairemizin inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ...'ın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi aracılığıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, 5271 sayılı CMK’nın 223/8. maddesi uyarınca sanıklar hakkında açılan kamu davalarının zamanaşımı nedeniyle DÜŞMESİNE, 04.12.2018 gününde oy birliğiyle karar verildi.
