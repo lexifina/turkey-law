@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/36595 E. , 2018/8927 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 52 ve 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanık ...’un, asker arkadaşı olan katılan ... Baba’yı arayarak, “reşat altını bulduklarını, bu altınları güvendikleri kişiye ucuza satacaklarını” söylemesi üzerine, katılanlar Nurettin ile ... nın birlikte ... ’a geldikleri, kendilerini sanık ...’un karşılayarak, aynı suçtan haklarında ayrıca kamu davası açılan ...,...,... ’ın yanına gittikleri, burada altınların tanesinin 400 TL karşılığında satımı hususunda anlaşmaları üzerine katılan Nurettin’in 100 adet karşılığı olmak üzere 40.000 TL parayı ... ’a verdiği, sanık ... ile ... un altınları getirmek üzere para ile birlikte evden dışarı çıktıkları, bir süre sonra ise evde kalan .... ’ın dışarı çıkmaya çalıştığı esnada, katılan ... n’in polise haber vermesi üzerine yakalandığı, bu surette sanığın hileli eylemlerle haksız menfaat temin ettiği, sanığın suçtan kurtulmaya yönelik soyut savunması, katılan ve tanık anlatımları, teşhis tutanağı, suçta kullanılan cep telefonuna ait abonelik sözleşmesindeki imzanın sanığın eli ürünü olduğuna dair alınan kriminal rapor, taraflar arasında uzlaşmanın sağlanamadığına ilişkin uzlaştırma raporu ve tüm dosya kapsamından anlaşıldığından, sanık hakkında dolandırıcılık suçundan verilen mahkumiyet hükmünde her hangi bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın suçun sübut bulmadığına yönelik temyiz itirazının reddi ile hükmün ONANMASINA, 04/12/2018 tarihinde oybirliğiyle karar verildi.
