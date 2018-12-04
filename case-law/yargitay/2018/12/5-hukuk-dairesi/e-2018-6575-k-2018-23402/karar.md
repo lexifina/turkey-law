@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2018/6575 E. , 2018/23402 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 15/03/2018 gün ve 2016/26158 Esas - 2018/4673 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+1)Dava konusu taşınmazın değerlendirme tarihi; hükme esas alınan bilirkişi raporunda somut emsal kabul edilen taşınmazın bilirkişilerce değerlendirmeye esas alınan satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parselleri mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parselleri mi oldukları ve imar parseli iseler kesilen, değil iseler kesilecek düzenleme ortaklık payı oranı ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden sorulduktan,
+2)Değerlendirme tarihi olan 2015 yılında, dava konusu taşınmaz ile hükme esas alınan bilirkişi raporunda emsal kabul edilen taşınmazın, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m² değerlerinin, ilgili ... Emlak Vergi Dairesinden istenildikten,
+3)Şehir Hali Hazır Haritası üzerinde dava konusu taşınmaz ile emsal kabul edilen taşınmazın birbirlerine olan mesafeleri ve bu taşınmazların ilçenin merkezi yerlerine (adliye, hükümet konağı, belediye binası, ticari nitelikte olan yerler gibi) olan uzaklıkları fen bilirkişiye işaretlettirildikten,
+4)Bilirkişi kurullarınca incelenen ve değer biçmeye esas alınan emsal taşınmazın, bilirkişi raporlarında belirtilen tarihteki satışına ilişkin alıcı, satıcı, satış tarihi, satış bedeli ve yüzölçümünü gösterir şekilde tapu kayıtlarının Tapu Müdürlüğü’nden getirtildikten,
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine, GERİ ÇEVRİLMESİNE, 04/12/2018 gününde oybirliğiyle karar verildi.
