@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2018/8913 E. , 2018/13822 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 07.04.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; EŞME Asliye Ceza Mahkemesinin 06.02.2014 gün ve 2013/271 esas, 2014/21 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+1- İftira suçunun oluşabilmesi için; yetkili makamlara ihbar veya şikayette bulunarak işlemediğini bildiği halde, hakkında soruşturma ve kovuşturma başlatılmasını ya da idari bir yaptırım uygulanmasını sağlamak için bir kimseye hukuka aykırı bir fiil isnat edilmesinin gerektiği, sanığın aşamalardaki savunmalarına ve dosya kapsamına göre, katılan ve sanık arasındaki ilişki süreci ve yaralanmaların bölgesi ve çeşitleri dikkate alındığında eyleminin kesin olarak, suç işlemediğini bildiği kimseye suç atmak biçiminde olduğu sabit olmadığından Anayasanın 74. maddesi ile garanti altına alınan "anayasal dilekçe...şikayet hakkını kullanma" niteliğinde bulunduğunun kabulü gerekmesi nedeniyle unsurları itibariyle oluşmayan iftira suçundan beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kabul ve uygulamaya göre de;
+2- İftira suçunu fiilin maddi eser ve delillerini uydurarak işlediği anlaşılan sanık hakkında, TCK.nun 267/2. maddesinin uygulanmaması suretiyle eksik ceza tayini,
+3- Kovuşturma başlamadan önce gerçeğe döndüğü anlaşılan sanık hakkında TCK.nun 269/2. maddesinde düzenlenen etkin pişmanlık hükmünün uygulanması gerektiğinin gözetilmemesi,
+4- Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında CMK.nun 231/11. maddesine aykırı olarak tayin edilen hapis cezasının ertelenmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. ve 326/son maddeleri gereğince BOZULMASINA, 04.12.2018 gününde oybirliğiyle karar verildi.
