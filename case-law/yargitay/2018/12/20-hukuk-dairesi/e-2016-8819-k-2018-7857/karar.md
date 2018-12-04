@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2016/8819 E. , 2018/7857 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı ve bir kısım davalılar tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+K A R A R
+Temyiz incelemesi yapılabilmesi için;
+Çekişmeli taşınmazın bulunduğu Esenköy köyünde 1944 yılında 3116 sayılı Kanun hükümlerine göre yapılıp kesinleşen ... kadastrosu, 21.09.1982 tarihinde ilân edilip kesinleşen aplikasyon ve 6831 sayılı Kanunun 1744 sayılı Kanun ile değişik 2. madde uygulaması, 25.07.1990 tarihinde ilân edilip kesinleşen 6831 sayılı Kanunun 3302 sayılı Kanun ile değişik 2/B madde uygulaması, 6831 sayılı Kanunun 4999 sayılı Kanun ile değişik 9. maddesi kapsamında 19.07.2010 tarihinde ilân edilen düzeltme işlemine ait, işe başlama, işi bitirme, çalışma tutanakları ile askı ilân tutanaklarının ve ... tahdit haritaları ile aplikasyon ve 2/B haritalarının dava konusu taşınmazı ilgilendiren ... noktalarını gösterir orjinalinden çekilmiş renkli fotokopi örneğinin eksiksiz bir şekilde ilgili yerden getirtildikten sonra,
+Dava dosyasının, raporları hükme dayanak yapılan ... ve fen bilirkişilerine verilerek; çekişmeli taşınmazın bulunduğu köyde kesinleşmiş ... kadastrosu, aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 ... tahdit sınır (...) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların ... kadastrosu ve aplikasyon hattına göre konumu, ... kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle müşterek imzalı, açıklamalı krokili ek rapor alınıp bu dosyaya konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 04/12/2018 günü oybirliğiyle karar verildi.
