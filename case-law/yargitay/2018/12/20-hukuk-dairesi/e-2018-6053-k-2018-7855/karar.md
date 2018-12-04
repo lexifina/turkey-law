@@ -1,0 +1,7 @@
+20. Hukuk Dairesi 2018/6053 E. , 2018/7855 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+
+Taraflar arasında ... 1. Asliye Ticaret Mahkemesinin 2016/601 Esas sayılı dosyasında görülen menfi tespit davası sırasında davalı tarafından reddi hâkim yoluna başvurulmuş, ret talebini inceleyen merci tarafından verilen reddi hâkim talebinin reddi kararına karşı davalılar tarafından istinaf başvurusunda bulunulması üzerine ... Bölge Adliye Mahkemesi 37. Hukuk Dairesinin 19/09/2018 gün ve 2018/2205 E. - 1378 K. sayılı kararı ile istinaf başvuru talebinin süre yönünden reddine kesin olmak üzere karar verilmiş, davalı vekili tarafından temyiz yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 37. Hukuk Dairesi 08/10/2018 tarihli kararla reddi hâkime ilişkin hükmün HMK'nın 43/2 ve 461. maddeleri uyarınca kesin olarak verildiğinden temyiz talebinin reddine karar vermiş, davalı vekili tarafından bu karar süresinde temyiz edilmiş olmakla dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, HMK'nın 43/2 ve 362. maddeleri uyarınca hâkimin reddine ilişkin merci kararları hakkında bölge adliye mahkemelerince verilen kararların kesin nitelikte olduğuna, temyizi kabil bulunmadığına göre davalı vekilinin temyiz DİLEKÇESİNİN REDDİNE, dava dosyasının ... Bölge Adliye Mahkemesi 37. Hukuk Dairesine gönderilmesine 04/12/2018 gününde oy birliği ile karar verildi.
