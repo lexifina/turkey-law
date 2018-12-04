@@ -1,0 +1,13 @@
+18. Ceza Dairesi 2016/13587 E. , 2018/16409 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, tehdit, konut dokunulmazlığını ihlal etme
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, tekerrüre esas sabıka kaydı bulunan sanık hakkında hakaret suçundan hüküm kurulurken TCK’nın 58/3. maddesine göre hapis cezasının tercih edilmesinin zorunlu olduğu gözetilmeden adli para cezası tercih edilmesi nedeniyle sonuç ceza miktarı itibariyle kesinlik sınırında kalan hükmün, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu’nun 29/09/2009 tarih 2009/5-173 Esas ve 2009/209 Karar Sayılı ilamında belirtildiği üzere temyize tabi olduğu anlaşılarak dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık hakkında hakaret, tehdit ve konut dokunulmazlığını ihlal etme suçlarından kamu davası açıldığı, her ne kadar sanığın hakaret ve konut dokunulmazlığını ihlal etme eylemleri uzlaşma kapsamında olup, soruşturma aşamasında taraflara uzlaşma teklifi yapılmış ise de, bu tarihte atılı TCK’nın 106. maddenin 1. fıkrasının 1. cümlesinde düzenlenmiş olan tehdit suçu uzlaşma kapsamında olmaması ve CMK’nın 253/3. fıkrasının ikinci cümlesi dikkate alındığında soruşturma aşamasında yapılan uzlaşma teklifinin geçersiz olduğunun anlaşılması karşısında, hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik CMK’nın 253/1. madde hükmü uyarınca TCK’nın 106. maddenin 1. fıkrasının 1. cümlesinde düzenlenmiş olan tehdit suçunun uzlaştırma kapsamına alınmış olması nedeniyle, somut olayda 5271 sayılı CMK’nın 253/3. madde ve fıkrasının ikinci cümlesinin uygulanma imkanının ortadan kalktığı, bu nedenle de sanık hakkında atılı hakaret, tehdit ve konut dokunulmazlığını ihlal etme suçlarına ilişkin 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirilip sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve O Yer Cumhuriyet Savcısının temyiz nedenleri yerinde görüldüğünden tebliğnameye uygun olarak, başkaca yönleri incelenmeksizin, HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 04/12/2018 tarihinde oy birliğiyle karar verildi.
