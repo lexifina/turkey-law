@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/3160 E. , 2018/7342 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarıda belirtilen ilamın karar düzeltme yolu ile incelenmesi Hicran Barlas vd. tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ...'un hükmün temyizinden sonra 19.09.2016 tarihinde öldüğü, dosyaya sunulan mirasçılık belgesine göre geriye eşi ve çocuklarının mirasçı olarak kaldığı, çocukların aynı zamanda murisin de vekili olan Av....'e vekalet verdikleri ve onama ilamının da adı geçen vekile yapıldığı, karar düzeltme talebinin de murisin çocukları adına adı geçen vekil tarafından yapıldığı anlaşılmaktadır. Ancak murisin eşi ...'a Dairemiz onama ilamının tebliğ edildiğine dair tebligat parçası dosyada bulunmadığı (Uyap'ta yapılan incelemede de rastlanmadığı) gibi adı geçen vekile verilmiş bir vekaletinin de olmadığı görülmektedir. Hal böyle olunca; öncelikle Av....'den mirasçı ...'un tarafından kendisine verilmiş bir vekaletinin bulunup bulunmadığının sorulması, var ise dosyaya konulması aksi taktirde mirasçı ...'a Dairemiz onama ilamının 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek karar düzeltme süresinin beklenmesi ve bundan sonra karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 04.12.2018 gününde oybirliğiyle karar verildi.
