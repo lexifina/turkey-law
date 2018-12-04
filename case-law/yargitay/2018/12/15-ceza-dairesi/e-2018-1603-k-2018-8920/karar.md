@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/1603 E. , 2018/8920 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Ayrı ayrı; TCK'nın 157/1, 52/2, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Evli olan sanıkların, katılan ile hastanede tanıştıkları, sanıkların katılanın eşinin vefat ettiğini ve tekrar evlenmek istediğini öğrenmeleri üzerine katılanı evlenmesi için bir bayanla tanıştırmayı teklif ettikleri, katılanın kabul etmesi ile Nejla isimli bayanın ailesine vereceklerini söyleyerek katılandan 1.000 TL para aldıkları, sonrasında olay günü katılanı ismini Nejla olarak tanıttıkları bayanla tanıştırdıkları, katılanın bu bayana da bir adet 22 ayar bilezik, 1 çift küpe, 1 adet yüzük alarak verdiği, aynı gün katılan ile Nejla ismindeki bayanın ayrı bölümlerde namaz kılmak için camiye girdikleri, cami çıkışında katılanın Nejla ismindeki bayanı bulamadığı, bu suretle sanıkların dolandırıcılık suçunu işlediklerinin iddia olunduğu olayda; Dairemizin 25/04/2017 tarih ve 2017/1223 E-2017/9929 K sayılı bozma ilamı doğrultusunda dosyanın uzlaştırma işlemleri yapılmak üzere uzlaşma bürosuna gönderilmesi neticesinde, uzlaştırmanın gerçekleşmediğine dair 11/10/2017 tarihli rapor, sanıklar savunması, katılan beyanı ile dosya kapsamından sanıkların atılı suçu işlediklerinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet yönünde kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 04/12/2018 tarihinde oybirliğiyle karar verildi.
