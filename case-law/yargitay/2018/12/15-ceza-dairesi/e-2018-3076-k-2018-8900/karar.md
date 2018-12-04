@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/3076 E. , 2018/8900 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/2, 52/4, 53, 58 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanun'u ile Bazı Kanunlar'da Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri düzenlenmiş ve sanığın tekerrüre esas alınan .... Asliye Ceza Mahkemesinin 2009/504 Esas 2011/475 Karar sayılı ilamına konu basit dolandırıcılık suçunun uzlaşma kapsamında bulunması karşısında, öncelikle tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Olay tarihinde sanığın yolcu bileti almak için katılanın çalıştığı yazıhaneye geldiği, bankonun üzerine 100 TL koyarak bilet istediği, bu sırada katılanın yoğunluğundan faydalanarak koyduğu 100 TL'yi alarak kesilen bileti de aldığı ve aynı zamanda 100 TL paranın üstünü de alarak yazıhaneden ayrılmak sureti ile dolandırıcılık suçunu işlediği iddia edilen olayda; Dairemizin 17/01/2017 tarih ve 2017/259 E-2017/354 K sayılı bozma ilamı doğrultusunda dosyanın uzlaştırma işlemleri yapılmak üzere uzlaşma bürosuna gönderilmesi neticesinde, uzlaştırmanın gerçekleşmediğine dair 10/04/2017 tarihli rapor, sanık savunması, katılan beyanı, teşhis tutanağı ile dosya kapsamından sanığın atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet yönünde kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddi ile hükmün ONANMASINA, 04/12/2018 tarihinde oybirliğiyle karar verildi.
