@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/13272 E. , 2018/14740 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, işyeri dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında 5237 sayılı TCK'nın 142/1-b ve 143. maddeleri uyarınca belirlenen 2 yıl 13 ay 15 gün hapis cezasından aynı Kanun'un 62. maddesi uyarınca 1/6 oranında indirim yapılırken, 2 yıl 7 ay 7 gün yerine hesap hatası sonucu 1 yıl 19 ay 7 gün hapis cezasına hükmedilmesi suretiyle eksik ceza tayin edilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında tekerrür hükümlerinin uygulandığı Aksaray 3.Asliye Ceza Mahkemesinin 31/05/2011 kesinleşme tarihli 2011/305 esas, 2011/271 karar sayılı kararında iki ayrı suçtan hükümlülük bulunmasına karşın, 5275 sayılı Yasa'nın 108/2. maddesi gözetilerek, en ağır cezaya ilişkin hükümlülüğün tekerrüre esas alınması gerekirken, hangisinin tekerrüre esas alındığı belirtilmeden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı CMUK’nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan, “sanığın adli sicil kaydına esas Aksaray 3. Asliye Ceza Mahkemesinin 31/05/2011 kesinleşme tarihli 2011/305 esas, 2011/271 karar sayılı kararına konu konut dokunulmazlığını bozma suçu nedeniyle hükmolunan 2 yıl 1 ay hapis cezasına ilişkin mahkumiyet kararının tekerrüre esas alınmasına” karar verilmek suretiyle hükümlerin DÜZELTİLEREK ONANMASINA, 04/12/2018 tarihinde oybirliğiyle karar verildi.
