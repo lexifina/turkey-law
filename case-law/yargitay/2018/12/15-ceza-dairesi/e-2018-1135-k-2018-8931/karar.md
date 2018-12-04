@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/1135 E. , 2018/8931 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Sanıklar hakkında TCK'nın 158/1-d, 62, 52 ve 53 maddeleri gereğince ayrı ayrı mahkumiyet
+
+Nitelikli dolandırıcılık suçundan, sanıklar ...,... hakkında verilen mahkumiyete ilişkin hükümler, sanık ... ve müdafii ile sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Akraba olan sanıklar Hasan ve Veysel ile temyiz kapsamı dışında bulunan diğer sanıklar ... ve A... 'in iştirak halinde hareket ederek, suç tarihinde ... in yanında sanık ... ile birlikte... l'e ait... plakalı kamyon ile taşeron olarak lojistik işi yapan müşteki ... un yetkilisi olduğu şirkete gelip, kendisini ... olarak tanıtıp,... adına düzenlenmiş ve üzerinde kendisinin fotoğrafı olan sahte sürücü belgesini ibraz ederek müşteki ile 35.695 TL değerindeki biraları İstanbul'a götürmek üzere taşıma sözleşmesi imzaladığı ve malları teslim aldığı, diğer sanıklarında fabrika çıkışında suça konu kamyona binerek olay yerinden uzaklaştıkları ve malı götürmeleri gereken yere götürmeyerek, hileli eylemlerle haksız menfaat temin ettikleri, sanıklar ...,... ’in suç inkarına yönelik soyut savunmaları, diğer sanık Hannen’in ikrar içeren savunması, katılan ve tanık anlatımları, taşıma irsaliyesi, sürücü belgesi fotokopisi ve tüm dosya kapsamından anlaşıldığından, sanıklar hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükümlerinde her hangi bir isabetsizlik görülmemiştir.
+Adli sicil kaydına göre tekerrüre esas mahkumiyeti bulunan sanık ... hakkında 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... ve müdafii ile sanık ...’ın suçun sübut bulmadığına yönelik temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 04/12/2018 tarihinde oybirliğiyle karar verildi.
