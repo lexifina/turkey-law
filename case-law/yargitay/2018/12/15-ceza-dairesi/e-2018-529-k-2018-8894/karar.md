@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/529 E. , 2018/8894 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 52/2, 53, 58. maddeleri gereği mahkumiyet
+
+Dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmü sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Katılan ...'ın kızı ile birlikte yaya olarak yürüdüğü esnada sanık ...'ın katılanı tanımadığı halde yanına yaklaşıp boynuna sarıldığı ve “abi nerelerdesin, görüşemiyoruz, yoksun buralarda.” diyerek katılanı tanıdığına dair katılana güven telkin etmeye çalıştığı, katılanın sanığı tanımadığı ama belki hatırlayamadığı bir kişidir düşüncesiyle tanımadığını belli etmediği ve sanık ile konuşmaya devam ettiği, katılanın kızının Polis Okulu sınavına girmesi nedeni ile sohbet geliştiğinde sanığın katılana bu konuda yardımcı olabileceğini söylediği ve gel yemek yiyelim diyerek katılan ve kızını lokantaya soktuğu, o sırada sanığın cep telefonunun çalması üzerine bir şeyler konuşuyor gibi yapıp üzerinde bulunan bir miktar parayı çıkartarak saymaya başladığı ve katılana hitaben “abi 50 TL versene, eksikmiş, hemen kapıda ödeme yapacağım.” diyerek katılandan para istediği katılanın da buna inanıp cebinde bulunan 3 adet 20 TL'yi verdiği, sanığın ödeme yapacağım diyerek katılanın yanından ayrıldığı ve bir daha da dönmediği bu suretle katılanı dolandırdığı,.... Cumhuriyet Başsavcılığı 2017/345 sayılı 04.10.2017 tarihli uzlaştırma dosyasına göre sanıklar arasında uzlaşma sağlanamadığı oluş ve dosya kapsamından anlaşılmakla, mahkemenin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddi ile hükmün ONANMASINA, 04/12/2018 tarihinde oybirliğiyle karar verildi.
