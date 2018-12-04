@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2018/4167 E. , 2018/13256 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya muhalefet, Resmi Belgede Sahtecilik
+HÜKÜM : 4926 sayılı Yasaya muhalefet suçundan sanıklar hakkında hükümlülük, Resmi Belgede Sahtecilik suçundan sanık ... hakkında hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık ... ve hakkında Resmi Belgede Sahtecilik suçundan kurulan mahkumiyet hükmü 17/02/2016 tarihli ilamımızla onanarak kesinleşen diğer sanık ... hakkında birlikte hareket ederek, sahte faturalar kullanıp, kıymetleri gerçeği yansıtmayan 18/04/2005-14/04/2006 tarihleri tarihleri arası toplam 15 adet serbest dolaşıma giriş beyannamesi muhteviyatı eşyanın bedelini düşük göstermek suretiyle ithalatlar gerçekleştirip, eksik gümrük vergisi ödeyerek kaçakçılık ve resmi belgede sahtecilik suçunu işledikleri iddiası ile kamu davası açılmış olup;
+Sanıkların eyleminin sübutu halinde suç tarihinde yürürlükte bulunan ve lehe olan 4926 sayılı Yasanın 3/c maddesi yollamasıyla 4/c ve 5/son maddeleri kapsamında toplu kaçakçılık ve 5237 sayılı TCK'nun 204/1. maddesinde öngörülen Resmi Evrakta Sahtecilik suçlarını oluşturacağı, buna göre; sanıklara yüklenen toplu kaçakçılık ve sanık ...'ın üzerine atılı Resmi Belgede Sahtecilik suçları yönüyle temyiz inceleme günü itibariyle 5237 sayılı TCK'nun 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımının gerçekleştiği anlaşılmış, sanıklar ve sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler gereğince sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 04/12/2018 tarihinde oy birliğiyle karar verildi.
