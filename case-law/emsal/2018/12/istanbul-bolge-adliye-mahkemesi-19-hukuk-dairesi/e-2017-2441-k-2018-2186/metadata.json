@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 19. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 19. Hukuk Dairesi",
+  "esas_no": "2017/2441",
+  "karar_no": "2018/2186",
+  "decision_date": "2018-12-05",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=454339500",
+  "source_id": "454339500",
+  "source_sha256": "030e3232aaf8674839fe9d976055f264b7da4bc7379fb45fd9c895045b22c7bb",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:454339500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
