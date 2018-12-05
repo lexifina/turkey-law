@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2018/2452 E. , 2018/6328 K.
+
+"İçtihat Metni"Davacı ... vek. Av. ... ile davalılar 1-... vek. Av. ... 2-... 3-... Depolama Gemi Taş Gıda Turz. ... San. Tic. A.Ş 4-... 5-... 6-... ... İnş. Özel Sağlık Hiz. Gıda Akaryakıt San. ve Tic. A.Ş arasında görülen dava hakkında ... 2. Asliye Ticaret Mahkemesinden verilen 27.03.2015 gün ve 2013/5 E. - 2015/175 K. sayılı hükmün bozulmasına ilişkin Dairemizin 20.03.2018 gün ve 2017/4365 E. - 2018/1386 K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş ise de dava konusu alacağı davacıdan temlik alan ...'ın 26/11/2018 tarihli dilekçesi ile davadan feragat ettiğini bildirmesi üzerine dosya incelendi, gereği konuşulup, düşünüldü.
+
+- KARAR -
+
+Yerel mahkemece davanın kısmen kabulüne yönelik verilen hükmün davacı vekili, davalı ... vekili ve diğer davalılarca temyiz edilmesi üzerine Dairemizin 20.03.2018 gün ve 2017/4365 E. 2018/1386 K. sayılı ilamı ile hüküm bozulmuştur. Davacı vekili Dairemizin bozma ilamına karşı karar düzeltme isteminde bulunmuş ise de dava konusu alacağı ve icra dosyasının davacı ... 'dan 28.08.2017 tarihli ek temlik sözleşmesi ile ... tarafından temlik alındığı, 26/11/2018 tarihinde kayda giren dilekçesi ile davadan feragat ettiğini bildirir talepte bulunduğu görülmüştür.
+Davadan feragat yargılamanın her aşamasında dikkate alınacağından Dairemizin 20.03.2018 gün ve 2017/4365 E. 2018/1386 K. sayılı bozma ilamının kaldırılarak yerel mahkeme hükmünün davadan feragat hakkında bir karar verilmek üzere bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, Dairemizin 20.03.2018 gün ve 2017/4365 E. 2018/1386 K. sayılı bozma ilamının kaldırılmasına ve temlik alan ...'ın davadan feragatı hakkında bir karar verilmek üzere hükmün BOZULMASINA, 05/12/2018 gününde oybirliğiyle karar verildi.
