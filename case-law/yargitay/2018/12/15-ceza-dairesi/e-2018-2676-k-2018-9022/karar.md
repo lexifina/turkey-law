@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/2676 E. , 2018/9022 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık hakkında; TCK'nun 157/1, 62/1, 52/1-2, CMUK 326/son, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizce uzlaştırma hükümlerinin uygulanması gerektiğinden bahisle hükmün bozulması üzerine, taraflar arasında uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanık ile katılanın önceye dayalı tanışıklıklarının bulunduğu, sanığın katılanın babasını arayarak kepçe işinde birlikte çalıştıkları arkadaşlarıyla yeraltında altın bulduklarını, elden çıkarmak istediklerinin söylediği, ... a katılana göstermek üzere numune altın götürdüğü, katılanın altını ... 'da kuyumcuya götürdüğü, kuyumcunun getirilen altının Reşat altın olduğunu, sakıncası bulunmadığını beyan ettiği, sanığın katılana altınlardan kendilerinde 2800 adet bulunduğunu, 1400 adetini 50.000 TL karşılığında satabileceklerini beyan ettiği, katılanın 1400 adet altını 50.000 TL karşılığında almayı kabul ettiği, parayı denkleştirerek 27/01/2009 tarihinde ... a geldiği, sanık ile açık kimlik bilgileri tespit edilemeyen ... isimli şahıslarla buluştukları,... n bir adet altını göstererek mallar burada parayı getirdiniz mi dediği, sanığın katılandan parayı istediği, ... 'ın eve gidip altınları getirmesini söylediği, bunun üzerine katılanın parayı verdiği, ancak sanığın ve ... r adlı kişinin altınları getirmedikleri ve katılanın bir daha sanığa ulaşamadığı;bu şekilde sanığın üzerine atılı dolandırıcılık suçunu işlediği iddia edilen olayda; sanık savunması, katılan beyanı, tanık ifadesi ve dosya kapsamından sanığın mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddiyle, hükmün ONANMASINA, 05.12.2018 tarihinde oy birliğiyle karar verildi.
