@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2016/6282 E. , 2018/12965 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Mahkemece, katılan vekilinin yokluğunda hüküm verilmesi karşısında, gerekçeli kararın katılan vekiline tebliğ olunması gerektiği, kararın usulüne uygun olarak katılan vekiline tebliğ edildiğine dair tebligat parçasının dosyada bulunmadığı anlaşılmakla, usulüne uygun yapılan tebligat varsa bu tebligat parçasının dosyaya konulması, bulunamaması halinde katılan vekiline gerekçeli kararın tebliğ işlemleri gerçekleştirildikten sonra karara karşı temyiz yoluna başvurulması halinde temyiz dilekçesi eklenip, bu temyiz yönünden ek tebliğname de düzenlendikten sonra Dairemize gönderilmek üzere, incelenmeksizin mahalline iadesi için, Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05/12/2018 tarihinde oy birliğiyle karar verildi.
