@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2018/10451 E. , 2018/9503 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : İcrai davranışla görevi kötüye kullanma, denetim görevinin ihmali suretiyle zimmete neden olma
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Dairemizin 09/05/2018 tarih ve 2016/3707 Esas, 2018/3454 Karar sayılı ilamıyla; ''...katılmasına karar verildiği halde gerekçeli kararda adına yer verilmeyen ve temyiz hakkı bulunan katılan ... Başkanlığı ile hakkında mahkumiyet hükmü kurulan sanık ...'a gerekçeli kararın tebliğ edildiğini gösteren bilgi ve belgelere dosya içerisinde rastlanmadığının anlaşılması karşısında, evvela hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine eklenmesi, aksi halde anılan tebligat noksanlığının giderilmesi, hükmün temyiz edilmesi halinde keza sanık ... hakkındaki hükmün katılan vekili tarafından temyiz edilmiş olması sebebiyle bu hususlarda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi'' şeklinde karar verildiği, tevdi kararımız sonrası hükmün katılan ... Odaları Birliği Başkanlığına tebliğ edilmediği, sanık ... tarafından hakkında kurulan mahkumiyet hükmü hem kendisi hem de katılan ... Başkanlığı vekili tarafından temyiz edilmesine rağmen bu hususlarda tebliğnamede görüş bulunmadığı anlaşıldığından, açıklanan noksanlıkların giderilmesi ile
+tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün katılan ... Odaları Birliği Başkanlığı tarafından temyiz edilmesi halinde ise bu konuda da ek tebliğname düzenlendikten sonra iadesinin temini için esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 05/12/2018 tarihinde oy birliğiyle karar verildi.
