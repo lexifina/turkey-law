@@ -1,0 +1,8 @@
+16. Ceza Dairesi 2018/4237 E. , 2018/4932 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK’nın 314/2, 53, 58/9, 63 ve 3713 sayılı Kanunun 5. maddesi uyarınca hükmedilen mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince verilen karar temyiz edilmekle incelendi;
+Muş 1. Ağır Ceza Mahkemesinin 13.09.2017 tarihli hükmünden sonra, 18.09.2017 tarihinde dosyaya sanık müdafii olarak vekaletname ibraz eden Av. ...’in adresinin vekaletnamede, “Tahıl pazarı mahallesi, ... sokak, ... ... işmerkezi, .../Antalya” olarak yazılı olmasına rağmen Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesi tarafından verilen istinaf başvurusunun reddine ilişkin kararın “Balbey mahallesi, ... ... caddesi, yerebakan iş merkezi kat:... no:... .../Antalya” adresine tebliğe çıkartıldığı, adresin kapalı olması sebebiyle tebligatın iade edildiği, sanık müdafiinin UYAP’tan öğrendiğini beyan ettiği kararı 22.02.2018 tarihli dilekçesi ile gerekçe göstermeksizin temyiz ettiği, 5271 sayılı CMK’nın 295. maddesi uyarınca “temyiz başvurusunda temyiz nedenleri gösterilmemişse temyiz başvurusu için belirlenen sürenin bitmesinden veya gerekçeli kararın tebliğinden itibaren yedi gün içinde hükmü temyiz olunan bölge adliye mahkemesine bu nedenleri içeren bir ek dilekçe verilir” şeklinde düzenlemenin bulunduğunun anlaşılması karşısında; Av. ...’e usulüne uygun olarak gerekçeli kararın tebliğ edilmesi, gerekçe içeren temyiz dilekçesi vermesi halinde bu temyiz talepleri yönünden ek tebliğname de düzenlendikten sonra iadesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 05.12.2018 tarihinde oybirliğiyle karar verildi.
