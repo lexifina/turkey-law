@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2018/4949 E. , 2018/15675 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık hakkında hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’un temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA,
+II-Sanık hakkında mağdur ...’e karşı iş yeri dokunulmazlığının ihlali suçundan kurulan hükme ilişkin temyiz isteminin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+Sanık hakkında iş yeri dokunulmazlığının ihlali suçundan verilen hapis cezası yönünden hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verirken, 5271 sayılı CMK'nın 231. maddesinde sayılan nesnel ve özel koşulların değerlendirilip buna göre ilişkin gerekçelerin gösterilmesi gerekiği, sanığın adli sicil kaydında daha önce kasıtlı suçtan mahkumiyetinin bulunmadığı, dolayısıyla hükmün açıklanmasının geri bırakılmasına karar verebilmek için aranan 5271 sayılı CMK'nın 231/6-a maddesinde gösterilen ''Kasıtlı suçtan mahkum olmama'' nesnel koşulunun bulunduğu, iş yeri dokunulmazlığının ihlali suçunun maddi zarar doğurmaya elverişli suçlardan olmadığı dikkate alındığında, hükmün açıklanmasının geri bırakılmasına ilişkin nesnel koşullardan olan mağdurun maddi zararının olmadığı da gözetilerek, sanık hakkında 5271 sayılı CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, ''Sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması'' öznel koşulunun da hükmolunan cezaların ertelenmesi gerekçesinde gerçekleştiğinin açıklanmış olması karşısında, sanık hakkında "sanığın, mağdurun zararını gidermediği'' biçimindeki yasal ve yeterli olmayan gerekçe ile iş yeri dokunulmazlığının ihlali suçundan kurulan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’un temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, 05.12.2018 tarihinde oy birliğiyle karar verildi.
