@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/2665 E. , 2018/9029 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık hakkında; TCK’nun 157/1, 62/1, 52, 50/1-a. maddeleri gereğince mahkumiyet
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizce uzlaştırma hükümlerinin uygulanması gerektiğinden bahisle hükmün bozulması üzerine, taraflar arasında uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;... plaka sayılı aracına diğer müşteki ...'a ait ... plaka sayılı çalınan aracın kupasını taktığı ve söz konusu kupayı tamir için bırakılan aracın rengine uygun boyatarak katılana teslim ettiği ve bunun karşılığında 3.000 TL para aldığı, böylece hileli hareketlerle katılan ...'i yanıltarak kendisine yarar sağlamak suretiyle üzerine atılı dolandırıcılık suçunu işlediği iddia edilen olayda; sanık savunması, katılan beyanı ve dosya kapsamından sanığın mahkumiyetine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanın sair temyiz itirazlarının reddine;ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Kanuna aykırı olup, katılanın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla ''40 gün'', ''33 gün'' ve ''660 TL'' adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 gün", "4 gün", "80 TL" adli para cezası’ ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 05.12.2018 tarihinde oybirliğiyle karar verildi.
