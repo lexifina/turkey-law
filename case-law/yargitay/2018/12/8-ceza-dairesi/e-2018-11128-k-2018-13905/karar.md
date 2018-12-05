@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2018/11128 E. , 2018/13905 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 11.02.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; SALİHLİ 3. Asliye Ceza Mahkemesinin 16.10.2014 gün ve 2014/431 esas, 20114/256 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin suç kastının olmadığına ilişkin temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 05.12.2018 gününde oybirliğiyle karar verildi.
