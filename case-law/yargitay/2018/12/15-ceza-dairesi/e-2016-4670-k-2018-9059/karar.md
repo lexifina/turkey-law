@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2016/4670 E. , 2018/9059 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1-TCK'nın 204/1, 43/1, 62 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+2-TCK'nın 158/1-f-son, 43/1, 62, 52/2-4 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılan ...'nun yetkilisi olduğu... Maden Üretim A.Ş'den değişik tarihlerde satın aldığı sıva alçısı ve saten alçı malzemeleri karşılığında, hesap sahiplerinin elinden rızası dışında çıkıp sahte olarak düzenlenen 25/05/2009 tarih ve 9.570 TL bedelli, 10/05/2009 tarih ve 8.000 TL bedelli, 25/02/2009 tarih ve 8.000 TL bedelli, 31/03/2009 tarih ve 4.850 TL bedelli, 20/03/2009 tarih ve 6.000 TL bedelli, 05/03/2009 tarih ve 5.350 TL bedelli çekler ile 25/04/2009 tarih ve 7.000 TL bedelli, 04/05/2009 tarih ve 7.440 TL bedelli tamamen sahte olarak üretilmiş çekleri verdiği, çeklerin bankaya ibrazında sahteliklerinin tespit edildiği anlaşılmakla; sanığın eyleminin TCK'nın 158/1-f ve 43/1. maddelerinde düzenlenen zincirleme nitelikli dolandırıcılık ve aynı kanunun 204/1 ve 43/1. maddelerinde yer alan zincirleme resmi belgede sahtecilik suçlarını oluşturduğunu takdir eden mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanık hakkında TCK'nın 158/1-f-son maddesi gereğince hükmolunan temel adli para cezasında, suçtan elde edilen haksız menfaatin (çek bedelleri toplamı olan 56.210 TL) iki katı gözetilerek, asgari 5.621 gün karşılığı adli para cezasına hükmedilmesi gerektiği gözetilmeksizin, 5.136 gün adli para cezasına hükmedilmesi suretiyle eksik adli para cezası tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin, mahkumiyete yeterli kesin delil bulunmadığına, lehe delillerin göz ardı edildiğine, eylemin tek suç teşkil edeceğine ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 05/12/2018 tarihinde oybirliğiyle karar verildi.
