@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/4717 E. , 2018/10315 K.
+
+"İçtihat Metni"... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında ... 13. İş Mahkemesi'nden verilen 04.04.2017 günlü ve 2015/1621-2017/127 sayılı karara karşı davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 11. Hukuk Dairesinin 20.06.2017 günlü ve 2017/1106-2017/1109 sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü;
+
+Yeniden geri çevirmeye neden olunmayacak şekilde, davacının aylık için yurda kesin dönüş şartlarının denetimine imkan verecek şekilde ...’daki sigortalılık durumunun tamamını gösterir yeni tarihli TR 4 (yurtdışı çalışma) belgesi getirtilip, dosyaya konulduktan sonra, gönderilmek üzere, dosyanın ilk derece mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 6.12.2018 gününde oybirliğiyle karar verildi.
