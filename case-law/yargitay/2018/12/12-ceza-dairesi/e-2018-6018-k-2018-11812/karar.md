@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2018/6018 E. , 2018/11812 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5271 sayılı CMK'nın 231/1. maddesi uyarınca hükmün açıklanması ile TCK'nın 179/3-2, 62/1, 53/1-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm,sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1. maddeleri gereğince 1 ay 20 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Zile Sulh Ceza Mahkemesinin 08.04.2014 tarih, 2014/161 esas, 2014/137 karar sayılı, 21.05.2014 tarihinde kesinleşmesi yapılan kararını müteakip denetim süresi içerisinde 26.04.2015 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve Tokat 1. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 08/09/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Zile Asliye Ceza Mahkemesinin 19/11/2015 tarihli ve 2015/694 esas- 2015/730 karar sayılı ilamını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, sair temyiz itirazlarının reddine, ancak,
+Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra, deneme süresi içinde kasıtlı bir suç işleyen sanığa usulen çağrı kağıdı çıkarılıp, hükmün açıklanmasını gerektiren koşulların oluşup oluşmadığının duruşma açılarak değerlendirilmesi gerektiği gözetilmeden, CMK'nın 231/11. maddesine aykırı olarak yazılı şekilde dosya üzerinden duruşma açılmadan karar verilmesi,
+Kabule göre de
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazetede yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince sair yönleri incelenmeksizin isteme uygun olarak BOZULMASINA; 06.12.2018 tarihinde oybirliğiyle karar verildi.
