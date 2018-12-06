@@ -1,0 +1,14 @@
+19. Hukuk Dairesi 2018/1164 E. , 2018/6412 K.
+
+"İçtihat Metni" 19. HUKUK DAİRESİ
+YARGITAY KARARI
+MAHKEMESİ :Asliye Hukuk Mahkemesi ( Tic. Mah. Sıf. )
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içinde davalılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- KARAR -
+
+Davacı vekili, davacının sanayi gazı, tıbbi gaz ve yangın tüpü ticareti yaptığını, bu iş ile ilgili ...'ın ... yetkili bayisi olduğunu, davalının davacıdan oksijen tüpü, karışım tüpü, asetilen tüpü, karbondioksit tüpü ve azot tüpü aldıklarını, 2011 yılı başından itibaren bugüne kadar tüp alışverişinin devam ettiğini, anlaşma gereği davacı tarafından sadece gazın faturasının kesildiğini, gazın koyulduğu tüpler için ise bedel alınmadığını, fatura kesilmediğini, teslim edilen sayıda tüpün boş olarak geri verilmesi usulüyle çalıştığını, tüm tüp teslimat ve iadelerinin tutanak altına alındığını, en son olarak 28.06.2014 tarihli tutanağın tanzim ve imza edildiğini, ancak tutanaktaki tüplerin iade edilmediğini, her bir oksijen tüpü için 324,50 Euro, karışım tüpü için 413 Euro ödeme yükümlülüğünde olduğunu belirterek 44.958 Euro'nun dava tarihinden itibaren yasal faizi ile müştereken ve müteselsilen tahsilini talep etmiştir.
+Davalılar vekili, davacının var olduğunu iddia ettiği tutanaklardaki imzaların davalı şirketi temsile yetkili kişilerin olup olmadığının belirlenmesi gerektiğini, proje kapsamında her bir şantiyede taşeron firmaların çalıştığı ve tüplerin muhtemelen taşeronlara teslim edildiğini, başka şirketlere teslim edilen tüplerin iade edilmediği gerekçesi ile dava açılamayacağını, hızlı tren projesi kapsamında ihtiyaç duyulan tüp sayısının davacının iddia ettiği rakamların altında olduğunu, kabul anlamına gelmemek kaydıyla davacı tarafın iddia ettiği tüp bedellerine itiraz ettiklerini, tüplerin gerçek değerlerinin tespitini talep ettiklerini belirterek davanın reddini talep etmiştir.
+Mahkemece, yapılan yargılama, toplanan delillere ve benimsenen bilirkişi raporuna göre, taraflar arasında oksijen tüpü dolumu satışına karşılık teslim edilen tüplere ilişkin imzalanmış tutanak mevcut olduğu, bu tutanağa göre davalı şirketler üzerinde gözüken 108 adet oksijen tüpü ve 24 adet karışım tüpü olmak üzere toplam 132 adet tüpün toplam bedelinin 10.11.2014 tarihi itibariyle 41.992,40 Euro, 41.992,40x2,81=117.998,64 TL olarak hesap edildiği gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davalılardan alınmasına, 06/12/2018 gününde oybirliğiyle karar verildi.
