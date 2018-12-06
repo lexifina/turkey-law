@@ -1,0 +1,36 @@
+22. Hukuk Dairesi 2017/18776 E. , 2018/26429 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin iş sözleşmesinin haksız şekilde işverence feshedildiğini ileri sürerek, kıdem ve ihbar tazminatı ile fazla mesai ücreti, yıllık izin ücreti ve genel tatil ücreti alacaklarının tahsiline karar verilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı, davaya cevap vermemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun “Hukuki Dinlenilme Hakkı” başlıklı 27. maddesi (Mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 73. maddesi) uyarınca davanın tarafları, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olup, bu hak, yargılama ile ilgili bilgi sahibi olunmasını da içerir. Bu kapsamda kural olarak, duruşma yapılması zorunlu olan çekişmeli yargıda hakim, Kanunun gösterdiği istisnalar dışında tarafları dinlemeden veya iddia ve savunmalarını bildirmeleri için kanuna uygun biçimde davet etmeden hükmünü veremez.
+Hukuki dinlenilme hakkının gereği olarak taraflar duruşmaya çağrılmadan, eş anlatımla; taraf teşkili sağlanmadan hüküm verilememesi, Anayasanın 36. maddesi ile düzenlenen iddia ve savunma hakkının kullanılmasına olanak tanınması ilkesinin doğal bir sonucudur ve aynı zamanda Avrupa İnsan Hakları Sözleşmesinin 6. maddesinde düzenlenen adil yargılanma hakkının da en önemli unsurudur.
+Bu çerçevede, öncelikle tarafların gerek yargı organlarınca gerekse karşı tarafça yapılan işlemler konusunda bilgilendirilmeleri zorunludur. Kişinin kendisinden habersiz yargılama yapılarak karar verilmesi, kural olarak mümkün değildir (H. Pekcanıtez, O. Atalay, M. Özekes, Medeni Usul Hukuku, 11. Bası, 2011, s. 273).
+Gerçekten savunma hakkını güvence altına alan T.C. Anayasası’nın 36. maddesi ile 6100 sayılı HMK’nun 27. maddesinde de açıkça belirtildiği üzere, mahkemece davalı yan, dinlenmek ve savunması alınmak üzere kanuni şekillere uygun olarak davet edilmedikçe hüküm verilmesi mümkün bulunmamaktadır.
+Öte yandan, taraf teşkili dava şartı olup, davanın her aşamasında mahkemece re’sen nazara alınması gereken bir olgudur ve mahkemenin, dava dilekçesi ile duruşma gününü taraflara kendiliğinden tebliğ edip taraf teşkilini sağlaması, Hukuk Muhakemeleri Kanunu'nun amir hükmü gereğidir.
+Yargılamanın sağlıklı bir biçimde sürdürülebilmesi, iddia ve savunma ile ilgili delillerin eksiksiz toplanıp tartışılabilmesi, itirazların yapılabilmesi, davanın süratle sonuçlandırılabilmesi, öncelikle tarafların duruşma gününden haberdar edilmesi ile mümkün olur. Kişinin hangi yargı merciinde duruşması bulunduğunu, hakkındaki iddia ve isnatların nelerden ibaret olduğunu bilmesi, 7201 sayılı Tebligat Kanunu ve Tebligat Tüzüğünde açıklanan usule uygun tebligat yapılması ile sağlanabilir.
+Bu bakımdan, davetiyenin ve tebliğ tutanaklı zarfın, davadaki ve takipteki önemi büyüktür. Asıl olan tarafların huzurunda yargılamanın yürütülmesi olmakla birlikte, hukuk mahkemelerinde taraflar yargılamaya katılmasalar dahi mutlaka duruşmadan haberdar edilmelidir. Duruşmaya gelmese dahi yoklukta davaya devam edilip karar verilmesine usulün olanak tanıdığı hallerde, yasanın öngördüğü uyarıyı taşıyan davetiyenin tebliğ edilmesinden ve yasaya uygun taraf teşkilinin tamamlanmasından sonra işin esasına girişilmesi ve delillerin toplanarak bir sonuca ulaşılması zorunludur.
+Bu noktada, tebligata ilişkin kanuni düzenlemelerin irdelenmesi gerekmektedir.
+7201 sayılı Tebligat Kanunu’nun 10. maddesine göre “Tebligat, tebliğ yapılacak şahsa bilinen en son adresinde yapılır.” 6099 sayılı Kanunla, bu maddenin birinci fıkrasından sonra gelmek üzere eklenen fıkra ile de “Bilinen son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır” düzenlemesi getirilmiştir.
+7201 sayılı Kanun'un “Adres Değiştirmenin Bildirilmesi Mecburiyeti” başlıklı 35. maddesinde ise;
+“Kendisine veya adresine kanunun gösterdiği usullere göre tebliğ yapılmış olan kimse, adresini değiştirirse, yenisini hemen tebliği yaptırmış olan kaza merciine bildirmeye mecburdur. Bu takdirde bundan sonraki tebliğler bildirilen yeni adrese yapılır.
+Adresini değiştiren kimse yenisini bildirmediği ve adres kayıt sisteminde yerleşim yeri adresi de tespit edilemediği takdirde, tebliğ olunacak evrakın bir nüshası eski adrese ait binanın kapısına asılır ve asılma tarihi tebliğ tarihi sayılır.
+Bundan sonra eski adrese çıkarılan tebliğler muhataba yapılmış sayılır.
+Daha önce tebligat yapılmamış olsa bile, tüzel kişiler bakımından resmî kayıtlardaki adresleri esas alınır ve bu madde hükümleri uygulanır.
+Daha önce yurt dışındaki adresine tebligat yapılmış Türk vatandaşı, yurt dışı adresini değiştirir ve bunu tebliğ çıkaran mercie bildirmez, adres kayıt sisteminden de yerleşim yeri adresi tespit edilemezse, bu kişinin yurt dışında daha önce tebligat yapılan adresine Türkiye Büyükelçiliği veya Konsolosluğunca 25/a maddesine göre gönderilen bildirimin adrese ulaştığının belgelendiği tarihten itibaren otuz gün sonra tebligat yapılmış sayılır.” hükmü yer almaktadır.
+Somut uyuşmazlıkta, Mahkemece, dava dilekçesinde belirtilen “...-Kemalpaşa yolu üzeri 6. km de kiremit ocağı mevkii şenim gıda tesisleri Kemalpaşa/...” adresi esas alınarak, dava dilekçesi ve duruşma gününü bildirir davetiye davalı şirket adına tebliğe çıkartılmış, ancak tebligat, muhatabın adresten taşındığı gerekçesiyle bila ikmal iade edilmiştir. Bunun üzerine mahkemece aynı adres esas alınarak ve 7201 sayılı Kanun'un 35. maddesi usulünce tebligat yapılarak yargılama bu suretle tamamlanmıştır.
+Bununla birlikte, dava tarihi itibariyle Ticaret Sicil Müdürlüğü kayıtları ve 10.04.2014 tarihinde ticaret sicil gazetesinde ilan edilen adres değişikliğine göre, davalının tescilli adresinin “... Sanayi Bölgesi ... Mahallesi 10. .../...” olduğu anlaşılmaktadır. Bu itibarla, mahkemece, belirtilen adrese tebligatın yapılması gerekirken, kanuni koşulları oluşmaksızın 7201 sayılı Kanun'un 35. maddesi usulüne göre tebligat yapılarak yargılamanın sürdürülmesi isabetsizdir.
+Açıklanan maddi ve hukuki olgular karşısında, mahkemece, davalının tescilli adresi olan “...Sanayi Bölgesi .../...” adresine dava dilekçesi ve duruşma gününü bildirir davetiye tebliğ edilerek taraf teşkilinin sağlanması ve bu suretle yargılamaya devam edilmesi gerekirken, hukuki dinlenilme hakkını ihlal eder şekilde, yazılı şekilde hüküm tesisi hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerle BOZULMASINA, bozma sebebine göre sair hususların bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 06.12.2018 tarihinde oybirliğiyle karar verildi.
