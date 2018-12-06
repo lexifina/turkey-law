@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/171",
+  "karar_no": "2018/1580",
+  "decision_date": "2018-12-06",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1083113500",
+  "source_id": "1083113500",
+  "source_sha256": "b1f82efbbf8fedf8af3e3fecef7edd14e48f4257e115e8de9d3eb8ab3685f6dd",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1083113500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
