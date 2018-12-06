@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2017/12894 E. , 2018/23905 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalılar vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalılar vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor ve yapılan inceleme hüküm kurmaya elverişli değildir. Şöyle ki;
+1-Dosyada bulunan belediye başkanlığı yazısında; dava konusu ... ili, ... ilçesi, ... mahallesi, 54 parsel sayılı taşınmazın değerlendirme tarihi olan 2013 yılında belediye sınırları içinde olduğu ve belediye hizmetlerinden yararlandığı belirtilmişse de başkaca bir açıklama yapılmamıştır.
+Bu itibarla, öncelikle dava konusu taşınmazın arsa mı, arazi mi olduğunun belirlenmesi için; taşınmazın değerlendirme tarihi olan 12.04.2013 gününde belediye imar planı içinde olup, olmadığı, değilse belediye veya mücavir alan sınırları dahilinde bulunup bulunmadığı, belediye hizmetlerinden yararlanıp yararlanmadığı ve etrafının meskun mahal olup olmadığı hususları Belediye Başkanlığından sorulup, alınacak yazı cevabına göre, taşınmazın vasfı belirlendikten sonra taşınmazın niteliğine göre oluşturulacak bilirkişi kurulu eşliğinde mahallinde keşif yapılarak;
+a)Arsa ise; Kamulaştırma Kanununun 11/1-g maddesi uyarınca yakın tarihte satışı yapılan emsallerle dava konusu taşınmazın üstün ve eksik yönleri belirtilmek suretiyle mukayese yapılıp dava konusu taşınmaz ile bilirkişi kurulunca emsal kabul edilecek taşınmazların, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından
+belirlenen 2013 yılı emlak vergisine esas olan m2 değerleri de ilgili Belediye Başkanlığından istenip, dava konusu taşınmazın emsal taşınmazlara göre üstünlük oranı yönünden ve dava konusu taşınmazın değerlendirme tarihinde, bilirkişi kurulunca somut emsal kabul edilecek taşınmazın ise satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parselleri mi yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parselleri mi oldukları ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden sorulup düzenleme ortaklık payı düşülüp düşülmeyeceği hususunda bilirkişi raporu denetlenerek,
+b)Arsa olmadığının anlaşılması halinde ise; taşınmaza ekilebilir ürün gelirine göre değer biçilip İlçe Tarım Müdürlüğünden 2013 yılı münavebeye esas verileri getirtilerek taşınmazın bilirkişi kurulunca tespit edilen net gelirine % 4 oranında kapitalizasyon faizi uygulanmak suretiyle bedelinin tespit edilmesi ve taşınmazın konumu, bilirkişi kurulu raporunda belirtilen özellikleri dikkate alınarak tespit edilen metrekare birim fiyatına objektif değer artış oranı ilave edilerek,
+Değerinin tespiti gerektiği gözetilmeden, eksik inceleme ile yazılı şekilde değer biçen rapora göre hüküm kurulması doğru olmadığı gibi;
+2-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davalılar vekilinin temyiz isteminin kabulü ile BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 06/12/2018 gününde oybirliğiyle karar verildi.
