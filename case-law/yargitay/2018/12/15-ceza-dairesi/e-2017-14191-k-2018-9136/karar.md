@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/14191 E. , 2018/9136 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-f-son, 52, 53, 58. maddeleri uyarınca mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın www.sahibinden.com isimli siteye ATV 4 tekerli motorsiklet ilanı verdiği, katılanın bu ilanı görerek belirtilen telefon numarasını aramak suretiyle sanıkla irtibat kurduğu, telefonla yapılan görüşme neticesinde motorsikletin katılan tarafından 7.500 TL bedelle satın alınması konusunda anlaşmaya vardıkları, katılanın sanık tarafından bildirilen hesap numarasına 1.000 TL parayı havale ettiği, sanığın katılan tarafından gönderilen bu parayı çekmesine karşın suça konu motorsikleti katılana göndermediği, ayrıca katılandan aldığı parayı da iade etmediği, bu şekilde sanığın nitelikli dolandırıcılık suçunu işlediğinin kabul olunduğu olayda; sanık savunması, katılan beyanı ve tüm dosya kapsamından nitelikli dolandırıcılık suçunu işlediğine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlar'da Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri düzenlenmiş ve sanığın tekerrüre esas alınan ... Asliye Ceza Mahkemesi'nin 09/11/2010 gün, 2010/3 Esas, 2007/924 Karar sayılı ilamına konu dolandırıcılık suçunun uzlaşma kapsamında bulunması karşısında, öncelikle tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozma üzerine yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 06/12/2018 tarihinde oybirliğiyle karar verildi.
