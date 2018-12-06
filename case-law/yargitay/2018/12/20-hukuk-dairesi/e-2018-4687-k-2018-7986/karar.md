@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2018/4687 E. , 2018/7986 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davalı Hazine vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacılar vekili 02.03.2015 tarihli dilekçe ile; müvekkillerinin miras bırakanı ... Tetik’in maliki olduğu ... İlçesi Karpuzdere mevkii 154 parsel sayılı taşınmazın ... 1. Asliye Hukuk Mahkemesinin 2007/338 E-2008/235 K. sayılı ilamıyla ... olduğu gerekçesiyle bedelsiz olarak hükmen tapusunun iptaline karar verildiğini, 18.02.2009 tarihinde kesinleştiğini, tapunun iptal edilmesi sebebiyle zararın oluştuğunu ileri sürerek fazlaya ilişkin haklarını saklı tutup şimdilik 10.000 TL tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte Hazineden tahsiline karar verilmesi istemiyle dava açmıştır.
+Birleşen davanın davacıları ... ve arkadaşları vekili 07.08.2015 tarihli dilekçe ile; aynı yöndeki iddiaları ileri sürerek fazlaya ilişkin hakları saklı tutup şimdilik 10.000 TL tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte Hazineden tahsiline karar verilmesi istemiyle dava açmıştır.
+Daha sonra asıl ve birleşen davanın davacıları vekili; 24.05.2016 havale tarihli ıslah dilekçesiyle fazlaya ilişkin hakları saklı tutarak toplam 358.802,85 TL tazminatın tapu kaydının iptaline ilişkin kararın kesinleştiği tarihten itibaren işleyecek yasal faiziyle birlikte tahsilini istemiştir.
+Davalı Hazine; davanın reddini savunmuştur.
+Mahkemece; davalar birleştirildikten sonra davanın kabulüne, asıl dava yönünden 218.095,85 TL tazminatın, birleşen dava yönünden 140.707,00 TL tazminatın tapu iptali ve tescil davasının kesinleştiği tarihten itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak payları oranında davacılara verilmesine karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
+Dava, tapu kaydının mahkeme kararıyla iptal edilmesi sebebiyle uğranılan zararın, 4721 sayılı TMK'nın 1007. maddesi uyarınca tazmini istemine ilişkindir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve arsa niteliğindeki taşınmaza emsal karşılaştırması yapılmak suretiyle, tapu iptal kararının kesinleştiği tarih esas alınarak değer biçilmesinde ve taşınmazın gerçek bedelinin TMK'nın 1007. maddesi gereğince davalı Hazineden tahsiline karar verilmesinde bir isabetsizlik bulunmadığına göre, davalı Hazine vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA, Harçlar Kanununun değişik 13/j maddesi gereğince Hazineden harç alınmasına yer olmadığına 06/12/2018 günü oy birliği ile karar verildi.
