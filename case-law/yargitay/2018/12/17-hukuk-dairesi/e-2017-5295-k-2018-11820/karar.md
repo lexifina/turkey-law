@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2017/5295 E. , 2018/11820 K.
+
+"İçtihat Metni"Davacı ... ile davalılar Koç Allianz Hayat Ve Emeklilik A.Ş,Novartis Sağlık Gıda Ve Tarim Ürünleri San. ve Tic. A.Ş,... Grup Sağlık Ürünleri İlaçları San. Ve Tic. A.Ş aralarındaki dava hakkında ... (Kapat. Asliye Ticaret Mahkemesinden verilen ... gün ve 2013/506-2014/40 sayılı hükmün Dairenin 10.05.2017 gün ve 2014/23777-2017/5358 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalılar ... Sağlık Gıda Ve Tarim Ürünleri San. ve Tic. A.Ş vekili; ... Grup Sağlık Ürünleri İlaçları San Ve Tic. A.Ş. vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3. maddesinin 2. fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00'er TL para cezasının davalılar ... Sağlık Gıda Ve Tarim Ürünleri San. ve Tic.A.Ş ve ... Grup Sağlık Ürünleri İlaçları San ve Tic. A.Ş.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 56,00 TL fazla alınan peşin harcın istek halinde karar düzeltme isteyen davalılar ... Sağlık Gıda Ve Tarim Ürünleri San. ve Tic.A.Ş ve ... Grup Sağlık Ürünleri İlaçları San ve Tic. A.Ş.'ye geri verilmesine, 06/12/2018 tarihinde oybirliğiyle karar verildi.
