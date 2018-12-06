@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/5275 E. , 2018/12980 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İİK’nun 82/1-12 maddesine dayalı olarak haczedilmezlik şikayetinde bulunulabilmesi için, şikayet tarihi itibariyle hukuken geçerli bir haczin varlığı şarttır. Bu nedenle borçlunun haczedilmezlik şikayetinde bulunması üzerine, öncelikle İİK’nun 106 ve 110. maddeleri uyarınca haczin düşmüş olup olmadığının belirlenmesi gerekir. Şikayet tarihinden önce yukarıda belirtilen maddeler uyarınca haczin düşmüş olduğunun belirlenmesi halinde şikayetin konusu olmayacağından, başvurunun fuzili yapıldığı kabul edilmelidir.
+Şikayete konu taşınmaza 15.09.2014 tarihinde haciz konulduğu, haczin konulduğu tarihte İİK’nun 106.maddesinin yürürlükte olan hükmü uyarınca satış isteme süresinin 1 yıl olduğu ve şikayet tarihinde(02.11.2015) alacaklının geçerli bir satış talebinin olmadığı, böylece İİK’nun 110/1 maddesi gereği, taşınmaz üzerindeki haczin düşmüş olduğu anlaşılmaktadır.
+Bu durumda borçlunun haczedilmezlik şikayetinde bulunmasında korunmaya değer bir hukuki yararı bulunmamaktadır.
+O halde mahkemece, yukarıda belirtilen gerekçeyle şikayetin reddine karar verilmesi gerekirken, istemin süre aşımından reddine karar verilmesi doğru değilse de, sonuçta istem reddedildiğinden sonucu itibari ile doğru olan mahkeme kararının onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK'nin 438. maddeleri uyarınca ONANMASINA, alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06/12/2018 gününde oy birliğiyle karar verildi.
