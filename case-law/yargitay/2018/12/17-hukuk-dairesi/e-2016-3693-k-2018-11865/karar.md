@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/3693 E. , 2018/11865 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, davacının kullandığı bisiklete sürücüsü ve plakası belirlenemeyen bir aracın çarpması sonucu meydana gelen kaza sonucu davacının beden gücü kaybı oluşturacak şekilde yaralandığını belirtip 1.000,00 TL tazminatın kaza veya dava tarihinden itibaren hesaplanacak yasal veya avans faizi ile birlikte davalıdan alınmasına karar verilmesini istemiş, 23.10.2015 tarihinde sunduğu dilekçe ile talebini yükseltmiştir.
+Davalı vekili davanın reddini talep etmiştir.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre, davanın kabulüne 36.140,55 TL nin dava tarihi olan 28/05/2014 tarihinden itibaren hesaplanacak yasal faizi ile birlikte davalıdan alınıp davacıya verilmesine karar verilmiş; hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde, usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin, aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı
+ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan mevzuat hükümleri dikkate alınarak yapılması gerekmektedir.
+Somut olayda mahkemece ... Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı’ndan aldırılan ve hükme esas alınan raporda , davacının yaralanmaya bağlı olarak Çalışma ve Meslekte Kazanma Gücü Kaybı Tespit İşlemleri Yönetmeliği (SSK Sağlık İşlemleri Tüzüğü)’ne göre %23 oranında tüm vücut fonksiyon kaybı olduğu bildirilmiştir. Kaza tarihi itibari ile Maluliyet Tespiti İşlemleri Yönetmeliği yürürlükte olup, bilirkişi tarafından kaza tarihinde yürürlükte olmayan yönetmeliğe göre maluliyet belirlenmiştir. Mahkemece yapılacak iş, Adli Tıp Kurumu 3. İhtisas Kurulu’ndan davacının maluliyet durumuna ilişkin kaza tarihi itibari ile yürürlükte bulunan Yönetmelik hükümlerine uygun yeni bir rapor alınarak sonucuna göre karar verilmelidir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair yönlere ilişkin temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 06/12/2018 gününde oybirliğiyle karar verildi.
