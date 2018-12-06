@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/106 E. , 2018/9181 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nun 155/2, 62, 58. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan ...'nin sanığın işletmeciliğini yaptığı oto yıkama iş yerine aracını temizletmek amacıyla götürdüğü ve araç sırasına geçtiği, öndeki aracın temizliğinin bitmesi üzerine sanığın katılana aracı ileriye çekeceğini ve temizleyeceğini belirttiği ve aracı yıkama yerine çektiği sırada araç yıkama yerinden geri geri giderek aracı kaçırdığı, katılanın arkasından bağırdığı ancak sanığın araçla birlikte olay yerinden ayrıldığı ve trafik uygulamasında yakalandığı ve aracı ehliyetsiz ve ruhsatsız kullanması üzerine trafik cezası aldığı, bu suretle sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia ve kabul olunan olayda; sanığın savunması, katılanlar ve tanık beyanları, trafik cezası ve ihbar kayıtları ile dosya kapsamından sanığın üzerine atılı suçu işlediğine yönelik mahkeme kabulünde bir isabetsizlik görülmemiş, her ne kadar 5237 sayılı TCK'nın 53. maddesi uygulanmamış ise de, sanığın belli hakları kullanmaktan yoksun bırakılmasının, kasten işlenen suçtan dolayı hapis cezası ile cezalandırılmasının kanuni sonucu olması nedeniyle, bu hususun infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın verilen kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 06/12/2018 tarihinde oybirliğiyle karar verildi.
