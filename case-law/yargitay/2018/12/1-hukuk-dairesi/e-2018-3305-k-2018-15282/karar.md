@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2018/3305 E. , 2018/15282 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ELATMANIN ÖNLENMESİ-ECRİMİSİL
+
+Taraflar arasında görülen davada;
+Davacı vekili, davacı şirketin maliki olduğu 1559 ada 442 parsel sayılı taşınmazdaki 2 nolu dairenin 02.07.2011 tarihinden beri davalı tarafından haklı ve geçerli bir neden olmaksızın kullanıldığını, taşınmazın aslında davacı şirketin arşivi olarak kullanılan taşınmaza davalının erişimlerine engel olduğunu ileri sürerek haksız müdahalenin önlenmesine ve şimdilik 5.000 TL ecrimisile karar verilmesini istemiştir.
+Davalı, kendisinin de davacı şirketin ortaklarından olduğunu ve kullanımının haksız olmadığını belirterek davanın reddini savunmuştur.
+Davanın reddine ilişkin olarak verilen karar Dairece; “... öncelikle davada ileri sürülen isteklerden el atmanın önlenmesi isteği ile ilgili olarak keşfen saptanan ya da saptanacak olan dava değeri üzerinden peşin harcın alınması, bu zorunluluk yerine getirildiği takdirde davaya devam edilmesi gerekirken, anılan husus gözardı edilerek işin esası bakımından hüküm kurulması doğru değildir ...” gerekçesiyle bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonunda davalının da kayıt maliki olan şirketin ortağı olup tapu kaydında lehine intifa hakkı bulunduğu ve böylece kullanımının haksız olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde duruşma istekli temyiz edilmiş olmakla, duruşma günü olarak saptanan 14.02.2018 Salı günü için yapılan tebligat üzerine temyiz eden davacı vekili Avukat gelmedi, temyiz edilen vekili Avukat ... geldi, duruşmaya başlandı, süresinde verildiği ve kayıt olunduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra gelen vekilin sözlü açıklamaları dinlendi, duruşmanın bittiği bildirildi, iş karara bırakıldı. Bilahare Tetkik Hakimi ... tarafından düzenlenen rapor okundu, düşüncesi alındı. Dosya incelenerek gereği görüşülüp düşünüldü:
+-KARAR-
+Dosya içeriğine, toplanan delillere, hükmün dayandığı yasal ve hukuksal gerekçeye ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre; davacının yerinde bulunmayan temyiz itirazının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 30.12.2017 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesi gereğince gelen temyiz edilen vekili için 1.630.00.-TL. duruşma vekâlet ücretinin ve aşağıda yazılı 8.20.-TL bakiye onama harcının temyiz eden davacıdan alınmasına, 06.12.2018 tarihinde oybirliğiyle karar verildi.
