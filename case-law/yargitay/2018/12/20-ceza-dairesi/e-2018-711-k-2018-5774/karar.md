@@ -1,0 +1,10 @@
+20. Ceza Dairesi 2018/711 E. , 2018/5774 K.
+
+"İçtihat Metni"Mahkeme : GAZİANTEP Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1)Mahkûmiyet; Diyarbakır 7. Ağır Ceza Mahkemesi’nin 25/05/2017 tarihli, 2017/147 esas ve 2017/187 karar sayılı kararı ile 2)İstinaf başvurusunun düzeltilerek esastan reddi; Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesi’nin 22/09/2017 tarihli, 2017/1716 esas ve 2017/1324 karar sayılı kararı ile
+
+Bölge Adliye Mahkemesince verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+21/03/2017 tarihli iddianamenin içeriğinde, uyuşturucu maddeler ve tanık numunelerin müsaderesine ilişkin talepte bulunulmamış ise de; ilk derece mahkemesinin 04/05/2017 tarihli celsesinde esas hakkında mütalaa veren Cumhuriyet savcısının suç eşyalarının TCK'nın 54. maddesi uyarınca müsaderesine karar verilmesi yönünde istemde bulunduğu anlaşılmakla, Diyarbakır Cumhuriyet Başsavcılığı adli emanetinin 2017/4859 sırasında kayıtlı uyuşturucu maddeler ile Diyarbakır Kriminal Polis Laboratuvarınca alınan tanık numunelerin müsaderesi hususunda, mahkemesince her zaman karar verilmesi mümkün görülmüştür.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin temyiz dilekçesinde; hükümlerin usul ve yasaya aykırı olduğunu, beraatine karar verilmesi gerektiğini, etkin pişmanlık hükümlerinin uygulanma koşullarının oluştuğunu belirtmesi karşısında, temyiz isteminin CMK’nın 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere yönelik olarak yapılan incelemede, sanık hakkında Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesi’nin kararı hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz isteminin CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki salıverilme talebinin reddine, 06/12/2018 tarihinde oy birliği ile karar verildi.
