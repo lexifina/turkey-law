@@ -1,0 +1,23 @@
+5. Hukuk Dairesi 2018/1360 E. , 2018/23960 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 26/10/2017 gün ve 2017/12154 Esas - 2017/23354 Karar sayılı ilama karşı taraf vekillerince verilen dilekçeler ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkin davanın kabulüne dair verilen hüküm taraf vekillerinin temyizi üzerine Dairemizce bozulmuş, bu karara karşı taraf vekillerince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre taraf vekillerinin aşağıdaki bentler kapsamı dışında kalan sair karar düzeltme istekleri HUMK’nun 440.maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+a)Dosyadaki bilgi ve belgelere göre; dekar başına üretim masrafının uygun olduğu,
+b)Dava konusu taşınmazların konumu ve bilirkişi kurulu raporunda belirtilen özellikleri dikkate alınarak, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun %200 oranında olması gerektiği bu defa yapılan incelemede anlaşıldığından;
+Taraf vekillerinin bu yönlere ilişkin karar düzeltme isteminin kabulü ile Dairemizin 26/10/2017 gün ve 2017/12154 Esas - 2017/23354 Karar sayılı bozma kararının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Kısmen kapama zeytin, kısmen kapama kiraz bahçesi niteliğindeki Yukarımahalle mahallesi 74 ada 48 ve 49 parsel sayılı
+taşınmazların zeminine gelir metoduna göre değer biçilmesi yöntem itibariyle doğru olduğu gibi, üzerinde bulunan yapıya niteliğine göre değer biçilmesinde de bir isabetsizlik görülmemiştir. Ancak;
+1)Hükme esas alınan bilirkişi kurulu raporuna ve mahkeme gözlemine göre taşınmazların sulandığı belirlendiği halde taşınmazlara kuru tarım arazisi olarak değer biçilmek suretiyle aza hükmedilmesi,
+2)Dava konusu taşınmazın sulu tarım arazisi niteliğinde olduğu dikkate alınarak kapitalizasyon faiz oranının % 4 oranında kabulü ile buna göre hesaplama yapılması gerekirken % 6 oranında alınmak suretiyle eksik bedel tespiti,
+3)Dava konusu taşınmazın konumu ve bilirkişi kurulu raporunda belirtilen özellikleri dikkate alınarak, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun % 200 oranında olacağı gözetilmeden, daha düşük objektif değer artış oranı kabul eden bilirkişi raporuna göre eksik bedel tespiti,
+4)Dava konusu taşınmazlardan 49 parselin kamulaştırmadan arta kalan 518,45 m2'lik kısmının yüzölçümü ve geometrik durumu nazara alındığında, bu bölümde % 40 oranında değer kaybı olacağı gözetilmeden, daha düşük oranda değer azalışı uygulanmak ve 48 parselin ise kullanım amacı, yüzölçümü, geometrik şekli ve kamulaştırma sonrasında tarımsal bütünlüğünün bozulmuş olması dikkate alındığında kamulaştırmadan arta kalan 1.560,63 m2'lik kısmın tamamında % 30 oranında değer düşüklüğü olacağı düşünülmeden, bu kısmın bir bölümü için % 20 oranında değer kaybı uygulanmak suretiyle aza hükmedilmesi,
+5)Dava konusu 49 parsel sayılı taşınmazın tapu kaydında bulunan haciz şerhinin hükmedilen bedele yansıtılmaması,
+6)Tespit edilen bedele dava tarihinden itibaren dört aylık sürenin dolduğu tarihi takip eden 12.08.2013 tarihinden karar tarihine kadar yasal faiz uygulanmasına karar verilmesi gerektiği halde, faiz başlangıç tarihi hüküm fıkrasında açıkça gösterilemeyerek infazda tereddüte yol açılması
+Doğru olmadığı gibi;
+7)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz istemlerinin kabulü ile BOZULMASINA, davalıdan peşin alınan temyiz ve karar düzeltme harçlarının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 06/12/2018 gününde oybirliğiyle karar verildi.
