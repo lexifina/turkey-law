@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2016/17354 E. , 2018/15817 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ...'ün tekerrüre esas mahkumiyetinin, TCK'nın 191/1. maddesi gereğince kullanmak için uyuşturucu madde bulundurma suçuna ilişkin olup, 28.06.2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile değişik TCK'nın 191. maddesinin 5. fıkrasında, “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlal nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” şeklinde düzenleme getirilmesi ayrıca aynı Kanun'la 5320 sayılı Kanun'a eklenen geçici 7/2. maddesi uyarınca koşulları oluştuğu takdirde "Davanın düşmesi" ve “Hükmün açıklanmasının geri bırakılması” seçeneklerine de yer verilmesi nedeniyle lehe olan bu düzenleme ve TCK’nın 7/2. maddesi uyarınca sözü edilen hükümlülüğün tekerrüre esas alınamayacağının gözetilmemesi infaz aşamasında gözetilmesi olanaklı görüldüğünden bozma nedeni görülmemiştir.
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nın 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ile ...'ün temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA, 06.12.2018 tarihinde oy birliğiyle karar verildi.
