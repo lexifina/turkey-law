@@ -1,0 +1,12 @@
+10. Ceza Dairesi 2015/2001 E. , 2018/9007 K.
+
+"İçtihat Metni"Mahkeme : Sulh Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Tedavi ve denetimli serbestlik tedbirine uyulmaması üzerine mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Adli sicil kayıtları ve UYAP üzerinden yapılan araştırmada, sanık hakkında, bu suç tarihinden önce, aynı suçtan dolayı açılmış başka bir dava nedeniyle verilip kesinleşmiş herhangi bir tedavi ve/veya denetimli serbestlik tedbirinin bulunmadığı anlaşıldığından, hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasının sanık lehine uygulanma şartlarının bulunmaması nedeniyle, bu suçtan dolayı ilk olarak doğrudan tedavi ve denetimli serbestlik tedbiri uygulandıktan sonra, yükümlülüklerini ihlal eden sanık hakkında yargılamaya devam olunarak hüküm kurulmuş olması, 6545 sayılı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 3. fıkrasına uygun olduğundan, bu husus dikkate alınarak yapılan incelemede;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile aşağıda belirtilenin dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Suç tarihinde 15-18 yaş grubunda olan sanık hakkında, TCK'nın 31/3. maddesinin uygulanması gerektiğinin gözetilmemesi sonucu fazla ceza tayini,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA; ancak bu durumun yeniden duruşma yapılmaksızın 1412 sayılı CMUK’nın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükmün 2. ve 3. paragraflarının hüküm fıkrasından çıkarılarak yerine “sanık hakkında TCK’nın 31/3. maddesi uyarınca cezasından 1/3 oranında indirim yapılmak suretiyle 8 ay hapis cezasıyla cezalandırılmasına, 5237 sayılı TCK’nın 62/1. fıkrası gereğince 1/6 oranında indirim yapılarak 6 ay 20 gün hapis cezası ile cezalandırılmasına, TCK'nın 52/2. maddesi gereğince günlüğü 20 TL üzerinden 4.000 TL adli para cezası ile cezalandırılmasına” ibaresinin yazılması suretiyle, hükmün DÜZELTİLEREK ONANMASINA, 10/12/2018 tarihinde oybirliğiyle karar verildi.
