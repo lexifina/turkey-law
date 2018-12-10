@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2016/2578 E. , 2018/11901 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki, ölümlü trafik kazası nedeniyle maddi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kabulüne ilişkin verilen hüküm, davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalının trafik sigortacısı olduğu aracın karıştığı kazada, araçta yolcu olarak bulunan davacının eşi ...'ın öldüğünü, davacının ölen eşinin desteğinden yoksun kaldığını belirterek belirsiz alacak davası olarak açtıkları davada fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL. tazminatın temerrüt tarihinden işleyecek faiziyle birlikte davalıdan tahsilini talep etmiş; 09.11.2015 tarihli artırım dilekçesiyle, taleplerini 71.511,08 TL'ye yükseltmiştir.
+Davalı vekili, poliçe limitiyle sınırlı biçimde ve sigortalı araç sürücüsünün kusuru oranında zarardan sorumlu olduklarını, davacı murisinin emniyet kemeri takmamakla müterafik kusurlu olduğunu ve bu nedenle tazminattan indirim yapılması gerektiğini belirterek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davanın kabulü ile 71.511,08 TL. tazminatın dava tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; davacının talebinin doğrudan kendisi üzerinde doğan destekten yoksunluk zararına ilişkin olduğu dikkate
+alındığında, davacı desteğinin sigortalı aracın işleteni olmasının davacının tazminat talep hakkını ortadan kaldırmayacak olmasına; sigortalı araçta yolcu olan desteğin kazanın oluşumunda bir kusuru bulunmasının mümkün olmamasına; desteğin emniyet kemeri takmadığına ilişkin yapılmış bir tespit bulunmadığı ve davalı tarafça da aksinin ispat edilmediği dikkate alındığında, bu nedenle müterafik kusur indirimi yapılmayışında bir usulsüzlük bulunmamasına göre; davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile hükmün ONANMASINA; aşağıda dökümü yazılı 3.663,69 TL kalan onama harcının temyiz eden davalıdan alınmasına 10/12/2018 gününde oybirliğiyle karar verildi.
