@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/9241 E. , 2018/14101 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 08.02.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; ... 5. Asliye Ceza Mahkemesinin 26.05.2015 gün ve 2011/30 esas, 2011/23 ek karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra hükmün açıklanmasını gerektiren koşulların oluşup oluşmadığının sanık duruşmadan haberdar edilerek değerlendirilmesi gerektiği gözetilmeden, CMK.nun 231/11. madde ve fıkrasına aykırı olarak duruşma günü sanığa usulüne uygun olarak bildirilmeden yokluğunda yargılama yapılmak suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 10.12.2018 gününde oybirliğiyle karar verildi.
