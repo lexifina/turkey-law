@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2018/3782 E. , 2018/12593 K.
+
+"İçtihat Metni"
+
+Davacı ... ile davalı ... Hizm. A.Ş. aralarındaki tazminat davasına dair ... 5. Tüketici Mahkemesinden verilen 07/12/2015 tarihli ve 2015/1030 E - 2015/1905 K sayılı hükmün onanması hakkında dairece verilen 27/11/2017 tarihli ve 2016/5748 E - 2017/16488 K sayılı ilama karşı davacı tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Düzeltilmesi istenilen Yargıtay ilamında benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK' nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, 10/12/2018 tarihinde oy birliğiyle karar verildi.
