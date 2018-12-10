@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2018/6146 E. , 2018/10060 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1-Sanık hakkında “03.09.2009 tarihli defter ve belge ibraz etmeme“ suçuna ilişkin olarak kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Bozmaya uyularak yapılan yargılamada, toplanan deliller karar yerinde incelenip sanığın suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı artırıcı nedenin bulunmadığı ve azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık hakkında “03.05.2008 tarihli defter ve belge ibraz etmeme“ suçuna ilişkin olarak kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde ise;
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Defter ve belge ibraz etmeme suçunda, 08.02.2008 tarih ve 26781 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 5728 sayılı Kanun‘un 276. maddesi ile değişik 213 sayılı Vergi Usul Kanunu‘nun 359/a-2. maddesindeki 1 yıldan 3 yıla kadar olan hapis cezasının alt sınırının, 03.07.2009 tarih ve 27277 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 5904 sayılı Kanun‘un 23. maddesiyle “18 ay” olarak değiştirildiği; anılan “defter ve belge ibraz etmemek” suçunun “03.05.2008“ tarihinde işlenmiş olması karşısında, 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun'un 276. maddesi ile değişik 213 sayılı Vergi Usul Kanunu‘nun 359/a-2. maddesinde öngörülen “1 yıldan 3 yıla“ kadar olan hapis cezasının sanık lehine bulunduğu, somut uygulamada hapis cezasının alt sınırdan uzaklaşılmak suretiyle tayin edildiğine dair bir gerekçenin bulunmaması da dikkate alındığında; suçun işlendiği 03.05.2008 tarihinde temel cezanın alt sınırının "1 yıl" hapis olduğu gözetilmeden yazılı şekilde "18 ay" üzerinden uygulama yapılmak suretiyle fazla ceza tayini,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 10.12.2018 tarihinde oy birliğiyle karar verildi.
