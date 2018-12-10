@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/11549 E. , 2018/10373 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... aralarındaki dava hakkında ... 33. İş Mahkemesi'nden verilen 21/04/2016 günlü ve 2016/388-2016/191 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dosya kapsamındaki kayıt ve belgelerden; davacının ortak olduğu şirketin 28.01.2014 tarihinde ticaret sicilden terkin edildiği, terkin tarihinden sonrası için yapılan kesintilerin davacıya iade edildiğine dair SMS belgesinin dosyada mevcut olduğu ancak iadenin yapıldığına dair ödeme makbuzunun dosyada mevcut olmadığı anlaşılmakta olup bu dönem için iade yapılıp yapılmadığı Kurumdan sorularak iade yapılmış ise iade makbuzunun dosyaya celbi ile davacının SGDP sigortalılığının başlangıcı ve prim tahakkuk eden ve kesinti yapılan dönemler Kurumdan sorularak ve celp edilerek gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 10.12.2018 gününde oybirliğiyle karar verildi.
