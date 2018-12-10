@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2016/16987 E. , 2018/15114 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Müştekinin 22.07.2010 tarihli kolluk ifadesinde cüzdanının 22.30 sıralarında çalındığını beyan ettiğinin anlaşılması ve suç tarihinde, güneşin yaz saati sebebiyle saat 20.35'te battığı, gece vaktinin saat 21.35'te başlayıp 04.47'de bittiği, bu suretle, hırsızlık suçunun gece vakti işlendiğinin anlaşılması karşısında sanık hakkında kurulan hükümde 5237 sayılı TCK'nın 143. maddesinin uygulanması gerektiğinin gözetilmemesi ve adli sicil kaydına göre, hırsızlık suçundan Bakırköy 10. Asliye Ceza Mahkemesi'nin 07.06.2005 günlü ve 2005/345 E., 2005/485 K. sayılı tekerrüre esas teşkil eden mahkumiyeti bulunan sanık hakkında hükmolunan hapis cezasının TCK'nın 58/6-7. maddesi uyarınca, mükerrirlere özgü infaz rejimine göre çektirilmesine ve mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi karşı temyiz bulunmadığından bozma nedeni yapılmamış, hüküm tarihine kadar yapılan yargılama gideri toplamı, CMK'nın 324/4 maddesinde atıfta bulunulan 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20,00 TL'den az olduğu halde yargılama giderinin sanıktan tahsiline karar verilmiş ise de, hüküm kesinleşinceye kadar yapılacak yargılama giderlerinin de toplam yargılama gideri kapsamında olması nedeniyle hükmün kesinleştiği tarihte sanıktan tahsili gereken yargılama giderinin yukarıda açıklanan terkin edilmesi gereken miktardan az olması halinde Devlet Hazinesi üzerinde bırakılmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA, 10.12.2018 gününde oy birliğiyle karar verildi.
