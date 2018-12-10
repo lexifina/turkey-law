@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2017/2241 E. , 2018/7748 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 1. Asliye Ticaret Mahkemesi’nce verilen 20.01.2017 tarih ve 2016/788-2017/86 sayılı kararın Yargıtayca incelenmesinin davacı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin davalının eczane olarak kullandığı taşınmazın bitişik dükkanında eczane olarak faaliyet gösterdiğini, davalı tarafın taşınmazın planına göre duvar olan yeri yıkmak sureti ile cephe boyunca cam vitrin yaptırdığını ve böylece hastaneden çıkan hastaları kendi eczanesine çekmeye çalıştığını, davalı tarafın davranışının Kat Mülkiyeti Kanunu 18. ve BK'nın 57. maddesine aykırılık teşkil ettiğini ileri sürerek, davalının haksız rekabet teşkil eden eyleminin sonlandırılmasına karar verilmesini istemiştir.
+Davalı vekili, tadilatların eczanenin kullanım amacına uygun olarak yapıldığını, davacının müvekkilinin eczanesinin bitişiğine daha sonra gelip dükkan açtığını, zımmi kabul bulunduğunu savunarak, davanın reddini talep etmiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davalının eczanesinin hastaneye bakan kısmına kapı açmasının serbest rekabet kapsamında olup dürüstlük kuralına aykırılık ve haksız rekabet teşkil etmediği, davacının davaya konu işyerini açtığında bu durumu bilerek işe başladığı, mevcut halin mimari projeye uygun olmamasının da haksız rekabetin şartlarının gerçekleştiğini göstermeyeceği gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davacı vekilinin tüm temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 10/12/2018 tarihinde oybirliğiyle karar verildi.
