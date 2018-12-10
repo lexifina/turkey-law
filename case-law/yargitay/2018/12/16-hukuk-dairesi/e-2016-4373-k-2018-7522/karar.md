@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/4373 E. , 2018/7522 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : ... TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ... İlçesi Şeyhdoğan Köyü çalışma alanında bulunan 110 ada 42, 85; 112 ada 32, 124; 117 ada 23; 118 ada 7, 48, 131; 120 ada 92; 121 ada 17, 25; 131 ada 28 ve 137 ada 2 parsel sayılı sırasıyla 1.413.93, 6.582.92, 2.289.43, 11.430.07, 10.376.32, 1.818.21, 3.136.47, 3.092.83, 8.797.82, 3.933.65, 8.448.40, 1.984,01 ve 4.024,30 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit edilmiştir. Davacı ...ve müşterekleri, çekişmeli taşınmazların müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazların tespitlerinin iptali ile miras payları oranında davacı ve davalı taraf murisi ... ...mirasçıları adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 10.12.2018 gününde oybirliği ile karar verildi.
