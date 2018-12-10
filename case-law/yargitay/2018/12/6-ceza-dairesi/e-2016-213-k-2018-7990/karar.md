@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2016/213 E. , 2018/7990 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140-2015/85 sayılı iptal kararının TCK'nin 53. maddesinin uygulanması yönünden sanıklar ..., ..., ... ve ... yönünden infaz aşamasında gözetilmesi olanaklı görülmekle yapılan incelemede;
+Sanık hakkında 5237 sayılı TCK'nin 149/1-d maddesi uyarınca tayin olunan temel cezadan aynı Kanunun 150/2. maddesi uyarınca 1/3 oranında indirim yapılırken, hesap hatası sonucu 6 yıl 8 ay yerine 7 yıl 8 ay hapis cezası verildikten sonra TCK'nin 168. maddesi ile uygulama yapılırken kanunda öngörülmeyen 2/3 oranında indirim yapılarak yazılı şekilde ceza tayini kanuna aykırı ise de, Yargıtay Ceza Genel Kurulunun 04.03.2008 gün ve 2008/6-47 Esas, 2008/43 sayılı kararında da belirtildiği üzere, önceki yanılgılı uygulama nedeniyle ortaya çıkan hafif sonuç cezadan, ikinci kez mahkumiyetin sonuçlarını da kapsayacak şekilde yararlandırılmasını sağlamak, sanığa daha önce bir kez tanınmış olan atıfet genişletilmek suretiyle hakkaniyete aykırı sonuçların doğmasına, adalet ve eşitlik ilkelerinin zedelenmesine yol açılmış olacağından anılan hususlardaki yanılgılı uygulamalar atıfet kuralı gereğince bozma nedeni yapılmamış,
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından diğer temyiz itirazları yerinde görülmemiştir.
+Ancak;
+5271 sayılı Yasanın 150. maddesi uyarınca, sanıkların savunmalarını yapmak üzere zorunlu savunman görevlendirilmesi nedeniyle, savunmanlara ödenen avukatlık ücretinin, Avrupa İnsan Hakları Sözleşmesi'nin 6/3-c maddesindeki düzenlemeye açıkça aykırı biçimde, sanığa yargılama gideri olarak yükletilmesine karar verilmesi,
+Bozmayı gerektirmiş, sanık ... savunmanının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Kanunun 8/1. maddesi yollamasıyla CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından "Zorunlu savunman ücreti"nin alınmasına ilişkin bölümün çıkartılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.12.2018 tarihinde oy birliğiyle karar verildi.
