@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2017/2225 E. , 2018/7751 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 29/12/2016 tarih ve 2016/671-2016/585 sayılı kararın Yargıtayca incelenmesinin davacı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirket tarafından aralarındaki ticari ilişki sebebiyle dava dışı ... Ltd. Şti.'nin hesabına yaptığı havalenin, şirket yerine üçüncü şahsa ödendiğini, davalı bankanın hatalı ödeme yapmasından ötürü müvekkilinin zarara uğradığını ileri sürerek 42.000 USD'nin davalıdan faizi ile tahsilini talep ve dava etmiştir.
+Davalı vekili, müvekkilinin gelen 42.000 USD bedelli havaleyi, öncelikle ... Ltd.Şti'nin hesabına aktardığını, swift mesajında fatura bilgileri yer aldığından buradan yine aynı şirketin ihracat hesabına virman yaptığını, buradan da şirketin yazılı talimatı üzerine şirket yetkilisi ve ortağı olan ...'ya ait şahsi hesaba virman yapıldığını savunarak davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı ve tüm dosya kapsamına göre, davacının ticari ilişki nedeniyle davacı tarafından dava dışı şirketin davalı bankada bulunan hesabına yaptığı havalenin bankaca şirket yerine üçüncü bir şahsa ödenmesinde, davacı tarafından gönderilen havalenin peşin ödemeden kaynaklandığı, iç mevzuatımız bakımından davalı bankanın sorumluluğunu gerektiren herhangi bir düzenlemenin bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,50 TL temyiz ilam harcının temyiz edenden alınmasına, 10/12/2018 tarihinde oybirliğiyle karar verildi.
