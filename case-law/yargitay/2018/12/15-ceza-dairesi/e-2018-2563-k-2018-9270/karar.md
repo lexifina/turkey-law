@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/2563 E. , 2018/9270 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK’nın 158/1-f, 62, 52/2-4, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın EKZ Mühendislik isimli şirketin yetkilisi olduğu, olay tarihinde katılan ... ile yapılan ticari ilişkiye binaen suça konu keşidecisi .... Mühendislik isimli şirket olan 2000 TL ve 4500 TL bedelli 15/12/2007 keşide tarihli iki adet çeki verdiği, çeklerin bankaya ödenmek üzere sunulduğunda ödemeden men talimatı nedeniyle herhangi bir ödeme yapılmadığı, bunun üzerine katılanın şikayetçi olduğu, katılanın şikayeti üzerine çeklerin keşidecisi olan .... Mühendislik isimli şirketin yetkilisi olan ... hakkında karşılıksız çek keşide etmek suçundan yapılan yargılamada suça konu çeklerdeki keşideci imzasının ...’ya ait olmaması üzerine suç duyurusunda bulunulduğu, olay nedeniyle katılana suça konu çekleri veren sanık hakkında atılı nitelikli dolandırıcılık suçunu işlediği iddia olunan olayda;
+Sanığın savunması, katılan ve tanık beyanları,icra takip dosyası,bilirkişi raporu ile dosya kapsamından sanığın üzerine atılı nitelikli dolandırıcılık suçunu işlediğine yönelik mahkemece verilen mahkumiyet hüküm ve uygulamasında bir isabetsizlik görülmemiş olup, sanığa laminant işi yapan katılanın fatura kesmesinden sonra suça konu sahte çekleri vermiş olması nedeniyle önceden doğan borcun söz konusu olmaması karşısında bu husustaki tebliğnamedeki düşünceye iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin atılı suçun sübut bulmadığına, eksik araştırma ile hüküm kurulduğuna dair temyiz itirazlarının reddiyle, hükmün ONANMASINA, 10/12/2018 tarihinde oybirliğiyle karar verildi.
