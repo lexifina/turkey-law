@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2018/5143 E. , 2018/15988 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosyanın yapılan incelemesinde; açıklanması geri bırakılan hükmün açıklanmasına sebep ihbara konu kararın Fethiye 5. Asliye Ceza Mahkemesi'nin 25/12/2014 tarih, 2014/506 Esas ve 2014/436 Karar sayılı ilam olduğu anlaşılmıştır.
+Sanık için; mahkemenin 10.10.2012 tarihinde işlenen suç için 20.06.2013 tarihinde 5271 sayılı CMK'nın 231/6-son cümlesi hükmü uyarınca hükmün açıklanmasının geri bırakılmasına karar verdiği ve bu kararın 17.07.2013 tarihinde kesinleştiği, hükmün açıklanmasının geri bırakılmasına dair kararın kesinleşmesinden itibaren ve denetim süresi içinde işlenen kasıtlı suçtan dolayı verilen ve 13.01.2015 tarihinde kesinleşen mahkumiyet hükmü nedeniyle 13.01.2015 tarihinde hükmün açıklandığı; böylelikle hükmün açıklanmasının geri bırakılması kararının kesinleştiği 17.07.2013 ila deneme süresi içinde ikinci suçu işlediği 20.08.2014 tarihleri arasında dava zamanaşımının durduğu gözetilerek yapılan incelemede;
+Anayasa'nın 141 ve 5271 sayılı CMK'nın 34, 230 ve 289. maddeleri uyarınca mahkeme kararlarının denetimine imkan verecek şekilde açık ve gerekçeli olması, gerekçe bölümünde mevcut delillerin tartışılması, değerlendirilmesi, reddedilen veya kanıtlama yönünden üstün tutulan delillerin neler olduğu ve nedenlerinin gösterilmesi, delillerle sonuç arasında bağ kurulması, bir başka deyişle eldeki delillerle neden bu sonuca varıldığının anlatılması gerektiği, tüm bunların ışığında ulaşılan kanaat, sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddesi ve CMK’nın 230. maddesinde belirtilen diğer unsurların bulunması gerektiği gözetilmeden gerekçesiz yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 10.12.2018 tarihinde oy birliğiyle karar verildi.
