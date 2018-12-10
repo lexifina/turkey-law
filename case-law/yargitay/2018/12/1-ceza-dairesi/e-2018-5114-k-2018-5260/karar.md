@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2018/5114 E. , 2018/5260 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+Kırıkkale F tipi Yüksek Güvenlikli Kapalı Ceza İnfaz Kurumunda hükümlü olarak bulunan ...'ın, kurumda korku, kaygı veya panik yaratabilecek biçimde söz söylemek veya davranışta bulunmak eyleminden dolayı 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 43/2-d maddesi uyarınca 1 gün süreyle hücreye koyma cezası ile cezalandırılmasına dair anılan Ceza İnfaz Kurumu Müdürlüğü Disiplin Kurulu Başkanlığının 23/02/2018 tarihli ve 2018/165 sayılı Kararına yönelik şikayetin kabulü ile disiplin cezasının kaldırılmasına ilişkin Kırıkkale İnfaz Hakimliğinin 04/06/2018 tarihli ve 2018/580 Esas, 2018/892 sayılı Kararına yönelik itirazın kabulüne ve anılan İnfaz Hakimliğinin kararının kaldırılmasına ilişkin Kırıkkale 1. Ağır Ceza Mahkemesinin 27/06/2018 tarihli ve 2018/808 değişik iş sayılı kararı ile ilgili olarak;
+Dosya kapsamına göre, 4675 sayılı İnfaz Hâkimliği Kanununun 6/4 ve 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 7/2. maddeleri uyarınca uygulanması gereken 5271 sayılı Ceza Muhakemesi Kanununun 271/2. maddesinde yer alan "İtiraz yerinde görülürse merci, aynı zamanda itiraz konusu hakkında da karar verir." şeklindeki düzenleme uyarınca itirazın kabulünü müteakip, itiraz konusu hakkında bir karar verilmemesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 19/10/2018 gün ve 94660652-105-71-11396-2018-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Kırıkkale 1. Ağır Ceza Mahkemesinin
+27/06/2018 tarihli ve 2018/808 değişik iş sayılı Kararının 5271 sayılı CMK'nin 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 10/12/2018 gününde oy birliğiyle karar verildi.
