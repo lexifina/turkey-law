@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2016/12886 E. , 2018/7814 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 13/11/2015 gününde verilen dilekçe ile hakaret nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 29/04/2016 günlü kararın Yargıtayca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, hakaret nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, taraf vekilleri tarafından temyiz edilmiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar, taraf vekilleri tarafından temyiz edilmiş, ancak davacı ... gönderdiği 16/11/2018 tarihli dilekçeyle davadan ve temyizden feragat ettiğini, davalı ... ise gönderdiği 16/11/2018 tarihli dilekçeyle davacının feragat beyanını kabul ettiğini bildirmiştir.
+6100 sayılı HMK’nun 307. ve devamı maddeleri uyarınca davadan feragat, hüküm kesinleşinceye kadar her zaman yapılabilecek olup; kesin hükmün sonuçlarını doğurmaktadır. Feragat, niteliği gereği karşı tarafın kabulüne bağlı olmayan tek taraflı irade beyanı ile davayı sonuçlandıran bir usul işlemidir. Temyiz aşamasında hüküm henüz kesinleşmemiş olduğundan, davadan feragat edilmesi de mümkündür. Bu aşamada feragat hakkında karar verme yetkisi yerel mahkemeye ait olduğuna göre, taraf vekillerinin davadan feragat beyanı hakkında bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davacının temyiz itirazlarının incelenmesine yer olmadığına ve taraflardan peşin alınan harçların istekleri halinde geri verilmesine 10/12/2018 gününde oy birliğiyle karar verildi.
