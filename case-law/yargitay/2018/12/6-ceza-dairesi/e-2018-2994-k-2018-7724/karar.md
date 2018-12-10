@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2018/2994 E. , 2018/7724 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf isteminin esastan reddi
+
+Eskişehir 3. Ağır Ceza Mahkemesinin 2017/187 Esas, 2018/162 Karar sayılı ilamı ile yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 18.05.2018 gün, 2018/1415 Esas, 2018/854 Karar sayılı "Esastan red" kararına karşı, sanık savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair (TCK 149/1-b-d bentlerinin uygulanmaması suretiyle eksik ceza tayini, İstanbul Anadolu 9. Asliye Ceza Mahkemesi hükmünün tekerrüre esas alınması gerektiği, TCK 63. maddesinin infaz aşamasında gözetilmesi eleştirisi ile) verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazının CMK'nin 302/1. maddesi gereğince reddiyle, Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin 2018/1415 Esas, 2018/854 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 10.12.2018 tarihinde oy birliğiyle karar verildi.
