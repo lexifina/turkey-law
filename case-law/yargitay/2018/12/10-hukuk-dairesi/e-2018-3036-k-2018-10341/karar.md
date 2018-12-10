@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/3036 E. , 2018/10341 K.
+
+"İçtihat Metni"... adına Av ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 09.03.2018 günlü ve 2016/346 E. - 2018/136 K. sayılı hükmün, Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya içerisinde yapılan incelemede ... Un Gıda A.Ş. tarafından 2011/Eylül ve 2012/Eylül tarihli davacı adına yapılan tevkifatların davalı Kuruma intikal edip etmediğine ilişkin Kurum cevabı dosya arasında bulunamamıştır.
+Bu nedenle, öncelikle ... Un Gıda A.Ş. tarafından 2011/Eylül ve 2012/Eylül tarihli davacı adına yapılan tevkifatların davalı Kuruma intikal edip etmediği, davacı vekilinin dosyaya ibraz ettiği tevkifatların yapıldığına ilişkin iki evrak yazılacak olan müzekkereye ek yapılmak suretiyle davalı Kurumdan sorularak alınacak cevap, iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının anılan noksanlıklar giderildikten sonra incelenmesine, 10.12.2018 gününde oybirliğiyle karar verildi.
