@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/5942 E. , 2018/11895 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanmasıyla, TCK'nın 179/3-2, 62/1, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 179/2-3 ve 53. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Çorlu 2. Sulh Ceza Mahkemesinin 04/04/2014 tarihli ve 2013/739 esas, 2014/137 sayılı kararının 15/05/2014 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 15/11/2014 tarihinde mala zarar verme suçunu işlediği ve Çorlu 3. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 26/03/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Çorlu 6. Asliye Mahkemesinin 28/09/2015 tarihli ve 2015/786 esas, 2015/1124 sayılı kararını kapsayan dosya incelendi.
+Anayasa Mahkemesi'nin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli ve 2010/140 - 2015/85 sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sübuta ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 10/12/2018 tarihinde oybirliğiyle karar verildi.
