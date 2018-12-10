@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/11249 E. , 2018/10401 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile ... Genel Müdürlüğü adına Av. ... arasındaki dava hakkında ... 3. İş Mahkemesinden verilen 11.04.2016 günlü ve 2013/1428 E. - 2016/161 K. sayılı hükmün, taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemeye sunulan temyiz dilekçelerinin karşılıklı olarak taraflara usulüne uygun tebliğ edilmediği anlaşılmakla; temyiz dilekçelerinin karşılıklı olarak davacı ve davalı taraflara usulüne uygun bir şekilde tebliğ edilerek cevap süreleri geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 10.12.2018 gününde oybirliğiyle karar verildi.
