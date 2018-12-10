@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/3046 E. , 2018/9229 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62/1, 52/2 , 53 maddeleri gereğince mahkumiyet
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihi 24.11.2011 ila 30.11.2011 tarihleri arasında olması gerekirken 24.11.2011 olarak yazılması mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Sanığın, katılan kargo şirketinin acente sahibi olduğu, 24 Kasım 2011 ve 30 Kasım 2011 tarihleri arasında yapılan kasa kontrolünde 3.485 adet faturada toplam 43.747,60 TL tutarındaki tahsilat faturasının birimde bulunmadığının tespit edildiği, bu paranın ihtarnameye rağmen genel müdürlük hesabına yatırılmadığı, bu şekilde sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen olayda; sanık savunmaları, acente yetkilisi sanık ...’ın 09/12/2011 tarihinde toplam 43.747,60 TL kasa açığının olduğunu, müşteki şirketin banka hesaplarına aktarmadığı yönünde görüş ve kanaatin bildirildiği bilirkişi raporu, acentelik sözleşmesi ve eki, ihtarnameler ile dosya kapsamı birlikte değerlendirildiğinde; sanığın eylemeleri sonucu hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Sanığın, 5237 sayılı TCK'nın 43/1 maddesi kapsamında, aynı suç işleme kararıyla Kanun'un aynı hükmünü değişik zamanlarda birden fazla kez ihlal ederek haksız menfaat temin etmiş olması karşısında, zincirleme suç hükümlerinin uygulanmayarak eksik ceza tayin edilmesindeki isabetsizlik aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın eksik incelemeye, sübuta ve lehe hükümlerin uygulanmadığı gerekçesine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 10/12/2018 tarihinde oybirliğiyle karar verildi.
