@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/6787 E. , 2018/10070 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, Konut dokunulmazlığını bozma, Başkasına ait banka veya kredi kartının kötüye kullanılması
+HÜKÜM : Sanıklar hakkında hırsızlık suçundan mahkumiyet
+Sanıklar hakkında konut dokunulmazlığını bozma suçundan mahkumiyet
+Sanık ... hakkında başkasına ait banka kartının kötüye kullanılması suçundan mahkumiyet
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” şeklindeki düzenleme ile 21.02.2018 tarih ve 30339 sayılı Resmi Gazete’de yayımlanarak 01.03.2018 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 09.02.2018 tarih ve 2018/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümlerin 7. maddesindeki “Temyiz incelemesine konu olan suçların ceza miktarlarında sonradan değişiklik olması halinde tebliğname tarihindeki suçun temel şekline göre ceza miktarları göz önünde bulundurularak görevli ceza dairesi belirlenir.” şeklindeki düzenleme ve 6545 sayılı Kanun'un 62. maddesi ile 5237 sayılı Yasanın 142/1-b maddesinin mülga olup aynı eylemin 142/2-h maddesinde düzenlenerek hapis cezasının üst sınırının 10 yıla çıkarılması karşısında; hükümlerin konusuna, temyizin kapsamına, tebliğname tarihindeki hırsızlık suçunun ceza miktarına ve 11. Ceza Dairesince sair yönleri incelenmeden bozulmuş olmasına göre temyiz inceleme görevi Yüksek 13. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 10.12.2018 tarihinde oy birliği ile karar verildi.
