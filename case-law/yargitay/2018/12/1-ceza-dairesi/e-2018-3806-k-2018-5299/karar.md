@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2018/3806 E. , 2018/5299 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Eşe karşı öldürmeye teşebbüs
+HÜKÜM : TCK'nin 82/1-d, 35, 29, 62, 53. maddelerine göre 10 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'in mağdur ...’i nitelikli kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin eksik incelemeye, katılan ... Politikalar Bakanlığı vekilinin ceza miktarına, TCK’nin 29. ve 62. maddelerinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, katılan ... Politikalar Bakanlığının kendisini vekil ile temsil ettirdiği halde lehine vekalet ücretine hükmedilmemesi ile Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 E. 2015/85 sayılı Kararı ile TCK'nin 53. maddesinin iptal edilen bölümleri nazara alınarak yeniden değerlendirme yapılmasında zorunluluk bulunması hususu yasaya aykırı ise de bu hususlar yeniden yargılamayı gerektirmediğinden, CMUK'un 322. maddesindeki yetkiye istinaden hüküm fıkrasına, "Katılan ... Politikalar Bakanlığı kendisini vekille temsil ettirdiğinden, Avukatlık Asgari Ücret Tarifesi gereğince katılan lehine 3.960TL vekalet ücreti takdiri ile sanık ...'ten alınarak katılana verilmesine", ibaresinin eklenmesine ve TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nin 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 11/12/2018 gününde oy birliği ile karar verildi.
