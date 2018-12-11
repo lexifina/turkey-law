@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2018/9788 E. , 2018/14405 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Ulusal markeri yetkisiz olarak üretmek, satmak, yetkisiz kimselerden satın almak, nakletmek, bulundurmak
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1- Dairemizin 21.11.2017 tarih ve 2015/2911 E. ve 2017/9558 K. sayılı ilamında, sanığın bu dosyadaki eylemi ile temyiz edilmeden kesinleşen Mersin 1. Asliye Ceza Mahkemesi'nin 2013/187 E., 2013/563 K. sayılı dosyası ve Dairemizin 2012/28960 E., 2013/20813 K. sayılı hükmün onanmasına karar verilen dosyadaki eylemleri arasında zincirleme suç hükümlerinin uygulanıp uygulanmayacağının incelenmesi bakımından bozma kararı verildiği, yerel mahkemece bozma ilamına uyulmasına karar verilmesine karşın yalnızca temyiz edilmeden kesinleşen Mersin 1. Asliye Ceza Mahkemesi'nin 2013/187 E., 2013/563 K. sayılı dosyası getirtilerek, bu iki dosya yönünden TCK.nun 43. maddesi uygulanarak karar verildiği, TCK. nun 43. maddesi kapsamında zincirleme suç hükümlerinin uygulanmasına esas olan Dairemizin 04.11.2013 tarih ve 2012/28960 E., 2013/20813 K. sayılı onama kararıyla kesinleşen Mersin 1. Asliye Ceza Mahkemesi'nin 2011/934 E., 2012/187 K. sayılı dosyası getirtilip incelemeden eksik araştırmayla hüküm kurulması,
+Kabule göre de;
+2- Sanık hakkında 5015 sayılı Yasa uyarınca temel ceza belirlendikten ve TCK'nun 43. maddesi uyarınca gerekli artırım ve takdiri indirim nedenleri uygulandıktan sonra temyiz edilmeden kesinleşen Mersin 1. Asliye Ceza Mahkemesi'nin 2013/187 E., 2013/563 K. sayılı ilamıyla kesinleşen 1 yıl 8 ay hapis ve 80,00TL adli para cezasının mahsubuna karar verilmesi ile yetinilmesi gerekirken söz konusu cezanın netice cezadan düşülmesi suretiyle 5 ay hapis ve 1 gün karşılığı adli para cezası ile cezalandırılmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarlarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 11/12/2018 tarihinde oy birliğiyle karar verildi.
