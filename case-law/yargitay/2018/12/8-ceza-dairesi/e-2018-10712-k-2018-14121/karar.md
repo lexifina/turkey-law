@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/10712 E. , 2018/14121 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 13.10.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca mahkumiyetine dair; SAMSUN 9. Asliye Ceza Mahkemesinin 18.06.2015 gün ve 2015/604 esas, 2015/855 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında hükmün aynen açıklanması gerekirken, CMK.nun 231/11. madde ve fıkrasına aykırı olarak doğrudan tayin edilen adli para cezasının TCK.nun 52/4. madde ve fıkrası uyarınca 4 taksit yapılmasına karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, savunma hakkının kısıtlandığına yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükmün ONANMASINA, 11.12.2018 gününde oybirliğiyle karar verildi.
