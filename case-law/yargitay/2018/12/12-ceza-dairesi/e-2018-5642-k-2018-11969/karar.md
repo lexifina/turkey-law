@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2018/5642 E. , 2018/11969 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 928 TL maddi ve 2.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine, ancak;
+1-Davacının tutuklu kaldığı döneme ilişkin olarak Çalışma ve Sosyal Güvenlik Bakanlığınca 16 yaşından büyükler için belirlenen net asgari ücret miktarı üzerinden hesaplama yapılarak 1.038,31 TL’nin maddi tazminat olarak davacıya ödenmesine karar verilmesi gerekirken, net asgari ücret miktarından asgari geçim indirimi düşülmek suretiyle hatalı hesaplama yapılarak maddi tazminatın eksik tayini,
+2-Gözaltı tarihinden itibaren faize hükmolunmasının talep edildiği dikkate alınmadan, kabul edilen maddi ve manevi tazminat miktarlarına tutuklama tarihinden itibaren faize hükmedilmesi,
+3-Karar tarihi itibariyle 694 sayılı KHK ile 5271 sayılı CMK'nın 142. maddesinde yapılan değişiklik öncesindeki düzenleme dikkate alınarak, davacı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinde belirlenen maktu vekalet ücreti olan 3.600 TL vekalet ücretine hükmedilmesi gerekirken, 2.600 TL vekalet ücretine hükmolunması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden maddi tazminat miktarının 1.038,31 TL’ye yükseltilmesi, hükmün 1 ve 2 numaralı bentlerindeki ''tutuklama tarihi olan 18/10/2009'' ibaresi çıkarılarak yerine ''gözaltı tarihi olan 17.10.2009'' ibaresinin yazılması, hükmün vekalet
+ücretine ilişkin 3 numaralı bendinin içeriği hüküm fıkrasından çıkarılarak yerine ''Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 3.600 TL maktu vekalet ücretinin davalı Maliye Hazinesinden alınarak davacıya verilmesine'' cümlesinin yazılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 11.12.2018 tarihinde oybirliğiyle karar verildi.
