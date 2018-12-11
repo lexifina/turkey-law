@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2016/12522 E. , 2018/10437 K.
+
+"İçtihat Metni"......
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+15.05.2012 tarihinde genel sağlık sigortalısı...... kasten öldürmeye teşebbüs olayı nedeniyle sigortalıya yapılan tedavi giderinin tahsili amacıyla açılan eldeki davada; Mahkemece, ilgili ......sigortalılık kaydının bulunmadığından, talebin 5510 sayılı Kanunun 76. maddesi kapsamında değerlendirilemeyeceğinden açılan davanın reddine karar verilmiştir.
+5510 sayılı Yasa'nın 76. maddesinin son fıkrasında “Genel sağlık sigortalısına ve bunların bakmakla yükümlü olduğu kişilere kastı veya suç sayılır bir hareketi veya ilgili kanunlarla verilmiş bir görevi yapmaması ya da ihmali nedeniyle Kurumun sağlık hizmeti sağlamasına veya bu kişilerin tedavi süresinin uzamasına sebep olduğu mahkeme kararıyla tespit edilen üçüncü kişilere, Kurumun yaptığı sağlık hizmeti giderleri tazmin ettirilir." hükmü öngörülmüştür.
+5510 sayılı Kanunun 60. maddesinde, sigortası kapsamında olanlar tek tek sayıldıktan sonra (g) bendinde ise, “Yukarıdaki bentlerin dışında kalan ve başka bir ülkede sağlık sigortasından yararlanma hakkı bulunmayan vatandaşlar” genel sağlık sigortası sayılmıştır.
+5510 sayılı Kanuna göre genel sağlık sigortalısı sayılabilmek ve sigortalılığın başlangıcı için bildirim ve tescil gereklidir. Kanunun 61. maddesinde, genel sağlık sigortasından yararlanmak için bir kısım grupların bildirimine gerek kalmadan kendiliğinden tescil edileceği, bir kısmının tescili için ise bir ay içinde başvuru şartı getirilmiştir.
+6111 sayılı Kanunla değişmeden önce (g) bendine göre sigortalı sayılanlar ancak bir ay içinde giriş bildirgesi vermek ve Kurumca kabul edilmek suretiyle sigortalı olabilirlerdi.
+
+Ülkedeki tüm kişilerin genel sağlık sigortası kapsamına alınması, 16.06.2010 tarihli 5997 sayılı Kanunla Geçici 12. maddede yapılan değişiklikle 01.01.2012 tarihinden itibaren olmuştur. 01.01.2012 tarihi itibariyle genel sağlık sigortasının tüm ülkede zorunlu hale geldiği ve herkesin kapsama alındığı hem Kurumun hem de doktrinin ortak görüşüdür. ......
+......açısından geçiş hükümleri öngören Geçici 12. madde, 60/1-c bendinin uygulanmasını 01.01.2012 tarihine kadar ertelemiş ve bu tarihe kadar 3816 sayılı Kanun gereğince yeşil kart uygulamasını devam ettirmiştir. 01.01.2012 tarihi itibariyle yeşil kart uygulaması sona erdirilmiş ve herkes madde 60/1-c bendi 1 numaralı alt bendine göre gelir testi yaptırmak suretiyle genel sağlık sigortası kapsamına alınmıştır. Geçici 12. madde ve 02.12.2011 tarihli ...........Yönetmelik” gereğince artık, 01.01.2012 tarihi itibariyle hiçbir sosyal güvenliği bulunmayanlar, yeşil kartlılar ve zorunlu sigortalılığı sona erenler gelir testi yaptırmak zorundadır. Gelir testi sonucu ile sağlık sigortasının primli olup olmayacağı belirlenmektedir.
+Mahkemece, yukarıda yapılan açıklamalar ışığında, 15.05.2012 tarihinde gerçekleşen eldeki olayda, Kurumca dava dışı.......... genel sağlık sigortası kapsamında tedavi masrafları yapıldığı gözetilerek, davanın yasal dayanağını teşkil eden 5510 sayılı Yasa'nın 76. maddesinin son fıkrası uyarınca değerlendirme yapılarak hasıl olacak sonuca göre karar verilmesi gerekirken, eksik inceleme ve araştırma sonucu, yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 11.12.2018 günü oybirliğiyle karar verildi.
+
+...........
