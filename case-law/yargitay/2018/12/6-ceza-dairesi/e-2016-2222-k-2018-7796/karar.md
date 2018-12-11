@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2016/2222 E. , 2018/7796 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+... ilinde taşeronluk yaptığı inşaatlarda çalıştırdığı sanık ...’a, anılan işler nedeniyle 2500 TL civarında borçlu bulunan katılan ...’nun, olay günü, sanık ...'in babası olan sanık ...’ın da isteği üzerine, sanıkların ... ili ... ilçesi, ... köyünde yapımı devam eden yeni ev inşaatlarının fayans işlerini yapmak ve bu şekilde sanık ...’e olan borcunu kapatmak üzere, yanında tanık ... ile birlikte...’dan geldiği, burada sanıklarla buluşan katılanı, özel bir görüşme yapma bahanesiyle bulundukları yerden kendi evine davet eden sanık ...'ın, telefonla arayıp yanlarına çağırdığı sanık ...’ın da gelmesinden sonra; “Ya ben seni öldürürüm, ya sen beni öldürürsün. Sen bana yalan söylüyorsun, benim borcumu ödeyemezsin. Dışarıdaki kamyonetin anahtarını bana ver” diyerek tehdit ettiği, katılanın korkup, olay yerine geldikleri ... plaka sayılı aracın anahtarını sanık ...'a verdiği, saat 12.02 sıralarında katılanın kardeşi olduğunu ve ...’da ikamet ettiğini beyan eden, ...’nun, Jandarma Komutanlığı’nı arayıp, “Kardeşi ...’nun kullandığı aracın ... isimli şahıs tarafından gasp edildiğine” dair ihbarda bulunduğu, bunun üzerine güvenlik güçlerinin olay yerine intikal ettiklerinin anlaşılması karşısında; sanıkların eyleminin, yağma suçunda daha az cezayı gerektiren hal başlıklı 5237 sayılı TCK'nin 150/1. maddesindeki koşulları oluşturup oluşturmadığı karar yerinde tartışmasız bırakılıp, yerinde yeterli olmayan gerekçe karar verilmesi,
+Bozmayı gerektirmiş, katılan İbrahim Kerem Bicik vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, 11/12/2018 tarihinde oy birliğiyle karar verildi.
