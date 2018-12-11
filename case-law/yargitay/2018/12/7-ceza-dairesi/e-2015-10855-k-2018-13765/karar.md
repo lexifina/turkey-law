@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/10855 E. , 2018/13765 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tanık ...'un kolluğa yaptığı sanık ...'in yol kenarında bulunan meyve tezgahı önünde duran tırdan oğlu olan diğer sanık ...'in 3 çuval kaçak sigara alarak sanıkların birlikte ikamet ettikleri eve götürdüğü şeklindeki ihbarı üzerine Cumhuriyet Savcısından alınan yazılı arama emri ile yapılan aramada sanık ...'e ait meyve tezgahının yanında bulunan kulübede masa altında poşette 90 paket, bahsi geçen ikamette ise çocuk odasında 250 paket olmak üzere toplam 340 paket sigara ele geçirildiği olayda, sanık ...'in savunmalarında; sigaraları içmek amacıyla bulundurduğunu, ticari amacının bulunmadığını, sanık ...'in ise savunmalarında sigaraların babası ... tarafından içmek amacıyla bulundurulan sigaralar olduğunu, kendisinin de bu sigaralardan zaman zaman içtiğini beyan ettiği, tanık ...'un mahkemedeki beyanında sanık ...'i tırdan 3 çuval değil de 3 poşet sigara alırken gördüğünü, sanıkların sigara sattığını görmediğini beyan ettiği, ele geçen sigaraların her 2 sanığın da sigaraları kullandıklarına dair beyanları nazara alındığında miktar itibariyle de ticari mahiyette olmadığı, sanıklar tarafından ticari amaçla bulundurulduğuna ilişkin delil de bulunmamasına göre, sanıkların atılı suçtan beraatleri yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 11/12/2018 tarihinde oy birliğiyle karar verildi.
