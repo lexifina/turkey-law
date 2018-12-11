@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2017/10650 E. , 2018/8130 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı ... Yönetimi vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı ... Yönetimi, 08/05/2012 tarihli dava dilekçesi ile Esadiye köyü 103 ada 8 parsel sayılı, 13114 m2 taşınmazın tapuda davalılar adına kayıtlı olduğunu, kısmen kesinleşen ... sınırları içinde kaldığını, öncesi itibarıyla ve halen de ... niteliğinde olduğunu belirterek davalılar adına olan tapu kaydının iptali ile ... niteliği ile Hazine adına tescili, elatmanın önlenmesi ve kal istemiyle dava açmıştır.
+Mahkemece, davanın kabulüne, taşınmazın (B) harfi ile işaretli 3986,75 m2 bölümünün tapu kaydının iptali ile ... niteliği ile Hazine adına tapuya tesciline, şerhlerin silinmesine, elatmanın önlenmesi isteminin reddine karar verilmiş, hüküm davacı ... Yönetimi vekili tarafından taşınmazın (A) harfli kısmına yönelik olarak temyiz edilmiştir.
+Çekişmeli taşınmazın bulunduğu yerde 1947 yılında kesinleşen ... kadastrosu ve 02.11.1991 tarihinde ilan edilerek kesinleşen sınırlaması yapılmış ormanlarda aplikasyon ve 2/B madde uygulaması ile henüz sınırlaması yapılmamış ormanların ... kadastro çalışması vardır. Arazi kadastrosu 1959 yılında yapılmıştır.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman ... bilirkişi tarafından yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda, çekişmeli taşınmazın temyize konu (A) kısmının, 1947 yılında yapılarak kesinleşen ... tahdidi dışında kaldığı ve eylemli ... olmadığı anlaşıldığına ve yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve Kanuna uygun olan hükmün ONANMASINA, 7139 sayılı Kanununun 33. maddesi uyarınca ... Yönetiminden harç alınmasına yer olmadığına 11/12/2018 gününde oy birliği ile karar verildi.
