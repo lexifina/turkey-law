@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2015/10796 E. , 2018/13817 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağına göre suç tarihinin 23.08.2011 olduğu anlaşılmakla, gerekçeli karar başlığından suç tarihinin 24.08.2011 olarak gösterilmesi mahallinde düzeltilebilir maddi hata olarak görülmüştür.
+1-24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Sanık hakkında verilen hapis cezasının kanuni sonucu olarak TCK'nun 53/1-c bendinde yer alan hak yoksunluklarının kendi altsoyu bakımından koşullu salıverilme tarihine kadar, kendi altsoyu dışında kalan kişilerle ilgili ise bu hak ve yetkilerden hapis cezasının infazı tamamlanıncaya kadar yoksun bırakılmasına karar verilmesi gerekirken yazılı şekilde karar verilmesi,
+2-TCK'nun 58. maddesinin uygulanmasına ilişkin fıkrada sanık hakkında hem adli para cezası hem de hapis cezası verildiği, adli para cezası için TCK'nun 58. maddeye göre tekerrür hükümleri uygulanamayacağı halde tekerrür hükümleri uygulanmasına karar verilirken hiçbir ayrım yapmaksızın sanık hakkında TCK'nun 58. maddesi uyarınca mükerrirlere özgü infaz rejiminin uygulanmasına karar verilmesi ve tekerrüre esas alınan ilamın hükümde gösterilmemesi,
+3- Dava konusu sigaraların 5607 sayılı Kanunun 13/1. maddesi delaletiyle TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken TCK'nun 54/1. maddesinin gösterilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+1- Hükümden TCK'nun 53. maddesinin uygulanmasına ilişkin fıkranın çıkartılması, yerine "24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK.nun 53/1-2-3. madde ve fıkralarının tatbikine," ibaresinin eklenmesi,
+2- Hükümde tekerrür uygulanmasına ilişkin 9 numaralı fıkranın çıkartılarak yerine gelmek üzere "Sanığın Mardin 1. Asliye Ceza Mahkemesi'nin 2011/177 Esas numaralı dosyasındaki kaçakçılık suçuna dair 19.07.2011 kesinleşme tarihli ilamının tekerrüre esas sabıkası olduğu anlaşıldığından hükmolunan hapis cezasının TCK'nun 58/6-7. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve ceza infazından sonra denetimli serbestlik tedbirinin uygulanmasına " ibaresinin eklenmesi,
+3-Dava konusu sigaraların müsaderesine ilişkin fıkradan ''TCK'nun 54/1. maddesi'' ibaresinin çıkartılarak yerine gelmek üzere ''5607 sayılı Kanun'un 13/1.maddesi delaletiyle TCK'nun 54/4. maddesi'' ibaresinin eklenmesi ve sair kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 11.12.2018 tarihinde oy birliğiyle karar verildi.
