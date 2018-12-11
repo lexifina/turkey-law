@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2018/7015 E. , 2018/21466 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Mahkumiyet
+Bozma üzerien Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede, bozma ilamında tekerrüre esas alınan hükme ilişkin uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının yeniden değerlendirilmesi zorunluluğunun belirtilmiş olmasına rağmen, mahkemece bu doğrultuda herhangi bir işlem yapılmamakla birlikte, en ağır mahkumiyet hükmü yerine aynı ilamda yer alan birden fazla hükmün tekerrüre esas gösterilmesi karşısında, sanığın tekerrüre esas alınan, adli sicil kaydındaki ilama konu TCK’nın 106/1-1. ve 125/1. maddelerinde yer alan tehdit ve hakaret suçları bakımından; 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre TCK'nın 106/1 maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamına alındığı, hakaret suçu yönünden ise, uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK'nın 253/3. maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında, bu suç yönünden de uzlaşma önerisinde bulunulması gerektiğinin anlaşılması karşısında, anılan hükümlere ilişkin uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonucuna göre, sanık hakkında TCK'nın 58. maddesinin uygulanıp uygulanmayacağı hususunun infaz aşamasında gözetilmesi olanaklı kabul edilerek bu husus bozma nedeni yapılmamıştır.
+Sanığa yükletilen tehdit ve hakaret eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerin ve bu eylemlerin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tiplerine uyduğu,
+Cezaların kanuni bağlamda uygulandığı,
+Anlaşıldığından sanık ... ve müdafiinin ileri sürdüğü nedenler yerinde görülmemiş olmakla, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKÜMLERİN ONANMASINA, 11/12/2018 tarihinde oybirliğiyle karar verildi.
