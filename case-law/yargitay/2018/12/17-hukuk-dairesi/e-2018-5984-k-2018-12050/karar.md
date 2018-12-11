@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2018/5984 E. , 2018/12050 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar ... , ... Sigorta A.Ş., ..., ... Sigorta A.Ş., ... Lpg Beyaz Eşya Otomotiv Nakliye Petrol İnş. Gıda Mob. Taah. İth. İhr. San. ve Tic. Ltd. Şti. aralarındaki dava hakkında ... . Asliye Hukuk Mahkemesi’nden verilen 10/03/2015 gün ve 2012/127-2015/93 sayılı hükmün Dairemizin 07/09/2018 gün ve 2015/13325-2018/7536 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalı Muhammet Kutlu vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2018 tarihinden itibaren 15.911,00 TL olarak belirlenmiştir. Mahkemece davalı Muhammet Kutlu aleyhine davanın kısmen kabulü ile 7.000,00 TL manevi tazminata hükmedilmiştir. Dairemizin onama ilam tarihi dikkate alındığında, davalı Muhammet Kutlu vekilinin karar düzeltme dilekçesinin miktar itibariyle REDDİNE, peşin alınan karar düzeltme harcının istek halinde karar düzeltme isteyen davalı Muhammet Kutlu'ya geri verilmesine, 11/12/2018 tarihinde oybirliğiyle karar verildi.
