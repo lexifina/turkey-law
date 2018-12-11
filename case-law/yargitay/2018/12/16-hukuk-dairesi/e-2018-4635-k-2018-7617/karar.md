@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2018/4635 E. , 2018/7617 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 10.04.2018 gün ve saatte temyiz eden taraftan gelen olmadı. Aleyhine temyiz istenilen ... vekili Avukat ... geldi. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirilip, süresinde yapılan inceleme sonucu verilen geri çevirme kararı ile istenilen belgeler de getirtilip dosyasına konulduktan sonra yeniden inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+... sonucunda Burçkarakuyu Mahallesi çalışma alanında bulunan 107 ada 119 parsel sayılı 2.426.100 metrekare yüzölçümündeki taşınmaz ham toprak niteliğiyle davalı ... adına tespit edilmiş, 2.309.896,72 metrekare yüzölçümü ile hükmen mera niteliğiyle sınırlandırılmıştır. Davacı ... satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın bir bölümünün tapu kaydının iptali ile adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve zilyetlikle iktisap koşullarının oluştuğu kanıtlanamadığına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 1.630,00 TL vekalet ücretinin davacıdan alınarak, duruşmada kendisini vekil ile temsil ettiren davalı Hazineye verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacıdan alınmasına, 11.12.2018 gününde oybirliği ile karar verildi.
