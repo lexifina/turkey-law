@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/9508 E. , 2018/14194 K.
+
+"İçtihat Metni" Suç delillerini yok etme, gizleme veya değiştirme suçundan sanık ... hakkında 19.01.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 281/1. madde ve fıkrası uyarınca mahkumiyetine dair; KÜTAHYA 2. Asliye Ceza Mahkemesinin 19.02.2015 gün ve 2015/21 esas, 2015/87 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Temyize konu Kütahya 2. Asliye Ceza Mahkemesinin 2015/21 esas ve 2015/87 karar sayılı dosyasında, temyiz denetimine imkan verecek şekilde dosyaya ait soruşturma evresinde yapılan UYAP sisteminde de görünmeyen işlemlere dair soruşturma evrak asılları veya onaylı örneklerinin dosyada bulundurulması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.12.2018 gününde oy birliğiyle karar verildi.
