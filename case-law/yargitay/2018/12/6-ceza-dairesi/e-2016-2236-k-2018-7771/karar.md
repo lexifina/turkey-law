@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2016/2236 E. , 2018/7771 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+
+Oluş ve dosya içeriğine göre, suç tarihinde İstanbul'a turist olarak gelen Libya vatandaşı müşteki ...'nin ... Caddesinde otel bakmak için gezerken yanına sanık ...'nin gelerek mağdura otel bulmak için yardımcı olacağını söylediği, mağdurunda kabul ettiği, bir süre sonra sanık ...'nin "Yorulduk çay içecek bir yer biliyorum birlikte gidelim çay içelim" dediği, ısrar üzerine mağdurun da kabul ettiği ve mağduru ... isimli yere götürdüğü, burada birlikte çay içtikleri, mağdurun hesabı isteyelim ve kalkalım dediği, bu sırada elinde alkol ile bayanların gelerek masalarına oturduğu, kalkmak isteyen müştekiye 640 TL hesap geldiği, mağdurun hesaba itiraz ederek ödemeyeceğini söylediği, hesabı getiren garsonun ingilizce bu hesabı ödeyeceksin diyerek mağduru iteklediği, mağdurun korktuğu için 600 TL parayı çıkarıp verdiği ancak iki erkek şahsın daha yanına gelerek bu paraların sahte olduğunu söyleyip mağdurun elinde bulunan cüzdanını çekerek aldığı ve içinden 1200 TL ile 200 ABD doları daha aldığı, yanlarına gelen iki erkek şahsın ayrıca ceplerini yoklayarak pardesüsünün sol iç cebinde bulunan 17.000 ABD dolarını aldıkları, daha sonra kendi aralarında konuşup "Al dolarlarını istemiyoruz" diyerek doların bir kısmını verdikleri, kontrol ettiğinde 10.000 doların alınıp 7.000 doların kendisine verildiğini gördüğü, bu esnada mağduru mekana götüren sanık ...'nin hiç müdahil olmadan olanları izlediği olayda; fikir ve eylem birliği içerisinde diğer meçhul şahıslarla birlikte hareket eden sanık ...'ın yağma suçundan mahkumiyeti yerine, kanıtların taktirinde yanılgıya düşülerek yerinde ve yeterli olmayan gerekçe ile yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, O Yer Cumhuriyet Savcısının temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, 11/12/2018 tarihinde oy birliğiyle karar verildi.
