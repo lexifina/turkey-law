@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi",
+  "esas_no": "2017/1373",
+  "karar_no": "2018/1657",
+  "decision_date": "2018-12-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=456469800",
+  "source_id": "456469800",
+  "source_sha256": "3e37fca15544207ad6cf8952f5309a8f3133f09e4acaedc626c3844f28dccb9f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:456469800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
