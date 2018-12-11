@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/13097 E. , 2018/9610 K.
+
+"İçtihat Metni"Yakalama veya tutuklama sonrası KYO veya beraat kararı verilmesi halinde tazminat istemi ile ilgili davacı ... hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin 19/07/2018 gün ve 2018/124 E. 2018/346 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 11/12/2018 tarihinde oy birliğiyle karar verildi.
