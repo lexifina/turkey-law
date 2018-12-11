@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/15880 E. , 2018/10232 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Ret
+
+Sanık hakkında, 07/03/2014 tarihli iddianame ile, 24/07/2013 tarihli mühür bozma suçunu işlediği iddiası ile açılan dava, 15/04/2014 tarihli iddianame ile 12-16-17/09/2013 tarihli mühür bozma suçunu işlediği iddiası ile açılan dava ile birleştirilerek birlikte görülen davada; ret kararı gerekçesi olarak; asıl dosyanın suç tarihlerinin Silivri 3. Asliye Ceza Mahkemesi’nin iddianame tarihi olan 26/12/2013 tarihinden önce olması ve birleşen dosyanın suç tutanaklarının bu dosyanın suç tutanakları ile aynı olması nedeniyle mükerrer olduğunun değerlendirildiği, Silivri 3. Asliye Ceza Mahkemesi'nin 2013/338 esas 2014/68 karar sayılı dosyasında, 26/12/2013 tarihli iddianame ile, sanığın aynı adresteki mühürlenen sayacın mührünü 12-16-17/09/2013 tarihlerinde bozduğu gerekçesi ile hakkında zincirleme olarak işlemiş olduğu mühür bozma suçundan, TCK'nin 43. maddesi uyarınca artırım yapılarak mahkumiyet hükmü kurulduğunun anlaşılması karşısında; 12-16-17/09/2013 tarihli eylemleri nedeniyle TCK'nin 43. maddesinin uygulandığı dikkate alınarak, temyize konu olan 24.07.2013 tarihli fiilinden dolayı TCK'nin 43. maddesi gereğince ek ceza verilip verilmeyeceğinin değerlendirilmesi gerekirken, mükerrer olduğu gerekçesi ile davanın reddine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 11/12/2018 tarihinde oy birliğiyle karar verildi.
