@@ -1,0 +1,30 @@
+T.C.
+İSTANBUL
+16. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/634
+KARAR NO : 2018/1120
+
+DAVA : Tazminat (Haksız Fiilden Kaynaklanan)
+DAVA TARİHİ : 06/07/2018
+KARAR TARİHİ : 11/12/2018
+
+Mahkememizde görülmekte olan Tazminat (Haksız Fiilden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı - karşı davalı vekili dava dilekçesinde özetle; Müvekkil ile ... plakalı aracın ruhsat sahibi olan ... AŞ. arasında, araç değer kaybı ve kazanç kaybı hususunda temlik sözleşmesi imzalandığını, temliğe konu ... plakalı araç 03/06/2017 tarihinde ... plakalı aracın şoförünün %50 kusurlu olması sebebiyle oluşan kazada hasar gördüğünü, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydı ile, müvekkilin temlik alacaklısı olduğu araçta sonradan mağdur olmaması adına davalı yan üzerine araç var ise teminatsız ihtiyati tedbir talebi şerhinin işlenmesini, davanın kabulüne, 03/06/2017 tarihinde davalı yanın kusuru sonucu meydana gelen maddi hasarlı trafik kazası sebebi ile temlik alacaklısı olan müvekkilin uğradığı kazanç kaybına ilişkin fazlaya ilişkin talep ve dava hakları saklı kalmak üzere henüz belirsiz olan alacağının şimdilik 10.000,00-TL tutarındaki maddi tazminat miktarının, kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalı yanlardan tahsilini talep ve dava etmiştir.
+Davalı ve Karşı davacı ... Tic. Ltd. Şti vekili cevap dilekçesinde özetle; Davacının tarafına yönelttiği işbu dava yetkili mahkemede açılmadığını, müvekkilin ... olduğunu ve müvekkile karşı açılacak davada Adıyaman Mahkemelerinin yetkili olduğunu, bu nedenle yetkiye itiraz ettiğini, zamanaşımı itirazında bulunduğunu, davacının haksız ve hukuka aykırı olarak açmış olduğu işbu davanın reddini, davanın dilekçe içeriğinde sunmuş olduğu gerçek ve tüzel kişilere ihbar edilmesini, karşı davanın kabulünü, yargılama giderinin ve vekalet ücretinin karşı taraf üzerinde bırakılmasına karar verilmesini talep etmiştir.
+Dava; Temlik alan davacı tarafça açılan trafik kazası sonucunda araçta meydana gelen değer kaybı ve kazanç kaybı alacağının, davalı araç maliki ve sürücüsünden tahsilli talebine ilişkin maddi tazminat davasıdır.
+Tüm dosya kapsamı ve toplanılan delillerin bir bütün olarak değerlendirilmesi sonucunda; Somut olayda; davacı tarafça trafik kazasından kaynaklanan değer kaybı ve kazanç kaybı tazminatı talep edilmektedir. 6100 sayılı HMK'nın 7/1 maddesi gereğince; ilke olarak bir davada, davalı sayısı birden fazla ise, dava bunlardan birisinin ikametgahı mahkemesinde açılabileceği gibi, aynı Kanunun 16. maddesi uyarınca haksız fiilin vuku bulduğu, zararın meydana geldiği, zararın meydana gelme ihtimalinin bulunduğu yer ya da zarar görenin yerleşim yeri mahkemesinde de açılabilir. Ayrıca; KTK'nın 110. maddesi son cümlesinde yer alan kazanın vuku bulduğu yer mahkemesinde de dava açılabileceği kuralı kesin yetki kuralı olmayıp, davacıya tanınan bir seçimlik haktır.
+6100 sayılı HMK'nın haksız fiillerde yetkiyi düzenleyen 16. maddesinde de esasen HMK'nın 7/1-2. cümlesindeki düzenleme anlamında kesin yetki sözkonusu değildir. Kanun koyucunun maddenin düzenlenmesinde ortaya koyduğu gerekçeden de bu durum haksız fiilden doğan davalarda uygulamada ve doktrinde oluşan görüşler dikkate alınarak haksız fiilin işlendiği yer dışında zararın meydana geldiği yer, gelme ihtimalinin bulunduğu yer ve karşılaştırmalı hukuktaki örnekler de dikkate alınarak zarar görenin yerleşim yeri mahkemesi de yetkili olarak kabul edilmiştir. Bu anlamda; dava sebebi olan haksız fiil halinde dahi HMK'nın 16. maddesi gereğince birden fazla mahkemenin yetkili kılınarak davacıya bir seçimlik hak tanınmış olması gözönüne alındığında, davacı, bu mahkemelerden birinde dava açmak hususunda bir seçimlik hakka sahiptir. Davacı, davasının bu genel ve özel yetkili mahkemelerden hiç birisinde açmaz ve yetkisiz bir mahkeme de açar ise, o zaman seçme hakkı davalılara geçer.
+Somut olayda ise; davaya konu haksız fiilin ... da meydana geldiği, davalıların ikametgahlarının ...olduğu gibi, davacı temlik alan ve temlik eden tarafın ikametgahlarının da Mahkememiz yetki sınırları içerisinde olmadığı anlaşılmış, davalı şirketin süresinde yetki itirazında bulunduğu nazara alınarak HMK' nın 7/1. maddesi ve davalı tarafça yetki itirazında belirlenen Adıyaman Mahkemelerinin yetkili olması sebebiyle Mahkememizin yetkisizliğine karar vermek gerekmiş, buna ilişkin aşağıdaki hüküm kurulmuştur.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Davacının açtığı davada, mahkememizin yletkili olmadığı anlaşılmakla; açılan davanın HMK'nun 116-117. maddeleri uyarınca Mahkememizin YETKİSİZLİĞİNE, DAVANIN USULDEN REDDİNE,
+2-6100 Sayılı HMK'nun 20. maddesi gereğince taraflardan birinin yetkisizlik kararı süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi karannın tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize başvurarak dava dosyasının görevli ve yetkili Adıyaman Asliye Ticaret Mahkemesine gönderilmesini talep etmelerinin gerektiğinin, aksi taktirde mahkememizce davanın açılmamış sayılmasına karar serileceğinin İHTARATINA,
+3-HMK'nun 20 maddesi uyarınca kararın kesinleşmesini müteakip yasal iki haftalık sürede talepte bulunulduğunda dosyanın görevli ve yetkili Mahkemesi'ne tevzi edilmek üzere Adıyaman Asliye Ticaret Mahkemeleri Tevzi Bürosu'na GÖNDERİLMESİNE,
+4-Mahkememizce verilen yetkisizlik kararının kesinleşmesinden sonra dava yetkili ve görevli mahkemede devam edilmemesi ve talep halinde yargılama giderlerinin değerlendirilerek HMK' nun 331/2. maddesi gereğince bir karar verileceğinin İHTARATINA,
+5-Harç ve masrafların görevli ve yetkili mahkemede nazara ALINMASINA,
+Dair davacı vekilinin yüzüne karşı gerekçeli kararın tebliğinden itibaren iki hafta içerisinde mahkememize ya da mahkememize gönderilmek üzere istinaf dilekçesi sunulmak suretiyle İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 11/12/2018
+
+Katip ...
+
+Hakim ...
