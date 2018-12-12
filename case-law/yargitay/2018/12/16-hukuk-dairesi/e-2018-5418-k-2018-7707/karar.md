@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/5418 E. , 2018/7707 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sonucu...İlçesi, Hayriye Köyü çalışma alanında bulunan 132 ada 21 parsel sayılı 997,75 metrekare yüzölçümündeki taşınmaz, ... taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ...adına tespit ve tescil edildikten sonra 12.03.2007 tarihinde satış suretiyle davalı ... ... adına tapuda kayden intikal ettirilmiştir. Davacı ...'in, ... muvazaa ve kazandırıcı zamanaşımı zilyetliğine dayanarak ...aleyhine açtığı tapu iptali ve tescil davası ile daha sonra aynı nedenle ve muvazaa iddiası ile ...aleyhine açtığı tapu iptal ve tescil davası birleştirilerek yargılama yapıldığı sırada ... de çekişmeli taşınmazın mera olduğu iddiasına dayanarak davaya katılmıştır. Mahkemece, davalı ...aleyhine açılan davanın pasif husumet yokluğundan reddine, davalı ... ... aleyhine açılan davanın reddine, müdahil Hazinenin davasının kabulüne, çekişmeli 132 ada 21 parsel sayılı taşınmazın davalı ... ... adına olan tapu kaydının iptali ile mera vasfıyla sınırlandırılarak özel siciline kaydedilmesine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 35,90 TL temyiz karar harcının temyiz eden davacıdan alınmasına, 12.12.2018 gününde oybirliği ile karar verildi.
