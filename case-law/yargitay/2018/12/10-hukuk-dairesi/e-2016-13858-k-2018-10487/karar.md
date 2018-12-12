@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/13858 E. , 2018/10487 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 16/02/2016 günlü ve 2014/946 E. - 2016/85 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+07.06.2013 tarihinde iş kazası sonucu vefat eden sigortalının, davacı hak sahibi babasının ölüm gelirinin arttırılması istemli dava dosyasında; Kurumca belirlenen miktarın hangi esaslara göre belirlendiği dosya kapsamından tespit edilemediği anlaşılmakla; davacı hak sahibine bağlanan gelirin belirlenmesinde 5510 sayılı Yasa’nın 55/3 hükmüne göre alt sınır uygulaması yapılıp yapılmadığı, anılan hüküm uygulanmadıysa neden uygulanmadığı, uygulanması halinde Kurum tarafından hesaplanacak davacının alabileceği ölüm gelir miktarının davalı Kurumdan sorularak ilgili gelir hesap tablosu ve belgelerin mevcut dava dosyası içerisine celbi sağlandıktan sonra gönderilmek üzere, dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 12/12/2018 gününde oybirliğiyle karar verildi.
