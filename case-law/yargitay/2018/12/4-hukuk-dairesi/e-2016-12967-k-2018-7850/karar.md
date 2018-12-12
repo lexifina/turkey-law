@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2016/12967 E. , 2018/7850 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 06/05/2015 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 14/04/2016 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, İcra ve İflas Kanunu'nun 89/3 maddesi uyarınca menfi tespit istemine ilişkindir. Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Davacı, davalının alacaklı olduğu icra takip dosyasından kendisine İİK'nin 89. maddesi gereğince gönderilen 1. ve 2. haciz ihbarnamelerinden haberdar olmadığını, 3. haciz ihbarnamesi gönderildiğini, icra dosyasındaki borçluya herhangi bir borcu olmadığının tespitine, icra takibinde yürütülen işlemlerin durdurulmasına ve kötü niyet tazminatının tahsiline karar verilmesini istemiştir.
+Davalı, davanın reddi gerektiğini savunmuştur.
+Mahkemece, davacının borçlu olmadığı kabul edilerek davanın kabulüne karar verilmiş; yargılama gideri ve vekalet ücretinden davalı taraf sorumlu tutulmuştur.
+Dosyanın incelenmesinde; ... 9. İcra Müdürlüğünün 2013/3671 esas nolu takip dosyasında alacaklı olan davalının talebi üzerine davacıya İİK'nin 89. maddesi gereğince 1. ve 2. haciz ihbarnameleri gönderildiği, davacı tarafından bu ihbarnamelere itiraz edilmediği, 3. haciz ihbarnamesinin düzenlenmesinin doğru olduğu ve eldeki davanın açılmasına davalının sebebiyet vermediği anlaşılmaktadır. Açıklanan nedenlerle davanın açılmasında kusuru bulunmayan davalı aleyhine vekâlet ücreti ve yargılama giderine hükmedilmesi doğru görülmemiştir. Kararın bu nedenle bozulması gerekmiştir.
+3-Davacının dava dilekçesinde menfi tespit ile birlikte kötü niyet tazminatının tahsili talebinde bulunduğu ancak mahkemece dava tam kabul edildiği halde kötü niyet tazminatına ilişkin talep yönünden olumlu veya olumsuz bir hüküm kurulmadığı anlaşılmaktadır. Anılan talep hakkında olumlu ya da olumsuz bir karar verilmeden hüküm kurulması isabetli olmamış, kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın, yukarıda (2) ve (3) numaralı bentlerde gösterilen nedenlerle BOZULMASINA; davalının diğer temyiz itirazlarının (1) numaralı bentte açıklanan nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 12/12/2018 gününde oy birliğiyle karar verildi.
