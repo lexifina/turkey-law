@@ -1,0 +1,9 @@
+19. Ceza Dairesi 2018/2636 E. , 2018/13209 K.
+
+"İçtihat Metni"MAHKEMESİ :Fikri ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+5846 sayılı Kanun'un, 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun ile değişik soruşturma ve kovuşturma usulünü düzenleyen 75. maddesindeki; "...71 ve 72. maddelerde sayılan suçlardan dolayı soruşturma ve kovuşturma yapılması şikayete bağlıdır. Yapılan şikayetin geçerli kabul edilebilmesi için hak sahiplerinin veya üyesi oldukları meslek birliklerinin haklarını kanıtlayan belge ve sair delilleri Cumhuriyet Başsavcılığına vermeleri gerekir. Bu belge ve sair delillerin şikayet süresi içinde Cumhuriyet Başsavcılığına verilmemesi halinde kovuşturmaya yer olmadığı kararı verilir...” şeklindeki düzenlemeye göre, temyiz eden meslek birliğinin şikayet ve katılma dilekçelerine eklediği belge ve delillerin incelenmesi sonucunda;
+Şikayetçi ... meslek birliğinin ...Ltd.Şti. ile "üyelik ve temsil sözleşmesi" imzaladığı, ...Ltd.. Şti.'nin yabancı yapımcı "... Limited" şirketiyle "alt yayımcılık sözleşmesi" imzaladığı ancak suça konu yabancı eserin hak sahibi olan gerçek veya tüzel kişilerin, şikayet ve temsil haklarını adı geçen şirkete devrettiğine dair hukuken geçerli ve yeterli belgeleri kanuni süresi içinde dosyaya sunamadığı, mahkemece şikayetçi meslek birliğine katılan sıfatı verilmesinin de kanun yoluna başvurma hak ve yetkisi kazandırmayacağı anlaşıldığından, 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 317. maddesi uyarınca, tebliğnameye aykırı olarak, şikayet eden meslek birliğinin TEMYİZ İSTEMİNİN REDDİNE, 12.12.2018 tarihinde oy birliğiyle karar verildi.
