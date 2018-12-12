@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2016/17761 E. , 2018/16140 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında hırsızlık suçundan verilen hapis cezası hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilirken, 5271 sayılı CMK'nın 231. maddesinde sayılan nesnel ve öznel koşulların değerlendirilip buna ilişkin gerekçelerin gösterilmesi gerektiği, sanığın adli sicil kaydına göre daha önce kasıtlı suçtan mahkumiyetinin bulunmadığı ve hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan 5271 sayılı CMK'nın 231/6-a maddesinde gösterilen “Kasıtlı suçtan mahkum olmama” nesnel koşulunun bulunduğu, hırsızlık suçunun konusunu oluşturan malın bulunarak şikayetçiye teslim edilmesi, nedeni ile de hükmün açıklanmasının geri bırakılmasına ilişkin nesnel koşullardan bir diğeri olan mağdurun maddi bir zararının olmadığı da gözetilerek, sanık hakkında 5271 sayılı CMK'nın 231. maddesinin 6. fıkrasının (b) bendinde belirtilen, “Sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılması” öznel koşulunun da hükmolunan cezanın ertelenmesi gerekçesinde gerçekleştiğinin açıklanmış olması karşısında; sanık hakkında, hırsızlık suçundan hükmün açıklanmasının geri bırakılması konusunun tartışmasız bırakılması,
+2-Lehe hükümlerin uygulanma talebi olmasına rağmen sanık ... hakkında mala zarar verme suçundan kurula hükme yönelik olarak 5237 sayılı TCK'nın 50.maddesinin tartışmasız bırakılması,
+3-5237 sayılı TCK’nın 51. maddesi uyarınca mala zarar verme suçundan mahkum olduğu kısa süreli hapis cezası ertelenen sanık hakkında, aynı Yasa'nın 53. maddesindeki hak yoksunluklarına karar verilmesi suretiyle, anılan Yasa'nın 53/4. maddesine aykırı davranılması,
+4-T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve müdafiinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 12.12.2018 tarihinde oy birliğiyle karar verildi.
