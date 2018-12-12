@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/2790 E. , 2018/7999 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+İstanbul Anadolu 4. Ağır Ceza Mahkemesinin 2017/75 Esas ve 2018/99 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet ve genel güvenliğin kasten tehlikeye sokulması suçundan verilen beraat hükmüne karşı, sanık ... savunmanının ve O Yer Cumhuriyet Savcısının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 01.06.2018 gün, 2018/1569 esas ve 2018/1258 karar sayılı "Esastan red" kararına karşı, sanık ... savunmanı tarafından yağma suçu bakımından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re'sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesi’nin 01/06/2018 tarihli karar başlığında, heyet üyelerinin ad ve soyadlarına yer verilip, kurum sicilinin gösterilmemesi, yasal düzenlemeye aykırı ise de; bu hususun yerinde ikmali olanaklı görülmekle, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz isteminin CMK'nin 302/1. maddesi uyarınca esastan reddi ile eleştiri dışında İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesinin 2018/1569 Esas ve 2018/1258 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 12.12.2018 tarihinde oy birliğiyle karar verildi.
