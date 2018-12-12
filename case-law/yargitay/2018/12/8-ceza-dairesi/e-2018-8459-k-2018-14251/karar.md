@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2018/8459 E. , 2018/14251 K.
+
+"İçtihat Metni" Genel güvenliği kasten tehlikeye sokacak şekilde silahla ateş etme suçundan sanık ... hakkında 28.11.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 170/1...c madde ve fıkrası uyarınca mahkumiyetine dair; SÖKE Ağır Ceza Mahkemesinin 22.05.2018 gün ve 2018/179 esas, 2018/232 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Genel güvenliğin kasten tehlikeye sokulması suçunda niteliği itibariyle haksız tahrik hükümlerinin uygulanma olanağı bulunmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Bozmaya uyularak; yapılan yargılamada sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Oluşa ve tüm dosya kapsamına göre; sanığın, temyize gelmeyen katılan sanık ... ile daha önceden husumetli olduğu ve olay günü aralarında tartışma çıktığı katılan sanık ...’in evin balkonundan havaya ateş etmesi üzerine tahrik altında korkutmak maksadıyla hedef almadan ateş eden sanığın eyleminin TCK.nun 106/2...a maddesinde düzenlenen silahla tehdit suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde TCK.nun 170/1...c maddesi uyarınca cezalandırılmasına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı ceza miktarı bakımından kazanılmış hak saklı kalmak kaydıyla 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321, 326/son maddesi uyarınca BOZULMASINA, 12.12.2018 gününde oybirliğiyle karar verildi.
