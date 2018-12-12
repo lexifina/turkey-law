@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/10727 E. , 2018/13978 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Ele geçirilen kaçak eşyanın miktarına göre, sanık hakkında temel cezada TCK’nun 61. maddesi uyarınca teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulması gerekirken alt sınırdan hüküm kurmak suretiyle eksik ceza tayini,
+2-Doğrudan verilen adli para cezasının gün karşılığı miktarının belirlenmesi sırasında 5237 sayılı TCK'nun 52/2. maddesi yerine 50/1. maddesinin gösterilmesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+3-Sanık hakkında 5237 sayılı TCK'nun 53/1. maddesinin c bendinde yer alan hak yoksunluğunun sanığın altsoyu bakımından koşullu salıverilme tarihine kadar altsoyu dışında kalan kişiler bakımından ise infaz tamamlanıncaya kadar uygulanması gerektiğinin gözetilmemesi,
+24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4-Dava konusu kaçak eşyaların müsaderesi ile yetinilmesi gerekirken tasfiyesine de karar verilmesi,
+5-Suçtan zarar görmeyen ve katılma hakkı bulunmayan TAPDK'nun davaya katılan olarak kabul edilip lehine vekalet ücretine hükmolunması,
+6-Mahkemece hükmün esasını oluşturan kısa kararda sanığa yüklenecek yargılama gideri tutarının belirtilmeden karar verildiği, ancak 5271 sayılı CMK’nun yargılama giderleri başlıklı 324. maddesinin 2. fıkrasında ''Hüküm ve kararda yargılama giderlerinin kimlere yükletileceği gösterilir.'' şeklindeki açık hükmü ve 26.05.1935 gün ve 111/7 sayılı İçtihadı Birleştirme Kararında ''yargılama giderleri hükmün tamamlayıcı parçası olduğundan ilamlarda açıklanmalı, kime yükletileceği belirtilmelidir. '' ve 02.05.1966 gün ve 4/3 sayılı İçtihadı Birleştirme Kararı uyarınca da ''tefhim edilmekle hükmün esasını oluşturan kısa kararda yargılama giderinin miktarı ve kime ne miktarda yükletileceği belirtilerek, sanığın yükümlülüğü öğrenmesinin sağlanması ve bu sayede sanığa yargılama giderlerine karşı temyiz davası açıp açmama hususunda karar verme olanağı tanınması gerektiğinin'' belirtilmesi karşısında, mahkemece verilen hükümde yargılama gideri miktarı dökümü yapılmayıp, yargılama giderinin kime ve ne miktarda yükletileceği de belirtilmeden gerekçeli kararla birlikte sanık aleyhine yargılama giderine hükmolunması suretiyle çelişki oluşturulması,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, 12.12.2018 tarihinde oy birliğiyle karar verildi.
