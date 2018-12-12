@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/10233 E. , 2018/10313 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5237 sayılı TCK'nin 53. Maddesinin uygulanmasında, Anayasa Mahkemesi'nin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüş ve katılan ...'ın "suça konu çekleri yaptığım işlerin karşılığında farklı günlerde sanıktan teslim aldım" şeklindeki beyanı karşısında, hükmolunan cezanın zincirleme suç kurallarına göre artırılmasına ilişkin Mahkemenin kabul ve takdirinde bir isabetsizlik bulunmadığından tebliğnamedeki bozma isteyen düşünceye iştirak olunmamıştır.
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafıinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+2 yıl 1 ay hapis cezasına mahkum edilen ve bu cezası ertelenen sanık hakkında 5237 sayılı TCK'nin 51/3. maddesi uyarınca en az ceza süresi kadar bir denetim süresi belirlenmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık müdafıinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden duruşma yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasına sırasıyla "sanık hakkında 51/3. madde gereğince 2 yıl 1 ay süre ile denetimli serbestlik tedbiri uygulanmasına" ve "belirlenen 2 yıl 1 ay denetim süresi içinde kasıtlı bir suç işlemesi veya kendisine yüklenen yükümlülüklere hâkimin uyarısına rağmen uymamakta ısrar etmesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin sanığa ihtarına" cümlelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 12.12.2018 tarihinde oy birliği ile karar verildi.
