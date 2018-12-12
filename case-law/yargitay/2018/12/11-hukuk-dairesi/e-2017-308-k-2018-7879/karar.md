@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2017/308 E. , 2018/7879 K.
+
+"İçtihat Metni"MAHKEMESİ : ...(KAPATILAN) ... 13. ASLİYE
+
+Taraflar arasında görülen davada ...(Kapatılan) ... 13. Asliye Ticaret Mahkemesi’nce verilen 02/05/2013 gün ve 2013/94-2013/176 sayılı kararı onayan Daire’nin 17/10/2016 gün ve 2016/7591-2016/8170 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili; müvekkilinin sigortalısına ait iki adet gemi sundurmasının 20.06.2010 tarihindeki fırtınada devrilerek hasarlandığını ayrıca sundurmaların devrilmesi sonucunda muhtelif sigortalı kalemlerde de zararın meydana geldiğini, oluşan zarar için müvekkili şirket tarafından sigortalısına 326.615.31 USD hasar tazminatı ödendiğini, müvekkilinin sigortalısı ile davalı arasında imzalanan “sundurma yapım sözleşmesi” gereğince davalının sundurmaların imalat ve montajını üstlendiğini, oluşan zararın sundurmalardaki imalat ve uygulama hatası nedeni ile meydana geldiğini, bunun üzerine davalı aleyhine yapılan icra takibine davalı tarafından haksız itiraz edildiğini ileri sürerek davalının icra dosyasına vaki itirazının iptaline karar verilmesini talep ve dava etmiştir.
+Davalı davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre davanın reddine dair verilen karar davacı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davacı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 14,00 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 12/12/2018 tarihinde oybirliğiyle karar verildi.
