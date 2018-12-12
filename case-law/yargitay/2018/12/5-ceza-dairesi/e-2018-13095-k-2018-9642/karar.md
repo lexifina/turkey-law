@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/13095 E. , 2018/9642 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; ... 31. Ağır Ceza Mahkemesiyle Erciş Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Erciş Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 31. Ağır Ceza Mahkemesinin 07/05/2018 gün ve 2018/274 E. 2018/220 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 12/12/2018 tarihinde oy birliğiyle karar verildi.
