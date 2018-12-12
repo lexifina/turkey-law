@@ -1,0 +1,8 @@
+20. Hukuk Dairesi 2018/6214 E. , 2018/8240 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+- K A R A R -
+
+Hükmü temyiz eden davalıların adli yardım talebinde bulunması üzerine; Yargıtay 19. Hukuk Dairesinin 08/12/2016 gün ve 2016/8147 E. - 2016/15559 K. sayılı kararı ile davalılar vekilinin adli yardım isteminin reddine dair verdiği karara davalı vekilince itiraz edilmiş, Dairenin 03/05/2018 tarih ve 2018/1946 Karar No: 2018/3424 K. sayılı kararı ile "adli yardım istemine dair dilekçenin ekinde adli yardım talebinde bulunan davalının ödeme gücünden yoksun olduğuna ilişkin belge sunulmadığı" gerekçesiyle yapılan itirazın reddine karar verilerek dosya mahalline iade edilmiş, yerel mahkemece davalı tarafa "temyiz posta giderini tebliğden itibaren 7 günlük kesin süre içerisinde dosyaya yatırması, aksi taktirde temyiz talebinden vazgeçmiş sayılacağı meşruhatlı davetiye gönderildiği, davetiyenin 19.06.2018 tarihinde davalılar vekiline tebliğ edildiği, verilen kesin süreye rağmen, davalılar tarafından 214.538,95 TL nispi temyiz harcı ile 200,00 TL temyiz posta giderinin yatırılmadığı" gerekçesi ile davalılar vekilinin temyiz isteminden vazgeçmiş sayılmasına dair ek karar verilmiş, ek kararın davalılar vekilince harçlar ikmal edilmeksizin temyiz edilmesi üzerine temyiz incelemesi için dosyanın 19. Hukuk Dairesine gönderilmesi gerekirken Dairemize gönderildiği anlaşılmakla, dosyanın temyiz incelemesini yapmak üzere Yargıtay 19. Hukuk Dairesine gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, dosyanın görevli Yargıtay 19. Hukuk Dairesi Başkanlığına gönderilmesine 12/12/2018 gününde oy birliğiyle karar verildi.
