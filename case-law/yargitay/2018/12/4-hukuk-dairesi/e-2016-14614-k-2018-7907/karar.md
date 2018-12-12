@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/14614 E. , 2018/7907 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... Başkent Organizasyon Gazetecilik Reklamcılık Matbaacılık Ltd. Şti. ve ... aleyhine 20/06/2014 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırıdan kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 28/01/2016 günlü kararın Yargıtayca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından; davalılardan ... tarafından, kararı davalılar adına temyiz eden Avukat ...'e verilmiş vekaletname bulunmakmaktadır. Şu durumda, mahkemece, davalılardan ... tarafından kararı temyiz eden Avukat ...'e verilmiş bir vekaletnamenin bulunup bulunmadığının araştırılması, vekaletname varsa dosya arasına alınması, şayet böyle bir vekaletname yoksa gerekçeli kararın davalılardan ...'e usulüne uygun tebliği ile yasal temyiz süresi beklenildikten sonra temyiz incelemesi yapılmak üzere Yargıtaya yeniden gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda belirtilen şekilde işlem yapılıp eksiklikler tamamlandıktan sonra temyiz incelemesi yapılmak üzere yeniden Yargıtaya gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 12/12/2018 gününde oy birliğiyle karar verildi.
