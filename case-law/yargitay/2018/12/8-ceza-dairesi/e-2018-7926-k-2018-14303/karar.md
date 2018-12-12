@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2018/7926 E. , 2018/14303 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Banka veya kredi kartlarının kötüye kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Sanığın, 26.08.2005 tarihinde Garanti Bankası’na internet yoluyla ... sahte kimliği ile başvurup kredi kartı aldığı, bu karta ile harcamalar yaptığından bahisle açılan davada, sanığın “atılı suçlamayı kabul etmeyerek, kendisinin hiç kredi kartı almadığını, kullanmadığını, cep telefonu ile ilgili işyeri bulunan ...’nın yanında 1,5 ay kadar çalıştığını, işyerine gelen postaları kendisinin aldığını, suça konu kredi kartını da bu nedenle teslim almış olabileceğini, iş yerine girerken fotoğraf verdiğini, her hangi bir kredi kartı alımı için başvurmadığını, ayrıca harcamada yapmadığını, suçsuz olduğunu” savunması karşısında,teslim sırasında doldurulduğu anlaşılan sözleşmede gerek irtibat olunacak kişiye ait gerekse iş yeri telefonu olarak bildirilen sabit telefonların kime ait olduğu ve adreslerinin araştırılması, ayrıca kart tesliminin yapıldığı ve sözleşmede bildirilen adreste başkasının oturduğu belirtilmişse de ne zamandan beri oturduğu ve suç tarihinde kimin oturduğunun saptanması ve kartın tesliminden sonra kullanımı için gerekli olan şifrenin ne şekilde oluşturulduğunun ve buna ilişkin belgelerin getirtilmesi, telefon bankacılığı kullanılmışsa arayan telefon numarasının sorulup kime ait olduğu ve ses kaydı varsa inceleme yapılması gerektiği gözetilmeden eksik incelemeye dayanarak yazılı şekilde hükümler kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 12.12.2018 gününde oy birliğiyle karar verildi.
