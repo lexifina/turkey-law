@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/6337 E. , 2018/10293 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın temyizinin, hakkında verilen mahkûmiyet hükmüne yönelik olduğu kabul edilerek bu hükümle sınırlı inceleme yapılmıştır.
+1-Sanığın, borcuna karşılık müşteki ...'a verdiği suça konu Albarakatürk Katılım Bankasına ait keşidecisi ... olan 11.250 TL bedelli çekte sahtecilik yaptığı iddiasıyla açılan kamu davasında; sanığın suç tarihinde şirketinin olduğunu ve suça konu çeki müşterilerinden aldığını, çek üzerindeki yazıların ve adına atılan imzanın kendi eli ürünü olduğunu ancak keşideci yerine imza atmadığını savunması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespit edilmesi bakımından, ...'ın bankadaki imza asıllarının temini ile çek üzerindeki imzanın keşideciye ait olup olmadığı konusunda uzman kuruluş veya kişilerden bilirkişi raporu aldırılması, suç tarihinde sanığa ait şirketin ticari defterlerinde ... isimli kişiyle ticari ilişkisini gösteren kayıtların bulunup bulunmadığının araştırılması ile belgelerde sahtecilik suçlarında aldatma niteliği bulunup bulunmadığının takdiri hakime ait olduğu cihetle, suça konu belgenin duruşmada incelenmek suretiyle özelliklerinin duruşma tutanağına yazılması ve denetime olanak verecek şekilde belgenin dosya içerisine konulması, aldatma niteliği bulunup bulunmadığının, sahteliğin ne şekilde oluştuğunun tespit edilmesi, sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+2-Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 Esas ve 2015/85 Karar sayılı kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 12.12.2018 tarihinde oy birliğiyle karar verildi.
