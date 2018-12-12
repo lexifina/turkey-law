@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/2408 E. , 2018/7684 K.
+
+"İçtihat Metni"
+MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVACILAR : ... VE MÜŞTEREKLERİ
+DAVA TÜRÜ :
+KANUN YOLU : TEMYİZ
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu, Yatağan İlçesi, Yeni Mahalle çalışma alanında bulunan 127 ada 2 parsel sayılı 2.815,00 metrekare yüzölçümündeki taşınmaz davacı ... ve müşterekleri adına tapuya tescil edildikten sonra kamulaştırma nedeniyle ifrazla, 127 ada 14 parsel numarasıyla ve 2.202,40 metrekare yüzölçümlü olarak davacılar adına tapuya tescil edilmiş, kalan 612,60 metrekarelik kısmı yol olarak terkin edilmiş; aynı çalışma alanında bulunan 127 ada 9 parsel sayılı 18.782,00 metrekare yüzölçümündeki taşınmaz ise dava dışı ... adına tespit ve tescil edildikten imar uygulaması sonucunda ifrazlarla çeşitli parsellere ayrılmış, bu taşınmazlardan 127 ada 21 parsel sayılı 1.875,34 metrekare yüzölçümündeki taşınmaz davalı ... Pazarlama Gıda Tekstil ve Tic. Ldt. Şti. adına tapuya tescil edilmiştir. Davalının talebi üzerine Kadastro Müdürlüğü'nce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca tapuda davacı ... ve müşterekleri adına kayıtlı olan 127 ada 14 parsel sayılı 2.202,40 metrekare yüzölçümündeki taşınmaz 306,20 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmıştır. Davacı ... ve müşterekleri, düzeltme işleminin doğru olmadığını, kendilerine ait taşınmazın yüzölçümünün eksildiğini belirterek dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... ve müşterekleri vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davacılardan alınmasına, 12.12.2018 gününde oybirliği ile karar verildi.
