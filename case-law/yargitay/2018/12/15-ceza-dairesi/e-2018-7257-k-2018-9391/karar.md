@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/7257 E. , 2018/9391 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nın 155/2, 62/1, 52/2, 53/1-3 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hükümler sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ... hakkında; ....11. Asliye Ceza Mahkemesinin 2007/484 E- 2013/14 K sayılı ve 30.01.2013 tarihli kararı ile sanık ...'ın katılanlar; ..., ..., ..., ... ile müştekiler; ..., ..., ..., ...’e yönelik eylemleri nedeniyle hizmet nedeniyle güveni kötüye kullanma suçundan beraat kararı verildiği, hüküm katılan ... tarafından temyiz edilmekle; Dairemizin 06.12.2017 tarihli ve 2017/2414 E- 2017/26142 K sayılı kararı ile sanığın katılan ...’a yönelik eylemi nedeniyle bozulduğu, sanığın diğer katılanlar ..., ..., ... ile müştekiler; ..., ..., ..., ...’e yönelik eylemi nedeniyle verilen beraat hükümlerine ilişkin bir temyiz talebi bulunmadığı ve dairemizce bir temyiz incelemesi de yapılmadığı; söz konusu mahkumiyet hükümlerinin yok hükmünde olduğu ve sanık hakkında katılanlar ..., ..., ... ile müştekiler; ..., ..., ..., ...’e yönelik eylemi nedeniyle verilen beraat hükümlerinin ....11. Asliye Ceza Mahkemesinin 2007/484 E- 2013/14 K sayılı ve 30.01.2013 tarihli kararı ile temyiz edilmeksizin kesinleştiği anlaşılmakla; sanığın ...’a yönelik eylemi nedeniyle verilen mahkumiyet hükmüne yönelik olarak dosya incelenerek gereği düşünüldü:
+Sanık; iş yeri sahibi ...’ın katılan ...’dan emeklilik işlemleri için para aldığı, ancak işlemleri yapmayarak parayı uhdesinde tuttuğunun iddia edildiği olayda; sanık savunması, katılan beyanları ve dosya kapsamından; sanığın atılı suçu işlediği sabit olmakla mahkemenin mahkumiyet yönünde kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin beraat hükmü kurulması gerektiğine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 12/12/2018 tarihinde oybirliğiyle karar verildi.
