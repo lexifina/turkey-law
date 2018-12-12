@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/12420 E. , 2018/10482 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-... Mak.San.Tic.Ltd.Şti. adına Av. ... 2-... aralarındaki dava hakkında ... 1. İş Mahkemesinden verilen 17.12.2015 günlü ve 2010/607-2015/727 sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalılardan ...’e, davacı kurumun temyiz dilekçesi tebliğ edilmediği anlaşılmakla; davacı kurum vekilinin temyiz dilekçesinin, davalı ...’e usulüne uygun tebliği ile temyiz süresi geçtikten sonra temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, yeni bir geri çevirmeye mahal verilmeksizin gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 12.12.2018 gününde oybirliğiyle karar verildi.
