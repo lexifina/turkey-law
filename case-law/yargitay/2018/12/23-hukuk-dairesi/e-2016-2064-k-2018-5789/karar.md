@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2016/2064 E. , 2018/5789 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki ... cetvelindeki sıraya itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, davalının alacaklı olduğu ... 2. İcra Müdürlüğünün 2014/7866 Esas numaralı icra dosyasından düzenlenen sıra cetvelinde yedi emin olan davalının alacağına öncelik tanındığını ancak davacı idarenin ... alacağının rüçhanlı alacaklı olması sebebiyle sıraya dahil edilmeden masraflar düştükten sonra kalan ihale bedelinin tamamen davacı kuruma ödenmesi gerektiğini öne sürerek ... 2. İcra Müdürlüğü'nün 2014/7866 E. Sayılı icra dosyası ile hazırlanan sıra cetvelinin iptalini talep ve dava etmiştir.
+Davalı vekili, davalının hapis hakkı sahibi olduğunu ve ... 2. İcra Müdürlüğü'nün 2014/7866 E. sayılı dosyasından yapılan takibin rehnin paraya çevrilmesi yoluyla takip olduğunu öne sürerek davanın reddini savunmuştur.
+Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; yediemin ücretinin " muhafaza, idare ve işletmesine ilişkin masraflarından " olduğu bu nedenle muhafaza için yapılan giderlerin ve yedieminlik ücretinin bütün alacakları ilgilendiren giderlerden olduğu ancak hakkaniyet gereği muhafaza bedelinin 3.500,00 TL olarak belirlenmesinin uygun olacağı gerekçesiyle davanın kısmen kabulüne karar vermiştir.
+Kararı taraf vekilleri temyiz etmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin aşağıdaki bentlerin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiştir.
+2- Mahkemece sıra cetveline konu yedieminlik ücretinin Adalet Bakanlığına ait Depo ve Garajlarda Muhafaza Edilen ... Mallar İçin Alınacak Ücret Tarifesi Hakkında Tebliğe göre belirlenmesi amacıyla dosyanın bilirkişiye tevdi edildiği ve bilirkişi tarafından buna ilişkin hesabın yapıldığı halde bilirkişi raporuna itibar edilmeden takdiren yedieminlik ücreti belirlenerek buna göre karar verilmesi yerinde görülmemiş olup bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, (2) numaralı bentlerde açıklanan nedenlerle, hükmün davacı yararına BOZULMASINA, peşin alınan harçların istek halinde temyiz edenlere iadelerine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 12.12.2018 tarihinde oybirliğiyle karar verildi.
