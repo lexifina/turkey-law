@@ -1,0 +1,41 @@
+9. Hukuk Dairesi 2018/10280 E. , 2018/23004 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 29. HUKUK DAİRESİ
+
+Davalı vekili tarafından verilen 25.05.2018 tarihli dilekçede; Dairemizin 09.04.2018 tarihli, 2017/24343 E ve 2018/8149 K sayılı onama kararının maddi hataya dayalı olarak verildiği ileri sürülerek kararın ortadan kaldırılması ve hükmün bozulmasına karar verilmesi talep olunmuştur. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Uyuşmazlıkta, Yargıtay İçtihatları Birleştirme Genel Kurulu'nun 23.02.2018 tarihli, 2017/1 Esas - 2018/2 Kararının dikkate alınması gerektiği gözden kaçırılarak karar verildiği anlaşılmakla yukarıda tarih ve numarası belirtilen ONAMA KARARININ ORTADAN KALDIRILMASINA karar vermek gerekmiştir.
+
+YARGITAY KARARI
+A) Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalı işyeri özel eğitim kurumunda ... Teacher yani Uluslararası Bakalorya Programı kapsamında görülen İşletme ve Ekonomi Dersi Öğretmeni olarak 01/09/2012 yılında işe başladığını, her yıl sözleşmesinin yenilendiğini, yabancı asıllı olması nedeniyle davalı eğitim kurumu ile 2015-2016 eğitim ve öğretim yılı için önce bir ön sözleşme ardından ise 01/09/2015 başlangıç ve 31/08/2016 bitiş tarihli "Eğitim Personeline Ait İş Sözleşmesi"ni imzaladığını, davalı kurum 03/12/2015 tarihinde 2016/2017 eğitim öğretim yılı için sözleşmesinin yenilenmeyeceğini bildirerek haksız ve geçersiz bir şekilde iş akdini feshettiğini, gerçek durumu anlamak için itirazda bulunduğunu ancak davalı kurum yönetimi tarafından "yasal yollara başvur" şeklinde kötü niyetli cevap aldığını, davalının müvekkilin işten çıkarılmasına yönelik 03/12/2015 tarihli fesih ihbarnamesinin haksız ve hukuka aykırı olduğunun tespiti ile davacının işe iadesini talep ve dava etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili, dava dilekçesinde, müvekkili Şirketin unvanının yanlış ve eksik yazıldığını, unvanının “... Özel İlkokulu, Ortaokulu ve Lisesi İktisadi İşletmesi” olduğunu, bu nedenle dava dilekçesinin reddine karar verilmesini, davacının okulda çalışmaya başladığı ilk iki yılda gelen öğrenci şikayetleri nedeniyle öğretmen performansı ile ilgili pek çok kez sözlü ve yazılı geri bildirim verildiğini, davacı öğretmenin özellikle ders yapış biçimi ve ölçme değerlendirme süreçlerindeki yaklaşımı, öğrencileri süreçlere doğru dahil etmediği, yeterince bilgilendirmediği ve öğrencilerin bu duruma karşı tepkilerini davranış bozukluğu olarak görmesi sözleşmenin yenilenmemesinin nedenlerinden olduğunu, öğrencilerden sürekli şikayet geldiğini savunarak davanın reddini talep ve dava etmiştir.
+
+C) İlk Derece Mahkemesi Kararının Özeti:
+İlk Derece Mahkemesince, işverence feshin geçerli veya haklı nedene dayandığı ispatlanamadığı gerekçesiyle davanın kabulü karar verilmiştir.
+Ç) İstinaf başvurusu :
+İlk derece mahkemesinin kararına karşı, davalı vekili istinaf başvurusunda bulunmuştur.
+D) İstinaf Sebepleri:
+Davalı vekili istinaf başvurusunda; davacının uluslararası Bakalorya programında işletme ve iktisat dersleri okutabildiğini, atanacağı başka bir ders bulunmadığını, söz konusu programın seçmeli bir program olduğunu, bu programı seçen öğrenci sayısının yıldan yıla değişkenlik gösterdiğini, 2016 - 2017 yılında bölümde 1 öğretmen fazlası bulunduğundan ekonomik nedenlerle alınan işletmesel karar doğrultusunda işine son verildiğini ve yerine öğretmen alınmadığını, feshin geçerli nedene dayandığını, 5580 sayılı yasa gereğince işe iade davası açılamayacağını belirterek ilk derece mahkemesi kararının kaldırılmasına karar verilmesini istemiştir.
+E) Bölge Adliye Mahkemesi Kararının Özeti :
+Bölge Adliye Mahkemesince, İlk Derece Mahkemesi kararı usul ve esas yönünden hukuka uygun bulunduğundan davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-b/1 bendi uyarınca ESASTAN REDDİNE, karar verilmiştir.
+F) Temyiz başvurusu :
+Bölge Adliye Mahkemesi’nin kararına karşı davalı vekili temyiz başvurusunda bulunulmuştur.
+E) Gerekçe:
+4857 sayılı İş Kanununun 18/1 fıkrasında, Otuz veya daha fazla işçi çalıştıran işyerlerinde en az altı aylık kıdemi olan işçinin belirsiz süreli iş sözleşmesini fesheden işveren, işçinin yeterliliğinden veya davranışlarından ya da işletmenin, işyerinin veya işin gereklerinden kaynaklanan geçerli bir sebebe dayanmak zorundadır.
+Dairemizin 2014 yılından sonraki uygulamalarında; 5580 sayılı Yasa kapsamındaki eğitim personeli için en az bir takvim yılı içi yazılı sözleşme imzalanmaktadır. Eğitim yılı devam ettiğinde eğitim personeli ile yasadan kaynaklanan yeni bir asgari süreli sözleşme imzalanmaktadır. Eğitim ve öğretim devam ederken, takvim yılı içinde ayrılan öğretmen yerine kalan süre için belirli süreli iş sözleşme yapılması olanağı vardır. Bu bir objektif neden kabul edilebilir. Ancak eğitim ve öğretim başına asgari süreli sözleşme yapıldıktan sonra eğitim ve öğretim devam ettiği için belirli süreli iş sözleşmesi yapılması için esaslı ve yenilenmesi içinde objektif neden olmadığı sürece eğitim personeli il yapılan sözleşmenin asgari süreli olarak kabul edilmekte ve 5580 sayılı Özel Öğretim Kurumları Kanunu kapsamında çalışanların iş güvencesi hükümlerinden yararlanabileceği kabul edilmekteydi.
+Ancak; 5580 sayılı Özel Öğretim Kurumları Kanunu kapsamında çalışanların iş güvencesi hükümlerinden yararlanıp yararlanamayacağı hususunda Yargıtay Hukuk Daireleri arasındaki içtihat uyuşmazlığının giderilmesi amacı ile içtihatların birleştirilmesi gündeme gelmiş, konu Yargıtay İçtihatları Birleştirme Genel Kurulunda değerlendirilmiş ve Yargıtay İçtihatları Birleştirme Genel Kurulu' nun 23.02.2018 tarih, 2017/1 Esas - 2018/2 Karar sayılı içtihadı birleştirme kararında da "5580 sayılı Özel Öğretim Kurumları Kanunu kapsamında çalışanların iş sözleşmelerinin üst üste yenilense dahi yasadan kaynaklandığı ve belirli süreli iş sözleşmesi olması özelliğini koruduğu, belirli süreli iş sözleşmesi ile çalışanların iş güvencesi hükümlerinden yararlanamayacaklarına" karar verilmiştir.
+Yargıtay Kanunu' nun 45/5. maddesi “ İçtihadı birleştirme kararlarının benzer hukuki konularda Yargıtay Genel Kurullarını, Dairelerine ve Adliye Mahkemelerini bağlayacağı “ hükmünü içermektedir.
+Yargıtay Kanunu' nun 45/5. maddesi karşısında Dairemizce “ Yargıtay İçtihatları Birleştirme Genel Kurulu' nun 5580 sayılı Özel Öğretim Kurumları Kanunu kapsamında çalışanların iş sözleşmelerinin üst üste yenilense dahi yasadan kaynaklandığı ve belirli süreli iş sözleşmesi olması özelliğini koruduğu, belirli süreli iş sözleşmesi ile çalışanların iş güvencesi hükümlerinden yararlanamayacaklarına ilişkin Yargıtay İçtihatları Birleştirme Genel Kurulu' nun 23.02.2018 tarih, 2017/1 Esas - 2018/2sayılı kararına uygun karar verilmesi gerekmiştir.
+
+Somut uyuşmazlıkta, davalı özel öğretim kurumunda işletme ve ekonomi dersi öğretmeni olarak çalışan davacının, davalı yanında, takip eden belirli süreli iş sözleşmeleri ile çalıştığı anlaşılmaktadır. Şu halde, işe iade davası açılabilmesi yönünden iş sözleşmesinin kanun gereği belirli süreli olması sebebiyle 4857 sayılı Kanun'un 18 maddesindeki yasal şartları taşımadığı anlaşıldığından Bölge Adliye Mahkemesi kararı ile İlk Derece Mahkemesi'nin kararlarının bozularak ortadan kaldırılmasına karar vermek gerekmiştir.
+Dairemizce 4857 sayılı İş Kanunu’nun 20/3. maddesi uyarınca aşağıdaki gibi karar vermek gerekmiştir.
+F) Hüküm: Gerekçesi yukarıda açıklandığı üzere;
+1- Bölge Adliye Mahkemesi ile İlk Derece Mahkemesi kararlarının BOZULARAK ORTADAN KALDIRILMASINA,
+2- Davanın REDDİNE,
+3- Alınması gereken 31,40 TL. karar- ilam harcından davacının yatırdığı 27,70 TL. peşin harcın mahsubu ile bakiye 3,70 TL. karar- ilam harcının davacıdan tahsili ile hazineye irat kaydına,
+4-Davacının yaptığı yargılama giderinin üzerinde bırakılmasına, davalının yaptığı 157,60 TL yargılama giderinin davacıdan tahsili ile davalıya ödenmesine,
+5-Karar tarihinde yürürlükte bulunan tarifeye göre belirlenen 2.180,00 TL. ücreti vekaletin davacıdan alınarak davalıya verilmesine,
+6- Peşin alınan temyiz harcının isteği halinde davalıya iadesine, dosyanın ilk derece Mahkemesine kararın bir örneğinin Bölge Adliye Mahkemesine gönderilmesine,
+Kesin olarak 12/12/2018 tarihinde oybirliğiyle karar verildi.
