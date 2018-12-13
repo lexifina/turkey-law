@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/1491 E. , 2018/9499 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nun 155/1, 62, 52/2-4, 51 maddeleri gereğince mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ile katılanın olay öncesinde aynı evde birlikte yaşadıkları ve katılanın ... isimli şahıstan 18.500 TL alacaklı olduğu, katılanın cezaevine girmesinden sonra sanığın tanıklar ... ve ... ile birlikte katılanın alacaklı olduğu ...'in yanına gittikleri, sanığın cezaevinden çıkması için para gerektiğini belirterek.... den katılanın alacağını talep ettiği, .... 'in de sanığa 18.500 TL'lik çeki keşide ederek verdiği, sanığın bu çeki kırdırdığı halde parasını katılana vermediğinin iddia edildiği somut olayda, dosya kapsamında toplanan delillere göre taraflar arasında uzlaştırma yönünde verilen bozma sonucu uzlaştırma sağlanamadığı ve sanığın üzerine atılı suçu işlediğinin sabit olduğuna ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanıklara fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla “150 gün”, “125 gün”, ve “2.500 TL” adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla “5 gün”, “4 gün” ve “80 TL” adli para cezası ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13/12/2018 tarihinde oybirliğiyle karar verildi.
