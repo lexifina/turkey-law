@@ -1,0 +1,23 @@
+T.C. İstanbul Anadolu 3. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2016/457 Esas
+KARAR NO : 2018/963 Karar
+DAVA : İtirazın İptali (Kredi Sözleşmesinden Kaynaklı Alacak)
+DAVA TARİHİ : 15/04/2016
+KARAR TARİHİ : 13/12/2018
+Mahkememizde görülmekte olan İtirazın İptali (Kredi Sözleşmesinden Kaynaklı Alacak) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Davalı borçlu ...'nın müvekkili banka ile imzalamış olduğu kredi kartı üyelik sözleşmesi gereği , davalı-borçluya kredi kartı verildiği, davalının bu kartı kullanmak suretiyle müvekkili bankadan kredi kullandığını ve harcamalar yaptığını, borcunu ödememesi üzerine davalı borçluya, borcun ödenmesi ihtarı gönderilerek hesabın kat edildiğini, yine ödemenin yapılmaması üzerine İstanbul Anadolu 2.İcra Müdürlüğü nezdinde ------- Esas sayılı dosyası ile davalı borçlu aleyhine ilamsız icra takibi başlatıldığını, davalının huzurda derdest dosya kapsamında vaki takibe borcun tamamına işlemiş faize ve işleyecek faizin fahiş olduğuna yönelik itiraz etmesi üzerine takibin durduğunu, davalının itirazlarının tamamen haksız ve kanuna aykırı olduğunu, davalının davacı müvekkili banka ile yapmış olduğu sözleşme gereğince kullanmış olduğu kredi için faiz oranının belli olduğunu, davalının bunu kabul ettiğini, davalının bu borçlarına rağmen tamamen haksız ve kötü niyetli olarak itiraz ettiğini, bu nedenle huzurda derdest davanın açılması zorunluluğunun hasıl olduğunu, dolayısıyla arz ve izah edilen nedenlerle; davalı borçlunun, İstanbul Anadolu 2.İcra Müdürlüğü nezdinde -------- Esas sayılı dosyasına yapmış olduğu haksız itirazın iptali ile takibin devamına, alacağın % 20'sinden aşağı olmamak üzere icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davalıya yükletilmesine karar verilmesini talep ve dava etmiştir.
+Davalı davaya cevap vermemiş ve duruşmalara katılmamıştır
+DELİLLERİN İNCELENMESİ VE GEREKÇE:
+Dava; Hukuki niteliği itibariyle İstanbul Anadolu 2. İcra Müdürlüğünün ----------- Esas sayılı icra takibine davalının yapmış olduğu itirazın İİK 67 maddesi gereğince iptali ile icra inkar tazminatı isteminden ibarettir.
+Dosya konusunda uzman bankacı bilirkişiye tevdii edilmiş, bilirkişi raporu alınmıştır. Bilirkişi raporunda; İstanbul Anadolu 2. İcra Müdürlüğünün -------- Esas sayılı dosyası, okunaklı ekstreler ve kredi hesaplarının kat edildiğini dair kat ihbarnamesini havi belgeler kapsamında tespit olan18.417,08 TL asıl alacak+ 18.417,08 x 186gün x %52.50/365=4.927,20-TL faiz +246,36 BSMV +19.45 KKDF +4,50 ihbarname masrafı olmak üzere toplam 23.614,59-TL' nin davalıdan tahsili ile davalıya ödemesi gerektiğibelirlenmiştir.
+Tüm dosya kapsamı toplanan deliller ve bilirkişi raporu birlikte değerlendirildiğinde ; Taraflar arasında akdedilen Ticari Kart Sözleşmesi, İşletme Kart Taahhütnamesi, davalıya ait hesap ekstreleri, banka kayıtları ve Mahkemece alınan bilirkişi raporu ve yapılan hesaplamaya göre davacının davalıdan;17.571,34 TL asıl alacak, 1803,13 TL işlenmiş faiz, 90,16 TL BSMV olmak üzere toplam 19.464,63 TL kadar alacaklı olduğu tespit edilmekle davacının davasının kabulüne karar vermek gerekmiş olup, aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM:Yukarıda açıklandığı üzere;
+1-Davanın kabulü ile; İstanbul Anadolu 2. İcra müğürlüğünün ---------- Esas sayılı dosyasına yönelik itirazın iptali, 17.571,34 TL asıl alacak, 1803,13 TL işlenmiş faiz, 90,16 TL BSMV olmak üzere toplam 19.464,63 TL üzerinden ve asıl alacağa takip tarihinden itibaren işleyecek % 52,50 oranında faizi ile takibin devamına,
+Kabul edilen miktar üzerinden % 20 oranında 3.892,92 TL icra inkar tazminatının davalıdan tahsili ile davacıya verilmesine,
+2- Alınması gerekli 1.329,63- TL harçtan davacı tarafından peşin olarak yatırılan 235,00- TL peşin harcın mahsubu ile bakiye 1.094,63- TL'nin davacıdan tahsili ile hazineye irad kaydına,
+3- a) Davacı tarafından dava açılırken yatırılan 29,20-TL. başvurma harcı, 235,00-TL peşin harcın toplamı olan 264,20- TL'nin davalıdan alınarak davacıya verilmesine,
+b) Davacı tarafından sarfedilen toplam 1.828,00-TL yargılama giderlerinin davalıdan alınarak davacıya verilmesine,
+4- Kullanılmayan gider avansının karar kesinleştikten sonra talep halinde yatırana iadesine,
+5- Avukatlık asgari ücret tarifesine göre davacı vekili için takdir olunan 2.335,76- TL nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+Dair, Davacı Vekilinin yüzüne karşı davalı tarafın yokluğunda kararın tebliğden itibaren 2 haftalık süre içinde İstinaf yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı.13/12/2018
