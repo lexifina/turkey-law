@@ -1,0 +1,11 @@
+9. Ceza Dairesi 2018/46 E. , 2018/46 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+
+Sanıklar hakkında Gaziantep 1. Ağır Ceza Mahkemesinin 16.12.2009 tarihli ve 2009/310-2009/451 sayılı kararı ile uyuşturucu madde ticareti yapma suçundan mahkumiyet kararı verildiği, bu kararın sanıklar müdafiileri tarafından temyiz edilmesi üzerine Dairemizin 07.05.2015 tarihli ve 2015/2022-2015/4957 sayılı kararı ile bozulduğu, Yargıtay Cumhuriyet Başsavcılığı tarafından 10.07.2015 tarihli ve 10-2010/102545 sayılı yazı ile Dairemizin bozma kararına itiraz edildiği, Dairemizin 01.10.2015 tarihli ve 2015/16629-2015/6362 sayılı kararı ile itiraz yerinde görülmeyerek dosya Yargıtay Ceza Genel Kuruluna gönderildiği, Yargıtay Ceza Genel Kurulunun 25.09.2018 tarihli ve 2015/9-1071 – 2018/365 sayılı kararı ile sanık ... 'ya atılı suça ilişkin yapılan arama işleminin hukuka uygun olup olmadığına dair uyuşmazlık bakımından reddine, sanık ... ’ya atılı suça ilişkin yapılan arama işleminin hukuka uygun olup olmadığına ve mevcut delillere göre sanık ... ’nın hukuki durumunun özel dairece yeniden değerlendirilmesi gerekip gerekmediğine dair uyuşmazlıklar bakımından ise kabulüne karar verilip Dairemizin 07.05.2015 tarihli ve 2022-4952 sayılı bozma kararının kaldırılarak sanıklar hakkındaki hükümlerin esasının incelenmesi için dosyanın dairemize gönderilmesi üzerine gereği düşünüldü:
+
+Mahkeme kararındaki nitelendirmeye, tebliğname tarihine, Yargıtay Birinci Başkanlık Kurulu'nun 11.07.2017 tarihli ve 245 ile 306 sayılı kararlarına, Dairemizin temyiz inceleme görevinin sınırlı olmasına, 6572 sayılı Kanun ile değişik Yargıtay Kanunu'nun 14. maddesi hükmü ile 21.02.2018 tarih ve 30339 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun 09.02.2018 tarih ve 2018/1 sayılı kararında Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümler II/A(5)'te yer alan "Daha önce başka dairelerde görülmekte olup da dairesi değiştirilen dava dosyaları tekrar Yargıtay’a gelmesi halinde mevcut hâlleriyle ilgili daireye/dairelere gönderilir ve bu dairece sonuçlandırılır.'' hükmüne göre işin incelenmesi Yargıtay 20. Ceza Dairesi'ne ait olmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 13.12.2018 tarihinde oybirliğiyle karar verildi.
