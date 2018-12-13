@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/6224 E. , 2018/12131 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 50/1-a, 52/2-4. maddesi ile CMK'nın 231/11. maddeleri gereğince mahkumiyet hükmünün açıklanması
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Mahkemece, 13.07.2011 tarihli ilk hüküm ile sanık hakkında TCK'nın 179/3-2, 62/1. maddeleri gereğince 25 gün hapis cezasından ibaret mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verildiği, söz konusu kararın 30.07.2011 tarihinde kesinleştiği, denetim süresi içinde 28.02.2015 tarihinde sanığın yeniden kasıtlı bir suç işlemesi nedeniyle Susurluk Asliye Ceza Mahkemesinin 07.07.2015 tarih ve 2015/128-2015/633 sayılı ilamı ile sanık hakkında TCK'nın 142/2-h, 143/1, 35/2, 62/1, 53. maddeleri gereğince 1 yıl 10 ay 15 gün hapis cezasına hükmolunduğu, bu ikinci suçtan kurulan mahkumiyet hükmünün 04.09.2015 tarihinde kesinleşmiş olduğunun anlaşıldığı, bunun üzerine mahkemece ilk hükme yönelik dosya yeniden ele alınarak, hükmün açıklanmasına dair kararını kapsayan dosyanın incelenmesinde;
+3,66 promil alkollü vaziyette araç kullanırken trafik kazasına sebebiyet vermek suretiyle trafik güvenliğini tehlikeye sokma suçunu işlediği anlaşılan sanık hakkında, tespit edilen alkol promil miktarı itibariyle kastın yoğunluğu, tehlikenin ağırlığı, suçun işleniş biçimi nazara alınarak TCK'nın 61/1. maddesi uyarınca, temel cezanın alt sınırdan uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13.12.2018 tarihinde oybirliğiyle karar verildi.
