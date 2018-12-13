@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/2255 E. , 2018/12120 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62/1, 63. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü sanığın aşırı alkollü vaziyette sevk ve idaresindeki kamyonet ile seyir halinde iken, olay yerine geldiğinde, ön ilerisinde aynı istikamette seyir halinde olan sürücü ...'un sevk ve idaresindeki motosikletin sol arka kesimine, kamyonetin ön sağ kesimi ile çarptıktan sonra olay yerini terk ederek müteveffanın bilinçli taksirle ölümüne neden olan sanığın asli kusurlu olduğunun mahkemece de kabul edildiği, taksirinin yoğunluğu ve meydana gelen zararın ağırlığı gözetilerek, alt sınırdan uzaklaşılıp, hak ve nesafete uygun bir ceza tayini yerine yanılgıya düşülerek alt sınırdan eksik ceza tayini, aleyhe temyiz bulunmadığından bozma sebebi yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın kusurunun olmadığına, delillerin ve kusur durumunun takdirinin hatalı yapıldığına, mahkumiyetine yeterli delil bulunmadığına, kusur durumuna ilişkin itirazlarının dikkate alınmadığına, lehe hükümlerin uygulanmadığına, beraatine karar verilmesi gerektiğine, mahkumiyet kararının usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Olay tarihinde sürücü belgesiz olan ve UYAP'tan yapılan sorgulamada ehliyeti bulunmayan sanık hakkında, TCK'nın 53/6. maddesinin uygulanmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; ehliyetin geri alınmasına ilişkin paragrafın hükümden çıkarılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.12.2018 tarihinde oybirliğiyle karar verildi.
