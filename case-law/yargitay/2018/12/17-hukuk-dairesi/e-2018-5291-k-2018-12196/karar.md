@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2018/5291 E. , 2018/12196 K.
+
+"İçtihat Metni"
+Davacılar ..., ..., ..., ... ve ... ile davalılar ... ve ... Sigorta A.Ş arasındaki dava hakkında ... 1. Asliye Hukuk Mahkemesince (Ticaret Mahkemesi Sıfatıyla) verilen 03/04/2014 gün ve 2011/609 Esas 2014/75 Karar sayılı hükmün, Dairemizin 27/02/2018 gün ve 2015/7896-2018/1359 sayılı kararı ile onanmasına-kesinlik nedeniyle temyiz dilekçesinin reddine karar verilmiş olup, süresi içinde davacılar vekili tarafından kararın düzeltilmesi istenilmiş olmakla, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2018 tarihinden itibaren 15.911,00 TL olarak belirlenmiştir. Mahkemece davalılar aleyhine davacı ... için 1.500,00 TL, davacı ... için 1.500,00 TL, davacı ... için 1.500,00 TL, ... için 1.500,00 TL, davacı ... için 1.500,00 TL manevi tazminata hükmedilmiştir. Dairemizin onama-kesinlik nedeniyle temyiz dilekçesinin reddine dair ilam tarihi dikkate alındığında, davacılar vekilinin karar düzeltme dilekçesinin miktar itibariyle REDDİNE, peşin alınan tashihi karar harcının istek halinde davacılara geri verilmesine 13/12/2018 gününde oybirliğiyle karar verildi.
