@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/1326 E. , 2018/9508 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/2-4, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın satmak için internet sitesine ilan verdiği araca müşteri olarak katılanı arayan ve katılanla buluşan sanığın, aracı satın alma konusunda anlaşıp aracın devrini noterde üzerine aldıktan sonra para alma bahanesiyle sanığın yanından ayrılarak beraberindeki kimliği tespit edilemeyen bir kişiyi katılanın yanında bıraktığı, bu kişinin katılanı bir süre oyaladıktan sonra katılanın yanından ayrıldığının, ertesi gün de sanığın aracı .... isimli kişiye sattığının iddia edildiği olayda, dosya kapsamında toplanan delillere göre taraflar arasında uzlaştırma yönünde verilen bozma sonucu uzlaştırma sağlanamadığı ve sanığın üzerine atılı suçu işlediğinin sabit olduğuna ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiş, hükümde adli para cezasının ödenmemesi halinde hapse çevrileceğinin ihtar edilmesi hususunun Ceza Genel Kurulu'nun 23/01/2018 karar tarihli 2015/962 esas ve 2018/16 karar numaralı ilamında da belirtildiği üzere; ihtarın 5237 sayılı TCK'nın 52/4. maddesindeki düzenlemeye aykırı olmaması ve 5275 sayılı Kanun'un 106/3. maddesinde 18/06/2014 tarihinde yapılan değişikliğin infaz aşamasında gözetilmesinin mümkün olması nedeniyle tebliğnamedeki düzeltilerek onama isteyen görüşe iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin, sanığın atılı suçu işlediğinin sabit olmadığına, lehe olan kanun maddelerinin uygulanmadığına ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 13/12/2018 tarihinde oybirliğiyle karar verildi.
