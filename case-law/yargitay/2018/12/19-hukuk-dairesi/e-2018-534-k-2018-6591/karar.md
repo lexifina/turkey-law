@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2018/534 E. , 2018/6591 K.
+
+"İçtihat Metni"19. HUKUK DAİRESİ
+
+Davacı ... vek. Av. ... ile davalılar 1- ... Oto İnş.Tur.Petrol İth.İhr.San.ve Tic.Ltd.Şti vek. Av. ... 2- ...vek. Av. ... 3-... Oto San. ve Tic.AŞ arasında görülen dava hakkında ... 25.Asliye Ticaret Mahkemesi'nden verilen 24/02/2014 gün ve 2011/104 E-2014/57 K sayılı hükmün onanmasına ilişkin Dairemizin 08/10/2015 gün ve 2014/14710 E.-2015/12316 K.sayılı ilamına karşı davalı ... Ltd. Şti. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+
+Mahkemece davanın kısmen kabulüne dair verilen karar davalılardan ... Oto İnş.Tur.Petrol İth.İhr.San.ve Tic.Ltd.Şti ile ...vekillerince temyizi üzerine Dairemizin 08/10/2015 günlü kararıyla onanmış olup, bu karara karşı davalı ... Ltd.Şti vekilinin karar düzeltme isteminde bulunması üzerine yeniden yapılan inceleme sonucunda,
+Her ne kadar taraflar arasındaki araç iadesi davasında yerel mahkemece verilen kabul kararının 08.10.2015 tarihinde onanması yoluna gidilmiş ise de, onama kararına davalı ... Ltd. Şti. tarafından karar düzeltme yoluna başvurulması üzerine Dairemizin 09.10.2017 tarihli geri çevirme kararı üzerine dosya içerisine gelen belgeden dava konusu aracın 18/06/2013 tarihinde, davacı tarafından dava dışı ...'ya resmi şekilde satılarak devredildiği görülmekle, davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin onamaya dair 08/10/2015 gün ve 2014/14710 E.- 2015/12316 K. sayılı ilamının kaldırılarak, HMK'nın 125/2.md'si gereğince taraf teşkili sağlanarak varılacak uygun sonuç dairesinde bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... Ltd.Şti vekilinin karar düzeltme isteminin kabulü ile Dairemizin 08/10/2015 gün ve 2014/14710 E.- 2015/12316 K. sayılı onama kararının kaldırılmasına, hükmün yukarıda belirtilen gerekçelerle BOZULMASINA, peşin harcın istek halinde karar düzeltme isteyen davalıya iadesine, 13/12/2018 gününde oybirliğiyle karar verildi.
