@@ -1,0 +1,21 @@
+16. Ceza Dairesi 2018/1534 E. , 2018/5091 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 53, 58/9, 63 ile 3713 sayılı
+Kanunun 5/1. maddesi uyarınca mahkumiyet
+kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16-956 Esas ve 2017/370 sayılı kararı ile onanarak kesinleşen, Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 sayılı kararında; "Bylock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bir suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren delil olacağının kabul edildiği gözetilmekle,
+Bylock kullanıcısı olduğunu kabul etmeyen sanığın, bylock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, bylock kullanıcısı olduğuna dair delilin atılı suçun vasıfı açısından belirleyici nitelikte olması karşısında, temyiz aşamasında dosyaya konduğu anlaşılan ve sanığın bylock kullanıcısı olduğunu bildiren bylock tespit ve değerlendirme tutanağının duruşmada CMK 217. maddesi gereğince sanık ve müdafiine okunup diyecekleri sorulduktan sonra bir karar verilmesi gerekirken sanığın bylock kullanıcısı olduğuna dair yetersiz bylock sorgu tutanaklarına dayanılarak eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-Kabul ve uygulamaya göre;
+a-TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle, 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde; suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak hukuka, vicdana, dosya kapsamına uygun olarak makul bir cezaya hükmedilmesi, gerekçelerin de cezaların şahsiliği ilkesine uygun bulunması, keyfilikten uzak olması, sanığın yargılama sırasında izlenen kişiliği ile ilgili bilgi ve belgelerin oluşa ve tüm dosya kapsamına göre yerinde takdir edildiğini göstermesi gerekir.
+Yukarıda açıklanan ilkeler doğrultusunda; sanığın toplanan deliller ve dosya kapsamına göre sanığın örgütteki konumu ve kaldığı süre ile faaliyetlerindeki nitelik, yoğunluk ve çeşitlilik itibariyle temel cezanın tayininde asgari hadden uzaklaştırmayı gerektirir bir sebep bulunmadığından suçun unsurlarının ayrıca teşdit sebebi kabul edilerek 5237 sayılı TCK'nın 61/3 maddesine muhalefet edilerek yazılı gerekçe ile fazla ceza tayini,
+b-Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden geçmişte hakkında herhangi bir suç kaydı ve sabıkası bulunmayan, dosyaya yansıyan olumsuz bir davranışı da tespit edilemeyen sanık hakkında dosya kapsamı ile uyumlu bulunmayan ve yeterli olmayan gerekçe ile TCK'nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+c-Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden gerekçeli karar başlığında suç tarihinin temadinin kesildiği yakalanma tarihi olan “28.02.2017” yerine "15.07.2016" olarak yazılması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, 13.12.2018 tarihinde oybirliğiyle karar verildi.
