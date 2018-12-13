@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2018/13163 E. , 2018/9660 K.
+
+"İçtihat Metni"Cumhurbaşkanına hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Hadim Asliye Ceza Mahkemesiyle ... 19. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hadim Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 19. Asliye Ceza Mahkemesinin 25/05/2017 gün ve 2017/474 E. 2017/560 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 13/12/2018 tarihinde oy birliğiyle karar verildi.
