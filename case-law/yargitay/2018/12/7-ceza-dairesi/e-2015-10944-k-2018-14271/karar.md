@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2015/10944 E. , 2018/14271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 ve 4733 sayılı Kanunlara muhalefet
+HÜKÜM : Hükümlülük, 4733 sayılı Kanuna muhalefetten erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıkların alınan savunmalarında hükmün açıklanmasının geri bırakılması talebinde bulunduğu, ancak sanıklar hakkında 5607 sayılı Kanuna muhalefet suçuna konu çaylar ve 4733 sayılı Kanuna muhalefet suçuna konu sigaralar için kamu zararının ayrı ayrı belirlenmesi ile sanıklara bildirilmesi gerekirken çay ve sigaralar için tek bir KEMT düzenlenerek kamu zararı olarak bildirilmesi suretiyle sanıkların yanıltıldığı gözetilerek, CMK.nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine engel hali bulunmayan sanıklara dava konusu çay ve sigaraların Gümrük İdaresi'nce hesaplanacak "eşyaların ithalinde öngörülen gümrük vergileri ve diğer eş etkili vergiler ile mali yükler toplam tutarı" olan miktarın ele geçen sigara ve çaylar için belirlenerek kamu zararı olduğunun bildirilmesi ve sonucuna göre gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. madde ve fıkrası da gözetilerek bir karar verilmesi gerekirken, kurum zararını gidermediklerinden bahisle yazılı şekilde karar verilmesi,
+Kabule göre ise;
+Aracın bagaj kısmında araca bağlı olmayan LPG tankının zula niteliğinde olmadığı, dava konusu eşyaların taşıma aracı yüküne göre miktar veya hacim bakımından tamamını veya ağırlıklı bölümünü oluşturmaması ve ele geçen kaçak eşya miktarı ile aracın değeri hakkaniyet ölçütleri kapsamında değerlendirildiğinde 5237 sayılı TCK.nun 54. maddesi gereğince nakil aracının iadesi yerine müsaderesine karar verilmesi,
+24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Sanıklar hakkında gün para cezasının uygulama maddesinin TCK.nun 52/2 yerine TCK.nun 52. maddesinin yazılması suretiyle CMK.nun 232/6. maddesine aykırı davranılması,
+Dava konusu eşyaların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesine karar verilmesi gerekirken TCK'nun 54/1. maddesine göre müsaderesine karar verilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden hükmün nakil vasıtasının iadesine dair kısmının 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 13.12.2018 tarihinde oy birliğiyle karar verildi.
