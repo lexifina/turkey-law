@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2018/3230 E. , 2018/7923 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+İstanbul 15.Ağır Ceza Mahkemesinin 2018/85 Esas ve 2018/156 Karar sayılı ilamı ile yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar ... ve ... savunmanlarının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 05.07.2018 gün 2018/2580 Esas ve 2018/1752 Karar sayılı "Esastan red" kararına karşı, sanık ... savunmanı tarafından duruşmasız, sanık ... savunmanı tarafından ise duruşmalı olarak temyiz edilip duruşma gününden usulen haberdar edildiği halde sanık ... savunmanının duruşmaya gelmemesi ile incelemenin duruşmasıza kaldığı anlaşılmakla; temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+1-İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden verilen hükmün 23.02.2018 tarihinde sanık ... savunmanına tebliğ edilmesine karşın, sanık savunmanının 20/09/2018 tarihinde yasal süresinden sonra temyiz dilekçesi verdiği anlaşılmakla, sanık ... savunmanının yasal süresinden sonra yapmış olduğu vaki temyiz isteminin CMK'nin 298. maddesi uyarınca REDDİNE,
+2-Sanık ... hakkında yağma suçundan kurulan hükmün temyiz incelemesine gelince;
+Tekerrüre esas sabıkası bulunan sanık hakkında TCK’nin 58. maddesinin uygulanmaması kanuna aykırı ise de, karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ...hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, eleştiri dışında İstanbul Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 05.07.2018 gün, 2018/2580 Esas ve 2018/1752 Karar sayılı "Esastan red" hükmünün tebliğnameye uygun olarak ONANMASINA, 13/12/2018 tarihinde oy birliğiyle karar verildi.
