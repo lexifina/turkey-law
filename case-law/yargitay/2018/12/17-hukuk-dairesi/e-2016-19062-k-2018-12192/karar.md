@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2016/19062 E. , 2018/12192 K.
+
+"İçtihat Metni"
+Davacı ... Otomotiv San. ve Tic. A.Ş ile davalılar ..., ... , ..., ... , ..., ..., ..., ... , ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... ve ... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 19.11.2002 gün ve 1994/148-2002/256 sayılı hükmün Dairenin 16.6.2015 gün ve 2013/21327-2015/8746 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere, dairemiz geri çevirme kararından sonra kolluk marifetiyle yapılan araştırmaya göre; davalı ...'in 05.08.1994 tarihli abone bilgi formunda ev ve iş adresini ... olarak bildirmesine göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 315,00 TL para cezasının davalı ...'dan alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,20 TL kalan red harcının karar düzeltme isteyen davalı ...'dan alınmasına 13/12/2018 tarihinde oybirliğiyle karar verildi.
