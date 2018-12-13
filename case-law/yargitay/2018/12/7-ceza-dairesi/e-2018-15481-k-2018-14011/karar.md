@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2018/15481 E. , 2018/14011 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük; sanık ... hakkında erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Hakkında mahkumiyet hükmü verilen sanık ...'in yargılama esnasında verdiği adrese yapılan tebligatın muhatabın "Askerde" olduğu şerhi ile iade edildiği, daha sonra aynı zamanda mernis adresi olan aynı adrese Tebligat Kanunu'nun 21/5. maddesine göre tebligat yapıldığı ve bu tebligatın usulsüz olduğu anlaşılmakla;
+Sanık ...'in gıyabında verilen kararın bildirdiği son adres olan 21/10/2013 tarihli savunmasında belirttiği '' ... Cad.No:... Ceyhan/Adana'' adresine tebliğ edilmesi ve anılan bu tebligatın sanığın adreste bulunmadığı şerhi ile iade olunması halinde 6099 sayılı Yasa ile değişik 7201 sayılı Tebligat Kanunu'nun 21/2. maddesi gereğince sanığın adres kayıt sistemindeki en son adresine yapılması ve vermesi halinde temyiz dilekçesi de eklenerek dosyanın temyiz incelemesi için Dairemize gönderilmesi amacıyla mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE,
+2- Gıyabi kararın hükmü temyiz etmeyen sanık ...'in mernis adresine 6099 sayılı Yasa ile değişik 7201 sayılı Yasanın 21. maddesine göre ve bilinen en son adresi olan ve yargılama aşamasında bildirilen adresine 6099 sayılı Yasa ile değişik 7201 sayılı Yasanın 35. maddesine göre tebliğ edildiği ve bu tebligatların usulsüz olduğunun anlaşıldığı, Yargıtay Cumhuriyet Başsavcılığı'nın yazısı ile sanığın yargılamada bildirdiği adrese yeniden tebligat yapıldığı anlaşılmış ise de; aradan geçen zamanda sanığın adresini değiştirme ihtimali nazara alınarak; adı geçen sanığın adres kayıt sistemindeki en son adresi belirlenerek gerekçeli kararın tebliğ edilmesi ve vermesi halinde temyiz dilekçesi de eklenerek dosyanın temyiz incelemesi için Dairemize gönderilmesi amacıyla mahalline iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 13.12.2018 tarihinde oy birliğiyle karar verildi.
