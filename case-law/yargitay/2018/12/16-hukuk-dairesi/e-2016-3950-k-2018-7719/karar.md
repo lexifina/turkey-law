@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/3950 E. , 2018/7719 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı, .../Karahöyük Mahallesi çalışma alanında bulunan ve ... sırasında tespit harici bırakılan taşınmazın bir bölümü hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Yargılama sırasında 6360 sayılı Yasa uyarınca ... davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın bilirkişi kurulu tarafından hazırlanan 08.5.2014 havale tarihli rapor ve eki haritada (A) harfiyle işaretli 1.493,67 metrekare yüzölçümündeki bölümün davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili ile davalı ... tarafından temyiz edilmiştir.
+Dava, TMK’nın 713/1. 3402 sayılı ... Kanunu’nun 14 ve 17. maddelerine dayalı tescil isteğine ilişkindir. Bu nitelikteki davalarda TMK'nın 713/4 ve 5. fıkraları gereğince keşif sonucu elde edilen bilirkişinin rapor ve krokisine göre gerekli yerel ve gazete ilanlarının yöntemine uygun bir biçimde yapılması, ilanın yapıldığı gazete ile ilan tutanaklarının dosya arasına konulması, yasal 3 aylık sürenin dolmasının beklenilmesi gerekir. Mahkemece söz edilen yasal ilanlar yapılmamıştır. TMK'nın 713/5'inci maddesinde belirtilen gerekli ilanların mutlak surette yapılarak yararı olan kişilere itiraz hakkı tanınması gerektiğinin düşünülmemiş olması isabetsiz olup, davalı ... vekili ile davalı ... vekilinin temyiz itirazları anılan sebeplerle yerinde görüldüğünden hükmün BOZULMASINA, bozma sebebine göre sair hususların incelenmesine yer olmadığına, peşin yatırılan temyiz karar harcının talep halinde temyiz eden ...'na iadesine,
+13.12.2018 gününde oybirliği ile karar verildi.
