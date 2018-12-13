@@ -1,0 +1,11 @@
+21. Hukuk Dairesi 2017/5198 E. , 2018/9271 K.
+
+"İçtihat Metni"MAHKEMESİ : ............Mahkemesi 32. Hukuk Dairesi
+
+Maddi ve Manevi tazminatlara yönelik temyiz itirazlarının incelenmesinde;
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/1-(a) maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/2. maddesinde; ''Birinci fıkranın (a) bendindeki kararlarda alacağın bir kısmının dava edilmiş olması durumunda, ............ kesinlik sınırı alacağın tamamına göre belirlenir. Alacağın tamamının dava edilmiş olması hâlinde, kararda asıl talebinin kabul edilmeyen bölümü ............Türk Lirasını geçmeyen tarafın temyiz hakkı yoktur. Ancak, karşı taraf temyiz yoluna başvurduğu takdirde, diğer taraf da düzenleyeceği cevap dilekçesiyle kararı temyiz edebilir.'' denilmektedir.
+Bölge Adliye Mahkemesince verilen kararlar için kesinlik sınırı, karar tarihi 20.07.2016-01.12.2016 tarihleri arasındaki ilamlar için 25000 TL, 02.12.2016-31.12.2016 tarihleri arasında 40000 TL, 01.01.2017-31.12.2017 tarihleri arasında 41530 TL ve 01.01.2018 tarihinden sonra verilen kararlar için 47530 TL' dir.
+Dava ve ıslah dilekçesi değerlendirildiğinde; Mahkemece 40.137,84 TL maddi tazminat ile 7.000 TL manevi tazminatın olay tarihi olan 26.08.2014 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin ise reddine hükmedildiği, davalı vekilinin ...... başvurusu üzerine İstanbul Bölge Adliye Mahkemesi 32. Hukuk Dairesince verilen 09.03.2017 tarihli karar ile davalı vekilinin ...... kanun yoluna başvurusunun esastan reddine karar verildiği, bu kararın davalı vekilince temyize getirildiği dikkate alındığında, hükmedilen maddi ve manevi tazminat miktarlarının karar tarihi itibariyle ayrı ayrı 41530 TL’lik temyiz sınırının altında kaldığı açıktır.
+O halde Bölge Adliye Mahkemesi kararının temyiz kabiliyeti olmayıp, davalı vekilinin temyiz itirazlarının 6100 sayılı HMK'nın 362/1-a ve 2, 366 ve 352. maddeleri uyarınca REDDİNE, dosyanın ilk derece Mahkemesine gönderilmesine, temyiz harcının istek halinde davalıya iadesine,
+13.12.2018 gününde oy birliğiyle karar verildi.
