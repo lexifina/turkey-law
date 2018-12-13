@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2018/6556 E. , 2018/19484 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Anayasa Mahkemesinin 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08/10/2015 tarihli ve E.2014/140 - K.2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas olduğu kabul edilen Antalya 5. Asliye Ceza Mahkemesinin 10/11/2008 tarihli ve E.2007/1005 - K.2008/1604 sayılı mahkumiyet kararının, suç tarihinden sonra 16/06/2014 tarihinde kesinleşmesi nedeniyle tekerrüre esas alınamayacağı; bunun yerine sanığın adli sicil kaydında yer alan Bursa 3. Ağır Ceza Mahkemesinin 23/11/2006 tarihli ve E.2005/428 - K.2006/444 sayılı ilamının tekerrüre esas olduğunun gözetilmemesi,
+Bozmayı gerektirmiş, sanığın ve katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hükümde sanık hakkında TCK'nin 58. maddesinin uygulanmasına ilişkin paragrafın çıkartılarak yerine “Sanık hakkında Bursa 3. Ağır Ceza Mahkemesinin 23/11/2006 tarihli ve E.2005/428 - K.2006/444 sayılı hükmü ile kasten yaralama suçundan 1 yıl 3 ay hapis cezasına havi 07/10/2013 kesinleşme tarihli ilamı bulunmakla hakkında TCK'nin 58/6 ve 5275 sayılı Kanun'un 108. maddesi gereğince ikinci kez mükerrirlere özgü infaz rejiminin uygulanmasına ve TCK'nin 58/7. maddesi gereğince cezasının infazından sonra denetimli serbestlik tedbirine tabi tutulmasına” paragrafının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 13/12/2018 gününde oy birliğiyle karar verildi.
