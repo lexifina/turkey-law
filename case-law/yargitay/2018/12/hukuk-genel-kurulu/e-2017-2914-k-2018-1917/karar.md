@@ -1,0 +1,27 @@
+Hukuk Genel Kurulu 2017/2914 E. , 2018/1917 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki "alacak" davasından dolayı yapılan yargılama sonunda; Ankara 4. Tüketici Mahkemesince davanın kabulüne dair verilen 09.11.2012 tarihli ve 2010/759 E., 2012/1244 K. sayılı kararın incelenmesi davalı vekili tarafından istenilmesi üzerine, Yargıtay 3. Hukuk Dairesinin 10.10.2013 tarihli ve 2013/11296 E., 2013/14304 K. sayılı ilamıyla bozulmuş, yeniden yapılan yargılama sonunda; mahkemece önceki kararda direnilmiştir.
+
+HUKUK GENEL KURULU KARARI
+
+Hukuk Genel Kurulu’nca dosya üzerinde yapılan ön inceleme sonunda gereği görüşüldü:
+Dava, kanal katılım ve şebeke hisse bedelinden kaynaklanan alacak istemine ilişkindir.
+Mahkemece; davanın kabulüne dair verilen karar davalı vekilinin temyizi üzerine, Özel Dairece; yukarıda esas ve karar numarası belirtilen kararı ile bozulmuştur. Mahkemece; önceki gerekçe genişletilerek direnme kararı verilmiştir.
+Direnme kararı, davalı vekili tarafından temyiz edilmiştir.
+1 Ekim 2011 tarihinde 6100 sayılı Hukuk Muhakemeleri Kanunu (HMK) yürürlüğe girmiş, anılan Kanun’un 450. maddesiyle de 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu ek ve değişiklikleriyle birlikte tümüyle yürürlükten kaldırılmıştır. Bununla birlikte yasa koyucu uygulamada birtakım sorunların ortaya çıkmasını engellemek için, Hukuk Muhakemeleri Kanunu’nda geçiş hükümlerini ayrıca düzenlemiştir.
+Bu bağlamda 6100 sayılı HMK’nın Geçici 3. maddesi;
+“(1) Bölge Adliye Mahkemelerinin, 26/9/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun’un geçici 2 nci maddesi uyarınca Resmi Gazetede ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanun’un temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur.
+(2) Bölge adliye mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/9/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454 üncü madde hükümlerinin uygulanmasına devam olunur.
+(3) Bu Kanunda bölge adliye mahkemelerine görev verilen hallerde bu mahkemelerin göreve başlama tarihine kadar 1086 sayılı Kanunun bu Kanuna aykırı olmayan hükümleri uygulanır.” hükmünü içermektedir.
+Yukarıdaki madde metninden, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz yoluna başvurulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanun’un 26.09.2004 tarihli ve 5236 sayılı Kanun’la yapılan değişiklikten önceki 427 ila 454. madde hükümlerinin uygulanmasına devam olunacağı açıkça anlaşılmaktadır.
+Bilindiği üzere, 21.07.2004 gün ve 25529 sayılı Resmi Gazete’de yayımlanarak, öngördüğü istisnalar dışındaki hükümleri yayım tarihinde yürürlüğe giren, 14.07.2004 tarih ve 5219 sayılı “Çeşitli Kanunlarda Değişiklik Yapılmasına Dair Kanun” yürürlük tarihinden sonra yerel mahkemelerce verilen hükümler yönünden 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 427. maddesindeki temyiz (kesinlik) sınırını bir milyar TL; yine yürürlük tarihinden sonra Yargıtay Daireleri ve Hukuk Genel Kurulunca temyiz incelemesi sonucunda verilen kararlara karşı karar düzeltme yoluna gidilebilmesi için 440/III-1. maddesinde aranan parasal sınırı da altı milyar TL olarak değiştirmiştir. 5219 ve 5236 sayılı Kanun’lara göre katsayı artışı uygulanarak bu sınırlar arttırılmıştır.
+Direnme kararının verildiği 12.12.2014 tarihinde bu miktar 1.890,00TL’dir.
+16.07.1981 gün ve 2494 sayılı Kanun’un geçici maddesi ile temyiz ve karar düzeltme sınırlarına ilişkin değişikliklerin, Kanun’un yürürlüğe girmesinden sonra verilecek nihai kararlara yönelik temyiz ve karar düzeltme istemleri hakkında uygulanacağı belirtilmiş; dolayısıyla, dava hangi tarihte açılmış olursa olsun, temyiz ve karar düzeltme sınırlarının saptanmasında, hakkında bu yollara başvurulan hükmün verildiği tarihteki yasal durumun esas alınacağı kabul edilmiştir.
+Bir mahkeme kararının temyiz edilip edilemeyeceği belirlenirken, temyiz hakkının doğduğu (kararın verildiği) tarihteki hukuksal durum esas alınmalı; karar tarihinde yürürlükte bulunan kanun hükmü temyiz sınırı yönünden hangi düzenlemeyi içeriyor ise, ona bağlı kalınmalıdır. Buradaki “karar” teriminin, yerel mahkemenin, Özel Daire bozmasına karşı verdiği direnme kararını da kapsayacağında duraksama bulunmamaktadır.
+Yeri gelmişken eldeki davada temyize konu alacak miktarının ne olduğunun açıklanmasında yarar vardır:
+Davacı eldeki alacak davası ile; 1.738,00TL’nin davalıdan tahsilini istemiştir. Mahkemece davanın kabulü ile 1.738,00TL alacağa hükmedilmiş, davalı vekilinin temyizi üzerine karar davalı yararına bozulmuştur. Mahkemenin alacak talebinin 1.738,00TL üzerinden kabulüne ilişkin önceki hükmünde direndiği anlaşılmaktadır. Belirtilen ve direnmeye konu bu miktar direnme kararının verildiği 12.12.2014 tarihinde temyiz kesinlik sınırı olan 1.890,00TL’nin altındadır.
+Direnme kararının verildiği 12.12.2014 tarihinde, temyiz (kesinlik) sınırı 1.890,00TL olmakla, direnme kararı miktar itibariyle açık biçimde temyiz edilebilirlik sınırı altında olduğundan, anılan karara karşı temyiz yasa yoluna gidilmesi, miktar itibariyle mümkün değildir.
+Hal böyle olunca, davalı vekilinin temyiz isteminin reddi gerekir.
+S O N U Ç : Yukarıda açıklanan nedenle davalı vekilinin temyiz isteminin miktardan REDDİNE, istek hâlinde temyiz peşin harcın yatırana geri verilmesine, 13.12.2018 tarihinde oy birliği ile kesin olarak karar verildi.
