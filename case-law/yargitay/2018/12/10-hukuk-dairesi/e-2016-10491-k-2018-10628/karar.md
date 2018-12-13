@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2016/10491 E. , 2018/10628 K.
+
+"İçtihat Metni".....
+
+Dava, itirazın iptali, takibin devamı ve icra inkar tazminatı istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar vermiştir.
+Hükmün, davalı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davanın yasal dayanağını oluşturan 506 sayılı Yasanın 26.maddesi “İş kazası ve meslek hastalığı, işverenin kastı veya işçilerin sağlığını koruma ve iş güvenliği ile ilgili mevzuat hükümlerine aykırı hareketi veyahut suç sayılabilir bir hareketi sonucu olmuşsa, Kurumca sigortalıya veya haksahibi kimselerine yapılan veya ileride yapılması gerekli bulunan her türlü giderlerin tutarları ile gelir bağlanırsa bu gelirlerinin 22 nci maddede belirtilen tarifeye göre hesaplanacak sermaye değerleri toplamı Kurumca işverene ödettirilir…” hükmünü içermekte olup; anılan madde hükmü uyarınca ......, işverenin kastı veya işçilerin sağlığını koruma ve iş güvenliği ile ilgili mevzuat hükümlerine aykırı hareketi veyahut suç sayılabilir bir hareketi sonucu meydana gelen iş kazası ve meslek hastalığı nedeniyle, sigortalıya “yapılan veya ileride yapılması gerekli bulunan her türlü giderleri” işveren veya kusuru bulunan üçüncü kişilerden rücuan tahsilini isteyebilecektir. Anılan madde hükmünde yer alan “ileride yapılması gerekli bulunan her türlü gider” kavramından ise, her somut olayın özellikleri de dikkate alınarak, iş kazası veya meslek hastalığına dayalı olarak zararlandırıcı sigorta olayının akabinde yapılan ve tedavi yönünden yapılması gerekli bulunan giderlerin anlaşılması yerinde olacaktır.
+Yukarıdaki bilgiler çerçevesinde, mahkemece öncelikle yapılacak iş takibe konu tedavinin kapsamını belirlemek olmalıdır. Buna göre yapılan masraflar, sigortalının geçirdiği önceki iş kazasına ilişkin bakiye tedavi gideri kapsamında ise, kesinleşen dava sonucuna göre davalının sorumlu olduğu tutar kusur karşılığına göre hesaplanarak masraflar sonradan yapılan protez bedeli kapsamında ise kurumca bu tutarların istenemeyeceği gözetilerek, karar verilmesi gerekirken eksik inceleme ve araştırma sonucu, yazılı şekilde hüküm verilmesi usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, hükmü temyiz eden davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 13/12/2018 gününde oybirliğiyle karar verildi.
+
+......
