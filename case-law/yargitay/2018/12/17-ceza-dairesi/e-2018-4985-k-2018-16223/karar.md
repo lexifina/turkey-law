@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2018/4985 E. , 2018/16223 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiği kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanık müdafiinin temyizi üzerine Yargıtay 6. Ceza Dairesi tarafından bozulan ilk hükümde sanık hakkında hükmedilen cezanın TCK'nın 51. maddesi gereğince ertelenmesine karar verildiği ve aleyhe temyiz bulunmadığından CMUK'nun 326/son fıkrası gereğince kazanılmış hak oluştuğu gözetilmeden, sanığın deneme süresi içerisinde kasıtlı suç işlemesi sebebiyle açıklanmasına karar verilen hükümde, CGK'nın 03.04.2018 tarih, 2017/8-853 Esas ve 2018/135 Karar sayılı ilamı doğrultusunda, hükmün açıklanması sırasında ''Cezayı aleyhe değiştirme'' yasağı uyarınca ilk hükümdeki gibi hapis cezasının ertelenmesi gerektiği gözetilmeden, 1412 sayılı CMUK’nun 5320 sayılı Kanun'un 8. maddesi gereğince uygulanması gereken 326/son maddesine aykırı olacak şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından ertelemeye yer olmadığına ilişkin bölümün çıkarılarak, yerine ''İlk hükmün sanık müdafii tarafından temyiz edilmesi ve aleyhe temyiz bulunmadığından 1412 sayılı CMUK'nun 326/son maddesi uyarınca kazanılmış hak gözetilerek sanık hakkında tayin edilen cezanın 5237 sayılı TCK'nın 51/1. maddesi gereğince ertelenmesine, 51/3. maddesi gereğince 1 yıl 11 ay 10 gün, denetim süresi belirlenmesine;'' cümlesinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 13.12.2018 tarihinde oy birliğiyle karar verildi.
