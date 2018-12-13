@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/3132 E. , 2018/7922 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Gaziantep 5. Ağır Ceza Mahkemesinin 2017/190 Esas, 2017/572 Karar sayılı ilamı ile yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanı ve Cumhuriyet Savcısının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 07.06.2018 gün ve 2018/1699 Esas, 2018/1357 Karar sayılı "Esastan red" kararına karşı, sanık ve savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü:
+Gaziantep Cumhuriyet Başsavcılığının 25/05/2017 gün ve 2017/1184 nolu iddianamesiyle açılıp Gaziantep 5. Ağır Ceza Mahkemesinin 2017/190 Esas, 2017/572 Karar sayılı dosyasında yürütülen yargılamada yüklenen suçun gerektirdiği cezanın alt ve üst sınırları bakımından, Cumhuriyet savcısının esasa ilişkin görüşünü bildirdiği ve hükmün açıklandığı 14/12/2017 tarihli son oturumda; sanık ...'nun savunmanı bulundurulmaksızın karar verilmek suretiyle, 5271 sayılı CMK'nin 150/3 ve 188/1. maddelerine aykırı davranılmak suretiyle sanığın savunma hakkının kısıtlanması ve bu hukuka aykırılığın giderilmesi zorunluluğunun düşünülmemesi,
+Bozmayı gerektirmiş, sanık ... ve savunmanının temyiz itirazı bu bakımdan yerinde görülmüş olduğundan, Gaziantep Bölge Adliye Mahkemesi 8. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 07.06.2018 gün ve 2018/1699 Esas. 2018/1357 Karar sayılı "Esastan red" hükmünün sair yönleri incelenmeksizin 5271 sayılı CMK'nin 302/2. madde ve fıkrası uyarınca hükmün açıklanan nedenle isteme aykırı olarak BOZULMASINA, 13/12/2018 tarihinde oybirliğiyle karar verildi.
