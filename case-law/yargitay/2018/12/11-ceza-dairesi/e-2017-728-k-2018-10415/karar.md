@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/728 E. , 2018/10415 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanığın, ...plaka sayılı aracın plakasındaki 3 rakamını siyah bantla 8 yapmak suretiyle trafikte katılan adına kayıtlı 23 S 0088 plakalı araç olarak kullandığının iddia olunduğu olayda; suç tarihi itibarıyla Karayolları Trafik Kanununun 03.10.2016 tarih ve 676 sayılı KHK ile değiştirilen 23. maddesinin son fıkrasındaki “başka bir araca tescilli veya sahte plakayı takan veya kullananlar TCK’nın 204. maddesine göre cezalandırılır” hükmünün yürürlüğe girmediği, sanığın eyleminin suç tarihi itibarıyla yürürlükte bulunan 2918 sayılı Karayolları Trafik Kanununun 23. maddesine uygun bulunduğu gözetilmeden, unsurları bulunmayan sahtecilik suçundan mahkumiyetine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak sanık lehine bulunan ve eylemine uyan 2918 sayılı Karayolları Trafik Kanunu'nun 23. maddesinde öngörülen idari para cezasının miktarına göre 5326 sayılı Kabahatler Kanununun 20/2-c maddesinde yazılı soruşturma zamanaşımının eylemin gerçekleştiği 16.02.2014 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nin 322 ve Kabahatler Kanununun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan Kabahatler Kanununun 20/1. maddesi uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 13.12.2018 tarihinde oy birliğiyle karar verildi.
