@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2018/1541 E. , 2018/13489 K.
+
+"İçtihat Metni"MAHKEMESİ: 11. İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 11. İcra Hukuk Mahkemesi'nin 28/09/2017 tarihli ve 2017/316 Esas – 2017/722 Karar sayılı kararının davalı alacaklı şirket vekili Av. ... tarafından temyiz edilmesinden sonra, aynı vekilin UYAP sistemi üzerinden e-imzalı olarak gönderdiği 11/01/2018 tarihli dilekçesi ile temyiz isteminden feragat ettiği görülmüştür.Dosyaya bulunan davalı vekiline ait ... 2. Noterliğince 14/05/2015 tarihinde düzenlenen 15464 yevmiye numaralı vekaletnamenin incelenmesinde, adı geçen vekilin temyizden feragate yetkisinin bulunduğu anlaşıldığından vaki feragat nedeni ile davalı alacaklı vekilinin temyiz isteminin reddine karar vermek gerekmiştir.SONUÇ : Alacaklı vekilinin temyiz isteminin feragat nedeniyle (REDDİNE), 13/12/2018 gününde oybirliğiyle karar verildi.
