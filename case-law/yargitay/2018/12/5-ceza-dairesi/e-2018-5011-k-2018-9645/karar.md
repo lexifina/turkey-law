@@ -1,0 +1,11 @@
+5. Ceza Dairesi 2018/5011 E. , 2018/9645 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet, görevi kötüye kullanma
+HÜKÜM : Görevi kötüye kullanma suçlarından sanıklar haklarında açılan kamu davalarının zamanaşımı nedeniyle düşürülmesine, zimmet suçundan sanık ...'ın mahkumiyetine
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelendi;
+Görevi kötüye kullanma suçunun mahiyetine göre doğrudan zarar görmesi söz konusu olmayan, bu nedenle hükümleri temyiz etme hakkı bulunmadığı anlaşılan Hazinenin bu suçtan kurulan hükümlere ilişkin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE, Hazine vekilinin 02/04/2018 havale tarihli dilekçe içeriğine göre sanıklardan Kenan hakkında zimmet suçundan kurulan mahkumiyet hükmüne yönelik temyiz talebinin bulunmadığının anlaşılması karşısında, incelemenin sanık ... müdafi ile suçtan zarar gören ... Bakanlığı vekilinin temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Dosya arasında bulunmadığı anlaşılan soruşturma raporu ile ... denetimi sırasında hazırlanan raporların mahkemece temin edilebileceği gözetilerek yapılan incelemede;
+1163 sayılı Kooperatifler Kanununun Ek 2/son maddesi gereğince ... Bakanlığının, kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma hakkı olduğu, bu sıfatının gereği olarak CMK'nın 233 ve 234. maddeleri gereğince kovuşturma evresinde sahip olduğu davaya katılma ve diğer haklarını kullanabilmesi için duruşmadan haberdar edilmesi gerektiği halde, usulen dava ve duruşmalar bildirilmeden, davaya katılma ve Ceza Muhakemesi Kanununun mağdur ... katılanlar için öngördüğü haklardan yararlanma olanağı sağlanmadan yargılamaya devam edilerek yazılı şekilde hükümler kurulması,
+Kanuna aykırı, sanık ... müdafi ile suçtan zarar gören ... Bakanlığı vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan esası incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 13/12/2018 tarihinde oy birliğiyle karar verildi.
