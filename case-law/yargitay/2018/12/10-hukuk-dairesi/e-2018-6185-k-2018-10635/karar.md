@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/6185 E. , 2018/10635 K.
+
+"İçtihat Metni" ... Başkanlığı adına Av. ... ile 1-... 2-...Plastik Amb. Kalıp San. Tic. Ltd. Şti. adlarına Av. ... arasındaki dava hakkında ... 19. İş Mahkemesinden verilen 08/05/2017 günlü ve 2016/292 E-2017/170 K. sayılı hükmün Dairemizin 05.07.2018 tarih ve 2017/5079 E. - 2018/6413 K. sayılı ilamı ile Düzeltilerek Onanmasına karar verilmiştir. Davalı ... Plastik Amb. Kalıp San. Tic. Ltd. Şti. vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davacı Kurumdan davalının 30.11.2006 tarihinde yaptığı 38.000,00 TL veya başka yaptığı ödeme var ise ödemesinin iade edilip edilmediği, iade yapılmış ise dava devam ederken iadeden sonra ödemesi var olup olmadığının sorulmasına, ödeme ve iade belgesinin okunaklı bir suretinin gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, davalı vekilinin karar düzeltme talebinin bu noksanlık giderilip dosya geldikten sonra incelenmesine, 13/12/2018 gününde oybirliğiyle karar verildi.
