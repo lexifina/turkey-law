@@ -1,0 +1,30 @@
+BAKIRKÖY 3. ASLİYE TİCARET
+MAHKEMESİ KARARIDIR
+
+ESAS NO : 2018/749 Esas
+KARAR NO : 2018/1283
+
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 03/08/2018
+KARAR TARİHİ : 14/12/2018
+KARAR YAZIM TARİHİ : 26/12/2018
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dilekçesinde; .... Bankası A.Ş. .... şubesine ait .... çek numaralı .... iban nolu, keşidecisi .... olan 24.000 TL bedelli, 09/08/2018 keşide tarihli çekin zayi olması nedeniyle, muhatap banka nezdinde çek bedelinin ödenmemesi hususunda ödeme yasağı konulmasına, zayi sebebi ile çekin iptaline karar verilmesini talep etmiştir.
+Davacının istemi üzerine ödeme yasağı konularak, iptale konu çekin yitirildiği hususu, TTK. md. 762 uyarınca, Türkiye Ticaret Sicil Gazetesinde ayrı ayrı üç kez duyurulmuş, çeki bulan yada meşru hamili olduğunu iddia edenlerin mahkememize başvurmaları gerektiği belirtilmiştir.
+Yasal duyuru süresi geçmiş, tüm dosya içindekilere nazaran çekin yitirildiği mahkememizce kuvvetle muhtemel görüldüğünden T.T.K. md 818, 757 ve 764 hükümleri gereğince iptaline karar vermek gerekmiştir.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+1-Davanın kabulüne,
+2-Dava konusu .... Bankası A.Ş. ... şubesine ait .... çek numaralı .... iban nolu, keşidecisi ... olan 24.000 TL bedelli, 09/08/2018 keşide tarihli çekin zayi nedeniyle iptaline,
+
+3-Peşin harcın mahsubu ile bakiye harç tayinine yer olmadığına,
+4-Davacı tarafından yapılan yargılama giderinin üzerinde bırakılmasına, kullanılmayan kısmının karar kesinleşince ve HMK 333. maddesi gereğince davacıya iadesine,
+5-Hükmün kesinleşmesinden veya ihtiyati tedbir kararının kalkmasından itibaren bir ay içinde tazminat davasının açılmaması halinde teminatın iadesine,
+Dair davacı vekilinin yokluğunda gerekçeli kararın tebliğinden itibaren 2 hafta içerisinde İstanbul Bölge Adliye Mahkemesi nezdinde İstinaf yolu açık olmak üzere karar verildi. 14/12/2018
+
+Katip ...
+E-imza
+
+Hakim ...
+E-imza
