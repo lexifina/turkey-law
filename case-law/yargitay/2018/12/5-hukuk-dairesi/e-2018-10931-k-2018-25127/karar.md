@@ -1,0 +1,23 @@
+5. Hukuk Dairesi 2018/10931 E. , 2018/25127 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 31/05/2018 gün ve 2017/12452 Esas - 2018/10955 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R –
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkin davanın kabulüne dair verilen hüküm; davalı vekilinin temyizi üzerine Dairemizce bozulmuş, bu karara karşı davacı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre, davacı idare vekilinin aşağıdaki bentler kapsamı dışındaki sair karar düzeltme istekleri HUMK.nun 440. maddesinde yazılı nedenlerden hiçbirisine uymadığından yerinde değildir. Ancak;
+28.04.2018 tarihinde yayımlanarak yürürlüğe giren 7139 sayılı Yasanın 6.maddesi gereğince davacı idare harçtan muaf hale geldiğinden aleyhine harca hükmedilmemesi ve 7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiği bu sefer yapılan incelemede anlaşılmakla;
+Dairemizin 31.05.2018 gün ve 2017/12452 Esas-2018/10955 Karar sayılı bozma ilamının kaldırılmasına karar verildikten sonra, işin esasının incelenmesinde;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
+Kapama meyve bahçesi niteliğindeki ... köyü 101 ada 2; sulu arazi niteliğindeki 102 ada 4 parseller ile zeytinlik niteliğindeki Derince Köyü 1790 ve karışık meyve bahçesi niteliğindeki 1884 parsel sayılı taşınmazlara gelir metodu esas alınarak değer biçilmesi yöntem itibariyle doğru olup, taşınmazlar üzerindeki yapılara resmi birim fiyatları esas alınıp, yıpranma payı da düşülerek; ağaçlara ise yaş, cins ve verim durumu dikkate alınmak suretiyle değer biçilmesinde bir isabetsizlik görülmemiştir. Ancak;
+1-Dosyada mevcut İlçe Tarım ve ... Müdürlüğü verilerine göre zeytinin ortalama veriminin 750 kg, ortalama toptan satış fiyatının 1,50 TL/kg. kabul edilerek hesaplama yapılıp, bedel tespit edilmesi gerekirken yazılı şekilde karar verilmesi,
+2-Dava konusu taşınmaz sulu arazi niteliğinde olduğundan, kapitalizasyon faizinin % 4 oranında uygulanması gerekirken, bu oranın % 5 kabulü suretiyle bedel tespiti,
+3-Dava konusu taşınmazların konumu, bilirkişi raporlarında yazılı özellikleri gözönünde bulundurulduğunda, objektif değer arttırıcı unsur oranının % 50 olacağı gözetilmeden, yazılı şekilde eksik bedel tespiti,
+4-Dava konusu taşınmazlarda bulunan (bilirkişi kurulu raporlarında kuru taş duvar diye tabir edilen) taş duvarların nitelikleri belirlendikten sonra değerlendirme tarihi olan 2012 yılına ait ... Bakanlığınca yayımlanan yapı birim fiyat listesine göre belirlenecek ve ayrıca yıpranma payı düşülmek suretiyle değerlendirme yapılmak gerekirken, duvar uzunluğunun maktu değer ile çarpılması suretiyle değerlendirme yapan rapora göre hüküm kurulması,
+5-Tapu kayıtlarında bulunan haciz şerhlerinin hükmedilen bedele yansıtılmasına karar verilmesi ile yetinilmesi gerekirken haciz şerhleri nedeniyle değer azalışı uygulanarak eksik bedele hükmedilmesi,
+Doğru olmadığı gibi;
+6-28/04/2018 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 7139 sayılı Kanun ile Devlet Su İşleri Genel Müdürlüğü, 492 sayılı Harçlar Kanununa göre alınan harçlardan muaf hale geldiğinden, davalı idarenin harçtan muafiyetine karar verilmesi,
+7-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması,
+Gerektiğinden;
+Hükmün yukarıda açıklanan gerekçelerle davalı vekilinin temyiz istemlerinin kabulü ile BOZULMASINA davacı idareden peşin alınan temyiz harçların istenildiğinde iadesine, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 17/12/2018 gününde oybirliğiyle karar verildi.
