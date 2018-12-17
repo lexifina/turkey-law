@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/2812 E. , 2018/7988 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddine
+
+Kırşehir Ağır Ceza Mahkemesinin 2017/58 Esas 2017/201 Karar sayılı ilamı ile yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar ..., ..., ... savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 02.01.2018 gün ve 2017/3141 Esas, 2018/1 Karar sayılı "Düzeltilerek esastan red" kararına karşı, sanıklar savunmanları tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+5237 sayılı TCK’nin 58. maddesi gereğince hükmolunan cezanın, mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilen sanık ... hakkında, tekerrüre esas alınan ilamın gösterilmemesi infaz aşamasında gözetilmesi olanaklı görülmüştür.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanıklar ..., ..., ... hakkında kurulan hükümlerin usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin düzeltilerek esastan reddine dair (TCK'nin 149/1-h bendinin de uygulanması gerektiği eleştirisi ile) verilen kararda hukuka aykırılık bulunmadığından, sanıklar ..., ..., ... savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Ankara Bölge Adliye Mahkemesi 13. Ceza Dairesinin 2017/3141 Esas, 2018/1 Karar sayılı “Düzeltilerek esastan red” hükmünün tebliğnameye uygun olarak ONANMASINA, 17.12.2018 tarihinde oy birliğiyle karar verildi.
