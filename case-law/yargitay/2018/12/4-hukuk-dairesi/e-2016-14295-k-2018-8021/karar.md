@@ -1,0 +1,12 @@
+4. Hukuk Dairesi 2016/14295 E. , 2018/8021 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 27/04/2011 gününde verilen dilekçe ile kamulaştırmasız el atma nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 25/12/2014 günlü kararın Yargıtayca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, haksız eylem nedeniyle maddi tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Davacı vekili; müşterek mülkiyette bulunan taşınmaza ait avlu duvarı ile demir kapısının, meyve ağaçlarının davalı ... idaresi tarafından yapılan yol yapım çalışması sırasında zarar gördüğünü, yol genişletme çalışmaları sırasında taşınmazının bir bölümüne haksız olarak el atıldığını belirterek meydana gelen zararın davalıdan tahsilini talep etmiştir.
+Davalı vekili; davanın reddi gerektiğini savunmuştur.
+Mahkemece, yapılan keşif sonrası düzenlenen bilirkişi raporları uyarınca istem kısmen kabul edilmiştir.
+Davalı kamu kurumu olup; kural olarak, işlem ve eylemleri kamusal nitelik taşır. Somut olayda, davalı ... tarafından yapılan yol çalışması sırasında zarara sebebiyet verildiği iddia edildiğine göre; istemin idare hukuku kuralları çerçevesinde ve idari yargı yerinde değerlendirilmesi gerekmektedir.
+İdarenin hizmet kusuru niteliğindeki eylemi sonucu meydana gelen zararlardan dolayı; İdari Yargılama Usulü Yasası’nın 2/1-b maddesi gereğince idareye karşı, idari yargı yerinde tam yargı davası açılması gerekir. Görev sorunu kamu düzenine ilişkin olup, açıkça veya hiç ileri sürülmese de kendiliğinden (re’sen) dikkate alınır. Mahkemece, davalılardan Enerji Piyasası Düzenleme Kurumu yönünden yargı yolu bakımından mahkemenin görevli olmaması nedeniyle davanın usulden reddine karar verilmesi gerekirken, işin esasının incelenmesi doğru görülmemiş ve bu yön bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle BOZULMASINA, bozma nedenine göre taraf vekillerinin diğer temyiz itirazlarının bu aşamada incelenmesine yer olmadığına ve taraflardan peşin alınan harçların istekleri halinde geri verilmesine 17/12/2018 gününde oy birliğiyle karar verildi.
