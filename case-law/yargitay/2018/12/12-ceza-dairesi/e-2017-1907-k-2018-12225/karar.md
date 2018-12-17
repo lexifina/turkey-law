@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/1907 E. , 2018/12225 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : CMK'nın 223/2-c maddesi uyarınca beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Sıva işçisi olan katılan ...'in olay tarihinde Siirt ili, Kooperatif Mahallesi, ... Caddesi, No: 64 adresinde bulunan bina inşaatının 3 metre yüksekliğindeki asma katında, zemindeki kum ve inşaat artıklarının temizliğini yaparken, merdiven olarak planmış boşluğa düşerek hayati tehlike geçirecek ve santral sinir sistemi işlevlerinin sürekli zayıflamasına neden olacak şekilde yaralandığı olayda; sanığın olaya konu inşaatın yapı denetim işini üstlenen Naz Yapı Denetim Firmasının sahibi ve yetkilisi olduğu, soruşturma aşamasında iş güvenliği uzmanı bilirkişiden alınan 05/11/2013 tarihli rapora göre sanığın olayda asli kusurlu olduğunun tespitinin ardından kovuşturma aşamasında mahkemece dosyanın bilirkişiye gönderilmesine karar verilmesine rağmen bir sonraki celse bu karardan vazgeçildiği ve hüküm kurulduğu anlaşılmakla, sanığın kusur durumunun mahkemece tespit edilebilmesi amacıyla dosyanın teknik üniversitelerin inşaat mühendisliği bölümünde görevli öğretim üyelerinden oluşan üç kişilik bilirkişi heyetine tevdii edilerek yeniden rapor alınmak suretiyle sanığın hukuki durumunun tespit ve tayin edilmesi gerektiği gözetilmeden, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup; mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 17/12/2018 tarihinde oybirliğiyle karar verildi.
