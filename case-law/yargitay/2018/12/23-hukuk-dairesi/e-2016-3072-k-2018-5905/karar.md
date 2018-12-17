@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2016/3072 E. , 2018/5905 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki genel kurul kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl ve birleşen davanın reddine yönelik verilen hükmün süresi içinde asıl davada davacılar ile birleşen davada davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili asıl ve birleşen davalarda özetle; müvekkillerinin davalı kooperatifin duyurusu üzerine 250.000 TL fazla ödeme yaparak daha geniş daireye sahip olmak için davalı kooperatife üye olduklarını ancak kooperatifin kayıtlarını tutarken fazla ödemeleri dikkate almadığını, normal üyelik olarak kayıt tutulduğunu, tüm dairelerin tek tip yapılarak üyelere teslim edildiğini, 07.07.2013 tarihinde yapılan Genel Kurul Toplantısının .... maddesinde kooperatif uhdesindeki ... adet dairenin satışı ile fazla ödeme yapan üyelerin haklarının dağıtılması kararı alındığını fakat müvekkillerinin dekontlara ek arsa bedeli yazdırmamış olmaları nedeni ile fazla ödeme yapan üyeler listesine dahil edilmediklerini, bu nedenle müvekkillerinin bu maddeye şerh koyduklarını, listeye alınmaları yönündeki taleplerinin karşılıksız kaldığını belirterek, fazla ödeme yaptıklarının tespiti ve tescili ile 07.07.2013 tarihli Genel Kurul kararının iptalini talep ve dava etmiştir.
+Asıl ve birleşen davalarda davalı vekili; davaların reddini savunmuştur.
+Mahkemece iddia, savunma ve tüm dosya kapsamına göre; açılan davanın genel kurul kararının iptali davası olduğunu ve davacıların şahsi durumu ile ilgili bir karar alınmadığını, yönetim kurulunun davacıları fazla bedel ödeyen ortaklardan kabul etmemesi halinde bu husustaki ihtilafın giderileceği davanın genel kurul kararının iptali davası olamayacağını, bu hususun ayrı bir alacak davasının konusu olduğunu, genel kurul iptali davası ile alacak davasının bir arada yürütülmesi mümkün olmadığı gerekçesi ile davanın reddine karar verilmiştir.
+Kararı; davacılar vekili temyiz etmiştir.
+Dava, tespit ve kooperatif genel kurul kararının iptali davasıdır.
+Tespit davası, genel kurul kararının iptali davası ile görülebilen davalardandır. Her iki dava da Kooperatifler Kanunu'ndan kaynaklanan üye ile kooperatif arasındaki davalardır. Mahkemece işin esasına girilerek taraf delilerine dayanarak bu kapsamda karar verilmesi gerekirken yazılı şekilde davanın reddine karar verilmesi doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz edenlere iadesine, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere ........2018 tarihinde oy birliğiyle karar verildi.
