@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2017/2477 E. , 2018/7954 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 18. Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 14/02/2017 tarih ve 2016/461-2017/124 sayılı kararın Yargıtayca incelenmesinin taraf vekilleri tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, ortağı oldukları davalı şirketin 29/04/2013 tarihli genel kurulunda gerçeği yansıtmayan finansal-mali tablolar ile bilançonun görüşerek kabul edildiğini, alınan kararların kanun, anasözleşme ve dürüstlük kurallarına aykırı olduğunu ileri sürerek, davalı şirketin 29/04/2013 tarihli genel kurulunda alınan 2, 3, 4 nolu kararların iptaline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacıların talebi üzerine ...'nın 210. maddesi gereğince, Gümrük ve Ticaret Bakanlığı'na ait denetim elamanlarının, davalı şirketin finansal tablolarını denetlemeye başladıklarını, bu nedenle davacıların dava açmakta hukuki yararlarının olmadığını, davacı ...'ın kendi ibrasına karşı dava açtığını bu nedenle dava şartının oluşmadığını, alınan kararların usul ve yasaya uygun olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı ve tüm dosya kapsamına göre, davalı şirketin 29/04/2013 tarihinde yapılan genel kurul toplantısında gündemin 2 ve 4 .maddelerinde alınan kararların iptaline ilişkin davanın reddine, 3. madde yönünden ise, ...’ın ibra edilmesine ilişkin kısmın iptaline, 3. maddede alınan diğer kararların iptali talebinin reddine karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, taraf vekillerinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, taraf vekillerinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye 4,50 TL temyiz ilam harcının temyiz eden taraflardan ayrı ayrı alınmasına, 17/12/2018 tarihinde oybirliğiyle karar verildi.
