@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2018/5062 E. , 2018/7886 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Dosya içerisinde, kararın, aleyhine karar verilen davalılardan ...’a tebliğine ilişkin belge bulunmakta ise de, tebligat belgesinin incelenmesinde, Tebligat Kanunu'nun 21. maddesi uyarınca yapıldığı belirtilen tebliğ evraklarında, en yakın komşu olarak kime haber verildiği yazılmadığı gibi komşunun imzasının da bulunmadığı, isim ve imzadan imtina etmiş ise bu durumun da tebliğ evrakına şerh edilmediği, anılan nedenle yapılan tebligatların usulüne uygun bulunmadığı anlaşılmaktadır. Bu nedenle gerekçeli kararın adı geçene 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi,
+2- Dava konusu 1615 (yeni 385 ada 1) parsel sayılı taşınmaz ile ilgili olarak, 3402 sayılı Yasa'ya 5831 sayılı Yasa'nın 8. maddesi ile eklenen Ek-4. madde kapsamında kullanım kadastrosu tutanağı veya güncelleme listesi düzenlenip düzenlenmediğinin ilgili kurumlardan sorularak, kullanım kadastrosu yapılmış ise ... tutanağının, güncelleme listesi düzenlenmişse bu listeler ile güncelleme askı ilan tutanak örneklerinin, tesis ... tutanağının, tedavülleriyle birlikte tapu kaydının onaylı suretlerinin getirtilmesi,
+3- Yine dava konusu 1615 parsel sayılı taşınmazın 6292 sayılı Yasa kapsamında satış işlemine konu olup olmadığı araştırılarak varsa ilgili evrakın ve taşınmaza ait güncel tapu kaydının getirtilerek dosyasına konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.12.2018 gününde oybirliğiyle karar verildi.
