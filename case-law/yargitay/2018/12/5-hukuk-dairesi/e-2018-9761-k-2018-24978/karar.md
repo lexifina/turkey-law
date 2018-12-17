@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2018/9761 E. , 2018/24978 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 06/06/2018 gün ve 2017/3607 Esas - 2018/11577 Karar sayılı ilama karşı davalılardan ... vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R –
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkin davanın ... yönünden husumetten reddine, ... yönünden ise kabulüne dair verilen hüküm, davacılar ve davalılardan ... vekillerinin temyizi üzerine Dairemizce düzeltilerek onanmış, bu karara karşı davalı ... vekilince karar düzeltme isteminde bulunulmuştur.
+Davalı ... vekilinin karar düzeltme dilekçesi ve eklerinde, ... ve davacılar arasında kamulaştırmasız el atma davasına konu olan alan üzerinden uzlaşma sağlandığı ve ... Tapu Müdürlüğünün 27.01.2017 tarih 4110 yevmiye numarası ile tescil işleminin tamamlandığı ve bu işlere esas Resmi Senet Örneği ile uzlaşma tutanaklarının fotokopilerinin dosyaya sunulduğu anlaşılmakla, Mahkemece davacılar ile davalı idare arasında kamulaştırmasız el atma davasına konu olan alan üzerinde uzlaşma yapılıp yapılmadığı yönünden, taşınmazın tesciline esas Resmi Senet ve Tapu Kaydı asılları getirtilip araştırma yapılarak sonucuna göre karar verilmesi gerektiğinden,
+Mahkeme kararının açıklanan nedenlerle davalılardan ... vekilinin temyiz itirazı doğrultusunda BOZULMASINA, davalılardan ... Belediye Başkanlığından peşin alınan temyiz harcı ile karar düzeltme harcının istenildiğinde iadesine, davacıdan peşin alınan temyiz harcının istenildiğinde iadesine ve tarafların temyize başvurma harçlarının Hazineye irad kaydedilmesine,17/12/2018 gününde oybirliğiyle karar verildi.
