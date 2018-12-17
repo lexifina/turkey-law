@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/13101 E. , 2018/8031 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı ... aleyhine 06/05/2015 gününde verilen dilekçe ile hakaret ve iftira nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 25/05/2016 günlü kararın Yargıtayca incelenmesi davacı tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından; davalının evinde gerçekleşen hırsızlık nedeniyle emniyete 25/04/2015 günü başvurarak faili meçhul şahısların tespiti ve yakalanması için şikayetçi olduğu, 28/04/2015 günü verdiği ek ifadede ise davacının hırsızlığı kendisinin yaptırdığını beyan ettiğini ileri sürdüğü, bunun üzerine davacının şüpheli sıfatıyla kollukta ifadesine başvurulmak suretiyle hakkında soruşturma açıldığı anlaşılmaktadır. Ancak bu ifadeden sonra davacı hakkında nasıl bir karar verildiğine dair dosyada bir bilgi ve belge bulunmamaktadır. Açıklanan nedenle uyuşmazlığın çözümünde incelenmesi gerekli olan, davacı hakkında yürütülen soruşturma evraklarının, soruşturma sonucunda verilmiş kovuşturmaya yer olmadığına dair karar yahut dava açılmış ise düzenlenen iddianame ile kesinleşmiş karar örneklerinin temin edilip dosyaya eklenerek gönderilmesi için geri çevirme kararı verilmesi gerekmiştir.
+SONUÇ: Dosyanın yukarıda gösterilen şekilde işlem yapılmak üzere GERİ ÇEVRİLMESİNE 17/12/2018 gününde oy birliğiyle karar verildi.
