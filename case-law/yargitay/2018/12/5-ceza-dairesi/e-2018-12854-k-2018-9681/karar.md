@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2018/12854 E. , 2018/9681 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik, 213 sayılı Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Mahkumiyet hükmünde nitelenen suçlara, temyizin kapsamına, tebliğname tarihine, 2797 sayılı Yargıtay Kanununa 6572 sayılı Kanunun 27. maddesi ile eklenen geçici 14. madde uyarınca oluşturulan Yargıtay Birinci Başkanlık Kurulu tarafından hazırlanan ve Resmi Gazete'de yayımlanarak yürürlüğe girip 01/03/2018 tarihi itibarıyla uygulanmaya başlanan 09/02/2018 tarih ve 2018/1 sayılı iş bölümü Kararına, bu iş bölümünün Ceza Dairelerine ilişkin A) Ortak Hükümler kısmının 2, 3, 6, 7 ve 8 no'lu bentlerinde yer alan düzenlemelere, Ceza Daireleri Başkanlar Kurulunun 27/03/2014 gün ve 2014/BŞK-101; 2014/137 sayılı Kararında açıklandığı üzere; Yargıtay Başkanlar Kurulunun istikrarlı kararlarıyla sürdürülen uygulamada, çeşitli suçlara ilişkin açılan davalardan en ağırı saptanırken, hapis cezasının üst sınırı daha fazla olan suça ilişkin davanın daha ağır olarak kabul edilmesi, üst sınırların eşit olması halinde alt sınırı daha fazla hapsi gerektiren suça ilişkin davanın daha ağır olduğunun kabul edilmesi, hapis cezası ile birlikte öngörülen adlî para cezalarının ise, her iki suça ilişkin hapis cezalarının alt ve üst sınırlarının eşit olması halinde dikkate alınmasının gerekmesine, yaptırımı en ağır suçun Vergi Usul Kanununa muhalefet olmasına ve Yargıtay Kanununun 14. maddesine göre; temyiz incelemesi yapma görevinin Yüksek 11. Ceza Dairesine ait olduğu anlaşılmakla Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 17/12/2018 tarihinde oy birliğiyle karar verildi.
