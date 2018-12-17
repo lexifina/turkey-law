@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2018/5612 E. , 2018/14229 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Temyiz incelemesine konu Dairemizin 2018/5612 esas sayılı dosyasında suç tarihinin 27.05.2011, iddianame tarihinin ise 19.01.2012 olduğu; aynı gün incelemesi yapılan Dairemizin 2018/12863 esas sayılı Van 1. Asliye Ceza Mahkemesi'nin 2012/122 esas, 2014/600 karar sayılı dosyasında suç tarihinin 25.05.2011, iddianame tarihinin ise 13.03.2012 olduğu bu dosyanın sanık ... tarafından temyiz edilmediğinden kesinleştiği diğer dosya sanığı yönünden incelendiği de anlaşılmakla;
+Sanık ...'in anılan dosyalardaki eylemi ile temyiz incelemesine konu dava dosyasındaki eyleminin benzer suç vasfına yönelik olduğu gözetilerek, Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli ve 2013/7-591 esas, 2014/171 karar sayılı ilamında ayrıntıları belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özelliklerin birlikte değerlendirilmesiyle eylemin TCK'nun 43. maddesi kapsamında kalıp kalmadığının belirlenmesi için; sanık ... tarafından temyiz edilmeden bu sanık hakkında kesinleşen yukarıda belirtilen Van 1. Asliye Ceza Mahkemesi'ne ait dosyanın iş bu dosyanın içine alınmak suretiyle yargılama yapılarak sonucuna göre sanık ...'in hukuki durumunun takdiri gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık ...'in temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün sair yönleri incelenmeksizin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17.12.2018 tarihinde oy birliğiyle karar verildi.
