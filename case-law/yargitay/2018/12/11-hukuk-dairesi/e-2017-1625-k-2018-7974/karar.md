@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2017/1625 E. , 2018/7974 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada Taşköprü Asliye Hukuk Mahkemesi’nce verilen 14/11/2014 gün ve 2002/28-2014/408 sayılı kararı bozan Daire’nin 19/12/2016 gün ve 2016/7055-2016/9671 sayılı kararı aleyhinde davalılar-karşı davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla, tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Dairemizin 19.12.2016 tarih ve 2016/7055-9671 E.K. sayılı ilamına karşı davalılar-karşı davacılar vekili tarafından karar düzeltme isteminde bulunulmuş ise de, yapılan ilk incelemede; dava dilekçesi, karşı dava dilekçesi, cevap dilekçesi, karşı davaya cevap dilekçesi, gerekçeli kararda dosya içine alındığı belirtilen taraf şirketlere ait ticaret sicil kayıtları, 15.07.2003 ve 17.05.2008 tarihli bilirkişi raporları ve diğer belgelerin Dairemize gönderilen dava dosyası içinde yer almadığı, dizi pusulasının da düzenlenmediği görülmüş, karar düzeltme istemlerinin sağlıklı bir şekilde incelenebilmesi için dosyanın tüm eklerinin bulunması gerektiğinden, dosya hakkında dizi pusulası düzenlenip tüm ekleri ile birlikte kül halinde gönderilmek üzere dosyanın mahalline geri çevrilmesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, anılan eksikliğin ikmali için dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 17/12/2018 tarihinde oybirliğiyle karar verildi.
