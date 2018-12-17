@@ -1,0 +1,11 @@
+11. Hukuk Dairesi 2017/1794 E. , 2018/7972 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada ... 2. Fikri ve Sınaî Haklar Hukuk Mahkemesi’nce verilen 21/01/2015 gün ve 2014/188-2015/7 sayılı kararı onayan Daire’nin 17/01/2017 gün ve 2015/12384-2017/300 sayılı kararı aleyhinde davalı ... tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili, müvekkilinin “...” ibareli 9, 38 ve 41. sınıf ürün ve hizmetleri içeren 2005/6886 no’lu tanınmış markanın sahibi olduğunu, davalının "..." ibareli, 2012/24484 no’lu, 30. sınıf ürünleri içeren marka başvurusunda bulunduğunu, müvekkilinin iltibas, tanınmışlık, kötüniyet, önceye dayalı üstün hak sahipliği vakıalarına dayanarak yaptığı itirazın reddedildiğini oysa, başvurunun tescilinin müvekkilinin “...” esas ve ayırt edici unsurlu markası ile iltibasa sebebiyet vereceği gibi, onların tanınmışlığından haksız yarar sağlayıp, itibar ve ayırt edici karakterini zedeleyeceğini ileri sürerek, ... YİDK’in 2014/M-3240 sayılı kararının iptali ile tescili halinde markanın hükümsüzlüğü ve sicilden terkinini talep ve dava etmiştir.
+Davalı ... vekili ve davalı ... davanın reddini istemiştir.
+Mahkemece iddia, savunma, toplanılan deliller, bilirkişi raporu ve tüm dosya kapsamına göre, davanın kabülüne dair verilen hükmün davalı ... vekili ve davalı ... tarafından temyizi üzerine karar Dairemizce onanmıştır.
+Davalı ..., bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ...'nın HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ...'nın karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 9,40 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 17/12/2018 tarihinde oybirliğiyle karar verildi.
