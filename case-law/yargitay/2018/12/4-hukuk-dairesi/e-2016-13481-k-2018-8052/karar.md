@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2016/13481 E. , 2018/8052 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı Halkın Kurtuluş Yolu Gazetesi Sahibi ve Sorumlu Yazı İşleri Müdürü ... aleyhine 30/12/2014 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 20/11/2015 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Mahkemece, davanın kısmen kabulüne dair verilen karar, davalı tarafından temyiz edilmiş, ancak vekaletnamesinde davadan feragat yetkisi de bulunan Avukat ... 02/08/2016 tarihli dilekçeyle davadan feragat ettiğini bildirmiştir.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 307. ve devamı maddeleri uyarınca davadan feragat, hüküm kesinleşinceye kadar her zaman yapılabilecek olup; kesin hükmün sonuçlarını doğurmaktadır. Feragat, niteliği gereği karşı tarafın kabulüne bağlı olmayan tek taraflı irade beyanı ile davayı sonuçlandıran bir usul işlemidir. Temyiz aşamasında hüküm henüz kesinleşmemiş olduğundan, davadan feragat edilmesi de mümkündür. Bu aşamada feragat hakkında karar verme yetkisi yerel mahkemeye ait olduğuna göre, davacı vekilinin davadan feragat beyanı hakkında bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA, bozma nedenine göre davalının temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 17/12/2018 gününde oy birliğiyle karar verildi.
