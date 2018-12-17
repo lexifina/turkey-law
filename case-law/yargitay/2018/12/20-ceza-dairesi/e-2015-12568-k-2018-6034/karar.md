@@ -1,0 +1,19 @@
+20. Ceza Dairesi 2015/12568 E. , 2018/6034 K.
+
+"İçtihat Metni"Mahkeme : SÖKE 2. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların aşağıda belirtilenler dışında doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- 09/07/2012 olan suç tarihin gerekçeli kararda 11/07/2012 olarak gösterilmiş olması,
+2-Üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan uyuşturucu maddenin TCK'nın 54/4. maddesi gereğince müsaderesi yerine TCK'nın 54. maddesi gereğince müsaderesine karar verilmesi,
+3-Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+4-Söke 2. Sulh Ceza Mahkemesi’nin 26/11/2010 tarih, 2010/397 esas ve 2010/528 karar sayı ile, “kullanmak için uyuşturucu madde bulundurmak” suçundan verilen ve tekerrüre esas alınan 6.000 TL Adli para cezasına ilişkin ilam yönünden, hükümden sonra 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanunun 68. maddesi ile değişik TCK’nın 191. maddesi ve aynı Kanunun 85. maddesi ile 5320 sayılı Kanuna eklenen geçici 7/2. maddesindeki düzenlemeler gereği, 5237 sayılı TCK’nın 7/2. maddesi uyarınca uyarlama talep edildiği takdirde, koşullarının bulunması halinde sanık hakkında “hükmün açıklanmasının geri bırakılması” veya “kamu davasının düşmesi” kararı verilebileceğinden, söz konusu ilamın tekerrüre esas alınamayacağının gözetilmemesi,
+Kanuna aykırı, sanık müdafiin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün CMUK’nın 321. maddesi gereğince BOZULMASINA; ancak bu durumun yeniden duruşma yapılmaksızın aynı Kanun’un 322. maddesi uyarınca düzeltilmesi ve eksikliğin giderilmesi mümkün bulunduğundan;
+1-Gerekçeli karar başlığındaki suç tarihinin 09/07/2012 olarak değiştirilmesi,
+2-Hüküm fıkrasının uyuşturucu maddelerin müsaderesine ilişkin bölümününde yer alan "TCK 54. maddesi uyarınca” ibaresinin çıkarılarak yerine "TCK’nın 54/4. maddesi uyarınca" ibaresinin eklenmesi,
+3-TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine "Sanık hakkında, Anayasa Mahkemesi'nin 08.10.2015 tarihli iptal kararından sonra oluşan durumuna göre, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına" ibaresinin yazılması,
+4-Tekerrür uygulamasına ilişkin bölümün hüküm fıkrasından çıkartılarak yerine, “ Kuşadası Asliye Ceza Mahkemesi’nin 2009/33 esas 2011/12 karar sayılı ilamı ile nitelikli hırsızlık suçundan hükmolunan 2 yıl hapis cezası nedeniyle, sanık hakkında hükmolunan cezanın TCK'nın 58. maddesinin 6 ve 7. fıkraları gereğince mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına; ancak sanığın kazanılmış hakkı gözetilerek, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Söke 2. Sulh Ceza Mahkemesinin 2010/397 esas 2010/528 karar sayılı ilamı ile hükmolunan 6000 tl adli para cezası esas alınarak belirlenmesine” ibaresinin yazılması suretiyle,
+Hükmün DÜZELTİLEREK ONANMASINA, 17/12/2018 tarihinde oybirliğiyle karar verildi.
