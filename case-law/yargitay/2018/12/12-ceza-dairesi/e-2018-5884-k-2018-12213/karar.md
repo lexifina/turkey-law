@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2018/5884 E. , 2018/12213 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2, 53, 58. maddeleri gereğince iki kez mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiin, sanık hakkında beraat kararı verilmesi gerekirken mahkumiyet kararı verilmesinin kanuna aykırı olduğuna dair yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında temel ceza tayin edilirken, uygulanan kanun maddesinin, “TCK'nın 179/3. maddesi yollamasıyla aynı Kanunun 179/2. maddesi” yerine, “TCK’nın 179/2. maddesi” şeklinde gösterilmesi,
+2-Hükmolunan cezanın, 5237 sayılı TCK'nın 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verildiği halde, sanığa ait adli sicil kaydındaki hangi ilamın tekerrüre esas alındığının hükümde gösterilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükümlerin ilk paragrafındaki “TCK'nın 179/2. maddesi” ibaresinin hükümden çıkarılarak yerine “TCK'nın 179/3. maddesi delaletiyle aynı kanunun 179/2. maddesi” ve hükümlerin tekerrüre ilişkin paragraflarının hükümlerden çıkartılarak yerine, “Sanığın adli sicil kaydında bulunan, Kulu Asliye Ceza Mahkemesine ait 30.05.2009 tarih, 2009/223-2010/7 sayılı ve 09.10.2012 kesinleşme tarihli 3600 TL adli para cezasının mahkumiyetine ilişkin ilam tekerrüre
+esas olup, sanık hakkında hükmolunan hapis cezasının, 5237 sayılı TCK'nın 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerrir sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına” ibaresinin eklenmek suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün, DÜZELTİLEREK ONANMASINA, 17/12/2018 tarihinde oybirliğiyle karar verildi
