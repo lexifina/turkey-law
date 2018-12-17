@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2018/3228 E. , 2018/5439 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK'nin 81/1, 35/2, 62, 53/1, 63. maddeleri uyarınca 8 yıl 4 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'un mağdur ...'a yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine kurulan hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin bir nedene dayanmayan temyiz itirazının reddiyle, sanık hakkında mağdura yönelik kasten öldürmeye teşebbüs suçundan kurulan ve sanığın sonuç olarak 3 yıl 4 ay hapis cezası ile cezalandırılmasına ilişkin mahkemenin 17.12.2010 tarihli hükmünün yalnızca sanık müdafii tarafından temyiz edilmesi karşısında; sanık hakkında ilk hükümle tayin olunan 3 yıl 4 ay hapis cezasının CMUK'un 326/son maddesi uyarınca karşı temyiz bulunmaması nedeniyle aleyhe değiştirilemeyeceğinin gözetilmemesi kanuna aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden Cumhuriyet savcısı ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan CMUK'un 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan "8 yıl 4 ay hapis cezası ile cezalandırılmasına" ibaresinden sonra gelmek üzere "sanık hakkında 17.12.2010 tarihli hüküm ile tayin olunan ceza aleyhe değiştirilemeyeceğinden sonuç cezanın CMUK'un 326/son maddesi uyarınca 3 yıl 4 ay hapis olarak belirlenmesine"ibaresinin eklenmesine karar verilmesi suretiyle DÜZELTİLEN hükmün tebliğnamedeki gerekçeye uygun olarak ONANMASINA, 17/12/2018 gününde oy birliği ile karar verildi.
