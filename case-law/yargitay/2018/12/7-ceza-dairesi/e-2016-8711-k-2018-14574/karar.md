@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2016/8711 E. , 2018/14574 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere, tasfiye, aracın müsaderesine yer olmadığına, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I)Katılan ... İdaresi vekilinin sanık ... hakkında kurulan beraat hükmüne yönelik temyiz talebinin incelenmesinde;
+Zamanaşımını kesen son işlem tarihi olan sanık ... hakkında 20.10.2009 tarihinde verilmiş olan mahkumiyet kararına göre temyiz inceleme gününde 5237 sayılı TCK'nun 66/1-e, TCK'nun 67/4. maddelerine göre öngörülen asli zamanaşımı süresi tamamlanmış olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5237 sayılı TCK'nun 66/1-e ve TCK'nun 67/4. ve 5721 sayılı CMUK'nun 223/8. maddeleri uyarınca sanık ... hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, kaçak olduğu anlaşılan alkollü içkilerin 5607 sayılı Yasanın 13. maddesi yollamasıyla 5237 sayılı TCK'nun 54. maddesi uyarınca MÜSADERESİNE, dava konusu nakil aracının sahibine iadesine, trafik kaydı üzerine konulan şerhin kaldırılmasına,
+II) Katılan Gümrür İdaresi vekilinin dava konusu eşyaya yönelik temyiz talebinin incelenmesinde;
+Dairemizin 13.03.2013 tarihli 2012/938 Esas, 2013/5793 Karar sayılı ilamında hükmün "Sanığın ibraz ettiği faturalar ile ilgili olarak düzenleyici firma olan ... Ltd.Şti. yetkililerinin beyanlarının alınması, faturanın firma defterlerinde kayıtlı olup olmadığının tespiti ile ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanması, ilgili Gümrük İdaresi'nden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdii edilerek cins, miktar, menşei ve sair özellikleri itibarıyla ayniyet tespiti yaptırılması ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile dava konusu eşyanın müsaderesine karar verilmesi" gerekçesiyle bozulmasına karar verildiği ve mahkemece bu bozma ilamına uyulduğu halde, bozma ilamının gerekleri yerine getirilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 18/12/2018 tarihinde oy birliğiyle karar verildi.
