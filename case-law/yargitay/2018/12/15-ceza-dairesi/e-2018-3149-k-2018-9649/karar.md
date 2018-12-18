@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/3149 E. , 2018/9649 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 52, 53, 58 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmü sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü
+Bolu Cumhuriyet Başsavcılığı uzlaştırma bürosu 2017/421 numaralı dosyası 22.09.2017 tarihli uzlaştırma raporuna göre taraflar arasında borcun taksitle ödenmesi konusunda uzlaştıkları, bu rapora istinaden sanık hakkında mahkemesince 27.09.2017 tarihli kararı ile hükmün açıklanmasının geri bırakılması kararı verildiği, katılanın 23.10.2017 tarihinde uzlaştırma bürosuna müracaat ederek sanığın borcun ödenmesi için verilen senetleri zamanında ödemediğini beyan ederek uzlaşmak istemediğini beyan etmesi ile hükmün açıklanmasının geri bırakılması kararına itiraz ettiği ve... Ceza mahkemesince hükmün açıklanmasının geri bırakılması kararının kaldırılması ile dosyanın mahkemesine iade edildiği, akabinde 15.01.2018 tarihli karar ile hükmün açıklandığının tespit edilerek yapılan incelemede;
+Sanık ...'in yaşının küçük olması sebebi ile dosyası ayrı yürütülen ... ile .... plaka sayılı araç ile ... ilçesine gittikleri, sanık ...'in eşi adına kayıtlı bulunan.... numaralı cep telefonundan .... bayiliği yapmakta olan katılanın .... numaralı işyeri telefonunu saat 15:58'de arayıp kendisini katılanın devamlı müşterisi olan.... olarak tanıtıp .... benim kızım oraya gelecek, kızım.... 'da oturuyor, sen ona bir televizyon ver parasını ben sana sonra ödeyecem" diyerek inandırıp dükkana gelip kendisini .... kızı ..... olarak tanıtan .... ’ye .... marka Led Tv'yi vermesini sağlayarak katılanı dolandırdığı oluş ve dosya kapsamından anlaşılmakla, mahkemenin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddi ile hükmün ONANMASINA, 18.12.2018 tarihinde oybirliğiyle karar verildi.
