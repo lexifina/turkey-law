@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/10816 E. , 2018/14318 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Ele geçirilen kaçak eşyanın miktarına göre, sanıklar hakkında temel cezada TCK'nun 61. maddesi uyarınca teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulması gerektiğinin gözetilmemesi,
+2. Gün adli para cezasının paraya çevrilmesi sırasında uygulama maddesinin 5237 sayılı TCK'nun 52/2. maddesi yerine, TCK'nun 50/1. maddesinin yazılması suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+3. Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazetede yayımlanarak aynı gün yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle bir karar verilmesinin gerekmesi,
+4. Suçta ele geçen eşyanın müsaderesi ile yetinilmesi gerekirken tasfiyesine de hükmedilmesi,
+5. Katılan TAPDK lehine vekalet ücretine hükmedilirken sanıklardan ''eşit olarak'' alınması gerektiğinin gözetilmemesi,
+6. Yargılama giderleri ile ilgili olarak, 5271 sayılı CMK'nun 324. maddesinin 2. fıkrasında "Hüküm ve kararda yargılama giderlerinin kimlere yükletileceği gösterilir.” şeklindeki açık hükmü ile Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 26/05/1935 tarihli ve 111/7 sayılı "yargılama giderleri hükmün tamamlayıcı parçası olduğundan ilamlarda açıklanmalı, kime yükletileceği belirtilmedir" ve yine Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 02/05/1966 tarihli ve 4/3 sayılı "tefhim edilmekle hükmün esasını oluşturan kısa kararda yargılama giderinin miktarı ve kime ne miktarda yükleteceği belirtilerek, sanığın yükümlülüğü öğrenmesinin sağlanması ve bu sayede sanığın yargılama giderlerine karşı temyiz davası açıp açmama hususunda karar verme olanağı tanınması gerektiğini” belirten kararları karşısında, hükmün esasını oluşturan kısa kararda, sanığın yükümlülüğünü
+öğrenmesi ve buna göre yargılama giderleri yönünden temyiz yoluna başvurup başvurmayacağı hususunda karar vermesine imkan tanımak için, yargılama giderlerinin kime yükleneceğinin ve bu yükümlülüğün ne miktar olacağının belirtilmesi gerektiği, ancak mahkemece kısa kararda, ''Sanık ... için yapılan ... TL Yargılama giderlerinin ve sanık ... için yapılan ...TL yargılama giderinin sanıklardan tahsiline,'' denilerek, yargılama giderleri ile ilgili miktar açıklanmadan, bilahare gerekçeli kararda belirtilmesi suretiyle usul ve yasaya aykırı hüküm kurulması,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarlarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, sanıkların cezada kazanılmış hakkının saklı tutulmasına, 18.12.2018 tarihinde oy birliğiyle karar verildi.
