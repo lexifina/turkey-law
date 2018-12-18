@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2018/10987 E. , 2018/14569 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Muhafaza görevini kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, incelenen dosya kapsamına göre sanık müdafinin, sair temyiz itirazlarının reddine, ancak:
+Bozmadan önceki hükmün yalnız sanık tarafından temyiz edilmesi nedeniyle sanık hakkında hükmedilen 2 ay 15 gün hapis ve 4 gün adli para cezasının TCK.nun 50 ve 52/2. maddeleri gereği paraya çevrilmesinden sonra hesaplanacak adli para cezasının CMUK.nun 326/son maddesi gereğince 750,00 TL adli para cezası olarak infazına karar verilmesi yerine, 2 ay 15 gün hapis ve 4 gün adli para cezasının TCK.nun 50 ve 52/2. maddelerine göre adli para cezası karşılığı belirlenmeden sanığın netice ceza olarak 750,00 TL adli para cezası ile cezalandırılmasına karar verilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan hükmün 4., 5. ve 6. fıkraların hükümden tamamen çıkarılması, 4. fıkrasına ''Sanık hakkında hükmedilen 2 ay 15 gün hapis cezasının TCK 50/1...a, TCK 52/2. madde ve fıkralarına göre sanığın sosyal ve ekonomik durumu gözetilerek günlüğü 30,00 TL den hesaplanarak 2.250,00 TL adli para cezasına çevrilmesine,'' ibaresinin, 5. fıkrasına ''sanık hakkında hükmedilen 4 gün adli para cezasının TCK 52/2. madde ve fıkrasına göre sanığın sosyal ve ekonomik durumu gözetilerek günlüğü 30,00 TL den 120,00 TL adli para cezasına çevrilmesine'' ibaresinin; 6. fıkrasına ise ''sanık hakkında hükmedilen 2.250,00 TL adli para cezası ve 120,00 TL adli para cezasının CMUK 326/son gereği 750,00 TL adli para cezası üzerinden infazına'' ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 18.12.2018 gününde oybirliğiyle karar verildi.
