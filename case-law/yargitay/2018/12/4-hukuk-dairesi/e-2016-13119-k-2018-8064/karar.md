@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/13119 E. , 2018/8064 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl davada davacı ... vekili Avukat ... tarafından, davalılar ... ve ... aleyhine 08/02/2005 gününde verilen dilekçe ile hırsızlık eylemi nedeniyle aynen teslim, olmadığı takdirde maddi tazminat ile manevi tazminat ve birleşen davada davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 27/05/2005 gününde verilen dilekçe ile itirazın iptali ve icra inkar tazminatı istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın kısmen kabulü ile birleşen davada takibe konu olan borcun yargılama sırasında ödenmiş olduğu değerlendirilerek konusu kalmayan dava hakkında karar verilmesine yer olmadığına ve dahili davalılar aleyhine icra inkar tazminatı hükmedilmesine dair verilen 24/02/2016 günlü kararın Yargıtayca incelenmesi davacı vekili ile davalılardan ... vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; temyiz incelemesi için gerekli görülen Kapatılan ... 2. Asliye Ceza Mahkemesinin 2007/424 esas 2007/586 karar sayılı dava dosyasının eklenmediği anlaşılmaktadır. Şu durumda anılan dosyanın aslının yada onaylı örneğinin eklenerek gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ:Yukarıda gösterilen şekilde işlem yapılmak üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 18/12/2018 gününde oy birliğiyle karar verildi.
