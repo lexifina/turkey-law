@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2018/7809 E. , 2018/9727 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 52 ve 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanığın, müştekiyi arayarak, “kredi kartı ve kimlik numarasının kullanılarak harcama yapıldığı, bu harcamaların kendisinden çıkacağını, sıkıntı yaşamaması için para yatırması gerektiğini” söyleyediği, buna inanan müştekinin de sanığın PTT hesabına toplam 3.460 TL para yatırdığı, sanığın da aynı gün bu parayı çektiği, bu surette sanığın hileli eylemlerle haksız menfaat temin ettiği, sanığın tevil yollu ikrar içeren savunması, müşteki ve tanık beyanı, PTT para çekme makbuzu, güvenlik kamera kayıdı, taraflar arasında uzlaşmanın sağlanamadığına ilişkin uzlaştırma raporu ve tüm dosya kapsamından anlaşıldığından, sanık hakkında dolandırıcılık suçundan verilen mahkumiyet hükmünde herhangi bir isabetsizlik görülmemiş olup,
+02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 14. maddesi ile 5237 sayılı TCK'nın 158/1. maddesine eklenen (L) bendi kapsamında kaldığı ve delillerin takdiri ile değerlendirme yetki ve görevinin üst dereceli ağır ceza mahkemesine ait olduğu anlaşılmış ise de; halen geçerliliğini sürdüren 10/06/1942 gün 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Yargıtay Ceza Genel Kurulu’nun 09/05/2017 gün ve 2014/469 Esas, 2017/260 sayılı kararlarında da vurgulandığı üzere merci tayini kararları kesin olup, tekrar değerlendirme konusu yapılamayacağı, somut olaya ilişkin yapılan yargılama sırasında da... Ağır Ceza Mahkemesi ile.... . Asliye Ceza Mahkemesi arasında çıkan görev uyuşmazlığı sonucunda, Yargıtay 5. Ceza Dairesi’nin 24/09/2013 tarih ve 2013/12479-9097 sayılı ilamıyla ... Asliye Ceza Mahkemesinin görevsizlik kararının kaldırılmasına karar verildiği belirlendiğinden, tebliğnamede bu hususta bozma isteyen düşünceye iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen
+
+dosya kapsamına göre; sanık müdafiinin suçun sübut bulmadığına yönelik temyiz itirazının reddi ile hükmün ONANMASINA, 18/12/2018 tarihinde oybirliğiyle karar verildi.
