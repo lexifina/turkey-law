@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/6377 E. , 2018/12258 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3,179/2, 53/1, 58/6. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dosya kapsamına göre; kolluk ekiplerince yapılan yol kontrolünde durdurulan ve güvenli sürüş yeteneğini ortadan kaldıracak şekilde 124 promil alkollü olarak araç kullandığı tespit edilen sanık hakkında, hüküm tarihinde yürürlükte bulunan TCK'nın 179/3. madde ve fıkrası yollamasıyla aynı Kanun'un 179/2 ve 49/1. madde ve fıkraları gereğince 1 ay ile 2 yıl arasında hapis cezası tayin ve takdir etmek durumunda olan yerel mahkemece, 2 ay hapis cezası olarak belirlenen temel cezanın, aynı Kanun'un 3/1. madde ve fıkrası uyarınca işlenen fiilin ağırlığıyla orantılı, adalet ve hakkaniyete uygun olduğu; ayrıca, daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkum edilmiş olan ve hakkında bu ilamdan dolayı tekerrür hükümleri uygulanmış olan sanık hakkında, “Sanığın suç işleme eğilimi sabıkalı oluşu göz önünde tutularak sanık hakkında TCK'nın 50, 51 ve 62 ve CMK'nın 231/5. maddelerinin uygulanmasına takdiren yer olmadığına,” biçimindeki uygulama ve gerekçede dosya kapsamına göre bir isabetsizlik bulunmadığı anlaşıldığından, tebliğnamedeki bozma nedenlerine iştirak edilmemiştir.
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın müdafinin temyiz itirazlarının reddiyle hükmün isteme aykırı olarak ONANMASINA, 18/12/2018 tarihinde oybirliğiyle karar verildi.
