@@ -1,0 +1,12 @@
+9. Ceza Dairesi 2018/48 E. , 2018/48 K.
+
+"İçtihat Metni"Mahkemesi :Sulh Ceza Mahkemesi
+Suç : Suç üstlenme
+Hüküm : Beraat (Direnme)
+Temyiz edenler : Cumhuriyet savcıları
+
+Dosya incelenerek gereği düşünüldü:
+Sanık hakkında Çine(Kapatılan) Sulh Ceza Mahkemesinin 15.11.2012 tarihli ve 2012/144-2012/662 sayılı kararı ile suç üstlenme suçundan beraat kararı verildiği, bu kararın Cumhuriyet savcısı tarafından temyiz edilmesi üzerine Dairemizin 10.06.2013 tarihli ve 2013/3581-2013/8773 sayılı kararı ile bozulduğu, Çine(Kapatılan) Sulh Ceza Mahkemesince 07.11.2013 tarihli ve 2013/319-2013/412 sayılı karar ile Dairemizin bozma kararına direnildiği, hükmün Cumhuriyet savcıları tarafından temyiz edilmesi üzerine dosyanın Yargıtay Ceza Genel Kuruluna gönderildiği, 02.12.2016 tarihli 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 36. maddesi ile değişik 5271 sayılı CMK'nın 307. maddesi uyarınca, Yargıtay Ceza Genel Kurulu tarafından 14.12.2016 tarihli ve 2014/244-2016/1768 sayılı karar ile dosya Dairemize gönderildiği, Dairemiz tarafından iş bölümü değişikliği nedeniyle 19.01.2017 tarihli ve 2017/30-2017/68 sayılı kararı ile dosya Yargıtay 16. Ceza Dairesine gönderildiği, Yargıtay 16. Ceza Dairesi tarafından da iş bölümü değişikliği nedeniyle 22.03.2017 tarihli ve 2017/753-2017/3181 sayılı gönderme kararı ile dosya Yargıtay 8. Ceza Dairesine gönderildiği, anılan Daire de 28.11.2018 tarihli ve 2017/10767-2018/13465 sayılı görevsizlik kararıyla dosyayı Dairemize gönderdiği, 02.12.2016 tarihli 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 36. maddesi ile değişik 5271 sayılı CMK'nın 307. maddesi uyarınca ve Yargıtay Ceza Daireleri Başkanlar Kurulu'nun 26.12.2017 tarih ve 2017/280-2017/300 sayılı emsal kararında da belirtildiği üzere uyarınca direnme kararı üzerine verilen hükmün Dairemizce incelenmesinde zorunluluk bulunduğu anlaşılmakla yapılan incelemede;
+KARAR:
+1- Dairemizin 10.06.2013 tarihli ve 2013/3581-2013/8773 sayılı kararında usul ve yasaya aykırılık bulunmadığı anlaşıldığından, Çine(Kapatılan) Sulh Ceza Mahkemesinin 07.11.2013 tarihli ve 2013/319-2013/412 sayılı direnme kararının yerinde görülmediğine,
+2- 5271 sayılı CMK'nın 307. maddesinin 3. fıkrası ile 5320 sayılı Kanun'un Geçici 10. maddesinin 3. fıkrası uyarınca direnme kararının incelenmesi için dosyanın Yargıtay Ceza Genel Kurulu'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 18.12.2018 tarihinde oybirliğiyle karar verildi.
