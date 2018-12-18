@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2018/6805 E. , 2018/10601 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+A)Sanık ... hakkında resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik Cumhuriyet savcısının temyiz talebinin incelenmesi:
+UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydında, hükümden sonra 05.01.2015 tarihinde sanık ...'ün öldüğü belirtildiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nin 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA,
+B)Sanık ... hakkında resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik sanığın ve Cumhuriyet savcısının temyiz talebinin incelenmesi:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma ve kovuşturma sonuçlarına uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Temel hapis cezasının 3 yıl olarak belirlenmesi ve TCK’nin 43/1. maddesi uyarınca 1/4 oranında artırım yapılmasından sonra, TCK’nin 62. maddesi uyarınca indirim yapılması sırasında hesap hatası yapılarak sonuç hapis cezasının 3 yıl 1 ay 15 gün yerine 3 yıl 2 ay 15 gün olarak fazla belirlenmesi,
+2- 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140-2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+3-Adli Emanetin 2012/75 sırasında kayıtlı suça konu belgelerin dosyada delil olarak saklanması yerine müsaderesine karar verilmesi,
+Bozmayı gerektirmiş, sanığın ve Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden duruşma yapılmasını gerektirmeyen bu hususların aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında yer alan "3'ER YIL 2'ŞER AY 15'ER GÜN" ibaresinin çıkarılarak yerine "sanık ...'ün 3 yıl 1 ay 15 gün" ibaresinin yazılması; hüküm fıkrasından TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün çıkarılarak yerine "Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararı ile oluşan durumuna göre sanık hakkında TCK'nin 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının 1. cümlesinin uygulanmasına" ibaresinin eklenmesi; hüküm fıkrasından, "Emanetin 2012/75 sırasında kayıtlı bulunan suça konu belgelerin TCK'nin 54/1. maddesi uyarınca müsaderesine" ibaresinin çıkartılarak yerine "Emanetin 2012/75 sırasında kayıtlı bulunan suça konu belgelerin delil olarak dosyada saklanmasına" ibaresinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18.12.2018 tarihinde oy birliği ile karar verildi.
