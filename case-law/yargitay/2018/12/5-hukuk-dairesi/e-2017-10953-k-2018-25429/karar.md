@@ -1,0 +1,15 @@
+5. Hukuk Dairesi 2017/10953 E. , 2018/25429 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın reddine dair verilen yukarıda gün ve sayıları yazılı hükmün duruşmalı olarak Yargıtay'ca incelenmesi, davacı idare vekili ile davalı ... yönünden verilen dilekçeler ile istenilmiş ise de dosyada davetiye gideri bulunmadığından duruşma isteminin reddi ile incelemenin evrak üzerinden yapılmasına karar verilerek dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, kamulaştırma bedelinin davacı idare tarafından 15 günlük kesin süre içinde depo edilmemesi nedeniyle davanın reddine karar verilmiş; hüküm, davacı idare vekili ve davalılardan ... tarafından temyiz edilmiştir.
+HUMK'nun 432. maddesi uyarınca nihai kararlara karşı temyiz süresi 15 gün, HUMK'nun 433/2 maddesi uyarınca katılma yoluyla temyiz süresi 10 gündür. Davalı ...’a gerekçeli kararın ve davacı idare vekilinin temyiz dilekçesinin 28.01.2016 günü tebliğ edildiği, davalı ... tarafından kararın 15.02.2016 tarihinde temyiz edildiği anlaşıldığından, 15 günlük temyiz ve 10 günlük katılma yoluyla temyiz süreleri geçirilmiş olup temyiz dilekçesi süresinde değildir.
+Bu nedenle; davalı ...’ın temyiz dilekçesinin süre nedeniyle REDDİNE karar verildikten sonra;
+Davacı idare vekilinin temyiz itirazları yönünden yapılan incelemede;
+1-Kamulaştırma Kanununun 10. maddesinin 8. fıkrasında "...10 uncu maddeye göre mahkemece yapılacak davetiye ve ilanda belirtilen bankaya yatırılması ve yatırıldığına dair makbuzun ibraz edilmesi için idareye onbeş gün süre verilir. Gereken hallerde bu süre bir defaya mahsus olmak üzere mahkemece uzatılabilir." ifadesi yer almaktadır.
+Davacı idareye kamulaştırma bedelinin bankaya bloke edilmesi için Kamulaştırma Kanununun 10. maddesi uyarınca 07/09/2015 günlü oturumda 15 günlük süre verilmiş olup, Kamulaştırma Kanununun 10/8 maddesi uyarınca 02/11/2015 günlü oturumda ikinci kez verilen sürenin 15 gün olması gerekirken, yasal olmayan şekilde “gelecek celseye kadar kesin süre” verilerek yazılı şekilde davanın reddine karar verilmesi, doğru olmadığı gibi;
+2-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davacı idare vekilinin temyiz isteminin kabulü ile BOZULMASINA, davacı idare ile davalı ...'tan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 19/12/2018 gününde oybirliğiyle karar verildi.
