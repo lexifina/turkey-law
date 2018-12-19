@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/2711 E. , 2018/9747 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : 5237 sayılı TCK’nın 157/1, 62, 52/2, 53 maddeleri
+gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmü sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dairemizin 04.07.2017 günlü ilamıyla uzlaştırma hükümlerinin uygulanması gerektiği belirtilerek hükmün bozulmasına karar verildiği, mahkemece bozma ilamına uyularak dosyanın uzlaştırma bürosuna gönderildiği, ancak uzlaşmanın gerçekleşemediği anlaşılarak yapılan incelemede,
+Katılanın internet üzerinden 10 ton pirincin 34.000 TL'ye satışı konusunda sanık ile anlaştıkları, sanığın "Siz pirinci getirin, eğer beğenirsem parayı da hemen peşin olarak öderim" dediği, olay günü Çorum İskilip ilçesinden suça konu pirinci yükleyerek sanığa ait depoya pirinci indirmek üzere geldikleri, katılanın sanığa “Parayı ne zaman verirsin” dediği sanığın kendisine "Koçum buralar bizden sorulur, paran bizde kalmaz" diyerek katılanı oyaladığı ve bu arada da ailesi ile yaklaşık 5 ton pirinci indirdikleri, sanığın katılanı çorba içmeye götürdüğü esnada şoför tanık ...'nın katılanı arayıp "Biraz önce indirdiğimiz malları depodan başka bir yere taşıyorlar" dediği, bunun üzerine katılanın şikayetçi olup polis merkezine gittiği, polis ekiplerinin indirdikleri 5 ton pirinçten 4 tonu geri yükleyip katılana yeddi emin olarak teslim ettikleri, ancak bulunamayan 1 ton pirincin parasını sanığın ödemediği, bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda, dosya kapsamına göre sanık hakkında verilen mahkumiyet hükmünde bir isabetsizlik görülmemiş, dosya kapsamına göre, sanığın baştan beri dolandırıcılık kastı ile hareket ettiği, katılana iade edilemeyen 1 ton pirinç karşılığına da katılana vermediği anlaşıldığından bozma isteyen tebliğnamedeki görüşe iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddi ile hükmün ONANMASINA, 19/12/2018 tarihinde oybirliğiyle karar verildi.
