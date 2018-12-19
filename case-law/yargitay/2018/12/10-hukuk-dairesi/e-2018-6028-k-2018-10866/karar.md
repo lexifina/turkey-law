@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/6028 E. , 2018/10866 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1- ... adına Av. ... 2- ... adına Av. ... 3- ... 4- ... aralarındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesinden verilen 22.06.2018 günlü ve 2012/1278-2018/376 sayılı hükmün, temyizen incelenmesinin davacı Kurum ile davalı ... avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davaya konu Kurum alacaklarından, sigortalılardan ...’e bağlanan ilk peşin sermaye değerli gelir olarak dosya içinde 16.12.1997 onay tarihli 10.562,78 TL gelir tablosu mevcut iken bu defa Kurumdan aynı sigortalı için 1.941,17 TL tutarında bir başka peşin sermaye değerli gelir tablosunun da gönderilmiş olduğu anlaşılmakla, Mahkemece davacı Kurumdan sigortalı ...’e bağlanan ilk peşin sermaye değerli gelir tablosu ve onay tarihinin bildirilmesinin istenmesine, söz konusu noksan belge eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 19.12.2018 gününde oybirliğiyle karar verildi.
