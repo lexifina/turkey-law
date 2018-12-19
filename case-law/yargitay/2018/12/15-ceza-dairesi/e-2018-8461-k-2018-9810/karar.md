@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2018/8461 E. , 2018/9810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 53 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hükmün,....Bölge Adliye Mahkemesi 21. Ceza Dairesi tarafından bozulduğu, bozma üzerine...... Asliye Ceza Mahkemesinin sanığın mahkûmiyetine ilişkin verdiği hükmün sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+Sanık hakkında ........ Asliye Ceza Mahkemesinin hizmet nedeniyle güveni kötüye kullanma suçundan mahkûmiyetine ilişkin 23/05/2017 tarihli kararın sanık tarafından temyiz edildiği,....Bölge Adliye Mahkemesi 21. Ceza Dairesi’nin 16/11/2017 tarihli kararıyla uzlaştırma hükümlerinin uygulanması gerektiği ve yeterli gerekçe gösterilmeden alt sınırdan uzaklaşıldığı belirtilerek hükmün "Bozulması"na karar verildiği, mahkemece bozma kararına uyulduğu, uzlaştırma işlemlerinin başarısız olması üzerine sanığın hizmet nedeniyle güveni kötüye kullanma suçundan 06/09/2018 tarihli karar ile mahkûmiyetine hükmedildiği, bu kararın 5271 sayılı CMK'nın 272. maddesi gereğince istinaf kanun yoluna tabi olduğu anlaşılmakla aynı yasanın 264.maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuran sanığın haklarını ortadan kaldırmayacağından temyiz dilekçesinin istinaf dilekçesi olarak kabulü ile görevli ve yetkili Bölge Adliye Mahkemesince istinaf başvurusu konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/12/2018 tarihinde oybirliği ile karar verildi.
