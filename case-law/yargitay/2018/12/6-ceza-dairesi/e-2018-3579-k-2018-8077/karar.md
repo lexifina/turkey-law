@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2018/3579 E. , 2018/8077 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Sanık ... savunmanının, Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesinin yağma suçundan kurulan mahkumiyet hükmünü 04/06/2018 günlü dilekçe ile yasal süresinde temyiz ettiği, ancak sanığın cezaevi aracılığıyla göndermiş olduğu 28/06/2018, 11/09/2018 ve 02/10/2018 tarihli dilekçeleri ile dosyasının onaylanmasını istediğini belirterek temyizden vazgeçtiği anlaşıldığından; sanık ... inceleme dışı bırakılarak, sanık ... savunmanının temyiz itirazları ile sınırlı olarak yapılan incelemede;
+Sanık ... hakkında Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesince duruşma açılarak yağma suçundan kurulan hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Ankara Batı 2. Ağır Ceza Mahkemesinin 20.02.2018 gün, 2018/38 Esas ve 2018/57 sayılı kararı ile yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesince duruşmalı yapılan inceleme sonucu verilen 29.05.2018 gün, 2018/1332 Esas ve 2018/1210 Karar sayılı mahkumiyet kararına karşı, sanık ... savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Ankara Bölge Adliye Mahkemesi 14. Ceza Dairesinin 2018/1332 Esas ve 2018/1210 Karar sayılı mahkumiyet hükmünün tebliğnameye uygun olarak ONANMASINA, 19.12.2018 tarihinde oy birliğiyle karar verildi.
