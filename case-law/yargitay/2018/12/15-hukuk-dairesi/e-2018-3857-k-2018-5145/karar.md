@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2018/3857 E. , 2018/5145 K.
+
+"İçtihat Metni"Davacı-karşı davalı .... Konut Yapı Kooperatifi ile davalı-karşı davacı .... ... Konut Yapı Kooperatifi, birleşen 2011/548 Esas sayılı davada davacı .... ... Konut Yapı Kooperatifi ile davalı .... ... Konut Yapı Kooperatifi, birleşen 2007/154 Esas sayılı davada davacı .... ... Konut Yapı Kooperatifi ile davalı .... ... Konut Yapı Kooperatifi, birleşen 2011/164 Esas sayılı davada davacı .... ... Konut Yapı Kooperatifi ile davalı .... ... Konut Yapı Kooperatifi arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 10.09.2015 gün ve 2011/239-2015/670 sayılı hükmü bozan 23. Hukuk Dairesi'nin 04.04.2018 gün ve 2016/5208-2018/2601 sayılı ilamı aleyhinde davacı-karşı davalı-birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle bozmadan sonra kurulacak hükümde asıl ve birleşen dava ile ilgili karar tarihindeki oran üzerinden ilam ve bakiye ilam harçlarının hesaplanarak hüküm altına alınacağının tabi bulunmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezasının karar düzeltme isteyen davacı-karşı davalı-birleşen dosya davalısına yükletilmesine, 19.12.2018 gününde oybirliğiyle karar verildi.
