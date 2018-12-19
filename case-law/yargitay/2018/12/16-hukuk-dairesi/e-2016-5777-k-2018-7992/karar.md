@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/5777 E. , 2018/7992 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sonucunda ... İli, ... İlçesi, Eskigömü Köyü çalışma alanında bulunan 119 ada 10 parsel sayılı, 22.380,42 metrekare yüzölçümündeki taşınmaz devletin hüküm ve tasarrufu altında bulunan ve ekonomik yarar sağlanması mümkün bulunan yerlerden olması nedeniyle ham toprak vasfıyla ... adına tespit ve tescil edilmiştir. Davacı ..., irsen intikale dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kısmen kabulüne, Eskigömü Köyü Muhtarlığı'na karşı açılan davanın husumet yönünden reddine, 119 ada 10 parsel sayılı taşınmazın tapu kaydının 14.04.2014 tarihli fen bilirkişisi ...'ın raporunda kırmızı renkle ve (A) harfi ile gösterilen 821,86 metrekarelik kısmının iptali ile, ... Sulh Hukuk Mahkemesi'nin 2013/505 Karar numaralı veraset ilamında gösterilen miras payları oranında davacılar adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, 19.12.2018 gününde oybirliği ile karar verildi.
