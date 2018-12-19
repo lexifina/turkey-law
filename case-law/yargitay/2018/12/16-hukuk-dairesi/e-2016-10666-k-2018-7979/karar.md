@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/10666 E. , 2018/7979 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ZİLYETLİK ŞERHİNİN DÜZELTİLMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sonucu ... İlçesi Tokatköy Mahallesi çalışma alanında bulunan 569 parsel sayılı 280 metrekare yüzölçümündeki taşınmaz, 6831 sayılı Yasa’nın 2/B maddesi gereğince ... sınırları dışına çıkarıldığı belirtilerek ve beyanlar hanesine taşınmaz üzerindeki bina ve ağaçların ... ... işgalinde bulunduğu şerhi yazılarak, tapu kaydı nedeniyle ... adına tespit ve 25.12.1979 tarihinde kesinleşerek tapuya tescil edilmiştir. Davacı ..., taşınmazın ... ... mirasçıları kullanımında bulunduğu iddiasıyla 10.12.2014 tarihinde dava açmıştır. Mahkemece yapılan yargılama sonunda hak düşürücü sürenin geçmiş olması nedeniyle davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Davacı ..., karar tarihinden sonra dosyaya sunduğu 29.11.2018 havale tarihli dilekçesi ile davadan feragat ettiğini beyan etmiştir. 6100 sayılı HMK’nın 310. maddesinde feragatin hüküm kesinleşinceye kadar her zaman yapılabileceği belirtilmiş olup, aynı Kanun'un 311. maddesinde de feragatin kesin hükmün sonuçlarını doğuracağı ifade edilmiştir. Buna göre davacının hükmün kesinleşmesinden önceki herhangi bir aşamada davadan feragat etmesi hukuken mümkündür. Ancak hükümden sonra ortaya çıkan ve temyiz incelemesine usulen engel oluşturan feragat hakkında bir karar verme yetkisi hükmü veren mahkemeye aittir. Bu itibarla davadan feragat hakkında bir karar verilmek üzere hükmün BOZULMASINA, 19.12.2018 gününde oybirliğiyle karar verildi.
