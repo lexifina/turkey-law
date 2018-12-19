@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/15023 E. , 2018/15992 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüş olup, dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığa atılı suç eşyasının satın alınması veya kabul edilmesi suçunun düzenlendiği 5237 sayılı TCK'nın 165/1. maddesinin suç tarihinde yürürlükte bulunan şekli ile altı aydan üç yıla kadar hapis ve on bin güne kadar adli para cezası şeklindeki yaptırımlarının, her ikisinin de birlikte öngörüldüğü, kanunda hapisle birlikte öngörülen adli para cezasının gün sayısının alt sınırının gösterilmediği hallerde aynı Kanun'un 52/1. maddesi gereğince alt sınırın beş gün olduğu; sanık hakkında alt sınırdan ceza tayin edildiği belirtildiği halde adli para cezasının, gün sayısının 5 gün yerine, 120 gün olarak belirlenmesi suretiyle fazla adli para cezasına hükmedilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, “5237 sayılı TCK'nın 165/1. maddesi uyarınca hükmolunan adli gün para cezasının 5 gün olarak belirlenmesine, aynı Kanun'un 62.maddesi uyarınca 1/6 oranında indirilerek 4 gün adli para cezasına indirilmesine ve aynı Kanun'un 52/2. maddesi uyarınca mahkemenin takdiri gözetilerek bir gün karşılığı 20 TL kabul edilerek sonuç adli para cezasının 80 TL olarak belirlenmesine” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 19/12/2018 gününde oybirliğiyle karar verildi.
