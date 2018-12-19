@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/21303 E. , 2018/14658 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 08.12.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; ULUS Asliye Ceza Mahkemesinin 01.03.2016 gün ve 2015/301 esas, 2016/70 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, atılı suçları işlemediğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 19.12.2018 gününde oybirliğiyle karar verildi.
