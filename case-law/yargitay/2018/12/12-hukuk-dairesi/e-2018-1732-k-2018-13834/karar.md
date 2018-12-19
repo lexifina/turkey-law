@@ -1,0 +1,6 @@
+12. Hukuk Dairesi 2018/1732 E. , 2018/13834 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mahkeme kararında şikayetin kabulü ile, "ödeme emrinin iptaline" şeklindeki kabulden "icra emrinin iptalinin" anlaşılmasına, temyiz edenin sıfatına, Yargıtay ilamında belirtilen bozma sebepleri çerçevesinde işlem yapılarak karar verilmiş, bozma ile kesinleşen hususların yeniden temyiz sebebi yapılmasına usul hükümleri elvermemiş bulunmasına ve temyiz edilen kararda yazılı gerekçelere göre yerinde olmayan temyiz itirazlarının reddiyle bozma gereğine ve usule uygun mahkeme kararının İİK'nin 366. ve HUMK'nin 438. maddeleri uyarınca ONANMASINA, alınması gereken 35,90 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 19/12/2018 gününde oy birliğiyle karar verildi.
