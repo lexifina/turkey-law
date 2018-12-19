@@ -1,0 +1,16 @@
+22. Hukuk Dairesi 2017/18983 E. , 2018/27731 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, iş akdinin sendikal nedenle feshedildiğini ileri sürerek sendikal tazminat talebinde bulunmuştur.
+Davalı, davanın reddini savunmuştur
+Mahkemece, 12 yıllık kıdemi bulunan davacının sendikaya üye olmasının hemen akabinde iş akdinin feshedilmesinin sendikal nedene dayandığı gerekçesiyle davanın kabulüne karar verilmiştir.
+Hüküm davalı vekili tarafından temyiz edilmiştir.
+2821 sayılı Sendikalar Kanunu’nun “sendikaya üye olup olmama hürriyetinin teminatı” başlıklı 31. maddesini üçüncü fıkrasına göre; işveren, bir sendikaya üye olan işçilerle sendika üyesi olmayan işçiler veya ayrı sendikalara üye olan işçiler arasında işin sevk ve dağıtımında, işçinin mesleki ilerlemesinde, işçinin ücret, ikramiye ve primlerinde, sosyal yardım ve disiplin hükümlerinde ve diğer hususlara ilişkin hükümlerin uygulanması veya çalıştırmaya son verilmesi bakımından herhangi bir ayırım yapamaz; beşinci fıkrasına göre; işçiler, sendikaya üye olmaları veya olmamaları, iş saatleri dışında veya işverenin rızası ile iş saatleri içinde, işçi sendika veya konfederasyonlarının faaliyetlerine katılmalarından dolayı işten çıkarılamaz. Aynı maddenin altıncı fıkrasına göre ise; sendika üyeliği veya sendikal faaliyetlerden dolayı iş sözleşmesinin feshi halinde ise, 4857 sayılı Kanunu’nun 18, 19, 20 ve 21'inci madde hükümleri uygulanır. Ancak, 4857 sayılı Kanunu’nun 21'inci maddesinin birinci fıkrası uyarınca ödenecek tazminat işçinin bir yıllık ücret tutarından az olamaz.
+Somut olayda; Mahkemece, 12 yıllık kıdemi bulunan davacının sendikaya üye olmasının hemen akabinde iş akdinin feshedilmesinin sendikal nedene dayandığı gerekçesiyle davanın kabulüne karar verilmiş ise de; feshin sendikal sebebe dayanıp dayanmadığı hususunda yapılan araştırma ve inceleme yetersizdir. Dosya içeriğine göre sendikanın yetki tespiti başvurusunda bulunup bulunmadığı, yetki alıp almadığı, işyerinde önceki dönemlerde toplu iş sözleşmesinin bağıtlanıp bağıtlanmadığı, yeni işçi alınıp alınmadığı ve alınmışsa yeni işçilerin sendikalı olup olmadığı dosya içeriğinden anlaşılamamaktadır. Feshin sendikal nedene dayanıp dayanmadığı hususunun kuşkuya yer vermeyecek şekilde açıklığa kavuşturulması için belirtilen yönlerden gerekli araştırmaya gidilmeli, işyerinde fesih tarihi itibari ile çalışan, sendikaya üye olan, üyelikten çekilen, üyelikten çekilenlerden çalıştırılan, iş sözleşmesi feshedilen, işten çıkarılanlardan sendikalı olan ve sendikalı olup da işyerinde çalışması devam eden işçiler yönünden de yeniden bir değerlendirmeye tabi tutularak sonucuna göre bir karar verilmelidir. Eksik incelemeyle yazılı şekilde hüküm kurulması hatalı olup bozmayı gerektirmiştir.
+Sonuç: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının isteği halinde ilgilisine iadesine, 19.12.2018 gününde oybirliğiyle karar verildi.
