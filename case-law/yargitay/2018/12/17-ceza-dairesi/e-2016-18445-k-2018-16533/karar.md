@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2016/18445 E. , 2018/16533 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık suçundan verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık ... tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+1-Karar tarihinde başka suçtan Sincan T Tipi Kapalı Ceza İnfaz Kurumu'nda hükümlü olan sanık ... ile Çankırı E Tipi Kapalı Ceza İnfaz Kurumu'nda hükümlü olan sanık ...'ın duruşmalardan vareste tutulmaya dair bir talepleri bulunmadığı halde, hükmün okunduğu son oturuma getirtilmeyerek savunma haklarının kısıtlanması suretiyle 5271 sayılı CMK'nın 196. maddesine aykırı davranılması,
+2-5237 sayılı Türk Ceza Kanunu'nun 51/1. maddesinde yer alan "İşlediği suçtan dolayı iki yıl veya daha az süreyle hapis cezasına mahkûm edilen kişinin cezası ertelenebilir. Bu sürenin üst sınırı, fiili işlediği sırada onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş olan kişiler bakımından üç yıldır. Ancak, erteleme kararının verilebilmesi için kişinin; a) Daha önce kasıtlı bir suçtan dolayı üç aydan fazla hapis cezasına mahkûm edilmemiş olması, b) Suçu işledikten sonra yargılama sürecinde gösterdiği pişmanlık dolayısıyla tekrar suç işlemeyeceği konusunda mahkemede bir kanaatin oluşması gerekir." şeklindeki emredici hüküm ile sanık ...'ın suç tarihi itibariyle daha önce üç aydan fazla hapis cezasına mahkum edilmemiş olması karşısında, suçu işledikten sonraki yargılama sürecinde pişmanlık gösterip göstermedikleri nazara alınıp tekrar suç işleyip işlemeyeceği konusunda oluşan kanaata göre cezasının ertelenip ertelenmeyeceğine karar verilmesi gerekirken değerlendirme yapılmaması,
+2-Sanık ... hakkında T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+3-Sanık ...'a ait gerek dosyada yer alan, gerekse UYAP üzerinden alınan sabıka kaydı içeriklerine göre, suç tarihi itibarıyla sanığın tekerrüre esas sabıkası bulunmadığı halde, sanık hakkında TCK’nın 58. maddesinin uygulanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanıklar ..., ... ve ...'ın temyiz istemleri bu bakımdan yerinde görülmüş olduğundan, sanıklar ... ve ... yönünden diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 19.12.2018 tarihinde oy birliğiyle karar verildi.
