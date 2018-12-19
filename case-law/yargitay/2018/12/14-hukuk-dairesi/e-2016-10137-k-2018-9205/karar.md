@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2016/10137 E. , 2018/9205 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 16.07.2013 gününde verilen dilekçe ile önalım hakkından kaynaklanan tapu iptali ve tescil talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 30.03.2015 günlü hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, önalım hakkı nedeniyle tapu iptal ve tescil istemine ilişkindir.
+Davacı vekili, davacının paydaşı olduğu 341 ada 46 parsel sayılı taşınmazda davalı adına kayıtlı 1/2 oranındaki payın iptali ile davacı adına tescilini talep etmiştir.
+Davalı, taşınmazda fiili taksim bulunduğunu belirterek davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı temyiz etmiştir.
+Önalım davasına konu payın ilişkin bulunduğu taşınmaz paydaşlarca özel olarak kendi aralarında taksim edilip her bir paydaş belirli bir kısmı kullanırken bunlardan biri kendisinin kullandığı yeri ve bu yere tekabül eden payı bir üçüncü şahsa satarsa, satıcı zamanında bu yerde hak iddia etmeyen davacının tapuda yapılan satış nedeniyle önalım hakkını kullanması TMK'nın 2. maddesinde yer alan dürüst davranma kuralı ile bağdaşmaz. Kötüniyet iddiası 14.02.1951 tarihli ve 17/1 sayılı Yargıtay İçtihadı Birleştirme Kararı uyarınca davanın her aşamasında ileri sürülebileceği gibi mahkemece de kendiliğinden nazara alınması gerekir. Bu gibi halde savunmanın genişletilmesi söz konusu değildir. Eylemli paylaşmanın varlığı halinde davanın reddi gerekir.
+Önalım davalarında fiili taksime değer verilmesi için taksimin yazılı olarak yapılması ya da taşınmazın çok sayıda paydaşının bulunması halinde tüm paydaşları tarafından fiilen kullanılan bölümlerin olması gerekmez. Davacının kullandığı ve davalıya pay satan kişilerin kullandığı ayrı ayrı bölümler var ise satıcı zamanında kullanıma karşı çıkmayan, o yerde hak iddia etmeyen davacının tapuda pay satışı nedeni ile önalım hakkını kullanması Türk Medeni Kanununun 2. maddesinde yer alan dürüstlük kuralı ile bağdaşmayacağı kabul edilmektedir.
+Somut olayda, dava konusu gayrimenkul 1/2 payı davacı ..., 1/2 pay ise ... 'e ait olup gayrimenkul üzerinde iki katlı bir bina bulunduğu, birinci katta davacının oturduğu sabittir. Taşınmazın zemin katının da emlak beyannamesinin ... tarafından verildiği, ...'e ait olduğu ancak davacıyla aralarındaki anlaşmazlık nedeniyle ... tarafından kullanılmadığı dosya kapsamındaki bilgi ve belgelerden anlaşılmaktadır. Davacının zemin katı kullandığına ilişkin bir delil de bulunmamaktadır. Davalı ise, satıcı ...'e ait taşınmazdaki zemin kat dairenin bulunduğu 1/2 payı satın almıştır. Bu durumda satıcı zamanında kullanıma karşı çıkmayan, o yerde hak iddia etmeyen davacının tapuda pay satışı nedeni ile önalım hakkını kullanması TMK'nın 2. maddesinde yer alan dürüstlük kuralı ile bağdaşmayacağından, mahkemece dava konusu taşınmazda fiili taksim bulunması nedeniyle davanın reddi gerekirken yazılı şekilde karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,19.12.2018 tarihinde oybirliği ile karar verildi.
