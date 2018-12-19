@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/12705 E. , 2018/14665 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 30.07.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; ÜRGÜP Asliye Ceza Mahkemesinin 26.06.2014 gün ve 2013/104 esas, 2014/103 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Aynı yargı çevresi olan Nevşehir E Tipi Kapalı Ceza İnfaz Kurumunda bulunan cezaevinde başka suçtan hükümlü olması nedeniyle kendiliğinden duruşmaya gelme olanağı bulunmayan ve duruşmalardan bağışık tutulma talebi de olmayan sanığın, hükmün esasını oluşturan kısa kararın açıklandığı son oturumda hazır bulundurulması gerektiği gözetilmeden, yargılamaya devamla CMK.nun 196. maddesine aykırı davranılarak savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeksizin hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince BOZULMASINA, 19.12.2018 gününde oy birliğiyle karar verildi.
