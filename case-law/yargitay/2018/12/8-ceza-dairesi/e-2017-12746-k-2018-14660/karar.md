@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/12746 E. , 2018/14660 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 07.05.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; ... 11. Asliye Ceza Mahkemesinin 15.07.2014 gün ve 2014/289 esas, 2014/594 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozma üzerine yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin suç kastına yönelik ve yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA, 19.12.2018 gününde oy birliğiyle karar verildi.
