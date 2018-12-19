@@ -1,0 +1,12 @@
+11. Hukuk Dairesi 2017/1601 E. , 2018/8062 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 17. Asliye Ticaret Mahkemesi’nce verilen 10/06/2015gün ve 2014/853-2015/262 sayılı kararı onayan Daire’nin 13/02/2017 gün ve 2015/12964-2017/739 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Davacı vekili; müvekkilinin yetki sahası içerisinde bulunan bölgede kılavuzluk, römorkörcülük ve palamar işleri ile birlikte gemi kurtarma işleri ve kuruluş amacına uygun başkaca alanlarda faaliyet yürütmekte iken Özelleştirme Yüksek Kurulu'nun kararı ile bu hizmetlerin, bina ve ekipmanlar ile personelin davalı ve Ulaştırma Bakanlığı'na devredilmesine karar verildiğini, tespit ve devir şartlarına ilişkin müvekkili ile davalı arasında yapılan protokolde ise davaya konu bahsi geçen inşa halindeki 3 adet kılavuzluk servis botuna ilişkin bedelin müvekkili tarafından ödeneceğinin ve davalının da bu miktarı 30 gün içinde müvekkiline ödeyeceğinin kararlaştırıldığını, müvekkilince yüklenici firma tarafından kesilen 3.973.377,00 TL tutarındaki fatura bedelinin ödenmesine rağmen davalının bu miktarı müvekkiline ödemediğini ileri sürerek 3.973.377,00 TL'nin 14/08/2010 tarihinden itibaren işleyecek ticari temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı davanın reddini istemiştir.
+Mahkemece, bozma sonrası yapılan yargılamada iddia, savunma ve tüm dosya kapsamına göre davanın kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davalı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 9,40 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 314,79 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, 19/12/2018 tarihinde oybirliğiyle karar verildi.
