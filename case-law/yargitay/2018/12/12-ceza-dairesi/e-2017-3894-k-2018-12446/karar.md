@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/3894 E. , 2018/12446 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62, 50/1-a, 52/2, 52/4. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Olay günü saat 06:30’da, sanığın idaresindeki otomobille, yerleşim yeri içinde, evlerinde kalp krizi geçiren babasını hastaneye yetiştirmek için hızla korna çalarak, selektör yakarak ve dörtlü flaşörlerini yakmak suretiyle öndeki araçların yolun sağına yanaşması için ikazda bulunmak sureti ile Maslak Büyükdere Cad. Atatürk Oto Sanayi civarına geldiği, önünde aynı yöne seyretmekte olan ölen ... idaresindeki... plakalı otomobili de sağa çekilmesi konusunda korna ve selektörle uyardığı, ölenin aracını yolun sağına doğru çekip yol verdiği sırada, sanığın sollama yaparken kendi aracının ön tampon sağ yan kısmı ile ölenini otomobilinin arka tampon sol dış yanına sürttürdüğü ve bu şekilde hatalı bir biçimde sollayıp hızla hastaneye doğru devam ederek babasını hastaneye yetiştirdiği, ancak sollama esnasında bu temas neticesi ölenin kullandığı aracın kontrolden çıkarak bariyerlere ve orta refüjdeki ağaca çarptığı ve araç sürücüsü ...'ın olay yerinde, araç içerisinde hayatını kaybettiği, olayda, sanığın babasını hastaneye yetiştirmek için olayın vehameti ve önemi gereği hızlı araç kullandığı tespit edildiğinden, alt sınırdan daha fazla uzaklaşılarak ceza verilmesi gerektiğine ilişkin tebliğnamedeki bozma içeren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddi ile hükmün isteme aykırı olarak ONANMASINA, 19/12/2018 tarihinde oybirliğiyle karar verildi.
