@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/3096 E. , 2018/9769 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Sanık hakkında; TCK’nun 155/2, 52/2, 53. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın olay tarihinde.... Plastik San. ve Tic. A.Ş.ye ait Sakarya ilinde bulunan fabrikada.... plaka sayılı kamyonuna yüklenen malzemeleri aynı gün İstanbul ilinde bulunan .... Plastik isimli işlerine teslim etmesi gerekirken bir gün sonra ilgili firmaya teslim ettiği, teslim anında yapılan kontrolde sanığa ait araca yüklendiği dosya arasında bulunan irsaliye ve kamera kayıtları ile sabit olan 50 adet pirinç küresel gaz vanası, 20 adet 6 ağız mavi vanalı pirinç kolektör, 20 adet 6 ağız kırmızı vanalı pirinç kolektör, 25 adet 7 apğız kırmızı vanalı pirinç kolektör, 25 adet 7 ağız mavi vanalı pirinç kolektör, 50 adet 8 ağız kırmızı vanalı pirinç kolektör, 50 adet 8 ağız mavi vanalı pirinç kolektör, 50 adet 9 ağız kırmızı vanalı pirinç kolektör, 50 adet 9 ağız mavi vanalı pirinç kolektör' ün araçta çıkmadığı, eksik teslim edilen malzemelerin tahmini değerinin 13.410 TL olduğu, böylece sanığın müşteki şirket tarafından alıcısına ulaştırılmak üzere nakliye ücreti karşılığında teslim edilen malları, teslim etmeyerek bu şekilde sanığın üzerine atılı suçu işlediği iddia edilen olayda; sanık savunması, müşteki beyanı ve dosya kapsamından; sanığın mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddiyle, hükmün ONANMASINA, 19.12.2018 tarihinde oy birliğiyle karar verildi.
