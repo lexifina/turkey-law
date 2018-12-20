@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/1475 E. , 2018/5203 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-... 9-... 10-... 11-... 12-... 13-... 14-... mirasçıları a-... b-... c-... 15-... 16-... 17-... 18-..., birleşen 2010/486 Esas sayılı davada davacı ... ile davalılar 1-... 2-... 3-... 4-... 5-..., birleşen 2010/456 Esas sayılı davada davacı ... ile davalılar 1-... 2-... 3-..., birleşen 2011/571 Esas sayılı davada davacı ... ile davalılar 1-... 2-... 3-... 4-... 5-... 6-... mirasçıları a-... b-... c-... arasındaki davadan dolayı ... 6. Asliye Hukuk Hakimliğince verilen 06.03.2013 gün ve 2008/1158-2013/268 sayılı hükmü onayan 23. Hukuk Dairesi'nin 23.02.2017 gün ve 2016/2113-2017/544 sayılı ilamı aleyhinde birleşen 2010/486 Esas sayılı dosya davalısı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dosya karar düzeltme incelemesi yapılmak üzere Dairemize gönderilmiş ise de;
+Dosyanın tamamının gönderilmediği, gönderilen dosya içerisinde gerekçeli karar ve gerekçeli karardan sonraki işlemlere ait evrakların bulunduğu, birleşen dosyaların da gönderilmediği anlaşılmakla, dosyanın bir bütün halinde ve birleşen ... 2. Asliye Hukuk Mahkemesi'nin 2010/456 Esas, birleşen ... 2. Asliye Hukuk Mahkemesi'nin 486 Esas ve 30.10.2013 tarihli temyiz formundan incelenmek üzere dosya ile birlikte gönderildiği anlaşılan ... 2. Asliye Hukuk Mahkemesi'nin 2011/571 Esas sayılı dosyasının temin edilerek birlikte gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.12.2018 gününde oybirliğiyle karar verildi.
