@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/2372 E. , 2018/9827 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nin 158/1-h, 62, 52/2-4, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'ın S.S..... Konut Yapı Kooperatifi' nin ikinci başkanı olarak görev yaptığı, bu kooperatif vasıtasıyla ev sahibi olmak isteyen katılan ... Aslan'ın sanık ile görüşerek, taraflar arasında 25.01.2008 günü yapılan protokol ile kooperatifin A Blok 3. katındaki 2 dairenin katılan ...'ye devir edildiğine ilişkin protokol imzalandığı, bu çerçevede katılanın hem kooperatif banka hesabına, hemde sanığın banka hesabına farklı tarihlerde toplam 78.000 TL tutarında ödemeler yaptığı, daha sonra katılan ...'nin devraldığını düşündüğü bu daireleri boşandığı eşi olan müşteki Selaha'ya devretmek istemesi üzerine, sanığın Selaha adına 15.06.2008 tarihli üyelik dosyası hazırladığı ve taraflar arasında üyelik taahhütnamesi imzalandığı, sanığın 2008 yılı Temmuz ayında kooperatif yöneticiliğinden ayrılması nedeniyle katılanların kooperatife başvurmaları üzerine kooperatifte hiçbir kayıtlarının olmadığını, ödedikleri paraların da kooperatif kasasına girmediğini öğrendiklerinin iddia edildiği somut olayda, dosya kapsamında toplanan delillere göre sanığın, katılanlara yönelik eylemlerinin nitelikli dolandırıcılık suçunu oluşturduğuna ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, atılı suçu işlediğinin sabit olmadığına ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 20/12/2018 tarihinde oybirliğiyle karar verildi.
