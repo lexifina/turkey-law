@@ -1,0 +1,10 @@
+5. Hukuk Dairesi 2018/12690 E. , 2018/25469 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün tahsili ile bu ilk davada tapusu iptal edildiği halde bedeline hükmedilmeyen taşınmaz bedelinin tahsili istemli ek davanın kısmen kabulüne ve ecrimisil istemli birleştirilen davada hüküm kurulmasına yer olmadığına dair verilen yukarıda tarih ve numaraları yazılı hükmün duruşmalı olarak Yargıtayca incelenmesi taraf vekillerince verilen dilekçelerle istenilmiş olmakla, duruşma için belirlenen 20/12/2018 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili için açılan ilk davada saklı tutulan bölümün ve bu ilk davada tapusu iptal edildiği halde bedeline hükmedilmeyen taşınmaz bedelinin tahsili; birleştirilen dava ise ecrimisil istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+Taraflar arasında görülüp kesinleşen önceki davada tespit edilen bedel esas alınmak suretiyle saklı tutulan bölüm için açılan ek davanın kabulüne ve bu ilk davada tapusu iptal edildiği halde bedeline hükmedilmeyen ... ili ... ilçesi ... mahallesi ... ada ... parsel sayılı taşınmazın 3.164,70 m2'lik bölümünün dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline ecrimisil talebi hususunda ise hüküm kurulmasına yer olmadığına dair karar verilmesinde isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA, davacıdan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, aşağıda yazılı kalan harcın davalı idareden alınmasına, 20/12/2018 gününde oybirliğiyle karar verildi.
