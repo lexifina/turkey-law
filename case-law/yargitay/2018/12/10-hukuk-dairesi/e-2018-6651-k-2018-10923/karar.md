@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/6651 E. , 2018/10923 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-... 3-... ve Tic. A.Ş. 4-.... Tasfiye Komisyonu,
+aralarındaki dava hakkında ... Asliye Hukuk Mahkemesi'nden verilen 22/03/2016 günlü ve 2009/445-2016/138 sayılı hükmün, davalı ... avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamında, davalı ... Tic. A.Ş.'nin tasfiye halinde olduğunun 26.02.2010 tarihinde tasfiye memurları tarafından bildirildiği, mahkemece tasfiyenin sona erip şirketin terkin edilip edilmediği aratırılmaksızın karar verildiği ve gıyabi hükmün ve temyiz dilekçesinin tasfiye komisyonuna tebliğ çıkartıldığı görülmekle, öncelikle şirketin terkin edilip edilmediğinin ilgili Ticaret Sicil Müdürlüğü'nden araştırılması, terkin var ise dosyanın doğrudan gönderilmesi, terkin yoksa şirketin tasfiye memuru araştırııp tespit edildikten sonra gıyabi hükmün anılan şirket tasfiye memuruna tebliğ edildikten sonra dosyanın temyiz edilmesi için gönderilmek üzere GERİ ÇEVRİLMESİNE, 20/12/2018 tarihinde oybirliğiyle karar verildi.
