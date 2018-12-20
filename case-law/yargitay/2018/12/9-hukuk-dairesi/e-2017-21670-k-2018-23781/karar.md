@@ -1,0 +1,33 @@
+9. Hukuk Dairesi 2017/21670 E. , 2018/23781 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+A) Davacı İsteminin Özeti:
+Davacı vekili; davacının davalıya ait kuaför salonunda 2004 yılından beri güzellik uzmanı olarak çalıştığını, ancak sigortasının 13/08/2009 tarihinde başlatıldığını, 28/06/2013 tarihinde emeklilik nedeni ile işten ayrıldığı halde yasanın öngördüğü şekilde kıdem tazminatı ve ücret hak edişlerinin davacıya ödenmediğini iddia ederek kıdem tazminatı, yıllık ücretli izin, fazla çalışma, bayram tatili ve hafta tatili ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili; davacının işyerine ortak olduğunu, görünüşte sigortalı olduğunu, işyerinin faaliyet gösterdiği taşınmazın tamamı müvekkilinin eşi Ülkü Işık adına kayıtlı iken 1/2 hissesinin davacıya devredildiğini, herhangi bir bedel alınmadığını, davacının payını aldıktan sonra iş yerine gelmediğini, davanın iyi niyetli olmadığını, öncelikle İş Kanunu'na tabi bir durum, bir çalışma söz konusu olmadığı için davacının istemlerinin reddi ile görevsizlik kararı verilmesi gerektiğini, görev itirazı yerinde görülmez ise Tekirdağ 1. Sulh Hukuk Mahkemesi dosyasının sonucunun bekletici sorun yapılması gerektiğini savunarak davanın reddini talep etmiştir.
+C) Bozma Sonrası Gerekçe ve Yerel Mahkeme Kararının Özeti:
+Yerel Mahkemenin ilk kararı, Dairemizin 19/10/2015 tarih ve 2015/25581 Esas, 2015/28960 Karar sayılı ilamıyla “Uyuşmazlık taraflar arasındaki ilişkinin 4857 sayılı İş Kanunu kapsamında değerlendirilip değerlendirilemeyeceği ve bu bağlamda iş mahkemesinin görevi noktasında toplanmaktadır.
+4857 sayılı Kanun’un 8. maddesinin 1. fıkrasına göre, iş sözleşmesi, bir tarafın (işçi) bağımlı olarak iş görmeyi diğer tarafın (işveren) da ücret ödemeyi üstlenmesinden oluşan sözleşmedir. Ücret, iş görme ve bağımlılık iş sözleşmesinin belirleyici öğeleridir.
+İş sözleşmesini belirleyen ölçüt hukuki-kişisel bağımlılıktır. Gerçek anlamda hukuki bağımlılık işçinin işin yürütümüne ve işyerindeki talimatlara uyma yükümlülüğünü içerir. İş sözleşmesinde bağımlılık unsurunun içeriğini işverenin talimatlarına göre hareket etmek ve iş sürecinin ve sonuçlarının işveren tarafından denetlenmesi oluşturmaktadır. Bağımlılık iş sözleşmesini karakterize eden unsur olup, genel anlamıyla bağımlılık, hukuki bağımlılık olarak anlaşılmakta olup, işçinin belirli veya belirsiz bir süre için işverenin talimatına göre ve onun denetimine bağlı olarak çalışmasını ifade eder.
+Adi ortaklık sözleşmesi ise iki ya da daha fazla kişinin emeklerini ve mallarını ortak bir amaca erişmek üzere birleştirmeyi üstlendikleri sözleşmedir. Bu sözleşmenin unsurlarını sözleşme, kişilerin bir araya gelmesi, katılım payı olarak emek yahut mal konulabilme ve ortak amaç oluşturur. Kişinin mal veya emek koyarak ortak olması, aynı yerde iş ilişkisi kapsamında çalışmasına da engel değildir. Özellikle emeğini ortaklığa koyan kişi, ortaklık adına işlem yapmadan hukuki ve kişisel olarak ortaklığa bağlı çalışıyor ise arada iş ilişkisi olduğu kabul edilmelidir.
+Dosya içeriğine göre davacının davalıya ait kuaför salonunda güzellik uzmanı olarak çalıştığı, tanık anlatımlarında davacının işyerine ortak çalıştığının ve 2012 yılından itibaren de işyerinin bulunduğu gayrimenkule yarı oranında ortak olduğunun belirtildiği, ancak davacının ortak olduğuna ilişkin katılım payı olarak emek veya malını (sermayesini) koyduğuna ve bu konuda sözleşme yapıldığına dair delil sunulmadığı, davacının işyerinde ortak sıfatı ile bağımsız çalıştığının somut olarak ortaya konmadığı anlaşılmaktadır. Ayrıca davacının işyerinin bulunduğu gayrimenkule ortak olması davalı ile ortaklık sözleşmesi kapsamında çalıştığı anlamına gelmediği gibi, açıklandığı gibi davacı ortak olsa bile iş sözleşmesi ile çalışmasına engel bir hüküm bulunmadığından, hukuki ve kişisel olarak bağımlılık unsuru ağırlık kazandığında iş ilişkisi kapsamında çalıştığının kabulü gerekecektir.
+Somut olayda, dosyada yer alan bilgi – belgeler ve tanık beyanına göre davacının iddia ettiği dönem boyunca davalı işveren emrinde hukuki ve kişisel olarak bağımlı bir şekilde iş ilişkisi kapsamında çalıştığı, ortaklık sözleşmesinin unsurlarını gösteren bir delil bulunmadığı anlaşılmaktadır. Bu nedenle mahkemece işin esasına girilerek karar verilmesi gerekirken yazılı şekilde görevsizlik kararı verilmesi bozmayı gerektirmiştir.” gerekçesiyle bozulmuştur.
+Yerel mahkemece, bozmaya uyularak yapılan yargılama neticesinde davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı, taraflar temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Taraflar arasında bozmadan sonra ıslah yapılıp yapılamayacağı ihtilaflıdır.
+Mahkemenin ilk kararı davacının temyizi üzerine Dairemizce bozulmuştur.
+Bozma kararına uyularak yapılan yargılama sırasında davacı vekili ıslah dilekçesi ile taleplerini artırmış, Mahkemece ıslaha değer verilerek davanın kısmen kabulüne karar verilmiştir.
+Bozmadan sonra ıslah yapılıp yapılamayacağı hususunda Yargıtay Hukuk Daireleri arasındaki içtihat uyuşmazlığının giderilmesi amacı ile içtihatların birleştirilmesi gündeme gelmiş, konu Yargıtay İçtihatları Birleştirme Genel Kurulunda değerlendirilmiş ve Yargıtay İçtihatları Birleştirme Genel Kurulu' nun 06.05.2016 tarih ve 2015/1 E. 2016/1 K. sayılı kararı ile “ Her ne sebeple verilirse verilsin bozmadan sonra ıslah yapılamayacağına dair 04.02.1948 tarih ve 1944/10 E. 1948/3 K. sayılı YİBK.nın değiştirilmesine gerek olmadığına” karar verilmiştir.
+Yargıtay Kanunu'nun 45/5. maddesi “İçtihadı birleştirme kararlarının benzer hukuki konularda Yargıtay Genel Kurullarını, Dairelerine ve Adliye Mahkemelerini bağlayacağı“ hükmünü içermektedir.
+Yargıtay Kanunu'nun 45/5. maddesi karşısında “Yargıtay İçtihatları Birleştirme Genel Kurulu'nun bozmadan sonra ıslah yapılamayacağına ilişkin 06.05.2016 tarih ve 2015/1 E. 2016/1 K. sayılı kararına göre bozmadan sonra yapılan ıslaha değer verilmesi hatalıdır.
+Mahkemece yapılacak iş, bozma sonrası ıslah dilekçesine değer vermeksizin dava dilekçesinde talep edilen miktarları hüküm altına almaktır.
+F) SONUÇ:
+Temyiz olunan kararın, yukarıda yazılı nedenden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 20.12.2018 tarihinde oybirliğiyle karar verildi.
