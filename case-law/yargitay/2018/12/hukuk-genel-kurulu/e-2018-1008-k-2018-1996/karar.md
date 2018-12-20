@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/1008 E. , 2018/1996 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında birleştirilerek görülen "maddi ve manevi tazminat" davalarından dolayı, bozma üzerine direnme yoluyla Bakırköy 2. Asliye Ticaret Mahkemesince verilen 31.03.2014 tarihli ve 2014/44 E., 2014/104 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 13.06.2018 tarihli ve 2018/13-395 E., 2018/1184 K. sayılı kararın, karar düzeltme yoluyla incelenmesi asıl ve birleşen dosya davalısı Mercedes Benz Türk A.Ş. vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici Madde 3 atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 300 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, gerekli karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 20.12.2018 tarihinde oy birliği ile kesin olarak karar verildi.
