@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2018/9415 E. , 2018/14798 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve silahla tehdit suçlarından sanık ... hakkında 18.06.2014 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nun 106/2...a madde ve fıkrası uyarınca mahkumiyetine dair; ... 11. Asliye Ceza Mahkemesinin 05.07.2018 gün ve 2017/1379 esas, 2018/631 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+1- Sanık hakkında 6136 sayılı Kanuna muhalefet suçu nedeniyle kurulan hüküm bakımından yapılan incelemede;
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın, kastının olmadığı ve beraat etmesi gerektiğine yönelik yerinde görülmeyen temyiz itirazının reddiyle hükmün ONANMASINA,
+2- Sanık hakkında tehdit suçu nedeniyle kurulan hüküm bakımından yapılan incelemede;
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sair temyiz itirazlarının reddine, ancak;
+Sanık hakkında tehdit suçundan 1 yıl 8 ay hapis cezasına hükmedildikten sonra, 1412 sayılı CMUK.nun 326/son maddesi uyarınca kazanılmış hak nedeniyle cezasının "9 ay hapis" üzerinden infaz olunacağının belirtilmesi ile yetinilmesi gerekirken, sonuç cezanın 9 ay hapis cezası olarak belirlenmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, kazanılmış hakka ilişkin hükmün 4. bendinin çıkarılarak yerine "1412 sayılı CMUK.nun 326/son maddesi uyarınca sanığın cezasının 9 ay hapis cezası üzerinden infazına" ibaresi yazılmak
+suretiyle hükmün DÜZELTİLEREK ONANMASINA, 20.12.2018 gününde oybirliğiyle karar verildi.
