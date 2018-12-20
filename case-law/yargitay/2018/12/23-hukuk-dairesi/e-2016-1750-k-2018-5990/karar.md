@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2016/1750 E. , 2018/5990 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline itiraz davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, .... .... ... Müdürlüğünün 2014/5936 E. sayılı dosyası kapsamında tanzim edilen ....09.2014 tarihli sıra cetvelinde .... sırada yer alan ve bedelin tamamının verildiği davalı alacağının yedieminlik ücretinden kaynaklandığını ancak hesaplamanın Adalet Bakanlığına ait depo ve garajlarda muhafaza edilen mahcuz mallar için alınacak ücret tarifesi esas alınarak yapılmadığını ve davalı alacağının afaki şekilde tespit edildiğini ileri sürerek, mahkemece belirlenecek davalıya ait alacak miktarı ödendikten sonra bakiye bedelin davacı rehin alacaklısına verilmesi yönünde yeniden sıra cetveli yapılmasını talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı alacağının hacizli malın yediemin muhafaza hizmetinden doğduğu, bu durumda davalı ücretinin Adalet ... tarifesine göre yedieminlik ücretinin hesaplanması gerektiği belirtilerek, ... .... ... Müdürlüğünün 2014/5936 Esas sayılı dosyasında mahcuz aracın yediemin muhafaza ücretinin yargılama masrafı ile birlikte Adalet Bakanlığına ait depo ve garajlarda muhafaza edilen mahcuz mallar için alınacak ücret tarifesi esas alınarak ....600,00 TL olduğunun tespiti ile aracın satış bedelinden yeddiemin alacağının satış masrafları ile birlikte öncelikle davalıya ödenmesine, arta kalan miktarın içerisinde rehin alacaklısı olan davacı bankaya bildirdiği alacak riski ile sınırlı olarak ödeme yapılmasına/pay ayrılmasına karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere ........2018 tarihinde oy birliğiyle karar verildi.
