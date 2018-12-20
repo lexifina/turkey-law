@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2018/1904 E. , 2018/12592 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı, davacılar Ali ve ... yönünden davanın kabulüne, davacılar Rümeysa ve ... yönünden davanın reddine dair verilen hükmün süresi içinde davalılar Halk Sigorta A.Ş. ve Axa Sigorta A.Ş. vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davacıların murisi müteveffa ... 'in, ... plakalı aracın sebebiyet verdiği ve ... plakalı aracın tek araçlı yayaya çarpmak suretiyle meydana gelen trafik kazası sonucu yaya olarak hayatını kaybettiğini, ... plaka sayılı aracın davalı ... tarafından, ... plaka sayılı aracın ise Axa Sigorta şirketi tarafından KTK ZMSS poliçesi ile sigortalandığını, sigorta poliçeleri kapsamında ... plaka sayılı aracın sebebiyet vermesi, ... plaka sayılı aracın çarpması ile hayatını kaybeden Şura Gider 3. kişi konumunda olduğundan, desteğinden yoksun kalanlarına maddi tazminat talep ettiği iş bu belirsiz alacak davasının açma zorunluluğunun doğduğunu, müvekkilleri tarafından ölüm olayı nedeni ile uğranılan zararın giderilmesi için davalılardan Axa Sigorta Şirketine 21/11/2012 tarihinde yazılı müracaatta bulunulduğunu, davalı ... AŞ tarafından 3.695,75 TL ödeme yapıldığı, bunun dışında gerek kendi hesabına gerekse eşi hesabına herhangi bir ödeme yapılmadığını beyanla, baba ... için 4.000,00 TL maddi, anne ... için 4.000,00 TL maddi, küçük kardeşler ... için 1.000,00 TL ve ... için 1.000,00 TL toplamda 10.000,00 TL maddi tazminata ilişkin meydana geldiği tarihten itibaren hesaplanacak olan yasal faizi ile birlikte davalılardan alınmasını, yargılama giderlerinin ve
+vekalet ücretinin davalılara yükletilmesini talep ve dava etmiştir.
+Davalılar Halk Sigorta A.Ş. ve ...vekilleri davanın reddini savunmuşlardır.
+Mahkemece, davacılar ... ve ... yönünden davanın kabulüne davacı ... için 36.366,94 TL, davacı ... için 29.201,52 TL destekten yoksun kalma tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınıp davacılara verilmesine, davacılar ..., ... yönünden davanın reddine karar verilmiş; hüküm, davalılar vekilleri tarafından temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı ...Ş. ve Axa Sigorta vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 2.241,47 TL kalan onama harcının temyiz eden davalılar Halk Sigorta A.Ş ve ...den alınmasına 20/12/2018 gününde oybirliğiyle karar verildi.
