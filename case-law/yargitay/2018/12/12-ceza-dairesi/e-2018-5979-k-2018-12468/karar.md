@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2018/5979 E. , 2018/12468 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/2-3, 62/1, 51. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Kasıtlı suçlar açısından temel cezanın belirlenmesinde TCK’nın 61/1. madde ve fıkralarında yer alan ölçütlerden olan failin kastı, suçun işleniş biçimi ile meydana gelen tehlikenin ağırlığı nazara alınmak suretiyle TCK’nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın, 1.87 promil alkollü olarak araç kullandığı gözetilip, alt sınırdan uzaklaşılarak ceza tayin edilmesi gerektiği gözetilmeden yazılı şekilde ceza tayini aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin sair temyiz itirazlarının reddine, ancak;
+1-Hükmün gerekçesinin son paragrafında; CMK'nın 231/5. maddesi gereğince sanık hakkında verilen hükümlerin açıklanmasının geri bırakılmasına karar verildiği belirtilip, kısa kararda sanık hakkında verilen hapis cezasının TCK'nın 51. maddesi gereğince ertelenmesine karar verilmek suretiyle, gerekçe ile hüküm arasında çelişkiye sebebiyet verilmesi,
+2-5237 sayılı TCK'nın 50/3. maddesinde, daha önce hapis cezasına mahkum edilmemiş olmak koşuluyla, mahkum olunan otuz gün ve daha az süreli hapis cezasının aynı maddenin birinci fıkrasında yazılı yaptırımlara çevrilmesi zorunlu olduğu belirtilmiş olmasına karşın, , sanığın adli sicil kaydında gözüken ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olduğu, hapis cezası mahkumiyetini içerir sabıkasının bulunmadığı anlaşılmakla, sanık hakkında tayin olunan 25 gün hapis cezasının, aynı maddenin birinci fıkrasında yazılı seçenek yaptırımlara çevrilmesi gerektiğinin yasal zorunluluk olduğunun gözetilmemesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 20/12/2018 tarihinde oybirliğiyle karar verildi.
