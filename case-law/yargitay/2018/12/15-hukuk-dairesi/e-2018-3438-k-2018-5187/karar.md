@@ -1,0 +1,12 @@
+15. Hukuk Dairesi 2018/3438 E. , 2018/5187 K.
+
+"İçtihat Metni"Mahkemesi :Ticaret Mahkemesi
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hüküm davacı-birleşen dosya davalıları vekillerince temyiz edilmiş, davacı-birleşen dosya davalıları ... İnş.ve Kimya Tic. Ltd. Şti. ile ... İnş. San. ve Tic. Ltd. Şti. vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacı-birleşen dosya davalıları ... İnş. ve Kimya Tic. Ltd. Şti. ve ... İnş. San. ve Tic. Ltd. Şti. vekili gelmedi. Davacı ... Şti. vekili Avukat ... geldi. Davalı-birleşen dosya davacısı vekili Avukat ... geldi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dairemizin geri çevirme kararı üzerine davacı-birleşen dosya davalılarının birleşen davada kurulan hükme yönelik temyiz itirazlarının incelenebilmesi için noksan temyiz harcının tamamlatılması konusunda davacı-birleşen dosya davalılarına 6100 sayılı HMK'nın
+geçici 3. maddesi yollaması ile 1086 sayılı HUMK'nın 434/II. maddesi uyarınca çıkartılan muhtıra tebliğine rağmen peşin nispi harcın süresinde tamamlanmadığı anlaşıldığından davacı-birleşen dosya davalıları...İnş. Sağ. ve Kim. San. Tic. Ltd. Şti. ve ... İnş. San. ve Tic. Ltd. Şti.'nin mahkemenin 01.02.2018 tarihli birleşen dosyada kararın temyiz edilmemiş sayılmasına ilişkin olarak verdiği ek karara yönelik temyiz itizarlarının reddi ile ONANMASINA,
+Asıl davada kurulan hüküm ile ilgili davacıların temyiz itirazlarına gelince,
+Dosyadaki yazılara, mahkemece uyulan bozma ilamı gereğince inceleme yapılıp hüküm verilmiş olmasına delillerin takdirinde bir isabetsizlik bulunmamasına göre asıl davada kurulan hükmün ONANMASINA, 1.480,00 TL duruşma vekâlet ücretinin davacı-birleşen dosya davalılarından alınarak Yargıtay'daki duruşmada vekille temsil olunan davalı-birleşen dosya davacısına verilmesine, aşağıda yazılı bakiye 10,70 TL temyiz ilam harcının temyiz eden davacı-birleşen dosya davalıları ... İnş.ve Kimya Tic. Ltd. Şti. ile ... İnş. San. ve Tic. Ltd. Şti.'den, aşağıda yazılı bakiye 6,70 TL temyiz ilam harcının temyiz eden davacı-birleşen dosya davalıları ...İnş. Tur. Prj. Eğt. Sağ. Teks. ve Tic. Ltd. Şti.'den alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 20.12.2018 gününde oybirliğiyle karar verildi.
