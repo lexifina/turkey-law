@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/1707 E. , 2018/12511 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma,Suç Üstlenme
+Hüküm : Beraat
+
+Trafik güvenliğini tehlikeye sokma suçundan sanık ...'in beraatine, suç üstlenme suçundan sanık ...'in beraatine ilişkin hükümler, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, mahalli Cumhuriyet Savsının yerinde görülmeyen sair temyiz itirazlarının reddine;
+İncelenen dosyada; 10.10.2013 tarihli tutanağa göre olay günü, görevli kolluk ekibi tarafından, seyir halindeki otomobil durdurulduğunda sanık ...'in şoför koltuğunda oturduğu ve 124 promil alkollü olarak araç kullandığının tespit edildiği, diğer sanık ...'nin ise kolluğa müracaat ederek aracı kullanmadığı halde, "aracı ben kullanıyordum." şeklinde beyanda bulunduğu, her ne kadar her iki sanık ile olay anında aynı araçta bulunan tanık Halil İbrahim Avcı aracı sanık ...'nin kullandığını beyan etmiş iseler de, kolluk görevlileri tarafından düzenlenen 10.10.2013 tarihli tutanak içeriğinden, tutanak tanıklarının ifadelerinden ve dosya kapsamından açıkça anlaşıldığı üzere, trafik güvenliğini tehlikeye sokacak şekilde ve alkollü olarak araç kullanan sanık ...'in, güvenli sürüş yeteneğini kaybettiği ve dolayısıyla atılı trafik güvenliğini tehlikeye sokma suçunun unsurlarının oluştuğu, sanık ...'nin ise bütün aşamalarda aracı kullandığını bildirdiği, bu sanık yönünden suç üstlenme suçunun unsurlarının oluştuğu anlaşılmakla, her iki sanığın mahkumiyetine karar verilmesi gerektiği halde, delillerin hatalı değerlendirilmesi sonucu beraatlerine karar verilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet Savcısı'nın temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 20/12/2018 tarihinde oybirliğiyle karar verildi.
