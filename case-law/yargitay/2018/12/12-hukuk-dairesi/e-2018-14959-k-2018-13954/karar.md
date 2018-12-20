@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2018/14959 E. , 2018/13954 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi (Kapatılan ... 3. İcra Hukuk Mahkemesi)
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki ihale alıcısı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Şikayetçinin, ihalenin feshi istemi ile icra mahkemesine başvurduğu, mahkemece ihalenin feshine karar verildiği anlaşılmaktadır.
+6098 sayılı Türk Borçlar Kanunu'nun 156. maddesi (818 sayılı Borçlar Kanunu'nun 135. maddesi) nazara alındığında zamanaşımının kesilmesiyle, yeni bir süre işlemeye başlar. Borç bir senetle ikrar edilmiş veya bir mahkeme ya da hakem kararına bağlanmış ise yeni süre her zaman on yıldır.
+Somut olayda, davanın kabulüne ilişkin kararın 26/07/2005 tarihinde verildiği ve gerekçeli kararın davalı ... vekiline 14/03/2018 tarihinde tebliğ edildiği, böylece hüküm tarihi ile kararın taraflara tebliğ tarihi arasında on yıldan fazla süre geçtiği anlaşılmaktadır.
+Hükmün doğurduğu sonuçların büyük bir kısmı tefhim anından itibaren meydana gelir, buna karşılık bazı sonuçları ise hükmün kesinleşmesi ile doğar. Hakim verdiği hükmü kendiliğinden değiştiremez. İlam zamanaşımına uğramış olsa bile temyiz edilip Yargıtay tarafından bozulmadıkça davayı tekrar ele alıp zamanaşımı nedeniyle reddedemez.
+Şu halde, 6098 sayılı Borçlar Kanunu'nun 156/2. maddesi (818 sayılı Türk Borçlar Kanunu'nunun 135/2. maddesi) uyarınca hükmün verildiği tarihten itibaren on yıl geçmekle ilamın zamanaşımına uğradığı, davalının bu on yıllık sürenin geçmesinden sonra ilamın zamanaşımına uğradığını ileri sürerek hükmü temyiz etmiş olduğu gözetildiğinde mahkemece ilamın zamanaşımına uğradığı nazara alınarak yeniden hüküm kurulması gerekir. Açıklanan nedenlerle kararın bozulması gerekmiştir.
+SONUÇ: İhale alıcısının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 20/12/2018 gününde oy birliğiyle karar verildi.
