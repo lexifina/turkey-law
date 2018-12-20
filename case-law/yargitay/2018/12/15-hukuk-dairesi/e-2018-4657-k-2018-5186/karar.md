@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/4657 E. , 2018/5186 K.
+
+"İçtihat Metni"Davacı ... . San. ve Tic. A.Ş. ile davalı ... arasındaki davadan dolayı ... 9. Asliye Ticaret Mahkemesince verilen 12.05.2015 tarih ve 2015/206-278 sayılı hükmün duruşmalı olarak temyizen tetkiki davacı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davacı vekili Avukat ... ile davalı vekili Avukat ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dairemizin 17.11.2016 günlü geri çevirme kararında; taraflar arasında imzalanan 23.12.2009 tarihli Mobil Statik Kesintisiz Güç Kaynağı sözleşmesinin konusu olan ... 8. Anajetüssü İkmâl Komutanlığı ve ... ... 10. Tanker Üst Komutanlığı'na yüklenici tarafından teslim edilen güç kaynaklarının muayene ve itiraz üzerine yapılan 2. muayenesi ile ilgili tutanak asıllarının temini ile dosyaya eklenmesi istenmiş ise de mahkemece taraflara gereğinin yerine getirilmesi için ilamın tebliğ edildiği fakat taraflarca belgeler sunulmadığı halde dosyanın inceleme yapılmak üzere dairemize gönderildiği anlaşılmıştır.
+Bu durumda mahkemece; davalı Milli Savunma Bakanlığı'na müzekkere yazılarak taraflar arasında imzalanan sözleşmenin konusu olan ... 8. Ana Jet Üssü İkmâl Komutanlığı ve ... ... 10. Tanker Üst Komutanlığı'na yüklenici tarafından teslim edilen güç kaynaklarının muayene ve itiraz üzerine yapılan 2. muayenesi ile ilgili tutanak asıllarının temini ve tekrar geri çevirmeye mahal bırakmaksızın ikmâli ile dosyanın Dairemize gönderilmesi için 2. kez mahalline GERİ ÇEVRİLMESİNE, 20.12.2018 gününde oybirliğiyle karar verildi.
