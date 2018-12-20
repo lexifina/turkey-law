@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/3742 E. , 2018/9834 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nin 157/1, 43/1, 62, 52/2-4, 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılanın yetkilisi olduğu benzin istasyonunun önünde bulunan iki bidon madeni yağı alıp market kısmına girdiği ve bahse konu madeni yağları daha önceden satın aldığını, iade etmek istediğini söylediği, market çalışanı ... ı’nın yağları teslim alarak 140 TL parayı sanığa verdiği, sanığın ertesi gün katılanın yetkilisi olduğu farklı bir benzin istasyonuna gidip aynı eylemi yapmaya çalıştığı, market çalışanı ...’ın market sorumlusunu arayıp sanığı bekletmek istemesi üzerine sanığın olay yerinden kaçtığının iddia edildiği somut olayda, dosya kapsamında toplanan delillere göre taraflar arasında uzlaştırma yönünde verilen bozma sonucu uzlaştırma sağlanamadığı ve sanığın üzerine atılı suçu işlediğinin sabit olduğuna ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanık hakkında fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla “60 gün”, “75 gün”, “62 gün” ve “1.240 TL” adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla “5 gün”, “6 gün”, “5 gün”, ve “100 TL”, adli para cezası ibarelerinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 20/12/2018 tarihinde oybirliğiyle karar verildi.
