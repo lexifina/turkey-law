@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/4244 E. , 2018/5195 K.
+
+"İçtihat Metni"Davacı-karşı davalı ...İhnş. Gıda Orman ve Tarım Ürn. İml. San. Ltd. Şti. ile davalı-karşı davacı ...Telekominikasyon İnş. Nak. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 10.05.2016 gün ve 2013/78-2016/354 sayılı hükmün Yargıtayca incelenmesi taraf vekillerince istenilmiş, eksiklik nedeniyle mahalline iade edilen dosya gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dairemizin 29.03.2018 günlü geri çevirme kararında; dava konusu sözleşmeye ait ... ve Yukarı ... köyleri için düzenlenen geçici kabul tutanaklarının temini ile dosyaya eklenmesi istenmiş ise de; dosyaya ...A.Ş. Genel Müdürlüğü, Yatırımlar İzleme Daire Başkanlığı, ... Bölge Müdürlüğü tarafından 26.07.2018 tarihli yazı ile ... Köyü'ne ait 1986 tarihli, Yukarı ... Köyü'ne ait 1990 tarihli işlerin geçici kabule hazır edildiğine dair yazı gönderildiği ve taraflar arasında 15.09.2011 tarihli Hizmet Satın Alma sözleşmesi imzalandığı, uyuşmazlığın 15.09.2011 tarihli sözleşmeden kaynaklandığı, müzekkere ile gönderilen belgelerin dava konusu işe ait olmadığı anlaşılmıştır.
+Bu durumda mahkemece; ... Bölge Müdürlüğü'ne müzekkere yazılarak taraflar arasında imzalanan 15.09.2011 tarihli Hizmet Satın Alma sözleşmesine ait ... ve Yukarı ... köyleri için düzenlenen geçici kabul tutanaklarının temini, geçici kabul tutanakları yoksa ya da düzenlenmedi ise bunun nedeninin bir tutanağa bağlanarak tutanağın gönderilmesi 2. bir geri çevirmeye mahal bırakmaksızın ikmâli ile dosyanın Dairemize gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 20.12.2018 gününde oybirliğiyle karar verildi.
