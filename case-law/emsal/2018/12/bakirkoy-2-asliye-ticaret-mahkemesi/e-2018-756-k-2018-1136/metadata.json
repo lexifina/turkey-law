@@ -1,0 +1,14 @@
+{
+  "court": "Bakırköy 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bakırköy 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/756",
+  "karar_no": "2018/1136",
+  "decision_date": "2018-12-21",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=459877100",
+  "source_id": "459877100",
+  "source_sha256": "6a61fe40b4e9fb4b5f610b8cc174771bfdeba9c5dc0d4c2b822792692418e39a",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:459877100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
