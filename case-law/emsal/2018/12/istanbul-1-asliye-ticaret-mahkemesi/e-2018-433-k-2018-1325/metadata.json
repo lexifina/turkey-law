@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/433",
+  "karar_no": "2018/1325",
+  "decision_date": "2018-12-21",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=457653000",
+  "source_id": "457653000",
+  "source_sha256": "40b67a0c52be9949fbaba40b3bc8b3491300e5561c07012e8bb11adb5b00797f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:457653000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
