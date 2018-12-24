@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/13336 E. , 2018/11005 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Proje Mimarlık İnş. Dış. Tic. Ltd. Şti. aralarındaki dava hakkında ... 22. İş Mahkemesince verilen 19/04/2016 günlü ve 2015/444 Esas, 2016/234 Karar sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Ticaret Sicil Memurluğu yazısına göre ... Proje Mimarlık İnş. Dış. Tic. Ltd. Şti. adlı davalı şirkete tasfiye memuru atandığı ve davalı şirketin tasfiye halinde olması karşısında; tasfiye memurunun adı ve adresi usulünce tespit edilerek tebligatın yapıldıktan sonra sonra gönderilmek üzere dosyanın mahallîne GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 24/12/2018 gününde oybirliğiyle karar verildi.
