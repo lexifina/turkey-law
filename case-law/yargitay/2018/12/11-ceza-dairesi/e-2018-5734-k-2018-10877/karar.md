@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/5734 E. , 2018/10877 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Beraat
+
+Sanığa yüklenen “2004 takvim yılında sahte fatura düzenlemek” suçunun gerektirdiği cezasının türü ve üst sınırına göre, suç tarihinde yürürlükte bulunan ve sanık lehine olan 765 sayılı TCK’nin 102/4 ve 104/2. maddelerinde öngörülen 7 yıl 6 aylık uzatılmış dava zamanaşımının, suç tarihinden hüküm tarihine kadar gerçekleştiği; “2005 takvim yılında sahte fatura düzenlemek” suçu yönünden ise en aleyhe kabul ile son faturanın düzenlendiği 31.12.2005 tarihinin suç tarihi olduğu kabul edilerek, 5237 sayılı Türk Ceza Kanunu’nun 7 ve 5252 sayılı Türk Ceza Kanunu’nun Yürürlük ve Uygulama Şekli Hakkında Kanun’un 9. maddeleri hükmü karşısında, suç tarihi itibariyle yürürlükte bulunan Kanunda öngörülen cezasının türü ve üst sınırına göre, 5237 sayılı Kanun’un 66/1-e ve 67/4. maddelerinde yer alan 12 yıllık uzatılmış dava zamanaşımının suçun işlendiği 31.12.2005 tarihinden hüküm tarihine kadar gerçekleştiği gözetilmeden, düşme yerine beraat hükümleri kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkındaki kamu davalarının gerçekleşen dava zamanaşımı nedeniyle CMK'nin 223/8. maddeleri uyarınca DÜŞMESİNE, 24/12/2018 tarihinde oy birliğiyle karar verildi.
