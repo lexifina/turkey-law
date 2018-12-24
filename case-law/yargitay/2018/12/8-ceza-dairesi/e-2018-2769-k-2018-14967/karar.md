@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/2769 E. , 2018/14967 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 17.05.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca mahkumiyetine dair; ... (Kapatılan) 18. Asliye Ceza Mahkemesinin 26.03.2015 gün ve 2015/171 esas, 2015/205 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+UYAP ortamında yapılan incelemede; sanık hakkında aynı fiil nedeniyle ... (Kapatılan) 15. Asliye Ceza Mahkemesi'nin 2015/122 esas sayılı dosyasında 6136 sayılı Yasaya aykırılık suçundan daha önce dava açıldığının anlaşılması karşısında, CMK.nun 223/7. madde ve fıkrası uyarınca mükerrer davanın reddine karar verilmesi yerine yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince BOZULMASINA, 24.12.2018 gününde oybirliğiyle karar verildi.
