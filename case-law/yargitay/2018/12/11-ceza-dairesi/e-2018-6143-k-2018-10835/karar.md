@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2018/6143 E. , 2018/10835 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşa uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanıkların diğer temyiz itirazları yerinde görülmemiştir, ancak;
+1-Yargılama gideri olarak hesaplanan miktarın CMK'nin 324/4. maddesine 6352 sayılı Kanun’un 100. maddesiyle eklenen değişiklik doğrultusunda terkin edilecek miktar olan 20,00 TL'nin altında olması nedeniyle hazineye yükletilmesi yerine sanıklardan tahsiline karar verilmesi,
+2-5237 sayılı TCK’nin 53. maddesinin uygulanmasının, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı uyarınca yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Kanun’un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; yargılama giderlerine ilişkin bölümün hüküm fıkrasından çıkarılarak yerine “9,00 TL yargılama giderinin hüküm tarihi itibarıyla 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 106. maddesindeki terkin edilmesi gereken tutar olan 20,00 TL'den daha az olması nedeniyle, 5271 sayılı CMK'nin 324/4. maddesi gereğince hazineye yükletilmesine" ibaresinin yazılması; TCK'nin 53. maddesinin uygulanması ile ilgili bölümlerin hüküm fıkralarından çıkarılması ve yerlerine ''Anayasa Mahkemesinin 08.10.2015 tarihli iptal kararından sonra oluşan duruma göre, sanık hakkında TCK'nin 53. maddesinin 1. ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına'' ibarelerinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 24.12.2018 tarihinde oy birliğiyle karar verildi.
