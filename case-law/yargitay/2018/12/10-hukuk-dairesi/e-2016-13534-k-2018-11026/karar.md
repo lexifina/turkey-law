@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/13534 E. , 2018/11026 K.
+
+"İçtihat Metni"... adına Av. ... ile 1- ... Başkanlığı adına Av.... 2- ... İnş. Tic. ve San. A.Ş. 3- ... Suları San. Tic. Ltd. Şti. 4- ... İnş. Petrol San. Tic. Ltd. Şti. adlarına Av. ... aralarındaki dava hakkında ... ... 20. İş Mahkemesi'nden verilen 12.05.2016 günlü ve 2013/982-2016/146 sayılı hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Yeniden geri çevirmeye neden olunmayacak şekilde; konuya ilişkin işçilik alacağı dosyası olan ve kesinleştiği anlaşılan ... ... 21. İş Mahkemesinin 2015/262-2015/347 sayılı dosya aslı ve ekli delil dosyasının celp edilerek, iş bu dosyaya eklendikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 24.12.2018 gününde oybirliğiyle karar verildi.
