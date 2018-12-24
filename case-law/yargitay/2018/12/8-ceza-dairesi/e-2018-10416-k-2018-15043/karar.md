@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2018/10416 E. , 2018/15043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakkı olmayan yere tecavüz
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Kesinleşen hükümlerde 1 Haziran 2005 tarihinden sonra yürürlüğe giren yasaların hükümlü lehine olup olmadığının belirlenmesi için yapılan uyarlama yargılamasının 5252 sayılı yasanın 9. maddesi kapsamında bulunmadığı, Yargıtay Ceza Genel Kurulu'nun 2011/3...66, 2011/96 karar sayılı emsal kararında belirtildiği üzere, 5275 sayılı Yasanın 98, 101. maddeleri uyarınca itiraza tabi olup temyiz olanağı bulunmadığından suçtan zarar gören kurum vekillerinin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 317. maddesi uyarınca REDDİNE, CMK.nun 264. maddesine göre kanun yolunun belirlenmesinde yanılma, başvuranın hakkını ortadan kaldırmayacağından gereğinin mahallinde takdir ve ifasına, 24.12.2018 gününde oy birliğiyle karar verildi.
