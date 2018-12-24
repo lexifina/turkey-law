@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/19086 E. , 2018/16210 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın, mağdurun evine saat 23.00 sıralarında misafir olarak geldiği sırada çantasındaki parayı çalması biçimindeki eyleminin, 5237 sayılı TCK'nın 142/2-h maddesinde tanımlanan suçu oluşturduğu gözetilmeden, suç vasfının değerlendirilmesinde yanılgıya düşülerek aynı Kanun'un 141/1. maddesi uyarınca hüküm kurulması, yine hırsızlık suçunun gece vakti işlendiğinin anlaşılması karşısında, sanık hakkında TCK'nın 143/1 maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni, yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 tarihli ve 2014/140E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında mükerrirliğe esas alınan Adana 6. Asliye Ceza Mahkemesinin 18.06.2013 tarihli ve 2013/381 E., 2013/549 K. sayılı ilamında üç ayrı suçtan hükümlülük kararı bulunması karşısında, 5275 sayılı Kanun’un 108/2. maddesi dikkate alınarak, en ağır cezaya ilişkin hükümlülüğün mükerrirliğe esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK’nın 321.maddesi gereğince BOZULMASINA, ancak bu aykırılığın aynı Kanun’un 322.maddesine göre düzeltilmesi mümkün olduğundan, hüküm fıkrasından 5237 sayılı TCK’nın 58.maddesinin uygulanmasına ilişkin bölüm çıkartılarak yerine “sanığın adli sicil kaydına esas Adana 6. Asliye Ceza Mahkemesinin 18.06.2013 tarihli ve 2013/381 E., 2013/549 K. sayılı ilamına konu hırsızlık suçu nedeniyle hükmolunan 1 yıl 4 ay 7 gün hapis cezasına ilişkin mahkûmiyet hükmünün mükerrirliğe esas alınmasına” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 24.12.2018 gününde oybirliğiyle karar verildi.
