@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2018/2779 E. , 2018/14966 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına göre; sanığın suça konu 6...015323 seri no'lu tabanca nedeniyle mahkumiyetine karar verildiği anlaşılmakla yapılan incelemede;
+Kriminal Polis Laboratuvarı Müdürlüğü'ne ait raporda namlusu içerisinde gaz ayırıcı parçasının bulunduğu, gaz ayırıcı parçasının ortasındaki boşluktan uygun çapta özel şekil ve nitelikteki saçma, kurşun ve metal küre gibi cisimlerin geçebileceği, silahın orjinal haline göre değişiklik yapıldığını gösterir herhangi bir bulgu ve emareden bahsedilmemesi, Adli Tıp Kurumu Başkanlığı'nın raporunda namlu içinde bulunan gaz ayırıcı parçasının ortasındaki boşluktan uygun çapta özel şekil ve nitelikte saçma, kurşun, metal küre vb. bir cisim geçebileceği dolayısıyla ses ya da gaz fişeği atabileceği gibi namlu iç çapından geçebilecek çapta saçma tanesi veya özel şekil ve nitelikteki benzeri maddelerin konulması suretiyle elde edilen özel nitelikli fişekleri de atabilecek özellikte bulunan tabancanın üretim aşamasında mı bu şekilde üretildiği, yoksa sonradan mı üzerinde değişiklik yapıldığı hususunda bir değerlendirme yapılamayacağını, fabrikasyon üretiminin bu şekilde olup olmadığı hususunda üretici firmadan görüş alınmasının uygun olduğunun belirtilmesi, üretici firmanın belirtilen seri numarasına ait bir tabanca üretmediklerini bildirmesi ve sanıkta özel yapım mermi de ele geçirilememiş olması karşısında; bizatihi suç teşkil eden 6136 sayılı Yasa kapsamındaki tabancanın müsaderesi ile tüm aşamalarda suça konu silahın kuru...sıkı tabanca olduğunu savunan ve ele geçen tabancanın vasıflarını bilerek bulundurduğuna dair her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmayan sanığın beraatine karar verilmesi yerine yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince BOZULMASINA, 24.12.2018 gününde oybirliğiyle karar verildi.
