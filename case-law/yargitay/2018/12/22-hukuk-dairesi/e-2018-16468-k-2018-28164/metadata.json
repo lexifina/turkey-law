@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "22. Hukuk Dairesi",
+  "chamber_as_listed": "22. Hukuk Dairesi",
+  "esas_no": "2018/16468",
+  "karar_no": "2018/28164",
+  "decision_date": "2018-12-24",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=473744400",
+  "source_id": "473744400",
+  "source_sha256": "f66906e47d4a78525749016385c4d0f86afeea271c0a1c8cd98ccd0f748ef42e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:473744400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
