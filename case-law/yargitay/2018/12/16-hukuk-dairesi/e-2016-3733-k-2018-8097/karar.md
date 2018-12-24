@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/3733 E. , 2018/8097 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sonucu ... İlçesi, Gürdere Köyü çalışma alanında bulunan 102 ada 15 parsel sayılı 54.262,15 metrekare yüzölçümündeki taşınmaz, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiştir. Davacı ..., 4753 sayılı Yasa ile oluşan tapu kaydına ve taşınmazların 1936 yılından beri Hazinenin hüküm ve tasarrufunda olduğu iddiasına dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve ... tapusunun oluşturulduğu tarihe kadar 3402 sayılı ... Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre davacı ... vekilinin sair temyiz itirazları yerinde değildir. Ancak, dava tapu iptali ve tescil davası olup çekişmeli taşınmaz tapuda kayıtlı olduğuna göre davanın reddine karar verilmesi ile yetinilmesi gerekirken, çekişmeli taşınmazın tespit gibi tesciline karar verilmesi isabetsiz ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, kararın hüküm fıkrasının 2. bendinin hüküm yerinden çıkartılarak hükmün DÜZELTİLMİŞ bu şekliyle ONANMASINA, 24.12.2018 gününde oybirliğiyle karar verildi.
