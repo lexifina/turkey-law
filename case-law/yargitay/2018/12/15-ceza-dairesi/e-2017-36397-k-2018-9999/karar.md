@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/36397 E. , 2018/9999 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK' nun 157/1, 53, 58. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın Başbakanlık görevlileriyle ilişkisi olduğu ve onlar nezdinde hatırı sayıldığından bahisle katılanı bir kamu görevine aldırabileceğini vaad ederek hileli davranışlar sergilediği ve haksız yarar sağladığı, bu suretle atılı nitelikli dolandırıcılık suçunu işlediği iddia edilen olayda; sanığın savunması, katılan ve tanık beyanları, tutanaklar, banka bilgileri, dikkate alındığında eylemin suç tarihi itibariyle basit dolandırıcılık kapsamında kaldığı bu suçtan uzlaşma sağlanamadığına dair rapor ile dosya kapsamından sanığın üzerine atılı dolandırıcılık suçunu işlediğine yönelik mahkeme kabulünde bir isabetsizlik görülmemiş, sanığın 5237 sayılı TCK'nın 43/1 maddesi kapsamında, aynı suç işleme kararıyla Kanun'un aynı hükmünü değişik zamanlarda birden fazla kez ihlal ederek haksız menfaat temin etmiş olması karşısında, sanık hakkında zincirleme suç hükümlerinin uygulanmayarak eksik ceza tayin edilmesindeki isabetsizlik aleyhe temyiz bulunmadığından bozma nedeni yapılmamış, sanığın tekerrüre esas alınan ilama konu hakaret suçunun uzlaşma kapsamında bulunması karşısında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin verilen kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazının reddiyle hükmün ONANMASINA, 24/12/2018 tarihinde oybirliğiyle karar verildi.
