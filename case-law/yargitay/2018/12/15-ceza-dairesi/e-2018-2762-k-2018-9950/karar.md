@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/2762 E. , 2018/9950 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK 157/1, 52, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dairemizce, uzlaştırma hükümlerinin uygulanması gerektiğinden bahisle hükmün bozulması üzerine, taraflar arasında uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Katılanın, adına tescilli .... plakalı aracı internet üzerinden satışa çıkardığı, sanığın 19/02/2013 günü telefonla arayarak araç ile ilgili pazarlık yaptığı ve 24.250 TL karşılığında anlaştıkları, 20/02/2013 tarihinde aracın satış işlemlerini yapmak üzere .... . Noterliğinde katılan ile sanık ve temyiz dışı sanığın buluştukları, noter satış işlemleri yapıldığı sırada, katılanın hesap numarası vererek sanıktan araç bedelinin banka hesabına yatırmasını istediği, sanığın temyiz dışı sanık ...'ı para yatırması için bankaya gönderdiği, noterde satış işlemlerinin tamamlandığında katılanın hesabına paranın yatmadığını söylemesi üzerine sanığın, temyiz dışı sanık ... tarafından düzenlenen 24.250 TL bedelli üzerinde tanzim ve vade tarihi, alacaklısı ve yazı ile miktarı yazılı bulunmayan teminat senedini düzenleyerek katılana verdiği, katılanın araç bedelinin hesabına yatırılacağı inancı ile .... Noterliğince düzenlenen 20/02/2013 tarih ve 2978 yevmiye nolu araç satış sözleşmesini imzaladığı ve aracı sanık ve temyiz dışı sanığa teslim ettiği, araç bedelinin ödenmediği ve aynı gün aracın .... a satıldığı, bu şekilde sanığın dolandırıcılık suçunu işlediği iddia edilen somut olayda; sanığın savunması, katılan beyanı, uzlaştırma raporu ve tüm dosya kapsamından sanığın mahkumiyetine dair hükümde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair nedenlere ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 24/12/2018 tarihinde oybirliğiyle karar verildi.
