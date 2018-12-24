@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2018/15216 E. , 2018/14094 K.
+
+"İçtihat Metni"MAHKEMESİ : Bursa Bölge Adliye Mahkemesi 6. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu bonoya dayalı kambiyo takibinde dayanak senedin ödeme emri ekinde gönderilmediği şikayeti ile borca itirazda bulunduğu mahkemece istemin reddine karar verildiği borçlunun süresinde süre tutum dilekçesi sunduğu, gerekçeli kararın 28/02/2018 tarihinde tebliği üzerine yasal sürede (06/03/2018 tarihinde) gerekçeli istinaf dilekçesi sunulması nedeniyle istinaf sebeplerinin incelenmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Davacının temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi 6. Hukuk Dairesi'nin 12.06.2018 tarih ve 2018/1378 Esas - 2018/1242 Karar sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca BOZULMASINA, peşin alınan harcın istek halinde iadesine, dosyanın kararı veren Bölge Adliye Mahkemesine gönderilmesine, 24/12/2018 gününde oy birliğiyle karar verildi.
