@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2016/3249 E. , 2018/12724 K.
+
+"İçtihat Metni"MAHKEMESİ : Ticaret Mahkemesi
+
+Taraflar arasındaki, trafik kazası nedeniyle maddi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kabulüne ilişkin verilen hüküm, davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkilinin murisinin kendi kusuruyla neden olduğu çift taraflı trafik kazasında vefat ettiğini, ceza davasında alınana kusuru raporunda müvekkilinin murisi Hasan'ın %100 kusurlu bulunduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL destek tazminatının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
+Davalı vekili, kazanın meydana gelmesinde tüm kusurun davacının murisinde olduğunu be nedenle talebin teminat dışı kaldığını belirterek davanın reddini talep etmiştir.
+Mahkemece davanın kabulü ile 65.485,26 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmiş; hüküm, süresi içerisinde davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava trafik kazası nedeniyle destekten yoksun kalma tazminatı talebine ilişkidir.
+Destek tazminatının hesabında, davacının gelirinin doğru biçimde belirlenmesi, tazminatın doğru tespitinde önemli bir yer tutmaktadır. Çalışma hayatının aktif çalışma dönemi ve emeklilik dönemi olan pasif devre olarak ayrılması ve pasif
+devrede zararın asgari geçim indirimsiz asgari ücret düzeyinde bir zarar olacağının kabulünün gerektiği Dairemizin yerleşmiş içtihatlarındandır. Pasif devre zararının hesaplanması sırasında esas alınan ücret, bir çalışmanın karşılığı değil, ekonomik bir değer taşıyan yaşamsal faaliyetlerin sürdürülmesinin karşılığıdır. Hal böyle olunca da ücretle fiilen çalışanlara uygulanmak için getirilen asgari geçim indiriminin, ücretli bir çalışmanın söz konusu olmadığı pasif dönem (devre) zararının hesaplanmasında dikkate alınamayacağı açıktır. Zira, asgari geçim indirimi (AGİ), ücretin eki olmadığından, tazminat alacaklarının hesaplanmasına esas ücrete dahil edilemez.
+Somut olayda, hükme esas alınan bilirkişi raporunda aktif ve pasif dönem ayrımı yapılmamış her iki dönem için de net asgari ücret üzerinden hesap yapılmıştır. Davacının pasif dönemine ilişkin tazminata esas geliri belirlenirken AGİ dahil edilmiş asgari ücret üzerinden hesaplama yapılması hatalıdır. Davacının minibüs şoförü olarak çalıştığı bilinmekte olduğuna göre, öncelikle davacının kaç yaşına kadar bu işe davam ettiği, yani aktif çalışma döneminin kaç yaşında sona erdiği tespit edilmeli, daha sonra ise, aktif ve pasif çalışma dönemleri birbirinden ayrılarak pasif döneme ilişkin hesaplamanın, AGİ dahil edilmemiş asgari ücret üzerinden yapılması konusunda, ek rapor alındıktan sonra, varılacak sonuca göre bir karar verilmesi gerekirken yazılı olduğu şekilde hüküm kurulması doğru değildir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 25/12/2018 gününde oybirliğiyle karar verildi.
