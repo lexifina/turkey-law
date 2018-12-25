@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/21694 E. , 2018/11079 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesi'nden verilen 26.05.2015 günlü ve 2013/463 E. - 2015/330 K. sayılı hükmün, temyizen incelenmesi davalı ... Başkanlığı avukatı tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dosya arasından, aylık bağlanan davacı hakkında tahsis dosyası içerisindeki tüm verilerin, özellikle davacıya bağlanan taban aylık bakımından 2829 Sayılı Yasa ile hizmet birleştirilmesi işlemine esas olacak şekilde 2926 Sayılı Kanun kapsamında sigortalılık dosyası ile basamak seyrine dair veriler ve açıklamalı bilgileri içerir belgeler ile tahsis dosyasının tamamının onaylı ve okunaklı bir suretinin davalı Kurumdan temini ile açıklamalı tahsis kararının onaylı ve okunaklı bir suretinin kurumdan celbi sağlandıktan sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderildikten sonra incelenmesine, 25.12.2018 gününde oy birliği ile karar verildi.
