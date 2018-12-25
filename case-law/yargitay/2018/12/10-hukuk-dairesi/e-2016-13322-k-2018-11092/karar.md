@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/13322 E. , 2018/11092 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... San. ve Tic.A.Ş. adına Av. ... 2-... arasındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 12.05.2016 günlü ve 2014/506 Esas 2016/232 Karar sayılı hükmün, davacı ... Başkanlığı ve davalı ... San. ve Tic. A.Ş. vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Eldeki dosyada, aleyhe hüküm kurulan davalı...’a gerekçeli karar ve temyiz dilekçesinin tebliğ edilmediği anlaşılmakla, Mahkemece, adı geçen davalı...’a 7201 sayılı Kanun hükümleri uyarınca yöntemince gerekçeli karar ve temyiz dilekçesi tebliğ edildikten ve temyiz süresi geçtikten sonra, gerekirse 6100 sayılı HMK’nın 366 ve 346. maddelerindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 25.12.2018 gününde oybirliğiyle karar verildi.
