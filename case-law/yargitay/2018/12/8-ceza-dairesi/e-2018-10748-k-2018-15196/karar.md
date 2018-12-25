@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/10748 E. , 2018/15196 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 20.12.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 15/1. madde ve fıkrası uyarınca mahkumiyetine dair; ... 29. Asliye Ceza Mahkemesinin 23.06.2015 gün ve 2015/354 esas, 2015/404 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Gerekçeli karar başlığında suç tarihinin 29.07.2010 yerine 2010 yazılması mahallinde düzeltilebilir yazım hatası kabul edilmiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın eksik inceleme ile lehe hususlar değerlendirilmeden karar verildiğine, cezanın ertelenmesi gerektiğine yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 25.12.2018 gününde oybirliğiyle karar verildi.
