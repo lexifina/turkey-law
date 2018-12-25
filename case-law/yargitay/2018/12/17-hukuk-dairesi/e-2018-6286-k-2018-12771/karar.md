@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2018/6286 E. , 2018/12771 K.
+
+"İçtihat Metni"
+Davacılar ..., ..., ..., ..., ... ile davalılar ... ve ... aralarındaki dava hakkında ... 2. Asliye Hukuk Mahkemesi’nden verilen 11/03/2003 gün ve 2003/27-2003/71 sayılı kararın Dairemiz’in 28/06/2018 gün ve 2015/12146-2018/6529 sayılı kararı ile hükmün onanmasına karar verilmiş olup, süresi içinde davacılar vekili tarafından karar düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2018 tarihinden itibaren 15.911 TL olarak belirlenmiştir. Davacılar ... ve ... ayrı ayrı 1.000,00’er TL manevi, davacılar ... ve ... ayrı ayrı 750,00’şer TL manevi tazminat talep etmiş, mahkemece davanın kısmen kabulü ile davacılar ... ve ... için ayrı ayrı 750,00’şer TL manevi, davacılar ... ve ... için ayrı ayrı 400,00’şer TL manevi tazminata hükmedilmiştir. Dairemizin onama ilam tarihi dikkate alındığında, davacılar vekilinin karar düzeltme dilekçesinin miktar itibariyle ayrı ayrı REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davacılara geri verilmesine 25/12/2018 tarihinde oybirliğiyle karar verildi.
