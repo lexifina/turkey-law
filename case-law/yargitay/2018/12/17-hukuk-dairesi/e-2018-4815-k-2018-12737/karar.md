@@ -1,0 +1,20 @@
+17. Hukuk Dairesi 2018/4815 E. , 2018/12737 K.
+
+"İçtihat Metni"MAHKEMESİ : Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, 04/08/2009 tarihinde ... plaka sayılı aracın sebebiyet verdiği yaralamalı ve maddi hasarlı trafik kazasında araçta yolcu olarak bulunan müvekkili ...'in ağır yaralandığını, ... plakalı aracın kaza tarihinde davalı nezdinde ZMSS ile sigortalı olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydı 8.000,00 TL maddi tazminatın ihbar tarihinden itibaren işleyecek faizi ile davalıdan tahsilini talep etmiş, yargılama sırasında talebini yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davanın limitle sınırlı olmak kaydı ile 30.625,42 TL nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazası sonucu yaralanmadan kaynaklanan maddi tazminat istemine ilişkindir.
+“Cismani Zarar Halinde Lazım Gelen Zarar ve Ziyan” başlığı altında düzenlenen BK'nın 46. maddesinde, bedensel zarara uğranılması nedeni ile talep edilebilecek zarar türleri belirtilmekrtedir. Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir.
+Sözkonusu belirlemenin ise Adli Tıp Kurumu 3. İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin
+gerçekleştiği tarihte yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekmektedir.(HGK 17.06.2015 tarih, 2013/17-2423 esas, 2015/1661 karar sayılı ilamı)
+Mahkemece, davacının kaza nedeniyle meydana gelen işgücü kaybı hususunda ... Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı Başkanlığı tarafından düzenlenen 09/05/2014 tarihli ve %28 oranında maluliyet olduğunu belirten raporu hükme esas alınmış ise de bu rapor, Dr. ... Devlet Hastanesi'nin %17 maluliyet oranına ilişkin 17/01/2011 tarihli Özürlü Sağlık Kurulu raporuyla çelişki arzetmektedir. Dosya içinde davacının maluliyetine ilişkin çelişkili iki ayrı rapor bulunmaktadır. Eksik inceleme ile hüküm kurulamaz.
+Bu durumda mahkemece, raporlar arasındaki çelişkinin giderilmesi açısından ATK'dan usulüne uygun, denetime ve hüküm kurmaya elverişli olacak şekilde davacının maluliyet oranının belirlenmesi amacıyla rapor alınıp sonucuna göre göre hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+2-Davalı ... şirketi tarafından davacıya 27/3/2012 tarihinde 955,00 TL ödeme yapılmış olup, mahkemece hükme esas alınan hesap bilirkişi raporunda, davalı tarafından dava tarihinden önce davacıya yapılan ödeme hesaplanan tazminattan tenzil edilmemiştir. Davalı tarafından yapılan ödemeyi tazminat hesabı yapılmadan önce alan davacı, hesap tarihine kadar geçen süre nedeni ile aldığı paranın yasal faizi kadar kazanım da elde etmiş olup zarar ve yararın denkleştirilmesi ilkesi gereğince, davacıya yapılan ödemenin, ödeme günü ile tazminatın hesaplandığı güne kadar geçen süredeki işlemiş yasal faizi ile birlikte hesaplanan tazminattan indirilmesi gerekir.
+Bu durumda, mahkemece, yapılan ödemenin güncellenerek mahsubu için hesap bilirkişisinden ek rapor aldırılarak, sonucuna göre karar verilmesi gerektiğinin gözetilmemesi doğru değildir.
+SONUÇ:Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 25/12/2018 gününde oybirliğiyle karar verildi.
