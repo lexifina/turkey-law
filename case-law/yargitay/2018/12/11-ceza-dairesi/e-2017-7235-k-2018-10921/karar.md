@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/7235 E. , 2018/10921 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Beyoğlu Cumhuriyet Başsavcılığı'nın 26.07.2010 tarih ve 2010/15068 esas sayılı iddianamesi ile sanık hakkında “defter belge ibraz etmemek” suçundan da kamu davası açılmış ise de; sanık hakkında bu suçtan dolayı verilmiş bir mütalaa bulunmadığı, ...Vergi Dairesi Başkanlığı’nın 07.06.2010 tarihli mütalaasının 213 sayılı Kanun'un 359/b maddesinde düzenlenen “Belgeleri Maliye Bakanlığı ile anlaşması olmadığı halde basanlar ile sahte olarak basanlar veya bu belgeleri kullananlar” ile “Vergi kanunlarına göre tutulan veya düzenlenen ve saklanma ve ibraz mecrubiyeti bulunan; defter kayıt ve belgeleri yok edenler veya defter sahifelerini yok ederek yerine başka yapraklar koyanlar veya hiçbir yaprak koymayanlar veya belgelerin asıl veya suretlerini tamamen veya kısmen sahte olarak düzenleyenler veya bu belgeleri kullananlar” suçuna ilişkin olduğu anlaşılmakla; öncelikle durma kararı verilip, 213 sayılı VUK'nin 367. maddesi gereğince defter belge ibraz etmemek suçundan dava şartı olan mütalaanın verilip verilmeyeceği Vergi Dairesi Başkanlığından sorulup sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 25.12.2018 tarihinde oy birliği ile karar verildi.
