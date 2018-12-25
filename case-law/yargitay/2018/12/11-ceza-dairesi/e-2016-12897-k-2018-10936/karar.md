@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/12897 E. , 2018/10936 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu‘nun 08.11.2018 tarihli 2018/427 Esas ve 2018/517 Karar sayılı ilamı ile sahte fatura düzenleme ve kullanma suçlarında suça konu faturaların, 213 sayılı VUK‘nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığının anlaşılması ve 5271 sayılı CMK’nin 217. maddesi uyarınca duruşmadan edindiği kanaate göre delilleri değerlendirip suçun sübutu yönünden vicdani kanıya ulaşan mahkemenin takdir ve kabulünde bir isabetsizlik görülmediğinden tebliğnamedeki bozma düşüncesine iştirak edilmemiş, sanık ... hakkında defterlere kaydı gereken hesap ve işlemleri vergi matrahını azaltacak şekilde tamamen veya kısmen başka defter, belge ve diğer kayıt ortamına kaydetmek suçundan hüküm kurulurken 213 sayılı yasanın 359/a-1 fıkrası yerine 359/a-2 fıkrasının yazılmış olması mahallinde düzeltilebilir maddi hata olarak kabul edilmiş, 5237 sayılı TCK’nin 53. maddesinin uygulanmasında, Anayasa Mahkemesi'nin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanıkların suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, cezaları artırıcı ve azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış ve incelenen dosyaya göre verilen hükümlerde eleştiri dışında bir isabetsizlik görülmemiş olduğundan, sanıklar müdafinin yerinde görülmeyen temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 25.12.2018 tarihinde oy birliği ile karar verildi.
