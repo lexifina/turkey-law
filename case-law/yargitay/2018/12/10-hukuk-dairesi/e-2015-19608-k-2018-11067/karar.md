@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2015/19608 E. , 2018/11067 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... Başkanlığı adına Av. ... 2-... adına Av. ... arasındaki dava hakkında ... 2. İş Mahkemesinden verilen 23.06.2015 günlü ve 2012/61 E. - 2015/304 K. sayılı hükmün, temyizen incelenmesi davacı ... ve davalı Kurum avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Dosya arasından, dosya gönderme formu ve kontrol formunda, davalılardan Kurum avukatının 14.07.2015 tarihinde temyiz dilekçesini mahkemeye verdiği belirtilse de, verilen temyiz dilekçesinde herhangi bir tarih ve hâkim havalesi bulunmadığı gibi uyap kayıtlarında da temyiz istemine ilişkin e- imzalı herhangi bir belgeye rastlanılmadığından, davalı Kurumun süresi içinde temyiz isteminde bulunup bulunmadığı hususunda, temyiz defteri örneği de celp edilerek kayıtların irdelenmesi ile buna dair belgelerin dosya arasına alınmasından sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderildikten sonra incelenmesine, 25/12/2018 gününde oy birliği ile karar verildi.
