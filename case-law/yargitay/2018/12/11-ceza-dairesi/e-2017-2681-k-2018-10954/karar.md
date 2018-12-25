@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2017/2681 E. , 2018/10954 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+1- 5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; 213 sayılı Yasanın 367. maddesi uyarınca dava şartı olan mütalaaya uygun olarak 12.02.2013 tarihli iddianame ile sanık hakkında, “2007 takvim yılında sahte fatura kullanmak” suçundan kamu davası açıldığı, “sahte fatura düzenlemek” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenlemek" ve “sahte fatura kullanmak” suçlarının birbirine dönüşmeyeceği gözetilmeksizin, kararın gerekçesinde sanığın fiilinin “sahte fatura kullanmak” suçunu oluşturduğunun kabul edilmesine rağmen hüküm fıkrasında "sahte fatura düzenlemek" suçundan hüküm kurularak çelişkiye düşülmesi,
+2- Uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nin 53. maddesinin 3. fıkrası uyarınca aynı maddenin 1. fıkrasındaki yazılı hak yoksunluklarına hükmedilmesi gerektiğinin gözetilmemesi,
+3- TCK'nin 51/3. maddesine göre, cezası ertelenen sanık hakkında denetim süresinin alt sınırının hükmolunan ceza miktarından az olamayacağı gözetilmeden, ceza miktarından daha az denetim süresi belirlenmesi,
+4- Aynı takvim yılı içerisinde, değişik tarihlerde birden fazla sayıda fatura kullanan sanık hakkında TCK’nin 43/1. maddesinin uygulanması gerekirken, dosya kapsamıyla örtüşmeyecek şekilde, Sanığın bir suç işleme kararının icrası kapsamında birden fazla kişiye karşı tek bir fiille aynı suçu işlediğinden bahisle TCK’nin 43/2. maddesi uyarınca cezasında artırım yapılarak zincirleme suç unsurlarının takdirinde hataya düşülmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 25.12.2018 tarihinde oy birliğiyle karar verildi.
