@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/3955 E. , 2018/11140 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1... San. ve Tic. A.Ş. adına Av. ... 2-... İnş. Nak. Taah. Pet. Gıda San. ve Tic. Ltd. Şti., İhbar Olunan ... Sigorta A.Ş. adına Av. ... aralarındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesinden verilen 14.03.2018 günlü ve 2016/763 Esas - 2018/158 Karar sayılı hükmün, davalılardan ... Çelik San. ve Tic. A.Ş. avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalılardan ... İnşaat Nak. Taah. Pet. Gıda. San. ve Tic. Ltd. Şti 'nin ticaret sicil adresi ilgili ticaret müdürlüğünden sorularak, adresinin gerekçeli kararın tebliğ edildiği adresten farklı bir adres olması durumunda, gerekçeli karar ile temyiz dilekçesini bu yeni adrese, sicil adresinin gerekçeli kararın tebliğ edildiği adres olması durumunda, temyiz dilekçesinin aynı adrese usulüne uygun tebliği ile temyiz süresi geçtikten sonra dosyanın aynen gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 26.12.2018 gününde oybirliğiyle karar verildi.
