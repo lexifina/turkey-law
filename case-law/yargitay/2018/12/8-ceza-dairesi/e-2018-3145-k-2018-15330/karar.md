@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2018/3145 E. , 2018/15330 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 12.01.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/4. madde ve fıkrası uyarınca mahkumiyetine dair; ADIYAMAN 3. Asliye Ceza Mahkemesinin 29.05.2015 gün ve 2015/469 esas, 2015/575 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+23.09.2011 tarihinde kabaca üst araması yapılan sanıkta 1 adet 6136 sayılı Yasa uyarınca yasak niteliği haiz olduğu ekspertiz raporu ile tespit edilen sustalı bıçak ele geçirilmesi eylemi, suç tarihinde yürürlükte bulunan 5728 sayılı Yasa ile değişik 6136 sayılı Yasanın 15/1. maddesi kapsamında suç teşkil ettiği gözetilmeden suç vasfında yanılgıya düşülerek ve suç tarihinde yürürlükte bulunan 5728 sayılı Yasa ile değişikliğinden öncesi uygulanan adli para cezasının esas alınması suretiyle hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321 ve 326. maddeleri gereğince BOZULMASINA, 26.12.2018 gününde oy birliğiyle karar verildi.
