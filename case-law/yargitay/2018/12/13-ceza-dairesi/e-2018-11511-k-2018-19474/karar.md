@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2018/11511 E. , 2018/19474 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Diğer sanık ...'ın yokluğunda verilen hükmün, sanığın mernis adresi ve aynı zamanda savunmasında bildirdiği adresine tebliğ edilmiş ancak binanın yıkılması nedeniyle tebliğatın iadesi üzerine sanığın mernis adresine tekrar tebliğe çıkartıldığı adresin yetersiz olması nedeni ile iadesi üzerine savunma adresine Tebligat Kanunu 35. maddesine göre tebliğ yapılmak suretiyle hükmün kesinleştirildiği görülmüş ise de, Tebligat Kanunu 10. maddesine göre bilinen en son adreste tebligat yapılamaması halinde, muhatabın adres kayıt sisteminde yer alan adresi araştırılarak buraya tebligat yapılması, bulunmaması halinde, kendisine daha önce kanuni usullere göre tebligat yapılmış olması şartı ile aynı adrese anılan yasanın 35. maddesine göre tebligat yapılması, daha önce kendisine tebligat yapılan adresin olmaması halinde ise, adres araştırması ile yeni adres tespitine çalışılıp, bulunamaması halinde ilanen tebligat yapılması gerektiği, sanığın bilinen adresine ve mernis adresine çıkartılan tebligatın iadesi üzerine, daha önce aynı adrese kanuni usullere göre yapılmış bir tebligat bulunmamasına rağmen, Tebligat Kanunu'nun 35. maddesine göre yapılan tebliğin hukuki geçerliliğinin bulunmadığı anlaşıldığından;gerekçeli kararın usulüne uygun sanığa tebliğatlarının yapılarak, sanık ... yönünden ek tebliğname düzenlendikten sonra incelenmek üzere dosyanın mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.12.2018 tarihinde oybirliğiyle karar verildi.
