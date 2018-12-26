@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/5209 E. , 2018/11167 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1)... adına Av. ... 2)... 3)... Döküm San. ve Mümessillik Ltd. Şti. adlarına Av. ... 4)... adına Av. ... 5)... adına Av. ... arasındaki davada ... ... 2. İş Mahkemesi'nden verilen 19.02.2015 gün ve 2012/743 E. - 2015/78 K. sayılı hükmün temyiz yolu ile incelenmesi davacı Kurum ile davalılardan ..., ..., ... Döküm San. ve Mümessillik Ltd. Şti. ve ... vekilleri tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Görülmekte olan davaya etkisi bulunan ceza davasına ilişkin ... ... 1. Ağır Ceza Mahkemesi'nin 2011/440 Esas sayılı dosyası ile tazminat davası da olup olmadığı araştırılarak bu dosyaların (karar verilmiş ve kesinleşmişse buna ilişkin belgeler de eklenmek suretiyle) eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 26.12.2018 gününde oybirliğiyle karar verildi.
