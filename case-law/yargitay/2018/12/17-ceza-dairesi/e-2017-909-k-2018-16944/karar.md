@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2017/909 E. , 2018/16944 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında TCK'nın 53. maddesinin tatbik edilmemesi isabetsizliği hükmün infazı aşamasında nazara alınabilecek bir eksiklik olarak görülmüş, sanığın şahsi durumu ve TCK'nın 61. maddesi gözetilerek hapis ve adli para cezasından oluşan temel cezanın takdir hakkı kapsamında tayin edildiği, TCK'nın 49. maddesinde tanımlanan süreli hapis cezası ile 52. maddesinde düzenlenen adli para cezasının suçun özelliği ve failin (maddenin gerekçesinde de vurgulanan şekilde elde ettiği kazanç ile ekonomik konumu dahil) durumu dikkate alınarak uygulanan ve 1. maddesinde gösterilen suçun önlenmesi amacına hizmet eden birbirlerinden farklı yaptırımlar oldukları, bu yüzden her iki yaptırımın tıpatıp aynı şekilde uygulanamayacakları, kaldı ki suçun karşılığı olan 165. maddesinde uygulanabilecek üst sınırın (alt sınır gösterilmeksizin) on bin gün olarak belirlendiği, dolayısıyla mahkemenin temel adli para cezasını (52. maddede beş gün olarak gösterilen alt sınır yerine) otuz gün olarak belirlemesinin anılan maddeler gözetildiğinde bütünüyle hakimin takdir hakkı kapsamında kaldığı kabul edildiğinden tebliğnamede ki bozma isteyen görüşe iştirak edilmemiştir.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...'nın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün ONANMASINA, 26.12.2018 gününde oy birliğiyle karar verildi.
