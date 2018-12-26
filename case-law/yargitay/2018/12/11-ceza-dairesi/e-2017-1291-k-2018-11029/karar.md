@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/1291 E. , 2018/11029 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Sanık ... hakkında, suç tarihinde üzerine kayıtlı... plaka sayılı araca ait motorlu araç trafik belgesinin arka yüzündeki 08.09.2009 tarihli araç muayene işlemini sahte olarak düzenlemek sureti ile resmi belgede sahtecilik suçunu işlediği iddiası ile açılan kamu davasında; sanığın savunmalarında işleri yoğun olduğu için aracı ve ruhsatı muayene işleminin yapılması için arkadaşı ...'ya muayene ve komisyon ücreti ile birlikte teslim ettiğini beyan ettiği, tanık olarak dinlenilen ...'nın sanıkla aralarında böyle bir konuşma geçtiğini kabul ettiği ancak kendisine araç ve ruhsatın teslim edilmediğini beyan ettiği anlaşılmakla gerçeğin kuşkuya yervermeyecek şekilde belirlenmesi bakımından, sanığın sahte muayene yaptırmasına sebep olabilecek dava konusu aracın muayene tarihi itibariyle birikmiş vergi borcu ve trafik cezası olup olmadığının araştırılmasından sonra sanığın hukuki durumunun takdir ve tayini yerine eksik araştırma ile yazılı şekilde mahkumiyet kararı verilmesi,
+Kabule göre de; Tekerrüre esas alınan İzmir 5. Asliye Ceza Mahkemesi’nin 2011/31 Esas-2011/24 Karar sayılı ilamının 04/07/2013 tarihinde kesinleştiği, davaya konu suçtan sonra kesinleşen hükmün tekerrüre esas olmayacağı ve adli sicil kaydına göre sanığın tekerrüre esas alınabilecek nitelikte başkaca bir hükümlülüğünün de bulunmadığı gözetilmeksizin sanık hakkında TCK'nin 58. maddesinin uygulanması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK. nin 321. maddesi uyarınca BOZULMASINA, 26.12.2018 tarihinde oy birliği ile karar verildi.
