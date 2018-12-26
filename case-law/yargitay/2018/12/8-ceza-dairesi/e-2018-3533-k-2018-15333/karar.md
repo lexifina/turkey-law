@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2018/3533 E. , 2018/15333 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 6136 sayılı Yasaya aykırılık
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+... Kriminal Polis Laboratuvarı'nın raporunda, suça konu sustalı bıçağın sağlam olduğu, sustalı çakı vasfında kabulünün gerektiği belirtilmesine,mahkemece incelenip yapılan gözlemde ise "Sap kısmının 11, namlu kısmının 8 toplam uzunluğunun ise 19 cm. olduğu, namlunun sol yanında USA Colombia ibaresinin bulunduğu, bir yüzü keskin diğer yüzü küt olduğu, kabzenin sol yanında iki düğme bulunup, düğmelerden bir tanesinin basmayla, bıçağın kendiliğinden açıldığı, diğer düğmenin ise kapalı konumdaki bıçağın açılmasına engel olan bir mekanizmayı işlettiği, bıçağın ancak açma düğmesine basıp diğer elle namluyu tutarak kapatılmak suretiyle kapatılabildiği, sustalı bıçak tarifindeki mekanik olarak tek elle açılıp, tek elle kapatılması özelliğini taşımadığı, açılmasında tek el yeterliyken, kapanmasında tek elin yeterli olmadığı ve kabzenin sağ yanında kemere takma mandalının bulunduğu, bıçağın piyasada dükkanlarda ve işporta da 5...10 TL'ye satılan sıradan bir çakı bıçağından farkı olmadığı, üzerinde kan oluğu olmadığı" şeklinde tespiti ve silah ustasının basit - aletli bir müdahelesi ile yasa kapsamına girme ihtimali karşısında,suça konu bıçağın 6136 sayılı Yasanın 4. maddesi kapsamında olup olmadığının ve arızalı ise basit veya aletli müdahaleyi gerektirip gerektirmeyeceği, hususunda Adli Tıp Kurumundan rapor alınarak çelişki giderilip sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 26.12.2018 gününde oy birliğiyle karar verildi.
