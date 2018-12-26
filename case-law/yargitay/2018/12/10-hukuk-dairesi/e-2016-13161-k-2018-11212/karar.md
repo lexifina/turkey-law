@@ -1,0 +1,30 @@
+10. Hukuk Dairesi 2016/13161 E. , 2018/11212 K.
+
+"İçtihat Metni".....
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, yapılan yargılama sonucunda ilmaında belirttiği gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmü, davalı bakanlık ve ihbar olunan.....vekillerinin temyiz etmeleri üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, davacının ücretli öğretmen olarak 2014 yılından dava tarihine kadar olan sürede davalı bakanlık bünyesinde .......primlerinin eksik yatırılmış olduğu aylarda hizmetlerinin 30 gün olarak çalıştığının tespiti istemine ilişkin olup, mahkemece infaza elverişli olmayan şekilde Davacının davasının kabulü ile, davacının 195 gün hizmetinin tespitine karar verilmiştir.
+1-)Kurumun Fer-i Müdahilliği bakımından; 6552 sayılı Kanunun 11.09.2014 günü yürürlüğe giren 64. maddesiyle 5521 sayılı İş Mahkemeleri Kanununun 7. maddesine eklenen 4. fıkrada, hizmet akdine tabi çalışmaları nedeniyle zorunlu sigortalılık sürelerinin tespiti talebi ile işveren aleyhine açılan davalarda, davanın Kuruma resen ihbar edileceği, ihbar üzerine davaya davalı yanında feri müdahil olarak katılan kurumun, yanında katıldığı taraf başvurmasa dahi kanun yoluna başvurabileceği belirtilmiştir.
+6552 sayılı Kanun ile ilgili olarak öncesinde........sunulan hükümet teklifinde, söz konusu düzenleme 54. madde olarak yer almış, izleyen 55. maddede “5521 sayılı Kanuna aşağıdaki geçici madde eklenmiştir.” denildikten sonra “7 nci maddeye bu Kanunla eklenen dördüncü fıkra hükmü, bu maddenin yürürlüğe girdiği tarihten önce açılmış olan davalarda da uygulanır.” hükmü Geçici 3. madde olarak öngörülmüş, ancak yasalaşma aşamasında anılan Geçici madde çıkarılıp 6552 sayılı Kanunda bu türden düzenlemeye yer verilmemiştir.
+Diğer taraftan, 5521 sayılı Kanunun 15. maddesinde, bu Kanunda açıklık bulunmayan durumlarda Hukuk Muhakemeleri Usulü Kanunu hükümlerinin uygulanacağı, 01.10.2011 günü yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun 66. maddesinde, üçüncü kişinin, davayı kazanmasında hukuki yararı bulunan taraf yanında ve ona yardımcı olmak amacıyla, tahkikat sona erinceye kadar, fer’î müdahil olarak davada yer alabileceği, 447/2. maddesinde, mevzuatta, yürürlükten kaldırılan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununa yapılan yollamaların, Hukuk Muhakemeleri Kanununun bu hükümlerin karşılığını oluşturan maddelerine yapılmış sayılacağı, 448. maddesinde, bu Kanun hükümlerinin, tamamlanmış işlemleri etkilememek kaydıyla derhâl uygulanacağı açıklanmıştır.
+Şu durumda, hizmet tespiti davalarında Kurumun feri müdahilliğine ilişkin hükmün geçmişe yürütüleceği yönündeki düzenlemenin kanun koyucu tarafından benimsenmemiş olması, ayrıca ve özellikle yukarıda değinilen 448. madde kapsamında, Kurum bakımından taraf oluşumu gerçekleştiğinden tamamlanmamış işlemden söz edilemeyeceğinin de belirgin bulunması karşısında 5521 sayılı Kanunun 7. maddesine eklenen 4. fıkranın 11.09.2014 tarihinden önce açılan davalarda uygulanamayacağı, bu tarih sonrası açılan davalarda ise kurumun sıfatının feri müdahil açıktır. 11.09.2014 gününden sonra açılan işbu davada davalı Kurumun feri müdahil olarak benimsenmesi, yerine ihbar olunan olarak görülmesi isabetsiz olup, bozma nedenidir.
+2-)1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 388/1-3. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 297/1-c. maddesinde, bir mahkeme hükmünün kapsamının ne şekilde olması gerektiği açıklanmıştır.
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun “Hükmün Kapsamı” başlıklı 297. maddesinde :
+“(1) Hüküm "Türk Milleti Adına" verilir ve bu ibareden sonra aşağıdaki hususları kapsar:
+a)Hükmü veren mahkeme ile hâkim veya hâkimlerin ve zabıt kâtibinin ad ve soyadları ile sicil numaraları, mahkeme çeşitli sıfatlarla görev yapıyorsa hükmün hangi sıfatla verildiğini.
+b)Tarafların ve davaya katılanların kimlikleri ile ...... kimlik numarası, varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerini.
+c)Tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri.
+ç)Hüküm sonucu, yargılama giderleri ile taraflardan alınan avansın harcanmayan kısmının iadesi, varsa kanun yolları ve süresini.
+d)Hükmün verildiği tarih ve hâkim veya hâkimlerin ve zabıt kâtibinin imzalarını.
+e)Gerekçeli kararın yazıldığı tarihi.
+(2)Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir.” şeklinde düzenleme getirilmiştir. Hükümlerin çelişkiden uzak ve infaza elverişli olması kamu düzeniyle ilgili olup, hükmü temyiz etmeyen yönünden sonuç doğurması gerekeceği de gözetilerek, gerçeğe ve hukuka uygun bir karar verilmesi gerekir.
+
+Yukarıda belirtilen açıklamalar gereğince hükümde tarafların iddia ve savunmalarının özeti yer almalı, taleplerden her biri hakkında karar verilerek taraflara yüklenen borç ve tanınan haklar sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmeli, verilen hüküm infaz edilmeye elverişli olmalıdır.
+Mahkemece, taraflara yüklenen ve tanınan hak ve yükümlülüklerin içermeyecek şekilde, davacının çalıştığı dönemlerin ayrı ayrı gösterilerek infaza elverişli hüküm kurulmaması yerinde görülmemiştir.
+Mahkemece, yukarıda belirtilen maddi ve hukuki olgular gözetilmeksizin yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup bozma nedenleridir.
+O hâlde, davalı bakanlık ve ihbar olunan kurum avukatlarının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 26.12.2018 gününde oybirliği ile karar verildi.
+
+.......
