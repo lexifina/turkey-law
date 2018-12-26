@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/17331 E. , 2018/12626 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı ... ile imzalanan hizmet alım sözleşmeleri gereğince hizmet verdiğini, 5510 Sayılı kanunun 81.maddesine göre hazine tarafından karşılanan %5 ... priminin haksız olarak hak edişlerinden kesildiğini, kesintilerin iadesi için 07.05.2013 tarihinde başvuru yapılmasına rağmen ödeme yapılmadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 113.274,79 TL haksız kesintinin 07.03.2013 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, 113.274,79 TL’nin 07.05.2013 tarihinden (temerrüt tarihinden) işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı ve davacı tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davalının tüm, davacının aşağıdaki bent kapsamı dışındaki sair temyiz itirazlarının reddi gerekir.
+2-Davacı, davalı ile imzalanan hizmet sözleşmeleri süresince hazinece karşılanan sigortalı çalışanlarının %5’lik priminin davalı tarafından haksız olarak kesildiğini ileri sürerek yapılan kesintilerin avans faizi ile birlikte davalıdan tahsili amacıyla eldeki davayı açmış, mahkemece, 113.274,79 TL’nin temerrüt tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir. Davacı tacir olup, bir taraf için ticari olan iş diğer taraf içinde ticari sayılır. Hal böyle olunca, davacı, alacağının avans faizi ile tahsilini isteyebilir. Bu durumda mahkemece, kabul edilen alacağa avans faizi yürütülecek şekilde karar verilmesi gerekirken, yasal faiz uygulanmasına karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, usulün 438/7.maddesi uyarınca hükmün düzeltilerek onanmasına karar verilmesi gerekmiştir.
+SONUÇ; Yukarıda (1) nolu bentte açıklanan nedenlerle davalının tüm, davacının (2) nolu bent kapsamı dışında kalan sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle gerekçeli kararın hüküm fıkrasının birinci bendinde yer alan “.... yasal faizi ile birlikte...,” ibaresinin hükümden çıkartılarak yerine, "....avans faizi ile birlikte....,", ibaresinin yazılmasına, hükmün düzeltilmiş bu şekli ile ONANMASINA, peşin alınan 1.934,40 TL harcın istek halinde davalıya, 25,20 TL harcın davacıya iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 26/12/2018 gününde oybirliğiyle karar verildi.
