@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2017/5000 E. , 2018/17074 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığından diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında, doğrudan verilen 50 gün adli para cezasının, günlüğü 20,00 TL’den çevrilirken 1.000,00 TL yerine 500,00 TL olarak belirlenmesi suretiyle eksik ceza tayini,
+2-28/06/2014 tarihinde Resmi Gazete'de yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; "Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet Savcısı'nın kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir." düzenlemesi gereğince sanık hakkında hükmedilen adli para cezalarının ödenmemesi durumunda, hapse çevrilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısı ve sanık ...’nın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 1412 sayılı CMK'nın 321. maddesi gereğince BOZULMASINA, ancak bu aykırılıklar yeniden yargılamayı gerektirmediğinden, aynı Kanun'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “500,00 TL doğrudan adli para cezası ile cezalandırılmasına” ibaresinin çıkarılarak, yerine “1.000,00 TL doğrudan adli para cezası ile cezalandırılmasına”cümlesinin yazılması ve ayrıca "Ödenmeyen para cezasının hapis cezasına çevrileceğinin sanığa ihtarına," ilişkin kısmın çıkartılması suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 27.12.2018 gününde oy birliğiyle karar verildi.
