@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2018/7510 E. , 2018/7834 K.
+
+"İçtihat Metni"
+
+Sanıklar ..., ..., ..., ..., ... haklarında kişiyi hürriyetinden yoksun kılma suçundan (üçer kez) yapılan yargılama sonucunda; atılı suçtan (üçer kez) mahkumiyetlerine dair İstanbul 5. Ağır Ceza Mahkemesinden verilen 01.10.2013 gün ve 2009/420 Esas, 2013/350 Karar sayılı hükümlerin sanıklar müdafiileri,sanıklar İzzet ve Suat ile O Yer Cumhuriyet Savcısı tarafından temyiz edilmesi üzerine, Dairemizin 23.11.2017 gün ve 2014/10766 Esas, 2017/5894 Karar sayılı ilamı ile onama yönündeki kararına karşı, Yargıtay Cumhuriyet Başsavcılığının 21.09.2018 günlü KD-2018/61631 sayılı itiraznamesi ile 5271 sayılı CMK'nın 308. maddesinin ikinci ve üçüncü fıkraları gereğince itiraz etmesi üzerine dosya Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 23.11.2017 gün ve 2014/10766 Esas, 2017/5894 Karar sayılı onama ilamı usul ve kanuna uygun olup, ileri sürülen itiraz nedenleri yerinde görülmediğinden Reddiyle, CMK'nın 308/2 ve 3. maddeleri uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay Birinci Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 27.12.2018 tarihinde oy birliğiyle karar verildi.
