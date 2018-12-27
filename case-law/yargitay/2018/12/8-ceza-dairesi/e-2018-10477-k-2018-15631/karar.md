@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2018/10477 E. , 2018/15631 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 03.06.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; ... 9. Asliye Ceza Mahkemesinin 24.06.2015 gün ve 2015/376 esas, 2015/679 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Genel güvenliğin kasten tehlikeye sokulması suçundan zamanaşımı süresi içinde bir hüküm kurulması mümkün görülmüştür.
+Dosyada mevcut ekspertiz raporu içeriğinde, davaya konu gaz tabancasının namlusu içerisinde gaz dağılımını temin eden gaz ayırıcı parçasının bulunduğu, bu haliyle uygun çapta, özel şekil ve nitelikte saçma, kurşun, metal küre vb. bir cisim geçebileceği ancak, teknik özelliklerinde sonradan değişiklik yapıldığını gösterir nitelikte herhangi bir bulgu ve emarenin tespit edilmediğinin belirtildiği, özel yapım mermi de ele geçirilememiş olması ve sanığın da silahın kuru sıkı silah olduğunu savunması karşısında sanığın, ele geçen tabancanın vasıflarını bilerek taşıdığına dair her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığı halde, sanığın beraati bizatihi suç teşkil eden tabancanın müsaderesine karar verilmesi yerine, yazılı şekilde mahkumiyetine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 27.12.2018 gününde oybirliğiyle karar verildi.
