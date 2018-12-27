@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2018/5725 E. , 2018/11122 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sanık ... hakkında 2007, 2008 ve 2009 takvim yıllarında sahte fatura kullanmak suçuna iştirak suçundan kamu davası açıldığı ve bu suça ilişkin 213 sayılı Yasanın 367. maddesine göre verilmiş bir mütalaa bulunmadığı anlaşılmış ise de, zamanaşımının olumsuz bir muhakeme şartı olarak kovuşturmaya engel olduğunun anlaşılması karşısında; sanıklara yüklenen "sahte fatura kullanmak ve düzenlemek" suçlarının 213 sayılı VUK'nin 359/b-1. maddesinde öngörülen cezasının miktarı ve üst sınırına göre, suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen asli zamanaşımının, kesici son işlemler olan sanık ...'ın sorgusunun yapıldığı 21.03.2010, sanık ... hakkında ise mahkumiyet kararının verildiği 02.02.2010 tarihlerinden hüküm tarihine kadar gerçekleştiği ve kamu davalarının zamanaşımı nedeniyle düşürülmesi gerektiği gözetilmeden yargılamaya devamla hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanıklar hakkındaki kamu davalarının gerçekleşen asli zamanaşımı nedeniyle 5237 sayılı TCK'nin 66/1-e ve 5271 sayılı CMK'nin 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 27.12.2018 tarihinde oy birliği ile karar verildi.
