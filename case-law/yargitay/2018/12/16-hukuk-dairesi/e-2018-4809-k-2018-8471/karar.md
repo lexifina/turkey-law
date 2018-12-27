@@ -1,0 +1,14 @@
+16. Hukuk Dairesi 2018/4809 E. , 2018/8471 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :ASLİYE HUKUK
+MAHKEMESİ
+DÜZELTME İSTEMİNDE BULUNAN : T.C. BAŞBAKANLIK ... BAŞKANLIĞI
+KARŞI TARAF : ... MİRASÇILARI
+YARGITAY İLAMI TARİH VE NOSU :
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU : KARAR DÜZELTME
+
+Taraflar arasında görülen dava sonucunda verilen kararın bozulmasına ilişkin yukarıda belirtilen ilamın karar düzeltme yolu ile incelenmesi T.C. Başbakanlık ... Başkanlığı tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, mahkeme kararında belirtilip, Yargıtay ilamında benimsenen gerektirici sebeplere göre Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanun'un 442. maddesi uyarınca 314,48 TL para cezasının düzeltme isteminde bulunandan alınmasına, karar düzeltme harcı peşin yatırıldığından red harcı alınmasına yer olmadığına, 27.12.2018 gününde oybirliği ile karar verildi.
