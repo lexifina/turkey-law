@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2016/3713 E. , 2018/12919 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+1-Dosyanın tetkikinde; Hükmü temyiz eden davacı vekilinin 08.02.2016 tarihli temyiz dilekçesi temyiz defterine kaydedilmiş ise de, temyiz karar harcının yatırıldığına ilişkin bir makbuza rastlanmamıştır. Dosya içerisinde 08.02.2016 tarihli maktu temyiz harcı makbuzu incelendiğinde harcı davalı ... vekilinin yatırmış olduğu gözükmekle birlikte davalı ... vekiline ait o tarihli bir temyiz dilekçesi dosya içerisinde ve sistemde görülememiş olup davacı vekilinin temyiz dilekçesine ait temyiz harcının yatırılıp yatırılmadığı, davalı ... vekilinin temyiz dilekçesinin olup olmadığının araştırılması ve gereği üzere işlem yapılması
+2- Davalı ... vekilinin temyiz dilekçesinin davacı vekiline tebliğine dair belgeye dosyada rastlanılmadığından, davacı vekiline davalı ... vekilinin temyiz dilekçesi tebliğ edilmiş ise tebliğ belgesinin dosyaya konulması ya da kayıtlar üzerinde inceleme yapılmak suretiyle tebliğ tarihinin saptanıp bildirilmesi, aksi halde davalı ... vekilinin temyiz dilekçesinin davacı vekiline usulüne uygun şekilde tebliğ ile temyize cevap süresinin beklenmesi, ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 27/12/2018 tarihinde oybirliğiyle karar verildi.
