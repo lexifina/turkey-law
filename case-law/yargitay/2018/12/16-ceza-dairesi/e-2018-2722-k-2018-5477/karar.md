@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2018/2722 E. , 2018/5477 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK’nın 314/2, 3713 sayılı Kanunun 5/1, TCK’nın 62, 53/1-2-3, 58/9, 63. maddeleri uyarınca kurulan mahkumiyet hükmüne yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre yapılan temyiz incelemesi sonunda dosya incelenerek gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 26.09.2017 tarih, 2017/16.MD-956 E. 2017/370 sayılı kararı ile onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas 2017/3 sayılı kararında; “ByLock iletişim sisteminin FETÖ/PDY silahlı terör örgütü mensuplarının kullanmaları amacıyla oluşturulan ve münhasıran bu suç örgütünün bir kısım mensupları tarafından kullanılan bir ağ olması nedeniyle örgüt talimatı ile bu ağa dahil olunduğunun ve gizliliği sağlamak için haberleşme amacıyla kullanıldığının her türlü şüpheden uzak, kesin kanaate ulaştıracak teknik verilerle tespiti halinde kişinin örgütle bağlantısını gösteren bir delil” olacağının kabul edildiği gözetilerek;
+ByLock kullanıcısı olduğunu kabul etmeyen sanığın, ByLock uygulamasını kullandığının kuşkuya yer vermeyecek şekilde teknik verilerle tespiti halinde, bu delilin suçun sübutu açısından belirleyici nitelikte olması karşısında; istinaf aşamasında dosya içerisine geldiği anlaşılan ve sanığın ByLock kullanıcısı olduğunu bildiren ayrıntılı ByLock tespit ve değerlendirme tutanağının, Bilgi Teknolojileri ve İletişim Kurumundan alınan kayıtların ve tanık Metin Çelik'in beyanları ile yine istinaf aşamasından sonra dosya içerisine geldiği anlaşılan Emniyet Genel Müdürlüğü KOM Daire Başkanlığının 21.02.2018 tarihli veri inceleme raporunun ve bu rapora dayanak delilin elde edilişi ve CMK'nın 134. maddesine göre alınan mahkeme kararının soruşturmayı yürüten Ankara Cumhuriyet Başsavcılığından araştırılıp getirtildikten sonra, CMK’nın 217. maddesi uyarınca duruşmada sanık ve müdafiine okunarak diyecekleri sorulduktan sonra yargılamaya devamla bir hüküm kurulması gerekirken sanığın ByLock kullanıcısı olduğuna dair Emniyet Genel Müdürlüğü KOM Daire Başkanlığı ve İl Emniyet Müdürlüğü tarafından düzenlenen yetersiz belgelere dayanılarak eksik araştırmayla yazılı şekilde hüküm kurulması,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA, 27.12.2018 tarihinde oybirliğiyle karar verildi.
