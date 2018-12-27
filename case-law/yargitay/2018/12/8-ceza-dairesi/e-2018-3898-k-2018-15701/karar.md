@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2018/3898 E. , 2018/15701 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 26.05.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; ... 4. Asliye Ceza Mahkemesinin 26.05.2015 gün ve 2014/869 esas, 2015/287 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Sanık hakkında suç tarihi itibariyle 5728 sayılı Yasa ile değişik 6136 sayılı Yasanın 13/1. maddesi uyarınca hapis cezası yanında 30 günden az olmamak üzere adli para cezası tayini gerektiği gözetilmeden, temel adli para cezasının 5252 sayılı Yasanın 5/2. maddesi uyarınca 450 TL olarak eksik tayini aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, kararın sanık lehine bozulması gerektiğine yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 27.12.2018 gününde oybirliğiyle karar verildi.
