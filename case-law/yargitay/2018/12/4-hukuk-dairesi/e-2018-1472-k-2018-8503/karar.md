@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2018/1472 E. , 2018/8503 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 18/03/2009 gününde verilen dilekçe ile trafik kazası nedeniyle maddi ve manevi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kısmen kabulüne dair verilen 14/04/2016 günlü kararın Yargıtay'ca duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 18/12/2018 duruşma günü için yapılan tebligat üzerine taraflardan kimsenin gelmediği görüldü, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya içerisindeki kâğıtlar incelenerek gereği düşünüldü.
+Dosyanın incelenmesinde, davalı vekili Avukat ...'ın UYAP sistemi üzerinden 17/12/2018 tarihli temyizden feragat dilekçesi gönderdiği, dosya içerisinde fiziken verilmiş yetki belgesi ve elektronik ortamda da taranmamış evrak olarak vekaletname bulunduğu ancak bu belge içeriklerinden davalı vekilinin temyizden feragat yetkisi olup olmadığının anlaşılamadığı görülmekle davalı vekiline verilen vekaletname aslı dosya içerisine alınmak üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan sonra, temyiz incelemesi yapılması için Yargıtaya yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 27/12/2018 gününde oy birliğiyle karar verildi.
