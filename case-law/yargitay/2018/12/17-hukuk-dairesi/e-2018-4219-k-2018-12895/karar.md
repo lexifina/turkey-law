@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2018/4219 E. , 2018/12895 K.
+
+"İçtihat Metni"MAHKEMESİ : Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+
+Davacı vekili, trafik sigortası olmayan motosiklet ile davacının kullandığı motosikletin karıştığı trafik kazası neticesinde yaralandığını belirterek, fazlaya ilişkin haklarını saklı tutmak kaydı ile 2.000,00 TL geçici iş görememezlik ile 3.000,00 TL sürekli iş görememezlik zararını davalı ... Hesabından tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddine karar verilmesini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre;davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına; davalı vekilinin tüm temyiz itirazları aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarara dayalı tazminat istemine ilişkindir.
+Zararın meydana gelmesinde veya artmasında mağdurun da kusurunun bulunması halinde sözkonusu olan müterafik kusur 6098 sayılı TBK 52.maddesi düzenlenmiştir. Mağdurun kusurunun zararın meydana gelmesinde başlıca etken olması halinde zarar verenin sorumluluğunun kalkması sözkonusu olabileceği gibi belirlenen kusura göre zarar ve ziyandan indirim yapılmasını
+da gerektirebilir. Somut olayda davacı motosiklet sürücüdür, sağ dizinde hareket kısıtlılığı oluşacak şekilde malul kalmıştır. KTK ve Karayollari Trafik Yönetmelik hükümlerine göre takılması gereken dizlik gibi koruyucu ekipmanların takılıp takılmadığının araştırılarak tartışılması gerekmektedir. Koruyucu ekipmanların takılmaması halinde Daire’nin uygulamaları da dikkate alınarak TBK’nın 52. maddesi uyarınca, %20 oranında tazminattan müterafik kusur indirimi yapılarak karar verilmesi gerekirken eksik inceleme yapılarak yazılı şekilde hüküm verilmiş olması doğru değildir.
+2-Davacı dava dilekçesinde, kaza nedeniyle malul kalmasından dolayı geçici ve sürekli iş görememezlik zararını talep etmiştir. Buna göre ... Asliye Ticaret Mahkemesinin ... Esas sayılı dosyasından alınan maluliyete ilişkin bilirkişi raporuna göre %13 maluliyet tespit edilmiştir. Davalı Sigorta şirketi tarafından açılan hasar dosyasında ise 23.9.2013 tarihinde ... üniversitesi tıp fakültesinden alınan maluliyet raporuna göre %5 maluliyetinin olduğu tespit edilmiştir.Maluliyet raporları arasında açık bir çelişki bulunmaktadır. Bu nedenle, mahkemece maluliyet hususunda yapılan araştırma yetersizdir.
+Mahkemece bu durumda gerçek zararın belirlenmesi amacıyla, Adli Tıp Kurumu 3. İhtisas Kurulundan olay tarihinde yürürlükte olan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğine uygun çelişkiyi giderecek yeni bir rapor alınarak karar verilmesi gerekirken eksik inceleme ve araştırma sonucu hüküm kurulması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının reddine; (2) ve (3) nolu bentlerde açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 27/12/2018 gününde oybirliğiyle karar verildi.
