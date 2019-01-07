@@ -1,0 +1,5 @@
+22. Hukuk Dairesi 2018/16587 E. , 2019/7 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Yukarıda mahkemesi, tarihi, esas ve karar numarası yazılı kararın temyizen incelenmesi sırasında; eldeki dosyada mahkemece Yargıtay bozma ilamı doğrultusunda davaların tefrik edilerek yargılamasına devam edildiği görülmüştür. Dairemiz incelemesine gönderilen dosya içerisinde eldeki dosya ile ilgili bir kısım belgelerin bulunduğu ancak eldeki dosya ile ilgili dava ve cevap dilekçeleri, bilirkişi raporunda bahsi geçen ücret bordroları, yıllık izin belgeleri gibi davanı esası ile ilgili olan belge ve evrakların eksik olduğu, aynı zamanda dosyanın tefriki aşamasında başka belgelerin de dosya arasında alınmama ihtimalinin de bulunduğu düşünülmüştür. Mahkemece eldeki dosya ile ilgili eksik olan tüm bilgi ve belgelerin usulünce sırası ile dosya arasına alınarak, aynı zamanda ayrılan dosyanın da aslı ve ya onaylı suretinin temini ile belirtilen eksiklikler tamamlandıktan sonra dosyanın temyiz incelemesi amacı ile tekrar Dairemize gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 07/01/2019 tarihinde oybirliği ile karar verildi.
