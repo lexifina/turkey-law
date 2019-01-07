@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/7551 E. , 2019/18 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : İstinaf başvurusunun DÜZELTİLEREK ESASTAN REDDİNE
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 23/01/2018 tarih, 2018/23 - 2018/201 sayılı "istinaf başvurusunun düzeltilerek esastan reddine" ilişkin kararı davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesinin 23/01/2018 tarih, 2018/23 - 2018/201 sayılı kararı ile davacı vekilinin istinaf talebi ile ilgili olarak, süresinde yapılmadığından istinaf başvurusunun reddine karar verilip, bu kararın 5271 sayılı CMK’nın 279/1-b maddesi uyarınca itiraz kanun yoluna tabi olduğunun vurgulandığı, davacı vekili tarafından yasal süresi içerisinde yapılan başvuru üzerine itiraz mercii olan Gaziantep Bölge Adliye Mahkemesi 17. Ceza Dairesinin 16/04/2018 tarih, 2018/35 değişik iş sayılı kararı ile davacı vekilinin itirazının kabulü ile istinaf başvurusunun usulden reddine dair kararın kaldırıldığı, akabinde Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesinin 04/05/2018 tarih, 2018/23 - 2018/201 sayılı ek kararı ile karar verilmesine yer olmadığına dair karar verildiği görülmekle;
+5271 sayılı CMK'nın 279/1-b maddesi uyarınca itirazı inceleme mercii olan Gaziantep Bölge Adliye Mahkemesi 17. Ceza Dairesinin 16/04/2018 tarih, 2018/35 değişik iş sayılı kararı ile davacı vekilinin itirazının kabulü ile istinaf başvurusunun usulden reddine dair kararın kaldırılmasına karar verildiğinin görülmesi karşısında, davacının istinaf talebi ile ilgili olarak inceleme yapılması gerektiği hususunun gözetilmemesi,
+Kanuna aykırı olup, sair yönleri incelenmeyen Gaziantep Bölge Adliye Mahkemesi 16. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 23/01/2018 tarih, 2018/23 - 2018/201 sayılı “İstinaf başvurusunun düzeltilerek esastan reddine” dair hükmünün, 5271 sayılı CMK'nın 302/2. madde ve fıkrası uyarınca BOZULMASINA, 07/01/2019 tarihinde oybirliğiyle karar verildi.
