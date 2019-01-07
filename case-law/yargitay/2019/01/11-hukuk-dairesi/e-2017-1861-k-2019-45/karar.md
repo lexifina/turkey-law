@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2017/1861 E. , 2019/45 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... 6. Asliye Ticaret Mahkemesi'nce verilen .../11/2015 gün ve 2015/244 - 2015/858 sayılı kararı onayan Daire'nin 20/02/2017 gün ve 2016/2191 - 2017/905 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacılar vekili, müvekkili ...'in ....08.2006 tarihinde yolcu olarak bindiği trenden inerken tren ile peron arasına düştüğünü ve iki bacağının kesildiğini, uzun süreli kullanım ve zemin kayması nedeniyle istasyon hizasında bulunan rayların arasının normalden fazla açıldığını, davalının ihmali ile onarılmamış bu açıklığın kazanın başlıca sebebi olup, müvekkilinin trenden inerken bu boşluğa düştüğünü, müvekkillerinin kaza nedeni ile maddi ve manevi zarar gördüklerini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, ... için 300.000 TL maddi, 100.000 TL manevi, anne ve babası olan diğer davacıların her biri için ....000 TL maddi, ....000 TL manevi tazminatın kaza tarihinden itibaren reeskont faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamaya göre, maddi tazminat isteminin kısmen kabulü ile davacı ... için 73.681,36 TL maddi tazminatın davalıdan tahsiline, diğer davacıların maddi tazminat taleplerinin reddine, manevi tazminat isteminin de kısmen kabulü ile, davacı ... için yaşı, çalışma durumu, ayaklarını kaybetmiş olması, maluliyeti ile içine düştüğü sosyal psikolojik durum nedeniyle takdiren ....000 TL, davacılar ... ve ... için, küçük oğullarının kaza neticesinde ayaklarında meydana gelen yaralanmadan dolayı duydukları elem, ızdırap ve üzüntü sebebiyle ayrı ayrı 5.000 TL manevi tazminatın davalıdan tahsiline dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce onanmıştır.
+Davalı vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE,
+aşağıda yazılı bakiye 27,... TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/.... maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 07/01/2019 tarihinde oybirliğiyle karar verildi.
