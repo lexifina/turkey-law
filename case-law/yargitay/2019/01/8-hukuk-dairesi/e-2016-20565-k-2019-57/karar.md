@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2016/20565 E. , 2019/57 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi (Aile Mahkemesi Sıfatıyla)
+DAVA TÜRÜ : Katkı Payı Alacağı
+
+... A R A R
+
+Davanın kısmen kabulüne dair hüküm, davalı tarafından temyiz edilmiştir.
+Temyiz harcının kaynağı, 6100 Sayılı HMK'nin geçici 3. maddesi yollamasıyla uygulanması gereken HUMK'un 434/2 maddesi ve 10.05.1965 tarih 1965/1-1 sayılı Yargıtay İçtihadı Birleştirme Kurulu kararıdır. Bu İçtihadı Birleştirme Kurulu kararına göre, temyiz yoluna başvurmada maktu ilam harcının tamamının ya da nispi ilam harcının 1/4'ünün peşin olarak alınması gerekir. Kabul ile sonuçlanan davada hükmü temyiz eden davalının temyiz karar harcını maktu olarak yatırdığı anlaşıldığından, nispi harca tabi davalarda hükmü temyiz eden davalının, mahkemece, hüküm altına alınan miktara göre hesaplanması gereken karar ve ilam harcının 1/4'ünü peşin olarak yatırması gerektiğinden 25.01.1985 gün 5/1 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ve 6100 Sayılı HMK'nin Geçici 3. maddesi yollamasıyla uygulaması gereken HUMK'un 434/3. maddesi gereğince, temyiz yoluna başvurma ve karar harcını tamamlaması için adına muhtıra çıkarılması, verilecek 7 günlük kesin süre içerisinde temyiz karar harcının tamamlaması aksi halde temyizden vazgeçmiş sayılacağı hususunun muhtırada belirtilmesi, verilen kesin süre içinde temyiz harcının tamamlanmaması halinde mahkemece başvurunun yapılmamış sayılmasına karar verileceği konusunda aynı biçimde muhtırada uyarı yapılması, tebliğ tarihinden itibaren 7 günlük kesin sürenin dolmasının beklenmesi, verilen kesin süre içinde harcın tamamlanması halinde dosyanın temyiz incelemesi için gönderilmesi, tamamlanmaması halinde ise, mahkemece, kararın temyiz edilmemiş sayılmasına karar verilerek, yedi günlük temyiz süresinin beklenmesi, ondan sonra temyiz incelemesi için gönderilmek üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 07.01.2019 tarihinde oy birliğiyle karar verildi.
