@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2015/17122 E. , 2019/261 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1.Sanığın temyiz istemine yönelik yapılan incelemede;
+Sanık hakkında isnat edilen eylem için öngörülen cezanın türü ve miktarı açısından 5237 sayılı TCK’nun 66/1-e ve 67/4. maddeleri gereğince eylemin 12 yıllık olağanüstü zamanaşımı süresine tabi bulunduğu, suçun 17.08.2006 tarihinde işlendiği, suç tarihinden itibaren toplam dava zamanaşımının temyiz inceleme gününde tamamlanmış bulunduğu anlaşılmış ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, anılan maddeler gereğince sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, ... plaka sayılı aracın İADESİNE, trafik kaydındaki tedbirin kaldırılmasına,
+2. Sanığın temyizi üzerine eşya yönünden yapılan temyiz incelemesinde ise;
+Sanık dava konusu çayları kira karşılığı araca yüklediğini ve sevkini yapmak üzere anlaştığını beyan ederek buna ilişkin ... tarafından düzenlenmiş 07.06.2006 tarih ... numaralı faturayı ve ... A.Ş.’ne ait 16.08.2006 tarihli 752 numaralı sevk irsaliyesini ibraz ederek ... firmasından yüklediğini, çayların kaçak olmadığını beyan etmesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi açısından uzman bilirkişi marifetiyle çayların yabancı menşeili olup olmadığı tespit ettirilip, yabancı menşeili olduğunun anlaşılması halinde, ... adlı firma yetkilisi ...'nın dinlenmesi, dava konusu çayları ... A.Ş.’ne satıp satmadığının, çayları nereden aldığının ve buna dayanak belgelerin sorulması, belge ibrazı halinde düzenleyici firma yetkililerinin beyanlarının alınması, 07.06.2006 tarih A-941795 numaralı faturanın ve sunulacak diğer faturaların ilgili firma defterlerinde kayıtlı olup olmadığının, olayda yakalanan çaylarla uygunluk arz edip etmediğinin tespiti ile ithale kadar inilmek suretiyle zincirleme
+menşei araştırmasının
+tamamlanması, ilgili Gümrük İdaresinden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşei ve sair özellikleri itibariyle ayniyet tespiti yaptırılması ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 07.01.2019 tarihinde oy birliğiyle karar verildi.
