@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/5401 E. , 2019/108 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ve katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+1) Olay gecesi saat 03:45 sıralarında aracı ile seyir halinde olan sanığın meskun mahalde, çift yönlü iki caddenin kesişimindeki dört yönlü kavşağa giriş yaptığı esnada, sağından doğru gelen ve geçiş önceliğine sahip olan ölen ...'nın kullandığı elektrikli bisiklete çarpması neticesinde ölenin genel beden travmasına bağlı iç kanama, iç organ hasarı ve komplikasyonları nedenleri ile vefat etmesine asli kusurlu olarak neden olduğu mahkemece kabul edilen olayda; sanığın kolluk tarafından alınan ilk beyanında kaza anında alkollü olduğunu beyan etmesi, ancak daha sonraki beyanlarında olay günü öğlen saatlerinde alkol aldığını, almış olduğu alkolün kazada etkisinin bulunmadığını beyan etmesi ve dosya kapsamında, sanığın eylemini alkollü olarak ya da aldığı alkolün etkisi ve bu nedenle güvenli sürüş yeteneğini kaybetmesi sonucu işlediğine dair yasal ve kabul edilebilir bir delil bulunmaması karşısında, eylemin basit taksirle işlendiğinin kabulü ve sanık hakkında TCK'nın 22/3. maddesi uygulanmaksızın hüküm kurulması gerekirken yazılı şekilde hüküm kurulması,
+2) Suç tarihi itibari ile sürücü belgesi bulunmayan sanık hakkında TCK'nın 53/6. maddesi uyarınca sürücü belgesinin 6 ay süre ile geri alınmasına karar verilmesi,
+3) 09/11/2014 tarihinde gözaltına alınmasına karar verilmesinin ardından, Eskişehir 1. Sulh Ceza Hakimliğinin 10/11/2014 tarihli 2014/116 sorgu numaralı kararı ile tutuklanan, Eskişehir 1. Ağır Ceza Mahkemesinin 19/11/2014 tarihli 2014/1400 değişik iş numaralı kararı ile tahliye edilen sanık hakkında TCK'nın 63. maddesinin uygulanması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş olup; sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 07/01/2019 tarihinde oybirliğiyle karar verildi.
