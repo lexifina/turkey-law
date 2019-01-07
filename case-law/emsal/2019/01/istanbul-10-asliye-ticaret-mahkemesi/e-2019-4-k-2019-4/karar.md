@@ -1,0 +1,22 @@
+T.C.
+İSTANBUL
+10. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2019/4 Esas
+KARAR NO : 2019/4
+DAVA : Menfi Tespit (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 03/01/2019
+KARAR TARİHİ: 07/01/2019
+Mahkememizde görülmekte olan Menfi Tespit (Ticari Nitelikteki Hizmet Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+DAVA: Davacı vekili dava dilekçesi ile, davalılardan ...Şti tarafından davacı şirketin keşideci olarak gösterilerek 16/01/2019 vade tarihli 12.500 USD tutarlı, 25/01/2019 vade tarihli 12.500,00 USD tutarlı, 16/02/2019 vade tarihli 12.500,00 USD tutarlı, 25/02/2019 vade tarihli 12.500,00 USD tutarlı, 16/03/2019 vade tarihli 12.500,00 USD tutarlı, 25/03/2019 vade tarihli 15.000,00 USD, 16/04/2019 vade tarihli 12.500,00 USD ve 25/04/2019 vade tarihli 15.000,00 USD tutarlı 8 adet bononun düzenlenmiş olduğunu, bu bonoların davalı şirket tarafından takip için diğer davalı ...ye verildiğini, bu davalı tarafından davacı şirket yetkililerinin işbu bonolar için arandığını ve davacı şirketin bonoların varlığından bu suretle haberdar olduğunu, davaya konu senetlerdeki yazı ve imzaların davacı şirket yetkililerince ait olmadığı gibi davacı şirketin davalı şirkete herhangi bir borcunun da bulunmadığını, davalı şirket yetkilileri aleyhinde K.Çekmece CBS'nun... Soruşturma sayılı dosyası ile suç duyurusunda bulunulduğunu, ayrıca davalı şirket yetkilileri hakkında daha önce de aynı konudan başka kimselerin şikayeti üzerine G.O.Paşa C.B.S'nın ... soruşturma numaralı dosyası ile soruşturma açıldığını belirterek öncelikle davaya konu kambiyo senetlerinin protesto edilmesinin davacının ticari hayatını olumsuz etkileyeceğinden davaya konu senetlerin protesto edilmemesi ve ödenmesini engeller mahiyette ve olası bir icra takibi neticesinde davacının uğrayacağı muhtemel zararların engellenmesi için ihtiyati tedbir kararı verilmesini ve davacının davalıya borçlu olmadığının tespitine ve takip konusu bonoların iptallerine karar verilmesini talep ve dava etmiştir.
+DELİLLER VE GEREKÇE:
+7155 sayılı Kanun'un 20. Maddesi ile eklenen 6102 Sayılı Kanun'un 5/A maddesi uyarınca "bu Kanunun (TTK) 4. Maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olmasının dava şartı" olarak düzenlendiği, söz konusu düzenlemenin dava şartı olması nedeniyle uygulamasının zorunlu olduğu, aynı yasanın 23. Maddesi ile 6325 sayılı kanuna eklenen 18/A maddesi uyarınca dava şartı olan arabuluculukta davacının arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin tutanağın aslını yada arabulucu tarafından onaylanmış örneğini dava dilekçesine eklemek zorunda olup, bu zorunluluğa uyulmaması halinde mahkemece davacıya son tutanağın bir haftalık kesin süre içerisinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddine karar verileceği ihtarını içeren davetiye gönderileceğinin düzenlendiği, söz konusu kanunun 01/01/2019 tarihinde yürürlüğe girdiği, davanın ise 03/01/2019 tarihinde açıldığı, ve arabulucuya başvurulmadan dava açıldığı, (bu hususun hem dava dilekçesinden hem de yasa gereği geçmesi gereken 6 haftalık süre henüz dolmadan açılmış olmasından anlaşıldığı) aynı yasanın 18/A-2 fıkrası son cümlesi uyarınca, arabulucuya başvurulmadan dava açılmadığının anlaşılması halinde herhangi bir işlem yapılmaksızın davanın dava şartı yokluğu sebebiyle usulden reddine karar verileceğinin düzenlendiği görülmekle, davacı tarafından açılan davanın konusu bir miktar paranın ödenmesi/ödenmemesi olan alacağın bulunmadığına yönelik menfi tespit davasında davadan önce zorunlu arabuluculuğa gidilmemiş olması nedeniyle davanın usulden reddine karar verilmesi gerektiği sonuç ve kanaatine ulaşılarak aşağıdaki şekilde karar verilmiştir. anlaşılmıştır.
+HÜKÜM: Gerekçesi ve ayrıntısı yukarıda açıklandığı üzere;
+1-Davacının davasının davadan önce zorunlu arabulucuğa gidilmemiş olması nedeniyle USULDEN REDDİNE,
+2-Harç peşin alındığından yeniden harç alınmasına yer olmadığına,
+3-Davacı tarafça yapılan yargılama masraflarının kendi üzerlerinde bırakılmasına,
+4-Davacı tarafından yatırılan ve kullanılmayan gider avansının talep halinde ve karar kesinleştiğinde iadesine,
+Dair, taraf vekillerinin yokluğunda, kararın tebliğinden itibaren 2 Hafta süre içerisinde Bölge Adliye Mahkemesine İSTİNAF yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı.
+Başkan ...
+Üye ...
+Üye ...
+Katip ...
