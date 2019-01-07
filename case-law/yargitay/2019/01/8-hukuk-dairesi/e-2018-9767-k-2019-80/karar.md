@@ -1,0 +1,8 @@
+8. Hukuk Dairesi 2018/9767 E. , 2019/80 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 16. Hukuk Dairesi
+DAVA TÜRÜ : Elatmanın Önlenmesi Ve Ecrimisil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda ... 10. Asliye Hukuk Mahkemesi hükmüne karşı, davalı vekili tarafından istinaf yoluna başvurulması sonunda ... Bölge Adliye Mahkemesi 16. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş, bu kez davalı vekilinin Bölge Adliye Mahkemesi kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü.
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle Usul ve Kanuna uygun bulunan hükmün 6100 Sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 07/01/2019 tarihinde oy birliğiyle karar veridi.
