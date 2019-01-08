@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/13471 E. , 2019/87 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütü kurma veya yönetme ve suçtan kaynaklanan malvarlığı değerlerini aklama suçlarından sanık ... hakkında yapılan yargılama sırasında; Aksaray 2. Ağır Ceza Mahkemesiyle Sinop Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Aksaray 2. Ağır Ceza Mahkemesinin 2017/208 Esas sayılı davası ile Sinop Ağır Ceza Mahkemesinin 2018/232 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Aksaray 2. Ağır Ceza Mahkemesinin 2017/208 Esas, 2018/310 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Aksaray 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 08/01/2019 tarihinde oy birliğiyle karar verildi.
