@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2018/4082 E. , 2019/63 K.
+
+"İçtihat Metni"Mahkemesi :... Bölge Adliye Mahkemesi 17. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesi’nce verilen kararın temyizen tetkiki davalı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan ilamsız icra takibine itirazın iptâli ve takibin devamı istemine ilişkindir. Mahkemece davanın kısmen kabulüne, davalının icra inkâr tazminatıyla sorumlu tutulmasına dair verilen karara karşı taraf vekillerinin istinaf kanun yoluna başvurması üzerine ... Bölge Adliye Mahkemesi 17. Hukuk Dairesince tarafların istinaf başvurularının esastan reddine karar verilmiştir.
+Davalı vekili süresinde verdiği temyiz dilekçesiyle istinaf mahkemesi kararının kaldırılarak, yerel mahkeme kararının bozulmasını, davacı ise harç yönünden düzeltilerek onanmasını talep etmiş ise de; davacı vekili UYAP üzerinden gönderdiği 24.12.2018 tarihli dilekçesiyle tarafların sulh olmaları nedeniyle davadan feragat ettiklerini bildirdiği ve .... 6. Noterliği'nce düzenlenen 25.11.2016 gün 46347 yevmiye nolu vekâletnamesinde dilekçeyi veren Avukat...'nin davadan feragate yetkisinin bulunduğu anlaşıldığından, davadan feragat konusunda karar verilmesi sağlamak üzere Bölge Adliye Mahkemesi kararının kaldırılarak, ilk derece mahkemesinin hükmünün bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacının davadan feragati nedeniyle gerekli kararın verilmesini sağlamak üzere ... Bölge Adliye Mahkemesi'nin 16.05.2018 gün, 2017/1771 Esas 2018/867 Karar sayılı kararının 6100 sayılı HMK'nın 373/I. maddesi uyarınca kaldırılarak, yerel mahkeme hükmünün BOZULMASINA, bozma sebebine göre davalının temyiz itirazarının bu aşamada incelenmesine gerek bulunmadığına, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise Bölge Adliye Mahkemesi Hukuk Dairesi’ne gönderilmesine, ödediği temyiz peşin harcının istek halinde temyiz eden davalıya geri verilmesine, 08.01.2019 gününde kesin olmak üzere oybirliğiyle karar verildi.
