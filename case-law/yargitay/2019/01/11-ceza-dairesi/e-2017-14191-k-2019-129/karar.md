@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/14191 E. , 2019/129 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yargıtay Ceza Genel Kurulunun 14.10.2008 tarih ve 49/219 sayılı kararında da açıklandığı üzere; ceza yargılamasının amacı, somut gerçeğin ortaya çıkarılması olup bunun için başvurulan kanıtlama araçlarından biri de belgelerdir. Yargılama makamları suç isnadı nedeniyle oluşan uyuşmazlığı çözümlerken ele geçirilen ve kendiliğinden getirilen ya da iddia ve savunma doğrultusunda sunulan belgelerin güvenilirliğini de denetlemek durumundadırlar. Güvenilirliğin denetlenebilmesi için, belgenin aslının veya bunun olanaklı olmaması halinde de aslına uygunluğu yetkili makam veya kişilerce onaylanmış örnek ya da kopyalarının dosyaya konulması gerekir. Ayrıca Ceza Genel Kurulu‘nun 14.10.2003 tarih ve 232/250 sayılı kararında açıklandığı üzere, suça konu belgenin fotokopi olması durumunda hukuki sonuç doğurmaya elverişli nitelikte olmayacağı, aslı bulunamayan belgelerin aldatma niteliği bulunup bulunmadığının da tespit edilemeyeceği, fiili iğfalin aldatma niteliğini göstermeyeceği; somut olayda, suça konu sahte bononun 09/02/2009 tarihli tutanağa göre kriminal rapor alındıktan sonra 22/04/2008 tarih ve 2008/487 sayı ile emanet memuruna teslim edildiği, ancak emanete teslim edilen belgenin bu aşamadan sonra kaybolduğunun anlaşılması karşısında, aldatma niteliğinin tespit edilemeyeceği gözetilmeden, unsurları oluşmayan suçtan sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 08.01.2019 tarihinde oy birliği ile karar verildi.
