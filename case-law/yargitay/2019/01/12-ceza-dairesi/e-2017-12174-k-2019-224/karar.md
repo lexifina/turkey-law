@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/12174 E. , 2019/224 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1, 22/3, 89/2-b-son, 62/1, 51/1-3, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın olaydan 1 saat sonra alınan alkol raporunda 134 promil alkollü olarak, kaldırımda yürümekte olan katılana çarptığı ve katılanın hayat fonksiyonlarına 4. derece (ağır) etkili kemik kırığı oluşmasına neden olduğu olayda, sanığın kusur durumu, meydana gelen zararın ağırlığı, suçun işlenmesindeki özellikler dikkate alındığında mahkemenin ceza miktarı ve sürücü belgesinin alınma süresinin takdirinde, bir isabetsizlik bulunmadığından tebliğnamedeki bu hususlarda bozma öneren görüşlere iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin cezanın fazla olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Sanığın olay anındaki alkol durumu itibariyle atılı trafik güvenliğini tehlikeye sokma ve taksirle yaralama suçlarının oluştuğu ve her iki suçtan sanık aleyhine dava açıldığı, trafik güvenliğini tehlikeye sokma suçunun tehlike, taksirle yaralama suçunun zarar suçu olduğu, bir fiil ile birden fazla farklı suçun oluşmasına neden olan sanık hakkında taksirle yaralama suçundan mahkumiyet kararı verildiği, buna göre trafik güvenliğini tehlikeye sokma suçundan hüküm kurulmasına yer olmadığına karar verilmesi gerekir iken, bu suçtan hüküm kurulmaması ;
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanun'un 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, maddenin verdiği yetkiye istinaden, hüküm fıkrasına "sanık hakkında trafik güvenliğini tehlikeye sokma suçundan hüküm kurulmasına yer olmadığına" ilişkin bendin ilave edilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 08.01.2019 tarihinde oybirliğiyle karar verildi.
