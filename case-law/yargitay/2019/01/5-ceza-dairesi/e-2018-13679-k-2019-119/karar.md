@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/13679 E. , 2019/119 K.
+
+"İçtihat Metni"
+
+Dolandırıcılık suçundan sanık ... ve suç ortakları hakkında yapılan yargılama sırasında; Tavşanlı Ağır Ceza Mahkemesiyle Nizip Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve daha önce Tavşanlı 2. Asliye Ceza Mahkemesiyle Nizip Asliye Ceza Mahkemesi arasında doğan yetki uyuşmazlığının çözümüne ilişkin Dairemizin 03/10/2016 tarihli, 2016/8041-8080 Esas ve Karar sayılı merci tayini kararının, halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı uyarınca kesin ve uyulmasının zorunlu bulunmasına göre yetki hususu tekrar değerlendirme konusu yapılamayacağından yerinde görülmeyen Tavşanlı Ağır Ceza Mahkemesinin 26/09/2018 gün ve 2018/93 Esas 2018/112 Karar sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 08/01/2019 tarihinde oy birliğiyle karar verildi.
