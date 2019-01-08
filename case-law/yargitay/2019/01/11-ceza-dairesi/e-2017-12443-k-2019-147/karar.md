@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/12443 E. , 2019/147 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+.... Apartmanı’nın 20/10/2009 tarihli kat malikleri toplantısında, apartman yöneticisi olan sanığın karar defterini katılan yerine imzaladığı iddiasıyla açılan kamu davasında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi için; öncelikle belgede sahtecilik suçlarında aldatma niteliği bulunup bulunmadığının takdiri hakime ait olduğundan, apartman karar defterinin ilgili sayfasında bulunan suça konu kararın incelenmesi ve denetime olanak verecek şekilde belge aslının dosya içerisine konulması, aldatma niteliğinin bulunup bulunmadığının gerekçeli kararda tartışılması; belgelerin düzenlendiği tarih itibarıyla kararların alınabilmesi için gerekli olan toplantı ve karar yeter sayısının araştırılması; katılanın imzası olmaksızın karar alınabilip alınamayacağının belirlenmesi; sanığın, katılanın kendisi yerine imza atması için sözlü olarak vekalet verdiğini savunması nedeniyle bu konuda sanığın bildirdiği tanıkların dinlenmesi; karar yeter sayısının bulunup bulunmadığı, katılanın yerine imza atması konusunda sanığa rıza gösterip göstermediği ve katılanın imzası olmasa da kararın geçerli olup olmadığı dikkate alınarak toplanan deliller birlikte değerlendirilip, sanığın eyleminin “faydasız sahtecilik” veya 5237 sayılı TCK'nin 211. maddesi kapsamında “gerçek bir durumun belgelenmesi amacıyla sahtecilik” suçunu oluşturup oluşturmayacağı da tartışılarak, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde hüküm kurulması,
+
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 08/01/2019 tarihinde oy birliği ile karar verildi.
