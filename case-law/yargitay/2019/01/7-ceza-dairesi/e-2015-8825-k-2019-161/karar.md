@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/8825 E. , 2019/161 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağına göre; 155 polis imdat ihbar hattına gelen bir ihbarda "Bismil ... Köyü... plakalı araçta kaçak sigara vardır, şu anda indirme yapılıyor" şeklindeki ihbar üzerine araştırmaya başlanıldığı, yapılan araştırmada yukarıda plakası verilen araca rastlanmadığı, araştırma devam ederken ... Köyü'nde ... plakalı araca rastlandığı ve içerisi gözle kontrol edildiğinde suç unsurunun olmadığı görüldüğü, kısa süre sonra bir erkek şahıs 114 sayılı binadan çıkarak ... plakalı araçla uzaklaştığı, 114 nolu binanın müştemilatına aralık kapıdan bakıldığında sigaralar görüldüğü, ... plakalı araç ile ilgili bir bilgi ve bulguya ratlanmadığı, Jandarma tarafından Cumhuriyet Savcısının kararıyla yapılan aramada deponunun ...'a ait olduğu fakat yeğeni ...'ün depoyla ilgilendiğinin tespit edildiği, yapılan aramada 3260 karton kaçak sigara ele geçirildiği; sanık ...'ın aşamalarda değişmeyen savunmasında suçlamayı kabul etmediği ve dosya kapsamında ele geçirilen sigaralar ile bir ilgisinin bulunmadığını savunması karşısında, mahkumiyetine yeter hiç bir delil bulunmayan sanığın beraatine karar vermek gerekirken yazılı şekilde mahkumiyetine hükmolunması ve sigaraların ihbarda geçen ... plakalı araçla taşındığına ilişkin ihbar dışında hiç bir bulgu bulunmamasına rağmen söz konusu aracın müsaderesine hükmolunması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 08.01.2019 tarihinde oy birliğiyle karar verildi.
