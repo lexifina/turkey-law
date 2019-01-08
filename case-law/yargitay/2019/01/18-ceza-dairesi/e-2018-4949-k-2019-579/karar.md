@@ -1,0 +1,27 @@
+18. Ceza Dairesi 2018/4949 E. , 2019/579 K.
+
+"İçtihat Metni"KARAR
+
+İmar kirliliğine neden olmak suçundan sanık ...'ın 5237 sayılı Türk Ceza Kanunu'nun 184/1 ve 62. maddeleri gereğince 10 ay hapis cezası ile cezalandırılmasına, cezasının anılan Kanun'un 51. maddesi gereğince ertelenmesine dair Bursa 12. Asliye Ceza Mahkemesinin 04/03/2008 tarihli ve 2007/930 esas, 2008/192 sayılı kararının infazını müteakip, sanığın talebinin kabulü ile arşiv kaydının silinmesine ilişkin Bursa 12. Asliye Ceza Mahkemesinin 07/12/2016 tarihli ve 2007/930 esas, 2008/192 sayılı ek kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 05/07/2018 gün ve 58085 sayılı tebliğnamesiyle dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında: “Dosya kapsamına göre; adlî sicil kaydından çıkarılarak arşiv kaydına alındığı anlaşılan ilâma ilişkin adlî sicil arşiv kaydı ile ilgili olarak, 5352 sayılı Adli Sicil Kanunu’nun 6290 sayılı Kanun’la değişik geçici 2/3. maddesi gereğince 11/04/2012 tarihinden itibaren bu tür kayıtların şartları oluştuğu takdirde Adalet Bakanlığı Adli Sicil ve İstatistik Genel Müdürlüğünce silinebileceği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiştir.” denilmektedir.
+Hukuksal Değerlendirme;
+01/06/2005 tarihinden önce işlenen suçlara ilişkin mahkûmiyet bilgilerinin adlî sicilden silinmesi ve arşiv kaydından çıkartılması 5352 sayılı Kanunun Geçici 2. maddesinde düzenlenmiş, buna göre suç tarihi itibarıyla, yasanın yürürlük tarihinden önceki kayıtlar hakkında, 3682 sayılı Kanuna göre süre yönünden silinme koşulu oluşanların silinmesi mümkün olup, hüküm tarihinde yürürlükte bulunan mevzuata göre Anayasanın 76. maddesi ile özel kanun hükümleri saklı tutulmuştur. Aynı maddenin 2. fıkrasında arşive alınan kayıtlar yönünden, 3682 sayılı Kanunun 8. maddesinde öngörülen sürelerin dolduğu veya ertelenmiş olan hükmün esasen vaki olmamış sayıldığı hallerde bu tarihin esas alınacağı, Anayasanın 76. maddesi ve özel kanunlarda sayılan suç ve mahkûmiyetler dışındaki kayıtlar için ilgilinin, Cumhuriyet Başsavcılığının veya Adlî Sicil ve İstatistik Genel Müdürlüğünün talebi üzerine hükmü veren mahkemece veya talep edenin bulunduğu yer asliye ceza mahkemesince arşiv kaydının silinmesine karar verileceği hükme bağlanmıştır.
+5352 sayılı Kanunun geçici 2/1. maddesine göre, 01/06/2005 tarihinden sonra işlenen suçlarla ilgili kayıt silme işlemleri ise, bu Kanun hükümlerine göre yerine getirilecektir.
+Anılan Kanunun “Adli sicil bilgilerinin silinmesi” başlıklı 9. maddesinde: “(1) Adlî sicildeki bilgiler;
+a) Cezanın veya güvenlik tedbirinin infazının tamamlanması,
+b) Ceza mahkûmiyetini bütün sonuçlarıyla ortadan kaldıran şikayetten vazgeçme veya etkin pişmanlık,
+c) Ceza zamanaşımının dolması,
+d) Genel af,
+Halinde Adlî Sicil ve İstatistik Genel Müdürlüğünce silinerek, arşiv kaydına alınır.
+(2) Adlî sicil bilgileri, ilgilinin ölümü üzerine tamamen silinir.
+(3) Türk vatandaşları hakkında yabancı mahkemelerce verilmiş olup 4. maddenin birinci fıkrasının (f) bendine göre adlî sicile kaydedilen hürriyeti bağlayıcı cezaya mahkûmiyet hükümleri, kesinleştiği tarihten itibaren mahkûmiyet kararında belirtilen sürenin geçmesiyle, Adlî Sicil ve İstatistik Genel Müdürlüğünce adlî sicil kayıtlarından çıkartılarak arşiv kaydına alınır. Adlî para cezasına mahkûmiyet hükümleri ile cezanın ertelenmesine ilişkin hükümler, adlî sicil kaydına alınmadan doğrudan arşive kaydedilir.” hükümlerine yer verilmiştir.
+Adli sicil kaydından silinerek arşive alınan kayıtların silinmesi prosedürü ise Anılan Kanunun 12. maddesinde düzenlenmiştir.
+İnceleme konusu somut olayda; sanığın adli sicil kaydından çıkarılmasına karar verilen ilamdaki suç tarihi itibariyle 5352 sayılı Kanun yürürlükte bulunduğundan, adli sicil ve arşiv kaydı silinmesi taleplerinde bu Kanun hükümleri dikkate alınacaktır.
+Yukarıda yer verilen adli sicil kayıtlarının silinmesine ilişkin 5352 sayılı Kanunun 9. maddesinde, cezanın infazının tamamlanması üzerine adlî sicildeki bilgilerin, Adlî Sicil ve İstatistik Genel Müdürlüğünce silinerek, arşiv kaydına alınacağı belirtilmektedir.
+Yerel Mahkemece, sabıka kaydının silinmesine karar verilmiş ise de, karar tarihinde yürürlükte bulunan 5352 sayılı Kanunun 05/04/2012 tarih ve 6290 sayılı Kanunla yapılan değişiklikten sonraki geçici 2/3. maddesinin, 01/06/2005 tarihinden sonra işlenen suçlar açısından uygulanması gerekmektedir.
+Bu itibarla, adli sicil ve arşiv kaydı silinmesine konu edilen ilamdaki suç tarihinin 01/06/2005 tarihinden sonrasına ilişkin olması karşısında, hükümlünün talebinin değerlendirilmesi için dilekçenin Adlî Sicil ve İstatistik Genel Müdürlüğüne gönderilmesi gerekirken, 5352 sayılı Kanunun 9. ve 12. maddeleri ile hüküm tarihinde yürürlükte bulunan geçici 2/3. maddesi hatalı yorumlanarak adli sicil ve arşiv kaydının silinmesine karar verilmesi hukuka aykırıdır.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığı’nın, kanun yararına bozma isteği doğrultusunda düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1-) Bursa 12. Asliye Ceza Mahkemesinin 07/12/2016 tarihli ve 2007/930 esas, 2008/192 sayılı ek kararının, 5271 sayılı CMK’nın 309. maddesi uyarınca BOZULMASINA,
+2-) Aynı Kanun maddesinin 4-a fıkrası gereğince, sonraki işlemlerin mahallinde tamamlanmasına, 08/01/2019 tarihinde oy birliğiyle karar verildi.
