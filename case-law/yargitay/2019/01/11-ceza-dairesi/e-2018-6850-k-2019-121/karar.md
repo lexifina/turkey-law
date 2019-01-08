@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/6850 E. , 2019/121 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma
+HÜKÜM : Beraat
+
+Sanık hakkında 2006 takvim yılında sahte fatura kullanma suçunu işlediği iddiasıyla açılan kamu davasında, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu‘nun 08.11.2018 tarih ve 2018/427 Esas ve 2018/517 Karar sayılı ilamında açıklandığı üzere sahte fatura düzenleme ve kullanma suçlarında suça konu faturaların, 213 sayılı VUK'nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığı dikkate alınarak, Dairemizin 20.02.2018 tarih, 2016/4941 Esas, 2018/1424 Karar sayılı bozma ilamında belirtildiği şekilde mükellefe ait Ba-Bs analizinden sanık tarafından kullanıldığı tespit edilen suça konu faturaları düzenleyen .... nşaat Ltd. Şti. , Deniz Orman Ürünleri Ltd. Şti. , .... Metal Ltd. Şti. , .... Metal Ltd.Şti. , .... İnşaat Ltd. Şti. ve .... Nakliyat İnş. Ltd. Şti. yetkilileri hakkında sahte fatura düzenleme suçundan kamu davası açılıp açılmadığı araştırılıp, açıldığının tespiti halinde söz konusu dava dosyaları getirtilip incelenerek bu davayı ilgilendiren delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken, "sahte fatura düzenleme" ve “sahte fatura kullanma” suçlarının birbirinden ayrı ve bağımsız suçları oluşturduğu, sanığın üzerine atılı eylemin “2006 takvim yılında sahte fatura kullanma” eylemi olduğu gözetilmeden, sanığın sahte olarak düzenlediği faturaların ele geçirilemediğinden bahisle dosya kapsamı ile örtüşmeyen gerekçe ile yazılı şekilde beraatine hükmolunması,
+
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 08.01.2019 tarihinde oy birliğiyle karar verildi.
