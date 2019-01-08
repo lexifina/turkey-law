@@ -1,0 +1,16 @@
+20. Ceza Dairesi 2015/13463 E. , 2019/106 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Gizli soruşturmacı görevlendirilmesine ilişkin kararın verildiği tarihte yürürlükte bulunan CMK'nın 139. maddesine göre gizli soruşturmacı görevlendirilebilmesi için işlenen suçun kanunda sayılan ve gizli soruşturmacı kullanılabilecek suçlardan olması, suçun işlendiği konusunda somut delillere dayanan kuvvetli şüphe sebeplerinin bulunması, başka yolla delil elde etme imkanının bulunmaması, suçun örgüt faaliyeti çerçevesinde işlenmiş bir suç olması ve yetkili ve görevli mahkemece bir karar verilmesi gerekir.
+Somut olayda dava konusu suç uyuşturucu madde ticareti yapma suçu olduğu halde, örgüt faaliyeti çerçevesinde işlenen suç olmadığı; zira CMK'nın 139. maddesinin 4. fıkrasına göre örgüt faaliyeti çerçevesinde işlenmeyen suçlarda gizli soruşturmacı görevlendirilemeyeceği; yine CMK'nın "Teknik Araçlarla İzleme" başlıklı 140. maddesindeki düzenlemeye göre, sanığın teknik araçlarla izlenmesine ilişkin bir karar bulunmadığı, gizli soruşturmacı görevlendirilmesine ilişkin karara dayanılarak ve CMK'nın 140. maddesi uyarınca ayrıca bir karar alınmadan teknik araçlarla izleme ve görüntüleme ve ses alma işlemi yapıldığı dosya kapsamından anlaşılmıştır.
+Mahkemece suçun sübutu gizli soruşturmacı faaliyetleri ile teknik araçlarla izleme sonucu elde edilen kayıtlara dayandırılmıştır. CMK'nın 217. maddesine göre sanıklara atılı suç hukuka uygun şekilde elde edilmiş her türlü delille ispat edilebilir. Hukuka uygun olmayan teknik araçlarla izleme sonucu elde edilen delile dayanılarak sübuta gidilmesi mümkün değildir. Sanık dosya içinde yer alan basılı görüntülerin kendisine ait olduğunu ancak uyuşturucu madde sattığını hatırlamadığını beyan ederek, atılı suçu kabul etmemiştir.
+Yapılan soruşturma işlemleri kovuşturma kapsamı ve tüm dosya içeriğine göre sonuç olarak;
+1-Suçun sübutunun tespiti için sanıktan uyuşturucu madde alma - temin etme eylemini gerçekleştiren gizli soruşturmacılar kolluk görevlisi ise "suçu ve faili belirleme, suçla ilgili delilleri toplama" konusunda faaliyette bulunabileceklerinden, öncelikle gizli soruşturmacıların adli kolluk görevlisi olup olmadığının sorulması, adli kolluk görevlisi ise CMK'nın 139/3. maddesi hükmü de gözetilerek tanık olarak dinlenilip sonucuna göre karar verilmesi gerektiğinin gözetilmemesi,
+2- Teknik araçlarla izleme konusunda karar alınmadan yapılan ve bu nedenle hukuka aykırı olan görüntü kayıtlarına dayanılarak hüküm kurulması,
+3- Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 28/04/2015 tarih, 2014/462 esas, 2015/135 karar ve 2014/848 esas, 2015/136 karar sayılı kararlarında da bahsedildiği üzere; gizli soruşturmacı tarafından sanıktan birden fazla kez esrar satın alınmasının, ayrıca suç oluşturmayacağı ve gerçek anlamda bir "alım-satım" söz konusu olmadığı gözetilmeden atılı suçun zincirleme olarak işlendiği kabul edilerek, sanığın cezasının TCK'nın 43. maddesi ile artırılması suretiyle fazla ceza tayin edilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenlerle yerinde olduğundan, hükmün BOZULMASINA, 08.01.2019 tarihinde oybirliğiyle karar verildi.
