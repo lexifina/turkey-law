@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/6018 E. , 2019/158 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+1-Sanığın 2006 ve 2007 takvim yıllarına ait defter ve belgeleri ibraz etmediği iddiasıyla açılan kamu davasında; sanığın savunmasında defter ve belgelerin iş yerinde meydana gelen su baskını sebebiyle zayi olduğunu beyan ederek.... Asliye Hukuk mahkemesinin 2008/215 D.iş sayılı dosyasına hitaben düzenlenmiş 25.07.2008 tarihli sanığın iş yerindeki zararın tesbitine dair düzenlendiği anlaşılan bilirkişi rapor suretini sunduğu olayda; sanık tarafından su baskını olayına ilişkin olarak sunulan raporun tamamının dosya içerisinde bulunmadığı, raporun dosya içerisinde bulunan kısmında iş yerinde zarar gören ticari malların tespitinin yapıldığı ancak defter ve belgelere ilişkin bir ibare bulunmadığı görülmekle raporun bulunduğu .... Asliye Hukuk Mahkemesinin 2008/215 D.iş sayılı dosyasının celbi ile incelenmesi ve istenen bu defter ve belgelere ilişkin sanık tarafından hukuk mahkemelerine müracaatla usulünce alınmış bir zayi belgesinin bulunup bulunmadığı araştırılarak sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik inceleme ile yazılı şekilde beraatine karar verilmesi,
+2-Defter ve belgeleri ibraz etmeme suçunda, ibraz için verilen sürenin bitimini izleyen tarihin suç tarihi olduğu cihetle; Vergi Denetim Kurulu Başkanlığı'nın 13.12.2011 tarihli defter ve belge isteme yazısının sanığa 14.12.2011 tarihinde tebliğ edildiği ve ibraz için 15 günlük süre verildiği gözetildiğinde "30.12.2011" olan suç tarihinin gerekçeli kararda 2011 olarak yanlış yazılması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 09.01.2019 tarihinde oy birliğiyle karar verildi.
