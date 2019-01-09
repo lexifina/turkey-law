@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2017/3116 E. , 2019/271 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+O yer Cumhuriyet Savcısı'nın temyiz talebinin sanık lehine olduğu anlaşılmakla, yapılan incelemede;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1-Müştekiye ait inşaat halindeki binanın içerisinden elektrik kablolarının çalınması ve mahkemece de eylemin bu şekilde gerçekleştiğinin kabulü karşısında; Yargıtay Ceza Genel Kurulu'nun niteleme konusunda hatalı uygulamaya dair 2012/1-1563 Esas ve 2013/123 karar sayılı, kararında belirtildiği gibi aleyhe temyiz olmayan hallerde suçun niteliğinde yanılgıya düşüldüğü belirlendiğinden cezanın tür ve miktarı yönünden, kazanılmış hakkı saklı tutmak şartıyla hükmün bozulmasına karar verilmesi gerektiği şeklindeki kabul ve ilke de dikkate alınarak, sanığın eyleminin 5237 sayılı TCK’nın 142/1-e maddesindeki suçu oluşturduğu halde, aynı Yasa'nın 141/1. maddesi ile uygulama yapılması suretiyle suç vasfında hataya düşülerek yazılı şekilde basit hırsızlıktan hüküm kurulması,
+2-Müştekinin hırsızlık suçu nedeniyle henüz müracaatı bulunmadan, şüphe üzerine yakalanan sanığın üzerinden çıkan suça konu kabloları çaldığı yeri söylemek suretiyle müştekiye iadesinin sağlandığının anlaşılması ve sanık hakkında 5237 sayılı Yasa'nın 168/1. maddesinin uygulanması sırasında; Yargıtay Ceza Genel Kurulu'nun 01.11.2016 tarih, 2015/17-1185 Esas ve 2016/398 Karar sayılı ilamında da belirtildiği üzere 5237 sayılı TCK'nın 168. maddesinin 1. fıkrasında etkin pişmanlık nedeniyle 2/3 oranına kadar indirim yapılacağının ifade edilmesi, aynı maddenin 2. fıkrasında ise indirim oranının 1/2 olarak öngörüldüğünün anlaşılması karşısında, soruşturma aşamasında etkin pişmanlık gösterdiği kabul edilen sanık hakkında 1/2'den daha fazla oranda indirim yapılması gerektiğinin gözetilmemesi,
+3-T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve o yer Cumhuriyet Savcısı'nın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca kazanılmış hakkının korunmasına, 09.01.2019 gününde oy birliğiyle karar verildi.
