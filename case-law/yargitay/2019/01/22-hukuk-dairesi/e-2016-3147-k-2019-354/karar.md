@@ -1,0 +1,35 @@
+22. Hukuk Dairesi 2016/3147 E. , 2019/354 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı isteminin özeti:
+Davacı, kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarının tahsiline karar verilmesini talep etmiştir.
+Davalıların cevabının özeti:
+Davalılar, davanın reddini talep etmiştir.
+Mahkeme kararının özeti:
+Mahkemece, yapılan yargılama sonucunda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
+Temyiz:
+Karar, davalılar vekilleri tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre; davalıların aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasında davalı ....’nin ıslaha karşı zamanaşımı def’i konusunda uyuşmazlık bulunmaktadır.
+Zamanaşımı, alacak hakkının belli bir süre kullanılmaması yüzünden dava edilebilme niteliğinden yoksun kalmasını ifade eder. Bu tanımdan da anlaşılacağı üzere zamanaşımı, alacak hakkını sona erdirmeyip sadece onu "eksik bir borç" haline dönüştürür ve "alacağın dava edilebilme özelliğini ortadan kaldırır.
+Bu itibarla zamanaşımı savunması ileri sürüldüğünde, eğer savunma gerçekleşirse hakkın dava edilebilme niteliği ortadan kalkacağından, artık mahkemenin işin esasına girip onu incelemesi mümkün değildir.
+4857 sayılı Kanundan daha önce yürürlükte bulunan 1475 sayılı Yasada ücret alacaklarıyla ilgili olarak özel bir zamanaşımı süresi öngörülmediği halde, 4857 sayılı İş Kanunun 32/8 maddesinde, işçi ücretinin beş yıllık özel bir zamanaşımı süresine tabi olduğu açıkça belirtilmiştir. Ancak bu Kanundan önce tazminat niteliğinde olmayan, ücret niteliği ağır basan işçilik alacakları, Borçlar Kanunu'nun 126/1 maddesi (6098 Sayılı TBK 147) uyarınca beş yıllık zamanaşımına tabidir.
+5521 sayılı İş Mahkemeleri Kanunu'nun 7. maddesinde, iş mahkemelerinde sözlü yargılama usulü uygulanır. Ancak 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 447. maddesi ile sözlü yargılama usulü kaldırılmış, aynı yasanın 316 ve devamı maddeleri gereğince iş davaları için basit yargılama usulü benimsenmiştir.
+Sözlü yargılama usulünün uygulandığı dönemde zamanaşımı def'i ilk oturuma kadar ve en geç ilk oturumda yapılabilir. Ancak 6100 sayılı Hukuk Muhakemeleri Kanunu’nun yürürlükte olduğu dönemde 319 uncu madde hükmü uyarınca savunmanın değiştirilmesi yasağı cevap dilekçesinin verilmesiyle başlayacağından, zamanaşımı def'i cevap dilekçesi ile ileri sürülmelidir. 01.10.2011 tarihinden sonraki dönemde ilk oturuma kadar zamanaşımı definin ileri sürülmesi ve hatta ilk oturumda sözlü olarak bildirilmesi mümkün değildir.
+Dava konusunun ıslah yoluyla arttırılması durumunda, mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu hükümlerinin uygulandığı dönemde, ıslah dilekçesinin tebliğini izleyen ilk oturuma kadar ya da ilk oturumda yapılan zamanaşımı defi de ıslaha konu alacaklar yönünden hüküm ifade eder. Ancak Hukuk Muhakemeleri Kanunu’nun yürürlüğe girdiği 01.10.2011 tarihinden sonraki uygulamada, 317/2 ve 319. maddeler uyarınca ıslah dilekçesinin davalı tarafa tebliği üzerine iki haftalık süre içinde ıslaha konu kısımlar için zamanaşımı def'inde bulunulabileceği kabul edilmelidir.
+Somut olayda, davacı tarafın ıslah dilekçesine karşı davalı .... tarafından süresinde zamanaşımı def’inde bulunulmuştur. Ancak, dava dilekçesinde talep edilen miktarlar da dikkate alındığında fazla mesai ve hafta tatili ücreti alacaklarına ilişkin zamanaşımına uğrayan miktarlar olmasına rağmen mahkemece bu husus gözetilmeden yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+3-Taraflar arasındaki uyuşmazlık konusu davacının fazla mesai yapıp yapmadığı ve fazla mesai süresinin hesaplanmasında hafta tatili günlerindeki çalışmalarının dahil edilip edilmeyeceği noktasındadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça imzalı bordroda görünen fazla çalışma alacağının ödendiği kabul edilmelidir.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir.
+Somut uyuşmazlıkta, davacı fazla çalışma ücreti alacağı ile birlikte hafta tatili ücreti alacağını da talep etmiş ve mahkemece her iki alacağın kabulüne karar verilmiştir. Hükme esas bilirkişi raporunda ise, tanık anlatımlarına göre davacının 06.00-18.00 saatleri arasında bir hafta 6 gün ve bir hafta 7 gün çalıştığı, bu çalışma durumuna göre 1,5 saat ara dinlenme ile bir hafta 18 saat, diğer hafta ise 28,5 saat fazla mesai yaptığı değerlendirilmiştir. Ancak, davacının haftanın 7. günündeki çalışması ile ilgili olarak, zaten hafta tatili alacağı da hesaplanmış olduğundan bu durumun fazla çalışma ücreti hesaplamasında mükerrer ödemeye sebebiyet verilmemesi açısından göz önünde bulundurulması gerekir. Fazla çalışma ücreti yönünden yapılması gereken iş; haftalık 6 günlük çalışma süresine ilişkin fazla çalışmanın yanısıra hafta tatili günündeki çalışmanın 7,5 saatin üzerindeki kısmının fazla çalışma olarak dikkate alınması gerekmektedir. Bu hususlar dikkate alınmadan fazla çalışma ücretine ilişkin olarak hüküm kurulmuştur. Eksik inceleme ile yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+4-Diğer yandan, hükme esas bilirkişi raporunda, davacı tanık beyanlarına göre kışın (15 Aralık-15 Mart arası) 3 aylık dönemde işyerinin kapalı olduğunun gözetilerek söz konusu dönemler için fazla mesai hesaplaması yapılmadığı belirtilmiştir. Ancak, bilirkişi raporunda bu husus denetime açık olmayıp net olarak anlaşılamamaktadır. Bu nedenle, 3 aylık dönemlere ilişkin olarak denetime açık anlaşılabilir raporun alınması gerekmektedir.
+Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 09.01.2019 gününde oybirliğiyle karar verildi.
