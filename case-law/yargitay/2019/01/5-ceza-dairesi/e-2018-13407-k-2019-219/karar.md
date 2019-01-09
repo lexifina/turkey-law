@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/13407 E. , 2019/219 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 29. Ağır Ceza Mahkemesiyle Adıyaman 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Ankara 29. Ağır Ceza Mahkemesinin 2018/306 Esas sayılı davası ile Adıyaman 2. Ağır Ceza Mahkemesinin 2018/133 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Adıyaman 2. Ağır Ceza Mahkemesinin 25/09/2018 tarih ve 2018/133 Esas, 2018/450 Karar sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Adıyaman 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 09/01/2019 tarihinde oy birliğiyle karar verildi.
