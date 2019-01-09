@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/28116 E. , 2019/179 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya muhalefet
+HÜKÜM : Düşme, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan Gümrük İdaresi vekili tarafından sanıklar; ..., ..., ..., ..., ..., ..., ..., ..., ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Suç tarihinde yürürlükte bulunan ve lehe olan 765 sayılı TCK'nun 102. maddesinin 3. fıkrasına göre suç için asli dava zamanaşımı süresinin 10 yıl olduğu, zamanaşımını kesen en son işlem olan sanıkların savunmalarının alındığı; sanıklar ..., ..., ..., ..., ..., ..., ... için 08.04.2005 ve sanık ... için 09.09.2006, sanık ... için 16.05.2005 tarihinden itibaren 10 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşılmakla; katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki davanın zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, dava konusu kaçak eşyanın 5607 sayılı Kanun'un 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince müsaderesine, dava konusu eşyanın naklinde kullanılan... ve ... plaka sayılı araçların ve alınan teminatın hak sahiplerine İADESİNE, araçların trafik kayıtlarına konulan tedbir şerhlerinin kaldırılmasına, dava konusu kaçak eşyanın naklinde kullanılan ... plaka sayılı aracın trafik kaydına konulan yakalama kaydının KALDIRILMASINA,
+II) Katılan Gümrük İdaresi vekili tarafından sanık ... ve ... hakkında kurulan hükme yönelik temyiz isteminin incelenmesinde;
+UYAP aracılığıyla elektronik ortamda MERNİS'ten alınan nüfus kayıt örneğine göre sanık ...'in hükümden sonra 19.09.2014 tarihinde, sanık ...'nun hükümden sonra 15.10.2017 tarihinde öldükleri anlaşıldığından, haklarındaki kamu davasının ölüm nedeniyle düşürülmesine karar verilmesi zorunluluğu,
+Yasaya aykırı, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09.01.2019 tarihinde oy birliğiyle karar verildi.
