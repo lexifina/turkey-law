@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/13409 E. , 2019/221 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılanma sırasında; Ankara 2. Ağır Ceza Mahkemesiyle Diyarbakır 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılan suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Ankara 2. Ağır Ceza Mahkemesinin 2018/8 Esas sayılı davası ile Diyarbakır 4. Ağır Ceza Mahkemesinin 2017/834 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Diyarbakır 4. Ağır Ceza Mahkemesinin 20/11/2018 tarih, 2017/834 Esas sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Diyarbakır 4. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 09/01/2019 tarihinde oy birliğiyle karar verildi.
