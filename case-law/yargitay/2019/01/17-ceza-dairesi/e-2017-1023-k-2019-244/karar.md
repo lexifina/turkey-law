@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2017/1023 E. , 2019/244 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık suçundan verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık ...'ın tekerrüre esas alınan Sapanca Sulh Ceza Mahkemesinin 2008/33 Esas ve 2009/115 Karar sayılı kararında 5237 sayılı TCK'nın 58. maddesinin uygulandığı anlaşılmakla, sanığın ikinci kez mükerrir olduğunun tespiti ile cezasının ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi gerektiğinin düşünülmemesi, aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanıklar tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+1)Yargılama giderinin ayrı ayrı tahsiline karar verilmesi gerekirken, kanun metninde yazılı olmamasına rağmen 5271 sayılı CMK'nın 326/2. maddesine aykırı olarak eşit tahsiline karar verilmesi,
+2) T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ..., ... ve müdafileri ile sanık ... müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından yargılama giderlerine ilişkin bölüm çıkartılarak, yerine "Sanıkların sebebiyet verdikleri yargılama giderlerinden ayrı ayrı; ortak yargılama giderlerinden de eşit olarak sorumlu tutulmalarına" cümlesinin eklenmesi ve yine hüküm fıkralarından TCK'nın 53. maddesinin uygulanmasına ilişkin bölümler çıkarılarak yerlerine "T.C. Anayasa Mahkemesi'nin, TCK'nın 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının uygulanmasına" cümlesinin yazılması suretiyle, eleştiri dışında diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 09/01/2019 tarihinde oy birliğiyle karar verildi.
