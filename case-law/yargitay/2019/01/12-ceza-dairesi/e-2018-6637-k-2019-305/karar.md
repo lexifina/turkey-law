@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/6637 E. , 2019/305 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasıyla TCK'nın 179/3-2, 62, 53/1. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 179/2-3, 62/1. maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Terme (kapatılan) Sulh Ceza Mahkemesinin 05.10.2009 tarihli ve 2009/284 esas, 2009/345 sayılı kararının 11.11.2009 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 28/10/2013 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve Terme Sulh Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 02/06/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Terme Asliye Ceza Mahkemesinin 19/01/2016 tarihli ve 2015/769 esas, 2016/57 sayılı kararını kapsayan dosya incelendi.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli ve 2010/140 - 2015/85 sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın hükmün bozulmasına yönelik temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 09.01.2019 tarihinde oybirliği ile karar verildi.
