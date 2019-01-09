@@ -1,0 +1,19 @@
+3. Ceza Dairesi 2018/3958 E. , 2019/232 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Mahkumiyet, ceza verilmesine yer olmadığı, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Katılan sanık ... hakkında katılan sanık ...’i tehdit suçundan verilen beraat kararı ile katılan sanık ... hakkında katılan sanık ...’e hakaret, katılan sanık ... hakkında katılan sanık ...’a hakaret suçlarından verilen ceza verilmesine yer olmadığına dair kararlara yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre katılan sanıklar müdafiilerinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA,
+2) Katılan sanık ... hakkında katılan sanık ...’i yaralama suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Diğer temyiz itirazları yerinde görülmediğinden reddine, ancak;
+a) Mahkemece, ilk haksız hareket hareketin kimden geldiğinin belirlenemediğinden bahisle sanık lehine haksız tahrik indirimi yapıldığının belirtilmesi karşısında, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren içtihatlarında benimsendiği üzere, ilk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde belirlenemediği hallerde, sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik indirimi uygulanırken, TCK'nin 3. maddesinde belirtilen orantılılık ilkesi gereğince (1/4) oranında indirim yapılması gerekirken; (2/4) oranında indirim yapılmak suretiyle sanık hakkında eksik ceza tayini,
+b) Sanık hakkında TCK'nin 86/1. maddesi gereğince belirlenen 1 yıl hapis cezasında kemik kırığı nedeniyle TCK'nin 87/3. maddesi gereğince (1/6) artırım yapılırken hesap hatası sonucu 1 yıl 2 ay yerine 1 yıl 6 ay hapis cezasına hükmedilerek fazla ceza tayini ve buna bağlı olarak sonuç cezanın yanlış hesaplanması,
+Bozmayı gerektirmiş, katılan sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA,
+3) Katılan sanık ... hakkında katılan sanık ...’ı yaralama suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Diğer temyiz itirazları yerinde görülmediğinden reddine, ancak;
+a) Mahkemece, ilk haksız hareket hareketin kimden geldiğinin belirlenemediğinden bahisle sanık lehine haksız tahrik indirimi yapıldığının belirtilmesi karşısında, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 Karar sayılı kararı ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren içtihatlarında benimsendiği üzere, ilk haksız hareketin kimden kaynaklandığının şüpheye yer bırakmayacak şekilde belirlenemediği hallerde, sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik indirimi uygulanırken, TCK'nin 3. maddesinde belirtilen orantılılık ilkesi gereğince (1/4) oranında indirim yapılması gerekirken; (2/4) oranında indirim yapılmak suretiyle sanık hakkında eksik ceza tayini,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan sanıklar müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 09.01.2019 gününde oy birliğiyle karar verildi.
