@@ -1,0 +1,12 @@
+8. Ceza Dairesi 2017/4173 E. , 2019/379 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kasten yaralama ve mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1- Sanık ... hakkında ...'ya karşı mala zarar verme suçundan kurulan hükme yönelik temyiz incelemesinde;
+Sanık hakkında mala zarar verme suçundan tayin edilen adli para cezasının nevine ve miktarına göre hükmün, 6217 sayılı Yasanın 26. maddesiyle 5320 sayılı Yasaya eklenen geçici ve 2. madde uyarınca kesin nitelikte olup temyizi olanaklı olmadığından, sanığın temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 317. maddesi gereğince REDDİNE,
+2- Sanıklar ... hakkında ...'e karşı yaralama, ... hakkında ...'e karşı yaralama suçundan kurulan hükümlere yönelik temyiz incelemesine gelince;
+Sanık ... yönünden suçun eşine karşı işlenmesi sebebiyle arttırım yapılırken uygulama kanun maddesinin TCK.nun 86/3-c maddesi yerine TCK.nun 86/3-a maddesi olarak gösterilmesi mahallinde düzeltilebilir yazım hatası olarak kabul edilmiş ve sanık ... yönünden ise CMK.nun 196/2. maddesinde “Sanık, alt sınırı beş yıl ve daha fazla hapis cezasını gerektiren suçlar hariç olmak üzere, istinabe suretiyle sorguya çekilebilir.......Sorgusundan önce sanığa ifadesini esas mahkemesi huzurunda vermek isteyip istemediği sorulur.” şeklindeki düzenleme karşısında, Sorgusundan önce sanık hakkında yakalama kararı çıkartılarak yakalandığı yer İzmir 6. Asliye Ceza Mahkemesi aracılığı ile sorgusu yapılırken ifadesini esas mahkemesi huzurunda vermek istediğine ilişkin bir talebinin olmadığı, savunmasını yaptığı ve yargılamaya konu suç için yasada öngörülen hapis cezasının alt sınırının beş yıldan az olduğu ve sanık temyiz dilekçesinde bu husustan da bahsetmemesi karşısında, sanığın savunmasının istinabe yoluyla alınması ve yokluğunda yargılamaya devamla hüküm kurulması savunma hakkının kısıtlanması niteliğinde olmadığından, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanıkların, atılı suçları işlemediğine yönelik temyiz itirazı yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 10.01.2019 gününde oybirliğiyle karar verildi.
