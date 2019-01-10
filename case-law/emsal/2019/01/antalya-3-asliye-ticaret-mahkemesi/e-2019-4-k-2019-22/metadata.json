@@ -1,0 +1,14 @@
+{
+  "court": "Antalya 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Antalya 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/4",
+  "karar_no": "2019/22",
+  "decision_date": "2019-01-10",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=686463800",
+  "source_id": "686463800",
+  "source_sha256": "2aba46e660bb66508cd9279858e21ee4603c65a7b8d855bf3bf06ebe117fa1ce",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:686463800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
