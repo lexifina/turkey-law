@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/1422 E. , 2019/379 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3 delaletiyle 179/2, 62, 53, 58. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında tekerrüre esas alınabilecek birden fazla hükümlülüğün bulunması halinde bunlardan en ağırının esas alınması gerektiği, tekerrüre esas alınan ilamın birden fazla suça ilişkin hükümler içermesi karşısında en ağır cezayı içeren hükümlülüğün gösterilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hükmün 6. bendinin hükümden çıkarılıp “sanık hakkında Fethiye Ağır Ceza Mahkemesinin 2010/33 esas, 2011/173 sayılı karar sayılı ilamı ile resmi belgede sahtecilik suçundan verilen 1 yıl 6 ay 22 gün hapis cezasının tekerrüre esas olduğu anlaşılmakla, TCK'nın 58/6-7. maddesi gereğince sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, CGTİK'nin 108/2. maddesinin miktar itibariyle mahkemenin esas aldığı ilamdaki cezanın esas alınmasına, cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına" ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 10/01/2019 tarihinde oybirliğiyle karar verildi.
