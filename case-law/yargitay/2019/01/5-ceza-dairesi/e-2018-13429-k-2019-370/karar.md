@@ -1,0 +1,7 @@
+5. Ceza Dairesi 2018/13429 E. , 2019/370 K.
+
+"İçtihat Metni"
+
+Devletin birliğini ve ülke bütünlüğünü bozma, kasten öldürmeye teşebbüs, tehlikeli maddeleri izinsiz olarak bulundurma veya el değiştirme suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Mardin 2. Ağır Ceza Mahkemesiyle Diyarbakır 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İnceleme konusu olayda birleştirme ihtilafı meydana getiren, Diyarbakır 4. Ağır Ceza Mahkemesince verilen kararın, 5235 sayılı Adli Yargı İlk Derece Mahkemeleriyle Bölge Adliye Mahkemelerinin Kuruluş Görev Yetkileri Hakkında Kanunun 25 ve geçici 2. maddeleri uyarınca kurulan ve yargı çevreleri belirlenen bölge adliye mahkemelerinin tüm yurtta göreve başlama tarini olan 20/07/2016 tarihinden sonraya ait olmasına ve anılan Yasanın 37/4. maddesi gereğince bölge adliye mahkemesi ceza dairelerinin görevleri arasında "Kanunlarla verilen diğer görevleri yapma" hususunun da bulunmasına göre;
+Aynı bölge adliye mahkemesi yargı çevresinde bulunan Mardin 2. Ağır Ceza Mahkemesiyle Diyarbakır 4. Ağır Ceza Mahkemesi arasında meydana gelen birleştirme uyuşmazlığının çözüm yeri CMK'nın 16. maddesi uyarınca ortak yüksek görevli Gaziantep Bölge Adliye Mahkemesi ceza dairesi olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 10/01/2019 tarihinde oy birliğiyle karar verildi.
