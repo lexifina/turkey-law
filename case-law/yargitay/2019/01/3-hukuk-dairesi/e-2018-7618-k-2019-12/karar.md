@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2018/7618 E. , 2019/12 K.
+
+"İçtihat Metni"MAHKEMESİ:TİCARET MAHKEMESİ
+
+Taraflar arasındaki istirdat davasının mahkemece yapılan yargılaması sonucunda, konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına yönelik olarak verilen hükmün, süresi içinde davalı tarafça temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 8.50 TL bakiye temyiz harcının temyiz edene yükletilmesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 14.01.2019 tarihinde oy birliğiyle karar verildi.
