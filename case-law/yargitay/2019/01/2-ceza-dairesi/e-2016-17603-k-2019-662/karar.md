@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/17603 E. , 2019/662 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya kapsamına göre diğer temyiz itirazları yerinde görülmemiştir.Ancak;
+Adli sicil kaydında yazılı olan ve tekerrüre esas alınan... Asliye Ceza Mahkemesince verilmiş 18.07.2013 karar tarihli, 2013/38 E. 2013/414 K.sayılı mahkumiyetine konu suçun 5237 sayılı TCK'nın 141/1 maddesinde yazılı hırsızlık suçuna ait olduğu ve CMK'nın 253. maddesinde 6763 sayılı Kanun ile yapılan değişiklik sonrası uzlaşma kapsamına alınan bu suçtan dolayı uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanması gerekeceği, ancak sanığın adli sicil kaydında yer alan ... Asliye Ceza Mahkemesinin 2010/798 E., 2010/1325 K.sayılı mahkumiyetinin tekerrüre esas olduğu belirlenerek bu mahkumiyetin tekerrüre esas alınması lüzumu,
+Bozmayı gerektirmiş, katılan vekili ve sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 1412 sayılı CMUK’nun 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan 5237 sayılı TCK'nın 58. maddesinin uygulanmasına ilişkin bölümün hüküm fıkrasından çıkarılarak, ... Asliye Ceza Mahkemesinin 2010/798 E., 2010/1325 K.sayılı ilamı ile sanığa verilen 3 yıl hapis cezası nedeni ile sanığın mükerrir olduğu anlaşıldığından 5237 sayılı TCK'nın 58/6. maddesi gereğince cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına'' karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 14.01.2019 tarihinde oybirliğiyle karar verildi.
