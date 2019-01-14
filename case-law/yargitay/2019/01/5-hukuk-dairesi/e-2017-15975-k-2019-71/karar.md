@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2017/15975 E. , 2019/71 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan Kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava 4650 sayılı kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan Kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+........ niteliğindeki ........ İlçesi, ........ Mahallesi, 4995 ada 17 parsel sayılı taşınmazın zeminine emsal karşılaştırması yapılarak değer biçilmesinde yöntem itibariyle bir isabetsizlik görülmemiştir. Ancak;
+1-Yapılan incelemede; dava konusu taşınmazın aynı idare tarafından kamulaştırılmasına ilişkin ........ 4. Asliye Hukuk Mahkemesinin 2008/419 Esas sayılı dava dosyasında taşınmaza 1.000,00- TL-m2 değer biçildiği, idarece tespit edilen kamulaştırma bedeli süresi içinde depo edilmediğinden davanın reddine karar verildiği, 7 yıl sonrasında idarece yeniden dava açıldığı ve mahkemece hükme esas alınan bilirkişi raporunda bu defa 1.121,00-TL değer biçildiği, iki dava arasında uzun bir süre geçmiş olmasına rağmen, tespit edilen bedellerin birbirine çok yakın olması nedeniyle, eldeki davada belirlenen kamulaştırma bedelinin taşınmazın gerçek değerini yansıtmadığı gibi belirlenen m² birim bedelinden taşınmazın arkeolojik sit alanında kalması nedeniyle %5 değer kaybı indirimi yapan rapor inandırıcı değildir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi
+itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili ........ Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi doğru olmadığı gibi;
+2-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz istemlerinin kabulü ile BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının ........ irad kaydedilmesine, 14/01/2019 gününde oybirliğiyle karar verildi.
