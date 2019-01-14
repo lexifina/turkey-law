@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2018/18937 E. , 2019/595 K.
+
+"İçtihat Metni"MAHKEMESİ : Kanun Yararına Bozma Bürosu
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Sanık ... hakkında 5607 sayılı Kaçakçılıkla Mücadele Kanunu’na muhalefet suçundan anılan Kanunun 3/18, 5237 sayılı TCK.nun 62/1 ve 52/2. maddeleri gereğince 2 yıl 7 ay hapis ve 2.000,00 Türk Lirası adli para cezaları ile cezalandırılmasına dair Kozluk Asliye Ceza Mahkemesince verilen, 21/04/2016 tarihli, 2016/16 Esas, 2016/122 Karar sayılı kararı aleyhine Yüksek Adalet Bakanlığı'nın 27/06/2018 tarihli kanun yararına bozma istemini içeren dava dosyası Yargıtay Cumhuriyet Başsavcılığı'nın 02/07/2018 tarih ve KYB. 2018/56750 sayılı ihbarnamesi ile dairemize verilmiş olup,
+Dairemizin 05/11/2018 tarihli, 2018/7964 Esas ve 2018/11551 sayılı İlamı ile Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden sanık ... yönünden temyiz edilmeksizin kesinleşen Kozluk Asliye Ceza Mahkemesi’nin 21/04/2016 tarihli 2016/16 Esas ve 2016/122 Karar sayılı kararının CMK'nun 309.maddesi uyarınca BOZULMASINA, müteakip işlemlerin mahallinde mahkemesince yapılmasına karar verilmiştir.
+Yargıtay Cumhuriyet Başsavcılığı tarafından 30/11/2018 tarihli KD-2018/56750 sayılı yazı ile Dairemiz kararının kaldırılması, Kozluk Asliye Ceza Mahkemesi'nin 21/04/2016 tarihli 2016/16 Esas, 2016/122 Karar sayılı kararının, 5271 sayılı CMK'nun 309.maddesinin 4.fıkrasının (d) bendi uyarınca kanun yararına bozulmasına karar verilmesi ve Yüksek Dairece daha hafif ceza içeren yeni bir hüküm kurulması için itirazda bulunulmuştur.
+Yapılan yeniden incelemede: Uygulanacak Yasa maddelerinde mahkemenin takdir hakkı ve 5607 sayılı Yasanın 3/22.maddesinin uygulanıp uygulanmayacağının değerlendirilmesi mahkemesince yapılması gerekeceğinden Dairemiz kararı usul ve yasaya uygun bulunmakla, Yargıtay Cumhuriyet Başsavcılığının itirazı yerinde görülmediğinden REDDİNE,
+Dosyanın 05/07/2012 tarih ve 28344 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 6352 sayılı Yasanın 99.maddesiyle 5271 sayılı CMK'nun 308. maddesine eklenen 2 ve 3. fıkraları uyarınca itiraz incelemesinin yapılması için Yargıtay Ceza Genel Kurulu’na GÖNDERİLMESİNE, 14.01.2019 tarihinde oy birliğiyle karar verildi.
