@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2018/5084 E. , 2019/90 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından, borçlular aleyhine ... 11. İş Mahkemesinin 2007/15 Esas, 2013/74 Karar sayılı ilamına dayalı olarak ilamlı icra takibi başlatıldığı, borçlu ...'ün, sair itirazları ile birlikte icra emrinin ilama aykırı düzenlendiğini ileri sürerek takibin ve icra emrinin iptali istemiyle icra mahkemesine başvurduğu, mahkemece; icra emrinin mahkeme kararı ve Yargıtay ilamına aykırı olarak düzenlendiği gerekçesi ile davanın kabulüne ve anılan icra emrinin iptaline karar verildiği görülmektedir.
+Dava dilekçesinde ileri sürülen itiraz nedenleri göz önüne alındığında, dosyanın alanında uzman bilirkişiye tevdii ile dava dilekçesinde ileri sürülen ilama aykırılık hususlarında rapor düzenlettirilerek oluşacak sonuca göre icra emrinin şikayet eden borçlu yönünden düzeltilmesine karar verilmesi gerekirken, yazılı şekilde borçluya gönderilen icra emrini iptaline karar verilmesi, doğru görülmeyip kararın bozulması cihetine gidilmiştir.
+SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca (BOZULMASINA), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/01/2019 gününde oy birliğiyle karar verildi.
