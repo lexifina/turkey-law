@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2017/3281 E. , 2019/310 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki tazminat istemine ilişkin asıl ve birleşen davalarda mahkemece verilen yukarıda tarih ve numarası yazılı olup her iki davanın da kabulüne dair kararın Yargıtayca incelenmesi davalı vekili tarafından istenmiş olmakla dava dosyası Dairemize gönderilmiş olup, aşamada mahkemenin tarihsiz yazısı ekinde gönderilen ortak imzalı dilekçe ile tarafların sulh olduklarından bahisle davacı vekilinin davadan feragat ettiğini bildirdiği gözlenmiş olmakla dosya re’sen ele alındı, gereği görüşülüp düşünüldü:
+Uyuşmazlık üzerinde serbestçe tasarruf edilebilir niteliktedir. Davadan feragat karar kesinleşinceye değin yapılabilir ve yapıldığı anda kesin hüküm etkisi yaratır. Asıl ve birleşen davalarda, davacı vekilinin davadan feragate ilişkin beyanının, HMK’nın 74 ve 307 vd. maddeleri uyarınca sonuç doğurucu nitelikte olduğu anlaşılmış, davacının asıl ve birleşen davadan feragatine ilişkin bir hüküm verilmesini teminen yerel mahkeme kararının bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı yanın asıl ve birleşen davasından feragatine yönelik bir karar verilmek üzere yerel mahkeme kararının BOZULMASINA, bozma sebep ve şekline göre davalı vekilinin temyiz isteminin bu aşamada incelenmesine yer olmadığına, ödediği peşin temyiz harcının isteği halinde temyiz edene iadesine, 14/01/2019 tarihinde oybirliğiyle karar verildi.
