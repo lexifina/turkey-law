@@ -1,0 +1,6 @@
+22. Hukuk Dairesi 2018/16690 E. , 2019/800 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Yukarıda mahkemesi, tarihi, esas ve karar numarası yazılı kararın temyizen incelenmesi sırasında; eldeki dosyada Mahkemece Yargıtay bozma ilamı doğrultusunda davaların tefrik edilerek yargılamasına devam edildiği görülmüştür. Dairemiz incelemesine gönderilen dosya içerisinde eldeki dosya ile ilgili bir kısım belgelerin bulunduğu, ancak eldeki dosya ile ilgili bozma ve birleştirme öncesini de kapsayacak şekilde duruşma zabıtlarının, bozma öncesi bilirkişi raporlarının ve varsa tarafların rapora karşı beyan ve itirazlarının davacıya ait şahsi sicil dosyasının eksik olduğu, aynı zamanda dosyanın tefriki aşamasında başka belgelerin de dosya arasında alınmama ihtimalide gözetilerek Mahkemece eldeki dosya ile ilgili yukarıda belirtilen tüm eksik bilgi ve belgelerin usulünce sırası ile dosya arasına alınarak, aynı zamanda ayrılan dosyanın da aslı ve ya onaylı suretinin temini ile belirtilen eksiklikler tamamlandıktan sonra dosyanın temyiz incelemesi amacı ile tekrar Dairemize gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 14/01/2019 gününde oybirliği ile karar verildi.
