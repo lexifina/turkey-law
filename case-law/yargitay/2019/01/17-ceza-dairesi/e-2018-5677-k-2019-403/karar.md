@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2018/5677 E. , 2019/403 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık suçundan verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+1-Dairemizce de benimsenen ve Yargıtay Ceza Genel Kurulu'nun 05.03.2013 günlü, 2012/1-1560 Esas ve 2013/81 Karar sayılı ve aynı günlü 2013/8-131 Esas ve 2013/75 Karar sayılı içtihatlarında da belirtildiği üzere, temyiz incelemesinden önce sanığın ölmesi hâlinde, müsadereye tâbi eşya olsun ya da olmasın, 5237 sayılı TCK'nın 64. maddesi uyarınca hükmün bozulmasıyla yetinilmesi, müteakip işlemlerin ise; mahkemesince yapılması gerekir.
+UYAP'tan alınan nüfus kaydına göre, sanık ...'nın 16.01.2017 tarihinde öldüğünün belirtilmiş olması karşısında; 5271 sayılı CMK'nın 223/8 ve TCK'nın 64/1. maddeleri uyarınca sanık ...'nın öldüğünün anlaşılması hâlinde kamu davasının düşürülmesine karar verilmesinde zorunlululuk bulunması,
+2-Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nın 141. maddesinde tanımı yapılan hırsızlık suçunun uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanık ...'ın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafi ile sanık ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 14.01.2019 tarihinde oy birliğiyle karar verildi.
