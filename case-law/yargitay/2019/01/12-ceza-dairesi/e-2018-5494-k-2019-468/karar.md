@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/5494 E. , 2019/468 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasıyla TCK'nın 179/3-2, 62/1, 53/1-2-3. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 179/2-3, 62/1. maddeleri gereğince 2 ay 15 gün cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Ereğli (kapatılan) 1. Sulh Ceza Mahkemesinin 12/03/2013 tarihli ve 2013/9 esas, 2013/237 sayılı kararının 08/04/2013 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 13/08/2014 tarihinde kasten yaralama suçunu işlediği ve Ereğli 1. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 27/01/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Ereğli 3. Asliye Ceza Mahkemesinin 31/05/2018 tarihli ve 2018/304 esas, 2018/394 sayılı kararını kapsayan dosya incelendi.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın paraya çevirme hükümlerinin uygulanması gerektiğine ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 14/01/2019 tarihinde oy birliği ile karar verildi.
