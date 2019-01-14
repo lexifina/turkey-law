@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/11963 E. , 2019/355 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığ.... Cumhuriyet Başsavcılığının 20.01.2011 tarih ve 2009/13968 esas sayılı iddianamesi ile sanıklar ... ve ... haklarında, 20.06.2008 tarihli suça konu kira sözleşmesini kullanmak suretiyle özel belgede sahtecilik iddiası ile 5237 sayılı TCK’nin 207/1, 53. maddeleri uyarınca (her iki sanık için) cezalandırılmaları talebiyle kamu davası açıldığı, mahkemece yapılan yargılama sonucunda TCK’nin 37. maddesi delaletiyle 207/1, 62. maddelerine göre 10’ar ay hapis cezası ile TCK'nin 51. maddesine göre erteleme kararı verildiği, fakat mahkeme tarafından 05.06.2008 tarihli kira sözleşmesinin sahte olarak kullanıldığından ve bu husustaki bilirkişi raporunu esas alarak mahkumiyet hükmü kurulduğu anlaşılmakla, iddianame kapsamı dışına çıkılarak sanıklar hakkında dava konusu yapılmayan 05.06.2008 tarihli kira sözleşmesi ile ilgili olarak hüküm kurulması suretiyle CMK’nin 225. maddesine muhalefet edilmesi,
+Yasaya aykırı, katılan vekili ve sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 14.01.2019 tarihinde oy birliğiyle karar verildi.
