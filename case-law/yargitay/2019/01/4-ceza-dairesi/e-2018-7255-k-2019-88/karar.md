@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2018/7255 E. , 2019/88 K.
+
+"İçtihat Metni"MAHKEMESİ : Kara Kuvvetleri Komutanlığı 6 ncı Mekanize Tümen Komutanlığı Askeri Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Beraat, direnme
+
+Bozma üzerine Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre; Kara Kuvvetleri Komutanlığı 6 ncı Mekanize Tümen Komutanlığı Askeri Mahkemesi'nin 02.12.2014 tarih ve 2014/300 Esas 2014/ 629 Karar sayılı hükmü ile sanık hakkında tehdit ve hakaret suçlarından beraat kararı verildiği, katılan vekili ve Askeri savcının temyizi üzerine; Askeri Yargıtay 4. Ceza Dairesinin 2015/687 Esas 2015/702 Karar sayılı ve 01.12.2015 tarihli kararı ile hükümlerin bozulmasına karar verildiği, Askeri Ceza Mahkemesinin 30.05.2016 gün ve 2016/75 E.2016/319 Karar sayılı kararıyla eski hükümde direnilerek sanığın her iki suçtan beraatine karar verildiği, hükmün katılan vekili ve Askeri savcı tarafından temyiz edildiği belirlenerek yapılan incelemede:
+Sanığın 27/07/2016 tarihli ve 29783 sayılı 2. Mükerrer Resmi Gazetede yayımlanan 668 sayılı KHK ile Türk Silahlı Kuvvetlerinden çıkarıldığı, 353 sayılı Kanun’un “Genel Görev” başlıklı 9’uncu maddesi, “Askerî mahkemeler kanunlarda aksi yazılı olmadıkça, asker kişilerin askerî olan suçları ile, bunların asker kişiler aleyhine yahut askerlik hizmet ve görevleri ile ilgili olarak işledikleri suçlara ait davalara bakmakla görevlidirler.”; 17’nci maddesi de, “Askerî Mahkemelerde yargılanmayı gerektiren ilginin kesilmesi, daha önce işlenen suçlara ait davalara bu mahkemelerin bakma görevini değiştirmez. Ancak suçun; askerî bir suç olmaması, askerî bir suça bağlı bulunmaması hâlinde Askerî Mahkemenin görevi sona erer.” hükmünü içermektedir.
+Buna göre, atılı suçların askeri suç olmaması, askeri bir suça bağlı bulunmaması ve sanığın yargılama devam ederken 27/07/2016 tarihli ve 29783 sayılı 2. Mükerrer Resmi Gazetede yayımlanan 668 sayılı KHK ile Türk Silahlı Kuvvetlerinden çıkarılması nedeniyle askerî mahkemelerde yargılanmayı gerektiren ilginin kesilmesi karşısında, dava konusu olayda yargılama yapma görevinin suçun işlendiği yer adliye mahkemesine ait olduğu anlaşılması,
+.2.
+Bozmayı gerektirmiş, katılan... vekili ve askeri Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN, 5320 sayılı Kanunun 8/1. maddesi gereğince BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın suçun işlendiği yer Asliye Ceza mahkemesine gönderilmesine, 14/01/2019 tarihinde oy birliğiyle karar verildi.
