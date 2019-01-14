@@ -1,0 +1,11 @@
+23. Hukuk Dairesi 2016/4987 E. , 2019/1 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen alacak davası sonucunda verilen hükmün bozulmasına ilişkin Dairemizin 24.02.2016 günlü ve 2015/2445 Esas, 2016/1045 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi davalı vekili tarafından istenilmekle dosya incelendi, gereği görüşüldü.
+- KARAR -
+Dava, kooperatif çıkma payı alacağının ve istifa nedeniyle geri alınan bağımsız bölüme yapılan faydalı masrafların tahsili istemine ilişkindir.
+Davalı vekili, zamanaşımı def'inde bulunarak, davanın usul ve esastan reddini istemiştir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davacının istifa ederek ortaklıktan ayrıldığı, çıkma payı alacağının ayrıldığı yıl bilançosunun tastik edildiği genel kuruldan 1 ay sonrası olan 15.11.2005 tarihinde muaccel olduğu, bu davanın açılmasından sonra tahsis edilen bağımsız bölümü tahliye etmesi nedeniyle TBK'nın 154/1. maddesi uyarınca zamanaşımının kesildiği ve iade edilen bağımsız bölüme yaptığı faydalı masrafları talep edebileceği gerekçesiyle davanın kısmen kabulü ile 53.190,21 TL çıkma payı alacağının 15.11.2005 tarihinden itibaren, 2.959,00 TL faydalı masraf alacağının ise dava tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline dair verilen kararın davalı vekili tarafından temyiz edilmesi üzerine Dairemizin 2015/2445 E. 2016/1045 K. Sayılı ilamı ile Borçlar Kanunu'nun 414. maddesi(TBK 530.md.) kapsamında vekaletsiz ... görme hükümlerine göre davalıdan isteme hakkı bulunmakla birlikte, tahsis edilen konuta yapılan lüks masraflar talep edilemeyeceği, kartonpiyer ve ışık bandının lüks masraf niteliğinde olması nedeniyle bu imalat bedeli yönünden talebin reddi gerektiği gerekçesi ile sair temyiz itirazlarının reddi ile bozulmasına karar verilmiştir.
+... ilamında belirtilen gerektirici sebeplere göre HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin karar düzeltme isteminin REDDİNE, 63,30 TL harç ve takdiren 384,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine 14.01.2019 tarihinde oy birliğiyle karar verildi.
