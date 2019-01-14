@@ -1,0 +1,20 @@
+14. Hukuk Dairesi 2016/3965 E. , 2019/336 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 07.02.2013 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 22.12.2015 günlü hükmün Yargıtayca incelenmesi davalılar vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, ortaklığın giderilmesi istemine ilişkindir.
+Davacı, paydaşı olduğu ..., ... mevkinde kain 730 ada 13 parsel sayılı taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesini, adı geçen taşınmaz üzerinde kendisine ait olan ev bedelinin tamamının kendisine verilmesini talep etmiştir.
+Davalılar, taşınmaz üzerinde davacının iddiasının aksine 1 değil 3 adet yapının bulunduğunu, bu yapıların kendilerine ait olduğunu belirterek davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulü ile 730 ada 13 parsel sayılı taşınmaz üzerindeki ortaklığın satış yoluyla giderilmesine karar verilmiştir.
+Hükmü, davalılar vekili temyiz etmiştir.
+Paydaşlığın (ortaklığın) giderilmesi davaları iki taraflı, taraflar için benzer sonuçlar doğuran davalardır. Bu davalarda davalı da davacı gibi aynı haklara sahiptir
+Paydaşlığın (ortaklığın) satış yoluyla giderilmesi halinde dava konusu taşınmaz üzerinde bina, ağaç v.s. gibi bütünleyici parçalar (muhdesat) varsa bunların arzla birlikte satılması gerekir. Ancak muhdesatın bir kısım paydaşlara (ortaklara) ait olduğu konusunda tapuda şerh varsa veya bu hususta bütün paydaşlar ittifak ediyorlarsa ve muhdesat arzın değerinde bir artış meydana getiriyorsa bu artışın belirlenmesi için dava tarihi itibariyle arzın ve muhdesatın değerleri ayrı ayrı tespit edilir. Belirlenen bu değerler toplanarak taşınmazın tüm değeri bulunur. Bulunan bu değerin ne kadarının arza ne kadarının muhdesata isabet ettiği yüzdelik (%...) oran kurulmak suretiyle belirlenir. Satış sonunda elde edilecek bedelin bölüştürülmesi de bu oranlar esas alınarak yapılır. Muhdesata isabet eden kısım muhdesat sahibi paydaşa, geri kalan bedel ise payları oranında paydaşlara (ortaklara) dağıtılır.
+Bütünleyici parçanın (muhdesat) arzın paydaşlarına (ortaklarına) değil de üçüncü şahsa ait olduğunun anlaşılması halinde bu kimseyi muhdesat sahibi olarak davaya dahil etmek ve ona satış bedelinden pay vermek mümkün değildir.
+Somut olaya gelince; 03.03.2014 tarihli bilirkişi raporunda 13 parsel sayılı taşınmaz üzerinde 3 adet yapının bulunduğu, bu yapılardan birinin davalı ... tarafından, diğerinin davalı ... tarafından ve üçüncüsünün ise davalı ... tarafından kullanıldığı belirtilmiş ise de; adı geçen kişiler yönünden ne kök raporda ne de 07.09.2015 tarihli ek raporda muhdesat oranları doğru tespit edilmemiştir. Davacının muhdesatın aidiyeti konusunda ... 20. Asliye Hukuk Mahkemesi'nin 2014/417 esas sayılı dosyasında davasında feragat etmiş olması ve davalıların beyanları bir arada düşünüldüğünde 3 adet yapıyla ilgili uyuşmazlığın olmadığı da anlaşılmıştır.
+Yukarıda değinilen ilkelere göre muhdesat oranı doğru bir şekilde hesap edilerek bu orana göre satış bedelinin dağıtılması suretiyle hüküm kurulması gerekirken, denetime elverişli olmayan kök ve ek bilirkişi raporlarına itibar edilerek yazılı şekilde hüküm kurulması doğru görülmemiştir.
+Kabule göre de, muhdesat oranının hüküm sonucunda gösterilmemesi, satışın genel açık artırma suretiyle yapılacağının yazılmaması, satış bedelinin paydaşlara tapudaki payları oranında değil de muhdesat oranları gözönüne alınmak suretiyle tespit edilecek orana göre kararlaştırılmaması ile taşınmaz satış bedeli üzerinden alınan binde 11,38 harcın yine aynı oranda paydaşlardan alınmasına ve vekalet ücreti ile yargılama giderinin paydaşlardan satış bedelinin dağıtılmasındaki oranlardan alınmasının kararlaştırılması da doğru görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatıranlara iadesine,14.01.2019 tarihinde oybirliği ile karar verildi.
