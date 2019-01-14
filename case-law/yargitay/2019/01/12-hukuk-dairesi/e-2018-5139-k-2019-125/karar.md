@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/5139 E. , 2019/125 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Şikayetin konusu, icra emrinin tebliğinden sonraki devrede, ibranameye dayanarak borcun sona ermesi nedeniyle icranın geri bırakılması talebine ilişkin olup, icra mahkemesince istemin kabulü ile takibin iptaline karar verildiği görülmektedir.
+İİK'nun 33/2. maddesinde; "İcra emrinin tebliğinden sonraki devrede tahakkuk etmiş itfa, imhal veya zamanaşımına dayanan geri bırakma istekleri her zaman yapılabilir. Bunlardan itfa veya imhale dayanan istekler mutlaka noterlikçe re'sen yapılmış veya tasdik olunmuş belgelere veya icra zaptına istinat ettirilmelidir" hükmü yer almaktadır.
+Mahkemece, icra emrinin tebliğinden sonraki dönemde borcun itfa edilmiş olması nedeniyle istemin kabulüne karar verildiğine göre yukarıda anılan yasa hükmü uyarınca icranın geri bırakılmasına hükmolunması gerekirken, takibin iptali yönünde hüküm tesisi isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ : Alacaklıların temyiz itirazlarının kısmen kabulü ile ... 2. İcra Hukuk Mahkemesi’nin 21.10.2015 tarih ve 2015/657 E.-2015/950 K. sayılı kararının hüküm bölümünün birinci bendinde yer alan "takibin iptaline" sözcüklerinin karar metninden çıkartılmasına, yerine "şikayetçi borçlu yönünden icranın geri bırakılmasına" sözcüklerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nun 366. ve HUMK’nun 438. maddeleri uyarınca (ONANMASINA), mahkeme kararı düzeltilerek onandığından harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/01/2019 gününde oybirliğiyle karar verildi.
