@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/1360 E. , 2019/119 K.
+
+"İçtihat Metni"Asıl ve birleşen davalarda davacılar ... Mirasçıları 1-Aliye Genç 2-... 3....l 4-...a davalılar 1-... 2-... 3-... 4-... 5-... 6-... 7-...., birleşen 2009/163 Esas sayılı davada davalılar .... Mirasçıları 1-... 2-... 3-... 4-... 5-... 6-... 7-... 8-..., birleşen 2008/281 Esas sayılı davada davalılar 1-... 2-....arasındaki davadan dolayı ... 19. Asliye Hukuk Hakimliğince verilen 21.03.2013 gün ve 2007/64-2013/61 sayılı hükmü bozan 23. Hukuk Dairesinin 12.06.2017 gün ve 2016/3994-2017/1768 sayılı ilamı aleyhinde birleşen 2009/163 Esas sayılı dosya davalıları ..., ..., ..., ..., ... ve ... tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Karar düzeltme talebinin kural olarak temyiz incelemesini yapan Yargıtay Hukuk Dairesince yapılması gerekmekte ise de; Yargıtay Büyük Genel Kurulu'nun 09.02.2018 gün 2018/1 sayılı işbölümü kararı ile arsa payı karşılığı inşaat yapım sözleşmesinden kaynaklanan 01.07.2016 tarihinden sonra temyiz ya da karar düzeltme talepli olarak Yargıtay'a gelen dosyalardaki temyiz ya da karar düzeltme taleplerini incelemek görevi Yargıtay 15. Hukuk Dairesi'ne verildiğinden karar düzeltme talebi Dairemizce incelenmiştir.
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 27,10 TL red harcının karar düzeltme isteyen birleşen 2009/163 Esas sayılı dosya davalıları ..., ..., ..., ..., ... ve ... yükletilmesine, 14.01.2019 gününde oybirliğiyle karar verildi.
