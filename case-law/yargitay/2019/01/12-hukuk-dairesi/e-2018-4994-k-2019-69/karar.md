@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2018/4994 E. , 2019/69 K.
+
+"İçtihat Metni"...........
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından başlatılan ilamlı icra takibinde borçlu .......... dosyaya yatırmış olduğu teminatın alacaklıya ödenmesinden sonra ödemeye ilişkin işlemin,.......... 2014/696 Esas sayılı dosyasında iptaline yönelik karar verilmesi üzerine alacaklı vekiline muhtıra gönderildiği, muhtırada teminatın iade edilmesine aksi halde müvekkili hakkında takip başlatılacağının belirtildiği sonrasında ise iade işleminin gerçekleşmemesinden ötürü vekil adına kayıtlı araca haciz konulduğu, bu işlemlerin iptali istemiyle icra mahkemesine alacaklı vekili tarafından başvurulması üzerine mahkemece, sehven yatırılan paranın İİK.nun 361. maddesi uyarınca geri istenebileceği ancak muhtıranın usulüne uygun düzenlenmemesinden ötürü haczin kaldırılması ile muhtıranın düzeltilmesine karar verildiği, karara karşı alacaklı vekilinin temyiz isteminde bulunduğu anlaşılmıştır.
+İİK.nun 361. maddesi gereğince icra dairelerince borçludan fazla para tahsil olunarak alacaklıya verildiği yahut yanlışlıkla bir tarafa para tediye olunduğu hesap neticesinde anlaşılırsa, verilen para ayrıca hükme hacet kalmaksızın o kimseden geri alınır.
+Somut olayda şikayetçinin icra dosyasında taraf sıfatının bulunmadığı, takip işlemlerini alacaklı adına vekil sıfatıyla takip ettiği anlaşılmaktadır.
+O halde, icra müdürlüğünce yanlışlıkla ödeme yapıldığının anlaşılması halinde, İİK'nun 361. maddesi uyarınca, yapılan ödemenin asilden istenmesi gerekirken, takibin tarafı olmayan vekilden istenmesi ve vekilin şahsi sorumluluğuna gidilmesi yasaya aykırı olduğundan, mahkemece şikayetin kabulü ile alacaklı vekili Av. ... hakkında yapılan işlemlerin iptaline karar verilmesi gerekirken, bu husus gözardı edilerek yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca BOZULMASINA, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 14/01/2019 gününde oy birliğiyle karar verildi.
+
+........
