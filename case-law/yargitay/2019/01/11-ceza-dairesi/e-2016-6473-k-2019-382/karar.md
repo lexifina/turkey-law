@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/6473 E. , 2019/382 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+1- Suç tarihinde yürürlükte bulunan ve 03.07.2009 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 5409 sayılı Kanun'un 23. maddesiyle değişik 213 sayılı Vergi Usul Kanunu’nun 359/a-2 maddesi gereğince, hapis cezasının alt sınırının 18 ay olduğu gözetilmeden, temel cezanın 1 yıl olarak belirlenmesi suretiyle eksik ceza tayini edilmesi,
+2- 5271 sayılı CMK'nin 5728 sayılı Kanun ile değişik 231/5. maddesi uyarınca; hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. Defter ve belgeleri gizleme suçu zarar değil tehlike suçu olduğundan bu suç nedeniyle CMK'nin 231. maddesi kapsamında somut bir zarar doğurmayacağı gözetilmeden, adli sicil kaydına göre engel mahkûmiyeti olmayıp, hakkında verilen cezası ertelenen sanık hakkında, “zararın giderilmediği” şeklindeki yasal olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+
+3- 5604 sayılı Mali Tatil İhdas Edilmesi Hakkında Kanun'un 1. maddesinde, her yıl Temmuz ayının biri ile yirmisi arasında mali tatil uygulanacağı ve son günü mali tatile rastlayan sürelerin, tatilin son gününü izleyen tarihten itibaren 15 gün uzamış sayılacağı öngörülmüştür. Defter ve belge isteme yazısının 02.07.2012 tarihinde tebliğ edilmesi nedeniyle, tatilin son gününü izleyen tarihten itibaren 15 günlük sürenin bitimi olan “06.08.2012” tarihinin, defter ve belge ibraz etmeme suçunun işlendiği tarih olduğunun gözetilmemesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 14.01.2019 tarihinde oy birliği ile karar verildi.
