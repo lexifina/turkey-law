@@ -1,0 +1,23 @@
+11. Ceza Dairesi 2017/14078 E. , 2019/395 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Ayrıntıları Yargıtay Ceza Genel Kurulu’nun 18.11.2014 tarihli 2013/830 Esas ve 2014/502 Karar sayılı ilamında belirtildiği üzere; CMK'nin 231/11. maddesine göre hükmün açıklanmasına dair kararda, Türkiye Cumhuriyeti Anayasası'nın 141/3, CMK'nin 34 ve 230. maddeleri uyarınca gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi, bu delillere göre ulaşılan sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması, delillerle sonuç arasında bağ kurulması gerektiği gözetilmeden, açıklanması geri bırakılan karardaki gerekçeye atıf yapılması ile yetinilerek yetersiz gerekçe ile hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, Başkan Vekili ... Kınacı ve Üye ...'ın karşı oyu ve oy çokluğuyla 14.01.2019 tarihinde karar verildi.
+
+(K.O.) (K.O.)
+
+KARŞI OY GEREKÇESİ
+
+Tartışmanın konusunu, denetim süresi içinde kasıtlı suç işleyen sanık hakkında, açıklanması geri bırakılan hükmü açıklayan mahkemenin, CMK'nin 34 ve 230. maddeleri gereğince yeniden gerekçeli hüküm kurmasının gerekli olup olmadığı oluşturmaktadır.
+Öncelikle belirtmek gerekir ki, hükmün açıklanmasının geri bırakılmasına ilişkin düzenleme, Ceza Muhakemesi sistemi ile bağdaşmamakta ve uygulamada sayılamayacak kadar sorun ve tartışma yaratmaktadır. Ancak sorunu mevcut yasal düzenlemeye göre çözüme ulaştırmak gerekmektedir.
+CMK'nin 231. maddesinin 11. fıkrasının birinci cümlesinde, sanığın, “Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar.” denmiştir.
+Bu açık hüküm gereğince, mahkeme, denetim süresi içinde kasıtlı bir suç işleyen sanık hakkındaki açıklanması geri bırakılan hükmün açıklanmasına karar vermekle yetinecektir.
+Aynı fıkranın ikinci cümlesinde ise, mahkemenin, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabileceği öngörülmüştür. Yeniden hüküm kurulması ancak bu durumda mümkündür.
+Sanığın kasıtlı bir suç işlemesi nedeniyle hüküm açıklandığında; açıklama kararının gerekçesi, sadece açıklama koşullarının gerçekleştiğine, bu nedenle açıklanması geri bırakılan hükmün açıklandığına ve hükme karşı başvurulacak yasa yoluna ve şekline ilişkin olmalıdır. Mahkûmiyet kararının gerekçesi ise açıklanan hükümdeki gerekçedir. Bu durumda bir hüküm bir de bunun açıklanmasına ilişkin karar bulunmaktadır. Açıklama kararı bir anlamda açıklanması geri bırakılan hükmün tefhimi niteliğindedir. Açıklama kararının tefhimi veya tebliği üzerine yasa yoluna başvurma süresi işlemeye başlayacaktır. Hüküm kesinleştiğinde, açıklanan hükmün altına, hükmün açıklandığı kararla ilgili bilgiler ve kesinleşme şerhi yazılacak, bu şekilde açıklanan hüküm infaza verilecektir.
+Çoğunluk görüşünde ise, yeniden hüküm kurulması ve hükümlerde bulunması gereken gerekçenin gösterilmesi gerektiği öngörülmektedir. Bu durumda, daha önce açıklanması geri bırakılan ve kasıtlı suç işlenmesi nedeniyle açıklanan hükmün ortadan kalktığı kabul edilebilir mi?
+
+Ortadan kalktığı kabul edilemez, çünkü bir hüküm ancak açık bir yasa hükmü veya yasa yoluna başvurulması sonucu bozulması ya da kesinleştikten sonra yargılamanın yenilenmesi üzerine CMK'nin 323. maddesi uyarınca iptali ile ortadan kalkar. Hükmün açıklanması halinde, bu durumlardan hiçbiri bulunmadığına göre, aynı konuda yeni bir hüküm kurulması ile açıklanan hüküm ortadan kalkmış olamaz. Yeniden hüküm kurulması gerektiği kabul edildiği takdirde, aynı konuda iki hüküm bulunacaktır. Bunu kabul etmek mümkün değildir.
+Belirttiğimiz nedenlerle; açıklanan hükmün esasının incelenmesi gerekirken, yeniden hüküm kurulması ve bu hükmün CMK'nin 34 ve 230. maddelerinde öngörülen gerekçeyi içermesi gerektiğine ilişkin, CMK'nin 231. maddesinin 11. fıkrasına açıkça aykırı olan çoğunluğun bozma görüşüne katılmıyoruz. 14.01.2019
