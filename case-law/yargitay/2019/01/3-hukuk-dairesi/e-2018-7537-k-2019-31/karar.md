@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2018/7537 E. , 2019/31 K.
+
+"İçtihat Metni"MAHKEMESİ:ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki tazminat davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde adli yardım talebi mahkemece kabul edilen davacılar vekili ile temyiz harcı yatırılmadan davalılardan ... vekili tarafından adli yardım talepli olarak temyiz edilmiştir.Adli yardıma ilişkin usul ve esaslar 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 465 ilâ 472 maddelerinde (HMK.'nun 334 ve devamı maddelerinde) düzenlenmiş olup; HMK'nun 336/3.maddesine göre adli yardım talebi kanun yollarına başvuru sırasında Yargıtay’a da yapılabilir. Adli yardım fakir bir kimsenin bir davanın gerektirdiği oldukça kabarık olan harç ve masrafları sağlayamaması durumunda, bu mali külfetlerden geçici olarak muaf tutulmasıdır.
+Somut olayda, dosyaya eklenen belgelerden talepte bulunan davalılardan ... ’ın yargılama giderlerini karşılayabilecek durumda olmadığı ve adli yardım talebinin yerinde olduğu anlaşılmış olmakla (HMK'nin m. 336/2.) adli yardım talebinin kabulüne karar verilerek,davacılar vekili ile davalı ... vekilinin temyiz dilekçelerinin kabulüne karar verildikten sonra, dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 44.40 TL bakiye temyiz harcının temyiz eden davacıya yükletilmesine, hükmü temyiz eden davalı adli müzaharet kararı almış olduğundan harç alınmasına yer olmadığına
+6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 14/01/2019 tarihinde oy birliğiyle karar verildi.
