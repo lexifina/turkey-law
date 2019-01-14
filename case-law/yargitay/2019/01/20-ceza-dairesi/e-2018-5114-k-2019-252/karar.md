@@ -1,0 +1,10 @@
+20. Ceza Dairesi 2018/5114 E. , 2019/252 K.
+
+"İçtihat Metni"Mahkeme : Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesi'nce verilen hüküm sanık müdafii tarafından temyiz edilmekle, temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Hükümden önce 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri düzenlenmiş ve sanık hakkında tekerrüre esas alınan İzmir 13. Asliye Ceza Mahkemesi'nin 2013/616 esas, 2013/968 karar sayılı ilamına konu yaralama suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile, CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak sanık müdafiinin; sanık hakkında TCK’nın 192. maddesi uyarınca etkin pişmanlık hükümlerinin ve lehe hükümlerin uygulanması gerektiğine dair temyiz istemlerinin CMK 294/2. maddesi kapsamında olduğu ve hükmün hukuki yönüne ilişkin olduğu değerlendirilerek anılan sebebe bağlı olarak yapılan incelemede, sanık hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme ilişkin “istinaf başvurusunun esastan reddine” dair İzmir Bölge Adliye Mahkemesi 3. Ceza Dairesi’nin kararı hukuka uygun bulunduğundan, sanık müdafiinin yerinde görülmeyen temyiz isteklerinin CMK’nın 302/1. maddesi uyarınca ESASTAN REDDİNE, hükmolunan ceza miktarı ile tutuklu kalınan süre dikkate alınarak sanık müdafinin tahliye talebinin reddine, 14.01.2019 tarihinde oybirliğiyle karar verildi.
