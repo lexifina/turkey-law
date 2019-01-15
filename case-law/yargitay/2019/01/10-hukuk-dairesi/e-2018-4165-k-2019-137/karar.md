@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2018/4165 E. , 2019/137 K.
+
+"İçtihat Metni"... adına Av. ... ile 1-... adına Av. ... 2-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 17/01/2018 günlü ve 2015/138 E. - 2018/17 K. sayılı hükmün, taraf avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı işveren tarafından, davacının davalı işverene karşı açtığı işçilik alacakları davasına ilişkin olduğu belirtilen ... Asliye Hukuk (İş) Mahkemesinin 2007/336 Esas sayılı dava dosyasının, aslı ya da onaylı örneğinin mahkemesinden celbi ile eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 15/01/2019 gününde oybirliğiyle karar verildi.
