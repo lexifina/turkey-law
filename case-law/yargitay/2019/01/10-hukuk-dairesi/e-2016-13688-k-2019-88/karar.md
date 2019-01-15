@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/13688 E. , 2019/88 K.
+
+"İçtihat Metni" ... adına Av. ... ile ... İnş. Malz. Tic. Ltd Şti. adına Av. ... aralarındaki dava hakkında ... 2. İş Mahkemesinden verilen 03/05/2016 günlü ve 2014/340 E. - 2016/114 K. sayılı hükmün, davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece, kontrol muayene kaydının sonucu araştırılarak, meslekte kazanma gücü kaybı oranında değişiklik olup olmadığı, değişiklik olması halinde en başından itibaren mi, yoksa azalma kaydıyla mı değiştiği hususlarının davacı Kuruma sorularak, kontrol kaydı sonucunun kesinleşmesinin sağlanması ile ilgili belgeler dosyaya eklendikten sonra dairemize gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 15/01/2019 gününde oy birliğiyle karar verildi.
