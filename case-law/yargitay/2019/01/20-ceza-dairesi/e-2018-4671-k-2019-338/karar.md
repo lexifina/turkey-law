@@ -1,0 +1,13 @@
+20. Ceza Dairesi 2018/4671 E. , 2019/338 K.
+
+"İçtihat Metni"Mahkeme : Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma 23/05/2016, 25/05/2016, 25/05/2016, 26/05/2016, 27/05/2016, 29/05/2016, 31/05/2016, 04/06/2016, 05/06/2016 ve 12/06/2016
+Hükümler : 1.Mahkûmiyet; Kozan Ağır Ceza Mahkemesinin 09/02/2018 tarih, 2017/100 esas ve 2018/30 sayılı kararı
+2.İstinaf başvurularının esastan reddi; Adana Bölge Adliye Mahkemesi 5. Ceza Dairesinin 09/04/2018 tarih, 2018/707 esas ve 2018/933 sayılı kararı
+
+Bölge Adliye Mahkemesince verilen hüküm sanıklar ..., ... ve ... müdafileri ile sanıklar tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+5271 sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ... müdafiinin temyiz dilekçesinde belirttiği; iletişim tespitine ilişkin kararın hukuka aykırı olduğuna, zincirleme suçun uygulanmaması gerektiğine, sanık ...'ın temyiz dilekçesinde belirttiği; mahkûmiyete yeterli delil bulunmadığına, sanık ... müdafiinin temyiz dilekçesinde belirttiği; şüpheden sanık yararlanır ilkesine aykırı olarak karar verildiğine ve sanık ... müdafiinin temyiz dilekçesinde belirttiği; mahkûmiyete yeterli delil bulunmadığına dair temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede,
+Hükme esas alınan, 12/05/2016, 14/05/2016, 16/05/2016, 16/05/2016, 23/05/2016, 25/05/2016, 25/05/2016, 26/05/2016, 27/05/2016, 29/05/2016, 31/05/2016, 04/06/2016, 05/06/2016 ve 12/06/2016 tarihli olaylara ilişkin olay, yakalama tutanakları, fiziki takip tutanakları, varsa adli ve/veya önleme arama kararları ile 12/05/2016 tarihinde hakkında kullanmak için uyuşturucu madde bulundurma suçundan ayrı soruşturma yapılan
+...'da ele geçirilen uyuşturucu maddeye, 25/05/2016 tarihinde hakkında kullanmak için uyuşturucu madde bulundurma suçundan ayrı soruşturma yapılan ...'de ele geçirilen şırıngaya, 31/05/2016 tarihinde hakkında kullanmak için uyuşturucu madde bulundurma suçundan ayrı soruşturma yapılan ... ve Mehmet Soydan 'da ele geçirilen folyoya ilişkin ekspertiz raporlarının dosya içinde bulunmadığı anlaşıldığından, anılan evrakın asılları ya da onaylı örnekleri getirtilerek dosya içinde bulundurulması gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanıklar ..., ... ve ... müdafileri ile sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden, diğer yönleri incelenmeksizin hükümlerin BOZULMASINA, bozmanın niteliğine göre sanıklar ... ve ... hakkındaki salıverme istemlerinin reddine, 15/01/2019 tarihinde oybirliğiyle karar verildi.
