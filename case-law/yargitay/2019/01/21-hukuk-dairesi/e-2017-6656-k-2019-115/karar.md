@@ -1,0 +1,10 @@
+21. Hukuk Dairesi 2017/6656 E. , 2019/115 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 28. Hukuk Dairesi
+
+K A R A R
+Dava dosyası her ne kadar temyiz incelenmesi için dairemize gönderilmiş ise de; aşağıda tespit edilen hususların noksan olduğu anlaşılmaktadır.Bilindiği üzere 7201 sayılı Tebligat Kanunun 11.maddesinde “Vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Vekil birden çok ise bunlardan birine tebligat yapılması yeterlidir.” 1136 sayılı Avukatlık Kanunun 41.maddesinde “Belli bir işi takipten veya savunmadan isteği ile çekilen avukatın o işe ait vekalet görevi, durumu müvekkiline tebliğinden itibaren onbeş gün süre ile devam eder.” düzenlemesi yer almaktadır.
+1) Davalı ... Madencilik Mıcır Tesis. İnş. Taah Tic Ve San Ltd Şti’ne karar tebliğ edilmiş ise de; iş bu davalı vekili olarak görev yapan Av. ...’ın çekilme dilekçesinin bulunduğu ancak, çekilme dilekçesinin davalı asile tebliğ edildiğine dair kaydın bulunmadığı gibi, bu şekilde bir kayıt bulunsa dahi aynı vekalette vekil olarak görevlendirilen Av. ..., Av. ... ve Av. ...’nün çekilme kaydı olmadığı anlaşılmakla iş bu davalı için vekalet ilişkisi devam eden vekillerinden birine Bölge Adliye Mahkemesi kararının ve davacı vekili temyiz dilekçesinin tebliği,
+2) Davalı ... için Av. ... ve Av ...’ın vekillikten çekilme kaydı olmadığından bu vekillerden birine Bölge Adliye Mahkemesi kararının ve davacı vekili temyiz dilekçesinin tebliği,
+3) Davalı ... için Av ..., Av. ... ve ...’ın vekillikten çekilme kaydı olmadığından bu vekillerden birine Bölge Adliye Mahkemesi kararının ve davacı vekili temyiz dilekçesinin tebliği,
+4) Davalı ... için Av. ... ve ...’ın vekillikten çekilme kaydı olmadığından bu vekillerden birine Bölge Adliye Mahkemesi kararının ve davacı vekili temyiz dilekçesinin tebliği gerektiği anlaşılmaklaTebligatların usulune uygun olarak yapılması, çekilme dilekçelerinin mvcut olması halinde dosyayay ibrazının ve taraflara tebliğlerine dair kayıtların dosyaya temini yönünden Dosyanın Bölge Adliye Mahkemesine GERİ ÇEVRİLMESİNE, 15/01/2019 gününde oybirliğiyle karar verildi.
