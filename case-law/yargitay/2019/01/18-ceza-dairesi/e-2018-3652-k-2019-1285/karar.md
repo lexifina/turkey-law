@@ -1,0 +1,18 @@
+18. Ceza Dairesi 2018/3652 E. , 2019/1285 K.
+
+"İçtihat Metni"
+
+KARAR
+
+Hakaret suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 125/1, 125/4, 43/2-1, 62 ve 52. maddeleri (2 kez) gereğince 2.900,00 Türk lirası adlî para cezaları ile cezalandırılmasına dair Aliağa 1. Asliye Ceza Mahkemesinin 21/06/2017 tarihli ve 2015/214 esas, 2017/502 sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının, 16/05/2018 gün ve 41232 sayılı istem yazısıyla Dairemize gönderilen dava dosyası incelendi.
+İstem yazısında; “Dosya kapsamına göre, sanığın olay tarihinde katılan sanıklar ... ve ...'e hitaben aynı anda sinkaflı sözlerle hakaret ettiğinin iddia ve kabul edilmesi karşısında, anılan suçların birden fazla kişiye karşı tek bir fiille işlenmesi nedeniyle, zincirleme suç hükümleri gereği atılı hakaret suçundan bir kez ceza verilip, bu cezanın 5237 sayılı Türk Ceza Kanunu'nun 43/2. maddesi ile artırılması gerekirken, her bir katılan için ayrı ayrı zincirleme suç hükümleri uygulanarak fazla ceza tayininde isabet görülmemiştir.” denilmektedir.
+Hukuksal Değerlendirme:
+5237 sayılı TCK’nın “Zincirleme Suç” başlıklı 43. maddesinin 1. fıkrasında; “Bir suç işleme kararının icrası kapsamında, değişik zamanlarda bir kişiye karşı aynı suçun birden fazla işlenmesi durumunda, bir cezaya hükmedilir. Ancak bu ceza, dörtte birinden dörtte üçüne kadar artırılır. Bir suçun temel şekli ile daha ağır veya daha az cezayı gerektiren nitelikli şekilleri, aynı suç sayılır. Mağduru belli bir kişi olmayan suçlarda da bu fıkra hükmü uygulanır” şeklinde zincirleme suç tanımlanmış, ikinci fıkrasında ise; “Aynı suçun birden fazla kişiye karşı tek bir fiille işlenmesi durumunda da, birinci fıkra hükmü uygulanır” denilmek suretiyle zincirleme suçtan farklı bir müessese olan, aynı nev’iden fikri içtima kuralı düzenlenmiştir.
+Buna göre zincirleme suç hükümlerinin uygulanabilmesi için, bir suç işleme kararının icrası çerçevesinde bir kişiye karşı aynı suçun birden fazla işlenmesi veya birden fazla kişiye karşı aynı suçun tek bir fiille işlenmesi gerekmektedir.
+Türk Ceza Kanunu sistematiğinde, kural olarak yasadaki suç tanımına uygun her bir netice ayrı bir suç oluşturmasına karşın, bu kuralın istisnaları olarak, TCK’nın “suçların içtimaı” bölümünde, 42, 43 ve 44. maddelerine yer verilmiştir. Aynı nev’iden fikri içtima halinde, fiil yani hareket hukuksal anlamda tektir ve bu fiille aynı suç birden fazla kişiye karşı işlenmektedir. Bu durumda hareket tek olduğu için, fail hakkında tek bir ceza verilecek, ancak bu ceza mağdur sayısı fazla olduğu için, TCK’nın 43/1. maddesine göre artırılacaktır. (Ceza Genel Kurulunun 05/06/2012 tarih ve 15/491-219 sayılı ilamı da bu doğrultudadır.)
+İnceleme konusu somut olayda; sanığın, işyerinde beraber çalıştığı müştekilere aynı anda sinkaflı sözler söylediğinin iddia ve kabul edilmesi karşısında, hakaret suçunun birden fazla kişiye karşı tek bir fiille işlenmesi nedeniyle, zincirleme suç hükümleri gereği hakaret suçundan bir kez ceza verilip, bu cezanın Türk Ceza Kanunu’nun 43/2. maddesi ile artırılması gerekirken, her bir mağdur için ayrı ayrı ceza verilmesi hukuka aykırıdır.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Hakaret suçundan sanık ... Özer hakkında, Aliağa 1. Asliye Ceza Mahkemesinin 21/06/2017 tarihli ve 2015/214 esas, 2017/502 sayılı kararının, 5271 sayılı CMK’nın 309. maddesi uyarınca BOZULMASINA,.
+2- Yerel Mahkemece teşdiden uygulama yapıldığı göz önüne alınarak, aynı Kanun maddesi gereğince, sonraki işlemlerin mahallinde tamamlanmasına, 15/01/2019 tarihinde oy birliğiyle karar verildi.
