@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2018/7864 E. , 2019/553 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1163 sayılı Kooperatifler Kanununun 16 ile Konut Yapı Kooperatifi Ana Sözleşmesinin 14. maddelerindeki düzenlemeler gereğince sanıkların iki kez noter marifetiyle ihtar etmeleri gerekirken bunu yapmayarak görev gereklerine aykırı hareket ettiklerinin anlaşılması karşısında, toplanan kanıtlarla iddia ve savunma incelenip tartışılarak suçun sübutu ve niteliği soruşturma sonuçlarına ve yasaya uygun biçimde tayin edilmiş bulunduğundan tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiş, 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasanın 81. maddesi ile değişik 5275 sayılı Kanunun 106/3. maddesi hükmüne aykırı olarak infaz yetkisini kısıtlayacak şekilde ödenmeyen adli para cezalarının hapse çevrileceğine karar verilmiş ise de bu hususun infaz aşamasında gözetilmesi mümkün görülmüş, yüklenen suçu TCK'nın 53/1-d maddesindeki hak ve yetkileri kötüye kullanmak suretiyle işleyen ve adli para cezası ile cezalandırılmalarına karar verilen sanıklar hakkında aynı Kanunun 53/5. maddesi gereğince hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkinin kullanılmasının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi ise aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Delillerle iddia ve savunma, yapılan yargılama göz önünde tutularak tahlil ve takdir edilmiş, sübutu kabul olunan fiillerin unsurlarına uygun şekilde tavsif ve tatbikatı yapılmış bulunduğundan yerinde görülmeyen sanıklar ve müdafin temyiz itirazlarının reddiyle eleştirilen hususlar dışında usul ve kanuna uygun olan hükümlerin ONANMASINA, 15/01/2019 tarihinde oy birliğiyle karar verildi.
