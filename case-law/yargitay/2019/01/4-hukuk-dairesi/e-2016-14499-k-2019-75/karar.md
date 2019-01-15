@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/14499 E. , 2019/75 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... adına dava takipçisi ... tarafından, davalı ... aleyhine 30/07/2015 gününde verilen dilekçe ile kasten yaralama nedeniyle manevi tazminat talep edilmiş karşı davada ise; davacı vekili Avukat ... tarafından davalı ... aleyhinde 26/11/2015 gününde verilen dilekçe ile özel hayatın gizliliğini ihlal nedeniyle manevi tazminat talep edilmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın kısmen kabulüne, karşı davanın reddine dair verilen 18/05/2016 günlü kararın Yargıtayca incelenmesi taraf vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 44,40 TL'sinin davacı-karşı davalıya, 249,40 TL'sinin de davalı-karşı davacıya yükletilmesine, peşin alınan harçların bundan mahsubuna 15/01/2019 gününde oy birliğiyle karar verildi.
