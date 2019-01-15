@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/6704 E. , 2019/546 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 62/1, 53/1, 2, 3, 58/6-7. maddeleri uyarınca mahkumiyetine
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın cezanın fazla olduğuna ilişkin temyiz itirazlarının reddine, ancak,
+Sanığa ait dosya kapsamında mevcut adli sicil kaydı incelendiğinde, tekerrüre esas alınan sabıkasının taksirli suça ilişkin olduğu, TCK'nın 58/4. maddesi uyarınca taksirli suça ilişkin mahkumiyetin, kasıtlı suç açısından tekerrüre esas alınamayacağının gözetilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının 7. paragrafı hükümden çıkarılarak yerine ''Sanık hakkında Soma Asliye Ceza Mahkemesinin 2008/169 Esas 2009/110 karar sayılı kararı ile 6000TL adli para cezasına karar verildiği,iş bu kararın 13.08.2013 tarihinde infaz edildiği, yasada aranan 3 yıllık süre dolmadan tekerrrüre esas içerisinde yeni bir kasıtlı suç işlediği ve mükerrir olduğundan 5237 sayılı TCK'nın 58/6. maddesi gereğince sanık hakkında hükmolunan hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve sanığın mükerrir olması nedeniyle 5237 sayılı TCK'nın 58/7. maddesi gereğince hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirlerinin uygulanmasına'' ibaresinin eklenmek suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 15/01/2019 tarihinde oybirliğiyle karar verildi.
