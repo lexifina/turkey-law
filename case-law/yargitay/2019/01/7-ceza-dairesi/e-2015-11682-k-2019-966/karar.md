@@ -1,0 +1,16 @@
+7. Ceza Dairesi 2015/11682 E. , 2019/966 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Katılan ... vekilinin sanıklar ... ve ... hakkındaki beraat hükümlerine yönelik temyiz isteminin incelenmesinde;
+Arama kararına istinaden kargo aktarma merkezinde yapılan aramada, göndericisi sanık ... olan ve içerisinde 134 karton bandrolsüz ve kaçak sigara bulunan kolinin ele geçirildiği, kargo görevlisi olan sanık ...'nın ise bu koliyi bilerek kabul ettiği, bu suretle sanıkların 4733 sayılı Yasaya muhalefet suçunu işledikleri iddiası ile açılan davanın yargılaması sonucunda, sanıkların beraatine karar verilmiş ise de,
+UYAP kayıtları da dikkate alınarak yapılan incelemede, kargo göndericisi olan sanık ... ve kargo şubesi görevlisi olan sanık ... hakkında, temyiz incelemesine esas bu davaya konu suç ile benzer mahiyette başka dosyaların da bulunduğu anlaşılmakla;
+Kargo göndericisi olan kişinin sanık ... olup olmadığının tespiti, sanık ...'nın ise içerisinde dava konusu bandrolsüz ve kaçak sigaraların bulunduğu kargonun bu özelliğini bilerek kargoyu kabul edip etmediğinin ve suç kastı ile hareket edip etmediğinin belirlenmesi ile delillerin birlikte değerlendirilmesi ve maddi gerçeğin ortaya çıkartılması bakımından fayda ve gerek bulunduğundan, adı geçen sanıklar ... ve ... haklarındaki diğer dosyalar getirtilip incelenerek özetlerinin duruşma tutanağına geçirilmesi, gerektiğinde dosyaların birleştirilmesi;
+İrsaliyeli faturanın alıcı hanesinde yazılı olan telefon numarasının ... isimli şahıs adına kayıtlı olduğu tespit edilmiş ise de, gönderici hanesinde yazılı olan telefon numarasının sanık ... adına kayıtlı olup olmadığının ve gerektiğinde ... isimli şahsın beyanına da başvurularak her iki telefon numarasının fiilen adı geçen sanık tarafından kullanılıp kullanılmadığının belirlenmesi;
+4925 sayılı Karayolu Taşıma Kanunu'nun "kargo" ve "kargo işletmecisi" kavramlarının tanımlarına yer veren 3. maddesi; Karayolu Taşıma Yönetmeliğinin "kargo tasnif ve aktarma merkezi", "mesleki yeterlilik", "mesleki yeterlilik belgesi", "mesleki
+yeterlilik eğitimi", "sevk irsaliyesi" ve "taşıma senedi" kavramlarının tanımlarına yer veren 4. maddesi, "Taşıma işlerinde istihdam edilenlerin hakları ve sorumlulukları" başlıklı 34. maddesinin 1 ve 2. fıkraları, "Gönderenin, yolcunun, şoför ve diğer personelin sorumluluğu" başlıklı 45. maddesinin 2, 3 ve 4. fıkraları hükümleri de gözetilerek, kargo şubesince, dava konusu eşyanın içerisinde bulunduğu kolinin teslim alınması ve gönderilmesi işlemlerinin mevzuata uygun ve denetime imkan verir şekilde yapılıp yapılmadığının araştırılması ve karar yerinde tartışılması;
+Ortaya çıkacak duruma göre gerektiğinde TCK'nun 43. maddesi hükmü de gözetilerek sanıkların hukuki durumunun tayin ve takdiri yerine, eksik araştırma sonucu yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 15/01/2019 tarihinde oy birliğiyle karar verildi.
