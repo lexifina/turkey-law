@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/6551 E. , 2019/399 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Defter ve belgeleri ibraz etmeme suçunun varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, 213 sayılı Yasanın 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere 5 yıl saklama ve tekrar istendiğinde ibraz edilme zorunluluğu bulunduğu, somut olayda da; 2008 takvim yılına ait varlığı .... Noterliğinin 31.12.2007 tarih, 15061, 15062 ve 15063 yevmiye numaralı tasdikli kayıtlarıyla sabit defter ve belgelerin vergi incelemesi için ibraz edilmesi gerektiğine dair 16.04.2013 tarihli yazının, 25.04.2013 tarihinde sanık ile aynı konutta ikamet eden ve tebligatı almaya ehil oğlu .... imzasına tebliğ edildiğinin, dosya arasında bulunan vergi tekniği raporu ve eklerinden işyerinin tebligat tarihi itibariyle faal olmadığının anlaşılması karşısında, işyerinde vergi incelemesi yapılması zorunluluğu bulunmadığı, 213 sayılı Kanun'un 139/2. maddesindeki istisnai şartların varlığının kabulü gerekeceği, sanığa yüklenen suçun tüm unsurlarıyla oluştuğu gözetilerek mahkumiyetine karar verilmesi yerine yazılı şekilde beraatine hükmolunması,
+Yasaya aykırı, katılan kurum temsilcisi ile Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 15.01.2019 tarihinde oy birliğiyle karar verildi.
