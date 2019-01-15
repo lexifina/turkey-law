@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2018/16534 E. , 2019/979 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 321. maddesinin 2. fıkrasında, "Kararın tefhimi, mahkemece hükme ilişkin tüm hususların gerekçesi ile birlikte açıklanması ile gerçekleşir. Ancak zorunlu hâllerde, hâkim bu durumun sebebini de tutanağa geçirmek suretiyle, sadece hüküm özetini tutanağa yazdırarak kararı tefhim edebilir. Bu durumda gerekçeli kararın en geç bir ay içinde yazılarak tebliğe çıkartılması gerekir." hükmü düzenlenmiştir. Bu sebeplerle basit yargılamada 6100 sayılı Kanun'un 297/2. maddesindeki unsurları taşıyan hükmün, 6100 sayılı Kanun'un 321. maddesi uyarınca gerekçeli olarak açıklanması zorunludur.
+6100 sayılı Kanun'un 321. maddesindeki "hükme ilişkin tüm hususlar"dan kastedilen 6100 sayılı Kanun'un 297. maddesindeki unsurlardır. Taraflarca süre tutum dilekçesinin verilmesi gerekçeli kararın tebliğ edilmemesinden kaynaklanmaktadır. Gerekçeli karar tebliğ edildiğinde taraflar gerekçeli temyiz dilekçesi ile temyiz haklarını kullanabileceklerdir. 6100 sayılı Kanun'un “hukuki dinlenilme” başlıklı 27. maddesi, Anayasa’nın hak arama hürriyetini düzenleyen 36. maddesi, ... Sözleşmesinin adil yargılanma hakkına ilişkin 6. maddesi nazara alındığında gerekçeli kararın taraflara tebliğ edilmesi gerektiği açıktır.
+Dosya içeriğine göre; gerekçeli kararın davacıya tebliğ edildiğine ilişkin tebliğ belgelerinin bulunmadığı anlaşılmakla, tebliğ edilmiş ise tebliğ belgesinin eklenmesi, tebliğ edilmemiş ise yöntemince tebliğ edildikten ve temyiz süresi beklendikten sonra tekrar Dairemize gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 15/01/2019 tarihinde oybirliğiyle karar verildi.
