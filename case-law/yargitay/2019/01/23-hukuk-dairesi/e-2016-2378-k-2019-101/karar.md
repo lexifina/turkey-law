@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2016/2378 E. , 2019/101 K.
+
+"İçtihat Metni"MAHKEMESİ:... Hukuk Mahkemesi
+
+Taraflar arasındaki sıra cetveline şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, borçlu ... adına kayıtlı aracın ... Müdürlüğünün 2014/3120 E. numaralı dosyada satışının yapıldığını ve sıra cetveli düzenlendiğini, araçların satış bedellerinden satış masrafları ve yediemin ücreti düşüldükten sonra müvekkile ödeme yapılmadığını, sıra cetvelinin hatalı olduğunu, 6183 Sayılı Yasa'nın 21. maddesine amme alacağının hacze iştirak etmesi gerektiği, yeddiemin ücreti ödenirken Adalet Bakanlığına ait depo ve garajlarda muhafaza edilen mahcuz mallar için alınacak ücret tarifesinin uygulanması gerektiğini, motorlu taşıtlar vergisinin rüçhanlı alacak olduğunu ileri sürerek sıra cetvelinin iptalini talep ve şikayet etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia savunma ve dosya kapsamına göre, İİK'nın 115. maddesinde yer alan rüçhanlı alacağın o malla temin edilen ipotekli alacakları ifade ettiği, motorlu taşıtlar vergisi alacağının, rüçhanlı alacak olmayıp sıra cetveli kararında bir usulsüzlük bulunmadığı gerekçesiyle şikayetin reddine karar verilmiştir.
+Kararı, davacı (şikayetçi) vekili temyiz etmiştir.
+Şikayete konu uyuşmazlık aracın aynından kaynaklanan MTV.nin mi yoksa aracın muhafaza masrafı olan yedieminlik ücretinin mi önce ödeneceği hususunda toplanmaktadır. Aracın muhafaza edilmemesi halinde .... alacağının ödenmesi dahi mümkün olamayacağından yediemin alacağının İİK.nın 138/2. fıkrası gereğince tüm alacaklıları ilgilendiren masraf olduğundan, .... alacağına önceliğinin olduğunun kabulü gerekir. Dairemizin yerleşmiş içtihatları da bu yöndedir. Ancak muhafaza için alınacak bu ücretin tespitinde Adalet Bakanlığına ait depo ve garajlarda muhafaza edilen mallar için alınacak ücret tarifesi hakkında tebliğin 3 ve 4. maddeleri nazara alınmaktadır.
+Bu durumda mahkemece sıra cetveli düzenlenirken yediemin için yukarıda zikredilen tarifenin 4. maddesinde belirtilen azami haddi aşmayacak şekilde ücret belirlenmesi, şikayetçinin alacağın aynından kaynaklanan ... alacağından önce ödeneceğinin göz önünde bulundurularak sıra cetveli düzenlenmesi şeklinde karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru olmamıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı (şikayetçi) vekilinin temyiz itirazlarının kabulüyle hükmün davacı yararına BOZULMASINA, karar düzeltme yolu kapalı olmak üzere, 16.01.2019 tarihinde oy birliğiyle karar verildi.
