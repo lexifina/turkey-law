@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/13225 E. , 2019/605 K.
+
+"İçtihat Metni"
+
+Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... hakkında yapılan yargılama sırasında; Kırıkhan 2. Asliye Ceza Mahkemesiyle Denizli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen fiziki dosya ile UYAP sistemi üzerinden gönderilen dosyanın uyuşmadığı, Yargıtay C.Başsavcılığından düzenen tebliğnamede de UYAP'tan gönderilen dosyaya ilişkin hükümlü veya tutuklunun kaçması suçundan ve sanık ... adına mahkeme isimleri fiziki dosya ile uyumlu şekilde yetki uyuşmazlığı konusunda görüş bildirildiği anlaşılmış olup fiziken gönderilen dosya üzerinden yapılan incelemede, gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kırıkhan 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 2. Asliye Ceza Mahkemesinin 21/06/2018 gün ve 2018/147 E. 2018/647 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 16/01/2019 tarihinde oy birliğiyle karar verildi.
