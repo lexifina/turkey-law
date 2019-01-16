@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/13520 E. , 2019/568 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık, resmi belgede sahtecilik ve silahlı terör örgütüne üye olma suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 2. Ağır Ceza Mahkemesiyle Gaziantep 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Ankara 2. Ağır Ceza Mahkemesinin 2018/952 Esas sayılı davası ile Gaziantep 9. Ağır Ceza Mahkemesinin 2018/80 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Ankara 2. Ağır Ceza Mahkemesinin 13/11/2018 gün ve 2018/952 Esas, 2018/1454 sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Ankara 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 16/01/2019 tarihinde oy birliğiyle karar verildi.
