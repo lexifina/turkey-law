@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2018/7137 E. , 2019/236 K.
+
+"İçtihat Metni"... adına Av. ... ile ... aralarındaki dava hakkında ... 1. İş Mahkemesi'nden verilen 25.04.2018 günlü ve 2018/70-2018/213 sayılı hükmün, davacı Kurum avukatı ile davalı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davalı ...’ın Dairemizin geri çevirme kararından sonra mahkemce gönderilen muhtıraya cevaben ... 1. İş Mahkemesi’ne hitaben yazdığı 26.10.2018 teslim alınma tarihli dilekçe ile adli yardım talebinde bulunduğu, ancak mahkemece buna ilişkin bir karar verilmeksizin dosyanın dairemize gönderildiği anlaşılmaktadır.
+Yargıtay Hukuk Genel Kurulunun 2010/19-49 Esas 2010/10 Karar sayılı ilamında da vurgulandığı üzere, Mahkemece, davalının adli yardım talebi yönünden yasal şartların bulunup bulunmadığının değerlendirilmesi ve bu şartların varlığı halinde davalı tarafın bu kurumdan yararlandırılması ve dosyanın temyiz incelemesi için yeniden gönderilmesi, adli yardım talebi şartlarının bulunmadığının tespiti halinde ise usulünce eksik temyiz harcının yatırılması için süre verilip sonucuna göre bir karar verilmesi için dosyanın mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenler karşısında dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 16.01.2019 gününde oybirliğiyle karar verildi.
