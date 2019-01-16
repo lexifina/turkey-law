@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/13510 E. , 2019/558 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ankara 2. Ağır Ceza Mahkemesiyle Adana 11. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıkları ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Ankara 2. Ağır Ceza Mahkemesinin 2018/2107 Esas sayılı davası ile Adana 11. Ağır Ceza Mahkemesinin 2018/250 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Adana 11. Ağır Ceza Mahkemesinin 08/10/2018 gün ve 2018/250 Esas, 2018/315 sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Adana 11. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 16/01/2019 tarihinde oy birliğiyle karar verildi.
