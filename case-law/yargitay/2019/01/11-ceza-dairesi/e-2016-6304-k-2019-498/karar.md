@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/6304 E. , 2019/498 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında defter ve belge ibraz etmemek suçundan açılan kamu davasında; 2010 yılına ait defter ve belgelerin istendiği yazının sanığa ikametgah adresinde 09.10.2012 tarihinde bizzat tebliğ edilmesi, 08.07.2011 tarihinde işi terk ettiğinin anlaşılması, sanığın defter ve belgelerin muhasebecide olduğunu, muhasebecinin ücretini ödeyemediği için defter ve belgeleri iade etmediğini, bu nedenle ibraz edemediğini savunması karşısında; 213 sayılı VUK'nin 139. maddesinin 2. fıkrasına göre, "işin terk edilmesinin" bir zaruret hali ve dolayısıyla incelemenin iş yerinde yapılmasının imkansız olması nedeniyle vergi incelemesinin dairede yapılması gerektiği gibi defter ve belgelerin çalındığı-kaybolduğu-bulunmadığı ileri sürülerek ibrazından kaçınılması halinde VUK'nin 139. maddesinde yazılı durumların ve usulüne uygun tebligatın aranmasına gerek bulunmaması; sanığın savunmasında defter ve belgelerin kendisinde bulunmadığını, muhasebecisi vermediği için ibraz edemediğini belirtmesi karşısında, sanığın savunmasının yasanın aradığı anlamda mücbir sebep oluşturmadığı anlaşıldığından, defter ve belgeleri ibraz etmeme suçunun sübuta erdiği gözetilmeden “...213 Sayılı Yasanın 139/2 maddesince ön görülen istisnalardan birinin varlığı önceden belirlenmeden yapılan tebligatın hukuki geçerliliği bulunmadığı” şeklindeki yerinde olmayan gerekçe ile yazılı şekilde beraat hükmü kurulması,
+
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 16.01.2019 tarihinde oy birliği ile karar verildi.
