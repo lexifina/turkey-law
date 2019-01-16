@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2018/4230 E. , 2019/815 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Ceza verilmesine yer olmadığına
+
+Dosya incelenerek gereği düşünüldü;
+20/07/2017 tarihli ve 7035 sayılı Kanun'un 21. maddesiyle yapılan değişiklik uyarınca 5271 sayılı CMK’nın 291/1. maddesinde yedi gün olarak belirtilen temyiz süresinin on beş gün olarak değiştirildiği, ancak Bölge Adliye Mahkemelerinin faaliyete geçtiği 20/07/2016 tarihinden önce verilen ve Yargıtay'dan geçen dosyalar hakkında 5320 sayılı Kanun'un 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'nın 305-326. maddeleri uygulanmakta olduğundan, daha önce Yargıtay incelemesinden geçmiş dosyada temyiz süresine ilişkin bir değişiklik yapılmadığı dikkate alındığında; katılan vekilinin yokluğunda verilen 26/03/2018 tarihli kararda temyiz süresinin tebliğ tarihinden itibaren 15 gün olduğu belirtilerek yanıltmaya neden olunduğunun anlaşılması karşısında, 16/04/2018 tarihinde tebliğ edilen kararı 25/04/2018 tarihli temyiz dilekçesi ile temyiz eden katılan vekilinin temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanık hakkında, 6352 sayılı Kanun'un yürürlüğe girdiği 05/07/2012 tarihinden önce işlediği karşılıksız yararlanma suçu nedeniyle aynı Kanun'un geçici 2/2. maddesi uyarınca verilen ceza verilmesine yer olmadığına ilişkin kararın, 6352 sayılı Kanun'un 84. maddesi ile 5237 sayılı TCK'nın 168. maddesine eklenen 5. fıkrada öngörülen sanığın etkin pişmanlık hükmünden ikiden fazla yararlanamayacağına ilişkin sayı kısıtlaması kapsamında değerlendirilmesi mümkün olmadığından, 6352 sayılı Kanun'un 103. maddesi ile 5352 sayılı Adli Sicil Kanunu'nun 6. maddesine eklenen 2. fıkra kapsamında adli sicile kaydedilmesi gereken kararlardan olmaması nedeniyle tebliğnamedeki düşünceye iştirak edilmemiştir.
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün ONANMASINA, 16/01/2019 gününde oy birliğiyle karar verildi.
