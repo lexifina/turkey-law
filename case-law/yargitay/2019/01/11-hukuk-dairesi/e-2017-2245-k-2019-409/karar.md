@@ -1,0 +1,7 @@
+11. Hukuk Dairesi 2017/2245 E. , 2019/409 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasında görülen davada ... 13. Asliye Ticaret Mahkemesi’nce verilen 14/05/2015 gün ve 2015/210-2015/187 sayılı kararı onayan Daire’nin 20/03/2017 gün ve 2015/13775-2017/1646 sayılı kararı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği görüşülüp düşünüldü:
+Hukuk Usulü Muhakemeleri Kanunu'nun 5219 sayılı Kanun ile değişik 440/III-1'nci maddesi uyarınca 01/01/2017 tarihinden itibaren karar düzeltme sınırının 13.900,00 TL'ne yükseltilmiş olmasına ve somut olayda ise, davacı tarafça 5.000,00 TL alacak talebi ile açılan işbu davada mahkemece davanın reddine dair verilen kararın davacı vekilinin temyizi üzerine Dairemizce onanmış olmasına, bu miktarın yukarıda anılan Kanun hükmü uyarınca karar düzeltme sınırının altında kalmasına göre, Dairemizin 20/03/2017 tarihli kararına yönelik karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme dilekçesinin REDDİNE, ödediği karar düzeltme harcının isteği halinde karar düzeltme isteyene iadesine, 16/01/2019 tarihinde oybirliğiyle karar verildi.
