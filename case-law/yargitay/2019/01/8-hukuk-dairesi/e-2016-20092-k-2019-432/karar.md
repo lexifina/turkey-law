@@ -1,0 +1,16 @@
+8. Hukuk Dairesi 2016/20092 E. , 2019/432 K.
+
+"İçtihat Metni"MAHKEMESİ :Aile Mahkemesi
+DAVA TÜRÜ : Değer Artış Payı Alacağı
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın reddine karar verilmiş olup hükmün davacı vekili tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+K.. A R A R
+
+Davacı ... vekili, evlilik birliği içinde davalı adına edinilen taşınmazın edinilmesinde verildiği iddia edilen altınlar nedeniyle 25.000,00 TL alacağın davalıdan alınarak davacıya verilmesini talep ve dava etmiştir.
+Davalı ... vekili, davanın reddini savunmuştur.
+Mahkemece, davanın reddine karar verilmiştir. Hüküm, davacı vekili tarafından temyiz edilmiştir.
+Maddi olayları ileri sürmek taraflara, hukuki nitelendirme yapmak ve uygulanacak kanun maddelerini belirlemek hakime aittir (6100 Sayılı HMK mad. 33). İddianın ileri sürülüş şekline göre dava, değer artış payı alacağı isteğine ilişkindir.
+Yemin; bir tarafın mahkeme önünde belirli bir vakıanın doğruluğu konusunda yasanın öngördüğü şekilde yaptığı beyandır. İspat yükü altında bulunan taraf delil listesinde bulunması koşuluyla uyuşmazlığı çözüme bağlayıcı bir vakıa hakkında hasmına yemin teklifinde bulunabilir. (HMK mad. 225 vd.).
+Tüm dosya kapsamı birlikte değerlendirildiğinde, Mahkemece, davacı tanıklarının beyanlarının duyuma dayalı olduğu, altınların net olarak niteliklerini ve miktarını bilmediklerini beyan ettikleri, öncelikle davacının ne kadar miktarda katkı yaptığını ispatlayamadığı, duyuma dayalı tanık beyanlarının karara esas alınamayacağı gerekçesi ile davanın reddine karar verilmiş ise de; yapılan araştırma ve inceleme hüküm kurmaya elverişli bulunmamaktadır. Davacı vekili 22.01.2013 tarihli dava dilekçesinin ekinde yer alan delil listesinde yemin deliline de açıkça dayanmıştır (HMK mad. 119/e-f). Türkiye Cumhuriyeti Anayasasının 36. maddesine göre, herkes meşru vasıta ve yollarla mahkemelerde iddia ve savunma hakkına sahiptir. Yine TMK’nin 6. maddesine göre iddia eden iddiasını ispatla mükelleftir. Davacının altınlarının bozdurularak taşınmazın alınmasında 25.000 TL katkıda bulunduğu iddiasının ispatı bakımından yemin deliline dayandığı ve yemin hakkının mahkemece hatırlatılmamış olması temyiz konusu yapıldığına göre, öncelikle davacı tarafa yemin teklif hakkı bulunduğu hatırlatılarak yemin teklifi hakkını kullanmak isteyip istemediğinin sorulması, kullanmak istediği takdirde usulüne uygun bir biçimde davalının 6100 sayılı HMK'nin 228 ve devamı maddeleri gereğince davet edilip yeminli beyana başvurulması, toplanmış ve toplanacak delillere göre bir karar verilmesi gerekirken, eksik araştırma ve inceleme sonucunda sübut bulmayan davanın reddine karar verilmesi doğru olmamıştır.
+SONUÇ: Temyiz edilen hükmün yukarıda gösterilen sebeplerle 6100 sayılı HMK'nin Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA; bozma nedenine göre diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve HUMK'un 440/I. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve peşin harcın istek halinde temyiz edene iadesine, 16.01.2019 tarihinde oy birliğiyle karar verildi.
