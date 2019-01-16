@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/5207 E. , 2019/282 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı vekili; kesinleşen ve takibe konu edilen ilama ilişkin, .... İcra Müdürlüğü tarafından 27/10/2014 tarihinde dosya hesabı çıkarıldığı ancak icra vekalet ücretinin maktu olarak hesap edildiği, icra vekalet ücretinin nispi olarak değerlendirilmesi gerektiği ve faizin de eksik hesaplandığı gerekçesi ile yapılan işlemin iptalini talep etmiştir.
+Mahkemece, vekalet ücreti ve faizin icra müdürlüğünce hatalı hesaplandığı hususu icra müdürlüğü işleminin şikayeti niteliğinde bulunduğu, icra müdürlüğü işlemine karşı şikayet süresi, işlemin öğrenilmesi tarihinden itibaren 7 gün olduğu, davacı alacaklı vekilinin icra müdürlüğü işlemini öğrendiği 27/10/2014 tarihinden (reddiyat makbuzu ile yapılan ödeme) itibaren yasal 7 günlük süre geçtikten sonra 31/12/2014 tarihinde dava açıldığı, gerekçesi ile şikayetin reddine karar verilmiştir.
+Takip ilamlı olarak başlatıldığından bu tür istekler herhangi bir süreye tabi bulunmamaktadır. Mahkemece işin esası incelenerek sonucuna göre bir karar verilmesi gerekirken istemin süre aşımından reddi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca BOZULMASINA, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 16/01/2019 gününde oy birliğiyle karar verildi.
