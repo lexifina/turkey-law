@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2018/8094 E. , 2019/749 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Banka ve kredi kartlarının kötüye kullanılması
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında banka ve kredi kartlarının kötüye kullanılması suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanıklar hakkında Adana 5. Asliye Ceza Mahkemesi’nin 23/11/2015 tarih, 2013/303 Esas ve 2015/704 Karar sayılı ilamı ile verilen hükümlerin Dairemizce 27.09.2018 tarihinde yapılan temyiz incelemesi sonucunda sanık ... hakkında örgüt üyeliği suçundan dolayı verilen beraat kararına yönelik yapılan temyiz talebinin reddine, hırsızlık suçlarından dolayı verilen mahkumiyet kararlarının onanmasına ve iddianamedeki 1 ve 5 nolu olay ile ilgili olarak verilen beraat kararının ise bozulmasına karar verilmesine rağmen, iddianamenin 2. olayına ilişkin katılanlar ... ve TEB'sına karşı banka ve kredi kartlarının kötüye kullanılması suçundan dolayı verilen mahkumiyet kararı ile ilgili olarak temyiz değerlendirilmesi yapılmadığı Yargıtay Cumhuriyet Başsavcılığının 05.12.2018 tarih ve 2018/95419 sayılı yazıları ile anlaşılmakla, sanık ... hakkında iddianamedeki 2. olay olarak değerlendirilen katılanlar ... ve Türk Ekonomi Bankasına karşı banka ve kredi kartlarının kötüye kullanılması suçundan kurulan mahkumiyet hükmünün temyiz incelemesinde,
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararları kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimin takdirine göre, sanık ... müdafii ile katılanlar Türk ... ve ... vekillerinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 16.01.2019 tarihinde oy birliğiyle karar verildi.
