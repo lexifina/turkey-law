@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/13722 E. , 2019/766 K.
+
+"İçtihat Metni"
+
+Erişimin engellenmesi talebi üzerine yapılan yargılama sırasında; Bakırköy 3. Sulh Ceza Hakimliğiyle Manisa 2. Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, erişimin engellenmesi talebi üzerine Bakırköy 3. Sulh Ceza Hakimliğince talebin kısmen kabulüne, kısmen reddine karar verildiği, talep eden vekili tarafından bu karara karşı itiraz yasa yoluna başvurulduğu, ancak itiraz mercii olan Bakırköy 4. Sulh Ceza Hakimliği tarafından 04/10/2018 gün 2018/5695 Değişik İş sayılı karar ile itirazın reddi ile birlikte Bakırköy 3. Sulh Ceza Hakimliğinin yetkisizliğine karar verildiğinin anlaşılması karşısında; hukuki değerden yoksun olan Bakırköy 4. Sulh Ceza Hakimliğinin 04/10/2018 gün 2018/5695 Değişik İş sayılı YETKİSİZLİK kararının kaldırılmasına, hakimlikler arasında karşılıklı verilmiş yetkisizlik kararı bulunmadığı ve bu itibarla ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 17/01/2019 tarihinde oy birliğiyle karar verildi.
