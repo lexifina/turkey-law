@@ -1,0 +1,15 @@
+18. Ceza Dairesi 2016/14349 E. , 2019/1581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hakaret, iş ve çalışma hürriyetinin ihlali
+HÜKÜMLER : Beraat, mahkumiyet
+
+KARAR
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+A- Sanık hakkında hakaret suçundan verilen beraat hükmünün temyizinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, araştırmalara rağmen ulaşılamayan tanık ...’in soruşturma aşamasındaki beyanı duruşmada okunarak hükme esas alındığından, tebliğnamedeki bozma düşüncesine iştirak edilmeyerek, yapılan incelemede:
+Eyleme ve yükletilen suça yönelik, katılan ... vekilinin temyiz iddiaları yerinde görülmediğinden, tebliğnameye aykırı olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+B- Sanığın, iş ve çalışma hürriyetinin ihlali eylemine ilişkin kurulan mahkumiyet hükmünün temyizine gelince;
+Sanık hakkında yaralama, hakaret ve tehdit suçlarından kamu dava açıldığı, her ne kadar sanığın hakaret ve yaralama eylemleri uzlaşma kapsamında olup, soruşturma aşamasında taraflara uzlaşma teklifi yapılmış ise de, bu tarihte atılı TCK’nın 106. maddenin 1. fıkrasının 1. cümlesinde düzenlenmiş olan tehdit suçunun uzlaşma kapsamında olmaması ve CMK’nın 253/3. fıkrasının ikinci cümlesi dikkate alındığında soruşturma aşamasında yapılan uzlaşma teklifinin geçersiz olduğunun anlaşılması ve yapılan yargılama sonucunda sanığın hakaret eylemine ilişkin beraat hükmü kurulması, yaralama eyleminin ise TCK’nın 117. maddesi kapsamında kaldığının kabul edilmesi ve vasıf tayinin iş ve çalışma hürriyeti olarak belirlenmesine karşın sanığın tehdit eyleminin de bu suçun unsuru olduğu değerlendirilmeden hükmün gerekçesinde beraat kararı verildiği ifade edilip bu suç yönünden hüküm kurulmaması karşısında, hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik CMK’nın 253/1. madde hükmü uyarınca TCK’nın 106. maddenin 1. fıkrasının 1. cümlesinde düzenlenen tehdit suçunun uzlaştırma kapsamına alınmış olması nedeniyle somut olayda 5271 sayılı CMK’nın 253/3. madde ve fıkrasının ikinci cümlesinin uygulanma imkanının ortadan kalktığı, bu nedenle de sanık hakkında atılı iş ve çalışma hürriyetinin ihlali suçuna ilişkin 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı Kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirilip sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri yerinde görüldüğünden, tebliğnamedeki düşünceye uygun olarak, başka yönleri incelenmeksizin, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 17/01/2019 tarihinde oy birliğiyle karar verildi.
