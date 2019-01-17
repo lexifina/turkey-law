@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/4938 E. , 2019/766 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK' nın 89/1, 89/2-b, 62/1, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafii ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Olay günü saat 09:15 sıralarında, sanığın sevk ve idaresinde bulunan aracı ile meskun mahalde gündüz vakti, iki yönlü asfalt kaplama yolda seyir halinde iken, direksiyon hakimiyetini kaybetmesi sonucu karşı şeride geçerek, aracının sağ ön kapısının üst kısımlarıyla yol kenarında temizlik yapmakta olan temizlik görevlisi katılana çarpması sonucu katılanın hayati fonksiyonlarını dördüncü derecede etkileyecek nitelikte çoklu kırık ve beyin doku harabiyetine neden olacak şekilde yaralanması ile sonuçlanan olayda; katılanın 26.02.2016 tarihinde vefat ettiği, katılanın mirasçıları vekilinin 05.05.2016 tarihli dilekçede, katılanın ölümünden önce kaza sebebiyle yatalak kaldığını beyan ettiklerinin anlaşılması karşısında, suç vasfının değişmesi ihtimaline göre, ölen katılan ...'ın kesin ölüm nedeni ve trafik kazası ile ölüm arasında illiyet bağı bulunup bulunmadığının tespitinin istenmesi için tedavi gördüğü hastanedeki hasta dosyasının da dahil edilerek dosyanın Adli Tıp Kurum Başkanlığı’na gönderilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerektiği gözetilmeden, eksik soruşturma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA; 17.01.2019 tarihinde oybirliğiyle karar verildi.
