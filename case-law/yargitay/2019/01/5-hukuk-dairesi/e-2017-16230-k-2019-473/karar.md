@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2017/16230 E. , 2019/473 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. ...... niteliğindeki ......... Köyü 385 ada 9 parsel sayılı taşınmazın zeminine ...... karşılaştırması yapılarak, üzerindeki yapılara ise resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesi yöntem itibariyle doğrudur. Ancak;
+1)Kamulaştırma Kanunu'nun kıymet takdir esaslarını belirten 11.maddesinin 1.fıkrasının ......lara ilişkin (g) bendi uyarınca, ......ların bedelinin değerlendirme gününden önceki özel amacı olmayan ...... satışlara göre hesaplanması ve dava konusu taşınmaz ile ......in zaruret olmadıkça yakın bölgelerde ve benzer yüzölçümlü olması ve değerlendirme tarihine yakın satışların ...... alınması gerekir.
+Hükme esas alınan bilirkişi raporunda bu yönteme uyulmadan dava konusu taşınmaza göre yüzölçümü büyük bir taşınmazın ...... alınması doğru olmadığı gibi, ...... alınan ......... Mahallesi 4490 ada 13 parsel sayılı taşınmazın tapu ve satış akıt tablosunun incelenmesinden, serbest satış olmadığı, belediyenin bir ...... şirkete satışı olup, bu satışın tarafları ve taşınmazların nitelikleri dikkate alındığında ticari amaçlı bir satış olduğu ve taşınmazın gerçek değerini yansıtmadığı izlenimini uyandırdığı anlaşıldığından bu rapora göre hüküm kurulması mümkün değildir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen ...... celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, ...... alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili ......... Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, ......lere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile ...... taşınmazların resen belirlenen vergi değerleri ve ...... taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak ......lere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2)Kabule göre de; Fazla bloke edilen bedelin davacı idareye iade edilmesi geektiğinin düşünülmemesi,
+Doğru olmadığı gibi;
+3)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası ......ya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz isteminin kabulü ile BOZULMASINA, taraflardan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 17/01/2019 gününde oybirliğiyle karar verildi.
