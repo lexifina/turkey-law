@@ -1,0 +1,21 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+7. HUKUK DAİRESİ
+DOSYA NO: 2018/2466
+KARAR NO : 2019/62
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ:İSTANBUL ANADOLU 3.ASLİYE TİCARET MAHKEMESİ
+TARİHİ : 05/04/2018
+NUMARASI : 2017/56 Esas - 2018/303 Karar
+DAVA : İpotek (İpoteğin Kaldırılması (Fekki))
+KARAR TARİHİ: 17/01/2019
+6100 sayılı HMK'nın 352/1. maddesi uyarınca dosya üzerinde yapılan ön inceleme sonunda;
+GEREĞİ DÜŞÜNÜLDÜ :
+Davacı vekili tarafından verilen dava dilekçesi ile, müvekkilinin, davalı bankadan kullandığı konut kredisinin teminatı olarak İstanbul, Rumelihisar Mah.... numaralı bağımsız bölüm üzerine 10.07.2007 tarih ve ... yevmiye numarası ile davalı banka lehine 598.183,00TL. ipotek tesis edildiğini, müvekkilinin 10.08.2013 tarihi itibariyle kredi ödemelerinin tamamlandığını, ve ödeme üzerinden 3 yıl geçmesine rağmen ipotek fek edilmediğini, beyan ederek davalı lehine tesis edilen 598,183,00TL. bedelli ipoteğin fekkini, yargılama giderleri ile vekalet ücretinin davalıya yükletilmesine karar verilmesini talep edilmiştir. Dava dosyası istinaf başvurusunun incelenmesi için İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesine gönderilmiş, 14. Hukuk Dairesinin 18/12/2018 tarih ve 2018/2222 esas 2018/1539 karar sayılı kararı ile belirlenen iş bölümüne göre inceleme görevi İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesine ait olduğu gerekçesiyle dairemize gönderilmesine karar verilmiştir.Dava, 6102 sayılı TTK ya yer alan ticari işletmenin mahkeme kararına dayalı konkordatonun kabulü sonucu işletmenin borcundan dolayı mahkeme kararı ile tesis edilen ipoteğin fekki talebine ilişkindir. İstanbul Bölge Adliye Mahkemesi Başkanlar Kurulu'nun 13/02/2018 tarih ve 208 sayılı kararı gereğince; "6102 sayılı Türk Ticaret Kanununda yer alan ticari işletme, ticaret sicili ve unvanı, haksız rekabet, ticari defterler, acente, şirketler (anonim, limited, kollektif ve komandit), kıymetli evrak (poliçe, bono, çek ve diğerleri), yolcu ve eşya taşıma, deniz ticareti (gemi, donatma iştiraki, deniz kazaları, deniz taşımaları), sigorta (hayat, mal, sorumluluk ve deniz sigortaları) ve ilişkilerinden ve sigorta sözleşmesinden kaynaklanan prim alacaklarına ilişkin davalar ile 6098 sayılı TBK'nın 520 vd. maddelerinde düzenlenen simsarlık (tellallık) sözleşmesinden kaynaklanan davalar sonucu verilen hüküm ve kararlar" İstanbul Bölge Adliye Mahkemesi 12-13-14. Hukuk Dairesinin görev alanındadır. İstanbul Bölge Adliye Mahkemesi Hukuk Daireleri arasındaki iş bölümünü düzenleyen 13/02/2018 tarihli kararı ve davanın açıklanan niteliği gereğince istinaf başvurusunu inceleme görevi İstanbul Bölge Adliye Mahkemesi 12-13-14. Hukuk Dairesine ait olduğu, iş bölümü kararı gereğince dairemizin açıkça görevli olmadığı anlaşılmakla dosyanın İstanbul Bölge Adliye Mahkemesi 12-13-14. Hukuk Dairesine gönderilmesine, dosyanın İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi tarafından da iş bölümü nedeniyle görev yönünden dairemize gönderilmesine karar verildiğinden ve iş bölümü uyuşmazlığı doğduğundan 5235 sayılı Kanunun 35/1. maddesi gereğince iş bölümü uyuşmazlığının çözümlenmesi, iş bölümü yönünden görevli dairenin belirlenmesi amacıyla İstanbul Bölge Adliye Mahkemesi Başkanlar Kuruluna gönderilmesine karar verilmesi gerektiği kanaatine varılmış ve açıklanan nedenlerle aşağıdaki hüküm kurulmuştur.
+HÜKÜM :Yukarıda açıklanan gerekçeye göre;
+1-İlk derece mahkemesi kararına yönelik istinaf kanun yolu başvurusunu inceleme görevi 13.02.2018 günlü İstanbul BAM Başkanlar Kurulunun iş bölümü kararı gereğince İstanbul Bölge Adliye Mahkemesi 6.Hukuk Dairesine ait olduğundan dava dosyasının iş bölümü yönünden görevli İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesine GÖNDERİLMESİNE,
+2-Dosyanın İstanbul Bölge Adliye Mahkemesi 14.Hukuk Dairesi tarafından da iş bölümü yönünden dairemizin görev alanında kaldığından gönderilmesine karar verildiğinden ve iş bölümü uyuşmazlığı doğduğundan 5235 sayılı Kanunun 35/1. maddesi gereğince iş bölümü uyuşmazlığının çözümlenmesi, iş bölümü yönünden görevli dairenin belirlenmesi amacıyla İstanbul Bölge Adliye Mahkemesi Başkanlar Kuruluna gönderilmesine,
+Dair 6100 sayılı HMK.nın 352/1. maddesi gereğince dosya üzerinde yapılan inceleme sonunda oy birliği ile kesin olarak karar verildi.17/01/2019
