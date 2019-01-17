@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2017/33576 E. , 2019/426 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin ilk derece mahkemesinin kararına karşı davacı idare vekilinin istinaf başvurusu üzerine ...... Bölge Adliye Mahkemesi 5.Hukuk Dairesince ilk derece mahkemesi kararının kabulü ile HMK'nun 353/1-b-3 maddesi uyarınca esas hakkında karar verilmesine ilişkin kararına karşı davacı idare vekili ile davalı yönünden temyiz yoluna başvurulmasına dair verilen yukarıda gün ve sayıları yazılı kararının Yargıtay'ca incelenmesi davacı idare vekili ile davalı yönünden verilen dilekçeler ile istenilmiş olmakla dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, davacı idare vekili tarafından yapılan istinaf başvurusunun ...... Bölge Adliye Mahkemesi 5. Hukuk Dairesince kabulü ile HMK’nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmiş olup; hüküm, taraf vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; kapama kavaklık niteliğindeki ...... ili ...... 2 Mahallesi, 812 ada 1 parsel sayılı taşınmaza 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca gelir metodu esas alınarak kavak gelirine göre bilimsel yolla değer biçilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine, değer azalışına ilişkin istinaf başvurusunun kabulü ile ...... 2. Asliye Hukuk Mahkemesinin 2016/382 E.-2017/67 K. sayılı kararının kaldırılarak; dava konusu taşınmazın kalan alanının yüzölçümü ve geometrik durumu nazara alınarak 2942 sayılı Kamulaştırma Kanununun 12/b maddesi uyarınca değer azalışına hükmedilerek, 6100 sayılı HMK’nun 353/1-b-3 maddesi uyarınca yeniden esas hakkında karar verilmesinde bir isabetsizlik görülmemiştir.
+
+Davacı idare vekili ile davalının temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün HMK 370.maddesi gereğince ONANMASINA, davacı idareden peşin alınan harçların istenildiğinde iadesine, davalıdan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine 17/01/2019 gününde oybirliğiyle karar verildi.
