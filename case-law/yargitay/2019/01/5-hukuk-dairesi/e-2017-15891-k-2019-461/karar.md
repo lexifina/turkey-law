@@ -1,0 +1,20 @@
+5. Hukuk Dairesi 2017/15891 E. , 2019/461 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+...... niteliğindeki ......... mahallesi, 3231 ada 10 parsel sayılı taşınmazın zeminine emsal karşılaştırması yapılarak değer biçilmesi yöntem itibariyle doğru olduğu gibi, üzerinde bulunan yapılara resmi birim fiyatları esas alınıp yıpranma payı düşülerek değer biçilmesinde de bir isabetsizlik görülmemiştir. Ancak;
+1)Dosyada bulunan bilgi ve belgelere göre; bilirkişi kurulu ana raporunda emsal kabul edilen ...... mahallesi 1000 ada 28 parsel sayılı briket depo vasıflı taşınmaz, üzerinde bulunan yapı ile birlikte satıldığı halde yapı bedeli satış bedelinden mahsup edilmeden değer biçilmiş, ek bilirkişi kurulu raporunda ise depo bedeli düşülsede sonuç değerin değişmyeceği belirtildiğinden mahkemece ana rapordaki bedel üzerinden hüküm kurulmuş ise de; yapı bedeli düşülmesi halinde tespit edilecek m2 değerinde bir değer azalışı olacağı muhakkak iken olmadığını belirten bilirkişi kurulu raporu hüküm kurmaya elverişli ve inandırıcı bulunmamıştır.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar
+ya da kadastro parselleri olup olmadığı ilgili ......... Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların resen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2)Mahkeme hükmünden sonra dosya içine giren ...... Müdürlüğünün 05/09/2018 tarih ve 38542 yevmiyeli yazısı gözetildiğinde dava konusu taşınmazın güncel ...... kaydı getirtilip davalılar payları üzerinde varsa haciz ve ipotek şerhlerinin hükmedilen bedele yansıtılması gerektiğinin düşünülmemesi,
+3)Davalıların kamulaştırılan kısımdaki ...... paylarının iptali ile davacı idarenin talebi doğrultusunda davacı idare adına tesciline karar verilmesi ile yetinilmesi gerekirken, infazda tereddüt oluşturacak şekilde pay ve paydasında genişleme yapılan toplam pay üzerinden davacıların payının iptali ile terkin kararı verilmesi,
+Doğru olmadığı gibi;
+4)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz istemlerinin kabulü ile BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının ......ye irad kaydedilmesine, 17/01/2019 gününde oybirliğiyle karar verildi.
