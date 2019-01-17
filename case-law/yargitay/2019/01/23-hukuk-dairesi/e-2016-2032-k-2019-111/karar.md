@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2016/2032 E. , 2019/111 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki kayıt kabul davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müflis şirketten olan eksper ücreti alacağının iflas masasına kayıt ve kabulüne ilişkin talebinin iflas idaresince red edildiğini ileri sürerek 15.931,21 TL. alacağın iflas masasına kayıt ve kabulünü talep ve dava etmiştir.
+Davalı vekili, davacının kayıt kabulünü talep ettiği alacağın zaman aşımına uğradığını, ilama dayanmadığı gibi müflis şirket kayıtlarında yer almadığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia savunma, bilirkişi raporu ve dosya kapsamına göre, tarafların, ticari defter ve kayıtlarının incelenmesi sonucu davacı şirketin, müflis şirketten ödenmemiş bakiye ekspertiz hizmet bedeli alacağının bulunmadığı anlaşıldığından davanın reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+TTK 20. maddesi "Tacir olan veya olmayan bir kişiye, ticari işletmesiyle ilgili bir ... veya hizmet görmüş olan tacir, uygun bir ücret isteyebilir. " Mahkemece yapılan inceleme sonucunda hizmetin ticari kayıtlarda bulunmadığı nedeniyle davanın reddine karar verilmiştir. Davacı vekilince davaya konu alacak için fatura düzenlenmediği, işleyişe göre de fatura düzenlenmesinin imkansız olduğu, bu nedenle de taraf defterlerine işlenmediği iddia edildiğine göre; mahkemece içinde sigortacılık konusunda uzman 3 kişilik bilirkişi heyeti oluşturularak, 2003 yılının ticari kayıtlarında faturalandırılan hizmetlerin dava konusu hizmetler olup olmadığı, bu hizmetlerin faturalandırılmamış olmasının ticari teammüllere uygun olup olmadığı, bu hizmetlerin yapılmış olması halinde TTK. 20. maddesine göre fatura kesilmemiş de olsa bu hizmetleri karşılayan davacı tarafından talep edileceği hususu da göz önünde bulundurularak tafsilatlı rapor tanzim edilerek oluşacak uygun sonuç çerçevesinde bir karar verilmesi gerekirken eksik inceleme ve yazılı gerekçe ile hüküm kurulması doğru olmamıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, karar düzeltme yolu kapalı olmak üzere, 17.01.2019 tarihinde oy birliğiyle karar verildi.
