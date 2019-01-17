@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/910 E. , 2019/10 K.
+
+"İçtihat Metni"MAHKEMESİ : Yargıtay 4. Hukuk Dairesi (İlk Derece)
+
+Taraflar arasındaki “tazminat” davasından dolayı, ilk derece mahkemesi sıfatıyla Yargıtay 4. Hukuk Dairesinden verilen 11.10.2016 tarihli ve 2015/50 E.- 2016/46 K. sayılı kararın onanmasına ilişkin Yargıtay Hukuk Genel Kurulunun 30.05.2018 tarihli ve 2017/4-403 E., 2018/1136 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370,00TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 17,70TL harcın karar düzeltme talep edenden alınmasına, 17.01.2019 tarihinde oy birliğiyle kesin olarak karar verildi.
