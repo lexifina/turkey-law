@@ -1,0 +1,7 @@
+8. Ceza Dairesi 2017/2801 E. , 2019/777 K.
+
+"İçtihat Metni"Silahla tehdit, hakaret ve mala zarar verme suçlarından sanık ... hakkında 09.06.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 106/1-1, 125/1, 151/1. maddeleri ve fıkraları uyarınca mahkumiyetine dair; KONYA 2. Asliye Ceza Mahkemesinin 25.11.2014 gün ve 2014/707 esas, 2014/693 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+02.12.2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMUK.nun 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan 5237 sayılı TCK.nun 151/1. ve 106/1-1. cümle maddeleri kapsamındaki mala zarar verme ve tehdit suçlarının uzlaştırma kapsamına alındığından, bu suçlar ve birlikte işlenen hakaret suçu bakımından uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair hususları incelenmeksizin hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 17.01.2019 gününde oybirliğiyle karar verildi.
