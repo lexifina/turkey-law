@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2018/3699 E. , 2019/219 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+TÜRK MİLLETİ ADINA
+Davacı, borçlanmak suretiyle 4/1-b bendi kapsamında 08.05.2013 tarihinde ödediği 2298 prim günün 22.05.1983-10.10.1989 tarihleri arasına mal edilmesi gerektiğinin, 4/1-a bendi kapsamında düzenlenen 19.07.2013 tarihli ikinci tahakkuk cetvelinin 11.10.1989 tarihinden başlayacak ve 1310 gün olacak şekilde 11.10.1989-31.05.1993 tarihleri arasına mal edilmesi ve tahsis talep tarihini takip eden ay başından itibaren 5510 sayılı yasanın 4/1-a bendi kapsamında yaşlılık aylığı bağlanmasına karar verilmesini istemiştir.İlk Derece Mahkemesince davanın kabulüne karar verilmesi üzerine davalı vekilince istinaf kanun yoluna başvurulmuştur.Bölge Adliye Mahkemesince davalı vekilinin istinaf başvurusunun kabulüne, yerel mahkeme kararının kaldırılmasına, davanın reddine karar verilmiştir. Bölge Adliye Mahkemesi kararının davacı vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+KARAR
+Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın İlk Derece Mahkemesi'ne gönderilmesine, 17/01/2019 gününde oybirliğiyle karar verildi.
