@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 18. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 18. Hukuk Dairesi",
+  "esas_no": "2018/3394",
+  "karar_no": "2019/44",
+  "decision_date": "2019-01-18",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=464450100",
+  "source_id": "464450100",
+  "source_sha256": "858213a2ad602bbfea7e2034610305f8fad3efb7b9808471df477c1690f45363",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:464450100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
