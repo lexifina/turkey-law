@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2018/8804 E. , 2019/870 K.
+
+"İçtihat Metni" Genel güvenliği tehlikeye sokacak şekilde kasten yangın çıkarma suçundan sanık ... hakkında 20.11.2015 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 170/1-a madde ve fıkrası uyarınca mahkumiyetine dair; ANTALYA 13. Asliye Ceza Mahkemesinin 18.04.2018 gün ve 2018/35 esas, 2018/386 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+1- Sanığın, ailevi nedenlerle aynı adreste ikamet ettiği kardeşine ait arabayı yakması şeklinde gerçekleşen eyleminin, yangının çevreye sirayet etmemesi de dikkate alındığında 5237 sayılı TCK.nun 151/1, 152/2-a madde ve fıkrasınında düzenlenen yakarak mala zarar verme suçunu oluşturacağı ve aynı Yasanın 167/1-c bendi uyarınca cezaya hükmolunamayacağı gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde genel güvenliği kasten tehlikeye sokmak suçundan mahkumiyet hükmü kurulması,
+2- Kabul ve uygulamaya göre de; TCK.nun 152/1-a gereğince cezalandırılması istemiyle dava açılan sanığa ek savunma hakkı verilmeden, TCK.nun 170/1-a maddesi uyarınca ceza verilmesi suretiyle CMK.nun 226. maddesine aykırı davranılması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince BOZULMASINA, 21.01.2019 gününde oybirliğiyle karar verildi.
