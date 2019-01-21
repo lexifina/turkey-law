@@ -1,0 +1,9 @@
+3. Hukuk Dairesi 2019/127 E. , 2019/337 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine; dosya içerisindeki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizin, 27.06.2018 tarihli ve 2017/12369 E. - 2018/7259 K. sayılı ilamı ile; gerekçeli kararın ve davacı vekilinin temyiz başvuru dilekçesinin, davalı tarafa tebliğine dair belgeye rastlanılamadığından, davalıya tebliğ edilmişse tebliğ belgelerinin dosyaya eklenilmesi, tebliğ edilmemişse, tebliğ edilerek temyiz süresi beklendikten sonra temyiz incelemesi yapılmak üzere dosyanın mahkemesine geri çevrilmesine karar verilmiştir.
+Geri çevirme sonrasında yerel mahkemece, anılan geri çevirme kararı doğrultusunda herhangi bir işlem yapılmaksızın, davacı vekiline ait temyiz dilekçesinin yine davacıya tebliğine dair tebligat parçası eklenerek, dosyanın aynen gönderildiği anlaşılmaktadır.
+Bu durumda, mahkemece; temyiz incelemesinin daha fazla uzamasına sebebiyet verilmemesi açısından, Dairemizin yukarıda anılan geri çevirme kararı doğrultusunda, davacı vekilinin temyiz dilekçesi ile gerekçeli karar, davalı vekiline tebliğ edilmişse tebliğ kağıdının dosyasına konulması ya da kayıtlar üzerinde inceleme yapılmak suretiyle tebliğ tarihinin saptanması, tebliğ edilmemişse tebliğ edilerek temyiz süresinin beklenilmesi, yukarıda ifade edilen eksiklikler giderilmeden dosyanın yeniden gönderilmesinin yasal sorumluluk gerektireceği ve ilgililer hakkında yasal işlem yapılacağı hususunun gözetilmesi, söz konusu eksikliklerin titizlikle yeniden yazışmaya gerek olmadan tamamlanması sonucunda dosyanın temyiz incelemesine esas olmak üzere Dairemize gönderilmesi için mahkemesine GERİ ÇEVRİLMESİNE, 21.01.2019 tarihinde oybirliğiyle karar verildi.
