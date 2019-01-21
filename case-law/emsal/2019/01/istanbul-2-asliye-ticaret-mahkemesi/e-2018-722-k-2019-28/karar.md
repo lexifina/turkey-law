@@ -1,0 +1,35 @@
+T.C.
+İSTANBUL
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/654
+KARAR NO : 2019/54
+
+DAVA : Sıra Cetveline İtiraz (İflas Tasfiyesinde Düzenlenen Sıra Cetveline Yönelik Kayıt Kabul Ve Terkin Talebi (İİK 235))
+DAVA TARİHİ : 19/06/2018
+KARAR TARİHİ : 31/01/2019
+
+DAVA:Davacı vekili dava dilekçesinde özetle;davacı bankanın davalı lehine ihracat kredisi verdiğini, ödemelerde temerrüte düşüldüğünü, oluşan alacağın iflas sıra cetveline kaydının talep edildiğini ancak alacağın 32.481.909,64-TL'sinin kabul edildiğini, kalan 9.251.573,41-TL lik kısmının haksız olarak reddedildiğini ileri sürerek reddedilen kısmın iflas sıra cetveline kayıt ve kabulüne karar verilmesini istemiştir.
+CEVAP:Davalı vekili cevap dilekçesinde özetle,dava süresinde açılmamış ise usulden reddine karar verilmesini istemiş. Esas yönünden de ...'nın faaliyet izninin kaldırıldığını, daha sonra iflasına karar verildiğini, talebin kısmen kabul edildiğini, hesaplamanın doğru olduğunu belirterek davanın reddine karar verilmesini istemiştir.
+DELİLLER VE GEREKÇE:
+Dava, iflas tasfiyesinde düzenlenen sıra cetveline itiraz yoluyla alacağın iflas masasına kayıt kabulü talebine ilişkindir. Davanın hukuki dayanağı 2004 sayılı İİK'nun ''Sıra Cetveline İtiraz ve Neticeleri'' başlıklı 235. maddesidir.
+Mahkememizce davacının iflas masasına başvuru dilekçesi ve ekleri, başvuruya ilişkin iflas idare memurlarının kararı, sıra cetveli, tebligat ve ilana ilişkin belgeler tensip ara kararı gereği getirtilip incelenmiştir.
+Tüm dosya kapsamından; ... Bankası A.Ş.'nin BDDK'nın ve ... Fon Kurulu'nun 29/05/2015 tarihli kararları doğrultusunda ....'ye devredildiği, 22/07/2016 tarihli BDDK kararı ile 5411 sayılı Bankacılık Kanunu'nun 107. maddesi uyarınca faaliyet izninin kaldırıldığı ve bu kararın 23/07/2016 tarihli Resmi Gazetede yayınlandığı, Fon Kurulu'nun 22/12/2016 tarihli kararı ile 5411 sayılı Yasanın 106/3 maddesi uyarınca bankanın doğrudan iflasının mahkemeden talep edilmesine karar verildiği ve ... 1. Asliye Ticaret Mahkemesi'nin ... Esas sırasında açılan davada 16/11/2017 tarihli 2017/41 E. 2017/942 K. sayılı karar ile 5411 sayılı Yasanın 106. maddesi uyarınca ... Bankası A.Ş.'nin iflasına karar verildiği, dosyadan düzenlenen sıra cetvelinin 01.06.2018 ve 04.06.2018 tarihli gazete ilanlarıyla ilan edilmiş olduğu anlaşılmıştır.
+5411 sayılı Yasanın 106/5 maddesinde ''Fon bu Kanunun uygulanması ile sınırlı olmak üzere 2004 sayılı İİK 'nun 166., 218., 219., 234., 236., 249., 251., 254. maddelerindeki yetki ve görevler hariç olmak üzere iflas dairesi, alacaklılar toplantısı, iflas idaresi görev ve yetkilerine sahip olarak bankayı tasfiye eder.'' hükmü yer almaktadır.
+Diğer yandan "Faaliyet İzni Kaldırılan Bankalardaki Sigortalı Mevduat ve Sigortalı Katılım Fonunun Ödenmesi ile Bu Bankaların İflas ve Tasfiyesine İlişkin Usul ve Esaslar Hakkındaki Yönetmelik''in ,"İflas Yoluyla Tasfiye'' başlığını taşıyan 4. bölümünde Bankacılık Yasası uyarınca iflasına karar verilen bankaların iflas ve tasfiyesine ilişkin usul ve esaslar düzenlenmiştir. Somut olayda, 5411 sayılı Yasanın 110. maddesinin yollaması ile 106/5 maddesi gereğince 1. Alacaklılar Toplantısı yerine kaim olmak üzere ilgili Yönetmeliğin 20. maddesi gereğince iflas tasfiyesinin yürütülmesi bakımından ... Kurulunun 17/11/2011 tarihli 2017/289 sayılı kararı ile müflis bankanın iflas idare memuru adaylarının isimlerinin belirlendiği, ... 15. İcra Hukuk Mahkemesi'nin 24/11/2017 tarihli 2017/7 D.İş 2017/6 K. sayılı kararı ve ... 8. İcra Hukuk Mahkemesi'nin 27/03/2018 tarihli 2018/5 D.İş 2018/5 K. sayılı kararı ile, Fon tarafından önerilen 3 kişinin iflas idare memuru olarak atanmasına karar verildiği, anlaşılmıştır. Görüldüğü üzere iflas idare memurlarının tamamı Fonun (...) gösterdiği adaylardan oluşmaktadır. Müflis ... Bankası A.Ş.'nin iflas tasfiyesi 5411 sayılı Yasanın 106. maddesi ve ilgili Yönetmelik çerçevesinde ... tarafından yürütülmekte olup, ...'nin Bankacılık Kanunu 106/5. maddede tanınan yetkiye istinaden atadığı iflas idare memurları tarafından düzenlenen sıra cetvelinin ve aldığı tüm kararların (kayıt kabul başvurusu red kararları dahil), ...'nin Bankacılık Kanunu uyarınca kanundan aldığı kamusal yetki ve görev kapsamında kamu gücüne dayanarak tesis ettiği idari nitelikte bir işlem olduğu kabul edilmelidir. Nitekim benzer bir olayda Yargıtay 23. Hukuk Dairesi'nin 29/02/2016 tarihli 2015/4757 E. 2016/1217 sayılı ilamında ''...tüzel kişiliğe haiz Fon tarafından İİK hükümlerinden yararlanılarak düzenlenen ve idari işlem niteliğinde bulunan sıra cetvelinin dava konusu edildiği, davalı ... Bankası A.Ş.' nin iflas idaresinin ... adına tasfiyeyi yürüttüğü, gerçek hasmın ... olduğu, bu cetvelde davacının alacağı ile ilgili alınan kararın iptalini amaçlayan davacının alacağının bulunup bulunmadığı, alacağı varsa cetvelin davacı alacağı ile ilgili kısmının iptali ile ilgili inceleme yapıp karar vermenin adli yargının görevi dahilinde olmadığı, anılan kararın iptali üzerine idarece yeni bir karar alınarak davacının alacağının cetvele kayıt ve kabulüne karar verileceği gözönünde bulundurulup HMK'nun 114/1-b ve 115/2 maddeleri uyarınca davanın usulden reddine karar verilmesi gerektiği ...'' yönünde karar verilmiştir. Yargıtay 23. Hukuk Dairesi' nin 26/05/2015 tarihli 2014/7272 E. 2015/3936 K. sayılı, 10/02/2016 tarihli 2015/7876 E. 2016/650 K. sayılı, 29/02/2016 tarihli 2015/4750 E. 2016/1217 K. sayılı, 17/10/2017 tarihli 2015/7940 E. 2017/2722 K. sayılı emsal ilamları da bu yöndedir.
+Tüm bu sebeplerden dolayı iş bu davanın idari işleme karşı açılan dava olduğu sonucuna varılmakla, idari yargının görev alanında bulunduğu anlaşıldığından, HMK. 1. madde gereği görev konusu kamu düzeninden ve HMK. 119. madde gereği dava şartlarından olmakla Mahkemece uyuşmazlığın her aşamasında re'sen dikkate alınması gerektiğinden, usul ekonomisi ilkesi ve yargılamanın makul sürede tamamlanabilmesini teminen, basit yargılama usulüne tabi davada dilekçe teatisi ve ön inceleme aşamalarının da tamamlanmış olduğu gözetilerek, aşağıdaki şekilde 6100 sayılı HMK'nun 114/1-b maddesi gereğince yargı yolu caiz olmadığından HMK'nun 115/2 maddesi gereğince dava şartı yokluğundan davanın usulden reddine karar vermek gerekmiştir.
+HÜKÜM:Yukarıda yazılı nedenlerle;
+1-Yargı yolu caiz olmaması nedeniyle davanın USULDEN REDDİNE,
+2-Davacı tarafça yapılan yargılama giderinin kendi üzerinde bırakılmasına,
+3-Davacı tarafından yatırılan gider avansından yargılama sırasında yapılan masraflar ile karar tebliğ giderlerinden geriye kalan avansın karar kesinleştiğinde ve istek halinde davacıya iadesine,
+4-Alınması gereken 44,40TL karar ve ilam harcının peşin olarak alınan 35,90 TL'den mahsubu ile kalan 8,50 TL'nin davacıdan tahsili ile hazineye gelir kaydına,,
+Dair, davacı vekilinin yüzüne karşı, davalının yokluğunda kararın tebliğinden itibaren 10 gün içerisinde İstinaf yolu açık olmak üzere oy birliği ile verilen karar açıkça okunup anlatıldı.31/01/2019
+
+Başkan ...
+¸e-imzalıdır
+Üye ...
+¸e-imzalıdır
+Üye ...
+¸e-imzalıdır
+Katip ...
+¸e-imzalıdır
