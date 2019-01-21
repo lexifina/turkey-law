@@ -1,0 +1,13 @@
+16. Ceza Dairesi 2018/5111 E. , 2019/273 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK’nın 314/2, 3713 sayılı Kanunun 5/1, TCK’nın 62, 53, 58/9, 63. maddeleri uyarınca kurulan mahkumiyet hükmüne yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre yapılan temyiz incelemesi sonunda dosya incelenerek gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Silahlı terör örgütüne üye olmak suçundan sanık hakkında hükmolunan temel cezada 5237 sayılı Kanunun 62/1 maddesi gereğince indirim yapılırken "6 yıl 10 ay 15 gün" yerine "5 yıl 22 ay 15 gün" hapis cezasına hükmolunmak suretiyle eksik ceza tayini aleyhe temyiz olmadığından, yine tüm dosya kapsamı gözetilerek diğer delillerin atılı suçun sübutu için yeterli olduğu görülmekle, sanığın bylock kullanıcısı olduğunu bildiren ayrıntılı bylock tespit ve değerlendirme tutanağının dosyaya gelmesi beklenilmeden karar verilmesi ise sonuca etkili görülmediğinden bozma nedeni yapılmamış, yerel mahkemenin, bylock delilinin hukuka uygunluğu ile ilgili olarak esas itibariyle ayrıntıları Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 Esas, 2017/3 Karar sayılı kararında açıklanan gerekçeleri de benimsemiş olması karşısında gerekçede ayrıca Yargıtay uygulamalarına yanlış anlam yüklenerek; bylock delilinin istihbari nitelikte görülerek istihbari delillerin hükme esas alındığının kabulüne ilişkin değerlendirme hukuki dayanaktan yoksun olup yasa ve yerleşik uygulamalara aykırı ise de bu husus sonuca etkili görülmemiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık ve müdafiinin temyiz dilekçelerinde ileri sürdükleri nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddiyle hükmün ONANMASINA, 21.01.2019 tarihinde oybirliğiyle karar verildi.
