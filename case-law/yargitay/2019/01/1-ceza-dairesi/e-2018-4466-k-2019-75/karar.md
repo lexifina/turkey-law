@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2018/4466 E. , 2019/75 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs etmek
+HÜKÜM : TCK.nin 81, 35, 29, 62, 1412 sayılı CMUK.nun 326/son maddeleri uyarınca 3 yıl 1 ay 15 gün hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Oluşa ve dosya içeriğine göre, katılan ile sanık arasında alacak verecek mevzuundan meydana gelen tartışma nedeniyle, sanığın yanında taşıdığı öldürmeye elverişli olan tabancayı çıkartarak önce yere doğru ateş ettiği, ardından tabancayı etkili mesafeden ikinci kez katılanın öldürücü bölgelerine hedef alarak ateş etmesi sonucu katılanın üst karın bölgesinden isabet alarak adli raporuna göre, sağ hemotoraks ve akciğer köntüzyonuna neden olacak ve hayati tehlike geçirecek şekilde yaraladığı anlaşılan olayda, sanık hakkında kasten öldürme suçuna teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören 5237 sayılı TCK.nin 35. maddesi uyarınca yapılan uygulama sırasında, zarar ve tehlikenin ağırlığı birlikte gözetilerek makul bir ceza tayini yerine yazılı şekilde 9 yıl hapis cezasına hükmolunması suretiyle eksik ceza tayini, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...'in katılan ...'a yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin edilmiş, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, tahrike ve takdire ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, incelenen dosyaya göre bozmaya uyularak verilen hükümde eleştiri ve düzeltme nedenleri dışında isabetsizlik görülmemiş olduğundan, sanık müdafiinin öldürme kastı bulunmadığına ve haksız tahrikin derecesine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+Gerekçeli kararın hüküm fıkrası ile kısa kararda kazanılmış hak uygulamasına ilişkin kanun maddesinin yazılmaması yasaya aykırı ise de, bu husus yeniden yargılamayı gerektirmediğinden, CMUK.nun 322. maddesi uyarınca gerekçeli kararın hüküm fıkrası ile kısa kararın 1-e numaralı bendine "1412 sayılı CMUK.nun 326/son maddesi uyarınca" ibaresinin eklenmesi suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 21/01/2019 gününde oy birliğiyle karar verildi.
