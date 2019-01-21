@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2018/6199 E. , 2019/325 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Vasiyetname açılmasına ilişkin olarak açılan davada ... ... 3. Sulh Hukuk ve ... 11. Sulh Hukuk Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar Bölge Adliye Mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı Bölge Adliye Mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince Bölge Adliye Mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, vasiyetname açılması isteğine ilişkindir.
+... ... 3. Sulh Hukuk Mahkemesince, nüfus kayıtlarının incelenmesinde ikamet kaydını olmadığı, vasiyet fotokopisinin incelenmesinde ise vasiyet eden ...'in yerleşim yerinin "... Mah. ... Cad. No: 95 ... '' olduğu gerekçesiyle yetkisizlik kararı verilmiştir.
+... 11. Sulh Hukuk Mahkemesi ise ... ... 3. Sulh Hukuk Mahkemesince vasiyetnamenin açılması dosyası yetkisizlik kararı ile Mahkememize gönderilmiş ise de; mahkemece vasiyetnamenin açılması dosyası olarak isimlendirilebilmesi için vasiyetnamenin aslının dosyada olması gerekirken vasiyetnamenin aslına ulaşılmadan dosyanın vasiyetnamenin açılması dosyası haline gelmeden yetkisizlikle mahkememize gönderildiği, ortada açılacak bir vasiyetname bulunmadığı, dolayısıyla yetki konusu tartışılacak bir vasiyetname bulunmadığı, yetkisizlik kararı veren mahkemece dosyanın vasiyetnamenin açılması dosyası olarak vasıflandırılmasında tutarlılık bulunmadığı gerekçesiyle yetkisizlik kararı verilmiştir.
+Türk Medeni Kanununun 596. maddesine göre, "Vasiyetname, geçerli olup olmadığına bakılmaksızın tesliminden başlayarak bir ay içinde miras bırakanın yerleşim yeri sulh hakimi tarafından açılır ve ilgililere okunur." Aynı Kanunun 19/.... maddesine göre de, "Yerleşim yeri bir kimsenin sürekli kalma niyetiyle oturduğu yerdir." dosya kapsamında Nüfus kayıtlarının incelenmesinde ikamet kaydını olmadığı, vasiyet fotokopisinin incelenmesinde ise vasiyet eden ...'in yerleşim yerinin " ... Mah. ... Cad. No: 95 ... '' olduğu anlaşıldığından uyuşmazlığın ... 11. Sulh Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+SONUÇ: Yukarıda açıklanan nedenlerle; 6100 sayılı HMK’nın 21 ve 22. maddeleri ve 5235 sayılı Kanunun 36/3. maddesi gereğince ... 11. Sulh Hukuk Mahkemesinin YARGI YERİ OLARAK BELİRLENMESİNE 21/01/2019 tarihinde oy birliğiyle karar verildi.
