@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2018/5420 E. , 2019/799 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 2. Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 05.01.2017 tarihinde verilen dilekçeyle geçit hakkı kurulması talep edilmesi üzerine yapılan duruşma sonunda davanın kabulüne dair verilen 29.03.2018 tarihli hükmün istinaf yoluyla incelenmesi davalı vekili tarafından talep edilmiştir. ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi'nce istinaf talebinin reddine dair verilen karar davalı vekili tarafından temyiz edilmesi üzerine süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içeriğindeki tüm kağıtlar incelenerek gereği düşünüldü.
+
+KARAR
+
+Dava, geçit hakkı kurulması istemine ilişkindir.
+Yerel mahkemece davanın kabulüne karar verilmiştir.
+Davalı vekilince istinaf talebinde bulunulması üzerine ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince istinaf başvurusunun reddine karar verilmiştir.
+Bu karar davalı vekili tarafından temyiz edilmiştir.
+6100 sayılı HMK'nın 341. maddesinde istinaf yoluna başvurulabilen kararlar, 361 ve 362. maddelerinde de temyiz edilebilen ve temyiz edilmeyen kararlar belirlenmiştir.
+Dosya içeriğine göre, dava değeri 813,75TL olarak gösterilmiş ve bu miktar üzerinden harçlandırılarak karar verilmiştir. Dava değeri ve hükme esas alınan miktar karar tarihi itibariyle geçerli olan 2019 yılı için 58.800,00TL’lik temyiz kesinlik sınırının altında kaldığından davalı tarafın temyiz hakkının bulunmadığı anlaşılmış, bu nedenle temyiz isteminin reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle HMK'nın 362/1-a ve 362/2 maddeleri uyarınca davalı vekilinin temyiz talebinin reddine, dosyanın mahalli mahkemeye İADESİNE, 21.012019 tarihinde oybirliğiyle karar verildi.
