@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/5029 E. , 2019/611 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair temyiz itirazları yerinde değil ise de;
+Alacaklı tarafından borçlu hakkında .... İdare Mahkemesinin 2001/1694 E. - 2002/688 K. sayılı ilamına istinaden alacağın tahsili için başlatılan örnek 4-5 takibe karşı, borçlunun icra mahkemesine yaptığı başvuruda, davanın karara çıkmasından 13 yıl sonra takip açılması nedeniyle zamanaşımı def'ine dayalı olarak takibin geri bırakılmasını talep ettiği, mahkemece, davanın kısmen kabulü ile takibin durdurulmasına karar verildiği görülmüştür.
+Borçlu, İİK'nun 33. maddesi hükmü gereğince, borcu ödemesi, alacaklıdan mehil alması veya ilamın zamanaşımına uğramış olması halinde, icra mahkemesinden icranın geri bırakılmasını isteyebilir.
+İİK’nun 33. maddesine göre, itirazın kabulü halinde mahkemece “icranın geri bırakılmasına” karar verilmesi gerekirken, takibin durdurulmasına hükmolunması isabetsiz olup, kararın belirtilen nedenle bozulması gerekir ise de, anılan yanlışlığın giderilmesi yeniden yargılama yapılmasını zorunlu kılmadığından kararın düzeltilerek onanması gerekmiştir.
+SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile ... 21. İcra Hukuk Mahkemesi’nin 09.03.2016 tarih ve 2015/1509 E. -2016/326 K. sayılı kararının 2. paragrafında yazılı "takibin durdurulmasına" sözcüklerinin karar metninden çıkartılmasına, yerine "icranın geri bırakılmasına" kelimelerinin yazılmasına, kararın düzeltilmiş bu şekliyle İİK'nin 366. ve HUMK’nin 438. maddeleri uyarınca ONANMASINA, harç alınmasına yer olmadığına, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/01/2019 gününde oy birliğiyle karar verildi.
