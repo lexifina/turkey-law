@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 18. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 18. Hukuk Dairesi",
+  "esas_no": "2019/166",
+  "karar_no": "2019/76",
+  "decision_date": "2019-01-22",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=462768900",
+  "source_id": "462768900",
+  "source_sha256": "a4e0eea53523deea2bd308198acde42a8c27b9eba6fb2e0583bfa8e72f19048b",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:462768900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
