@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/6694 E. , 2019/994 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik Güvenliğini Tehlikeye Sokma
+Hüküm : TCK'nın 179/3-2, 53/1-2-3. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu'nun 179/3-2. maddeleri gereğince 3 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Balıkesir 1. Sulh Ceza Mahkemesi'nin 25/02/2014 tarihli ve 2014/1 esas, 2014/75 karar sayılı kararının 25/03/2014 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 24/07/2014 tarihinde yeniden "Trafik Güvenliğini Tehlikeye Sokma" suçunu işlediği ve Balıkkesir 1.Asliye Ceza Mahkemesi’nin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 04/06/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Balıkesir 4. Asliye Ceza Mahkemesi'nin 21/01/2016 tarihli ve 2015/603 esas, 2016/25 sayılı kararını kapsayan dosya incelendi.
+Sanığa gelmediği takdirde hakkındaki hükmün açıklanacağına yönelik davetiye tebliği sağlanmadan veya savunması alınmadan, CMK'nın 195. maddesine göre yapılan tebliğe rağmen gelmeyen sanığın yokluğunda, hakkında verilen hükmün açıklanmasına karar verilerek savunma hakkının kısıtlanmak suretiyle CMK'nın 193. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazı bu itibarla yerinde görüldüğünden , hükmün bu sebeplerden dolayı 5230 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince sair yönler incelemeksizin, isteme uygun olarak BOZULMASINA, 22.01.2019 tarihinde oybirliğiyle karar verildi.
