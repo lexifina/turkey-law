@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2017/5699 E. , 2019/991 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : a)Taksirle öldürme suçundan; TCK’nın 85/1, 22/3, 62 maddeleri gereğince mahkumiyet
+b) Trafik güvenliğini tehlikeye sokma suçundan: TCK'nın 179/3, 62, 50/1-a ve 5275 sayılı yasanın 106/3. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme ve trafik güvenliğini tehlikeye sokma suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+a- Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hükme yönelik temyiz talebinin incelenmesinde;
+İki sınır arasında temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, sanığın taksire dayalı kusurunun yoğunluğu nazara alınmak suretiyle adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi, bu kapsamda, sanığın kusur durumu ve meydana gelen sonuç göz önünde bulundurularak temel cezanın asgari hadden uzaklaşılarak belirlenmesi gerektiği gözetilmeksizin, sözü edilen ölçülere uymayacak şekilde eksik ceza tayini, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafinin kazanın ölenin alkolün etkisiyle direksiyonu tutması neticesinde meydana geldiğine, sanığın kusur durumuna, hakkında bilinçli taksir hükümlerinin uygulanmamasına ve sair nedenlere ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA,
+b- Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hükme yönelik temyiz talebinin incelenmesine gelince;
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre;
+Sanığın olay tarihinde 245 promil alkollü olarak, ölümlü ve maddi hasarlı trafik kazasına neden olması eyleminde trafik güvenliğini tehlikeye sokma ve taksirle öldürme suçlarının oluştuğu; ancak, TCK'nın “Trafik güvenliğini tehlikeye sokma” başlıklı 179. maddesinin 3. fıkrasında alkol veya uyuşturucu madde etkisiyle emniyetli bir şekilde araç sevk ve idare edemeyecek olan kişinin araç kullanma hâlinin suç olarak düzenlendiği, anılan maddede belirtilen suçun tehlike suçu olduğu, somut olayda bir kişinin ölmüş olması nedeniyle zarar suçunun oluştuğu, tehlike suçunun meydana gelen netice ile zarar suçuna dönüşmüş olması karşısında, taksirle öldürme suçundan sanığın mahkûmiyetine karar verildiğinden trafik güvenliğini tehlikeye sokma suçundan hüküm kurulmasına yer olmadığına karar verilmesi gerektiği gözetilmeden, trafik güvenliğini tehlikeye sokma suçundan da sanığın mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 22.01.2019 tarihinde oybirliğiyle karar verildi.
