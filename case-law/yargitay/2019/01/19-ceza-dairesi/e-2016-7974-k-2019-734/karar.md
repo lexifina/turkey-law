@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2016/7974 E. , 2019/734 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 7258 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvuruların süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteklerinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanıkların işyerinde yapılan aramada bilgisayar, yazıcı, isim ve şifrelerin yazılı olduğu belirtilen not defteri ile sanıkların yanında misafir olarak bulunan bir şahsın üzerinde iki adet oynanmış kupon ele geçirildiği, şahsın kolluk tarafından alınan beyanında cüzdanında bulunan bahis kuponlarının eski tarihli olduğunu ve başka bir yerde oynadığını, olay günü tesadüfen ziyaret amacıyla arkadaşlarının yanında bulunduğunu beyan ettiği, tutanakta bahsi geçen defterin yasadışı bahisle ilgili olduğuna dair bir tespitin bulunmadığı, ele geçirilen genel amaçlı olduğu anlaşılan yazıcının ise kupon basmak amacıyla kullanıldığına dair bir bulgu olmayıp, internet kafe olarak işletilen işyerinde bilgisayar yazıcısı bulunmasının doğal karşılanabileceği, iş yerinde ele geçirilen bilgisayar üzerinde yaptırılan incelemeler neticesinde ise iki rapor düzenlendiği, ilk raporda yasadışı bahis ile ilgili herhangi bir bulguya rastlanmadığının, ikinci raporda ise 7258 sayılı Kanuna aykırı bahis sitelerine az sayıda erişim yapıldığının, ancak bahis oynandığına dair bir bulgu saptanmadığının belirtildiği, söz konusu sitelerin bahis oynanması dışında bir takım içerikler de barındırdığı gözönüne alındığında, yalnızca bu sitelere az sayıda erişim sağlanmış olmasının sanıkların 7258 sayılı Kanuna aykırı şekilde bahis oynattığını kabule yeter olmadığı, sanıkların üzerine atılı suçu işlediklerinin, her türlü şüpheden uzak, kesin delillerle ispatlanamadığının anlaşılması karşısında, beraatlerine karar verilmesi gerekirken, yazılı şekilde mahkumiyetlerine karar verilmesi,
+Kabule göre de;
+a)Sanıklar hakkında, sabit görülen eylemleri nedeniyle uygulanmasına karar verilen kanuni dayanağın, 7258 sayılı Kanun'un “5/1.b” maddesi olması gerekirken, “5/b” olarak gösterilmesi,
+b)Aramada ele geçirilen oynanmış kupon ve defterin, delil olarak dosyada saklanması yerine, müsaderesine karar verilmesi,
+c)24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile 5237 sayılı TCK’nun 53. maddesinin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanıkların temyiz nedenleri bu itibarla yerinde görüldüğünden, HÜKMÜN, tebliğnameye uygun olarak, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 22/01/2019 tarihinde oy birliğiyle karar verildi.
