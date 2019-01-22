@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2018/5880 E. , 2019/104 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK'nin 81, 35, 29, 62, 53. maddeleri uyarınca 5 yıl 7 ay 15 gün hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Oluşa ve dosya kapsamına göre, hakkında düzenlenen rapora göre ateşli silahla mide ve kolon bölgesinden yaralanan mağdurun olay nedeniyle hayati tehlike geçirdiğinin anlaşılması karşısında, TCK’nin 81 ve teşebbüs nedeniyle 9 yıl ile 15 yıl arasında hapis cezası öngören 35/2. maddeleri uyarınca, alt sınırdan uzaklaşılmak suretiyle makul bir cezaya hükmedilmesi gerekirken, temel cezanın alt sınırdan belirlenmesi ve uygulamanın devamının da buna göre yapılması suretiyle sanığa eksik ceza tayin edilmesi karşı temyiz olmadığından bozma sebebi olarak gösterilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mağdur ...’ı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, haksız tahrik ve takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, bozma üzerine verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmediğinden; sanık müdafinin bir nedene dayanmayan ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesindeki yetkiye dayanılarak; sanık hakkındaki hüküm fıkrasında yer alan 5237 sayılı TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nin 53/1-2-3. maddelerinin tatbikine" şeklinde, DÜZELTİLEN hükmün, tebliğnamedeki düşünceye uygun olarak ONANMASINA, 22/01/2019 gününde oy birliği ile karar verildi.
