@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2018/2825 E. , 2019/193 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağmaya kalkışma
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm sanık ... savunmanı tarafından duruşmalı olarak da temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanıklar ... ve ... hakkında müşteki ...'a yönelik eziyet ve ruhsatsız tabanca taşıma; sanıklar ..., ve ... hakkında suç işlemek amacıyla kurulan örgüte üye olmak suçundan kurulan “Hükmün açıklanmasının geri bırakılmasına” ilişkin kararlara karşı itiraz yolu açık olup, sanıklar savunmanlarının bu konudaki istemi üzerine, ... 1. Ağır Ceza Mahkemesinin 05.02.2018 gün 2018/364 Değişik İş sayılı kararı ile “İtirazın reddine” karar verildiği ve itiraz üzerine verilen kararların 5271 sayılı CMK’nin 271/4.maddesi gereğince kesin olduğu anlaşıldığından; sanıklar ..., ..., ..., ... ve ... savunmanmalarının bu konudaki vaki talepleri ve 1991 doğumlu sanık ... savunmanının, sanığın mahkumiyetine ilişkin hükmü 06.12.2017 günlü dilekçesi; 1986 doğumlu sanık ... savunmanının, sanığın mahkumiyetine ilişkin hükmü 04.12.2017 günlü dilekçesi ile yasal süre içerisinde temyiz ettikleri, ancak sanık ... 06.12.2017, 07.12.2017, 18.12.2017, 11.01.2018 ve 22.02.2018 günü; sanık ... 06.12.2017, 13.02.2018 günü mahkemeye hitaben yazmış oldukları dilekçeleri ile temyiz isteminden vazgeçtiği anlaşıldığından, sanıklar ... ve ... savunmanının açtığı temyiz davası inceleme dışı bırakılıp;
+Sanıklar ..., ..., ... hakkında mağdur ... ve mağdur ...'a yönelik yağmaya kalkışma suçundan kurulan hükümlere yönelik sanıklar savunmanlarının temyiz itirazlarının incelenmesinde;
+Yasal süresinde ileri sürülmediği ve hükmedilen cezanın süresine göre de duruşmalı incelenmesi olanaklı bulunmadığı için sanık ... savunmanının duruşmalı inceleme isteminin 5320 sayılı Yasanın 8/1.maddesi yollamasıyla 1412 sayılı CMUK’un 318 ve 421.maddeleri gereğince REDDİNE,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, uyulan bozmaya, gerekçeye ve Hakimler Kurulunun takdirine göre, sanıklar ..., ..., ... savunmanlarının temyiz itirazları yerinde görülmemiş olduğundan reddiyle, usul ve yasaya uygun bulunan hükmün, tebliğnameye uygun olarak ONANMASINA, 22.01.2019 tarihinde oybirliğiyle karar verildi.
