@@ -1,0 +1,24 @@
+T.C. İstanbul Anadolu 6. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2018/691 Esas
+KARAR NO : 2019/31
+DAVA : Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat)
+DAVA TARİHİ : 06/06/2018
+KARAR TARİHİ : 22/01/2019
+Mahkememizde görülmekte olan Tazminat (Ölüm Ve Cismani Zarar Sebebiyle Açılan Tazminat) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+TALEP:
+Davacı vekilinin 06/06/2018 tarihli dava dilekçesinde özetle; davalı nezdinde sigortalı bulunan -------- sevk ve idaresindeki ------ plakalı aracın, müvekkilinin sevk ve idaresindeki elektrikli bisikletin çarpışması sonucunda meydana gelen kazada, müvekkilinin kısmi olarak iş göremez hale geldiğini, davaya konu trafik kazasının gerçekleşmesinde araç sürücüsü -------- kusurlu olduğunu, müvekkilinin geçirmiş olduğu trafik kazası sonucunda, başında ve sol bacağında kırık meydana geldiğini, davalıya dava konusu tazminat talebine ilişkin 29/12/2017 tarihinde başvuru yapıldığını, davalının sağlık kurulu raporu talep ederek yapılan başvuruyu sonuçsuz bıraktığını beyan ederek müvekkili için geçici iş göremezlik tazminatının maddi tazminat değerinin tam ve kesin olarak belirlenebilmesinin mümkün olduğu anda arttırılmak üzere şimdilik asgari 500 TL tazminatın kaza tarihinden itibaren işleyecek avans faiz oranları ile davalıdan tahsiline, yargılama sonucunda müvekkili için kalıcı iş göremezlik tazminatının maddi tazminat değerinin tam ve kesin olarak belirlenebilmesinin mümkün olduğu anda arttırılmak üzere şimdilik asgari 3.500,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile davalıdan tahsiline, yargılama giderleri ve vekalet ücretinin karşı yana tahmiline karar verilmesini; talep ve dava etmiştir.
+SAVUNMA:
+Davalı vekilinin 11/07/2018 tarihli cevap dilekçesinde özetle; davacının, müvekkiline usulüne uygun olarak müracaat etmediğini beyan ederek davanın reddine karar verilmesini ve yargılama giderleri ve vekalet ücretinin davacıya yükletilmesine karar verilmesini; talep etmiştir.
+HUKUKİ DEĞERLENDİRME VE GEREKÇE:
+Dava; trafik kazasından kaynaklı tazminat istemine; ilişkindir.
+İncelenen tüm dosya kapsamında; Davacı vekili tarafından, davalı aleyhine açılan Tazminat davasının devam eden yargılaması sırasında davacı vekilinin 14/01/2019 tarihli dilekçesinde davalı ile sulh olunduğunu bildirirek konusuz kalan davada karar verilmesine yer olmadığı kararı verilmesini talep ettiği, davalı vekilinin sulh protokolünde masraf ve vekalet ücreti talebinin olmadığını bildirdiği görülmüş, taraflar arasında düzenlenen protokol ve ibraname dosyaya sunulmuş, bu protokolde mahkememizde görülmekte olan, iş bu ---------Esas sayılı dosya bakımından davacı tarafından davanın konusuz kaldığını beyan ettiği görülmüştür.
+Sulh HMK mad. 313-315 maddelerinde düzenlenmiştir. Sulh görülmekte olan bir davada tarafların aralarındaki uyuşmazlığın kısmen veya tamamen sona erdirmek amacıyla mahkeme huzurunda yaptıkları bir sözleşmedir. Sulh hüküm kesinleşinceye kadar her zaman yapılabilir. Sulh ilgili bulunduğu davayı sona erdirir ve kesin hüküm gibi hukuki sonuç doğurur.
+Davacı vekilinin vekaletnamesinde sulh ve ibra yetkisinin bulunması hususu da göz önüne alınmak ve dosya incelenmek suretiyle, 6100 sayılı HMK 313,314 ve 315 v.d. maddede düzenlenen sulhe ilişkin yasal hüküm de dikkate alınarak; taraflar arasındaki uyuşmazlığın son bulması ve davanın konusuz kalması nedeniyle davanın esası hakkındakarar verilmesine yer olmadığına; karar vermek gerekmiştir.
+HÜKÜM:(Gerekçesi yukarıda açıklandığı üzere)
+1-Davacı tarafından, davalı ... ------Sigorta Şirketi aleyhine açılan maddi tazminat davasının, tarafların sulh olduğu dikkate alınarak taraflar arasındaki uyuşmazlığın son bulması ve davanın konusuz kalması nedeniyle davanın esası hakkında KARAR VERİLMESİNE YER OLMADIĞINA,
+2--Sulhun ön inceleme duruşmasından önce yapıldığı anlaşıldığından Harçlar Kanunun 22. Maddesi uyarınca alınması gereken 14,80 TL karar ve ilam harcının, dava açılırken peşin olarak alınan 35,90 TL harçtan mahsubu ile fazla alınan 21,10 TL'nin karar kesinleştiğinde ve talep halinde yatırına iadesine,
+3-Taraflar karşılıklı olarak yargılama gideri ve vekalet ücreti talep etmediğinden bu hususta karar verilmesine yer olmadığına,
+4-Davacının yaptığı yargılama giderlerinin üzerinde bırakılmasına,
+5-Davacı tarafından yatırılan gider avansından artan kısmın HMK. 333.maddesi gereğince karar kesinleştikten sonra yatırana iadesine,
+Mahkememizin bu kararına karşı gerekçeli kararın tebliğinden itibaren (2) hafta içinde (HMK 345/1), mahkememize veya mahkememize gönderilmek üzere başka yer mahkemesine dilekçe verilmek suretiyle, Bölge Adliye Mahkemesi ilgili hukuk dairesince incelenmek üzere tarafların istinaf yasa yoluna başvuru hakkı bulunduğuna dair tarafların yokluğunda verilen karar açıkça okunup anlatıldı. 22/01/2019
