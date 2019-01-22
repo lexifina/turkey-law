@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "12. Daire",
+  "chamber_as_listed": "12. Daire",
+  "esas_no": "2018/1151",
+  "karar_no": "2019/324",
+  "decision_date": "2019-01-22",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=1064885900",
+  "source_id": "1064885900",
+  "source_sha256": "0933798b6f7b559bcda4c2d68d0f9538a79f7d56b1e123d594c39be48c98be98",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:1064885900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
