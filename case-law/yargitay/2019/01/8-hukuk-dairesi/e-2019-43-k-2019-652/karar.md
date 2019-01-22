@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2019/43 E. , 2019/652 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+DAVA TÜRÜ : Kadastro (Mahalli Mahkemeden Devredilen)
+
+... A R A R
+Hasan Yolalmaz ve arkadaşları tarafından kadastro mahkemesine açılan kadastro tespitine itiraz davası sonunda 24.01.2013 tarihinde müdahil ... yönünden verilen görevsizlik kararı ile birlikte esasa ilişkin kararın temyizi üzerine Yargıtay 20. Hukuk Dairesinin 18.11.2014 tarihli ilamıyla onama kararı verildiği, bundan sonra görevli Köyceğiz Asliye Hukuk Mahkemesince 12.04.2017 tarihinde verilen esasa ilişkin kararın temyiz edildiği görülmektedir.
+6100 sayılı HMK'nin 373/4. maddesi; "Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde bu karara karşı temyiz yoluna başvurulabilir." hükmünü, Geçici 3/2. maddesi ise; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.09.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır. Diğer bir anlatımla, Yargıtayın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi amaçlanmıştır.
+Köyceğiz Asliye Hukuk Mahkemesinin görevsizlik kararı Yargıtay ilgili dairesi tarafından onanarak kesinleşmiş, Yargıtay dosyadan elini çekmiş, bu aşamadan sonra yetkili ve görevli Asliye Hukuk Mahkemesi tarafından esasa ilişkin yeni bir karar verilmiş olup aleyhine kanun yoluna başvurulan karar Köyceğiz Asliye Hukuk Mahkemesinin kararı olduğundan ve Yargıtayın bozma kararı bulunmadığından, son karar tarihi ve 6100 sayılı HMK'nin 373/4. maddesi karşısında başvurulması gereken kanun yolu istinaftır. Buna göre incelemenin Bölge Adliye Mahkemesi tarafından yapılması gerektiğinden dosyanın kanun yolu incelemesi yapılabilmesi için ilgili Bölge Adliye Mahkemesine gönderilmek üzere dosyanın Yerel Mahkemeye geri çevrilmesine karar verilmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın ... Bölge Adliye Mahkemesi ilgili Hukuk Dairesine gönderilmek üzere Yerel Mahkeme'ye GERİ ÇEVRİLMESİNE,22/01/2019 tarihinde oybirliğiyle karar verildi.
