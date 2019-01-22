@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2018/3581 E. , 2019/223 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Düzeltilerek istinaf isteminin esastan reddi, temyiz talebinin reddine
+
+Kayseri 1. Ağır Ceza Mahkemesinin 21.03.2018 gün ve 2018/830 Esas ve 2018/177 Karar sayılı ilamı ile, sanıklar ... ve ... hakkında, kişiyi hürriyetinden yoksun kılma ve nitelikli yağma suçlarından verilen mahkumiyet hükümlerine karşı, sanık ... ve sanıklar savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurmaları üzerine; ... Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucunda, 14.05.2018 gün ve 2018/1442 Esas ve 2018/1019 sayılı karar ile; sanıklar hakkında kişiyi hürriyetinden yoksun kılma suçu yönünden kesin; nitelikli yağma suçu yönünden ise temyizi kabil olmak üzere “Düzeltilerek istinaf başvurularının esastan reddine” karar verildiği; anılan karara karşı, yasal süresi içinde sanıklar savunmanları tarafından temyiz talebinde bulunulduğu,
+Sanık ... savunmanının, kişiyi hürriyetinden yoksun kılma suçu yönünden vaki temyiz talebinin, anılan hükmün kesin nitelikte olması gerekçesiyle ... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 16.07.2018 gün ve 2018/1442 Esas ve 2018/1019 sayılı ek kararı ile reddedildiği; bu sefer sanık savunmanının, kararın kendisine tebliğine müteakip 31.07.2018 tarihli dilekçe ile anılan ek karar aleyhine de temyiz davası açtığı anlaşılmış olmakla;
+Usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre;
+sanıklar ... ve ... hakkında kurulan hükümlerin usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen karar ile 16.07.2018 günlü ek kararda hukuka aykırılık bulunmadığından, sanıklar savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 14.05.2018 gün ve 2018/1442 Esas ve 2018/1019 sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 22/01/2019 tarihinde oy birliğiyle karar verildi.
