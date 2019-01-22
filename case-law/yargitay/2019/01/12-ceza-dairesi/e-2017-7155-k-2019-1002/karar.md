@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/7155 E. , 2019/1002 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1,62/1,53. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Taksirle öldürme suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu'nun 85/1, 62/1. maddeleri gereğince 1yıl 8 ay hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Batman 1. Asliye Ceza Mahkemesinin 25/06/2010 tarihli ve 2010/150 esas, 2010/1062 karar sayılı kararının 27/07/2010 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 20/10/2011 tarihinde ''resmi evrakta sahtecilik'' suçunu işlediği ve Batman 1. Ağır Ceza Mahkemesi’nin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 16/01/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Batman 1. Asliye Ceza Mahkemesi'nin 02/06/2015 tarihli ve 2015/52 esas, 2015/750 sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafinin sair temyiz itirazlarının reddine; ancak;
+5237 sayılı TCK'nın 53/1. maddesindeki hak yoksunluklarının taksirli suçlarda uygulama olanağı bulunmadığı gözetilmeden anılan madde ile sanık hakkında hak yoksunluğuna hükmedilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda,aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükümdeki birinci fıkrasının dördüncü paragrafı hükümden çıkartılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 22/01/2019 tarihinde oybirliğiyle karar verildi.
