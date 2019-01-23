@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/7129 E. , 2019/1109 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 231/11. maddesi gereğince TCK’nın 179/3-2, 62/1, 53/1-3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu’nun 179/3-2, 62/1, maddeleri gereğince 3 ay 10 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu’nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Fatsa 2. Asliye Ceza Mahkemesinin 07.01.2015 tarihli ve 2014/438- 2015/16 sayılı kararının 10.02.2015 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 13.04.2015 tarihinde basit kasten yaralama ve silahla kasten yaralama suçlarını işlediği ve Fatsa 1. Asliye Ceza Mahkemesinin bu suçlardan sanığın kesin olarak mahkumiyetine hükmedildiği, ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu’nun 231/11. maddesi gereğince açıklanmasına dair Fatsa 2. Asliye Ceza Mahkemesinin 08.03.2016 tarihli ve 2016/246 – 2016/218 sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın trafik güvenliğini bilerek tehlikeye sokmadığına, savunmalarının mahkemece dikkate alınmadığına, beraatine karar verilmesi gerektiğine yönelik temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 23.01.2019 tarihinde oybirliğiyle karar verildi.
