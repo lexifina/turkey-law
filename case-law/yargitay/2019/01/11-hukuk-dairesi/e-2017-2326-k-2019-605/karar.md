@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2017/2326 E. , 2019/605 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... 4. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen .../11/2014 gün ve 2014/62 - 2014/339 sayılı kararı bozan Daire'nin .../01/2017 gün ve 2015/12577 - 2017/467 sayılı kararı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin WIPO üzerinden yapmış olduğu 2012/24570, 2012/90111 sayılı ve “MEISTER” ibareli marka başvurularının üçüncü kişiye ait 2002/11525 sayılı ve “meister+şekil ” ibareli marka ile ayırt edilemeyecek derecede benzer olduğu gerekçesiyle 556 sayılı KHK’nın 7/1-b m. uyarınca, .... sınıfta yer alan mallar yönünden reddedildiğini oysa, redde mesnet marka ile müvekkili markalarının aynı veya ayırt edilemeyecek kadar benzer olmadığını, redde mesnet markanın sahibi olan şirketin farklı alanlarda iştigal ettiğini, “MEISTER” kelimesinin Almanca “usta” anlamına geldiğini, her iki firmanın da ticaret unvanlarında bu kelimenin yer aldığını, esasen anılan kelimenin zayıf bir marka olduğunu, redde mesnet marka sahibine yaptıkları müracaat neticesinde, anılan şirketin 11, ... ve 27. sınıflar açısından dava konusu markaların tesciline muvafakat ettiklerine dair noter onaylı belge vermelerine rağmen bu belgeye itibar edilmediğini ileri sürerek, başvurunun kısmen reddine dair ... ...’in 2013-M-8217 ve 2013-M-6552 sayılı kararlarının iptalini talep ve dava etmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre davanın reddine dair verilen karar davacı vekili temyizi üzerine Dairemizce bozulmuştur.
+Bu kez davalı ... vekili karar düzeltme talebinde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,... TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/.... maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, .../01/2019 tarihinde oybirliğiyle karar verildi.
