@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/4291 E. , 2019/288 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar .. Yapı ve Otelcilik San. Tic. AŞ ve Çankırı İnşaat Ticaret AŞ aleyhine 09/05/2005 ve 08/09/2009 günlerinde verilen dilekçeler ile haksız eylem nedeniyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davada manevi tazminat istemi yönünden yeniden karar verilmesine yer olmadığına, maddi tazminat isteminin ise kısmen kabuılüne, birleşen davanın zamanaşımı nedeniyle reddine dair verilen 24/05/2018 günlü kararın Yargıtayca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kalarak kesinleşmiş olan yönlere ilişkin temyiz itirazlarının incelenmesi olanağı bulunmamasına göre yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 23/01/2019 gününde oy birliğiyle karar verildi.
