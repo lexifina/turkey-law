@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/14579 E. , 2019/303 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve Türkiye Ekonomi Bankası aleyhine 20/06/2008 gününde verilen dilekçe ile kasten yaralama sebebiyle maddi ve manevi tazminat, karşı davada; davalı-karşı davacı ... vekili Avukat ... tarafından, davacı-karşı davalı ... aleyhine 01/12/2008 gününde verilen dilekçe ile haksız eylem sebebiyle maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın davalı ... yönünden kısmen kabulüne, davalı Türkiye Ekonomi Bankası yönünden reddine ve karşı davanın açılmamış sayılmasına dair verilen 07/06/2016 günlü kararın Yargıtayca incelenmesi davalı-karşı davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 23/01/2019 gününde oy birliğiyle karar verildi.
