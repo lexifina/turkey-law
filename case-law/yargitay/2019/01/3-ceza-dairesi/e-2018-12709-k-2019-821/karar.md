@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2018/12709 E. , 2019/821 K.
+
+"İçtihat Metni"
+Kasten yaralama suçundan sanık ... hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanunu'nun 86/2, 86/3-a, 62 ve 52. maddeleri gereğince 3.000,00 Türk Lirası adli para cezası ile cezalandırılmasına dair İstanbul Anadolu 48. Asliye Ceza Mahkemesinin 17.05.2018 tarihli ve 2017/520 Esas, 2018/215 sayılı kararına karşı Adalet Bakanlığının 07.12.2018 tarih ve 2018/11385 sayılı yazısıyla kanun yararına bozma isteminde bulunulduğundan bu işe ait dava dosyası Yargıtay Cumhuriyet Başsavcılığının 17.12.2018 tarih ve 2018/101394 sayılı tebliğnamesi ile Dairemize gönderilmekle incelendi.
+Mezkur ihbarnamede;
+Dosya kapsamına göre, mahkemece sanığın kovuşturma aşamasında savunmasının usulüne uygun şekilde tespit edilmediğinin anlaşılması karşısında, 5271 sayılı Ceza Muhakemesi Kanunu'nun 195. maddesindeki istisnai durumlar dışında sanığın savunması alınmadan mahkumiyet hükmü kurulmasının mümkün olmadığı gözetilmeden, savunma hakkı kısıtlanmak suretiyle yazılı şekilde karar verilmesinde, isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
+Gereği görüşülüp düşünüldü:
+Adalet Bakanlığının kanun yararına bozma isteyen yazısına dayanan tebliğnamede ileri sürülen düşünce yerinde görüldüğünden; İstanbul Anadolu 48. Asliye Ceza Mahkemesinin 17.05.2018 tarihli ve 2017/520 Esas, 2018/215 sayılı kararının 5271 sayılı CMK'nin 309/4-b maddesi gereğince kanun yararına BOZULMASINA, müteakip işlemlerin mahallinde yerine getirilmesine, dosyanın mahalline gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 23.01.2019 gününde oy birliğiyle karar verildi.
