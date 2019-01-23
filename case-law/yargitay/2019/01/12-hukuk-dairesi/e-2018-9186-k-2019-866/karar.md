@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/9186 E. , 2019/866 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla başlatılan icra takibinde, borçlunun icra mahkemesine yaptığı başvuruda, sair itirazlarının yanında, takip dayanağı senedin arkasına yazılan kayıt sebebiyle senedin kambiyo vasfı niteliği taşımadığını ileri sürerek, takibin iptali talebinde bulunduğu, mahkemece, teminat iddiasının yazılı belge ile ispatlanamadığı gerekçesi ile davanın reddine hükmolunduğu görülmektedir.
+Somut olayda, takip konusu senedin arka yüzünde; "iş bu senet 10727 ada 106 parsel yapılacak inşaat üzerindeki 1 nolu bağımsız bölümün yarısı için tarafımızdan teminat olarak verilmiştir" ibaresi yer almış olup, anılan ibareler senedin kayıtsız şartsız borç ikrarını havi olma şartını ortadan kaldırdığından, senedin kambiyo vasfını taşımadığı ve teminat senedi olduğu anlaşılmaktadır.
+Bu durumda, senetten doğan alacağın varlığı ve miktarı ile tahsilinin gerekip gerekmediği yargılamayı zorunlu kıldığından, mahkemece İİK'nun 170/a maddesi uyarınca takibin iptaline karar verilmesi gerekirken, yazılı gerekçe ile istemin reddi yönünde hüküm tesisi isabetsizdir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca BOZULMASINA, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 23/01/2019 gününde oy birliğiyle karar verildi.
