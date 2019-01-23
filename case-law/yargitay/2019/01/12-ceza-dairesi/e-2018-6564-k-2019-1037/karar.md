@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/6564 E. , 2019/1037 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : 5271 sayılı CMK'nın 231/11. maddesi uyarınca hükmün açıklanması ile TCK'nın 179/3-2, 62/1, 50/1-a, 52/2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın trafik güvenliğini tehlikeye sokma suçundan yapılan yargılama sonucunda, sanığın TCK’nın 179/3-2, 62/1. maddeleri gereğince 2 ay 15 gün hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Kocaeli 3. Sulh Ceza Mahkemesinin 07.03.2013 tarih, 2012/988 esas, 2013/189 karar sayılı, 24.04.2013 tarihinde kesinleşmesi yapılan kararını müteakip denetim süresi içerisinde 27.03.2014 tarihinde kasten yaralama suçunu işlediği ve Kocaeli 8. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 08/12/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Kocaeli ( Kapatılan) 9. Asliye Ceza Mahkemesinin 03/03/2016 tarihli ve 2016/33 - 2016/143 karar sayılı ilamını kapsayan dosya incelendi;
+CMK'nın 231/11. maddesi gereğince, sanık hakkında, açıklanması geri bırakılan 07.03.2013 tarihli hükümde 2 ay 15 gün hapis cezasının açıklanması ile yetinilmesi yerine, yeni ceza tayini ile TCK'nın 179/3-2, 62/1, 50/1-a, 52/2. maddeleri uyarınca 1500 TL adli para cezasına hükmedilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin, sanığın mahkumiyetine ilişkin yeterli delil bulunmadığına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 23.01.2019 tarihinde oybirliğiyle karar verildi.
