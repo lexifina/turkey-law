@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2017/2196 E. , 2019/613 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... .... Asliye Hukuk Mahkemesi'nce verilen 07/09/2015 gün ve 2013/217 - 2015/207 sayılı kararı onayan Daire'nin 20/03/2017 gün ve 2015/14023 - 2017/1639 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili; müvekkilinin uzun yıllardan beri mobilya üretim ve satış işiyle iştigal ettiğini, Türkiye'nin bir çok yerinde bayileri aracılığıyla faaliyet gösterdiğini, müvekkili adına 2011/04980 sayı ile tescilli (1), (...), (...) ve (...) numaralı koltuk takımı tasarımlarının davalı tarafından birebir ya da önemle derecede benzerlerinin üretildiğini, kataloglandırıldığını ve satışa sunulduğunu, davalının fiilinin tasarım hakkına tecavüz oluşturduğunu ve haksız rekabet teşkil ettiğini ileri sürerek davalının fiilinin tecavüz olduğunun tespitine, tasarımdan doğan haklara ilişkin tecavüzün giderilmesine, durdurulmasına, önlenmesine, tecavüz teşkil eden ürünlere ve üretimde kullanılan her türlü araçlara el konularak imhasına, kararın ilanına, haksız rekabetin önlenmesine, fazlaya ilişkin hakları saklı kalmak üzere ürün başına olmak üzere 554 sayılı KHK’nın 52/....c maddesine göre şimdilik 1.000,00'er TL maddi ve yine ürün başına olmak üzere ....000,00'er TL manevi tazminatın reeskont faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre davanın kısmen kabulüne dair verilen karar davalı vekili temyizi üzerine Dairemizce onanmıştır.
+Davalı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,... TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/.... maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyenden alınarak Hazine'ye gelir kaydedilmesine, .../01/2019 tarihinde oybirliğiyle karar verildi.
