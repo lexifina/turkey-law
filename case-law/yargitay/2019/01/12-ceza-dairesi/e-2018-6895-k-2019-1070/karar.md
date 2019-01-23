@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/6895 E. , 2019/1070 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 179/3-2, 62, 53. maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanununun 179/3-2, 62. maddeleri gereğince 2 ay 15 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Kırklareli 3. Asliye Ceza Mahkemesinin 23/03/2015 tarihli ve 2015/180 esas, 2015/416 karar sayılı kararını müteakip sanığın denetim süresi içerisinde 09/02/2016 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve Kırklareli 3. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 17/02/2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Kırklareli 3.Asliye Ceza Mahkemesinin 23/03/2016 tarihli ve 2016/102 esas, 2016/234 karar sayılı ilamını kapsayan dosya incelendi;
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 günlü Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, bir nedene dayanmayan temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 23/01/2019 tarihinde oybirliğiyle karar verildi.
