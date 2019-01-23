@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2017/22720 E. , 2019/965 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1) 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaşma kapsamında bulunduğu anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+2) Kabule göre de; sanığa ait adli sicil kaydında yer alan ilamların tümünün hükmün açıklanmasının geri bırakılmasına ilişkin olması, 5271 sayılı CMK’nın 231/8. maddesine 28/06/2014 tarihinde yürürlüğe giren ve 6545 sayılı kanunun 72. maddesiyle "denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." cümlesi eklenmiş ise de, daha önce verilen hükmün açıklanmasının geri bırakılmasına dair kararların kesinleşme tarihi itibariyle engel oluşturmaması karşısında, yargılama sürecindeki davranışları mahkemece olumlu bulunan ve pişman olması nedeniyle bir daha suç işlemeyeceği hususunda mahkemede olumlu kanaat oluşturan sanık hakkında 5237 sayılı TCK’nın 62 ve 51. maddelerinin uygulanmış olması gözetilerek, "sanık hakkında daha önce başka mahkemece verilmiş hükmün açıklanmasının geri bırakılmasına ilişkin karar bulunduğu, bu kararın denetim süresi içerisinde yeniden suç işlediği ve 6545 sayılı yasa ile CMK'nın 231/8. maddesine eklenen cümle gereğince şartları oluşmadığı" şeklindeki yasal olmayan gerekçeyle sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+.2.
+Bozmayı gerektirmiş, sanık ...’un temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 23/01/2019 tarihinde oy birliğiyle karar verildi.
