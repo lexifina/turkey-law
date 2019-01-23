@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2018/2369 E. , 2019/525 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalının düzenlediği kendi evini kendin yap 2. etap projesine katılarak, 8.500.000 TL ödediğini, daha sonra davalının kampanyadan vazgeçtiğini, bu nedenle zarara uğradığını ileri sürerek, arsanın dava tarihindeki rayiç değerinden şimdilik 30.000,00 TL'nin yasal faizi ile tahsiline karar verilmesini istemiş, 6.4.2017 tarihli dilekçesi ile talebini 68.235,29 TL'ye yükseltmiştir.
+Davalı, davanın reddini dilemiştir. Mahkemece; taşınmazın ifanın imkansız hale geldiği tarihteki ikame değerine karar verilmesi gerekirken, dava tarihindeki değerine karar verilmesi nedeniyle karar bozulmuş, karar davacı tarfından temyiz edilmiş, dairemizce bozulmuştur.
+Mahkemece bozmaya uyularak davanın kabulüne, 68.235,29 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-Mahkemece, davanın kısmen kabulüne, 6.054,53 TL'nin dava tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsiline ilişkin verilen ilk karar, tarafların temyizi üzerine Dairemizin 5.5.2016 tarih 2015/38299 esas ve 2016/12343 karar sayılı ilamı ile bozulmuş, bozmaya uyularak yapılan yargılama sırasında 6.4.2017 tarihli ıslah dilekçesiyle davacı, talebini 69.235,29 TL olarak ıslah ettiğini ifade etmiş, mahkemece ıslah edilen talep esas alınarak davanın kabulüne karar verilmiştir. Oysa ki, 4.2.1948 tarih, 10/3 sayılı Yargıtay İçtihadı Birleştirme Kararı gereğince bozmadan sonra ıslah yapılması mümkün değildir. Bu nedenle davacının ıslahtan önceki talebi dikkate alınarak sonucuna uygun bir hüküm kurulması gerekirken, mahkemece, yanlış değerlendirme ile yazılı şekilde karar verilmiş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma sebep ve şekline göre davalının temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1. bent gereğince temyiz edilen hükmün BOZULMASINA, 2. bent gereğince davalının temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 23/01/2019 gününde oybirliğiyle karar verildi.
