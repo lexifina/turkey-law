@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2019/128 E. , 2019/412 K.
+
+"İçtihat Metni"
+
+Davacı ... Yatırımları Ltd. Şti. vek. Av.... ile davalılar 1-... Oto. İnş. Turz. Tic. San. Ltd. Şti. 2-.... San. ve Tic. A.Ş. vek. Av. ... arasında görülen dava hakkında ...Asliye Ticaret Mahkemesi'nden verilen 06/05/2016 gün ve 2015/466 E. - 2016/475 K. sayılı hükmün bozulmasına ilişkin Dairemizin 15/02/2018 gün ve 2016/15813 E. - 2018/673 K. sayılı ilamına karşı davalı ... San. ve Tic. A.Ş. vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+
+- KARAR -
+
+Dairemizin 09/07/2018 tarihli 2018/2241 E. - 2018/3757 K. sayılı karar ile “Davalı... San. ve Tic. A.Ş. vekili Av. ... tarafından dosyasına ibraz edilen vekaletnamenin süreli vekaletname olduğu ve süresinin 31/12/2016 tarihinde dolduğu, bu tarihten sonrası için vekaletin devam ettiğine dair dosyada bilgi bulunmadığı anlaşılmaktadır. 15/02/2018 gün ve 2016/15813 E. - 2018/673 K. sayılı bozma ilamına karşı karar düzeltme yoluna başvuran davalı ...San. ve Tic. A.Ş. vekili Av. ... tarafından dosyasına ibraz edilen vekaletnamenin süreli vekaletname olduğu ve süresinin 31/12/2016 tarihinde dolduğu, bu tarihten sonrası için vekaletin devam ettiğine dair dosyada bilgi bulunmadığı anlaşıldığından davalı ... San. ve Tic. A.Ş.’ni temsil eden avukata yeni vekaletname verilmiş ise temin edilerek gönderilmesi, verilmemiş ise gereği yapıldıktan sonra gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesine” karar verilmiş olup mahkemece geri çevrilme kararı vekile tebliğ edildikten sonra başkaca işlem yapılmadan dosya gönderilmiş, geri çevrilme kararının gereği yerine getirilmemiştir. Dairemiz bozma kararın davalı Temsa Global ... AŞ’ye tebliği ile karar düzeltme süresi de beklenilip yeniden gönderilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 23/01/2019 gününde oybirliğiyle karar verildi.
