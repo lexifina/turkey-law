@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/5728 E. , 2019/165 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan temyize konu 134 ada 16 ve 141 ada 11 parsel sayılı sırasıyla 1.547.36, 1.863,94 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ölü olduğu beyanlar hanesinde gösterilerek ... adına tespit ve tescil edilmiştir. Davacı ...; taşınmazların müşterek muristen intikal ettiği ve taksim edilmediği iddiasına dayanarak miras payına yönelik olarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda temyize konu çekişmeli 134 ada 16 ve 141 ada 11 parsel sayılı taşınmazlar yönünden davanın kabulüne; taşınmazların tapu kaydının davacının 1008/3456 miras payı oranında iptali ile bu payın davacı ... adına tesciline, kalan payın ... adına bırakılmasına karar verilmiş; hüküm davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 23.01.2019 gününde oybirliği ile karar verildi.
