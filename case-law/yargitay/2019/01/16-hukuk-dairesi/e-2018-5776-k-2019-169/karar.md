@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2018/5776 E. , 2019/169 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sonucunda ... Mahallesi çalışma alanında bulunan 113 ada 89 parsel sayılı 6.900,38 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1974 yılından beri ...’in fiili kullanımında bulunduğu şerhi yazılarak zeytinlik vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ..., ... ve ..., taşınmazın bir bölümünün kendi kullanımlarında olduğu iddiasına dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, 113 ada 89 parsel sayılı taşınmazın tapu kaydının beyanlar hanesindeki şerhin iptaline, 20.05.2015 havale tarihli bilirkişi raporunda (89/A) harfiyle gösterilen 6.490,85 metrekarelik kısmının davacı ...'in, (89/B) harfiyle gösterilen 309,54 metrekarelik kısmının davacı ...’ın ve (89/C) harfiyle gösterilen 99,99 metrekarelik kısmının davacı ...’nın fiili kullanımında olduğuna dair şerhin tapu kaydının beyanlar hanesine yazılmasına karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyiz edenin sıfatına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 23.01.2019 gününde oybirliği ile karar verildi.
