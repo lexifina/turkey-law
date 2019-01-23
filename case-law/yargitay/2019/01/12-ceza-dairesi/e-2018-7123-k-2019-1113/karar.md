@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/7123 E. , 2019/1113 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 50/1-a, 52/2-4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+İki sınır arasında temel ceza belirlenirken suçun işleniş şekli, meydana gelen zararın ağırlığı, sanığın kasta dayalı kusurunun yoğunluğu nazara alınmak suretiyle, adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeksizin, 1.99 promil alkollü olduğu halde sevk ve idaresindeki aracıyla park halindeki araca çarparak trafik kazasına sebebiyet veren sanık hakkında adalet ve hakkaniyet kurallarına uygun olarak cezanın alt sınırından daha fazla uzaklaşılarak belirlenmesi gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın ehliyetsiz araç kullandığına, alkol testine itiraz ettiğine, kan tahlili yapılması gerektiğine, mahkemece dellilerin değerlendirilmediğine, beraat kararı verilmesi gerektiğine yönelik yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+Sanık hakkında tayin edilen hapis cezasının adli para cezasına çevrilmesine karar verilirken, adli para cezasına esas alınan tam gün sayısı belirtilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının beşinci paragrafında yer alan “adli para cezasına çevrilmesine” ibaresinden sonra gelmek üzere, “sanığa verilen adli para cezasının TCK'nın 52/3. maddesi gereğince 150 tam gün karşılığı adli para cezası olarak belirlenmesine,” ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 23.01.2019 tarihinde oybirliğiyle karar verildi.
