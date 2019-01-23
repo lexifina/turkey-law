@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2018/2441 E. , 2019/285 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak öldürme suçuna yardım etmek
+HÜKÜM : CMK.nin 223/2-e maddeleri uyarınca beraat.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ...’nın maktul ...'i kasten öldürme ve 6136 sayılı Yasaya aykırı davranma suçlarından yargılandığı Bakırköy 13.Ağır Ceza Mahkemesinin 2014/426 esas, 2015/235 karar sayılı dava dosyası Dairemizin 2017/3261 sayılı esasına kaydedilmiş ve bu dosya ile aynı mahkemenin sanık ... hakkındaki işbu 2016/263 esas, 2017/283 karar sayılı dava dosyasının temyiz incelemesi dosyalar arasında bağlantı bulunması nedeniyle birlikte yapılmış, sanık ... hakkında üzerine atılı kasten öldürme ve 6136 sayılı Yasaya aykırı davranma suçlarından verilen mahkumiyet hükümlerinin düzeltilerek onanmasına karar verilmiş, sanık ...'ın üzerine atılı diğer sanık ...’nın maktul ...'i kasten öldürme suçuna yardım etme suçunu işlediğine dair mevcut delillerin sanığın mahkumiyetine yeterli olmadığı gözetildiğinde, mahkemenin yapmış olduğu uygulamada bir isabetsizlik görülmemiş, tebliğnamede belirtilen sanık ... ile sanık ...'ın yüzleştirilmesi ve teşhis işlemi yaptırılmasının, katılan tarafın tevsii tahkikat taleplerinin yeniden değerlendirilmesinin sanık ...'ın üzerine atılı suçun sübutuna etki etmeyeceği anlaşıldığından tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanık ... hakkında maktul ...'in sanık ... tarafından kasten öldürülmesi suçuna yardım etme suçundan elde edilen delillerin hükümlülüğüne yeter nitelik ve derecede bulunmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınarak beraatine hükmedilmiş, incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmediğinden, katılanların kovuşturmanın genişletilerek sanığın mahkumiyetine karar verilmesi gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünceye aykırı olarak ONANMASINA, 23.01.2019 tarihinde oy birliğiyle karar verildi.
