@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/11469 E. , 2019/1123 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 14.02.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca mahkumiyetine dair; İZMİR 22. Asliye Ceza Mahkemesinin 02.06.2015 gün ve 2015/203 esas, 2015/492 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+... Kriminal Polis Laboratuvarı Müdürlüğü’nden 01.08.2006 ve 27.05.2009 tarihinde alınan raporlara göre sanıktan ele geçirilen tüm mermiler patlatıldığından tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanık müdafinin kastın bulunmadığına dair temyiz itirazının reddiyle hükmün ONANMASINA, 23.01.2019 gününde oybirliğiyle karar verildi.
