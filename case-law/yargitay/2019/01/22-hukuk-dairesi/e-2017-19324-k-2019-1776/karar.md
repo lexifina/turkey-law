@@ -1,0 +1,6 @@
+22. Hukuk Dairesi 2017/19324 E. , 2019/1776 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Dosya içeriğine göre; Mahkemece verilen 02.07.2015 tarihli karar, davalı vekilince 09.07.2015 tarihinde temyiz edilirken 136,00 TL temyiz yoluna başvurma harcı ile 27,70 TL temyiz karar harcının (maktu) yatırıldığı, bunun üzerine mahkemenin çıkartılan muhtıra ile 122,50 TL temyiz nispi harcının ve 80,00 TL gider avansının muhtıranın tebliği tarihinden itibaren bir hafta kesin süre içerisinde tamamlanması aksi halde temyiz isteminden vazgeçme sayılacağına karar verileceği hususunun 29.07.2015 tarihinde davalı vekiline tebliğ edildiği, ancak eksikliklerin tamamlanmadığı, Mahkemece 04.09.2015 tarihli ek karar ile davalı tarafın temyiz isteminden vazgeçmiş sayılmasına karar verildiği, bu ek kararın harçların 09.07.2015 tarihinde yatırıldığından ve dosyada yeterli gider avansının olduğundan bahisle süresinde temyiz edildiği anlaşılmakla, davalı vekilinin temyiz isteğinin reddine ilişkin 04.09.2015 tarihli ek karar usul ve kanuna uygun olduğundan, davalının yerinde bulunmayan bütün temyiz itirazlarının reddi ile 04.09.2015 tarihli EK KARARIN ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 23.01.2019 tarihinde oybirliği ile karar verildi.
