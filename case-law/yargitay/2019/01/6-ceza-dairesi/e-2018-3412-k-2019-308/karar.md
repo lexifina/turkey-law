@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2018/3412 E. , 2019/308 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, hürriyeti tahdit, kasten yaralama, başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama
+HÜKÜM : İstinaf isteminin esastan reddi
+
+... 8. Ağır Ceza Mahkemesinin 2016/240 Esas ve 2017/301 Karar sayılı ilamı ile yağma, hürriyeti tahdit, kasten yaralama, başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçlarından verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 13. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 28/02/2018 gün ve 2018/623 Esas, 2018/363 Karar sayılı "Esastan red" kararına karşı, sanık ... ve savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+I-Sanık ... hakkında hürriyeti tahdit, kasten yaralama, başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçlarından kurulan hükümlerin incelenmesinde;
+Sanık hakkında hürriyeti tahdit, kasten yaralama, başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçlarından kurulan hükmünün niteliği, tayin olunan cezanın miktarı itibariyle 5271 sayılı CMK'nin 286/2. maddesi uyarınca hükümlerin kesin ve temyiz edilemez olduğu anlaşılmakla; sanık ...’in temyiz isteminin CMK'nin 298.maddesi gereğince REDDİNE,
+II-Sanık ... hakkında yağma suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... ve savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 13. Ceza Dairesinin 2018/623 Esas 2018/363 Karar sayılı "Esastan red" hükmünün tebliğnameye uygun olarak ONANMASINA, 24/01/2019 tarihinde oy birliğiyle karar verildi.
