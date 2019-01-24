@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/7168 E. , 2019/919 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiilden ibaret olup,.... Cumhuriyet Başsavcılığının 10.07.2009 tarih ve 2009/28845 esas sayılı iddianamesi ile sanığın “sahte fatura düzenlemek” suçundan cezalandırılmasının talep edildiği gibi, birbirinden ayrı ve bağımsız suçlar olan “sahte fatura kullanmak” ve “sahte fatura düzenlemek” suçlarının birbirine dönüşmeyeceği de gözetilmeden, iddianame dışına çıkılmak suretiyle dava konusu yapılmayan “sahte fatura kullanmak” suçundan yazılı şekilde hüküm kurulması yasaya aykırı ise de,
+Sanığa yüklenen "2008 takvim yılında sahte fatura düzenlemek" suçunun suç tarihinde yürürlükte bulunan 213 sayılı VUK.nin 359/b-1. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu 5237 sayılı TCK'nin 66/1-e maddesinde öngörülen dava zamanaşımının kesici son işlem olan sanığın sorgusunun yapıldığı 19.11.2009 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nin 66/1-e ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 24.01.2019 tarihinde oy birliği ile karar verildi.
