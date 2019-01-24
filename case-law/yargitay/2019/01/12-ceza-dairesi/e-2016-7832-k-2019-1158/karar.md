@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2016/7832 E. , 2019/1158 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm: 2863 sayılı Kanunun 67/1, 75, TCK'nın 62, 50/1-a, 52/2-4.maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın atılı suçu işlemediğine ilişkin temyiz itirazlarının reddine, ancak;
+1- Yargıtay Ceza Genel Kurulunun 18/10/2016 tarihli, 2016/10-57 Esas, 2016/374 Karar sayılı ve 28/02/2017 tarihli, 2016/20 - 800 Esas, 2017/120 Karar sayılı ilamlarında ayrıntılı şekilde açıklandığı üzere, aramanın, yazılı bir karara veya emre dayanmak zorunda olduğu, aksi takdirde, adli arama kararı alınmadan yapılan arama işleminin ve bu arama sonucu ele geçirilen kültür varlıklarının hukuka aykırı şekilde elde edilmiş olacağı, suçun maddi konusu ve delili olan kültür varlıklarının hukuka aykırı yöntemle elde edilmesi durumunda ise hükme esas alınamayacağı ve buna bağlı olarak suçun unsurunun oluşmayacağı, açıklanan nedenle, arama işlemine esas teşkil eden Taşköprü Sulh Ceza Mahkemesinin 01/04/2014 tarihli ve 2014/112 Değişik iş sayılı arama kararının dosya kapsamına alınması gerektiğinin gözetilmemesi,
+2- Dava konusu eserler üzerinde, üniversitelerin arkeoloji ve sanat tarihi kürsülerine mensup öğretim üyelerinden oluşan bilirkişi kuruluna inceleme yaptırılarak, mevcut durumları itibariyle bilim, kültür, din veya güzel sanatlarla ilgileri, tasnif ve tescile tabi, bildirim zorunluluğu olan, yani 2863 sayılı Kanun kapsamında korunması gerekli taşınır kültür varlıkları olup olmadıkları tespit edilerek, sonucuna göre sanığın hukuki durumunun takdir ve tayin edilmesi gerektiği gözetilmeksizin, dosyanın tarafı konumundaki Müze Müdürlüğünde görevlileri tarafından hazırlanan rapor hükme esas alınmak suretiyle hüküm tesis edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenlerle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, hükmün isteme uygun olarak BOZULMASINA, 24/01/2019 tarihinde oybirliğiyle karar verildi.
