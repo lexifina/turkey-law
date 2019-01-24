@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2016/14881 E. , 2019/337 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... AŞ vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 26/04/2001 gününde verilen dilekçe ile kurum zararının ödetilmesinin istenmesi üzerine mahkemece yapılan yargılama sonunda; davalı ... ve ... yönünden davanın kabulüne, diğer davalılar yönünden reddine dair verilen 30/03/2016 günlü kararın Yargıtayca incelenmesi davacı vekili ile davalı ... vekili ve davalılar ..., ..., ... ve ... vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosya kapsamından, davalılardan ...'nun 20/07/2014 tarihinde vefat ettiği anlaşılmaktadır. Karar, anılan davalı adına Avukat ... tarafından 12/10/2016 tarihinde temyiz edilmiştir. Davalı asılın öldüğü tarihte yürürlükte bulunan 6098 sayılı Türk Borçlar Kanunu'nun 513. maddesi uyarınca; kural olarak, ölüm halinde vekâlet ilişkisi sona erer. Açıklanan nedenle anılan davalının mirasçıları tespit edilerek kararı temyiz eden avukata verilmiş vekâletnameleri varsa eklenmesi, yoksa gerekçeli karar ile davacı yanın temyiz dilekçesinin mirasçılara tebliğ edilmesi ve temyiz süresi beklendikten sonra gönderilmesi için dosyanın mahal mahkemesine geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda gösterilen nedenlerle ve bildirilen şekilde işlem yapılmak üzere dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE 24/01/2019 gününde oy birliğiyle karar verildi.
