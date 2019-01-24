@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/7515 E. , 2019/855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında, 213 sayılı VUK'nin 367. maddesine göre verilen mütalaa gereğince, "2008 yılında sahte fatura kullanma" suçundan Cumhuriyet savcılığınca işlem yapılması mümkün görülmüştür.
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamade açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; .... Cumhuriyet Başsavcılığı’nın 27/05/2013 tarihli, 2013/31806 esas sayılı iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi inceleme raporlarına aykırı olarak sanık hakkında, "2008 takvim yılında sahte fatura düzenlemek" suçundan kamu davası açıldığı; mütalaa ve vergi inceleme raporlarına konu olan “2008 takvim yılında sahte fatura kullanmak” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenlemek" ve “sahte fatura kullanmak” suçlarının birbirine dönüşemeyeceği gözetilerek, öncelikle durma kararı verilip, "2008 takvim yılında sahte fatura düzenlemek" suçundan 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceğinin Vergi Dairesi Başkanlığından sorulması, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz talebi bu nedenle yerinde görülmüş olduğundan, esası incelenmeyen hükmün 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca istem gibi BOZULMASINA, 24.01.2019 tarihinde oy birliğiyle karar verildi.
