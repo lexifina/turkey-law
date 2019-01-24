@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2018/3289 E. , 2019/559 K.
+
+"İçtihat Metni"Davacı... Yapı Malz. İnş. San. ve Tic. A.Ş. ile davalı ... - ... Turz. ve Tic. A.Ş aralarındaki kiracılık sıfatının tespitine ilişkin asıl ve kiralananın tahliyesine ilişkin birleşen davalara dair ... 2. Sulh Hukuk Mahkemesinden verilen 07/05/2015 tarihli ve 2014/939 E - 2015/484 K sayılı hükmün düzeltilerek onanması hakkında dairece verilen 24/10/2017 tarihli ve 2017/2065 E - 2017/14495 K sayılı ilama karşı davacı - birleşen dosya davalısı vekili tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Düzeltilmesi istenilen Yargıtay ilamında açıklanan ve benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK' nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, 370.00 TL para cezası ile 17.70 TL bakiye karar düzeltme harcının mahallinde düzeltme isteyenden alınarak hazineye gelir kaydettirilmesine, 24/01/2019 tarihinde oy birliğiyle karar verildi.
