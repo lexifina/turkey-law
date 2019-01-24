@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2018/9128 E. , 2019/1035 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 26/01/2018 tarihli ve 2016/26607 Esas - 2018/664 Karar sayılı daire ilamının müddeti içinde tashihen tetkikinin davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+26/01/2018 tarihli, 2016/26607 Esas - 2018/664 Karar sayılı Dairemiz bozma ilamında "160 parsel" yerine sehven "60 parsel" yazılmış olup, icra müdürülğünün 02/05/2016 tarihli ret kararı, ipotek borçlusunun icra mahkemesine şikayeti olmadan, re'sen icrai işlemlerin iptaline karar verilemeyeceğine yöneliktir.
+Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında istek yerinde görülmediği gibi, HUMK'nin 440. maddesinde yazılı dört halden hiç birine de uymadığından karar düzeltme isteminin İİK'nin 366. ve HUMK'nin 442. maddeleri uyarınca REDDİNE, takdiren 370,00 TL para cezasının karar düzeltme isteyenden alınmasına, 92,50 TL karar düzeltme harcından, evvelce alınan harç varsa mahsubu ile eksik harcın karar düzeltme isteyenden tahsiline, 24/01/2019 gününde oy birliğiyle karar verildi.
