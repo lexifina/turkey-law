@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/6189 E. , 2019/914 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+1- Sanığın 2009 takvim yılında sahte fatura düzenlediği iddiasıyla açılan kamu davasının yargılaması sonucunda, her ne kadar sanığın mahkumiyetine karar verilmiş ise de, sanığın suçlamayı kabul etmeyerek hakkında açılan davanın yersiz olduğunu ifade etmesi karşısında; maddi gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, öncelikle sahte olduğu iddia olunan faturaları kullanan kişi veya şirketler hakkında karşıt inceleme yapılıp yapılmadığı araştırılıp, yapılmış ise haklarında düzenlenen vergi inceleme ve sair raporların onaylı suretleri getirtilerek incelenmesi, kamu davası açılıp açılmadığının sorulması, açıldığının tespiti halinde dava dosyasına intikali sağlanarak ayrıntılı özetinin tutanağa geçirilmesi ve bu davayı ilgilendiren bilgi ve belgelerin onaylı örneklerinin alınarak dosyaya konulması, faturaları kullanan şirket yetkilileri veya kişiler dinlenerek sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıkları ve sanığı tanıyıp tanımadıklarının sorulması, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren taşıma, sevk irsaliyeleri, teslim-tesellüm belgeleri, bedellerinin ödendiğine ve satıcı hesabına girdiğine dair ticari teamüle uygun kanıtlama yeteneğini haiz, banka hesapları ve kasa mevcuduyla uyumlu geçerli belgeler olup olmadığı araştırılıp bu hususta gerekli görülürse bilirkişi incelemesi yaptırılmasından sonra, toplanan tüm deliller değerlendirilerek sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik araştırma ile yazılı şekilde hüküm kurulması,
+
+2- Kabul ve uygulamaya göre de;
+5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 24.01.2019 tarihinde oybirliği ile karar verildi.
