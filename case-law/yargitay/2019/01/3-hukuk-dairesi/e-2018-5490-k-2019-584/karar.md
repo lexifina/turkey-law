@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2018/5490 E. , 2019/584 K.
+
+"İçtihat Metni"Davacı/birleşen dosyada davalı...Su ve Kanalizasyon İdaresi Genel Müdürlüğü (...) ile davalı/birleşen dosyada davacı ... aralarındaki asıl davada alacak, birleşen davada tazminat davasına dair ... 3.Asliye Hukuk Mahkemesinden verilen 30.01.2014 günlü ve 2012/374 E., 2014/30 K. sayılı hükmün bozulması hakkında dairece verilen 02.04.2018 günlü ve 2016/5620 E-2018/3310 K. sayılı ilama karşı davalı/birleşen dosyada davacı vekili tarafından kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+HUMK'nun 5219 ve 5236 sayılı kanunlarla değişen 440/III-1. maddesine göre 15.910 TL'den az olan davalara ait hükümlerin onanması ya da bozulmasına ilişkin Yargıtay kararlarına karşı karar düzeltilmesi yoluna gidilemez.Hüküm altına alınan miktar, karar düzeltme sınırının altındadır.SONUÇ: Yukarıda gösterilen nedenlerden dolayı düzeltme dilekçesinin REDDİNE, peşin alınan karar düzeltme harcının istek halinde düzeltme isteyene iadesine, 24.01.2019 tarihinde oy birliğiyle karar verildi.
