@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2018/16251 E. , 2019/1079 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararı Yargıtay Hukuk İşbölümü İnceleme Kurulu tarafından gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Yargıtay Hukuk ve Ceza Dairelerinin görevleri 2797 sayılı Yargıtay Kanunu'na 6572 sayılı Kanun'un 27.maddesi ile eklenen Geçici 14.maddesi gereğince 30/01/2019 tarih ve 2019/1 sayılı kararla Yargıtay Birinci Başkanlık Kurulu tarafından kabul edilen Yargıtay İş Bölümünde gösterilmiştir.
+Her ne kadar Hukuk İşbölümü İnceleme Kurulu tarafından 20.12.2016 tarih ve 2016/48944 E. – 48843 K. sayılı karar ile dosyaya bakmakla görevli dairenin Yargıtay 12.Hukuk Dairesi olduğuna karar verilmiş ise de, inceleme konusu kararın icra mahkemelerince verilmediği, asliye hukuk mahkemesi tarafından verildiği ve mahtesatın aidyetinin tespiti ve satışın iptali talebine ilişkin olup, yukarıda sözü edilen Yargıtay Birinci Başkanlık Kurulu İş Bölümü kararına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve niteliği bakımından Yargıtay 3. Hukuk Dairesi'nin görevi içine girmektedir. Ancak Hukuk İşbölümü İnceleme Kurulu maddi hata sonucu görevsizlik kararı verildiği anlaşılmış olup, dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesine karar vermek gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerden ötürü 6723 sayılı Kanun'un 21. maddesi ile değişik 2797 sayılı Yargıtay Kanunu'nun 60. maddesi gereğince dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesine, 24/01/2019 gününde oybirliğiyle karar verildi.
