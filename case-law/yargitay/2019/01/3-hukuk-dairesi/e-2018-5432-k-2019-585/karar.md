@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2018/5432 E. , 2019/585 K.
+
+"İçtihat Metni"Davacı Tasfiye Halinde ... Bankası A.Ş. ile davalılar 1-..., 2-... Elektrik Dağıtım A.Ş. aralarındaki alacak davasına dair ... 2.Asliye Ticaret Mahkemesinden verilen 26.10.2015 günlü ve 2014/220 E., 2015/784 K. sayılı hükmün onanması hakkında dairece verilen 10.05.2018 günlü ve 2016/18040 E-2018/5018 K. sayılı ilama karşı taraf vekillerince kararın düzeltilmesi istenilmiştir.Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Düzeltilmesi istenilen Yargıtay ilamında benimsenen mahkeme kararındaki gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK' nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, 370.00'şer TL para cezası ile 17.70' er TL bakiye karar düzeltme harcının dazeltme isteyenlerden alınarak hazineye gelir kaydettirilmesine, 24.01.2019 tarihinde oy birliğiyle karar verildi.
