@@ -1,0 +1,6 @@
+3. Hukuk Dairesi 2018/4782 E. , 2019/582 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1- ... İletişim Hizmetleri A.Ş., 2- ... Telekomünikasyon ve Mühendislik Hizmetleri San. ve Tic. Ltd. Şti., 3-...Telekomünikasyon Müh. Hiz.San. ve Tic.A.Ş., ihbar olunan ...İletişim Hizmetleri A.Ş. aralarındaki tazminat davasına dair ... 1.Asliye Hukuk Mahkemesinden verilen 11.02.2014 günlü ve 2009/751 E., 2014/76 K. sayılı hükmün bozulması hakkında dairece verilen 12.03.2018 günlü ve 2018/642 E-2018/2329 K. sayılı ilama karşı davalı ... İletişim Hizmetleri A.Ş. vekili ve davalı ... Telekomünikasyon Müh.Hiz.San. ve Tic.A.Ş. vekili tarafından kararın düzeltilmesi istenilmiştir.
+Düzeltme isteğinin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Düzeltilmesi istenilen Yargıtay ilamında açıklanan gerekçelere göre düzeltme dileğinde ileri sürülen sebepler HUMK’nun 440. maddesindeki yazılı hallerden hiç birisine uymadığından vaki düzeltme isteğinin REDDİNE, 370.00 TL'şer para cezası ile 17.70'şer TL bakiye karar düzeltme harcının düzeltme isteyenlerden alınarak hazineye gelir kaydettirilmesine, 24.01.2019 tarihinde oy birliğiyle karar verildi.
