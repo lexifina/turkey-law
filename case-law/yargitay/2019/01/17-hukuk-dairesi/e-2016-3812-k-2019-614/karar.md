@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2016/3812 E. , 2019/614 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... Tahmil Nak. ve Tar. San. Ltd. Şti. vekili ile davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacı vekili, davalıların sürücüsü ve maliki olduğu araç ile davacı yayaya çarpması sonucunda yaralandığını belirterek, 20.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddine karar verilmesini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davanın kısmen kabul, kısmen reddine karar verilmiş; hüküm, davalı ... Tahmil Nak. ve Tar. San. Ltd. Şti. vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre, davalı ... vekilinin tüm temyiz itirazları ile davalı ... Tahmil Nak. ve Tar. San. Ltd. Şti. vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan manevi tazminat istemine ilişkindir.
+Mahkemece, davanın kısmen kabul, kısmen reddine karar verilmiş olup davanın reddedilen kısmı için davalılar lehine vekalet ücreti hükmedilmesi gerekirken yazılı şekilde hüküm kurulması bozma nedeni ise de; bu yanılgının giderilmesi yeniden yargılamayı gerektirmeyeceğinden hükmün, 6100 sayılı HMK'nin geçici 3/2 maddesi delaletiyle 1086 sayılı HUMK'nin 438/7. maddesi gereğince düzelterek onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin tüm temyiz itirazları ile davalı ... Tahmil Nak. ve Tar. San. Ltd. Şti. vekilinin sair temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı ... Tahmil Nak. ve Tar. San. Ltd. Şti. vekilinin temyiz itirazının kabulü ile hüküm fıkrasına 6. bent eklenerek "Davalı ... Tahmil Nak. ve Tar. San. Ltd. Şti. kendisini vekil ile temsil ettirdiğinden AAÜT 13/1. maddesi gereğince 1.500,00.TL vekalet ücretinin davacıdan alınarak davalı ... Tahmil Nak. ve Tar. San. Ltd. Şti’ne verilmesine," ibaresinin yazılmasına hükmün bu haliyle DÜZELTİLEREK ONANMASINA, aşağıda dökümü yazılı 513,10 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına, peşin alınan harcın istek halinde davalı ... Tahmil Nak. ve Tar. San. Ltd. Şti.'ye geri verilmesine, 24/01/2019 gününde oybirliğiyle karar verildi.
