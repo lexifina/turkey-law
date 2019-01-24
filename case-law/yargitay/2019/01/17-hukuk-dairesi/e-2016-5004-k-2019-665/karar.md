@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2016/5004 E. , 2019/665 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı şirkete ait, davalı ...'ın sürücüsü olduğu aracın çarpması sonucu davacı ...'un yaralandığını belirterek davacı ... için 1.000,00 TL, ıslah ile 3.090,79 TL maddi, 20.000,00 TL manevi, diğer davacılar anne ve babası ... ve ... için 20.000,00'er TL, kardeşleri ... ve ... için 5.000,00'er TL manevi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar, davanın reddini savunmuştur.
+Mahkemece; iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre davanın kısmen kabulüne, davacı ... için 4.000,00 TL manevi tazminatın, davacılar ... ve ... için 2.000,00'er TL, davacılar ... ve ... için 1.000,00'er TL manevi tazminatın olay tarihi olan 10/02/2014 tarihinden itibaren hesap edilecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacılara verilmesine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacılar vekilinin aşağıdaki bendin dışında kalan yerinde görülmeyen sair temyiz itirazlarının reddi gerekmiştir.
+2-Dava trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkındaki hüküm kurulurken olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı ve bu sebeple tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli ve tarafların kusur durumu da gözönünde tutularak 6098 sayılı B.K.’nun 56. maddesindeki özel haller dikkate alınarak, hak ve nasafet kuralları çerçevesinde bir sonuca varılmalıdır. Zira, M.K'nın 4.maddesinde, kanunun takdir hakkı verdiği hallerde hakimin hak ve nasafete göre hükmedeceği öngörülmüştür.
+Belirtilen hususlar dikkate alındığında, olay tarihi, olayın meydana geliş şekli, tarafların kusur durumuna göre yaralanan çocuk davacı ..., annesi davacı ... ve babası davacı ... için takdir olunan manevi tazminatların bir miktar az olduğu görülmüş ve hakkaniyete uygun şekilde manevi tazminatlara hükmedilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacılar vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 24/01/2019 gününde oybirliğiyle karar verildi.
