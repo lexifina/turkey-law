@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2016/4986 E. , 2019/656 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili, davalı idaresindeki halk otobüsü ile davacı ... idaresindeki, davacı ...'nin yolcu olarak bulunduğu aracın karıştığı kazada davacı ...'nin yaralandığını, aynı zamanda hamile olan ...'nin çocuğunu kaybettiğini davacıların çocuklarını kaybetmeleri nedeniyle manevi olarak yıkım yaşadıklarını belirterek, davacı ...'nin yaralanması nedeniyle 100.000,00 TL ayrıca davacıların çocuklarını kaybetmeleri nedeniyle her biri için ayrı ayrı 50.000,00 TL olmak üzere toplam 200.000,00 TL manevi tazminatın davalılardan tahsilini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, davacı ... için 10.000,00 TL, davacı ... için 10.000,00 TL manevi tazminatın kaza tarihi olan 09/12/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine, davacı ... için uzuv kaybından dolayı 5.000,00 TL manevi zararın kaza tarihi olan 09/12/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine
+karar verilmiş; hüküm, taraf vekilleri tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi gerekmiştir.
+2-Manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkındaki hüküm kurulurken olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı ve bu sebeple tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli ve tarafların kusur durumu da gözönünde tutularak, 818 sayılı BK'nın 47. maddesindeki(6098 sayılı B.K.’nun 56. maddesi) özel haller dikkate alınarak, hak ve nasafet kuralları çerçevesinde bir sonuca varılmalıdır.
+Belirtilen hususlar dikkate alındığında, tarafların kusur durumu, davacıların kaza nedeniyle bebeklerini kaybetmiş olmaları ve davacı ...'nin maluliyeti dikkate alındığında davacılar için takdir olunan manevi tazminatın az olduğu görülmüş ve hakkaniyete uygun şekilde manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının REDDİNE,(2) nolu bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, aşağıda dökümü yazılı 1.280,75 TL kalan onama harcının temyiz eden davalı ...'dan alınmasına, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 24/01/2019 gününde oybirliğiyle karar verildi.
