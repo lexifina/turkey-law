@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2018/11524 E. , 2019/1008 K.
+
+"İçtihat Metni"BÖLGE ADLİYE
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+İLK DERECE
+MAHKEMESİ : İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... İcra Hukuk Mahkemesince verilen 29/09/2016 tarih ve 2015/112 E.-2016/113 K. sayılı talebinin reddine ilişkin karara karşı davacı tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 06/02/2017 tarih ve 2017/42 E.- 2017/265 K. sayılı kararı ile istinaf başvurusunun esastan reddine karar verildiği, kararın davacı tarafından temyizi ile Dairemizin 02/03/2018 tarih ve 2017/4142 E.-2018/2302 K. sayılı ilamı ile onandığı, bu defa davacı tarafından onama kararının kaldırılması talebiyle karar düzeltme dilekçesi verildiği anlaşılmaktadır.
+HMK'nun Geçici 3. maddesinde, "Bölge adliye mahkemelerinin, 26/09/2004 tarihli ve 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemeleri'nin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un Geçici 2. maddesi uyarınca Resmî Gazete’de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanun'un temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur." hükmü yer almaktadır. Dolayısıyla, karar düzeltme yolu 1086 sayılı HUMK ile düzenlenen bir kanun yolu olup, Bölge Adliye Mahkemelerinin göreve başlaması ile yürürlükten kalkmıştır. Bölge Adliye Mahkemelerince verilmiş ve Yargıtay tarafından onanmış kararlar, şekli anlamda kesinleşmiş olduğundan karar düzeltmeye tabi değildir. Bu nedenle davacının karar düzeltme istemi incelenemez.
+SONUÇ: 1-Yukarıda açıklanan nedenlerle, davacının karar düzeltme isteğini içeren dilekçesinin REDDİNE,
+2-HMK'nun 368. maddesi gereğince temyiz talebinin kötü niyetle yapıldığı anlaşılırsa, Yargıtay'ca 329. madde hükümleri uygulanır. Bölge Adliye Mahkemesi'nce verilen ve Yargıtay'ca temyiz incelemesi yapılan kararlara karşı karar düzeltme yolu bulunmadığı gibi davacının talebinin kötü niyetle yapıldığı anlaşıldığından, HMK'nun 368. maddesi yollaması ile 329/2. maddesi gereğince davacının takdiren 2.000,00 TL disiplin para cezası ile CEZALANDIRILMASINA, para cezasının mahal mahkemesince yerine getirilmesine, 24/01/2019 gününde oybirliğiyle karar verildi.
