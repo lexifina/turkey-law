@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2018/3612 E. , 2019/323 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : İstinaf isteminin düzeltilerek esastan reddi
+
+Rize Ağır Ceza Mahkemesi'nin 08/02/2018 gün, 2015/206 Esas, 2018/65 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 12.07.2108 gün, 2018/2283 Esas, 2018/2142 Karar sayılı "İstinaf talebinin düzeltilmek suretiyle reddi'' kararına karşı, sanık ... ve savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+I-) Sanık ... hakkında mağdurlar ...,'a yönelik ayrı ayrı kişiyi hürriyetinden yoksun kılma suçundan mahkumiyetine dair kurulan yerel mahkeme hükmüne ilişkin “Düzelterek istinaf isteminin esastan reddi” kararına yönelik temyiz isteminin incelenmesinde,
+Hükmolunan cezaların tür ve sürelerine göre, kişiyi hürriyetinden yoksun kılma suçundan “Düzeltilerek istinaf isteminin esastan reddine” dair kurulan istinaf hükmünün kesin olduğu anlaşıldığından, 5271 sayılı CMK'nin 286/1-a-b ve 298/1. maddeleri uyarınca sanık ... savunmanının temyiz isteminin REDDİNE,
+II-) Sanık ... hakkında mağdur ...'ya yönelik nitelikli yağma suçundan mahkumiyetine dair kurulan yerel mahkeme hükmüne ilişkin “Düzeltilerek istinaf isteminin esastan reddi” kararına yönelik temyiz isteminin incelenmesinde ise;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf talebinin düzeltilmek suretiyle reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... ve savunmanının, temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 4. Ceza Dairesi'nin 12.07.2108 gün, 2018/2283 Esas, 2018/2142 Karar sayılı “Düzeltilerek istinaf isteminin esastan reddi” kararının tebliğnameye uygun olarak ONANMASINA, 28.01.2019 tarihinde oy birliğiyle karar verildi.
