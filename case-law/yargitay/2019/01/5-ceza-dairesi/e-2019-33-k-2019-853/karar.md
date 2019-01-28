@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/33 E. , 2019/853 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 29. Ağır Ceza Mahkemesiyle Afyonkarahisar 2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Ankara 29. Ağır Ceza Mahkemesinin 2018/1263 Esas sayılı davası ile Afyonkarahisar 2. Ağır Ceza Mahkemesinin 2018/677 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Ankara 29. Ağır Ceza Mahkemesinin 30/11/2018 gün ve 2018/1263 E. 2018/490 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Ankara 29. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 28/01/2019 tarihinde oy birliğiyle karar verildi.
