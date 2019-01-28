@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/36 E. , 2019/856 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, suç işlemek amacıyla kurulan örgüte üye olma ve haberleşmenin gizliliğini ihlal suçlarından sanık ... hakkında yapılan yargılama sırasında; Bolu Ağır Ceza Mahkemesiyle İzmir 9. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Bolu Ağır Ceza Mahkemesinin 2018/345 Esas sayılı davası ile İzmir 9. Ağır Ceza Mahkemesinin 2018/555 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Bolu Ağır Ceza Mahkemesinin 04/10/2018 gün ve 2018/345 E. 2018/229 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Bolu Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 28/01/2019 tarihinde oy birliğiyle karar verildi.
