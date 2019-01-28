@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2016/4570 E. , 2019/1194 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+TEMYİZ EDENLER : Sanıklar
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 karar sayılı iptal kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-... Asliye Ceza Mahkemesi'nin 09/11/2006 tarihli ve 2006/121 Esas, 2006/765 Karar sayılı ilamından dolayı sanık ...’ın mükerrir olduğu belirtilmiş ise de, anılan ilamda birden fazla mahkumiyet hükmü bulunduğundan, 5275 Sayılı Kanun'un 108/2.maddesi uyarınca daha ağır cezayı içeren resmi belgede sahtecilik suçundan verilen mahkumiyet hükmünden dolayı sanık hakkında tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi
+2-Sanık ...'a ait adli sicil kaydında yer alan,... Asliye Ceza Mahkemesi’nin 16.10.2006 tarih 2003/1296 Esas ve 2006/836 Karar sayılı ilamına konu 4926 sayılı kanuna muhalefet suçundan doğrudan verilen 25 TL adli para cezasının hüküm tarihinde miktarı itibariyle 1412 sayılı CMUK'nın 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 305. maddesi gereğince kesin nitelikte olduğu, sanığın suç tarihi itibari ile de adli sicil kaydında tekerrüre esas nitelikte başkaca bir mahkumiyet kaydının bulunmadığının anlaşılması karşısında; kesin nitelikte olan hükümlülüğün tekerrüre esas alınamayacağı gözetilmeden, sanık hakkında tekerrüre esas mahkumiyeti bulunduğu gerekçesiyle, TCK’nın 58. maddesi uyarınca cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+
+Bozmayı gerektirmiş, sanıkların temyiz itirazları, bu itibarla yerinde görüldüğünden hükümlerin 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA; ancak bu aykırılıkların aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanıklar hakkında kurulan hükümlerdeki tekerrür uygulamasına ilişkin bölümlerin çıkarılmasına, sanık ... hakkında... Asliye Ceza Mahkemesi'nin 09/11/2006 tarihli ve 2006/121 Esas, 2006/765 Karar sayılı resmi belgede sahtecilik suçundan verilen 1 yıl 8 ay hapis cezası tekerrüre esas alınarak 5237 sayılı TCK'nın 58/6. maddesi gereğince sanık hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına karar verilmek suretiyle diğer yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 28/01/2019 gününde oybirliğiyle karar verildi.
