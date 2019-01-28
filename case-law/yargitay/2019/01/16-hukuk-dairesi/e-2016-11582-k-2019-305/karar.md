@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/11582 E. , 2019/305 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- ... 116 ada 4, 7, 11, 12, 14, 16, 19, 20, 29, 117 ada 3, 5, 6, 7, 8, 402 ada 3, 6, 403 ada 2, 4, 408 ada 3, 425 ada 16, 17, 19, 23 parsel sayılı taşınmazlar ile Yenimahalle; 165 ada 13, 15, 16, 19, 20, 301 ada 1, 3, 4, 5 parsel sayılı taşınmazlar ile bu taşınmazlardan 116 ada 11 parselin 75 ada 1 parselden; 116 ada 12 parselin 75 ada 2 parselden; 116 ada 14 parselin 75 ada 5 parselden; 116 ada 16 parselin 75 ada 7 parselden; 116 ada 19 parselin 114 ada 6 parselden; 116 ada 20 parselin 114 ada 7 parselden; 116 ada 29 ve 408 ada 3 parselin 115 ada 2 parselden; 117 ada 5, 6, 7, 8 parselin 117 ada 1 parselden; 402 ada 3, 6, 403 ada 2, 4, 408 ada 3, 425 ada 16, 17, 19, 23 parsellerin ise 114 ada 2 parselden ifrazen oluştukları da göz önüne alınarak ifrazen oluştukları taşınmazların tesislerinden itibaren tüm tedavüllerini içerir tapu kayıtları ile taşınmazların tesis edildikten sonra satışa konu edildikleri anlaşıldığından bu satışlara ait akit tablolarının ve satışlar vekil aracılığı ile yapılmış ise sözü edilen vekaletname örneklerinin eksiksiz olarak;
+2- ... 116 ada 11 parsel sayılı taşınmazın ifrazen geldisi olan 75 ada 1 parsele ait; 116 ada 14 parsel sayılı taşınmazın ifrazen geldisi olan 75 ada 5 parsele ait ve 116 ada 16 parsel sayılı taşınmazın geldisi olan 75 ada 7 parsele ait kadastro tutanağının getirtilerek dosya içerisine konulması; bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 28.01.2019 gününde oybirliğiyle karar verildi.
