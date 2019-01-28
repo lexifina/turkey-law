@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2018/19292 E. , 2019/863 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 19.03.2013 tarihli ve 2012/2208 Esas, 2013/6051 Karar sayılı kararı ile onama kararı verilmiş, Yargıtay Cumhuriyet Başsavcılığının 2018/97236 sayılı itiraz yazısı ile Dairemizin anılan ilamının kaldırılarak hükmün bozulması istemiyle itirazda bulunulmuştur.
+Yapılan yeniden inceleme sonucunda, Yargıtay Cumhuriyet Başsavcılığının itirazına ilişkin kararın nakil aracının müsadaresi yönünden kaldırılarak;
+Sanığın sürücülüğünü yaptığı ... plaka sayılı 1998 model kamyonette ihbar üzerine yapılan aramada 6900 karton kaçak sigara ele geçirildiği olayda, aracın ruhsat sahibi ...'in aşamalardaki beyanlarında sanığı tanımadığını ve adına sahte ruhsat çıkarıldığını ifade etmesi, sanığın haricen satın aldığını savunduğu araca yönelik düzenlenen Gümrük İdaresinin 19.11.2018 tarihli yazısı ile Van İl Emniyet Müdürlüğünün 25.03.2010 tarihli tespitine göre ise suçta kullanılan aracın gerçek plakasının 34 BM 9771 olduğu ve söz konusu araç ile ilgili suç tarihinden önce çalıntı kaydı bulunduğunun bildirildiği anlaşılmış olmakla,
+... plaka sayılı aracın kayıt maliki olan ... Mad.San. ve Tic.Ltd.Şti. adına kayıtlı olduğu gözetilerek ilgili firma yetkilisi dinlenip kaçak eşya taşımada kullanılan 1998 model Mitsubishi marka kamyonet ile çalıntı kaydı olduğu belirtilen 2004 model kamyonetin aynı araçlar olup olmadığı yönünde beyanının alınması, yine müsadereye konu nakil aracının gerekirse yerinde tespiti ile üzerinde bilirkişi incelemesi yaptırılarak çalıntı kaydı olduğu iddia edilen araç ile suçta kullanılan aracın özelliklerinin örtüşüp örtüşmediği yönünden rapor aldırılması ve aracın nasıl tescil edildiği araştırılarak trafik tescil kayıtlarının tüm geldileri ile birlikte celbi ile iyi niyetli 3. kişiye ait olup olmadığının tespit edilmesi yönü ile hükmün 5320 sayılı Yasanın 8/l. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321. maddesi uyarınca sadece nakil aracının müsaderesi yönünden BOZULMASINA, 28.01.2019 tarihinde oy birliğiyle karar verildi.
