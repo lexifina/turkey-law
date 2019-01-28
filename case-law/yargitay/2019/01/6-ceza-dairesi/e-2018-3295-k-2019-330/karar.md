@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2018/3295 E. , 2019/330 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf isteminin esastan reddi
+
+... 14. Ağır Ceza Mahkemesinin 09/05/2018 günlü ve 2017/235 Esas, 2018/173 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu yargılama giderlerinin CMK’nin 324/4. maddesine göre 6183 sayılı Kanunun 106. maddesinde belirlenen terkin miktarı olan tutarın altında kalması nedeniyle verilen 29/06/2018 gün ve 2018/1951 Esas, 2018/1590 Karar sayılı "Düzeltilerek İstinaf başvurusunun esastan reddine" dair kararına karşı, sanık ... savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 29/06/2018 gün ve 2018/1951 Esas, 2018/1590 Karar sayılı düzeltilerek esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 28/01/2019 tarihinde oy birliğiyle karar verildi.
