@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2018/3596 E. , 2019/333 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstitaf isteminin esastan reddi
+
+Sanıkların mağdurun aracı ile araç içerisinde bulunan cep telefonu, 1.800 TL parasını ve bankamatik kartını yağmaladıkları, aracın hasarlı şekilde bulunduğu, cep telefonunun ise sanıkların kaldıkları pansiyon odasının çöp kutusunda yapılan aramada ele geçirilerek, mağdura iade edildiği dikkate alındığında, sanık ...'nin kovuşturma aşamasında ödediği 6.000 TL'nin kısmi iade sayılacağı, katılanın da sanık ... dışındaki diğer sanıklar hakkında etkin pişmanlık hükümlerinin uygulanmasına muvafakat etmediğinin anlaşılması karşısında; tebliğnamedeki bozma istemli görüşe iştirak edilmemiştir.
+... 5. Ağır Ceza Mahkemesi'nin 30/03/2018 gün, 2017/345 Esas, 2018/113 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar ... ve ... savunmanlarının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 8.Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 29.06.2018 gün, 2018/1524 Esas, 2018/1517 Karar sayılı "İstinaf başvurusunun esastan reddine'' dair kararına karşı, sanıklar ... ve ... ve savunmanlarınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Sanıklar ... ve ... hakkında katılan ...'a yönelik yağma suçundan kurulan hükmün incelenmesinde,
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ... ve ... ile savunmanlarının, temyiz itirazlarının CMK'nin 302/1.maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 8. Ceza Dairesi'nin 29.06.2018 gün, 2018/1524 Esas, 2018/1517 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 28.01.2019 tarihinde oy birliğiyle karar verildi.
