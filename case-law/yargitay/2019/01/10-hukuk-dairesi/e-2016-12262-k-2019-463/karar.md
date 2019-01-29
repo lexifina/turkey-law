@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/12262 E. , 2019/463 K.
+
+"İçtihat Metni"... adına Av. ... ile ... mirasçıları 1-... 2-... adlarına Av. ... 3-... adına Av. ... 4-...
+aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 23/02/2016 günlü ve 2006/54 E. - 2016/75 K. sayılı hükmün, davacı Kurum avukatları ile ... mirasçıları ..., ..., ... avukatları ve ...
+tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dairemizin 15/01/2019 tarihli geri çevirme kararı ile ... Asliye Ceza Mahkemesi ve ... 3. Ağır Ceza Mahkemesi'nin 2013/50 E. sayılı dosyası, olayla ilgili varsa SGK Müfettiş Raporu ve kazalı ... ile kazada vefat eden ...'ın sicil dosyasının aslı ya da onaylı suretinin celbi ile iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 29/01/2019 gününde oybirliğiyle karar verildi.
