@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/14022 E. , 2019/939 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında; Kütahya 2. Ağır Ceza Mahkemesiyle Ankara 29. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Kütahya 2. Ağır Ceza Mahkemesinin 2018/209 Esas sayılı dava ile Ankara 29. Ağır Ceza Mahkemesinin 2018/358 Esas sayılı davanın BİRLEŞTİRİLMESİNE, Kütahya 2. Ağır Ceza Mahkemesinin 2018/209 E. 2018/258 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Kütahya 2. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 29/01/2019 tarihinde oy birliğiyle karar verildi.
