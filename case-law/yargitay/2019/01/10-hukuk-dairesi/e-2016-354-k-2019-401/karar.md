@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/354 E. , 2019/401 K.
+
+"İçtihat Metni"... İnşaat Ltd. Şti. ile ... adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 04.03.2015 günlü ve 2013/9E., 2015/179 K. sayılı hükmün, davacı şirket ve davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dava dosyasından, 5510 sayılı Yasanın 85. maddesinde yer alan eksik işçilik borç tahakkuk işlemine karşı yapılan itiraz prosedürü çerçevesinde, davacı şirketin itirazı üzerine kurumca alınan 15.11.2012 tarihli Fark Prim Tahakkuk Ünite İtiraz Komisyon Kararının davacı şirkete usulünce tebliğ edildiğine dair tebligat parçasının veya iadeli taahhütlü gönderi parçasının kurumdan sorularak, işbu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 29.01.2019 gününde oybirliğiyle karar verildi.
