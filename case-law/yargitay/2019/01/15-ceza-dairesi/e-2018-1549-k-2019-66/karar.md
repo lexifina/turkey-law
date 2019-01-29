@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/1549 E. , 2019/66 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından, sanık hakkında verilen mahkumiyet hükümleri, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Sanığın, Aksaray’da galericilik yapan katılandan, suça konu ... plakalı aracı haricen satın almasına ve bedelini ödememesine rağmen, daha sonra katılana ait üzerinde başka birine ait fotoğraf bulunan sahte nüfus cüzdanı ile Bakırköy 5. Noterliği’nin 01/02/2008 tarihli satış sözleşmesi ile yine üzerinde başkasına ait fotoğraf bulunan ... isimli kişiye sattığı, bu surette sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia olunan somut olayda, sanığın tüm aşamalarda suçlamaları kabul etmediğine, katılandan bu şekilde bir araç satın almadığına ilişkin istikrarlı savunmaları, bu savunmaları doğrular içerikte suça konu satış sözleşmesindeki yazı ve imzaların sanığın eli ürünü olmadığına dair Adli Tıp Kurumu raporları, suça konu aracın trafik kaydının halen katılan adına görünmesi ve katılanın iddia ettiği haricen satışa ilişkin her hangi bir somut delil sunamaması karşısında, sanığın cezalandırılabilmesi için her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediği tüm dosya kapsamından anlaşıldığından, sanık hakkında verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin suçun sübut bulduğuna ve eksik incelemeye yönelik temyiz itirazının reddiyle hükümlerin ONANMASINA, 29/01/2019 tarihinde oybirliğiyle karar verildi.
