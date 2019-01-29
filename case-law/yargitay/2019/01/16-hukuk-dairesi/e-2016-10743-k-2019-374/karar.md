@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/10743 E. , 2019/374 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 29.01.2019 gün ve saatte temyiz eden ... vd. vekili Avukat ... ile aleyhine temyiz istenilen ... vd. vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sonucunda ... Köyü çalışma alanında ve tapuda davacılar ... ve müşterkeleri adına kayıtlı bulunan eski 1335 parsel sayılı 12760 metrekare yüzölçümündeki taşınmaz, 134 ada 18 parsel numarasıyla ve 25.051,61 metrekare yüzölçümlü olarak; davalılar ... ve müşterekleri adına tapuda kayıtlı bulunan eski 1336 parsel sayılı 25420 metrekare yüzölçümündeki taşınmaz, 134 ada 17 parsel numarasıyla ve 25.051,61 metrekare yüzölçümlü olarak tescil edilmiştir. Davacı ... , ... ve ..., uygulama kadastrosu sırasında kendilerine ait taşınmazın yüzölçümünün eksildiği ve sınırının yanlış belirlendiği, eksikliğin ve yanlışlığın davalılara ait taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 2.037,00 TL vekalet ücretinin davacıdan alınarak, duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 29.01.2019 gününde oybirliği ile karar verildi.
