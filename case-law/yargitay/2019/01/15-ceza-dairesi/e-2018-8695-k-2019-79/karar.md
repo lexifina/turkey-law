@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/8695 E. , 2019/79 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Görevsizlik
+
+Dolandırıcılık suçundan sanık hakında açılan kamu davasında, eylemin nitelikli dolandırıcılık suçunu oluşturduğundan bahisle mahkemece ağır ceza mahkemesine verilen görevsizlik kararı, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın yokluğunda verilen görevsizlik kararına karşı, sanık müdafiinin kararın tebliğ edildiği 13/01/2018 tarihinden itibaren yedi günlük yasal süresi geçtikten sonra 26/01/2018 tarihinde temyiz etmiş ise de; hükümden önce 05/08/2017 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Kanun'un 21. maddesi ile 5271 sayılı CMK'nın 291. maddesinin birinci fıkrasında yedi gün olarak öngörülen temyiz süresinin on beş gün olarak değiştirildiği; ancak bölge adliye mahkemelerinin faaliyete geçtiği 20/07/2016 tarihinden önce verilen ve Yargıtay'dan geçen dosyalar hakkında 5320 sayılı Yasanın 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'un 305 ila 326. maddelerinin uygulanması gerektiği ve 1412 sayılı CMUK'un 310. maddesi uyarınca da temyiz süresinin bir hafta olduğu gözetilmeden, hükümde temyiz süresinin 15 gün olarak yazılması suretiyle sanık müdafiinin yanıltılması nedeniyle, sanık müdafiinin temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+5271 sayılı CMK'nın 5. maddesine göre “görevsizlik” kararına karşı itiraz yolu açık olup temyiz olanağı bulunmadığından 5271 sayılı CMK' nın 264. maddesi uyarınca kabul edilebilir bir başvuruda kanun yolunda merciin belirlenmesinde yanılma, başvuranın haklarını ortadan kaldırmayacağından temyiz dilekçesinin itiraz dilekçesi olarak kabulü ile görevli ve yetkili ilk derece mahkemesince itiraz konusunda inceleme yapılması için, dosyanın incelenmeksizin iade edilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 29/01/2019 tarihinde oybirliğiyle karar verildi.
