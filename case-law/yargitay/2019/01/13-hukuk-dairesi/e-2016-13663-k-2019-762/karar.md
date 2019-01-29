@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2016/13663 E. , 2019/762 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki ayıplı mal davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalılar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, 27.10.2010 tarihinde davalılardan dava konusu otomobili satın almış olduğunu, aracın kullanılmaya başlanıldığı ilk andan itibaren değişik bölümlerinde ortaya çıkan arızalar ve fonksiyonların yerine getirilmemesi sebepleriyle sayısız defa servise götürülmek zorunda kalındığını, araçtan beklenen faydanın elde edilemediğini ve bu haliyle ayıplı olduğunu ileri sürerek, ayıplı ürünün ayıpsız misli ile değişimine veya muadili aracın sıfır kilometre rayiç değerinin davalılardan tahsiline karar verilmesini dilemiştir.
+Davalılar, davanın reddi gerektiğini savunmuşlardır.
+Mahkemece; davanın kabulü ile ... plaka sayılı dava konusu ... marka Fusion Comfort 1.4 tipindeki aracın davalılar tarafından ayıpsız misli ile değiştirilmesine karar verilmiş; hüküm, davalılar tarafından temyiz edilmiştir.
+1-Davacı, davalılardan satın aldığı araçta üretim hatası bulunduğunu belirterek, aracın misli ile değişimi ya da bedel iadesi talebiyle bu davayı açmıştır. Dosyadaki bilirkişi raporundan araçta üretim hatası olduğu anlaşılmış olup, Mahkemece dava kabul edilmiştir. İlk derece yargılama makamınca dosyaya kazandırılan ek raporlarında bilirkişiler dava konusu otomobilin davacı tüketici kullanımındayken 25.09.2012 tarihli onarım faturasından anlaşılacağı üzere ön taraftan darbe almış olduğunu ve onarıma rağmen bu kazanın aracın genel değerinde 3.000,00.-TL kadar bir azaltma yaratmış bulunduğu tespitinde bulunmuşlardır. Bu kaza nedeniyle meydana gelen değer kaybı araç ayıplı da olsa ürünün satıcısına ve ithalatçısına yüklenemez. O halde, mahkemece, aracın geçirdiği bu kaza nedeniyle uğradığı değer kaybının davalılara ödenmesi şartıyla, davanın kabulüne karar verilmelidir.
+2-Bozma nedenine göre, davalıların diğer temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davalılar yararına BOZULMASINA, 2. bent gereğince davalıların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 29/01/2019 gününde oybirliğiyle karar verildi.
