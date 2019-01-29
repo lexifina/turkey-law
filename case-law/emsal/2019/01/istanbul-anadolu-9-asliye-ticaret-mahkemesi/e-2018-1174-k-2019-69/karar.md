@@ -1,0 +1,21 @@
+T.C. İstanbul Anadolu 9. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2018/1174 Esas
+KARAR NO : 2019/69
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 19/10/2018
+KARAR TARİHİ : 29/01/2019
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+DAVA: Davacı vekili dava dilekçesinde özetle; müvekkil şirketin yurtiçi taşımacılık faaliyetleri yürütmekte, organize etmekte olduğunu, müvekkil şirket bu faaliyet çerçevesinde davalı şirkete icra takibine dayanak teşkil eden faturalar konusu hizmetleri verdiğini, belirtilen faturalar tanzim edildikleri tarih itibarı ile davalı firmaya gönderilmiş olup faturaya herhangi bir itirazda bulunulmadığı gibi iade de edilmediği, yani söz konusu fatura konusu borcun davalı tarafın kabulünde olup alacağın varlığının sabit olduğunu, zaten söz konusu borcun ödenmesi konusunda taraflar arasında görüşmeler yapılmış olup davalı firmanın borca herhangi bir itirazının söz konusu olmadığını, fakat buna rağmen borcu ödemediklerini, müvekkilin defalarca bildirimine rağmen icra takibi konusu borçları ödemediğini,hal böyle iken fatura konusu alacak tahsili için son çare olarak icra takibi başlatıldığında davalı tarafın borçları olmadığını, takibe ve asıl alacak bedeline itiraz etmediklerini şeklindeki itirazlarının tamemen gerçekdışı beyanlara dayalı alacağın tahsilini geciktirmeyi amaçlayan iyi niyetten yoksun bir girişim olmakta öteye geçemeyeceğini, müvekkil tarafından İstanbul Anadolu 21. İcra Müdürlüğü'nün --------- Esas sayılı dosyası tahtında icra takibi başlatılmış olup işbu dosyadan gönderilen ödeme emrine borçlunun itirazı sebebiyle takibin durdurulmuş olduğundan dava açma zaruretinin doğduğunu, tüm bu sebeplerle davanın kabulüne karar verilmesini arz ve talep etmiştir.
+CEVAP : Davalı vekilinin dava dosyasına cevap dilekçesi sunmadığı anlaşılmıştır.
+İNCELEME VE GEREKÇE :
+Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir(HMK m.307). Feragat, dilekçeyle veya yargılama sırasında sözlü olarak yapılabileceği gibi, hüküm ifade edebilmesi de karşı tarafın ve mahkemenin muvafakatine bağlı değildir, ancak feragat kayıtsız ve şartsız olmalıdır(HMK m.309). Feragat, hüküm kesinleşinceye kadar her zaman yapılabilir(HMK m.310) ve kesin hüküm gibi hukuki sonuç doğurur(HMK m.311).
+Vekilin davadan feragat etmesi halinde, bu konuda vekaletnamesinde özel yetki bulunmalıdır(HMK m.74).
+Feragat beyanında bulunan taraf, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkûm edilir(HMK m.312).
+Yargı yetkisini, Anayasanın 9. Maddesine göre, Türk Milleti adına kullanan Mahkememizce, uyuşmazlık konusu hakkında, yapılan açık duruşmalar ve yargılama sonunda(Ay. m.141); toplanan deliller, feragat, iddia ve savunmalar ile tüm dosya mündericatı incelenip hep birlikte değerlendirildiğinde; davacı taraf dilekçe ile kayıtsız ve şartsız olarak yargılama sırasında davasından feragat ettiğini bildirdiğinden, feragat beyanının yasal şartları taşıdığı sonuç ve vicdani kanaatine(Ay. m.138) varılarak yargılama giderleri davacı üzerinde bırakılarak davanın reddine karar vermek gerekmiş ve aşağıdaki şekilde hüküm tesis edilmiştir.
+TÜRK MİLLETİ ADINA
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+1-Feragat nedeni ile davanın REDDİNE,
+2-Yapılan yargılama giderlerinin davacı üzerinde bırakılmasına,
+3-Harçlar Yasası uyarınca alınması gereken 35,90 TL karar ve ilam harcının peşin alınan 185,46 TL harcın mahsubu ile, fazla yatırılan 149,56 TL harcın karar kesinleştiğinde ve istem halinde davacıya iadesine
+4-Davacı tarafça yatırılan gider avansının kullanılmayan kısmının karar kesinleştiğinde ve istemi halinde davacıya iadesine,
+Dair, tarafların yokluğunda, gerekçeli kararın taraflara tebliğinden itibaren 2(iki) hafta içinde Mahkememize veya Mahkememize gönderilmek üzere bulunulan yer yada başka bir yer Asliye Ticaret Mahkemesine verilecek bir dilekçe ile başvurmak ve istinaf harç ve masraflarını karşılamak koşulu ile İstanbul Bölge Adliye Mahkemesi'ne istinaf yasa yolunun açık olduğu, istinaf dilekçesinde istinaf yoluna başvuru konusu edilen hususlar ile nedenlerinin belirtilmesinin gerektiği, süresi içerisinde karara karşı istinaf yoluna başvurulmaması halinde hükmün kesinleşeceği ve infaz edilebileceği açıklanmak suretiyle dosya üzerinden karar verildi.. 29/01/2019
