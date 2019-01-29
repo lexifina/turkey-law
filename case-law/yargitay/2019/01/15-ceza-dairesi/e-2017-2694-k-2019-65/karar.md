@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/2694 E. , 2019/65 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, vergi usul kanununa muhalefet
+HÜKÜM : Sanık hakkında, nitelikli dolandırıcılık suçundan TCK'nın 158/1-e-son, 168/1, 62, 52 ve CMK 231. maddeleri gereğince hükmün açıklamasının geri bırakılmasına, vergi usul kanununa muhalefet suçundan 213 sayılı VUK'un 359/b, TCK'nın 62 ve 53. maddeleri gereğince mahkumiyetine
+
+Sanık hakkında, vergi usul kanununa muhalefet suçundan verilen mahkumiyet hükmü ile nitelikli dolandırıcılık suçundan verilen hükmün açıklanmasının geri bırakılması kararı sanık müdafii tarafından, vergi usul kanununa muhalefet suçundan verilen mahkumiyet hükmü ise, katılan vekili tarafından vekalet ücreti yönünden temyiz edilmekle dosya incelenerek gereği düşünüldü.
+Ayrıntıları Ceza Daireleri Başkanlar Kurulu'nun 14/05/2013 tarih ve 20-26 E, K sayılı ve bu konudaki benzer kararlarında belirtildiği üzere; sanık hakkında vergi usul kanununa muhalefet ve nitelikli dolandırıcılık suçlarından kamu davası açıldığı, yapılan yargılama sonucunda da vergi usul kanununa muhalefet suçundan mahkumiyet, nitelikli dolandırıcılık suçundan ise hükmün açıklanmasının geri bırakılmasına karar verildiği, hükmün açıklanmasının geri bırakılmasına dair kararın ise CMK'nın 231/12. maddesi uyarınca itiraza tabi olup, temyizinin mümkün bulunmadığı ve Dairelerin görevlerinin belirlenmesinde dikkate alınamayacağı, sanık hakkında vergi usul kanununa muhalefet suçundan verilen mahkumiyet hükmünün ise temyize tabi olduğu anlaşılmakla;
+İddianamedeki sevk maddeleri ve nitelendirmeye, temyizin kapsamına ve Yargıtay Kanunu'nun Değişik 14. maddesine göre, temyiz incelemesinin Yüksek (11.) Ceza Dairesinin görevi dahilinde olduğu anlaşılmakla; dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye TEVDİİNE, 29/01/2019 tarihinde oybirliğiyle karar verildi.
