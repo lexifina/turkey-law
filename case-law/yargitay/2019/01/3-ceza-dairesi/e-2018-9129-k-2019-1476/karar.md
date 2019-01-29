@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2018/9129 E. , 2019/1476 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı kararı ile TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazların reddine, ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken, Sarıyer 3. Asliye Ceza Mahkemesinin 17.06.2009 tarih 2008/82 Esas, 2009/329 Karar sayılı ilamı uyarınca hükmolunan erteli 1 yıl 8 ay hapis cezasında 1 yıl denetim süresi belirlendiği ve bu kararın 10.09.2009 tarihinde kesinleşmesinden sonra 10.09.2010 tarihinde infaz edilmiş sayılacağı, TCK'nin 58/2-b maddesi uyarınca bu infaz tarihi üzerinden 3 yıllık süre geçtikten sonra tarihinde dosyaya konu suçun işlenmesi nedeniyle söz konusu ilamın tekerrüre esas olmadığı, ancak sanığın adli sicil kaydında bulunan Gaziosmanpaşa 1 Sulh Ceza Mahkemesinin 27.10.2011 tarihinde infaz edilen, 08.10.2008 tarih 2007/211 Esas - 2008/1006 Karar sayılı ilamı ile hükmedilen denetimli serbestlik ve tedavi ihlali nedeniyle infaz edilen 1 yıl hapis cezasının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 Sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılama gerektirmediğinden 1412 Sayılı CMUK'un 322. maddesi gereğince hüküm fıkralarının tekerrür hükümlerinin uygulanmasına ilişkin kısımlarının karar metninden çıkarılarak yerine " Gaziosmanpaşa 1 Sulh Ceza Mahkemesinin 27.10.2011 tarihinde infaz edilen, 08.10.2008 tarih 2007/211 Esas-2008/1006 Karar sayılı ilamı ile denetimli serbestlik ve tedavi ihlali nedeniyle infaz edilen 1yıl hapis cezasının tekerrüre esas alınması " şeklinde cümleninin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 29.01.2019 gününde oy birliğiyle karar verildi.
