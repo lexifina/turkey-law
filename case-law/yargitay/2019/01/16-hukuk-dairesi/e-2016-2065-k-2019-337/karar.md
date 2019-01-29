@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/2065 E. , 2019/337 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında... Köyü çalışma alanında bulunan dava ve temyize konu 109 ada 4 parsel sayılı 7.486,52 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... Argin adına tespit edilmiştir. Davacı Hazine, çekişmeli taşınmazın devletin hüküm ve tasarrufu altındaki yerlerden olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 109 ada 4 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Mahkemece, çekişmeli taşınmazın tarım arazisi olduğu ve davalı taraf lehine zilyetlikle edinme koşullarının gerçekleştiği gerekçesiyle yazılı şekilde karar verilmiştir. Ne var ki, çekişmeli taşınmaz güney, kuzey, doğu ve batı sınırında mera parselleri ile çevrilidir. Meralar kullanım şekli itibariyle bütünlük arz eder. Bu haliyle komşu mera parsellerinin ortasında kalan çekişmeli taşınmazın özel mülk olduğunu kabul etmek, meraların kullanım özelliğine ve arazinin konumuna uygun düşmemektedir. Hal böyle olunca, mahkemece taşınmazın meradan açma olduğu göz önüne alınarak davanın kabulüne, çekişmeli taşınmazın mera olarak sınırlandırılmasına karar verilmesi gerekirken bu yön göz ardı edilerek yazılı şekilde hüküm kurulması isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, 29.01.2019 gününde oybirliğiyle karar verildi.
