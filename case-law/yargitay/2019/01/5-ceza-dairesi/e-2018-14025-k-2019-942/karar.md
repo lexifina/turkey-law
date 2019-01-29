@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/14025 E. , 2019/942 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanıklar ... ve Ahmet İnan hakkında yapılan yargılama sırasında; Muş 2. Ağır Ceza Mahkemesi ile Diyarbakır 4. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunmadığı anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, Muş 2. Ağır Ceza Mahkemesinin 2018/441 Esas sayılı davası ile Diyarbakır 4. Ağır Ceza Mahkemesinin 2017/653 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, Muş 2. Ağır Ceza Mahkemesinin 2018/441 E. ve 2018/461 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 29/01/2019 tarihinde oy birliğiyle karar verildi.
