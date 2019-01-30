@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2017/1522 E. , 2019/815 K.
+
+"İçtihat Metni" ... vekili avukat ... ile ... Tic. ve San. A.Ş. vekili avukat ... aralarındaki dava hakkında ... 1. Asliye Hukuk Mahkemesinden verilen 05/10/2016 tarih ve 2016/189-2016/410 sayılı hükmün davalı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı Asil ... geldi. Karşı taraftan gelen olmadığından onun yokluğunda duruşmaya başlanılmış ve hazır bulunanın sözlü açıklaması dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşuldu.
+K A R A R
+İncelemeye tabi tutulan alacak davasının mevcut fiziki halinin, bozma ilamı ve sonrası evrakları içerdiği ne var ki, lahiyalar sürecini ve delilleri ihtiva eden bozma önceki aşamasını içermediği belirlenmiş olup, dosyanın muhtemel eklerinin gönderilmediği anlaşılmakla temin edilerek gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 30/01/2019 gününde oybirliğiyle karar verildi.
