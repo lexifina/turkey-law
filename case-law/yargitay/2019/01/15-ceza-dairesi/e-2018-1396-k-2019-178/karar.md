@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/1396 E. , 2019/178 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlileri ile ilişkisi olduğundan bahisle bir işin gördürüleceği vaadiyle dolandırıcılıka
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Haklarında verilen mahkumiyet hükümleri kesinleşen sanıklar ... ve ...'un intiko.com isimli İnternet sitesine anahtar teslimi çiftlik inşaatı yaptıkları, kredi ve diğer işlemleri takip ettiklerine dair ilan verdikleri, sanık ...'in temyiz dışı diğer sanıkların yanında maaşlı inşaat mühendisi olarak çalıştığı, sanığın temyiz dışı diğer sanıklarla birlikte çiftlik yaptırmak isteyen katılanlara "Türkiye çapında bir firma olduklarını, birçok ilde modern hayvan çiftlikleri kurduklarını, ...'un Tarım Bakanı ...'in yeğeni olduğunu, başbakan ...'la sürekli birebir görüştüklerini, kendilerine başbakan tarafından 10.000.000,00 TL özel bütçe ayrıldığını, bu bütçeyi güvenilir bildik kişilere kullanacaklarını, hazırladıkları projelere bu kaynaktan para aktarılacağını, Ilgaz'da kuracakları çiftliğin açılışına Tarım Bakanı ...'i davet ettiklerini" söyleyerek güven oluşturmak suretiyle menfaat temin ederek üzerine atılı nitelikli dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanları, tanık ifadeleri ve dosya kapsamından; sanığın savunmasının aksine üzerine atılı suçu işlediğine dair mahkumiyete yeter kesin ve inandırıcı delil bulunmadığı gerekçesiyle verilen beraat hükmünde bir isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 30.01.2019 tarihinde oy birliğiyle karar verildi.
