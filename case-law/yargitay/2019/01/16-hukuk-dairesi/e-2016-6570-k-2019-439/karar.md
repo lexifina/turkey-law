@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/6570 E. , 2019/439 K.
+
+"İçtihat Metni"
+MAHKEMESİ : KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Mahallesi çalışma alanında bulunan 153 ada 34 parsel sayılı 3.382,79 metrekare yüzölçümündeki taşınmaz, Asliye Hukuk Mahkemesinde dava konusu olduğundan söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Davacı ... ve arkadaşları, çekişmeli taşınmazın kamulaştırılarak Hazine adına tescil edildiğini ve bedellerinin ileride çıkacak hak sahiplerine ödenmek üzere bankaya bloke edildiğini ve halen kendilerine ödenmediğini ileri sürerek çekişmeli taşınmazda malik olarak hak sahibi olduklarının tespitine karar verilmesi istemiyle Asliye Hukuk Mahkemesinde dava açmışlardır. Mahkemece, önceki tarihli Asliye Hukuk Mahkemesinin görevsiz olduğuna ilişkin bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, çekişmeli 153 ada 34 parsel sayılı taşınmazın Hazine adına tapuya kayıt ve tesciline, taşınmazın tamamı 8 pay kabul edilmek suretiyle 2 hissesinin malik ve hak sahipliğinin ...'a, kalan 1’er hissesinin malik ve hak sahipliğinin Seher, Melek, Naile, Mevlüt, Hulusi ve ... olduğunun tespitine karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 30.01.2019 gününde oybirliği ile karar verildi.
