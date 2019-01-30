@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/2598 E. , 2019/183 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Sanıkların güveni kötüye kullanma suçundan beraatlarına ilişkin hükümler, o yer Cumhuriyet Savcısı ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan ...'nın, Gümrükönü Vergi Dairesi'nde çalışan arkadaşı sanık ...'a vergi borcunu ödemesi için her biri 6.500 TL değerindeki üç adet çeki verdiği,; ancak, sanık ...'in katılanın vergi borcunu ödemediği gibi, çekleri diğer sanık ...'a teslim ettiği, sanık ...'ın da çekleri kullanarak katılana karşı icra işlemi başlatılmasına neden olduğu iddia edilen olayda;
+Sanıkların inkara yönelik savunmaları, Sakarya Vergi Dairesi Başkanlığı Gümrükönü Vergi Dairesi Müdürlüğü'nün 19/04/2011 tarihli yazı cevabında, vergi borcu bulunan mükelleflerden kendi rızalarına istinaden çek vermek istemeleri halinde tanzim edilecek çekin Gümrükönü Vergi Dairesi Müdürlüğü adına düzenlenmesinin zorunlu olduğunun, hamiline veya isme yazılı çek alınmasının yasal olarak mümkün bulunmadığının bildirilmesi ve iddia konusu çeklerin hamiline düzenlenmiş olması hususları birlikte değerlendirildiğinde, sanıkların mahkumiyetlerine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği anlaşılmakla; sanıklar hakkında verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, atılı suçların işlendiğinin sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, o yer Cumhuriyet Savcısının, dava konusu eylemin kamu kurum ve kuruluşlarının araç olarak kullanmak suretiyle dolandırıcılık suçunu oluşturacağına, bu nedenle görevsizlik kararı verilmesi gerektiğine; katılan vekilinin ise atılı suçun sübut bulduğuna ve bozma ilamının gereklerine aykırı şekilde yeni bir delil elde edilmediği halde beraat kararı verildiğine ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 30/01/2019 tarihinde oybirliğiyle karar verildi.
