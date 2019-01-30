@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/923 E. , 2019/186 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, annesi ve ölen babasına ait yeşil kart sağlık karnesinin 06/01/2007 tarihinde vize süresi bittiğinden ve vergi kaydı nedeniyle yeşil kart yenilemesi de yapılamayacağından, vize tarihini sahte olarak yenileterek sağlık yardımından faydalanmak suretiyle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediği iddia edilen olayda;
+Sanığın olay tarihinde annesi ve ölen babasına ait yeşil kartı iptal ettirmek için yeşil kart bürosuna bizzat başvurduğu, bu başvuru sırasında yeşil kartın geçerlilik süresi bölümündeki imza ve mührün sahte olarak basıldığının tespit edildiği, Diyarbakır Valiliği İl Sağlık Müdürlüğü'nün 09/11/2006 tarihli müzekkere cevabında, vize süresi biten vatandaşların vize bitim tarihinden itibaren 1 yıl içerisinde vize işlemlerini yaptırmadıkları taktirde yeşil kart bilgi sisteminden otomatik olarak pasif hale getirildiğinin bildirildiği, ayrıca olay tarihi itibariyle otomasyon sisteminin devrede olduğu, bu doğrultuda bilgisayardan yapılacak sorgulamayla vize bitiş tarihinin tespit edilmesinin mümkün olduğu, bu haliyle vize işlemi bitmiş olması nedeniyle hastane hizmetlerinden faydalanmalarının mümkün olmadığı ve belgedeki sahteciliğin iğfal kabiliyetinin bulunmadığı, ayrıca sanığın atılı suçları işlediğine dair mahkumiyetine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği anlaşılmakla; sanık hakkında verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, atılı suçların işlendiğinin sabit olmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin atılı suçların sübut bulduğuna ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 30/01/2019 tarihinde oy birliğiyle karar verildi.
