@@ -1,0 +1,7 @@
+2. Ceza Dairesi 2018/6673 E. , 2019/1439 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet, beraat
+Dosya incelenerek gereği düşünüldü;
+Sanık ... hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan kurulan mahkumiyet hükmünün sanık ... tarafından temyizi üzerine dosya Yargıtaya gönderildikten sonra suçtan zarar görenler .... Turizm Oto. Ltd. Şti. ve ... vekili'nin sanıklar hakkında resmi belgede sahtecilik ve suç eşyasının satın alınması veya kabul edilmesi suçlarından verilen beraat kararlarını da temyiz etmesi karşısında, tebliğnamenin, 6545 sayılı Kanun'un yürürlüğe girdiği 28/06/2014 tarihinden sonra düzenlenmiş olmasına, mahkumiyet kararındaki nitelendirme ile beraat kararları yönünden iddianamedeki sevk maddeleri ve nitelendirmeye, temyizin kapsamına, Yargıtay Kanunu'nun 14. maddesine ve Yargıtay Büyük Genel Kurulu'nun 09/02/2018 tarihli ve 2018/1 sayılı iş bölümü kararına göre; sanıklara yüklenen temyize konu suçlardan en ağır cezayı içeren ve 5237 Sayılı TCK'nın 204/1. maddesinde düzenlenen resmi belgede sahtecilik suçundan verilen beraat kararlarına yönelik temyiz incelemesinin Yargıtay 11. Ceza Dairesi'nin görevine dahil olduğu anlaşılmakla; dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 30/01/2019 gününde oy birliğiyle karar verildi.
