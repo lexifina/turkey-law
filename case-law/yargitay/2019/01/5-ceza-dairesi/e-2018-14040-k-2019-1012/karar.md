@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/14040 E. , 2019/1012 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Sinop Ağır Ceza Mahkemesiyle Gaziantep 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve daha önce Sinop Ağır Ceza Mahkesiyle Gaziantep 6. Ağır Ceza Mahkemesi arasında doğan yetki uyuşmazlığının çözümüne ilişkin Dairemizin 21/10/2014 tarihli, 2014/8928 Esas, 2014/9935 Karar sayılı merci tayini kararının, halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı uyarınca kesin ve uyulmasının zorunlu bulunmasına göre yetki hususu tekrar değerlendirme konusu yapılamayacağından, yerinde görülmeyen Gaziantep 6. Ağır Ceza Mahkemesinin 18/05/2018 gün ve 2018/230 E. 2018/255 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 30/01/2019 tarihinde oy birliğiyle karar verildi.
