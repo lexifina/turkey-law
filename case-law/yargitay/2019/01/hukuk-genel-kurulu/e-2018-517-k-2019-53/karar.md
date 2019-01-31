@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/517 E. , 2019/53 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki “alacak” davasından dolayı, bozma üzerine direnme yoluyla Ankara 9. Asliye Ticaret Mahkemesince verilen 20.05.2013 tarihli ve 2012/9 E., 2013/233 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 29.11.2017 tarihli ve 2017/11-406 E., 2017/1460 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370,00TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 17,70TL harcın karar düzeltme talep edenden alınmasına, 31.01.2019 tarihinde yapılan ikinci görüşmede oy çokluğu ile kesin olarak karar verildi.
