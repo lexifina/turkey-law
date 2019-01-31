@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2017/3910 E. , 2019/580 K.
+
+"İçtihat Metni"... adına Av. ... ile SGK Başkanlığı adına Av. ... arasındaki dava hakkında ... 27. İş Mahkemesinden verilen 16.03.2017 günlü ve 2016/1211-2017/101 sayılı karara karşı davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 11. Hukuk Dairesinin 23.05.2017 gün ve 2017/841-2017/905 sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü.
+
+Yeniden geri çevirmeye neden olunmayacak şekilde, davacının aylık için yurda kesin dönüş şartlarının denetimine imkan verecek şekilde ...’daki sigortalılık durumunun tamamını gösterir yeni tarihli (yurtdışı çalışma) belgesi getirtilip, dosyaya konulduktan sonra, gönderilmek üzere, dosyanın ilk derece mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 31.01.2019 gününde oybirliğiyle karar verildi.
