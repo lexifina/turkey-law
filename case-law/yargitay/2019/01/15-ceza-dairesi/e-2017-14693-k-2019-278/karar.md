@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/14693 E. , 2019/278 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK'nın 158/1-c,35/1-2, 62/1, 52/2-4 ve 53. maddeleri uyarınca ayrı ayrı mahkumiyet (ayrıca sanık ... hakkında TCK'nın 58. maddesinin tatbiki)
+
+Nitelikli dolandırıcılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Mağdur ...'in vasi tayini gerektirecek şekilde epilepsi ve hafif düzeyde zeka geriliğinin bulunduğu, sanıkların mağdurun bu durumunu bildikleri, fiilen kendilerinin işlettiği ...Tic. Ltd. Şti.'ni yasal sorumluluklardan ve hükümlülüklerden kurtulmak için mağdur adına yaptıkları, şirketin %99 hissesinin mağdura ait olarak kayıtlarda gözüktüğü halde, aslında iş yerinde işçi olduğu, şirketin temsilcisinin 22/11/2006 tarihli imza sirkülerine göre sanık ... olduğu, tüm işlemlerin sanıklar tarafından birlikte yürütüldüğü, bu kapsamda sanıkların işlerinde ve özel görüşmelerinde kullanmak üzere davaya konu GSM hatlarını aldıkları, bu hatlar ile konuşmalar yaptıkları, sonrasında hatların borcunu ödemedikleri, bu nedenle mağdur hakkında icra takibi başlatıldığı, vasisi tarafından açılan dava sonucu takiplerin tahsil edilemediği, sanıkların bu şekilde esasen yanlarında işçi olarak çalıştırdıkları mağdur ...'in algılama yeteneğinin zayıflığından yararlanmak suretiyle nitelikli dolandırıcılığa teşebbüs suçunu işlediklerinin iddia ve kabul olunan somut olayda;
+Sanıkların suçtan kurtulmaya yönelik soyut savunmaları, mağdur ve vasi beyanları, tanık anlatımları, mağdur hakkında alınan sağlık raporu, TİB kayıtları, icra dosyaları ve tüm dosya kapsamından anlaşılmakla, sanıklar hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükümlerinde herhangi bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıkların herhangi bir nedene dayanmayan temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 31.01.2019 tarihinde oybirliğiyle karar verildi.
