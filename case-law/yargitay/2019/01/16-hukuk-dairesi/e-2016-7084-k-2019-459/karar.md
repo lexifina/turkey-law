@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/7084 E. , 2019/459 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan 134 ada 5 parsel sayılı 461.30 metrekare yüzölçümündeki taşınmaz, kentsel arkeolojik sit alanında kalan yerlerden olması nedeniyle Hazine adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın Hazine adına olan tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı Hazine vekilinin sair temyiz itirazları yerinde değildir. Ancak çekişmeli taşınmazın, teknik bilirkişi raporunda kentsel arkeolojik sit alanında kaldığı belirtildiği halde, bu hususun tapunun beyanlar hanesinde gösterilmemesi isabetsiz ise de, bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden; hüküm fıkrasının 1. bendinin sonunda yer alan “tesciline” sözcüğünden sonra gelmek üzere “çekişmeli taşınmazın tapu kaydının beyanlar hanesine kentsel arkeolojik sit alanında kaldığı şerhinin yazılmasına” sözcüklerinin eklenmesine ve hükmün DÜZELTİLMİŞ bu şekliyle ONANMASINA, 31.01.2019 gününde oybirliğiyle karar verildi.
