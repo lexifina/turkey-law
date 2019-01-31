@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2018/3505 E. , 2019/468 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : Hükmün düzeltilmek suretiyle istinaf başvurusunun esastan reddine
+
+... 12. Ağır Ceza Mahkemesinin 2017/316 Esas, 2018/23 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet kararına karşı sanık ... savunmanının CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 5. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 17/07/2018 gün ve 2018/1420 Esas, 2018/1052 Karar sayılı "Hükmün Düzeltilmek suretiyle 5271 sayılı CMK'nin 280/1-a maddesi uyarınca sanık ... ve savunmanının İstinaf başvurularının esastan REDDİNE" kararına karşı, sanık ... savunmanı tarafından açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının reddiyle, ... Bölge Adliye Mahkemesi 5. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 17/07/2018 gün ve 2018/1420 Esas, 2018/1052 Karar sayılı "Hükmün Düzeltilmek suretiyle 5271 sayılı CMK'nin 280/1-a maddesi uyarınca sanık ... ve savunmanının İstinaf başvurularının esastan REDDİNE" hükmünün tebliğnameye uygun olarak ONANMASINA, 31.01.2019 tarihinde oy birliğiyle karar verildi.
