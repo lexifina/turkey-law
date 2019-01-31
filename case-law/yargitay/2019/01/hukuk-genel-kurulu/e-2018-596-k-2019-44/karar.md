@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/596 E. , 2019/44 K.
+
+"İçtihat Metni"MAHKEMESİ : Yargıtay 14. Hukuk Dairesi (İlk Derece Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki “tazminat” davasından dolayı, ilk derece mahkemesi sıfatıyla Yargıtay 14. Hukuk Dairesinden verilen 09.02.2016 tarihli ve 2014/4 E.- 2016/2 K. sayılı kararın onanmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 22.02.2018 tarihli ve 2016/14-1336 E., 2018/322 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 17,70TL harcın karar düzeltme talep edenlerden alınmasına, 31.01.2019 tarihinde oy birliği ile kesin olarak karar verildi.
