@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2018/11900 E. , 2019/1803 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Suç tarihinin 24/08/2004 olduğu ve yargılama konusu kasten yaralama suçunun 765 sayılı Türk Ceza Kanunu'nun 102/4 ve 104/2. maddelerine göre 7 yıl 6 aylık dava zamanaşımı sürelerine tabi olduğu, sanık hakkında verilen 03/12/2010 tarihli hükmün açıklanmasının geri bırakılması kararının 22/03/2011 tarihinde kesinleşmesi ile 5 yıllık denetim süresinin başladığı ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/8. maddesinin son cümlesi gereği dava zamanaşımının durduğu, ancak sanığın denetim süresi içinde 12/10/2013 tarihinde yeni bir kasıtlı suç işlediği ve bu suça ilişkin hapis cezasına mahkûmiyet hükmünün de kesinleşmiş olmasına nazaran önceki hükmün açıklanması gerekeceği, buna göre hükmün açıklanmasının geri bırakılması ile duran zamanaşımının denetim süresinde işlenen yeni suç tarihinden itibaren yeniden işlemeye başlayacağı cihetle, sanık hakkındaki dava zamanaşımının durma ve yeniden başlama süreleri dikkate alındığında, hükmün açıklanma tarihi olan 01/10/2015 itibari ile dava zamanaşımının dolmuş olduğu anlaşılmakla, kamu davasının düşürülmesine karar verilmesi gerekirken, hükmün açıklanmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA ve gerçekleşen zamanaşımı nedeniyle sanık hakkında açılan kamu davasının 1412 sayılı CMUK'un 322/1. ve 5271 sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 31.01.2019 gününde oy birliğiyle karar verildi.
