@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2018/14081 E. , 2019/1128 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; Ankara 2. Ağır Ceza Mahkemesiyle Balıkesir 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanığı ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Balıkesir 3. Ağır Ceza Mahkemesinin 2018/379 Esas sayılı davası ile Ankara 2. Ağır Ceza Mahkemesinin 2018/941 Esas sayılı davasının BİRLEŞTİRİLMESİNE, Balıkesir 3. Ağır Ceza Mahkemesinin 20/11/2018 tarih ve 2018/379 E. 2018/578 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın Balıkesir 3. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 31/01/2019 tarihinde oy birliğiyle karar verildi.
