@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/3754 E. , 2019/233 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 157/1, 52/2-4, 58 ve 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, telefon ticareti yapmak konusunda katılanı aldatıp, katılanın bankadan kredi çekmesini sağlaması üzerine kendisinden 13.000 TL alarak haksız yarar sağladığı, bu suretle dolandırıcılık suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan ve tanık beyanları, teşhis tutanakları, bireysel kredi taksit ödeme tablosu, kamera görüntüsü çözüm tutanakları, dairemizin bozma ilamı sonucu uzlaşma sağlanamadığına dair uzlaştırma raporu ile oluşa ve tüm dosya kapsamına göre; sanığın, kimliği tespit edilemeyen başka bir şahısla birlikte hareket etmek suretiyle hileli söz ve davranışlarda bulunarak telefon ticareti yapacaklarından bahisle katılanı aldatıp kendisinden para alarak üzerine atılı dolandırıcılık suçunu işlediğine yönelik mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanun'u ile Bazı Kanunlar'da Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri düzenlenmiş ve sanığın tekerrüre esas alınan Elazığ 1. Asliye Ceza Mahkemesi'nin 2010/465 esas, 2011/568 karar sayılı ilamına konu dolandırıcılık suçunun uzlaşma kapsamında bulunması karşısında, öncelikle tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın tekerrür hükümlerinin uygulanmasına ve uzlaşmaya ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 31/01/2019 tarihinde oybirliğiyle karar verildi.
