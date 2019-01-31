@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2018/4396 E. , 2019/624 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı ve davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesidir. Anılan Kanunun 6. maddesinde ifade edildiği üzere, "sigortalı olmak hak ve yükümünden kaçınılamaz ve vazgeçilemez." Anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin davalar, kamu düzenine ilişkin olduğundan, özel bir duyarlılık ve özenle yürütülmesi zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde re'sen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+506 sayılı Kanun’un 4’üncü maddesi ile “işveren; ...sigortalıları çalıştıran... kişiler...” olarak tanımlandığı, yine 5510 sayılı Kanun’un 12’inci maddesi ile “işveren; 4 üncü maddenin birinci fıkrasının (a) ve (c) bentlerine göre sigortalı sayılan kişileri çalıştıran gerçek veya tüzel kişiler ile tüzel kişiliği olmayan kurum ve kuruluşlar” olarak tanımlandığı, hizmet tespitine yönelik davalarda, çalışma ilişkisinin nitelik ve süresinin belirlenmesinde, bu yöndeki işyeri bilgi ve belgelerine ulaşılmasında, bir başka deyişle, davanın sübutu, kanıtlama yükümlülüğü ve verilen kararın infazı açısından, işverene husumet yöneltilmesi zorunludur.
+Davaya konu somut olayda; Mahkemece verilen 05/06/2012 tarihli karar dairemizin 05/06/2013 tarih ve 2012/20813 E, 2013/12518 K sayılı bozma ilamı ile bozulduğu ve mahkemece de bozmaya uyularak karar verildiği anlaşılmaktadır.
+
+Mahkemece, öncelikle, davacının beyanı alınıp hangi şirket yada şirketlerde çalıştığının ünvanıyla birlikte bildirilmesi sağlanmalı, bu bildirim sağlandıktan sonra davacı tarafça bildirilen şirketlerin tasfiye ve terkin durumları gözetilip, terkin edilen şirketin olması halinde ihya edilerek taraf teşkili sağlanmalı ve sonucuna göre karar verilmelidir.
+Mahkemece, açıklanan maddi ve hukuki ilkeler gözetilmeksizin eksik araştırma ve yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davacı ve davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve sair hususlar incelenmeksizin hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 31/01/2019 gününde oybirliğiyle karar verildi.
