@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/47 E. , 2019/1130 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, devletin birliğini ve ülkenin bütünlüğünü bozma suçlarından sanık ... hakkında yapılan yargılama sırasında; Muş 2. Ağır Ceza Mahkemesiyle Şırnak 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden, Muş 2. Ağır Ceza Mahkemesinin 2018/504 Esas sayılı dava ile Şırnak 1. Ağır Ceza Mahkemesinin 2018/657 Esas sayılı davanın BİRLEŞTİRİLMESİNE, Muş 2. Ağır Ceza Mahkemesinin 10/10/2018 gün 2018/504 Esas ve 2018/553 Karar sayılı dosyasında verilen birleştirme kararının KALDIRILMASINA, davanın Muş 2. Ağır Ceza Mahkemesinin 2018/504 Esas sayılı dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 31/01/2019 tarihinde oy birliğiyle karar verildi.
