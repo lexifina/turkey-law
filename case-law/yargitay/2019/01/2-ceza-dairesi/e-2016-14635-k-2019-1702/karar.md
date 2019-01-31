@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2016/14635 E. , 2019/1702 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+Oluşa ve dosya içeriğine göre sanıklar...,.... nin üzerlerine atılı hırsızlık suçunu işlediklerine ilişkin mahkemenin delilleri kabul ve değerlendirmesinde isabetsizlik bulunmadığından tebliğnamedeki bozma düşüncesine iştirak edilmemiş, sanıklar...,.... hakkında 5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüş,dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Resmi belgede sahtecilik suçundan açılan kamu davasında; belgelerde sahtecilik suçlarında aldatma yeteneğinin bulunup bulunmadığının takdiri mahkemeye ait olduğu cihetle, sahte olduğu iddia edilen plakalar araştırılıp incelenmek suretiyle, özellikleri tutanağa geçirilerek, yasal unsurları taşıyıp taşımadığı ve aldatma kabiliyetinin bulunup bulunmadığı yöntemince araştırılıp tartışılmadan ve buna ilişkin bilirkişi raporu alınmadan yazılı şekilde karar verilmesi,
+2-5237 sayılı TCK'nın 6. maddesinin (e) bendinde gece vaktinin, güneşin batmasından bir saat sonra başlayan ve doğmasından bir saat evvele kadar devam eden zaman dilimi olarak tanımlandığı, müştekinin kolluk ifadesinde saat 18:00' de aracını park ettiğini,ertesi gün saat 08:00'da aracının çalındığını anladığını beyan ettiği, UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre yaz saati uygulaması da dikkate alındığında, suç tarihinde gece vaktinin 21:55'de başladığının tespit edildiği olayda, suça konu kamyona ilişkin mobese kamera görüntüleri araştırılmak suretiyle suç saati kesin olarak belirlenerek suçun geceleyin işlenip işlenmediğinin tespiti ile sonucuna göre karar verilmesi gerekirken eksik inceleme ile karar verilmesi,
+3-Sanık ...’in aşamalarda değişmeyen savunmasının aksine, yüklenen suçları işlediğine ilişkin, mahkumiyetine yeterli, kesin, inandırıcı ve hukuka uygun delil bulunmadığı gözetilmeden hırsızlık ve resmi belgede sahtecilik suçlarından beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı kısmen istem gibi BOZULMASINA, 31/01/2019 gününde oybirliğiyle karar verildi.
