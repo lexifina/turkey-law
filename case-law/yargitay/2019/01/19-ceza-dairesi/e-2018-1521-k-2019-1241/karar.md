@@ -1,0 +1,16 @@
+19. Ceza Dairesi 2018/1521 E. , 2019/1241 K.
+
+"İçtihat Metni"MAHKEMESİ : .... 3.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+KATILANLAR : ...,....
+SUÇ : Marka Hakkına Tecavüz
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+02.12.2016 tarihli Resmi Gazete’de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesiyle Ceza Muhakemesi Kanunu’nun 253. maddesinde değişiklik yapılarak madde içeriğinden “etkin pişmanlık hükümlerine yer verilen suçlar ile” ibaresinin çıkarılması nedeniyle özel bir etkin pişmanlık hükmü olan (suç ve karar tarihinde yürürlükte bulunan) 556 sayılı Kanun Hükmünde Kararnamenin 61/7, maddesinin aynı Kanun Hükmünde Kararnamenin 61/A maddesinde düzenlenen satışa arz etme veya satma suçu yönünden de uzlaştırma kurumunun uygulanmasına engel teşkil etmemesi, uzlaştırmanın soruşturma ve kovuşturmalarda mutlaka öncelikle uygulanması zorunlu bir maddi ceza hukuku ve ceza muhakemesi hukuku kurumu olması karşısında, sanıklar hakkında 6763 sayılı Kanunun 34. maddesiyle değişik CMK’nun 253 ve 254 maddelerinin uygulanması zorunluluğu,
+Kabule göre de;
+1) Sanık ... hakkında TCK’nun 58. maddesinin uygulanmasına karar verilmişse de; sanığın adli sicil kaydında yer alan ve tekerrür hükümlerinin uygulanmasına esas kabul edilen .... 1. Asliye Ceza Mahkemesi'nin 2001/1501 Esas, 2007/134 Karar sayılı ilamının elektrik hırsızlığı suçundan 765 sayılı TCK’nun 491/ilk maddesine göre hükmolunan para cezasına ilişkin olması ve 05.07.2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanun'un 82. maddesi uyarınca yürürlükten kaldırılarak TCK'nun 163/3. maddesinde yeniden düzenlenmesi ve anılan Kanun'un geçici 2. maddesinin 2. fıkrasında; elektrik enerjisi hakkında hırsızlık suçundan mahkumiyeti bulunan kişinin anılan Kanun'un yürürlüğe girdiği tarihten itibaren 6 ay içinde zararı tamamen tazmin etmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağı hükme bağlanmış olması karşısında, adli sicil kaydındaki ilamla ilgili olarak uyarlama yargılaması yapılıp yapılmadığı araştırılarak sonuca göre sanık ... hakkında TCK'nun 58. maddesi bakımından değerlendirme yapılması gerekliliği,
+2) Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanıklar hakkında 5237 sayılı TCK'nun 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve şikayetçi .... adına C.... İç ve Dış Tic. A.Ş vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 31.01.2019 tarihinde oy birliğiyle karar verildi.
