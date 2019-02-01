@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 15. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 15. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/321",
+  "karar_no": "2019/71",
+  "decision_date": "2019-02-01",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=487900100",
+  "source_id": "487900100",
+  "source_sha256": "a530e1625fd26ab5e34a2bc03647b0c0b2da8237a56ac480b69ff156d5e69c3c",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:487900100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
