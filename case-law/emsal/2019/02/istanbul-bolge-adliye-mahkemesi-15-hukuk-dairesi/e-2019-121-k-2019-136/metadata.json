@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesi",
+  "esas_no": "2019/121",
+  "karar_no": "2019/136",
+  "decision_date": "2019-02-01",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=467676400",
+  "source_id": "467676400",
+  "source_sha256": "ff79238518e1ed2fc4724fcafa8db2107796d54029ed322cf54d8e7df4713d5f",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:467676400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
