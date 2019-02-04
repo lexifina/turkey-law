@@ -1,0 +1,29 @@
+T.C.
+İSTANBUL
+11. ASLİYE TİCARET MAHKEMESİ KARARIDIR.
+ESAS NO : 2018/569 Esas
+KARAR NO : 2019/63
+DAVA : Alacak
+DAVA TARİHİ: 13/04/2017
+KARAR TARİHİ: 04/02/2019
+Tokat ... Asliye Hukuk Mahkemesi'nin... E, ... K sayılı dosyası 28/02/2018 tarihinde görevsizlik kararı verilmekle mahkememize tevzi edilen ve mahkememizin yukarıdaki esasını alan mahkememiz dosyasının yapıp bitirilen açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ :
+TALEP : Davacı vekili dava dilekçesinde; müvekkilinin, davalı bankanın ...Şubesinin müşterisi olduğunu, müvekkili ile davalı banka arasında sözleşme imzalandığını, müvekkilinin ticari faaliyetini geliştirmesi amacıyla davalı bankadan 4.000.000,00 TL tutarında 36 ay vadeli taksitli ticari kredi kullandığını ve bu kredinin ilk taksitinin vade günü gelmeden kredinin tamamının erken ödenmek suretiyle 11/04/2017 tarihinde kapatmak istediklerini, davalı bankanın 105.000,00 TL erken kapanma komisyonu ödenmek kaydıyla kapatılabileceğini bildirdiklerini, davalı bankaya ödenen erken ödeme komisyonu ve diğer alınan masraflara istinaden şimdilik 1.000,00 TL 'nin dava tarihinden itibaren işleyecek avans faizi ile birlikte tahsilini talep ve dava etmiştir.
+CEVAP : Davalı vekili cevap dilekçesinde; Müvekkili banka ile davacı arasında Genel Kredi Sözleşmesi imzalandığını ve 4.000.000,00 TL taksitle kredi kullandırıldığını, sözleşmenin 15.6 maddesi altında erken kapamaya ilişkin düzenleme yapıldığını, kredinin erken kapatılması nedeniyle 150.000,00 TL maliyeti doğduğunu, taraflar arasında akdedilen sözleşmenin her iki yanında hak ve menfaatlerini koruduğunu, erken kapama maliyeti hesaplanırken bankanın mahrum kaldığı faiz ve davacı menfaatinin dikkate alındığını, 35 ay vadeli kredinin daha ilk taksit günü bile henüz gelmeden kapatılmış olması nedeniyle müvekkilinin bankanın faiz kaybına maruz kaldığını, müvekkili bankanın tahsil ettiği erken kapama ücreti başta B.K 96. Maddesi sözleşme ve ticari teamüllere uygun olduğunu, müvekkilinin tahsil ettiği masrafların hukuka uygun olduğunu belirterek, davanın reddine karar verilmesini talep etmiştir.
+DELİLLER VE GEREKÇE: Davacı taraf delil olarak; Kredi dosyası, emsal araştırmalar, bilirkişi incelemesi, Yargıtay kararları, şirket kayıtları ve her türlü yasal delillere dayanmıştır.
+Davalı taraf delil olarak; Genel Kredi Sözleşmesi, banka yazısı, hesap hareketleri, Yüksek Mahkeme kararları, ödeme planı ve hesaplama tablosu, davacı yanın defter ve kayıtları, bilirkişi incelemesi, keşif, yemin, tanık ve her türlü yasal delillere dayanmıştır.
+Dosyanın teknik bilgi ve bilirkişi incelemesi gerektirmesi nedeniyle dosya bankacı bilirkişi ...'e tevdi edilmiş ve bilirkişi sunmuş olduğu raporunda; davalı banka ile davası arasında '' Kredi Sözleşmesi '' akdedilmiş olduğunu, anılan sözleşme kapsamında davacıya taksitli ticari krediler kullandırılmış olduğunu, bahse konu kredinin ödeme planı imza karşılığında devacıya teslim edildiğini, kredi ödeme planı üzerinde operasyon masrafının açıkça gösterilmiş olması ve emsal banka ortalamasının altında kredi tahsisi ve operasyon ücreti tahsil edilmiş olması, diğer yandan %2,55 oranındaki kredi erken kapama komisyonu ve bunun gider vergisi ( BSMV) tahsilinin başka emsal banka erken kapama komisyonu ortalaması ile mukayese edilmesi sonucunda daha düşük oranda olması, taahhütnameler ve sözleşme koşullarına uygun olarak tahsil edildiğini, bunun yanı sıra davalı bankanın tahsil ettiği komisyon ve ücretin mahkemeye ati olmak üzere ...başta sözleşme TTK, TBK, Bankacılık K. T.C Merkez Bankası'nın 2006/1 sayılı tebliğ ve bankacılık teamüllerine uygun olduğunun düşünüldüğünü, dolayısıyla da bu yönden de davalı bankanın tahsil ettiği ücret ve erken kapama komisyonunun iade koşullarının oluşmadığına dair rapor sunmuştur.
+Dava: Bankacılık işlemlerinden kaynaklanan alacak davasıdır.
+Tüm dosya kapsamının bilirkişi raporu ve mevcut yasa hükümleri ile emsal Yargıtay kararları çerçevesinde değerlendirilmesinde; kredi ödeme planı üzerinde operasyon masrafının açıkça gösterilmiş olması ve emsal banka ortalamasının altında kredi tahsisi ve operasyon ücreti tahsil edilmiş olması, diğer yandan %2,55 oranındaki kredi erken kapama komisyonu ve bunun gider vergisi ( BSMV) tahsilinin başka emsal banka erken kapama komisyonu ortalaması ile mukayese edilmesi sonucunda daha düşük oranda olması, tahsil edilen meblağların taahhütnameler ve sözleşme koşullarına uygun olarak tahsil edilmesi, bunun yanı sıra davalı bankanın tahsil ettiği komisyon ve ücretin başta sözleşme TTK, TBK, Bankacılık Kanunu ve T.C Merkez Bankası'nın 2006/1 sayılı tebliğ ve bankacılık teamüllerine uygun olduğunun anlaşılması karşısında, davalı bankanın tahsil ettiği ücret ve erken kapama komisyonunun iade koşullarının oluşmadığına mahkemece kanaat getirilmiş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM :Yukarıda açıklanan nedenlerle;
+1-Davanın reddine,
+2-Alınması gerekli 44,40 TL harçtan davacı tarafça peşin 31,40 TL harcın mahsubu ile 13,00 TL'nin davacıdan alınarak Hazineye irat kaydedilmesine,
+3-Davacının yapmış olduğu masrafların kendi üzerinde bırakılmasına,
+4-Davalı tarafça yapılan 7,25 TL vekalet pulu ve 4,60 TL vekalet harcı olmak üzere toplam 11,85 TL giderin davacıdan alınarak davalıya verilmesine,
+5-Davalı taraf kendisini vekil ile temsil ettirdiğinden yürürlükte bulunan AAÜT gereğince hesap ve takdir olunan 1.000,00 TL vekalet ücretini davacıdan alınarak davalıya verilmesine,
+6-Gider avansının harcanmayan kısmının karar kesinleştiğinde ve istek halinde ilgili tarafa iadesine,
+Dair, HMK 345 maddesi uyarınca kararın taraflara tebliğ edildiği tarihten başlayarak iki hafta içinde HMK 342 maddesi gereğince düzenlenmiş dilekçe ile HMK 343 maddesi uyarınca mahkememize veya başka bir mahkemeye yapılacak başvuru ile HMK 341/1 maddesi uyarınca İstanbul Bölge Adliye Mahkemesi nezdinde istinaf yolu açık olarak davalı vekilinin yüzüne karşı davacının yokluğunda verilen karar açıkça okunup anlatıldı.
+Katip
+¸e-imzalı
+Hakim
+¸e-imzalı
