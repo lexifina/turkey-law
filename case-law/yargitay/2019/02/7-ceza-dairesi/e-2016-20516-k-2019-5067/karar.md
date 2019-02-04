@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2016/20516 E. , 2019/5067 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+08/03/2007 tarihinde ... plaka sayılı ...marka araç ile yüklü miktarda sigara nakledileceği bilgisinin alınması üzerine,... Bölge Trafik Denetleme İstasyonu önünde yapılan trafik kontrolü sırasında araca dur ihtaratında bulunulduğu, sürücünün ihtara uymayarak kaçtığı, takip neticesinde...Mahallesi ... sokak girişinde arka kapıları açık vaziyette terk edilen araçta yapılan aramada 1928 karton gümrük kaçağı sigaranın ele geçirildiği olayda;... hakkında aracın sürücüsü olduğu iddiasıyla Nusaybin 1. Asliye Ceza Mahkemesi'nin 2007/224 E. sayılı dosyasında kamu davası açıldığı, yargılama sonucunda ...'ın mahkumiyetine karar verildiği; aynı olayda sanık ... hakkında da aracın sürücüsü olduğu iddiasıyla Nusaybin 1. Asliye Ceza Mahkemesi'nin 2008/83 E. sayılı dosyasında kamu davası açıldığı, yargılama sonucunda sanık ...'ın mahkumiyetine karar verildiği, sanık ...'ın temyizi üzerine Dairemizin 25/02/2014 tarihli ilamıyla, aynı eylem nedeniyle ayrı dava açılan... hakkındaki Nusaybin 1. Asliye Ceza Mahkemesi'nin 2007/224 E. sayılı dosyasının incelenmesi ve birleştirilmesi, ayrıca Yargıtay Cumhuriyet Başsavcılığı'nın 2016/44486 sayılı dosyasına kayıtlı Nusaybin Asliye Ceza Mahkemesi'nin 2007/235 E. sayılı dosyasının akıbetinin araştırılarak ilgili evrakların bu dosyanın arasına alınması, gerekirse birleştirilmesi gerektiği gözetilmeden eksik inceleme ile hüküm tesis edildiğinden bahisle bozulmasına karar verildiği, Dairemizin bozma ilamına uyulmasına karar verildiği halde bozma ilamının gereği yerine getirilmeden yazılı şekilde hüküm tesisi,
+Uygulamaya göre ise,
+Suç konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi delaletiyle 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 04.02.2019 tarihinde oy birliğiyle karar verildi.
