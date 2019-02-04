@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2018/4610 E. , 2019/346 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme
+HÜKÜM : Sanığın atılı suçtan dolayı TCK'nin 81/1, 29/1, 62, 53/1-2-3, 63. maddelerinin uygulanması sonucu 10 yıl hapis cezası dair hükme ilişkin istinaf başvurusunun, sanık hakkında TCK'nin 58/6-7. gereğince cezanın mükerrirlere özgü infaz rejimine göre çektirilmesi, infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmek suretiyle düzeltilerek istinaf başvurusunun esastan reddine dair.
+TÜRK MİLLETİ ADINA
+İstinaf başvurularının esastan reddine dair kararın sanık müdafiine 06.07.2016 tarihinde tebliğ edildiği, sanık müdafiinin temyiz talebini içerir 13.07.2017 tarihli e-imzalı dilekçesini uyap üzerinden 7 günlük yasal süresi içerisinde gönderdiği anlaşılmakla, 5271 sayılı CMK'nin 294/1 ve 295/1. maddeleri uyarınca temyiz dilekçesi temyiz sebeplerini içermediğinden, sanık müdafiinin temyiz isteminin 5271 sayılı CMK'nin 298. maddesi uyarınca REDDİNE,
+Sanık ... hakkında; maktul ...’a yönelik kasten öldürme suçundan kurulan mahkumiyet hükmüne karşı, sanık müdafii ve katılanlar vekilince süresinde istinaf kanun yoluna başvurulması üzerine; İzmir Bölge Adliye Mahkemesi 1. Ceza Dairesince verilen 19.06.2017 gün ve 2017/1333 esas, 2017/1199 karar sayılı "istinaf başvurularının esastan reddi" kararının, katılanlar vekili tarafından yasal süre içerisinde temyiz edilmesi üzerine yapılan incelemede;
+İzmir Bölge Adliye Mahkemesi 1. Ceza Dairesince verilen 19.06.2017 gün ve 2017/1333 esas, 2017/1199 sayılı kararında isabetsizlik görülmemiş olduğundan, katılanlar vekilinin suç vasfına ve haksız tahrik hükümlerinin uygulanmaması gerektiğine yönelen temyiz itirazları yerinde görülmediğinden,temyiz başvurularının tebliğnamedeki düşünceye uygun olarak ESASTAN REDDİNE, 04/02/2019 gününde oy birliği ile karar verildi.
