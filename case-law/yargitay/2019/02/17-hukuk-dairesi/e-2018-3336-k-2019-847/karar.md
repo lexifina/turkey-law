@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2018/3336 E. , 2019/847 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili; müvekkili şirket ile ... Hizm.Ltd.Şti.arasında... adresindeki taşınmazın... Sigorta Poliçesi ile sigortalandığını, davalıya ait gayrimenkulun su tesisatı borularından akan sular nedeniyle sigortalı işyerinde hasar olduğunu, müvekkili şirketin sigortalısına hasar bedelini ödediğini ve davalı aleyhinde ... 32.İcra Müdürlüğü'nün 2012/6856 sayılı dosyasıyla icra takibi başlatıldığını ve davalının itirazı ile takibin durduğunu belirterek, itirazın iptaline, takibin devamına ve %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili; davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere göre;Davanın kabulü ile ... 32. İcra Müdürlüğü'nün 2012/6856 sayılı takip dosyasında borçlunun itirazının iptali ile takibin bu miktar üzerinden devamına, asıl alacak üzerinden %20 icra inkar tazminatının davalıdan tahsil edilerek davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin aşağıdaki bent kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, işyeri sigortası sebebi ile davacı sigortanın sigortalısına ödediği hasar bedelinin rücuen tahsili talepli başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
+Davalının sorumlu tutulacağı alacak miktarları likit (belirli, muaccel) olmayıp, alacak miktarlarının tespiti yargılama yapılmasını gerektirdiğinden davalı aleyhine icra inkar tazminatına karar verilmemesi gerekirken yazılı olduğu şekilde karar verilmesi doğru değil, bozma sebebi ise de bu yöndeki yanılgının giderilmesi yargılamanın tekrarını gerektirmediğinden 6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 438/7. maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının 2. bendinde yer alan “Asıl alacak üzerinden %20 icra inkar tazminatının davalıdan tahsil edilerek davacıya verilmesine” ibaresinin hükümden çıkartılmasına, yerine "Alacak likit olmayıp yargılamayı gerektirdiğinden davacının icra inkar tazminatı talebinin reddine" cümlesinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 04/02/2019 gününde oybirliğiyle karar verildi.
