@@ -1,0 +1,20 @@
+11. Ceza Dairesi 2016/7081 E. , 2019/997 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek ve defter ve belgeleri ibraz etmemek
+HÜKÜM : Sahte fatura düzenlemek suçundan 2010 takvim yılı için beraat, 2008 ve 2009 takvim yılları için mahkumiyet
+Defter ve belgeleri ibraz etmeme suçundan mahkumiyet
+
+A)Sanık hakkında “defter ve belge ibraz etmeme” suçundan verilen mahkûmiyet hükmüne yönelik sanığın temyiz talebinin incelenmesi:
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+B)Sanık hakkında “2008 ve 2009 takvim yıllarında sahte fatura düzenleme” suçlarından verilen mahkûmiyet hükümlerine yönelik sanığın, “2010 takvim yılında sahte fatura düzenleme” suçundan verilen beraat hükmüne yönelik katılan vekilinin temyiz taleplerinin incelenmesi:
+Sanığın, üzerine kayıtlı şirketini Volkan isimli soyadını bilemediği bir şahsa devrettiğini, noterden imzasını aldığını, yine vergi dairesinden geldiğini söylediği bir şahsa imza verdiğini, bir daha da kendisini hiç görmediğini, kimseye fatura düzenleyip vermediğini, herhangi bir şirket yöneticiliği de yapmadığını, ticari faaliyette bulunmadığını savunması nedeniyle, suçların unsurlarının ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için;
+1-Sahte olarak düzenlendiği iddia olunan faturalardan 2010 takvim yılına ait olan faturaların asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanığın bağlı bulunduğu vergi dairesinden sorulmak suretiyle, getirtilip dosya içine konulması,
+2-Her takvim yılına ait olacak şekilde kanaat oluşturacak sayıdaki asılları sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+3-Faturalardaki yazı ve imzaların sanığa ait olmadığının anlaşılması halinde ise;
+a)Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b)Aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+c)Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+4-Kabule göre; 2008 ve 2009 takvim yıllarında sahte fatura düzenleme suçları açısından hükümden sonra 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 04.02.2019 tarihinde oy birliği ile karar verildi.
