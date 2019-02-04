@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/10999 E. , 2019/1241 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 62, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Yargıtay Ceza Genel Kurulunun 20/03/2018 tarihli ve 2018/11-32 esas, 2018/115 karar sayılı kararında vurgulandığı üzere; hükmün aleyhe bozulması halinde davaya yeniden bakacak mahkeme tarafından sanıktan bozmaya karşı diyeceğinin sorulması, 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 326 ve 5271 sayılı CMK'nın 307/2. maddeleri uyarınca zorunludur. Savunma hakkının sınırlandırılamayacağı ilkesine dayanan bu zorunluluk uyarınca, sanığa, bozmada belirtilen ve aleyhinde sonuç doğuracak olan hususlarda beyanda bulunma, kendisini savunma ve bu konudaki kanıtlarını sunma olanağı tanınmalıdır.
+İncelenen dosyada, sanık hakkında taksirle öldürme suçundan kurulan 04/07/2014 tarihli mahkumiyet hükmünün, sanık müdafi ve katılan vekilinin temyiz istemi üzerine, Dairemizin 05/04/2016 tarihli ve 2015/10446 esas, 2016/5694 karar sayılı bozma ilamı ile “...asli kusurlu sanık hakkında temel ceza tayin edilirken alt sınırdan daha fazla uzaklaşılarak ceza tayini yerine alt sınırdan çok az uzaklaşmak suretiyle temel cezanın 2 yıl 4 ay hapis cezası olarak tayini” nedenine dayalı olarak bozulmasına karar verilmesi ve bozmanın sanık aleyhine olması karşısında, 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 326/2. maddesine göre sanığın bozma ilamına karşı diyeceklerinin tespiti gerekirken, sanık dinlenmeden karar verilerek savunma hakkının kısıtlanması,
+Sanık hakkında hükmolunan 3 yıl hapis cezasından, TCK'nın 62/1. maddesi gereğince 1/6 oranında indirim yapılması sırasında maddi hata ile 2 yıl 6 ay hapis cezası yerine 2 yıl 6 ay 10 gün gün hapis cezası tayini,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 04/02/2019 tarihinde oybirliğiyle karar verildi.
