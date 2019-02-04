@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/28 E. , 2019/588 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro Müdürlüğü'nce 3402 sayılı Kadastro Kanunu'nun 41. maddesi uyarınca davalı ...'ın talebi üzerine yapılan düzeltme işlemi sırasında, ... Köyü çalışma alanında bulunan ve tapuda davacılar ... ve ... adına kayıtlı olan 117 parsel sayılı 18.000,00 metrekare yüzölçümündeki taşınmaz, 16.054,00 metrekare yüzölçümlü olarak belirlenerek tapu kaydında düzeltme yapılmasına karar verilmiştir. Davacılar ... ve ..., düzeltme işleminin kaldırılması istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, ... Kadastro Müdürlüğü tarafından 23.10.2012 tarih ve 2391 sayılı kararı ile ... Köyü 117 parselde Kadastro Kanunu'nun 41. maddesi uyarınca yapılan düzeltmenin kaldırılmasına karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 04.02.2019 gününde oybirliği ile karar verildi.
