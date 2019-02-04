@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/649 E. , 2019/934 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, Rüşvet verme
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması, Beraat, Düşme
+
+2797 sayılı Yargıtay Yasası'nın 6545 sayılı Yasa ile değişik 14. maddesindeki “Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkûmiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir” şeklindeki düzenleme ile tebliğname tarihinde uygulanacak olan 01.03.2018 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulu'nun işbölümüne ilişkin 09.02.2018 tarih ve 2018/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü ortak hükümlerin 4. maddesindeki “Ceza Daireleri, yürürlük tarihinden önce kendisine gelen ve daha önce gelip de bozma ya da her ne suretle olursa olsun daire dışına gönderilen işleri sonuçlandırır.” şeklindeki düzenleme karşısında; davaya daha önce Yüksek 5. Ceza Dairesince bakılarak 14.10.2016 tarihli, 2014/3275 esas ve 2016/8346 karar sayılı bozma kararı verilmiş olmasına, rüşvet vermek suçundan kurulan hükme yönelik temyiz talebinin bulunmasına, iddianamedeki nitelemeye ve mahkeme hükmüne göre temyiz inceleme görevinin Yüksek 5. Ceza Dairesi'ne ait olduğu anlaşıldığından dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmesine, 04.02.2019 tarihinde oy birliği ile karar verildi.
