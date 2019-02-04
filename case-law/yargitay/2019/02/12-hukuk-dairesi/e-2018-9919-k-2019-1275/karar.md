@@ -1,0 +1,14 @@
+12. Hukuk Dairesi 2018/9919 E. , 2019/1275 K.
+
+"İçtihat Metni"......
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Talep, İİK'nun 41.maddesi yollamasıyla İİK'nun 16. maddesine dayalı şikayete ilişkindir.
+HMK'nun 367/1. maddesi gereğince, temyiz kararın icrasını durdurmaz. Yani kural olarak kararın kesinleşmemiş olması, kararın yerine getirilmesini önlemez. Bu kuralın istisnaları da yine yasalarda düzenlenmiştir.
+Kişiler hukuku, aile hukuku ve taşınmaz mal ile ilgili ayni haklara ilişkin kararlar. (HMK 367/2). Mahkûmiyete ilişkin ceza ilamlarının tazminat ve yargılama giderlerine ilişkin kısımları, (5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanun'un 4.maddesi), Kira tespit ilamları (12.11.1979 tarih 1979/1-3 sayılı İçtihadı Birleştirme Kararı). Menfi tespit davasına ilişkin ilamlar ( İİK 72. madde). Yabancı Mahkeme ilamlarının tenfızi hakkındaki kararlar ( MÖHUK. 41/2 ), Sayıştay Kararları (6085 sayılı Sayıştay Kanunu 53. madde), İdare aleyhine açılan haciz veya ihtiyati haciz uygulamaları ile ilgili davalarda verilen kararlar (2577 sayılı İYUK28/1) kesinleşmeden takibe konu edilemezler.
+Somut olayda, takip konusu ilamın incelenmesinde, davacı tarafından tapu iptal ve tescil davası açıldığı, dava dilekçesinde tapu iptal ve tescil talep edildiği, kabul edilmemesi halinde tazminata karar verilmesi talep edilerek terditli talepte bulunulduğu, anlaşılmıştır. Her ne kadar mahkemece tazminata hükmedilmiş ise de temelde dava, gayrimenkulün aynına taalluk ettiğinden ilam kesinleşmeden, ilamlı icra takibine konulamaz.
+O halde, ilk derece mahkemesince, yukarıda açıklanan gerekçe doğrultusunda borçlunun şikayetinin kabulü ile takibin iptaline karar verilmesi gerekmekte olup, ilk derece mahkemesince verilen şikayetin reddine ilişkin karara yönelik istinaf başvurusunun bölge adliye mahkemesince esastan reddedilmesi isabetsiz olmakla, bölge adliye mahkemesi kararının kaldırılmasına ve ilk derece mahkemesi kararının bozulmasına karar vermek gerekmiştir.
+
+SONUÇ: Borçlunun temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ......Hukuk Dairesi'nin 08.03.2018 tarih ve .....sayılı kararının, (KALDIRILMASINA),..... 18.10.2017 tarih ve 2017/817 E.-2017/594 K. sayılı kararının (BOZULMASINA), dosyanın kararı veren ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesine gönderilmesine, 04/02/2019 gününde oy birliğiyle karar verildi.
+
+.....
