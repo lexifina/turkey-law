@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2016/8229 E. , 2019/816 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tasarrufun iptali davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalılar vekilleri tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkili ... ile davalı borçlular ...'in murisi ...'in kardeş olduklarını, kendilerine babalarından ticari taksi kaldığını, müvekkilinin yurt dışında olması nedeniyle ticari taksinin gelirinden uzun süre ...'in yararlandığını, ... aleyhine açılan davanın yargılaması esnasında ...'in vefat ettiğini ve davanın eş (...) ve çocuklarına (...) karşı devam ettiğini, dava sonucu ecrimisil alacaklarının tahsiline karar verildiğini ve kararın kesinleştiğini, davalı borçlular ... aleyhinde icra takibi yapıldığını, davalıların dava konusu taşınmazı alacaklılarından mal kaçırma amacı ile diğer davalı ...'e düşük bedelle devrettiklerini belirterek, tasarrufun iptalini talep etmiştir.
+Davalılar vekilleri, davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulü ile ... İli, Bahçelievler İlçesi, Yenibosna Mah. 385 ada, 1 parsel sayılı taşınmazda davalı ... adına olan tapunun İİK 277 ve devamı maddeleri gereğince iptali ile ... 19. İcra Müdürlüğünün 2014/17706 sayılı dosyada tüm dosya borcu için İhtiyati Haczi ile Cebri İcra yetkisi verilerek dosya alacağı nispetinden satışın paraya çevrilmesine ve davacıya ödenmesine karar verilmiş; hüküm, davalılar vekilleri tarafından temyiz edilmiştir.
+Dosya içerisindeki yazılara, kararın dayandığı delillerle gerektirici sebeplere, özellikle taşınmazların gerçek satış bedelleri ile rayiç değerleri arasında bir mislini aşan fahiş fark bulunduğunun anlaşılmasına, davalıların adresinde davalı borçlu ... tarafından imzalı 12.10.2015 tarihli haciz tutanağının İİK'nun 105 madde anlamında geçici aciz belgesi niteliğinde olduğunun anlaşılmasına göre davalılar vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 2.626,58 TL kalan onama harcının temyiz eden davalılardan alınmasına 04/02/2019 gününde oybirliğiyle karar verildi.
