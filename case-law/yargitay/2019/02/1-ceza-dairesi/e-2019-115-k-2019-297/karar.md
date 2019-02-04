@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/115 E. , 2019/297 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK.nin 81, 35/2, 29, 62 ve 53. maddeleri gereğince sanığın 7 yıl 6 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+1) Sanık ... hakkında; mağdur ...'ye yönelik hakaret suçundan kurulan 27.11.2012 tarihli ceza verilmesine yer olmadığına ilişkin hükme yönelik herhangi bir temyiz başvurusunda bulunulmadığı ve hükmün bu suretle kesinleştiği, Dairemizin 12.05.2015 tarihli bozma ilamı ile de bahse konu suçtan kurulan hükmün temyiz incelemesi dışında tutulduğu anlaşılmakla; mahkemenin 03.12.2015 tarihli hükmünde söz konusu suçla ilgili olarak herhangi bir karar verilmemesine karşın gerekçede bu suçla ilgili olarak hüküm kurulduğuna dair ibareye yer verilmiş olmasının mahallinde düzeltilebilir yazım hatası olduğu kabul edilmiştir.
+2) Toplanan deliller karar yerinde incelenip, sanık ...'in, mağdur ...'ye yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, kusurluluğu etkileyen sebeplerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, incelenen dosyaya göre bozma üzerine kurulan hükümde eleştiri nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin; eksik incelemeye, suç niteliğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nin 53/1-2-3. maddesinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 04/02/2019 gününde oy birliği ile karar verildi.
