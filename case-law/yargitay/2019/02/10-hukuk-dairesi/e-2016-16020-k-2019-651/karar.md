@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/16020 E. , 2019/651 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ...Nak.Tur.tic.Ltd.Şti. adına Av. ... ve feri müdahil ... Başkanlığı adına Av. ... aralarındaki dava hakkında .... Asliye Hukuk (İş) Mahkemesinden verilen 21.04.2016 günlü ve 2014/83-2016/229 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı ve davalılara, gerekçeli kararın tebliğ edildiğine dair tebligat parçası dosya arasında bulunmamaktadır. Bu sebeple taraflara gerekçeli karar tebliğ edilmiş ise tebligat parçasının bulunup dosya arasına konulması, tebliğ edilmemiş ve Mahkemece, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, hükmün davacı ve davalılara usulüne uygun tebliğ yapılarak takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunun'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 04.02.2019 gününde oybirliğiyle karar verildi.
