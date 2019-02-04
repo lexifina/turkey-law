@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2018/4859 E. , 2019/302 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK.nin 81, 35, 62, 53, CMK.nin 326/son maddeleri uyarınca 4 yıl 2 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+1) Sanık ... hakkında; mağdur ...'a yönelik kasten öldürmeye teşebbüs suçundan kurulan hükümde, sanığın, yakın mesafeden mağdura tabanca ile bir kez ateş etmek suretiyle onu batın bölgesinden ince bağırsak ve arter yaralanması ile hayati tehlike geçirmesine neden olacak şekilde yaraladığı olayda; teşebbüs nedeniyle 9 yıldan 15 yıla kadar hapis cezası öngören TCK'nin 35. maddesi ile yapılan uygulama sırasında makul bir ceza tayini yerine yazılı şekilde 10 yıl hapis cezasına hükmolunması, CMUK'un 326/son maddesi ile yapılan uygulama karşısında sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+2) Toplanan deliller karar yerinde incelenip, sanık ...'ın, mağdur ...'a yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin niteliği takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine kurulan hükümde eleştiri ve düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin; sübuta yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu madde ile yaptığı uygulama kanuna aykırı ise de, bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesinin tanıdığı yetkiye dayanılarak hüküm fıkrasının mahsus bölümünde yer alan TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nin 53/1-2-3. maddesinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükmün tebliğnamedeki düşünce gibi ONANMASINA, 04/02/2019 gününde oy birliği ile karar verildi.
