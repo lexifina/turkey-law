@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2018/11946 E. , 2019/1104 K.
+
+"İçtihat Metni".....
+Yukarıda tarih ve numarası yazılı mahkeme kararının temyizine ilişkin dilekçenin reddini mutazammın 12/12/2017 tarihli ve 2016/24579 Esas - 2017/15470 Karar sayılı daire ilamının müddeti içinde tashihen tetkikinin davacılar tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Uyuşmazlık, İİK'nun 106–110. maddeleri gereğince hacizlerin kaldırılmasına ilişkin ise de, şikayetçinin sıfatı nazara alındığında, mahkeme kararı temyizi kabil bir karar olup, esasının incelenmesi gerektiğinden, karar düzeltme isteminin kısmen kabulü ile Dairemizin 12/12/2017 tarih ve 2016/24579 E.-2017/15470 K. sayılı ve kararın kesin olduğundan bahisle verilen temyiz dilekçesinin reddine ilişkin kararının kaldırılmasına oybirliği ile karar verildikten sonra, davacıların icra mahkemesi kararına yönelik temyiz itirazlarının incelenmesine geçildi:
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nin 366. ve HUMK'nin 438. maddeleri uyarınca ONANMASINA, alınması gereken 44,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 04/02/2019 gününde oy birliğiyle karar verildi.
+
+......
