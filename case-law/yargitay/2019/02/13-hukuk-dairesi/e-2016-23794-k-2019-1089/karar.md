@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2016/23794 E. , 2019/1089 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalıya ihtiyaç kredisi kullandırdığını, davalının borcunu ödemediğini bu nedenle hakkında takibe geçildiğini, fakat davalının takibe haksız yere itiraz ettiğini ileri sürerek davalının itirazının iptaline alacak miktarının %20 sinden az olmamak üzeri icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3.maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.Bir hukuki işlemin sadece 6502 Sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığı tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir.
+Somut olay değerlendirildiğinde, davacı ile davalı arasındaki uyuşmazlık tüketici kredi sözleşmesinden kaynaklanmakta olup, dava 6502 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamında kalmaktadır. O halde, görevli mahkeme tüketici mahkemesidir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında re’sen gözetilir ve bu konuda kazanılmış hak da söz konusu olamaz.Mahkemece, görevsizlik kararı verilmesi gerekirken, davanın esasına girilerek hüküm kurulması usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre, davacının temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1. nolu bentte açıklanan nedenle temyiz olunan kararın BOZULMASINA, 2 . bentte açıklanan nedenlerle davacının temyiz itirazlarının incelenmesine şimdilik yer olmadığına peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 04/02/2019 gününde oybirliğiyle karar verildi.
