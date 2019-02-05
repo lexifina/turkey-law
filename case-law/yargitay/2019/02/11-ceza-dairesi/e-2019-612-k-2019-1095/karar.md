@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2019/612 E. , 2019/1095 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+28/07/2007 tarihli senet teslim belgesinde bazı ibarelerin sanık tarafından sonradan eklenerek İzmir 1. Asliye Ticaret Mahkemesi’nin 2007/759 esas sayılı dosyasına ibraz edilerek menfi tespit davasında kullanıldığının iddia ve kabul edildiği olayda; sanığın, baştan beri senet teslim listesindeki müşteri senetlerini şikayetçiye deri ticareti için deri almadan önce verdiğini ancak şikayetçinin derileri vermediğini beyan ettiği, sanığın aynı mahiyetteki şikayetini, müştekinin şikayetinden önce müşteki hakkında yaptığı ve İzmir Cumhuriyet Başsavcılığı’nın 2008/2857 soruşturma numaralı evrakında soruşturmanın başlatıldığı, akıbetinin belli olmadığı, aynı şekilde İzmir 1. Asliye Ticaret Mahkemesi’nin 2007/759 esas sayılı dosyasında görülen menfi tespit davasının da akıbetinin dosya kapsamından belli olmadığının anlaşılması karşısında; belirtilen dava ve soruşturma dosyaları getirtilerek incelenmesi, sanığın TCK’nin 211. maddesi kapsamında “gerçek bir durumun belgelenmesi amacıyla sahtecilik” kastı ile hareket edip etmediğinin tartışılması ve sonucuna göre sanığın hukuki durumunun tayin ve tespiti gerekirken eksik inceleme ve araştırma ile yazılı şekilde mahkûmiyete hükmolunması,
+Yasaya aykırı, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 05.02.2019 tarihinde oy birliğiyle karar verildi.
