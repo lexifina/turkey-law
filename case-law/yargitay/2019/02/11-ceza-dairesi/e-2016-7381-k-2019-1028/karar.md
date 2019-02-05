@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/7381 E. , 2019/1028 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya muhalefet
+HÜKÜM : Mahkumiyet
+
+5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; 213 sayılı Yasanın 367. maddesi uyarınca dava şartı olan mütalaaya uygun olarak Konya Cumhuriyet Başsavcılığı’nın 20.12.2013 tarih, 2013/8399 sayılı iddianame ile sanık hakkında, “2008 takvim yılında sahte fatura düzenleme" suçundan kamu davası açıldığı, “sahte fatura kullanma” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenleme" ve “sahte fatura kullanma” suçlarının birbirine dönüşemeyeceği, sanık hakkında sahte fatura kullanma suçundan ayrı bir dava açıldığı, Konya 9. Asliye Ceza Mahkemesinin 24.10.2013 tarih, 2013/11 esas, 2013/766 karar sayılı kararı ile sahte fatura kullanma suçundan verilen mahkumiyet hükmünün Dairemizin 27.06.2018 tarih, 2016/5923 esas, 2018/5910 sayılı kararı ile bozulmasına karar verildiği gözetilmeden, iddianame dışına çıkılarak sanık hakkında “2008 takvim yılında sahte fatura kullanma” suçundan mahkumiyet hükmü kurulması,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 05.02.2019 tarihinde oy birliğiyle karar verildi.
