@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2018/1808 E. , 2019/622 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarıda belirtilen ilamın karar düzeltme yolu ile incelenmesi T...i A.O. Genel Müdürlüğü, Hazine, ... vd. ve ... vd. tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Hükmü temyiz eden davacı ... bir kısım mirasçıları vekili Av. ... ile yine hükmü temyiz eden diğer ilamının tebliğ edildiğine dair tebligat parçaları dosya arasında bulunamamıştır. (Uyap'tan yapılan sorgulamada da adlarına düzenlenmiş tebligat görünmemektedir.) Hal böyle olunca adı geçen vekillere Yargıtay ilamı tebliğ edilmiş ise tebligat parçalarının ya da tebliğine ilişkin kayıt ve belgelerin dosyaya konulması, aksi takdirde 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek karar düzeltme süresinin beklenmesi, dosyanın safahati dikkate alındığında işlemlerin zamanında yerine getirilmesi, gelen cevapların ilgili hakim tarafından kontrol edilerek yeniden geri çevirmeye sebebiyet verilmemesi, bundan sonra karar düzeltme incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİN, 05.02.2019 gününde oybirliğiyle karar verildi.
