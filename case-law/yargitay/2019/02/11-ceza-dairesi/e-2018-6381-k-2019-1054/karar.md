@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2018/6381 E. , 2019/1054 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bedelsiz Kalmış Senedi Kullanma, Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+1- Sanığın, katılandan borcuna karşılık aldığı 10.06.2012 vadeli senedi, ödendiği halde katılana iade etmeyip yerine aynı tarihli başka bir senet düzenleyerek katılana verdiği, kendisinde kalmış asıl senedi ise icraya koyduğu iddiasıyla açılan davada; borç ödendiğinde sanık tarafından katılana iade edilen ve sahte düzenlendiği iddia edilen adli emanetin 2012/2932 sırasına kayıtlı senet üzerinde yapılan bilirkişi incelemesinde senet üzerindeki yazı ve rakamların sanığın eli ürünü olduğunun ancak borçlu imzasının katılana ait olmadığının belirlendiği, bu şekilde senedin sanık tarafından tanzim edilerek katılanın imzası da sahte şekilde tamamlanarak katılana iade edildiğinin anlaşıldığı, buna göre sanığın keşide yeri bulunmayan sahte senedi tanzim ederek özel belgede sahtecilik suçunu işlediği, ayrıca katılana iade etmesi gereken gerçek senedi ise Kayseri 1. İcra Müdürlüğü’nün 2012/6435 E. dosyasında ile icra takibine koymak suretiyle bedelsiz kalmış senedi kullanma suçlarını işlediğinin anlaşılmasına karşın, atılı suçlardan mahkumiyeti yerine beraatine karar verilmesi,
+2- Adli emanetin 2012/2932 sırasında kayıtlı bulunan sahte senet ile adli emanetin 2013/67 sırasında kayıtlı bulunan senedin dosyada delil olarak saklanmalarına karar verilmesi gerekirken 2013/67 sırasında kayıtlı senedin Kayseri 1. İcra Müdürlüğü 2012/6435 E. sayılı dosyasına gönderilmesine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 05.02.2019 tarihinde oybirliği ile karar verildi.
