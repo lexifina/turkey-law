@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/15645 E. , 2019/437 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Ayakkabıcılık Aksesuar Tekstil Ticaret AŞ vekili Avukat ... tarafından, davalılar ... ve ... Deri Mamülleri Üretim San. ve Tic. Ltd. Şti. aleyhine 10/10/2013 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın ... yönünden reddine, diğer davalı ... Deri Mamülleri Üretim San. ve Tic. Ltd. Şti. yönünden kabulüne dair verilen 24/05/2016 günlü kararın Yargıtayca incelenmesi davalı .. Deri Mamulleri Üretim Sanayi ve Ticaret Limited Şirketi temsilcisi ... tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle temyiz edenin sıfatı da gözetilerek delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 05/02/2019 gününde oy birliğiyle karar verildi.
