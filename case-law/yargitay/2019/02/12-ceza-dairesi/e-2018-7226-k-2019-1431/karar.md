@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/7226 E. , 2019/1431 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 231/11. maddesi uyarınca hükmün açıklanması ile TCK’nın 179/3, 2, 62, 53. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, 5237 sayılı Türk Ceza Kanununun 179/3, 2, 62. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Biga Asliye Ceza Mahkemesinin 17.12.2014 tarihli ve 2014/1072 Esas, 2014/1713 Karar sayılı kararının 19.01.2015 tarihinde keşinleşmesini müteakip sanığın denetim süresi içerisinde 01.06.2015 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve Biga Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 13.07.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Biga 1. Asliye Ceza Mahkemesinin 21.01.2016 tarihli ve 2015/936 Esas, 2016/45 Karar sayılı ilamını kapsayan dosya incelendi:
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 tarihli Resmi Gazete'de yayımlanan 08.10.2015 tarihli, 2014/140 Esas, 2015/85 Karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 05.02.2019 tarihinde oybirliğiyle karar verildi.
