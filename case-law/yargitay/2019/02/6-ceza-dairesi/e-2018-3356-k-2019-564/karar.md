@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2018/3356 E. , 2019/564 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddine
+
+... 11. Ağır Ceza Mahkemesinin 14/02/2018 tarih, 2017/502 Esas ve 2018/41 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 13. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 29/03/2018 gün, 2018/1029 Esas ve 2018/581 Karar sayılı "İstinaf başvurusunun düzeltilerek esastan reddine" dair kararına karşı, sanık savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin düzeltilerek esastan reddine dair (eylemin tamamlandığı gözetilmeyip, teşebbüs aşamasında kaldığı kabul edilerek, 5237 sayılı TCK'nin 35/2. maddesiyle uygulama yapılması eleştirisi ile) verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 13. Ceza Dairesinin 29/03/2018 gün, 2018/1029 Esas ve 2018/581 Karar sayılı düzeltilerek esastan red hükmünün ONANMASINA, 05/02/2019 tarihinde oy birliğiyle karar verildi.
