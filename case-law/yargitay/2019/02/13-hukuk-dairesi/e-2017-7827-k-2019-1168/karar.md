@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2017/7827 E. , 2019/1168 K.
+
+"İçtihat Metni" Davacılar: ...Mirasçıları 1-..., 2-..., 3-..., 4-... vekilleri avukat ... ile Davalı: T.C. ... Toplu Konut İdaresi Başkanlığı vekili avukat ... , İhbar Olunan: ...A.Ş. Genel Müdürlüğü aralarındaki dava hakkında ... 7. Tüketici Mahkemesinden verilen 26/02/2013 tarih ve 2011/808-2013/415 sayılı hükmün Dairemizin 02/05/2017 tarih ve 2017/2823-2017/5368 sayılı ilamıyla bozulmasına karar verilmişti. Süresi içinde davalı avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Temyiz ilamında belirtilen gerektirici nedenler karşısında usulün 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan ve özellikle karar düzeltme talebinde bulunanın sıfatına göre karar düzeltme isteğinin REDDİNE ve aynı kanunun 442.maddesi hükmünce 380,00 (üçyüzseksen) TL para cezası ile aşağıda dökümü yazılı 27,10 TL. kalan harcın karar düzeltme isteyene yükletilmesine, 05/02/2019 gününde oybirliğiyle karar verildi.
