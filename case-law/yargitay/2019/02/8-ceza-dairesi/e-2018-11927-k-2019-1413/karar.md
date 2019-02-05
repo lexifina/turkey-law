@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2018/11927 E. , 2019/1413 K.
+
+"İçtihat Metni"
+
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 16.10.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; ESKİŞEHİR 3. Asliye Ceza Mahkemesinin 02.10.2018 gün ve 2018/268 esas, 2018/708 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Ceza Genel Kurulu'nun 03.04.2018 tarih ve 2017/853 esas, 2018/135 karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 esas, 2016/42 karar sayılı ilamı da gözetildiğinde; bozmadan önce verilen ve yalnızca sanık tarafından temyiz edilen Eskişehir 3. Asliye Ceza Mahkemesi'nin 05.02.2009 tarihli kararı ile hükmedilen hapis cezasının adli para cezasına çevrildiği ve aleyhe temyiz olmaması nedeniyle CMUK.nun 326/son madde ve fıkrası uyarınca sanık lehine kazanılmış hak oluşturduğu görülmekle, son hükümde verilen hapis cezasının adli para cezasına çevrilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükme sonuç cezanın belirlendiği bölümden sonra gelmek üzere "1412 sayılı CMUK.nun 326/son maddesi uyarınca sanığın cezasının 6,000,00 TL ve 375 TL adli para cezaları üzerinden infazı ile adli para cezalarının 4 eşit taksitle tahsiline" ibaresinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 05.02.2019 gününde oybirliğiyle karar verildi.
