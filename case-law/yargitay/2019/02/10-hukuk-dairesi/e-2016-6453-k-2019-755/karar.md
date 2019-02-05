@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/6453 E. , 2019/755 K.
+
+"İçtihat Metni"
+... adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... arasındaki dava hakkında .... İş Mahkemesinden verilen 29.02.2016 günlü ve 2015/734E.-2016/50K. sayılı hükmün, temyizen incelenmesi taraf avukatları tarafından istenilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya arasından, aylık bağlanan davacı hakkında tahsis dosyası içerisindeki tüm verilerin ve özellikle davacının 02.02.2000 tarihli tahsis talebinden sonra davalı Kurum işlemine karşı bir dava açtığı ve bu davada... Asliye Hukuk Mahkemesinin 2002/310 E. sayılı dosyası üzerinden yargılamasının yapıldığı anlaşılmakta ise de, bu dava dosyasının tüm ekleri ile birlikte dosya arasında bulunmadığı anlaşılmakta olup, davalı kurumdan davanın sonucu ile bilgilerin sorulması ve ilgili mahkemeden dava dosyasının, bunun mümkün olmaması halinde ise gerekçeli kararının onaylı bir suretinin temini sağlandıktan sonra, gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderildikten sonra incelenmesine, 05.02.2019 gününde oybirliğiyle karar verildi.
