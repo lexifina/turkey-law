@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/19571 E. , 2019/1868 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+5237 sayılı TCK'nin 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında tekerrüre esas alınan Konya 1. Asliye Ceza Mahkemesinin 05/03/2009 tarih ve 2008/1023 Esas – 2009/139 Karar sayılı ilamı ile verilen 1 yıl 2 ay 25 gün hapis cezasının 25.06.2010 tarihinde yerine getirildiği, bu tarih ile yargılamaya konu suçun işlendiği tarih arasında aynı Kanun'un 58/2-b. maddesinde düzenlenen 3 yıllık sürenin geçtiği anlaşıldığından anılan hükmün tekerrüre esas alınamayacağı, ancak sanığın adli sicil kaydındaki 05/10/2011 tarihinde kesinleşen Konya 5. Asliye Ceza Mahkemesinin 09/10/2008 gün ve 2006/977 Esas - 2008/859 Karar sayılı ilamı ile kasten yaralama suçundan verilen 7 ay 15 gün hapis cezasından ibaret olan mahkumiyet kararının tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, ancak bu aykırılığın 1412 sayılı CMUK'nın 322. maddesine göre düzeltilmesi mümkün olduğundan hüküm fıkrasından sanık hakkında tekerrüre esas alınan ilamın olduğu bölümün çıkartılarak, Konya 5. Asliye Ceza Mahkemesinin 09/10/2008 gün ve 2006/977 Esas - 2008/859 Karar sayılı ilamı ile kasten yaralama suçundan verilen 7 ay 15 gün hapis cezasından dolayı sanık hakkında hükmolunan cezanın mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına” karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 05.02.2019 gününde oybirliğiyle karar verildi.
