@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/374 E. , 2019/1372 K.
+
+"İçtihat Metni"
+
+Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; .... 2. Asliye Ceza Mahkemesiyle .... 15. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte davaların birlikte yürütülmesinde yarar görülmediğinden, .... 2. Asliye Ceza Mahkemesinin 2017/520 Esas sayılı davası ile .... 15. Ağır Ceza Mahkemesinin 2018/426 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, .... 2. Asliye Ceza Mahkemesinin 2017/520 E. 2018/612 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 05/02/2019 tarihinde oy birliğiyle karar verildi.
