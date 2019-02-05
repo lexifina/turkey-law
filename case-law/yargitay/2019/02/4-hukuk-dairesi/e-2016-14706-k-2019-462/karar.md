@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/14706 E. , 2019/462 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... AŞ aleyhine 13/04/2015 gününde verilen dilekçe ile alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 14/03/2016 günlü kararın Yargıtayda duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle daha önceden belirlenen 05/02/2019 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davacı vekili Avukat ... ile karşı taraftan davalı şirket vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, Avukatlık Kanunu 165. maddesine dayalı alacak istemine ilişkindir. Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Taraflar arasında yapılan yargılamanın son oturumunda hüküm olarak, "davanın reddine" şeklinde karar verilmişken, daha sonra yazılan gerekçeli kararda, davanın reddine denildikten sonra "davacının davalı aleyhine yapmış olduğu haksız icra takibi nedeniyle asıl alacak üzerinden %20 icra inkar tazminatına mahkum edilmesine" hükmedilmiş ve böylece kısa karar ile gerekçeli karar arasında açık bir çelişki ortaya çıkmıştır.
+Böyle bir durumun bozma nedeni oluşturacağına ve bozmadan sonra mahkemenin önceki kısa kararla bağlı olmaksızın çelişkiyi giderme koşuluyla vicdani kanaatine göre karar verebileceğine, Yargıtay İçtihadı Birleştirme Kurulu’nca 10/04/1992 gün ve 7/4 sayıyla karar verilmiştir.
+Şu halde, karar belirtilen nedenle bozulmalıdır.
+SONUÇ: Temyiz edilen kararın açıklanan nedenle BOZULMASINA, bozma nedenine göre diğer temyiz nedenlerinin incelenmesine şimdilik yer olmadığına ve davacı yararına takdir olunan 2.037,00 TL duruşma avukatlık ücretinin davalıya yükletilmesine, peşin alınan harcın istek halinde geri verilmesine 05/02/2019 gününde oy birliğiyle karar verildi.
