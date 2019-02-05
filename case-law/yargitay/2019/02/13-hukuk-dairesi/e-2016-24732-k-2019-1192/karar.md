@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2016/24732 E. , 2019/1192 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, sahibi olduğu fıstık bahçesinde organik tarım yaptığını, bahçede kullanılmak üzere davalıdan 3 ton yarasa gübresi satın aldığını, gübreyi davalının kullanım talimatına uygun olarak kullandığını, bu kullanım sonucunda ağaçlarda meyve gelişiminin durduğunu, yaprakların döküldüğünü ve bir sonraki yıla hazırlık yapan gözeneklerin de döküldüğünü belirterek oluşan zararın tespiti ve fazlaya ilişkin hakkı saklı kalmak üzere 10.000,00TL nin (ıslah ile 129.770,00 TL) davalıdan tazminini talep etmiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Davacı, davalı şirketten aldığı yarasa gübresinin fıstık bahçesinde kullanımı neticesinde zarar meydana geldiğini belirterek zararın tespiti ve tazmini istemi ile eldeki davayı açmıştır. 01.07.2012 tarihinde yürürlüğe giren TTK'nın 5. maddesinde “Aksine hüküm bulunmadıkça, dava olunan şeyin değerine veya tutarına bakılmaksızın asliye ticaret mahkemesi tüm ticari davalar ile ticari nitelikteki çekişmesiz yargı işlerine bakmakla görevlidir.” hükmü yer almaktadır. 6102 Sayılı Türk Ticaret Kanununun 5/3. Maddesine göre de; Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemesi ve diğer hukuk mahkemeleri arasındaki ilişki görev ilişkisi olup, bu durumda göreve ilişkin usul hükümleri uygulanır. Anılan yasa hükümleri gereği, davacı tarafın tacir sıfatı bulunmadığından, davaya bakmaya görevli mahkeme genel mahkemelerdir. Görev kamu düzeni ile ilgili olup, yargılamanın her safhasında ve re'sen nazara alınmalıdır. Hal böyle olunca, mahkemece Asliye Hukuk Mahkemesine görevsizlik kararı verilmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davacının temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; temyiz olunan kararın BOZULMASINA, (2) numaralı bent uyarınca davacı tarafın temyiz itirazlarının şimdilik incelenmesine yer olmadığına peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 05/02/2019 gününde oybirliğiyle karar verildi.
