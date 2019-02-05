@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2019/430 E. , 2019/1240 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+K A R A R
+Taraflar arasında 28.12.2006 tarihinde davalıya ait taşınmaz üzerine davacı tarafından işyerleri ve konaklama amaçlı pansiyon yapılması ve 10 yıllık süre ile işletme hakkının davacıya verilmesi hususunda yap-işlet-devret sözleşmesi imzalanmış olup, davacı eldeki davada yapım aşamasında ek inşaat ve imalat yaptığını ve inşaatın tamamlandığına ilişkin geçici kabulün yapıldığını ileri sürerek, yapılan fazla imalat bedelinin 10 yıllık işletme kullanım hakkı süresine oranlanması sonucu bulunan süre kadar işletme kullanım hakkı süresinin uzatılmasını, olmadığı takdirde fazla imalat bedelinin tahsilini istemiştir. Taraflar arasında 10 yıllık işletme kullanım hakkına ilişkin bir ihtilaf yoktur. Uyuşmazlık, yapım aşamasında yapılan fazla imalat bedelinin talep edilebilir olup olmadığına ilişkindir. Davanın açıklanan niteliğine göre hükmü temyizen inceleme görevi, yürürlükte bulunan işbölümü uyarınca Yargıtay 15. Hukuk Dairesinindir.
+Her ne kadar, Hukuk İşbölümü İnceleme Kurulu’nun 8.12.2015 tarih, 2015/37169 Esas, 2015/25085 Karar sayılı ilamı ile dosya Dairemize gönderilmiş ise de, maddi hatanın giderilerek görevli dairenin belirlenmesi için dava dosyasının Yargıtay Hukuk İşbölümü İnceleme Kuruluna gönderilmesine karar vermek gerekmiştir.
+SONUÇ: Görevli dairenin belirlenmesi için dava dosyasının Yargıtay Hukuk İşbölümü İnceleme Kuruluna GÖNDERİLMESİNE, 05/02/2019 gününde oybirliğiyle karar verildi.
