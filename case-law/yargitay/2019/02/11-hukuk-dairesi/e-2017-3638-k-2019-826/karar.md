@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2017/3638 E. , 2019/826 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... .... Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen .../11/2016 tarih ve 2015/291 E. - 2016/303 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi’nce verilen .../07/2017 tarih ve 2017/679-2017/729 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilinin "..." ibaresinin tescili için davalı kuruma yaptığı başvurunun, "Hayvan kesim hizmetleri" bakımından 556 sayılı KHK'nın 7/1-c maddesi uyarınca reddedildiğini, söz konusu ibarenin reddedilen sınıf yönünden tanımlayıcı nitelikte olmadığı gibi müvekkilinin bu ibareye kullanımla ayırt edicilik kazandırdığını ileri sürerek, TPMK ...’in 2015-M-4178 sayılı kararının iptaline, başvurularının tesciline karar verilmesini talep etmiştir.
+Davalı vekili, dava konusu ibarenin reddedilen sınıf bakımından tanımlayıcı nitelikte olduğunu, kurum kararının usul ve yasaya uygun bulunduğunu savunarak, davanın reddine karar verilmesini istemiştir.
+İlk derece mahkemesince tüm dosya kapsamına göre, dava konusu "..." ibaresinin başvuru kapsamından çıkarılan hayvan kesim hizmetleri yönünden tanımlayıcı olduğu ve bu nedenle 556 sayılı KHK'nın 7/I-c maddesi uyarınca tescilinin mümkün bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Karara karşı davacı vekili tarafından istinaf yoluna başvurulmuştur.
+Bölge Adliye Mahkemesince, tüm dosya kapsamına göre, davacı vekilinin istinaf başvurusunun, ilk derece mahkemesi kararının usul ve esas yönünden kanuna aykırı bulunmadığı gerekçesiyle esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı, davacı vekili tarafından temyiz edilmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye ...,00 TL temyiz ilam harcının temyiz edenden alınmasına, 05/02/2019 tarihinde kesin olarak oybirliğiyle karar verildi.
