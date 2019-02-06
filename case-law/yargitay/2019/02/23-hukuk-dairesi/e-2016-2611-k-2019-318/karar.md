@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2016/2611 E. , 2019/318 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki muhdesat aidiyetinin tespiti davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı mahkemenin görevsizliği nedeniyle davanın usulden reddine yönelik verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, davacı arsa sahibi ile davalılardan yüklenici ... arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, davalı yüklenicinin sözleşmeden kaynaklanan yükümlülüklerini yerine getirmediği gibi diğer davalılarla muvazaalı davranışlar içine girerek kendisini zarara uğrattığından bahisle inşa edilmiş veya edilecek yapıdan 3 dairenin davacı arsa sahibine ait olduğunun tespitini talep ve dava etmiştir.
+Mahkemece taraflar arasındaki uyuşmazlığın Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığından bahisle davanın göre yönünden usulden reddine karar verilmiştir.
+Kararı davacı vekili temyiz etmiştir.
+6502 Sayılı Kanun'un 3. maddesinin gerekçesinde eser sözleşmelerinin kanun kapsamına alınmasına herhangi bir açıklama getirilmemiştir. Ancak Kanun’un sistematiği nazara alındığında kanunda zikredilen eser sözleşmelerinden kastın, ''Ticari ve mesleki olmayan amaçlarla, salt kişisel ihtiyaçları için kullanma ve tüketme amacıyla gerçek ve tüzel kişi ile tüketici arasında yapılan eser sözleşmeleri olduğu'' anlaşılmaktadır. Arsa payı karşılığı inşaat sözleşmeleri 818 Sayılı Mülga Borçlar Kanunu'nun 355 vd. ile 6098 Sayılı Türk Borçlar Kanunu'nun 470. vd. maddelerinde düzenlenen eser sözleşmelerinin kendine özgü bir türüdür. Bu sözleşmelerin bir tarafı arsa sahibi diğer tarafı yüklenicidir. Bu tür sözleşmelerde arsa sahibinin Tüketici Kanunu’nda 3/k maddesindeki tüketici tanımına uymadığı açıktır.
+Arsa payı karşılığı inşaat sözleşmelerinde arsa sahibi açısından güdülen amaç, arsasını değerlendirmektir. Bu nedenle arsa sahibinin arsa payı karşılığı inşaat sözleşmesi imzalarken güttüğü saikin 6502 Sayılı Kanun’da tanımlanan tüketicinin saikinden farklı olduğu gözden kaçırılmamalıdır. Arsa payı karşılığı inşaat sözleşmelerine konu işin üst düzey teknolojiyi gerektirmesi, sözleşme kapsamında taşınmaz satış vaadi ve inşaat sözleşmelerinin de bulunduğu nazara alındığında 6502 Sayılı Kanun’da kanun koyucunun salt kullanma ve tüketme amacına yönelik mutfak, dolap yaptırmak, araç tamiri yapmak gibi dar kapsamlı eser sözleşmelerini kastettiği, arsa payı karşılığı inşaat sözleşmelerinin ise bu kapsamda olmadığının kabulü gerekir.
+Bu durumda davaya bakmakla görevli mahkemenin asliye hukuk mahkemesi olduğu gözetilerek işin esası hakkında inceleme yapılıp sonucuna göre karar verilmesi gerekirken mahkemenin görevsizliğinden bahisle davanın usulden reddine dair yazılı şekilde karar verilmesi doğru olmamıştır.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün re'sen BOZULMASINA, peşin alınan harcın istek halinde temyiz edene iadesine, karar düzeltme yolu kapalı olmak üzere 06.02.2019 tarihinde oy birliğiyle karar verildi.
