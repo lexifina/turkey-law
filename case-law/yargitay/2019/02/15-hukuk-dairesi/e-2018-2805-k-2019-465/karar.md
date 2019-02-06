@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2018/2805 E. , 2019/465 K.
+
+"İçtihat Metni"Mahkemesi ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesi’nce verilen kararın temyizen tetkiki davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dava, eser sözleşmesi ve sözleşme dışı imalât bedelinden kaynaklanan alacakların KDV'sinin tahsili istemine ilişkin olup Bölge Adliye Mahkemesine zamanaşımı nedeniyle davanın reddine dair verilen kararı davacı vekilince temyiz edilmiştir.
+İlk derece mahkemesinin davanın kabulüne dair verilen kararının ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi'nin 2018/11 Esas, 2018/299 Karar sayılı ilk derece mahkemesi kararının kaldırılarak davanın zamanaşımı yönünden reddine ilişkin kararı, sözleşme kapsamında kalan işlerin ödenmeyen KDV'si ile ilgili kısmı yönünden yerinde ise de, dayanak ilamda hükmedilen sözleşme dışı imalât bedelleriyle ilgili dava, ilk davanın açıldığı tarihte yürürlükte bulunan 818 sayılı BK'nın 125. maddesi hükmünce vekâletsiz iş görme hükümlerinde uygulanması gereken 10 yıllık zamanaşımı süresine tabi olduğundan vekâletsiz iş görme hükümlerine göre hükmedilen %10 fazlası sözleşme dışı işlerle ilgili talebin zamanaşımı yönünden reddi isabetsiz olmakla birlikte, vekâletsiz iş görme hükümleri uyarınca iş bedeli yapıldığı yıl mahalli piyasa rayiçlerine göre hesaplanacağı, mahalli piyasa rayiçleri içerisinde KDV ve yüklenici kârı da olup, vekâletsiz iş görme hükümlerine göre hesaplanacak piyasa rayiçlerine ayrıca KDV'nin eklenmesi mümkün olmadığından, bu işlerle ilgili KDV alacağı istemiyle ilgili ... Bölge Adliye Mahkemesi 1. Hukuk Dairesi'nin verdiği ret kararı sonucu itibariyle doğru olduğundan, 6100 sayılı HMK'nın 370/4. maddesi
+uyarınca sözleşme dışı ilave işlerle ilgili gerekçesinin bu şekilde değiştirilerek ve DÜZELTİLEREK ONANMASINA, ödediği temyiz peşin harcının istek halinde temyiz eden davacıya geri verilmesine, 6100 sayılı HMK 373. madde hükümleri gözetilerek dosyanın ilk derece mahkemesine, karardan bir örneğin ise Bölge Adliye Mahkemesi Hukuk Dairesi’ne gönderilmesine, 06.02.2019 gününde kesin olmak üzere oybirliğiyle karar verildi.
