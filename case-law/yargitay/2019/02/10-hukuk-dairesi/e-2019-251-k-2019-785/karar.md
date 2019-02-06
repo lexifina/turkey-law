@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/251 E. , 2019/785 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2- ... adına Av. ... aralarındaki dava hakkında .... İş Mahkemesi'nden verilen 29.11.2018 günlü ve 2018/90-2018/717 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Davacının geçirdiği kazanın iş kazası olduğunun tespiti talebiyle dava açıldığı anlaşılmaktadır. .... Eğitim ve Araştırma Hastanesine müzekkere yazılarak davacının 04.05.2007 veya 20.05.2007 tarihlerinde acil bölüm de dahil olmak üzere hastaneye müracaatının olup olmadığının araştırılması, ilgili bütün bilgi ve belgelerin celp edilmesi, 31.05.2007, 01.06.2007, 07.06.2007 ve 24.07.2007 tarihlerinde göz bölümünde yapılan muayeneyle ilgili epikriz raporu da dahil olmak üzere bütün evrakların ilgili hastaneden istenilerek dosya içerisine alınması ile eksik hususlar tamamlandıktan sonra iade edilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.02.2019 gününde oybirliğiyle karar verildi.
