@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2016/19902 E. , 2019/2069 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinin 05.09.2003 olduğu, sanığın eyleminin 4926 sayılı Kanunun 4/a-2 maddesindeki cezasının türü ve üst sınırına göre, lehe olan 765 sayılı TCK'nun 102/4, 104/2. maddelerine göre asli zamanaşımının 5 yıl, olağanüstü zamanaşımının 7,5 yıl olduğu, hükmün açıklanmasının geri bırakılmasına ilişkin kararın kesinleştiği 13.04.2009 tarihinden itibaren ise zamanaşımı süresinin durduğu, 2. suçun işlendiği 19.03.2012 tarihinden itibaren ise zamanaşımı süresinin işlemeye devam ettiği gözetildiğinde denetim süresinin başladığı tarihle 2. suçun işlendiği tarih arasında geçen süre de dikkate alınarak suç tarihi olan 05.09.2003 tarihi itibarı ile hüküm tarihine kadar, 765 sayılı TCK'nun 102/4, 104/2. maddelerinde öngörülen 7,5 yıllık zamanaşımı süresi tamamlanmış olduğu gözetilmeden düşme kararı yerine yargılamaya devamla yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, 5320 saylı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322.maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının 5271 sayılı CMK'nun 223/8. maddesi gereğince zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava konusu eşyanın 5607 sayılı Yasanın 13/1. maddesi delaleti ile 5237 sayılı Yasanın 54/4. maddesi uyarınca MÜSADERESİNE, 06.02.2019 tarihinde oy birliğiyle karar verildi.
