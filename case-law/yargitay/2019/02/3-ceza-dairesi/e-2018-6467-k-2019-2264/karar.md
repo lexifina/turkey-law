@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2018/6467 E. , 2019/2264 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında katılan ...'ya karşı hakaret suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2) Sanık ... hakkında katılan ...'ya karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a) 5237 sayılı TCK'nin 51/3. maddesindeki "cezası ertelenen hükümlü hakkında, bir yıldan az, üç yıldan fazla olmamak üzere, bir denetim süresi belirlenir. Bu sürenin alt sınırı, mahkûm olunan ceza süresinden az olamaz." şeklindeki düzenlemeye aykırı olarak, mahkum olunan ceza süresinden daha az denetim süresi belirlenmesi,
+b) Neticeten "1 yıl 3 ay" hapis cezası ile cezalandırılan sanık hakkında, hükmolunan uzun süreli hapis cezasının ertelenmesi nedeniyle, 5237 sayılı TCK'nin 53/1. maddesindeki hak yoksunluklarının uygulanması gerektiği gözetilmeden, kısa süreli hapis cezasının ertelendiğinden bahisle, yasal olmayan gerekçe ile sanık hakkında TCK'nin 53/1. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak bu hususlar yeniden yargılamayı gerektirmediğinden ve Yargıtay Ceza Genel Kurulunun 11.05.2010 tarih ve 2010/4-87 Esas - 2010/112 sayılı kararında belirtildiği üzere, aleyhe değiştirme yasağı kapsamına girmediği anlaşılmakla, CMUK'un 322. maddesi gereğince, hükmün TCK'nin 51/3. maddesi gereğince denetim süresi belirlenmesine ilişkin fıkrasından "1 yıl" ibaresi çıkartılarak yerine "1 yıl 3 ay" ibaresinin eklenmesi ve yine hak yoksunluğu kasıtlı suçtan verilen hapis cezasının kanuni sonucu olduğundan TCK'nin 53/1. maddesinin uygulanmasına yer olmadığına ilişkin fıkra hükümden çıkartılarak yerine "Hükmolunan uzun süreli hapis cezası ertelenen sanık hakkında, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı iptal kararı da gözetilerek TCK'nin 53/1. maddesindeki hak yoksunluklarının uygulanmasına," fıkrasının eklenmesi suretiyle hükmün istem gibi DÜZELTİLEREK ONANMASINA, 06.02.2019 gününde oy birliğiyle karar verildi.
