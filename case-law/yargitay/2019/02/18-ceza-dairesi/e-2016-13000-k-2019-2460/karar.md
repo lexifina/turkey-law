@@ -1,0 +1,12 @@
+18. Ceza Dairesi 2016/13000 E. , 2019/2460 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Konut dokunulmazlığını ihlal etme
+HÜKÜM : Mahkumiyet
+
+KARAR
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+1- Sanığın bilinen en son adresinin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması halinde 7201 sayılı Tebligat Kanunu’nun 10/2. maddesine göre, MERNİS adresi bilinen en son adres kabul edilerek MERNİS adresine tebligat yapılması gerektiği ve CMK'nın 231/5. maddesi uyarınca daha önce açıklanması geri bırakılan hükmün açıklanması için, açılan duruşmaya sanığı davet için çıkarılan tebligatın, adresten taşındığından bahisle iade edildiğinin anlaşılması karşısında, anılan kanuni düzenlemeye uygun olarak MERNİS adresine usulüne uygun olarak tebligat yapılıp duruşmaya geldiği takdirde savunma ve delillerinin tespit edildikten sonra karar verilmesi gerektiği gözetilmeden, sanığın savunması alınmadan hüküm açıklanarak savunma hakkının kısıtlanması ve hükmün açıklanmasının geri bırakılmasına karar verildikten sonra sanığın, denetim süresi içinde yeniden suç işlemesi sebebiyle hüküm açıklandıktan sonra gerekçeli kararın katılanlara tebliğ edilmemesi,
+2- Sanığa yükletilen konut dokunulmazlığının ihlali eyleminin, suç tarihine göre uzlaşma kapsamında olmayan mala zarar verme suçu ile birlikte gerçekleştirilmesi nedeniyle, CMK 253/3. maddesine göre uzlaşma kapsamında bulunmadığı, ancak hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile, CMK’nın 253/3. maddesinde yer alan “etkin pişmanlık hükümlerine yer verilen suçlar ile” ibaresinin madde metninden çıkarılması dolayısıyla mala zarar verme suçunun da uzlaştırma kapsamına alınmış olması karşısında, 6763 sayılı Kanunda belirtilen prosedüre uygun şekilde temyiz konusu konut dokunulmazlığını ihlal suçu yönünden uzlaştırma girişiminde bulunulması ve sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...'nın temyiz nedenleri yerinde görüldüğünden tebliğnamedeki düşünceye uygun olarak, başkaca yönleri incelenmeksizin, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 06/02/2019 tarihinde oy birliğiyle karar verildi.
