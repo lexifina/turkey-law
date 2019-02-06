@@ -1,0 +1,12 @@
+18. Ceza Dairesi 2018/7789 E. , 2019/2524 K.
+
+"İçtihat Metni"
+
+KARAR
+
+Hakaret ve tehdit suçlarından sanık ... hakkında son soruşturmanın açılmasına yer olmadığına dair Silifke Ağır Ceza Mahkemesinin 23/05/2017 tarihli ve 2017/161 esas, 2017/166 sayılı kararına karşı itirazın reddine ilişkin mercii Mersin 7. Ağır Ceza Mahkemesinin 17/08/2017 tarihli ve 2017/503 değişik iş sayılı kararını kapsayan dosya incelendi.
+Dosya kapsamına göre;
+1- 1136 sayılı Avukatlık Kanunu'nun 60. maddesinde yer alan “59. maddede yazılı mahkemelerin tutuklama veya salıverilmeye yahut son soruşturmanın açılmasına yer olmadığına dair kararlarına karşı Cumhuriyet Savcısı veya sanık tarafından genel hükümler uyarınca itiraz olunabilir. Bu itiraz, suçun işlendiği yer ağır ceza mahkemesi hariç olmak üzere, itiraz edilen kararı veren mahkemeye en yakın ağır ceza mahkemesinde incelenir.” şeklindeki düzenleme karşısında, somut olayda suç yerinin Silifke Ağır Ceza Mahkemesine en yakın Ağır Ceza Mahkemesinin bulunduğu Mersin ili olduğu ve son soruşturmanın açılmasına yer olmadığına dair kararın ise Silifke Ağır Ceza Mahkemesince verildiği anlaşılmakla, son soruşturmanın açılmasına yer olmadığına dair karara yönelik itirazı incelemeye yetkili mahkemenin suçun işlendiği yer Mersin Ağır Ceza Mahkemesi hariç olmak üzere, Silifke Ağır Ceza Mahkemesine en yakın ağır ceza mahkemesi olduğu gözetilmeden, yazılı şekilde itirazın esastan incelenmesinde,
+2- Mersin Barosunda kayıtlı avukat olan sanığın, Mersin İdman Yurdu Spor Kulübü vekili sıfatıyla, müvekkili tarafından azledilmesinin ardından 09/09/2015 tarihinde telefonla görüştüğü sırada, adı geçen kulübün yönetim kurulu üyesi müştekiye hitaben "ekmeğimle oynadın, gününü göreceksin, sana bunun bedelini ödeteceğim, terbiyesiz" şeklinde sözler söyleyerek hakaret ve tehditte bulunduğu, mevcut delillerin son soruşturmanın açılması için yeterli olduğu, delillerin takdir ve değerlendirilmesinin de son soruşturma aşamasında davayı görecek olan mahkemesine ait bulunduğu gözetilmeden itirazın kabulü yerine, yazılı şekilde karar verilmesinde, isabet görülmemiştir.” denilmektedir.
+GEREĞİ DÜŞÜNÜLDÜ:
+Kanun yararına bozma talebinin kapsamı ile tebliğname tarihine göre, 6572 sayılı Kanun’un 27. maddesi ile değişik Yargıtay Kanunu’nun geçici 14. maddesi uyarınca oluşturulan Birinci Başkanlık Kurulu’nun hazırlamış olduğu işbölümü kararına göre işin incelenmesi Yüksek 4. Ceza Dairesi’nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye gönderilmesine, 06/02/2019 tarihinde oy birliğiyle karar verildi.
