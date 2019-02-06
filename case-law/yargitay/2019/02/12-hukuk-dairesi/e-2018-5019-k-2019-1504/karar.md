@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2018/5019 E. , 2019/1504 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu icra mahkemesine başvurusunda, alacaklı tarafından, ... Yüksek İdare Mahkemesi 2. Dairesi'nin 01.07.2015 tarihli ilamına dayalı olarak başlatılan takipte, 2577 sayılı İdari Yargılama Usulü Hakkındaki Kanun'un 28. maddesi gereğince ödeme için başvurulmadan takip başlatıldığı gerekçesiyle icra emrinin iptalini talep etmiş, mahkemece şikayetin kabulü ile icra emrinin iptaline karar verilmiştir.
+1062 sayılı ... Yüksek İdare Mahkemesi Kanunu'nun 36. maddesinde, bu Kanunda aksine hüküm bulunmayan hallerde İdari Yargılama Usulü Kanunu ile Hukuk Usulü Muhakemeleri Kanunu'nun (6100 sayılı HMK) hangi hükümlerinin uygulanabileceği sınırlı şekilde sayılmıştır. Anılan hükümler arasında İYUK 28. maddesine yer verilmemiştir. 1062 sayılı Kanunun 63. maddesi gereğince tam yargı davaları hakkındaki kararlar genel hükümler dairesinde infaz ve icra olunur. O halde, mahkemece, şikayetin reddine karar verilmesi gerekirken kabulü yönünde hüküm tesisi isabetsizdir.
+SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 06/02/2019 gününde oy birliğiyle karar verildi.
