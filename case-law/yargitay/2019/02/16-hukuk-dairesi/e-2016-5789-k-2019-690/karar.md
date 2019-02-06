@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/5789 E. , 2019/690 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... İlçesi, ... Mahallesi çalışma alanında bulunan 1017 parsel sayılı 6000 metrekare yüzölçümündeki taşınmaz tapu kaydı nedeniyle ... adına tespit ve tescil edilmiş, 30.07.1999 tarihinde ...'a satılmıştır. 2012 yılında yapılan yenileme kadastrosu sonucunda 133 ada 94 parsel ve 5.996,89 metrekare olarak tespiti yapılan, taşınmaz hakkında davacı ... Müdürlüğü vekili, 12.02.2013 havale tarihli dilekçesi ile çekişmeli taşınmazın tespitinin iptali ile yola terkini ve kamulaştırma hudut ve genişliğinin korunması talebiyle Kadastro Mahkemesinde açılan davada verilen görevsizlik kararının kesinleşmesi üzerine dosyanın gönderildiği Asliye Hukuk Mahkemesince yapılan yargılama sonunda davanın hak düşürücü süre nedeniyle reddine karar verilmiş; hüküm, davacı kurum vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Karayolları Genel Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına, 06.02.2019 gününde oybirliği ile karar verildi.
