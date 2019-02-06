@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/5566 E. , 2019/683 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... İlçesi, ... Köyü çalışma alanında bulunan 247 ada 29 parsel sayılı 57.210,61 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle ... ve müşterekleri adına tespit edilmiştir. Davacı ... tapu kaydına, davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak ayrı ayrı dava açmışlardır. Davalar birleştirilerek yapılan yargılama sırasında Hazine, dava konusu taşınmazın mera olduğu iddiasına dayanarak davaya katılmıştır. Mahkemece davacıların davasının reddine, asli müdahil Hazine davasının kabulüne; dava konusu 247 ada 29 parsel sayılı taşınmazın kadastro tespitinin iptali ile taşınmazın mera olarak sınırlandırılmasına, mahsus siciline yazılmasına karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, 06.02.2019 gününde oybirliği ile karar verildi.
