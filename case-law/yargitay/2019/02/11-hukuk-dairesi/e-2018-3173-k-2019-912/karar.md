@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2018/3173 E. , 2019/912 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasındaki davadan dolayı ... Asliye Ticaret Mahkemesince verilen 14/03/2018 gün ve 2018/4-2018/143 sayılı hükmün Yargıtayca incelenmesinin davalı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+Mahkemece verilen karar davalı.. ... Bankası AŞ. vekili tarafından temyiz edilmişse de davalı Banka vekili tarafından yapılan temyiz istemi harçlandırılmamıştır. Yürürlükte bulunan 6741 sayılı Türkiye Varlık Fonu Yönetimi Anonim Şirketinin Kurulması ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 8. maddesi uyarınca Türkiye Varlık Fonu, Türkiye Varlık Fonu Yönetimi AŞ. ve bu şirket tarafından kurulacak şirketler ve alt fonlar, elektrik ve havagazı tüketim vergisi ve yangın sigortası vergisi hariç olmak üzere .../5/1981 tarihli ve 2464 sayılı Belediye Gelirleri Kanunu gereğince alınan vergi, harç, katılma payı ile tasdik ücretlerinden, sahip olduğu taşınmazlar dolayısıyla emlak vergisinden, satın alınan ve satılan taşınmazlar ile ilgili olarak tapu ve kadastro döner sermaye bedellerinden ve her türlü dava ve icra işlemlerinde teminat yatırma mükellefiyetlerinden muaftır. Davalı ..., Türkiye Varlık Fonu Yönetimi A.Ş. tarafından kurulan şirketlerden olmadığı gibi uyuşmazlık konusu madde hükmünde ifade edilen taşınmazlardan da kaynaklanmamaktadır. Bu itibarla, temyiz isteminin incelenebilmesi için gereken temyiz harcının yatırılması ve buna ilişkin harç tahsil makbuzunun dosyaya konulması gerektiğinden, anılan eksikliğin tamamlanması için dosyanın mahal mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın mahal mahkemesine GERİ ÇEVRİLMESİNE, 06/02/2019 tarihinde oybirliğiyle karar verildi.
