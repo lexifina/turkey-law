@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2018/8657 E. , 2019/2168 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1)Mağdur hakkında düzenlenen ... Eğitim ve Araştırma Hastanesinin 24.03.2015 tarihli raporunda, mağdurun yaralanmasının basit tıbbi müdahale ile giderilemeyeceğinin belirtildiği halde,... Eğitim ve Araştırma Hastanesince düzenlenen 26.03.2015 tarihli raporda, mağdurun yaralanmasının basit tıbbi müdahale ile giderilebileceğinin belirtildiği, bu haliyle raporlar arasında çelişki bulunduğu anlaşılmakla, mağdurun tüm tedavi evrakları, geçici ve kati raporları ile birlikte Adli Tıp Kurumu İlgili İhtisas Dairesine sevkiyle yaralanmasının basit tıbbi müdahale ile giderilip giderilemeyeceği hususunda kesin raporu aldırılıp, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kabule göre de;
+2)28.06.2014 tarihinde Resmi Gazete'de yayınlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, hükümde infaz yetkisini kısıtlayacak şekilde verilen adli para cezasının ödenmemesi durumunda hapse çevrileceğine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi gereğince kazanılmış hakkın dikkate alınmasına 06.02.2019 gününde oy birliğiyle karar verildi.
