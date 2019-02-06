@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2018/8780 E. , 2019/1409 K.
+
+"İçtihat Metni"BÖLGE ADLİYE
+MAHKEMESİ : ... Bölge Adliye Mahkemesi 19. Hukuk Dairesi
+MAHKEMESİ : ... 12. İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın dosyası Dairemize gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesinin 2. fıkrasında; Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce aleyhine temyiz başvurusunda bulunulmuş olan kararlar hakkında, kesinleşinceye kadar 1086 Sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 26/09/2004 tarih ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ila 454. madde hükümlerinin uygulanmasına devam olunacağı düzenlemesine yer verilmiş olup, Bölge Adliye Mahkemelerinin göreve başladığı 20/07/2016 tarihinden sonra verilen kararlar hakkında Hukuk Muhakemeleri Kanununda karar düzeltme yoluna başvurulabileceğine dair bir düzenleme bulunmamaktadır.
+Somut olayda; ... 12. İcra Hukuk Mahkemesi'nin 15/12/2016 tarih ve 2016/696 E. - 2016/823 K. sayılı kararına karşı borçlu tarafından istinaf talebinde bulunulduğu, ... Bölge Adliye Mahkemesi 19. Hukuk Dairesi'nin 28/04/2017 tarih ve 2017/865 E. - 2017/456 K. sayılı kararı ile; istinaf başvurusunun esastan reddine karar verildiği, bu karara karşı borçlu tarafından temyiz yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 19. Hukuk Dairesi'nin 11/09/2017 tarihli ek kararı ile temyiz dilekçesinin İİK'nin 364. ve HMK'nin 346/1. maddeleri gereğince reddine karar verildiği, şikayet eden borçlu tarafından bu ek kararın temyiz edilmesi üzerine Yargıtay 8. Hukuk Dairesinin 15/12/2016 tarih ve 2017/16111 E. - 2017/16246 K. sayılı ilamı ile Bölge Adliye Mahkemesi kararının onanmasına karar verildiği anlaşılmaktadır.
+Borçlu tarafından onama kararının tebliği üzerine karar düzeltme talebinde bulunulmuş ise de, yukarıda da açıklandığı üzere, Bölge Adliye Mahkemesi kararlarının temyizi üzerine Yargıtayca verilen kararlar aleyhine karar düzeltme yoluna gidilmesi mümkün olmadığından, bu yöndeki dilekçenin reddine karar vermek gerekmiştir.
+SONUÇ:Yukarıda yazılı nedenlerle karar düzeltmeye ilişkin dilekçenin REDDİNE, 06/02/2019 gününde oybirliğiyle karar verildi.
