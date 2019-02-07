@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/638 E. , 2019/1576 K.
+
+"İçtihat Metni"
+
+Koruma tedbirleri nedeniyle tazminat istemi üzerine yapılan yargılama sırasında; Gaziantep 6. Ağır Ceza Mahkemesiyle Suruç Asliye Hukuk Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Yargıtay İçtihadi Birleştirme Kurulunun 20/06/1960 tarih ve 1960/14 sayılı Kararıyla; "Hukuk ve ceza mahkemeleri arasında selbi vazife uyuşmazlığı çıktığı takdirde, dava konusu işin hukuka ait olması halinde hukuk dairesinin, cezaya ilişkin olduğu takdirde de ceza dairesinin merci tayinine vazifeli olacağına" karar verilmiş olmasına, uyuşmazlık konusu olayda, arama sırasında ağaçlara zarar verildiğinden bahisle tazminat talebinde bulunulduğu, tazminat talebinin değerlendirilmesinin özel hukuk alanına girdiği, bu nedenle Gaziantep 6. Ağır Ceza Mahkemesiyle Suruç Asliye Hukuk Mahkemesi arasında meydana gelen görev uyuşmazlığını çözme görevi 6100 sayılı HMK'nın 21, 22 ve 23. maddeleri gereğince Yüksek 20. Hukuk Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye GÖNDERİLMESİNE, 07/02/2019 tarihinde oy birliğiyle karar verildi.
