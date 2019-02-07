@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/3523 E. , 2019/468 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 50, 52. maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Antalya Barosuna kayıtlı serbest avukat olarak çalışan sanığın, Antalya 10. Noterliğince düzenlenen 10/04/2009 tarihli ve ... yevmiye sayılı vekaletnameye istinaden, alacaklı (katılan) vekili sıfatıyla, borçlular ..., ...hakkında toplam 9.351,67 TL alacağın tahsili için Antalya 1. İcra Müdürlüğü'nün 2009/12585 sayılı dosyası üzerinden yürüttüğü takip sırasında, alacağın tamamını haricen tahsil ettiği halde, katılana 1.500 TL verip kalan miktarı uhdesinde tuttuğu, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda, sanık savunması, katılan ve tanık beyanları ile tüm dosya kapsamına göre, atılı suçun sübut bulduğuna ilişkin mahkemenin kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin olunduğu halde, ayrıca yasal ve yeterli gerekçe gösterilmeden aynı gerekçeyle adli para cezasına esas alınması gereken tam gün sayısının alt sınırdan uzaklaşılarak tayini suretiyle çelişkiye düşülmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılanmayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "240 gün", "200 gün" ve “4.000 TL" adli para cezası terimlerinin tamamen çıkarılarak, yerlerine sırasıyla "5 gün", "4 gün" ve "80 TL" adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASI, 07/02/2019 tarihinde oybirliğiyle karar verildi.
