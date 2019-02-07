@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2019/152 E. , 2019/885 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1- ... Anonim Türk Sigorta Şti. adına Av. ... 2- ... Yapı Elemanları San. ve Tic. A.Ş. adına Av. ... 3- ... adına Av. ... ile İhbar Olunanlar 1- ... 2- ... 3- ... adlarına Av. ... arasındaki dava hakkında ...İş Mahkemesi'nden verilen 19.12.2017 günlü ve 2017/216-2017/315 sayılı hükmün Dairemizin 18.10.2018 tarihli ve 2018/4140-2018/8277 sayılı ilamı ile onanmasına karar verilmiştir. Davalı ... vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü;
+Dairemizce verilen onama kararının davalılardan ... avukatı tarafından düzeltilmesi isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Eldeki dosya incelendiğinde, dairemizce verilen hükme karşı davalılardan ... avukatınca verilen dilekçeyle karar düzeltme talep edilmişse de, anılan davalı vekilinin aynı tarihte bu talebinden vazgeçtiğine dair dilekçe sunması karşısında, karar düzeltme isteminden vazgeçildiği belirgin olmakla, yöntemince gerçekleştirilen vazgeçme gözetilerek davalılardan ... avukatının karar düzeltme talepli dilekçesinin REDDİNE, 07.02.2019 gününde oybirliğiyle karar verildi.
