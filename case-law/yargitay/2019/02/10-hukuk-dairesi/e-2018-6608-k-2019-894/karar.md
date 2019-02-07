@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2018/6608 E. , 2019/894 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... adına Av. ... arasındaki dava hakkında .... İş Mahkemesi'nden verilen 04.01.2018 günlü ve 2016/536-2018/10 sayılı karara karşı davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 04.10.2018 günlü ve 2018/526-2018/1408 sayılı hükmü ile istinaf isteminin esastan reddine ilişkin kararın temyizen incelenmesi davalı Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi, gereği konuşulup düşünüldü;
+
+Yeniden geri çevirmeye neden olunmayacak şekilde; davalı Kurumdan, davacının 1992 ve 1997 af kapsamında yaptığı prim ödemelerinin kurumca kabul edilen (25.8.1982-18.4.1984)(19.4.1985-16.5.1986), (24.4.1991-2.8.1992), (2.9.1992-1.3.1993), (1.4.1994-14.4.1994) ve (17.10.1994) tarihinden af tarihine kadar olan sigortalılık süresi dışından kabul edilmeyen (16.5.1986-24.4.1991) tarihleri arası sürenin tamamını karşılayıp karşılamadığı, karşılamıyor ise ne kadarlık sürenin karşılandığının sorularak cevabı yazının, dosyaya konulduktan sonra, gönderilmek üzere, dosyanın ilk derece mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 07.02.2019 gününde oybirliğiyle karar verildi.
