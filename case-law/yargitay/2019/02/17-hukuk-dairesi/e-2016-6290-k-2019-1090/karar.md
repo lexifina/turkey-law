@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2016/6290 E. , 2019/1090 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın açılmamış sayılmasına dair verilen hükmün süresi içinde davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkilinin meydana gelen kazada yaralandığını ve malul kaldığını, davalıların ise zarara neden olan aracın işleteni, sürücüsü ve trafik sigortacısı olarak meydana gelen zarardan sorumlu olduklarını açıklayıp 2.000,00 TL maddi, 2.000,00 TL manevi tazminatın tahsiline karar verilmesini talep etmiştir.
+Mahkemece, taraflarca takip edilmeyen davanın Hukuk Muhakemeleri Kanunu'nun (HMK) 150.maddesi uyarınca açılmamış sayılmasına karar verilmiş, karar davalı ... vekili tarafından temyiz edilmiştir.
+Dava trafik kazasından kaynaklanan tazminat istemine ilişkindir.
+Karar tarihinde yürürlükte olan AAÜT’nın 7/1. maddesinde "Görevsizlik veya yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına ön inceleme tutanağı imzalanıncaya kadar karar verilmesi durumunda Tarifede yazılı ücretin yarısına, ön inceleme tutanağı imzalandıktan sonra karar verilmesi durumunda tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti, ikinci kısmın ikinci bölümünde yazılı miktarları geçemez." düzenlemesi yer almaktadır.
+Davalı ...'ın kendisini vekil ile temsil ettirdiği ve davanın açılmamış sayılmasına karar verildiği halde, davalı lehine vekalet ücretine hükmedilmemesi doğru değil bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden 6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 438/7. maddesi uyarınca hükmün düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ:Yukarıda açıklanan nedenle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün (3) nolu bendinin tümden hükümden çıkarılarak yerine “3-a)Maddi tazminat yönünden karar tarihinde yürürlükte bulunan AAÜT gereğince kendisini vekil ile temsil ettiren davalı ... ve davalı ...Ş. lehine 1.500,00 TL vekalet ücretinin davacı taraftan alınarak adı geçen davalılara verilmesine, 3-b)Manevi tazminat yönünden karar tarihinde yürürlükte bulunan AAÜT gereğince kendisini vekil ile temsil ettiren davalı ... lehine 1.500,00 TL vekalet ücretinin davacı taraftan alınarak adı geçen davalıya verilmesine ” cümlesinin yazılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA ve peşin alınan harcın istek halinde temyiz eden davalı ...'a geri verilmesine, 07/02/2019 gününde oybirliğiyle karar verildi.
