@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/5890 E. , 2019/792 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay Bozma ilamında özetle; "taraflara tanık ve varsa diğer delillerini bildirmeleri için süre verilmesi, mahallinde, yöreyi iyi bilen, tarafsız ve olabildiğince yaşlı kişiler arasından seçilecek mahalli bilirkişiler ve taraf tanıkları hazır olduğu halde keşif yapılarak, dava konusu taşınmaz bölümünün zeminde fiilen kamu malı niteliğinde yol olup olmadığı, kamu malı niteliğinde yol olmadığı saptandığı takdirde davacı yanın bu bölüm üzerinde kadastro tespitinin yapıldığı tarihe kadar 20 yılı aşkın süreyle malik sıfatıyla zilyetliğinin bulunup bulunmadığı ve davacı yanın taşınmaz üzerindeki zilyetliğinin sürdürülüş biçimi sorulup saptanarak sonucuna göre bir karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 07.02.2019 gününde oybirliği ile karar verildi.
