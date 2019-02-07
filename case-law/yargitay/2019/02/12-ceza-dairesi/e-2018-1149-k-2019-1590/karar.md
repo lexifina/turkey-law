@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2018/1149 E. , 2019/1590 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK’nın 85/1, 62, 50, 52, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, mahalli Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Cumhuriyet savcılarının nezdinde görev yaptıkları asliye ceza mahkemesi kararlarına karşı, 5271 sayılı CMK'nın 260/2 ve 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 310. maddesi uyarınca tefhimden itibaren bir hafta içinde kanun yollarına başvuru hakkının mevcut olduğu, 5320 sayılı Kanuna 12.12.2014 tarihinde yürürlüğe giren 6572 sayılı Kanunun 45. maddesi ile eklenen geçici 9. maddesine göre 31/12/2019 tarihine kadar, asliye ceza mahkemelerinde yapılan duruşmalarda Cumhuriyet savcısı bulunmayacağının, ancak, verilen hükümlere karşı Cumhuriyet savcısının kanun yoluna başvurabilmesi amacıyla dosyanın Cumhuriyet başsavcılığına gönderileceğinin belirtildiği, 12.12.2014 ve sonrasında duruşmalara Cumhuriyet savcısı katılamayacağından, mahalli Cumhuriyet savcıları yönünden temyiz süresinin tefhimden itibaren 1 ay olduğu, incelenen dosyada Cumhuriyet savcısının iştirak etmediği 27.09.2017 tarihinde verilen hükmün, UYAP kayıt sistemi ve dosya içeriğinde mevcut temyiz dilekçesinin incelenmesinde; mahalli Cumhuriyet savcısı tarafından 29.11.2017 tarihinde temyiz edildiği saptanmakla, temyiz istemi süresinde bulunmadığından mahalli Cumhuriyet Savcısı'nın temyiz isteminin 1412 sayılı CMUK'un 310 ve 317. maddeleri uyarınca isteme uygun olarak REDDİNE; 07.02.2019 tarihinde oybirliğiyle karar verildi.
