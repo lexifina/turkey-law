@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2018/12729 E. , 2019/2345 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında tehdit, sanık ... hakkında kasten yaralama suçundan kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Yargıtay Ceza Genel Kurulunun 03.02.2009 gün 2009/13-12 sayılı kararı uyarınca, sanık hakkında verilen 5271 sayılı CMK'nin 231. maddesi gereğince hükmün açıklanmasının geri bırakılması kararlarının, CMK'nin 231/12. maddesi uyarınca itirazı kabil olup, temyizi mümkün bulunmadığından, itiraz mercii tarafından tetkik edilmek üzere, dosyanın temyizen incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2) Sanık ... hakkında kasten yaralama suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Sanık hakkında tekerrüre esas alınan Köprübaşı Asliye Ceza Mahkemesinin 2010/18 Esas ve 2010/48 Karar sayılı ilamı ile sanığa TCK’nin 86/1, 86/3-e, 62 maddeleri uyarınca 1 yıl 3 ay hapis cezası verildiği, hakkında daha önce kasıtlı suçtan hükmedilmiş 3 aydan fazla hapis cezası bulunması nedeniyle erteleme hükümlerinin uygulanamayacağı, tekerrüre esas alınan mahkumiyetin TCK’nin 51/1-a maddesi gereğince ertelemeye engel olduğu gözetilmeden, sanık hakkında TCK’nin 86/2, 86/3-e 29 ve 62. maddeleri gereği hükmolunan 2 ay 15 gün hapis cezasının cezanın ertelenmesine karar verilmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+... hakkında ...İlçe Hastanesince düzenlenen 08.07.2011 tarih ve ... numaralı raporda “scalpte sol parietalde 10 cm’lik sütüre atılmış kesi, iyileşmekte olup, çehrede sabit esere neden olmuştur, basit tıbbi müdahale ile giderilir” şeklinde kayıt bulunması karşısında, katılanın geçici ve kesin raporları ile yaralanmasına ilişkin tüm tıbbi evrakları en yakın Adli Tıp Kurumuna gönderilmek suretiyle özellikle katılanın yaralanmasının yüzünde sabit ize neden olup olmadığı ve basit tıbbi müdahale ile giderilip giderilemeyeceği hususlarını da içeren, 5237 sayılı TCK'nin 86. ve 87. maddelerinde belirlenen ölçütlere göre rapor alınması gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanun’un 33. maddesiyle değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca CMUK’un 326/son maddesi gereği kazanılmış hakları saklı kalmak kaydıyla isteme aykırı BOZULMASINA, 07.02.2019 gününde oy birliğiyle karar verildi.
