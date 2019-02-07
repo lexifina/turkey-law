@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/642 E. , 2019/1580 K.
+
+"İçtihat Metni"
+
+Hırsızlık suçundan sanık ... hakkında yapılan yargılama sırasında; Bor 1. Asliye Ceza Mahkemesiyle Boğazlıyan Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçu yönünden şahsi, hukuki ve fiili irtibat bulunmakla birlikte Boğazlıyan Asliye Ceza Mahkemesindeki dava dosyasının karara bağlanmış olması nedeniyle Dairemizce verilen birleştirme kararının fiilen konusuz kalması ve bu dosyadaki bilgi ve belgelerden de yararlanılarak ayrı yargılama yapılıp hüküm verme olanağının bulunması karşısında, Bor 1. Asliye Ceza Mahkemesinin 2018/147 Esas sayılı davası ile Boğazlıyan Asliye Ceza Mahkemesinin 2017/196 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, Bor 1. Asliye Ceza Mahkemesinin 03/12/2018 gün ve 2018/147 E. 2018/921 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C. Başsavcılığına TEVDİİNE, 07/02/2019 tarihinde oybirliğiyle karar verildi.
