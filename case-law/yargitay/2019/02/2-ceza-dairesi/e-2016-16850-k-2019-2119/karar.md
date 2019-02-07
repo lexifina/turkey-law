@@ -1,0 +1,11 @@
+2. Ceza Dairesi 2016/16850 E. , 2019/2119 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğindeki diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Dosya kapsamına göre, müştekinin soruşturma aşamasındaki ifadesinde, ... adlı restaurantta yemek yediği sırada oturduğu sandalyenin altında ayaklarının yanında duran kol çantasının sanık tarafından çalınmak istendiğini söylediği, ancak olay yeri ile ilgili dosya kapsamında herhangi bir kroki, görgü tespit tutanağı veya olay yeri inceleme raporu gibi bir evrakın bulunmaması karşısında, eylemin gerçekleştiği yerin hiç bir şüpheye yer bırakmayacak şekilde tespit edilerek sonucuna göre, restaurantın içi veya eklentisi içinden gerçekleştiğinin tespiti halinde eylemin TCK'nın 142/1-b. maddesinin, restaurantın içi veya eklentisi niteliğinde olmayan veya restaurant tarafından işgal edilen kaldırım veya bu nitelikte bir yerden açıktan gerçekleştiğinin tespiti halinde ise aynı Yasa'nın 141/1. maddesinin uygulanması gerektiği nazara alınarak suça konu eşyaların çalındığı yer açıkça belirlenip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik kovuşturma ile yazılı şekilde hüküm kurulması,
+2-Dosya kapsamına göre; şikayetçinin soruşturma aşamasında olayın saat 21.00 sıralarında olduğunu belirttiği, suç tarihinde yaz saati uygulaması da dikkate alınarak UYAP'tan alınan çizelgeye göre gece vaktinin saat 20.30'da başladığının anlaşılması karşısında; eyleminin gece gerçekleştirildiğinin kabulü gerektiği gözetilmeden, sanık hakkında 5237 sayılı TCK'nın 143. maddesinin uygulanmaması
+Bozmayı gerektirmiş sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan sebepten dolayı istem gibi BOZULMASINA, bozma sonrası kurulacak hükümde 1412 sayılı CMUKnin 326/son maddesinin gözetilmesine, 07/02/2019 gününde oybirliğiyle karar verildi.
