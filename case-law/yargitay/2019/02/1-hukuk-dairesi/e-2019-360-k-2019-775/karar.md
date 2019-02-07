@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2019/360 E. , 2019/775 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen davada;
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil isteğine ilişkindir.
+Davacılar, mirasbırakan anneleri ...’in, 36489 ada 3 parsel sayılı taşınmazdaki payını satış suretiyle davalı oğlu Metin’e devrettiğini, temlikin mirasçılardan mal kaçırma amaçlı, bedelsiz ve muvazaalı olduğunu, işlem tarihinde davalının alım gücünün bulunmadığını ileri sürerek, tapu kaydının iptali ile miras payları oranında adlarına tesciline karar verilmesini istemişler, davacılardan Musa yargılama aşamasında davasından feragat etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davacı ...’nın davasının feragat nedeniyle reddine, diğer davacıların davasının temlikin muvazaalı olduğu gerekçesi kabulüne ilişkin olarak verilen karar Dairece; “..Somut olayda, davacılar iddialarını ispat edecek deliller ortaya koymamışlar, dinlenen davacı tanıkları temlikin mirasçılardan mal kaçırmak amacıyla yapıldığı hususunda bir beyanda bulunmamış, aksine davadan feragat eden ve davanın kabulü halinde mirasçı sıfatı ile taşınmazda pay sahibi olacak davacı ..., davalının taşınmazı bedeli karşılığında satın aldığını beyan etmiştir. Açıklanan bu olgular, yukarıda değinilen ilkelerle birlikte değerlendirildiğinde; mirasbırakanın satış akdiyle yaptığı pay temlikinin gerçek iradesini yansıttığı, dava konusu taşınmazın davalıya temlikinin muvazaalı olmayıp gerçek satış olduğu, davacıların iddialarını HMK 190/1, TMK 6.maddesi uyarınca kanıtlayamadıkları sonucuna varılmaktadır. Hâl böyle olunca, davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile kabulüne karar verilmiş olması doğru değildir.” gerekçesiyle bozulmuş, bozmaya uyularak yapılan yargılama sonucunda davacı ...’nın davasının feragat nedeniyle reddine, diğer davacıların davasının iddianın ispatlanamadığı gerekçesiyle reddine karar verilmiştir.
+Karar, bir kısım davacılar tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'ün raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Bir kısım davacıların yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 8.50 TL. bakiye onama harcının temliz eden davacılardan alınmasına, 07/02/2019 tarihinde oybirliğiyle karar verildi.
