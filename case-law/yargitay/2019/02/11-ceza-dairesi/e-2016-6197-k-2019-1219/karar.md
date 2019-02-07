@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/6197 E. , 2019/1219 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1-Sanığın 2009 takvim yılında sahte fatura kullandığı iddiasıyla açılan kamu davasında, sanığın suçlamayı kabul etmeyerek sahte fatura kullanmadığını, taşeronlar aracılığı ile işlerini yaptırdığını, savunması karşısında, gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, sanığın kullandığı ve sahte olduğu iddia olunan faturaları düzenleyen şahıslar hakkında sahte fatura düzenlemek suçundan dava açılıp açılmadığının, açılmış ise akıbetinin araştırılması, haklarında dava açıldığı bildirilen şahıslara ait dava dosyaları getirtilip incelenerek özetinin duruşma tutanağına geçirilmesi, bu davayı ilgilendiren ve sahtecilikle ilgili olan delillerin onaylı örneklerinin dava dosyasına konulması, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi yönünden mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükelleflerin yeterli üretimi, mal girişi ya da stoğu olup olmadığı da araştırılıp, defter ve belgeler üzerinde karşılaştırmalı bilirkişi incelemesi yaptırılmasından sonra toplanan tüm deliller değerlendirilip sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden eksik araştırma ile yazılı şekilde hüküm tesis edilmesi,
+2-Kabul ve uygulamaya göre de;
+5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 07.02.2019 tarihinde oy birliği ile karar verildi.
