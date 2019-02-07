@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/981 E. , 2019/91 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “itirazın iptali” davasından dolayı, bozma kararı üzerine direnme yoluyla İstanbul 10. Asliye Hukuk Mahkemesince verilen 29.05.2014 tarihli ve 2014/211 E., 2014/240 K. sayılı kararın onanmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 14.03.2018 tarihli ve 2017/13-1819 E., 2018/482 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı Mehmet Salih Tatlıcı terekesi temsilciliği vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu onama kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 17,70TL harcın karar düzeltme talep edenlerden alınmasına, 07.02.2019 tarihinde oy birliği ile kesin olarak karar verildi.
