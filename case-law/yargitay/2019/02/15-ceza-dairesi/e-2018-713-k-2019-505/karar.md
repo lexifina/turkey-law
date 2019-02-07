@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2018/713 E. , 2019/505 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 1- TCK'nın 158/1-f, 62, 52/2-4, 53/1 maddeleri gereğince mahkumiyet
+2- TCK'nın 204/1, 62/1, 53/1 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü.
+Süt ürünleri işletmeciliği yapan katılanın işyerine gelen sanık ve temyiz dışı sanıkların, katılandan 1.600 kg kaşar peyniri aldıkları, karşılığında, Ankara Cumhuriyet Başsavcılığınca dolandırıcılık suçundan soruşturmaya konu edilen ve karşılığı bulunmayan 11.470 TL bedelli çek ile 8.000 TL bedelli bonoyu “... ünvanı altında sahte olarak tanzim ve ciro etmek suretiyle verdikleri, temyiz dışı sanık ... tarafından çek ve senet verildikten sonra, sanık ve temyiz dışı sanık ...'in peyniri araca yükledikleri ve olay yerinden ayrıldıkları, çekin bankaya ibrazında dolandırıcılık suçundan tahkikata konu olduğu şerh edilerek işleme alınmadığı, sanığın bu şekilde resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işledikleri iddia ve kabul olunan olayda;
+1- Sanığın nitelikli dolandırıcılık suçundan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Sanık savunması, katılan ve tanık beyanları ile dosya kapsamına göre mahkemenin mahkumiyet hükmüne ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+2- Sanığın resmi belgede sahtecilik suçundan mahkumiyet hükmüne yönelik temyiz talebinin incelenmesinde;
+Sanığa yüklenen “resmi belgede sahtecilik” suçunun, 5327 sayılı TCK’nın 204/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibariyle tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımının, suçun işlendiği 05/02/2006 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazı bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında “resmi belgede sahtecilik” suçundan açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nun 66/1-e, 67/4 ve 5271 sayılı CMK’nun 223/8. maddeleri uyarınca DÜŞMESİNE, 07/02/2019 tarihinde oybirliğiyle karar verildi.
