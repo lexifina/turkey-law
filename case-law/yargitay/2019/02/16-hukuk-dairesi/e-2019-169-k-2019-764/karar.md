@@ -1,0 +1,5 @@
+16. Hukuk Dairesi 2019/169 E. , 2019/764 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Davada Hazine taraf olup, çekişmeli taşınmaz hakkında açıkça orman iddiasında bulunulması, mahkemece taşınmazın orman niteliğindeki taşınmazlardan olduğu gerekçesiyle davanın reddine karar verilmiş olması nedeniyle orman yönünden araştırması yapılması gerektiğinden, bu nitelikteki davayı temyizen inceleme görevi Yargıtay Birinci Başkanlık Kurulu'nun 09.02.2018 tarih ve 2018/1 sayılı iş bölümü kararı ile 20. Hukuk Dairesi'ne aittir. Yargıtay Hukuk İş Bölümü İnceleme Kurulu'nun 10.12.2015 tarih ve 2015/24638-29469 Esas, Karar sayılı kararı ile dosyanın temyiz incelemesi yapmakla görevli Yargıtay 20. Hukuk Dairesi Başkanlığı'na gönderilmesi gerekirken, maddi hata sonucu Dairemize gönderildiği anlaşılmakla, dosyanın temyiz incelemesi yapmakla görevli Yargıtay 20. Hukuk Dairesi Başkanlığı'na gönderilmek üzere Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 07.02.2019 gününde oybirliğiyle karar verildi.
