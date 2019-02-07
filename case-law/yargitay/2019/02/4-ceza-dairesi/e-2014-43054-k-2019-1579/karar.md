@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2014/43054 E. , 2019/1579 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir. Ancak;
+Sanık hakkında tekerrüre esas alınan ve elektrik hırsızlığı suçundan verilmiş mahkumiyetinin, hükümden önce 05.07.2012 tarih ve 28344 sayılı Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6352 sayılı Kanun'un 82. maddesi ile 5237 sayılı TCK'nın 142/1-f maddesinin yürürlükten kaldırılıp, sanığa atılı suçun 5237 sayılı TCK'nın 163/3. maddesinde yeniden düzenlendiği ve 6352 sayılı Kanun'un geçici 2. maddesinin 2. fıkrası uyarınca elektrik enerjisi hırsızlığı suçundan mahkumiyeti bulunan kişinin 6352 sayılı Kanun'un yürürlüğe girdiği tarihten itibaren 6 ay içinde katılan kurumun zararını tamamen tazmin etmesi halinde verilen cezanın tüm sonuçlarıyla ortadan kaldırılacağının düzenlendiğinin anlaşılması karşısında, tekerrüre esas alınan mahkumiyet ile ilgili 6352 sayılı Kanun ile getirilen yeni düzenleme nedeniyle uyarlama yargılaması yapılıp yapılmadığı araştırılıp sonucuna göre sanık hakkında TCK'nın 58. maddesinin uygulanıp uygulanmayacağı ile sanığın başkaca tekerüre esas sabıkasının bulunmadığının kabul edilmesi durumunda ise cezanın kişiselleştirilmesi sebeplerinin yeniden değerlendirilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı ve sanık ...'nun temyiz nedenleri yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 07/02/2019 tarihinde oybirliğiyle karar verildi.
