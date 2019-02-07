@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/3175 E. , 2019/518 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 52/2-4 ve 50/1-b maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Katılan ...'ün emekli olabilmek için SGK'ya olan askerlik borçlanmasını ödeme talebinde bulunduğu, SGK'dan çıkartılan hesap uyarınca 5.108,40TL para yatırması gerektiği bildirildiği, katılanın emeklilik işlemlerini yürütmek üzere sigorta işlerini takip eden sanıkla anlaştığı ve 5.108,40 TL emeklilik parası ile birlikte 151,60 TL'yi de iş takibi ücreti olmak üzere toplam 5260,00 TL olarak sanığa ödediği, katılanın askerlik borçlanmasına karşılık emekli olabilmesi için 3.610,00TL ödeme yapılmasının yeterli olduğunu anlayan sanığın ilgili kuruma 3.610,00 TL yatırdığı ve sanığın emekli olmasını sağladığı, ancak sanıkla aralarındaki sözleşmeye göre 151,60 TL iş takip ücreti alması gerekirken, bu miktardan arta kalan 1498,40 TL'yi sanığa iade etmediği gibi ilgili kuruma da yatırmadığı, bu surette sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen somut olayda; sanığın, katılan ile aralarındaki hizmet ilişkisine aykırı hareket ederek kendisine tevdi olunan parayı mülkiyetine geçirmek suretiyle üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği gerekçesine dayanan mahkemenin kabul ve uygulamasında herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin herhangi bir gerekçeye dayanmayan temyiz itirazlarının reddiyle hükmün ONANMASINA, 07.02.2019 tarihinde oy birliğiyle karar verildi.
