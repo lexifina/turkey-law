@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/3793 E. , 2019/809 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "davacı Hazine 09.04.1992 tarih ve 1 sıra numaralı tapu kaydına dayanarak taşınmazın adına tescilini talep ettiği halde mahkemece, Hazine tapusu yöntemince uygulanıp kapsamı tayin edilmeden davalı köy tüzel kişiliği lehine 3402 sayılı Yasa'nın 14. maddesinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği kabul edilmek suretiyle hüküm kurulmuş olması nedeniyle, yapılan inceleme ve araştırmanın karar vermeye yeterli olmadığına ve yeniden keşif yapılarak tapu kaydının kapsamının belirlenmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kısmen kabulüne, 150 ada 7 parsel sayılı taşınmazın davalı adına olan tapusunun iptali ile davacı Hazine adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davacı Hazine temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, 08.02.2019 gününde oybirliği ile karar verildi.
