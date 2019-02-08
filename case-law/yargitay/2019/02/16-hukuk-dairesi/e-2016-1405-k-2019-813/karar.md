@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/1405 E. , 2019/813 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ... İlçesi ... Köyü çalışma alanında bulunan 331 ada 10 parsel sayılı, 38.613,39 metrekare yüzölçümündeki taşınmaz tapu kaydı, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle Hüseyin Uzun adına tespit edilmiş, 13.07.2011 tarihinde taksim sebebiyle ... adına tescil edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın 04.07.2014 havale tarihli fen bilirkişisi rapor ve krokisinde kırmızı boyalı olarak (A) harfi ile gösterilen 700,63 metrekarelik kısmının davalı adına olan tapu kaydının iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 08.02.2019 gününde oybirliği ile karar verildi.
