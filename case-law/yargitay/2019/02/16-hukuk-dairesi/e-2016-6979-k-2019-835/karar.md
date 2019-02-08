@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/6979 E. , 2019/835 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... İlçesi ... Köyü çalışma alanında bulunan 102 ada 267 parsel sayılı 1.427.207,08 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek ham toprak vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ... çekişmeli taşınmazın bir bölümü hakkında satınalma ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Davacı vekili tarafından 13.02.2013 tarihli duruşmada davaya 05.11.2012 tarihli fen bilirkişisi raporunda (A) harfi ile gösterilen kısım için tapu iptal ve tescil, (B) harfi ile gösterilen kısım için tescil davası olarak devam edilmesi talebinde bulunulmuştur. Yargılama sırasında davacı ...’ın vefatı nedeniyle davaya mirasçıları tarafından devam edilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 08.02.2019 gününde oybirliği ile karar verildi.
