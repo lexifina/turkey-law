@@ -1,0 +1,6 @@
+19. Ceza Dairesi 2019/1525 E. , 2019/4040 K.
+
+"İçtihat Metni"
+
+Yerel mahkemece verilen hüküm temyiz edilmekle, dosya incelendi:
+31/01/2019 tarih ve 30672 sayılı Resmi Gazete'de yayımlanarak (yayım tarihini izleyen ay başından itibaren 01/02/2019 tarihinde) yürürlüğe giren, Yargıtay Büyük Genel Kurulu'nun iş bölümüne ilişkin 30/01/2019 tarih ve 1 sayılı kararı gereğince kabul edilen İcra Ceza dava dosyalarının Yargıtay Yüksek 12. Hukuk Dairesine 08/02/2019 tarihinde Gönderilmesine karar verildi.
