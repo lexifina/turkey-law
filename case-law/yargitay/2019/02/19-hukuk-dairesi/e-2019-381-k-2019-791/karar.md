@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2019/381 E. , 2019/791 K.
+
+"İçtihat Metni"Davacı ... Hay. Vet. Hiz. ve İlaç Nak. Hiz. San. Tic. Ltd. Şti. adına temsilen Hakan İlhan vek. Av. ... ile davalılar 1- ... Oil Türkiye A.Ş. vek. Av. ... 2- ... İpek Petrol Tar. Ürn. Taş. İnş. Tic. Ltd. Şti. vek. Av. ... arasındaki tazminat davası hakkında ... 3. Asliye Hukuk Mahkemesi(Tic. Mah. Sıf.)’nden verilen 14.07.2017 gün ve 2015/338E.-2017/467K. sayılı hükmün davacı vekili tarafından istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 11. Hukuk Dairesince istinaf başvuru dilekçesinin görev yönünden reddi ile mahkemesine geri çevrilmesine karar verilmesi üzerine dosya incelendi, gereği konuşuldu.
+
+- KARAR -
+
+... 3. Asliye Hukuk Mahkemesi(Ticaret Mahkemesi Sıfatıyla)’nin davanın reddine yönelik verdiği karara karşı davacı vekili tarafından süresi içerisinde istinaf kanun yoluna başvurulmuş, ... Bölge Adliye Mahkemesi 11. Hukuk Dairesi 05/12/2018 gün, 2018/678 E- 2018/1625 K. sayılı ilamıyla Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce ... 4. Asliye Ticaret Mahkemesince 18/03/2014 tarihli yetkisizlik kararı verildiğinden, HMK’nın 3/2 maddesi gereğince yerel mahkemece verilen nihai karar istinaf yasa yoluna tabi olmayıp, değişiklikten önceki 1086 sayılı HUMK hükümlerine göre temyiz incelemesine tabi olduğu gerekçesiyle Yargıtay’a gönderilmesi için mahkemesine iadesine karar verilmiştir.
+6100 sayılı HMK’nun geçici 3/2 maddesinde; Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı kanunun 26/09/2014 tarihli ve 5236 sayılı kanunla yapılan değişiklikten önceki 427 ile 454 maddelerinin uygulanacağı öngörülmüştür.
+İstinafa konu karar 14/07/2017 tarihli olduğundan 6100 sayılı yasaya tabidir.
+Dosya içerisinde ... 1. Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)’nin 04/11/2014 tarih 2014/639 Esas - 2014/797 Karar sayılı temyiz edilmeksizin kesinleşen görevsizlik kararı ile ... Asliye Ticaret Mahkemesi’nin 04/03/2015 tarih 2015/9 Esas - 2015/134 Karar sayılı yetkisizlik kararı nihai bir karar niteliğinde olmadığından 1086 sayılı yasa kapsamında değildir.
+Bu durumda istinaf incelemesi 6100 sayılı yasa kapsamında istinaf mahkemesince yapılması gerektiğinden dosyanın tetkiksiz iadesine karar vermek gerekmiştir.
+SONUÇ : Yukarıda açıklanan nedenlerle dosyanın ... Bölge Adliye Mahkemesi 11. Hukuk Dairesine TETKİKSİZ İADESİNE, 11/02/2019 gününde oybirliğiyle karar verildi.
