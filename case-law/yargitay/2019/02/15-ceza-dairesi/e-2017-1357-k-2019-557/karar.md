@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/1357 E. , 2019/557 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanığın beraatine ilişkin hüküm, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanı evlenebilmesi için arkadaşı tanık ...’nın sanıkla tanıştırdığı, bir süre görüştükten sonra, anlaşamayarak ayrıldıkları, daha sonra sanığın katılana tekrar görüşme teklifi üzerine katılanla buluştukları, birlikte bir eve gittiklerinde, açık kimlik bilgileri tespit edilemeyen erkek bir şahsın gelerek, katılanın sanıkla bir arada bulunmasından dolayı rahatsız olduğunu dile getirip aşırı tepki gösterdiği, sanığın bu şahsın abisi olduğunu ve kendisi için masraf yaptığını söyleyip bunları öderse bir daha rahatsız etmeyeceğini belirterek iki adet boş senedi imzalamasını istediği, katılanın da korkuya kapılıp senetleri imzaladığı, daha sonra durumu arkadaşı olan tanık ...’ya anlattığı, tanık ...’nın sanıkla buluşarak bu senetlerden bir tanesini geri aldığı, sanığın diğer senedi yırttığını söylediği, bu şekilde sanığın dolandırıcılık suçunu işlediği iddia edilen olayda; sanık savunmaları, katılan beyanları, tanık anlatımları ve dosya kapsamına göre; sanığın üzerine atılı suçu işlemediğine dair savunmasının aksine mahkumiyetine yeterli her türlü şüpheden uzak kesin ve inandırıcı delil elde edilemediği gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanığın üzerine atılı suçu işlemediğine dair savunmasının aksine mahkumiyetine yeterli her türlü şüpheden uzak kesin ve inandırıcı delil elde edilemediği gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanın eksik inceleme ve eylemin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 11/02/2019 tarihinde oybirliğiyle karar verildi.
