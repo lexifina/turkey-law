@@ -1,0 +1,22 @@
+20. Hukuk Dairesi 2019/144 E. , 2019/847 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Rücuen tazminat istemine ilişkin olarak açılan davada ... .... Asliye Hukuk ile ... .... Asliye Ticaret Mahkemelerince ayrı ayrı yetkisizlik kararı verilmesi nedeni ile dosyada son karar bölge adliye mahkemelerinin faaliyete geçmesinden sonra verilmiş ise de iki farklı bölge adliye mahkemesinin yargı çevresinde kalan mahkemelerce karşılıklı olarak yetkisizlik kararı verilmiş olması ve 5235 sayılı Kanunun 36/3. maddesi gereğince bölge adliye mahkemeleri hukuk dairelerinin görevinin yargı çevresi içerisinde bulunan adlî yargı ilk derece hukuk mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek olduğundan yargı yerinin belirlenmesi için gönderilen dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+
+K A R A R
+
+Dava, rücuan tazminat alacağına ilişkindir.
+... .... Asliye Hukuk Mahkemesince, "...Davacı eldeki davayı şirketin iflasından sonra açmıştır. İflas kararından sonra açılacak davalar iflasa karar veren yerdeki mahkemede görülür. Bu nedenle davanın göreve ilişkin dava şartı noksanlığı bulunduğu gerekçesi ile yetkisizlik ve görevsizlik kararı vermiştir.
+... .... Asliye Ticaret Mahkemesince ise "...Somut olayda, her ne kadar davalı tacir ise de, davacının ... olduğu, tacir olmadığı ve uyuşmazlığında her iki tarafın ticari işletmesiyle ilgili olmadığı anlaşılmakla, uyuşmazlığı çözmede mahkememiz görevsiz olup, görevli mahkeme asliye hukuk mahkemesi olduğu" gerekçesiyle görevsizlik kararı verilerek dosyanın görevli ... Asliye Hukuk Mahkemesine gönderilmesine karar verilmiştir.
+İflas tarihinden sonra doğan bir alacağın masa borcu olup olmadığı yönündeki inceleme, alacağın dayandığı hukuksal ilişkiye göre genel hükümler doğrultusunda, genel mahkemelerce tespit edilecektir. İİK'da masa borçları için İİK'nın 235/.... maddesindeki gibi kayıt kabul ve 154/3. maddesindeki gibi iflas davaları için ticaret mahkemelerinin görevli olduğu yolundaki açık bir düzenleme bulunmadığından, bu mahkemenin HMK'nın 2. maddesine göre asliye hukuk mahkemesi olduğunun kabulü gerekir.
+Davacı vekili, dava dışı işçinin, iş akdinin haksız feshi üzerine üst işveren olarak ödenmek zorunda kalınan tazminatın rücuan tahsili amacıyla dava açmıştır.
+İflas masrafları ve masa borçları sıra cetvelinde yer alamayacağından, iflas masası aleyhine genel mahkemede açılması gereken davada İİK'nın 235. maddesindeki süreler uygulanmaz. Kayıt kabul davaları, iflasından önce müflisten alacaklı olanların, bir diğer ifade ile iflas alacaklılarının alacaklarını iflas masasına kaydettirmek için açtıkları ve dayanağını İİK’nın 235. maddesinden alan davalardır.
+Somut olayda, davalı şirketin 12/10/2009 tarihinde iflasına karar verildiği, davacı tarafça ... 2. İş Mahkemesinin kesinleşen kararına dayalı olarak 08/05/2015 tarihinde yani iflastan sonra icra dosyasına ödeme yapıldığı anlaşılmış olup, BK'nın 147. maddesine dayalı olarak kullanılan rücu hakkına dayalı alacak iflastan sonra ödenerek doğmuştur. Buna göre uyuşmazlığın çözümünde asliye hukuk mahkemeleri görevli ise de;
+Yargı yeri belirlenmesini gerektiren sebepler 6100 sayılı HMK'nın 21. maddesinde “(...) Aşağıdaki hâllerde, davaya bakacak mahkemenin tayini için yargı yeri belirlenmesi yoluna başvurulur:
+a) Davaya bakmakla görevli ve yetkili mahkemenin davaya bakmasına herhangi bir engel çıkarsa,
+b) İki mahkeme arasında yargı çevrelerinin sınırlarının belirlenmesi konusunda bir tereddüt ortaya çıkarsa,
+c) İki mahkeme de görevsizlik kararı verir ve bu kararlar kanun yoluna başvurulmaksızın kesinleşirse,
+ç) Kesin yetki hâllerinde, iki mahkeme de yetkisizlik kararı verir ve bu kararlar kanun yoluna başvurulmaksızın kesinleşirse” şeklinde düzenlenmiştir.
+Somut olayda, ... .... Asliye Hukuk Mahkemesince kendi yargı çevresinde olan asliye ticaret mahkemesine görevsizlik kararı verilmesi (o mahkemece de gerekiyorsa yetkisizlik kararı verilmesi) gerekirken; farklı yargı çevresindeki ... Asliye Ticaret Mahkemesine görevsizlik kararı verildiği, ... .... Asliye Ticaret Mahkemesince de ... Asliye Hukuk mahkemesine görevsizlik kararı verildiği, bu durumda dosyanın ... Asliye Hukuk Mahkemesine gönderilmesi ve o mahkemece de bir karar verilmesi gerektiği halde, dosyanın dairemize gönderildiği, ortada görev uyuşmazlığı bulunmadığı anlaşılmakla, yargı yeri belirleme koşulları bulunmayan dosyanın mahalline gönderilmesi gerekmektedir.
+SONUÇ: Bu aşamada yargı yeri belirleme koşulları bulunmayan dosyanın MAHALLİNE İADESİNE 11/02/2019 gününde oy birliğiyle karar verildi.
