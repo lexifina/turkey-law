@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2016/18932 E. , 2019/2363 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, yalan tanıklık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I- Hırsızlık suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+18/06/2014 tarihinde kabul edilip 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi gereğince “ Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün, hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” hükmü gözetilmeden, sanık hakkında adli para cezasını ödemediği takdirde ödenmeyen para cezasının hapse çevrileceği şeklinde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 1412 sayılı CMUK'nın 321. maddesi gereğince istem gibi BOZULMASINA, ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün olduğundan “ödenmeyen adli para cezasının hapse çevrileceğinin ihtarına” ilişkin bölümün hüküm fıkrasından çıkarılarak, yerine “ödenmeyen adli para cezasının 6545 sayılı Kanun'un 81. maddesi ile değişik 5275 sayılı Kanun'un 106/3. maddesi belirtilen yönteme uygun biçimde infazına” karar verilmek suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II- Yalan tanıklık suçundan kurulan hükme yönelik temyiz isteminin incelenmesine gelince;
+İddianamede sanık ... hakkında katılan ...'a yönelik iftira suçundan kamu davası açılmış ise de, katılan ... hakkında hırsızlık suçundan açılan davanın mağdurlar ... ve...'ın şikayeti üzerine açılması nedeniyle iftira suçunun unsurlarının oluşmadığı ancak mahkemece eylemin yalan tanıklık suçuna dönüştüğü kabul edilerek sanık ...'in bu suçtan cezalandırılmasına karar verilmiş ise de, CMK'nın 43. maddesinin 5. fıkrası hükmü karşısında tanık dinleme yetkisi bulunmayan kolluk tarafından düzenlenen bilgi alma tutanağındaki beyanı nedeniyle yalan tanıklık suçunun unsurları itibariyle oluşmayacağı gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 11/02/2019 gününde oybirliğiyle karar verildi.
