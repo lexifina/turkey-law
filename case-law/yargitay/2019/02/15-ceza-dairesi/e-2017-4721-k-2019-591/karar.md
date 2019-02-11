@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/4721 E. , 2019/591 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 5237 sayılı TCK 155/2, 62, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkla katılan firma arasında 28.09.2012 tarihinde süpermarket işletme anlaşması yapıldığı, bu anlaşma çerçevesinde katılan firma tarafından bir kısım malzemelerin demirbaş teslim tutanağı ile sanığa teslim edildiği, her iki firma arasında işletme sebebiyle ihtilaf çıkması üzerine Beşiktaş 7. Noterliğinin 07/02/2013 tarihli fesih ihbarnamesi ile sözleşmenin katılan tarafından feshedilerek güncel borcun ödenmesi ve demirbaşların iadesinin istendiği, sanığın bu ihbarnameyi 15/02/2013 tarihinde tebellüğ ettiği, ancak kendisine tutanak ile teslim edilen demirbaş eşyaları katılan firmaya iade etmeyerek hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda,
+Sanıkla katılan arasındaki sözleşmenin katılan tarafından 15\02\2013 tarihinde tek taraflı olarak feshedildiği, taraflar arasında cari hesap ilişkisinden kaynaklı alacak borç iddialarının bulunduğu, katılan vekilinin beyanı ile taraflar arasında devam etmekte olan bir hukuk davasının da mevcut olduğunun anlaşıldığı, her ne kadar sanığın katılana ait ticari işaret taşıyan eşyaları da uhdesinde tuttuğundan bahisle suç işleme kastının oluştuğu kabul edilmişse de, taraflar arasındaki ihtilafın hukuki boyutta kaldığı, sanığın suç işleme kastının belirlenmesine yeterli her türlü şüpheden uzak kesin ve inandırıcı bir delilin dosyada bulunmadığı gözetilmeden, 5271 sayılı CMK.nun 223/2-a maddesi gereğince sanığın beraati yerine mahkumiyetine karar verilmesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 11/02/2019 tarihinde oybirliğiyle karar verildi.
