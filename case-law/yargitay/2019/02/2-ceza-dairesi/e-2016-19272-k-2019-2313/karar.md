@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2016/19272 E. , 2019/2313 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın müştekilerin aracının camını kırıp içinden cep telefonu, hat ve altınları çalması şeklinde gerçekleşen eyleminin, 5237 sayılı TCK'nın 142/1-b maddesinde düzenlenen suçu oluşturduğu gözetilmeden, aynı Kanun'un 142/1-e maddesi uyarınca uygulama yapılması, her iki fıkradaki ceza sürelerinin aynı olması nedeniyle sonuca etkili olmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 günlü ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Gaziantep 8. Asliye Ceza Mahkemesinin 02.11.2012 günlü ve 2012/545 Esas ve 2012/1051 Karar sayılı ilamında birden fazla suçtan verilmiş cezalar olduğu gözetilerek, bu cezalardan en ağırının tekerrüre esas alınması gerektiği gözetilmeden, ilamın tamamının tekerrüre esas alınması suretiyle yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları, bu itibarla yerinde görüldüğünden hükmün 1412 sayılı CMUK'nın 321. maddesi gereğince isteme aykırı olarak BOZULMASINA; ancak bu aykırılığın aynı Kanun'un 322. maddesine göre düzeltilmesi mümkün bulunduğundan; sanık hakkında Gaziantep 8. Asliye Ceza Mahkemesinin 02.11.2012 günlü ve 2012/545 Esas ve 2012/1051 Karar sayılı ilamındaki iş yeri dokunulmazlığını bozma suçundan verilen cezanın tekerrüre esas alınarak sanık hakkında mükerrirlere özgü infaz rejiminin ve infazdan sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükümlerin DÜZELTİLEREK ONANMASINA, 11.02.2019 gününde oy birliğiyle karar verildi.
