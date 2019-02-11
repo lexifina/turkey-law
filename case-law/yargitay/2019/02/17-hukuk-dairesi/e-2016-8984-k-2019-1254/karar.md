@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2016/8984 E. , 2019/1254 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tapu iptal ve tescil (satış vaadi sözleşmesinden kaynaklanan) davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, dava konusu taşınmazı ... 1. Noterliğinin 27/11/1984 tarih ve 18284 yevmiye numarası ile düzenlenen Satış Vaadi Sözleşmesi ile davalıya satış yapan Muris ... oğlu... mirasçılarından satın alındığını ve zilyetliğin kendisine teslim edildiğini, söz konusu taşınmazın 27/11/1984 tarihinden beri kendisinde olduğunu ancak taşınmazı 18/01/2012 tarihinde mirasçılar tarafından davalı ...'a devrettiklerini muvazaalı yapılan satıştan dolayı davalı ... adına olan tapunun iptali ile davacı ... adına tescilini istemiştir.
+Davalı ... vekili, taraf olmadıkları ve bu yüzden bağlayıcılığı olmayan taşınmaz satış vaadi sözleşmesinin 27/11/1984 tarihli olması nedeniyle yasalarda belirtilen hak düşürücü süre ve zamanaşımı sürelerinin geçtiğini, müvekkilini bağlayan tapu sicilinde herhangi bir kısıtlayıcı şerhinde bulunmadığını belirterek haksız açılan davanın husumet, hak düşürücü süre veya zamanaşımı aksi kanaatte ise de esastan reddi gerektiğini savunmuştur.
+Mahkemece, ... 1. Noterliğince düzenlenen 27/11/1984 tarih 18284 yeymiye sayılı gayrimenkül satış vaadi sözleşmesi ile dava dışı ... mirasçılarından davacı ...'a dava konusu taşınmazın satış vaadi taahhüdünde bulunulduğu 18/01/2012 tarih ve 156 yevmiye nolu satış ile davalı
+...'a devrolunduğunu, davalı ...'a yapılan satışın muvazaalı olarak gayrimenkul satış vaadi sözleşmesini bilerek devraldığına ilişkin davacının davasını ispat eder herhangi bir delil sunulmadığından ve gayrimenkul satış vaadi sözleşmesinin tapu siciline şerh edilmediğinden davalının TMK'nın 1023. maddesi gereğince iyiniyetli kazanımı korunacağından bahisle davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere mahkeme kararının gerekçesinde ve değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davacı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 16,70 TL kalan onama harcının temyiz eden davacıdan alınmasına 11/02/2019 gününde oybirliğiyle karar verildi.
