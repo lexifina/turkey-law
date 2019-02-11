@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2017/7707 E. , 2019/1728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühürde sahtecilik
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve dosya kapsamına göre; sanıklar hakkında ortağı oldukları firma tarafından Gürcistan'a ihraç edilen, Rize Gümrük Müdürlüğü'nce tescilli 03.06.2011 tarihli tarihli EX001797 nolu beyannamelerdeki eşyalar için tanzim edildiği iddia edilen suça konu E0074897 ve E0074898 seri nolu EUR.1 dolaşım belgeleri üzerindeki Rize Gümrük Müdürlüğü'ne ait mühür ve kaşelerin sahte olarak düzenlenerek ilgili mercilere teslim edildiği, bu suretle sanıkların üzerlerine atılı mühürde sahtecilik suçunu işledikleri iddiasına ilişkin olayda; dolaşım belgesi üzerindeki Gümrük Müdürlüğünün mührü ve kaşesinin sahte olduğu iddiasıyla dava açılması, sahte olduğu anlaşılan belgeleri düzenlemekte kullanılan mührün ise ele geçmemesi karşısında; sahte mühürlerin suça konu resmi belgelerin zorunlu tamamlayıcı unsuru olduğu bu nedenle sahte EUR 1 dolaşım belgesi düzenlenmek, kullanmak eylemlerinin kül halinde resmi belgede sahtecilik suçunu oluşturacağı kabul edilerek yapılan incelemede;
+Sanıkların aşamalarda suçu kabul etmemeleri karşısında; suça konu belgelerin asılları getirtilerek sanıkların imza örnekleri alınıp Rize Gümrük Müdürlüğü'ne ait mühür ve kaşe de temin edilip belgeler üzerinde bilirkişi incelemesi yaptırılarak; imzanın sanıklara, mühür ve kaşenin ise Rize Gümrük Müdürlüğü'ne ait olup olmadığı saptandıktan sonra, belgeler duruşmaya getirtilerek, aldatma kabiliyeti hususunda incelenip özelliklerinin duruşma tutanağına yazılması ve denetime olanak verecek şekilde dosya içine konulması gerektiği gözetilmeden, eksik araştırma sonucu yazılı şekilde karar verilmesi,
+Yasaya aykırı, katılan kurum vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 11.02.2019 gününde oybirliğiyle karar verildi.
