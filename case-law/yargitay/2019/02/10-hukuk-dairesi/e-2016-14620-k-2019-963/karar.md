@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/14620 E. , 2019/963 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-.... Güvenlik Temizlik ve Sos. Hiz. A.Ş. adına Av. ... 2-.... Denizcilik San. Tic. A.Ş. adına Av. ... ve İhbar Olunan ... adına Av. ... aralarındaki dava hakkında ....Asliye (İş) Hukuk Mahkemesi'nden verilen 02.03.2016 günlü ve 2011/65 E. - 2016/93 K. sayılı hükmün, temyizen incelenmesi davacı Sosyal Güvenlik Kurumu Başkanlığı vekili ile ...Marina Denizcilik San. Tic. A.Ş. vekili tarafından istenilmesi üzerine dosya incelendi; gereği konuşulup, düşünüldü.
+Davalı... Güvenlik Temizlik ve Sos. Hiz. A.Ş vekiline, davacı Kurum vekilinin temyiz dilekçesinin tebliğ edilmediği anlaşılmakla; davacı Kurum vekilinin temyiz dilekçesinin, davalıya usulüne uygun tebliği ile temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra, yeni bir geri çevirmeye mahal verilmeksizin gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 11.02.2019 gününde oybirliğiyle karar verildi.
