@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2018/7001 E. , 2019/2295 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığının ihlali, başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+I-Sanık ... hakkında başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelemesinde;
+5237 sayılı TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi’nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının, infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+II-Sanıklar hakkında hırsızlık ve konut dokunulmazlığının ihlali suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz istemlerinin incelemesinde;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi'nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Sanıkların eylemine uyan 5237 sayılı TCK’nın 142/2-h maddesinde düzenlenen hırsızlık suçu için öngörülen hapis cezasının alt sınırının 5 yıl olduğu gözetilmeden sanıklar hakkında teşdit uygulanmak suretiyle temel cezanın 4 yıl olarak belirlenmesi suretiyle eksik ceza tayini,
+2-11.07.2014 tarihli kolluk tutanağına göre sanıkların içinde bulunduğu aracın saat 05.00 sıralarında takibe alındığı ve araç üzerinde yapılan ilk aramada suç unsuruna rastlanılmadığı, araçtan inen sanıklar...ve ...’nın 30 dakika sonra araca dönüp hareket etmelerinden sonra sanıkların araçtaki suça konu eşyalar ile birlikte kovalamaca sonucu yakalandıkları, müştekilerin ikametlerinde hırsızlık olduğunu saat 06.10 ve 06.30 sıralarında fark ettikleri, sanıkların savunmalarında suçlamaları kabul etmedikleri, UYAP'tan alınan güneş doğuş batış çizelgesine göre, suç tarihinde gece vaktinin saat 04:40'da sona erdiğinin anlaşılması karşısında, hırsızlık ve konut dokunulmazlığının ihlali eylemlerinin gündüz sayılan zaman dilimi içinde işlendiğinin kabulü gerektiği gözetilmeden ve suçların gece vakti işlendiğine dair delillerin nelerden ibaret olduğu karar yerinde denetime olanak verecek şekilde tartışılmadan sanıklar hakkında TCK’nın 143. ve 116/4. maddelerinin uygulanması suretiyle fazla ceza tayini,
+Bozmayı gerektirmiş, sanık ... ve müdafii, sanıklar ... ve ... müdafiilerinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, bozma sonrası kurulacak hükümlerde 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 11/02/2019 gününde oybirliğiyle karar verildi.
