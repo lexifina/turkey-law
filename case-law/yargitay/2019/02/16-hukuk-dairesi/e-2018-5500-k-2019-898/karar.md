@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/5500 E. , 2019/898 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... İlçesi ... Mahallesi çalışma alanında bulunan 28254 ada 392 (eski 764), 425 (eski 766) parsel sayılı 1.203,46 ve 3.405,00 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldıkları ve 1983 tarihinden itibaren ... 'ın fiili kullanımında bulundukları şerhi yazılarak tarla vasfıyla Hazine adına tespit ve tescil edilmiştir. Davacı ..., taşınmazların zilyetliklerini 05.03.1997 tarihli sözleşme ile ... mirasçılarından devraldığını belirterek, taşınmazların kendi fiili kullanımında bulunduğunun tespiti istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda mahkemenin görevsizliğine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 11.02.2019 gününde oybirliği ile karar verildi.
