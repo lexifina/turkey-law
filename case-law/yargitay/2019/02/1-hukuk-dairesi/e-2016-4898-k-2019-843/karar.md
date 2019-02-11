@@ -1,0 +1,19 @@
+1. Hukuk Dairesi 2016/4898 E. , 2019/843 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın reddine ilişkin olarak verilen karar davacılar vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi Fulya ...'nın raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava muris muvazaası hukuksal nedenine dayalı tapu iptal ve tescil isteğine ilişkindir.
+Davacılar, mirasbırakan babaları ...'in 1 parsel sayılı taşınmazını 01.10.2013 tarihinde davalıya satış suretiyle temlik ettiğini, işlemin diğer mirasçılardan mal kaçırma amaçlı ve muvaazalı olduğunu ileri sürerek, tapu kaydının iptali ile payları oranında adlarına tapuya tesciline karar verilmesini istemişlerdir.
+Davalı, davaya cevap vermemiştir.
+Mahkemece, mirasçıların kendi paylarına hasren dava açmasının mümkün olmadığı gerekçesiyle davanın reddine karar verilmiştir.
+Uygulamada ve öğretide "muris muvazaası" olarak tanımlanan muvazaa, niteliği itibariyle nisbi (mevsuf-vasıflı) muvazaa türüdür. Söz konusu muvazaada miras bırakan gerçekten sözleşme yapmak ve tapulu taşınmazını devretmek istemektedir. Ancak mirasçısını miras hakkından yoksun bırakmak için esas amacını gizleyerek, gerçekte bağışlamak istediği tapulu taşınmazını, tapuda yaptığı resmi sözleşmede iradesini satış veya ölünceye kadar bakma sözleşmesi doğrultusunda açıklamak suretiyle devretmektedir.
+Bu durumda, yerleşmiş Yargıtay içtihatlarında ve 01.04.1974 tarihli 1/2 sayılı İçtihadı Birleştirme Kararında açıklandığı üzere görünürdeki sözleşme tarafların gerçek iradelerine uymadığından, gizli bağış sözleşmesi de Türk Medeni Kanunu'nun (TMK) 706., Türk Borçlar Kanunu'nun (TBK) 237. (Borçlar Kanunu'nun (BK) 213.) ve Tapu Kanunu'nun 26. maddelerinde öngörülen şekil koşullarından yoksun bulunduğundan, saklı pay sahibi olsun veya olmasın miras hakkı çiğnenen tüm mirasçılar dava açarak resmi sözleşmenin muvazaa nedeni ile geçersizliğinin tespitini ve buna dayanılarak oluşturulan tapu kaydının iptalini isteyebilirler.
+Hemen belirtmek gerekir ki; bu tür uyuşmazlıkların sağlıklı, adil ve doğru bir çözüme ulaştırılabilmesi, davalıya yapılan temlikin gerçek yönünün diğer bir söyleyişle miras bırakanın asıl irade ve amacının duraksamaya yer bırakmayacak biçimde ortaya çıkarılmasına bağlıdır. Bir iç sorun olan ve gizlenen gerçek irade ve amacın tespiti ve aydınlığa kavuşturulması genellikle zor olduğundan bu yöndeki delillerin eksiksiz toplanılması yanında birlikte ve doğru şekilde değerlendirilmesi de büyük önem taşımaktadır. Bunun için de ülke ve yörenin gelenek ve görenekleri, toplumsal eğilimleri, olayların olağan akışı, mirasbırakanın sözleşmeyi yapmakta haklı ve makul bir nedeninin bulunup bulunmadığı, davalı yanın alım gücünün olup olmadığı, satış bedeli ile sözleşme tarihindeki gerçek değer arasındaki fark, taraflar ile miras bırakan arasındaki beşeri ilişki gibi olgulardan yararlanılmasında zorunluluk vardır.
+Dosya içeriği ve toplanan delillerden; davacıların mirasbırakan Selçuk’un çocukları olduğu, murisin davacılar dışında bir mirasçısı daha bulunduğu, davacıların miras paylarına yönelik eldeki davayı açtıkları anlaşılmaktadır.
+Muris muvazaası hukuksal nedenine dayalı tapu iptal ve tescil davalarında; davacılıların, tek başlarına, davalı yanın mirasçı veya 3. kişi olup olmadığına bakılmaksızın, miras paylarına yönelik talepte bulunabilecekleri kuşkusuzdur. Hal böyle olunca, işin esasına girilip sonucuna göre bir karar verilmesi gerekirken, dava şartı yokluğu nedeniyle davanın reddine karar verilmesi doğru değildir.
+Davacıların yerinde bulunan temyiz itirazlarının kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 11.02.2019 tarihinde oybirliğiyle karar verildi.
