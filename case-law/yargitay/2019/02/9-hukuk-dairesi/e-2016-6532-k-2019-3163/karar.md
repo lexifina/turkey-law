@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2016/6532 E. , 2019/3163 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+Davalı şirketin ünvanının "... ve İnşaat Sanayi ve Tic. Ltd. Şti." olmasına rağmen gerekçeli kararda "... ve Pazarlama San. ve Tic. Ltd. Şti." olarak yazılması mahallinde düzeltilebilecek maddi hata niteliğinde olduğundan bozma sebebi yapılmamıştır.
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 11/02/2019 gününde oybirliği ile karar verildi.
