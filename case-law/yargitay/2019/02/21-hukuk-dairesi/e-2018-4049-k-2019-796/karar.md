@@ -1,0 +1,11 @@
+21. Hukuk Dairesi 2018/4049 E. , 2019/796 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+TÜRK MİLLETİ ADINA
+Davacı, Kurum tarafından gönderilen ödeme emirlerinin iptaline, takip dosyalarının tedbiren durdurulmasına, Kuruma borçlu olmadığının tespitine karar verilmesini istemiştir.
+İlk Derece Mahkemesince davanın reddine karar verilmesi üzerine davacı vekilince istinaf kanun yoluna başvurulmuştur.Bölge Adliye Mahkemesince, davacı vekilinin istinaf başvurusunun kabulüne, ilk derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulüne karar verilmiştir.Bölge Adliye Mahkemesi kararının, taraf vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+1- Davalı Kurum vekilinin temyiz itirazına gelince;
+Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362/1-(a) maddesi uyarınca temyiz edilemez. Kesinlik sınırı kamu düzeni ile ilgilidir.Bölge Adliye Mahkemesince verilen kararlar için kesinlik sınırı, karar tarihi 20.07.2016-01.12.2016 tarihleri arasındaki ilamlar için 25000 TL, 02.12.2016-31.12.2016 tarihleri arasında 40000 TL, 01.01.2017-31.12.2017 tarihleri arasında 41530 TL ve 01.01.2018 tarihinden sonra verilen kararlar için 47530 TL' dir. Dosya içeriğine göre hüküm altına alınan ve temyize konu edilen idari para cezalarına ilişkin ödeme emri miktarları Bölge Adliye Mahkemesi karar tarihi itibari ile 47.530,00 TL kesinlik sınırı kapsamında kaldığından, davalı vekilinin temyiz isteminin, 6100 sayılı Kanun'un 362/1-(a), 366. ve 352. maddeleri uyarınca REDDİNE,
+2- Davacı vekilinin temyiz itirazlarına gelince;Dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, davacı vekilinin yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine, aşağıda yazılı temyiz harcının davacıya yükletilmesine, 11/02/2019 gününde oybirliğiyle karar verildi.
