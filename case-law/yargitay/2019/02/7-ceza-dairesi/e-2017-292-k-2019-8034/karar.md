@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2017/292 E. , 2019/8034 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Ortadan kaldırma, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi olan 21.09.2006 tarihi itibarıyla temyiz inceleme gününde 5237 sayılı TCK'nun 66. ve 67. maddeleri uyarınca öngörülen 12 yıllık uzatılmış zamanaşımı gerçekleşmiş bulunduğundan, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE ve dava konusu eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK 54/4. maddesi gereğince MÜSADERESİNE, sanığın 29.04.2014 tarihinde yapmış olduğu 449,95 TL tutarındaki önödemenin İADESİNE, 11.02.2019 tarihinde oy birliğiyle karar verildi.
