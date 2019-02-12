@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2018/5430 E. , 2019/738 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK'nin 81, 35/2, 53/1-2-3, 58/6-7. maddeleri uyarınca 12 yıl hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ...'in mağdura yönelik kasten öldürmeye teşebbüs suçundan kurulan hükümde 24.11.2015 tarihli resmi gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki iptal edilen hususlar gözetildiğinden tebliğnamedeki düzeltme düşüncesine iştirak edilmemiştir.
+Toplanan deliller karar yerinde incelenip, sanık ... 'in mağdur ...'a karşı kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan,sanığın suç vasfına, haksız tahrike, sanık müdafinin sanığın kastına,katılan Aile ve Sosyal Politikalar Bakanlığının teşdide ve vesaire yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, her ne kadar sanık hakkında tekerrür hükümleri uygulanmışsa da sanığın inceleme konusu suçu tekerrüre esas alınan ilamın kesinleşme tarihinden önce işlediği anlaşıldığından hüküm fıkrasında yer alan "Sanığa Edirne 2. Ağır Ceza mahkemesinin 29/12/2006 tarihli, 2006/203 esas 2006/371 karar sayılı ilamı ile uyuşturucu madde ticareti yapmak suçundan dolayı 4 yıl 2 ay hapis ve 1000TL adli para cezası verildiği, sanığın bu cezasının 18/11/2013 tarihinde kesinleştiği, sanığın cezasının kesinleştiği tarihten itibaren 3 yıllık yasal süre dolmadan tekrar kasıtlı suç işlediği kanıtlandığından,sayılı TCK'nin 58/6-7. maddesi gereğince sanığın cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine ve sanık hakkında cezasının infazından sonra denetimli serbestlik tedbiri uygulanmasına," ibaresinin çıkartılmak suretiyle hükmün tebliğnamedeki düşünceye kısmen uygun olarak ONANMASINA, 12/02/2019 gününde oy birliği ile karar verildi.
