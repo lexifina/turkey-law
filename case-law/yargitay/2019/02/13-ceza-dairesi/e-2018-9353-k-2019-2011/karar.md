@@ -1,0 +1,8 @@
+13. Ceza Dairesi 2018/9353 E. , 2019/2011 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Temyiz isteminin reddine
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın yokluğunda verilen 20.11.2014 tarihli kararın, 18.09.2014 tarihinde duruşmada verdiği adresinde Tebligat Kanunu'nun 21/1. maddesine göre 09.12.2014 tarihinde usulüne uygun olarak tebliğ edildiği, UYAP üzerinden yapılan incelemede sanığın tebliğ tarihinde ceza infaz kurumunda olmadığı ve kararı 5320 sayılı Kanunun 8/1. maddesi yollaması ile 1412 sayılı CMUK'un 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra 24.12.2014 tarihinde temyiz ettiği, mahkemece 24.12.2014 tarih ve 2014/330-775 E.-K. sayılı ek karar ile temyiz istemi süresinde olmadığından reddine karar verildiği, anılan ek kararın aynı zamanda mernis adresi olan adresinde Tebligat Kanunu'nun 21/2. maddesine göre 20.01.2015 tarihinde usulüne uygun olarak tebliğ edildiği, bu tebliğ işleminden sonra ek kararın ayrıca kalemde 19.02.2015 tarihinde sanığa bizzat tebliğ edildiği, ancak kalemde ikinci defa yapılan tebliğ işleminin sanığa temyiz süresi bakımından yeni bir hak vermeyeceği, sanığın da 24.12.2014 tarihli ek kararı 5320 sayılı Kanunun 8/1. maddesi yollaması ile 1412 sayılı CMUK'un 310/1. maddesinde öngörülen bir haftalık süre geçtikten sonra 25.02.2015 tarihinde temyiz ettiği anlaşıldığından, anılan Kanunun 317. maddesi gereğince sanık ...'in temyiz isteminin tebliğnameye aykırı olarak REDDİNE, 12.02.2019 gününde oy birliğiyle karar verildi.
