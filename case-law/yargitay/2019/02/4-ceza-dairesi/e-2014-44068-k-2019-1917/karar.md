@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2014/44068 E. , 2019/1917 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Silahla tehdit,yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Kasten yaralama eyleminden kurulan kararda öngörülen cezanın nitelik ve niceliğine göre, verildiği tarih itibariyle hükmün temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanık ...'ın, TEMYİZ İSTEĞİNİN REDDİNE,
+2- Silahla tehdit eyleminden kurulan mahkumiyet hükmüne yönelik temyize gelince,
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığın sabıkasında görülen ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olması, CMK’nın 231/8. maddesine 6545 sayılı Yasanın 72. maddesiyle “Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez.” cümlesi eklenmiş ise de, suç tarihi itibariyle adli sicil kaydında yer alan hükmün açıklanmasının geri bırakılmasına dair ilamın engel oluşturmaması karşısında, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları da değerlendirilmeden, yeterli olmayan gerekçeyle, hükmün açıklanmasının geri bırakılmasına ve ertelenmesine yer olmadığına karar verilmesi,
+
+Kanuna aykırı ve sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 12/02/2019 tarihinde oybirliğiyle karar verildi.
