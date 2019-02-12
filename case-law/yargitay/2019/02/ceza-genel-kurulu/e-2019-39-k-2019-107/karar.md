@@ -1,0 +1,14 @@
+Ceza Genel Kurulu 2019/39 E. , 2019/107 K.
+
+"İçtihat Metni"Kararı Veren
+Yargıtay Dairesi : 5. Ceza Dairesi
+Mahkemesi :Ağır Ceza
+Sayısı : 14 D. iş
+
+1632 sayılı Askeri Ceza Kanunu'na muhalefet suçundan sanık ... hakkında açılan kamu davasının yapılan yargılaması sonucu CMK'nın 18. maddesi uyarınca Mahkemenin yetkisizliğine, dosyanın görevli ve yetkili Mazıdağı Asliye Ceza Mahkemesine gönderilmesine ilişkin Mardin 1. Asliye Ceza Mahkemesince verilen 21.11.2017 tarihli ve 1014-702 sayılı kararın ardından dosyanın gönderildiği Mazıdağı Asliye Ceza Mahkemesince 14.12.2017 tarih ve 255-190 sayı ile yetkisizlik kararı verildiği, ortaya çıkan olumsuz yetki uyuşmazlığının giderilmesi amacıyla dosyanın gönderildiği Mardin 2. Ağır Ceza Mahkemesince 11.01.2018 tarih ve 14 D. iş sayı ile Mazıdağı Asliye Ceza Mahkemesinin yetkili mahkeme olarak belirlendiği anlaşılmıştır.
+Anılan karara yönelik Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünce 08.03.2018 tarih ve 94660652-105-47-2260-2018-Kyb sayı ile Mardin 2. Ağır Ceza Mahkemesinin 11.01.2018 tarih ve 14 D. iş sayılı kararının kaldırılması istemiyle kanun yararına bozma isteminde bulunulmuştur.
+Yargıtay Cumhuriyet Başsavcılığının 13.03.2018 tarihli ve 20683 sayılı tebliğnamesi ile dosyanın gönderildiği Yargıtay 5. Ceza Dairesince 02.04.2018 tarih ve 3354-2428 sayı ile; 14.04.2011 tarihli ve 27905 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6217 sayılı Yargı Hizmetlerinin Hızlandırılması Amacıyla Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 3 ve 4. maddeleriyle değiştirilen 1111 sayılı Askerlik Kanunu'nun 89. maddesiyle, 1632 sayılı Askeri Ceza Kanunu'nun 63. maddesinin birinci fıkrası dikkate alındığında, soruşturmanın yükümlünün nüfusa kayıtlı olduğu yer Cumhuriyet Başsavcılıklarınca yapılması gerektiğinden Mardin 2. Ağır Ceza Mahkemesince verilen 11.01.2018 tarihli ve 14 D. iş sayılı kararına yönelik kanun yararına bozma isteminin reddine karar verilmiştir.
+Yargıtay Cumhuriyet Başsavcılığınca 12.07.2018 tarih ve 60710 sayı ile itiraz kanun yoluna müracaat edilmiştir.
+CMK'nın 308. maddesi uyarınca inceleme yapan Özel Daire tarafından 20.11.2018 tarih ve 12342-9194 sayı ile itirazın reddine karar verilerek, itiraz nedenlerinin yerinde görülmediğinden bahisle dosya Yargıtay Birinci Başkanlığına gönderilmişse de, Yargıtay Cumhuriyet Başsavcılığınca 23.01.2019 tarih ve 60710 sayı ile itirazın geri alınması talebinde bulunulmuştur.
+Ceza Genel Kurulunca 01.10.2013 tarihli ve 314-394 sayılı yine aynı tarihli ve 315-395 sayılı kararlarda oy birliğiyle, Yargıtay Cumhuriyet Başsavcılığının karar verilinceye kadar itirazını geri almasının mümkün olduğu sonucuna ulaşılmıştır.
+Bu itibarla, itirazın geri alınması nedeniyle dosyanın mahalline gönderilmek üzere İNCELENMEKSİZİN YARGITAY CUMHURİYET BAŞSAVCILIĞINA İADESİNE, 12.02.2019 tarihinde karar verildi.
