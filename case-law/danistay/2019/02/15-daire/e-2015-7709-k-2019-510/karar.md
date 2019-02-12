@@ -1,0 +1,62 @@
+Danıştay 15. Daire Başkanlığı 2015/7709 E. , 2019/510 K.
+
+"İçtihat Metni" T.C.
+D A N I Ş T A Y
+ONBEŞİNCİ DAİRE
+Esas No : 2015/7709
+Karar No : 2019/510
+
+TEMYİZ EDEN (DAVACI) :
+VEKİLİ :
+
+KARŞI TARAF (DAVALI) :
+VEKİLİ :
+İSTEMİN KONUSU : … İdare Mahkemesinin … tarih ve E:… sayılı kararının temyizen incelenerek bozulması istenilmektedir.
+
+YARGILAMA SÜRECİ:
+Dava konusu istem: 05.05.2008 tarihinde ( Y) türü yetki belgesi bulunmayan … plaka sayılı minibüsün, … İli … istikametinden …. istikametine giderken meydana gelen trafik kazasında ölen yolcunun yakınlarına aracın Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası bulunmaması nedeniyle davacı 'nın ödemek zorunda kaldığı 91.666,00-TL tazminatın idareye başvuru tarihi olan 02.06.2014 tarihinden itibaren işleyecek yasal faiziyle birlikte tahsiline karar verilmesi istenilmiştir.
+İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:… sayılı kararda; yolcu taşımacılığı yapmak isteyen araç sahiplerinin Ulaştırma Denizcilik ve Haberleşme Bakanlığı'ndan yetki belgesi almaları gerektiği, bu belgenin verilebilmesi için Karayolu Yolcu Taşımacılığı Zorunlu Koltuk Ferdi Kaza Sigortası yaptırılmasının mevzuat gereği olduğu, kolluk kuvvetlerinin sorumluluğunun, zorunlu belgeleri olmaksızın taşımacılık yapan araç sahibi ve araçlara denetim noktalarında tespit edilmeleri halinde trafikten men, idari para cezası gibi yaptırımları uygulamak olması nedeniyle denetim noktaları haricinde seyir halinde olan her aracın denetiminin yapılmasının hayatın olağan akışına aykırı olduğu, denetimler sırasında idarenin kusurlu davrandığı yönünde somut bilgi ve belgenin bulunmadığı, zorunlu sigortaları yaptırmayan araç sahibine öncelikle rücu edilmesi gerektiği, olayda hizmet kusurunun bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle davanın reddine, Avukatlık Asgari Ücret Tarifesi'ne göre nispi olarak hesaplanan 9.733,28-TL vekalet ücretinin davacıdan alınarak davalı idareye verilmesine karar verilmiştir.
+
+TEMYİZ EDENİN İDDİALARI : Davacı tarafından, kaza tarihinde yürürlükte bulunan Karayolu Taşıma Yönetmeliği uyarınca idarenin denetim sorumluluğunun bulunduğu, araçların periyodik muayenelerinin yaptırılıp yaptırılmadığı konusunda sıkı denetim yapan kolluğun aynı hassasiyeti zorunlu sigortalar için de göstermeleri gerektiği, davanın açılmasındaki amaçlardan birinin de denetim sorumluluğunun özenle yerine getirilmemesi nedeniyle korsan taşımacılığın sonuçlarının gözler önüne serilmesinin olduğu ileri sürülmektedir.
+
+KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, yolcu taşımacılığı yapılabilmesi için (Y) yetki belgesi başvurusunun yapılmadığı, korsan taşımacılık yapıldığı, denetimlerin sürekli yapıldığı, hizmet kusurlarının bulunmadığı belirtilerek temyiz isteminin redi gerektiği savunulmuştur.
+
+DANIŞTAY TETKİK HÂKİMİ DÜŞÜNCESİ : Kararın, davanın reddi kısmının onanması, reddedilen maddi tazminat miktarı üzerinden davalı idareye nispi vekalet ücreti verilmesi kısmının bozulması gerektiği düşünülmektedir.
+
+TÜRK MİLLETİ ADINA
+Karar veren Danıştay Onbeşinci Dairesince, Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra gereği görüşüldü:
+
+MAHKEME KARARININ DAVANIN REDDİNE İLİŞKİN KISMI YÖNÜNDEN HUKUKİ DEĞERLENDİRME:
+İdare ve vergi mahkemelerinin nihai kararlarının temyizen bozulması, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde yer alan sebeplerden birinin varlığı hâlinde mümkündür.
+Temyizen incelenen kararın reddedilen maddi tazminat miktarına ilişkin kısmı usul ve hukuka uygun olup dilekçelerde ileri sürülen temyiz nedenleri kararın bozulmasını gerektirecek nitelikte görülmemiştir.
+MAHKEME KARARININ REDDEDİLEN MADDİ TAZMİNAT MİKTARI ÜZERİNDEN DAVALI İDARE LEHİNE NİSPİ VEKALET ÜCRETİNE HÜKMEDİLMESİNE İLİŞKİN KISMINA YÖNÜNDEN İNCELEME VE GEREKÇE:
+
+MADDİ OLAY:
+Mahkeme, olayda idari hizmet kusurunun bulunmadığı gerekçesiyle davanın reddine, reddedilen maddi tazminat miktarı üzerinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'ne göre nispi olarak hesaplanan 9.733,28-TL vekalet ücretinin davacıdan alınarak davalı idareye verilmesine karar verilmiştir.
+
+İLGİLİ MEVZUAT:
+
+Vekalet ücreti olarak hükmedilen miktarın fazlalığı, konunun hak arama hürriyeti ve mahkemeye erişim hakkı bağlamında incelenmesini gerektirmiştir.
+Türkiye Cumhuriyeti Anayasası'nın 36. maddesinde, hak arama özgürlüğü için herhangi bir sınırlama nedeni öngörülmemiş olmakla birlikte, bunun hiçbir şekilde sınırlandırılması mümkün olmayan mutlak bir hak olduğu söylenemez. Özel sınırlama nedeni öngörülmemiş hakların da hakkın doğasından kaynaklanan bazı sınırlarının bulunduğu kabul edilmektedir. Ayrıca hakkı düzenleyen maddede herhangi bir sınırlama nedenine yer verilmemiş olsa da, Anayasanın başka maddelerinde yer alan kurallara dayanarak bu hakların sınırlandırılması da mümkün olabilir. Dava açma hakkının kapsamına ve kullanım koşullarına ilişkin bir kısım düzenlemelerin hak arama özgürlüğünün doğasından kaynaklanan sınırları ortaya koyan ve hakkın norm alanını belirleyen kurallar olduğu açıktır. Ancak bu sınırlamalar Anayasa'nın 13. maddesinde yer alan güvencelere aykırı olamaz (AYM, 01.11.2012 tarih, E.2010/83, K.2012/169 sayılı karar).
+Türkiye Cumhuriyeti Anayasası'nın 90. maddesinin son fıkrasında “Usulüne göre yürürlüğe konulmuş Milletlerarası andlaşmalar kanun hükmündedir. Bunlar hakkında Anayasaya aykırılık iddiası ile Anayasa Mahkemesine başvurulamaz. (Ek cümle: 7/5/2004-5170/7 md.) Usulüne göre yürürlüğe konulmuş temel hak ve özgürlüklere ilişkin milletlerarası andlaşmalarla kanunların aynı konuda farklı hükümler içermesi nedeniyle çıkabilecek uyuşmazlıklarda milletlerarası andlaşma hükümleri esas alınır.” hükmüne yer verilmiştir.
+Yine Anayasa'nın 148. maddesinin 3. fıkrasında ise, “Herkes, Anayasada güvence altına alınmış temel hak ve özgürlüklerinden, Avrupa İnsan Hakları Sözleşmesi kapsamındaki herhangi birinin kamu gücü tarafından, ihlal edildiği iddiasıyla Anayasa Mahkemesine başvurabilir. ” hükmü yer almıştır.
+Bir tam yargı davası sonucunda , davacı aleyhine hükmedilen vekalet ücretinin, Anayasa ve Avrupa İnsan Hakları Sözleşmesi ile korunan hak arama hürriyeti ve mahkemeye erişim hakkını ihlal ettiği iddiasıyla yapılan bireysel başvuru sonucunda verilen Anayasa Mahkemesinin 7.11.2013 tarih ve B. No:2012/791 numaralı kararında konuya ilişkin temel ilkeler ortaya konulmuştur.
+Buna göre, “Sözleşme’nin adil yargılanma hakkını düzenleyen 6. maddesinde, mahkemeye erişim hakkına açıkça yer verilmemişse de maddenin (1) numaralı fıkrasındaki “herkes medeni hak ve yükümlülükleri ile ilgili uyuşmazlıklar ya da cezai alanda kendisine yöneltilen suçlamalar konusunda karar verecek olan, … bir mahkeme tarafından davasının … görülmesini istemek hakkı...” ifadeleri çerçevesinde ve hakkın doğası gereği mahkemeye erişim hakkını da kapsadığının kabulü gerekir.
+Mahkemeye erişim hakkı, bir uyuşmazlığı mahkeme önüne taşıyabilmek ve uyuşmazlığın etkili bir şekilde karara bağlanmasını isteyebilmek anlamına gelmektedir. Kişinin mahkemeye başvurmasını engelleyen veya mahkeme kararını anlamsız hale getiren, bir başka ifadeyle mahkeme kararını önemli ölçüde etkisizleştiren sınırlamalar mahkemeye erişim hakkını ihlal edebilir.
+Dava sonucundaki başarıya dayalı olarak taraflara vekâlet ücreti ödeme yükümlülüğü öngörülmesi de bu kapsamda mahkemeye erişim hakkına yönelik bir sınırlama oluşturur. Böyle bir sınırlamanın meşru görülebilmesi için kamu yararı ile birey hakkı arasında makul bir dengenin gözetilmiş olması gerekir. Bu yükümlülüklerin kapsamını belirlemek kamu otoritelerinin takdir yetkisi içindedir. Öngörülen yükümlülükler dava açmayı imkânsız hale getirmedikçe ya da aşırı derece zorlaştırmadıkça mahkemeye erişim hakkının ihlal edildiği söylenemez. Dolayısıyla davayı kaybetmesi halinde başvurucuya yüklenecek olan vekâlet ücreti bu çerçevede değerlendirilmelidir
+Buna karşılık bir hukuki uyuşmazlığı mahkeme önüne taşıyan başvurucuların, reddedilen dava konusu miktar üzerinden hesaplanan vekâlet ücretini karşı tarafa ödemeye mahkûm edilmeleri ihtimali veya olgusu, belirli dava koşulları çerçevesinde mahkemeye başvurmalarını engelleme ya da mahkemeye başvurmalarını anlamsız kılma riski taşımaktadır. Bu çerçevede, davanın özel koşulları çerçevesinde masrafların makullüğü ve orantılılığı, mahkemeye erişim hakkının asgari sınırını teşkil etmektedir.
+Taraflardan birinin yargılamadaki başarı oranına göre kazanılan veya kaybedilen değer oranında lehine veya aleyhine mahkeme masraflarının hükmedilmesine yönelik düzenlemeler mahkemeye erişim hakkına müdahale oluşturmakta ise de abartılı, zorlama veya ciddiyetten yoksun talepleri disipline etmeye yönelik orantılı müdahaleler meşru görülebilir.
+Ancak, yukarıda da ifade edildiği üzere, bu sınırlamaların hakkın özüne zarar vermeyecek nitelikte, meşru bir amaca dayalı ve kullanılan aracın sınırlama amacı ile orantılı olması, kamu yararının gerekleri ile bireyin hakları arasında kurulmaya çalışılan adil dengeyi bozacak şekilde birey aleyhine katlanılması zor külfetler yüklenmemiş olması gereklidir.” denilmektedir.
+Anayasa Mahkemesi tarafından yapılan değerlendirmelere göre, istenen tazminatın reddedilmesi üzerine belirli bir oranının karşı tarafa vekâlet ücreti olarak ödenmesi yükümlülüğü öngörülmesi tek başına mahkemeye erişim hakkını ihlal eden bir müdahale olarak nitelendirilemeyecektir. Ancak her bir uyuşmazlığın kendini özgü niteliklerinin ve uyuşmazlığa konu olayın, davacıların mahkemeye erişim hakkı üzerinde farklı sonuçlar doğurabilmesi de mümkündür.
+Açılan bir tam yargı davasında istenilen tazminatın miktarının, ancak bilirkişi incelemesi ve benzeri araştırmalardan sonra elde edilen verilere göre mahkemece takdir edildiği bilinmektedir. Tazminat davasının bu özelliği gereği, gerçekte hak edilen tazminat miktarının dava açılmadan önce davacılar tarafından tam olarak bilinmesi veya öngörülmesi mümkün değildir. Dava açılması aşamasında karşı karşıya kalınan bu belirsizliğin, davacıları yüksek miktarlı istemlerde bulunmaya yönlendirebileceği açıktır.
+Öte yandan, Avrupa İnsan Hakları Mahkemesinin 36533/04 başvuru numaralı Mesutoğlu-Türkiye kararında özetle; mahkemeye erişim hakkının mutlak olmadığı, bazı sınırlamalara tabi olabildiği, bununla birlikte, getirilen kısıtlamaların, hakkın özünü ortadan kaldıracak ölçüde, kişinin mahkemeye erişimini engellememesi gerektiği, mahkemeye erişim hakkına getirilen bu tür sınırlamaların ancak meşru bir amaç güdüldüğü takdirde ve hedeflenen amaç ile başvurulan araçlar arasında makul bir orantı olması halinde Sözleşmenin 6/1. maddesi ile bağdaşabileceği, bu ilkelerden hareketle, dava açma hakkının doğal olarak yasayla belirlenen şartları olmakla birlikte, mahkemelerin yargılama usullerini uygularken bir yandan davanın hakkaniyetine halel getirecek kadar abartılı şekilcilikten, öte yandan, kanunla öngörülmüş olan usul şartlarının ortadan kalkmasına neden olacak kadar aşırı bir gevşeklikten kaçınılması gerektiği belirtilmektedir.
+
+HUKUKİ DEĞERLENDİRME:
+Dava konusu olayda, yukarıda açıklanan şekilde davacıların, kullandıkları Anayasal hakları nedeniyle olağan dışı ağırlıkta bir mali yük altında kalmış olmaları, bu durumun hak arama özgürlüğü ve mahkeme erişim hakkı üzerinde olağan dışı bir kısıtlama oluşturması ve Avrupa İnsan Hakları Mahkemesinin 36533/04 başvuru numaralı Mesutoğlu-Türkiye kararında mahkemelerin yargılama usullerini uygularken davanın hakkaniyetine halel getirecek kadar abartılı şekilcilikten kaçınmaları gereğini vurgulaması bir arada değerlendirildiğinde, reddedilen maddi tazminat istemi için davalı idare lehine maktu vekalet ücretine hükmedilmesi gerektiği sonucuna ulaşıldığından, nispi vekalet ücretine hükmedilmesine ilşkin İdare Mahkemesi hukuki isabet bulunmamaktadır.
+
+KARAR SONUCU :
+Açıklanan nedenlerle;
+1. Davacının temyiz isteminin kısmen kabulü ile temyize konu … İdare Mahkemesinin … tarih ve E:…. sayılı kararının reddedilen maddi tazminat için nispi vekalet ücretine hükmedilmesine ilişkin kısmının BOZULMASINA,
+2. Davacının temyiz isteminin kısmen reddi ile kararın diğer kısımlarının ONANMASINA
+3. Bozulan kısım hakkında yeniden bir karar vermek üzere dosyanın mahkemesine gönderilmesine,
+4. 2577 sayılı Kanun'un (Geçici 8. maddesi uyarınca uygulanmasına devam edilen) 54. maddesinin 1. fıkrası uyarınca bu kararın tebliğ tarihini izleyen onbeş gün içerisinde kararın düzeltilmesi yolu açık olmak üzere, 12/02/2019 tarihinde oybirliğiyle karar verildi.
