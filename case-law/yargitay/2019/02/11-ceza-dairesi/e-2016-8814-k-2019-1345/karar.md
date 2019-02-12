@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/8814 E. , 2019/1345 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Kocaeli Vergi Denetim Kurulu Başkanlığı’nın 03.10.2013 tarihli, 2013/105 sayılı komisyon Mütalaası ve ekindeki vergi suçu raporuna uygun olarak, “2008 takvim yılında sahte fatura kullanma” suçundan Cumhuriyet Başsavcılığınca ayrıca işlem yapılması mümkün görülmüştür.
+1- Gebze Cumhuriyet Başsavcılığının 26.12.2013 tarih ve 2013/7633 esas sayılı iddianamesi ile sanık hakkında “2008 takvim yılında sahte fatura düzenlemek” suçundan kamu davası açılmış ise de; , atılı suça ilişkin verilmiş bir mütalaa bulunmadığı dikkate alınarak; öncelikle durma kararı verilip, 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceği Vergi Dairesi Başkanlığından sorularak, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+2- Anayasanın 141, 5271 sayılı CMK'nin 34, 230 ve 1412 sayılı CMUK'nin 308/7. maddeleri uyarınca, mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık olması ve Yargıtay’ın bu işlevini yerine getirmesi için kararın dayandığı tüm delillerin, bu delillere göre ulaşılan sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmelerin, sanıklarının eyleminin ve yüklenen suçun yasal unsurlarının ne olduğunun açık olarak gerekçeye yansıtılması gerekirken “sanığın eyleminin bir bütün olarak 359/a-2 maddesinde düzenlenen suçu oluşturmaması ve başka bir eyleminin olmaması nedeniyle sanık hakkında bu suçtan beraati yoluna gidilmiştir” biçiminde hangi suçtan hüküm kurulduğu anlaşılmayacak şekilde çelişkili ifadeler ile hüküm kurulması
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 12.02.2019 tarihinde oy birliğiyle karar verildi.
