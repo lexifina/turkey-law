@@ -1,0 +1,32 @@
+T.C.
+İSTANBUL
+16. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/950
+KARAR NO : 2019/107
+DAVA : Alacak (Finansal Kiralamadan Kaynaklanan)
+DAVA TARİHİ : 09/10/2018
+KARAR TARİHİ : 12/02/2019
+
+Mahkememizde görülmekte olan Alacak (Finansal Kiralamadan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; Müvekkil ile davalı arasında 04/05/2017-17/05/2017 tarihli proforma faturalarında emtiaların Finansal Kiralama Sözleşmesi hükümleri çerçevesinde kiralandığını, finansal kiralama sözleşmesinden kaynaklanan borçlarının ödemeyerek temerrüde düştüğünü, finansal kiracıya .... Noterliği 24/11/2017 tarih ... yevmiye nolu ihtarname keşide edilerek borçlarını 60 gün içinde ödenmesi aksi takdirde, süre sonunda sözleşmenin feshedileceği, finansal kiralama sözleşmesinin 33. Maddesi "kiracı ve kefiller, kiralayan tarafından kendilerine gerekli tebligatın yapılabilmesi için sözleşmede isim ve unvanları yanında belirtilmiş adresleri kanuni yerleşim yeri ittihaz ettiklerini, belirtilen yerde adres yazılmaması halinde ticaret sicil dosyalarındaki son adreslerinin veya kiralayan tarafından son olarak herhangi bir bildirim gönderilen adreslerinin, muhtarlıkta kayıtları bulunmasa bile yasal yerleşim yeri olduğunu, ileride diğer bir mahalli kanuni yerleşim yeri bildirecek olduğu takdirde, bu yeni adresi derhal noter aracılığı ile kiralayana bildirmeyi bildirmedikleri takdirde bu sözleşmede yazılı ya da kayıtlı elektronik posta adreslerine 7201 sayılı Tebligat Kanunu'nun 7a, 10. ve devamı hükümlerinde yer alan usule göre gönderilecek her türlü tebligatın, kendilerine tebliğ edilmiş sayılacağı kabul ve taahhüt etmektedir.'' hükmüne göre kiralanan malın iadesinin ve temerrüte düşülen meblağ ile birlikte vadesi geçmiş kira bedellerinin tahsili için yasal yollara başvurulacağını içeren ... Noterliği 24/11/2017 tarih ... yevmiye numaralı ihtarname keşide edildiğini, anılan ihtarların borçlulara tebliğini müteakip borç ödenmediği gibi Finansal kiralamaya konu mal da müvekkil şirkete iade ve teslim olunmadığını, bu nedenle ... Noterliği 24/11/2017 tarih ... yevmiye numarası ile keşide edilen ihtarname ile sözleşmenin feshedildiği karşı tarafa bildirildiğini, sözleşmesinin fesh olunduğunun tespitini, sözleşmeye konu makinenin tarafına teslimini, ihtiyati tedbir kararının hükmün kesinleşmesine kadar devamına, yargılama giderleri ile avukatlık ücretinin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+CEVAP: Davalı tarafa usulüne uygun olarak tebligat yapılmasına rağmen cevap dilekçesi ibraz etmedikleri anlaşılmıştır.
+DELİLLER VE GEREKÇE: Dava; finansal kiralama sözleşmesine konu malın aynen iadesi istemine ilişkindir.
+Mahkememizce görevlendirilen mali müşavir bilirkişi ... marifetiyle hazırlanan 29/11/2018 tarihli bilirkişi raporunda özetle; 04/05/2017 tarihli 20088 sözleşme nolu Finansal Kiralama Sözleşmesine göre, davalı tarafın davacı şirkete ödenmeyen finansal kira borçlarından dolayı, davacı 24/11/2017 tarihinde ihtarname keşide ettiğini, ihtarname tarihi itibariyle davalının davacı şirkete ödemesi gereken 17.715,41 TL finansal kira borcu bulunduğunu, ilgili ihtarnamenin 29/11/2017 tarihinde davalı tarafa tebliğ edildiğini, bu tarihe 60+3 ilave edildiğinde, 28/01/2018 temerrüt tarihi itibariyle davacı şirketin ticari defterlerinde davalı yanın davacı şirkete 10.330,78 TL finansal kira borcu olarak muhasebe kaydının yapılmış olduğunu, 6361 sayılı kanunun ilgili hükümleri ve Finansal Kiralama Sözleşmesi'nin ilgili maddeleri gereğince kiralamaya konu malların teslim alındığı şekilde geri verilmesi borcu ile fesih şartlarının oluşmuş olduğunu, davacının talebi olan malın iadesi, ihtiyati tedbir kararının dava sonuna kadar devamına, iade ve teslimiyle mümkün olmayan malların bedelinin tahsili ilgili kararların Mahkemenin takdirinde olacağı yönünde mütalaa etmiştir.
+Finansal Kiralama konusu mal, 6361 sayılı Kanun gereğince kiralayan şirketin mülkiyetinde olmakla birlikte kanun gereğince kiracı sözleşme süresinde finansal kiralama konusu malın zilyedi olup; malı sözleşmede öngörülen şart ve hükümlere göre özenle kullanmak zorundadır. 6361 sayılı Kanunun 30. 31. 32. ve 33. maddelerine göre kira bedelinin süresinde ödenmemesi halinde, kiralayanın sözleşmeyi feshetmesi halinde kiracı kiraladığı malı aynen iade etmek zorundadır.
+Mahkememizce icra edilen yargılama ve tüm dosya kapsamından edinilen vicdani kanaat gereğince; taraflar arasında akdedilen finansal kiralama sözleşmesi gereğince; davalı yana kiralanan ve teslim edilen emtiaların vadesi gelen ve ödenmeyen kira bedellerinin ödenmesi için keşide edilip tebliğ edilen ihtara rağmen davalı tarafça yasal 60 günlük süre içerisinde kira bedellerinden kaynaklanan borcun ödenmediği ve temerrüde düşüldüğü, davacı tarafça akdin feshinin haklı nedenlere dayandığı, finansal kiralama kanunu ile finansal kiralama sözleşmesi gereğince; iadenin yasal koşullarının oluştuğu sübuta ermekle; davanın kabulü ile, davaya ve sözleşmeye konu emtiaların davalıdan alınarak davacıya aynen iadesine, tedbirin karar kesinleşinceye kadar devamına dair aşağıdaki şekilde hüküm kurmak gerekmiştir.
+H Ü K Ü M : Gerekçesi açıklandığı üzere;
+1-Davanın kabulü ile,
+Rulo Açıcı, ... Ana Gövde, Kesme Ünitesi, İstif Ünitesi, Kontrol Paneli, Tavan U, Tavan C Kalıp Seti, Duvar ... Kesme Kalıbı ekipmanlarından oluşan ... 12 MODEL, 2017 YILI ÜRETİMİ, ... SERİ NUMARALI, ... ALÇIPAN PROFİL ÜRETİM HATTI olan emtianın davalıdan alınarak davacıya aynen iadesine,
+2-Alınan 597,72 TL peşin harçtan, alınması gereken 2.390,85 TL harcın mahsubu ile bakiye 1.793,13 TL harcın davalıdan alınarak hazineye irat kaydına;
+3-Davacı tarafça yapılan 35,90 TL başvuru harcı, 597,72 TL peşin harç, 500 TL bilirkişi ücreti ve 84 TL tebligat ve posta masrafından oluşan 1.217,62 TL yargılama giderinin davalıdan alınarak davacıya verilmesine;
+4-Yürürlükte bulunan A.A.Ü.T.'ne göre 4.200,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine;
+5-Davacı tarafın yatırmış olduğu gider avansından kullanılmayan kısmının, hükmün kesinleşmesinden sonra talep halinde ilgili tarafa iadesine;
+Dair, davacı vekilinin yüzüne karşı, gerekçeli kararın tebliğinden itibaren iki hafta içerisinde mahkememize ya da mahkememize gönderilmek üzere istinaf dilekçesi sunulmak suretiyle İstanbul Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı. 21/02/2019
+
+Katip ...
+e-imza
+
+Hakim ...
+e-imza
