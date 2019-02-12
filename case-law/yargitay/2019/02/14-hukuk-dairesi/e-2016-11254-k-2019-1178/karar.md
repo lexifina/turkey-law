@@ -1,0 +1,20 @@
+14. Hukuk Dairesi 2016/11254 E. , 2019/1178 K.
+
+"İçtihat Metni"14. Hukuk Dairesi
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 08.05.2015 gününde verilen dilekçe ile komşuluk hukukundan kaynaklanan elatmanın önlenmesi ve kal talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 22.12.2015 günlü hükmün Yargıtayca incelenmesi davalı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+_ K A R A R _
+
+Dava, komşuluk hukukundan kaynaklanan elatmanın önlenmesi ve kal istemine ilişkindir.
+Davacı vekili 504 ve 505 parsel sayılı taşınmazların maliki olduğunu davalının 501 ve503 parsel sayılı taşınmazlarını çoğunluğu ceviz ağaçları olmak üzere ağaç diktiğini ve bu ağaçların sınıra çok yakın olması sebebiyle taşınmazındaki ürünlerin ağaçlar büyüdüğünde zarar göreceğini belirterek elatmanın önlenmesi ve ağaçların kal'ine karar verilmesini dava ve talep etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile; 27.10.2015 tarihli bilirkişi rapor ve krokisinde belirtilen davalıya ait ... İli ... ilçesi ... Köyünde kain 501 ve 503 parsel sayılı taşınmazlar üzerinde bulunan ve davacılara ait 504 ve 505 parsel sayılı taşınmaz sınırına yakın dikilen 20 adet ceviz ağaç ve fidanları ile 9 adet kiraz, vişne ve elma ağaçlarının kal'i ile yapılan müdahalenin bu şekilde men'ine karar verilmiştir.
+Hükmü, davalı temyiz etmiştir.
+TMK m. 683 deki "Bir şeye malik olan kimse, hukuk düzeninin sınırları içinde, o şey üzerinde dilediği gibi kullanma, yararlanma ve tasarrufta bulunma yetkisine sahiptir. Malik, malını haksız olarak elinde bulunduran kimseye karşı istihkak davası açabileceği gibi, her türlü haksız elatmanın önlenmesini de dava edebilir” hükmü ile mülkiyet hakkının kanunla toplum yararına kısıtlanabileceği temel ilke olarak kabul edilmiştir. Aynı maddenin ikinci fıkrasında, mülkiyet hakkının nasıl korunacağı hükme bağlanmış, 730 ve 737. maddeleriyle de taşınmaz malikinin başkalarına zarar vermesinin önlenmesi hedeflenmiştir.
+Yapma, kaçınma, katlanma olarak özetlenebilecek bu sınırlamaların önemli bir bölümü TMK’nin "komşu hakkı" başlığı altında, 737 ile 750. maddelerinde düzenlenmiş, 751 ile 761. maddelerinde de yine malikin yapması ve katlanması gereken hususlar belirtilmiştir.
+Elatmanın önlenmesi davası açılabilmesi için kural olarak zararın doğmuş olması gerekir. İleride zarar doğacağından bahisle dava açılamayacağından bu şekilde açılan davalar reddedilmelidir. Ancak, istisnai durumlarda, henüz zarar doğmadığı halde, yakın gelecekte zarar doğacağı pek muhtemel veya muhakkak ise, davacıya zarar tehlikesinin önlenmesi davasını açma hakkı tanınmalı, zararın doğması beklenmemelidir. Komşuluk hukukundan kaynaklanan elatmanın önlenmesi davalarında davalının kusurlu olması aranmaz. Davalının kusurlu olup olmaması, kasıtlı hareket edip etmemesi, elatmanın önlenmesi davasına etkili değildir. Yeter ki, davalının eylemi ile davacının zararı arasında illiyet bağı bulunsun. Davalının hiçbir kusuru olmasa dahi, elatmanın önlenmesine, eski hale getirme ve tazminata hükmedilebilir. Kural olarak davacının zararının doğmaması için bir önlem almaması da elatmanın önlenmesi davasını etkilemez.
+Somut olayda; mahkemece yapılan keşif sonucu anılan bilirkişi raporuna göre davacının, davalının kendi taşınmazına dikmiş olduğu ağaçlar nedeniyle hoşgörü ve tahammül sınırlarını aşan zararının bulunduğu saptanamamış, zarar ispatlanamamıştır. Bu durumda yukarıda değinilen ilkelere göre davacının komşuluk hukukundan kaynaklanan bir zararı tespit edilemediğinden davanın reddi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş, kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+12.02.2019 tarihinde oybirliği ile karar verildi.
