@@ -1,0 +1,17 @@
+17. Ceza Dairesi 2018/7606 E. , 2019/1451 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+A-Sanıklar ..., ... ve ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesi neticesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ..., ... ve ... müdafiilerinin temyiz talebi yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+B-Sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesi neticesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçların sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanığın tekerrüre esas alınan ilamının yapılan uyarlama yargılaması sonucu kesinleşme tarihinin suç tarihinden sonra olması nedeniyle TCK’nun 58. maddesi uygulamasına esas alınamayacağının gözetilmemesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından TCK'nun 58. maddesinin uygulanmasına ilişkin bölümlerin çıkarılarak yerine " Sanığın adli sicil kaydında yer alan Salihli Asliye Ceza Mahkemesi’nin 2001/1640 Esas, 2002/150 Karar sayılı ve 05.06.2003 kesinleşme tarihli 2 yıl 2 ay 20 gün hapis cezasına ilişkin ilamının tekerrüre esas alınarak sanık hakkında mükerrirlere göre infaz rejiminin uygulanmasına ve cezasının infazından sonra denetimli serbestlik tedbiri uygulanmasına, ancak sanığın kazanılmış hakkının bulunması nedeniyle koşullu salıvermeye eklenecek süre bakımından sanığın Salihli 1. Asliye Ceza Mahkemesinin 2002/25 Esas, 2002/280 Karar sayılı ilamındaki 2 yıl 1 ay hapis cezasının esas alınmasına" cümlesinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+C-Sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesi neticesinde;
+Ayrıntıları Yargıtay Ceza Genel Kurulunun 15.11.2018 tarih, 2018/339 Esas, 2018/536 Karar sayılı kararında açıklandığı üzere; karar tarihinde, başka suçlardan Uşak E Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olan ve duruşmalardan vareste tutulmaya dair bir talebi de bulunmayan sanık ...’ın kısa kararın okunduğu oturuma getirtilmeyerek savunma haklarının kısıtlanması suretiyle 5271 sayılı CMK'nun 196. maddesine aykırı davranılması,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 12.02.2019 tarihinde oy birliğiyle karar verildi.
