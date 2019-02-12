@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/587 E. , 2019/611 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK 158/1-h, 62, 52 maddeleri gereği mahkumiyet (iki kere)
+
+Nitelikli dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmü sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın... Kağıtçılık Matbaa Ambalaj Reklam Sanayi ve Ticaret Limited Şirketi'nin yetkilisi olduğu, şirkete ait ebatlama makinesi ve poşet makinesini 08/07/2007 tarihinde... Limited Şirketi'ne sattığı ancak makineler henüz teslim edilmeden 14/07/2007 tarihinde, sanığın yetkilisi olduğu şirketin adresinde katılan ...'nın alacakları nedeniyle haciz işlemi yapıldığı ve bu haciz esnasında bahse konu poşet ve ebatlama makinesinin haczedildiği, sanığın makinenin daha önce... Limited Şirketine satıldığını söylememesi nedeniyle katılan ...'nın poşet makinesini hacizli malın açık arttırma yolu ile satışında satın aldığı ve arızaları gidererek kullanıma hazır hale getirdiği, sanığın ebatlama makinesini de yine hacizden bi haber olan katılan ...'ya 20.08.2007 de 8.000 TL karşılığı sattığı, parayı katılan ...'ya vererek borcundan mahsup ettirdiği, katılanlarda bulunan bu makinelerin... Şirketi'nin kazanmış olduğu istihkak davası sonunda... şirketi tarafından haczedildiği, sanığın baştan beri ticari faaliyetleri sırasında nitelikli dolandırıcılık kastı ile katılanları dolandırdığı anlaşılmakla, mahkemenin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafii ile katılan vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA, 12.02.2019 tarihinde oybirliğiyle karar verildi.
