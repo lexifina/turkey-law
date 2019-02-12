@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/11346 E. , 2019/939 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 12.02.2019 gün ve saatte temyiz eden ... vekili Avukat ... ile aleyhine temyiz istenilen ... vekili Avukat ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda ... Köyü çalışma alanında bulunan 1079 parsel sayılı 1300 metrekare yüzölçümündeki taşınmaz malik hanesi açık olarak tespit edildikten sonra hükmen davalı ... adına tescil edilmiştir. Davacı ... miras yoluyla gelen hakka, paylaşmaya ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın 1/3 payının tapu kaydının iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 1079 parsel sayılı taşınmazın 1/3 payının tapu kaydının iptali ile davacı adına tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 2.037,00 TL vekalet ücretinin davalıdan alınarak, duruşmada kendisini vekil ile temsil ettiren davacı tarafa verilmesine,
+aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, 12.02.2019 gününde oybirliği ile karar verildi.
