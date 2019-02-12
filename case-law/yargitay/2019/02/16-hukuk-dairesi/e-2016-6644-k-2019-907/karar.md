@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/6644 E. , 2019/907 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "son kayıt maliki davalı ...'nin, dava konusu taşınmazları ediniminde kötü niyetli olup olmadığı yönünde duraksamaya yer bırakmayacak şekilde araştırma yapılması, taşınmazların başında yapılacak olan keşifte davacı tanıkları ve yerel bilirkişiler hazır edilerek, davalı ...'nin kötü niyetli olup olmadığı ve taşınmazın davacıya ait olduğunu bilebilecek durumda bulunup bulunmadığı hususlarında olaylara dayalı ve ayrıntılı beyanlarının alınması, beyanlar arasında çıkabilecek çelişkilerin giderilmeye çalışılması ve sonuca göre karar verilmesi" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma ilamı kararında açıklandığı gibi işlem yapılıp, sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 12.02.2019 gününde oybirliği ile karar verildi.
