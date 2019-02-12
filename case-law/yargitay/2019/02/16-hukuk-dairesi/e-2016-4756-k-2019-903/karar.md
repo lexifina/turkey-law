@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/4756 E. , 2019/903 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında ... İlçesi ... Mahallesi çalışma alanında bulunan 1435 ada 39 parsel sayılı 5307,86 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve taşınmaz ve üzerindeki iki katlı ve beş katlı kargir ev ve garajın 25 yıldan beri ... fiili kullanımında bulunduğu şerhi yazılarak, ... adına tespit ve tescil edildikten sonra, 6292 sayılı Yasa uyarınca satılarak ... adına 16.01.2014 tarihinde tescil edilmiştir. Davacılar ... ve müşterekleri, taşınmazda kendileri adına kullanıcı şerhi verilmesi istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda, davanın reddine karar verilmiş; hüküm, davacılar ve davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı fazla yatırılan bakiye temyiz karar harcının temyiz eden davacılara iadesine, 12.02.2019 gününde oybirliği ile karar verildi.
