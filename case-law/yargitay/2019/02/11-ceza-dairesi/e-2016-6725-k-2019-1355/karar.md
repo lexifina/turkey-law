@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/6725 E. , 2019/1355 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında 2010, 2011 ve 2012 takvim yıllarında sahte fatura düzenlediği iddiası ile açılan kamu davasında; sanığın ... Ltd. Şti’nde elektrikçi olarak çalıştığını, bu şirketin sahibinin istemesi üzerine kendi adına ... Ltd. Şti’nin kurulduğunu, 15.09.2011 tarihinde şirket hisselerini devrettiğini, kesinlikle sahte fatura düzenlemediğini savunması, vergi incelemesi aşamasında şirketin muhasebecisi Şükrü İlhan’ın da sanığın savunmalarını doğrulayacak şekilde beyanda bulunduğunun anlaşılması karşısında; suç ve cezada şahsilik ilkesi gereğince suçun gerçek failinin kuşkuya yer bırakmayacak şekilde tespiti bakımından; faturaları kullanan şirket yetkilileri ya da şahıslar dinlenerek söz konusu faturaları kimden, hangi ticari ilişki karşılığında aldıklarının ve sanığı tanıyıp tanımadıklarının sorulması, ... ile ... Ltd. Şti yetkililerinin tanık olarak beyanlarına başvurulması ve gerekirse faturalar üzerindeki yazı ve imzaların sanığa aidiyeti hususunda bilirkişi raporu aldırılmasından sonra toplanan tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 12.02.2019 tarihinde oy birliğiyle karar verildi.
