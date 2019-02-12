@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2016/6104 E. , 2019/1324 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında “2009 ve 2010 takvim yıllarında sahte fatura düzenleme” ve “defter ve belgeleri ibraz etmeme” suçlarından açılan kamu davasında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+1- 2009 ve 2010 takvim yıllarında sahte olarak düzenlendiği iddia olunan (05.10.2009 tarihinden itibaren düzenlenen) faturalardan, her takvim yılına ait kanaat oluşturacak sayıdaki asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanığın müdürü olduğu Ormancılar Orman ve Petrol ... Ltd. Şti.'nin bağlı bulunduğu vergi dairesinden getirtilip sanığa gösterilerek, yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi hâlinde; sanığın savunmasında ve vergi tekniği raporunda adı geçen ...’ın, CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak, tanık sıfatıyla dinlenmesi ve faturalar kendisine gösterilerek faturalardaki yazı ve imzaların kendisine ait olup olmadığının sorulması,
+2- ...’da faturalardaki yazı ve imzaların kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya ...’a ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+3- Faturalardaki yazı ve imzaların, ...’a ait olduğunun belirlenmesi hâlinde, bu kişi hakkında suç duyurusunda bulunulması ve dava açıldığı taktirde bu dava ile birleştirilmesi,
+4- Faturalardaki yazı ve imzaların sanığa ve ...’a ait olmadığının anlaşılması veya faturaların temin edilememesi hâlinde ise; faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak, tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+5- Ormancılar Orman ve Petrol ... Ltd. Şti.'nin sanıktan önceki müdürü ...’nun, CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak, tanık sıfatıyla dinlenmesi; kendisinden, vergi incelemesi amacıyla ibrazı istenen defter ve belgeleri sanığa teslim edip etmediğinin, teslim etmemiş ise sebebinin sorulması, teslim etmiş ise teslim tutanağının istenip dosya içine konulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+Yasaya aykırı, katılan vekilinin temyiz talebi bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 12.02.2019 tarihinde oy birliği ile karar verildi.
