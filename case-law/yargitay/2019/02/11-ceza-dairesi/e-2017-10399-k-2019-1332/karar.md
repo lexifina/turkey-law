@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2017/10399 E. , 2019/1332 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+İncelenen dosya içeriğine göre, Kırşehir Cumhuriyet Başsavcılığı'nda adli emanetin 2007/300 sırasında kayıtlı bulunan resmi belgede sahtecilik suçuna konu çekin denetime olanak verecek şekilde dosya içinde bulundurulmadığı anlaşıldığından; belge aslının dosyaya eklenmesinden sonra iadesi için mahalline gönderilmek üzere dosyanın Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 12.02.2019 tarihinde oy birliğiyle karar verildi.
