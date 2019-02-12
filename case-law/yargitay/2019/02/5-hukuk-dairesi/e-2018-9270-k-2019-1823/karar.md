@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2018/9270 E. , 2019/1823 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın ...... adına tescili davasının kabulüne dair verilen yukarıda tarih ve numaraları yazılı hükmün Yargıtay’ca incelenmesi taraf vekillerince verilen dilekçe ile istenilmiş; davacı idare vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 17/04/2018 günü taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın ...... adına tescili istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+1-Dosyadaki bilgi ve belgelere, ...... ......... Genel Müdürlüğünün parsel sorgu sisteminde yapılan gözleme, taşınmazın yakın çevresindeki taşınmazların Dairemiz denetiminden geçerek kesinleşen arsa nitelikleri nazara alındığında; taşınmaz arsadır.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen emsal celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, emsal alınacak taşınmazın ise satış tarihi itibariyle imar ya da ......... parselleri olup olmadığı ilgili ...... Başkanlığı ve ...... Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu, emsallere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile emsal taşınmazların re'sen belirlenen vergi değerleri ve emsal taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak emsallere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2-...... niteliğindeki taşınmaz üzerindeki ...... ......larına, kapama ...... net gelirine göre belirlenen bedelinden mutad münavebe ürünlerine göre belirlenen bedeli indirilmek suretiyle değer biçilerek, arsa olarak bulunan zemin bedeline ...... bedellerinin dahil edilmesi suretiyle bedel tespiti edilmesi gerektiğinin düşünülmemesi doğru olmadığı gibi,
+3-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince bankaya hak sahibi adına yatırılacak bedel bakımından; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz isteminin kabulü ile BOZULMASINA, peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının ......ye irad kaydedilmesine, Avukatlık Asgari Ücret Tarifesi gereğince 1.630,00-TL vekalet ücretinin davalıdan alınarak davacıya, 1.630,00-TL vekalet ücretinin de davacıdan alınarak davalıya verilmesine, 12/02/2019 gününde oybirliğiyle karar verildi.
