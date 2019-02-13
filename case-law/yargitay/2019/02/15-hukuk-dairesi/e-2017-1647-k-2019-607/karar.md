@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2017/1647 E. , 2019/607 K.
+
+"İçtihat Metni"Davacı... Pet. Tur. Gıda İnş. Atom. Tar. Hay. Teks. Maf. San. Tic. Ltd. Şti. ile davalı ... Bilgisayar Yaz. Don. San. Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince (Tic. Mah. Sıf.) verilen 15.10.2015 gün ve 2010/62-2015/658 sayılı hükmün Yargıtayca incelenmesi davacı... Pet. Tur. Gıda İnş. .... Tar. Hay. Teks. Maf. San. Tic. Ltd. Şti. ile davalı vekillerince istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Mahkeme kararının, davacı... Pet. Tur. Gıda İnş. Atom. Tar. Hay. Teks. Maf. San. Tic. Ltd. Şti. vekiline tebliğ edildiğine dair dosya da bilgi ve belge bulunmadığı gibi temiz harcının davacı şirket tarafından yatırıldığına dair harç ve masraf makbuzunun da gerek dosya gerek UYAP ortamında kaydına rastlanmamıştır. Bu nedenle mahkemece, gerekçeli kararın davacı şirkete tebliği edildiğine dair tebliğ mazbatasının temini ve tebligat mazbatası bulunmadığı takdirde tebliğ tarihleri mahkeme kayıtlarından araştırılması ve ilgili davalıdan gerekçeli kararın hangi tarihte tebliğ edildiğini isteyip gönderilmesinin sağlanması ile ayrıca davacı şirket tarafından temyiz masraf ve harcın yatırıldığına dair makbuzun temin edilerek dosyaya eklenmesi, harcın yatırılmadığı tespiti halinde ise 6100 sayılı HMK'nın geçiçi 3. maddesi yollaması nedeniyle uygulanması gerekli 1086 sayılı HUMK'nın 434/III. maddesi prosedürü uygulanmak suretiyle işlem yapılması için dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.02.2019 gününde oybirliğiyle karar verildi.
