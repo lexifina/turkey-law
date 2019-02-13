@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2018/3618 E. , 2019/800 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, kişiyi hürriyetinden yoksun kılma, 6136 sayılı Yasaya aykırılık
+HÜKÜM : 6136 sayılı Yasaya aykırılık suçundan kurulan istinaf hükmünün kesin olduğundan, yağma ve kişiyi hürriyetinden yoksun kılma suçlarından istinaf isteminin esastan reddine
+
+I- Sanıklar ... ve ... hakkında, 6136 sayılı Yasaya aykırılık suçundan kurulan hükümlere yönelik incelemede;
+Hükmolunan cezaların tür ve sürelerine göre, 6136 sayılı Yasaya aykırılık suçundan kurulan istinaf hükmünün kesin olduğu anlaşıldığından, 5271 sayılı CMK'nin 286/2-a-b ve 298/1. maddeleri uyarınca sanıklar ... ve ... savunmanın temyiz isteminin REDDİNE,
+II- Sanıklar ... ve ...’ın, katılanlar ... ve ... ile yakınıcı ...’a yönelik yağma ve kişiyi hürriyetinden yoksun kılma suçlarından kurulan hükümlerin incelemesinde;
+... Ağır Ceza Mahkemesinin 2017/138 Esas ve 2018/88 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı; sanık ..., sanık ..., sanıklar savunmanı ve katılan ...’ın CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 18/07/2018 gün ve 2018/1442 Esas, 2018/1456 Karar sayılı "esastan red" kararına karşı, katılan ... ile sanıklar ... ve ... savunmanınca usûlüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün usûl ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin “Esastan reddine” dair (eleştiri ile) verilen kararda hukuka aykırılık bulunmadığından, katılan ... ile sanıklar ... ve ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 7. Ceza Dairesinin 18.07.2018 gün, 2018/1442 Esas, 2018/1456 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 13.02.2019 tarihinde oy birliğiyle karar verildi.
