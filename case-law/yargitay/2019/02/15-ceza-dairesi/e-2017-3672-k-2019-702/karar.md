@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/3672 E. , 2019/702 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK’nın 155/2, 62, 52, 51 ve 204/1, 43, 62, 53. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma ve resmi belgede sahtecilik suçlarından sanık hakkında verilen mahkumiyet hükümleri sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, 2009 yılından beri satış elemanı olarak çalıştığı ... Gıda Sanayi ve Ticaret Anonim Şirketinde kendisine teslim edilen bir kısım mallardan satıp, nakit olarak tahsil ettiği ücreti uhdesinde tutmak suretiyle menfaat sağladığı, çalıştığı şirkete, ... ismine 21/12/2011 tanzim tarihli, ... ismine 28/12/2011 tanzim tarihli, ... ismine 28/10/2011 tanzim tarihli,... ismine 26/02/2011 tanzim tarihli, yetkilisi ... Market Tic. San. Ltd. Şirketi adına) 26/10/2011 tanzim tarihli senetleri sahte olarak düzenleyip verdiği ve bu ürünleri suça konu senetler karşılığında satmış gibi hesap görüp işlem yaptığı, bilahare şirket tarafından yapılan sayımlarda eksikliğin fark edildiği, sanığın bu şekilde üzerine atılı suçu işlediğinin iddia edildiği olayda,
+1-Sanık hakkında resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddi ile hükümlerin ONANMASINA,
+2-Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, Ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8.maddesi uyarınca uygulanması gereken CMUK'un 321.maddesi gereğince BOZULMASINA; fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322.maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla ''30 gün'', ''25” ve ''500 TL'' adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla '' 5 gün '', '' 4 gün '' ve '' 80 TL '' adli para cezası ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 13/02/2019 tarihinde oybirliğiyle karar verildi.
