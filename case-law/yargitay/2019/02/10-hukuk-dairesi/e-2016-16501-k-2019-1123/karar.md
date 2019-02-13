@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2016/16501 E. , 2019/1123 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kısmen kabulüne karar verilmiştir.
+Hükmün, fer’i müdahil Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Davacı, davalı ... ’ın sahibi olduğu .... bayan kuaförü'nde 02.04.2012-25.11.2013 tarihleri arasında çalıştığının tespitine karar verilmesini talep etmiştir.
+Mahkemece, yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiş ise de; mahkemenin kararı eksik inceleme ve araştırmaya dayalıdır.
+Dava, 5510 sayılı Kanun’un geçici 7/1’inci maddesi uyarınca uygulama alanı bulan, mülga 506 sayılı Kanun’un 79/10 hükmü uyarınca açılmış hizmet tespiti davasıdır. Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, Kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+Şu halde yapılması gereken iş; 02.04.2012-25.11.2013 tarihleri arasında işyerinin kuaför olduğu da dikkate alınarak, bu iş yerinin kapsamı ve mahiyeti araştırılmalı, davalı iş yerinden kaç kişinin çalışmasının Kuruma bildirildiği araştırılmalı, davacının kesintisiz çalıştığı yönündeki istemi de dikkate alınarak, bu döneme ait işyeri bordrolarında kayden çalışması bulunan ve özellikle davalı işverenin eşinin yeğeni olduğunu beyan eden aynı yer çalışanı ....’in beyanında işyerinde bir ara çalıştıklarını ifade ettiği ....’ın usulünce araştırılarak beyanlarına başvurulmalı; davacı tarafından işverene karşı işçi alacaklarına ilişkin olarak açılan, dava varsa, araştırılmalı ve incelenmeli, işyerinde, Kurum tarafından yapılmış tespit ve müfettiş raporu bulunup bulunmadığı araştırılmalı, komşu işyeri çalışan ve işyeri sahipleri zabıta marifetiyle tespit edilerek resen tanık sıfatıyla beyanlarına başvurulmalı, sigortalının kayıtlarda görünmeyen çalışmalarının hangi nedenlerle kayıtlara geçmediği, ya da bildirim dışı kaldığı hususu, çalışmanın varlığı ve kesintili olup olmadığı yöntemince araştırılmalı, toplanan tüm kanıtlar birlikte değerlendirildikten sonra elde edilecek sonuca göre bir karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular göz ardı edilerek eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, fer’i müdahil Kurum vekilinin, bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 13.02.2019 gününde oybirliğiyle karar verildi.
