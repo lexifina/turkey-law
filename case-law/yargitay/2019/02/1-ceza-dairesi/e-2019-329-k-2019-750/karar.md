@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/329 E. , 2019/750 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Olası kastla ölüme sebebiyet vermek
+HÜKÜM : TCK'nin 81/1, 21/2, 62, 53. maddeleri gereğince 16 yıl 8 ay hapis cezası ve 3 yıl süre ile ehliyetin geri alınmasına.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... hakkında maktul ...’e yönelik olası kastla ölüme sebebiyet vermek suçundan kurulan mahkumiyet hükmüne ilişkin, sanık müdafii ve katılanlar vekilinin istinaf yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 1. Ceza Dairesinin dosya üzerinden yaptığı inceleme sonucu verdiği 10.05.2017 gün ve 2017/837 Esas 2017/792 Karar sayılı "İstinaf başvurusunun esastan reddi" Kararının sanık müdafii tarafından temyiz edilmesi üzerine yapılan incelemede; Dairemizin 28/11/2018 gün ve 2017/1892 Esas ve 2018/5044 Karar sayılı ilamıyla temyiz isteminin ESASTAN REDDİNE, karar verildiği, bu karara karşı Yargıtay Cumhuriyet Başsavcılığınca sanık ... hakkında maktul ...’ye yönelik eyleminin TCK’nin 85/1, 22/3 maddesi kapsamında taksirle öldürme suçunu oluşturduğu gerekçeleriyle itirazda bulunulduğu anlaşılmakla 05/07/2012 tarihinde yürürlüğe giren 6352 sayılı "Yargı Hizmetlerinin Etkinleştirilmesi Amacıyla Bazı Kanunlarda Değişiklik Yapılması ve Basın Yoluyla İşlenen Suçlara İlişkin Dava ve Cezaların Ertelenmesi Hakkında" Yasanın 99. maddesiyle, 5271 sayılı Yasanın 308. maddesinde yapılan değişiklik ve 101. maddesiyle 5320 sayılı Yasaya eklenen geçici 5. madde uyarınca itiraz hakkında karar verilmek üzere dosyanın Dairemize gönderildiği anlaşılmakla, 5271 sayılı Ceza Muhakemesi Kanununun 308. maddesinin, 6352 sayılı Yasanın 99. maddesi ile eklenen 3. fıkrası uyarınca yapılan incelemede;
+Dairemizce verilen temyiz isteminin esastan reddine dair kararı usul ve yasaya uygun olup, Yargıtay Cumhuriyet Başsavcılığının itiraz gerekçeleri yerinde görülmediğinden İTİRAZIN REDDİNE, dosyanın itiraz konusunda karar verilmek üzere Yargıtay Ceza Genel Kurulu'na gönderilmesi amacıyla Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 13/02/2019 gününde oy birliği ile karar verildi.
