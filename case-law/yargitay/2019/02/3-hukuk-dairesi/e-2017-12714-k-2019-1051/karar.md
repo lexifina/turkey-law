@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2017/12714 E. , 2019/1051 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı, davalının Müsteşarlık müşaviri olarak atanmış olduğu Kasım 2008 tarihinden Mart 2009 tarihine kadar müşteşarlık ve uzman kadrosunun farklı olması sebebiyle davalıya fazladan 3.322,19 TL ödeme yapıldığını, bu dönemler arası talep edilen alacağın yasal faiziyle birlikte davalıdan tahsilini istemiştir.
+Davalı usulüne uygun tebligata rağmen cevap dilekçesi sunmamıştır.
+Mahkemece; fazla ödenen 3.322,19 TL ile 1.619,47 TL işlemiş faizin davalıdan alınarak davacıya verilmesine karar verilmiş, hükmü davacı vekili temyiz etmiştir.
+Dava, davalıya yersiz ödenen maaş farklarının iadesi talebine ilişkindir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davacının aşağıdaki bendin dışında kalan sair itirazlarının reddine karar verilmiştir.
+2- Dava dilekçesi içeriğinden davanın kabulü ile ile alacağın yasal faizi ile tahsiline karar verilmesini talep ettiği ancak hükümde dava tarihine kadar olan alacak için faiz hesaplaması yapıldığı görülmekle beraber, davacının faiz talebinin dava tarihine kadar olan hesaplama ile sınırlı kalmadığı ve dava tarihinden itibaren asıl alacağın tümü için faiz yürütülmesi gerektiği anlaşılmaktadır.
+Mahkemece, her ne kadar dava tarihine kadar faiz hesaplaması yapılıp, dava tarihinden sonrası için de faiz talebi olduğu halde bu talebe ilişkin hüküm kurulmamış ve bu durum HMK'nun 26. maddesinde belirtilen taleple bağlılık ilkesine dikkat edilmeden yanılgılı değerlendirme ile yukarıda yazılı şekilde karar verilmesi sonucunu doğurmuş ise de, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK'nun 438/7 maddesi hükmü gereğidir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hüküm fıkrasının birinci bendinin "Açılan davanın kabulü ile, davalıya maaş farkı olarak fazla ödenen 3.322,19 TL 'nin ve işlemiş 1.619,47 TL faiziyle birlikte davalıdan alınıp davacıya verilmesine," ifadesinden sonra gelmek üzere "anaparaya dava tarihinden itibaren faiz yürütülmesine" ifadesinin eklenmesi suretiyle hükmün davacı yararına düzeltilmiş bu şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde temyiz edenlere iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK'NUN 440. maddesi gereğince karar düzeltme yolu kapalı olmak üzere 13.02.2019 tarihinde oybirliği ile karar verildi.
