@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2017/19887 E. , 2019/3131 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, müvekkilinin 01.09.2002 tarihinde ilk olarak davalı ... Gıda Endüstrisi İhracat ve İthalat A.Ş'de “üretim işçisi” olarak çalışmaya başladığını, davalı firma ... Gıda A.Ş'nin ekonomik olarak sıkıntı yaşaması nedeniyle fabrikanın davalı ... Gıda San. ve Tic. A.Ş'ye devredildiğini, müvekkilinin 17.01.2013 tarihine kadar aralıksız çalıştığını, iş akdinin haksız feshedildiğini beyan ederek kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarının tahsilini talep etmiştir.
+Davalı ... Gıda A.Ş. vekili zamanaşımı def'inde bulunarak, davanın reddi gerektiğini savunmuştur.
+Davalı ... Gıda A.Ş. vekili, davanın reddini talep etmiştir.
+Mahkemece, yapılan yargılama sonucunda toplanan deliller ve bilirkişi raporuna dayanılarak, yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+Karar davalılar vekilleri tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalıların aşağıdaki bendin kapsamı dışındaki tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Taraflar arasında davacının yıllık ücretli izin alacağına hak kazanıp kazanmadığı ihtilaf konusudur.
+Çalışmanın sadece yılın belirli bir döneminde yoğunlaştığı işyerlerinde yapılan işler mevsimlik iş olarak tanımlanabilir. Söz konusu dönemler işin niteliğine göre uzun veya kısa olabilir. Her zaman aynı miktarda işçi çalıştırmaya elverişli olmayan ve işyerinde yürütülen faaliyetin niteliğine göre işçilerin her yıl belirli sürelerde yoğun olarak çalıştıkları ve fakat yılın diğer döneminde işçilerin iş sözleşmelerinin ertesi yılın faaliyet dönemi başına kadar ara vermeyi gerektiren işler mevsimlik iş olarak değerlendirilebilir.
+4857 sayılı İş Kanunu'nun 53/3. maddesi uyarınca, mevsimlik işlerde yıllık ücretli izinlere ilişkin hükümler uygulanmaz. Bir başka anlatımla, mevsimlik işçi, 4857 sayılı Kanun'un yıllık ücretli izin hükümlerine dayanarak, yıllık ücretli izin kullanma veya buna dayanarak ücret alacağı isteminde bulunamaz. Hemen belirtmek gerekir ki, 53/3. maddede ki kural, nispi emredici kural olup, işçi lehine bireysel iş sözleşmesi ya da toplu iş sözleşmesi ile yıllık ücretli izne ilişkin hükümler düzenlenebilir ve mevsimlik işçiler için yıllık izin hakkı tanınabilir.
+4857 sayılı Kanun'un 53. maddesinde mevsimlik işlerde yıllık izin hakkının doğmayacağı belirtilmiş ise de, yılın ne kadar bölümünde çalışılma halinde mevsimlik iş sayılacağı yönünde bir düzenlemeye yer verilmemiştir. Öyle ki yılın tamamına yakın bir bölümünde çalışılma halinde Anayasal temeli olan dinlenme hakkının tanınmasının gerekeceği açıktır.
+Somut olayda; her ne kadar Mahkemece davacının mevsimlik işçi olmadığı, değerlendirilmiş ise de, davacının üretim işçisi olduğu, davalı işyerinin konserve turşu fabrikası olduğu, dinlenen tanık beyanları ve hizmet döküm cetveline göre yapılan işin yılın belirli bir bölümünde yoğunlaştığı, dosyada bulunan tüm deliller, Dairemiz incelemesinden geçen emsal nitelikteki dosyalar ile işin niteliği birlikte değerlendirildiğinde davacının mevsimlik işçi olarak çalıştığı anlaşılmıştır. Dairemizin yerleşik içtihatlarına göre, mevsimlik işçi, ancak bir yıl içindeki çalışmasının on bir ayı aşması durumunda yıllık ücretli izin alacağına hak kazanabilir. Davacının mevsimlik işçi olarak çalıştığı dönemde yıllık izne hak kazandığı sürelerin tespiti bakımından giriş çıkış yaptığı tarihler dikkate alınarak bu tarihler arasında onbir ayın üzerinde çalışması olan tarihlerde yıllık izne hak kazanacaktır. Bu hesaplama yöntemine göre yıllık izin süresinin belirlenmesi gerekli iken hatalı olarak hesaplanan hizmet süresi esas alınarak yıllık izin hesabı yapılması hatalı olup bozmayı gerektirmiştir.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 13.02.2019 tarihinde oybirliğiyle karar verildi.
