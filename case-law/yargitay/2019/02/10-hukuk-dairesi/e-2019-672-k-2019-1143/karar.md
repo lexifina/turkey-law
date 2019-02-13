@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2019/672 E. , 2019/1143 K.
+
+"İçtihat Metni"
+
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-... 2-... 3-... adlarına Av. ... Elektrik Dağıtım A.Ş. adına Av. ... 5-... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 13/11/2014 günlü ve 2009/47-2014/411 sayılı hükmün, davacı Kurum ile davalılardan ... ve ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalıların, sigortalının ölümü ile sonuçlanan kaza tarihi itibariyle davalı ... Elektrik Dağıtım A.Ş. veya dava dışı ....Elektrik Dağıtım Müessesi bünyesinde hizmet akdine tabi işçi statüsünde mi yoksa 657 sayılı Yasa'ya tabi ataması yapılan memur statüsünde mi çalıştığının tespiti için ilgili Kurum'dan sorularak alınacak belge ile birlikte gönderilmesi için Dairemizin 17/10/2018 tarihinde dosyanın mahalline geri çevrilmesine, karar verildiği, ancak geri çevrilme kararından sonra mahkemece yalnızca ... Genel Müdürlüğü'ne müzekkere yazıldığı ve geri çevirme kararının gereğinin yerine getirilmediği anlaşılmakla, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin; mahkemenin görev yönünden yetkili olup olmadığına ilişkin değerlendirme yapılabilmesi nedeniyle gerçek kişi davalıların 657 sayılı Yasa'ya tabi 4-c kapsamında memur olup olmadıkları Sosyal Güvenlik Kurumu'ndan sorularak ve hizmet döküm cetveli belgelerinin dosyaya celbi sağlandıktan sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.02.2019 gününde oybirliğiyle karar verildi.
