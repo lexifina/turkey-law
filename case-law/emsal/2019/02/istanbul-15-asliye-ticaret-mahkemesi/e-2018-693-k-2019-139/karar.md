@@ -1,0 +1,22 @@
+T.C.
+İSTANBUL
+15. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/693 Esas
+KARAR NO : 2019/139
+DAVA : Kıymetli Evrak İptali (Çek İptali (Hasımsız))
+DAVA TARİHİ : 25/07/2018
+KARAR TARİHİ : 13/02/2019
+
+Mahkememizde görülmekte olan Kıymetli Evrak İptali (Çek İptali (Hasımsız)) davasının yapılan açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı Vekili dava dilekçesinde özetle; Müvekkilinin, ... Şubesine ait, Keşidecisi ... Ltd. Şti, keşide tarihi 31/07/2018, çek numarası ... HS No: ..., bedeli 20.750,00 TL olan çeki kaybettiğini belirterek, ödeme yasağı konulmasını ve iptalini talep etmiştir.
+GEREKÇE:
+Türkiye Ticaret Sicili gazetesinde ilan yapıldığına ilişkin 31/07/2018 tarih ve ... numaralı kasa makbuzunun dosya içine alındığı, ilan şartının yerine getirildiği, 31/07/2018 tarih ... esas sayılı l.ilan ilan metninin 06/08/2018 tarih ... sayı ... sayfalı, 2. ilan ilan metninin 14/08/2018 tarih ... sayı ... sayfalı ve 3.ilan metninin 27/08/2018 tarih ... sayılı ... sayfalı Türkiye Ticaret Sicili Gazetesinde ilan edildiği ve ilk ilandan itibaren TTK 757 vd. maddeleri gereğince 3 aylık yasal sürenin dolduğu, ayrıca çeklerin ibraz süresinin tamamlandığı, ... A.Ş. Genel Müdürlüğünün 02/08/2018 tarih ve ... sayılı yazı cevabında çekin ibraz edilmediğinin bildirildiği anlaşıldığından davanın kabulüne karar vemek gerekmiş olup, aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davanın KABULÜ ile dava konusu; ... Şubesine ait, Keşidecisi ... Ltd. Şti, keşide tarihi 31/07/2018, çek seri numarası ..., bedeli 20.750,00 TL olan çekin zayi nedeni ile iptaline
+2- 35,90 TL Peşin karar harcının mahsubu ile eksik 8,50 TL nin davacıdan tahsiline, davacı tarafından yapılan yargılama giderlerinin üzerinde bırakılmasına, artan gider avansının hükmün kesinleşmesinden sonra davacı tarafa iadesine,
+3- Mahkememizin bu kararına karşı, gerekçeli kararın tebliğinden itibaren iki hafta içinde, Mahkememize veya mahkememize gönderilmek üzere başka yer mahkemesine dilekçe verilmek suretiyle İstanbul Bölge Adliye Mahkemesi ilgili Hukuk Dairesince incelenmek üzere tarafların istinaf yoluna başvuru hakkı bulunduğuna dair verilen karar, Davacı'nın yüzüne açıkça okunup anlatıldı.13/02/2019
+
+Katip ... Hakim ...
+e-imzalı e-imzalı
