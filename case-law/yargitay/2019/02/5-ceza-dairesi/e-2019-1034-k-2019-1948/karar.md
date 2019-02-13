@@ -1,0 +1,15 @@
+5. Ceza Dairesi 2019/1034 E. , 2019/1948 K.
+
+"İçtihat Metni"
+
+Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama ve bilişim sistemlerinin kullanılması suretiyle hırsızlık suçlarından kimliği şüpheliler ... ve ... haklarında yapılan soruşturma sırasında, suç yeri itibarıyla evrakın ....Cumhuriyet Başsavcılığına gönderilmesine dair ....Cumhuriyet Başsavcılığının 06/07/2018 tarihli ve 2018/8573 soruşturma, 2018/814 sayılı yetkisizlik kararını müteakip, bu kez suç yeri bakımından dosyanın ....Cumhuriyet Başsavcılığına gönderilmesine ilişkin ....Cumhuriyet Başsavcılığınca verilen 30/07/2018 tarihli ve 2018/5946 soruşturma, 2018/583 sayılı yetkisizlik kararı üzerine, ....Cumhuriyet Başsavcılığının yetkili olarak belirlenmesine dair ..... 1. Ağır Ceza Mahkemesinin 21/09/2018 tarihli ve 2018/1310 Değişik iş sayılı Kararının;
+Benzer bir olay sebebiyle Yargıtay 15. Ceza Dairesinin 25/06/2018 tarihli ve 2018/5967 esas, 2018/4705 karar sayılı ilamında, "...5237 sayılı Türk Ceza Kanununun 245. maddesinde düzenlenen başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçunda soruşturma yapmaya yetkili C.Başsavcılığının, harcama işleminin yapıldığı veya menfaatin temin edildiği yer C.Başsavcılığı olduğu anlaşılmakla...." şeklinde belirtildiği üzere, başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçunda soruşturma yapmaya yetkili Cumhuriyet Başsavcılığının, harcama işleminin yapıldığı veya paranın çekilmek suretiyle menfaatin temin edildiği yer olduğu,
+Somut soruşturma dosyasına konu olayda, müştekinin cep telefonunun mesaj gönderilerek, ilgili banka internet sitesine giriş yapması sağlandığı ve böylece hesap bilgilerinin ele geçirilerek, müştekinin hesabından eft yapılarak ....ilinde bulunan ATM'lerden para çekildiğinin tespit edilmesi karşısında, haksız menfaatin temin edildiği yerin ....Cumhuriyet Başsavcılığının yargı çevresinde kaldığı gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 11/01/2019 gün ve 94660652-105-68-17145-2018-Kyb sayılı Kanun yararına bozmaya atfen Yargıtay C.Başsavcılığından tebliğname ile Daireye ihbar ve dava evrakı ile birlikte tevdi kılınmakla gereği düşünüldü:
+Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama ve bilişim sistemlerinin kullanılması suretiyle hırsızlık suçlarında soruşturma yapmaya yetkili C.Başsavcılığının, harcama işleminin yapıldığı veya menfaatin temin edildiği yer C.Başsavcılığı olduğu anlaşılmakla, kanun yararına bozma istemine dayanan ihbarname
+
+.../...
+-2-
+
+münderecatı yerinde görüldüğünden talebin kabulü ile ..... 1. Ağır Ceza Mahkemesince verilen 21/09/2018 tarihli ve 2018/1310 Değişik iş sayılı Kararın CMK'nın 309. maddesi uyarınca BOZULMASINA, bozma sebebine nazaran müteakip işlemlerin mercince yapılmasına, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 13/02/2019 tarihinde oy birliğiyle karar verildi.
+
+Ö/O
