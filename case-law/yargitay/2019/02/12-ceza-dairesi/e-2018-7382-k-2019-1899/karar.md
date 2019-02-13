@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/7382 E. , 2019/1899 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11 maddeleri uyarınca, TCK'nın 179/3-2, 62,50/1-a, 3, 52/2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 179/3-2, 62/1. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair İncirliova (Kapatılan) Sulh Ceza Mahkemesinin 26.11.2010 tarihli ve 2010/27 esas, 2010/245 karar sayılı kararının 18.01.2011 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 14.05.2015 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve Nazilli 1. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 11.01.2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Aydın 5 Asliye Ceza Mahkemesinin 08.04.2016 tarihli ve 2016/96 esas, 2016/386 sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiin kazanın sanığın alkollü araç kullanmasından kaynaklanmadığına, eksik değerlendirme ile hüküm kurulduğuna, lehe hükümlerin uygulanmadığına ilişkin temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 13/02/2019 tarihinde oybirliği ile karar verildi.
