@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2017/2474 E. , 2019/1127 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... .... Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen .../02/2015 gün ve 2014/433 - 2015/63 sayılı kararı onayan Daire'nin 16/01/2017 gün ve 2015/12378 - 2017/249 sayılı kararı aleyhinde davalı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, ticaret unvanı ... biçiminde olan, OZACAFE+ŞEKİL ibare ve biçimli 30 ve 35. sınıf ürün ve hizmetleri içeren,OZACAFE+ŞEKİL ibare ve biçimli 43. sınıf hizmetleri içeren markaların sahibi olan sektörde tanınan müvekkilinin "OZA KAHVE+ŞEKİL" ibareli 30, 35 ve 43. sınıf ürün ve hizmetleri içeren marka tescil başvurusunda bulunduğunu, Resmî Marka Bülteni'nde ilân olunduğunu, davalı şirketin "SOZA" ibareli 29, 30 ve 32. sınıf ürünleri içeren markasına dayanarak başvurunun reddi istemiyle itirazda bulunduğunu, Markalar Dairesi'nin davalı itirazını reddettiğini, davalının ikinci kez itirazda bulunduğunu, ... kararıyla davalı itirazının kabul edilerek müvekkilinin marka tescil başvurusunun 30. sınıf ürünler için reddedildiğini, kararın haksız ve hukuka aykırı olduğunu, müvekkilinin davalı muterizden daha eski tarihten buyana OZA tanıtım işaretiyle ticari faaliyette bulunduğunu, markalar arasında benzerlik bulunmadığını, iltibas doğmasının olanaksız bulunduğunu ileri sürerek, başvurularının reddine dair ... kararının iptaline karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre davanın kabulüne dair verilen karar davalılar vekillerinin temyizi üzerine Dairemizce onanmıştır.
+Davalı şirket vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı şirket vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,... TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/.... maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalı şirketten alınarak Hazine'ye gelir kaydedilmesine, .../02/2019 tarihinde oybirliğiyle karar verildi.
