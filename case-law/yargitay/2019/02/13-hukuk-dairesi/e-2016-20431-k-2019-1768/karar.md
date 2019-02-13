@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/20431 E. , 2019/1768 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davalı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı banka, davalıya tüketici kredisi kullandırıldığını, borçlarını zamanında ödememesi üzerine hesabı kat edilerek ihtarname gönderildiğini, yine borç ödenmeyince icra takibi başlatıldığını, davalının haksız yere takibe itiraz ettiğini ileri sürerek; icra takibine vaki itirazın iptaline, %20 icra inkar tazminatına karar verilmesini istemiştir.
+Davalı, yetkiye, asıl alacağa, faize itiraz etmesinin kötü niyetli olmadığını, yanlış varsa düzeltilerek borcunun ne kadar olduğunun tarafına bildirilmesini istediğini, icra inkar tazminatını da kabul etmediğini savunarak davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+Dava; ilamsız icra takibinde davalı tarafından yapılan itiraz sonucu açılan itirazın iptali istemine ilişkindir.
+1-İtirazın iptali davasında usulüne uygun olarak başlatılmış ve itirazla durmuş bir takibin varlığı dava şartı olup, 6100 sayılı HMK'nın 115. maddesi uyarınca dava şartının varlığı yargılamanın her aşamasında mahkemece re'sen gözetilmelidir.
+Yapılan ilamsız icra takibinde borçlu, icra dairesinin yetkisi yanında borca veya faize itiraz etmiş ise açılan itirazın iptali davasında mahkeme ilk iş olarak icra dairesinin yetkili olup olmadığı yönünde bir inceleme yaparak bu hususta bir karar vermelidir. Yetki itirazının incelemesi neticesi mahkeme yetkili olduğuna karar verirse borçlunun icra dairesine yapmış olduğu yetki itirazının reddine karar verilecektir. Mahkeme yapmış olduğu inceme neticesi takip yapılan icra dairesinin yetkili olmadığına kanaat getirir ise “Yetkili icra dairesinde yapılmış geçerli bir takip olmadığından davanın reddine” karar verecektir. (06.10.2004 tarih 2004/19-410 E. - 2004/471 K. karar sayılı Yargıtay HGK )
+Somut olayda; davalı tarafından ... 11. İcra Dairesinde yapılan ilamsız icra takibinde icra dairesinin yetkisine itiraz edilmiştir. Yukarıda yapılan açıklamaya göre; mahkemece öncelikle icra dairesinin yetkili olup olmadığı incelenmelidir. O halde; mahkemece, öncelikle icra dairesinin yetkisi incelenerek hasıl olacak sonuca uygun bir karar verilmesi gerekirken, eksik inceleme ile davanın kısmen kabulüne karar verilmiş olması usul ve yasaya aykırı olup, bozma nedenidir.
+2-Bozma nedenine göre davalının sair temyiz itirazlarının incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASINA, 2 nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 13/02/2019 gününde oybirliğiyle karar verildi.
