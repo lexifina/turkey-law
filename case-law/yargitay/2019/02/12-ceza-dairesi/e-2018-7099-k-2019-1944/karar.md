@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/7099 E. , 2019/1944 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 231/11. maddesi gereğince açıklanan TCK’nın 179/3-2, 62/1, 50, 52/1-2. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanunu’nun 179/3, 62/1, 50/1-a, 3 maddeleri gereğince 500 TL adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanunu’nun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair İzmir 19.Sulh Ceza Mahkemesinin 20.09.2010 tarihli ve 2010/87- 2010/86 sayılı kararının 05.10.2010 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 01.06.2015 tarihinde silahla tehdit suçunu işlediği ve İzmir 38. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 25.01.2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair İzmir(Kapatılan) 40. Asliye Ceza Mahkemesinin 08/03/2016 tarihli ve 2016/81 Esas, 2016/163 sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, süre tutum dilekçesi vererek kararı temyiz ettiği anlaşılan sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 13.02.2019 tarihinde oy birliğiyle karar verildi.
