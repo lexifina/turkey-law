@@ -1,0 +1,23 @@
+18. Ceza Dairesi 2018/7929 E. , 2019/2947 K.
+
+"İçtihat Metni"
+
+KARAR
+
+Hakaret suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu'nun 125/1, 125/4, 62 ve 52/2. maddeleri gereğince 1.740,00 Türk Lirası ve 1.500,00 Türk Lirası adlî para cezası ile cezalandırılmasına dair İzmir 10. Sulh Ceza Mahkemesi'nin 24/06/2009 tarihli ve 2008/2812 esas, 2009/976 sayılı kararını kapsayan dosya sureti incelendi.
+İstem yazısında; “Dosya kapsamına göre, 5271 sayılı Ceza Muhakemesi Kanunu’nun 231. maddesi uyarınca, hükmolunan ceza miktarının iki yıl hapis cezasını veya adlî para cezasını içermesi ve işlenen suçun da inkılâp kanunlarında yer alan suçlardan olmaması durumunda, gerek Türk Ceza Kanunu ve gerekse özel kanunlardaki istisnalar dışında kalan diğer suçlar bakımından hükmün açıklanmasının geri bırakılması kararı verilmesinin olanaklı olduğu, anılan maddedeki kararın verilebilmesi için aranan 6. fıkranın (c) bendindeki zararın giderilmesi koşulunun ise, yalnızca zarar suçları bakımından uygulama yeteneğinin bulunduğu cihetle, sanığın sabıkasız olması ve işlenen suç nedeniyle herhangi bir zarar bulunmaması, hakkında 5237 sayılı Kanun'un 62/1. maddesinin uygulanması karşısında, 5271 sayılı Kanun’un 231. maddesinin uygulanması için gerekli şartların mevcut olduğu gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmemiştir.” denilmektedir.
+Hukuksal Değerlendirme:
+5271 sayılı CMK’nın 231. maddesinde düzenlenen “hükmün açıklanmasının geri bırakılması” müessesesinin uygulanabilmesi için öncelikle,
+- Sanık hakkında kurulan mahkûmiyet hükmünde, hükmolunan cezanın iki yıl veya daha az süreli hapis veya adli para cezasından ibaret olması,
+- Suçun CMK’nın 231. maddesinin 14. fıkrasında yazılı suçlardan olmaması,
+- Sanığın daha önce kasıtlı bir suçtan mahkûm olmamış bulunması,
+- Sanığın hükmün açıklanmasının geri bırakılmasına itirazının bulunmaması,
+Suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tamamen giderilmesine ilişkin koşulların birlikte gerçekleşmesi gerekmektedir.
+Anılan bu objektif koşulların gerçekleşmesi ile birlikte ayrıca “Mahkemece, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak yeniden suç işlemeyeceği hususunda kanaate varılmasına” ilişkin takdire dayalı subjektif koşulun da gerçekleşmesi halinde “hükmün açıklanmasının geri bırakılması” müessesesinin uygulanması olanağı bulunmaktadır.
+Yargıtay Ceza Genel Kurulu'nun 16/02/2010 tarih ve 4/253-28 sayılı kararında da belirtildiği üzere, sanık hakkında kurulan mahkûmiyet hükmünün hukuki bir sonuç doğurmamasını ifade eden ve doğurduğu sonuçlar itibariyle karma bir özelliğe sahip bulunan hükmün açıklanmasının geri bırakılması kurumu, denetim süresi içinde kasten yeni bir suçun işlenmemesi ve yükümlülüklere uygun davranılması halinde, geri bırakılan hükmün ortadan kaldırılarak kamu davasının 5271 sayılı CYY’nın 223. maddesi uyarınca düşürülmesi sonucunu doğurduğundan, bu niteliğiyle sanık ile devlet arasındaki cezai nitelikteki ilişkiyi sona erdiren düşme nedenlerinden birisini oluşturmaktadır. Koşullu bir düşme nedeni oluşturan “hükmün açıklanmasının geri bırakılması” müessesesi, objektif koşulların (mahkûmiyet, suç niteliği ve ceza miktarı, daha önce kasıtlı bir suçtan mahkûm olmama, sanığın kabulü, zararın giderilmesi) varlığı halinde mahkemece, diğer kişiselleştirme hükümlerinden önce ve re’sen değerlendirilerek, uygulanması yönünde kanaate ulaşıldığı takdirde, hiçbir isteme bağlı olmaksızın öncelikle uygulanmalıdır.
+İnceleme konusu somut olayda; sanık ... hakkında hakaret suçundan iki kez adli para cezası verildiği, sanığın adli sicil kaydının bulunmadığı, hakaret suçunda maddi bir zarar bulunmaması nedeniyle hükmün açıklanmasının geri bırakılması kurumunun objektif şartlarının oluşması karşısında, sanığın CMK'nın 231. maddesinin uygulanmasına muvafakat edip etmediği sorularak, mahkemece subjektif koşul da değerlendirilerek sonucuna göre hüküm kurulması gerekirken, bu kurum tartışılmaksızın uygulanmaması hukuka aykırıdır.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+Yargıtay Cumhuriyet Başsavcılığı'nın düzenlediği tebliğnamedeki düşünce yerinde görüldüğünden,
+1- Hakaret suçlarından sanık ... hakkında, İzmir 10. Sulh Ceza Mahkemesi'nin 24/09/2009 tarihli ve 2008/2812 esas, 2009/976 sayılı kararının, 5271 sayılı CMK’nın 309. maddesi uyarınca BOZULMASINA,
+2- Aynı Kanun maddesinin 4-b fıkrası gereğince, sonraki işlemlerin mahallinde tamamlanmasına, dosyanın Yüksek Adalet Bakanlığı'na sunulmak üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 13/02/2019 tarihinde oy birliğiyle karar verildi.
