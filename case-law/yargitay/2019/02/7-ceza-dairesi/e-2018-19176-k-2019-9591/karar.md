@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2018/19176 E. , 2019/9591 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+.... Asliye Ceza Mahkemesi’nin 16/01/2014 gün ve 2012/1415 Esas, 2014/6 Karar sayılı hükmünün Dairemizce 01/11/2017 tarihli kararı ile bozulduğu, bozma kararı üzerine yerel mahkemece verilen 25/09/2018 tarih ve 2017/530 Esas, 2018/631 sayılı Kararı hükmün direnme niteliğinde olmayıp eylemli uyma niteliğinde olduğu kabul edilmiş olup;
+Eşyanın kırmızı hatta düşmesi üzerine gümrük idaresinin sanıklara muayene için hazır bulundurmaları ihtarı yapma yükümlülüğü olmadığı ve eşyanın muayene için hazır edilmesi gerektiği ve eşyaların onay işlemine rağmen gümrükte baştan itibaren hazır bulundurulmadığı, eşyaların gümrüğe getirilmediği, bu suretle olmayan eşyayı ihraç etmeye teşebbüs ettikleri; sanıklar imalatçı firmanın yanlış fatura düzenlemesi sebebiyle iptal talebinde bulunduklarını ifade etmiş iseler de bu aşamadan sonra beyannamenin iptalinin mümkün olmadığı ve bu suretle sanıkların, olayın başından beri ihraç edilmemiş bir eşyayı ihraç edilmiş gibi göstererek haksız çıkar sağlama kastıyla hareket ettiklerinin kabulü gerektiği, sanıkların beyanname düzenleyerek idareye vermeleri ve beyannamenin tescilinin, atılı suçun icra hareketini oluşturduğu,
+Ancak atılı kaçakçılık suçunun tamamlanması için öngörülen haksız çıkar elde edilemediği için eylemin teşebbüs aşamasında kaldığı 5607 sayılı Kanunun suç tarihinde yürürlükte bulunan 3. maddenin (18) fıkrasına göre: "Yukarıdaki fıkralarda tanımlanan fiiller, teşebbüs aşamasında kalmış olsa bile, tamamlanmış suç gibi cezalandırılır." hükmü gereğince sanıkların atılı suçtan cezalandırılmaları gerekirken dosya kapsamıyla örtüşmeyen gerekçeyle beraatlerine karar verilmesi nedeniyle bozulduğu, mahkemece bozma gereği yerine getirilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan Gümrük İdaresi vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 14.02.2019 tarihinde oybirliğiyle karar verildi.
