@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2016/5246 E. , 2019/1494 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, davacıların desteğinin yolcu olarak bulunduğu aracın tek taraflı trafik kazası neticesinde hayatını kaybettiğini belirterek, fazlaya ilişkin haklarını saklı tutmak kaydı ile 1.000,00 TL destek zararını davalıdan tahsilini talep etmiş, davacı annenin destek zararını 34.887,00 TL’ye yükseltmiştir.
+Davalı vekili, davanın reddine karar verilmesini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; davacı ... yönünden açılan davanın feragat nedeniyle reddine, diğer davacı ...'in asıl ve ıslahla açılan davasının kabulü ile 34.887,00 TL’nin dava tarihinden itibaren yasal faizi ile birlikte tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı ...vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+Kaza tarihi itibariyle yürürlükte bulunan 6098 sayılı TBK 52.maddesinde ise; zarar gören taraf, zarara razı olduğu veya kendisinin eylemi zararın doğmasına ya da zararın artmasına yardım ettiği ve zararı yapan kişinin durum ve mevkiini ağırlaştırdığı takdirde hakimin, zarar ve ziyan tutarını indirebileceği veya zarar ve ziyanı hüküm altına almaktan vazgeçebileceği açıklanmıştır.
+Müterafik kusur; aynı şartlar altındaki makul, dürüst ve ortalama bir kişinin, kendi menfaati icabı, zarara uğramamak için kaçınacağı veya kaçınması gereken bir davranış tarzını ifade etmektedir. (EREN, Fikret. Borçlar Hukuku Genel Hükümler. Y. 2015. S. 582) Zararın doğumu ya da artmasına yol açan fiil, zarar görenin davranışlarından ileri gelmişse müterafik (ortak) kusurdan söz edilir. (KILIÇOĞLU, Ahmet, Borçlar Hukuku Genel Hükümler. Y. 2012, s.418) Buna göre, müterafik kusur indirimi için zarar görenin, zararı önleyici ya da azaltıcı tedbirleri almamasında kusurlu olması aranmaktadır.
+Somut olayda; kaza tespit tutanağında davacıların desteği ön koltukta oturduğu sabit olup emniyet kemeri takıp takmadığı belirsizdir. Buna göre mahkemece; TBK 52. maddesi uyarınca, ceza dosyası getirilip birlikte değerlendirilerek emniyet kemeri takmamak suretiyle zararı artırıp artırmadığı, davacının müterafik kusuru olup olmadığı hükümde irdelenip tartışılması, müterafik kusur oluşturduğunun kabul edilmesi halinde tazminattan %20 oranında indirim yapılması ve sonucuna göre karar verilmesi gerekirken, eksik incelemeyle yazılı şekilde hüküm kurulması bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ...vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle, davalı ...vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 14/02/2019 gününde oybirliğiyle karar verildi.
