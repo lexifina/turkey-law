@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2018/7538 E. , 2019/3042 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanığın adli sicil kaydında yer alan ve tekerrüre esas alınan Manisa 1. Ağır Ceza Mahkemesinin 2008/180 Esas, 2008/173 Karar sayılı ilamının 19.10.2009 tarihinde kesinleştiği ve 17.05.2011 tarihinde infaz edildiği, bu tarihinden itibaren 3 yıl geçtikten sonra 02.01.2015 tarihinde atılı suçun işlenmesi nedeniyle TCK'nin 58/2-b maddesi uyarınca tekerrüre esas alınamayacağı, ancak sanığın adli sicil kaydında yer alan Manisa 3. Asliye Ceza Mahkemesinin 28.05.2013 tarih 2013/185 Esas, 2013/315 Karar sayılı ilamı ile verilen 10 ay hapis cezasına ilişkin mahkumiyetinin tekerrüre esas alınması gerektiği gözetilmeden yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden CMUK’un 322. maddesi gereğince, hüküm fıkrasında sanık hakkında 5237 sayılı TCK.'nin 58. maddesi gereğince mükerrirlere özgü infaz rejiminin uygulamasına ilişkin paragrafının hükümden çıkartılarak yerine “Sanığın Manisa 3. Asliye Ceza Mahkemesinin 28.05.2013 tarih 2013/185 Esas, 2013/315 Karar sayılı ilamı ile 6136 sayılı Kanun'un 13/1, TCK'nin 62. maddelerine istinaden verilen 10 ay hapis cezasına ilişkin mahkumiyet hükmünün tekerrüre esas alınmasına, sanık hakkında 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimi ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına" cümlesinin eklenmesi ve tekerrüre esas alınan ceza açısından kazanılmış hakkının dikkate alınması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 14.02.2019 gününde oy birliğiyle karar
