@@ -1,0 +1,31 @@
+22. Hukuk Dairesi 2016/4683 E. , 2019/3242 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili, iş akdine ödenmeyen işçilik alacaklarının bulunması nedeniyle işçi tarafından son verildiğini öne sürerek kıdem tazminatı, yıllık ücretli izin, fazla çalışma ve ulusal bayram ve genel tatil ücreti alacaklarının davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalılar, davanın reddine karar verilmesini istemişlerdir..
+Mahkeme Kararının Özeti:
+Mahkemece, hükme esas alınan bilirkişi raporu doğrultusunda ve yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı, davalılar vekilleri temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle ödenmeyen ulusal bayram ve genel tatil ücreti alacağı bulunması nedeniyle işçi tarafından yapılan feshin haklı olduğunun anlaşılmasına göre davalıların aşağıdaki bentlerin kapsamı dışındaki temyiz itirazlarının reddine,
+2-Taraflar arasında davacının fazla çalışma yapıp yapmadığı konusunda uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir.
+İşçiye bordro imzalatılmadığı halde, fazla çalışma ücreti tahakkuklarını da içeren her ay değişik miktarlarda ücret ödemelerinin banka kanalıyla yapılması durumunda ise işçinin ihtirazi kayıt ileri sürmesi beklenemeyeceğinden, ödenenin üzerinde fazla çalışma yapıldığının her türlü delil ile ispatı mümkündür.
+Somut uyuşmazlıkta, davacı ... devlet hastanesinde alt işverene bağlı temizlik işçisi olarak çalışmış olup Mahkemece davacı tanık anlatımlarından hareketle davacının haftanın 5 günü 07.00-15.00 vardiyasının üçer saat uzaması nedeniyle 07.00-18.00 saatleri arasında çalıştığı, bu nedenle haftada 5 saat fazla çalışma yaptığı kabul edilmiştir. Ne var ki; varılan sonuç yapılan işin niteliğine, çalışma düzenine ve dosya içeriğine uygun düşmemektedir. Davacı tanıklarının beyanları ile de sabit olduğu üzere, işyerinde üçlü vardiya sistemi bulunmaktadır. Davalılar arasında yapılan hizmet alım sözleşmesinin eki teknik şartnamede de işyerinde üçlü vardiya sisteminin uygulanacağı kararlaştırılmıştır. Davacı tanıkları, vardiya saatinin aşıldığını beyan etmiş iseler de nedeni konusunda somut bir beyanda bulunmamışlardır. Hal böyle olunca, davacının fazla çalışma yaptığını yöntemince ispatlayamadığı kabul edilerek talebin reddine karar verilmesi gerekirken yanılgılı değerlendirme ile kabul edilmesi hatalı olup bozmayı gerektirmiştir.
+3- Taraflar arasında bir diğer uyuşmazlık, işçinin kullandırılmayan izin sürelerine ait alacağı bulunup bulunmadığı noktasında toplanmaktadır.
+4857 sayılı Kanun'un 59. maddesinde, iş sözleşmesinin herhangi bir nedenle sona ermesi halinde, işçiye kullandırılmayan yıllık izin sürelerine ait ücretlerin son ücret üzerinden ödeneceği hükme bağlanmıştır. Yıllık izin hakkının ücrete dönüşmesi için iş sözleşmesinin feshi şarttır. Bu noktada, sözleşmenin sona erme şeklinin ve haklı nedene dayanıp dayanmadığının önemi bulunmamaktadır.
+Yıllık izinlerin kullandırıldığı noktasında ispat yükü işverene aittir. İşveren yıllık izinlerin kullandırıldığını imzalı izin defteri veya eşdeğer bir belge ile kanıtlamalıdır.
+6100 sayılı Hukuk Muhakemeleri Kanunu'nun 31. maddesinde, hakimin davayı aydınlatma ödevi düzenlenmiş olup, madde uyarınca, hakim uyuşmazlığın aydınlatılmasının zorunlu kıldığı durumlarda, maddi veya hukuki açıdan belirsiz yahut çelişkili gördüğü hususlar hakkında, taraflara açıklama yaptırabileceği, soru sorabileceği ve delil gösterilmesini isteyebileceği düzenlenmiştir.
+Somut uyuşmazlıkta, hastanede 01.08.2005-25.04.2012 tarihleri arasında çalışması bulunan davacının 2005 yılından 2012 yılına kadar hiç izin kullanmadığı, 2012 yılında ise Ocak ve Mart aylarında olmak üzere toplam 9 gün izin kullandığı kabulü ile yıllık ücretli izin alacağı hesaplanmış ve hüküm altına alınmıştır. Davacının işe başladığı 01.08.2005 tarihinden 2012 yılına kadar geçen çalışma süresi boyunca hiç izin kullanmamış olması, ilk kez 2012 yılında yıllık ücretli izin kullanması hayatın olağan akışına aykırı olduğundan, hakimin davayı aydınlatma ödevi çerçevesinde; Mahkemece, davacı asilin çalışma süresi boyunca izin kullanıp kullanmadığı, kullanmış ise kaç gün yıllık izin kullandığı konusunda beyanı alınmalı bundan sonra sonucuna ve tüm dosya kapsamına göre bir karar verilmelidir. Bu husus gözetilmeden karar verilmesi hatalı olup bozmayı gerektirmiştir.
+SONUÇ:Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgilisine iadesine, 14.02.2019 gününde oybirliği ile karar verildi.
