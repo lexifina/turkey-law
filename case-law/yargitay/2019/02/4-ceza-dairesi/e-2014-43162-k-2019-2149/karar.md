@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2014/43162 E. , 2019/2149 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir. Ancak;
+1-Sanığın aşamalarda suçlamayı kabul etmemesi, taraflar arasında arazi anlaşmazlığından kaynaklanan husumet bulunması, tanıklardan ...'ın soruşturma aşamasında sanığın babası temyiz dışı sanık ... ile aynı tehdit sözlerini söylediğini, kovuşturmada ise, sanığın, babasına "kalk gidelim bunlar anlaşmayacak, benim yerim hazır" dediğini, başka bir şey söylemediğini beyan etmesi, tanık ...'in, sanığın katılanı tehdit ettiğini beyan etmesi, tanık Nurhayat Zülfüoğlu'nun ise aşamalarda tehdit sözlerine ilişkin çelişkili beyanda bulunması, sanığın tanık beyanlarını kabul etmemesi, tanıklardan ...'in, olay yerinde bulunmadığını, tanık ... ile husumetli olduklarını, babannesi tanık Nurhayat Zülfüoğlu'nun ise katılanın evinde kaldığından ondan etkilenmiş olabileceğini beyan etmesi karşısında; hangi tanığın hangi aşamadaki beyanının sanık savunmasına üstün tutulduğunun açıklanıp tartışılmasından sonra sanığın hukuki durumunun tayini gerektiğinin gözetilmemesi,
+2-Kabule göre de; Anayasa Mahkemesi'nin 24.11.2015 günü, Resmi Gazete'de yayınlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, bozma kararının CMUK'nın 325. maddesi gereğince hakkında hükmün açıklanmasının geri bırakılmasına karar verilen sanık ...'na sirayet ettirilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 14/02/2019 tarihinde oybirliğiyle karar verildi.
