@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/33750 E. , 2019/796 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanıkların beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Sanık ...'nün ... Sitesine ait 2011 yılı site genel kurul toplantısında divan başkanlığı görevini üstlendiği, diğer sanıkların ise site yönetim ve denetim kurulu üyeleri oldukları, olay tarihinde site gelir-gider hesaplarında bir takım usulsüzlüklerin yapıldığı, bu duruma sanıklar tarafından göz yumulduğu, katılan tarafından yapılan şikayet üzerine başlatılan soruşturmada alınan bilirkişi raporunda, sitenin gelir-gider hesabında bir takım muhasebe hatalarının bulunduğunun bildirildiği, sanıkların kendilerine tevdi edilen site yöneticiliği görevinden kaynaklanan site gelir-gider hesaplarını gereği gibi tutmadıkları, bu hesaplarla ilgili olarak site sakinlerini doğru bilgilendirmedikleri ve sitenin zararına yol açtıkları, bu surette sanıkların hizmet nedeniyle güveni kötüye kullanma suçunu işledikleri iddia olunan somut olayda,
+Sanıkların aşamalarda değişmeyen istikrarlı savunmaları, katılan beyanları, yargılama aşamasında alınan bilirkişi raporu ile hesaplarda bir usulsüzlük yapılmadığının tespit edilmesi, katılan tarafından suça konu genel kurul kararının iptali için açılan Seferihisar Asliye Hukuk Mahkemesi'nin 2012/265 E. sayılı davasının reddedilmiş olması karşısında; sanıkların atılı suçtan cezalandırılabilmeleri için her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediğinden verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin eksik incelemeye ve sanıklar hakkında verilen vekalet ücreti kararlarının yerinde olmadığına ilişkin temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 14/02/2019 tarihinde oybirliğiyle karar verildi.
