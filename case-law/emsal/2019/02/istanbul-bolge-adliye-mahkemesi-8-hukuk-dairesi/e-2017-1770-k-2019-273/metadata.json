@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi",
+  "esas_no": "2017/1770",
+  "karar_no": "2019/273",
+  "decision_date": "2019-02-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=476244700",
+  "source_id": "476244700",
+  "source_sha256": "9a0b5d232fe6e75c337add959c81514d9a13fb40f53380f4b1514e2de15016b5",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:476244700)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
