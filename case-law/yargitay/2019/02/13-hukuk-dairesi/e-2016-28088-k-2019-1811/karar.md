@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2016/28088 E. , 2019/1811 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı asıl davanın reddine, birleşen davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalı bir.dos.davacı avukatınca duruşmasız, davacı bir.dos.davalısı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davacı-karşı davalı Asil ... ve vekili avukat ... ile davalı-karşı davacı vekili avukat ...'nun gelmeleriyle duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre her iki tarafın yerinde olmayan bütün temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, 1.630,00 TL duruşma avukatlık parasının karşılıklı alınarak birbirlerine ödenmesine, aşağıda dökümü yazılan 2.606,00 TL kalan harcın davacı-bir.dos.davalısından alınmasına, 809,50 TL harcın davalı-bir.dos.davacısına iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 14/02/2019 gününde oybirliğiyle karar verildi.
