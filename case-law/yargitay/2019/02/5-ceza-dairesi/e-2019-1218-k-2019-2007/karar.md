@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/1218 E. , 2019/2007 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık ... hakkında yapılan yargılama sırasında;....5. Ağır Ceza Mahkemesiyle....2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görüldüğünden,....2. Ağır Ceza Mahkemesinin 2018/1367 Esas sayılı davası ile....5. Ağır Ceza Mahkemesinin 2018/10 Esas sayılı davasının BİRLEŞTİRİLMESİNE,....5. Ağır Ceza Mahkemesinin 08/01/2019 gün ve 2018/10 E. 2019/8 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davanın....5. Ağır Ceza Mahkemesi dosyası üzerinden yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 14/02/2019 tarihinde oy birliğiyle karar verildi.
