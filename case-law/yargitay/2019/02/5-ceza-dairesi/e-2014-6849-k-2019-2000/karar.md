@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2014/6849 E. , 2019/2000 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Suç tarihinde....aş İl Özel İdaresi Yol ve Ulaşım Hizmetleri müdürü olarak görev yapan sanığın, ihale yetkilisi olduğu idare tarafından 4734 sayılı Kamu İhale Kanununun 19. maddesi uyarınca açık ihale usulüyle yapılan 03/03/2011 tarih ve 2011/20173 ihale kayıt numaralı "Levha ve Levha Direği Montaj, Dikimi Hizmet Alım İşi" ihalesi lehine sonuçlanan.... Sanayi İnşaat ve Tic. Ltd. Şirketinin ihalelerden yasaklı olup olmadığı konusunda 08/03/2011 tarihinde Kamu İhale Kurumundan sorgulama yaparak yasaklı olmadığını belirlediği, ancak bu şirketin 09/03/2011 tarihinde Ulaştırma Bakanlığı Karayolları Genel Müdürlüğünce 2 yıl süreyle ihalelere katılmaktan yasaklandığı, ilgili şirket hakkında yeniden yasaklılık teyidi alması gerekirken bunu yapmayarak 18/03/2011 tarihinde adı geçen şirketle sözleşme tasarısını imzaladığı, böylece ihalede yasaklı olan bir şirketin iş yapmasına ve sözleşme imzalamasına sebebiyet vermek suretiyle görevi kötüye kullanma suçunu işlediği iddiasıyla cezalandırılması istemiyle kamu davası açılmış ise de; eylemin sübutu halinde ihaleye fesat karıştırma suçunu oluşturabileceği, bu suçtan dolayı yargılama yapma, delilleri değerlendirme ve suç vasfını belirleme görevinin iddianame tarihine göre üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek 5235 sayılı Yasanın 12 ve 5271 sayılı CMK'nın 4/1. maddeleri gereğince görevsizlik kararı verilmesi gerektiği gözetilmeden yargılamaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan esası incelenmeyen hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 14/02/2019 tarihinde oy birliğiyle karar verildi.
