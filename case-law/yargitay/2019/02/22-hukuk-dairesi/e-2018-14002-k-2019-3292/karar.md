@@ -1,0 +1,6 @@
+22. Hukuk Dairesi 2018/14002 E. , 2019/3292 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Dosyadaki eksikliğin giderilmesi için Dairemizce Mahkemesine eksiklik ikmali için yazı yazıldığı, Mahkemece yazı cevabında “...davacının davalı şirketten ayrıldıktan sonra çalıştığı şirket bildirilmemiş olması ve UYAP ekranından bu hususlara ulaşılamaması nedeniyle bu aşamada ekli talep yerine getirilememiş olup, davacının davalı şirketten ayrıldıktan sonra çalışmış olduğu şirket isminin veya SGK dökümlerinin mahkememize gönderilmesi...” gerektiği belirtilmiş olup; davacının sigortalı hizmet cetvelinin incelenmesinde; davacının davalı şirkette işten çıktıktan sonra çalışmaya başladığı görülen işyerinin hangi işverene ait olduğu, adresi, ortakları, faaliyet alanları ve davadışı .... Elektrik Dağıtım ... Şirketinden ihale ile iş alıp almadığı dosya kapsamı ile denetlenemediğinden; ilgili işyerinin davalı şirket ile devir ilişkisi olup olmadığı ve .... Elektrik Dağıtım ... Şirketinden ihale ile iş alıp almadığının tespitine yarar her türlü delil ve belgenin, ayrıca davalı şirket ile .... Elektrik Dağıtım ... Şirketi ....ında yapılan hizmet alım sözleşmesinin getirtilip eklendikten sonra tekrar Dairemize gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 14.02.2019 gününde oybirliğiyle karar verildi.
