@@ -1,0 +1,21 @@
+11. Ceza Dairesi 2016/8667 E. , 2019/1455 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa aykırı davranmak
+HÜKÜM : Sanık hakkında defter ve belge ibraz etmeme suçundan; mahkumiyet, hükmün açıklanmasının geri bırakılması
+Sanık hakkında sahte fatura düzenleme suçundan; mahkumiyet
+
+A)Sanık hakkında defter ve belge ibraz etmeme suçundan verilen hükmün açıklanmasının geri bırakılmasına ilişkin karara yönelik sanık müdafiinin temyiz nedenlerinin incelemesi:
+Hükmün açıklanmasının geri bırakılmasına ilişkin kararların, 5271 sayılı CMK'nin 231/12. maddesi uyarınca temyizi değil itiraz kanun yoluna tabi olduğundan, sanık müdafiinin başvurusunun 5271 sayılı Ceza Muhakemesi Kanunu'nun 264/2. maddesi uyarınca, itiraz mercii tarafından değerlendirilmesine,
+B)Sanık hakkında 2010 takvim yılında sahte fatura düzenleme suçundan verilen mahkûmiyet hükmüne yönelik sanık müdafiinin temyiz talebinin incelemesi:
+1- 5271 sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup iddianamede açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı gözetilerek, Gaziantep Cumhuriyet Başsavcılığı'nın 05.02.2013 tarih ve 2013/2471 Esas sayılı iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, "2010 takvim yılında sahte fatura düzenleme" suçundan kamu davası açıldığı, "2010 takvim yıllarında sahte fatura kullanma" suçundan açılmış bir dava bulunmadığı, birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenleme" ve "sahte fatura kullanma'' suçlarının birbirine dönüşmeyeceği gözetilmeden; hükmün gerekçe bölümünde sanık hakkında "sahte fatura düzenleme" suçundan kamu davası açıldığı belirtildiği halde, hüküm fıkrasında suçun ''sahte fatura düzenleme ve kullanma'' şeklinde nitelendirilmesi suretiyle hükmün karıştırılması,
+2- Sanığın, suça konu faturaların gerçek ticari ilişkiye dayandığını savunması karşısında, suç unsurlarının ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a) Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b) Aynı mükellefler hakkında dava açılıp açılmadığını araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+c)Faturaları kullanan şirket yetkilileri ve kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının sorulması,
+d)Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+aa) Faturayı düzenleyen şirkete ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin olup olmadığının araştırılması,
+bb) Daha sonra, faturaları düzenleyen şirket ile kullanan şirket ve kişilerin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+3- Kabule göre; hükümden sonra 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08/10/2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz talebi bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun’un 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi gereğince BOZULMASINA, 14.02.2019 tarihinde oy birliği ile karar verildi.
