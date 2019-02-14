@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/5431 E. , 2019/2001 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 22/3, 62/1, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ve katılanlar vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Olay günü saat 14:40 sıralarında, sanığın idaresindeki kamyon ile meskun mahalde, tek yönlü bölünmüş asfalt kaplama yolun sağ şeridinde seyir halindeyken, U dönüşünün yasak olduğu kavşak mahallinde kurallara aykırı olarak U dönüşü yaptığı esnada, sol şeritte seyir halinde olan müteveffa sürücü ... idaresindeki motosikletin seyir şeridini kapatarak, motosikletin aracının sol arka dingil kısmına çarpması sonucu sanığın asli kusurlu olarak bir kişinin ölümüne sebebiyet verdiği somut olayda; taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1 ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen cezanın alt ve üst sınırları arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken; sanığın taksirinin yoğunluğu ve meydana gelen zararın ağırlığı gözetilerek, adalet ve hakkaniyet kuralları uyarınca alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, asgari hadden ceza tayini ile eksik cezaya hükmolunması,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA; 14.02.2019 tarihinde oybirliğiyle karar verildi.
