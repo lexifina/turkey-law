@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/975 E. , 2019/153 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki “tazminat” davasından dolayı, bozma kararı üzerine direnme yoluyla İstanbul 3. Tüketici Mahkemesince verilen 23.05.2013 tarihli ve 2012/1227 E., 2013/560 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 23.05.2018 tarihli ve 2017/13-584 E., 2018/1124 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı TOKİ vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, Harçlar Kanunu uyarınca eksik kalan 17,70 TL harcın karar düzeltme talep edenden alınmasına, 14.02.2019 tarihinde oy birliği ile kesin olarak karar verildi.
