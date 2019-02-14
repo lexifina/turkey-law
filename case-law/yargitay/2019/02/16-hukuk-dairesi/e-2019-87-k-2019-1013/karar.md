@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2019/87 E. , 2019/1013 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Dairemiz önceki tarihli geri çevirme kararının gerekleri tam olarak yerine getirilmemiş, müdahil Vakıflar İdaresi tarafından aynı sebebe dayalı olarak daha önce açılan dava olup olmadığı usulünce araştırılmamıştır. Bu sebeple ... İlçesi .../ ... Köyü ve çevre köylerde müdahil Vakıflar İdaresinin aynı sebebe dayalı olarak geçmiş yıllarda başkaca dava açıp açmadığının müdahil Vakıflar İdaresinden sorulması, ayrıca ... Adliyesi Yazı İşleri Müdürlüğü bünyesindeki esas ve karar defterlerinden (dosya içerisindeki Türkçe çeviri tarihlerinin 1980 ve öncesi olduğu dikkate alınarak) araştırılması ve ayrıca ... Tapu Müdürlüğü'nden de sorulması, bulunması halinde dosyaların, dosyaların bulunamaması halinde ilgili mahkeme kararlarının ve Yargıtay ilamlarının onaylı örneklerinin dosya içine konulması, araştırmalarda sadece sistem sorgusu ile yetinilmeyerek titizlik gösterilmesi, bundan sonra temyiz incelemesi yapılmak üzere dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 14.02.2018 gününde oybirliğiyle karar verildi.
