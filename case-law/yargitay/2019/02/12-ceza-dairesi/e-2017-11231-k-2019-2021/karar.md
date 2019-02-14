@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/11231 E. , 2019/2021 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 6136 sayılı Kanuna aykırılık
+Hüküm : 6136 sayılı Kanunun 13/1, 5237 sayılı TCK'nın 62, 53, 58, 63. maddeleri uyarınca mahkumiyet
+
+6136 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+17/12/2009 tarihli karar ile sanığın 2863 ve 6136 sayılı Kanuna aykırılık suçlarından mahkumiyetine hükmedildiği, sanığın temyizi üzerine Dairemizin 26/11/2013 tarih ve 2013/1102 - 2013/26837 sayılı ilamı ile her iki suçtan verilen mahkumiyet hükümlerinin bozulduğu, bozma ilamına uyularak yapılan yargılama sonunda 24/11/2014 tarihli karar ile yine 2863 ve 6136 sayılı Kanuna aykırılık suçlarından sanık hakkında mahkumiyet hükümleri tesis edildiği, sanığın temyizi üzerine bu kez Dairemizin 30/03/2016 tarih ve 2016/1501 - 2016/5262 sayılı ilamı ile her iki suçtan verilen mahkumiyet hükümlerinin bozulduğu, bozma ilamına uyularak yapılan yargılama sonunda 25/05/2017 tarihli karar ile sadece 6136 sayılı Kanuna aykırılık suçundan hüküm tesis edilip, 2863 sayılı Kanuna aykırılık suçundan karar verilmediği anlaşılmakla;
+Yargıtay Kanununun 14. maddesi uyarınca hazırlanan ve tebliğname tarihi itibariyle uygulanması gereken 20/01/2017 tarih ve 2017/1 sayılı Yargıtay Büyük Genel Kurulu kararı ile belirlenen iş bölümüne göre, bir dairenin bozma ya da her ne suretle olursa olsun daire dışına gönderdiği ve kendi görev alanına girmeyen bir suça yeniden bakma zorunluluğu, bu suçun, dairenin temyizen inceleme görevine giren suç ile birlikte geri gelmesi durumunda söz konusu olacağından Dairemizin GÖREVSİZLİĞİNE, dosyanın, temyize konu hükmün incelenmesi için Yargıtay Yüksek 8. Ceza Dairesine gönderilmesine, 14/02/2019 tarihinde yapılan müzakerede oybirliğiyle karar verildi.
