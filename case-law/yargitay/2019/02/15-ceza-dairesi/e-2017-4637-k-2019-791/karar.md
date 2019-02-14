@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/4637 E. , 2019/791 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nun 155/2, 62, 52, 51. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılanın sahibi olduğu Antalya Kundu Turizm Yolu üzerinde bulunan akaryakıt istasyonunda tanker şoförü olarak çalıştığı ve dolum tesislerinden akaryakıt istasyonuna akaryakıt nakletmekle görevli olduğu, katılanın otomasyon sistemi üzerinden yaptığı kontrolde, sanığın naklettiği akaryakıt miktarının eksik olduğunu fark etmesi üzerine sanığı takip ettiği, sanığın suç tarihinde nakletmekle görevli olduğu akaryakıtı bir başkasına satarken katılan tarafından görüldüğü ve katılanın akaryakıtın satış anına ilişkin olarak fotoğraf çektiği, sanığın suç tarihinden yaklaşık bir buçuk ay önceden beri haftada 80-100 litre civarında motorini, litresi 3.00 TL'den tanımadığı kişilere sattığını, en son 15/08/2013 tarihinde yine bir başkasına satış yaparken katılan tarafından yakalandığını beyan ettiği, bu suretle teselsül halinde hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan ve tanık beyanları ile tüm dosya kapsamından, sanığın atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+5237 sayılı TCK'nın 43/1. maddesi kapsamında, aynı suç işleme kararıyla Kanun'un aynı hükmünü değişik zamanlarda birden fazla kez ihlal ederek hizmet nedeniyle güveni kötüye kullanma suçunu işlemiş olması karşısında, sanık hakkında TCK'nın 43. madde hükmü uygulanmayarak eksik ceza tayin edilmesi, aleyhe temyiz olmadığından, bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 14/02/2019 tarihinde oybirliğiyle karar verildi.
