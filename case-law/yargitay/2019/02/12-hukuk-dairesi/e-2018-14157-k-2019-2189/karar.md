@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2018/14157 E. , 2019/2189 K.
+
+"İçtihat Metni"..........
+Yukarıda tarih ve numarası yazılı mahkeme kararının bozulmasını mutazammın 22/05/2018 tarihli ve 2017/438 Esas - 2018/4947 Karar sayılı daire ilamının müddeti içinde tashihen tetkikinin alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Sair karar düzeltme nedenleri yerinde değil ise de;
+Alacaklı tarafından borçlu hakkında bonoya dayalı olarak başlatılan kambiyo senetlerine özgü haciz yoluyla takipte, borçlunun, imzaya itiraz ederek takibin iptalini talep ettiği, mahkemece imzaya itirazın kabulüne karar verildiği, tarafların kararı temyiz etmesi üzerine Dairemizce borçlu lehine tazminata hükmedilmesi yönünde mahkeme kararının bozulduğu görülmektedir.
+İİK'nun 170/3. maddesinde, icra mahkemesince, aynı Kanun'un 68/a maddesinin dördüncü fıkrasına göre yapılacak inceleme sonunda, inkar edilen imzanın borçluya ait olmadığına kanaat getirilmesi durumunda itirazın kabulüne karar verileceği hükme bağlanmış olup; İİK'nun 170/4. maddesinde ise; itirazın kabulüne karar verilmesi halinde, senedi takibe koymada kötü niyeti veya ağır kusuru bulunduğu takdirde alacaklının senede dayanan takip konusu alacağın yüzde yirmisinden aşağı olmamak üzere tazminata ve alacağın yüzde onu oranında para cezasına mahkum edileceği düzenlemesi öngörülmüştür.
+Bu durumda, yukarıda değinilen açık yasa hükmüne göre; alacaklının tazminat ve para cezasıyla sorumlu tutulabilmesi için öncelikle icra mahkemesince imza incelemesi yapılması zorunludur.
+Somut olayda, mahkemece, borçlunun imzaya itirazı hakkında bir bilirkişi incelemesi yapılmamış ve sadece .......... 2015/15040 Soruşturma sayılı dosyasından dava konusu senetle ilgili aldırılan rapora itibar edilerek hüküm kurulmuştur. Bu durumda, mahkemenin icra inkar tazminatına yer olmadığına dair kararı usul ve yasaya uygun olup kararın Dairemizce onanması gerekirken, bozulduğu anlaşılmakla, alacaklının karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Alacaklının karar düzeltme isteminin kısmen kabulü ile Dairemizin 22/05/2018 tarihli ve 2017/438 E. - 2018/4947 K. sayılı bozma ilâmının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK'nin 438. maddeleri uyarınca ONANMASINA, 15/02/2019 gününde oy birliğiyle karar verildi.
+
+.......
