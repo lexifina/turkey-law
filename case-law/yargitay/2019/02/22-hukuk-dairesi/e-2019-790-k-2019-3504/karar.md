@@ -1,0 +1,4 @@
+22. Hukuk Dairesi 2019/790 E. , 2019/3504 K.
+
+"İçtihat Metni"MAHKEMESİ : ... 5. Hukuk Dairesi
+MAHKEMESİ : ... 43. İş Mahkemesi unun buna ilişkin teklifinin Genel Yönetim Kurulu'na bildirmesini takip eden günden ilk yapılacak olan genel kurula kadar, Genel Yönetim Kurulu kararı ile görevlerinden el çektirilir” düzenlemesinin, kesinleşmiş disiplin cezası olmamasına karşın süresi belirli olmayan şekilde görevden uzaklaştırma öngörmesi sebebiyle demokratik esaslara aykırı olup uygulanamaz nitelikte olduğunun; ayrıca söz konusu düzenlemenin işyeri sendika temsilcisi olan davacıyı kapsamadığının anlaşılmasına göre, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA, aşağıda yazılı temyiz harcının temyiz edene yükletilmesine, 15/02/2019 tarihinde oybirliği ile karar verildi.
