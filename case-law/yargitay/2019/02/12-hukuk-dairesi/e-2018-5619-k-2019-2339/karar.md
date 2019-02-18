@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/5619 E. , 2019/2339 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından ilamlı icra yolu ile başlatılan icra takibinde, şikayetçinin sair itirazların yanı sıra bila tarihli protokol kapsamında itfa, ibra ve feragat nedeniyle takibin iptalini talep ettiği, mahkemece işin esası incelenerek protokolün İİK’nun 33/1 maddesi kapsamında belge olmadığından, davanın reddi ve takibin devamına karar verildiği, karara karşı borçlunun temyiz isteminde bulunduğu görülmüştür.
+İİK'nun 33. maddesi, ''İcra emrinin tebliğ üzerine borçlu 7 gün içinde dilekçeyle icra mahkemesi'ne başvurarak borcun zamanaşımına uğradığı veya imhal veya itfa edildiği itirazında bulunabilir'' hükmünü içermektedir.
+Somut olayda 04.02.2016 tarihinde icra emri tebliğ edilmiş olup borçlu tarafça yedi günlük itiraz süresi geçirildikten sonra 26.02.2016 tarihinde İcra Mahkemesi'ne itfa itirazında bulunulmuştur. Bu durumda Mahkemece, itirazın yedi günlük süre içinde yapılmadığı nazara alınarak süre aşımı nedeniyle reddi gerekirken, yazılı gerekçe ile reddi doğru değil ise de, sonuçta istem reddedildiğinden sonucu itibariyle doğru olan mahkeme kararının onanması gerekmiştir.
+SONUÇ: Şikayetçinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK'nin 438. maddeleri uyarınca ONANMASINA, alınması gereken 44,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/02/2019 gününde oy birliğiyle karar verildi.
