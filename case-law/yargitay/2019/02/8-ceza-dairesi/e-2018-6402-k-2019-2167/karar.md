@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2018/6402 E. , 2019/2167 K.
+
+"İçtihat Metni"
+İhbarname No : KYB - 2018/43798
+
+6136 sayılı Ateşli Silahlar Ve Bıçaklar İle Diğer Aletler Hakkında Kanun'a muhalefet suçundan sanık ...'nın, anılan Kanun'un 15/4 ve 5237 sayılı Türk Ceza Kanunu'nun 62. maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, hapis cezasının 5237 sayılı Kanun'un 51/1. maddesi gereğince ertelenmesine dair BÜYÜKÇEKMECE 15. Asliye Ceza Mahkemesinin 20.04.2016 tarihli ve 2015/497 esas, 2016/218 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Büyükçekmece 15. Asliye Ceza Mahkemesinin 20.04.2016 tarihli kararının infazı sırasında, sanığın deneme süresi içerisinde kasten yeni bir suç işlemesi sebebiyle dosyanın ele alınarak, 5237 sayılı Kanun’un 51/7. maddesi gereğince 25 gün hapis cezasının aynen infazına ilişkin Büyükçekmece 15. Asliye Ceza Mahkemesinin 14.02.2018 tarihli ve 2015/497 esas, 2016/218 sayılı ek kararına karşı yapılan itirazın reddine dair mercii Bakırköy 5. Ağır Ceza Mahkemesinin 12.03.2018 tarihli ve 2018/507 değişik iş sayılı kararının, Büyükçekmece 15. Asliye Ceza Mahkemesinin 20.04.2016 tarihli ilk kararının kanun yararına bozma yoluyla bozulması neticesinde infaz kabiliyetinin bulunmayacağı değerlendirilerek yapılan incelemede;
+Evvelce hapis cezasına ilişkin hükümlülüğü bulunmayan sanık hakkında tayin olunan kısa süreli hapis cezasının, 5237 sayılı Türk Ceza Kanunu’nun 50/3. Maddesinde yer alan “Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir.” şeklindeki hüküm uyarınca aynı maddenin 1. fıkrasında yazılı seçenek yaptırımlardan birine çevrilmesi gerektiğinin gözetilmemesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 17.05.2018 gün ve 6569 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 24.05.2018 gün ve KYB/2018-43798 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+1- Sanıkta bir adet 6136 sayılı Yasanın 4. maddesi kapsamında yasak olarak belirtilen sustalı çakı benzerinin ele geçmesi karşısında, eylemin 6136 sayılı Yasanın 15/1. madde ve fıkrasına uyduğu gözetilmeden aynı Yasanın 15/4. maddesi uyarınca uygulama yapılması,
+2- Kabul ve uygulamaya göre; 6136 sayılı Yasanın 15/4. maddesinde öngörülen cezanın miktarı itibariyle ön ödeme kapsamında olmasına karşın, 5237 sayılı TCK.nun 75. maddesi uyarınca ön ödeme uyarısında bulunulması gerektiği gözetilmeden, yargılamaya devamla yazılı biçimde hüküm kurulması,
+Bu hususlara yönelik kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.02.2019 gününde oybirliğiyle karar verildi.
