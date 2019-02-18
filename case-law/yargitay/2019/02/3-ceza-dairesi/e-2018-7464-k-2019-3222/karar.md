@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2018/7464 E. , 2019/3222 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+1) Sanıklar hakkında dava konusu suç ile ilgili olarak daha önce CMK'nin 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına karar verilmiş, denetim süresi içinde kasıtlı bir suç işlemesi nedeniyle duruşma açılıp hükmün açıklanmasına karar verilerek yeniden hüküm kurulmuş ise de; temyize konu olan ve kesinleşmesi halinde infaza verilecek hükmün yeni hüküm olduğu, bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eylemlerinin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, Anayasanın 141/3 ve 5271 sayılı CMK'nin 34 ve 223, 230. maddelerine aykırı davranılması,
+2) Baba- oğul olan sanıkların silahtan sayılan kesici bir cisim ile birbirlerine karşı kasten yaralama eylemini gerçekleştirdiği anlaşılmakla sanıklar hakkında; 5237 sayılı TCK'nin 86/1. maddesi uyarınca temel ceza belirlenirken birden fazla ağırlaştırıcı nedenin (TCK 86/3-a, 86/3-e) bir arada bulunması nedeniyle alt sınırdan uzaklaşılması gerektiğinin gözetilmemesi,
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin bu sebeple, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA, CMUK'un 326/son maddesi gereğince kazanılmış hakkın dikkate alınmasına 18.02.2019 gününde oy birliğiyle karar verildi.
