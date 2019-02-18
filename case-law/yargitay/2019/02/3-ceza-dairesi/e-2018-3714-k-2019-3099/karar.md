@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2018/3714 E. , 2019/3099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Seçenek yaptırımın kısmen infazına dair
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+5237 sayılı TCK'nin 50/6. maddesinde kısa süreli hapis cezasına mahkum olan ve bu cezası aynı Kanun'un 50/1-f maddesindeki seçenek yaptırıma çevrilen hükümlünün, tebligata rağmen seçenek yaptırımın gereklerinin yerine getirilmesine başlanmaması nedeniyle, hapis cezasının 5237 sayılı TCK'nin 50/6. maddesi uyarınca kısmen infazına dair ek karar 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkındaki Kanun'un 98/1 ve 101/3. maddesi gereğince itiraz yasa yoluna tabi olup, temyizi mümkün olmadığından, dosyanın incelenmeksizin itiraz mercii tarafından incelenmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 18.02.2019 gününde oy birliğiyle karar verildi.
