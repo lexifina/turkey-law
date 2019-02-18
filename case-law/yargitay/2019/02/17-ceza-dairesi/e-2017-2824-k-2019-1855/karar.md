@@ -1,0 +1,17 @@
+17. Ceza Dairesi 2017/2824 E. , 2019/1855 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar ... ve ... hakkında hırsızlık suçundan verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+Gerekçeli karar başlığında, suç tarihinin 09/12/2015 olmasına rağmen 08/09/2015 olarak yazılması, mahallinde düzeltilebilir maddi hata olarak görülmüştür.
+Sanıkların eyleminin 5237 sayılı TCK'nun 142/2-d maddesine uyan hırsızlık suçunu oluşturduğu gözetilmeden anılan Yasa'nın 142/2-h maddesi uyarınca uygulama yapılması sonuç ceza değişmediğinden, bozma nedeni yapılmamıştır.
+1)Sanık ... hakkında hırsızlık suçundan kurulan hükmün yapılan temyiz incelemesinde;
+Sanık ... hakkında hırsızlık suçundan hükmolunan netice cezanın 6 yıl 3 ay yerine 5 yıl 15 ay olarak eksik belirlenmesi, aleyhe temyiz olmadığından, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+2)Sanık ... hakkında hırsızlık suçundan kurulan hükmün yapılan temyiz incelemesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Yasa'nın 108/4, 5, 6. fıkralarında “Hakim, mükerrir hakkında cezanın infazının tamamlanmasından sonra başlamak ve bir yıldan az olmamak üzere denetim süresi belirler. Tekerrür dolayısıyla belirlenen denetim süresinde, koşullu salıverilmeye ilişkin hükümler uygulanır. Hakim, mükerrir hakkında denetim süresinin uzatılmasına karar verebilir. Denetim süresi en fazla beş yıla kadar uzatılabilir.” hükmünü düzenlemiştir. Buna göre denetim süresini belirleme ve gerektiğinde uzatma görevi, hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek mahkemeye aittir. Buna göre; hüküm kurulurken mükerrir olan sanık hakkında TCK’nun 58/7. maddesi uyarınca “Mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra da denetimli serbestlik tedbirinin uygulanmasına” karar verilmesiyle yetinilmesi gerekirken, denetimli serbestlik tedbirinin süresinin de belirlenmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasından, tekerrür ile ilgili bölümden sonra gelen “Sanığın 5275 sayılı yasanın 108/4. maddesi gereğince cezasının infazının tamamlanmasından sonra başlamak üzere 1 yıl denetimli serbestlik tedbirine tabi tutulmasına” cümlesinin çıkarılarak yerine “İnfazdan sonra sanık hakkında denetimli serbestlik tedbirinin uygulanmasına” cümlesinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 18/02/2019 tarihinde oy birliğiyle karar verildi.
