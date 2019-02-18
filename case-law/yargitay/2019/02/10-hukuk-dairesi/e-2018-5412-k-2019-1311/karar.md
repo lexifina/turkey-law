@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/5412 E. , 2019/1311 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-... adına Av. ... 3-... Gıda Tem.Hizm.Taş.San. ve Tic.Ltd.Şti. 4-... aralarındaki dava hakkında ...Asliye Hukuk (İş) Mahkemesinden verilen 17.04.2018 günlü ve 2015/284-2018/191 sayılı hükmün, temyinez incelenmesi davalılar SGK Başkanlığı ve ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemece, davacının 2004 yılı Nisan ayına ait 12 gün, Mayıs ayına ait 30 gün, Ekim ayına ait 30 gün ve Aralık ayına ait 30 gün olmak üzere toplam 102 günlük çalışmasının sehven dava dışı işçi Sebahattin Demirkıran çalışmasına işlendiğinden iş bu çalışma sürelerinin davacıya ait olduğunun tespitine dair hüküm verilmiş ise de, dava dışı sigortalı ....'ın sigortalı hizmet cetveli celbedilmemiştir. Bu nedenle davacıya ait olduğunun tespitine karar verilen dönemlerin ve davacıya aidiyetinin belirlenmesi açısından ....'a ait hizmet cetvelinin getirtilip eklenmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 18.02.2019 gününde oybirliğiyle karar verildi.
