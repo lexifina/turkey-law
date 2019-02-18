@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/796 E. , 2019/2128 K.
+
+"İçtihat Metni"
+
+Nitelikli dolandırıcılık, suç işlemek amacıyla örgüt kurma, yönetme, üye olma ve yardım etme suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ....... 3. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanıklar ve suçları yönünden şahsi, hukuki ve fiili irtibat bulunduğu anlaşılmakla, davaların birlikte yürütülmesinde yarar görülmediğinden, ... 1. Ağır Ceza Mahkemesinin 2017/215 Esas sayılı davası ile ....... 3. Ağır Ceza Mahkemesinin 2015/464 Esas sayılı dava dosyalarının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ... 1. Ağır Ceza Mahkemesinin 27/12/2018 gün 2017/215 E. 2018/628 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 18/02/2019 tarihinde oy birliğiyle karar verildi.
