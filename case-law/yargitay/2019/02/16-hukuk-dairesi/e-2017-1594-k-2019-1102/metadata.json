@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "16. Hukuk Dairesi",
+  "chamber_as_listed": "16. Hukuk Dairesi",
+  "esas_no": "2017/1594",
+  "karar_no": "2019/1102",
+  "decision_date": "2019-02-18",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=503504500",
+  "source_id": "503504500",
+  "source_sha256": "2d4870d83a79a496e553659d12a6b141cbaa0b7b2a6d3ac8c885bcd1da189406",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:503504500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
