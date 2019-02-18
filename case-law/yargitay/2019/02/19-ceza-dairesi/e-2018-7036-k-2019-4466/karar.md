@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2018/7036 E. , 2019/4466 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 6831 Sayılı Kanuna Aykırılık
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Dava konusu yerin orman sınırı dışında kalması nedeniyle, Orman İşletme Müdürlüğünün suçtan doğrudan zarar görmeyen ve davaya katılma hakkı bulunmayan Orman İşletme Müdürlüğü vekilinin temyiz isteminin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE, 18.02.2019 tarihinde oy birliğiyle karar verildi.
