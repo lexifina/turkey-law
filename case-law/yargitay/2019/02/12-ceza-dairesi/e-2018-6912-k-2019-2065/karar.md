@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/6912 E. , 2019/2065 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın kısmen kabulüne 25.930 TL maddi, 900.000 TL manevi tazminatın davalı Hazineden alınarak davacıyaverilmesine ilişkin ilk derece mahkemesi kararına yapılan istinaf başvurusunun 14.452,24 TL maddi, 190.0000 TL manevi tazminat şeklinde düzeltilerek esastan reddine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda 10/05/2017 tarih, 2017/1615-2017/1604 sayılı "istinaf başvurusunun düzeltilerek esastan reddine" ilişkin kararı davacı vekili ve davalı vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan incelemeye, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, davalı vekilinin tüm, davacı vekilinin sair itirazlarının reddine, ancak;
+Cezaevinde bulunduğu sırada 30/08/2012 tarihinde emekliye ayrılan davacının tahliye olduğu 18/06/2010 tarihine kadar haksız tutuklu kaldığı döneme ilişkin asgari ücret üzerinden hesaplanan maddi zararının 17.208,96 TL olduğu dikkate alınmadan, davacı aleyhine eksik maddi tazminata hükmolunması,
+Kanuna aykırı olup, davacı vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5271 sayılı CMK'nın 303/1. maddesi gereğince BOZULMASINA, ancak yeniden yargılama yapmayı gerektirmeyen bu hususun aynı madde uyarınca düzeltilmesi mümkün bulunduğundan, davacı lehine “14.452,24” TL olan maddi tazminat miktarının, “17.208,96” TL olarak, “18.217,13” TL olan nispi vekalet ücretinin ise “18.382,48” TL olarak değiştirilmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK, İstanbul Bölge Adliye Mahkemesi 19. Ceza Dairesinin 10/05/2017 tarih, 2017/1615-2017/1604 sayılı kararına karşı yapılan temyiz isteminin isteme uygun olarak CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE, 18/02/2019 tarihinde oybirliğiyle karar verildi.
