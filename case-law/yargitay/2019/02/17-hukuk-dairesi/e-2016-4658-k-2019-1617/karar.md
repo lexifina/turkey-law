@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2016/4658 E. , 2019/1617 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 08.12.2015 tarih, 2015/1376 sayılı itirazın reddine dair kararın süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Davacılar vekili; müvekkillerin ortak murisi olan...’nın davalı ... nezdinde sigortalı araç içerisinde yolcu konumunda olduğu sırada, 30.07.2014 tarihinde meydana gelen tek taraflı trafik kazası neticesinde vefat ettiğini, müvekkillerinin murislerinin desteğinden yoksun kaldıklarını, davalı ... şirketince davacılardan Belinay’a yapılan ödemenin zararı karşılamamsı, diğer davacılara ise hiç ödeme yapılmaması nedeniyle, fazlaya ilişkin haklarını saklı tutarak hesaplanacak destekten yoksun kalma tazminatı ve cenaze giderlerinin davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı ... vekili; başvuru sahiplerine müvekkili şirket tarafından ödemeler yapıldığını,mütevefanın anne ve babasına destek olduğunun kabul edilemeyeceğini, müvekkili şirketin başkaca bir sorumluluğunun bulunmadığını belirterek başvurunun reddine karar verilmesini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetinin 2015/1029 Esas, 2015/5584 Karar sayılı kararı ile ıslah ile arttırılan talebin kısmen kabulü ve kısmen reddi ile, ... için 19.864,00 TL, ... için 15.748,00 TL, ... için 19.463,00 TL olmak üzere
+toplam 55.075,00 TL destekten yoksun kalma tazminatın ve 1.600,00 TL cenaze ve defin gideri toplamı 56.675,00 TL tazminatın 31.12.2014 tarihinden itibaren işleyecek yasal faizi ile birlikte sigorta şirketinden alınarak başvuru sahiplerine ödenmesine karar verilmiş, karara karşı davacı vekili tarafından itiraz edilmiş, İtiraz Hakem Heyetinin 2016/İHK-1376 sayılı kararı ile itirazın reddine dair verilen kararı davacılar vekili temyiz etmiştir.
+5684 sayılı Sigortacılık Yasasının 30/12 maddesi gereği sigorta tahkim komisyonlarının 40.000,00 TL'yi geçmeyen kararları kesindir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay’ca da temyiz isteminin reddine karar verilebilir. Davacılar ihtiyari dava arkadaşı durumunda olduğundan dolayı 40.000,00 TL'lik kesinlik sınırı her bir davacı yönünden ayrı ayrı gözetilmelidir. Bu sebeple davacılar yönünden verilen kararlar ayrı ayrı kesin niteliktedir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz dilekçesinin, (isteminin) REDDİNE, peşin alınan harcın istek halinde temyiz eden davacılara geri verilmesine 18.02.2019 tarihinde oybirliğiyle karar verildi.
