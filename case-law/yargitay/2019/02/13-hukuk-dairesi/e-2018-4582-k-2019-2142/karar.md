@@ -1,0 +1,9 @@
+13. Hukuk Dairesi 2018/4582 E. , 2019/2142 K.
+
+"İçtihat Metni"... Mensupları Munzam Sosyal Güvenlik Ve Yardımlaşma Sandığı Vakfı Tasfiye ve Paylaştırma Kurulu vekili avukat ... ile ... vekili avukat ...
+aralarındaki dava hakkında ... 16. Asliye Hukuk Mahkemesinden verilen 05/03/2015 tarih ve 2013/324-2015/76 sayılı hükmün Dairemizin 09/04/2018 tarih ve 2015/26214-2018/4304 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde taraflar avukatınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+1-Mahkeme kararının davacı tarafından temyizi üzerine, Dairemizce 09/04/2018 tarih, 2015/26214 esas, 2018/4304 Karar sayılı ilam ile" HUMK'nun 433/2.maddesi uyarınca 10 günlük süre geçtikten sonra 17.06.2015 tarihinde verilen dilekçe, süresinde olmadığından temyiz talebinin reddi "şeklinde karar verilmiş ise de; yapılan incelemede davacının 09.06.2015 tarihinde hükmü temyiz etmiş olduğu anlaşıldığından süresi içinde yapılan temyiz talebi nedeniyle, Dairemizin 09.04.2018 tarih, 2015/26214 esas, 2018/4304 Karar sayılı ilamındaki "temyiz talebinin reddine" ilişkin kararın kaldırılmasına karar vermek gerekmiştir.
+2-İncelenmesine gerek görülen, davacının delil listesinde belirttiği davalı kuruma yapılan 01.11.2007 tarihli başvuru ve davalı kurumun 16.11.2007 tarihli dilekçesinin aslı ve onaylı bir suretininin ilgili yerlerden celbi ile birlikte gönderilmek üzere dosyanın mahalline geri çevrilmesine karar verilmesi gerekmiştir.
+3-Davalı tarafın tüm, davacı tarafın sair karar düzeltme taleplerinin bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Birinci bentte açıklanan nedenlerle, Dairemizin 09.04.2018 tarih 2015/26214 esas, 2018/4304 Karar sayılı ilamında yer alan davacının "temyiz talebinin reddine "dair kararın KALDIRILMASINA, ikinci bentte açıklanan şekilde işlem yapılması için dosyanın mahalline GERİ ÇEVRİLMESİNE, 19/02/2019 gününde oybirliğiyle karar verildi.
