@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2018/1944 E. , 2019/1132 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Dosya içeriğine, mahkeme kararında belirtilip, Yargıtay ilamında benimsenen gerektirici sebeplere göre, çeşme niteliğinde olan taşınmazın hükme esas fen bilirkişi raporunda (Ç) harfleriyle gösterilmesine rağmen Dairemizin 16.04.2018 tarih 2015/8930-2018/2643 Karar sayılı onama ilamında maddi hata sonucunda (C) harfiyle yazıldığı anlaşılmakla, yukarıda tarih ve sayısı belirtilen Dairemizin onama ilamında "..(O) ve (C) harfleriyle gösterilen.." ibaresinin "..(O) ve (Ç) harfleriyle gösterilen.." şeklinde düzeltilmek suretiyle maddi hatanın giderilmesine ve Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan nedenlerden hiçbirisine uygun olmayan davacının karar düzeltme isteminin REDDİNE, aynı Kanun'un 442.maddesi uyarınca 389.10 TL para cezası ile aşağıda yazılı bakiye red karar düzeltme harcının karar düzeltme isteğinde bulunandan alınmasına, 19.02.2019 gününde oybirliği ile karar verildi.
