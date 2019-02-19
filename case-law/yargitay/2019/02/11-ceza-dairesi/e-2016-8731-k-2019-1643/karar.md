@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/8731 E. , 2019/1643 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanunu'na muhalefet
+HÜKÜM : Beraat
+
+1- Defter ve belgeleri gizleme suçundan açılan kamu davasında sanığın, defter ve belgeleri muhasebecisinde bıraktığını, vergi dairesi tarafından kendisine söz konusu tebligat yapılmadan önce belgelerini muhasebecisinden almaya çalıştığını ancak onun ölümü üzerine mirasçılarıyla diyalog kursa da defter ve belgelerini alamadığını savunması; beraat kararına gerekçe olarak gösterilen 22/01/2013 tarihli ihtarname ile İzmir Serbest Muhasebeci ve Mali Müşavirler Odası Başkanlığı'na hitaben yazılan 01/02/2013 tarihli şikayet dilekçesinin içeriğinin 2010 yılına ait defter ve belgelere ilişkin olduğunun anlaşılması karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından; 2008 yılına ilişkin defter ve belgelerin nerede olduğu konusunda sanığın muhasebecisinin oğlu olan ve işleri idare ettiği anlaşılan Kahraman ... isimli kişinin tanık sıfatıyla dinlenip, konu ile ilgili bilgilerinin alınması, sanık hakkında daha önceden defter ve belge ibraz etmemek suretiyle gizleme eylemi ile ilgili düzenlenen Vergi İnceleme Raporlarının getirtilerek incelenmesi ve bu raporlara istinaden açılmış kamu davaları varsa akıbetlerinin araştırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile hüküm kurulması,
+2- Kabule göre de; defter ve belgelerin ibrazına ilişkin istem yazısının 28.08.2013 tarihinde tebliğ edilmesinden itibaren 15 günlük sürenin bitimi olan 13.09.2013 tarihinin, yüklenen suçun işlendiği tarih olduğu gözetilmeden, gerekçeli kararda suç tarihinin 19.09.2013 olarak yanlış gösterilmesi,
+Yasaya aykırı, katılan vekilinin temyiz talebi bu nedenle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 19.02.2019 tarihinde oy birliğiyle karar verildi.
