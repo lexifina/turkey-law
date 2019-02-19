@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/1531 E. , 2019/984 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanık hakkında İsmail ...ve ...'ya karşı nitelikli dolandırıcılık suçundan ; TCK'nın 158/1-d, 52/2-4, 53 maddeleri gereğince verilen mahkumiyet hükümleri ile ilgili istinaf isteminin esastan reddi
+Sanık hakkında ...'e yönelik TCK'nın 158/1-d, 52/2-4, 53 maddeleri gereğince verilen mahkumiyet hükmü ile ilgili istinaf isteminin esastan reddi,
+Sanık hakkında TCK'nın 204/1, 43/1, 53 maddeleri gereğince verilen mahkumiyet hükmü düzeltilmek suretiyle kaldırılarak sanığın beraatine
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen mahkumiyet hükümleri hakkında sanık tarafından istinaf başvurusunda bulunulmasından sonra, İzmir Bölge Adliye Mahkemesi 13. Ceza Dairesi'nin istinaf başvurusunun esastan reddine dair hükümleri sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşüldü;
+Yargıtay Ceza Genel Kurulu'nun 2018/11-38 esas ve 2018/113 karar numaralı ilamı da nazara alındığında; ilk derece mahkemesi tarafından sanık hakkında katılanlar ... ve...'e yönelik nitelikli dolandırıcılık suçları nedeniyle verilen mahkumiyet hükümleri, bölge adliye mahkemesi kararı ile kaldırılarak sanık hakkında beraat hükümleri verilmiş olup, bu hükümlerin CMK'nın 286/2. maddesinde sayılan istisnalardan olmadığı ve temyiz edilebilir nitelikte olduğu, istinaf mahkemesi tarafından hatalı şekilde, kesin olduğu belirtilerek kanun yolunun hükümde gösterilmediği ve katılanlara kanun yolunu, şeklini, süresini gösterir şekilde hükmün tebliğ edilmediği ve verilen hükmün usulen kesinleşmediği anlaşılmakla, katılanlar ...'a ve...'e gerekçeli kararın temyiz yolu açık olduğu meşruhatı ile tebliğ edilip, katılanların temyiz dilekçesi vermeleri halinde ek tebliğname de düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/02/2019 tarihinde oybirliğiyle karar verildi.
