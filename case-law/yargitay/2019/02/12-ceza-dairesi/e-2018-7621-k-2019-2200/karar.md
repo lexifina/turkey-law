@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/7621 E. , 2019/2200 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3, 62/1, 53/1, 2, 3. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda TCK’nın 179/3, 62. maddeleri uyarınca 1 ay 20 gün hapis cezası ile cezalandırılmasına ve CMK’nın 231. maddesi uyarınca hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Kırklareli 2. Asliye Ceza Mahkemesinin 10/07/2015 tarih ve 2015/265 E. 2015/297 K. sayılı kararınının 04/09/2015 tarihinde kesinleşmesini müteakip, sanığın denetim süresi içinde 10/11/2015 tarihinde hakaret suçunu işlediği ve Kırklareli 1. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 02/03/2016 tarihinde kesinleştiği, ihbar üzerine dosya yeniden ele alınarak önceki hükmün CMK’nın 231/11. maddesi uyarınca açıklanmasına dair Kırklareli 2. Asliye Ceza Mahkemesinin 03/05/2016 tarih ve 2016/190 E. 2016/357 K. sayılı ilamını kapsayan dosya incelendi;
+Hükmün esasını teşkil eden kısa kararda ve gerekçeli kararın hüküm kısmında, sanık hakkında temel cezanın tayini sırasında uygulama maddesi olan 5237 sayılı TCK'nın 179/2. maddesine yer verilmemesi suretiyle CMK'nın 232/6. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu hususta, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 1. bendine "TCK'nın 179/3. maddesi" ibaresinden sonra gelmek üzere “delaletiyle TCK’nın 179/2.maddesi” ibaresinin yazılması, suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 19/02/2019 tarihinde oybirliğiyle karar verildi.
