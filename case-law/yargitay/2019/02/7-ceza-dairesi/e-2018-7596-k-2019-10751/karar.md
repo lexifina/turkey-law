@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2018/7596 E. , 2019/10751 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle düşürülmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanıkların birlikte hareket ederek, Almanya ülkesinde yerleşik... Elektronik Gmbh ve Mobilsat firmaları tarafından düzenlenen 17/01/2001-26/09/2003 tarihleri arası 51 adet fatura muhteviyatı 16666 adet cep telefonu, 20 adet recorder ve 30 adet cep telefonu kabını Almanya ülkesinde ihracat belgeleri düzenleyip Alman Gümrüğüne tescil ettirerek Almanya ülkesinden çıkışını yapılmış gösterdikleri halde Türkiye'ye resmi girişini yapmadan ülkeye kaçak olarak soktukları iddiasıyla kamu davası açılmış olup; eylemin sübutu halinde teşekkül halinde kaçakçılık suçunu oluşturacağı, buna göre olayda dava zamanaşımının suç tarihinde yürürlükte olan ve lehe olan 765 sayılı TCK'nun 102/3 ve 104/2. maddelerinde öngörülen sürelere tabi bulunduğu ve karar tarihi itibariyle anılan maddelerde öngörülen zamanaşımı süresinin gerçekleşmediği gözetilmeden sanıklar hakkında yazılı şekilde davanın zamanaşımı nedeniyle düşürülmesine karar verilmesi,
+Yasaya aykırı, katılan...İdaresi adına Hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/l. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, ancak zamanaşımını kesen son işlem olan sanıkların savunmalarının alındığı 25/01/2006 tarihi itibariyle 765 sayılı TCK'nun 102/3. maddesinde öngörülen 10 yıllık asli dava zamanaşımının temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından, anılan madde ve CMK'nun 223/8. maddesi uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, 19/02/2019 tarihinde oy birliğiyle karar verildi.
