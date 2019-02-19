@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2016/13580 E. , 2019/800 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 05/05/2015 gününde verilen dilekçe ile hakaret nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 11/05/2016 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava; hakaret eylemi nedeni ile manevi tazminat istemine ilişkindir. Mahkemece davanın reddine karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
+Davacı vekili; müvekkilinin 10/08/2014 tarihinde yapılan halkoylaması sırasında, partisi adına sandık görevlisi olduğunu, davalının ise ... Belediye Başkanı olarak görev yaptığını ve dava dışı üçüncü bir şahsın oy vermesi sırasında davalının müvekkiline yönelik hakaret içerikli sözler sarfettiğini belirterek kişilik haklarına zarar verilmesi nedeni ile manevi tazminat isteminde bulunmuştur.
+Davalı vekili; davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece; davacının iddiasını ispatlayamadığı gerekçesi ile davanın reddine karar verilmiştir.
+Dosyadaki bilgi ve belgelerden; sandık başkanı, sandık görevlileri ve memur üye tarafından imza altına alınan 10/08/2014 tarihli tutanak ile davalının, davacıya yönelik hakaret eyleminde bulunduğu belirtilmiştir. Ayrıca davalının hakaret eylemi neticesinde ... Asliye Ceza Mahkemesinin 2014/679 esas, 2014/633 karar sayılı ilamı ile cezalandırılmasına ve fakat hükmün açıklanmasının geri bırakılmasına karar verildiği anlaşılmaktadır. Her ne kadar dava konusu olay nedeniyle davalı hakkında açılan kamu davası sonucunda hükmün açıklanmasının geriye bırakılmasına karar verilmiş ve bu nitelikteki karar hukuk hakimi için bağlayıcı değil ise de; dosyada mevcut deliller ve özellikle ceza yargılamasında toplanan deliller birlikte değerlendirildiğinde; davalının, halkoylaması günü oy verme sırasında davacıya yönelik hakaret eyleminin sabit olduğu anlaşılmaktadır. Davalının sübut bulan eylemi karşısında; mahkemece davacının manevi tazminat isteminin reddine karar verilmesi doğru olmamıştır. Mahkemece davacı yararına uygun bir miktarda manevi tazminata hükmedilmelidir. Kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın, yukarıda açıklanan nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 19/02/2019 gününde oy çokluğuyla karar verildi.
+(M) (M)
+KARŞI OY YAZISI
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanması görüşünde olduğumuzdan sayın çoğunluğun bozma kararına katılmıyoruz. 19/02/2019
