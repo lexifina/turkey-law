@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2018/9275 E. , 2019/15860 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Zamanaşı nedeniyle kamu davasının düşürülmesine
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihinde yürürlükte bulunan 5237 sayılı TCK'nun 66. maddesinin 1. fıkrasının (e) bendine göre suç için asli dava zamanaşımı süresinin 8 yıl olduğu, zamanaşımını kesen en son işlem olan sanığın savunmasının alındığı 14/03/2008 tarihinden itibaren 8 yıllık asli dava zamanaşımının hüküm tarihinde gerçekleşmediği, olağanüstü zamanaşımı süresinin ise 29/04/2019 tarihinde dolacağı, dolayısıyla atılı suç için öngörülen zamanaşımı süresinin dolmadığı gözetilmeden sanık hakkında yazılı şekilde davanın zamanaşımı nedeniyle ortadan kaldırılmasına karar verilmesi yasaya aykırı, katılan adına Hazine vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken, 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, temyiz inceleme tarihinde asli zamanaşımının süresinin dolduğu anlaşılmakla anılan madde ve 5271 sayılı CMK'nun 223/8. maddesi gereğince sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK'nun 66/1-e ve 5271 sayılı CMK'nun 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi gereğince MÜSADERESİNE, 19/02/2019 tarihinde oy birliğiyle karar verildi.
