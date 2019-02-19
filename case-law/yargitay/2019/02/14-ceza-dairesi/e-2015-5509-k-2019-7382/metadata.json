@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "14. Ceza Dairesi",
+  "chamber_as_listed": "14. Ceza Dairesi",
+  "esas_no": "2015/5509",
+  "karar_no": "2019/7382",
+  "decision_date": "2019-02-19",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=563968500",
+  "source_id": "563968500",
+  "source_sha256": "263c767f0f2492d5f09ef2fbaca4cfe08aae464fe45d2f0fe8293857e9fb21fa",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:563968500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
