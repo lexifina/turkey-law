@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2016/16089 E. , 2019/1351 K.
+
+"İçtihat Metni"
+Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, tarafların vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dava, 03.07.2012 tarihinde meydana gelen iş kazası sonucu yaralanan sigortalıya bağlanan peşin sermaye değerli gelirin rücuan tahsili istemine ilişkin olup davanın yasal dayanağı 5510 sayılı Kanunu'nun 21. maddesidir.
+Olay tarihinde yürürlükte olan 5510 sayılı Kanun'un 12. maddesi hükmüne göre alt işveren, bir işte veya bir işin bölüm veya eklentisinde işverenden iş alan ve kendi adına sigortalı çalıştıran 3. kişidir. Asıl işveren alt işveren ilişkisinin varlığı için, öncelikle, işin başka bir işverenden alınmış olması, bir başka ifade ile asıl işverinin işverenlik sıfatına sahip olması, asıl işyeri ya da işyerinden sayılan yerlerde kendi adına işçi çalıştırıyor olması gerekir. İşin belirli bir bölümünde değil de tamamının bir bütün halinde ya da bölümlere ayrılarak başkalarına devredildiği, işten bu yolla tamamen el çekildiği, sigortalı çalıştırılmadığı için işveren sıfatının haiz olunmadığı durumda ise, bunları devralan kişiler alt işveren, devredenler de asıl işveren olarak nitelendirilemeyecektir.
+Alt işveren sıfatının kazanılmasında diğer koşullar ise, asıl işverenden istenilen işin, asıl iş, ya da, işyeriyle ilgili işin bir bölümünde veya işyeri eklentilerinde alınmış olması ve bu işte işi alanın kendi işçilerinin çalıştırılması ve bu nedenle de işveren sıfatına sahip olunmasıdır.
+Dosya kapsamında Mahkemece, iş kazasının meydana geldiği işyerinin Davadışı .... A.Ş.'ye ait boşaltma ambarının olduğu, olaya sebebiyet veren ... Loj.Ltd.Şti. çalışanı ve aynı zamanda Forklift Operatörü ... olduğu olayda malul kalan raf düzenleme görevlisinin sigortalı Şeref Şimşek'in ise davalı .... Taş.Tem.Hiz.Tur.Gıda San.Tic.Ltd.Şti.'nin çalışanı olduğu sabittir. Davadışı ... A.Ş. ve davalı MBM işveren ve İhbar olunan ... Loj.Ltd.Şti. arasında asıl işverenlik-alt işverenlik ilişkisi bulunup, bulunmadığı araştırılıp, irdelenmemiştir.
+2-Mahkemece, davalı ....Taş.Tem.Hiz.Tur.Gıda San.Tic.Ltd.Şti. ile davadışı ... A.Ş. ve ... Loj.Ltd.Şti arasındaki sözleşme celp edilerek hukuki ilişki ve işverenlik sıfatları irdelenip, belirlenmeli ve şayet arasında asıl işveren-alt işverenlik ilişkisi tespit edilmesi halinde olayın gerçekleştiği iş kolunda iş güvenliği bakımından uzman kişilerden mevcut kusur raporları arasındaki çelişki giderilerek bilirkişi heyetinden yeniden kusur raporu alınmalı, varılacak sonuca göre karar verilmelidir.
+Mahkemece, yukarıda açıklanan maddi ve hukuki esaslar doğrultusunda karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 19.02.2019 gününde oybirliğiyle karar verildi.
