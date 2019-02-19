@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/1046 E. , 2019/2203 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma, yağma, kişiyi hürriyetin yoksun kılma, mala zarar verme, 6136 sayılı yasaya muhalefet ve Devletin birliği ve ülke bütünlüğünü bozma suçlarında sanık ... hakkında yapılan yargılama sırasında;....5. Ağır Ceza Mahkemesiyle ....2. Ağır Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suçları yönünden şahsi, hukuki ve fiili irtiba bulunmadığı anlaşılmakla; davaların birlikte yürütülmesinde yarar görülmediğinden....5. Ağır Ceza Mahkemesinin 2018/683 Esas sayılı davası ile ....2. Ağır Ceza Mahkemesinin 2016/372 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, ....5. Ağır Ceza Mahkemesinin 2018/683 E. 2018/563 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, davaların ayrı ayrı yürütülmesine, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 19/02/2019 tarihinde oy birliğiyle karar verildi.
