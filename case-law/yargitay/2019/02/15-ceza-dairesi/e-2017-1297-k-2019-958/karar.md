@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/1297 E. , 2019/958 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan, sanığın beraatına ilişkin hüküm, o yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanığın suç tarihinde, müştekinin kasiyer olarak çalıştığı markete gelerek, 1 paket sigara ve kek aldığı, bu sırada müştekinin bir başka müşteri ile ilgilendiğini gören sanığın cebinden çıkardığı 200 TL'yi müştekiden bozmasını istediği, müştekinin de zaten ödeme sırasında bu paranın bozulacağını söylemesine rağmen, sanığın ısrarı üzerine müştekinin 10 adet 20 TL parayı sanığa verdiği, sanığın da müştekinin dikkatinin dağılmasından yararlanarak aldığı 10 adet 20 TL ile elinde bulunan 200 TL parayı cebine koyduğu, sanığın iş yerinden aldıklarının bedelini ödeyerek ayrılması üzerine, olaydan şüphelenen müştekinin sanığın peşinden giderek 200 TL'yi kendisine vermediğini söylediği, bu defa sanığın, müştekiyi kamera kayıtlarını kontrol etmesi için markete geri yollayıp, bekleyeceğini söylemesine rağmen olay yerinden uzaklaştığı, müştekinin şikayeti üzerine kamera kayıtlarından sanığın kullandığı araca ulaşılarak aynı gün yakalandığı, bu surette sanığın dolandırıcılık suçunu işlediği iddia olunan somut olayda,
+Sanığın suçtan kurtulmaya yönelik soyut savunması, müşteki beyanı, güvenlik kamerası çözümleri karşısında, sanığın en başından itibaren dolandırıcılık kastı ile hareket ederek, hileli eylemlerle, müştekiyi kandırmak suretiyle haksız menfaat elde ettiği tüm dosya kapsamından anlaşıldığından, sanık hakkında 6763 sayılı Kanunun ile uzlaşma kapsamına alınan TCK 157. maddesinde düzenlenen “basit dolandırıcılık” suçundan mahkumiyeti yerine, yasal ve yeterli olmayan gerekçe ile yazılı şekilde beraat hükmü verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 19/02/2019 tarihinde oybirliğiyle karar verildi.
