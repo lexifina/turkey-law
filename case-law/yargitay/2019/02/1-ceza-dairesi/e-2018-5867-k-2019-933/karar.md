@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2018/5867 E. , 2019/933 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kardeşi kasten öldürmek, kasten öldürmek
+HÜKÜM : Patnos Ağır Ceza Mahkemesinin 04/07/2017 tarih, 2016/237 esas, 2017/74 sayılı kararı ile sanık hakkında tasarlayarak kardeşi kasten öldürme ve tasarlayarak öldürme suçlarından kurulan hükümlerin CMK'nin 280/2. maddesi gereğince kaldırılmasına,
+1- Sanığın ...'ı nitelikli öldürmek suçundan; TCK.nin 82/1-d, 53/1-2-3, 63. maddeleri uyarınca ağırlaştırılmış müebbet hapis cezası ile cezalandırılmasına,
+2- Sanığın ...'ı kasten öldürmek suçundan; TCK.nin 81/1, 53/1-2-3, 63. maddeleri uyarınca müebbet hapis cezası ile cezalandırılmasına.
+
+TÜRK MİLLETİ ADINA
+
+Bir kısım katılanlar vekilinin temyiz itirazlarının incelenmesinde; Bölge Adliye Mahkemesine ait gerekçeli kararının katılanlar vekiline 12.03.2018 tarihinde usulune uygun bir şekilde tebliğ edilmiş olmasına rağmen 5271 sayılı CMK'nin 290/1. maddesinde öngörülen 15 günlük yasal süre geçtikten sonra 21.04.2018 tarihinde hükmü temyiz etmiş olduğu anlaşıldığından, bir kısım katılanlar vekilinin temyiz isteminin REDDİNE karar verilmiştir.
+Sanık ... hakkında; maktul ...'a karşı tasarlayarak kardeşi kasten öldürme ve maktul ...'a karşı tasarlayarak kasten öldürme suçlarından kurulan mahkumiyet hükümlerinin sanık müdafii tarafından istinaf edilmesi üzerine, Erzurum Bölge Adliye 1. Ceza Dairesinin 21/02/2018 gün ve 2018/131 esas, 2018/401 sayılı kararıyla sanık hakkında kurulan hükümlere yönelik yapılan istinaf başvurusunun kabulü ile yapılan duruşmalı inceleme neticesinde; sanığın, maktul ...'ı kardeşi kasten öldürme suçundan ağırlaştırılmış müebbet hapis cezasıyla, maktul Talip Kozak'ı kasten öldürme suçlarından müebbet hapis cezası ile cezalandırılmasına dair verilen kararda bir isabetsizlik görülmemiş olduğundan; sanık müdafiinin; sanığın cezalandırılmasını gerektirir her türlü şüpheden uzak kesin ve inandırıcı deliillerin dosyada olmaması nedeniyle sanığın beraat etmesi gerktiğine, sanığın ceza ehliyeti konusunda eksik araştırma yapıldığına, sanık hakkında TCK'nin 62. maddesinin uygulanmamasının hatalı olduğuna ve vesaireye yönelen ve yerinde görülmeyen sair temyiz itirazlarının tebliğnamedeki düşünce gibi ESASTAN REDDİNE, sanık hakkında tayin olunan ceza miktarı ile tutuklu kaldığı süre dikkate alınarak sanık müdafiinin tahliye talebinin REDDİNE, 19/02/2019 gününde oy birliği ile karar verildi.
