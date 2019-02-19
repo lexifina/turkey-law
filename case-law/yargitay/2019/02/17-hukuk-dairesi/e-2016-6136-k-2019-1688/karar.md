@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2016/6136 E. , 2019/1688 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki, trafik kazası nedeniyle maddi ve manevi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kabulüne ilişkin verilen hüküm, davalı vekili tarafından yasal süresi içerisinden temyiz edilmekle dosya incelendi, gereği düşünüldü;
+-K A R A R-
+Davacı vekili, ... idaresindeki araç ile, ... idaresindeki aracın çarpışması sonucu meydana gelen kazada Hikmet idaresindeki araçta yolcu olarak bulunan ...'ın vefat ettiğini belirterek, davacı eş için 4.000,00 TL, çocuklar için 2.000,00'er TL destek tazminatının davalıdan tahsilini talep etmiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece davanın kabulü ile davacı ... için 91.145,24 TL, ... için 6.166,87 TL, ... için 23.675,62 TL, Barış için 13.319,62 TL'nin davalıdan tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan ölüm nedeniyle maddi(destekten yoksun kalma) tazminat istemine ilişkindir.
+2918 sayılı Karayolları Trafik Kanunu’nun 91/1.maddesinde, “işletenlerin, bu kanunun 85/1 maddesine göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur”, aynı yasanın 85/1 maddesinde, “bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yararlanmasına yahut bir şeyin zarara uğramasına sebep olursa, araç işletenin bu zarardan sorumlu olacağı”, aynı Yasanın 85/son maddesinde ise, “ işleten ve araç işleticisi teşebbüsün sahibi, aracın sürücüsünün veya aracın kullanılmasına katılan yardımcı kişilerin kusurundan kendi kusuru gibi sorumludur.” hükümlerine yer verilmiş, Karayolları Zorunlu Mali Sorumluluk Sigortası Genel Şartlarının A-1.maddesinde de, “sigortacı bu poliçede tanımlanan motorlu aracın işletilmesi sırasında bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına sebebiyet vermesinden dolayı 2918 sayılı Karayolları Trafik Kanunu’na göre işletene düşen hukuki sorumluluğu, zorunlu sigorta limitlerine kadar temin eder” şeklinde ifade edilmiştir.
+Yukarıda açıklanan madde hükümlerinden, zorunlu mali sorumluluk sigortasının; motorlu bir aracın karayolunda işletilmesi sırasında, bir kimsenin ölümüne veya yaralanmasına veya bir şeyin zarara uğramasına neden olması halinde, o aracı işletenin, zarara uğrayan 3. kişilere karşı olan sorumluluğunu belli limitler dahilinde karşılamayı amaçlayan ve yasaca yapılması zorunlu kılınan bir zarar sigortası türü olduğu anlaşılmaktadır.
+Buna göre, davalı ... şirketi kazaya karışan, davacıların murisi ...'ın yolcu olarak bulunduğu sigortalı aracın trafik sigortacısı (ZMSS) sıfatıyla bu aracın sebebiyet verdiği trafik kazası sonucunda oluşan zarardan, kendisine sigortalı araç sürücüsünün kusuru oranında sorumlu olacaktır.
+Somut olayda mahkemece, dosya kapsamında bulunan kusur raporu doğrultusunda sigortalı araç sürücüsü ...'ın meydana gelen kazada kusursuz olduğu belirlenmiş olmasına göre davalı ... şirketi zarardan (destekten yoksun kalma tazminatından) sorumlu tutulması yerinde görülmemiş ve bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 19/02/2019 gününde oybirliğiyle karar verildi.
