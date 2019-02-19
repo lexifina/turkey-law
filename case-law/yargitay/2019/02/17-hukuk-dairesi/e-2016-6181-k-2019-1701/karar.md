@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/6181 E. , 2019/1701 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki, trafik kazası nedeniyle maddi ve manevi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kısmen kabulüne ilişkin verilen hüküm, davalı ... vekili tarafından yasal süresi içerisinden temyiz edilmekle dosya incelendi, gereği düşünüldü;
+-K A R A R-
+Davacı vekili dava dilekçesinde, davalı sürücünün sebep olduğu kaza nedeniyle davacının yaralandığını belirterek, 1.000,00 TL iş gücü kaybı, 2.000,00 TL tedavi giderleri, 1.000,00 TL yol gideri ve 100.000,00 TL manevi tazminatın davalılardan tahsilini talep etmiştir.
+Davalılar davanın reddini savunmuşlardır.
+Mahkemece 2.591,59 TL tedavi gideri, 6.070,01 TL yol gideri, 162.239,23 TL iş gücü kaybı tazminatı ve 80.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre, davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava trafik kazası nedeniyle maddi ve manevi tazminat talebine ilişkindir.
+Manevi tazminat zenginleşme aracı olmamakla beraber, bu yöndeki talep hakkındaki hüküm kurulurken olay sebebiyle duyulan acı ve elemin kısmen de olsa giderilmesi amaçlanmalı ve bu sebeple tarafların sosyal ve ekonomik durumları ile birlikte olayın meydana geliş şekli de gözönünde tutularak, B.K.’nun 47. maddesindeki özel haller dikkate alınarak, hak ve nasafet kuralları çerçevesinde bir sonuca varılmalıdır. Zira, M.K'nun 4.maddesinde, kanunun takdir hakkı verdiği hallerde hakimin hak ve nasafete göre hükmedeceği öngörülmüştür.
+Yukarıda belirtilen hususlar, sosyal ve ekonomik durum araştırması dikkate alındığında, takdir olunan manevi tazminatın fazla olduğu görülmüş ve hakkaniyete uygun manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir.
+3-Davalı ...Ş. kazaya neden olan aracın trafik sigortacısıdır. 2918 sayılı KTK.nun 98/1, 99/1. maddeleri ile Zorunlu Mali Sorumluluk Sigorta Poliçesi Genel Şartları'nın B.2. maddesi uyarınca rizikonun, bilgi ve belgeleri ile birlikte sigortacıya ihbar edildiği tarihten itibaren 8 iş günü içinde sigortanın tazminatı ödeme yükümlülüğü bulunmakta, bu sürenin sonunda ödememe halinde temerrüt gerçekleşmektedir.Somut uyuşmazlıkta, davacı vekili tarafından davalı ... şirketine 22.07.2011 tarihinde tebliğ edilen dilekçe ile başvurulduğu anlaşıldığından, davalı ... şirketi aleyhine temerrüd tarihi olan 04.08.2011 itibaren faize hükmedilmesi gerekirken 25.08.2012 tarihinden itibaren faiz işletilmesine karar verilmesi doğru görülmemiştir.
+SONUÇ; Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2 ve 3 nolu bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...'a geri verilmesine 19/02/2019 gününde oybirliğiyle karar verildi.
