@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2017/4180 E. , 2019/1300 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada .... 1. Asliye Hukuk Mahkemesince bozmaya uyularak verilen 29/03/2016 tarih ve 2016/38-2016/328 sayılı kararın Yargıtayca incelenmesinin davalı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla,dava, 6100 sayılı Kanun'un geçici .../.... maddesi delaletiyle uygulanması gereken HUMK 3156 sayılı Kanun ile değişik 438/1 maddesi hükmü gereğince miktar veya değer söz konusu olmaksızın duruşmalı olarak incelenmesi gereken dava ve işlerin dışında bulunduğundan duruşma isteğinin reddiyle incelemenin dosya üzerinde yapılmasına karar verildikten sonra dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili adına ‘Ürün Koruma Ambalajı’ ibareli 2003/01282 tescil numaralı endüstriyel tasarım tescil belgesi bulunduğunu, anılan tasarımın ‘Kaplamalı .... Sandviç Bisküvi’ ürünlerinde kullanıldığını, bu konuyla ilgili olarak ayrıca müvekkilinin 2003/00670 sayılı faydalı modelinin olduğunu, davalının bu tasarımın aynısı sayılabilecek şekilde ‘Ambalaj’ ve ‘Ambalaj Kutu’ ibareli olarak iki ayrı tasarımı adına tescil ettirdiğini, anılan tasarımların yeni ve ayırt edici özelliği bulunmadığını ileri sürerek, hükümsüzlüklerine karar verilmesini talep etmiştir.
+Davalı vekili, tasarımların yeni ve ayırt edici olduğunu savunarak, davanın reddini istemiştir.
+Mahkemece bozma ilamına uyularak tüm dosya kapsamına göre, benimsenen bilirkişi raporunda davalı tarafın tasarımlarını davacı taraf adına tescilli 2003/670 sayılı faydalı model belgesi karşısında yenilik ve ayırt edici koşullarının sağlamadığı, iptali koşullarının oluştuğu gerekçesiyle davanın kabulüne, davalı adına kayıtlı 2005 00819 numaralı ve 2008 03746 numaralı "ambalaj" ve "ambalaj kutu" ibareli tasarımların hükümsüzlüklerine ve sicilden terkinlerine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve dava konusu tasarımların yenilik ve ayırt edicilik vasfına sahip olmadıklarının belirlenmiş bulunmasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye ...,00 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, .../02/2019 tarihinde oybirliğiyle karar verildi.
