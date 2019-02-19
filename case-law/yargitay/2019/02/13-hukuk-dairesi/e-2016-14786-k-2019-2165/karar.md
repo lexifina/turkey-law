@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2016/14786 E. , 2019/2165 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalı ile arasında İş Sağlığı ve Güvenliği Uzmanlığı Danışmanlık Sözleşmesi imzalandığını, sözleşmede belirtilen edimlerinin yerine getirilmesine rağmen davalının sözleşme gereğince düzenlenen fatura bedeli olan 7.080,00 TL'yi ödemediğini, bu nedenle davalı hakkında takip başlattığını, yapılan itiraz üzerine itirazın iptali ve takibin devamına ve %20 icra inkar tazminatına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+1-6102 sayılı TTK'nın 4. maddesine göre bir davanın ticari dava sayılabilmesi için tarafların tacir olması ve uyuşmazlığın her iki tarafın ticari işletmesiyle ilgili hususlardan doğmuş bulunması veya anılan yasa maddesinde sayılan mutlak ticari davalardan sayılması gerekir. Kanunun 5. maddesi uyarınca ticari davalarda görevli mahkeme Asliye Ticaret Mahkemesi olup, dava tarihi itibariyle de Asliye Hukuk Mahkemesi ile Asliye Ticaret Mahkemesi arasındaki ilişki görev ilişkisidir.
+Somut uyuşmazlıkta, davacı şirket, gerçek kişi tacir olan davalıdan alacağının tahsili talebi ile başlattığı takibe vaki itirazın iptalini ve inkar tazminatına karar verilmesini istemektedir. Bu durumda, davacı ile davalının tacir olduğu ve taraflar arasında düzenlenen sözleşme her iki tarafın ticari işletmesi ile ilgili olup TTK'nın 5. Maddesine göre davanın, nispi ticari dava olduğunun kabulü gerekir. Görevle ilgili düzenlemeler kamu düzenine ilişkin olup taraflar ileri sürmese dahi yargılamanın her aşamasında resen gözetilir. Görevle ilgili hususlarda kazanılmış hak söz konusu olmaz. O halde, mahkemece, Asliye Ticaret Mahkemesi’nin görevli olması nedeni ile görevsizlik kararı verilmesi gerekirken, işin esasına girilerek yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre davalının temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, (2) nolu bentte açıklanan nedenle davalının temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 19/02/2019 gününde oybirliğiyle karar verildi.
