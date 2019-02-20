@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2018/5666 E. , 2019/1211 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davacı yan tarafından dayanılan 22.02.1966 tarih ve 4 sıra, 05.10.1979 tarih ve 1 sıra, 28.01.1988 tarih ve 1 sıra T.evvel 336 tarih ve 1 sıra numaralı tapu kayıtlarının ve bu kayıtların geldi kayıtlarından olan Mayıs 1336 tarih 4 sıra, T.sani 321 tarih, 55, 56 ve 57 sıra numaralı kayıtların tesisinden itibaren tüm tedavüllerinin (oluşum nedenlerini gösterecek ve birbirini takip edecek şekilde bilgisayar ya da daktilo ile yazılı, eksiksiz olarak) ve varsa haritalarının mahalli Tapu Müdürlüğünden ve Tapu Kadastro Genel Müdürlüğü Arşiv Dairesi Başkanlığından ayrı ayrı sorulup getirtilmesi, ayrıca anılan tapu kaydının kadastro çalışmaları sırasında herhangi bir taşınmaza revizyon görüp görmediği araştırılarak; varsa ilgili taşınmazlara ait tespit tutanaklarının ve kadastro sonucu oluşmuş tapu kayıtlarının birer örneğinin getirtilerek bu dosya içine konulması,
+2- Çekişmeli taşınmazla ilgili olan ... 1. Asliye Hukuk Mahkemesi'nin 2006/325 Esas sayılı dava dosyasının getirtilerek dosya içine konulması, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 20.02.2019 gününde oybirliğiyle karar verildi.
