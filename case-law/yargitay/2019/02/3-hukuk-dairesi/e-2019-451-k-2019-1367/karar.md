@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2019/451 E. , 2019/1367 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki tazminat davasının mahkemece yapılan yargılaması sonucunda, mahkemenin görevsizliğine yönelik olarak verilen hükmün, süresi içinde davacı tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı, davalılar ile aralarında bulunan sözlü kira sözleşmesine göre, davalılara ait iki adet depoyu kiraladığını, sözleşmede kararlaştırılan 2.500.-TL kira bedelini ödediği halde 15.01.2015 tarihinde depodaki eşyaların boşaltılarak dükkanların bir başkasına kiraya verildiğini öğrendiğini, kiralananda meyve sebze komisyonculuğu işi yaptığını, davalıların haksız eylemleri nedeniyle sezon boyunca elde edeceği kardan mahrum kaldığını belirterek 10.000.-TL maddi tazminatın davanın açıldığı günden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
+Davalılar, cevap dilekçesi sunmamışlardır.
+Mahkemece, davanın görev yönünden reddine, Asliye Hukuk Mahkemesi'nin görevli bulunduğuna karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
+1-) 01.10.2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun 4/1-a maddesinde, Sulh Hukuk Mahkemeleri, dava konusunun değer veya tutarına bakılmaksızın; kiralanan taşınmazların, 9/6/1932 tarihli ve 2004 sayılı İcra ve İflas Kanun'una göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davaları görürler, hükmüne yer verilmiştir.
+Somut olayımızda; Davacı dava dilekçesinde, davalılar ile aralarında sözlü kira sözleşmesi bulunduğunu bildirerek tazminat isteminde bulunduğuna göre dava, kira sözleşmesinden kaynaklanmaktadır. Dava tarihi olan 18.01.2016 tarihinde yürürlükte olan HMK. 4/1-a maddesi gereğince dava değerine bakılmaksızın davaya bakma görevi Sulh Hukuk Mahkemesi'ne aittir.
+Hal böyle olunca, mahkemece işin esasına girilerek sonucuna uygun bir karar verilmesi gerekirken, yazılı şekilde görevsizlik kararı verilmesi usul ve yasaya aykırı olup bozmayı gerektirir.
+2- Bozma nedenine göre sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davacı yararına BOZULMASINA, ikinci bentte açıklanan nedenle davacı tarafın diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK. nun 440. maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 20.02.2019 gününde oy birliğiyle karar verildi.
