@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/5063 E. , 2019/1223 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı ..., ... İlçesi ... Köyü çalışma alanında bulunan ve 1990 yılında yapılan kadastro çalışmaları sırasında tescil harici bırakılan taşınmaz bölümü hakkında irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak tescil istemiyle dava açmıştır. Mahkemece verilen önceki tarihli karar, Dairemizin 25.04.2013 tarih, 2013/2197 Esas, 2013/4438 Karar sayılı bozma ilamı ile; “kadastro tutanağı düzenlenmeyen tescil harici yerler hakkında mülkiyet hakkının kullanılmasını süre yönünden sınırlayan bir düzenleme bulunmadığından, davanın esasına girilerek karar verilmesi” gereğine değinilerek bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda, davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 20.02.2019 gününde oybirliği ile karar verildi.
