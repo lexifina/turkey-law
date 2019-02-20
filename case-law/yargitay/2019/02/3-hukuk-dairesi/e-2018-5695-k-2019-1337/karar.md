@@ -1,0 +1,7 @@
+3. Hukuk Dairesi 2018/5695 E. , 2019/1337 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali ve kiralananın tahliyesi davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hüküm, süresi içinde davalı tarafından temyiz edilmiştir. Her ne kadar davalı vekili 25.09.2018 tarihli dilekçesinde temyiz incelemesinin duruşmalı olarak yapılmasını talep etmiş ise de; HUMK. nun 435/7 ve 438/1. maddeleri gereğince temyiz edilen kararın duruşmalı incelenmesi temyiz dilekçesi ile istenilmelidir. Temyiz eden, süresinde verdiği dilekçesinde bu yönde bir istemde bulunmamış olup, sonradan verilen ek dilekçe ile incelemenin duruşmalı yapılması istenilemeyeceğinden; duruşma isteğinin reddi ile temyiz incelemesinin evrak üzerinde yapılmasına karar verilerek dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, 18.467.00 TL bakiye temyiz harcının temyiz edene yükletilmesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içerisinde karar düzeltme yolu açık olmak üzere, 20.02.2019 tarihinde oy birliğiyle karar verildi.
