@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2016/1498 E. , 2019/4606 K.
+
+"İçtihat Metni"MAHKEMESİ : İstanbul(Kapatılan) 3.Fikrî ve Sınaî Haklar Ceza Mahkemesi
+SUÇ : 5846 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+UYAP ortamında yapılan araştırmada sanık adına başka dosya kaydının çıkmaması nedeniyle, tebliğnamedeki (1) numaralı bozma görüşüne iştirak edilmemiştir.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1- 29.03.2013 tarihli arama ve el koyma tutanağına göre, sanığa ait matbaada yapılan aramada, çalışır vaziyetteki makinede basımda bulunan formalar ile aralarında Yayıncılar meslek birliğinin hak sahibi olduğu eserlere ait formaların da bulunduğu toplam 12.700 adet kitap forması, 78 adet değişik kitaplara ait metal baskı kalıbı ile 2 adet aydınger kalıp ele geçirilmesi ve 19.07.2013 tarihli bilirkişi raporuna göre, sanığın işyerinde ele geçirilen ürünlerin korsan kitap üretim ve satışına istinaden hazır edilme aşamasında iken elde edilen ürünler olduğunun belirtilmesi; formaların kesimi yapılıp ciltlemesi tamamlandığında kitap şeklinde yayınlanabilecek nitelikte olması ve suça konu ürünlerin henüz kesimi yapılıp ciltlemesinin gerçekleşmediğinin anlaşılması karşısında, süreli olmayan yayınlarda bandrol yükümlülüğüne aykırılık veya bandrolsüzlük suçunun oluşabilmesi için eserin tamamının ya da anlamlı bir kısmının çoğaltılıp satışa arz edilmesi, satılması, dağıtılması gibi kanunda tadadi olarak belirtilen eylemlerin somut olayda tamamlanmadığı ve suçun teşebbüs aşamasında kaldığı gözetilmeden yazılı şekilde hüküm kurulması,
+2- Tekerrüre esas alınan mahkumiyetin infazından itibaren TCK'nun 58/2-b maddesinde öngörülen 3 yıllık süre geçtikten sonra isnat olunan suçun işlendiği, dolayısıyla tekerrür koşullarının oluşmadığı dikkate alınmadan, yazılı şekilde hapis cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine karar verilmesi,
+3-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nun 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye kısmen uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 20.02.2019 tarihinde oy birliğiyle karar verildi.
