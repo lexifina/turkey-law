@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2014/45413 E. , 2019/2625 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Silahla tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanık ...'nin yalnızca hakkında silahla tehdit suçundan kurulan mahkumiyet hükmünü temyiz ettiği belirlenerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Sanığın, öncelikle kardeşleri ... ve ...'nin kendisine saldırdığını beyan etmesi karşısında, olayın çıkışı ve gelişimi üzerinde durularak haksız tahrik hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+Kanuna aykırı ve sanık ...'nin temyiz nedenleri yerinde görüldüğünden, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 20/02/2019 tarihinde oybirliğiyle karar verildi.
