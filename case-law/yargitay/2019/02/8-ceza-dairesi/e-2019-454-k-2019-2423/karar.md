@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2019/454 E. , 2019/2423 K.
+
+"İçtihat Metni"
+
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 21.12.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca mahkumiyetine dair; ADANA 23. Asliye Ceza Mahkemesinin 24.06.2015 gün ve 2015/405 esas, 2015/687 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında açıklanan hükümde, CMK.nun 231/11. madde ve fıkrasına aykırı olarak hapis cezasının paraya çevrilmesine karar verilmesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosyada mevcut ekspertiz raporu içeriğinde, suça konu tabancanın; ses ve gaz fişeklerini istimal etmek üzere imal edilmiş olduğu, namlu içersinde gaz dağılımını temin eden gaz ayırıcı parçasının bulunmadığı, namlunun boru tipi bir namlu özelliğinde olduğu, bu haliyle de 9 mm. çapında ses fişeklerinin yanı sıra, bu fişeklerin uç kısmına uygun çapta kurşun, metal bilye veya benzeri cisimler takılarak tadil edilmiş yasak niteliği haiz fişekleri atabildiğinin belirtilmesi ve olayda özel nitelikte fişek ele geçmemiş olması, teknik özelliklerinde sonradan değişiklik yapıldığını gösterir nitelikte herhangi bir bulgu ve emarenin olduğuna dair görüşe de yer verilmediğinin anlaşılması karşısında; silahın üretim izni verilen orijinal haline göre bilye geçişine imkan verecek şekilde gaz ayırıcı parçasının tadil edilip edilmediğine dair alınacak bir rapor ile 6136 sayılı Yasa kapsamında kalıp kalmadığı hususu kesin olarak saptanarak sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik araştırma ile yazılı biçimde hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 20.02.2019 gününde oybirliğiyle karar verildi.
