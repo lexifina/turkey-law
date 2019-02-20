@@ -1,0 +1,8 @@
+2. Ceza Dairesi 2019/485 E. , 2019/3099 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, başkasına ait kimlik veya kimlik bilgilerini kullanma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Başkasına ait kimlik veya kimlik bilgilerinin kullanılması suçu yönünden katılan sıfatını alabilecek surette suçtan zarar gördüğü anlaşılan mağdur ...’un 5271 sayılı CMK'nın 260/1. maddesi uyarınca yasa yollarına başvurma hakkının bulunduğu, mağdurun, sanık hakkında açılan davadan haberdar edilmediği ve davaya katılabilmesi için olanak tanınmadığının anlaşılması karşısında; yokluğunda hüküm verilen mağdur ...’a aynı Kanun'un 35/2. maddesi uyarınca hükmün tebliğinin gerektiği gözetilerek, gerekçeli hükmün mağdura usulüne uygun olarak tebliğ edilmesi, tebligat belgesi ve sunması halinde temyiz dilekçesi eklenerek ve ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE, 20/02/2019 gününde oybirliğiyle karar verildi.
