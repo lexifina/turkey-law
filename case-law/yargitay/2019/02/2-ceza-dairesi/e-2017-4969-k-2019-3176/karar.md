@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2017/4969 E. , 2019/3176 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Sanık hakkında konut dokunulmazlığını bozma suçundan kurulan hükmün incelenmesinde;
+Bozma üzerine yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükmün istem gibi ONANMASINA,
+2- Sanık hakkında hırsızlık suçundan kurulan hükmün incelenmesinde;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın hırsızlık suçunu işledikleri site içerisinde, temyiz dışı sanıkla birlikte, çaldıkları paralarla, eksiksiz olarak yakalandıklarının anlaşılması karşısında, hırsızlık suçunun teşebbüs aşamasında kaldığı gözetilerek hakkında TCK'nın 35. maddesinin uygulanması gerektiği halde yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün istem gibi BOZULMASINA, 20/02/2019 gününde oybirliğiyle karar verildi.
