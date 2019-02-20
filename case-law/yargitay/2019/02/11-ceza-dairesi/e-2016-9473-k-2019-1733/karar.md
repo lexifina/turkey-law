@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/9473 E. , 2019/1733 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanunu'na muhalefet
+HÜKÜM : Beraat
+
+1- Sanık hakkında 2009 takvim yılına ait defter ve belgeleri yapılan tebligata rağmen süresinde ibraz etmediği iddiasıyla açılan kamu davasında; defter ve belgeleri ibraz etmeme suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, defter ve belgeleri saklama sorumluluğunun kendi rızası ile vergi mükellefi olan sanığa ait olduğu, 213 sayılı Yasanın 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere beş yıl saklama ve istenildiğinde ibraz etme zorunluluğunun bulunduğu; somut olayda, mükellefiyetin 30.04.2010 tarihinde re'sen terkin edildiğinden işyerinin faaliyette bulunmaması nedeniyle, 11.10.2012 tarih ve AGB- A-763/224- 125 sayılı isteme yazısının, sanığın MERNİS adresinde bizzat sanığa 22 Ekim 2012 tarihinde tebliğ edilmesine karşın, 15 günlük yasal sürede istenilen defter ve belgelerin ibraz edilmediği anlaşılmakla, sanığın unsurları itibarıyla oluşup sübuta eren atılı suçtan mahkumiyeti yerine, hatalı gerekçe ile beraatine karar verilmesi,
+2- Defter ve belgeleri ibraz etmeme suçunda, suç tarihinin ibraz için verilen 15 günlük yasal sürenin bitimini izleyen tarih olduğu dikkate alındığında, "07.11.2012" olan suç tarihinin gerekçeli karar başlığına "2012" şeklinde eksik yazılması,
+Yasaya aykırı, katılan vekilinin temyiz talepleri bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 20.02.2019 tarihinde oy birliği ile karar verildi.
