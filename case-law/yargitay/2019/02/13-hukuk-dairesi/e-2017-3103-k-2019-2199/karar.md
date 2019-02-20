@@ -1,0 +1,5 @@
+13. Hukuk Dairesi 2017/3103 E. , 2019/2199 K.
+
+"İçtihat Metni"Asıl davada; davacı ... ile davalılar 1-..., 2-..., 3-..., 4-..., 5-... vekilleri Avukat ..., Avukat ... ... Birleşen davada; davacılar 1-..., 2-..., 3-..., 4-... vekilleri Avukat ..., Avukat ... ... ile davalılar 1-..., 2-... aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 10.04.2015 tarih ve 2013/70-2015/59 sayılı hükmün Dairemizin 08.12.2016 tarih ve 2015/31611-2016/22998 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde asıl dava davacısı-birleşen dava davalısı ... tarafınca kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+K A R A R
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK.nun 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE ve aynı kanunun 442.maddesi hükmünce 380,00 (üçyüzseksen) TL para cezası ile aşağıda dökümü yazılı 27,10 TL. kalan harcın karar düzeltme isteyene yükletilmesine, 20/02/2019 gününde oybirliğiyle karar verildi.
