@@ -1,0 +1,21 @@
+17. Ceza Dairesi 2017/5973 E. , 2019/2020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçlarından verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Sanık hakkında katılanlar ... ve ...'e yönelik mala zarar verme suçundan mahallinde zamanaşımı süresi içinde işlem yapılması mümkün görülmüştür.
+I-Sanık hakkında katılanlar ... ve ...'e yönelik hırsızlık eylemi sebebiyle kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanığın mükerrirliğine esas alınan Osmaniye 3. Asliye Ceza Mahkemesinin 2012/139 Esas ve 2012/271 Karar sayılı kararının neticesinde verilen mahkumiyet hükmünde, sanık hakkında yaş küçüklüğü nedeniyle 5237 sayılı TCK’nun 31/3. maddesinin uygulanmış olması karşısında; aynı Kanun'un 58. maddesinin 5. Fıkrası gereğince, anılan maddenin 6. ve 7. fıkralarının uygulanamayacağının gözetilmemesi,
+2-T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında kurulan hükümden tekerrür uygulanmasına ilişkin kısmının çıkartılması ile T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olmasından kaynaklanan zorunluluk nedeniyle; "TCK'nun 53. maddesinin uygulanmasına ilişkin olan tüm kısımların" hükümden çıkartılması ile yerine "TCK'nun 53. maddesinin Anayasa Mahkemesinin 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı da gözetilmek suretiyle uygulanmasına" cümlesi eklenmek suretiyle, usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA,
+II-Sanık hakkında müşteki ...'a yönelik hırsızlık eylemi sebebiyle kurulan hükme yönelik temyiz talebinin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde usul ve yasaya aykırılık bulunmadığı anlaşıldığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Açıkta park halindeki motosiklet hırsızlığı eylemi nedeniyle sanık hakkında TCK'nun 142/1-e maddesinin uygulanması gerekirken, aynı Yasa'nın 141/1. maddesi ile uygulama yapılması,
+2-Sanığın mükerrirliğine esas alınan Osmaniye 3. Asliye Ceza Mahkemesinin 2012/139 Esas ve 2012/271 Karar sayılı kararının neticesinde verilen mahkumiyet hükmünde, sanık hakkında yaş küçüklüğü nedeniyle 5237 sayılı TCK’nun 31/3. maddesinin uygulanmış olması karşısında; aynı Kanun'un 58. maddesinin 5. fıkrası gereğince, anılan maddenin 6. ve 7. fıkralarının uygulanamayacağının gözetilmemesi,
+3-T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 5320 sayılı Yasa'nın 8/1. maddesinin yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca sanığın kazanılmış hakkının gözetilmesine, 20.02.2019 tarihinde oy birliğiyle karar verildi.
