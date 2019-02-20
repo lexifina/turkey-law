@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2018/4246 E. , 2019/1337 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... .... Asliye Ticaret Mahkemesi’nce bozmaya uyularak verilen 22/05/2018 tarih ve 2017/742-2018/469 sayılı kararın Yargıtayca incelenmesinin davalı vekili tarafından istenildiği ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, ... ile yapılan işletme hakkı devir sözleşmesinin 7.1, 7...., 7...., 7.4, .../1, .../... maddeleri uyarınca dağıtım tesislerinin mülkiyetinin ve mülkiyetten gayri ayni haklardan doğan idari ve hukuki ihtilafların ...'a devredildiği, dağıtım faaliyetlerinin ... tarafından yürütüldüğü dönemde bu faaliyetin yürütülmesi amacıyla gerçekleştirilen her türlü iş ve işlemlerin bütün sorumluluğunun ...'a ait olduğu, ... tarafından yürütülmüş bulunan bu faaliyetler nedeniyle üçüncü kişiler tarafından ileri sürülebilecek her türlü talebin muhatabının ... olduğunun öngörüldüğünü, davalının İHDS öncesinde dava dışı ... Orman İşletmesi Müdürlüğü ile 04.04.2002 tarihinde yaptığı protokol kapsamında yapması gereken ödemeleri yapmaması nedeniyle dava dışı işletmeye 18.06.2010 tarihinde toplam 68.390,... TL'nin müvekkili tarafından ödendiğini, bunun yanında, 01.....2009 tarihinde 321,00 TL temyiz harcı ve 29.08.2009 tarihinde 760,30 TL onama harcı ödenmiş olduğunu ileri sürerek, bu miktarların ödeme tarihlerinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava istemiştir.
+Davalı vekili, davanın husumet, zamanaşımı ve esas yönünden reddini savunmuştur.
+Mahkemece, uyulan bozma ilamı ve tüm dosya kapsamına göre, davacı tarafından işbu davaya dayanak yapılan davadaki temyiz ve onama harcına ilişkin herhangi bir ödeme belgesi ibraz edemedikleri gerekçesiyle, davanın kısmen kabulü ile 68.390,... TL’nin dava tarihinden itibaren avans faizi ile davalıdan tahsiline, fazlaya ilişkin istemin reddine karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin bütün temyiz itirazları yerinde değildir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı bakiye ....503,81 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, 20/02/2019 tarihinde oybirliğiyle karar verildi.
