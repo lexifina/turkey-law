@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/18875 E. , 2019/2194 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+K A R A R
+Davacı, davalının gayrimenkul komisyoncusu olduğunu, 09/06/2008 tarihli sözleşme gereğince taşınmazlarını sattığını, davalının satıştan sonra sözleşme gereğince ödemesi gereken paradan 5.000,00 TL eksik ödediğini ve bu hususta başlatılan icra takibine itiraz ettiğini belirterek itirazın iptaline karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davacının davasının reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dava, taraflar arasında imzalanan tellallık hizmeti gereği davalı tarafça satılan taşınmazlara ilişkin eksik ödenen bedelin tahsili istemi ile başlatılan takibe vaki itirazın iptalidir.
+Görev konusu kamu düzenine ilişkin olup, resen gözetilir. Görev konusunda kazanılmış hak olmaz. 6502 Sayılı Tüketicinin Korunması Hakkında Kanunun 3.maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73. maddesi bu kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağını öngörmüştür.
+Bir hukuki işlemin sadece 6502 Sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığı tüketici mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir.
+Somut olayda; davalı simsar olup bu hukuki işlem içerisinde davacı tüketici konumundadır. Bu nedenle taraflar arasındaki hukuki ilişkinin tüketici işlemi olduğunun kabulü gerekir. Bu noktada dikkate alınması gereken tarih dava tarihi olup, dava tarihi itibari ile uyuşmazlığa konu hususun 6502 sayılı Tüketici Kanununda açıkça yer alması karşısında davaya bakmaya Tüketici Mahkemesinin görevli olduğunun kabulü gerekirken davaya Genel Mahkeme sıfatı ile bakılması usul ve yasaya aykırıdır. O halde, mahkemece, o yerde müstakil tüketici mahkemesi varsa görevsizlik kararı verilmesi, müstakil tüketici mahkemesi yoksa Tüketici Mahkemesi sıfatıyla yargılama yapılması gerekirken, yazılı şekilde karar verilmesi bozma nedenidir.
+2-Bozma nedenine göre davacının diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, (2) numaralı bentte yazılı nedenlerle davacının diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 20/02/2019 gününde oybirliğiyle karar verildi.
