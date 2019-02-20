@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/14840 E. , 2019/1392 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile .... İl Özel İdaresi adına .... Büyükşehir Belediye Başkanlığı adına Av.... arasındaki dava hakkında .... İş Mahkemesi'nden verilen 02/06/2015 tarih 2013/1557-2015/988 sayılı hükmün davalı Kurum .... Büyükşehir Belediye Başkanlığı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+02.06.2015 tarihinde yürürlüğe giren 6360 sayılı On Dört İlde Büyükşehir Belediyesi ve Yirmi Yedi İlçe Kurulması ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanunun 1. maddesinin 5. fıkrası gereği davalı ... İdaresinin tüzel kişiliğinin kalkmış olması nedeniyle, Mahkemece .... Valiliğinden sigortalının çalıştığı birimin hangi kamu kurum kuruluşuna devredildiğine ilişkin kayıt ve belgeler ile buna ilişkin devir protokolünün celbinin sağlanması,gelen cevabın eklenerek Dairemize geri gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 20.02.2019 gününde oybirliğiyle karar verildi.
