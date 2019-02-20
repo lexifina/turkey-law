@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/18435 E. , 2019/1024 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dernekler kanununa muhalefet, hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Bursa Cumhuriyet Başsavcılığınca düzenlenen iddianame ile sanık hakkında katılan Dernekler Kanunu'nun 32 d- j-k maddelerinde düzenlenen suçları işlediğinden bahisle cezalandırılması talep edilmiş olmasına rağmen, mahkemece yapılan yargılama sonucunda bu suç yönünden herhangi bir karar verilmediği anlaşılmış ise de; ayrıntıları Yargıtay Ceza Genel Kurulunun 08.12.2015 tarih ve 2015/1-640 E. - ,2015/496 K. sayılı kararında belirtildiği üzere; sanık hakkında iddianameyle dava açıldıktan sonra hüküm verilmesinin unutulması durumunda, ortada temyize konu olabilecek bir hüküm bulunmadığından, bu eksikliğin bozmaya konu edilmesi mümkün olmayıp, karara bağlanmayan iddiayla ilgili zaman aşımı süresi içerisinde mahallinde her zaman hüküm kurulması mümkün görülmüştür.
+Sanığın Sivil Diyalog Derneği Yönetim Kurulu başkanı olduğu, Dernek harcamalarının dernek faaliyetleriyle ilişkilendirilememesi harcamalara ait yönetim kurulu kararı alınmaması, hibe sözleşmeleri kapsamında derneğe verilen yardım tutarıyla dernek harcamaları arasında fark bulunması nedeniyle 5253 sayılı Dernekler Kanunun 32/f maddesi hükmü yollamasıyla üzerine atılı TCK'nun 155/2 maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanık savunması, bilirkişi raporu ve dosya kapsamından; sanığın suç kastıyla hareket ederek üzerine atılı suçu işlediğine dair mahkumiyete yeter kesin ve inandırıcı delil bulunmadığı anlaşılmakla; bu gerekçeye dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 20.02.2019 tarihinde oybirliğiyle karar verildi.
