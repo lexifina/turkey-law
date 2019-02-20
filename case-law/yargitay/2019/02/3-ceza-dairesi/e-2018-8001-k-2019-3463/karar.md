@@ -1,0 +1,18 @@
+3. Ceza Dairesi 2018/8001 E. , 2019/3463 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Beraat, mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Sanık ... hakkında mağdur ...'e karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Sanığın yokluğunda verilen hükmün, 24.04.2012 tarihli celsede savunması alınırken bildirdiği, dosyada bilinen son adresine tebliğe çıkartıldığı ve 04.05.2015 tarihinde usulüne uygun şekilde sanığa "bizzat" tebliğ edildiği, 05.10.2015 tarihli vekaletnameye istinaden sanık müdafiinin 1412 sayılı CMUK'un 310/1. maddesinde öngörülen bir haftalık yasal süreden sonra 06.10.2015 tarihinde hükmü temyiz ettiği anlaşılmakla, sanık müdafiinin eski hale getirme ve buna bağlı olarak temyiz isteminin 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'un 317. maddesi uyarınca isteme aykırı olarak REDDİNE,
+2)Sanık ... hakkında mağdur ...'a karşı kasten yaralama suçundan kurulan beraat hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Sanık müdafiinin bir sebebe dayanmayan temyiz dilekçesine göre, temyiz isteminin hükmün gerekçesine yönelik bulunmadığı gibi beraat kararını temyizde de hukuki yararı olmadığından sanık müdafiinin temyiz isteminin 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’un 317. maddesi uyarınca istem gibi REDDİNE,
+3)Sanıklar ... hakkında katılan ...'a karşı tehdit, sanık ... hakkında katılan ...'a karşı kasten yaralama suçundan kurulan beraat hükümlerine yönelik sanıklar müdafiinin vekalet ücreti ile sınırlı temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Avukatlık Asgari Ücret Tarifesinin 13/5. maddesi uyarınca beraat eden ve kendisini vekille temsil ettiren sanıklar lehine hazine aleyhine vekalet ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten 6723 sayılı Kanun’un 33. maddesi ile değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, hüküm fıkrasına “Beraatine karar verilen ve kendisini vekil ile temsil ettiren sanıklar lehine karar tarihi itibariyle yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen 1500 TL maktu vekalet ücretinin Hazineden tahsili ile sanıklara verilmesine” cümlesinin eklenmesi suretiyle hükümlerin DÜZELTİLEREK ONANMASINA,
+4)Sanık ... hakkında katılan ...’a karşı kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik sanık müdafiinin temyiz itirazlarının incelenmesinde;
+UYAP sisteminden alınan güncel nüfus kayıt örneğine göre, sanığın mahkemenin hüküm tarihinden sonra, temyiz inceleme tarihinden önce “10.07.2018” tarihinde öldüğünün anlaşılması karşısında, bu durumun mahkemesince araştırılarak, kamu davasının 5237 sayılı TCK'nin 64/1. maddesi uyarınca düşürülüp düşürülmeyeceğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanun’un 33. maddesi ile değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 20.02.2019 gününde oy birliğiyle karar verildi.
