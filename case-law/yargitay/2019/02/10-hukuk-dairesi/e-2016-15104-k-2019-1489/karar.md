@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/15104 E. , 2019/1489 K.
+
+"İçtihat Metni"
+SGK Başkanlığı adına Av. ... ile 1-... 2-....Teks. İnş. San. ve Tic. Ltd. Şti. adına Av. ... 3-... adına Av. ... 4-... aralarındaki dava hakkında .... İş Mahkemesinden verilen 19.07.2016 günlü ve 2011/154 E. - 2016/188 K. sayılı hükmün, davacı Kurum ve davalılardan ... vekilleri ile ... ve ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+Davalı ... vekili tarafından 29.07.2016 tarihli temyiz dilekçesi verilirken nispi temyiz karar harcı ve temyiz başvuru harcı yatırılması gerekirken, maktu temyiz karar harcı yatırılmak suretiyle temyiz harcının eksik tahsil edildiğinden, davalıya temyiz harcının yatırılması için yedi günlük kesin süre tanınarak, bu süre içerisinde tamamlanması veya ödenmesi, aksi halde temyizden vazgeçmiş sayılacağı temyiz edene yöntemince ve yazılı olarak bildirilmesi ve çıkartılan muhtıraya rağmen temyiz harcının tamamlanmaması halinde temyiz isteğinin reddi hususunda bir karar verilerek yöntemince tebliğ edildikten sonra, bu karar yönünden temyiz süresi geçtikten sonra, temyizin süresinde yapıldığı sonucuna varıldığı takdirde doğrudan geri gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazın bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 20.02.2019 gününde oybirliğiyle karar verildi.
