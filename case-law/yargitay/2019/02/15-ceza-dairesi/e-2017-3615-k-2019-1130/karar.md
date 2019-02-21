@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/3615 E. , 2019/1130 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 50/1-a ve 52/2-4 maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, infaz koruma memuru olarak görev yaptığı cezaevinden tahliye olan şikayetçiler ... ve ...’in koğuş arkadaşlarına hediye olarak verilmek üzere, şikayetçi ...’in çalışanından teslim aldığı bir karton sigarayı mahkumlara dağıtmayıp uhdesinde tutarak haksız yarar sağladığı, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Sanığın, bir hizmet ilişkisi kapsamında suça konu malı teslim almayıp, görevi olmadığı halde, şikayetçilere yardımcı olmak maksadı ile söz konusu sigaraları kabul etmesi karşısında, sanığın suça konu sigaraları teslim edeceği kişilere vermeyerek mal edinmesi şeklinde sübut bulan eyleminin, TCK 155/1. madde kapsamında düzenlenen güveni kötüye kullanma suçunu oluşturduğu, bu suçun soruşturulması ve kovuşturulmasının şikayete tabi olduğu, şikayetçilerin yargılama süresince sanıktan şikayetçi olmadıkları dikkate alındığında, sanık hakkında güveni kötüye kullanma suçundan şikayet yokluğu nedeni ile düşme kararı verilmesi gerekirken, suç vasfında hataya düşülerek yazılı şekilde hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine hükmedilmesi,
+Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak 5271 sayılı CMK’nın 223/8. maddesi gereğince sanık hakkında açılan kamu davasının şikayet yokluğu nedeniyle DÜŞMESİNE, 21.02.2019 tarihinde oybirliğiyle karar verildi.
