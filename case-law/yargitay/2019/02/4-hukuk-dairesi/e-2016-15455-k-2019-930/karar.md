@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/15455 E. , 2019/930 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 02/04/2012 gününde verilen dilekçe ile haksız eylemden kaynaklanan manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 18/11/2014 günlü kararın ve anılan kararın davalı tarafından temyizi üzerine yerel mahkemece davalının temyiz isteminin süre yönünden reddine dair verilen 05/10/2016 günlü ek kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Hükmü temyiz eden tarafa kararın tebliğ edildiği tarih ile temyiz dilekçesinin mahkemeye verildiği tarih arasında yasada öngörülen temyiz süresi geçmiştir. Mahkemece bu yön belirlenmek suretiyle verilen temyiz isteminin reddine ilişkin kararda bir isabetsizlik bulunmamaktadır. Bu nedenle yerinde olmayan temyiz itirazlarının reddi ile temyiz isteminin reddine ilişkin hükmün ONANMASINA ve aşağıda yazılı onama harcının davalıya yükletilmesine, peşin alınan hacın bundan mahsubuna 21/02/2016 gününde oy birliğiyle karar verildi.
