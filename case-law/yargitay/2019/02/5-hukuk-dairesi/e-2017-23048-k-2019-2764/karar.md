@@ -1,0 +1,19 @@
+5. Hukuk Dairesi 2017/23048 E. , 2019/2764 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekili ile davalı ... tarafından verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, davacı idare vekili ile davalılardan ... tarafından temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor hüküm kurumaya elverişli değildir. Şöyle ki;
+1)Dava konusu ...... Mahallesi, 117 ada 12 parsel sayılı taşınmaz arsa niteliğindedir. Kamulaştırma Kanununun 11/1-g maddesine göre arsa niteliğindeki taşınmazlara değer biçilirken dava konusu taşınmaz ile ......in zaruret olmadıkça yakın bölgelerde ve benzer ...... olması ve değerlendirme tarihine yakın satışların ...... alınması gerekir.
+Aynı kamulaştırma kapsamında ve Dairemizin 2016/17645 Esas sayılı ilamı ile denetimden geçen ...... Asliye Hukuk Mahkemesinin 2015/629 Esas sayılı dava dosyasında incelenen dava konusu ...... mahallesi, 117 ada 12 parsel taşınmazın ......sine 23.07.2015 değerlendirme tarihi itibariyle 450,00-TL değer biçildiği halde, dava konusu taşınmazın ......sine 10.02.2016 değerlendirme tarihi itibariyle 916 TL/m2 değer biçilmesi nedeniyle rapor inandırıcı ve hükme esas alınacak nitelikte değildir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer ...... satışları bildirmeleri için imkan tanınması, lüzumu halinde resen ...... celbi yoluna gidilmesi ve bu ......lere göre değer biçilmesi için yeniden oluşturulacak bilirkişi kuruluyla keşif yapılıp, dava konusu taşınmaz ve ...... alınacak taşınmazların şehir halihazır haritasında birbirlerine ve resmi kurumlara mesafeleri de gösterilip, dava konusu taşınmazın değerlendirme tarihi itibariyle ve ...... taşınmazların bilirkişilerce değerlendirmeye esas alınan satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi olduğu ilgili ...... Müdürlüğünden ayrı ayrı sorulup, değerlendirmenin yapıldığı yıl itibari ile dava konusu taşınmaz ile hükme esas alınan bilirkişi raporunda ...... kabul edilen taşınmazların. ...... ...... Komisyonu tarafından resen belirlenen emlak vergisine esas olan m² değerlerinin, ilgili ......Dairesinden araştırılıp, bilirkişi raporu denetlenerek sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2)Dava tarihi olan 2016 yılı itibari ile taşınmaz üzerinde bulunan ağaçların yaş ve cinslerine göre, maktu değerlerini gösterir resmi veriler İlçe Tarım ve Orman Müdürlüğünden getirtilip, rapor denetlenmeden eksik inceleme ile ağaç bedeline hükmedilmesi,
+Doğru olmadığı gibi;
+3)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle davacı idare vekili ile davalılardan ...'in temyiz isteminin kabulü ile BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının ...... irad kaydedilmesine, 21/02/2019 gününde oybirliğiyle karar verildi.
