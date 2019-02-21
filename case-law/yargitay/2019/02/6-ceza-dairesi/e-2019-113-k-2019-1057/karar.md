@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2019/113 E. , 2019/1057 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Nitelikli yağma, mala zarar verme
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddine, istinaf başvurusunun esastan reddine
+
+... 18. Ağır Ceza Mahkemesinin 29.05.2018 gün, 2018/175 Esas ve 2018/258 Karar sayılı ilamı ile sanık ... hakkında mala zarar verme ve nitelikli yağma suçundan verilen mahkumiyet hükümlerine karşı, sanık savunmanının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 28.09.2018 gün, 2018/2870 Esas ve 2018/1858 Karar sayılı "Düzeltilerek İstinaf başvurusunun esastan reddine'' dair kararına karşı, sanık ... savunmanının usulüne uygun olarak açılan temyiz davaları üzerine, temyiz dilekçelerinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+I- Sanık ... hakkında mala zarar verme suçundan kurulan hükmün temyiz incelemesinde;
+Sanık hakkında mala zarar verme suçu nedeniyle, yerel Mahkemece TCK'nin 151/1, 62/1, 53, 58. maddeleri uyarınca verilen 3 ay 10 gün hapis cezasına karşı yapılan istinaf başvurusu esastan red edilmekle, hüküm TCK'nin 286/2. maddesi uyarınca kesinleşmiş olup temyizi olanaklı bulunmadığından, sanık ... savunmanının bu yöndeki istemlerinin CMK'nin 298. maddesi uyarınca REDDİNE,
+II- Sanık ... hakkında yakınan ...'e karşı nitelikli yağma suçundan kurulan hükmün temyiz incelemesine gelince;
+Toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin yargılama giderleri yönünden "Düzeltilerek İstinaf başvurusunun esastan reddine'' dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz isteminin CMK'nin 302/1. maddesi uyarınca esastan reddi ile ... Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 28.09.2018 gün, 2018/2870 Esas ve 2018/1858 Karar sayılı "Düzeltilerek İstinaf başvurusunun esastan reddine'' dair hükmünün tebliğnameye uygun olarak ONANMASINA, 21.02.2019 tarihinde oy birliğiyle karar verildi.
