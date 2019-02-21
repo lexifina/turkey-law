@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2016/11108 E. , 2019/935 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 08/01/2015 gününde verilen dilekçe ile kişilik haklarına haksız saldırıdan kaynaklanan maddi ve manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; maddi tazminat davasının reddine, manevi tazminat davasının kısmen kabulüne dair verilen 05/05/2016 günlü kararın Yargıtayca incelenmesi davacı vekili ve davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle "davalının çektiği mesajlardaki hakaret içeren sözlerinin, davacının kişilik haklarına saldırı oluşturmuş olmasına göre" sonucu itibarıyla doğru olan hükmün taraflar yönünden ONANMASINA ve aşağıda yazılı onama harcının 44,40 TL'sinin davacıya, 547,00 TL'sinin de davalıya yükletilmesine, peşin alınan harçların bundan mahsubuna 21/02/2019 gününde oy birliğiyle karar verildi.
