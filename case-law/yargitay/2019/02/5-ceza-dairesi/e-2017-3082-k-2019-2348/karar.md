@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2017/3082 E. , 2019/2348 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Zimmet
+HÜKÜM : Eylemin icrai davranışla görevi kötüye kullanma suçunu oluşturduğunun kabulüyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Köy muhtarı olan sanık hakkında iddianame yerine geçen görevsizlik kararı ile zimmet suçundan kamu davası açıldığı, 3628 sayılı Yasanın 17 ve 18. maddelerine göre Hazine ile köy tüzel kişiliğinin bu suçun zarar göreni oldukları, bu sıfatlarının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için Maliye Bakanlığı Baş Hukuk Müşavirliği ve Muhakemat Genel Müdürlüğünün ve köy tüzel kişiliğinin dava ve duruşmalardan haberdar edilmeleri gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre de kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada duruşmadan haberdar edildiklerine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın Hazine ile .... köy tüzel kişiliğine haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi halinde ise bu konuda ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 21/02/2019 tarihinde oy birliğiyle karar verildi.
