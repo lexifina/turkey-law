@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/854 E. , 2019/193 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki “tazminat” davasından dolayı, bozma kararı üzerine direnme yoluyla İstanbul 2. Tüketici Mahkemesince verilen 16.12.2015 tarihli ve 2015/1429 E., 2015/2539 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 18.04.2018 tarihli ve 2018/13-312 E., 2018/922 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı ...Ş. vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu'na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 17,70TL harcın karar düzeltme talep edenden alınmasına, 21.02.2019 tarihinde oy çokluğu ile kesin olarak karar verildi.
