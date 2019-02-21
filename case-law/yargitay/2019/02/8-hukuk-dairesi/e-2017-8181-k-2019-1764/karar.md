@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2017/8181 E. , 2019/1764 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Doğum Tarihinin Düzeltilmesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kabulüne karar verilmiş olup hükmün davalı ... tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Davacı vekili, dava dilekçesinde; nüfus kaydında davacının kardeşi olan ...'nin 12/10/1986 doğumlu olup, doğumdan 13 gün sonra öldüğünü, fakat defin ruhsatında ölüm tarihinin 08/10/1986 olduğunu, doğmadan ölmüş görünmesi nedeni ile ölüm tarihinin nüfus kaydına işlenemediğini bildirerek ...'nin ölümünün tespiti ile nüfus kayıtlarının düzeltilmesini talep etmiştir. Yargılama sırasında talep ...'nin doğum taihinin düzeltilmesi olarak değiştirilmiştir. Mahkemece ...'nin doğum tarihinin 06.10.1986 olarak düzeltilmesine karar verilmiştir. Hüküm davalı ... tarafından temyiz edilmiştir.
+Dava, doğum tarihinin düzeltilmesi istemine ilişkindir.
+Dosya içerisindeki bilgi ve belgelere göre; doğum tarihinin düzeltilmesi istenen ... ve aynı anneden olma kızkardeşi ...'in 12.10.1986 doğumlu olarak 22.10.1986 tarihinde nüfusa tescil edildiği, ...'ın doğum tutanağına göre ikiz çocuk olduğu ve baba beyanı ile tescil edildiği....doğum tutanağının dosyada bulunmadığı, ...'ın ölümü nedeni ile Belediye tarafından 08.10.1986 tarihinde düzenlenen tutanakta, ölüm tarihinin 8.10.1986 olarak belirtildiği ve yaşının 1 aylık olarak gösterildiği anlaşılmaktadır. Tanıklar ...'ın iki günlük bebek iken öldüğünü açıklamışlar, Mahkemece de tanık beyanı ve resmi belge olan defin ruhsatı esas alınarak ...'ın doğum tarihi 06.10.1986 olarak düzeltilmiştir.
+Doğum tarihinin düzeltilmesine karar verilen ... ile aynı anneden doğduğu anlaşılan kardeşi 08.10.1986 doğumlu ... arasında düzeltilen doğum tarihine göre 6 günlük bir zaman farkı bulunmaktadır. Bir kadının bu süre içerisinde iki kez doğum yapmasının tıbben mümkün olmadığı açık olup, hakim, nüfus kayıtlarında düzeltme yaparken bu kayıtların diğerleri ile çelişik olmamasına özen göstermeli, böyle bir sonucu doğuracak kararlar vermemelidir. Mahkemece bu husus dikkate alınmaksızın yazılı şekilde hüküm kurulması usul ve yasaya aykırıdır.
+Mahkemece, davalı ... ile ...'ın ikiz olup olmadığı tespit edilip, ikiz oldukları takdirde ...'ın düzeltilen doğum tarihi gibi, ikiz olmadıklarının anlaşılması durumunda ise ... ve ...'in doğum tarihleri arasında çelişki olmayacak şekilde ...'in doğum tarihinin düzeltilmesi için dava açılması sağlanarak bu konuda toplanacak kanıtlara göre bir karar verilmelidir.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nın 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine 21.02.2019 tarihinde oy birliğiyle karar verildi.
