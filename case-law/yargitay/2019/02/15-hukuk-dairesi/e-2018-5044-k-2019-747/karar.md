@@ -1,0 +1,11 @@
+15. Hukuk Dairesi 2018/5044 E. , 2019/747 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... İnş. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Hukuk Hakimliğince verilen 29.01.2015 gün ve 2013/41-2015/56 sayılı hükmü onayan 23. Hukuk Dairesinin 15.05.2018 gün ve 2016/4516-2018/3138 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ise de davalı vekili tarafından 07.02.2019 tarihli dilekçe ile karar düzeltme hakkından feragat edildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Karar düzeltme talebinin kural olarak temyiz incelemesini yapan Yargıtay Hukuk Dairesince incelenmesi gerekmekte ise de; Yargıtay Büyük Genel Kurulu'nun 09.02.2018 gün 2018/1 sayılı işbölümü kararı ile arsa payı karşılığı inşaat yapım sözleşmesinden kaynaklanan ve 01.07.2016 tarihinden sonra temyiz ya da karar düzeltme talepli olarak Yargıtay'a gelen dosyalardaki temyiz ya da karar düzeltme taleplerini incelemek görevi Yargıtay 15. Hukuk Dairesi'ne verildiğinden karar düzeltme talebi Dairemizce incelenmiştir.
+Taraflar arasındaki uyuşmazlık arsa payı karşılığı inşaat sözleşmesi nedeni ile davacı arsa sahibi hissesine düşen 6. bölümlerin sayı ve miktarının hile ile azaltılması girişiminde bulunan davalı yüklenici şirketten %33 paylaşım oranı gözetilerek 5,58 daire alacağı olduğunun tespiti ve bu dairelerin adına tescili istemine ilişkindir. Mahkemece davanın kabulüne dair verilen kararın Yargıtay Yüksek 23. Hukuk Dairesi tarafından onanması üzerine, davalı vekili tarafından karar düzeltme talebinde bulunulmuştur.
+Davalı ... İnş. ve Tic. Ltd. Şti. vekili UYAP üzerinden 07.02.2019 tarihinde gönderilen dilekçesinde karar düzeltme talebinden feragat ettiğini bildirmiştir.
+Dosya kapsamında bulunan ... 1. Noterliği'nce düzenlenen 03.01.2013 tarihli, ... yevmiye nolu vekâletnamede davalı vekilinin bu konuda feragat yetkisinin bulunduğu anlaşılmıştır.
+SONUÇ: Yukarıda açıklandığı üzere feragat nedeniyle davalı ... İnş. ve Tic. Ltd. Şti.'nin karar düzeltme isteminin REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen davalıya geri verilmesine, 22.02.2019 gününde oybirliğiyle karar verildi.
