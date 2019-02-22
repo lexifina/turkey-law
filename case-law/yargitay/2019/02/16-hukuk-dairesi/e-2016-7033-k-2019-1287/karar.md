@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/7033 E. , 2019/1287 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... İlçesi ... Kasabası çalışma alanında bulunan 552 parsel sayılı ve 4800 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile tarla vasfıyla ... mirasçıları adına, 554 parsel sayılı ve 12,000,00 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeni ile tarla vasfıyla ... adına tespit edilmiştir. Davacı ..., taşınmazının 2.000 metrekarelik bölümünün 552 parsele, 4.000 metrekarelik bölümünün ... adına tespit edilen 554 parsele eklendiği iddiası ile miras yolu ile gelen hakka dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, 22.02.2019 gününde oybirliği ile karar verildi.
