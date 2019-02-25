@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2018/8011 E. , 2019/3806 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık ... hakkında katılan ...'i kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik katılanın temyiz itirazlarının incelenmesinde:
+Katılanın, duruşmada bildirdiği adrese 27.04.2015 tarihinde usulüne uygun olarak tebliğ edilen hükme karşı, 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 310. maddesinde gösterilen bir haftalık yasal süre geçtikten sonra 14.08.2015 havale tarihli dilekçe ile yaptığı temyiz isteğinin 1412 sayılı CMUK'un 317. maddesi gereğince istem gibi REDDİNE,
+2)Sanık ... hakkında katılan ...'i kasten yaralama suçundan kurulan mahkumiyet hükmüne yönelik sanığın temyiz itirazlarının incelenmesinde:
+Sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+a) Katılan ...'in kollukta olay nedeni ile sağ kaşının üzerinden yaralandığını beyan ettiği ve kolluk tarafından tutulan 16.1.2014 tarihli tutanakta, katılanın sağ kaşının üzerinde yaklaşık 2-3 cm açılma olduğu belirtildiği, adli raporlarında sağ frontal bölgede 2 cm'lik kesi tarif edildiği, katılanın Adli Tıp Şube Müdürlüğünde muayene edilerek yüzde sabit iz olup olmadığı tespit ettirilmek suretiyle sanığı hukuki durumunun tayini gerekirken eksik inceleme ile hüküm kurulması,
+b) 28/06/2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun’un 81. maddesi ile 5275 sayılı Kanun’un 106/3. maddesinde; “Hükümlü, tebliğ olunan ödeme emri üzerine belli süre içinde adli para cezasını ödemezse, Cumhuriyet savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek, hükümlünün iki saat çalışması karşılığı bir gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilir. Günlük çalışma süresi, en az iki saat ve en fazla sekiz saat olacak şekilde denetimli serbestlik müdürlüğünce belirlenir. Hükümlünün hakkında hazırlanan programa ve denetimli serbestlik görevlilerinin bu kapsamdaki uyarı ve önerilerine uymaması hâlinde, çalıştığı günler hapis cezasından mahsup edilerek kalan kısmın tamamı açık ceza infaz kurumunda yerine getirilir.” şeklindeki düzenlemeye aykırı olarak, sanık hakkındaki hükümde infaz yetkisini kısıtlayacak şekilde verilen adli para cezalarının ödememesi durumunda hapse çevrileceğine karar verilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, CMUK'un 326/son maddesi uyarınca kazanılmış haklarının saklı tutulmasına, 25.02.2019 gününde oy birliğiyle karar verildi.
