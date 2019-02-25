@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2018/1448 E. , 2019/1287 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 28. Hukuk Dairesi
+
+TÜRK MİLLETİ ADINA
+K A R A R
+Bölge Adliye Mahkemesince verilen kararlar için kesinlik sınırının karar tarihi itibariyle 41.530,00 TL olduğu, dava dilekçesinde davacının maddi tazminat yanında 20.000,00 TL manevi tazminat talebinde bulunduğu, ilk derece mahkemesince verilen 06/12/2016 tarihli kararda davacı lehine maddi tazminat ile birlikte, 15.000,00 TL manevi tazminat ödenmesine hükmedildiği, ilk derece mahkemesi kararına karşı davalı tarafça istinaf kanun yoluna başvurulduğu, ...Bölge Adliye Mahkemesi 28. Hukuk Dairesince verilen 07/12/2017 tarihli kararda davalının istinaf başvurusunun kabulü ile ilk derece mahkemesi kararı kaldırılarak manevi tazminatın 10.000,00 TL'ye indirildiği ve bu Bölge Adliye Mahkemesi kararının taraf vekillerince temyize getirildiği, temyiz nedenlerinin yalnızca manevi tazminatın miktarına ilişkin olduğu dikkate alındığında, manevi tazminatın miktar itibariyle temyiz sınırının altında kaldığı açıktır.O halde Bölge Adliye Mahkemesi kararının taraflar yönünden temyiz kabiliyeti olmadığından taraf vekillerinin temyiz itirazlarının 6100 sayılı HMK.'nın 362/1-a maddesi uyarınca KESİNLİKTEN REDDİNE, dosyanın ilk derece Mahkemesine gönderilmesine, temyiz harcının istek halinde temyiz edenlere iadesine, 25/02/2019 gününde oy birliğiyle karar verildi.
