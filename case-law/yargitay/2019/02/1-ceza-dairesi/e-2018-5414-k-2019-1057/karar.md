@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2018/5414 E. , 2019/1057 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Çocuğu öldürmeye teşebbüs
+HÜKÜM : TCK'nin 82/1-e, 35/2, 29, 62, 53/1-2-3, 63 ve CMK'nin 307/4. maddeleri uyarınca 6 yıl 3 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Toplanan deliller karar yerinde incelenip, sanık ...'un çocuk olan mağdur ...'a yönelik kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, kusurluluğu etkileyen sebeplerden haksız tahrikin nitelik ve derecesi ile takdiri indirim sebebi takdir kılınmış, savunması inandırıcı gerekçelerle değerlendirilmiş, incelenen dosyaya göre bozma üzerine kurulan hükümde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan sanık müdafiinin suç niteliğine, katılan ..., Çalışma ve Sosyal Hizmetler Bakanlığı vekilinin teşdide, takdiri indirim hükümlerinin uygulanmasının hatalı olduğuna yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, sanık hakkında "02.12.2014 tarihli hükme yönelik olarak herhangi bir aleyhe temyiz başvursunda bulunulmaması nedeniyle 14.05.2018 tarihli hükümle tayin olunan cezanın daha önceki hükümle tayin olunan cezadan daha ağır olamayacağı gerekçesiyle" yapılan uygulama sırasında uygulama maddesinin hüküm tarihinde halen yürürlükte olan "CMUK'un 326/son maddesi" olarak gösterilmesi gerektiği gözetilmeden yazılı şekilde "CMK'nin 307/4. maddesi" olarak gösterilmesi, kanuna aykırı ise de bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesinin tanıdığı yetkiye dayanılarak, hüküm fıkrasının mahsus bölümünde yer alan "CMK'nin 307/4. maddesi gereğince" ibaresinin "CMUK'un 326/son maddesi gereğince" ibaresiyle değiştirilmesine karar verilmesi suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 25/02/2019 gününde oy birliği ile karar verildi.
