@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2018/14857 E. , 2019/2866 K.
+
+"İçtihat Metni".....
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından borçlu aleyhine başlatılan ilamlı takipte, borçlunun sair itirazlarla, sunulan ödeme belgelerine istinaden icranın geri bırakılmasını talep ettiği, mahkemece bilirkişi raporu doğrultusunda itfa sebebiyle icranın geri bırakılmasına karar verildiği görülmektedir.
+İİK'nun 33. maddesinde; ''İcra emrinin tebliği üzerine borçlu yedi gün içinde dilekçe ile icra mahkemesine başvurarak borcun zamanaşımına uğradığı veya imhal veya itfa edildiği itirazında bulunabilir. İtfa veya imha iddiası yetkili mercilerce re'sen yapılmış veya usulüne göre tasdik edilmiş yahut icra dairesinde veya icra mahkemesinde veya mahkeme önünde ikrar olunmuş senetle tevsik edildiği takdirde icra geri bırakılır.'' düzenlemesi mevcuttur.
+Borçlunun ilam konusu borcun ödendiğine yönelik başvurusu İİK'nun 33/1. maddesine dayalı olarak yapılmış itfa itirazı niteliğindedir.
+Somut olayda; 22/04/2016 tarihinde takip başlatıldığı, icra emrinin borçluya 28/04/2016 tarihinde tebliğ edildiği, borçlunun 02/05/2016 tarihinde icra emri tebliğinden sonra icra dosyasına 7.430.00 TL ödemede bulunarak 04/05/2016 tarihinde sair itirazlarla itfa nedeniyle icranın geri bırakılması istemiyle mahkemeye başvurduğu, mahkemece bilirkişi raporu aldırılarak itfa nedeniyle icranın geri bırakılmasına karar verilmişse de ödemenin icra emrinin tebliğinden sonra olduğu takip sonrası ödemenin icra müdürü tarafından dikkate alınması gerektiğinden borçlunun takip öncesi ödemelerine ilişkin bilirkişiden ek rapor aldırılarak karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 25/02/2019 tarihinde oybirliği ile karar verildi.
+
+.....
