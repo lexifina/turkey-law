@@ -1,0 +1,12 @@
+21. Hukuk Dairesi 2018/709 E. , 2019/1272 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+
+TÜRK MİLLETİ ADINA
+Davacı, sigorta başlangıç tarihinin 01/05/1986 olduğunun tespitine karar verilmesini istemiştir.
+Mahkeme, bozmaya uyarak ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, davalılardan Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+1-Dosyadaki yazılara, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı Kurumun aşağıdaki bendin kapsamı dışındaki diğer temyiz itirazlarının reddine,
+2-Dava, davacının davalı işyerinde 01.05.1986 tarihinde bir gün çalıştığının tespiti istemine ilişkindir.Mahkemece davanın kısmen kabulü ile "davalı ... hakkındaki davanın REDDİNE, davalı ... hakkındaki davanın KABULÜ ile; Davacının 01.05.1986 tarihinde 16271-44 sayılı davalı ...' ya iş yerinde 1 (bir) gün süre ile hizmet akdine dayalı olarak çalıştığının TESPİTİNE" karar verilmiştir.
+506 sayılı Yasa’nın 60/G maddesine göre 18 yaşından önce malullük, yaşlılık ve ölüm sigortalarına tabi olanların sigortalılık sürelerinin 18 yaşını doldurdukları tarihte başlayacağı, ancak bu tarihten önceki süreler için ödenen malullük, yaşlılık ve ölüm sigortaları primlerinin prim ödeme gün sayılarına dahil edileceği bildirilmiştir. Mahkemece 28.04.1970 doğumlu olan davacının sigorta başlangıç tarihinin 18 yaşını doldurduğu 28.04.1988 tarihi olduğunun ve bu tarihten önceki çalışmalarıyla ilgili olarak geçen sürelerinin prim ödeme gün sayısına dahil edilmesi gerektiğinin tespitine karar verilmesi gerekirken yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırı olup bozma nedenidir.Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapmayı gerektirmediğinden, HMK’nın 370/2 maddesi uyarınca hüküm bozulmamalı, düzeltilerek onanmalıdır.SONUÇ: Yukarıda açıklanan nedenlerden ötürü hükmün 3.numaralı paragrafının sonuna yeni bir paragraf eklenerek; "Davacının 506 sayılı yasanın 60/G maddesi gereğince 18 yaşını doldurduğu 28.04.1988 tarihinin sigorta başlangıç tarihi olduğunun ve bu tarihten önceki çalışma süresinin prim ödeme gün sayısına dahil edilmesi gerektiğinin TESPİTİNE" rakam ve sözcüklerinin yazılmasına, hükmün bu düzeltilmiş şekli ile ONANMASINA, 25/02/2019 tarihinde oybirliği ile karar verildi.
