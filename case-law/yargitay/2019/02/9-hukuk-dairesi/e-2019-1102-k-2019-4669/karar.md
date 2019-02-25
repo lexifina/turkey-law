@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2019/1102 E. , 2019/4669 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+1-Gerekçeli karar başlığına dava tarihinin 23/12/2014 yerine, 28/07/2018 olarak yazılması mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+2-Dosyadaki yazılara, delillerin takdirinde bir isabetsizlik bulunmamasına ve kararın bozmaya uygun olmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 25/02/2019 gününde oybirliği ile karar verildi.
