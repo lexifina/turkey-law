@@ -1,0 +1,5 @@
+14. Ceza Dairesi 2019/1 E. , 2019/7590 K.
+
+"İçtihat Metni"
+Sanıklar ... ve ... haklarında kişiyi hürriyetinden yoksun kılma suçundan yapılan yargılama sonunda, atılı suçtan mahkûmiyetlerine dair İstanbul Anadolu 1. Asliye Ceza Mahkemesinden verilen 19.03.2013 gün ve 2012/862 Esas, 2013/81 Karar sayılı hükümlerin sanıklar müdafileri tarafından temyiz edilmesi üzerine, Dairemizin 10.09.2018 gün ve 2018/5067 Esas, 2018/5064 Karar sayılı ilamı ile onama yönündeki kararına Yargıtay Cumhuriyet Başsavcılığının 30.12.2018 günlü KD-2018/93821 sayılı itiraznamesi ile 5271 sayılı CMK'nın 308. maddesinin iki ve üçüncü fıkraları gereğince itiraz etmesi üzerine dosya Daireye gönderilmekle incelenerek gereği düşünüldü:
+Dairemizin 10.09.2018 gün ve 2018/5067 Esas, 2018/5064 Karar sayılı onama ilamı usul ve kanuna uygun olup, Yargıtay Cumhuriyet Başsavcılığı tarafından ileri sürülen itiraz nedenleri yerinde görülmediğinden Reddiyle, CMK'nın 308/2 ve 3. maddeleri uyarınca itirazın Yargıtay Ceza Genel Kurulunca incelenmesi için dosyanın Yargıtay Birinci Başkanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.02.2019 tarihinde oy birliğiyle karar verildi.
