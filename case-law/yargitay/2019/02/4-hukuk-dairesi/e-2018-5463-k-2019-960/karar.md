@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/5463 E. , 2019/960 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... Anonim Şirketi ve ... aleyhine 08/06/2011 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 17/07/2014 günlü direnme kararının Yargıtayca incelenmesi davalılar vekili tarafından süresi içinde istenilmekle, Yargıtay Hukuk Genel Kurulunun 19/09/2018 gün 2017/4-1368 esas ve 2018/1327 karar sayılı ilamı ile yerel mahkemenin direnme kararı kabul edilerek tazminat miktarı yönünden değerlendirilmek üzere dosyanın Dairemize gönderilmesi üzerine, temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz eden yükletilmesine 25/02/2019 gününde oy birliğiyle karar verildi.
