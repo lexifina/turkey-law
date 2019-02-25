@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/14834 E. , 2019/1569 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, 14.11.1981 tarihinde vefat eden eşi üzerinden 506 sayılı Yasa kapsamında ölüm aylığına hak kazanıldığının tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+506 sayılı Kanunun “Ölüm sigortasından aylık bağlama şartları” başlığını taşıyan 66’ncı maddesinde 5 yıldan beri sigortalı bulunup, sigortalılık süresinde en az 900 gün malûllük, yaşlılık ve ölüm sigortaları primi ödemiş durumda ölen sigortalının hak sahibi kimselerine aylık bağlanacağı öngörülmüştür.
+Diğer taraftan, davacının dava dilekçesinde sigortalı murisin hizmet döküm cetvelinde yer alan ve Kurumca kabul edilmeyen dava dışı, Hacı İlkılıç adına bildirim yapılan toplam 31 gün kadar hizmet süresinin de davacının murisine ait olduğunun iddia edilmesi karşısında, davanın yasal dayanaklarından biri de, 5510 sayılı Kanunun geçici 7/1' inci maddesi uyarınca uygulama alanı bulan mülga 506 sayılı Kanunun 79’uncu maddesidir. Bu tür aidiyet ve tespit davalarında gerçeğin tam olarak saptanması için, işin kuşku ve duraksamaya yer vermeyecek şekilde etraflıca araştırılması gereği ortadır. Vazgeçilemez ve devredilemez nitelikteki temel haklardan olan sosyal güvenlik hakkının yaşama geçirilmesine yönelik tespit ve aidiyet davalarının kamu düzenine ilişkin davalardan olduğu gözetilerek, davacının iddiasının gerçekliğinin resen araştırma ile saptanması gereklidir.
+Eldeki davada ise, öncelikle aidiyet istemi hakkında adı geçen dava dışı şahsın da hak alanını ilgilendirdiği için husumetin bu şahsa da yöneltilerek göstereceği deliller toplanmalı, davacının kendisine ait olduğunu iddia ettiği hizmetlerin varlığı da usulünce araştırılarak kesin bir şekilde ortaya konulduktan sonra, davacı hakkında 506 sayılı Kanun hükümlerinin uygulanması gerektiği dikkate alınarak sigortalılık süresi ve gün sayısının belirlenmesi ve sonucuna göre 5 yıldan beri sigortalı bulunup, sigortalılık süresinde en az 900 gün malûllük, yaşlılık ve ölüm sigortaları primi ödemiş olma şartlarının varlığı araştırılmak suretiyle ölüm aylığı tahsis şartları irdelenmelidir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve yanılgılı değerlendirme sonucu, anılan yasal düzenlemeler dikkate alınmaksızın davanın kabulüne karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davacı avukatının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 25.02.2019 gününde oybirliğiyle karar verildi.
