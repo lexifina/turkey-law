@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2018/6652 E. , 2019/2599 K.
+
+"İçtihat Metni"
+
+Parada sahtecilik suçundan sanık ... hakkında 29.01.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 5237 sayılı TCK.nun 197/1. madde ve fıkrası uyarınca mahkumiyetine dair; AMASYA Ağır Ceza Mahkemesinin 08.02.2018 gün ve 2017/738 esas, 2018/77 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+5271 sayılı CMK.nun 231/8. maddesinde hükmün açıklanmasının geri bırakılması kararının verilmesi halinde sanığın beş yıl süreyle denetim süresine tâbi tutulacağı belirtilmiş olup, bu denetim süresi hükmün açıklanmasının geri bırakılması kararının usulüne uygun olarak kesinleşmesi üzerine başlamaktadır. İncelemeye konu dosyada; sanık hakkındaki 29.1.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin gıyabi kararın, sanık müdafii yerine sanığa tebliğ edildiği ve 7201 sayılı Yasanın 11. maddesi uyarınca vekil ile takip edilen davalarda vekile tebliği gerektiğinin anlaşılması karşısında, yapılan tebligat usulsüz olup hükmün açıklanmasının geri bırakılmasına ilişkin kararın bu nedenle kesinleşmediği, bu kararın usulüne uygun olarak kesinleşmemesi halinde denetim süresinin başlamasının da söz konusu olamayacağı ve 5271 sayılı CMK.nun 231/11. maddesi uyarınca hükmü açıklama koşullarının oluşmadığı gözetilmeden, deneme süresi içinde kasıtlı bir suç işlendiğinden bahisle yazılı biçimde hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 25.02.2019 gününde oybirliğiyle karar verildi.
