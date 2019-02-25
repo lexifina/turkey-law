@@ -1,0 +1,30 @@
+T.C.
+İSTANBUL
+11. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2016/518 Esas
+KARAR NO : 2019/149
+DAVA : Alacak
+DAVA TARİHİ: 09/05/2016
+KARAR TARİHİ: 25/02/2019
+Yukarıda tarafları, konusu, esas ve karar numarası yazılı mahkememiz dosyasının yapıp bitirilen açık yargılaması sonunda;
+GEREĞİ DÜŞÜNÜLDÜ :
+TALEP : Davacı vekili dava dilekçesinde; Müvekkili şirketin davalı taraftan elektrik hizmeti aldığını, müvekkilinden dağıtım bedeli ve değişik adlar altında haksız talep ve tahsil edilen kayıp - kaçak, sayaç okuma, parakende satış hizmeti, dağıtım ve iletim bedelleri ve bu bedeller üzerinden tahsil edilen KDV, TRT payı ve diğer bedellerin fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 300,00 TL davalıdan tahsilini talep ve dava etmiştir.
+CEVAP : Davalı vekili sunmuş olduğu cevap dilekçesinde; davanın zamanaşımına uğradığını, davanın muhatabanın ... olduğunu, davalı ...'ın satış lisansına sahip bir kurum olduğunu, huzurdaki davanın idari yargıda açılması gerektiğini ve hukuki yararı olmadığım, davanın belirsiz alacak davası olarak açılamayacağını, açılan davada hukuki yarar olmadığını, davaya konu faturalara zamanında itiraz edilmediğini ve ihtirazı kayıt sunulmadığını, tarifelerin uygulanmasının lisans sahibi şirketler bakımından yasal bir zorunluluk olup kayıp-kaçak, PSH, PSH Sayaç Okuma, İletim, Dağıtım bedellerinin EPDK tarafından belirlendiğini ve tahsilinin lisans sahibi dağıtım şirketleri tarafından uygulanmasının yasal bir zorunluluk olduğunu, belirterek davanın reddine karar verilmesini talep etmiştir.
+Dava, elektrik abonesinden tahsil edilen kayıp kaçak bedellerinin istirdatı istemine ilişkindir.
+17.06.2016 tarih ve 29745 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6719 sayılı kanunun 21. maddesi ile 6446 Sayılı Elektrik Piyasası Kanunu Kanunu'nun 17. maddesinin birinci, üçüncü ve dördüncü fıkraları ile altıncı fıkrasının (a), (ç), (d) ve (f) bentleri değiştirilmiş ve aynı maddeye eklenen 10. bend ile; "Kurum tarafından gelir ve tarife düzenlemeleri kapsamında belirlenen bedellere ilişkin olarak yapılan başvurularda ve açılan davalarda; tüketici hakem heyetleri ile mahkemelerin yetkisi, bu bedellerin, Kurumun düzenleyici işlemlerine uygunluğunun denetimi ile sınırlıdır." hükmü getirilerek,Tüketici Hakem Heyetlerinin ve Mahkemelerin bu konularda açılacak davalarda inceleme ve araştırma yetkileri sadece bu dağıtım, sayaç okuma, perakende satış hizmeti, iletim ve kayıp-kaçak bedellerinin Kurumun bu konulardaki düzenleyici işlemlerine uygunluğunun denetimi ile sınırlanmış, bu bedellerin alınmasında esas olan ilgili tarifelerin düzenlenmesinde Enerji Piyasası Düzenleme Kurumu'nun Kanundaki yetkileri genişletilerek, yukarıda sözü edilen bedeller maliyet unsuru kapsamına dahil edilmiştir.
+Yine, 6719 sayılı kanunun 26. maddesi ile 6446 sayılı Elektrik Piyasası Kanunu'na eklenen; Geçici madde 19; "Bu maddeyi ihdas eden Kanunla öngörülen düzenlemeler yürürlüğe konuluncaya kadar, Kurul tarafından yürürlüğe konulan mevcut yönetmelik, tebliğ ve Kurul kararlarının bu Kanuna aykırı olmayan hükümlerinin uygulanmasına devam olunur." hükmünü,Geçici madde 20; "Kurul kararlarına uygun şekilde tahakkuk ettirilmiş dağıtım, sayaç okuma, perakende satış hizmeti, iletim ve kayıp-kaçak bedelleri ile ilgili olarak açılmış olan her türlü ilamsız icra takibi, dava ve başvurular hakkında 17 nci madde hükümleri uygulanır." hükmünü içermektedir.
+Yukarıda açıklanan bu yasa değişiklikleri ve emsal Yargıtay 3. Hukuk Dairesi' nin 2016/20106 E. 2017/9319 K. Sayılı kararı birlikte değerlendirildiğinde; Enerji Piyasası Düzenleme Kurumu kararlarına dayanılarak alınmış olan ve dava konusu yapılan bedeller ile ilgili olarak açılan (ve halen derdest olan) davalar, (açıklanan yasa değişikliklerinin yürürlüğe girmesiyle birlikte) konusuz kalmıştır.
+Açıklanan bu sebeplerle dava konusuz kalmış olmakla esas hakkında karar verilmesine yer olmadığına dair karar vermek gerektiği sonuç ve kanaatine varılmıştır.
+Davacı taraf davanın açıldığı anda ki mevzuata ve içtihat durumuna göre dava açmakta haklıdır. Yani davaya konu bedelleri tahsil eden davalı taraf davanın açılmasına sebebiyet vermiştir. Bu itibarla, dava açıldığı tarihte yapılan yasa değişikliği henüz ortada bulunmadığından dava tarihi itibariyle davacının dava açmakta haklı olduğu anlaşılmaktadır. Dava açıldıktan sonra hasıl olan yasa değişikliği nedeniyle davacının dava açmasında haksız sayılamayacağı cihetle ve emsal Yargıtay 3. Hukuk Dairesi' nin 2016/20106 E. 2017/9319 K. Sayılı kararı da dikkate alınarak davacı yararına maktu vekalet ücreti taktir edilmesi ve yapmış olduğu diğer yargılama giderlerinin davalıdan tahsiline karar verilmesi gerektiği sonuç ve kanaatına varılmıştır.
+HÜKÜM :Yukarıda açıklanan nedenlerle;
+-Konusuz kalan dava hakkında karar verilmesine yer olmadığına,
+-Alınması gerekli 44,40 TL harcın başlangıçta yatırılan 29,20 TL peşin harç ve bilahare ikmal edilen 1.365,90 TL ıslah harcından mahsubu ile bakiye kısmın karar kesinleştiğinde ve talep halinde davacı tarafa iadesine,
+-Davacı tarafça yapılan 44,40 TL peşin harç, 29,20 TL başvuru harcı, 4,30 TL vekalet harcı, 0,75 TL dosya masrafı ve 887,10 TL tebligat/posta/bilirkişi gideri olmak üzere toplam 965,75 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+-Davacı taraf vekil ile temsil olunduğundan Yargıtay 3. Hukuk Dairesi' nin 2016/20106 E. 2017/9319 K. Sayılı kararı da dikkate alınarak 2.725,00-TL maktu vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+-Taraflarca yatırılan gider avansından arta kalan kısmın karar kesinleştiğinde ve talep halinde taraflara iadesine,
+Dair, HMK 345 maddesi uyarınca kararın taraflara tebliğ edildiği tarihten başlayarak iki hafta içinde HMK 342 maddesi gereğince düzenlenmiş dilekçe ile HMK 343 maddesi uyarınca mahkememize veya başka bir mahkemeye yapılacak başvuru ile HMK 341/1 maddesi uyarınca İstanbul Bölge Adliye Mahkemesi nezdinde istinaf yolu açık olarak ddavalı vekilinin yüzüne karşı davacının yokluğunda verilen karar açıkça okunup anlatıldı.
+Katip ...
+¸e-imzalı
+Hakim ...
+¸e-imzalı
+Bu belge 5070 sayılı Yasa uyarınca güvenli E-İMZA ile imzalanmıştır.
