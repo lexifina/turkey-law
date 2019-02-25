@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2018/12210 E. , 2019/2533 K.
+
+"İçtihat Metni"
+
+Genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme suçundan sanık ... hakkında 24.02.2016 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 170/1-c. madde ve fıkrası uyarınca mahkumiyetine dair; ANTALYA 5. Asliye Ceza Mahkemesinin 12.10.2018 gün ve 2018/734 esas, 2018/813 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sanığın temyiz itirazlarının reddine, ancak;
+Ceza Genel Kurulu'nun 03.04.2018 tarih ve 2017/853 esas, 2018/135 karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 esas, 2016/42 karar sayılı ilamı da gözetildiğinde; bozmadan önce verilen ve yalnızca sanık müdafii tarafından temyiz edilen Antalya 5. Asliye Ceza Mahkemesinin 17.02.2014 tarihli kararı ile hükmedilen hapis cezasının adli para cezasına çevrildiği ve 20 eşit taksit halinde ödenmesine karar verildiği, aleyhe temyiz olmaması nedeniyle CMUK.nun 326/son madde ve fıkrası uyarınca sanık lehine kazanılmış hak oluşturduğu gözetilmeden yazılı şekilde hüküm kurulması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün 3. ve 4. fıkraları çıkarılarak, sonuç cezanın belirlendiği bölümden sonra gelmek üzere “1412 sayılı CMUK.nun 326/son madde ve fıkrası uyarınca sanığın 3000.TL adli para cezası üzerinden infazına, 3000.TL adli para cezasının 20 eşit taksitle tahsiline" ibarelerinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 25.02.2019 gününde oybirliğiyle karar verildi.
