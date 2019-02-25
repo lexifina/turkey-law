@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2016/4479 E. , 2019/1985 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tahkim davası hakkında Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen 26.10.2015 gün, 2015/İ.1700 Esas, 2015/İHK-1443 Karar sayılı kararın davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Başvuru sahibi vekili Sigorta Tahkim Komisyonuna başvurusunda; müvekkilinin eşinin, 17.09.2013 tarihinde sevk ve idaresindeki, davalı şirkete zorunlu trafik sigorta poliçesi ile sigortalı, araçla yaptığı tek taraflı kazada vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 40.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, yargılama sırasında talebini 134.315,36 TL'ye yükseltmiştir.
+Davalı ... vekili, başvurunun reddini savunmuştur.
+Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetince, iddia, savunma ve toplanan delillere göre; talebin kabulü ile toplam 134.315,36 TL'nin 10.03.2015 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak başvuru sahibine ödenmesine karar verilmiştir.
+Sigorta Tahkim Komisyonu İtiraz Hakem Heyetince davalı vekilinin itirazı üzerine; itirazın reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre davalı vekilinin aşağıdaki bendin kapsamı dışında kalan ve yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
+2918 Sayılı KTK'nin 99/1 maddesi ile Zorunlu Mali Sorumluluk Sigortası Genel Şartları'nın B.2 maddesi gereğince trafik sigortacısının zarar giderim yükümlülüğünün süresi, rizikonun ihbarı ve gerekli belgelerin sigortacıya iletildiği tarihten itibaren 8 işgünü olarak belirlenmiştir. Bu sebeple usulüne uygun bir başvuru yapılıp yasada belirlenen süre dolmadan trafik sigortacısı bakımından alacağın muacceliyetinden ve dolayısıyla temerrüdünden söz edilemez.
+Somut olayda; davalı sigortanın hasar dosyasındaki belgelerde ihbar tarihi 27.02.2015 tarihi olarak görülmektedir. Buna göre, davalı ...Ş. yönünden başvuru tarihine 8 iş günü ilave edilerek bulunan 12.03.2015 tarihinden itibaren faiz yürütülmesi gerekmekteyken yazılı şekilde karar verilmesi doğru olmamış ise de bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, kararın 6100 sayılı HMK’nin geçici 3/2 maddesi delaletiyle 1086 sayılı HMUK’nin 438/7 maddesi uyarınca düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazının kabulü ile kararın sonuç bölümünün 1. bendindeki “10.03.2015” ibaresinin hükümden çıkarılmasına, yerine “12.03.2015” ibaresinin yazılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 25/02/2019 gününde oybirliğiyle karar verildi.
