@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2014/39977 E. , 2019/2810 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+1-Sanık ile şikayetçinin tekne turu işi yaptıkları, şikayetçinin birkaç gün sonra bir izci grubunu tura götüreceği haberini alan sanığın, olay günü şikayetçinin yanına gittiği, burada bu hususla ilgili konuşmakta iken sanığın şikayetçiye “onları tura götürmeyeceksin, eğer götürürsen seni vururum” şeklinde söz söyleyip, cebinden çıkardığı poşette bulunan av tüfeği fişeklerini kendisine gösterip “bunlarla vururum” dediği, ardından oradan ayrıldıktan sonra da 20-25 dakika sonra yine şikayetçiyi telefon ile arayıp ölümle tehditte bulunduğu biçiminde gerçekleştiği kabul edilen olayda; sanığın eylemlerinin, TCK’nın 117/1, 119/1-a maddeleri kapsamında, tehdit kullanarak ve silahla şikayetçinin iş ve çalışma hürriyetini ihlal etme suçunu oluşturup oluşturmadığı tartışılmadan, silahla tehdit suçundan mahkumiyet hükmü kurulması,
+2-Kabule göre de;
+a-Sanığın, şikayetçiye yönelik silahla tehdit eyleminin akabinde, olay yerinden ayrıldıktan 20-25 dakika sonra bu sefer şikayetçinin cep telefonunu arayarak kendisine ölümle tehditte bulunması karşısında, eylemlerin aynı gün içerisinde, kısa aralıklarla, tek suç işleme iradesi ile ve aynı olayın devamı şeklinde gerçekleşmesi nedeniyle, zincirleme suç hükümlerinin olayda uygulama yeri olmadığı gözetilmeden, sanığın cezasından, TCK'nın 43/1. maddesine göre artırım yapılması,
+b-02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren, 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre, uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesinin ilk cümlesinde düzenlenen telefonda tehdit suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilip, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+c-Anayasa Mahkemesi’nin karar tarihinden sonra 24/11/2015 günlü Resmi Gazete’de yayımlanan 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının ve TCK'nın 53/1-c maddesinde düzenlenen hak yoksunluğunun uygulanma süresi ve şeklinin Kanunda öngörülen biçimde uygulanması zorunluluğu,
+Bozmayı gerektirmiş, sanık ...’in temyiz itirazları bu nedenle yerinde görülmüş olduğundan, 1, 2 (a), (c) maddeleri dışında diğer yönleri incelenmeksizin HÜKMÜN, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 25.02.2019 tarihinde oybirliğiyle karar verildi.
