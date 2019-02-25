@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2019/1493 E. , 2019/3761 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1) Sanığın polis memuru olan katılan ...'ı yerine getirdiği kamu görevi nedeniyle, tekme ve yumrukla vurmak suretiyle hayati fonksiyonlarını hafif (1.) derecede etkileyecek nitelikte kemik kırığına neden olacak şekilde yaralaması şeklinde gerçekleşen olayda; bozmaya uyularak 5237 sayılı TCK'nin 87/3. maddesinin 19.12.2006 tarih ve 5560 sayılı Kanun'un 4. maddesi ile yapılan değişikliğe kadar müstakil fıkra olduğu da dikkate alınarak, 5237 sayılı TCK'nin 7/2. maddesi gereğince, suç tarihinde yürürlükte bulunan ve sanığın eylemine uyan 5560 sayılı Kanun ile yapılan değişiklikten önceki 5237 sayılı TCK'nin 87/3. maddesi ile hüküm tarihinde yürürlükte bulunan 5237 sayılı TCK'nin 86/1, 86/3-c, 87/3. maddeleri kararın gerekçe bölümünde eyleme uygulanıp elde edilecek sonuçların birbiriyle karşılaştırılması suretiyle, gerekçeli kararın "Dosyadaki Deliller Değerlendirilmiş" başlıklı kısmının son paragrafında lehe olan kanunun 5560 sayılı Kanun ile yapılan değişiklikten önceki 5237 sayılı TCK'nin 87/3. maddesinin olduğu belirlendiği halde, yazılı şekilde TCK'nin 86/1, 86/2-3,c maddeleri uyarınca hüküm kurulması suretiyle gerekçe ile hüküm arasında çelişkiye neden olunması,
+2) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+3) Sanığın katılanı kemik kırığına neden olacak şekilde yaralaması nedeniyle, TCK'nin 86/1, 86/3-c maddeleri uyarınca belirlenen cezasından TCK'nin 87/3. maddesi uyarınca artırım uygulanması gerektiği halde, hatalı uygulama ile yazılı şekilde fikri içtima kuralları gereği sanık hakkında TCK'nin 87/3. maddesinin uygulanmasına yer olmadığına karar verilmesi suretiyle sanık hakkında eksik ceza tayini,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, CMUK'un 326/son maddesi uyarınca sanığın ceza miktarı bakımından kazanılmış hakkının saklı tutulmasına, 25.02.2019 gününde oy birliğiyle karar verildi.
