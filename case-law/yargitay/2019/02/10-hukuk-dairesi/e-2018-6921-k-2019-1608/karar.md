@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2018/6921 E. , 2019/1608 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+1-Dosyadaki yazılara, toplanan delillere ve hükmün dayandığı gerektirici sebeplere göre davacının tüm, davalının sair temyiz itirazlarının reddi gerekir.
+2-Yargıtay Hukuk Genel Kurulun 16.03.2005 tarihli 2005/13-97 Esas, 2005/150 Karar sayılı ilamı ve aynı şekilde Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu’nun 04.02.1948 gün ve 1944/10 E. - 1948/3 K. sayılı İçtihadı Birleştirme Kararında; ıslahın, iyiniyetli tarafın, davayı açtıktan veya kendisine karşı bir dava açıldıktan sonra öğrendiği olgularla ilgili yanlışlıklarını düzeltmesine, eksiklikleri tamamlamasına, bu çerçevede yeni deliller sunabilmesine olanak sağlayan bir kurum olduğu belirtilmektedir. Ne var ki; taraflardan birine davanın herhangi bir aşamasında ıslah olanağı tanınması, davaların sonu alınamayacak şekilde uzamasına neden olmak gibi bir sakıncayı da içermektedir. Hukuk Muhakemeleri Kanunu’nun 177’nci maddesinde ıslahın yalnızca tahkikat bitinceye kadar yapılabileceği öngörüldüğüne ve temyiz faslında da, bozmadan sonra dahi ıslahın olanaklı bulunduğuna dair açık veya örtülü bir hüküm yer almadığına göre, Kanunun bu olanağı bir devre ve zaman ile sınırlandırdığı kabul edilmelidir. Dolayısıyla, anılan kanunun 177’nci maddesine bakılarak, bu istisnai yolun bozmadan sonraki aşamalara da yaygınlaştırılması, bozmaya uyulmasıyla kazanılan hakları ihlal edebileceği gibi, davanın tamamen ıslah edildiği hallerde, işin sonuçlandırılmasını da güçleştirir. O halde, ıslahla ilgili kuralların, yargılamanın sadeliği, basitliği ve çabukluğunu amaçlayan diğer usul hukuku ilkeleriyle bağdaşacak şekilde yorumlanması; bozmadan sonra ıslahın mümkün olmadığı sonucuna varılması zorunlu olup, ilk talep gibi karar verilmelidir.
+
+Bu nedenle, Yargıtay Hukuk Genel Kurulun 16.03.2005 tarihli 2005/13-97 Esas, 2005/150 Karar sayılı ilamı ve Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 04.02.1948 tarih ve 1944/10 E. - 1948/3 K. sayılı kararları uyarınca bozmadan sonra ıslah yapılabilmesi mümkün olmadığı gözetilmeksizin, yazılı şekilde hüküm kurulması usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 25/02/2019 gününde oybirliği ile karar verildi.
