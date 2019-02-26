@@ -1,0 +1,12 @@
+9. Hukuk Dairesi 2019/1327 E. , 2019/4722 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılardan T.C. Sağlık Bakanlığı (...'ne İzafeten) vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+Karar başlığında dava tarihinin 03/05/2011 yerine, bozmadan sonra UYAP'a kayıt tarihi olan 27/06/2018 olarak yazılması mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+Dosyadaki yazılara, delillerin takdirinde bir isabetsizlik bulunmamasına ve kararın bozmaya uygun olmasına göre, davalı T.C. Sağlık Bakanlığı (...'ne İzafeten)'nın yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, 26/02/2019 gününde oybirliği ile karar verildi.
