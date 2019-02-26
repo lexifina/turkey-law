@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/1376 E. , 2019/2489 K.
+
+"İçtihat Metni"
+
+5607 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; ....1. Asliye Ceza Mahkemesiyle .... 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz birleştirme uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine ve iddianamelerde olayın anlatılış biçimine göre; her iki mahkemenin dava dosyaları arasında sanık ve suç yönünden şahsi, hukuki ve fiili irtibat bulunmadığı, suç tarihleri ve olayların farklı olduğu gibi her iki dosyada mevcut delillerin onaylı örneklerinin getirilmesi olanağı nazara alındığında, davaların birlikte yürütülmesinde hukuki ve fiili yarar görülmediğinden ....1. Asliye Ceza Mahkemesinin 2017/828 Esas sayılı davası ile .... 1. Asliye Ceza Mahkemesinin 2015/716 Esas sayılı davasının BİRLEŞTİRİLMESİNE YER OLMADIĞINA, davaların ayrı ayrı yürütülmesine, ....1. Asliye Ceza Mahkemesinin 20/11/2018 gün 2017/828 E. 2018/1643 K. sayılı BİRLEŞTİRME KARARININ KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 26/02/2019 tarihinde oybirliğiyle karar verildi.
