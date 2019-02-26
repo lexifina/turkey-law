@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2015/13294 E. , 2019/21716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve işleniş şekli itibariyle sanıkta ele geçirilen kaçak sigaralar yönünden, 4733 sayılı Yasanın 8/4. maddesi uyarınca cezalandırılması gerekirken, sanığın tek fiilinin bölünerek 5607 sayılı Yasanın 3/5. maddesine aykırılıktan beraat, 4733 sayılı Yasaya aykırılıktan ise mahkumiyet kurulması sonuca etkili görülmediğinden bozma nedeni yapılmamıştır.
+Sanığın 07.07.2010 suç tarihli eyleminin iddianamesinin 23.07.2010 tarihinde, 17.08.2010 suç tarihli eyleminin iddianamesinin 25.08.2010 tarihinde düzenlenmesi nedeni ile birleşen diğer dosyalar ile hukuki kesintinin olduğu, suç tarihi 27.07.2010, iddianame düzenleme tarihi 16.09.2010 olan eylemi ile suç tarihi 29.07.2010, iddianame düzenleme tarihi 09.08.2010 olan eylemlerinin kendi arasında 5237 sayılı TCK'nun 43.maddesi kapsamında değerlendirilmesi gerekirken sanığın tüm eylemleri birleştirilerek yazılı şekilde hüküm tesis edilmek suretiyle eksik ceza tayini ve sanığın tekerrüre esas adli sicil kaydı olduğu halde hakkında TCK'nun 58. maddesinin uygulanmaması aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+1. Takdiri indirim uygulanması sırasında uygulama maddesinin ilgili fıkrasının gösterilmemesi suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+2. Doğrudan verilen ve hapisten çevrili adli para cezalarının, günlüğü 20,00TL üzerinden hesaplanması sırasında tatbik maddesi olan TCK'nun 52/2. maddesi yerine fıkrası belirtilmeksizin TCK'nun 52. maddesinin gösterilmesi suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+3. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+4. Hükmün müsadereye ilişkin bendinde suça konu sigaraların 5607 sayılı Yasanın 13/1. maddesi delaletiyle 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesi yerine, dava konusu olmayan “pipo tütünün” müsaderesine karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+1. Hükmün takdiri indirim uygulamaya ilişkin bendinde "62" ifadesinin çıkartılarak yerine "62/1" ifadesinin eklenmesi,
+2. Hükmün doğrudan verilen ve hapisten çevrili adli para cezalarının paraya çevrilmesine ilişkin bentlerinde yer alan "52. maddesi" ibarelerinin çıkartılarak yerine "52/2. madde ve fıkrası" ibarelerinin eklenmesi,
+3. Hükümden TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine “24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi’nin 08/10/2015 tarihli ve 2014/140 E. , 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. madde ve fıkralarının tatbikine,” ifadesinin eklenmesi,
+4. Hükmün müsadereye ilişkin bendinde ''pipo tütününün'' ifadesinin çıkartılması yerine "suça konu kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla'' ifadesinin eklenmesi, aynı paragrafta yer alan "54.'' ifadesinin çıkartılması, yerine '' 54/4.” ifadesinin eklenmesi ve sair kısımların aynen bırakılması suretiyle DÜZELTİLEREK ONANMASINA, 26.02.2019 tarihinde oy birliğiyle karar verildi.
