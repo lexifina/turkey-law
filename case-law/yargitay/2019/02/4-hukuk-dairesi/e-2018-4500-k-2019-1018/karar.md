@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/4500 E. , 2019/1018 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 25/02/2010 gününde verilen dilekçe ile haksız fiil nedeniyle maddi tazminat istenmesi üzerine yapılan yargılama sonunda; Mahkemece davanın kabulüne dair verilen 27/12/2017 günlü kararın Yargıtay'ca duruşmalı olarak incelenmesi davalı vekili tarafından süresi içinde istenilmekle, daha önceden belirlenen 26/02/2019 duruşma günü için yapılan tebligat üzerine duruşmalı temyiz eden davalı vekili Avukat ... ile karşı taraftan davacı vekili Avukat ... geldiler. Açık duruşmaya başlandı. Süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten ve hazır bulunanların sözlü açıklamaları dinlendikten sonra taraflara duruşmanın bittiği bildirildi. Dosyanın görüşülmesine geçildi. Tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kâğıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve davacı yararına takdir olunan 2.037,00 TL duruşma avukatlık ücreti ile aşağıda yazılı onama harcının davalıya yükletilmesine 26/02/2019 gününde oy birliğiyle karar verildi.
