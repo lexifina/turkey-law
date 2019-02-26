@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/6689 E. , 2019/2670 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanması ile TCK'nın179/3-2, 62, 53/1. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda 5237 sayılı TCK'nın 179/3-2, 62, 53. Maddeleri gereğince 25 gün hapis cezası ile cezalandırılmasına, 5271 sayılı CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına dair Elazığ(kapatılan) 1. Sulh Ceza Mahkemesinin 03.03.2009 tarihli, 2008/957 esas, 2009/211 sayılı kararını müteakip sanığın denetim süresi içerisinde 10.09.2009 tarihinde hakkı olmayan yere tecavüz etme suçunu işlediği ve Elazığ 2. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 02.02.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün açıklanmasına dair Elazığ 4. Asliye Ceza Mahkemesinin 16.06.2015 tarihli ve 2015/217 esas, 2015/368 karar sayılı ilamını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine; ancak,
+5237 sayılı TCK'nın 50/3. maddesinde, daha önce hapis cezasına mahkum edilmemiş olmak koşuluyla, mahkum olunan otuz gün ve daha az süreli hapis cezasının aynı maddenin birinci fıkrasında yazılı yaptırımlara çevrilmesi zorunlu olduğu belirtilmiş olmasına karşın, suç tarihi itibariyle adli sicil kaydında sabıkası bulunmayan sanık hakkında tayin olunan 25 gün hapis cezasının, aynı maddenin birinci fıkrasında yazılı seçenek yaptırımlara çevrilmesi gerektiğinin yasal zorunluluk olduğunun gözetilmemesi,
+Kanuna aykırı olup, sanığın temyiz itirazı bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 26/02/2019 tarihinde oybirliğiyle karar verildi.
