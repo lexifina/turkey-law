@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2016/11769 E. , 2019/1710 K.
+
+"İçtihat Metni" 14. Hukuk Dairesi
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 05.10.2015 gününde verilen dilekçe ile yargılamanın yenilenmesi talebi üzerine yapılan duruşma sonunda; yargılamanın yenilenmesi talebinin reddine dair verilen 26.01.2016 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+
+K A R A R
+
+Dava, ortaklığın giderilmesi davasında davanın kabulüne dair verilen karara karşı yargılamanın yenilenmesi istemine ilişkindir.
+Davacı vekili; ... 4. Sulh Hukuk Mahkemesinin 2013/118 Esas ve 2013/1355 Karar sayılı ilamı ile 23706 ada 3 parselin ortaklığının giderilmesine karar verildiğini ancak tapu kayıt maliki davacı ... oğlu ... olduğu halde ... oğlu ...'e dava dilekçesi ve gerekçeli karar tebligatlarının yapıldığını, davacı davada taraf olmadan davanın kabulü ile dava konusu taşınmazın satıldığını beyanla yargılamanın yenilenmesi talebinde bulunmuştur.
+Davalı ..., ... ve ...'ün dava konusu taşınmazdaki hisselerini satın aldığını, ortaklığın giderilmesi davasında hissedar olarak bulunduğunu, bu taşınmazla ilgili ihaleye de katıldığını, ihale sonucu taşınmazda tam hisse ile malik olduğunu, ihalenin feshi de söz konusu olamayacağından davanın reddini savunmuştur.
+Mahkemece, yargılamanın iadesi talep edilen dava konusu taşınmazın hissedarı olan ... TC. kimlik numaralı ... oğlu ...'e tebligat yapılıp taraf teşkili sağlanmadığı, yargılamanın iadesi talebinin ancak kesinleşmiş hükümlere yönelik olabileceği, ... oğlu ...'e tebligat yapılmaksızın verilen kararın kesinleşmiş olmadığı gerekçesiyle yargılamanın yenilenmesi talebinin reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Yargılamanın iadesi istenen ortaklığın giderilmesi davasında usulüne uygun taraf teşkili sağlanmamış, karar temyiz edilmeden kesinleşmiştir. Bu nedenle maddi hukuk yönünden kesinleşmiş bir karar bulunmadığından istemin yargılamanın iadesi olarak değil, temyiz dilekçesi olarak kabulü ile işin esasının incelenmesine geçilmiştir.
+Somut olaya gelince; paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. HMK'nın 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+23706 ada 3 parselin ortaklığının giderilmesine ilişkin açılan davada davalı olarak ... gösterilmiş ve bütün tebligatlar tapu kayıt maliki olmayan davalıya yapılmıştır. Ancak tapu kayıtlarının tetkikinde kayıt malikinin ... oğlu ... olduğu anlaşılmıştır. Bu nedenle davacı TC. ... kimlik numaralı ... oğlu ...'e, ölmüş ise mirasçılık belgesi temin edilerek mirasçılarına, usulüne uygun dava dilekçesi tebliğ edilerek ortaklığın giderilmesi davasında taraf olması sağlanmalı ve savunması alınıp delilleri toplandıktan sonra sonucuna göre bir karar verilmesi gerekirken taraf teşkili sağlanmadan yazılı şekilde karar verilmesi doğru görülmemiş, bu sebeple hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile ... 4. Sulh Hukuk Mahkemesine ait 2013/118 Esas ve 2013/1355 Karar sayılı ilamındaki kesinleştirme şerhi kaldırılarak hükmün BOZULMASINA, sair hususların incelenmesine şimdilik yer olmadığına, peşin yatırılan harcın istek halinde yatırana iadesine, 26.02.2019 tarihinde oybirliği ile karar verildi.
