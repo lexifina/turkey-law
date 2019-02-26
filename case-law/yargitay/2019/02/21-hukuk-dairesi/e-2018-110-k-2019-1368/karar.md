@@ -1,0 +1,8 @@
+21. Hukuk Dairesi 2018/110 E. , 2019/1368 K.
+
+"İçtihat Metni"MAHKEMESİ:Bölge Adliye Mahkemesi 31. Hukuk Dairesi
+
+TÜRK MİLLETİ ADINA
+KARAR
+1 – Davalı ... Yapı İnş. Taah. San. Tic. Ltd. Şti İle ... İnş. Taah San. Ve Dış Tic.Ltd.Şti. vekillerinin temyiz itirazlarının incelenmesinde, Bölge Adliye Mahkemesince verilen kararlar için kesinlik sınırının karar tarihi itibariyle 41.530,00 TL olduğu, Yerel Mahkemece davalı ... Büyükşehir Belediyesi ve ... Beton Elamanları Ve Hazır Beton Fabrikaları San Ve Tic A.Ş yönünden Red, davalı ... Yapı İnş. Taah. San. Tic. Ltd. Şti İle ... İnş. Taah San. Ve Dış Tic.Ltd.Şti.yönünden ise kısmen kabulü ile davacı lehine 25.758,00 TL maddi ve 22.000,00 TL manevi tazminata hükmedildiği kararın aleyhine hüküm verilen iş bu davalılar vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince istinaf istemlerinin Esastan Reddine karar verildiği, Bölge Adliye Mahkemesi kararının iş bu davalılar vekillerince temyize getirildiği dikkate alındığında, hükmedilen tazminat miktarlarının ayrı ayrı temyiz sınırının altında kaldığı açıktır.O halde Bölge Adliye Mahkemesi kararının temyiz kabiliyeti olmayıp, davalı ...Yapı İnş. Taah. San. Tic. Ltd. Şti İle ... İnş. Taah San. Ve Dış Tic.Ltd.Şti. vekillerinin temyiz itirazlarının H.M.K.'nun 362/1-a maddesi uyarınca KESİNLİKTEN REDDİNE, temyiz eden davalılar tarafından yatırılan temyiz harcının istem halinde davalıya iadesine, dosyanın ilk derece Mahkemesine gönderilmesine,temyiz harcının istek halinde temyiz eden davalılardan ... İnşaat Taahhüt San. Ve Dış Tic.Ltd.Şti. İle ... Yapı İnş. Taah. San. Tic. Ltd. Şti'ye iadesine
+26//02/2019 gününde oybirliğiyle karar verildi.
