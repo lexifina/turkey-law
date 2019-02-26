@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2018/5117 E. , 2019/1161 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : TCK.nin 81/1-d, 35, 29, 62/1, 63, 53. 1412 sayılı Yasanın 326/son. maddeleri uyarınca; 4 yıl 2 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ...’ın, mağdur ...’yi pankreas, mide, karaciğer, duodenum, mezenterika inferiorda hasara ve hayati tehlikeye sebebiyet verecek şekilde yaraladığı olayda, 18-24 yıl aralığında ceza öngören 5237 sayılı TCK.nin 35. maddesi ile uygulama yapılırken, asgari haddin de altında olacak şekilde 16 yıl hapis cezasına hükmedilmesi aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...’ın mağdur ...’yi nitelikli kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre bozma üzerine verilen hükümde düzeltme nedenleri dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin suçun niteliğine yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle, eşe yönelik olarak işlenen kasten öldürme suçu nedeniyle “TCK‘nin 82/1-d” yerine “TCK’nin 81/1-d” yazılması ile Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 E-2015/85 K sayılı Kararı ile TCK'nin 53. maddesinin iptal edilen bölümleri nazara alınarak yeniden değerlendirme yapılmasında zorunluluk bulunması hususları bozmayı gerektirmiş, ancak; bu hususlar yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, “TCK‘nin 81/1-d” ibaresinin “TCK’nin 82/1-d” olarak düzeltilmesi ile TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nin 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, hükmün tebliğnamedeki düşünce gibi ONANMASINA, 26/02/2019 gününde oy birliği ile karar verildi.
