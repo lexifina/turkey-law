@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2018/5788 E. , 2019/2953 K.
+
+"İçtihat Metni".....
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun, İİK'nun 266. maddesi uyarınca teminat karşılığında ihtiyati haczin kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece, şikayete konu takipte ihtiyati haciz kararı ile hacizlerin yapıldığı, takibin kesinleştirilmediği, kesinleşmeyen takipte icra mahkemesinin yetkili olmadığı, hacizlerin kaldırılmasının ihtiyati hacze karar veren mahkemeden talep edilebileceği, esas takibe geçilmediği sürece icra mahkemesince değerlendirme yapılamayacağı gerekçesi ile davanın reddine karar verildiği görülmektedir.
+İİK'nin 266. maddesinde; “Borçlu, para veya mahkemece kabul edilecek rehin veya esham yahut tahvilat depo etmek veya taşınmaz rehin yahut muteber bir banka kefaleti göstermek şartı ile ihtiyati haczin kaldırılmasını mahkemeden isteyebilir. Takibe başlandıktan sonra bu yetki, icra mahkemesine geçer” hükmü yer görülmektedir.
+Somut olayda, 23.10.2015 tarihinde ...Mahkemesi'nin..... sayılı dosyası ile asıl takibe geçildiği anlaşılmıştır.
+İİK'nun 266. maddesinde yer alan; “..takip başladıktan sonra bu yetki icra mahkemesine geçer” hükmü gereği takibin başlatılmış olması nedeni ile şikayetin icra mahkemesinin görevi içinde olduğu anlaşılmış olup, kesinleşmeyen takipte ihtiyati hacizlerin kaldırılmasına ilişkin yetkinin, ihtiyati hacze karar veren asliye ticaret mahkemesinde olduğundan bahisle şikayetin reddi doğru görülmemiştir.
+O halde, mahkemece, şikayetin esasının incelenip değerlendirilerek oluşacak sonuca göre karar verilmesi gerekirken, yazılı gerekçe ve yanılgılı değerlendirme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca (BOZULMASINA), bozma nedenine göre borçlunun sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 26/02/2019 gününde oy birliğiyle karar verildi.
+
+.........
