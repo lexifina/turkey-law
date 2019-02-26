@@ -1,0 +1,10 @@
+5. Ceza Dairesi 2015/7138 E. , 2019/2424 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+KATILANLAR : Hazine, İçişleri Bakanlığı
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : Zincirleme icrai davranışla görevi kötüye kullanma suçundan mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+.... Cumhuriyet Başsavcılığının 22/04/2008 tarih ve 2008/594 esas sayılı iddianamesi ile sanıklar ... ve ...'ün zimmet ve edimin ifasına fesat karıştırma suçlarını işlediklerinden bahisle 5237 sayılı TCK'nın 236, 247/1 ve 53/1-2 maddeleri uyarınca cezalandırılmaları istemi ile .... Ağır Ceza Mahkemesine kamu davası açıldığı; .... Ağır Ceza Mahkemesinin 10/03/2009 tarihli ve 2008/97 Esas, 2009/56 Karar sayılı ilamı ile sanık ... hakkında zimmet suçundan 5271 sayılı CMK'nın 223/2-e maddesi uyarınca beraat, edimin ifasına fesat karıştırma suçundan ise, sanıkların eylemlerinin bir bütün olarak TCK'nın 257/1. maddesinde düzenlenen görevi kötüye kullanma suçunu oluşturacağı ve sanıkların suç tarihi itibarıyla kamu görevlisi olup, atılı suçu görev sırasında ve görevleri dolayısıyla işledikleri anlaşıldığından 4483 sayılı Yasa gereğince soruşturma izni gerektirmesi nedeniyle CMK'nın 223/8. maddesi uyarınca kamu davasının durmasına karar verildiği ve....Cumhuriyet Başsavcılığınca alınan soruşturma izni üzerine de....Asliye Ceza Mahkemesine sanıklar hakkında görevi kötüye kullanma suçundan kamu davası açıldığı anlaşılmakla; .... Ağır Ceza Mahkemesinin vermiş olduğu durma kararı davanın esasını sonuçlandıran hükümlerden olmadığından, açılan bu davanın söz konusu mahkeme tarafından karara bağlanması gerektiği gözetilerek dosyanın görevsizlik kararıyla .... Ağır Ceza Mahkemesine gönderilmesi gerektiği nazara alınmadan, yargılamaya devamla yazılı şekilde hükümler kurulması,
+Kanuna aykırı, sanıklar müdafileri ile O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden sair yönleri incelenmeyen hükümlerin 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 26/02/2019 tarihinde oy birliğiyle karar verildi.
