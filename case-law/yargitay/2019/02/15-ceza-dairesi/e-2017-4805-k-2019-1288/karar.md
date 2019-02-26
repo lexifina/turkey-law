@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/4805 E. , 2019/1288 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nın 155/2, 62, 50, 52 maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan kurulan mahkumiyet hükmü sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Hükmolunan ceza miktarlarına nazaran sanığın duruşmalı inceleme talebinin 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 318. maddesi uyarınca reddine karar verilerek yapılan incelemede;
+Suç tarihinin iddianamede ve diğer celse kararlarında 01/09/2013 olarak yazıldığı ancak gerekçeli karar başlığında suç tarihi olarak 09/2013 olarak yazılmasının mahallinde düzeltilebilecek maddi hata olduğuna kanaat getirilmiştir.
+Katılanların ve sanığın olay tarihinde Sultanbeyli ilçesi ... Yesevi Mahallesindeki Gazi Mahallesi Aile Sağlığı Merkezinde sözleşmeli aile hekimi olarak çalıştıkları, hekimlerin kendi aralarında dönem dönem olmak üzere sorumlu hekim olarak aralarından birini seçtiklerini, bu seçim kapsamında sanığın 03.08.2011 ile 31.12.2011 tarihleri arasında sorumlu hekim olarak belirlendiği, bu hususun karar defterine de işlendiği, sorumlu hekimin aile sağlık merkezinin hekim dışındaki personel giderlerini ve diğer giderleri ödeme görevinin olduğunu, bu kapsamda katılanların aile sağlığı merkezi faturalarının ödenmesi gayesi ile kendi paylarına düşen paraları ilgili kurumlara yatırması için sanığa ödedikleri, sanığın bu paradan personel giderleri ve diğer giderleri ödemesi gerekirken sadece personel maaşını ödeyip, sağlık merkezine ait elektrik, su, vergi vb diğer giderleri ödemeyip 3.366,00 TL'yi uhdesine geçirdiği, bu durumun Sağlık Bakanlığı 28.12.2011 tarihli inceleme raporu ile de tespit edildiği olayda; TCK 155/2. maddesinde düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu anlaşılmış olup, sanığın üzerine atılı suçu işlediğinin sabit olduğuna ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, atılı suçu işlemediğine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 26/02/2019 tarihinde oybirliğiyle karar verildi.
