@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2018/3374 E. , 2019/2057 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+-K A R A R-
+Dosyanın tetkikinde; Davalı ...Ş. vekilinin temyiz dilekçesinin incelenmesinde; temyiz dilekçesinin harçlandırılarak...2. Asliye Ticaret Mahkemesi'nin 31.12.2015 tarih 2015/15624 sayılı Uyuşmazlık Hakem Heyeti kararının saklanmasına karar verilen 2016/602 D. İş sayılı dosyasına ibraz edildiği, ancak temyiz dilekçesinin talep ve sonuç bölümünde...2. Asliye Ticaret Mahkemesi'nce 2017/600 D.İş sayılı karar ile saklanmasına karar verilen 03.01.2017 tarihli 2016/İ 3107 Esas ve 2017/İHK-35 sayılı kararının temyizen incelenmesinin talep edildiği görülmektedir. Dairemizce geri çevirme ilamı ile istenen 03.01.2017 tarihli 2016/İ 3107 Esas ve 2017/İHK-35 sayılı kararının incelenmesinde; her iki dosyanın taraflarının aynı olduğu görülmektedir. Bu durumda; davalı vekilinin temyiz dilekçesini ibraz ettiği Dairemiz'e temyiz incelemesi için gönderilen 2016/602 D. İş sayılı dosyası ile temyiz dilekçesinin içeriğinde vekilin temyiz ettiğini belirttiği 2017/600 D. İş sayılı farklı dosyalar olduğu görülmekle; bahsi geçen hususlarda davalı ...Ş. vekilinden temyiz iradesinin hangi dosyaya yönelik olduğuna ilişkin beyan dilekçesi alınarak sonucuna göre ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 26/02/2019 tarihinde oybirliğiyle karar verildi.
