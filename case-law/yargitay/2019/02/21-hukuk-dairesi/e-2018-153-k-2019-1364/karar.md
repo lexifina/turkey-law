@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2018/153 E. , 2019/1364 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 34. Hukuk Dairesi
+
+TÜRK MİLLETİ ADINA
+KARAR
+Dosya kapsamından, ... Sosyal Güvenlik İl Müdürlüğü ... Sosyal Güvenlik Merkezi'nin 24/02/2014 tarihli 74325218/ 01.01.1124136 034 sayılı yazısında davacı şirketin 24/02/2014 tarihi itibariyle 58 883,57 TL yasal ödeme süresi geçmiş borcunun bulunduğunun tespit edildiği bildirilmiş olup, davalı Kurumdan 58 883,57 TL borcun kalem kalem neden kaynaklandığı ve hangi dönemlere ilişkin olduğu, tahakkuk ettirilen bu borcun tamamının dava dilekçesinde belirtilen ... isimli sigortalının davacı şirkete ait işyerindeki çalışması nedeniyle tahakkuk ettirilip ettirilmediğinin de açıkça bildirilmesi istenerek, davacı şirket hakkında Kurum tarafından uygulanan prim tahakkuku ve idari para cezasına ilişkin işlemler ve bunların tebliğine ilişkin belgeler ile varsa davacı tarafından yapılan itirazın Kurum Komisyonuna gönderilip gönderilmediği, toplamda 58 883,37 TL borca ilişkin ödeme emri düzenlenip düzenlenmediği, düzenlemişse bunların tebliğine ilişkin belgeler istendikten sonra, temin edilen belgelerin kontrol edilerek geri çevirme kararının gereğinin yerine getirtilip getirilmediğinin denetlendikten,Geri çevirme kararının tamamen yerine getirildiğinin anlaşılmasından sonra gönderilmek üzere dosyanın İlk Derece Mahkemesine, GERİ ÇEVRİLMESİNE, 26/02/2019 gününde oybirliğiyle karar verildi.
