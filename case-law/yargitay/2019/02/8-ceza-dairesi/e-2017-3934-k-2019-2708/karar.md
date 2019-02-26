@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2017/3934 E. , 2019/2708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme ve hakaret
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında kamu malına zarar verme suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın sübuta, suç kastı bulunmadığına ve lehe hükümlerin uygulanmadığına yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2) Sanık hakkında kamu görevlisine hakaret suçundan kurulan hükme yönelik temyiz isteminin incelenmesinde ise;
+Hakaret fiilinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Kamu görevlileri veya sivil vatandaşa yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref, ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövme fiilini oluşturması gerekmektedir. Öte yandan kendilerine belirli idari yetkiler verilmiş görevlilerin, sözlerine ve eylemlerine getirilen eleştirilere daha fazla hoşgörü göstermeleri gerektiği AİHM içtihatlarında kabul edilmektedir. AİHM, kamu görevlilerine karşı yapılmış hakaret içerikli ifadelerle ilgili bir başvuruda, başvuruya konu sözlerin, kamuoyunun söz konusu görevlinin performansına duyduğu güveni ortadan kaldırmaya yönelik gerçek bir tehlike meydana getirip getirmediğini incelemektedir.
+Tüm bu bilgiler ışığında; olay günü sanığın Samsun Gazi Devlet Hastanesinde tıbbi sekreter olarak görev yapan katılan ...'a söylediği kabul edilen ‘‘ben ölüyorum ayakta duracak durumum yok, sen bana yan masadan barkot al diyorsun lan’’ şeklindeki sözlerin, muhatabın onur, şeref ve saygınlığını rencide edici boyutta olmayıp, rahatsız edici, kaba ve nezaket dışı hitap tarzı niteliğinde olduğu ve hakaret suçunun unsurları itibariyle oluşmadığı gözetilmeden, sanığın beraati yerine yazılı şekilde mahkumiyetine karar karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 26.02.2019 gününde oybirliğiyle karar verildi.
