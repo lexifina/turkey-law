@@ -1,0 +1,18 @@
+18. Ceza Dairesi 2018/8129 E. , 2019/3828 K.
+
+"İçtihat Metni"
+
+KARAR
+Hakaret suçundan sanık ...'ın 5237 sayılı Türk Ceza Kanunu'nun 125/1, 29, 62 ve 52/2. maddeleri gereğince 740,00 Türk Lirası adlî para cezası ile cezalandırılmasına dair Çanakkale 1. Asliye Ceza Mahkemesi'nce verilen 06/09/2018 tarihli ve 2017/677 esas, 2018/575 sayılı kararının Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığı'nın 10/12/2018 gün ve 2018/98564 sayılı tebliğnamesiyle dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında; “ Dosya kapsamına göre,
+1- Sanığın adlî sicil kaydının bulunmadığı anlaşılmakla, hükmün açıklanmasının geri bırakılmasının objektif koşullarının değerlendirilmesinde engel bir neden olarak kabul edilemeyeceği, sanığın duruşmada alınan beyanında hakkında mahkûmiyet hükmü kurulması halinde verilecek olan hükmün açıklanmasının geri bırakılması kararını kabul ettiğinin anlaşılması karşısında, suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilip giderilmediği hususu Mahkemesince tartışılıp, sonucuna göre 5271 sayılı Ceza Muhakemesi Kanunu’nun 231. maddesi uyarınca, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilip verilemeyeceğinin değerlendirilmemesinde,
+2- Müştekiye ait olan adlî sicil kaydı esas alınmak suretiyle, müşteki hakkında verilen Çanakkale (Kapatılan) 2. Sulh Ceza Mahkemesi'nin 26/03/2014 tarihli ve 2014/69 esas, 2014/203 sayılı kararında hükmedilen denetim süresi içerisinde müştekinin yeniden suç işlediğinden bahisle Mahkemesine ihbarda bulunulmasına karar verilerek, yazılı şekilde hüküm kurulmasında isabet görülmemiştir.” denilmektedir.
+Hukuki Nitelendirme
+Uyuşmazlık konusunda bir karar vermeden önce, kanun yararına bozma istemine konu edilen hükümde belirlenen yeni bir hukuka aykırılık durumunun incelenmesi gerekmektedir.
+Hakaret suçlarında özel tahrik hükümleri içeren TCK'nın 129. maddesinin 1. fıkrası: “Hakaret suçunun haksız bir fiile tepki olarak işlenmesi hâlinde, verilecek ceza üçte birine kadar indirilebileceği gibi, ceza vermekten de vazgeçilebilir.” hükmünü içermektedir.
+Genel bir tahrik hükmü olan TCK'nın 29. maddesi ise: “Haksız bir fiilin meydana getirdiği hiddet veya şiddetli elemin etkisi altında suç işleyen kimseye, ağırlaştırılmış müebbet hapis cezası yerine on sekiz yıldan yirmi dört yıla ve müebbet hapis cezası yerine on iki yıldan on sekiz yıla kadar hapis cezası verilir. Diğer hâllerde verilecek cezanın dörtte birinden dörtte üçüne kadarı indirilir.” şeklinde düzenlenmiştir.
+İncelenen somut olayda, mahkemece hakaret suçundan mahkum edilen sanığın, eylemini haksız tahrik altında işlediğinin kabulüyle, TCK'nın 29/1. maddesi uyarınca cezasından 1/4 oranında indirim yapıldığı ve sanığın neticeten 740 TL adli para cezasıyla cezalandırıldığı görülmektedir. Ancak yapılan haksız tahrik uygulamasında, hakaret suçuna ilişkin özel hüküm olan ve daha lehe düzenlemeler içeren TCK'nın 129. maddesi yerine, aynı Kanun'un genel tahrike dair 29. maddesinin uygulanması, hukuka uygun görülmemiştir.
+Sonuç ve Karar:
+Yukarıda açıklanan nedenlerle;
+1) Kanun yararına bozma isteği hakkında bu aşamada bir KARAR VERMEYE YER OLMADIĞINA,
+2) Hükümde saptanan yeni hukuka aykırılık nedeni açısından, kanun yararına bozma yoluna başvurulup başvurulmayacağının takdiri için, dosyanın Adalet Bakanlığı'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, bu hususun değerlendirilmesinden sonra, diğer kanun yararına bozma isteminin incelenmesine, 26/02/2019 tarihinde oy birliğiyle karar verildi.
