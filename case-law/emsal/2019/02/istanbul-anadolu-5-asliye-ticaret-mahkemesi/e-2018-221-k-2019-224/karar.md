@@ -1,0 +1,23 @@
+T.C. İstanbul Anadolu 5. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/221 Esas
+KARAR NO : 2019/224
+
+DAVA : İtirazın İptali (Ticari Nitelikteki Taşınır Kira Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ : 22/02/2018
+KARAR TARİHİ : 26/02/2019
+
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Nitelikteki Taşınır Kira Sözleşmesinden Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ :
+İDDİA : Davacı vekili dava dilekçesinde özetle; müvekkili şirket ile davalı arasında araç kiralamaya ilişkin ticari ilişkinin mevcut olduğunu, müvekkilinin davalı taraf ile 05/12/2016 tarihinde araç kiralama sözleşmesi imzaladığını ve aylık 1.888,00 TL araç kiralama bedeli üzerinden anlaşmaya varıldığını, müvekkilinin taahhüt ettiği tarihte aracı teslim etmiş olmasına rağmen davalı tarafça yalnız 1.888,00 TL tutarındaki Ocak ayına ilişkin kiralama bedelini ödendiğini, Şubat, Mart, Nisan ve Mayıs aylarına ilişkin kira bedellerini ise ödemediğini, bu nedenle davalı firmaya kiralanan aracın iade alındığını, davalı taraf ile cari hesap ekstresinden kalan 8.734,34 TL'nin tahsil edilemediğini, davalı taraf adına İstanbul Anadolu ----- İcra Müdürlüğüne ait 2017/15330 E. Sayılı dosyası ile icra takibi başlatıldığını ancak davalının herhangi bir borcu olmadığından bahisle kötü niyetli olarak icra takibine itiraz ettiğini, müvekkili şirketin muhasebe kayıtlarının incelendiğinde davalı şirketin 8.734,34 TL borcun olmasına rağmen icra takibi öncesi ve sonrasında borcunu ödememekte ısrar ettiğinden bahisle itirazın iptaline ve %20'den aşağı olmamak kaydı ile davalı tarafın icra inkar tazminatına mahkum edilmesine karar verilmesini talep ve dava etmiştir.
+SAVUNMA : Davalı tarafa usulüne uygun dava dilekçesi ve tensip zaptının tebliğe çıkartıldığı ancak dava dilekçesine cevap verilmediği görüldü.
+İNCELEME ve GEREKÇE: Dava, hukuki niteliği itibari ile araç kiralama sözleşmesi kapsamında oluşan borç sebebiyle başlatılan icra takibine yapılan itirazın iptali davasıdır.
+Bir davanın Ticaret Mahkemelerinde görülebilmesi için açılan davanın mutlak veya nispi ticari davalardan olması gerekmektedir. Mutlak ticari davalar, 6102 sayılı TTK'nın 4. maddesi uyarınca TTK'da düzenlenmiş olan bütün hususlardan doğan davalar ile TTK'nın 4. maddesinde belirtilen özel kanunlardaki davalardır. Nispi ticari davalar ise her iki tarafın tacir olduğu ve dava konusu uyuşmazlığın her iki tarafın ticari işletmesi ile ilgili olduğu davalardır. Bunun yanında görev hususu HMK'nın 114/1-c maddesi uyarınca dava şartlarından olup HMK'nın 115/1. Maddesi uyarınca yargılamanın her aşamasında re'sen dikkate alınacağı hükme bağlanmıştır.
+6100 sayılı HMK'nın 4/I-a maddesinde ise kiralanan taşınmazların, 09/06/1932 tarihli ve 2004 sayılı İcra ve İflas Kanununa göre ilâmsız icra yoluyla tahliyesine ilişkin hükümler ayrık olmak üzere, kira ilişkisinden doğan alacak davaları da dâhil olmak üzere tüm uyuşmazlıkları konu alan davalar ile bu davalara karşı açılan davalara, konuları ve değerlerine bakılmaksızın sulh hukuk mahkemelerinde bakılacağı hükmüne yer verilmiştir.
+Somut olayda; taraflar arasında 05/12/2016 tarihinde araç kiralama sözleşmesinin imza edildiği, bu kapsamda davacı tarafından davalıya kiralanan araçların kira bedellerinin ödenmemesi sebebi ile oluşan cari hesap alacağının tahsili için başlatılan icra takibine davalı tarafından itiraz edildiği, bu durumda; davanın, araç kiralama sözleşmesinden kaynaklandığı anlaşıldığından, davanın sulh hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
+Tüm bu nedenlerle taraflar arasındaki uyuşmazlığa konu temel ilişkinin araç kiralama sözleşmesinden doğması, HMK.'nın 1. maddesi gereğince görevin kamu düzeninden olması ve HMK.'nın 115. Maddesi uyarınca davanın her aşamasında dikkate alınabileceği gözetilerek Mahkememizin görevsizliği nedeniyle açılan davanın, HMK 4, 114/1-c ve HMK 115/2 maddeleri uyarınca dava şartı yokluğundan usulden reddine, karar vermek gerekmiş ve hüküm aşağıdaki şekilde oluşturulmuştur.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+1-Mahkememizin görevsizliği nedeniyle açılan davanın, HMK 4, 114/1-c ve HMK 115/2 maddeleri uyarınca dava şartı yokluğundan usulden reddine,
+2-HMK.'nun 20.maddesi uyarınca, iş bu kararın kesinleştiği tarihten itibaren iki haftalık süre içerisinde başvuru halinde, dava dosyasının görevli İstanbul Anadolu Nöbetçi Sulh Hukuk Mahkemesine gönderilmesine,
+3-HMK.'nun 331/2 maddesi uyarınca yargılama giderlerinin görevli mahkemece değerlendirilmesine,
+İlişkin olarak, davalının yokluğunda, davacı vekilinin yüzüne karşı kararın tebliğinden itibaren 2 haftalık yasal süre içerisinde İstanbul Bölge Adliye Mahkemesine istinaf yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı.
