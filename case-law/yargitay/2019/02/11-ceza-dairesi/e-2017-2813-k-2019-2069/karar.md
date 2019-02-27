@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/2813 E. , 2019/2069 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanığın yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Belgede sahtecilik suçlarında, aldatma yeteneğinin bulunup bulunmadığının takdir ve tayini hakime ait olup, suça konu belge asılları duruşmada incelenmek suretiyle, özellikleri duruşma tutanağına yazıldıktan ve aldatma yeteneğinin bulunup bulunmadığı tespit edildikten sonra sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken yazılı şekilde hüküm kurulması,
+2- Kabule göre de;
+a)5237 sayılı TCK'nin 61. maddesi uyarınca hakim somut olayda, suçun işleniş biçimini, suç işlenmesinde kullanılan araçları, suçun işlendiği zaman ve yeri, suç konusunun önem ve değerini, meydana gelen zarar veya tehlikenin ağırlığını, failin kast veya taksire dayalı kusurunun ağırlığını ve failin güttüğü amaç ve saiki göz önünde bulundurarak, işlenen suçun kanuni tanımında öngörülen cezanın alt ve üst sınırı arasında temel cezayı belirler. 5237 sayılı TCK'nin "Adalet ve kanun önünde eşitlik ilkesi" başlıklı 3/1. maddesi uyarınca suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur. Kanunda öngörülen alt ve üst sınır arasında temel cezayı belirlemek hakimin takdir ve değerlendirme yetkisi içinde ise de; Anayasanın 141, 5271 sayılı CMK'nin 34, 230 ve 289. maddeleri uyarınca hükümde bu takdirin denetime olanak sağlayacak biçimde, sözü edilen ilke ve hükümlere uygun, dosya içeriği ile uyumlu yasal ve yeterli gerekçesinin gösterilmesi zorunludur. Yasa metinlerdeki ifadelerin tekrarı bu metinlerdeki genel nitelikli ölçütler somut olaya ve failine özgülenmediği takdirde yeterli bir gerekçe değildir.
+Bu açıklamalar ışığında, sanığın resmi belgede sahtecilik suçunu işlediğinin iddia ve kabul edildiği olayda; somut olarak gerekçeleri açıklanmadan bir kısım yasal ibarelerin tekrarı ile yetinilip alt sınırdan uzaklaşılmak suretiyle hüküm kurulması,
+b) TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 27.02.2019 tarihinde oy birliği ile karar verildi.
