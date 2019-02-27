@@ -1,0 +1,15 @@
+11. Ceza Dairesi 2016/5293 E. , 2019/2043 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+I- Sanık müdafiinin, 2006 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+Sanığa yüklenen “2006 takvim yılında sahte fatura düzenleme” suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibarıyla tabi olduğu, 5237 sayılı TCK'nin 66/1-e, 67/4 maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen olağanüstü dava zamanaşımı nedeniyle 5237 sayılı TCK'nin 66/1-e, 67/4 ve 5271 sayılı CMK’nin 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE,
+II- Sanık müdafiinin, 2007 takvim yılında sahte fatura düzenleme suçundan kurulan mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+1-Sanık hakkında 2007 takvim yılında sahte fatura düzenleme suçundan açılan kamu davasında, sanığın şirketle ilgisinin bulunmadığını, şirket işlerini kendisinden vekaletname alan ...'ın yürüttüğünü savunması karşısında; gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından; sanık savunmasında adı geçen... ile suça konu faturaları kullandığı tespit edilen mükelleflerin CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık
+sıfatıyla dinlenmeleri, suça konu faturaları kullandığı tespit edilen mükelleflerden, faturaları hangi ticari ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması, gerektiğinde suça konu faturalardaki yazı ve imzaların aidiyeti konusunda bilirkişi incelemesi yaptırılması ve toplanan deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+2- Kabule göre de;
+a) Aynı takvim yılı içinde birden fazla sahte fatura düzenleme eyleminin zincirleme suç oluşturduğu ve sanık hakkında TCK'nin 43. maddesi hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+b) 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 Tarih 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ceza miktarı itibarıyla kazanılmış hakkın saklı tutulmasına, 27/02/2019 tarihinde oy birliği ile karar verildi.
