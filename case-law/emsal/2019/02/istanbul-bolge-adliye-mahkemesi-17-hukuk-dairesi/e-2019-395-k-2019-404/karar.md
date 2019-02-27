@@ -1,0 +1,18 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+17. HUKUK DAİRESİ
+DOSYA NO : 2019/395 Esas
+KARAR NO : 2019/404
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ : İstanbul Anadolu 1. Asliye Ticaret Mahkemesi
+ESAS NO: 2018/1270 Esas
+ARA
+KARAR TARİHİ : 01/11/2018
+DAVA:MENFİ TESPİT (Ticari Alım-Satım İlişkisinden Kaynaklanan)
+KARAR TARİHİ: 27/02/2019
+6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 352. Maddesi uyarınca dosya incelendi,
+GEREĞİ DÜŞÜNÜLDÜ: Davacı vekili, müvekkili ... Tic. A.Ş. ile davalı ... firması arasında daha önceden herhangi bir ticari ilişki olmamakla birlikte tarafların ticari ilişki kurmaya çalıştıklarını, bu doğrultuda davalı ... A.Ş. ile müvekkili şirket arasında mal alım-satımı gerçekleşeceğini, davalı .... A.Ş.nin mal getireceğini ve müvekkili şirketin ise karşılığında çek ile ödeme yapacağını, davalının müvekkili şirketten ticari ilişkiye istinaden çek istediğini, müvekkili şirketin sipariş edilen malların ilk bölümü teslim edilmedikçe çek veremeyeceklerini davalıya bildirdiğini davalı .... A.Ş.nin ise o halde ''boş ve imzasız bir çekin taraflarına verilmesini ve bu şekilde müvekkil şirket yönünden bir kredibilite araştırması yapmalarının mümkün olacağını'' söyleyerek müvekkili şirketten ürünlerin ilk bölümü teslim edildiğinde müvekkil şirket yetkilisi tarafından imzalanması kararlaştırılan ''boş ve imzasız'' iki adet çekin müvekkil şirket yetkilisinin genç ve tecrübesiz olmasından faydalınalarak davalı .... A.Ş.tarafından teslim alınarak kötü niyetle doldurulup piyasaya sürülmesi nedeniyle borçlu olmadıklarının tespitini talep ve dava etmiş, derdest davada ihtiyati tedbir kararı verilmesini istemiştir.Hâkimler ve Savcılar Kurulu Birinci Dairesinin 13/02/2018 tarih ve 208 sayılı kararı gereğince; ticari nitelikteki alım-satım sözleşmesinden kaynaklanan her türlü davalar (ihtiyati haciz talebine ve ihtiyati hacze itiraza ilişkin davalar dâhil) sonunda verilen hüküm ve kararlar ile 6102 sayılı Türk Ticaret Kanununda yer alan ticari işletme, ticaret sicili ve unvanı, haksız rekabet, ticari defterler, acente, şirketler (anonim, limited, kollektif ve komandit), kıymetli evrak (poliçe, bono, çek ve diğerleri), yolcu ve eşya taşıma, deniz ticareti (gemi, donatma iştiraki, deniz kazaları, deniz taşımaları), sigorta (hayat, mal, sorumluluk ve deniz sigortaları) ve ilişkilerinden ve sigorta sözleşmesinden kaynaklanan prim alacaklarına ilişkin davalar ile 6098 sayılı TBK'nın 520 vd. maddelerinde düzenlenen simsarlık (tellallık) sözleşmesinden kaynaklanan davalar sonucu verilen hüküm ve kararlara karşı istinaf kanun yolu başvurusunu inceleme görevi 12-13-14. Hukuk Dairelerinin görev alanına girmektedir. Bir uyuşmazlık nedeniyle ara kararla kabul edilen veya reddedilen ihtiyati tedbir veya ihtiyati haciz ara kararlarına karşı istinaf incelemesinin de işin esasına bakmakla görevli olan dairece incelenmesi gerekeceğinden; Açıklanan nedenlerle, dairemizin İş bölümü yönünden görevsizliğine, dosyanın görevli ve iş bölümü bakımından yetkili olan İstanbul Bölge Adliye Mahkemesi 12-13-14. Hukuk Dairesine gönderilmesine karar verilmesi gerektiği 6100. Sayılı HMK'nın 352/1. Maddesi gereğince dosya üzerinde yapılan ön inceleme sonucunda karar vermek gerekmiş olup, aşağıdaki hüküm kurulmuştur.
+H Ü K Ü M :Gerekçesi yukarıda izah edildiği üzere,1- İş bölümü yönünden Dairemizin GÖREVSİZLİĞİNE,2- Dosyanın istinaf incelemesi yapmakla görevli İstanbul Bölge Adliye Mahkemesi 12. 13. veya 14. Hukuk Dairesine GÖNDERİLMESİNE,6100. Sayılı HMK'nın 352/1. Maddesi gereğince dosya üzerinde yapılan ön inceleme sonunda oy birliği ile karar verildi.27/02/2019
