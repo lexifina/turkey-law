@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2016/11420 E. , 2019/2141 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki 6183 sayılı yasa kapsamında menfi tespit davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+K A R A R
+Davacı vekili dava dilekçesinde, müvekkili aleyhine haciz ihbarnamesi gönderildiğini müvekkilinin dava dışı ve vergi borçlusu olduğu bildirilen ...San. ve Tic. Ltd. Şti'ne borcunun olmadığını bu nedenle de gönderilen haciz ihbarnamesi sebebiyle borçlu olmadığının tespitini talep ve dava etmiştir
+Davalı vekili; davanın haksız olduğunu belirterek davanın reddine karar verilmesini istemiştir.
+Mahkemece, bozma ilamına uyularak yapılan yargılamada; davanın kabulü ile davalının davacıya gönderdiği, haciz ihbarnamesindeki 80.626,00-TL yönünden davacının davalıya borçlu olmadığının tespitine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına bozmaya uygun karar verilmiş olmasına, göre; davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-1136 Sayılı Avukatlık Kanunun 168. maddesinde değişiklik yapan 5904 sayılı Yasanın 35. maddesi “6183 sayılı Yasanın uygulanmasından doğan her türlü davalar için avukatlık ücreti tutarı maktu olarak belirlenir” hükmünü içermektedir. Davalı alacaklı İdare, davanın açılmasına neden olmadığından vekalet ücreti ve yargılama giderlerinden sorumlu tutulmaması gerekirken yazılı şekilde yargılama gideri ve nisbi vekalet ücretinden sorumlu tutulması doğru değil bozma nedeni ise de yapılan yanlışlığın giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden hükmün yargılama gideri ve vekalet ücreti yönünden 6100 sayılı HMK'nin geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nin 438/7. maddesi uyarınca düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı İdare vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle davalı İdare vekilinin temyiz itirazlarının kabulü ile hükmün 3.4. ve 5. bendinin hükümden tamamen çıkarılarak yerine; “Davacı dava açılmasına kendisi neden olduğundan yargılama giderlerinin davacı üzerinde bırakılmasına” ibaresinin yazılmasına, hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, 27.02.2019 gününde oybirliğiyle karar verildi.
