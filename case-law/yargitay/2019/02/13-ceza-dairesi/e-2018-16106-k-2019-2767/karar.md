@@ -1,0 +1,14 @@
+13. Ceza Dairesi 2018/16106 E. , 2019/2767 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Suç eşyasının satın alınması veya kabul edilmesi, güveni kötüye kullanma
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+1-Sanık ... hakkında kurulan hükmün incelenmesinde:
+7201 sayılı Tebligat Kanunu'nun bilinen adreste tebligatı düzenleyen 10. maddesinin 1. fıkrasına göre tebligat, muhatabın bilinen en son adresinde yapılır. 6099 sayılı Kanun'un 3. maddesi ile eklenen aynı maddenin 2. fıkrasına göre ise bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat bu adrese yapılır.
+Somut olayda, yokluğunda verilen kararın sanık 19.02.2013 tarihinde talimat ile alınan beyanı sırasında bildirdiği Antalya E Tipi Ceza infaz Kurumu yerine doğrudan Yurtiçi ikamet adresi olan ''...'' adresine tebliğe çıkartılarak, 26.05.2014 tarihinde tebligat yapıldığı, bu itibarla yapılan tebligat işleminin geçersiz olduğu anlaşılmakla sanığın 06.02.2015 tarihli temyizi süresinde kabul edilerek yapılan incelemede,
+Dosya ve duruşma tutanakları içeriğine, kararın dayandığı gerekçeye ve takdire göre, sanık ...'ın temyiz itirazı yerinde görülmemiş olduğundan reddiyle usul ve kanuna uygun ve takdire dayalı bulunan hükmün tebliğnameye kısmen uygun olarak ONANMASINA,
+2-Sanık ... hakkında kurulan hükmün incelenmesinde:
+Hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesinin 3. fıkrasında yer alan, "etkin pişmanlık hükümlerine yer verilen süreler ile" ibaresinin madde metninden çıkarıldığı ve 5237 sayılı TCK'nın 155/1. maddesinde tanımı yapılan güveni kötüye kullanma suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nın 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nın 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün açıklanan nedenle 1412 sayılı CMUK’nun 321. maddesi uyarınca, tebliğnameye kısmen uygun olarak BOZULMASINA, 27.02.2019 tarihinde oybirliği ile karar verildi.
