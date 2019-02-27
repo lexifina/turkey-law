@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2018/8213 E. , 2019/19990 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Sanık ...'nin temyiz talebine yönelik yapılan incelemede;
+Yargıtay Ceza Genel Kurulunun 31.10.2012 tarihli, 2011/777 Esas ve 2012/1819 Karar sayılı ilamında da açıklandığı üzere; bozmanın sirayetinin, hükmü temyiz etmeyenlerin veya temyiz isteği reddedilenlerin, temyiz edenlerden daha ağır bir ceza ile cezalandırılmaları adaletsizliğini gidermek amacıyla 5320 sayılı Kanunun 8. maddesi uyarınca halen yürürlükte bulunan 1412 sayılı CMUK'nun 325 ve 5271 sayılı CMK'nun 306. maddelerinde düzenlendiği, bu suretle hükmü temyiz edenler lehine oluşacak durumdan temyiz etmeyenlerin de yararlandırıldığı, ancak bozmanın sirayetinde yerel mahkeme hükmünün, temyiz etmeyen sanık yönünden bozulmadığı, anılan maddeler uyarınca sanığın bozma kararının sonucundan yararlandırıldığı ve lehe bozmadan yararlanan sanığın, bozmadan sonra yeniden kurulan hükmü temyize yetkisi bulunmadığı gözetilerek; Dairemizin 13.05.2015 tarihli, 2014/13300 Esas ve 2015/15203 Karar sayılı ilamı ile temyiz talebi reddedilen, ancak diğer sanık ... hakkındaki bozmadan CMUK'nun 325. maddesi uyarınca yararlandırılan sanık hakkında, mahkemenin Dairemizin bozma kararına uyarak verdiği 05.04.2017 tarihli hükmü sanığın yetkisi bulunmadığından, CMUK'nun 317. maddesi gereğince temyiz isteğinin REDDİNE,
+II) Sanık ... müdafiinin temyiz talebine yönelik yapılan incelemede;
+Suç tarihi olan 21/09/2006 tarihi itibarıyla temyiz inceleme gününde 5237 sayılı TCK'nun 66. ve 67. maddeleri uyarınca öngörülen 12 yıllık uzatılmış zamanaşımı gerçekleşmiş bulunduğundan 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK'nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, dava konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi yollamasıyla TCK'nun 54/4. madde ve fıkrası gereğince MÜSADERESİNE, 27.02.2019 tarihinde oy birliğiyle karar verildi.
