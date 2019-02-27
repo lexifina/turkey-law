@@ -1,0 +1,24 @@
+T.C. İstanbul Anadolu 1. ASLİYE TİCARET MAHKEMESİ
+GEREKÇELİ KARAR
+ESAS NO : 2017/1139 Esas
+KARAR NO : 2019/176
+
+DAVA : Kayıt Kabul
+DAVA TARİHİ : 20/10/2017
+KARAR TARİHİ : 27/02/2019
+
+Mahkememizde görülmekte olan Kayıt Kabul davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ---------şubesi ile davalı müflis şirket arasında Genel Nakdi ve Gayri Nakdi Kredi sözleşmesi imzalanarak kredi kullandırıldığını, borçlu firmanın sözleşmeye aykırı hareket ettiğinden hesaplarının kat edildiğini ve gerek borçlu firmaya gerekse de borçlu firmanın müşterek borçlu ve müteselsil kefillerine Kadıköy--------------Noterliğinin 10/02/2016 tarih, ----- yevmiye sayılı ihtarnamesinin keşide edildiğini, bu alacakların tahsili için firma ile müşterek kefilleri ----------------- hakkında İstanbul Anadolu --------.İcra müdürlüğünün ---- Esas sayılı dosyasından ilamsız haciz yolu ile takibe geçildiğini, ardından müflis firma hakkında İstanbul Anadolu ---------.Asliye Ticaret mahkemesinin ------- Esas sayılı dosyasından 13/07/2016 günü saat ------------ itibaren iflasına karar verildiğini ve İstanbul Anadolu -----------------.İflas müdürlüğünün ------- İflas sayılı dosyasından tasfiye işlemlerine başlanıldığını, bankanın müflisten toplam 302.418,59 TL. Lik alacağının 1 kayıt numarasıyla 07/09/2016 tarihinde masaya kaydının talep edildiğini,------- gazetesinin 07/10/2017 tarihli yayınında sıra cetveli ilanı yapıldığını ve bankanın alacağının yargılamayı gerektirdiği gerekçesiyle reddine karar verildiğini öğrendiklerini beyan ederek iflas idaresinin 07/10/2017 tarihinde ilan edilen sıra cetveli kararı ile alacak kaydı taleplerinin reddedilen 302.418,59 TL. Alacaklarının adi alacak olarak masaya kayıt ve kabulüne ve öncelikle 2.alacaklılar toplantısına katılmalarına karar verilmesini, yargılama giderleri ve vekalet ücretinin karşı tarafa yüklenmesine karar verilmesini talep ve dava etmiştir.
+İflas Müdürlüğünden iflas idare temsilcileri atanıp atanmadığı, atanmış ise yetki sınırları ve isim ve adresleri, davacının alacak kaydı için verdiği dilekçe, ekleri ve iflas masasının kararı, sıra cetveline ilan tarihleri, red kararının davacıya tebliğ tarihi, davacının masraf verip vermediği, ikinci alacaklar toplantısının yapılıp yapılmadığı hususlarında müzekkere ile gerekli bilgi ve belgeler istenmiştir.
+Davanın yasal 15 günlük hak düşürücü süre içerisinde açıldığı anlaşılmıştır. İstanbul Anadolu ------. Asliye Ticaret Mahkemesi'nin 2015/745 Esas-2016/546 Karar sayılı iflas kararının 02/12/2016 tarihinde kesinleştiği anlaşılmıştır.
+İflas müdürlüğü tarafından tasfiyenin resen iflas müdürlüğü tarafından yürütüldüğü bildirilmiş olmakla iflas masasına dava dilekçesi, tensip zaptı ve duruşma günü tebliğ edilerek taraf teşkili sağlanmıştır.
+Taraflar arasında düzenlenen Genel Nakdi ve gayrinakdi kredi sözleşmeleri, davacının noter hesap kat ihtarnameleri, dava dosyası, banka kayıtları üzerinde yapılan bilirkişi incelemesi sonucunda; davacı ile müflis şirket arasında Genel Nakdi ve Gayrinakdi Kredi Sözlemesi düzenlendiği, sözleşme tutarının 1.000.000 TL olarak belirlendiği, bu sözleşmede müflis yanında kefillerin imzalarının bulunduğu, alacaklı banka tarafından müflis şirket ve kefilleri aleyhine İstanbul Anadolu----------.İcra Müdürlüğünde 2016/9901 Esas sayılı dosya ile takip başlatıldığı, takip süresinde borçlunun iflas ettiği, banka tarafından takipten önce usulüne uygun şekilde kat ihtarının düzenlendiği ve borçluya tebliğ edildiği anlaşılmıştır.
+Banaka hesap uzmanı bilirkişi tarafından yapılan hesplama sonrasında hesap kat tarihi, işletilen faiz oranları nazara alınarak iflas tarihi olan 13/07/2016 tarihi itibariyle davacı bankanın 310.252,71 TL alacaklı durumda bulunduğu, davadaki ve iflas masasına başvurudaki talebi nazara alınarak ve taleple bağlı kalmak gerektiği anlaşılmakla davanın kabulüne dair aşağıdaki şekilde karar verilmiştir.
+HÜKÜM : Yukarıda açıklanan nedenlerle;
+1-Davanın kabulü ile 302.418,59-TL davacı alacağının müflisin İstanbul Anadolu İflas Müdürlüğünün---------------- İflas dosyasında masaya kayıt ve kabulüne,
+2-Alınması gerekli 44,40 TL harçtan peşin alınan 31,40 TL harcın mahsubu ile bakiye 13,00 TL harcın davalıdan tahsili ile hazineye irad kaydına,
+3-Davacı tarafından yapılan 1.000,00 TL bilirkişi ücreti, 61,50 TL. tebligat ve posta gideri 62,80 TL harç olmak üzere toplam 1.124,30 TL yargılama giderinin davalıdan alınarak davacıya verilmesine,
+4-Davacı lehine ------------uyarınca takdir olunan 2.725,00 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine,
+5-Bakiye gider avansının karar kesinleştiğinde davacıya iadesine,
+Dair, kararın tebliğinden itibaren 10 gün içerisinde İstinaf yolu açık olmak üzere oybirliğiyle verilen karar açıkça okunup, usulen anlatıldı
