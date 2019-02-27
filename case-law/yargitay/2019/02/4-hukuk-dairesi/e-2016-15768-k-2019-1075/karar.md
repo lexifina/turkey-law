@@ -1,0 +1,10 @@
+4. Hukuk Dairesi 2016/15768 E. , 2019/1075 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Davacı İçişleri Bakanlığına izafeten ... Muhakemat Müdürlüğü vekili Avukat ... tarafından, davalılar ... Oto Alım Satım Tic. Ltd. Şti. ve diğerleri aleyhine 25/04/2013 gününde verilen dilekçe ile 2330 sayılı Kanun'dan kaynaklanan rücuen tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılardan ... Oto Alım Satım Ltd. Şti. ve ... Sigorta AŞ yönünden pasif husumet yokluğu nedeniyle davanın reddine, davalılardan ... yönünden davanın kabulüne dair verilen 28/01/2016 günlü kararın Yargıtayca incelenmesi davacı vekili itarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1) Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2) Davacının diğer temyiz itirazlarına gelince;
+Dava, 2330 sayılı Kanundan kaynaklanan rücuen tazminat istemine ilişkindir. Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Mahkemece, davalılardan ... Oto Alım Satım Ltd. Şti ve ... Sigorta AŞ yönünden dava reddedildiğinden, hükmün 7. bendinde anılan davalılar yararına vekalet ücretine hükmedildiği halde, hükmün 8. bendinde mükerrer şekilde davalı yararına vekalet ücretine hükmedilmiştir. Bu husus bozmayı gerektirir ise de yeniden yargılamayı gerektirmediğinden 6100 sayılı HMK'nın geçici 3. maddesi uyarınca uygulanmasına devam olunan 1086 sayılı HUMK’nun 438/7 maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenle hüküm fıkrasının 8. bendinin hükümden tamamen çıkarılmasına, davacının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddi ile kararın düzeltilmiş bu biçiminin ONANMASINA 27/02/2019 gününde oy birliğiyle karar verildi.
