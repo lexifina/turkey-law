@@ -1,0 +1,11 @@
+17. Hukuk Dairesi 2016/4014 E. , 2019/2165 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalılar vekilince istenmiş olmakla duruşma için tayin edilen 26.02.2019 Salı günü davacılar ve davalılar tarafından gelen olmadı.Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili; 01/08/2012 tarihinde davalıların işleteni ve sürücüsü olduğu aracın, davacı ...'ın eşi ve diğer davacıların babası ...'ın sevk ve idaresindeki motorsiklet ile çarpışması sonucu ...'ın vefat ettiğini belirterek eş Kumaş için 20.000,00 TL, çocuklar için 10.000,00'er TL olmak üzere toplam 100.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
+Davalılar vekili; kusur durumunu kabul etmediklerini ve talep edilen manevi tazminat miktarlarının yüksek olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, davanın kabulü ile davacı eş Kumaş için 20.000,00 TL, çocuklar için 10.000,00'er TL olmak üzere toplam 100.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde ve özellikle, ceza yargılaması sırasında alınan oluşa uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının hükme esas alınmasında, ayrıca manevi tazminatın takdirinde TBK'nun 56 (eski BK 47) maddesindeki özel haller dikkate alınarak hak ve nasafet kuralları çerçevesinde karar verilmesinde bir usulsüzlük bulunmamasına göre davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA,duruşmada vekille temsil olunmayan davacılar yararına vekalet ücreti takdirine yer olmadığına, aşağıda dökümü yazılı 5.123,25 TL kalan onama harcının temyiz eden davalılardan alınmasına 27/02/2019 gününde oybirliğiyle karar verildi.
