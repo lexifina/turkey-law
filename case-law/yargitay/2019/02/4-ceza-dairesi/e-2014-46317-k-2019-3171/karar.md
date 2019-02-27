@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2014/46317 E. , 2019/3171 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Şikayetçi Fadime Karabay'ın kolluk ifadesinde, sanığın kendisine yönelik hakaret ve tehdit eylemlerini yönelttiğine dair iddiası, sanığın 14.09.2012 tarihli sorgusunda, "Eski eşim olan şikayetçiye telefonda hakaret ve tehdit sözleri söylemiş olabilirim" şeklindeki tevilli ikrarı ve sanığın şikayetçiye gönderdiği mesaj içeriklerinde tehdit ve hakaret sözlerinin bulunması karşısında, şikayetçinin duruşmaya temin edilerek dinlenilmesinden sonra, sanık ve şikayetçi anlatımları ile, mesaj tespit tutanağının yöntemince irdelenmesi, çelişkilerin giderilmesi ve hangi anlatıma hangi nedenle üstünlük tanındığı açıklanıp sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik araştırma ve yetersiz gerekçe ile ayrı ayrı beraat hükümleri kurulması,
+2-Bozmaya uyulması ve sanığın eylemlerinin tehdit ve hakaret suçlarını oluşturduğunun kabulü halinde ise; 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK’nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesinin 1. cümlesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu, hakaret suçu yönünden ise uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK'nın 253/3. maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında bu suç yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 27.02.2019 tarihinde oybirliğiyle karar verildi.
