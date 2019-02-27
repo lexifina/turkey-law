@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2016/4390 E. , 2019/4898 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : 6831 sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığın şikâyetiyle başlayan soruşturmada, temyiz dışı sanık ...'ün temyiz incelemesine tâbi sanık tarafından dikildiği anlaşılan ve ormanlık alanda bulunan kavak ağaçlarını kestiğinin tespit edilmesi; davaya konu kavak ağaçlarının ormanlık alanda kalması nedeniyle ağaçları 20-25 yıl önce diktiğini beyan eden sanık hakkında işgal ve faydalanmadan tutanak düzenlenmesi; Orman İdaresine sanık tarafından verilen şikâyet dilekçesinde, kendilerine ait bahçenin dışında bulunan ormanlık alana erozyonu önlemek için diktiği kavak ağaçlarının temyiz dışı sanık tarafından kesildiğinin yazılı olması; mahallinde yapılan keşif sonrası alınan bilirkişi raporunda, kesilen kavak ağaçlarının yıllar önce dikildiğinin belirtilmesi; temyiz dışı sanığın, kavak ağaçlarını çeşmeye gelen suyu kuruttuğu için kestiğini ve toprak tesviyesi yaptığını beyan etmesi karşısında; sanık tarafından sahanın sürülüp ekilmediği, kavak ağacının meyve veren ağaç olmaması dolayısıyla erozyonu önlemek gayesiyle dikildiği savunmasının olaya uygun olduğu, şikâyet dilekçesinde dahi dava konusu yerin, sahiplenilmediği ve dosya kapsamından da sahiplenildiğine dair herhangi bir delil elde edilmediği dikkate alınarak suç kastıyla davrandığına ilişkin somut delil bulunmayan sanık hakkında beraat kararı verilmesi gerekirken, yerinde görülmeyen gerekçelerle yazılı şekilde karar verilmesi,
+Kanuna aykırı ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 27/02/2019 tarihinde oy birliğiyle karar verildi.
