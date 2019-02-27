@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/2744 E. , 2019/2070 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, katılan vekilinin yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Türkiye Cumhuriyeti Anayasasının 141, 5271 sayılı CMK'nin 34/1, 230 ve 1412 sayılı CMUK'nin 308/7. maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtay’ın bu işlevini yerine getirmesi için gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi, bu delillere göre ulaşılan sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanıkların eylemlerinin ve yüklenen suçların unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması, delillerle sonuç arasında bağ kurulması gerektiği gözetilmeden gerekçesiz hüküm kurulması,
+2- Sanık ...’in ve tanık ...’ın katılanın senedi yanında imzaladığını, katılanın ise baştan beri imzaların kendisine ait olmadığını beyan etmesi karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde belirlenmesi bakımından, katılanın suç tarihinden öncesine ait samimi imzalarını içerir belgeler, ilgili kurumlardan temin edilerek, senet üzerindeki imzaların katılana ait olup olmadığının tespiti konusunda uzman bir kurum veya kuruluştan rapor alınarak sonucuna göre, sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 27.02.2019 tarihinde oy birliği ile karar verildi.
