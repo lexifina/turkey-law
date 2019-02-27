@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/4213 E. , 2019/1350 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanık hakkında; TCK'nın 155/2, 62/1, 52/2, 51 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinde sanığın yönetiminde bulunan... plakalı kamyona katılan ...'e ait 15500 kg. profil demir yüklendiği ve sanığın malları İstanbul Bağcılar'da bulunan.... isimli iş yerine getirmek üzere hareket ettiği, ancak sanığın suça konu malları alıcı şirkete teslim etmediği, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerinin iddia edildiği olayda; sanık savunması, katılan beyanı, tanık ifadeleri ve dosya kapsamından; suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın sair temyiz itirazlarının reddine; ancak;
+1-Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+2-5237 sayılı TCK'nun 51/7. maddesi gereğince sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verilmesi gerektiği halde infazı kısıtlayacak şekilde sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın aynen infaz edileceğinin ihtar edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, hükmün 5320 sayılı yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA; fakat bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla ''60 gün'', '50' gün'' ve ''1000 TL'' adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla "5 gün", "4 gün", "80 TL" adli para cezası’, hükmün ertelemeye ilişkin bendinde "aynen infazına'' ibaresi yerine gelmek üzere “kısmen veya tamamen infazına” ibaresinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 27.02.2019 tarihinde oy birliğiyle karar verildi.
