@@ -1,0 +1,23 @@
+9. Hukuk Dairesi 2015/33819 E. , 2019/4978 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi süresi içinde davalı avukatı tarafından temyiz edilmiş ise de; duruşma gününün taraflara tebliği için davetiyeye yapıştırılacak posta pulu bulunmadığından duruşma isteğinin reddine ve incelemenin evrak üzerinde yapılmasına karar verildikten sonra Tetkik Hakimi tarafından düzenlenen rapor sunuldu, dosya incelendi. gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+A) Davacı İsteminin Özeti:
+Davacı vekili; davacının davalı işyerinde model ütücü olarak Mart 2003 ile 12.08.2012 tarihleri arasında çalıştığını, ücretinin net 1.200 TL olduğunu, asgari kısmın bankadan kalanın elden ödendiğini, sigorta primlerinin eksik yatırıldığını, yemeğin işverence karşılandığını, fazla mesai yaptığını, resmi bayramlarda çalışmaya devam edildiğini, dini tatillerde ise ilk 2 gün tatil yapılıp diğer günler çalışmaya devam edildiğini, yıllık izinlerin kullandırılmadığını, iş akdini tüm bu nedenlerle haklı olarak feshettiğini ileri sürerek, kıdem tazminatı, yıllık izin, fazla mesai, hafta tatili ve ulusal bayram ve genel tatil ücreti alacağının davalıdan tahsiline karar verilmesini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili; davacının 12/06/2012 tarihinden itibaren işe gelmediğini, iş akdinin devamsızlık sebebi ile feshedildiğini, davacının kıdem tazminatına hak kazanmadığını, davacının ütücü olduğunu, davalı işyerinde fazla mesai yapılmadığını, hafta tatili vc genel tatil çalışmalarının karşılığının bordroda gösterilmek sureti ile ödendiğini, davacının izinlerini kullandığını savunarak, davanın reddini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece davanın kısmen kabulü ile kıdem tazminatı, yıllık izin, fazla mesai, hafta tatili ve ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline hükmedilmiştir.
+D) Temyiz:
+Kararı davalı temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Kural olarak, yargılama aşamasında dayanılıp sunulmayan deliller, temyiz veya karar düzeltme aşamasında sunulamazlar; sunulmuş olsalar bile, bu aşamalardaki incelemeler sırasında dikkate alınamazlar. Bu kuralın tek istisnası, dayanılıp sunulan delillin, o davaya konu borcu sona erdiren bir nitelik taşıması; örneğin, davaya konu borcun ödenmiş olduğunu gösteren makbuz, ibraname gibi bir belge olmasıdır. Hukuk Muhakemeleri Kanunu’nun (Mülga Hukuk Usulü Muhakemeleri Kanunu’nun 188.) 114. maddesinde, “Hâkimin re’sen nazarı dikkate alması kanunen iktiza eden hususlar” deyimi ile dava şartlarının kastedildiği ve bu nedenle dava şartlarının mahkemece kendiliğinden gözetileceği hususu öğretide de kabul edilmektedir. (Prof. Dr. Baki Kuru; Hukuk Muhakemeleri Usulü, 2001 Bası, Cilt 2, s.1343, Prof. Dr. Saim Üstündağ; Medeni Yargılama Hukuku Cilt 1-II-İst. 1997 s.28 ve 871). Bu noktada, dava hakkının bir anlamda dava şartı olduğu da dikkate alınmalıdır. Dava hakkının varlığı ya da yokluğunun incelenmesi, doğrudan hâkime verilmiş ödevlerden olması karşısında, önceden ileri sürülmemiş olsa bile temyiz aşamasında dava şartının var olup olmadığını kendiliğinden gözetmesinde bir usuli engel bulunmamaktadır. Davanın hukuksal niteliği ve somut olayın özelliği gereği davalı, temyiz aşamasında dava konusu borcu sona erdiren nitelikte bir belge vermişse, bu belge üzerinde gerekli inceleme yapılmak suretiyle bir karar verilmesi gerekir.
+Diğer bir anlatımla yargılama aşamasında, borcu itfa eden belge değerlendirilmeye alınmalıdır. Temyiz aşamasında sunulan ve borcu sona erdiren bir belgenin varlığı karşısında savunmanın genişletilmesi yasağından söz edilemeyeceğinin (HMK 140, mülga HUMK. Md. 202) kabulü zorunludur(HGK Kararı: 27.02.2012 gün ve 2012/9-842 E, 2013/291 K).
+Dosya içeriğine göre, davalı işveren vekili temyiz aşamasında bordrolar ve izin belgeleri sunmuştur. Bordro içeriklerinden davacının aylık ücretinin (1.200,00 TL) üzerinde tahakkuklar bulunduğu izlenimi edinilmektedir. Bu belgelere karşı davacı tarafa diyecekleri sorulmalı, bordrolarda varsa aylık 1.200,00 TL üzerinde tahakkuk bulunan aylar yönünden bu tahakkukların nitelikleri tespit edilerek işverence yapılan ödeme miktarlarının o ayın muaccel olan fazla mesai ve tatil alacaklarından mahsup edilip edilmeyeceği değerlendirilmeli ve sonucuna göre karar verilmelidir.
+F) Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebepten dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgilisine iadesine, 28/02/2019 gününde oybirliğiyle karar verildi.
