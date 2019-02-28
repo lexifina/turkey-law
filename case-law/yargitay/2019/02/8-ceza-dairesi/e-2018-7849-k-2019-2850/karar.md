@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2018/7849 E. , 2019/2850 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+KATILAN SANIKLAR : ..., ...
+SUÇ : 6136 sayılı Yasaya aykırılık, hakaret, kasten yaralama
+HÜKÜM : Mahkumiyet, beraat
+
+Gereği görüşülüp düşünüldü:
+1- Katılan sanık ... hakkında kurulan hükme yönelik temyiz isteminin incelemesinde;
+Hükümden önce 05.08.2017 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 7035 sayılı Kanununun 21. maddesi ile 5271 sayılı CMK'nun 291. maddesinin 1. fıkrasında düzenlenen ve bölge adliye mahkemelerinin kararlarına karşı yedi gün olarak öngörülen temyiz süresinin on beş gün olarak değiştirildiği; ancak bölge adliye mahkemelerinin faaliyete geçtiği 20.07.2016 tarihinden önce verilen ve Yargıtay'dan geçen dosyalar hakkında 5320 sayılı Yasanın 8. maddesi uyarınca hüküm kesinleşinceye kadar 1412 sayılı CMUK'nun 305 ila 326. maddelerinin uygulanması gerektiği ve 1412 sayılı CMUK'nun 310. maddesi uyarınca da temyiz süresinin bir hafta olduğu gözetilmeden temyiz süresinin 15 gün olduğu belirtilmek suretiyle yanıltıcı ifade kullanılmış olması, kanun yoluna ilişkin süreler konusunda 1412 sayılı Ceza Muhakemeleri Usulü Kanununda ve 5271 sayılı Ceza Muhakemesi Kanununda farklı düzenlemelere yer verilmesi, 7035 sayılı Kanun ile yapılan değişiklikten sonra temyiz süresi konusunda tereddütler oluşması ve ilk derece mahkemelerince yanıltıcı ifadeler kullanılmasının, Yargıtay Ceza Genel Kurulu'nun 13.10.2015 gün, 2015/11-120 Esas, 2015/313 Karar sayılı ilamında da belirtildiği üzere, avukatlar da dahil olmak üzere başvurucuların kanun yolunda yanılmalarına sebep olduğu gibi, Anayasa Mahkemesi'nin 09.06.2016 tarihli (Başvuru Numarası: 2014/4987) ve 22.09.2016 tarihli (Başvuru Numarası: 2014/1382) kararlarına göre bu durumun adil yargılanma hakkı kapsamında mahkemeye erişim hakkının ihlali niteliğinde bulunması nedeniyle katılan sanık ... müdafiinin temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararı usul ve yasaya uygun bulunduğundan katılan sanık müdafiinin vekalet ücretine yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+2- Katılan sanık ... hakkında kurulan hükümlere yönelik temyiz isteminin incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanığın eksik inceleme yapıldığına yönelik yerinde görülmeyen temyiz itirazının reddiyle hükümlerin ONANMASINA, 28.02.2019 gününde oybirliğiyle karar verildi.
