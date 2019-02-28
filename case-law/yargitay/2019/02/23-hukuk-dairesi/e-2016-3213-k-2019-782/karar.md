@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2016/3213 E. , 2019/782 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik verilen hükmün davacılar vekilince duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı ... ile bir kısım davalılar vekili Av. ... gelmiş, diğer taraftan gelen olmadığından onların yokluğunda duruşmaya başlanarak hazır bulunanların sözlü açıklamaları dinlenildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+
+- KARAR -
+
+Davacılar vekili, davacıların davalı gerçek kişiler ile aynı binada bağımsız bölüm sahibi olan kat malikleri olduklarını, aynı zamanda davalı kat malikleri ile davacıların yöneticisi oldukları şirket arasında 14.08.2012 ve 04.10.2012 tarihli arsa payı karşılığı inşaat sözleşmeleri imzalandığını, buna rağmen davalı gerçek kişiler ile davalı ... İnş. Ltd. Şti. arasında davacıların muvafakatı olmaksızın ortak gayrimenkul hakkında yeni bir arsa payı karşılığı inşaat sözleşmesi daha imzalandığını, bu sözleşme ile davacıların haklarının ihlal edildiğini ve sözleşmeye konu projenin uygulanmasının mümkün olmadığını ileri sürerek 31.07.2013 tarihli arsa payı karşılığı inşaat sözleşmesinin iptalini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemişlerdir.
+Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacıların yetkilisi olduğu şirket ile imzalanan sözleşmenin tüm arsa sahipleri ile yapılmadığından geçersiz olduğu, davaya konu iptali istenen sözleşme yönünden ise taraflarının fesih yönünde iradeleri bulunmadığı, davacıların imar yönetmeliğine aykırı olduğunu iddia ettikleri projenin sözleşme şartlarına uygun olarak çizdirildiği ve 15.04.2015 tarihinde onaylanmış olduğu gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacılar vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle davacıların daha önce yapıldığını iddia ettikleri arsa payı karşılığı inşaat sözleşmesindeki paylaşım oranları ile dava konusu arsa payı karşılığı inşaat sözleşmesinin paylaşım oranlarının aynı olmasına göre, davacılar vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, ... duruşmasında hazır bulunan bir kısım davalılar yararına takdir olunan 2.037,00 TL duruşma vekalet ücretinin davacılardan alınarak bu davalılara verilmesine, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 28.02.2019 tarihinde oy birliğiyle karar verildi.
