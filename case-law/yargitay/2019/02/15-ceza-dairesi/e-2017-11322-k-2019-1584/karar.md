@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/11322 E. , 2019/1584 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Dolandırıcılık ve özel belgede sahtecilik suçlarından, sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, Turkcell bayiliği yapan Şengüller Gsm Center isimli şirketin yetkilisi olduğu işyerinde, 23.11.2009 tarihinde katılanın kullanmakta olduğu 0 536 258 95 57 numaralı hattın sim kart değişikliğinin yapıldığı ve sözleşme üzerindeki imzaların katılana ait olmadığı, böyle bir sözleşmeden haberi olmayan katılan adına Black Berry Taahhütlü Bireysel BIS Kampanyası Taahhütnamesi şeklinde 64835264 numaralı sözleşme imzalanarak karşılığında Blackberry marka telefon alındığı ve katılana 2.000,00TL. borç çıkartıldığı, sözleşmeye ek ehliyet üzerindeki fotoğraf ile katılanın müracaat tarihindeki kimlik belgesi ve ehliyet üzerindeki fotoğrafın aynı olduğu, sanığın bir şekilde temin ettiği katılana ait ehliyet belgesi ile kampanya sözleşmesi düzenleyip başka bir şahsa imzalatmak suretiyle Blackberry marka cep telefonunu alarak haksız menfaat temin ettiği, bu suretle resmi belgede sahtecilik ve dolandırıcılık suçlarını işlediğinin iddia ve kabul edildiği olayda;
+Emniyet Müdürlüğünün maddi varlığı olan sürücü belgesi örneğinin suçta kullanıldığının ileri sürülmesi karşısında, bu eylemin, 5237 sayılı TCK'nın 158/1-d maddesinde düzenlenen kamu kurumunun araç olarak kullanılması suretiyle dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde sanığın her iki suçtan beraatine hükmolunması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 28/02/2019 tarihinde oybirliğiyle karar verildi.
