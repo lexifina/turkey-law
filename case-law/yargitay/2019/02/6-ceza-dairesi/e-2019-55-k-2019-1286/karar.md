@@ -1,0 +1,13 @@
+6. Ceza Dairesi 2019/55 E. , 2019/1286 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Nitelikli yağma, kişiyi hürriyetinden yoksun bırakma
+HÜKÜM : İstinaf başvurusunun esastan reddi
+
+... Bölge Adliye Mahkemesi 9. Ceza Dairesince verilen hüküm temyiz edilmekle, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Katılan vekilinin temyiz dilekçesinde; ... Bölge Adliye Mahkemesi 9. Ceza Dairesi tarafından tefrik kararı verilen Halil Soufi hakkında verilen beraat hükmüne yönelik temyiz isteminde bulunmuş ise de; bu sanık yönünden ... Bölge Adliye Mahkemesi 9. Ceza Dairesince verilmiş ve temyize konu edilecek bir karar bulunmadığından; katılan vekilinin, sanık ... hakkındaki temyiz istemi ile sınırlı olarak yapılan incelemede;
+... 17.Ağır Ceza Mahkemesinin 2017/422 E. ve 208/296 K. sayılı ilamı ile sanık ... hakkında nitelikli yağma ve kişiyi hürriyetinden yoksun kılma suçlarından verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanı ile katılan ... vekilinin, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 9. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 13/09/2018 gün ve 2018/2648 E, 2018/1667 K. sayılı "Esastan red" kararına karşı, sanık ... ve savunmanı ile katılan vekilince açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+I-Yasal süresinde ileri sürülmediği için sanık ...’nin temyiz isteminin 5271 sayılı CMK’nin 291. ve 298. maddeleri gereğince; sanık hakkında kişiyi
+hürriyetinden yoksun bırakma suçundan kurulan hükmün niteliği, tayin olunan cezanın miktarı itibariyle 5271 sayılı CMK’nin 286/2. maddesi uyarınca kesin olması sebebiyle temyiz edilemez olduğu anlaşılmakla, bu suçtan kurulan hükme yönelik temyiz istemlerinin CMK’nin 296/1. ve 298. maddeleri gereğince REDDİNE,
+II-Sanık hakkında yağma suçundan kurulan esastan red hükmüne yönelik temyiz incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanı ile katılan vekilin temyiz itirazlarının CMK'nın 302/1 maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 9.Ceza Dairesinin 13/09/2018 gün ve 2018/2648 E. 2018/1667 K. sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 28/02/2019 tarihinde oy birliğiyle karar verildi.
