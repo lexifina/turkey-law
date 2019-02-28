@@ -1,0 +1,16 @@
+10. Hukuk Dairesi 2016/6197 E. , 2019/1804 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, 01.10.2008 tarihi öncesi için Sosyal Güvenlik Destek Primi tahakkukuna dair işleminin iptaline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün taraf vekilllerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tesbit edildi.
+Davacı, 21.08.1989 tarihinden itibaren yaşlılık aylığı aldığını, Kurumun yazısı ile ... Tekstil San. Ltd. Şti. ortaklığı nedeniyle geçmişe yönelik 1.2.2004-31.12.2007 tarihleri arası SGDP borcu çıkardığını, kurum işleminin 1479 sayılı Yasa'nın 70. maddesinde belirtilen 5 yıllık zamaaşımı süresine tabi olduğunu belirterek, Kurumun geriye dönük 5 yıllık SGDP talep edebileceğini belirterek Kurum işleminin iptalini istemiş, Mahkemece, davanın kısmen kabulüne karar verilmişse de, verilen karar hatalı olduğu anlaşılmaktadır.
+Uyuşmazlığın 1479 sayılı Yasa'ya tabi olduğu ve kurumca açılacak prim alacakları davalarında zamanaşımı süresinin 1479 sayılı Yasa'nın 70. maddesi uyarınca 5 yıl olduğu belirtilmiştir.
+Ayrıca, 18.5.2018 tarihinde yayımlanarak yürürlüğe giren 7143 sayılı Vergi ve Diğer Bazı Alacakların Yeniden Yapılandırılması ile Bazı Kanunlarda Değişiklik Yapılmasına İlişkin Kanun ile 31/5/2006 tarihli ve 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'nun 4'üncü maddesinin birinci fıkrasının (a), (b) ve (c) bentleri kapsamındaki sigortalılık statülerinden kaynaklanan, 2018 yılı Mart ayı ve önceki aylara ilişkin sigorta primi, emeklilik keseneği ve kurum karşılığı, işsizlik sigortası primi, sosyal güvenlik destek primi ile bunlara bağlı gecikme cezası ve gecikme zammı alacakları, kapsama alınmıştır.
+İlgili yasanın 10. maddesinin 5. fıkrası “ 5510 sayılı Kanun'un 4'üncü maddesinin birinci fıkrasının (b) bendi kapsamında sigortalı sayılmasını gerektirir nitelikte çalışması nedeniyle ilgili mevzuatına göre sosyal güvenlik destek primi ödemesi gereken sigortalıların bu Kanunun yayımı tarihi itibarıyla ödenmemiş bulunan sosyal güvenlik destek primi borçları ve bu borca bağlı gecikme cezası, gecikme zammı gibi fer’i alacaklar terkin edilir.” hükmüne amirdir.
+Mahkemece, Sosyal Güvenlik Destek Primine tabi sigortalılığın ne zaman başladığı, davacı hakkında hangi dönemlere ilişkin Sosyal Güvenlik Destek Primi borcu tahakkuk ettirildiği, ödenen borçlar ve ödemelerin hangi dönem prim borçları için yapıldığı, davacının ödenmemiş hangi dönemlere ilişkin prim borcunun olduğu ve miktarına ilişkin tüm bilgi ve belgeler Kurumdan celp edilerek belirtilen hususlar belirlenmeli, 1479 sayılı yasanın 70. maddesi ve 7143 sayılı Yasa da gözetilerek karar verilmelidir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, eksik inceleme ve hatalı değerlendirme sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, taraf vekilerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davacıya iadesi, 28.02.2019 gününde oybirliğiyle karar verildi.
