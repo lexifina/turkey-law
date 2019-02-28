@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2018/935 E. , 2019/2072 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+1- Sanık hakkında "2007 takvim yılında sahte fatura düzenlemek" suçundan açılan kamu davasında; sanığın, ... ile birlikte çalıştığını, faturaları onun kestiğini, faturaları ve diğer belgeleri alıp kaçtığını, sahte fatura düzenlemediğini savunması, vergi tekniği raporunda, hırsızlık suçundan yakalanan ...'ın çantasından başka mükelleflere ait fatura koçanları ile sanığa ait kaşenin de çıktığının belirtilmesi karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından;
+a) Sahte olarak düzenlendiği iddia olunan faturaların kanaat oluşturacak sayıdaki asılları getirtilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi halinde; ...’ın CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenmesi ve faturalar kendisine gösterilerek faturalardaki yazı ve imzaların kendisine ait olup olmadığının sorulması,
+b) ... da faturalardaki yazı ve imzaların kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya ...’a ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+c) Faturalardaki yazı ve imzaların sanığa veya ...'a ait olmadığının anlaşılması halinde ise;
+aa- Faturaları kullandığı belirlenen mükellef hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+bb- Faturaları kullanan mükellefin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendisinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile mahkûmiyet hükmü kurulması,
+2- Kabule göre;
+a) 213 sayılı Vergi Usul Kanunu’nun 4369 sayılı Kanun ile değişik 359/b-1. maddesinde onsekiz aydan üç yıla kadar hapis cezası; aynı suçun düzenlendiği ve suç tarihinden sonra 08.02.2008 tarihinde yürürlüğe giren 5728 sayılı Kanun'un 276. maddesi ile değişik 213 sayılı Vergi Usul Kanunu’nun 359/b maddesinde ise üç yıldan beş yıla kadar hapis cezası öngörülmesi karşısında, 2007 takvim yılında sahte fatura düzenleme suçunun cezasının alt sınırının 18 ay hapis olduğu gözetilmeden ve temel cezanın teşdiden uygulandığına ilişkin bir gerekçe de gösterilmeden, temel cezanın 3 yıl hapis cezası olarak belirlenmesi suretiyle fazla ceza tayini,
+b) Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140-2015/85 sayılı kararı ile, 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz nedenleri bu sebeplerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 28.02.2019 tarihinde oy birliği ile karar verildi.
