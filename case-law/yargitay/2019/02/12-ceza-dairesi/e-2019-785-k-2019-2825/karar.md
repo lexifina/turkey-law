@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/785 E. , 2019/2825 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Hükümlüler hakkında 25/05/2005 tarih, 2000/260 esas, 2005/211 karar sayılı ilam ile 765 sayılı TCK'nın 455/1-son,59, 647 sayılı Kanunun 4 ve 6. maddeleri gereğince verilen mahkumiyet hükümlerinin yargılanmanın yenilenmesi sonucu 5271 sayılı CMK'nın 323/1. maddesi uyarınca ONAYLANMASINA ilişkin hüküm.
+
+Taksirle öldürme suçundan hükümlüler ..., ..., ... ve ...'un 765 sayılı Türk Ceza Kanunu’nun 445/1-son, 59, 647 Sayılı Yasanın 4. ve 6. maddeleri uyarınca cezalandırılmalarına dair Malkara Asliye Ceza Mahkemesinin 27/05/2005 tarihli ve 2000/260 esas, 2006/7423 sayılı kararının Yargıtay 9. Ceza Dairesinin 18/12/2006 tarihli ve 2006/8211 esas, 2014/5990 karar sayılı ilâmıyla onanarak kesinleşmesini müteakip, hükümlü müdafiileri tarafından yapılan yargılamanın yenilenmesi talebinin mahkemece kabulüne ve Malkara Asliye Ceza Mahkemesinin 27/05/2005 tarihli ve 2000/260 esas, 2005/211 sayılı kararının onaylanmasına ilişkin dosya incelendi:
+Hükümlüler müdafilerinin, duruşmalı inceleme istemlerinin, tayin olunan cezaların süresine göre duruşmalı incelenmesi mümkün olmadığından, 5320 sayılı Kanun’un 8/1. maddesi gereğince halen uygulanmakta olan, 1412 sayılı CMUK'un 318/1. ve 5271 sayılı CMK'nın 299. maddeleri uyarınca reddine karar verilerek yapılan incelemede;
+Hükümlüler müdafilerinin yargılamanın yenilenmesi talebinin kabule değer kararı ve bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, hükümlüler müdafilerinin kusura, CMK'nın 311/1-b-e koşullarının oluştuğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 28/02/2019 tarihinde oybirliğiyle karar verildi.
