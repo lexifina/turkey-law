@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2016/12566 E. , 2019/4535 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, davacının fazla çalışma ve ulusal bayram genel tatili alacaklarının ödetilmesini istemiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının alacağının bulunmadığını savunarak davanın reddini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan delillere göre ve bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, hükmün, Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayandığı maddi delillere ve özellikle temyiz edenin sıfatına göre bu delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bendin kapsamı dışındaki itirazlarının reddine,
+2-Mahkemece, davanın kısmen kabulüne karar verilerek davalı yararına reddedilen miktar tutarında avukatlık ücretine hükmedilmiş ise de; yargılama aşamasında tarafların yapmış olduğu masraflar kabul ve ret oranına göre paylaştırılmamıştır. Belirtilen husus hatalı ise de; bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca hükmün aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+Sonuç: Temyiz konusu kararın hüküm fıkrasının yargılama aşamasında yapılan masraflara yönelik 5. ve 6. bentlerinin hüküm yerinden çıkartılmasına, yerlerine;
+''Davacı tarafından yapılan 274,30 TL yargılama giderinin kabul ve ret oranına göre 238,23 TL kısmının davalıdan alınarak davacıya ödenmesine, bakiye kısmın davacı üzerinde bırakılmasına,'' rakam ve sözcüklerinin 5. bent olarak;
+''Davalı tarafından yapılan toplam 248,30 TL yargılama giderinin kabul ve ret oranına göre 39,85 TL sinin davacıdan alınarak davalıya ödenmesine; bakiye kısmın davalı üzerinde bırakılmasına'' rakam ve sözcüklerinin 6. bent olarak yazılmasına; hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 28.02.2019 gününde oybirliği ile karar verildi.
