@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/12348 E. , 2019/1564 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nın 73. CMK'nın 223/8. maddesi uyarınca düşmesine
+
+Güveni kötüye kullanma suçundan sanık hakkında verilen düşme hükmü katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık hakkında katılana ait aracın yaz tatillerinde katılan tarafından kullanılmak için muhafaza edilmek üzere 2005 ila 2009 yılları arasında bırakıldığı, atılı suçun TCK 155/1 maddesinde düzenlenmiş olup takibi şikayete bağlı suçlar arasında yer aldığı, şikayet ile ilgili TCK 73. maddesi incelendiğinde şikayet hakkının süre ile sınırlandırıldığı ve bu sürenin failin ve fiilin öğrenilmesinden itibaren başlayacağının hükme bağlanmakla katılanın davanın açılmasına dayanak şikayet dilekçesi incelendiğinde ise dilekçe tarihinin 02.12.2011 olduğu görülmüştür. Suça konu araca ilişkin ödeme makbuzu incelendiğinde vergi borcuna ilişkin ödeme tarihinin 31.05.2011 olduğu ve aracın vergi borcunun ödenmemesinden dolayı aracı geri isteyen katılanın en geç kendi beyanına göre 20.05.2011 makbuz tarihine göre 31.05.2011 tarihinde fiili ve suçun konusu olan devir olgusunu inkar unsurunu öğrendiği kabul edilerek, en geç bu tarihten başlamak üzere 6 ay içerisinde aracın iade edilememesi nedeniyle şikayet hakkını kullanması gerekirken şikayet tarihinin 02.12.2011 olması karşısında şikayetin süresi içinde yapılmadığı dikkate alınarak, bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Sanığın, hakkında şikayet süresinin geçmiş olması nedeniyle verilen düşme kararını temyizde hukuki bir yararı olmadığı gibi, hükmün gerekçesine yönelik bir temyiz de bulunmadığından, incelenen dosya kapsamına göre; katılanın temyiz itirazlarının reddiyle, hükmün ONANMASINA, 28/02/2019 tarihinde oybirliğiyle karar verildi.
