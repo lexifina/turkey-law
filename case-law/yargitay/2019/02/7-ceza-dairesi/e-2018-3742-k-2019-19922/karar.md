@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2018/3742 E. , 2019/19922 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerektiği gözetilmeden müsadere talebinin reddine ve sigaraların imhasına karar verilmesi,
+Yasaya aykırı, katılan ... İdaresi vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca;
+Müsadereye ilişkin olarak kurulan 2. fıkradaki "Dava konusu 20 karton bandrolsüz sigaraların müsaderesine yönelik talebin; sanığın dava konusu sigaraları salt kişisel amaçlarla da yanında bulundurmuş olabileceği ihtimaline binaen hakkında beraat kararı verilmiş olması ve bu sigaraların ticari amaç bulunmaksızın salt kişisel amaçlarla bulundurulmasının bizatihi suç teşkil etmemesi nedenleriyle REDDİNE, bu husustaki kamusal önlemlerin 5607 sayılı Kanunun atfıyla 14/11/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 5607 Sayılı Kaçakçılıkla Mücadele Kanununa Göre Elkonulan Eşya Ve Alıkonulan Taşıtlara İlişkin Uygulama Yönetmeliğinde alındığı anlaşılmakla; 20 karton bandrolsüz sigaranın 14/11/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 5607 sayılı Kaçakçılıkla Mücadele Kanununa Göre Elkonulan Eşya Ve Alıkonulan Taşıtlara İlişkin Uygulama Yönetmeliğinin 7/4-3.cümlesi uyarınca muhafaza eden birim tarafından kararın kesinleşmesini müteakip derhal İMHASINA,"cümlelerinin çıkarılarak yerine, "Kaçak sigaraların 5607 sayılı Yasanın 13/1. maddesi yollamasıyla 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine" cümlesinin eklenmesi ve diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde oy birliğiyle karar verildi.
