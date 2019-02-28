@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 8. Hukuk Dairesi",
+  "esas_no": "2017/1683",
+  "karar_no": "2019/385",
+  "decision_date": "2019-02-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=477808800",
+  "source_id": "477808800",
+  "source_sha256": "996d9166611e8eebc42076a4b59bb2540a4fb643a58b78ad58b14274a32eb193",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:477808800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
