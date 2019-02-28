@@ -1,0 +1,17 @@
+10. Hukuk Dairesi 2016/12395 E. , 2019/1818 K.
+
+"İçtihat Metni"
+Mahkemesi :İş Mahkemesi
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, yapılan yargılama neticesinde hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 02/03/2013 tarihli iş kazası sonucu yaralanan sigortalıya bağlanan peşin sermaye değerli gelir nedeniyle oluşan Kurum zararının rücuan tahsili istemine ilişkin olup, davanın yasal dayanağı 5510 sayılı Kanunun 21. maddesidir.
+1-Rücu davaları, kusur sorumluluğuna dayanmakta olup, iş kazasında kusuru olanlar davacı Kurumun rücu alacağından kusurları karşılığında sorumludur. Kusurun belirlenmesinde ise; zararlandırıcı sigorta olayının ne şekilde oluştuğunun, dosya içeriğindeki tüm deliller taktir olunarak belirlenmesi ve kabul edilen maddi olgular doğrultusunda, konusunda uzman sayılacak kişilerden oluşturulacak bilirkişi heyetinden, aynı olay nedeni ile daha önce açılmış ve kesinleşmiş tazminat ve ceza davaları varsa, bu davalardaki kusur raporları ile çelişki oluşturmayacak şekilde kusur oran ve aidiyeti konusunda rapor alınması gereklidir. Kusur durumu saptanırken, iş güvenliği mevzuatına göre hangi önlemlerin alınması gerektiğinin, bu önlemlerin işverence alınıp alınmadığını ve alınmış önlemlere sigortalı işçinin uyup uymadığının, olay tarihinde yürürlükte bulunan 5510 sayılı Kanunun 21. maddesi, 4857 sayılı Kanunun 77. maddesi, İşçi sağlığı ve İş Güvenliği Tüzüğü hükümleri çerçevesinde değerlendirilerek belirlenmesi gerekir.
+Eldeki davada, alınan kusur raporunda, işveren %30, kazalı işçi ise %70 oranında kusurlu kabul edildikleri rapor edilmiş ve bu kusur oranlarına göre de mahkemece hüküm tesis edilmiştir. Ancak yapılan incelemede, meydana gelen kaza nedeniyle Kurum müfettişince düzenlenen 21/08/2014 tarihli inceleme raporunda işveren % 80, kazalı işçi ise %20 oranında kusurlu olduğunun rapor edildiği anlaşılmıştır.
+
+Mahkemece yapılacak iş; 04/11/2015 tarihli kusur raporu ile Kurum müfettişince düzenlenen 21/08/2014 tarihli inceleme raporunda verilen kusur raporu arasındaki, kusur oranlarında çelişki bulunduğu gözetilip, yukarıdaki açıklamalar ışığında işçi sağlığı ve iş güvenliği ile iş kazasının vuku bulduğu iş kolunda uzman başka bir bilirkişi heyetinden; kusur oran ve aidiyeti konusunda yeniden rapor alınarak, iki rapor arasındaki çelişki de giderilerek hasıl olacak sonuca göre hüküm kurulmalıdır.
+2- Öte yandan, mahkemece aldırılan hesap bilirkişisi raporunda, kazalı işçinin malüliyet oranının %10.1 olduğu ve gerçek zarar hesabında pasif devre hesabının daire içtihatlarımız uyarınca yapılmaması gerekirken yapıldığı görülmüş ise de pasif devre zararı hesabı yapılmasındaki isabetsizlik sonuca etkili olmamakla bozma nedeni yapılmamıştır.
+Mahkemece bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, eksik inceleme ve yanılgılı değerlendirme sonucu, karar verilmesi, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, taraf vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalıya iadesine, 28/02/2019 gününde oybirliğiyle karar verildi.
