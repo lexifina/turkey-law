@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 11. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 11. Asliye Ticaret Mahkemesi",
+  "esas_no": "2016/1076",
+  "karar_no": "2019/167",
+  "decision_date": "2019-02-28",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=482943400",
+  "source_id": "482943400",
+  "source_sha256": "0e0c90ea8bd77f0e894e1165246e1d159ebe5b5c7e10edd36d0dc66e80707578",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:482943400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
