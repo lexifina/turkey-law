@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/1056 E. , 2019/1497 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : CMK'nın 223/2-a maddesi uyarınca ayrı ayrı beraat
+
+Dolandırıcılık suçundan, sanıkların beraatlerine ilişkin hükümler, katılan ... mirasçıları ... ve ... tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü,
+Sanıkların, Düzce sebze halinde patates alımı hususunda ortak dükkan işlettikleri, bu kapsamda ilk olarak katılanın çiftçilik yaptığı Şuhut ilçesine 2009 yılı Ekim ayında patates satın almak için geldikleri; ancak daha önceden tanınmadıklarından çiftçilerin kendilerine patates satmadıkları, bu kez 2010 yılı Şubat ayında tekrar Şuhut ilçesine gelerek çiftçinin güvenini kazanmak için ilçede zamanında ödeme yaptığından güvenilir tüccar olarak görünen dava dışı ... Koç isimli şahıstan veresiye olarak patates alarak katılanların güvenini kazandıkları, bunun üzerine katılan ile birlikte yaklaşık 14 şahıstan değişik miktarlarda piyasa fiyatının üzerinde veresiye olarak patates satın aldıkları, bunun karşılığında bono veya yeni kurmuş oldukları şirkete ait çek verdikleri; ancak verilen çek veya senetlerin hiç birini ödemedikleri, bu surette sanıkların dolandırıcılık suçunu işledikleri iddia olunan somut olayda; taraflar arasındaki uyuşmazlığın yapılan alış veriş sonrası verilen çekin ödenmemesinden kaynaklandığı ve hukuki ihtilaf mahiyetinde kaldığından dolandırıcılık suçunun yasal unsurunun oluşmadığına dair mahkemenin sanıkların beraatlerine ilişkin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suçun yasal unsurunun oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanların suçun oluştuğuna ilişkin temyiz itirazlarının reddiyle, beraatlerine ilişkin hükümlerin ONANMASINA, 28/02/2019 tarihinde oybirliğiyle karar verildi.
