@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2017/19795 E. , 2019/1560 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, dolandırıcılık
+HÜKÜM : TCK'nın 207/1, 157/1 ve 53. maddeleri gereğince mahkumiyet
+
+Sanık hakkında dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılanın kimlik bilgilerinin yer aldığı nüfus cüzdanına kendi resmini yapıştırıp oluşturduğu bu kimliğin fotokopisiyle katılan adına ADSL hattı açtırıp kullanarak dolandırıcılık ve özel belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda;
+I-Sanık hakkında özel belgede sahtecilik suçundan kurulan hükme ilişkin temyiz talebinin incelenmesinde;
+5237 sayılı TCK’nın 207/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibarıyla tabi olduğu aynı Kanunun 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 23/01/2007 tarihinden temyiz inceleme gününe kadar 5237 sayılı TCK’nın 66/1-e ve 67/4 maddelerinde öngörülen 12 yıllık olağanüstü dava zamanaşımının 23/01/2019 tarihinde dolduğu anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükmün BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle 5237 sayılı TCK’nın 66/1-e, 67/4 ve 5271 sayılı CMK’nın 223/8. maddeleri uyarınca DÜŞMESİNE,
+II-Sanık hakkında dolandırıcılık suçundan kurulan hükme ilişkin temyiz talebinin incelenmesinde;
+Sanığın, katılana ait resmi belge aslı olmayan ve ele geçirilemeyen kimlik fotokopisini kullanarak dolandırıcılık suçunu işlediği iddia olunan olayda; katılana ait Nüfus İdaresinin maddi varlığı olan nüfus cüzdanı fotokopisinin kullanılmış olması karşısında, eylemin 5237 sayılı TCK'nın 158/1-d maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkının saklı tutulmasına, 28/02/2019 tarihinde oybirliğiyle karar verildi.
