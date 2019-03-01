@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2018/4174 E. , 2019/880 K.
+
+"İçtihat Metni"Davacı ... Temlik Alacaklısı 1-... 2-... ile davalılar 1-... 2-... 3-... arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 20.11.2015 gün ve 2013/128-2015/615 hükmü düzelterek onayan Dairemizin 14.12.2017 gün ve 2017/1713-4438 sayılı ilamı aleyhinde temlik alan ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ise de... vekili tarafından 18.04.2018 tarihli dilekçesi ile karar düzeltme hakkından feragat edildiği anlaşılmış, eksiklik nedeniyle mahalline iade edilen dosya ikmâl edilerek gelmiş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+... vekili Avukat ... Dairemizden verilen 14.12.2017 gün 2017/1713 Esas ve 2017/4438 Karar sayılı düzeltilerek onama ilamına karşı 02.02.2018 tarihli dilekçe ile karar düzeltme talebinde bulunmuş ise de; adı geçen avukat Dairemize gönderdiği 18.04.2018 tarihli dilekçesiyle karar düzeltme talebinden feragat ettiği, geri çevirme üzerine dosyaya kazandırılan ... 8. Noterliğini'nin 21 Temmuz 2006 gün, ... yevmye no'lu vekâletnamesinde dilekçeyi veren avukat ...'nin temyizden feragat yetkisinin de bulunduğu anlaşılmakla, karar düzeltme talebinde bulunan...'nin karar düzeltme isteminin feragat nedeniyle REDDİNE, ödediği karar düzeltme peşin harcının istek halinde karar düzeltme isteyen...'ye geri verilmesine, 01.03.2019 gününde oybirliğiyle karar verildi.
