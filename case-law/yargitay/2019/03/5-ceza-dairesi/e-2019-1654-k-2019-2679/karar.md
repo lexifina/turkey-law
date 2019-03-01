@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/1654 E. , 2019/2679 K.
+
+"İçtihat Metni"Dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul Anadolu 62. Asliye Ceza Mahkemesiyle Aladağ Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve İstanbul Anadolu 62. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Aladağ Asliye Ceza Mahkemesinin 29/06/2018 gün ve 2018/18 E. 2018/106 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 01/03/2019 tarihinde oy birliğiyle karar verildi.
