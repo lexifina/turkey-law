@@ -1,0 +1,24 @@
+T.C. BAKIRKÖY 7. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2018/292
+KARAR NO : 2019/227
+
+DAVA : Zayi Belgesi Verilmesi
+DAVA TARİHİ : 21/03/2018
+KARAR TARİHİ : 01/03/2019
+KARAR YAZILMA TARİHİ : 01/03/2019
+Mahkememizde görülmekte olan davanın yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Tarafın davayı takip etmediği nedeni ile mahkememizce 26/11/2018 tarihinde iş bu dava dosyasının yenileninceye kadar işlemden kaldırılmasına karar verildiği ve bu tarihten itibaren 3 aylık yasal süresi içinde davanın yenilenmediği anlaşılmakla aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM: Yukarıda açıklanan nedenlerle;
+1-Davanın HMK'nun 150/5. maddesi gereğince 01/03/2019 tarihi itibariyle açılmamış sayılmasına, esas kaydının bu nedenle kapatılmasına,
+2-Karar tarihinde yürürlükte bulunan harçlar tarifesi gereğince alınması gereken 44,40 TL harctan peşin alınan 35,90 TL harçtan mahsubu ile bakiye 8,50 TL harcın davacıdan alınarak hazineye irat kaydına,
+3-Davacının yaptığı yargılama giderlerinin kendi üzerinde bırakılmasına,
+4-Davacı tarafından yatırılan ve kullanılmayan gider avansının karar kesinleştiğinde ve talep halinde davacıya iadesine,
+Dair, 6100 sayılı HMK'nun 342 ve 345. maddeleri gereğince tebliğden itibaren 2 haftalık süre içerisinde mahkememize verilecek dilekçe ile ilgili İstinaf Dairesi nezdinde istinaf yolu açık olmak üzere tarafın yokluğunda dosya üzerinde yapılan inceleme sonucunda karar verildi. 01/03/2019
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
