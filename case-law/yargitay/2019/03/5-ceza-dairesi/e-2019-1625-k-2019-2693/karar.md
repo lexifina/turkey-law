@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/1625 E. , 2019/2693 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Diyarbakır 3. Asliye Ceza Mahkemesiyle Ankara 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Diyarbakır 3. Asliye Ceza Mahkemesinin 29/05/2018 gün ve 2017/825 E. 2018/1008 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 01/03/2019 tarihinde oy birliğiyle karar verildi.
