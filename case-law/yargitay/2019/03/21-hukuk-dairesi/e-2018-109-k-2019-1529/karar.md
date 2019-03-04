@@ -1,0 +1,11 @@
+21. Hukuk Dairesi 2018/109 E. , 2019/1529 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 31. Hukuk Dairesi
+
+TÜRK MİLLETİ ADINA
+Davacı, iş kazasından doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.İlk Derece Mahkemesince davanın kısmen kabulüne karar verilmesi üzerine davalı vekilince istinaf kanun yoluna başvurulmuştur.
+Bölge Adliye Mahkemesince davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir. Bölge Adliye Mahkemesi kararının davalı vekilince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+KARAR
+1- Davalı vekilinin, manevi tazminata yönelik temyiz itirazlarının incelenmesinde, Bölge Adliye Mahkemesince verilen kararlar için kesinlik sınırının karar tarihi itibariyle 41.530,00 TL olduğu, Yerel Mahkemece verilen kararda davacı lehine 11.000,00 TL manevi tazminata hükmedildiği, davalı vekilinin istinaf başvurusu üzerine Bölge Adliye Mahkemesince verilen kararda 6100 sayılı HMK’nun 353/1-b-1. Maddesi gereğince davalı vekilinin istinaf başvurularının esastan reddine karar verildiği ve bu kararın davalı vekilince temyize getirildiği dikkate alındığında, iş bu davalı lehine takdir edilen manevi tazminat miktarının temyiz sınırının altında kaldığı açıktır.
+O halde Bölge Adliye Mahkemesi kararının davacı ehine lehine takdir edilen manevi tazminat yönünden temyiz kabiliyeti olmayıp, davalı vekilinin bu yöne ilişkin temyiz itirazlarının H.M.K.'nun 362/1-a maddesi uyarınca KESİNLİKTEN REDDİNE,
+2- Davalı vekilinin davacı lehine takdir edilen maddi tazminata yönelik temyiz itirazlarının incelenmesinde ise, dosyadaki yazılara, hükmün Dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddi delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine, Bölge Adliye Mahkemesi kararında bir isabetsizlik bulunmadığından, davalı vekilinin dayandığı temyiz kapsam ve nedenlerine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün bu yöne ilişkin kısmının ONANMASINA, dosyanın ilk derece Mahkemesine gönderilmesine, aşağıda yazılı temyiz harcının davalıya yükletilmesine, 04/03/2019 gününde oybirliğiyle karar verildi.
