@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/4801 E. , 2019/1618 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan şirket ile sanık arasında, finansal kiralama sözleşmesi (Leasing) yapıldığı ve sözleşmeye konu ticari malların sanığa teslim edildiği, sanık kiracının, kira borcunun bir kısmını ödemeyerek, sözleşmedeki yükümlülüklerini yerine getirmemesi sebebiyle, katılan şirketin, sözleşmedeki fesih yetkisine dayanarak sözleşmeyi feshetmek suretiyle sanığa ihtarname gönderdiği, ihtarnamenin sanığa tebliğ edildiği, bu ihtarnameyle, sözleşmeye konu malların iadesinin talep edilmesine rağmen sanığın malları teslim etmediği, böylece sanığın, kendisine teslim edilen eşyayı iade etmeyerek hizmet nedeniyle güveni kötüye kullanmak suçunu işlediğinin iddia edildiği olayda,
+Sanığın kira bedelini ödememesi nedeniyle, katılan şirket tarafından sözleşmenin feshedildiği dikkate alınarak, sanığın, 3226 sayılı Finansal Kiralama Kanunu'nun 15., 17., 24. ve 25. maddeleri ile sözleşmede öngörülen "iade zorunluluğunu" yerine getirmeyerek, suça konu makinelerin ihbarnamenin tebliğini müteakip altmış gün içerisinde şirketin gösterdiği adrese iade etmediği, bunun için yasal bir gerekçe göstermediği ve kiralanan malların tesliminden hukuka aykırı olarak kaçındığı, böylece, sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin tüm dosya kapsamına göre sabit olduğunun anlaşılması karşısında, sanığın, 5237 sayılı TCK'nın 155/2 maddesine göre sanığın mahkumiyetine karar verilmesi gerektiği gözetilmeden yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 04/03/2019 tarihinde oybirliğiyle karar verildi.
