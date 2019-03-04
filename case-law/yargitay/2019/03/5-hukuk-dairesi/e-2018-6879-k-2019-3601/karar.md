@@ -1,0 +1,21 @@
+5. Hukuk Dairesi 2018/6879 E. , 2019/3601 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, davacı idare vekilince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Alınan rapor hüküm kurmaya elverişli değildir.Şöyle ki;
+1-Kamulaştırma Kanunu'nun kıymet takdir esaslarını belirten 11.maddesinin 1.fıkrasının arsalara ilişkin (g) bendi uyarınca, arsaların bedelinin değerlendirme gününden önceki özel amacı olmayan ...... satışlara göre hesaplanması zorunludur.
+Bu itibarla, ...... satışların değerlendirme tarihindeki karşılıklarının fiyat artış endekslerinin uygulanması suretiyle tespiti, bundan sonra ...... ile dava konusu taşınmazın eksik ve üstün yönlerinin neler olduğu ve oranları açıklanmak suretiyle değer biçilmesi gerekir.
+Hükme esas alınan bilirkişi raporunda ...... 2. Asliye Hukuk Mahkemesinin 2012/131 Esas sayılı dosyasındaki dava konusu taşınmaz için 2012 yılı itibariyle belirlenen metrekare birim bedeli esas alınmak suretiyle değer biçildiğinden, bu rapora göre hüküm kurulması mümkün değildir.
+Bu durumda; taraflara, dava konusu taşınmaza yakın bölgelerden ve yakın zaman içinde satışı yapılan benzer yüzölçümlü satışları bildirmeleri için imkan tanınması, lüzumu halinde re'sen ...... celbi yoluna gidilmesi, taşınmazın, değerlendirme tarihi itibariyle, ...... alınacak taşınmazın ise satış tarihi itibariyle imar ya da kadastro parselleri olup olmadığı ilgili Belediye Başkanlığı ve ...... Müdürlüğünden sorulması, ayrıca dava konusu taşınmazın; imar planındaki konumu,
+......lere ve değerini etkileyen merkezi yerlere olan uzaklığını da gösterir krokisi ve dava konusu taşınmaz ile ...... taşınmazların resen belirlenen vergi değerleri ve ...... taşınmazların satış akit tablosu getirtilerek, dava konusu taşınmazın değerlendirmeye esas alınacak ......lere göre ayrı ayrı üstün ve eksik yönleri ve oranları açıklanmak suretiyle yapılacak karşılaştırma sonucu değerinin belirlenmesi bakımından, yeniden oluşturulacak bilirkişi kurulu marifetiyle mahallinde keşif yapılarak alınacak rapor sonucuna göre hüküm kurulması gerektiğinin düşünülmemesi,
+2-Dosya içerisindeki bilgi ve belgelere göre dava konusu 105 ada 2 parsel sayılı taşınmazın ifrazen taksim işlemi ile 105 ada 32 parselde davalı ... ... Şirketi adına, 105 ada 33 parselde davalı ... adına tescil işlemi gördüğü anlaşıldığından, oluşan yeni ...... kayıtları ile kadastro krokisi ilgili ......... Müdürlüklerinden getirtilip, yeni duruma göre kamulaştırma konusu irtifak alanının ...... kroki üzerinde gösterilmesi için fen bilirkişisinden ek rapor alınarak sonucuna göre karar verilmesi gerektiğinin düşünülmemesi,
+3-Dava konusu taşınmazın ...... kaydında lehine intifa hakkı bulunan ... İnce'nin sağ olup olmadığının araştırılarak, sağ olduğunun anlaşılması halinde davaya dahil etmesi için davacı idareye süre verilip, taraf teşkili sağlandıktan sonra, taşınmaz bedelinin intifa hakkı sona erinceye kadar bir ......ya çıplak mülkiyet sahibi davalı adına yatırılarak bu bedelin nemalarından intifa hakkı sahibinin yararlanmasına, intifa hakkı sona erdiğinde davalı ...... malikine ödenmesine karar verilmesi gerektiğinin düşünülmemesi,
+4-Davalılardan ...... Aksoy ile ...'ın ......daki payları yargılama sırasında diğer paydaşlara geçtiği anlaşıldığından, adı geçenler yönünden konusuz kalan dava hakkında karar verilmesine yer olmadığına hükmedilmemesi,
+Doğru görülmemiştir.
+Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının ... irad kaydedilmesine, 04/03/2019 gününde oybirliğiyle karar verildi.
