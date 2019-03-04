@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2016/5863 E. , 2019/2399 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki bedensel zarar nedeniyle açılan tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın maddi tazminat yönünden karar verilmesine yer olmadığına,manevi tazminat talebi yönünden kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili; 24.07.2011 tarihinde davalı ... sevk ve idaresindeki aracın çarpması sonucu müvekkillerinin yaralandığını ve sakat kaldığını, olayda davalı tarafın tamamen kusurlu olduğunu,davacıların kaza nedeniyle maddi ve manevi olarak büyük zarar gördüğünü, ...'in ayaklarının kesildiğini, fazlaya ilişkin hakları saklı kalması kaydı ile 30.000,00 TL tazminatın davalıdan tahsiline , karar verilmesini talep ve dava etmiştir.
+Davacı vekili 05.11.2015 havale tarihli dilekçe ile talep ettikleri 30.000,00 TL’lik tazminatın,maddi tazminat yönünden ... için 5.906,70 TL, ... için 500,00 TL, manevi tazminat yönünden ... için 10.000,00 TL, ... için 13.593,30 TL olarak bildirmiştir.
+Davalı vekili; müvekkilinin olayda kusurunun bulunmadığını bu nedenle davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, kararda yazılı gerekçelerle ve benimsenen bilirkişi raporuna göre;maddi tazminat davası yönünden;
+Davalı ...' ün ZMMS sigortacısı ihbar olunan ... Sigorta A.Ş. tarafından maddi tazminat davacılara ödendiğinden ve bu itibarla taraflar sulh olduklarından; HMK' nın 315/1 maddesi gereğince sulh nedeni ile karar verilmesine yer olmadığına, manevi tazminat davası yönünden; Davacılardan ...'in manevi tazminat davasının kısmen kabul kısmen reddi ile, 5.000,00 TL manevi tazminatın davalı ...'den kaza tarihi olan 24.07.2011 tarihinden itibaren işleyecek değişen oranlarda yasal faizi ile birlikte tahsili ile davacıya verilmesine,fazlaya ilişkin manevi tazminat isteminin reddine, davacılardan ...'in manevi tazminat davasının kısmen kabul kısmen reddi ile; 6.000,00 TL manevi tazminatın davalı ...'den kaza tarih olan 24.07.2011 tarihinden itibaren işleyecek değişen oranlarda yasal faizi ile birlikte tahsili ile davacıya verilmesine, dair verilen kararı davalı vekili süresi içerisinde temyiz etmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve özellikle B.K.nun 47. maddesindeki özel haller dikkate alınarak hak ve nasafet kuralları çerçevesinde hüküm kurulmuş olmasına göre,davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 563,15 TL kalan onama harcının temyiz eden davalıdan alınmasına 04/03/2019 gününde oybirliğiyle karar verildi.
