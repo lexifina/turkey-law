@@ -1,0 +1,19 @@
+11. Ceza Dairesi 2016/8800 E. , 2019/2197 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya muhalefet
+HÜKÜM : Mahkumiyet
+
+A)Sanık hakkında 2009 takvim yılında sahte fatura kullanma suçundan verilen mahkûmiyet hükmüne yönelik temyiz talebinin incelenmesi:
+Sanığın 2009 takvim yılında faturalarını kullandığı ... Vergi Dairesi Müdürlüğü’nün ... vergi kimlik numaralı mükellefi ...’ın 2008, 2009 ve 2010 takvim yıllarında sahte fatura düzenleme suçlarından mahkumiyetine karar verilen Ankara 3. Asliye Ceza Mahkemesinin 15.02.2012 tarihli, 2010/670 Esas ve 2012/63 Karar sayılı kararının, Dairemizin 27.11.2018 tarihli, 2016/4146 Esas ve 2018/9597 Karar sayılı kararı ile onandığının anlaşılması karşısında tebliğnamedeki eksik inceleme nedeniyle bozma isteyen düşünceye iştirak edilmemiştir.
+5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiilin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; sanık müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+B)Sanık hakkında 2008 takvim yılında sahte fatura kullanma suçundan verilen mahkûmiyet hükmüne yönelik temyiz talebinin incelenmesi:
+Sanığın suçlara konu olan faturaların gerçek bir ticari ilişkiye dayandığını savunması nedeniyle, suçların unsurlarının ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için;
+1-Suçlara konu olan faturaları düzenleyen ...Tekstil Turz. İnş. Taah. Gıda San. ve Tic. Ltd. Şti yetkilisi hakkında dava açılıp açılmadığının araştırılması; açılmış ve ise dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+2-Faturaları düzenleyen şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kime verdiklerinin, sanığı tanıyıp tanımadıklarının ve faturaların verilmesi konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+3-Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+Faturayı düzenleyen şirkete ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgeler ile faturaları kullanana ait yeterli mal girişi veya üretimi olup olmadığına ilişkin belgelerin getirtilerek faturaları düzenleyen şirket ile kullanan şirketin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+4-Kabule göre; hükümden sonra 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08/10/2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 04.03.2019 tarihinde oy birliği ile karar verildi.
