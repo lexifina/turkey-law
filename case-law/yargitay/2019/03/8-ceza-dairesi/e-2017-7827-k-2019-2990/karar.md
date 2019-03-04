@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/7827 E. , 2019/2990 K.
+
+"İçtihat Metni" Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında 23.09.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 245/1. madde ve fıkrası uyarınca mahkumiyetine dair; ... 19. Asliye Ceza Mahkemesinin 19.03.2015 gün ve 2014/1013 esas, 2015/229 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık müdafinin süre tutum dilekçesi ile kararı temyiz ettiği, gerekçeli kararın tebliğinden sonra gerekçeli temyiz dilekçesini sunacağını belirttiği, ancak gerekçeli kararın sanığa tebliğ edildiğine dair dosyada tebliğ parçası bulunmadığı, bu nedenle yapılmamış ise gerekçeli kararın sanığa tebliğ edilerek tebligat parçası ve verilir ise, gerekçeli temyiz dilekçesi eklenip ikmalen iade edilmek üzere, mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.03.2019 gününde oybirliğiyle karar verildi.
