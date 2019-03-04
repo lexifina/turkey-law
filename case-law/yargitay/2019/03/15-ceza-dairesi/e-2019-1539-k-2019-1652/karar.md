@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/1539 E. , 2019/1652 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/1, 62/1, 50/1-a ve 52/2-4 maddeleri uyarınca mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, olay tarihinde rent a a car işi yapan katılan ...'den suça konu ... plakalı aracı iki günlüğüne kiraladığı, daha sonra Antalya-Burdur karayolunda ... plakalı araca çarptığı, araç içindeki şahısların kendisini dövdüğü, bu şahıslardan birinin kendisine bıçak çektiği, bunun üzerine aracı orada bırakarak olay yerinden kaçtığı şeklinde Dağbeli Jandarma Komutanlığı'na suç ihbarında bulunduğu, yapılan soruşturmada herhangi bir trafik kazası bulgusuna rastlanılmadığı, suça konu aracın daha sonra yapılan trafik kontrolü esnasında sanığın kullanımında iken yakalandığı, sanığın bu surette katılana karşı güveni kötüye kullanma suçunu işlediği, sanığın tevil yollu ikrarı, katılan beyanları, tanık anlatımları ile tüm dosya kapsamından anlaşılmakla, sanığın atılı suçu işlediğine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiş olup, 5271 sayılı CMK'nın 253/3. maddesi gereğince, uzlaşma kapsamına giren bir suçun bu kapsamda olmayan başka bir suçla birlikte işlenmesi halinde uzlaşma hükümlerinin uygulanmasının mümkün olmadığı; somut olayda ise sanığın güveni kötüye kullanma suçu ile suç uydurma suçunu aynı tarihte işlemiş olması karşısında tebliğnamade uzlaşma nedeniyle bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 04/03/2019 tarihinde oybirliğiyle karar verildi.
