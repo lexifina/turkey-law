@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/6761 E. , 2019/2936 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 62, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulunun 25/10/2018 tarih 2018/4-394 esas ve 2018/478 sayılı kararında da değinildiği üzere daha önce tarafların veya taraflardan birinin kabul etmemeleri nedeniyle sonuçsuz kalan uzlaştırmanın maddi ceza hukuku boyutunu ilgilendirmeyen, münhasıran uzlaştırma yöntemine yönelik olması nedeniyle usule ilişkin olduğu konusunda kuşku bulunmayan değişikliğin, derhal uygulama ilkesinin "zorunlu bir gereği olarak daha önce usulüne uygun olarak yerine getirilmiş olan uzlaştırma girişimine ilişkin işlemlerin yenilenmesini gerektirmediğinin ve katılanların kendilerine yapılan uzlaşma teklifine olumsuz yanıt verdiğinin anlaşılması karşısında tebliğnamedeki 02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 35. maddesi ile 5271 sayılı Kanun'un 254. maddesinin 1. fıkrasında yapılan değişiklik gereği yeniden uzlaştırma işlemlerinin yapılması amacıyla bozma talep eden görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın aracı kullananın kendisi olmadığına yönelik yerinde görülmeyen sair temyiz itirazlarının reddine ancak;
+Sevk ve idaresindeki kamyon ile kazaya sebebiyet verdiği ve “C”, “D” ve “E” sınıfı ehliyet belgelerine sahip olduğu anlaşılan sanık hakkında hangi sınıf ehliyetinin geri alındığının belirtilmemesi suretiyle tüm sınıfları kapsar şekilde ehliyetinin geri alınmasına karar verilmesi,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün 4. fıkrasındaki “1 yıl süreyle” ibaresinden sonra gelmek üzere “12.12.1987 tarihli ve 20280 belge
+numaralı C sınıfı” ibaresinin eklenmek suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA 04/03/2019 tarihinde oybirliğiyle karar verildi.
