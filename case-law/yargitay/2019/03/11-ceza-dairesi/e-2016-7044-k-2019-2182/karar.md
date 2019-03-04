@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2016/7044 E. , 2019/2182 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet
+
+2006 takvim yılında düzenlenen birden fazla sahte faturayı gelir vergisi indiriminde kullanan sanık yönünden, TCK‘nin 43. maddesi uyarınca zincirleme suç hükümlerini uygulayan ve TCK‘nin 62. maddesi uyarınca indirim yapıldıktan sonra sonuç ceza miktarını doğru şekilde belirleyen Mahkemenin takdir ve kabulünde bir isabetsizlik görülmemiş olduğundan tebliğnamedeki bu hususlara ilişen bozma düşüncelerine iştirak edilmemiştir.
+Yapılan duruşmaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafii ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-5271 sayılı CMK'nin 5728 sayılı Kanun ile değişik 231/5. maddesi uyarınca mahkemece hükmolunan iki yıl veya daha az süreli hapis veya adli para cezasına ilişkin hükmün açıklanmasının geri bırakılmasına karar verilebilmesi için, sanığın daha önce kasıtlı bir suçtan mahkûm olmamış bulunması, mahkemece sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları göz önünde bulundurularak, yeniden suç işlemeyeceği hususunda kanaate varılması ve suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi gerekmektedir. İncelenen dosyada, ... Vergi Dairesi Müdürlüğü‘nün 05.09.2011 tarihli cevabi yazısına göre vergi borcunu ödeme talebinde bulunup borcunu yapılandıran, suç tarihi itibarıyla engel sabıkası bulunmayan ve hakkında hükmün açıklanmasının geri bırakılmasına karar verilmesini kabul ettiğini beyan eden sanık hakkında CMK'nin 231. maddesinin aradığı objektif ve sübjektif şartlar karar yerinde tartışılarak hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğinin değerlendirilmemesi,
+2-Kabule göre de;
+a)Suça konu faturaların gelir vergisi indiriminde kullanılmış olmaları nedeniyle “16.03.2007“ olan suç tarihinin, gerekçeli karar başlığında “2006“ şeklinde yanlış yazılması,
+b)Uzun süreli hapis cezası ertelenen sanık hakkında, 5237 sayılı TCK'nıi 53/1-c. maddesindeki hak yoksunluklarının alt soy dışındakiler için uygulanması gerektiğinin gözetilmemesi isabetsizliğinin Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafii ve katılan vekilinin temyiz talebi bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 04.03.2019 tarihinde oy birliği ile karar verildi.
