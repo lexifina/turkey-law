@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2019/962 E. , 2019/3407 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının onanmasını mutazammın 04/12/2018 tarih, 2018/8120 Esas - 2018/12772 Karar sayılı daire ilamının müddeti içinde tashihen tetkikinin borçlular tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Temyiz aşamasında ileri sürülmeyen hususların karar düzeltme aşamasında nazara alınması mümkün olmadığından sair karar düzeltme itirazları yerinde değil ise de;
+6100 sayılı HMK'nun 297. maddesinin 1. fıkrasının (b) bendinde; hükmün, tarafların ve davaya katılanların kimlikleri ile Türkiye Cumhuriyeti kimlik numarası, varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerini; aynı maddenin (ç) bendine göre de; hüküm sonucu, yargılama giderleri ile taraflardan alınan avansın harcanmayan kısmının iadesi, varsa kanun yolları ve süresini içermesi gerektiği ifade edilmiştir.
+Somut olayda, mahkemenin gerekçeli karar başlığında borçlulardan ... Özel Sağlık Hizmetleri Tic. Ltd. Şti. gösterilmediği gibi hüküm fıkrasında yargılama giderleri ile ilgili hüküm bulunmadığı görülmektedir.
+O halde mahkemece, yukarıda değinilen 6100 sayılı HMK'nun 297. maddesinde açıklanan ilkelere uygun olarak karar verilmesi gerekirken yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, mahkeme kararının belirtilen bu nedenlerle bozulması gerekirken, Dairemizce onandığı anlaşılmakla borçluların karar düzeltme isteminin kısmen kabulü gerekmiştir.
+SONUÇ : Borçluların karar düzeltme isteminin kısmen kabulü ile Dairemizin 04/12/2018 tarih, 2018/8120 Esas - 2018/12772 Karar sayılı onama ilâmının kaldırılmasına, mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca re'sen BOZULMASINA, 04/03/2019 gününde oybirliğiyle karar verildi.
