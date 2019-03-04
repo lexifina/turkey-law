@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/7742 E. , 2019/2956 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK’nın 179/3-2, 62, 50/1-a, 52, 52/4. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, pişmanlık göstererek suçunu ikrar etmesine rağmen ceza verilmesinin usul ve yasaya aykırı olduğuna dair yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1- Sanık hakkında hükmedilen 1 ay 20 gün hapis cezasının adli para cezasına çevrilmesi esnasında adli para cezasının belirlenmesine esas tam gün sayısının gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6. maddesine ve TCK'nın 52/3. maddesine aykırı davranılması,
+2- Sanık hakkında tayin edilen1 ay 20 gün hapis cezanın TCK'nın 52/2. maddesi uyarınca günlüğü 20 TL den adli para cezasına çevrilmesi sırasında, hesap hatası yapılarak sonuç cezanın 1000 TL yerine 800 TL olarak eksik tayin edilmesi,
+Kanuna aykırı olup, mahalli Cumhuriyet Savcısının temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, hükmün 4. fıkrasının hükümden çıkarılarak yerine “sanığın kişilik ve sosyal özellikleri nazara alınarak, sanığa verilen hapis cezasının TCK'nın 50/1-a maddesi gereğince adli para cezasına çevrilmesine, sanığa verilen adli para cezasının TCK'nın 52/3. maddesi gereğince 50 tam gün karşılığı adli para cezası olarak belirlenmesine, TCK'nın 52/2. maddesi gereğince sanığın ekonomik ve şahsi halleri göz önünde bulundurularak bir gün karşılığı adli para cezasının takdiren 20 TL olarak hesabıyla 1000 TL adli para cezası ile cezalandırılmasına” ibaresinin eklenmek suretiyle, sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 04/03/2019 tarihinde oybirliğiyle karar verildi.
