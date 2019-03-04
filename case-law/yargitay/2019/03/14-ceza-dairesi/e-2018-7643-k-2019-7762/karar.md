@@ -1,0 +1,6 @@
+14. Ceza Dairesi 2018/7643 E. , 2019/7762 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+İlk derece mahkemesince verilen hükümler temyiz edilmekle dosya incelenerek gereği düşünüldü:
+11.01.2011 tarih ve 6099 sayılı Kanunla değişik Tebligat Kanununun 10/2. maddesi gereğince tebligatın muhatabın bilinen en son adresine yapılması, bilinen en son adresinin tebligata elverişli olmaması veya tebligat yapılamaması halinde adres kayıt sistemindeki adresine bu husus şerh düşülerek gönderilecek tebligatın mahallinde tespit edilecek duruma göre Tebligat Kanununun 21/1 veya 21/2. maddelerine istinaden tebliğinin gerektiği gözetilmeden, Dairemizin 23.05.2018 tarihli tevdi kararı uyarınca yokluğunda verilen gerekçeli hükmün ...... ...'nin duruşmada bildirdiği son adresi yerine doğrudan mernis adresine gönderilmesi suretiyle 21/2. maddeye göre yapılan tebliğ işleminin usulsüz olduğu anlaşıldığından, ...... ...'ye gerekçeli kararın usulünce tebliğiyle tebellüğ belgesi ile verildiği taktirde temyiz ve cevap dilekçelerinin eklenip, hükümlerin temyizi halinde bununla ilgili ek tebliğname düzenlenmesinden sonra Dairemize iade edilmek üzere esası incelenmeyen dosyanın mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 04.03.2019 tarihinde oy birliğiyle karar verildi.
