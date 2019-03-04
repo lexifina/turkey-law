@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/4945 E. , 2019/2993 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme, trafik güvenliğini tehlikeye sokmak suçlarından sanık ... hakkında 13.11.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 179/3, 152/1...a maddeleri ve fıkraları uyarınca mahkumiyetine dair; SAMSUN 4. Asliye Ceza Mahkemesinin 11.04.2016 gün ve 2016/84 esas, 2016/302 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Aynı yargı çevresinde bulunan cezaevinde başka suçtan tutuklu olması nedeniyle kendiliğinden duruşmaya gelme olanağı bulunmayan ve duruşmalardan bağışık tutulma talebi de olmayan sanığın, hükmün esasını oluşturan kısa kararın açıklandığı son oturumda hazır bulundurulması gerektiği gözetilmeden, yargılamaya devamla CMK.nun 196. maddesine aykırı davranılarak savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken CMUK.nun 321. maddesi gereğince BOZULMASINA, 04.03.2019 gününde oybirliğiyle karar verildi.
