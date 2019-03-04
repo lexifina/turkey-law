@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 18. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 18. Asliye Ticaret Mahkemesi",
+  "esas_no": "2016/1148",
+  "karar_no": "2019/186",
+  "decision_date": "2019-03-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=499579000",
+  "source_id": "499579000",
+  "source_sha256": "0be69d6866cddddc06c2b7d2fb8c02c144ebe897b8523936b649b0dc1c034b03",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:499579000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
