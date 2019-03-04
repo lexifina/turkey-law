@@ -1,0 +1,10 @@
+20. Hukuk Dairesi 2018/219 E. , 2019/1344 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Dava dilekçesinde; Kat Mülkiyeti Kanunun 33. maddesi gereğince müdahale ile Kat Mülkiyeti Kanununa aykırı olarak kanuna karşı hile biçiminde kurulan ve bu kanunda belirlenen yetkileri kanuna aykırı biçimde üstlenen dernek kararlarını Kat Mülkiyeti Kanunu gereğince yok sayılması ve iptali, dernek tarafından alınan kararların kat malikleri yönünden bağlayıcılığı bulunmadığının tespiti, Kanunun 33. maddesi gereği varılacak kararın tespit edilecek süre içerisinde yerine getirilmesi ve ilgiliye tebliğine karar verilmesi istenilmiştir.
+Mahkemece; davacının dava dilekçesinde Kat Mülkiyeti Kanunu uyarınca hakimin müdahalesini istemekte ve söz konusu temsil yetkisinin ve bu yönde alınan kararların yok sayılmasını talep etmektedir. Toplu Yapılara İlişkin Özel Hükümler uyarınca, sitede henüz toplu yapı yönetimine geçilmediği anlaşıldığından; uyuşmazlıkta kat mülkiyeti hükümlerinin değil, genel hükümlerin uygulanması gerekmektedir. Söz konusu 18/07/2010 tarihinde yapılan genel kurul kararı ile sitenin dernekleşme yoluna gittiği, bu durumun site sakinlerinin oy birliği ile alındığı, uyuşmazlıkta Kat Mülkiyeti Kanunun uygulanamayacağı, dernek kurma faaliyeti engellenemeyeceği gibi Kat Mülkiyeti Kanununa tabi olmayan sitede; Kat Mülkiyeti Kanununca mahkemenin müdahalesini isteyen davacının davasının reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dava, karar iptali istemine ilişkindir.
+Sonuç: Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 04/03/2019 günü oy birliği ile karar verildi.
