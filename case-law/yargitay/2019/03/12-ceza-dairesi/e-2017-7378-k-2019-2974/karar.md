@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/7378 E. , 2019/2974 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Katılanlar : 1-..., 2-..., 3-..., 4-Fatih Çenikli
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/4, 22/3, 62/1. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yargıtay Ceza Genel Kurulu'nun 25/10/2018 tarih 2018/4-394 esas ve 2018/478 sayılı kararında da değinildiği üzere daha önce tarafların veya taraflardan birinin kabul etmemeleri nedeniyle sonuçsuz kalan uzlaştırmanın maddi ceza hukuku boyutunu ilgilendirmeyen, münhasıran uzlaştırma yöntemine yönelik olması nedeniyle usule ilişkin olduğu konusunda kuşku bulunmayan değişikliğin, derhal uygulama ilkesinin "zorunlu bir gereği olarak daha önce usulüne uygun olarak yerine getirilmiş olan uzlaştırma girişimine ilişkin işlemlerin yenilenmesini gerektirmediğinin ve kovuşturma aşamasında sanık ile katılanların uzlaşamadıklarının anlaşılması karşısında tebliğnamedeki 02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 35. maddesi ile 5271 sayılı Kanun'un 254. maddesinin 1. fıkrasında yapılan değişiklik gereği yeniden uzlaştırma işlemlerinin yapılması amacıyla bozma talep eden görüşe iştirak edilmemiştir.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafinin temyiz itirazlarının reddine; ancak;
+Dosya içeriğine göre asli kusurlu olduğu tespit ve kabul edilen sanık hakkında, iki sınır arasında temel ceza belirlenirken suçun işleniş biçimi, failin taksire dayalı kusurunun yoğunluğu, meydana gelen zararın ağırlığı, maddede öngörülen cezanın alt sınırı da nazara alınmak suretiyle, uygun bir cezaya hükmedilmesi gerektiği gözetilmeden, asli kusurlu olarak meydana getirdiği kaza sonucu birden fazla kişinin yaralanmasına neden olan sanık hakkında adalet ve hakkaniyet kuralları uyarınca alt sınırdan uzaklaşmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması;
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 05/03/2019 tarihinde oybirliğiyle karar verildi.
