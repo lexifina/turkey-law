@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2017/8090 E. , 2019/1435 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı Orman Yönetimi tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+K A R A R
+Tapuda davalı gerçek kişiler adına kayıtlı olan, ... ilçesi, ... mahallesi eski 925 parsel, 16.150,00 m2 yüzölçümlü taşınmaz 5304 sayılı Kanunun 6. maddesi ile değişik 3402 sayılı Kanunun 22/2-a maddesine göre yapılan kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde gerekli düzeltmelerin yapılması işleminde 216 ada 25 parsel sayılı 13.687,76 m2 yüzölçümü ile tespit edilmiştir.
+Davacı Orman Yönetimi, ... mahallesinde orman kadastrosunun 1987 yılında yapılarak kesinleştiğini, 3402 sayılı Kanunun 22/2-a maddesi uyarınca yapılan çalışmaların ise 06/04/2015 tarihinde askı ilânına çıkarıldığını, çekişmeli taşınmazın tamamının, orman sınırları içinde kalmasına rağmen, davalılar adına tespit edildiğini ileri sürerek tespitin iptali ve taşınmazın orman sınırlarında kalan kısımlarının orman vasfıyla Hazine adına tescili istemiyle kadastro mahkemesine dava açmıştır.
+Kadastro mahkemesince, davacı Orman Yönetiminin mülkiyete ilişkin talebi yönünden davanın tefriki ile yeni bir esasa kaydına karar verildikten sonra, davacı Orman Yönetiminin uygulama kadastrosuna yönelik açmış olduğu davanın reddine, dava konusu Sakarya ili, ... ilçesi, ... mahallesi, Sırttarla mevkii 216 ada 25 parsel sayılı taşınmaz hakkında düzenlenen uygulama tutanağının olduğu gibi tapu kütüğüne aktarılmasına karar verilmiş, hükme karşı istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 37. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş, hüküm davacı Orman Yönetimi tarafından temyiz edilmiştir.
+Dava, yenileme kadastrosuna itiraza ilişkindir.
+Dava konusu taşınmazın bulunduğu yörede orman kadastrosu ve 2/B çalışmaları 26/11/1987 tarihinde ilan edilerek kesinleşmiştir. Genel arazi kadastrosu çalışmaları ise 1968 yılında gerçekleştirilmiştir.
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre istinaf isteminin reddinde bir isabetsizlik bulunmadığından yerinde olmayan temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK'nın 370/1. maddesi gereğince ONANMASINA, HMK'nın 302/5 ile 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine, 7139 sayılı Kanununun 33. maddesi uyarınca Orman Yönetiminden harç alınmasına yer olmadığına
+05/03/2019 gününde kesin olarak oybirliğiyle karar verildi.
