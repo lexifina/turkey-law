@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/402 E. , 2019/1702 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan sanıkların beraatlerine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıkların fikir ve eylem birliği içerisinde ... ve ... adına oluşturdukları sahte kimliklerle Az-Fi Limited Şirketi isimli şirketi kurup, bu şirket adına yine sahte kimliklerle Akbank Mamak şubesine müracaat ederek 23.500 TL tutarında 36 ay vadeli taşıt kredisi almak suretiyle nitelikli dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; sanıkların bütün aşamalarda istikrarlı bir şekilde suçlamaları kabul etmediklerine dair beyanlarının varlığı, tanık ...'un Az-Fi isimli şirketin kendisi tarafından kurulan gerçek bir şirket olduğuna, Akbank'tan çeşitli tarihlerde kredi çektiğine ancak suça konu krediyi kendisinin çekmediğine dair beyanına karşın bilirkişi incelemesi ile kredi sözleşmesinde ... adına atılan imzalar ile Az-Fi Limited Şirketi kaşesi üzerindeki imzaların tanık ... elinden çıktığının, aynı sözleşmede müşterek borçlu hanesinde ... isim ve adres yazılarının da ... elinden çıktığının belirlendiğinin anlaşılması karşısında, sanıkların üzerlerine atılı suçları işlediklerine dair mahkumiyetlerine yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmaması gerekçesine dayanan mahkemenin beraat kararlarına ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 05/03/2019 tarihinde oybirliğiyle karar verildi.
