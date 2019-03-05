@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/10985 E. , 2019/2219 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında, 2010 takvim yılında sahte fatura kullanma suçunu işlediği iddiasıyla açılan kamu davasında; suça konu faturaları düzenleyen... Vergi Dairesi mükellefi ... ile ... Lojistik Hiz. İnş. San ve Tic. Ltd. Şirketi hakkında hazırlanmış vergi inceleme raporlarının ilgili vergi dairelerinden getirtilmesi; söz konusu şirketin yetkilileri ve mükellef ... hakkında sahte fatura düzenleme suçundan dava açılmış olup olmadığının araştırılması, açılmış ise, dava dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin dosya içine alınması; gerektiğinde faturaları düzenleyenler ile sanığın yetkilisi olduğu ... Yapı Ltd. Şirketine ait defter ve belgeler üzerinde bilirkişi incelemesi yaptırılarak, faturaların gerçek alım satım karşılığı olup olmadığının, mal ve para akışını gösteren sevk ve taşıma irsaliyeleri, teslim tesellüm belgeleri, bedellerinin ödendiğine ilişkin ticari teamüle uygun kanıtlama yeteneği olan geçerli ödeme belgeleri ve satıcının kasasına ya da banka hesabına girip girmediğinin tespiti ile faturaları düzenleyen mükellefin yeterli üretimi, mal girişi ya da stoku olup olmadığı da araştırılarak toplanan tüm deliller değerlendirilip sonucuna göre sanığın hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 05.03.2019 tarihinde oy birliği ile karar verildi.
