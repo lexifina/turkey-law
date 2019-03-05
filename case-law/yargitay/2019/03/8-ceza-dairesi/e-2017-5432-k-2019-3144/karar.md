@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2017/5432 E. , 2019/3144 K.
+
+"İçtihat Metni" Nitelikli mala zarar verme suçundan sanık ... hakkında 29.03.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 152/1...a. madde ve fıkrası uyarınca mahkumiyetine dair; AKSEKİ Asliye Ceza Mahkemesinin 30.01.2014 gün ve 2011/4 esas, 2011/47 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanık hakkında kamunun uğradığı zararı karşılama şartıyla hükmün açıklanmasının geri bırakılmasına karar verildiği ve buna ilişkin muhtıranın sanığa 20.11.2013 tarihinde tebliğ edildiği sanığın ise temyiz dilekçesinin ekinde zararı karşıladığına dair 17.11.2013 tarihli makbuz sunmuş olması karşısında, 5271 sayılı CMK.nun 231/11. maddesi uyarınca hükmü açıklama koşullarının oluşmadığı gözetilmeden, zararı karşılamadığından bahisle ek kararla yazılı biçimde hükmün açıklanmasına karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince BOZULMASINA, 05.03.2019 gününde oybirliğiyle karar verildi.
