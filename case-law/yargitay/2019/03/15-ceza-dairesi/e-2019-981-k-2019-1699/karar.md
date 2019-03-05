@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2019/981 E. , 2019/1699 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık (değişen suç vasfına göre güveni kötüye kullanma)
+HÜKÜM : Düşme
+
+Güveni kötüye kullanma suçundan sanık hakkında şikayet yokluğu sebebiyle kamu davalarının düşürülmesine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, hakkında verilen Çal Asliye Ceza Mahkemesi'nin 10.10.2012 tarih, 2011/249 Esas ve 2012/271 Karar sayılı ilk kararı temyiz etmediği, diğer sanık ...'un temyizi üzerine Yargıtay 23. Ceza Dairesi'nin 06.12.2016 tarih, 2015/10512 Esas ve 2016/10372 Karar sayılı ilamıyla kararın temyiz dışı sanık ... Saki Kapçuk'a sirayetine karar verildiği, ayrıntıları Ceza Genel Kurulu'nun 31.01.2017 tarih, 2016/13-982 Esas ve 2017/29 Karar sayılı kararında da belirtildiği üzere sirayet kurumunun, koşulları oluştuğu takdirde, hükmü temyiz edenler lehine oluşacak durumdan, temyiz yoluna başvurmayan, süresinden sonra başvuran veya temyize başvurmakla beraber başvurusu kabul edilmeyen sanıkların da yararlanmasının sağlanması suretiyle bu kişilerin temyiz edenlerden daha ağır bir ceza ile cezalandırılmaları adaletsizliğini giderme amacını taşıması ve bozmanın sirayetinde, yerel mahkeme hükmünün temyiz etmeyen sanık yönünden bozulmayıp, sanığın sadece bozma kararının sonucundan yararlandırılması karşısında, ilk hükmü temyiz etmeyen sanık ... Saki Kapçuk'un hükmü temyiz hakkının bulunmadığı anlaşılmakla, vaki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK’un 317. maddesi gereğince REDDİNE, 05/03/2019 tarihinde oybirliğiyle karar verildi.
