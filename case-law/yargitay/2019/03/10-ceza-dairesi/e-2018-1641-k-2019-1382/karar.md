@@ -1,0 +1,11 @@
+10. Ceza Dairesi 2018/1641 E. , 2019/1382 K.
+
+"İçtihat Metni"Mahkeme : BURSA Bölge Adliye Mahkemesi 3. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : İstinaf başvurusunun düzeltilerek esastan reddi
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+İlk derece Mahkemesinde yapılan yargılama sonucunda sanık hakkında TCK'nın 188/3, 4-a-b ve 62. maddelerinin uygulanması sonucunda 188/4-a ve b maddeleri uyarınca iki kez artırım yapılarak sonuç olarak 18 yıl 9 ay hapis ve 8 gün adli para cezasına hükmedildiği, yapılan istinaf başvurusu üzerine Bölge Adliye Mahkemesince duruşma açılmaksızın ilk derece mahkemesi hükmü kaldırarak 188/4- b maddesi uyarınca ikinci kez yapılan artırımın hükümden çıkarılmasına karar verildiği, ancak sonuç ceza yerine temel cezanın kazanılmış hak olarak kabul edilmesi suretiyle sanık hakkında TCK'nın 188/3, 4-a-b ve 62. maddeleri uyarınca alt sınırdan 12 yıl 6 ay hapis ve 5 gün adli para cezası verilerek istinaf başvurusunu düzeltilerek esastan ret kararı verildiği anlaşılmakla,
+Sanığın ibadethaneye iki yüz metreden yakın mesafe içinde sentetik kannabinoid satmak suretiyle uyuşturucu madde ticareti yapma suçunu işlediğinin anlaşılması karşısında; TCK'nın 61. maddesi gereğince temel ceza belirlenirken, aynı Kanunun 188/4-a ve b maddelerindeki iki nitelikli halin gerçekleştiği olayda kazanılmış hakkın sonuç ceza yönünden söz konusu olduğu dikkate alınmadan, alt sınırdan uzaklaşmak suretiyle ceza tayin edilmesi ve duruşma açılması gerektiğinin gözetilmemesi karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği ve istinaf isteminin düzeltilerek esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin temyiz itirazlarının yerinde görülmemesi nedeniyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan bölge adliye mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA, hükmolunan ceza miktarı ile tutuklu kalınan süre göz önüne alınarak sanık hakkındaki tahliye talebinin reddine, 05/03/2019 tarihinde oybirliğiyle karar verildi.
