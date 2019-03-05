@@ -1,0 +1,7 @@
+20. Hukuk Dairesi 2019/793 E. , 2019/1443 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 37. Hukuk Dairesi
+
+Taraflar arasında ... 1. Asliye Hukuk Mahkemesinin 2016/8427 E. sayılı dosyasında görülen dava sırasında davalı tarafından reddi hakim yoluna başvurulmuş, reddi hâkim talebini inceleyen merci tarafından verilen “reddi hâkim talebinin reddine” ilişkin kararına karşı davalı vekili tarafından istinaf başvurusunda bulunulması üzerine ... Bölge Adliye Mahkemesi 37. Hukuk Dairesinin 18/12/2018 tarih ve 2018/2956 E. - 2320 K. sayılı kararı ile istinaf başvuru talebinin reddine kesin olmak üzere karar verilmiş, davalı vekili tarafından temyiz yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 37. Hukuk Dairesinin 15/01/2019 tarihli kararla reddi hâkim talebinin reddine ilişkin yapılan istinaf incelemesi sonucu verilen hüküm HMK'nın 43/2. ve 461. maddelerine göre kesin olarak verildiğinden temyiz talebinin reddine karar verilmiş, davalı vekili tarafından 15/01/2019 tarihli bu karar süresinde temyiz edilmiş olmakla dosya içindeki tüm belgeler incelendi, gereği düşünüldü:
+K A R A R
+İncelenen dosya kapsamına, kararın dayandığı gerekçeye, HMK'nın 43/2 ve 362. maddeleri uyarınca hâkimin reddine ilişkin merci kararları hakkında Bölge Adliye Mahkemelerince verilen kararların kesin nitelikte olduğuna, temyizi kabil bulunmadığına göre davacı vekilinin TEMYİZ DİLEKÇESİNİN REDDİNE, dava dosyasının ... Bölge Adliye Mahkemesi 37. Hukuk Dairesine gönderilmesine 05/03/2019 gününde oy birliği ile karar verildi.
