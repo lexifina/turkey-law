@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2016/5359 E. , 2019/2434 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davası üzerine yapılan yargılama sonunda davanın kısmen kabulüne ilişkin verilen hüküm davacı ... ve davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı asil dava dilekçesinde, 23.09.2007 tarihinde davalı sürücü idaresindeki aracın yaya olan davacıya çarpması sonucu yaralandığını ve çalışamadığını beyanla 16.583,66 TL maddi tazminatın ve 50.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, zamanaşımı def'inde bulunarak davanın reddini savunmuştur.
+Mahkemece; iddia, savunma, toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulüne, 28.752,64 TL maddi tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine, 20.000,00 TL manevi tazminatın olay tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmiş; hüküm, davacı ... Alonay ve davalı vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazası sonucu yaralanma nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte
+yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekmektedir.
+Mahkemece, davacının kaza nedeniyle meydana gelen işgücü kaybı hususunda ATK 3. İhtisas Kurulu raporu hükme esas alınmış ise de, rapor, kaza tarihinde yürürlükte bulunmayan Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliğine göre düzenlenmiştir. Kaza, 23.09.2008 tarihinde gerçekleşmiş olup maluliyet oranının tespiti açısından Sosyal Sigortalar Sağlık İşlemleri Tüzüğü yürürlüktedir. Bu durumda, trafik kazası nedeniyle işgücü kaybı oranının kesin olarak belirlenmesi için Adli Tıp Kurumu 3. İhtisas Kurulu'ndan kaza tarihinde yürürlükte bulunan söz konusu Tüzük hükümlerine göre ve hükme esas alınan raporda maluliyetin belirlenmesine esas olan vertigo rahatsızlığının kaza ile illiyetinin bulunup bulunmadığı hususlarında ayrıntılı, gerekçeli ve denetime elverişli ek rapor alınarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+2-Bozma neden ve şekline göre; davacı asilin temyiz itirazlarının ve davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle davacı asilin temyiz itirazlarının ve davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davacı ve davalıya geri verilmesine 05/03/2019 gününde oybirliğiyle karar verildi.
