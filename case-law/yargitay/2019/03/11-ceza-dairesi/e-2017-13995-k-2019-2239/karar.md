@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2017/13995 E. , 2019/2239 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+1. Sanık hakkında “2008, 2009, 2010 ve 2011 takvim yıllarında sahte fatura düzenleme” suçlarından açılan kamu davasında, sanığın savunması da dikkate alınarak, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a) 2008, 2009, 2010 ve 2011 takvim yıllarında sahte olarak düzenlendiği iddia olunan (20.06.2008 tarihinden itibaren düzenlenen) faturalardan, her takvim yılına ait kanaat oluşturacak sayıdaki asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanığın müdürü olduğu ... Pet Petrol Ürünleri ... Ltd. Şti.nin bağlı bulunduğu vergi dairesinden sorulmak suretiyle, getirtilip sanığa gösterilerek, yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi hâlinde; sanığın savunmasında adı geçen ...’in, CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak, tanık sıfatıyla dinlenmesi ve faturalar kendisine gösterilerek faturalardaki yazı ve imzaların kendisine ait olup olmadığının sorulması,
+b)...’de faturalardaki yazı ve imzaların kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya ...’e ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+c) Faturalardaki yazı ve imzaların, ...’e ait olduğunun belirlenmesi hâlinde, bu kişi hakkında suç duyurusunda bulunulması ve dava açıldığı taktirde bu dava ile birleştirilmesi,
+d) Faturalardaki yazı ve imzaların sanığa ve ...’e ait olmadığının anlaşılması veya faturaların temin edilememesi hâlinde ise; faturaları kullanan şirket yetkilileri veya kişilerden, kanaat oluşturacak sayıda kişinin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak, tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+e)... Pet Petrol Ürünleri ... Ltd. Şti. adına basımı yapılan ve vergi tekniği raporunun 4. sayfasında basım bilgileri açıklanan fatura, sevk irsaliyesi ve irsaliyeli faturaların kim tarafından sipariş edilip teslim alındığının ilgili matbaalardan sorulması, söz konusu belgelerin sanığa teslim edilip edilmediği araştırılarak, varsa teslim tutanağının getirtilip dosya içine konulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+2. Kabule göre de;
+a) İddianamede sanık hakkında TCK'nin 43/1. maddesinin uygulanması talep edilmediği hâlde 5271 sayılı CMK'nin 226. maddesi uyarınca ek savunma hakkı tanınmadan, belirtilen maddenin uygulanması suretiyle savunma hakkının kısıtlanması,
+b) Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarih ve 2014/140-2015/85 sayılı kararı ile, 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz talebi bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, 05.03.2019 tarihinde oy birliği ile karar verildi.
