@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/5959 E. , 2019/2285 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Beraat
+
+Bir yakınını ziyaret için cezaevine giden sanığın amcasına ait nüfus cüzdanını ibraz etmesi şeklinde gerçekleşen olayda; görevlilerin durumu hemen fark ettiği, sanık hakkında bu kimlik bilgilerine göre işlem yapılmadığı anlaşılmakla; TCK'nin 206/1. maddesinde tanımlanan “resmi belgenin düzenlenmesinden yalan beyanda bulunma” suçunun oluşmadığı; sanığın eyleminin 5326 sayılı Kabahatler Kanunu'nun 40/1. maddesinde düzenlenen "kimliği hakkında gerçeğe aykırı beyanda bulunmak" kabahatini oluşturduğu gözetilmeden, sanık hakkında resmi belgenin düzenlenmesinde yalan beyanda bulunma suçundan beraat hükmü kurulması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak sanığın eylemine uyan 5326 sayılı Kanun’un 40/1. maddesinde öngörülen idari para cezasının miktarına göre, 5326 sayılı Kabahatler Kanunu'nun 20/2-c maddesinde yazılı zamanaşımının, eylemin gerçekleştiği 15.04.2014 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşıldığından ve yeniden yargılama yapılmasını gerektirmeyen bu hususta CMUK'nin 322 ve Kabahatler Kanunu'nun 24. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün bulunduğundan, Kabahatler Kanunu'nun 20/1. maddesi uyarınca sanık hakkında İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 05.03.2019 tarihinde oy birliğiyle karar verildi.
