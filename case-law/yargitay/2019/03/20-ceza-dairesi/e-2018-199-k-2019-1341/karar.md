@@ -1,0 +1,16 @@
+20. Ceza Dairesi 2018/199 E. , 2019/1341 K.
+
+"İçtihat Metni"Mahkeme : Asliye Ceza Mahkemesi
+Suç : Kullanmak için uyuşturucu madde bulundurma
+Hüküm : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile aşağıda belirtilenler dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+1-) Sanık hakkında suç tarihinde ve öncesinde hakkında uyuşturucu madde kullanma suçundan verilmiş tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına ilişkin bir karar bulunup bulunmadığının tespiti amacıyla 23.03.2016 tarihinde Kilis Denetimli Serbestlik Şube Müdürlüğü'ne yazılan müzekkereye 24.03.2016 tarihinde müzekkere içeriğinin anlaşılamaması nedeniyle cevap verilemediğinin belirtilmesi karşısında, Cumhuriyet Başsavcılığı ve denetimli serbestlik şube müdürlüğünden tüm tedavi ve denetim dosyaları yeniden sorulup; evrakın dosya arasına konularak sonucuna göre karar verilmesi gerektiği halde eksik incelemeyle hüküm kurulması,
+2-) Suç tarihinde yürürlükte olan 5560 sayılı Kanun ile değişik TCK'nın 191. maddesi ile hüküm tarihinden önce 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürülüğe giren 6545 sayılı Kanun'la değişik TCK'nın 191. maddesi hükümlerinin ayrı ayrı uygulanıp karşılaştırma yapılması, sonucuna göre lehe Kanun’un tespit edilerek sanığın hukuki durumunun belirlenmesi gerekirken, belirtilen nitelikte karşılaştırma yapılmadan hüküm kurulması,
+3-) 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanunla TCK'nın 191. maddesinde yapılan değişiklik nedeniyle, TCK'nın 191. maddesinin 4. fıkrasının (a) bendinde yer alan, "kişinin, erteleme süresi zarfında; kendisine yüklenen yükümlülüklere veya uygulanan tedavinin gereklerine uygun davranmamakta ısrar etmesi hâlinde, hakkında kamu davası açılır." hükmü gözetildiğinde dosya kapsamına göre; sanığa Kilis Denetimli Serbestlik
+Şube Müdürlüğünün 03.04.2013 tarihli bireysel görüşmeye katılmaması üzerine, Şanlıurfa Denetimli Serbestlik Şube Müdürlüğü tarafından 30.04.2013 tarihli birinci uyarının sanığın mernis ve duruşmada bildirdiği adreslerinden taşınmış olması nedeniyle tebliğ edilememesi karşısında; sanığın kendisine tebliğ edilemeyen ilk uyarıya uymamasının, kendisine yüklenen yükümlülüklere uygun davranmamakta ısrar etmesi olarak kabul edilemeyeceği gözetilmeden mahkûmiyetine karar verilmesi,
+4-)Adana Kriminal Polis Laboratuvarı tarafından suç konusu uyuşturucu maddelerden alınan şahit numunelerinin müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+5-) 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08/10/2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararına yanlış anlam verilerek 5237 sayılı TCK'nın 53/1-b maddesinin iptal edilen kısımlarının uygulanması,
+Kanuna aykırı, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün BOZULMASINA, 05.03.2019 tarihinde oybirliğiyle karar verildi.
