@@ -1,0 +1,30 @@
+T.C.
+İSTANBUL
+18. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2019/88 Esas
+KARAR NO : 2019/195
+
+DAVA : Çek İptali
+DAVA TARİHİ : 18/02/2019
+KARAR TARİHİ : 05/03/2019
+
+Taraflar arasında görülen davanın mahkememizde yapılan açık yargılaması sonunda:
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı, dava dilekçesinde özetle; ...Pazarlama A.Ş (V.K No:...) tarafından keşide edilen davacı ...'in yetkili hamili bulunduğu; ... BANKASI A.Ş. Tümsan Şubesinden alınma ... çek numaralı, 28.02.2019 tarihli, 75.000-TL bedelli çek, ... Pazarlama A.Ş (V.K No:...) tarafından keşide edilen davacı ...'in yetkili hamili bulunduğu; ... BANKASI A.Ş. ... Şubesinden alınma ... çek numaralı, 28.02.2019 tarihli, 100.000-TL bedelli çek, ... Pazarlama A.Ş (V.K No:...) tarafından keşide edilen davacı ...'in yetkili hamili bulunduğu; ... BANKASI A.Ş. ... Şubesinden alınma ... çek numaralı, 28.02.2019 tarihli, 30.000-TL bedelli çekleri kaybettiğini belirterek, söz konusu çeklerin zayi sebebiyle iptali ve ödemeden MEN yasağı verilmesini talep ve dava etmiştir.
+Davacı, 01/03/2019 havale tarihli dilekçe ile, davadan feragat ettiğini ve vekaletinde feragat yetkisi olduğu tespitinin yapıldığı anlaşılmıştır.
+6100 sayılı HMK’ nun 307. maddesinde feragat, davacının talep sonucundan kısmen
+veya tamamen vazgeçmesi olarak tanımlanmış olup aynı yasanın 309. maddesinde feragat ve kabul beyanının dilekçe ile veya yargılama sırasında sözlü olarak yapılabileceği, hüküm ifade etmesinin karşı tarafın muvafakatine bağlı olmadığı, feragat ve kabulün kayıtsız ve şartsız olarak yapılması gerektiği ve hüküm kesinleşinceye kadar her zaman yapılabileceği belirtilmiştir, yine aynı yasanın 311. maddesinde de feragat ve kabulün kati bir hükmün
+hukuki neticelerini doğuracağı hüküm altına alınmıştır. Açıklanan yasal hükümler ışığında davacının feragatinin usulüne uygun olduğu anlaşılmış ve feragat nedeniyle davanın reddine ilişkin aşağıdaki gibi hüküm kurulmuştur.
+Hüküm: Gerekçesi Yukarıda Açıklandığı Üzere;
+1-Davanın FERAGAT NEDENİ İLE REDDİNE,
+2-Alınması gereken 44,40-TL karar ilam harcı peşin alındığından, ayrıca harç alınmasına yer olmadığına,
+3-Yargılama giderlerinin davacı üzerinde bırakılmasına,
+4-Davacı tarafça yatırılan gider avansından arta kalan kısmı karar kesinleştiğinde davacıya iadesine,
+Dair davacının yokluğunda kararın tebliğden itibaren iki hafta içerisinde mahkememize yada mahkememize gönderilmek üzere başka yer Asliye Ticaret Mahkemesine verilecek dilekçe ile istinaf yolu açık olmak üzere verilen karar açıkça okunup usulen anlatıldı.06/03/2019
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
