@@ -1,0 +1,18 @@
+13. Ceza Dairesi 2018/10108 E. , 2019/3314 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığını ihlal
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+I)Sanık hakkında hırsızlık suçundan kurulan hükmün incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Suç tarihinde yaz saati uygulamasına göre, güneşin... ili ... ilçesinde saat 05:52'de doğup, 20:13'de battığı, suçun olay gecesi saat 02:00 ile sabah saat 08:00 saatleri arasında işlendiği dikkate alınarak hırsızlık eyleminin gece sayılan zaman dilimi içerisinde gerçekleştiği kesin olarak belli olmaması nedeniyle, şüpheden sanık yararlanır ilkesi gereği hırsızlık eyleminin gündüz vakti işlendiğinin kabul edilmesi gerekirken TCK'nın 143. maddesince artırım yapılıp yazılı şekilde hüküm kurularak sanık hakkında fazla ceza tayin edilmiş olması,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’un 322. maddesinin verdiği yetkiye dayanılarak hüküm fıkrasından TCK'nın 143. maddesine ilişkin bölüm karardan çıkartılması suretiyle; sanık hakkında TCK'nın 142/1-b,62, 51. maddeleri uyarınca sonuç olarak erteli 1 yıl 8 ay hapis cezası ile cezalandırılmasına tümcelerinin eklenmesi suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA,
+II)Sanık hakkında konut dokunulmazlığını bozma suçundan kurulan hükmün incelenmesinde;
+Her ne kadar suç tarihinden sonra yürürlüğe giren 18.06.2014 tarih ve 6545 sayılı Kanun ile değişik 5271 sayılı CMK'nın 231/8. maddesi uyarınca denetim süresi içerisinde kişi hakkında kasıtlı bir suç nedeniyle yeniden hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği düzenlenmiş ise de, 5237 sayılı TCK'nın 7/2. maddesi uyarınca önceki hükmün sanık lehine olduğu değerlendirilerek yapılan incelemede:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz itirazları da yerinde görülmemiştir.
+Ancak;
+Sanığın suç tarihinden önce adli sicil kaydında, hükmün açıklanmasının geri bırakılmasına dair karar bulunduğu ve konut dokunulmazlığının ihlali suçunun niteliği gereği giderilmesi gerekli somut (maddi) bir zararın bulunmadığı yine sanığın hakkında hükmün açıklanması geri bırakılması kararının verilmesini de kabul ettiği anlaşılması karşısında, sanığın tekrar suç işlemeyeceği yönünde kanaate ulaşılarak tayin edilen hapis cezasının ertelendiği, erteleme müessesesinden daha lehe olduğundan kuşku bulunmayan hükmün açıklanmasının geri bırakılması koşullarının da anılan nedenlerle oluştuğu gözetilmeden, “sanık hakkında daha önce CMK 231 maddesinin uygulanmış olduğu” şeklindeki yasal ve yerinde olmayan gerekçe ile konut dokunulmazlığının ihlali suçuna yönelik olarak sanık hakkında 5271 sayılı CMK'nın 231. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, 06.03.2019 gününde oy birliğiyle karar verildi.
