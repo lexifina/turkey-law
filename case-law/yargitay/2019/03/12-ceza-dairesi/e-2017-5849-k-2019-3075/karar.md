@@ -1,0 +1,17 @@
+12. Ceza Dairesi 2017/5849 E. , 2019/3075 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Sanıklar ... ve ...’ın haklarında; CMK’nın 223/2-c maddesi gereğince beraat
+Sanıklar ... ve ... haklarında; TCK'nın 85/1, 62/1. CMK'nın 231. maddeleri uyarınca hükmün açıklanmasının geri bırakılması
+Sanık ... hakkında TCK’nın 85/1, 62/1, 51/1-3-6-7 maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanık ...’ın mahkumiyetine, sanıklar ... ve ... haklarında tesis edilen hükmün açıklanmasının geri bırakılmasına ilişkin kararlar ile sanıklar ... ve ...’ın beraatlerine ilişkin hükümler, katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1- Sanıklar ... ve ... haklarında tesis edilen hükmün açıklanmasının geri bırakılmasına ilişkin kararların incelenmesinde;
+Hükmün açıklanmasının geri bırakılması kararının 5271 sayılı CMK'nın 231/12 maddesi uyarınca itiraz kanun yoluna tabi bulunduğu, aynı Kanunun 264. maddesi uyarınca kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı nazara alınarak, katılanlar vekilinin, sanıklar ... ve ... haklarındaki karara yönelik temyiz isteminin, itiraz mahiyetinde değerlendirilmesi suretiyle CMK'nın 264/2. maddesi uyarınca gereği merciince yapılmak üzere dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+2- Sanıklar ... ve ...’ın beraatlerine ilişkin hükümlerin incelenmesinde,
+Yapılan yargılama sonunda, yüklenen suç açısından sanıkların taksirinin bulunmadığı, gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanlar vekilinin, eksik inceleme ve araştırma ile hüküm kurulduğuna, beraat kararlarının kanuna aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin isteme uygun olarak ONANMASINA,
+3- Sanık ...’ın mahkumiyetine ilişkin hükmün incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin, kusura, eksik inceleme ve araştırma ile karar verildiğine ilişkin temyiz itirazlarının reddine, ancak;
+TCK'nın 61/1 ve 22/4. maddelerinde yer alan ölçütlerden olan failin kusuru, yaralanmaların niteliği, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, olaya konu taş ocağında nakliye ve ocak işlerinden sorumlu olduğu, dinamit patlatma işinin de sorumluluk alanı içinde bulunan sanığın, olay günü patlama yapılmadan önce siren çalınmasını sağlamayarak, patlama yapılacak alanda gözcü bulundurmayarak ve megafon sistemi ile etkili bir anons yapılmasını sağlamayarak bir kişinin ölümünden asli kusuru ile sorumlu olduğu somut olayda, sanık hakkında belirlenen temel cezanın asgari hadden uzaklaşılarak belirlenmesi gerektiği gözetilmeyerek, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA; 06.03.2019 tarihinde oybirliğiyle karar verildi.
