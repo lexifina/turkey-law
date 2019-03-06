@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2019/543 E. , 2019/4728 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Çardak Asliye Ceza Mahkemesinin 08.04.2009 tarih ve 2009/26 Esas - 2009/19 sayılı kararı ile sanığın üzerine atılı kasten yaralama suçundan kurulan mahkumiyet hükmünün açıklanmasının geri bırakılmasına karar verildiği, sanığın denetim süresi içerisinde kasıtlı bir suç işlemesi nedeniyle Çardak Asliye Ceza Mahkemesinin 15.01.2014 tarih ve 2011/76 Esas - 2014/7 sayılı kararı ile mahkum olduğu ve bu nedenle CMK'nin 231/11. maddesi gereğince hükmün açıklanması için ihbarda bulunulduğu, ihbar üzerine yapılan yargılama sonucunda Çardak Asliye Ceza Mahkemesinin 17.02.2015 tarih ve 2014/78 Esas - 2015/43 sayılı kararı ile hükmün açıklanmasına karar verildiği, bu kararın sanık tarafından temyizi üzerine Dairemizin 24.10.2017 tarih ve 2017/8286 Esas - 2017/13421 sayılı ilamı ile gerçekleşen zamanaşımı nedeniyle hükmün bozulmasına ve kamu davasının düşürülmesine karar verildiği gözetilmeden; sanık hakkında denetim süresi içerisinde işlediği başka bir suç nedeniyle Çardak Sulh Ceza Mahkemesinin 29.05.2014 tarih ve 2013/48 Esas - 2014/127 sayılı kararı ile yeniden ihbarda bulunulması üzerine, Çardak Asliye Ceza Mahkemesinin 08.04.2009 tarih ve 2009/26 Esas - 2009/19 sayılı dosyasındaki açıklanması geri bırakılan hükmün, ikinci kez açıklanması suretiyle sanığın mahkumiyetine karar verilmesi yok hükmünde olduğundan, sanığın temyiz istemi hakkında KARAR VERİLMESİNE YER OLMADIĞINA, dosyanın temyizen incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 06.03.2019 gününde oy birliğiyle karar verildi.
