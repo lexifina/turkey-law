@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2018/2518 E. , 2019/976 K.
+
+"İçtihat Metni"Davacı-birleşen dosya davalıları ... vs., asıl ve birleşen dosyalar davalıları ... vs. ile davalı-birleşen dosya davacısı ... Yapı İnş. Gıda Tur. Ltd. Şti. arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 10.01.2018 tarih ve 2014/124-2018/4 sayılı bozmaya uyularak verilen hüküm davacılar ile bir kısım davalılar vekillerince temyiz edilmiş, bir kısım davalılar vekili tarafından duruşma istenmiş olmakla duruşma için tayin edilen günde davacılar vekili Avukat ....ve davalılar ..., ..., ... vekili Avukat ..., davalı-birleşen dosya davacısı ... Yapı İnş. Gıda Tur. Ltd. Şti. vekili Avukat ... ve birleşen dosya davalıları ..., ..., ..., ...,...., ..., ..., ..., ..., ..., ... vekili Avukat ... ile davalı ... İnş. Malz. Tic. ve San. A.Ş. vekili Avukat ... geldi. Diğer davalı vekilleri ile asiller gelmedi. Temyiz dilekçelerinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraflar avukatları dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+İncelenmesine gerek görüldüğünden;
+1-Gültepe mahallesi 2895 Ada 4 ve 5 parsellerin ilk tesisinden itibaren tüm tedavülleri ile birlikte ve ayrıca binanın halihazır tapu kaydının ilgili tapu sicil müdürlüğünden ve ayrıca tevhid, ifraz, paylaşım protokolünün ve dayanaklarının celbine,
+2-Ayrıca 1, 2, 3, 8/a parselleri ile ve 4 ve 5 parsellerle ilgili olarak yüklenici tarafından dava olmayan arsa sahipleri ile kat karşılığı inşaat sözleşmesi yapılmış ise taraflardan sorularak sureti ile sözleşmeler temin edilerek Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 06.03.2019 gününde oybirliğiyle karar verildi.
