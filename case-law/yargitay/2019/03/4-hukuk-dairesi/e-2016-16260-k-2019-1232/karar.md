@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2016/16260 E. , 2019/1232 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... (...) vekili Avukat ... tarafından, davalı ... ve diğerleri aleyhine 25/04/2014 gününde verilen dilekçe ile haksız eylem nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 24/05/2016 günlü kararın Yargıtayca duruşmalı olarak incelenmesi davalı ... vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre temyiz eden davalı ...’ın aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalılardan ...’ın diğer temyiz itirazlarına gelince;
+Dava haksız eylem nedeniyle talep edilen manevi tazminat istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalılardan ... tarafından temyiz edilmiştir.
+Karar gününde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 10/1. maddesi uyarınca manevi tazminat davalarında avukatlık ücreti, hüküm altına alınan miktar üzerinden Tarife'nin üçüncü kısmına göre belirlenir. "
+Yerel mahkemece, açıklanan bu düzenlemeye aykırı olarak davalılar aleyhine fazla vekalet ücreti takdir edilmiş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden Hukuk Usulü Muhakemeleri Kanunu'nun 438/7 maddesi gereğince kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenle, hüküm fıkrasının 3. bendinde yer alan "...her bir davalıdan 1.800,00'er TL olmak üzere toplam 7.200,00 TL ücreti vekaletin..." ifadelerinin çıkarılarak, yerine "5.400 TL vekalet ücretinin müştereken ve müteselsilen" ibarelerinin yazılmasına, davalının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 06/03/2019 gününde oy birliğiyle karar verildi.
