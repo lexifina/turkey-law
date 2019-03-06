@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/7838 E. , 2019/3109 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : TCK'nın 179/3-2, 62 50/1-a. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, sair temyiz itirazlarının reddine, ancak;
+Sanığın sevk ve idaresindeki aracı ile trafik kazasına karıştığı olayda; sanık hakkında 1.00 promil alkollü olduğundan bahisle mahkümiyet hükmü kurulmuş ise de; dosyada mevcut Şehitkamil Devlet Hastanesi’nin 12.12.2015 tarih ve 151391171 işlem numaralı sonuç formunda “alkol 1,0 Mg/dl” olduğunun belirtildiği, 100 mg/dl değerindeki alkol miktarının promil cinsinden ifade edilmek istendiğinde 1 promil olarak değerlendirilmesi gerektiği anlaşılmakla, Adli Tıp Kurumu 5. İhtisas Kurulu raporlarında istikrarlı bir şekilde vurgulandığı üzere; alkollü bir şekilde trafikte seyreden bir sürücünün alkol konsantrasyonu hangi seviyede olursa olsun bireysel farklılıklar göstermekle birlikte trafik güvenliği açısından değişen derecelerde risk oluşturabileceği, 100 promilden yüksek olarak saptanan alkol düzeyinin güvenli sürüş yeteneğini kaybettireceğinin bilimsel olarak kabulü gerektiği, olay saati itibarıyla sanıkta tespit edilen alkol miktarının 100 promilden düşük olduğu, sanığın almış olduğu alkolün etkisiyle güvenli sürüş yeteneğini kaybettiğine dair dosya kapsamında da bir delil bulunmadığı görülmekle, atılı suçtan sanığın beraatine karar verilmesi gerekirken, yasal ve yeterli olmayan gerekçelerle sanık hakkında mahkûmiyet hükmü kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 06.03.2019 tarihinde oybirliğiyle karar verildi.
