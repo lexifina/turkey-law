@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2018/5582 E. , 2019/1476 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan temyiz konusu 920, 1032, 1345, 1451, 1759, 1760, 1786, 1787, 1887 ve 1888 parsel sayılı 2.100.00, 34.600.00, 11.000.00, 3.400.00, 3.050.00, 1.125.00, 4.600.00, 5.150.00, 1.513,00 ve 13.700,00 metrekare yüzölçümündeki taşınmazlar Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik hanesi açık bırakılmak suretiyle tespit edilmiştir. Hazine, tarafından ... aleyhine açılan el atmanın önlenmesi davası ile ... tarafından Hazine aleyhine açılan tapu iptali ve tescil davası, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır. Kadastro Mahkemesinde, çekişmeli parsel tutanakları ile aktarılan dava dosyaları birleştirilerek yapılan yargılama sonunda Hazinenin davasının reddine, ...’nun davasının kabulüne, çekişmeli taşınmazların isim ve payları belirtilmek suretiyle ... mirasçıları adına tesciline karar verilmiş; hüküm, davacı-karşı davalı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 06.03.2019 gününde oybirliği ile karar verildi.
