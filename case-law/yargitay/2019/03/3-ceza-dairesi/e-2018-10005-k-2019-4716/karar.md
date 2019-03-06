@@ -1,0 +1,13 @@
+3. Ceza Dairesi 2018/10005 E. , 2019/4716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) 5271 sayılı CMK'nin 232/2-b maddesi gereğince müşteki Yaşar Vural'ın açık kimlik bilgilerine gerekçeli karar başlığında yer verilmesi gerektiğinin gözetilmemesi,
+2) Sanığın denetim süresi içerisinde kasıtlı bir suç işlediğinden bahisle ihbarda bulunulması üzerine, 5271 sayılı CMK'nin 231/11. maddesi gereğince hükmün açıklanmasına karar verilmiş ise de; ihbara konu Gaziantep 24. Asliye Ceza Mahkemesinin 11.02.2015 tarih, 2014/360 Esas - 2015/84 Karar sayılı ilamının 5237 sayılı TCK'nin 106/1-1. cümlesinde düzenlenen "tehdit" suçuna ilişkin olduğu; denetim süresi içerisinde işlendiği anlaşılan "tehdit" suçunun, 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253. maddesine göre uzlaşma kapsamına alındığı anlaşılmakla; TCK'nin 2. ve 7. maddeleri de gözetilerek, söz konusu ilama ilişkin uzlaştırma işlemi yapılıp yapılmadığı mahkemesinden sorularak sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+Kabule göre de;
+3) Karşılıklı yaralama şeklinde gerçekleşen olayda, kavganın çıkış sebebi ve gelişimi üzerinde durularak ilk haksız hareketin kimden geldiğinin tespitine çalışılması; bunun mümkün olmaması halinde Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4-238 Esas - 367 sayılı Kararı uyarınca ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde, şüpheli kalan bu halin sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin asgari seviyede (1/4) oranında uygulanmasını gerektirdiğinin gözetilmemesi,
+4) 5271 sayılı CMK'nin 231/11. maddesine göre, denetim süresi içinde kasten yeni bir suç işleyen sanık hakkında, açıklanması geri bırakılan hükmün aynen açıklanması ile yetinilmesi gerekirken, hükmedilen kısa süreli hapis cezasının 5237 sayılı TCK'nin 50/1-f maddesi gereğince kamuya yararlı bir işte çalıştırma seçenek yaptırımına çevrilmesi,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınmasına, 06.03.2019 gününde oy birliğiyle karar verildi.
