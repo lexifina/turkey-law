@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/1000 E. , 2019/3249 K.
+
+"İçtihat Metni"
+
+6136 sayılı Yasaya aykırılık suçundan sanık ... Yalçın hakkında 12.12.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanması sonucu verilen kararın Dairemizce bozulması üzerine 6136 sayılı Yasanın 13/3. madde ve fıkrası uyarınca mahkumiyetine dair; VARTO Asliye Ceza Mahkemesinin 26.04.2018 gün ve 2018/54 esas, 2018/187 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+1) Sanığın suça konu tabancayı satın aldığının anlaşılması karşısında; eyleminin, 6136 sayılı Yasanın 13/1. madde ve fıkrasında tanımlanan suçu oluşturduğu gözetilmeden, aynı Yasanın 13/3. madde ve fıkrası kapsamında kaldığından bahisle yazılı şekilde hüküm kurulması,
+2) Ceza Genel Kurulu'nun 03.04.2018 tarih ve 2017/853 esas, 2018/135 karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 esas, 2016/42 karar sayılı ilamı da gözetildiğinde, bozma öncesi verilen ve yalnızca sanık tarafından temyiz edilen 20.02.2008 tarihli hükümde, hükmolunan hapis cezasının adli para cezası seçenek yaptırımına çevrildiği gözetilmeden, bozma kararından sonra hakkında hükmün açıklanmasının geri bırakılmasına karar verilen ancak denetim süresi içerisinde kasıtlı suç işlemesi nedeniyle hakkındaki hükmün açıklanmasına karar verilen sanık hakkında CMUK.nun 326/son maddesine aykırı olarak adli para cezası seçenek yaptırımına çevirme hükümleri uygulanmayarak kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı, sanığın temyiz itirazı bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. ve 326/son maddeleri gereğince ceza miktarı yönünden kazanılmış hakları saklı kalmak kaydıyla BOZULMASINA, 06.03.2019 gününde oybirliğiyle karar verildi.
