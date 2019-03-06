@@ -1,0 +1,17 @@
+13. Hukuk Dairesi 2016/25064 E. , 2019/2954 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki icra takibine itirazın kaldırılması davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalının kendisinden alışveriş yaptığını, davalı hakkında ... İcra Müdürlüğü’nün 2015/4389 esas sayılı dosyası ile icra takibi yapıldığını, yaptıkları icra takibine, davalının itiraz etmesi üzerine takibin durduğunu, davalının yaptığı itirazının haksız olduğundan dolayı itirazın iptali ile %20 tazminata hükmedilmesini, takibin kaldığı yerden devamına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kabulü ile ... İcra Müdürlüğü’nün 2015/4389 icra takibine yapılan itirazın iptaline, takibin kaldığı yerden devamına, davalının asıl alacak miktarı olan 2.410,00 TL'nin %20'si oranında icra inkar tazminatına mahkumiyetine, davalıdan tahsili ile davacıya ödenmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
+6502 Sayılı Tüketicinin Korunması Hakkında Kanun'un 3.maddesine göre tüketici; ticari veya mesleki olmayan amaçlarla hareket eden gerçek veya tüzel kişiyi, tüketici işlemi; mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.
+6502 sayılı yasanın 73.maddesi, bu kanunun uygulanması ile ilgili her türlü ihtilafa Tüketici Mahkemelerinde bakılacağını öngörmüştür.
+Bir hukuki işlemin sadece 6502 sayılı yasada düzenlenmiş olması tek başına o işlemden kaynaklanan uyuşmazlığın Tüketici Mahkemesinde görülmesini gerektirmez. Bir hukuki işlemin 6502 sayılı yasa kapsamında kaldığının kabul edilmesi için taraflardan birinin tüketici olması gerekir.
+Somut uyuşmazlık, davalının düğün alışverişi nedeniyle davacıdan satın aldığı mal bedeline ilişkin icra takibine vaki itirazın iptali isteminden ibaret olup, davalı bu hukuki işlem içerisinde tüketici konumundadır. Taraflar arasındaki hukuki ilişkinin tüketici işlemi olduğunun kabulü gerekir. Bu itibarla, uyuşmazlık Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevlidir. Görev konusu, kamu düzenine ilişkin olup, re'sen gözetilir. Görev konusunda kazanılmış hak olmaz. O halde, mahkemece, müstakil Tüketici Mahkemesi var ise, davaya bakmakla Tüketici Mahkemeleri görevli olduğundan görevsizlik kararı verilmesi, müstakil Tüketici Mahkemesi yok ise ara kararı ile uyuşmazlığa Tüketici Mahkemesi Sıfatı ile bakılmasına karar verilmek suretiyle uyuşmazlığın çözülmesi gerekirken, yazılı şekilde davanın Asliye Hukuk Mahkemesi olarak görülmüş olması usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre kararı temyiz eden davalının temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, ikinci bentte açıklanan nedenlerle kararı temyiz eden davalının temyiz itirazlarının incelenmesine şimdilik gerek görülmediğine, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 06/03/2019 gününde oybirliğiyle karar verildi.
