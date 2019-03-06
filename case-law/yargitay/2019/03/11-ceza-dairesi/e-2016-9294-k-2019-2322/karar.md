@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2016/9294 E. , 2019/2322 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Mahkumiyet, Hükmün Açıklanmasının Geri Bırakılmasına Yer Olmadığına
+
+1-Sanık ... hakkında verilen mahkumiyet hükmüne yönelik katılan vekili ve sanık müdafinin temyiz itirazlarının incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre katılan vekili ve sanık müdafiinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak:
+a)Ayrıntıları Yargıtay Ceza Genel Kurulunun 03.02.2009 gün ve 2008/250-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK’nin 231/6-c madde ve bendinde işaret olunan, zarar kavramının kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu, manevi zararların bu kapsama dahil edilmemesi gerektiği, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olduğu, defter ve belge ibraz etmeme suçunda anılan maddenin aradığı anlamda somut bir zarardan söz edilemeyeceği dikkate alındığında; ileride bir daha suç işlemeyeceği yönünden mahkemeye kanaat geldiğinden cezası ertelenen ve suç tarihlerinde engel adli sicil kaydı bulunmayan sanık hakkında yasanın aradığı objektif ve sübjektif şartlar karar yerinde tartışılmadan, zarar hususu göz önüne alınarak yazılı şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+b)Uzun süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK'nin 53/1-c maddesindeki hak yoksunluklarının alt soy dışındakiler için uygulanması gerektiğinin gözetilmemesi isabetsizliğinin Anayasa Mahkemesinin 08.10.2015 gün 2014/140 Esas, 2015/85 sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+c) Hapis cezası ertelenen sanık hakkında, TCK’nin 51/7-8. maddesinde düzenlenen "Sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine" şeklindeki ihtarın yapılmaması,
+2-Sanık ... hakkında verilen mahkumiyet kararına yönelik katılan vekili ve sanık müdafiinin temyiz itirazlarının incelenmesinde;
+Sanığın UYAP aracılığı ile MERNİS üzerinden temin edilen nüfus kaydında, hükümden sonra 01.07.2017 tarihinde vefat ettiği belirtildiğinden, bu durumun kesin olarak tespiti halinde 5237 sayılı TCK'nin 64. maddesi uyarınca kamu davasının düşürülmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekili ve sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 06/03/2019 tarihinde oy birliği ile karar verildi.
