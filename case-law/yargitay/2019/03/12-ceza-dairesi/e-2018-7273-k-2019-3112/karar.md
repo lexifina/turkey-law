@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/7273 E. , 2019/3112 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi maddesi uyarınca hükmün açıklanmasıyla TCK'nın 179/3-2, 62/1, 53/1-a, b, c, d, e, 2, 3. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 179/3-2, 62/1 ve 53/1-a, b, c, d, e, 2, 3. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Nazilli 5. Ceza Mahkemesinin 02/12/2014 tarihli ve 2014/77 esas, 2014/436 sayılı kararının 28.01.2015 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 05/07/2015 tarihinde ruhsatsız silah taşıma suçunu işlediği ve Antalya 27. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 17/12/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Nazilli 5. Asliye Ceza Mahkemesinin 10/03/2016 tarihli ve 2016/17 esas, 2016/106 sayılı kararını kapsayan dosya incelendi.
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli ve 2010/140 - 2015/85 sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın verilen kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 06.03.2019 tarihinde oybirliğiyle karar verildi.
