@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2018/5932 E. , 2019/3733 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından ilamlı icra takibine karşı borçlunun icra mahkemesine başvurusunda icra emrinin ilama aykırı olduğu şikayeti yanında faize ve borca kısmi itirazda bulunarak fazla istenen asıl alacağın ve faizin iptalini talep ettiği mahkemece davanın kısmen kabulüne karar verildiği, kararın borçlu tarafından temyiz edildiği görülmektedir.
+Takibe dayanak ilamın incelenmesinde yargılama gideri ve vekalet ücreti dışında eda hükmü içermediği, aylık kira bedelinin tespitine ilişkin olduğu, eda hükmü içermeyen iş bu kira tespitine ilişkin kalemin ilamlı icraya konu edilemeyeceği bu hususun re’sen gözetilmesi gerektiği anlaşılmakla vekalet ücreti ve yargılama gideri dışındaki kalemler yönünden ilamlı icra takibinin iptaline karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsiz olup kararın bozulmasını gerektirmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK’nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere 06.03.2019 gününde oybirliği ile karar verildi.
