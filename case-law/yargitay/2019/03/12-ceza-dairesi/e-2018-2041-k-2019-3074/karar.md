@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/2041 E. , 2019/3074 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : TCK'nın 85/1, 62/1, 51/1-3-6-7. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ile katılan vekili tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü;
+Bozma ilamına uyularak yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanık müdafinin kusura, beraat kararı verilmesi gerektiğine, katılan vekilinin, olayda bilinçli taksir hükümlerinin uygulanması gerektiğine temyiz itirazlarının reddine; ancak;
+1-TCK'nın 61/1 ve 22/4. maddelerinde yer alan ölçütlerden olan failin asli kusurlu olması, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle TCK'nın 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, sanığın bir kişinin ölümünden sorumlu olduğu somut olayda, sanık hakkında belirlenen temel cezanın asgari hadden biraz daha fazla uzaklaşılarak belirlenmesi gerektiği gözetilmeyerek, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması,
+2-CMK'nın ''Hükmün gerekçesinde gösterilmesi gereken hususlar'' başlıklı 230. maddesinin 1-d bendinde ''Cezanın ertelenmesine, hapis cezasının adlî para cezasına veya tedbirlerden birine çevrilmesine veya ek güvenlik tedbirlerinin uygulanmasına veya bu hususlara ilişkin istemlerin kabul veya reddine ait dayanaklar''ın gerekçede gösterilmesi gerektiği düzenlemesine yer verilmiş olmasına rağmen, lehe hüküm talebi bulunan sanık hakkında, TCK'nın 50. maddesindeki seçenek yaptırımların sanık hakkında uygulanıp uygulanmaması hususunun kararda tartışılmaması,
+Kanuna aykırı olup, katılan vekilinin ve sanık müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA; 06.03.2019 tarihinde oybirliğiyle karar verildi.
