@@ -1,0 +1,18 @@
+14. Hukuk Dairesi 2016/7847 E. , 2019/2030 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 26.01.2015 gününde verilen dilekçe ile geçit hakkı kurulması talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 21.01.2016 günlü hükmün Yargıtayca incelenmesi davalı ... ve davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, TMK'nin 747. maddesi gereğince geçit hakkı kurulması isteğine ilişkindir.
+Davacı vekili, 266 parsel sayılı taşınmazın maliki olduğunu, ana yola çıkışı için davalılara ait 265 veya 267 parsel sayılı taşınmazlardan geçit hakkı tesisine karar verilmesini talep etmiştir.
+Davalı ... vekili ve davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davanın kabulü ile 266 numaralı parsel lehine, 265 numaralı parsel aleyhine 23.11.2015 tarihli bilirkişi raporunda A ile gösterilen alanda geçit hakkı tesisine karar verilmiştir.
+Hükmü, davalı ... vekili ve davalı ... temyiz etmişlerdir.
+Bu tür davalar ülkemizde arazi düzenlenmesinin sağlıklı bir yapıya kavuşmamış olması ve her taşınmazın yol ihtiyacına cevap verilmemesi nedeniyle zorunlu olarak açılmaktadır. Geçit hakkı verilmesiyle genel yola bağlantısı olmayan veya yolu bulunsa bile bu yol ile ihtiyacı karşılanamayan taşınmazın genel yolla kesintisiz bağlantısı sağlanır. Uygulama ve doktrinde genellikle bunlardan ilkine “mutlak geçit ihtiyacı” veya “geçit yoksunluğu”, ikincisine de “nispi geçit ihtiyacı” ya da “geçit yetersizliği” denilmektedir.
+Türk Medeni Kanununun 747/2 maddesi gereğince geçit isteği, önceki mülkiyet ve yol durumuna göre en uygun komşuya, bu şekilde ihtiyacın karşılanmaması halinde geçit tesisinden en az zarar görecek olana yöneltilmelidir. Zira geçit hakkı taşınmaz mülkiyetini sınırlayan bir irtifak hakkı olmakla birlikte, özünü komşuluk hukukundan alır. Bunun doğal sonucu olarak yol saptanırken komşuluk hukuku ilkeleri gözetilmelidir. Geçit ihtiyacının nedeni, taşınmazın niteliği ile bu ihtiyacın nasıl ve hangi araçlarla karşılanacağı davacının sübjektif arzularına göre değil, objektif esaslara uygun olarak belirlenmeli, taşınmaz mülkiyetinin sınırlandırılması konusunda genel bir ilke olan fedakârlığın denkleştirilmesi prensibi dikkatten kaçırılmamalıdır.
+Uygun güzergah saptanırken önemle üzerinde durulması gereken diğer bir yön ise, aleyhine geçit kurulan taşınmaz veya taşınmazlar bölünerek kullanım şekli ve bütünlüğünün bozulmamasıdır. Şayet başka türlü geçit tesisi mümkün değilse bunun gerekçesi kararda açıkça gösterilmelidir.
+Geçit hakkı kurulmasına ilişkin davalarda davanın niteliği gereği yargılama giderleri davacı üzerinde bırakılmalıdır
+Somut olaya gelince; geçit hakkı kurulmasına ilişkin davalarda davanın niteliği gereği tüm yargılama masraflarının davacı üzerinde bırakılması gerektiğinden, kendisini vekil ile temsil ettiren davacı lehine vekalet ücretine hükmedilmesi ve aleyhine geçit kurulan davalıdan tahsiline karar verilmesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nun 438/7. maddesi uyarınca hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin ve davalı ...'ın temyiz itirazlarının kabulü ile; hüküm sonucunun, dördüncü bendinin hükümden çıkarılmasına, kararın DÜZELTİLMİŞ ve DEĞİŞTİRİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatıranlara iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 06.03.2019 tarihinde oybirliği ile karar verildi.
