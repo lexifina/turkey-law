@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/6533 E. , 2019/1755 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : Sanıklar ..., ..., ... hakkında; nitelikli dolandırıcılık suçundan beraat
+Sanıklar hakkında; özel belgede sahtecilik suçundandüşme
+
+Nitelikli dolandırıcılık suçundan, sanıklar ..., ... ve ...'ın beraatine ilişkin hükümler, katılan vekili tarafından, özel belgede sahtecilik suçundan ise sanıklar ..., ..., ... ve ... hakkında verilen düşme hükümleri, katılan vekili ve sanıklar müdafiileri tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanık ...'ün Fizyomer Özel Sağlık Hizmetleri Fizik Tedavi Rehabilitasyon Sağlık Yardımlaşma Ltd. Şti.'nin sorumlu müdürü olduğu; diğer sanıkların ise çalışan olarak görev yaptıkları; adı geçen şirket ile Sosyal Güvenlik Kurumu tarafından yapılan anlaşma uyarınca merkeze müracaat eden sigortalı hastaların, tedavi görmedikleri halde buna dair sahte fatura düzenleyerek bedelini tahsil ettikleri böylece özel belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediklerinin iddia edildiği olayda; sanıkların atılı suçu işlediğine dair mahkumiyetine yeterli, kesin ve inandırıcı deliller elde edilemediği gerekçesine dayanan mahkemenin beraat yönünde kabulünde bir isabetsizlik görülmemiş ayrıca özel belgede sahtecilik suçu yönünden verilen düşme hükmünde, sanıklara yüklenen “özel belgede sahtecilik" suçunun yasada gerektirdiği cezasının türü ve üst sınırı itibariyle tabi olduğu, 5237 sayılı TCK’nın 207/1, 66/1-e ve 67/2, 67/3. maddelerinde öngörülen 8 yıllık asli dava zamanaşımı süresinin kesici son işlem olan sanık ...’ın savunmasının alındığı 29/04/2010 tarihinden, 21/06/2018 olan hüküm tarihine kadar dolduğu anlaşıldığından, bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamış, sanık ...’ün sorgusu 10/02/2010 tarihinde yapıldığı anlaşıldığından, tebliğnamedeki düşme isteyen görüşe iştirak edilmemiştir.
+
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıklar müdafiileri ve katılan vekilinin temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 06/03/2019 tarihinde oybirliği ile karar verildi.
