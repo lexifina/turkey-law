@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/774 E. , 2019/3232 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Taksirle öldürme
+Hüküm : İstinaf başvurusunun esastan reddi
+
+İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda, Alaşehir Ağır Ceza Mahkemesinin 29.06.2018 tarih 2018/60 esas, 2018/131 sayılı kararı ile sanık hakkında taksirle öldürme suçundan sanığın mahkumiyetine ilişkin kurulan hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin kazanın oluşumunda yetkili olan kurum ve kuruluşların sorumluluğu gözardı edilerek eksik inceleme ile karar verildiği, yıllardır kullanılan geçitte bariyer ve ışık sistemi hiçbir koruyucu önlem alınmadığına, sanık müdafiinin bilirkişi raporunun hatalı ve eksik olduğuna, bilinçli taksir şartlarının oluşmadığına,tahliye kararı verilmesi gerektiğine ilişkin itirazlarının reddiyle, usul ve yasaya uygun İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesinin 18/10/2018 tarih, 2018/3078 esas - 2018/2205 sayılı kararına karşı yapılan temyiz isteminin isteme uygun olarak CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca,dosyanın gereği için Alaşehir Ağır Ceza Mahkemesine, kararın bir örneğinin de İzmir Bölge Adliye Mahkemesi 14. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığı’na gönderilmesine, 07.03.2019 tarihinde oybirliğiyle karar verildi.
