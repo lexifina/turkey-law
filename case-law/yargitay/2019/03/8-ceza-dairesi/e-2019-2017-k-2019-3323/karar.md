@@ -1,0 +1,18 @@
+8. Ceza Dairesi 2019/2017 E. , 2019/3323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret, nitelikli mala zarar verme, görevi yaptırmamak için direnme
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+1- Sanık hakkında kamu malına zarar verme ve kamu görevlisine karşı görevinden dolayı hakaret suçundan kurulan hükümlere yönelik temyiz incelemesinde;
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sanığın, yerinde görülmeyen sair temyiz itirazının reddine, ancak;
+Sanık hakkında mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanacağının gösterilmesi ile yetinilmesi gerekirken, ayrıca infazı sınırlar biçimde denetim süresinin de belirlenmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hükmün (A), (B) ve (C) bentlerindeki "5275 sayılı Yasanın 108/4. maddesi gereğince sanık hakkında cezasının infazının tamamlanmasından sonra başlamak üzere takdiren 1 yıl 2 ay denetim süresi belirlenmesine" ibaresinin çıkartılması suretiyle sair yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA,
+2- Sanık hakkında görevi yaptırmamak için direnme suçundan kurulan hükme yönelik temyiz incelemesinde;
+TCK.nun 265. maddesinde düzenlenen görevi yaptırmamak için direnme suçu, Yargıtay Ceza Genel Kurulunun 26.11.2002 tarih ve 4...279/406, 09.07.2002 tarih ve 4...158/289 sayılı kararları ile birçok kararda vurgulandığı üzere kamu görevlisine yapmış olduğu kamu görevini engellemek amacıyla cebir, şiddet ve tehdit kullanılmasıdır. Failin amacı yerine getirilmekte olan kamu görevine engel olmaktır. Bu suç ile korunan hukuki yarar kamu idaresi organlarının görevlerini herhangi bir engelleme ile karşılaşmadan yapmasını sağlamak suretiyle kamu idaresinde sürekliliği güvence altına almaktır.
+Suçun konusu ve maddi unsuru, kamu görevlisinin ifa ettiği görevini yapmasını engellemek amacıyla cebir ve tehdit kullanılmasıdır.
+Failin amacının, kamu görevlisi tarafından yerine getirtilmekte olan kamu görevinin yerine getirilmesine yönelik olmalıdır. Başka bir nedenle görevliye karşı şiddet kullanmak ve tehdit edilmesi durumunda direnme suçundan söz edilemeyecektir.
+TCK.nun 265. maddesindeki suçun oluşumu için öncelikle ifa edilmekte olan bir görev olmalı, cebir ve tehdinin, kamu görevlisinin görevini yapmasının engellemek amacıyla gerçekleştirilmesi gereklidir. Yerine getirilmekte olan görev sona ermiş ise bundan sonraki cebir ve tehdit TCK.nun 265. maddesindeki suçu oluşturmayacaktır. Bu halde görevden doğan kasten yaralama veya tehdit suçları işlenmiş oluşacağı cihetle;
+Somut olayda, sanığın, görevli memur tarafından ring aracından indirilmeye çalışıldığı sırada "cezaevine gidince koğuşu yakarım, senin façanı alırım, koğuşu yakar, koğuştakilere sabaha kadar rahat vermem" şeklinde sözler sarf etmesi şeklinde gerçekleşen olayda, sanığın görevli memura karşı nasıl direndiği ve hangi görevlerini yapmalarını engellediği CMK.nun 230/1, b...c maddesine uygun şekilde kanıtlara dayalı olarak açıklanmadan yetersiz gerekçeyle yüklenen suçun oluştuğu kabul edilerek mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 07.03.2019 gününde oybirliğiyle karar verildi.
