@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2019/448 E. , 2019/1681 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddine
+
+... 5. Ağır Ceza Mahkemesinin 2018/215 esas ve 2018/359 karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 9. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 25/10/2018 tarih ve 2018/3120 esas, 2018/2012 karar sayılı "Düzeltilerek esastan red" kararına karşı, sanık ... tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Etkin pişmanlık hükümlerinin yargılama süresi içerisinde hüküm verilinceye kadar ilk derece mahkemesi tarafından uygulanabileceği, hüküm verildikten sonra etkin pişmanlıktan söz edilemeyeceği gözetilmeden, TCK.nin 168. maddesinin istinaf kanun yolu aşamasında uygulanmış olması kanuna aykırı ise de; karşı temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf talebinin düzeltilmek suretiyle reddine dair verilen kararda, eleştiri dışında hukuka aykırılık bulunmadığından, sanık ...’in temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 9. Ceza Dairesi'nin 25/10/2018 tarih ve 2018/3120 esas, 2018/2012 karar sayılı “Düzeltilerek istinaf isteminin esastan reddi” kararının tebliğnameye uygun olarak ONANMASINA, 07/03/2019 tarihinde oy birliğiyle karar verildi.
