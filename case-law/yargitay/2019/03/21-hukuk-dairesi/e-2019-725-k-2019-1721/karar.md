@@ -1,0 +1,13 @@
+21. Hukuk Dairesi 2019/725 E. , 2019/1721 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk Mahkemesi
+
+TÜRK MİLLETİ ADINA
+Davacı, iş kazası sonucu vefat eden davalı şirket işçisi ...'in eşi ve çocuklarına ödenen maddi tazminat nedeniyle ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan rücuan tahsiline karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+1- Dosyadaki yazılara, kararın dayandığı delillerle, kanuni gerektirici nedenlere göre davalının temyiz itirazlarının reddine,
+2- Davacının temyiz itirazlarının incelenmesine gelince;
+Dava, sigortalının iş kazası sonucu ölümünden kaynaklanan tazminat davasında kesinleşen mahkeme kararıyla hak sahiplerine ödeme yapılması ve kazanın meydana gelmesinde davalının da % 40 oranında kusurunun bulunması nedeniyle rücu alacağının borcun doğduğu tarihten itibaren işleyecek yasal faiziyle birlikte davalıdan tahsili istemine ilişkindir.Mahkemece, davanın kısmen kabulüne karar verilmiştir.
+Dosyadaki kayıt ve belgelerin incelenmesinden; ...14. İş Mahkemesi'nin 2012/250 Esas 2013/554 Karar sayılı kararı ile iş kazasında vafat eden sigortalının yakınlarının maddi tazminat taleplerinin kabulüne, manevi, tazminat taleplerinin kısmen kabulüne karar verildiği, hükmün Dairemizin 18/03/2014 Esas 2014/5245 Karar sayılı ilamı ile onanarak kesinleştiği, bu ilam üzerine başlatılan icra takibi sonucunda davacı ...'nın 16/03/2015 tarihinde yaptığı 247.821,31 TL ve 01/04/2015 tarihinde yaptığı 1.924,07 TL tutarlarındaki ödemeler ile icra takip dosyasının infaz edildiği ve bakiye alacağın kalmadığı, kesinleşen mahkeme ilamına göre iş kazasının meydana gelmesinde % 10 oranında davacı ...'nın, % 40 oranında davalının ve % 50 oranında kazalının kusurunun bulunduğu anlaşılmaktadır. Bu durumda hükmedilen tazminatların kazalı kusuru dışlandıktan sonra elde edilen sonuçlara ilişkin olduğunun anlaşılması karşısında davalı aleyhine davacı tarafından yapılan toplam 249.745,38 TL tutarındaki ödemenin 4/5'ine (davalı kusuruna karşılık gelen) karşılık gelen miktara hükmedilmesi gerekirken yanlış hesaplama ile yazılı şekilde karar veilmesi usul ve yasaya aykırı olup bozma nedenidir.O halde, davacının bu yönleri amaçlayan temyiz itirazları kabul olunmalı ve hüküm bozulmalıdır.SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, aşağıda yazılı temyiz harcının temyiz eden taraflardan davalıya yükletilmesine, 07/03/2019 gününde oybirliğiyle karar verildi.
