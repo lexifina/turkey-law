@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/17261 E. , 2019/2170 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet süresinin tespiti istemine ilişkindir.
+Mahkeme, ilâmında belirtildiği şekilde istemin kısmen kabulüne karar vermiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanununun Geçici 7. maddesi uyarınca davanın yasal dayanağı 506 sayılı Kanunun 79/10. maddesidir. Anılan Kanunun 6. maddesinde ifade edildiği üzere, “sigortalı olmak hak ve yükümünden kaçınılamaz ve vazgeçilemez.” Anayasal haklar arasında yer alan sosyal güvenliğin yaşama geçirilmesindeki etkisi gözetildiğinde, sigortalı konumunda geçen çalışma sürelerinin saptanmasına ilişkin davalar, kamu düzenine ilişkin olduğundan, özel bir duyarlılık ve özenle yürütülmesi zorunludur. Bu bağlamda, hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyip, gerek görüldüğünde, re’sen araştırma yapılarak kanıt toplanabileceği de göz önünde bulundurulmalıdır.
+Uyuşmazlık konusu husus; davacının davacıya ait ... Mah. ... Cad. 84 (... Dürümcüsü) ... adresinde kurulu işyerinde 01/09/2011-07/08/2013 tarihleri arasında kesintisiz çalışıp çalışmadığı noktasında toplanmış olup, mahkemece davanın kısmen kabulüne karar verilerek davacının, davalı yanında 28/12/2012-07/08/2013 tarihleri arasında 220 gün sigortalı çalıştığının tespitine karar verilmiştir.
+Mahkemece yapılan araştırma ve inceleme, hüküm kurmaya yeterli ve elverişli değildir. Mahkemece kabule konu 28/12/2012-07/08/2013 tarihleri açısından komşu işyeri tanıkları tespit edilip somut olaya göre beyanları alınmalı ve bu dönemde işyerinde kim veya kimlerin çalıştığı açık bir şekilde tespit edilmelidir.
+Böylece bu konuda gerekli tüm soruşturma yapılarak, uyuşmazlık konusu husus, hiçbir kuşku ve duraksamaya yer bırakmayacak biçimde çözümlenip, deliller hep birlikte değerlendirilip, takdir edilerek, varılacak sonuç uyarınca karar verilmelidir.
+Mahkemenin, yukarıda açıklanan esaslar doğrultusunda araştırma yaparak, elde edilecek sonuca göre karar vermesi gerekirken, eksik inceleme ve yanılgılı değerlendirme sonucu yazılı şekilde hüküm kurması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmlıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalı ...'ye iadesine, 07.03.2019 gününde oybirliği ile karar verildi.
