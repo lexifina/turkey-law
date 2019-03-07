@@ -1,0 +1,13 @@
+7. Ceza Dairesi 2018/13029 E. , 2019/27549 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 27.09.2017 tarihli, 2015/6538 Esas - 2017/6879 Karar sayılı ilamıyla sanığın dava konusu eylemi ile Antalya 1. Asliye Ceza Mahkemesi'nin 2012/1037 Esas ve 2013/469 Karar sayılı dosyasındaki 30.09.2012 tarihli eyleminin benzer mahiyette olduğu dikkate alınarak anılan dosyanın incelenip gerektiğinde birleştirilerek sanığın bu eylemi bir suç işleme kararı icrası kapsamında işleyip işlemediği ve hakkında TCK'nun 43. maddesi uyarınca zincirleme suç hükümlerinin uygulanıp uygulanamayacağı hususu tartışıldıktan sonra bir karar verilmesinin gerekmesi nedeniyle hükmün bozulmasına karar verildiği,
+Aynı ilamla Muş 1. Asliye Ceza Mahkemesi'nin 2012/799 Esas ve 2013/580 Karar sayılı dosyasındaki diğer sanık ... hakkında verilen mahkumiyet hükmünün ise düzeltilerek onanmasına karar verildiği ve ... hakkındaki hükmün kesinleştirildiği, Antalya 1. Asliye Ceza Mahkemesi'nce bu kesinleşme şerhi dosya arasına alınarak sanık ... hakkındaki hükmün kesinleştiği düşünülerek yanılgıya düşünüldüğü ve bu suretle dosyalar birleştirilmeksizin hüküm kurulduğu, mahal mahkemece de zincirleme suç kapsamında kalan diğer eylem nedeniyle hüküm kurulduğundan bahisle incelemeye konu bu mahkumiyet hükmünün kurulduğu anlaşılmakla;
+İncelemeye konu bu dosyaya ilişkin suç tarihinin 30.10.2012, iddianame düzenleme tarihinin ise 06.11.2012 olduğu,
+Aynı gün incelemesi yapılan Dairemizin 2018/18107 Esas numarasında kayıtlı Antalya 1. Asliye Ceza Mahkemesi'nin 2017/735 E. - 2018/53 K. sayılı dosyasında sanığa atılı eylem ile ilgili olarak suç tarihinin 30.09.2012, iddianame düzenleme tarihinin ise 09.11.2012 olduğu,
+Anılan dosyalarda sanığın eylemlerinin aynı nitelikte olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturduğu anlaşılmakla, her iki dava dosyasının birleştirilmesi ve sanığın 4733 sayılı Yasanın 8/4. ile TCK'nun 43. maddeleri uyarınca cezalandırılması yerine yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın ve katılan Gıda, Tarım ve Hayvancılık Bakanlığı vekilinin temyiz itirazları sanığın temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 07.03.2019 tarihinde oy birliğiyle karar verildi.
