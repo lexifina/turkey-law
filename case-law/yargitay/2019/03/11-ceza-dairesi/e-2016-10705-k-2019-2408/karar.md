@@ -1,0 +1,11 @@
+11. Ceza Dairesi 2016/10705 E. , 2019/2408 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 213 sayılı yasaya muhalefet
+HÜKÜM : Mahkumiyet
+
+I-213 sayılı Kanun'un 139. maddesine göre vergi incelemesinin işyerinde yapılması gerektiği, ticari faaliyetine devam ettiği anlaşılan sanığa vergi denetmeni tarafından defter ve belgelerini ibraz etmesine ilişkin tebligatın işyerinde 04.07.2011 tarihinde yapılmasına rağmen defter ve belgelerini incelemeye ibraz etmediğinin iddia ve kabul olunması karşısında; hesapların dairede incelenmesine imkan veren 213 sayılı Kanun'un 139/2. maddesindeki istisnalardan birinin varlığının önceden belirlenip belirlenmediğinin incelemeyi yapan vergi denetmeninden sorulması, işyeri dışında inceleme yapılmasına ilişkin bir tespiti varsa belgesini dosyaya ibrazının istenmesi aksi takdirde, yapılan tebligatın hukuki geçerliliğinin bulunmadığı ve sanığın beraatine karar verilmesi gerektiği gözetilmeden eksik inceleme ile yazılı şekilde mahkumiyet hükmü kurulması,
+II-Kabule göre de;
+1-Ayrıntıları Yargıtay Ceza Genel Kurulu'nun 03.02.2009 tarih ve 2008/250-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK’nin 231/6-c. madde ve bendinde işaret olunan, zarar kavramının kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu, manevi zararların bu kapsama dahil edilmemesi gerektiği, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olduğu, defter ve belge ibraz etmeme suçunda anılan maddenin aradığı anlamda somut bir zarardan söz edilemeyeceği dikkate alındığında; engel adli sicil kaydı bulunmayan ve hakkında takdiri indirim nedeni uygulanarak hükmolunan cezası ertelenen sanık hakkında, zarar giderilmediğinden bahisle yasal olmayan gerekçeyle yazılı şekilde hükmün açıklanmasının geri bırakılmasına yer olmadığına hükmedilmesi,
+2-Hükmolunan uzun süreli hapis cezanın adli para cezasına çevrilmesinin mümkün olmadığının gözetilmemesi
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, kazanılmış hakkın saklı tutulmasına, 07/03/2019 tarihinde oy birliği ile karar verildi.
