@@ -1,0 +1,14 @@
+3. Ceza Dairesi 2019/359 E. , 2019/4876 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1)Müşteki hakkında düzenlenen Diyarbakır Gazi Yaşargil Eğitim ve Araştırma Hastanesinin 05.01.2015 tarihli adli rapor içeriğine göre, sol alt extremitede ateşli silah yaralanmasına bağlı sol tibiada inkomplet kırık oluştuğunun ve hayati tehlike geçirmesine neden olduğunun bildirilmesi karşısında, mevcut yaralanmanın hangi gerekçeyle yaşamı tehlikeye sokacak nitelikte olduğu ve kırığın derecesinin ne olduğu hususunda bir görüş bildirilmediği anlaşılmakla, müştekiye ait tüm tıbbi evrakın ve raporların temini ile birlikte 5237 sayılı TCK'nin 86. ve 87. maddelerindeki ölçütlere uygun olarak Adli Tıp Kurumundan rapor aldırılması gerekirken, yetersiz raporun hükme esas alınması suretiyle yazılı şekilde hüküm tesisi,
+2)Aralarında borç ilişkisi nedeniyle anlaşmazlık bulunan tarafların olayın başlangıcına ilişkin anlatımlarında farklılık bulunması ve sanığın aksi ispatlanamayan savunması ile mevcut tanık beyanları karşısında, Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4 - 238 Esas ve 367 Karar sayılı kararı ve bu kararla uyumlu ceza dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, mahkemece ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenmeye çalışılması, bu hususun tespit edilememesi halinde ise sanık lehine TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin uygulanması gerektiğinin gözetilmemesi,
+Kabule göre de;
+3)Sanığın eylemi neticesinde müştekideki yaralanmanın, yaşamını tehlikeye sokan bir duruma neden olduğu ayrıca kemik kırığının meydana geldiği olayda, birden fazla nitelikli hal ihlaline neden olan sanık hakkında TCK'nin 61. maddesi uyarınca, TCK'nin 3. maddesindeki yazılı orantılılık ilkesi de gözetilerek, TCK'nin 86/1 maddesi gereği temel cezaya hükmedilirken meydana gelen zararın ağırlığı ve kastının yoğunluğu da dikkate alınarak alt sınırdan uzaklaşılmaması suretiyle eksik ceza tayini,
+4)Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle, hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca istem gibi BOZULMASINA, CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının saklı tutulmasına, 07.03.2019 gününde oy birliğiyle karar verildi.
