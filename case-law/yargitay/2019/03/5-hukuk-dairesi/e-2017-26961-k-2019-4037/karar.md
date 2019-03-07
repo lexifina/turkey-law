@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2017/26961 E. , 2019/4037 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...... ...... Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince (...... Asliye Hukuk Mahkemesi 2016/83 Esas–2016/711 Karar) davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun ...... ...... Mahkemesinin 5. Hukuk Dairesince esastan reddine dair hükmün duruşmalı olarak Yargıtayca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, duruşma için belirlenen 07/03/2019 günü temyiz eden taraf vekillerinin yüzlerine karşı duruşmaya başlanarak, sözlü açıklamaları da dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurusunun ...... ...... Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, taraf vekillerince temyiz edilmiştir.
+...... niteliğindeki ...... Köyü 114 ada 40 parsel sayılı taşınmazın zeminine emsal karşılaştırması yapılarak, üzerinde bulunan tel çite ise niteliğine göre değer biçilmesi doğru olduğu gibi, taşınmazda bulunan fındık ağaçlarına, kapama fındık net gelirine göre belirlenen bedelden mutat münavebe ürünlerine göre belirlenen bedel indirilmek suretiyle değer tespiti de yöntem itibariyle yasa hükümlerine uygundur. Ancak;
+Aşağıda açıklanan gerekçelerle ...... ...... Mahkemesi 5. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ...... Asliye Hukuk Mahkemesinin 2016/83E.- 2016/711 K. sayılı kararının incelenmesinde,
+1) 4650 sayılı Kanunla değişik 2942 sayılı Kanununun 10. maddesi gereğince açılan tespit ve tescil davalarında değerlendirmenin; aynı Kanunun 15/son maddesi uyarınca dava tarihi itibariyle yapılması gerekir.
+Bu nedenle, dava konusu taşınmazın üzerinde bulunan fındık ağaçları ile zemine ekilebilecek münavebe ürünlerinin dekar başına verim miktarlarının ............ Müdürlüğünden, değerlendirme tarihi olan 2016 yılı dekar başına üretim masrafları ile hasat dönemindeki ortalama toptan kg. satış fiyatlarının da ilgili resmi kuruluşlardan sorularak bildirilecek bu resmi veriler esas alınmak suretiyle fındık ağaçlarının bedelinin belirlenmesi gerekirken, bu husus gözetilmeden, 2015 yılı resmi verilerine göre değer biçen bilirkişi raporu doğrultusunda hüküm kurulması,
+Doğru olmadığı gibi,
+2)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Taraf vekillerinin temyiz itirazları yerinde olduğundan ...... Asliye Hukuk Mahkemesinin 2016/83E.- 2016/711 K sayılı hükmünün HMK’nın 371. maddesi uyarınca BOZULMASINA, HMK’nın 373/1. maddesi uyarınca kararın bir örneğinin ...... ...... Mahkemesi 5. Hukuk Dairesine GÖNDERİLMESİNE, peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının ...... irad kaydedilmesine, Avukatlık Asgari Ücret Tarifesi gereğince 2.037,00-TL vekalet ücretinin davalıdan alınarak davacıya, 2.037,00-TL vekalet ücretinin de davacıdan alınarak davalıya verilmesine, 07/03/2019 gününde oybirliğiyle karar verildi.
