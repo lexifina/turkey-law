@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/820 E. , 2019/3170 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi gereğince hükmün açıklanması ile TCK'nın 179/3 delaletiyle 179/2, 62, 53. maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Kadirli 3. Asliye Ceza Mahkemesinin 23.06.2015 tarihli ve 2015/103 esas, 2015/493 karar sayılı kararının 04.09.2015 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 09.03.2017 tarihinde TCK'nın 86/2. maddesinde tanımlanan kasten yaralama suçunu işlediği ve Kadirli 3. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 19.01.2018 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Kadirli 3. Asliye Ceza Mahkemesinin 18.07.2018 tarihli ve 2018/278 Esas, 2018/421 Karar sayılı kararını kapsayan dosya incelendi:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suçun sübutuna, beraatine karar verilmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 07/03/2019 tarihinde oybirliğiyle karar verildi.
