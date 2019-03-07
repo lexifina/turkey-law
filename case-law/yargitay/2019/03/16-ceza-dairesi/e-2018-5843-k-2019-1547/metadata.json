@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "16. Ceza Dairesi",
+  "chamber_as_listed": "16. Ceza Dairesi",
+  "esas_no": "2018/5843",
+  "karar_no": "2019/1547",
+  "decision_date": "2019-03-07",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=505450300",
+  "source_id": "505450300",
+  "source_sha256": "4791ea0d7d7892620fe914738f289414feae479bb61c3f82a16454f53f1dc649",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:505450300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
