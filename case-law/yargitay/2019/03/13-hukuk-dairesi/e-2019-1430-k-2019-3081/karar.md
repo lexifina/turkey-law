@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2019/1430 E. , 2019/3081 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... ve diğ. 14 kişi vekilleri avukat ... aralarındaki dava hakkında ... 3. Asliye Hukuk Mahkemesinden verilen 01/11/2018 tarih ve 2016/338-2018/454 sayılı hükmün davalılar avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+
+Dava, avukatlık ücret alacağının tahsili istemine ilişkin olup, ... 5. Tüketici Mahkemisi'nin 12.02.2015 tarih, 2015/216 esas, 2015/147 karar sayılı ilamı ile Asliye Hukuk Mahkemeleri’ne verilen görevsizlik kararı, taraflarca temyiz edilmeksizin kesinleşmiş, dosya kendisine gönderilen ... 3. Asliye Hukuk Mahkemesince, 01.11.2018 tarih, 2016/338 esas, 2018/454 karar sayılı ilamı ile istinaf yasa yolu açık olmak üzere davanın kabulüne karar verilmiş; iş bu karara karşı davalılar vekili istinaf başvurusunda bulunmuş, ancak Bölge Adliye Mahkemesince, dosya temyiz incelemesi yapılmak üzere Yargıtay'a gönderilmiştir.
+6100 sayılı HMK'nun 373/4 maddesi; "Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü,
+Geçici 3/2 maddesi ise; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26/9/2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır. Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, eş söyleyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 25 ve Geçici 2.maddeleri uyarınca kurulan Bölge Adliye Mahkemeleri, 07.11.2015 tarih ve 29525 sayılı Resmi Gazete'de yayımlanan karar ile 20.07.2016 tarihinden itibaren tüm yurtta göreve başlamıştır.
+Somut uyuşmazlıkta; ... 5. Tüketici Mahkemesi’nin görevsizlik kararı temyiz edilmeksizin kesinleşmiş, bu aşamadan sonra ... 3. Asliye Hukuk Mahkemesi tarafından esasa ilişkin yargılama yapılıp, karar verilmiştir.
+Aleyhine istinaf yoluna gidilen karar, ... 3. Asliye Hukuk Mahkemesi’nin kararı olup, bu karar ile ilgili olarak Yargıtay’ın bir denetimi söz konusu değildir.
+Bu itibarla, 01.11.2018 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi “İstinaf“ olup, dosyanın ilgili Bölge Adliye Mahkemesine gönderilmek üzere işlemsiz olarak mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle dosyanın ilgili Bölge Adliye Mahkemesine gönderilmek üzere mahkemesine İADESİNE, 08/03/2019 gününde oybirliğiyle karar verildi.
