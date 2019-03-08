@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/7077 E. , 2019/1590 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Davacı Hazine, ... Köyü çalışma alanında bulunan ve 1954 yılında yapılan kadastro sırasında tespit harici bırakılan taşınmaz hakkında, devletin hüküm ve tasarrufu altında olan yerlerden olduğunu belirterek adına tescili istemiyle dava açmıştır. Yargılama sırasında ..., irsen intikal taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmıştır. Mahkemece yapılan yargılama sonunda, asli müdahilin davasının reddine, Hazinenin davasının kabulüne ve 19.02.2015 havale tarihli fen bilirkişi raporunda (A) harfi ile gösterilen 8.619,91 metrekarelik taşınmaz bölümünün davacı Hazine adına tesciline karar verilmiş; hüküm, davalı ... Belediye Başkanlığı vekili ve asli müdahil tarafından temyiz edilmiştir.
+Dava, 4721 sayılı TMK'nın 713/1, 3402 sayılı Kadastro Kanunu'nun 14 ve 17. maddelerine dayalı tescil isteğine ilişkindir. Kadastroca tescil harici bırakılan yerler için açılan tescil davalarında TMK’nın 713/4 ve 5. fıkraları gereğince keşif sonucu elde edilen bilirkişinin rapor ve krokisine göre gerekli ilanların yöntemine uygun bir biçimde yapılması, yasal 3 aylık sürenin dolmasının beklenilmesi ve ilanın yapıldığı gazete ile ilan tutanaklarının dosya arasına konulması gerekir. Mahkemece yasal ilanlar yapılmadan yazılı olduğu şekilde davanın esası hakkında karar verilmesi isabetsiz olup, asli müdahil ve davalı ... Belediye Başkanlığı vekili temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere ayrı ayrı iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+08.03.2019 gününde oybirliğiyle karar verildi.
