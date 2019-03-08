@@ -1,0 +1,8 @@
+13. Hukuk Dairesi 2019/630 E. , 2019/3065 K.
+
+"İçtihat Metni"... vekili avukat ... ile ... aralarındaki dava hakkında ... 5. Tüketici Mahkemesinden verilen 12/04/2016 tarih ve 2015/217-2016/326 sayılı hükmün Dairemizin 10/10/2018 tarih ve 2017/4379-2018/9259 sayılı ilamıyla onanmasına karar verilmişti. Süresi içinde davalı tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşuldu.
+
+K A R A R
+
+14.7.2004 günlü ve 5219 sayılı yasa ile HUMK nun 440/III-1 maddesindeki karar düzeltme ile ilgili parasal sınır 6.000.000.000 TL’ye 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2018 tarihinden itibaren 15.910,00 TL'ye çıkarılmıştır. Anılan yasalarda derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyiz incelemesi sonucunda Yargıtay daireleri tarafından verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Bu durumda 1.1.2018 tarihinden sonra verilen ve 15.910.00 TL den az olan hükümlerin onanması veya bozulmasına ilişkin Yargıtay kararları hakkında karar düzeltme yoluna başvurulamaz. Karar düzeltme isteği dairemizin 10.10.2018 günlü kararına ilişkin olup, davalı tarafın aleyhine hükmedilen 9.760,00 TL’na yönelik karar düzeltme dilekçesinin reddine karar verilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle davalının karar düzeltme dilekçesinin REDDİNE, 08/03/2019 gününde oybirliğiyle karar verildi.
