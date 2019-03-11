@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2016/28078 E. , 2019/3110 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, davalıların murisi ... tarafından vekil tayin edildiğini, 6 adet dosyada icra ve dava takibi yaptığını ve sonuçlandırdığını, aralarında yazılı bir vekalet sözleşmesi bulunmadığını, haksız olarak azledildiğini, işbu davalar sebebiyle hak kazandığı vekalet ücretinin tahsili için ... 33. İcra Müdürlüğü 2015/20675 Esas sayılı dosyasında icra takibi başlattığını, davalıların itirazı nedeniyle takibin durduğunu, bu nedenlerle itirazın iptaline ile takibin devamına, lehine %20 inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalılar, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Eldeki davada taraflar arasında yazılı bir avukatlık ücret sözleşmesi imzalanmamıştır. Davalılar murisinin davacıya 23.08.2006 tarihinde vekaletname verdiği, 21.07.2014 tarihinde de azlettiği, azilde haksız olduğu, avukatlık ücreti talep edilen dava ve işlerin ise azilden önce kesinleştiği dosya kapsamından anlaşıldığı gibi bu hususlar mahkemenin de kabulündedir. Öncelikle avukatlık ücreti yapılan işin olumlu sonuçlanmasının ya da davayı kazanmanın değil verilen hizmetin karşılığıdır.
+Avukatlık Kanununun 171/1 maddesinde düzenlenen “Avukat üzerine aldığı işi kanun hükümlerine göre ve yazılı sözleşme olmasa bile sonuna kadar takip eder.” ve “Avukatlık Asgari Ücret Tarifesinin 2. maddesinde düzenlenen “...avukatlık ücreti, kesin hüküm elde edilinceye kadar olan dava, iş ve işlemler ücreti karşılığıdır.” hükümleri gereğince de avukat, aksine sözleşme yoksa, işi sonuna kadar takip edip sonuçlandırmadan ücretini talep edemez. (Bkz. Aynı doğrultuda HGK. 23.3.1983 4/562-156; HGK. 3.7.1987 3/92-599; 13. HD. 2005/15433 E. 2008/3694 K.; 13. HD.2008/6280 E. 2008/11580 K.) Avukatlık Kanunu'nun 174.maddesinde de "Avukatın azli halinde ücretin tamamı verilir. Şu kadar ki avukat kusur veya ihmalinden dolayı azledilmiş ise ücretin ödenmesi gerekmez" düzenlemesi mevcuttur.
+Bu açıklamalardan sonra dava konusu olaya bakacak olursak; Küçükçekmece 4. İcra Müdürlüğü'nün 2006/13568E. Sayılı ve Küçükçekmece 1. Asliye Hukuk Mahkemesi'nin 2007/820 Esas sayılı dosyalarında davacı, alacaklı vekili olup davayı kaybetse de ya da takipte hiçbir ücret tahsil edilmese de verilen hizmetin karşılığı olarak vekalet ücretine hak kazanması gerekirken, yukarıda bahsedilen Avukatlık Kanununun ilgili maddeleri gözetilmeden yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 11/03/2019 gününde oybirliğiyle karar verildi.
