@@ -1,0 +1,5 @@
+3. Hukuk Dairesi 2017/5327 E. , 2019/1872 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Dava, başlangıçta Asliye Hukuk Mahkemesinde açılmış, mahkemece görevsizlik kararı verilmiş, görevsizlik kararının temyiz edilmeksizin kesinleşmesi sonucu sulh Hukuk Mahkemesine gönderilmiş ve bu mahkemece de görevsizlik kararı verilerek kesinleşmesi sonucu yargı yerinin belirlenmesi için Yargıtay 20. Hukuk Dairesi'ne gönderilmiş, daire tarafından davanın geçerli bir hukuki neden olmaksızın taşınmazların işgal edildiği iddiasına dayanan ecrimisil istemine ilişkin olduğu belirtilerek Asliye Hukuk Mahkemesi yargı yeri olarak belirlenmiş ve dava ... 2. Asliye Hukuk Mahkemesince ecrimisil talebi olarak değerlendirilip karara bağlanmıştır. Yargıtay Büyük Genel Kurulunun iş bölümüne ilişkin kararı uyarınca dosyayı inceleme görevi Yargıtay 8. Hukuk Dairesine ait olduğundan dosyanın gerekli inceleme yapılmak üzere Yargıtay 8.Hukuk Dairesine gönderilmesine, 11/03/2019 gününde oy birliğiyle karar verildi.
