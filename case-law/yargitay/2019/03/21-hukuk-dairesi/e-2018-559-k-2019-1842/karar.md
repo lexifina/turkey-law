@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2018/559 E. , 2019/1842 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 8. Hukuk Dairesi
+
+TÜRK MİLLETİ ADINA
+KARAR
+Davacı vekilinin temyiz itirazlarının incelenmesinde, Bölge Adliye Mahkemesince verilen kararlar için kesinlik sınırının karar tarihi itibariyle 41.530,00TL olduğu, davacı vekilinin 1,00TL maddi, 5.000,00TL manevi tazminat talebinde bulunduğu, mahkemece verilen 01/06/2017 tarihli kararda, davalı ... yönünden, Husumet Yokluğu Nedeniyle Davanın Reddine, davalı ... Ltd. Şti. yönünden taleple sınırlı olarak 1,00TL maddi, 3.000,00TL manevi tazminatın davalı ... Ltd. Şti.den tahsiline; istinaf incelemesi üzerine Bölge Adliye Mahkemesi tarafından ise davacı vekilinin, istinaf başvurusunun kabulü ile İlk Derece Mahkeme kararının kaldırılmasına ve davalı ... yönünden, kusuru bulunmadığı için davanın reddine, davalı ... Ltd. Şti. Yönünden ise aleple sınırlı olarak 1,00TL maddi, 3.000,00TL manevi tazminatın davalı ... Ltd. Şti.den tahsiline karar verildiği (davalı ... yönünden ret sebebi değişikliği ile); ... Bölge Adliye Mahkemesi 8. Hukuk Dairesinin 02/11/2017 hükmünde maddi ve manevi tazminat miktarlarının temyiz sınırının altında kaldığı açıktır.O halde Bölge Adliye Mahkemesi kararının maddi ve manevi tazminat yönünden temyiz kabiliyeti olmayıp, davacı vekilinin temyiz itirazlarının 6100 sayılı HMK.'nın 362/1-a maddesi uyarınca KESİNLİKTEN REDDİNE, dosyanın ilk derece Mahkemesine gönderilmesine, temyiz harcının istek halinde davacıya iadesine,11/03/2019 gününde oybirliğiyle karar verildi.
