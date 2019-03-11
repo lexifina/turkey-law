@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/21126 E. , 2019/1973 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK madde157/1, 62/1-2, 52/1-2, 61/8, 52/4, 51/1-3. maddesi gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılanı telefonla arayarak kendisini polis olarak tanıtarak, hesabındaki paraların dolandırıcılar tarafından çekileceğini, savcının dolandırıcıları takip ettiğini belirterek katılandan 50.000 TL menfaat sağladığının iddia edildiği olayda,
+Sanığın eyleminin hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 14. maddesi ile 5237 sayılı TCK’nın 158/1. maddesine eklenen (L) bendi kapsamında kaldığı ve delillerin takdiri ile değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu anlaşılmış ise de; halen geçerliliğini sürdüren 10/06/1942 gün 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Yargıtay Ceza Genel Kurulu’nun 09/05/2017 gün ve 2014/469 E. 2017/260 K. sayılı kararlarında vurgulandığı üzere merci tayini kararları kesin olup, tekrar değerlendirme konusu yapılamayacağı, somut olaya ilişkin yapılan yargılama sırasında da, Konya 3. Asliye Ceza Mahkemesi ile Konya 1. Ağır Ceza Mahkemesi arasında çıkan görev uyuşmazlığı sonucunda, Yargıtay 5. Ceza Dairesi’nin 08/07/2013 tarih ve 2013/10641 E. 2013/7897 K. sayılı ilamıyla Konya 3. Asliye Ceza Mahkemesi’nin görevsizlik kararının kaldırılmasına karar verildiği anlaşılmakla; bu kapsamda yapılan incelemede;
+Suç tarihinde 5237 sayılı TCK’nın 158/1-L maddesinin yürürlükte bulunmaması nedeniyle eylemin sanık lehine olan aynı sayılı TCK’nın 157/1 maddesi kapsamında kaldığı dikkate alınarak, sanığa yüklenen dolandırıcılık suçu nedeniyle, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 11/03/2019 tarihinde oybirliğiyle karar verildi.
