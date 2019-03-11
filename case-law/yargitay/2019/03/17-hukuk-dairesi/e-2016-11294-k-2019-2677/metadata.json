@@ -1,0 +1,15 @@
+{
+  "court": "Yargıtay",
+  "chamber": "17. Hukuk Dairesi",
+  "chamber_as_listed": "17. Hukuk Dairesi",
+  "esas_no": "2016/11294",
+  "karar_no": "2019/2677",
+  "decision_date": "2019-03-11",
+  "source_system": "Yargıtay Karar Arama",
+  "source_url": "https://karararama.yargitay.gov.tr/getDokuman?id=488223900",
+  "source_id": "488223900",
+  "source_sha256": "4f5f4610dc3029d726e2f044de6e19a092bfdce645745cfe0974b213595ebe04",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row yargitay:488223900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Yargıtay (names replaced by \"...\")"
+}
