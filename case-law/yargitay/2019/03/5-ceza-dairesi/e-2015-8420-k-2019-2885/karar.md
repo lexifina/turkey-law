@@ -1,0 +1,14 @@
+5. Ceza Dairesi 2015/8420 E. , 2019/2885 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Zincirleme tefecilik
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelendi;
+Katılan Hazine vekilinin temyizinin münhasıran vekalet ücretine yönelik olduğu gözetilerek, incelemenin sanık müdafin mahkumiyet hükmüne, katılan vekilinin ise vekalet ücretine yönelik temyiz itirazlarıyla sınırlı olarak yapılmasına karar verildikten sonra gereği düşünüldü:
+Sanık hakkında tefecilik suçundan mahkumiyet kararı verilmiş ise de; dosyadaki mevcut delillerin hüküm kurmaya yeterli olmadığı nazara alınarak, maddi gerçeğin kuşkuya yer vermeyecek şekilde ortaya çıkarılması bakımından, sanığın tefecilik yapıp yapmadığı hususunda kolluk araştırması yaptırılmasından ve ilgili icra dairelerinden sanığın alacaklı olduğu icra dosyalarının sorulup var ise aslı veya onaylı suretleri getirtilip borçlu gözüken kişilerin faiz karşılığı sanıktan ödünç para alıp almadıkları konusunda tanıklıklarına başvurulmasından sonra hasıl olacak sonuca göre hukuki durumunun takdir ve tayin edilmesi gerektiği gözetilmeden, keza haklarındaki mahkumiyet hükümleri kesinleşen sanıkların eylemlerine ne şekilde iştirak ettiği açıklanmadan, sübutu halinde de iştirakin niteliğinin tartışılması gerektiği nazara alınmadan eksik inceleme ve yetersiz gerekçeyle yazılı şekilde hüküm kurulması,
+Kabule göre de;
+5237 sayılı TCK'nın 61. maddesi uyarınca temel ceza belirlenirken söz konusu maddenin 1. fıkrasında yedi bent halinde sayılan hususlarla aynı Kanunun 3/1. maddesindeki "Suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur." şeklindeki yasal düzenlemeler ile dosyaya yansıyan bilgi ve kanıtlar birlikte ve isabetle değerlendirilip, denetime olanak verecek şekilde ve somut gerekçeler de gösterilmek suretiyle ilgili kanun maddesindeki cezanın alt ve üst sınırları arasında takdir hakkının kullanılması, temel cezanın hak ve nesafete uygun bir şekilde tayin edilmesi gerekirken, belirtilen ilkelere ve 5237 sayılı TCK'nın 3/1. maddesindeki orantılılık ilkesine aykırı olarak temel cezanın alt sınırdan uzaklaşılarak belirlenmesi suretiyle sanık hakkında fazla ceza tayini,
+Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 Esas, 2015/85 sayılı TCK'nın 53. maddesinde yer alan bazı ibarelerin iptaline ilişkin Kararının değerlendirilmesi lüzumu,
+Sanık hakkında mahkumiyet hükmü kurulmasına rağmen kamu davasında kendisini vekille temsil ettiren katılan Hazine lehine Avukatlık Asgari Ücret Tarifesi gereğince vekalet ücretine hükmedilmemesi,
+Kanuna aykırı, sanık müdafin ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK’nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 11/03/2019 tarihinde oy birliğiyle karar verildi.
