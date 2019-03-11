@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2019/707 E. , 2019/3307 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasıyla TCK'nın 179/3-2, 62/1, 53/1-2-3. maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 179/2-3, 62/1. maddeleri gereğince 5 ay cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Ereğli (kapatılan) Sulh Ceza Mahkemesinin 21/05/2012 tarihli ve 2012/249 esas, 2012/787 sayılı kararının 13/06/2012 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 10/02/2015 tarihinde yeniden trafik güvenliğini tehlikeye sokma suçunu işlediği ve Ereğli Asliye Ceza Mahkemesi’nin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 05/05/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Ereğli (Konya) 3. Asliye Ceza Mahkemesinin 11/09/2018 tarihli ve 2018/307 esas, 2018/549 sayılı kararını kapsayan dosya incelendi.
+Sanığın denetim süresi içerisinde kasıtlı suç işlemesi nedeniyle yapılan ihbar üzerine verilen hükümde oluşun açıklandığı ve sübutun tartışıldığı anlaşılmakla tebliğnemede bu nedenle bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddi ile hükmün isteme uygun olarak ONANMASINA, 11/03/2019 tarihinde oy birliğiyle karar verildi.
