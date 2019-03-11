@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 7. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 7. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/1122",
+  "karar_no": "2019/138",
+  "decision_date": "2019-03-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=481321200",
+  "source_id": "481321200",
+  "source_sha256": "e70118cc8263b61820c57462363057d71cb655f5ca9bb83f7a4f8c6a7ea2c093",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:481321200)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
