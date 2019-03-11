@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/17417 E. , 2019/2202 K.
+
+"İçtihat Metni"
+... adına Av. ... ile 1-... Petrol İnş. Tur. Sey. Taş. Yed. Par. Tic. Ltd. Şti. adına Av. ... 2-... adına Av. ... arasındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 07.04.2016 günlü ve 2014/23 E. - 2016/37 K. sayılı hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmü temyiz eden davalı SGK Başkanlığı vekilinin dosyada vekaletnamesinin veya vekaletname yerine geçen bir belgenin bulunmadığı, SGK Başkanlığı vekili tarafından verilen temyiz dilekçesinin de davacı tarafa tebliğ edilmediği anlaşılmakla, davalı kurumun temyiz dilekçesinin davacı tarafa usulüne uygun bir şekilde tebliğ edilerek, temyiz ve cevap süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 11.03.2019 gününde oybirliğiyle karar verildi.
