@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2019/260 E. , 2019/1423 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürmeye teşebbüs
+HÜKÜM : Her iki sanık hakkında;
+Kasten öldürmeye teşebbüs etmek suçlarından; TCK'nin 81, 35, 62, 53. maddeleri uyarınca 7'şer yıl 6'şar ay hapis cezası ile cezalandırılmalarına dair Afyonkarahisar 1. Ağır Ceza Mahkemesinin 09/11/2017 tarih ve 2017/377-2017/407 sayılı hükmüne yönelik istinaf başvurusu üzerine, hükmün CMK'nin 280/2. maddesi gereğince kaldırılmasına, iki sanık hakkında, kasten öldürmeye teşebbüs etmek suçundan; TCK'nin 37, 81, 35, 53. maddeleri uyarınca 14'er yıl hapis cezası ile cezalandırılmalarına.
+
+TÜRK MİLLETİ ADINA
+
+Sanık ... müdafiinin ve sanık ... müdafiinin 15 günlük yasal süre içindeki temyiz istemlerinin 5217 sayılı CMK’nin 294/1 ve 295/1. maddeleri uyarınca temyiz sebebi içermediği ve temyiz sebeplerini içeren dilekçelerinin de 7 günlük yasal süreden sonra verildiği anlaşıldığından, sanık ... müdafiinin ve sanık ... müdafiinin temyiz istemlerinin 5271 sayılı CMK’nin 298. maddesi uyarınca REDDİNE karar verilerek; sanıklar Bekir ve Sıtkı'nın, mağdur ...'e karşı kasten öldürmeye teşebbüs suçlarından kurulan mahkumiyet hükümlerinin, katılan vekilinin temyizi ile sınırlı olarak yapılan incelemede;
+Sanık ... ve Sıtkı hakkında; mağdur ...’e yönelik kasten öldürmeye teşebbüs suçlarından TCK’nin 81, 35 ve 62. maddeleri uyarınca 7 yıl 6 ay hapis cezası ile cezalandırılmalarına dair Afyonkarahisar 1. Ağır Ceza Mahkemesince kurulan mahkumiyet hükümlerine yönelik olarak sanık ... müdafii, sanık ... müdafii, katılanlar vekili ile o yer Cumhuriyet savcısı tarafından istinaf başvurusunda bulunulması üzerine, istinaf taleplerinin kabulüne ve yeniden kurulan hükümlerle sanıkların; mağdur ...’e yönelik kasten öldürmeye teşebbüs suçlarından TCK’nin 81 ve 35. maddeleri uyarınca sonuç olarak 14 yıl hapis cezası ile cezalandırılmalarına ilişkin Antalya Bölge Adliye Mahkemesi 1. Ceza Dairesinin 16.03.2018 gün ve 2018/515 esas, 2018/778 sayılı kararlarında isabetsizlik görülmemiş olduğundan; anılan karara karşı yasal süresi içerisinde temyiz talebinde bulunan katılan vekilinin tasarlama olduğuna yönelen ve yerinde görülmeyen sair temyiz itirazlarının tebliğnamedeki düşünceye uygun olarak 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, 11/03/2019 gününde oy birliği ile karar verildi.
