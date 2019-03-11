@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2018/5939 E. , 2019/1461 K.
+
+"İçtihat Metni"(KANUN YARARINA BOZMA İSTEMİ)
+
+İnfaz kurumuna veya tutukevine yasak eşya sokmak suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanununun 297/1 ve 53. maddeleri uyarınca 3 yıl hapis cezası ile cezalandırılmasına, adlî emanetin 2008/1872 sırasında kayıtlı eşyanın anılan Kanunun 54. maddesi gereğince müsaderesine dair Bakırköy 30. Asliye Ceza Mahkemesinin 25/10/2011 tarihli ve 2008/890 Esas, 2011/1122 sayılı Kararı ile ilgili olarak;
+Benzer bir olay sebebiyle Yargıtay 9. Ceza Dairesinin 04/04/2013 tarihli ve 2012/10169 Esas, 2013/5267 Karar sayılı ilamında da belirtildiği üzere, başka bir suç nedeniyle hükümlü sıfatı ile getirilen sanığın cezaevine giriş yaparken üzerinde cezaevine girmesi yasak olan bir şey bulunup bulunmadığının sorulmasınına rağmen sanığın üzerinde bu mahiyette bir şey bulunmadığını söylemesini müteakip, taşıdığı defter içerisinden suça konu sim kartın düşmesi şeklinde gerçekleşen eyleminin teşebbüs aşamasında kaldığı ve tayin olunan cezadan 5237 sayılı Kanunun 35. maddesi uyarınca indirim yapılması gerektiği gözetilmeden, yazılı şekilde fazla ceza tayininde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309.maddesi uyarınca anılan Kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 13/12/2018 gün ve 94660652-105-34-15146-2018-Kyb sayılı yazılı istemlerine müsteniden Yargıtay Cumhuriyet Başsavcılığının tebliğnamesi ile Dairemize ihbar ve dava evrakı gönderilmekle, incelenerek gereği düşünüldü;
+
+TÜRK MİLLETİ ADINA
+
+Kanun yararına bozma talebine dayanılarak Yargıtay Cumhuriyet Başsavcılığınca düzenlenen tebliğnamedeki bozma isteği incelenen dosya kapsamına göre yerinde görüldüğünden, Bakırköy 30. Asliye Ceza Mahkemesinin 25/10/2011 tarihli ve 2008/890 Esas, 2011/1122 sayılı Kararının 5271 sayılı CMK'nin 309. maddesi uyarınca KANUN YARARINA BOZULMASINA, diğer işlemlerin yapılabilmesi için dosyanın Mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/03/2019 gününde oy birliğiyle karar verildi.
