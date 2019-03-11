@@ -1,0 +1,8 @@
+11. Hukuk Dairesi 2017/5279 E. , 2019/1986 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+Taraflar arasında görülen davada ... 2. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 01/03/2017 tarih ve 2015/249 E. - 2017/72 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair ... Bölge Adliye Mahkemesi 20. Hukuk Dairesince verilen 28/09/2017 tarih ve 2017/817-2017/837 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+HMK'nın 362/1-a maddesi uyarınca, miktar ve değeri 41.530 Türk Lirasını geçmeyen davalara ilişkin Bölge Adliye Mahkemesi kararları temyiz edilemez, kesindir.
+Davacı dava dilekçesinde 1.000.00 TL maddi, 20.000,00 TL manevi tazminat istemiş İlk Derece Mahkemesince maddi tazminat davasının kabulüne manevi tazminat davasının da 3.000,00 TL yönünden kabulüne karar verilmiş davacının istinaf başvurusu esastan reddedilmiş olup, red olunan tazminat temyiz kesinlik sınırının altında kalmaktadır. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme kararı uyarınca Yargıtay tarafından da temyiz isteminin reddine karar verilebileceğinden, davacı vekilinin temyiz isteminin Bölge Adliye Mahkeme hükmünün kesin olması nedeniyle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz isteminin REDDİNE, ödediği peşin temyiz harcının isteği halinde temyiz eden davacıya iadesine, 11/03/2019 tarihinde oybirliğiyle karar verildi.
