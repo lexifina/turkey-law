@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2019/301 E. , 2019/2212 K.
+
+"İçtihat Metni"
+... İnş.Tic. ve Tur.A.Ş. adına Av. ... ile SGK Başkanlığı adına Av.... arasındaki dava hakkında ... İş Mahkemesinden verilen 21.04.2016 tarih 2015/112 E 2016/241 K sayılı hükmün davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamındaki kayıt ve belgelerden; Dairemiz geri çevirme kararıyla, asgari içilik tespit komisyonu kararı ve dayanağı belgelerin gönderilmesine karar verilmiştir. Asgari işçilik oranının % 18,67 olduğuna dair ... SGK İl Müdürlüğünün üst yazısı eklenmek suretiyle geri çevirme kararı gereği yerine getirilmeden dosyanın gönderildiği anlaşılmaktadır. Komisyon üyelerinin de imzasının olduğu Asgari işçilik tespit komisyonu kararının ve işin niteliğinin nasıl belirlendiğine ve hangi kriterler dayanak yapılarak asgari işçilik oranının tespit edildiğine dair gerekçe ve dayanak belgeleriyle birlikte gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 11.03.2019 gününde oybirliğiyle karar verildi.
