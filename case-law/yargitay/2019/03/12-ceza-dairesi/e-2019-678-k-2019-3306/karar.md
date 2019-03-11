@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/678 E. , 2019/3306 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK'nın 231/11. maddesi uyarınca hükmün açıklanmasıyla TCK'nın 179/3-2, 62, 53/3, 53/1-c maddeleri uyarınca mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, Türk Ceza Kanununun 179/2-3, 62. maddeleri gereğince 1 ay 20 gün hapis cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair Ödemiş (kapatılan) 2. Sulh Ceza Mahkemesinin 31/10/2013 tarihli ve 2013/485 esas, 2013/255 sayılı kararının 03/12/2013 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 26/03/2016 tarihinde tehdit ve hakaret suçlarını işlediği ve Ödemiş 3. Asliye Ceza Mahkemesinin bu suçlardan sanığın mahkumiyetine karar verdiği, hakaret suçuna ilişkin hükmün 25/10/2016 tarihi itibari ile kesin olduğu ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Ödemiş 3. Asliye Ceza Mahkemesinin 05/07/2018 tarihli ve 2018/328 esas, 2018/479 sayılı kararını kapsayan dosya incelendi.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur durumuna ve sair nedenlere ilişkin temyiz itirazlarının reddin ile hükmün isteme uygun olarak ONANMASINA, 11/03/2019 tarihinde oy birliği ile karar verildi.
