@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/5004 E. , 2019/1366 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı-karşı davalı ... vekili Avukat ... tarafından, davalı-karşı davacı ... aleyhine 10/12/2014 gününde verilen dilekçe ile tehdit nedeniyle manevi tazminat, davalı-karşı davacı ... tarafından ise karşı dava ile hakaret ve tehdit nedenine dayalı manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın kısmen kabulüne, karşı davanın ise karar verilmesine yer olmadığına dair verilen 30/04/2018 günlü kararın Yargıtayca incelenmesi taraflar vekillerince süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre tarafların yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 44,40 TL'sinin davacı-karşı davalıya, 240,00 TL'sinin de davalı-karşı davacıya yükletilmesine, peşin alınan harçların bundan mahsubuna 11/03/2019 gününde oy birliğiyle karar verildi.
