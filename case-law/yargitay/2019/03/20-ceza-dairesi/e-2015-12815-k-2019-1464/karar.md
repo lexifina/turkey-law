@@ -1,0 +1,23 @@
+20. Ceza Dairesi 2015/12815 E. , 2019/1464 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : Mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Sanıklar müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, hükmolunan hapis cezasının süresine göre 5320 sayılı Kanun'un 8/1, 1412 sayılı CMUK'nın 318 ve CMK'nın 299. maddeleri uyarınca duruşmalı inceleme isteğinin reddine karar verilerek duruşmasız inceleme yapılmıştır.
+Sanık ... hakkında kurulan mahkumiyet hükmünün incelenmesinde;
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA,
+Sanıklar ..., ..., ..., ve ... hakkında kurulan mahkumiyet hükmünün incelenmesinde;
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, delillerin gerekçeli kararda tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdani kanının dosya içerisindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından, yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1- Gizli soruşturmacı sivil giyimli kolluk görevlilerinin; sanık ...'dan 23/04/2012 günü 18.52 saatinde,03/05/2012 günü 18.09 saatinde, 05/05/2012 günü 6.58 saatinde, 10/05/2012 günü 18.44 saatinde, sanık ...'dan 21/04/2012 günü 19.21 saatinde, 23/04/2012 günü 18.55 saatinde, 27/04/2012 günü 18.45 saatinde, 08/05/2012 günü 20.05 saatinde 10/05/2012 günü 18.44 saatinde, 26/05/2012 günü 19.37 saatinde, sanık ...'dan 27/04/2012 günü 18.45 saatinde 23/05/2012 günü 19.01 saatinde, sanık ...'dan 23/04/2012 günü 18.52 satinde, 03/05/2012 günü 18.09 saatinde uyuşturucu madde satın aldıklarının anlaşılması karşısında; Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu'nun 28.04.2015 tarih, 2014/462 esas, 2015/135 karar ve 2014/848 esas, 2015/136 karar sayılı kararlarında da bahsedildiği üzere; kolluk görevlilerinin gerçek iradesinin uyuşturucu madde satın alma değil, suçu ve failini belirleyecek suç delilini elde etme olduğu, sanıktan ilk kez uyuşturucu madde alımasından sonraki alımların ayrıca suç oluşturmayacağı ve gerçek anlamda bir "alım - satım" söz konusu olmadığı, sanıkların hareketlerinin bütünüyle “uyuşturucu maddeyi satışa arzetme” suçunu oluşturduğu gözetilmeden, sanıkların birden fazla uyuşturucu madde sattığı kabul edilerek sanık hakkında zincirleme suçla ilgili TCK'nın 43. maddesinin uygulanması suretiyle sanıklara fazla ceza verilmesi,
+2- Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+3-Bursa Kriminal Polis Laboratuvarlığı tarafınan alınan tanık numunelerinin de müsadere edilmesi gerektiğinin gözetilmemesi,
+4- Adli Emanetin 2012/ 4585 sırasında kayıtlı suç delili niteliğndeki görüntü Cd'sinin dosyasında delil olarak muhafaza edilmesi gerektiğinin gözetilmemesi,
+5-Adli Emanetin 2012/5230 sırasında kayıtlı üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan uyuşturucu maddenin müsadere edilmesi gerektiğinin gözetilmemesi,
+6-Üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan adli emanetin 2012/4439 ve 2012/4440 sırasında kayıtlı uyuşturucu maddenin TCK'nın 54/4. maddesi gereğince müsaderesi yerine TCK'nın 54/1 maddesi gereğince müsaderesine karar verilmesi,
+7-Gerekçeli karar başlığında 21/04/2012, 23/04/2012, 27/04/2012, 03/05/2012, 05/05/2012, 08/05/2012, 10/05/2012, 23/05/2012, 26/05/2012 olarak gösterilmesi gereken suç tarihinin 03/2012 şeklinde eksik gösterilmesi,
+Kanuna aykırı, sanıklar müdafiinin temyiz itirazları bu nedenle yerinde olduğundan CMUK'nın 321. maddesi gereğince hükmün BOZULMASINA,
+11/03/2019 tarihinde oybirliğiyle karar verildi.
