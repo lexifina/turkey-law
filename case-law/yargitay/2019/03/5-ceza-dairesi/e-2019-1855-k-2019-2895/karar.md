@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/1855 E. , 2019/2895 K.
+
+"İçtihat Metni"Güveni kötüye kullanma suçundan sanık ... hakkında yapılan yargılama sırasında; Bakırköy 43. Asliye Ceza Mahkemesiyle Mersin 16. Asliye Ceza Mahkemesi ve Hopa 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Hopa 2. Asliye Ceza Mahkemesiyle Mersin 16. Asliye Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Bakırköy 43. Asliye Ceza Mahkemesinin 05/12/2018 gün ve 2018/548 E. 2018/906 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 11/03/2019 tarihinde oy birliğiyle karar verildi.
