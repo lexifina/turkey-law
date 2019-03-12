@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/3895 E. , 2019/1989 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli yağma (değişen suç vasfına göre dolandırıcılık ve özel belgeyi bozmak)
+HÜKÜM : TCK'nın 157/1, 62/1, 52/2-4, 53, 208, 62/1, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve özel belgeyi bozmak suçlarından sanığın mahkumiyetine ilişkin hükümler sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, şikayetçi ...'in yeğeni olduğu ve şikayetçinin üç adet koyununu ... isimli şahsa satmak için aracı olduğu, ...'ın koyunların karşılığında şikayetçiye 1.350 TL değerinde senet düzenleyerek verdiği ve koyunları aldığı, ertesi gün sanığın ...'ın yanına gittiği ve şikayetçinin koyunları başkasına satacağını söyleyerek koyunları aldığı ve senedin yırtılıp atıldığına dair bir belge verdiği, koyunları Mehmet Kuru isimli şahsa satarak karşılığında bir adet inek aldığı, şikayetçinin yanına giderek "senette yanlışlık var" dediği ve şikayetçinin ceketinin iç cebinde bulunan senede bakmak için çıkarttığı sırada şikayetçinin bileğini tutarak senedi alarak yırttığı, bu suretle sanığın nitelikli yağma suçunu işlediğinin iddia edildiği olayda;
+Sanığın, ...'ın yanına gidip "amcam sana güvenmiyor" diyerek koyunları ...'tan aldığı, sanığın geçerli bir şekilde kurulmuş olan satım akdinde alıcı ve satıcı arasına girerek iki tarafa da farklı beyanlarda bulunarak koyunları uhdesine geçirdiği ve ... tarafından verilmiş olan senedi yırttığı, şikayetçinin ifadesinde, sanığın senedi alırken cebir kullanmadığını beyan ettiği ve doktor raporunda da, darp izi olmadığının belirlendiği anlaşılmakla, sanığın dolandırıcılık ve özel belgeyi bozma suçlarını işlediğine yönelik mahkemenin kabulünde isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 12/03/2019 tarihinde oybirliğiyle karar verildi.
