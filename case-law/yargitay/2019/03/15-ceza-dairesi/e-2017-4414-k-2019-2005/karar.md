@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/4414 E. , 2019/2005 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli hırsızlık
+HÜKÜM : Sanıklar hakkında TCK’nın 142/2-b, 62 ve 52. maddeleri gereğince ayrı ayrı mahkumiyet
+
+Nitelikli hırsızlık suçundan, sanıkların mahkumiyetlerine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanıkların suç tarihinde katılanın evine gelip, “sanık ...’nin çocuğu olmadığını, yedi evden çocuk giysisi topladıklarını” söyleyerek, katılandan bir adet çocuk penyesi aldıkları, bu sırada sanık ...’nin “imam hatip mezunu olduğunu, katılanın hasta olan kayınvalidesi için Kur’an okumak istediğini” söylediği, katılanın da kabul ederek sanıkları evin içine aldığı, sanık ...’nin Kur’an okumak için sarı bir metale ihtiyacı olduğunu söylemesi üzerine, katılanın da kolundaki bileziği çıkartıp sanığa verdiği, sanığında bileziği bir bezin içine sarıp, yorganın altına koyar gibi yaptığı, ardından da Kur’an okur gibi davranarak, katılandan aldığı bilezik ile ayrıldıkları, iddia ve kabul olunan somut olayda, sanıkların eylemlerinin TCK'nın 158/1-a maddesinde düzenlenen “dini inanç ve duyguların istismarı suretiyle dolandırıcılık” suçunu oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirme görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanıkların temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkın saklı tutulmasına, 12/03/2019 tarihinde oybirliğiyle karar verildi.
