@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2017/4591 E. , 2019/2044 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 62, 52/2 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan şirketten Beşiktaş 16. Noterliğinde düzenlenen 08.08.2007 tarihli finansal kiralama sözleşmesine istinaden finansal kiralama yöntemi ile kiraladığı traktörü, tanık ...ı isimli şahsa kiralayarak finansal kiralama sözleşmesinin 25. ve 26. maddeleri ile belirlenen kiralanan traktörün katılan şirketin yazılı rızası olmaksızın bir başkasına kiralanmasının mümkün olmadığı hükmüne aykırı hareket etmek suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+Suç tarihinde yürürlükte bulunan mülga 3226 sayılı Finansal Kiralama Kanunundaki sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın kira konusu aracı ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında; 02.12.2016 tarih ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı Kanun'un 253. maddesinin 3. fıkrasında yer alan düzenleme de nazara alınarak eylemin, 5237 sayılı TCK'nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu halde yazılı şekilde TCK'nın 155/2 maddesi gereğince mahkûmiyet hükmü kurulması,
+Kabule göre de;
+Yargıtay Ceza Genel Kurulunun 19.06.2007 tarih ve 2007/10-108 E.,2007/152 K. sayılı ilamında da belirtildiği gibi yasa koyucunun ayrıca adli para cezası öngördüğü suçlarda, hapis cezasının alt sınırdan tayini halinde mutlak surette adli para cezasının da alt sınırdan tayini gerektiği yönünde bir zorunluluk bulunmamakta ise de, yeterli ve yasal gerekçe gösterilmeksizin adli para cezasının alt sınırın üzerinde tayin edilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca hükmün BOZULMASINA, 12/03/2019 tarihinde oybirliğiyle karar verildi.
