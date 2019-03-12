@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2018/1991 E. , 2019/1083 K.
+
+"İçtihat Metni"Davacı ... Oto Radyatör San. Tic. A.Ş. ile davalı .... Madeni Eşya San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 16. Asliye Ticaret Mahkemesince verilen 22.02.2017 gün ve 2014/961-2017/111 sayılı hükmü onayan Dairemizin 13.12.2017 gün ve 2017/1463-4406 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, 12.03.2019 gününde oybirliğiyle karar verildi.
