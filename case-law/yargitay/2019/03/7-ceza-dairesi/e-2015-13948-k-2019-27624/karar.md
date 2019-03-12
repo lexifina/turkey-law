@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2015/13948 E. , 2019/27624 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Katılan ... İdaresi vekilinin temyiz talebi üzerine yapılan incelemede;
+Suç tarihi ve ele geçen eşyanın niteliğine göre suçtan doğrudan zarar görmeyen ... İdaresi'nin davaya katılma ve hükmü temyiz yetkisi bulunmadığından, ... İdaresi vekilinin vaki temyiz talebinin 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE,
+II) Sanığın temyiz talebi üzerine yapılan incelemede;
+Sanık hakkında 5607 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 12.10.2011 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği ve sanığın kararda belirtilen kamu zararını karşılamaması nedeniyle de temyize konu 06.11.2013 tarihli hükmün kurulduğu anlaşılmış ise de,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturup, bu suçtan doğrudan zarar görenin ise suç tarihi itibarıyla Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, ... İdaresi'nin davaya katılma hakkının olmadığı ve mahkemece katılmasına karar verilmesinin de yasa yollarını kullanma hakkını vermeyeceği,bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 12.10.2011 tarihli, 2011/62 Esas ve 2011/315 Karar sayılı hükme yönelik anılan kurumun itiraz hakkının bulunduğu gözetilerek, yargılamaya katılma hakkı bulunan kurum olan Tütün ve Alkol Piyasası Düzenleme Kurumu duruşmadan haberdar edilmeden yargılamanın sonlandırılması ve adı geçen kuruma hükmün açıklanmasının geri bırakılmasına ilişkin mahkemenin 12.10.2011 tarihli kararının tebliğ edilmemesi nedeniyle henüz kesinleşmediği cihetle, CMK'nun 231/11. maddesindeki şartların oluşmadığı gözetilmeden açıklanması geri bırakılan hükmün açıklanmasına karar verilmek suretiyle yazılı şekilde hüküm tesisi,Yasaya aykırı, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 12.03.2019 tarihinde oy birliğiyle karar verildi.
