@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/21590 E. , 2019/3226 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde taraflar avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+K A R A R
+
+Davacı, davalı ile arasında 27/12/2010 tarihli konut satış sözleşmesi akdedildiğini ve konutu sözleşme hükümlerine uygun olarak davalıya devredildiğini, ancak davalının sözleşmeye aykırı davranarak 1.046,50 TL tapu masrafı, 490,00 TL iskan masrafı ve 3.169,00 TL daire bedelinden bakiye kalan bedel olmak üzere toplamda 4.705,50 TL'yi ödemediğini, bu nedenle davalı hakkında icra takibi başlatıldığını belirterek takibe yapılan itirazın iptaline ve takibin devamına, %20'den az olmamak üzere icra inkar tazminatına hükmedilmesini istemiştir.
+Davalı cevap dilekçesi vermemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
+Davalının temyiz itirazının incelenmesinde;
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacının tüm temyiz itirazlarının reddi gerekir.
+2-Davacı, davalı ile imzalanan konut satış sözleşmesine göre davalının, 4.705,50 TL daha ödeme yapması gerektiğinden bahisle başlattığı takibe vaki itirazın iptali istemi ile eldeki davayı açmıştır. Mahkemece, davanın reddine karar verilmiştir. Kendisini vekil ile temsil ettiren davalı yararına vekalet ücretine hükmedilmemiştir. Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. Maddesinde " (1) Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin ikinci kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (7 nci maddenin ikinci fıkrası, 9 uncu maddenin birinci fıkrasının son cümlesi ile 10 uncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla) Tarifenin üçüncü kısmına göre belirlenir. (2) Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez." hükmüne yer verilmiştir. Bu hükme göre davalı lehine, dava konusu değer üzerinden maktu ücretin altında kalmamak kaydıyla hesaplanan 900,00 TL vekalet ücretine hükmedilmesi gerekirken, vekalet ücretine hiç hükmedilmemesi usul ve yasaya aykırı olup, bozma nedenidir.
+Ne var ki, bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün HUMK'nun 438/7 maddesi gereğince düzeltilerek onanması gerekir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle, temyiz edilen kararın hüküm fıkrasına yeni bir bent eklenerek, bu bende "davalı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 900,00 TL maktu vekalet ücretinin davacıdan alınarak davalıya verilmesine” söz ve rakamlarının yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan 29,20 TL harcın istek halinde taraflara iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 12/03/2019 gününde oybirliğiyle karar verildi.
