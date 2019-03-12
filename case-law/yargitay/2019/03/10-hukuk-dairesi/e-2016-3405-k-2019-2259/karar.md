@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/3405 E. , 2019/2259 K.
+
+"İçtihat Metni"
+... Özel Güvenlik Hizmetleri Ltd. Şti. adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... 5. İş Mahkemesi'nden verilen 07.12.2015 günlü ve 2014/1922-2015/1475 sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Eldeki davada, yol ve yemek yardımları yapılıp yapılmadığı ile Kuruma fazladan ödenen prim miktarının yöntemince belirlenmesi bakımından, davalı kuruma verildiği esnada bordrolarda hak edilen ücret dışında ayrıca belirtilen yol ve yemek yardımlarına dair yardımların varlığı araştırıldıktan sonra, dava konusu dönem içinde, ödenen sigorta primi ve işsizlik sigortası prim tutarları, muafiyet tutarlarının yol ve yemek yardım tutarlarını gösterir şekilde celbi, ait oldukları dönemler ve ödeme tarihleri üzerinden, çalışan her bir sigortalı bazında ödenen yol ve yemek yardımı tutarlarının celbinden sonra, dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 12.03.2019 gününde oybirliğiyle karar verildi.
