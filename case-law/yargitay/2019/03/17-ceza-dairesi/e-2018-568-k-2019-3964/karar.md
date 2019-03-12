@@ -1,0 +1,16 @@
+17. Ceza Dairesi 2018/568 E. , 2019/3964 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf
+HÜKÜM : Mahkumiyet
+TEBLİĞNAMEDEKİ İSTEK : Temyiz istemin reddi kararının onanması, onama
+
+Yerel mahkemece sanık ... hakkında kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf suçundan verilen hüküm ile 26/05/2016 tarihli temyiz isteminin reddine dair ek kararı temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suç tarihine göre dosya görüşüldü:
+I-Sanık ... Kalınbadır’ın 26/05/2016 tarihli temyiz talebinin reddi kararına yönelik temyiz talebinin incelenmesinde;
+Dosya içeriğine ve gerekçeye göre, sanık ...’ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan 26/05/2016 tarih, 2015/357 Esas ve 2016/301 Karar sayılı temyiz talebinin reddine ilişkin ek kararın tebliğnameye uygun olarak ONANMASINA,
+II-O yer Cumhuriyet Savcısı’nın sanık ... hakkında kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf suçundan verilen mahkumiyet hükmüne yönelik temyiz talebinin incelenmesine gelince;
+1-Somut olayda, sanığın eyleminin TCK'nun 160. maddesinde düzenlenen kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf suçunun oluşturduğu suç tarihi itibarıyla CMK'nun 253 ve 254. maddelerinde öngörülen uzlaşma hükümlerine tabi olduğu ve uygulama olanağı değerlendirilip sonucuna göre karar verilmesi gerekirken uzlaşma hükümleri uygulanmadan yazılı şekilde hüküm kurulması karşısında; sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+2-Sanık hakkında tekerrüre esas alınan....4. Asliye Ceza Mahkemesinin 2008/658 Esas ve 2009/327 Karar sayılı ilamındaki mahkumiyetin, TCK'nun 141/1. maddesinde düzenlenen hırsızlık suçuna ilişkin olması ve hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nun 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nun 141/1. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığının anlaşılması karşısında; 5237 sayılı TCK'nun 7/2. maddesi uyarınca "Suçun işlendiği zaman
+yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü de gözetilerek 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nun 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilip haklarında bahsedilen ilamın esas alınarak TCK'nun 58. maddesinin uygulanıp uygulanmayacağının değerlendirilmesinde zorunluluk bulunması,
+3-Hüküm fıkrasında sanığın eyleminin kaybolmuş veya hata sonucu ele geçmiş eşya üzerinde tasarruf suçunu oluşturduğu kabul edilmesine rağmen; uygulama maddesinin gösterilmemesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısı'nın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 12/03/2019 tarihinde oy birliğiyle karar verildi.
