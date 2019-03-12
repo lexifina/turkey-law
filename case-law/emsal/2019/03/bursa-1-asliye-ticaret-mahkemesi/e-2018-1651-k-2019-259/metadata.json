@@ -1,0 +1,14 @@
+{
+  "court": "Bursa 1. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Bursa 1. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/1651",
+  "karar_no": "2019/259",
+  "decision_date": "2019-03-12",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1108826000",
+  "source_id": "1108826000",
+  "source_sha256": "7ab4cf43d320b2e4c3e62124480d3ec240d8e9565c82066e7804fc869c31d321",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1108826000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
