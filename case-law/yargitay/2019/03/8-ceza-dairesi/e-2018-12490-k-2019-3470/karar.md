@@ -1,0 +1,6 @@
+8. Ceza Dairesi 2018/12490 E. , 2019/3470 K.
+
+"İçtihat Metni" Genel güvenliği tehlikeye sokacak şekilde kasten silahla ateş etme suçundan sanık ... hakkında 11.05.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 170/1...c madde ve fıkrası uyarınca mahkumiyetine dair; ... 19. Asliye Ceza Mahkemesinin 10.10.2018 gün ve 2018/573 esas, 2018/853 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Sanığın müştekiler ile aralarında çıkan tartışma sırasında aracından çıkardığı av tüfeği ile bir kez havaya, iki kez müştekilere doğru ateş etmesi kaşısında; katılanı korkutmak amacıyla ateş etme şeklindeki eyleminin, TCK.nun 106/2...a, 43. maddesine uyan silahla tehdit suçunu oluşturduğu gözetilmeden yazılı biçimde genel güvenliğin kasten tehlikeye sokulması suçundan hüküm kurulması,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/l. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321 ve 326/son maddeleri uyarınca BOZULMASINA, 12.03.2019 gününde oybirliğiyle karar verildi.
