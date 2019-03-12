@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/1845 E. , 2019/2947 K.
+
+"İçtihat Metni"Tefecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Siverek Ağır Ceza Mahkemesiyle Denizli 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Siverek Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Denizli 6. Ağır Ceza Mahkemesinin 13/09/2018 gün ve 2018/680 E. 2018/149 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 12/03/2019 tarihinde oy birliğiyle karar verildi.
