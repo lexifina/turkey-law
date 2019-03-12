@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/13293 E. , 2019/27658 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Temyiz incelemesine konu bu dosyaya ilişkin suç tarihinin 01/11/2012 iddianame düzenleme tarihinin ise 04/02/2013 olduğu, sanık hakkında Dairemizce 08/03/2018 tarihinde düzeltilerek onanmasına karar verilerek kesinleşen Dairemizin 2015/4762 Esasına kayıtlı Bursa 1. Asliye Ceza Mahkemesi'nin 2012/918 Esas - 2013/581 Karar sayılı dosyasında suç tarihinin 19/08/2012, iddianame düzenlenme tarihinin ise 29/11/2012 olduğu anlaşılmakla;
+Sanığın anılan dosyadaki eylemi ile temyiz incelemesine konu dava dosyasındaki eyleminin benzer suç vasfına yönelik olduğu gözetilerek Yargıtay Ceza Genel Kurulu'nun 08/04/2014 gün ve 2013/7-591 Esas 2014/171 Karar sayılı kararında ayrıntıları belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özelliklerin birlikte değerlendirilmesiyle sanığın eylemlerinin 5237 sayılı TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından sanığa ait dosyaların incelenmesi, kesinleşen dosyanın getirtilip incelenerek ilgili belgelerin örneklerinin dosya arasına konulması, eylemin TCK'nun 43. maddesi kapsamında değerlendirilmesi halinde kesinleşen cezanın mahsubunun düşünülmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönü incelenmeksizin BOZULMASINA, 12.03.2019 tarihinde oy birliğiyle karar verildi.
