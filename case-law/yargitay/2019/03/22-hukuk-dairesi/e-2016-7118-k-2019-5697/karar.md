@@ -1,0 +1,34 @@
+22. Hukuk Dairesi 2016/7118 E. , 2019/5697 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı İsteminin Özeti:
+Davacı vekili,01.01.2008 – 31.03.2011 tarihleri arasında davalı ... bağlı işletmelerin arıza,bakım ve onarım işlerinin yapımını ihale yolu ile üstlenen şirketler nezdinde elektrik teknisyeni olarak çalıştığını, iş akdinin son alt işveren şirket olan ... İnşaat Ltd. Şti tarafından ihale süresinin sona erdiği gerekçesiyle feshedildiğini ileri sürerek, kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarına hükmedilmesini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı ... vekili, husumet itirazında ve zamanaşımı def'inde bulunmuş, davacıya ihale bitiminde iş akdinin sona ereceğinin davacıya bildirildiğini ihbar tazminatı talep edilemeyeceğini, davacının diğer alacak iddialarının haksız olduğunu beyanla, davanın reddi gerektiğini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece yapılan yargılamaya, toplanan delillere ve bilirkişi raporuna göre, davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Davacının ihbar tazminatına hak kazanıp kanamadığı hususunda uyuşmazlık bulunmaktadır.
+İş sözleşmesi taraflara sürekli olarak borç yükleyen bir özel hukuk sözleşmesi olsa da, taraflardan herhangi birinin iş sözleşmesini bozmak için karşı tarafa yönelttiği irade açıklamasıyla ilişkiyi sona erdirmesi mümkündür.
+Fesih hakkı iş sözleşmesini derhal veya belirli bir sürenin geçmesiyle ortadan kaldırabilme yetkisi veren bozucu yenilik doğuran ve karşı tarafa yöneltilmesi gereken bir haktır.
+Maddede düzenlenen bildirimli fesih, belirsiz süreli iş sözleşmeleri için söz konusudur. Başka bir anlatımla belirli süreli iş sözleşmelerinde fesheden tarafın karşı tarafa bildirimde bulunarak önel tanıması gerekmez.
+İhbar tazminatı, belirsiz süreli iş sözleşmesini haklı bir neden olmaksızın ve usulüne uygun bildirim öneli tanımadan fesheden tarafın, karşı tarafa ödemesi gereken bir tazminattır. Buna göre, öncelikle iş sözleşmesinin Kanunun 24 ve 25'inci maddelerinde yazılı olan nedenlere dayanmaksızın feshedilmiş olması ve 17'nci maddesinde belirtilen şekilde usulüne uygun olarak ihbar öneli tanınmamış olması halinde ihbar tazminatı ödenmelidir. Yine haklı fesih nedeni bulunmakla birlikte, işçi ya da işverenin 26 ncı maddede öngörülen hak düşürücü süre geçtikten sonra fesih yoluna gitmeleri durumunda, karşı tarafa ihbar tazminatı ödeme yükümlülüğü doğar.
+İhbar tazminatı, iş sözleşmesini fesheden tarafın karşı tarafa ödemesi gereken bir tazminat olması nedeniyle, iş sözleşmesini fesheden tarafın feshi haklı bir nedene dayansa dahi, ihbar tazminatına hak kazanması mümkün olmaz. İşçinin 1475 sayılı Yasanın 14'üncü maddesi hükümleri uyarınca emeklilik, muvazzaf askerlik, evlilik gibi nedenlerle iş sözleşmesini feshetmesi durumunda ihbar tazminatı talep hakkı bulunmamaktadır. Anılan fesihlerde işveren de ihbar tazminatı talep edemez.
+Yasada ihbar tazminatının miktarı “bildirim süresine ait ücret” olarak belirlenmiştir. Buna göre ihbar tazminatı, yasadan doğan götürü tazminat olarak nitelendirilebilir. Bu niteliği itibarıyla Borçlar Kanununun 125'inci ( 6098 sayılı TBK 146) maddesine göre on yıllık zamanaşımı süresine tabidir.
+İşçiye bildirim süresi içinde yeni iş arama izninin kullandırılmamış olması, tanınan ihbar önelinin geçersiz olduğu sonucunu doğurmaz.
+Somut olayda; davalı tarafından davacıya tebliğ edilen 21/12/2010 tarihli yazı ile davacının iş akdinin ihalenin 31/03/2011 tarihine kadar uzatılması nedeniyle 31/03/2011 tarihinde feshedileceği bildirildiği anlaşılmaktadır. Davacıya davalı tarafından çalışma süresine uygun ihbar öneli verildiği dosyadaki bu belge ile sabit olup, ihbar tazminatının reddi yerine kabulü isabetsizdir.
+2-Anayasa’nın 138 ve 141. maddeleri uyarınca Hakimler, Anayasaya, kanuna ve hukuka uygun olarak vicdanı kanaatlerine göre hüküm verirler ve bütün mahkemelerin her türlü kararları gerekçeli olarak yazılır.
+Diğer taraftan 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 27. maddesinde hukuki dinlenilme hakkı kurala bağlanmıştır. Hukukî dinlenilme hakkı, Anayasa’nın 36. maddesinde ve Avrupa İnsan Hakları Sözleşmesi’nin 6. maddesinde düzenlenen adil yargılanma hakkının en önemli unsurudur. Hukuki dinlenilme hakkı gereğince davanın tarafları, müdahiller ve yargılamanın diğer ilgilileri, kendi hakları ile bağlantılı olarak hukuki dinlenilme hakkına sahip olup; bu hak, yargılama ile ilgili olarak bilgi sahibi olunmasını, açıklama ve ispat hakkını, mahkemenin, açıklamaları dikkate alarak değerlendirmesini ve kararların somut ve açık olarak gerekçelendirilmesini içermektedir. Mahkemeler, kararlarını somut ve açık bir şekilde gerekçelendirmek zorundadırlar. Eksik, şeklî ve görünüşte gerekçe yazılması adil yargılanma hakkının (hukukî dinlenilme hakkının), ihlâlidir.
+Hukuk Muhakemeleri Kanunu’un 297. maddesinde de, verilecek hükümde tarafların iddia ve savunmalarının özetinin, anlaştıkları ve anlaşamadıkları hususların, çekişmeli vakıalar hakkında toplanan delillerin, delillerin tartışılması ve değerlendirilmesinin, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebeplerin yer alması gerektiği açıkça vurgulanmıştır. Kararın gerekçesinde maddi olay saptanmalı, hukuki niteliği ve uygulanacak hukuki kurallar belirlenmeli, bu konuda gerekli inceleme ve delillerden söz edilmeli, hukuk kuralları somut olaya uygulanmalı ve sonunda hüküm kurulmalıdır. Maddi olgularla hüküm fıkrası arasındaki hukuki bağlantı da ancak bu şekilde kurulabilecek, ayrıca yasal unsurları taşıyan bu gerekçe sayesinde, kararların doğruluğunun denetlenebilmesi mümkün olacaktır.
+Somut olayda; davacının ... bedelinin ödenmesi yönündeki talebine ilişkin olarak Mahkeme tarafından gerekçesi açıklanmaksızın kabul yönünde karar verildiği anlaşılmış olmakla, söz konusu belgenin yapılan işe giriş esnasında çalışılabilmesi için sahip olunması zorunlu bir belge olup olmadığı, davacının iş sözleşmesine göre işveren tarafından temini gerekip gerekmeyeceği ve ilgili diğer yasal mevzuat değerlendirilerek alacak hakkında yeniden bir hüküm kurulması için, bozma kararı verilmesi gerekmiştir.
+Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 12.03.2019 tarihinde oy birliğiyle karar verildi.
