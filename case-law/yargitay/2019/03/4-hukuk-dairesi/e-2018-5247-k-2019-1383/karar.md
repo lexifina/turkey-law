@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2018/5247 E. , 2019/1383 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... tarafından, davalılar Sosyal Güvenlik Kurumu Başkanlığı ve ... aleyhine 25/03/2013 gününde verilen dilekçe ile hizmet tespiti istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın açılmamış sayılmasına dair verilen 02/11/2018 günlü kararın Yargıtayca incelenmesi davalı Sosyal Güvenlik Kurumu vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, hizmet tespiti istemine ilişkindir. Mahkemece, davanın açılmamış sayılmasına karar verilmiş; hüküm, davalı Sosyal Güvenlik Kurumu vekili tarafından temyiz edilmiştir.
+Davacı, fahri imam olarak görev yaptığını, davalı ... tarafından sigortasız olarak çalıştırıldığını belirterek, sigortasız olarak çalıştırıldığı sürelerin tespiti talebinde bulunmuştur.
+Davalılar, davanın reddini savunmuşlardır.
+Mahkemece, davacı tarafından davalılar aleyhine açılan davanın işlemden kaldırıldığını ve bu tarihten itibaren üç aylık süre içerisinde yenilenmediği gerekçesiyle açılmamış sayılmasına karar verilmiştir.
+Dava, tarafların davayı takip etmemesi nedeniyle açılmamış sayılmasına şeklinde sonuçlandırılmıştır. Bu durumda, karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 7/1 maddesi uyarınca "Görevsizlik, yetkisizlik nedeniyle dava dilekçesinin reddine, davanın nakline veya davanın açılmamış sayılmasına; delillerin toplanmasına ilişkin ara kararı gereğinin yerine getirilmesinden önce karar verilmesi durumunda, tarifede yazılı ücretin yarısına, karar gereğinin yerine getirilmesinden sonraki aşamada ise tamamına hükmolunur. Şu kadar ki, davanın görüldüğü mahkemeye göre hükmolunacak avukatlık ücreti ikinci kısmın ikinci bölümünde yazılı miktarları geçemez." düzenlemesi karşısında davalı Sosyal Güvenlik Kurumu lehine Avukatlık Asgari Ücret Tarifesi dikkate alınmak suretiyle vekalet ücretine hükmedilmesi gerekir.
+SONUÇ : Temyiz edilen kararın yukarıda gösterilen nedenlerle temyiz eden davalı Sosyal Güvenlik Kurumu lehine BOZULMASINA 12/03/2019 gününde oy birliğiyle karar verildi.
