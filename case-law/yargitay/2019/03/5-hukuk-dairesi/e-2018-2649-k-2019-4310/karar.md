@@ -1,0 +1,18 @@
+5. Hukuk Dairesi 2018/2649 E. , 2019/4310 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırılarak üzerinde irtifak hakkı tesis edilen taşınmazdaki enerji nakil hattının sökülmesi üzerine taşınmazın tapu kaydındaki irtifak hakkı terkini karşılığında idarece takdir edilen ve davacı tarafından bedelin fazla olduğunun tespiti ile davalı tarafa fazla ödenen bedelin tahsili için açılan davadan dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+
+Dava, kamulaştırılarak üzerinde irtifak hakkı tesis edilen taşınmazdaki enerji nakil hattının sökülmesi üzerine taşınmazın tapu kaydındaki irtifak hakkı terkini karşılığında idarece takdir edilen ve davacı tarafından bedelin fazla olduğunun tespiti ile davalı tarafa fazla ödenen bedelin tahsili istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş, hüküm; taraf vekillerince temyiz edilmiştir.
+A-Dosyada bulunan bilgi ve belgelere göre dava konusu taşınmazın geldisi olan ve tamamı 5000 m²yüzölçümlü 1132 parselin 1276m²'lik kısmı için ...... hattı sebebiyle kamulaştırma kararı alındığı ve tapuya irtifak hakkının tescil edildiği, ifrazlar sonucu dava konusu taşınmazın 2021 ada 4 parsel olarak 261 m² yüzölçümü ile 15.05.1989 tarihinde tapuya tescil edildiği, söz konusu irtifakın 261m²'lik bölümünün dava konusu taşınmazda kaldığı, bu taşınmaz üzerindeki enerji nakil hattının deplase edilmesi üzerine davacının taşınmazının tapu kaydındaki irtifak hakkının terkini istemiyle davalı idareye başvurduğu 13.03.2008 tarihli ...... Yönetim Kurul kararı ile irtifak hakkının terkini karşılığı olarak 103.278,00 TL bedel belirlendiği, davacı tarafça bu bedel ödenerek tapu kaydında ...... lehine olan irtifak hakkının terkin edildiği anlaşılmıştır.
+Dava konusu uyuşmazlık Kamulaştırma Kanununun 22.maddesi uyarınca tarafların anlaşmasıyla vazgeçme ve devir değil dava konusu taşınmazdan geçen enerji nakil hattının deplase edilmesi nedeniyle söz konusu irtifak hakkının bedeli karşılığı terkini, yani Borçlar Hukuku anlamında bir icap ve kabul ilişkisi temeline dayanmaktadır. Bu durumda ise; irtifak hakkı bedelinin; Kamulaştırma Kanununun değer biçmeye ilişkin 11.maddesinin hükümleri kıyasen uygulanarak belirlenmesi gerektiği tartışmasızdır.
+Bu durumda mahkemece yapılması gereken;öncelikle arsa nitleliğindeki dava konusu taşınmazın emsal incelemesi yapılarak değeri belirlendikten sonra dava konusu taşınmazın tamamının yüzölçümü, geometrik durumu ve enerji nakil hattının taşınmazdan geçiş güzergahı dikkate alınıp söz konusu enerji nakil hakkı nedeniyle taşınmazın tamamında meydana gelecek olan değer düşüklüğü oranı belirlenip taşınmazın tamamının değeri ile bu oranın çarpılması sonucu irtifak tesisi nedeniyle taşınmazda meydana gelen değer kaybının hesaplanmasıdır. Bu sonuca göre de davalı idarece belirlenen ve davacı tarafından ödenen 103.278,00 TL bedel ile mahkemece belirlenen bedel arasında bir fark olup olmadığının tespitidir.
+Mahkemece bu yönteme uyulmadan hesap yapan rapor doğrultusunda karar verilmesi,
+B- Kabule göre de;
+Fazla ödendiği kabul edilen tüm bedele değerlendirme tarihinden dava tarihine kadar faiz yürütülmesine karar verilmesi gerekirken, yazılı şekilde karar verilmesi,
+Doğru görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U....nun 428. maddesi gereğince BOZULMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 12/03/2019 gününde oybirliğiyle karar verildi.
