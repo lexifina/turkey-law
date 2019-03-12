@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2019/394 E. , 2019/1564 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, mala zarar verme
+HÜKÜM : İstinaf başvurusunun esastan reddine, temyiz isteminin reddine dair
+
+Kayseri 3. Ağır Ceza Mahkemesinin 2017/444 E., 2017/470 K. sayılı ilamı ile yağma ve mala zarar verme suçlarından verilen mahkumiyet hükmüne karşı, sanıklar ... ve ... savunmanlarının CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 14. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 24/09/2018 gün, 2018/1196 E. 2018/1741 K. sayılı "Esastan red" kararı ile kesin olarak esastan red edilen mala zarar verme suçu yönünden temyiz isteminin reddine dair 22.11.2018 tarihli karara karşı, sanık ... ve savunmanı tarafından açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile resen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle istinaf isteminin esastan reddi ile mala zarar verme suçu yönünden temyiz isteminin reddine dair verilen kararlarda hukuka aykırılık bulunmadığından, sanık ... ve savunmanının temyiz itirazlarının reddiyle, ... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 2018/2542 E. 2018/2199 K. sayılı esastan red hükmü ile 22.11.2018 tarihli ek kararının tebliğnameye uygun olarak ONANMASINA, 12.03.2019 tarihinde oy birliğiyle karar verildi.
