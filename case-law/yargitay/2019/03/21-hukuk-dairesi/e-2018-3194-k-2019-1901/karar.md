@@ -1,0 +1,7 @@
+21. Hukuk Dairesi 2018/3194 E. , 2019/1901 K.
+
+"İçtihat Metni"MAHKEMESİ: Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+
+TÜRK MİLLETİ ADINA
+KARAR
+Davalı ...Ş. vekilinin temyiz itirazlarının incelenmesinde, Bölge Adliye Mahkemesince verilen kararlar için kesinlik sınırının karar tarihi itibariyle 47.530,00TL olduğu, davacılar vekilinin ıslah ile birlikte toplam anne için 23.025,64 TL maddi, 50.000,00 TL manevi, baba için 46.549,44 TL maddi, 50.000,00 TL manevi, iki kardeş için ayrı ayrı 25.000,00 er TL manevi tazminat talebinde bulunduğu, mahkemece verilen 12/10/2017 tarihli kararda maddi tazminatın kabulüne, manevi tazminat isteminin ise kısmen kabulü ile anne için 50.000,00 TL manevi, baba için 50.000,00 TL manevi, kardeşler için 15.000,00 er TL manevi tazminata hükmedildiği, ... Bölge Adliye Mahkemesi 7. Hukuk Dairesince 09/04/2018 tarihli kararda davalı ...ne ait istinaf başvurusunun esastan reddine karar verildiği ve bu kararın davalı ...vekilince temyize getirildiği dikkate alındığında, hükmedilen maddi ve manevi tazminat miktarının temyiz sınırının altında kaldığı açıktır.O halde Bölge Adliye Mahkemesi kararının maddi ve manevi tazminat yönünden temyiz kabiliyeti olmayıp, davalı ...Ş. vekilinin temyiz itirazlarının 6100 sayılı HMK.'nın 362/1-a maddesi uyarınca KESİNLİKTEN REDDİNE, dosyanın ilk derece Mahkemesine gönderilmesine, temyiz harcının istek halinde davalılardan ... Elektrik Dağıtım A.Ş.'ye iadesine, 12/03/2019 gününde oybirliğiyle karar verildi.
