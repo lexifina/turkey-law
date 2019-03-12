@@ -1,0 +1,9 @@
+11. Hukuk Dairesi 2019/777 E. , 2019/2036 K.
+
+"İçtihat Metni"
+
+MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 13. HUKUK DAİRESİ
+
+Dava, davalı anonim şirketin 6.9.2016 tarihli genel kurul toplantısında alınan kararların iptaline ve bir kısmının yürütmesinin durdurulması istemine ilişkindir. Davanın açıldığı ... 2. Asliye Ticaret Mahkemesi'nce davanın kısmen kabulüne karar verilmiş, bu karara karşı davalı vekili tarafından istinaf başvurusunda bulunulması üzerine dosyanın gönderildiği ... Bölge Adliye Mahkemesi 13. Hukuk Dairesince, yukarda tarih ve numarası yazılı kararla istinaf başvurusunun kabulüyle ilk derece mahkemesi kararının kaldırılarak davanın reddine dair hüküm kurulmuştur. Bu kararın davacılar vekilince temyizi üzerine dosya Dairemize gönderilmiş olup bu aşamada Bölge Adliye Mahkemesinin 18.2.2019 tarihli yazı ekinde gönderilen dilekçe ile mümeyyiz davacı asillerin davadan feragat ettiklerini bildirdikleri anlaşılmakla dosya re’sen ele alındı, gereği görüşülüp düşünüldü.
+Dava tarafların üzerinde serbestçe tasarrufta bulunabileceği nitelikte olup feragat yapıldığı anda kesin hüküm sonucu doğurduğu gibi karşı tarafın kabulüne de bağlı bulunmamaktadır. Davacı asillerin davadan feragate ilişkin beyanları davaya son veren taraf işlemi niteliğinde olup usulen tevsik olundukları da gözetildiğinde kesin sonuç doğurucudur. Şu halde, gerek yukarda açıklanan nedenler ve gerekse de HMK'nın 311., 371. ve 373/2. maddesi uyarınca davadan feragat nedeniyle bu yolda bir hüküm kurulmak üzere Bölge Adliye Mahkemesince verilen kararın bozulmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, ... Bölge Adliye Mahkemesi 13. Hukuk Dairesi'nce verilen 28.11.2018 tarih ve 2018/164-1170 sayılı kararın BOZULMASINA, dosyanın Bölge Adliye Mahkemesine gönderilmesine, ödedikleri peşin temyiz harcının istekleri halinde temyiz eden davacılara iadesine, 12/03/2019 tarihinde oybirliğiyle karar verildi.
