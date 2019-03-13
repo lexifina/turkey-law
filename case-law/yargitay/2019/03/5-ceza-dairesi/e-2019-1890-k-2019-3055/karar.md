@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/1890 E. , 2019/3055 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Kahramanmaraş 1. Ağır Ceza Mahkemesiyle Denizli 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Denizli 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kahramanmaraş 1. Ağır Ceza Mahkemesinin 25/09/2018 gün ve 2018/298 E. 2018/237 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2019 tarihinde oybirliğiyle karar verildi.
