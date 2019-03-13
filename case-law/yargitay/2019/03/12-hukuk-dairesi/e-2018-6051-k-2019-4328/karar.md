@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/6051 E. , 2019/4328 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlu vekili, müvekkili Kurum aleyhine 6352 sayılı Kanun'un 38.maddesi ile değişik, 5502 sayılı Kanun'un 36.maddesinde belirtilen, idari başvuru yolu kullanılmaksızın, ilamlı icra takibi başlatılmasının kanuna aykırılık teşkil ettiğini ileri sürerek, takibin iptali istemiyle icra mahkemesine başvurmuş, mahkemece şikayetin kabulü ile takibin iptaline karar verilmiştir.
+İİK'nun 18. maddesinde; icra mahkemesine arz edilen hususlarda basit yargılama usulü uygulanır. Şu kadar ki, talep ve cevaplar dilekçe ile olabileceği gibi icra mahkemesine ifade zaptettirmek suretiyle de olur. Aksine hüküm bulunmayan hallerde icra mahkemesi, şikayet konusu işlemi yapan icra dairesinin açıklama yapmasını ve duruşma yapılmasına gerek olup olmadığını takdir eder; duruşma yapılmasını uygun gördüğü takdirde ilgilileri en kısa zamanda duruşmaya çağırır ve gelmeseler bile gereken kararı verir.
+Somut olayda; mahkemece duruşma yapılmadan dosya üzerinden karar verilmiş olup, temyiz dilekçesine eklenen belge ile borçlu Kuruma başvuru yapıldığı iddia edilmektedir.
+O halde mahkemece, duruşma açılıp, tarafların delil ve belgeleri toplanarak oluşacak sonucuna göre karar verilmesi gerekirken, evrak üzerinde ve eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
+SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca BOZULMASINA, bozma nedenine göre alacaklının sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 13/03/2019 gününde oy birliğiyle karar verildi.
