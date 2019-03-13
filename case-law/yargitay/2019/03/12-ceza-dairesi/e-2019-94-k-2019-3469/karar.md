@@ -1,0 +1,20 @@
+12. Ceza Dairesi 2019/94 E. , 2019/3469 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davacılar ..., ... ve ... için; Davanın reddine Davacı ... için; 3.000 TL maddi ve 23.000 TL
+manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacılar ..., ... ve ...'nın tazminat taleplerinin reddine, davacı ...'nın tazminat talebinin ise kısmen kabulüne ilişkin hükümler, davalı vekili ve davacılar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davalı vekilinin temyiz isteminin davacı ...'nın tazminat talebinin kısmen kabulüne ilişkin hükme yönelik olduğu belirlenerek yapılan incelemede;
+1- Davacılar ..., ... ve ...'nın tazminat taleplerinin reddine ilişkin hükme yönelik davacılar vekilinin temyiz isteminin incelenmesinde;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; davacılar lehine tazminat isteme şartlarının oluşmadığı gerekçe gösterilerek davanın reddine karar verilmesinde usul ve kanuna aykırı yön bulunmadığından, davacılar vekilinin tüm temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA,
+2- Davacı ...'nın tazminat talebinin kısmen kabulüne ilişkin hükme yönelik davalı vekili ve davacı vekilinin temyiz isteminin incelenmesine gelince;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekili ve davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Tazminat talebinin dayanağı olan ceza dava dosyasında davacı hakkında verilen beraat hükmü ile tutuklama ve tahliyeye ilişkin tüm müzekkere ve belgelerin Yargıtay denetimine olanak verecek şekilde onaylı birer sureti ilgili ceza mahkemesinden temin edilip dosya içine alınarak, tutuklama müzekkeresinin infaz edilip edilmediği, infaz edilmiş olması halinde, infaz tarihlerinin ceza infaz kurumundan sorulması suretiyle davacının tutuklama ve tahliye tarihleri ile infaz edilen sürenin tereddüde mahal vermeyecek şekilde tespit edilmesi sonrası bir karar verilmesi gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+Kabule göre de;
+1- Tazminat talebinin dayanağı olan ceza dava dosyasında beraat etmiş olması nedeniyle davacı lehine maktu vekalet ücretine hükmolunduğu, maktu vekalet ücretini aşan ve serbest meslek makbuzu ile ispatlanan kısmın ise davacı ile avukatı arasındaki hukuki ilişkiye dayandığı, bu nedenle koruma tedbirleri nedeniyle tazminat davasında zarar kapsamında değerlendirilemeyeceği dikkate alınarak, maddi tazminat talebinin reddine karar verilmesi gerektiğinin gözetilmemesi,
+2- Nesnel bir ölçüt olmamakla birlikte, davacı lehine hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve tazminat davasının kesinleşeceği tarihe kadar faizi ile birlikte elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, belirlenen ölçütlere uymayacak miktarda az manevi tazminata hükmolunması,
+3- Davacının talebi gereğince hükmolunan tazminat miktarına tutuklama tarihi olan 21/09/2012 tarihinden itibaren faize hükmedilmesi gerekirken, 21/08/2014 tarihinden itibaren faize hükmolunması,
+4- Gerekçeli karar başlığında ''Koruma tedbirleri nedeniyle tazminat'' olan dava türünün ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'', ''18/08/2014'' olan dava tarihinin ise ''21/08/2014'' olarak yazılması,
+Kanuna aykırı olup, davalı vekili ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince BOZULMASINA, 13/03/2019 tarihinde oybirliğiyle karar verildi.
