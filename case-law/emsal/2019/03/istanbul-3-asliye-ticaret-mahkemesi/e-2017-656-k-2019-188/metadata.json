@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/656",
+  "karar_no": "2019/188",
+  "decision_date": "2019-03-13",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=490870800",
+  "source_id": "490870800",
+  "source_sha256": "7c7c8a327e20bddc2780bf4284ba7131ae607de84d639f6d909bb6970af0ad16",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:490870800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
