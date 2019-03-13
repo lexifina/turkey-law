@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2018/2748 E. , 2019/1615 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : 5352 sayılı Adli Sicil Kanunun 13/A maddesi uyarınca yasak hakların geri verilmesi talebinin reddine.
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 8/1 maddesinin, "Bölge Adliye Mahkemelerinin, 26.09.2004 tarih ve 5235 sayılı Adlî Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2. maddesi uyarınca Resmî Gazetede ilân edilecek göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar Ceza Muhakemeleri Usulü Kanununun 322. maddesinin dördüncü, beşinci ve altıncı fıkraları hariç olmak üzere, 305 ilâ 326. maddeleri uygulanır. (Ek cümle: 1/7/2016-6723/33. maddesi) Bu kararlara ilişkin dosyalar Bölge Adliye Mahkemelerine gönderilemez." şeklinde düzenlendiği,
+Yasak haklarının geri verilmesi talebinde bulunan hükümlü ... hakkında Ayvacık Asliye Ceza Mahkemesinin 20/09/2005 günlü ve 2005/156 Esas, 2005/150 Karar sayılı hırsızlık suçundan kurulan erteli mahkumiyet hükmünün, adı geçen hükümlü yönünden Yargıtay denetiminden geçmeden kesinleşmiş olması nedeniyle ve itiraza konu Ayvacık Asliye Ceza Mahkemesinin 18.04.2018 tarihli ek kararının, karar tarihi itibariyle istinaf yasa yolu incelemesine tabi olduğu ve bu nedenle 5320 sayılı Yasanın 8. maddesi, 5352 sayılı Yasanın 13/A-5 maddesi, 1412 sayılı CMUK'un 305 ve 326. maddeleri ile 317. maddesi uyarınca hükümlünün talebi ile ilgili gereğinin mahallince yapılması için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE, 13.03.2019 tarihinde oy birliği ile karar verildi.
