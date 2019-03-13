@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2017/7506 E. , 2019/3541 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK’nın 89/1, 89/2-b, 62, 51. maddeleri gereğihce mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın bir nedene dayanmayan temyiz itirazlarının reddine, ancak;
+1-Hükmedilen hapis cezası ertelenen sanık hakkında denetim süresi belirlenmesine karar verilirken uygulanan Kanun maddesinin (51/3) gösterilmemesi suretiyle CMK'nın 232/6. maddesine aykırı davranılması,
+2-Tayin edilen hapis cezası ertelenen sanığın, 5237 sayılı TCK'nın 51/7. maddesi uyarınca, denetim süresi içinde kasıtlı bir suç işlemesi halinde, ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceği ve aynı kanunun 51/8. maddesi uyarınca denetim süresi iyi halli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağı hususlarının kararda gösterilmemesi,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının altıncı bendinde yer alan “1 yıl denetim süresi belirlenmesine” ibaresinden önce gelmek üzere “TCK’nın 51/3. maddesi gereğince” ibaresinin yazılması, hükmün erteleme ile ilgili altıncı bendinden sonra gelmek üzere “TCK'nın 51/7. maddesi uyarınca sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde, ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin ve aynı kanunun 51/8. maddesi uyarınca denetim süresi iyi halli olarak geçirildiği takdirde, cezanın infaz edilmiş sayılacağının sanığa ihtarına” cümlesinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün isteme uygun olarak DÜZELTİLEREK ONANMASINA, 13.03.2019 tarihinde oybirliğiyle karar verildi.
