@@ -1,0 +1,15 @@
+2. Ceza Dairesi 2017/2872 E. , 2019/4838 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın hırsızlık suçundan doğan zararı gidermediğinin ve adli sicil kaydına göre daha önce kasıtlı suçtan mahkum olduğunun anlaşılması karşısında hükmün açıklanmasının geri bırakılmasına karar verilmesi için aranan CMK'nın 231/6-a-c maddesinde gösterilen, “Suçun işlenmesiyle mağdurun veya kamunun uğradığı zararın, aynen iade, suçtan önceki hale getirme veya tazmin suretiyle tamamen giderilmesi” ve "Sanığın daha önce kasıtlı bir suçtan mahkum olmamış bulunması" nesnel (objektif) koşullarının bulunmaması nedeniyle, sanık hakkında hükmün açıklanmasının geri bırakılmasına karar verilemeyeceği belirlenerek yapılan incelemede;
+TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1- 02.12.2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan TCK'nın 141/1. maddesinde düzenlenen suçun uzlaşma kapsamına alındığı nazara alınarak, uzlaştırma işlemi yapılıp sonucuna göre sanığın hukuki durumunun değerlendirilmesinde zorunluluk bulunması,
+
+2- Sanık hakkında tekerrüre esas alınan ....24. Asliye Ceza Mahkemesinin 2014/249 Esas- 2014/1450 Karar sayılı mahkumiyetine konu basit hırsızlık suçundan aldığı mahkumiyet hükmü tekerrüre esas alınarak, sanık hakkında TCK'nın 58. maddesi uygulanmış ise de; 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 34. maddesi ile değişik 5271 sayılı CMK'nın 253. maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçunun uzlaştırma kapsamına alındığı nazara alındığında tekerrüre esas alınan ilam ile ilgili uyarlama yargılaması yapılması durumunda tekerrüre esas olup olmayacağının uyarlama yargılaması neticesine göre değerlendirilmesinde zorunluluk bulunması ve bu ilamın tekerrüre esas olmayacağının anlaşılması durumunda, sanığın adli sicil kaydında yer alan ilamlara ait infaz belgeleri getirtilerek sanık hakkında TCK’nın 58. maddesinin uygulanıp uygulanmayacağı yönünden değerlendirilmesinde zorunluluk bulunması,
+3- Kabule göre de;
+Sanık hakkında tekerrüre esas alınan ilamdaki mahkeme adının “....24. Asliye Ceza Mahkemesi” olarak gösterilmesi gerekirken, “....25. Asliye Ceza Mahkemesi” olarak yazılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA, bozma sonrası kurulacak hükümde tekerrür hükümleri bakımından 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, 13/03/2019 tarihinde oybirliğiyle karar verildi.
