@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2016/8581 E. , 2019/2940 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, 01/06/2009 tarihinde ...'in yönetimindeki aracıyla direksiyon hakimiyetini kaybetmesi sonucunda oluşan kazada araçta yolcu olarak bulunan müvekkili ...'un yaralandığını, müvekkili yolcu olduğu için kazada herhangi bir kusuru bulunmadığını, müvekkilin yaralanması ve iş gücü kaybına uğraması nedeniyle meydana gelen zarardan sürücülerin yanı sıra diğer araç sahipleri ve araçların ZMMS yapan sigorta şirketlerinin de sorumlu olduğunu, öncelikle geçici çalışma gücü kaybının tespit edilmesi ve çalışamadığı günlerde kazanç kaybının tespitini ve bu tam çalışamadığı aylar için fazlaya ilişkin hakları saklı kalmak kaydıyla 250,00 TL, çalışma gücünde meydana gelecek kaybından dolayı meydana gelen efor kaybı, ekonomik geleceğinin sarsılması, daimi sakatlıktan sonra tam olarak yapamayacağı meslek grupları dikkate alınarak 750,00 TL olmak üzere 1.000,00 TL'nin davalıdan alınarak müvekkiline ödenmesine karar verilmesini talep ve dava etmiştir.
+Davalı vekili davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan delillere dayanılarak davanın kabulüne, 51.688,03 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine, karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, davalı vekilinin sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat istemine ilişkindir.
+Hatır taşımaları bir menfaat karşılığı olmadığı cihetle, bu gibi taşımalarda 818 sayılı BK’nin 43.(6098 sayılı TBK’nin 51.) maddesi uyarınca tazminattan uygun bir indirim yapılması, gerek öğretide gerekse Yargıtay İçtihatlarında benimsenmiş ve yerleşmiş bulunmaktadır.
+Hakim tazminattan mutlaka indirim yapmak zorunda değilse de, bunun dahi gerekçesini kararında tartışması ve nedenlerini göstermesi gerekir.
+Somut olayda, davacı, davalıya zorunlu trafik sigortası ile sigortalı araçta yolcu konumundadır. Davalı vekili cevap dilekçesinde olayda hatır taşıması olduğunu savunmuş, mahkemece hatır taşıması konusunda bir değerlendirme yapılmamıştır. Bu durumda mahkemece soruşturma/ceza dosyasının celbi suretiyle davalı vekilinin hatır taşıması savunması üzerinde durularak, taşımanın hatır için olup olmadığı, tarafların yakınlığı, varsa hatır için taşımanın kimin arzusu ve ne amaçla yapıldığı gibi olayın özel şartları göz önüne alınarak, tazminattan %20 oranında hatır taşıması indirimi yapılıp yapılmaması gerektiği hususları tartışılarak sonucuna göre bir karar verilmesi gerektiğinin gözetilmemesi doğru olmayıp bozmayı gerektirmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davalı vekilinin, temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 13/03/2019 gününde oybirliğiyle karar verildi.
