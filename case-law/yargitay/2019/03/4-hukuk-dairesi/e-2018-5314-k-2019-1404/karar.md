@@ -1,0 +1,6 @@
+4. Hukuk Dairesi 2018/5314 E. , 2019/1404 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalılar ... ve diğerleri aleyhine 18/04/2014 gününde verilen dilekçe ile basın yolu ile kişilik haklarına saldırı nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılardan ... ile ... yönünden davanın husumet nedeniyle usulden reddine, diğer davalı ... yönünden esastan reddine dair verilen 23/06/2015 günlü kararın Yargıtayca incelenmesi davacı vekili ile katılma yolu ile vekalet ücretine yönelik davalılar vekili tarafından süresi içinde istenilmekle temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre tarafların yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının 44,40 TL'sinin davacıya, 44,40 TL'sinin davalılara yükletilmesine, peşin alınan harçların bundan mahsubuna 13/03/2019 gününde oy birliğiyle karar verildi.
