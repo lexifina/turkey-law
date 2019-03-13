@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/3601 E. , 2019/2108 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık
+HÜKÜM : Sanık hakkında; TCK'nın 158/1-g, 62, 52/2-4, 63, 53, 58, 63 maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık suçundan, sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın ''sahibinden.com'' isimli internet sitesine satılık telefon ilanı verdiğini gören katılanın, sanık ile telefon aracılığı ile irtibata geçerek suça konu aracın alım-satımı konusunda anlaştıkları, sanığın katılandan bir miktar para göndermesini istemesi üzerine katılanın parayı hakkında takipsizlik kararı verilen Atilla Pasoğlu adına kayıtlı Cep-T Parakarta 700 TL para gönderdiği, paranın sanık tarafından çekildiği ancak katılanın bir daha sanığa ulaşamadığı, bu şekilde sanığın haksız menfaat sağlamak suretiyle üzerine atılı suçu işlediği iddia edilen olayda; sanık savunması, katılan beyanı ve tüm dosya kapsamından; sanığın nitelikli dolandırıcılık suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet hükmünde bir isabetsizlik görülmemiştir.
+Sanığa yüklenen eylemin, Yargıtay CGK'nın 16/04/2013 tarih ve 2012/15-1407; 2013/140 E. K. sayılı kararında da vurgulandığı üzere; 5237 sayılı TCK'nın 158/1-f maddesinde öngörülen bilişim sistemlerinin araç olarak kullanmak suretiyle dolandırıcılık suçu kapsamında kaldığı gözetilmeden suç vasfında yanılgıya düşmek suretiyle basın ve yayın araçlarının sağladığı kolaylıktan yararlanmak suretiyle dolandırıcılık suçundan hüküm kurularak eksik ceza tayini, aleyhe temyiz bulunmadığından ve kazanılmış hak ilkesi gereği ceza olarak sonucu da değiştirmeyeceğinden, bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle mahkumiyet hükmünün ONANMASINA, 13.03.2019 tarihinde oy birliğiyle karar verildi.
