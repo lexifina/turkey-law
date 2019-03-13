@@ -1,0 +1,15 @@
+{
+  "court": "Danıştay",
+  "chamber": "13. Daire",
+  "chamber_as_listed": "13. Daire",
+  "esas_no": "2019/954",
+  "karar_no": "2019/776",
+  "decision_date": "2019-03-13",
+  "source_system": "Danıştay Karar Arama",
+  "source_url": "https://karararama.danistay.gov.tr/getDokuman?id=603750000",
+  "source_id": "603750000",
+  "source_sha256": "8e198e6d8cc1d0e66bc342852f8e78ebb52a4bf902746336c0f70c241c2f0102",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row danistay:603750000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published by the Danıştay (names replaced by \"...\")"
+}
