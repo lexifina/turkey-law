@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/560 E. , 2019/1112 K.
+
+"İçtihat Metni"Davacı ... San. ve Tic. A.Ş. ile davalılar 1-... 2-... 3-... 4-... 5-... Tereke İdare Memuru ... arasındaki davadan dolayı ... 10. Asliye Ticaret Mahkemesince verilen 08.06.2015 gün ve 2011/459-2015/417 sayılı hükmü onayan Dairemizin 16.11.2017 gün ve 2017/1568-2017/3991 sayılı ilamı aleyhinde davalı ... ile tereke idare memuru vekili tarafından karar düzeltilmesi isteğinde bulunulmuş olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+1-Davacı vekili Avukat ... ve Avukat ... adına ... 2. Noterliği’nin 28.12.2016 gün, 28932 yevmiye numarası ile düzenlenen vekâletnamenin süreli olduğu ve sürenin 28.12.2017 tarihi itibari ile sona erdiğinin belirtildiği, karar düzeltme dilekçelerinin tebliğ tarihi itibari ile de sürenin sona erdiği anlaşıldığından varsa yeniden düzenlenen vekâletname örneğinin ibraz ettirilmesi, aksi takdirde karar düzeltme dilekçelerinin davacı şirkete tebliği ile karar düzeltme süresi de beklendikten, karar düzeltme isteminde bulunulduğunda gerekli işlemler ikmâl edildikten sonra gönderilmesi
+2-Davalı ... vekili Avukat ... adına ... 12. Noterliği’nin 18.03.2009 gün, 4338 yevmiye numarası ile düzenlenen vekâletnamenin süreli olduğu ve sürenin 31.12.2011 tarihi itibari ile sona erdiğinin belirtildiği, mahkeme kararı ve onama kararının tebliğ tarihi itibari ile de sürenin sona erdiği anlaşıldığından varsa yeniden düzenlenen vekâletname örneğinin ibraz ettirilmesi, aksi takdirde onama ilâmının davalı asile tebliği ile karar düzeltme süresi de beklendikten, karar düzeltme isteminde bulunulduğunda gerekli işlemler ikmâl edildikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 13.03.2019 gününde oybirliğiyle karar verildi.
