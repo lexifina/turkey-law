@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/1891 E. , 2019/3056 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Kırklareli 3. Asliye Ceza Mahkemesiyle Gölbaşı (Ankara) 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, CMK'nın 18/2. maddesi hükmüne ve Gölbaşı (Ankara) 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kırklareli 3. Asliye Ceza Mahkemesinin 07/06/2018 gün ve 2017/834 E. 2018/239 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 13/03/2019 tarihinde oybirliğiyle karar verildi.
