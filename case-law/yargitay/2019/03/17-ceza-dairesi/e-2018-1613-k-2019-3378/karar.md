@@ -1,0 +1,18 @@
+17. Ceza Dairesi 2018/1613 E. , 2019/3378 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, mala zarar verme
+HÜKÜM : Mahkumiyet
+TEBLİĞNAMEDEKİ İSTEK : Onama, bozma
+
+Yerel mahkemece sanıklar hakkında hırsızlık ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü;
+I-Sanıklar ... ve ... hakkında hırsızlık suçundan kurulan hükümlerin incelenmesinde;
+Sanık ... hakkında tekerrüre esas alınan, TCK'nun 141/1. maddesinde düzenlenen hırsızlık suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nun 253. maddesine göre uzlaşma kapsamında kalması karşısında dosyanın yeniden değerlendirilmesi, sonucuna göre, anılan ilamın esas alınarak TCK'nun 58. maddesinin uygulanıp uygulanmayacağı hususu infaz aşamasında gözetilmesi mümkün kabul edilerek yapılan incelemede;
+Anayasa Mahkemesi'nin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı Kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanıklar ... ile ...'ın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II-Sanıklar ... ve ... hakkında mala zarar verme suçundan kurulan hükümlerin incelenmesinde;
+1-Yargıtay Ceza Genel Kurulunun 21.01.2014 gün, 2013/2-686 Esas ve 2014/19 Karar sayılı kararında da belirtildiği üzere; sanıkların, hırsızlık suçunun konusu olan demir direkleri parçalamak suretiyle çaldıkları olayda; mala zarar verme suçunun konusunu aynı zamanda hırsızlık suçunun konusu olan eşyanın kendisinin oluşturması durumunda, eylemin eşyanın mülkiyetine yönelik olması nedeni ile malın çalınması sırasında ve sonrasında eşyaya verilen zararlardan dolayı ayrıca mala zarar verme suçundan da hüküm kurulamayacağının düşünülmemesi,
+Kabule göre de;
+2-Sanık ... hakkında tekerrüre esas alınan, TCK'nun 141/1. maddesinde düzenlenen hırsızlık suçunun 02.12.2016 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nun 253. maddesine göre uzlaşma kapsamında kalması karşısında; 5237 sayılı TCK'nun 7/2. maddesi uyarınca "Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur" hükmü de gözetilerek 6763 sayılı Kanun'un 35. maddesi ile değişik CMK'nun 254. maddesi uyarınca aynı Kanun'un 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre, sanığın hukuki durumunun yeniden değerlendirilip hakkında bahsedilen ilamın esas alınarak TCK'nun 58. maddesinin uygulanıp uygulanmayacağı hususunda da değerlendirme yapılmasında zorunluluk bulunması,
+3-T.C. Anayasa Mahkemesinin, TCK'nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle iptal kararı doğrultusunda TCK'nun 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ... ve ...'ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 14.03.2019 tarihinde oy birliğiyle karar verildi.
