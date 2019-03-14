@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/1925 E. , 2019/3072 K.
+
+"İçtihat Metni"Kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak suçundan sanık ... hakkında yapılan yargılama sırasında; Sivas 3. Asliye Ceza Mahkemesiyle Sakarya 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığı tarafından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine, Sakarya 6. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sivas 3. Asliye Ceza Mahkemesinin 28/12/2018 gün ve 2018/817 E. 2018/1153 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİİNE, 14/03/2019 tarihinde oy birliğiyle karar verildi.
