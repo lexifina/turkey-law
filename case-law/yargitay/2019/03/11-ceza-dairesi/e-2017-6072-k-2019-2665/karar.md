@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/6072 E. , 2019/2665 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik
+HÜKÜM : Mahkumiyet
+
+Suç tarihinde sanığın görevlilere üzerinde kendisine ait fotoğraf bulunan ... adına düzenlenmiş sahte sürücü belgesini ibraz etmek suretiyle resmi belgede sahtecilik suçunu işlediğinin iddia ve kabul olunduğu olayda; ayrıntıları Yargıtay Ceza Genel Kurulu‘nun 14.10.2003 tarih ve 232-250 sayılı, 09.10.2012 tarih 2011/8-335 Esas 2012/1804 Karar sayılı kararlarında da açıklandığı üzere, sahtecilik suçunun oluşabilmesi için belgenin nesnel olarak aldatıcılık yeteneğinin bulunması ve aldatma keyfiyetinin belgeden objektif olarak anlaşılması gerektiği, muhatabın hatasından, dikkatsizlik veya özensizliğinden kaynaklanan fiili iğfalin, aldatma yeteneğinin varlığını göstermeyeceği cihetle; mahkemece yapılan incelemede “ belge üzerinde soğuk mührün olmadığı ya da fark edilmediği, ayrıca sürücü belgesinin orjinallerinden şekil olarak farklı olduğu” şeklinde değerlendirme yapıldığı, dosyada aslı bulunan suça konu sürücü belgesi üzerinde Heyetimizce yapılan gözlemde, belgenin orjinallerinden farklı olduğu ve fotoğraf üzerinde soğuk mühür izinin bulunmadığının anlaşılması karşısında, suça konu belgenin mevcut haliyle aldatma niteliğinin bulunmadığı, bu nedenle suçun yasal unsurlarının oluşmadığı ve sanığın beraatine karar verilmesi gerektiği gözetilmeden yazılı şekilde mahkumiyet hükmü kurulması,
+Kabule göre de; 5237 sayılı TCK’nin 53. maddesine ilişkin uygulamanın, Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 14.03.2019 tarihinde oy birliğiyle karar verildi.
