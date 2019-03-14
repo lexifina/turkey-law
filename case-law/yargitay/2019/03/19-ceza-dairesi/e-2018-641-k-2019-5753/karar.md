@@ -1,0 +1,8 @@
+19. Ceza Dairesi 2018/641 E. , 2019/5753 K.
+
+"İçtihat Metni"
+
+2918 sayılı Karayolları Trafik Kanunu'nun 51/2-a maddesine aykırılıktan ... hakkında 206.00 Türk lirası idarî para cezası uygulanmasına dair Düzce Otoyol Büro Amirliğince düzenlenen 03/02/2017 tarihli ve ...... sayılı trafik idarî para cezası karar tutanağına yönelik başvurunun kabulü ile idarî yaptırım kararının kaldırılmasına ilişkin İstanbul 8. Sulh Ceza Hakimliğinin 11/04/2017 tarihli ve 2017/746 değişik iş sayılı kararını kapsayan dosya aleyhine Adalet Bakanlığının 03/01/2018 gün ve 10846 sayılı kanun yararına bozma istemini içeren yazısı ekinde bulunan dava dosyası Yargıtay Cumhuriyet Başsavcılığının 10/01/2018 gün ve ...... sayılı ihbarnamesi ile daireye verilmekle okundu.
+Anılan ihbarnamede;
+Dosya kapsamına göre, 5326 sayılı Kabahatler Kanunu'nun 6, 22/4. ve 5271 sayılı Ceza Muhakemesi Kanunu'nun 12. maddeleri uyarınca kabahat eylemi hakkında idari yaptırım kararı veren Düzce Otoyol Büro Amirliğinin bulunduğu yer mahkemelerinin kabahatlinin başvurusunu incelemekle yetkili ve görevli olması karşısında, yetkisizlik kararı verilmesi gerektiği gözetilmeden, başvurunun esastan incelenerek yazılı şekilde karar verilmesinde isabet görülmediği gerekçesiyle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309.maddesi uyarınca anılan kararın kanun yararına bozulması isteminde bulunulmakla, gereği görüşülüp düşünüldü;
+Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma istemine dayanan ihbarname içeriği yerinde görüldüğünden, İstanbul 8. Sulh Ceza Hakimliğinin 11/04/2017 tarihli ve 2017/746 değişik iş sayılı kararının CMK'nun 309/4-c maddesi uyarınca aleyhe tesir etmemek ve yeniden yargılama yapılmamak üzere BOZULMASINA, 14/03/2019 tarihinde oybirliğiyle karar verildi.
