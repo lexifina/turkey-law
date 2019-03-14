@@ -1,0 +1,28 @@
+22. Hukuk Dairesi 2016/8216 E. , 2019/5984 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı isteminin özeti:
+Davacı vekili, müvekkilinin işyerinde pota hazırlama formeni olarak 22/02/2014-05/06/2015 tarihleri arası çalıştığını, iş sözleşmesini haklı nedenle feshettiğini beyanla kıdem tazminatı, yıllık ücretli izin, hafta tatili, genel tatil ve fazla mesai alacaklarının tahsilini talep etmiştir.
+Davalı cevabının özeti:
+Davalı vekili, işyerinde yapılan fazla çalışma ücretlerinin banka kanalı ile tüm işçilere ödendiğini, tüm işçilere haftada bir gün izin verildiğini, izin kullanılmayan ve çalışma yapılan haftalarda ise bu ücretler ile çalışma yapılması halinde resmi ve dini bayram ücretlerinin de yine banka kanalı ile tüm işçilere ödendiğini belirterek davanın reddini savunmuştur.
+Mahkeme kararının özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davacı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davacının aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Ara dinlenme 4857 sayılı İş Kanunu'nun 68. maddesinde düzenlenmiştir. Anılan hükümde ara dinlenme süresi, günlük çalışma süresine göre kademeli bir şekilde belirlenmiştir. Buna göre dört saat veya daha kısa süreli günlük çalışmalarda ara dinlenmesi en az on beş dakika, dört saatten fazla ve yedi buçuk saatten az çalışmalar için en az yarım saat ve günlük yedi buçuk saati aşan çalışmalar bakımından ise en az bir saat ara dinlenmesi verilmelidir. Uygulamada yedi buçuk saatlik çalışma süresinin çok fazla aşıldığı günlük çalışma sürelerine de rastlanılmaktadır. İş Kanununun 63. maddesi hükmüne göre, günlük çalışma süresi on bir saati aşamayacağından, 68. maddenin belirlediği yedi buçuk saati aşan çalışmalar yönünden en az bir saatlik ara dinlenmesi süresinin, günlük en çok on bir saate kadar olan çalışmalarla ilgili olduğu kabul edilmelidir. Başka bir anlatımla günde on bir saate kadar olan (on bir saat dahil) çalışmalar için ara dinlenmesi en az bir saat, on bir saatten fazla çalışmalarda ise en az bir buçuk saat olarak verilmelidir.
+Somut olayda Mahkemece işyerinde yayınlanan tamim gereği davacının günlük 1.5 saat ara dinlenmesi ile çalıştığı kabul edilmiş ise de çalışma koşulları yönünden dinlenen taraf tanık beyanlarına göre işyerinde kabul edilen şekilde ara dinlenmesi yapılmadığı anlaşılmış olup dava konusu fazla çalışmanın yukarıda açıklanan yasal ara dinlenme süreleri değerlendirilerek hesaplanması gerekirken yazılı şekilde karar verilmesi hatalı olup bozmayı gerektirmiştir.
+3-Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile kanıtlaması gerekir. Bordrolarda tahakkuk bulunmasına rağmen bordroların imzasız olması halinde ise, varsa ilgili dönem banka ve tüm ödeme kayıtları celp edilmeli ve ödendiği tespit edilen miktarlar yapılan hesaplamadan mahsup edilmelidir.
+Fazla çalışmanın yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Somut uyuşmazlıkta, dava konusu fazla mesai alacağı 22/02/2014-30/04/2014 tarihleri arası dönemde tanık beyanlarına göre, 01/05/2014-31/07/2014 tarihleri arası dönemde işyeri giriş çıkış kayıtları esas alınarak hesaplanmış olup 01/08/2014-05/06/2015 tarihleri arası dönem yönünden işyeri kayıtları ve imzalı bordrolarda tahakkuk ettirilen miktarlar gözetilerek fazla mesai hesaplanmamış ise de söz konusu işyeri kayıtlarına göre yapılan fazla mesainin karşılığının tam olarak ödenip ödenmediğinin denetlenemediği bu nedenle öncelikle söz konusu dönemde sunulan işyeri kayıtlarına göre davacının fazla mesaisi hesaplanmalı ve davacıya yapılan ödemeler gözetilerek sonucuna göre karar verilmelidir.
+Mahkemece yanılgılı değerlendirme ile yazılı şekilde karar verilmesi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda gösterilen sebeplerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 14/03/2019 tarihinde oybirliği ile karar verildi.
