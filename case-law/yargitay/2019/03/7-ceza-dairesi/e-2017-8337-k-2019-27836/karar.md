@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2017/8337 E. , 2019/27836 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Sanık ... müdafiinin temyiz talebinin incelenmesinde;
+Dairemizce de kabul gören Yargıtay Ceza Genel Kurulu'nun 08.04.2014 tarihli ve 2013/7-591 Esas, 2014/171 Karar sayılı kararında ayrıntıları belirtildiği gibi; suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işleniş yer ve zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özellikler birlikte değerlendirilip, sanığın eylemlerini bir suç işleme kararının icrası kapsamında gerçekleştirip gerçekleştirmediği ve hakkında TCK'nun 43. maddesinin uygulanıp uygulanmayacağı hususlarının tartışılarak belirlenmesi bakımından;
+Temyiz incelenmesine konu bu dosyaya ilişkin suç tarihinin 30.12.2012, iddianame düzenleme tarihinin ise 10.04.2013 olduğu,
+Yapılan UYAP sorgulamasında Dairemizin daha önce incelenerek 14.02.2019 tarihli 2018/12398 E-2019/7951 K. sayılı ilamıyla bozulmasına karar verilen Şanlıurfa 1. Asliye Ceza Mahkemesi'nin 2012/1480 Esas, 2015/313 Karar sayılı dosyasında suç tarihinin 29.08.2012 iddianame düzenleme tarihinin ise 10.09.2014 olduğu,
+Bu dosyalardaki eylemlerin benzer suç vasfına yönelik olduğu gözetilerek suç tarihine ve işlenen suçun niteliğine göre adı geçen sanığın eylemlerinin TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından dosyaların incelenmesi, gerektiğinde birleştirilmesi, kesinleşen dosyalar yönünden mahsubun düşünülmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanık ... müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA,
+2. Sanık ...'nın temyiz talebinin incelenmesinde ise,
+Sanıkta yakalanan kaçak sigara ve alkollü içki miktarları gözetildiğinde; 5237 sayılı TCK'nun 61. maddesi uyarınca alt ve üst sınırlar arasında temel ceza belirlenirken suçun işleniş biçimi, suçun işlenmesinde kullanılan araçlar, suçun işlendiği zaman ve yer, suçun konusunun önem ve değeri, meydana gelen zarar veya tehlikenin ağırlığı ve failin kast veya taksire dayalı kusurunun ağırlığı unsurları dikkate alınması gerekmekte olup, dosya kapsamına göre sanığın benzer olaylarla karşılaştırıldığında vehamet arz etmeyen fiilinin, eylem ile ceza arasındaki dengeyi bozacak şekilde teşdidi gerektirmediği halde, hakkaniyet ölçüleri ile bağdaşmayacak biçimde hapis ve adli para cezasının alt sınırından uzaklaşılarak sanık hakkında fazla ceza tayini,
+Kabule göre de;
+24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+Yasaya aykırı, sanık ...'nın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 14/03/2019 tarihinde oy birliğiyle karar verildi.
