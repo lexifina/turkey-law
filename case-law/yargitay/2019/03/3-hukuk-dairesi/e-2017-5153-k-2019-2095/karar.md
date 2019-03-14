@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2017/5153 E. , 2019/2095 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki itirazın iptali davasının mahkemece yapılan yargılaması sonucunda, asıl davanın kısmen kabulüne, birleşen davanın reddine yönelik olarak verilen hükmün, süresi içinde taraf vekillerince temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Asıl dava; davacı kiraya veren tarafından, kiracı aleyhine 2013 yılı Şubat ve Mart aylarına; birleşen dava ise; 2013 yılı Nisan ayına, ilişkin ödenmeyen kira paralarının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
+Mahkemece, davanın kısmen kabulüne, davalı borçlunun Şubat ayı 4.000,00 TL kira alacağına ilişkin 3.325,00 TL depozito bedelinin mahsubu ile 675,00 TL borçlu olduğunun tespitine takibin bu miktar üzerinden takipteki gibi işleyecek yasal faizi ile birlikte devamına, davalı borçlunun 2013 yılı Ocak ayı kirasını ödediği, Mart ve Nisan ayları için taşınmazdan çıktığı için bu aylar yönünden borçlu olmadığının tespitine karar verilmiş; hüküm taraf vekilince temyiz edilmiştir.
+1-)HMK'nun 166.maddesine göre, ayrı ayrı açılmış davaların aralarında bağlantı bulunmaları koşulu ile birleştirilerek bakılabilmeleri mümkündür.
+Ancak, birleştirme kararı, taraflar arasındaki uyuşmazlığı esastan çözümleyen bir karar değildir. Bu karar, sadece birleştirilen davaların tahkikat safhalarının müşterek cereyan etmesi sonucunu doğurmaktadır. Diğer bir anlatımla, asıl ve birleşen davalar birbirinden bağımsız, müstakil davalardır. Bu nedenle, asıl ve birleşen davaların ayrı ayrı karara bağlanması, yargılama giderleri ile vekalet ücretlerinin ayrı ayrı tayin edilmesi gerekmektedir.
+Bundan ayrı, 6100 sayılı HMK'nın 297/1. maddesinde hükmün, tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri kapsayacağı, 297/2. maddesinde de; hükmün sonuç kısmında gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların sıra numarası altında açık şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerektiği düzenlenmiştir.
+Somut olayda, asıl ve birleşen davalar bakımından ayrı ayrı hüküm kurulmamıştır. Hal böyle olunca, Mahkemece; yukarıda ifade edilen yasa hükümleri ve açıklamalar da dikkate alınmak suretiyle asıl ve birleşen davada ayrı ayrı hüküm kurularak karar verilmesi gerekirken, eksik inceleme ve yanılgılı değerlendirme ile yazılı şekilde hüküm tesisi doğru görülmemiş, bozmayı gerektirmiştir.
+2-)Bozma nedenine göre taraf vekillerinin temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda birinci bendde açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince BOZULMASINA, ikinci bendde açıklanan nedenle tarafların diğer temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 14.03.2019 tarihinde oy birliğiyle karar verildi.
