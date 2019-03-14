@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2017/7823 E. , 2019/3585 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : TCK'nın 89/1, 89/2-b-son, 62, 52/2-4. maddeleri gereğince mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Sanık hakkında hükmedilen adli para cezasının taksitlendirilmesi sırasında TCK'nın 52/4. maddesi uyarınca taksitlerden birinin zamanında ödenmemesi hâlinde geri kalan kısmın tamamının tahsil edileceği ve ödenmeyen adli para cezasının hapse çevrileceği hususuna hükümde yer verilmiş olup tebliğnamede bozma isteyen görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine ancak;
+1-TCK'nın 89/5. maddesine göre, bilinçli taksirle yaralama suçunun soruşturulmasının ve kovuşturulmasının, aynı Kanunun 89/1. maddesindeki yaralanma hali hariç olmak üzere, şikayete tabi olmadığı, ancak TCK'nın 89. maddedeki bütün hallerin şikayete tabi olsun veya olmasın CMK'nın 253/1. maddesi gereğince uzlaşmaya tabi olduğu, uzlaşma kapsamında olan suç hakkında soruşturma aşamasında taraflar karşılıklı uzlaşmak istediğini beyan etmesine rağmen CMK’nın 253. maddesi gereğince sanıkla mağdur arasında uzlaştırma işlemleri gerçekleştirilmeden dava açıldığı, kovuşturma aşamasında da, aynı Kanunun 254. maddesi uyarınca bu eksikliğinin giderilmediği anlaşılmakla, mahkemece CMK'nın uzlaşma başlıklı 253 ve 254. madde hükümleri uygulanmak suretiyle sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken, uzlaşma işlemleri tamamlanmadan yargılamaya devamla, yazılı şekilde hüküm kurulması,
+2-Yargıtay Ceza Genel Kurulunun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (f) bendinde yer alan "kasta dayalı kusurunun yoğunluğu" gerekçelerine dayanılamayacağı gözetilmeden karar gerekçesinde “kastının yoğunluğu” ibarelerine yer verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 14/03/2019 tarihinde oy birliğiyle karar verildi.
