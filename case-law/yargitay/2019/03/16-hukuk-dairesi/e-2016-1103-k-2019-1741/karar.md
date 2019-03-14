@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2016/1103 E. , 2019/1741 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ..... Köyü çalışma alanında bulunan 126 ada 6; 127 ada 13; 158 ada l; 159 ada 4; 166 ada 1; 171 ada 1; 176 ada 5; 197 ada 2, 4; 220 ada l0; 223 ada l; 223 ada 30 parsel sayılı, muhtelif yüzölçümülü taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına müstakilen; 161 ada 11; 172 ada l ve 223 ada 3 parsel sayılı taşınmazlar ..., ... ve .... mirasçıları olan ... ve arkadaşları adına; 223 ada 17 parsel sayılı taşınmaz ... ve ... adına; 218 ada 2 parsel sayılı taşınmaz ... ve ... adına; 163 ada 1 ve 164 ada 1 parsel sayılı taşınmazlar ... ve ....mirasçıları olan ... ve arkadaşları adına müştereken tespit edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak dava açmıştır. Yargılama sırasında ... ve müşterekleri, 159 ada 4 parsele yönelik olarak irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak davaya katılmışlardır. Mahkemece yapılan yargılama sonunda davanın reddine; 126 ada 6, 158 ada 1, 159 ada 4, 161 ada 11, 163 ada 1, 164 ada 1, 166 ada 1, l7l ada 1, 172 ada 1, 176 ada 5, 197 ada 2, 197 ada 4, 218 ada 2, 220 ada 10, 127 ada 13, 223 ada 1, 223 ada 3 ve 223 ada 30 parsel sayılı taşınmazların kadastro tutanağındaki tespit gibi tapuya tesciline, çekişmeli 223 ada 17 parsel sayılı taşınmazın 1/2'şer hisselerle tespit malikleri ... ve ... adına tapuya tesciline karar verilmiş; hüküm, davacı ... vekili ve asli müdahiller vekili tarafindan temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden ayrı ayrı alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 14.03.2019 gününde oybirliği ile karar verildi.
