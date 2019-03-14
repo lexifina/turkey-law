@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/1916 E. , 2019/3143 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Ağrı 1. Ağır Ceza Mahkemesiyle Çanakkale 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Çanakkale 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ağrı 1. Ağır Ceza Mahkemesinin 12/11/2018 gün ve 2018/332 E. 2018/281 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 14/03/2019 tarihinde oy birliğiyle karar verildi.
