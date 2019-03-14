@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/21155 E. , 2019/2223 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52/2-4, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ve müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 311. maddesi hükmüne göre, eski hale getirme istemiyle birlikte temyiz talebinde de bulunulması halinde, inceleme merciinin Yargıtay’ın ilgili dairesi olduğu ve sanık müdafiinin 24/06/2014 tarihli dilekçesi ile eski hale getirme istemiyle birlikte temyiz talebinde de bulunduğu anlaşıldığından, mahkemenin 25/06/2014 tarihli ek kararı ve sonrası işlemler yok sayılarak yapılan incelemede;
+Sanığın yokluğunda verilen hükmün, 03.04.2014 tarihinde, sanığın duruşmada bildirdiği adreste oturduğunu beyan eden İsmail Cerdik isimli şahsa tebliğ edildiği şerhi düşülmüş ise de, tebliğ evrakında adı geçenin sanıkla yakınlığının belirtilmediği gibi, sanığın aile nüfus kaydında İsmail Cerdik adında bir yakınının olmadığı anlaşılmakla, tebliğ işleminin usulsüz olduğu ve sanık müdafiinin eski hale getirme istemi yerinde görülüp hükmün süresi içerisinde temyiz edildiği belirlenerek yapılan incelemede:
+12/09/2013 tarihli iddianamede, sanığın kendisini katılana komiser olarak tanıtmak suretiyle dolandırıcılık suçunu işlediğinin iddia edilmesi karşısında; eylemlerinin, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 14.maddesi ile değişik 5237 sayılı TCK'nın 158/1. maddesine eklenen (L) bendi kapsamında öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdiri ve değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerektiği zorunluluğu,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 14/03/2019 tarihinde oybirliğiyle karar verildi.
