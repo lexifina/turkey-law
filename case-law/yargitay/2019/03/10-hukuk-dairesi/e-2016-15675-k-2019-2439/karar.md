@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2016/15675 E. , 2019/2439 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, ödeme emirlerinin iptaline karar verilmesi istemine ilişkindir.
+Mahkemece, ilamında belirttiği gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, davacıya gönderilen 4 adet ödeme emrinin iptali istemine ilişkin olup, mahkemece, 6183 sayılı yasanın 55. maddesi vadesinde ödenmeyen kamu alacaklarının tahsili amacıyla ödeme emri düzenlenmesi olanağı öngörmüş olup, ödeme emrine konu edilen alacağın kesinleşmiş ve tahsil edilebilir aşamaya gelmiş olması zorunluluğu bulunmaktadır. İdari para cezasının da ödeme emrine konu edilebilmesi için 5510 sayılı Kanununun 102. maddesinde öngörülen usul çerçevesinde kesinleşmesi gerekir gerekçesi ile davanın kabulüne karar verilmiş ise de; bu kararın, eksik inceleme ve yanılgılı değerlendirmeye dayalı olduğu anlaşılmaktadır.
+İdari para cezalarına konu ödeme emirleri bakımından yapılan incelemede;
+506 sayılı Kanunun, ''Kurumca verilecek idari para cezaları" başlığını taşıyan 140'ncı maddesinin dördüncü fıkrasında (5655 sayılı Kanunun 20.05.2007 tarihinde yürürlüğe giren 2'nci maddesi ile değişik); idari para cezalarının ilgiliye tebliğ edilmekle tahakkuk edeceği, tebliğ tarihinden itibaren 15 gün içinde Kuruma itiraz edilebileceği ve itirazın takibi durduracağı, itirazın reddi halinde tebliğden itibaren otuz gün içinde yetkili idare mahkemesine başvurabilecekleri, bu süre içinde başvurunun yapılmamış olması durumunda, idarî para cezasının kesinleşeceği, tebliğ tarihinden itibaren on beş gün içinde Kuruma ödenmeyen idarî para cezalarının, bu Kanunun 80'inci maddesi hükmü gereğince hesaplanacak gecikme cezası ve gecikme zammı ile birlikte tahsil edileceği düzenlemesi getirilmiştir.
+Eldeki davada; davacı tarafından idari para cezasının iptaline yönelik olarak, ... İdare Mahkemesi'nin 2016/897 Esas sayılı dava dosyası ile dava açıldığı anlaşılmakla, ... İdare Mahkemesinin 2016/897 Esas sayılı dosyası getirtilmeli, idari yargıdaki prosedür sonucuna göre irdeleme yapılmalı, iptali istenilen ödeme emirlerine konu idari para cezalarının idari yargı yerince iptal edilip edilmediği ve edilmişse bu kararın, kesinleşip kesinleşmediği araştırılmalıdır.
+İdari para cezasının iptaline yönelik olarak başlatılmış sürecin varlığı saptandığında, sonuçlanması beklenmeli, idari para cezasının kesinleşmesi olgusu bekletici sorun yapılarak, elde edilecek sonuca göre hüküm kurulmalıdır.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece, eksik inceleme ve araştırma sonucu yanılgılı değerlendirmeyle karar verilmesi, usul ve yasaya aykın olup, bozma nedenidir.
+O hâlde, davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 14.03.2019 gününde oybirliğiyle karar verildi.
