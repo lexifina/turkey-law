@@ -1,0 +1,9 @@
+16. Ceza Dairesi 2019/2 E. , 2019/2067 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Muhafaza görevini kötüye kullanma
+Hüküm : TCK’nın 289/1, 62, 52, 51, 51/3-7-8 gereğince mahkumiyet
+
+Dosya incelenerek gereği düşünüldü:
+02.12.2016 gün ve 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 36. maddesiyle, 5271 sayılı CMK'nın 307. maddesinin üçüncü fıkrasının ikinci cümlesi değiştirilerek belirtilen fıkraya, "Direnme kararları, kararına direnilen daireye gönderilir. Daire mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir; görmezse dosyayı Yargıtay Ceza Genel Kuruluna gönderir. Direnme üzerine Yargıtay Ceza Genel Kurulunca verilen kararlara karşı direnilemez" cümleleri; aynı Kanunun 38. maddesi ile de 5320 sayılı Ceza muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanuna, “Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlarla ilgili Yargıtay ceza daireleri tarafından verilen bozma kararları üzerine mahkemelerce verilen direnme kararları, kararına direnilen daireye gönderilir. Daire mümkün olan en kısa sürede direnme kararını inceler ve yerinde görürse kararını düzeltir, görmezse dosyayı Yargıtay Ceza Genel Kuruluna gönderir" biçiminde geçici 10. madde eklenmiş ve Yargıtay 8. Ceza Dairesi tarafından temyiz inceleme görevinin Dairemize ait olduğu kabul edilerek görevsizlik kararı verilmiş ise de;
+Dairemizce yapılan inceleme sonucunda; yerel mahkemece verilen kararın yeni hüküm niteliğinde olup olmadığının tartışmalı olması ve bu husustaki takdirin Yargıtay Ceza Genel Kuruluna ait olması nedeniyle dosyanın Yargıtay Ceza Genel Kuruluna gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 14.03.2019 tarihinde oybirliğiyle karar verildi.
