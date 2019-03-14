@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2016/4171 E. , 2019/1004 K.
+
+"İçtihat Metni"......
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik verilen hükmün süresi içinde taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+Davacı vekili, taraflar arasında arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, sözleşmede geç teslim edilen her ay için 2.500,00 TL. bedel öngörüldüğünü, eksik ve hatalı imalatlar olup bu imalatlar karşılığında yapılan tespite göre 6.879,00 TL. eksik işler bedeli olduğunu, kat karşılığı inşaat sözleşmesinin 13. maddesine göre teslim edilmeyen davacıya ait bodrum kattaki müştemilat değerinin 21.000,00 TL. olduğunu ileri sürerek toplamda 30.000,00 TL.nin tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacı arsa sahibince binanın eksiksiz ve hatasız teslim alınmadığı, sözleşmedeki kira bedelinin davacı tarafınca hak edildiği, eksik imalat bedelinin 6.783,00 TL. olduğu, kat karşılığı inşaat sözleşmesinin 13. maddesinde belirtilen bodrum kattaki 3/10 hisse nispetindeki 60 m² lik alanın sözleşmenin 13. maddesi gereğince mal sahibine ait iş yerlerine mimari projede tahsis yapılmadığı, kat irtifakının kurulmuş olduğu ve belediye tarafından da onaylanarak son halini alan tadilat projesinde de kat maliklerinin birisinin dahi onayı olmadan yeni tadilat projesinin çizdirilemeyeceği dolayısıyla talebin 3194 Sayılı İmar Kanunu ve Kat Mülkiyeti Kanunu'na aykırı bulunduğu gerekçesiyle davanın kısmen kabulü ile 6.783,00 TL. eksik imalat bedelinin ve 10.000,00 TL. kira bedeli alacağının dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre taraf vekillerinin tüm temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, taraf vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 14.03.2019 tarihinde oy birliğiyle karar verildi.
