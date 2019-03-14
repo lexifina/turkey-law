@@ -1,0 +1,20 @@
+1. Hukuk Dairesi 2016/5560 E. , 2019/1912 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL-TENKİS
+
+Taraflar arasında görülen tapu iptali ve tescil, tenkis davası sonunda, yerel mahkemece davanın kısmen kabulüne ilişkin olarak verilen karar davalı vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...’un raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil, olmadığı takdirde tenkis isteğine ilişkindir.
+Davacı, mirasbırakan annesi ...’in 1205, 1753, 2640, 4958, 4959, 4153 ve 2310 parsel sayılı taşınmazlarını satış göstermek suretiyle davalı kardeşi ...’e devrettiğini, temlikin mirastan mal kaçırma amaçlı ve muvazaalı olduğunu, murisin mal satmaya ihtiyacının olmadığı gibi davalının da alım gücünün bulunmadığını, davalı ...'in de 1753 parseli ...’ya devrettiğini ileri sürerek, tapu kayıtlarının iptali ile miras payı oranında adına tescile, olmazsa tenkise karar verilmesini istemiştir.
+Davalı, mirasbırakanın eşinin hastalığı nedeniyle paraya ihtiyaç duyduğunu, taşınmazları bedeli karşılığında satın aldığını belirterek davanın reddini savunmuştur.
+Mahkemece, 1753 parsel dava dışı 3. kişiye satıldığından davanın husumet nedeniyle reddine, diğer parseller yönünden temlikin muvazaalı olduğu gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; mirasbırakan ...’nin 25.07.2011 tarihinde ölümü ile geriye davacı oğlu Barış ile ikinci evliliğinden olan dava dışı kızı ...’ın mirasçı olarak kaldıkları, mirasbırakanın dava konusu 1205, 1753, 2640, 4958, 4959 ve 2310 parsel sayılı taşınmazlarını 18.08.2009 tarihinde, 4153 parsel sayılı taşınmazını ise 08.09.2009 tarihinde satış suretiyle davalı ...’e temlik ettiği, ...’in 2310 parseli 18.08.2009 tarihinde satış suretiyle dava dışı ...’ya temlik ettiği anlaşılmaktadır.
+Bilindiği üzere, tarafların tüm delilleri toplanıp tetkik edildikten ve 6100 sayılı HMK'nin 186. maddesine göre son sözleri dinlenip duruşmanın bittiği bildirildikten sonra hakimin HMK'nin 297. maddesi uyarınca kararı gerekçesi ile birlikte (tam olarak) yazması ve hüküm sonucunu aynı maddede öngörülen biçimde tefhim etmesi asıldır.
+Ne var ki, uygulamada HMK'nin 294. maddesinin getirdiği ayrıcalığa dayanılarak bazı zorunlu nedenlerle sadece hükmün sonucu tutanağa geçirilip tefhim edilmekte, gerekçeli karar daha sonra yazılmaktadır.
+İşte bu gibi hallerde tarafların hak ve yükümlülüklerini açıkça gösteren, tefhim ile aleniyet ve hukuki varlık kazanan kısa karara daha sonra yazılan gerekçeli kararın uygun olması zorunludur. Esasen kısa kararı yazıp, tefhim etmekle davadan elini çekmiş olan hakimin artık bu kararını değiştirmesine yasal olanak yoktur.
+Öte yandan, kısa kararla gerekçeli kararın çelişkili bulunması yargılamanın aleniyeti, kararların alenen tefhim edilmesine ilişkin Anayasa'nın 141. maddesi ve usul kanunlarının yukarıda değinilen buyurucu nitelikteki maddelerine de aykırı bir durum yaratır. Ayrıca, anılan husus kamu düzeni ile ilgili olup, gözetilmesi yasa ile hakime yükletilmiş bir ödevdir. Aksine düşünce ve uygulama yargı, yargıç ve kararlarının her türlü düşünceden uzak, saygın ve güvenilir olması ilkesi ile de bağdaşmaz.
+Somut olayda, değinilen ilke ve yasa hükümleri gözardı edilerek, kısa kararda 4153 parsel sayılı taşınmaz yer almadığı halde, gerekçeli kararda ‘’Dava konusu ... ili ... ilçesi İnay köyü 2640, 2310,1205,4958,4959-4153 no'lu parsellerin tapu kaydının davacının miras payı oranında iptali ile, davacının miras hissesi oranında davacı adına TESCİLİNE’’ denilmek suretiyle kısa kararla çelişkili olarak gerekçeli karar yazılması doğru değildir.
+Davalının yerinde bulunan temyiz itirazlarının kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, bozma nedenine göre sair temyiz hususlarının incelenmesine şimdilik yer olmadığına, alınan peşin harcın temyiz edene geri verilmesine, 14.03.2018 tarihinde oybirliğiyle karar verildi.
