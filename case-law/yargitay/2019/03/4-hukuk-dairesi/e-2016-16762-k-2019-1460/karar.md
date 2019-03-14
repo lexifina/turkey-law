@@ -1,0 +1,16 @@
+4. Hukuk Dairesi 2016/16762 E. , 2019/1460 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ...... San. ve Tic. Ltd. Şti. aleyhine 01/07/2015 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne ve icra inkar tazminatının kabulüne dair verilen 15/03/2016 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının diğer temyiz itirazlarına gelince;
+Dava, itirazın iptali istemine ilişkindir. Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Davacı vekili, davalı şirket hakkında 6331 sayılı ...... Kanunu’na muhalefetten dolayı idari para cezası tahakkuk ettirildiğini, davalı tarafından süresinde ödeme yapılmaması üzerine de...... 11. İcra Dairesinin 2015/28 esas sayılı dosyası ile icra takibi başlatıldığını, davalının haksız ve kötüniyetli itirazı üzerine takibin durduğunu iddia ederek, itirazın iptali ve takibin devamı ile asıl alacağın %20'sinden az olmamak üzere de icra inkar tazminatının davalıdan tahsili isteminde bulunmuştur.
+Davalı, davanın reddine karar verilmesi gerektiğini savunmuştur.
+Mahkemece, davalının Sulh Ceza Mahkemesine yaptığı itirazın reddedildiği, idari para cezasının kesinleştiği gerekçesiyle davanın kısmen kabulüne karar verilmiş, ayrıca icra inkar tazminatına hükmedilmiştir.
+2004 sayılı İcra ve İflas Kanunu’nun 67/II. maddesi uyarınca alacaklı yararına icra inkar tazminatına hükmedilebilmesi için borçlunun takibe itirazının haksız olması gerekir. Haksızlık kavramı alacağın belirlenebilir (likit) olma şartını da kapsar.
+Somut olayda, idari para cezası henüz kesinleşmeden icra takibi başlatıldığı anlaşılmaktadır. Şu halde; takip konusu alacak dava tarihi itibariyle likit olmadığından davacı yararına icra inkar tazminatına hükmedilmesi doğru değildir.
+Yerel mahkemece açıklanan yön gözetilmeyerek davalının icra inkâr tazminatı ile sorumlu tutulmuş olması usul ve yasaya uygun düşmediğinden kararın bozulması gerekirse de, belirlenen bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden 6100 sayılı HMK'nın geçici 3. maddesi uyarınca uygulanmasına devam olunan 1086 sayılı HUMK 438. maddesi uyarınca kararın düzeltilerek onanması uygun görülmüştür.
+SONUÇ: Temyiz edilen kararın yukarıda (2) no’lu bentte gösterilen nedenle hüküm fıkrasının 1. bendinin icra inkâr tazminatına ilişkin "asıl alacak üzerinden %20 icra inkar tazminatının davalıdan alınarak davacıya verilmesine," sözcük ve rakam dizisinin hükümden çıkartılarak yerine "şartları oluşmayan icra inkar tazminatı isteminin reddine" sözcüklerinin eklenmesine; davalının diğer temyiz itirazlarının (1) no’lu bentte gösterilen nedenle reddiyle kararın düzeltilmiş bu biçiminin ONANMASINA ve peşin alınan harcın istek halinde geri verilmesine 14/03/2019 gününde oy birliğiyle karar verildi.
