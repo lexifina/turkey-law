@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2049 E. , 2019/3185 K.
+
+"İçtihat Metni"Hakaret suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İzmir 40. Asliye Ceza Mahkemesiyle Sakarya 6. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 40. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Sakarya 6. Asliye Ceza Mahkemesinin 23/10/2018 gün ve 2018/296 E. 2018/766 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 14/03/2019 tarihinde oy birliğiyle karar verildi.
