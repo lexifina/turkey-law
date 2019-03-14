@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/1901 E. , 2019/3128 K.
+
+"İçtihat Metni"Erişimin engellenmesi talebi üzerine yapılan yargılama sırasında; Karşıyaka 2. Sulh Ceza Hakimliğiyle Beykoz Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Karşıyaka 2. Sulh Ceza Hakimliği kararındaki gerekçeye ve talep edenin başvuru tarihinde Antalya adresinde ikamet etmesine göre, yerinde görülmeyen Beykoz Sulh Ceza Hakimliğinin 03/12/2018 gün ve 2018/1461 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 14/03/2019 tarihinde oy birliğiyle karar verildi.
