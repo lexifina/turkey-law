@@ -1,0 +1,15 @@
+4. Ceza Dairesi 2014/47331 E. , 2019/4370 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, 6136 sayılı Kanuna aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başka nedenler yerinde görülmemiştir.
+Ancak;
+1-Silahla tehdit suçu nedeniyle dosyaya yansıyan ve talep edilen somut (maddi) bir zararın bulunmaması, manevi zararın ise hükmün açıklanmasının geri bırakılmasının uygulanmasına engel oluşturmaması, sanığın duruşmadaki hali olumlu görülerek takdiri indirim uygulanması, yeniden suç işlemeyeceği kanaatine varılarak hükmolunan hapis cezasının ertelenmesi karşısında, sanığın adli sicil kaydında yer alan hükümlülüğünün silinme koşulunun oluştuğu yine sanığa ait hükmün açıklanmasının geri bırakılmasına dair kararın kesinleşme tarihinin 28/06/2014 öncesi olduğu gözetilip CMK'nın 231/6. maddesi uyarınca, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak, yeniden suç işleyip işlemeyeceği konusunda bir değerlendirme yapılarak, hükmün açıklanmasının geri bırakılması ile ilgili bir karar verilmesi gerekirken "sanığın daha önce kasıtlı bir suçtan mahkum edilmiş olması ve hakkında açıklanması geri bırakılan hükmün bulunması" şeklindeki kanuni olmayan ve çelişkili gerekçeyle, ertelemeden daha lehe olan hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2-6136 sayılı Kanuna aykırılık suçundan kurulan hükme yönelik temyiz istemine gelince;
+a-TCK'nın 61. maddesi uyarınca temel ceza belirlenirken söz konusu maddenin 1. fıkrasında sayılan hususlar, TCK'nın 3. maddesinin 1. fıkrasındaki "suç işleyen kişi hakkında işlenen fiilin ağırlığıyla orantılı ceza ve güvenlik tedbirine hükmolunur" biçimindeki yasal düzenlemeler ile dosyaya yansıyan bilgi ve deliller birlikte değerlendirilip, denetime olanak verecek ve somut gerekçeler de gösterilmek suretiyle ilgili yasa maddesindeki alt ve üst sınırlar arasında takdir hakkının uygulanması gerekirken, TCK'nın 61/1. maddesinde belirtilen yasal ibarelerin sanığın fiiliyle ilişkilendirilmeden tekrarlanması suretiyle ve hukuki dayanaktan yoksun soyut gerekçelerle temel cezanın alt sınırdan uzaklaşılarak belirlenmesi,
+b-Adli emanetin 2012/503 sırasında kayıtlı merminin inceleme sırasında mukayese atışında kullanılarak patlatıldığı gözetilmeyerek müsaderesine karar verilmesi,
+Kanuna aykırı ve sanık ...'ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKMÜN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine 14/03/2019 tarihinde oybirliğiyle karar verildi.
