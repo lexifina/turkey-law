@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/15421 E. , 2019/2411 K.
+
+"İçtihat Metni"
+SGK Başkanlığı adına Av. ... ile ... İnş.San. ve Tic.Ltd.Şti. aralarındaki dava hakkında ... İş Mahkemesinden verilen 13.06.2013 günlü ve 2010/129-2013/304 sayılı hükmün, davacı avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı ... İnşaat Sanayi ve Ticaret Ltd.Şti. vekili tarafından 23.07.2013 tarihinde sunulan temyiz dilekçesiyle beraber maktu temyiz harcının yatırıldığı, eksik olan 13,00 TL nisbi temyiz harcının yatırılması konulu 29.07.2013 tarihli muhtıranın tebliğine karar verildiği ve mahkemece eksik temyiz harcının süresi içerisinde yatırılmadığı gerekçesiyle 13.08.2013 tarihinde verilen ek kararla davalı ... İnşaat Sanayi ve Ticaret Ltd.Şti'nin temyiz talebinden vazgeçmiş sayılmasına karar verildiği, ancak muhtıranın ve ek kararın davalı şirkete usulüne uygun tebliğ edilmediği anlaşılmaktadır.
+Davalının temyiz talebinden vazgeçmiş sayılacağına ilişkin muhtıranın ve buna ilişkin verilen ek kararın usulünce davalı ... İnşaat Sanayi ve Ticaret Ltd. Şti.'ye tebliğinden sonra bu ek karar yönünden de temyiz süresi geçtikten sonra gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 14.03.2019 gününde oybirliğiyle karar verildi.
