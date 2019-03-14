@@ -1,0 +1,26 @@
+11. Ceza Dairesi 2016/9187 E. , 2019/2677 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek, defter ve belgeleri ibraz etmeme
+HÜKÜM : Sanıklar ... ve ... hakkında sahte fatura düzenlemek suçundan beraat,
+Sanık ... hakkında defter ve belgeleri ibraz etmeme suçundan beraat
+Sanık ... hakkında sahte fatura düzenlemek suçundan mahkumiyet
+
+A)Sanık ... hakkında “defter, kayıt ve belgeleri gizlemek” suçundan kurulan beraat hükmüne yönelik katılan vekilinin temyiz talebinin incelenmesi:
+1-Sanığın, 18.02.2010 tarihinde şirket hisselerini devrettiğini, müdürlük sıfatının sona erdiğini, defter ve belgeleri şirketin ortağı sanık ...’a teslim ettiğini savunması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, defter ve belgelerin teslim edildiğine ilişkin delillerin sanıktan sorulması, şirket işleri ile fiilen kimin ilgilendiğinin tespit edilmeye çalışılması ve sahte faturaları kullanan mükellef yetkililerinin tanık olarak beyanlarının alınması ile sanığı tanıyıp tanımadıklarının ve faturaları hangi ticari ilişki karşılığında kimden aldıklarının sorulması, sanığın aynı zamanda...Kağıtçılık Ltd.Şti. nin temsile yetkili müdürü olarak görevinin devam ettiği ve şirket ortaklığından ayrılma tarihi sonrasında şirket müdürlüğünün akıbeti hakkında şirket ortaklar kurulu tarafından bir karar verilmemesi dikkate alınıp sorumluluğun sanıkta olduğu gözetilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ve inceleme ile beraatine hükmedilmesi,
+2-Suç tarihinin, defter belge isteme yazısının tebliğ edildiği tarih olan 06.10.2011 tarihinden 15 gün sonrası olan 22.10.2011 tarihi olduğu gözetilmeden gerekçeli karar başlığına “2009, 2010” olarak yanlış yazılması,
+B)Sanık ... hakkında “2009 ve 2010 takvim yıllarında sahte fatura düzenlemek” suçlarından kurulan mahkûmiyet hükümlerine yönelik sanık ve müdafinin, aynı suçlardan sanıklar ... ve ... hakkında kurulan beraat hükümlerine yönelik katılan vekilinin temyiz talebinin incelenmesi:
+1-Sanıklar ... ve ...’ın şirketin işleriyle sanık ...’ın ilgilendiğini, sahte fatura düzenlemediklerini, sanık ...’ın ise şirket ortağı olduğu dönemde düzenlenen faturaların gerçek olduğunu, ortaklıktan ayrıldıktan sonra düzenlenen faturaların sahte olduğunu savunmaları karşısında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için;
+a)Sahte olarak düzenlendiği iddia olunan faturaların kanaat oluşturacak sayıdaki aslılları getirtilip sanıklara gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması, kendilerine ait olmadığını söylemeleri halinde; faturalardaki yazı ve imzaların sanıklara ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+b)Faturalardaki yazı ve imzaların sanıklara ait olmadığının anlaşılması halinde ise;
+aa-Faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+bb-Aynı mükellefler hakkında dava açılıp açılmadığını araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+cc-Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanıkları tanıyıp tanımadıklarının ve faturaların alınması konusunda sanıkların bir iştirakinin bulunup bulunmadığının sorulması,
+c)Gerektiğinde, faturaların gerçek alım-satım karşılığı olup olmadığının belirlenmesi için;
+a)Faturayı düzenleyen şirkete ait mal ve para akışını gösteren sevk ve taşıma irsaliyelerinin, teslim ve tesellüm belgelerinin, bedelinin ödendiğine ilişkin ticari teamüle uygun ve kanıtlama yeterliliği olan banka hesaplarının ve kasa mevcuduyla uyumlu geçerli belgelerin olup olmadığının araştırılması,
+b)Daha sonra, faturaları düzenleyen şirket ile kullanan şirket ve kişilerin ticari defterleri ve belgeleri üzerinde karşılıklı bilirkişi incelemesi yaptırılması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanıkların hukuki durumlarının belirlenmesi gerekirken, eksik araştırma ile hükümler kurulması,
+2-Kabule göre de;
+a)Aynı takvim yılına ait birden fazla fatura düzenlenmesi halinde zincirleme suç hükümlerinin uygulanması gerektiği dikkate alınarak, sanık ... hakkında 2009 takvim yılı yönünden TCK'nin 43. maddesinin 1. fıkrasının uygulanması gerektiğinin gözetilmemesi,
+b)Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140-2015/85 sayılı kararı ile, 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanık ...’ın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... ve müdafii ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 14.03.2019 tarihinde oy birliğiyle karar verildi.
