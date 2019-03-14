@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2014/47394 E. , 2019/4380 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Mala zarar verme suçuna ilişkin kararda öngörülen cezanın nitelik ve niceliğine göre, verildiği tarih itibariyle hükmün temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanık ... müdafinin TEMYİZ İSTEĞİNİN REDDİNE,
+2-Silahla tehdit suçundan kurulan hükme yönelik temyize gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+Silahla tehdit, suçu nedeniyle dosyaya yansıyan ve talep edilen somut (maddi) bir zararın bulunmaması, manevi zararın ise hükmün açıklanmasının geri bırakılmasının uygulanmasına engel oluşturmaması, sanığın duruşmadaki hali olumlu görülerek takdiri indirim uygulanması, yeniden suç işlemeyeceği kanaatine varılarak hükmolunan hapis cezasının ertelenmesi karşısında, engel adli sicil kaydı bulunmayan ve CMK’nın 231/8. maddesine 28.06.2014 tarihli ve 6545 sayılı Yasanın 72. maddesiyle “Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez.” cümlesi eklenmiş ise de, daha önce verilen hükmün açıklanmasına geri bırakılmasına dair kararın kesinleşme tarihi itibariyle engel oluşturmaması karşısında, sanık hakkında, CMK'nın 231/6. maddesi uyarınca, sanığın kişilik özellikleri ile duruşmadaki tutum ve davranışları gözönünde bulundurularak, yeniden suç işleyip işlemeyeceği konusunda bir değerlendirme yapılmadan, "....sanığın geçmişteki hali, suçun işlenmesindeki özellikler ve mağdurun zararının giderilmemesi... " şeklindeki kanuni olmayan gerekçeyle, ertelemeden daha lehe olan hükmün açıklanmasının geri bırakılmasına yer olmadığına,karar verilmesi, ayrıca hüküm tarihinde sanığın adli sicil kaydında bulunan sabıkasının TCK'nın 191/1. maddesi uyarınca kullanmak için uyuşturucu madde bulundurma suçu olması ve 28.06.2014 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6545 sayılı Kanun'la 5237 sayılı Türk Ceza Kanunu’nun 191. maddesinin değiştirilmiş olması ve anılan Kanunun 85. maddesi ile 5320 sayılı Kanuna eklenen geçici 7. maddesindeki düzenleme karşısında, bu suç yönünden, uyarlama yargılaması yapıldığının gözetilmemesi,
+Bozmayı gerektirmiş ve sanık ... müdafiinin temyiz nedenleri yerinde görüldüğünden HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 14/03/2019 tarihinde oybirliğiyle karar verildi.
