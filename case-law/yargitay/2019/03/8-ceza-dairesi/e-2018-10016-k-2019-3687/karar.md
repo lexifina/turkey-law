@@ -1,0 +1,10 @@
+8. Ceza Dairesi 2018/10016 E. , 2019/3687 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Parada sahtecilik
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak:
+Bozmadan önce verilen 11.02.2013 tarihli kararda sanık hakkında TCK.nun 197/2, 62 ve 52/2. madde ve fıkraları uyarınca 10 ay hapis ve 80,00 TL adli para cezasına hükmedildiği ve tekerrür hükümlerinin uygulanmasına karar verilmediği halde, bu kararın aleyhe temyiz edilmediği gözetilmeden, bozmadan sonra kurulan hükümde sanık hakkında TCK.nun 197/1. maddesi uyarınca 2 yıl hapis ve 100 TL adli para cezasına hükmedilip “TCK'nin 62. maddesinin” bozmadan sonra uygulanmasını gerektiren bir durum meydana gelmediği halde sanık lehine uygulanmayarak ve sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilerek CMUK.nun 326/son maddesinde yer alan kazanılmış hak kuralının ihlal edilmesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükmün 2.,3. ve 4. fıkralarının çıkartılarak yerine “5237 sayılı TCK'nın 62. maddesi uyarınca 1/6 oranında indirim yapılarak 1 yıl 8 ay hapis ve 4 gün adli para cezası ile cezalandırılmasına" ilişkin fıkranın eklenmesi, devamında "sanık hakkında tayin olunan 4 gün adli para cezasının TCK.nun 52/2. maddesi uyarınca günlüğü 20 TL'den hesaplanması suretiyle 80 TL. adli para cezası ile cezalandırılmasına," CMUK.nun 326. maddesi uyarınca kazanılmış hak nedeniyle cezasının 10 ay hapis ve 80,00 TL üzerinden infazına” ibarelerinin eklenmesi ve hükümden TCK.nun 58. maddesinin uygulanmasına ilişkin bölümün çıkartılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 14.03.2019 gününde oybirliğiyle karar verildi.
