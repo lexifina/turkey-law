@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/4481 E. , 2019/1816 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sırasında ... Köyü çalışma alanında bulunan 134 ada 35 parsel sayılı ve 310,49 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle tek katlı ev ve tarla vasfıyla 2/4’ü ...., 1/4’ er paylı .... ve ... adına; 134 ada 52 parsel sayılı ve 2.050,96 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle tarla vasfıyla 1/2’şer payla Mustafa Kolcu ve ... adına; 134 ada 89, 95, 105 parsel sayılı ve 156 ada 22, 34 parsel sayılı sırasıyla 3.902.18, 1.616.77, 3.559.73, 1.273,84, 571,64 metrekare yüzölçümündeki taşınmazlar irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle tarla vasfıyla 1/2’şer payla .... adına tespit edilmiştir. Davacı ..., dava konusu taşınmazların ortak murisleri ....’den intikal ettiğini ve taksim yapılmadığını ileri sürerek dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.03.2019 gününde oybirliği ile karar verildi.
