@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 16. Hukuk Dairesi",
+  "esas_no": "2019/466",
+  "karar_no": "2019/568",
+  "decision_date": "2019-03-15",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=482232300",
+  "source_id": "482232300",
+  "source_sha256": "c7ab1872bf299d2be62c7838239e9efd169309fdf9c21f2e4728be42b6546190",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:482232300)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
