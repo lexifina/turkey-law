@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2019/756 E. , 2019/3623 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 16.861 TL maddi ve 500.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Davalı vekilinin, davacı vekilinin gerekçeli temyiz dilekçesinin kendisine tebliği üzerine süresinde verdiği cevap dilekçesinde hükme ilişkin itirazlarını bildirerek, Hukuk Usulü Muhakemeleri Kanunu hükümlerine uygun olarak katılma yoluyla temyiz isteminde bulunduğu belirlenerek yapılan incelemede;
+Davanın niteliğine göre, davacı vekilinin duruşmalı inceleme isteminin, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 318. maddesi gereğince reddine karar verilmekle;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davacı vekilinin tüm, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Tayın bedeli ve Oyak nema miktarının maddi tazminat kapsamına dahil edilemeyeceğinin dikkate alınmaması,
+2- Tazminat talebinin dayanağı olan ceza dava dosyasında beraat etmiş olması nedeniyle davacı lehine maktu vekalet ücretine hükmolunması gerektiği, maktu vekalet ücretini aşan ve serbest meslek makbuzu ile ispatlanan kısmın ise davacı ile avukatı arasındaki hukuki ilişkiye dayandığı, bu nedenle koruma tedbirleri nedeniyle tazminat davasında zarar kapsamında değerlendirilemeyeceğinin gözetilmemesi,
+3- Dosya içeriğine göre, tutukluluğu sırasında 07/01/2014 tarihinde emekli olan davacının emekli olduğu tarih ile tahliye tarihi arasındaki tutukluluk süresine ilişkin olarak net asgari ücret miktarı üzerinden hesaplama yapılarak 4.568,40 TL gelir kaybının emeklilik tarihinden itibaren işleyecek yasal faizi ile birlikte davacıya ödenmesine karar verilmesi gerektiği gözetilmeden, bilirkişi raporunda hatalı hesaplama yapılarak belirlenen 5.819,10 TL’nin hükme esas alınması suretiyle gelir kaybının fazla tayini ile tutuklama tarihinden itibaren faize hükmolunması,
+4- Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda fazla manevi tazminata hükmolunması,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 18/03/2019 tarihinde oybirliğiyle karar verildi.
