@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2014/47523 E. , 2019/4405 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Mağdur ...’in aşamalardaki ifadelerinde, sanığın, kendisini eliyle yaraladıktan sonra mutfağa giderek bıçak aldığını ve üzerine yürüdüğünü, ...’in bıçağı düşürmek için sanığın eline vurduğunu beyan etmesi ve soruşturma ifadesi okunup sorulduğunda da, sanığın bıçakla vurmak için üzerine yürüdüğünü belirtmesi karşısında, sanığın mağdurun üzerine elinde bıçakla yürümesi eylemindeki kastının yaralama mı yoksa tehdit mi olduğunun yöntemince tartışılması, yaralama kastı ile hareket ettiğinin kabulü halinde, sanığın aynı suç işleme kastıyla, aynı olayın devamında ve çok kısa zaman aralığı içerisinde gerçekleştirdiği basit yaralama ve silahla yaralamaya teşebbüs eylemlerinin tek suç oluşturacağı, bütünlük arz eden bu eylemler nedeniyle sadece tamamlanmış basit yaralama suçundan cezalandırılıp, silah nedeniyle ayrıca artırıma gidilmesi gerektiği gözetilmeden, yetersiz gerekçeyle her iki suçtan ayrı ayrı hükümler kurulması,
+2-Sanığın, olaydan iki gün sonra polis merkezine giderek mağdur ve ... hakkındaki şikayetini dile getirmesiyle soruşturmaya başlanması ve sanığın adli raporunun iddialarını destekleyebilecek nitelikte bulunması karşısında, olayın çıkış nedeni ve gelişimi üzerinde durularak, sanık hakkında TCK’nın 29. maddesinin uygulanma ihtimalinin tartışılmaması,
+3-Sanığın adli sicil kaydındaki tekerrüre esas alınan ilamına konu suçun, TCK'nın 141/1. maddesinde düzenlenen hırsızlık olması, 02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren, 6763 sayılı Kanun'un 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümlerinin yeniden düzenlenmesi ve TCK’nın 141/1. maddesine uyan hırsızlık suçunun, uzlaştırma kapsamında bulunması karşısında, anılan suçla ilgili olarak uyarlama yapılıp yapılmadığı araştırılıp, sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 18.03.2019 tarihinde oybirliğiyle karar verildi.
