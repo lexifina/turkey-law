@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2019/173 E. , 2019/4447 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanığın yokluğunda verilen, 14.12.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin kararın, sanığın mahkemede bildirdiği en son adrese tebliğe çıkartıldığı ve tebligatın iade edilmesinin akabinden MERNİS adresine tebliğe çıkartılması gerekirken aynı adreste Tebligat Kanunu 35. maddesine göre tebliğ yapılmış dolayısıyla anılan kararın usulüne uygun olarak kesinleştiğinden ve denetim süresinin de başladığından bahsedilemeyeceği, Yargıtay Ceza Genel Kurulu’nun 04.10.2018 tarihli ve 2017/8-952 esas, 2018/403 sayılı kararında da açıklandığı üzere, hükmün açıklanmasının geri bırakılması kararının kesinleşmemesi nedeniyle zamanaşımının durmayacağı, denetim süresi başlamadığı için de, bu süre içerisinde kasıtlı suç işlendiğinden bahsedilemeyeceği ve açıklanması geri bıkarılan hükmün açıklanması koşullarının bulunmadığı cihatle, Yerel Mahkemece verilen 29.05.2015 tarihli ve 2015/376 esas, 2015/617 karar sayılı hükmün açıklanmasına ilişkin kararın hukuki değerden yoksun olduğu, hukuki değerden yoksun olan mahkumiyet kararının da dava zamanaşımını kesmeyeceği ve bu nedenle dava zamanaşımını kesen son işlemin, sanığın sorgusunun olduğu anlaşıldığından, sanığın 01.07.2010 tarihli sorgusuna göre, 5237 sayılı Kanunun 66/1-e maddesinde öngörülen 8 yıllık olağan dava zamanaşımının inceleme tarihine kadar gerçekleşmesi,
+Bozmayı gerektirmiş, sanık ...'ın temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, tehdit suçundan açılan kamu davasının, 5320 sayılı Yasanın 8. maddesi uyarınca halen yürürlükte bulunan, 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, 5271 Sayılı CMK'nın 223/8.maddesi gereğince, zamanaşımı nedeniyle DÜŞMESİNE, 18/03/2019 tarihinde oybirliğiyle karar verildi.
