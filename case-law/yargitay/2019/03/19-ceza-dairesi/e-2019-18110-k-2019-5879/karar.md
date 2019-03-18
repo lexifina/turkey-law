@@ -1,0 +1,17 @@
+19. Ceza Dairesi 2019/18110 E. , 2019/5879 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+İddianame tebliğ edilmeyen sanığın sorgusu sırasında CMK'nun 176/4. maddesindeki süreye uyulmaması karşısında, duruşmaya ara verilmesini isteme hakkı olduğunun hatırlatılmaması suretiyle CMK'nun 190/2. maddesine muhalefet edilmesi,
+Kabule göre de;
+1- Gümrük kaçakçılığı suçlarında korunan hukuki yarar; Devletin egemenlik hakkının bir kısmı olarak ortaya çıkan kendi milli sınırları dahilindeki her türlü eşya giriş ve çıkışını kontrol etme ve düzenleme yetkisinin ihlalidir. Anılan fiiller ile devletin vergilendirme hakkı ve mali yararlarının da ihlal edildiği kuşkusuzdur. Verginin ise devletin kamu hizmetlerini finanse etmek için toplumu oluşturan gerçek kişilerden zorunlu olarak alınan ekonomik değerler olduğu nazara alındığında gümrük kaçakçılığı suçlarının vergi kaybına sebep olması sonucu, kamu hizmetlerinin finansmanında güçlükler doğacağı kuşkusuzdur. Bu itibarla, gümrük kaçakçılığı suçlarının mağdurunun da devletin yürüttüğü kamu hizmetlerinden yararlanan bireylerden oluşan toplum olduğu cihetle;
+UYAP ortamında yapılan araştırmada sanık hakkında Yargıtay 7. Ceza Dairesinin 2016/17094 Esas sırasında kayıt olan İskenderun 1. Asliye Ceza Mahkemesinin 2014/432 sayılı davasının derdest bulunduğunun anlaşılması karşısında anılan dosya getirtilip incelenerek suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek suretiyle sanığın bir suç işleme kararının icrası kapsamında değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin tartışılması zorunluluğu,
+2- Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nun 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+3- Hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 3/1, 5, 13/1. maddeleri uyarınca katılan lehine; tarifenin ikinci kısım ikinci bölümüne göre avukatlık ücretine hükmedilmesi gerekirken, hukuki dayanağı bulunmadığı halde duruşmaya katılmadığı gerekçesi ile dilekçe yazım ücretine hükmedilmesi,
+4- İyiniyetli üçüncü şahıs tüzel kişiye ait olduğu dosya kapsamından anlaşılan ve müsaderesine yer olmadığına karar verilen nakil aracının trafik kayıtlarındaki şerhinin kaldırılmasına hükümle birlikte karar verilmesi gerekirken hüküm kesinleştiğinde kaldırılmasına karar verilmesi suretiyle mülkiyet hakkının ihlaline sebep olunması,
+Kanuna aykırı ve sanık ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, tebliğnameye kısmen uygun olarak 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 18/03/2019 tarihinde oy birliğiyle karar verildi.
