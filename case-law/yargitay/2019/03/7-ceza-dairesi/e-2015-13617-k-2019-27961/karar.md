@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/13617 E. , 2019/27961 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Olay tutanağı ve dosya kapsamına göre; 23.01.2013 tarihinde saat 16:00 sıralarında Mahmudiye mahallesi ... küme evleri Gül sok. No:4 önünde arka bagaj kapıları açık içerisinde koliler bulunan beyaz renkli ford transit aracın kontrol edileceği sırada evlerinin bahçesinde bulunan sanıklar ... ve ...'ın bahçe kapısını kapattıkları,... plakalı olduğu düşünülen ancak plakası çamurlu olduğu için tam olarak okunamayan beyaz renkli ford transitin kaçmaya başladığı, yapılan takip neticesinde kaymakamlık konutu civarında direğe çarptığı ve çarpmanın etkisiyle araçtan 2 baks içerisinde .... paket kaçak bandrolsüz sigaranın etrafa savrulduğu, aracın ele geçirilemediği, yapılan soruşturma neticesinde olay günü kullanılan aracın .... plaka sayılı araç olmayıp .... plaka sayılı araç olduğu kanaatine varıldığı, sanıkların atılı suçlamayı kabul etmedikleri, olay günü evlerinin bulunduğu sokaktan gelen sesleri duymaları üzerine bahçe kapısını kapattıklarını, ele geçen sigaralarla ilgilerinin bulunmadığını savundukları olayda, savunmalarının aksine ele geçen sigaraların sanıklara ait olduğuna ilişkin cezalandırılmalarına yeterli, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gözetilerek beraatleri yerine yazılı şekilde mahkumiyetlerine karar verilmesi,
+Yasaya aykırı sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden hükümlerin, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca ayrı ayrı BOZULMASINA,18.03.2019 tarihinde oy birliğiyle karar verildi.
