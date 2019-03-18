@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/24588 E. , 2019/2350 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52, 53, 58 maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Olay tarihinde müşteki ...'ı cep telefonundan arayan sanığın kendisini savcı olarak tanıtıp kimlik örneğini kötü niyetli insanlar tarafından ele geçirildiği ve terör örgütüne yardım edildiği şeklinde korkutarak müştekiden acilen banka hesabını boşaltmasını istediği, bunun üzerine bankaya gidip kredi kartından 2500 TL para çeken müşteki, bir müddet sonra tekrar cep telefonundan arayan sanığın bildirdiği Sedat Bulut isimli şahsa ait İş Bankası hesabına havale ettiği, sanığın bu miktarın yetersiz olduğunu söyleyerek müştekinin 2000 TL daha para havale etmesini sağladığı, banka ve işyeri güvenlik kamerası kayıtlarından parayı çekip alışveriş yapanın sanık ... olduğunun kesin olarak tespit edildiği, sanığın da bu konuda tevilli ikrarda bulunduğu, bu suretle dolandırıcılık suçunun işlendiği iddia edilen eylemin, 5237 sayılı TCK'nın 158/1-L maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkın saklı tutulmasına, 18/03/2019 tarihinde oybirliğiyle karar verildi.
