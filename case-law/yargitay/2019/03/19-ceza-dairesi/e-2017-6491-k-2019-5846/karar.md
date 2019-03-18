@@ -1,0 +1,24 @@
+19. Ceza Dairesi 2017/6491 E. , 2019/5846 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5187 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir.
+Ancak;
+5187 sayılı Basın Kanunu'nun "Düzeltme ve cevap" başlıklı 14/1. maddesi;
+"Süreli yayınlarda kişilerin şeref ve haysiyetini ihlâl edici veya kişilerle ilgili gerçeğe aykırı yayım yapılması halinde, bundan zarar gören kişinin yayım tarihinden itibaren iki ay içinde göndereceği suç unsuru içermeyen, üçüncü kişilerin hukuken korunan menfaatlerine aykırı olmayan düzeltme ve cevap yazısını; sorumlu müdür hiçbir düzeltme ve ekleme yapmaksızın, günlük süreli yayınlarda yazıyı aldığı tarihten itibaren en geç üç gün içinde, diğer süreli yayınlarda yazıyı aldığı tarihten itibaren üç günden sonraki ilk nüshada, ilgili yayının yer aldığı sayfa ve sütunlarda, aynı puntolarla ve aynı şekilde yayımlamak zorundadır..."
+"Düzeltme ve cevabın yayımlanmaması" başlıklı 18/1. maddesi;
+"Düzeltme ve cevabın yayımlanmasına ilişkin kesinleşmiş hâkim kararlarına uymayan sorumlu müdür ve sorumlu müdürün bağlı olduğu yetkili onmilyar liradan yüzellimilyar liraya kadar ağır para cezasıyla cezalandırılır. Ağır para cezası, bölgesel süreli yayınlarda yirmimilyar liradan, yaygın süreli yayınlarda ellimilyar liradan az olamaz..."
+"Tebligat" başlıklı 29. maddesi;
+"Süreli yayının yönetim yeri, tebligat işlemleri yönünden, yayın sahibinin ve temsilcisinin, görevi devam ettiği sürece sorumlu müdürün yerleşim yeri sayılır." hükümlerini amirdir.
+Yukarıda yer alan düzenlemelere göre; aleyhine yayım yapıldığı iddiasıyla düzeltme ve cevap talep eden ve mahkemeye başvuracak olan kişinin ve karar veren mahkemelerin, düzeltme ve cevap metnini içeren belgeyi, Kanun'un 14. maddesinde belirtilen her aşamada ve 7201 sayılı Tebligat Kanunu'nda öngörülen usulde muhatap olarak sorumlu müdüre yapması gerekeceği değerlendirilmektedir.
+Nitekim, Yargıtay Ceza Genel Kurulu'nun 20.03.2018 tarihli, 2014/70 E., 2014/70 K. sayılı kararında;
+"...5187 sayılı Kanunun "Tebligat” başlıklı 29. maddesindeki “Süreli yayının yönetim yeri, tebligat işlemleri yönünden, yayın sahibinin ve temsilcisinin, görevi devam ettiği sürece sorumlu müdürün yerleşim yeri sayılır” şeklindeki düzenleme uyarınca düzeltme ve cevap yazısına ilişkin tebligatın, ilgili gazetenin künyesinde belirtilen adreste tebliğ edilmek üzere gönderilmesi gerekmektedir.
+Sorumlu müdüre yüklenen yükümlülük ve cezai sorumluluk gereği düzeltme ve cevap yazısının sorumlu müdüre tebliğ edilmesi gerektiği açıktır. Bununla birlikte, 5187 sayılı Kanunda tebligatın bizzat sorumlu müdüre yapılması gerektiğine, kendisine ulaşılamadığı takdirde başka bir kişiye tebligat yapılamayacağına dair bir hüküm bulunmamakta olup öğretide de tebliğ evrakının sorumlu müdür adına olacak şekilde hazırlanması yeterli görülmektedir. (Kayıhan İçel, s. 221) Dolayısıyla tebligatın sorumlu müdüre yapılması kural olmakla birlikte, muhataba ulaşılamadığı hallerde 7201 sayılı Tebligat Kanununda belirtilen kişilere de tebligat yapılabileceği kabul edilmelidir..." şeklinde sorumlu müdüre yapılacak tebligat işleminin taşıması gereken temel esaslar da belirtilmiştir.
+Temyize konu somut olayda, itirazın reddi kararı üzerine kesinleşen düzeltme ve cevap metninin yayımlanması kararının, karar veren mahkemelerce adı geçen gazetenin sorumlu müdürüne tebliğ edilmesi gerekirken, en son itiraz eden vekiline 05.05.2014 günü tebliğ edilmesi ve suç tarihinin bu tebliğin tarihine göre belirlenmesi karşısında, sorumlu müdüre yapılan geçerli bir tebligat olmadığından suçun unsurlarının oluşmaması nedeniyle sanıkların beraatlerine karar verilmesi gerekirken mahkumiyet hükmü kurulması,
+Kabule göre ise;
+Sanıklar müdafiinin duruşmalarda; suça konu edilen ve istinaf ve temyiz incelemesiden geçmeksizin kesinleşen düzeltme ve cevap metninin yayımlanmasına dair kararın bozulması için kanun yararına bozma yoluna gidildiğini savunmasına rağmen, bu hususta mahkemece hiçbir araştırma yapılmaksızın, suçun sübutuna etki edecek mahiyetteki bu durum bekletici mesele yapılmaksızın mahkumiyet kararı verilmesi,
+Kanuna aykırı ve sanıklar müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, tebliğnameye aykırı olarak HÜKÜMLERİN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine 18.03.2019 tarihinde oy birliğiyle karar verildi.
