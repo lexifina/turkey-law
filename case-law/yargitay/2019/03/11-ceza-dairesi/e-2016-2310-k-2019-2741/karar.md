@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/2310 E. , 2019/2741 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizleme
+HÜKÜM : Beraat
+
+Defter ve belgeleri gizleme suçu yönünden; 213 sayılı VUK’nin 139/2. maddesine göre, incelemenin dairede yapılmasını gerektiren nedenlerden birinin varlığı önceden belirlenmeden, faaliyetini sürdüren mükelleflere defter ve belgelerin ibrazı için yapılan tebligatların hukuken sonuç doğurmadığı ayrıca; bir tehlike suçu olan defter ve belgeleri ibraz etmeme suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve 5 yıllık saklama zorunluluğu bulunan defter ve belgelerin vergi incelemesi için istenmesi ve yetkili kimselere ibraz edilmemesi ile oluşacağı dikkate alınarak; sanığın iş yerinin tebliğ tarihi itibarıyla faal olup olmadığı yönünden dosyada herhangi bir tespit bulunmaması karşısında; gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, defter ve belgelerin istendiği 03.09.2009 tarihi itibarıyla iş yerinin faal olup olmadığının araştırılması, hesapların dairede incelenmesine imkan veren 213 sayılı VUK’nin 139/2. maddesindeki istisnalardan birinin varlığının önceden belirlenip belirlenmediğinin ilgili vergi dairesinden sorulması, varsa buna ilişkin belgenin istenmesi, sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırma ve inceleme ile hüküm kurulması,
+Yasaya aykırı, Cumhuriyet savcısının ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 18.03.2019 tarihinde oy birliğiyle karar verildi.
