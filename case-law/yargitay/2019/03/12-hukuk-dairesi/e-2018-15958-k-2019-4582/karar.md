@@ -1,0 +1,12 @@
+12. Hukuk Dairesi 2018/15958 E. , 2019/4582 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki taraflarca istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından genel haciz yolu ile ilamsız icra takibine başlandığı, örnek 7 numaralı ödeme emrinin tebliği üzerine, borçlunun yasal sürede icra dairesine verdiği dilekçe ile borca kısmen itiraz ettiği, alacaklının kısmi itirazın kaldırılması istemiyle icra mahkemesine başvurduğu, mahkemece takibe dayanak belgenin İİK'nun 68. maddesi anlamında kayıtsız şartsız borç ikrarını içeren belge niteliğinde olmadığı gerekçesi ile istemin reddine karar verildiği ,alacaklının temyiz istemi üzerine kararın dairemizce takip tarihi itibariyle (TL) üzerinden asıl alacak miktarının ve uygulanacak faiz oranının tespiti yönünde bilirkişi incelemesi yapılması gerekçesiyle bozulduğu, bozma ilamına uyan mahkemece bilirkişi raporu doğrultusunda karar verildiği, karara karşı davacının süre tutum dilekçesi ile temyiz isteminde bulunduğu, davalının ise katılma yoluyla temyiz isteminde bulunduğu görülmüştür.
+1-Davacı-alacaklının süre tutum dilekçesiyle temyiz isteminin incelenmesinde;
+... 24. İcra Hukuk Mahkemesi'nin 26/06/2018 tarih ve 2017/416 E. - 2018/563 K. sayılı kararının alacaklı vekili tarafından temyiz edilmesinden sonra yine alacaklı vekilinin 11/03/2019 tarihli dilekçesi ile temyiz isteminden feragat ettiği, yetki belgesinde de feragata ilişkin yetkili kılındığı tespit edilmekle istemin feragat nedeni ile reddine karar vermek gerekmiştir.
+2-Davalı-borçlunun katılma yoluyla temyiz isteminin incelenmesine gelince;
+Katılma yoluyla temyiz hakkı, asıl temyiz talebine sıkı sıkıya bağlı bir hak olup, diğer tarafın verdiği asıl temyiz dilekçesinin, temyizden feragat nedeniyle reddedilmiş olmasından dolayı, borçlunun katılma yoluyla temyiz talebinin reddine karar vermek gerekmiştir.
+SONUÇ: 1-Davacı-alacaklının temyiz isteminin yukarıda (1) nolu bentte belirtildiği üzere feragat nedeniyle (REDDİNE),
+2-Davalı-borçlunun katılma yoluyla temyiz isteminin yukarıda (2) nolu bentte belirtildiği üzere (REDDİNE), ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 18/03/2019 tarihinde oybirliği ile karar verildi.
