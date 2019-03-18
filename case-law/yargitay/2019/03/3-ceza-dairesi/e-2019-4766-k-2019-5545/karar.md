@@ -1,0 +1,8 @@
+3. Ceza Dairesi 2019/4766 E. , 2019/5545 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Sanık ...'in insan öldürme suçundan mahkumiyetine; sanık ...'nin öldürme suçundan derdestlik nedeniyle davanın reddine, 6136 sayılı Kanun'a muhalefet suçundan beraatine dair
+
+Mahalli mahkemece bozma üzerine verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yüksek Yargıtay 1. Ceza Dairesinin 13.02.2019 tarih ve 2018/4927 Esas, 2019/778 Karar sayılı kararı ile Dairemizin görevli olduğundan bahisle görevsizlik kararı verilmiş ise de; Dairemizin 26.10.2017 tarih, 2016/14561 Esas, 2017/13570 Karar sayılı bozma ilamının sanıklardan ... hakkındaki yaralama suçundan kurulan hükme dair olduğu, diğer sanık ... hakkında kurulan hükümler ile ilgili bozma bulunmadığı, sanık ... hakkındaki bozmaya uyularak yapılan yargılama neticesinde verilen karardaki kanuni nitelendirmenin "öldürme" suçu, uygulanan yasa maddelerinin 5237 sayılı TCK'nin 81/1 olmasına, temyizin kapsamına ve tebliğname tarihine göre; mahkemece kurulan hükümlere yönelik temyiz itirazlarının incelenmesi 28.06.2014 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Yasa'nın 31. maddesi ile değişik Yargıtay Kanunu'nun 14. maddesi ve Yargıtay Birinci Başkanlık Kurulunun 21.02.2018 tarihli Resmi Gazete'de yayımlanarak 01.03.2018 tarihinde yürürlüğe giren 09.02.2018 tarih ve 1 sayılı kararı uyarınca Yüksek Yargıtay 1. Ceza Dairesine ait bulunduğundan, Dairemizin GÖREVSİZLİĞİNE, görev uyuşmazlığının çözümlenmesi için dosyanın Yüksek Yargıtay Ceza Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 18.03.2019 gününde oy birliğiyle karar verildi.
