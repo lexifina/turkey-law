@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2018/6056 E. , 2019/5576 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Hükmün açıklanması suretiyle mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanık müdafiinin duruşmalı inceleme talebinin hükmedilen cezaların tür ve süresine göre, koşulları oluşmadığından 1412 sayılı CMUK'un 318. ve 5271 sayılı CMK'nin 299. maddeleri gereğince REDDİNE,
+1) Sanık hakkında 6136 sayılı Kanun'a muhalefet ve ...'ya yönelik kasten yaralama suçlarından kurulan mahkumiyet hükümlerine ilişkin temyiz itirazlarının incelenmesinde;
+Sanığa yüklenen suçların gerektirdiği cezaların kanunda belirtilen türü ve üst sınırlarına göre; dava, 5237 sayılı TCK’nin 66/1-e maddesinde öngörülen 8 yıllık asli zamanaşımı süresine tabi bulunmakla, ilk mahkumiyet kararının verildiği 11.10.2006 tarihi ile temyize konu hükümlerin verildiği 15.06.2017 tarihi arasındaki süreden, hükmün açıklanmasının geri bırakılması kararının kesinleştiği 21.01.2013 tarihi ile denetim süresi içinde işlenen ikinci suçun tarihi olan 04.01.2014 tarihleri arasındaki durma süresi de çıkartılınca 8 yıllık asli dava zamanaşımı süresinin gerçekleştiği gözetilmeksizin, sanık hakkındaki kamu davalarının zamanaşımı nedeniyle düşürülmesi yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin bu sebepten dolayı 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA ve gerçekleşen zamanaşımı nedeniyle sanık hakkında açılan kamu davalarının 5271 sayılı CMK'nin 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE,
+2) Sanık hakkında mağdur ...'e yönelik kasten yaralama suçundan kurulan mahkumiyet hükmüne ilişkin temyiz itirazlarının incelenmesinde;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+a) 5237 sayılı TCK'nin 87/3. maddesindeki, kasten yaralamanın vücutta kemik kırılmasına veya çıkığına neden olması halinde, TCK'nin 86/1. maddesine göre belirlenen cezanın, kırık veya çıkığın hayat fonksiyonlarındaki etkisine göre yarısına kadar artırılacağına dair düzenleme karşısında; mağdurdaki kırığın hayat fonksiyonlarına etkisinin ağır (5.) derece olarak belirlendiği dikkate alındığında, sanığın TCK'nin 86/1, 86/3-e maddeleri uyarınca belirlenen cezasından, TCK'nin 87/3. maddesi gereğince en fazla (1/2) oranında artırım uygulanabileceği gözetilmeksizin, yazılı şekilde (5/6) oranında artırım uygulanması suretiyle sanık hakkında fazla ceza tayini,
+b) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 18.03.2019 gününde oy birliğiyle karar verildi.
