@@ -1,0 +1,13 @@
+17. Ceza Dairesi 2019/253 E. , 2019/3489 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+TEBLİĞNAMEDEKİ İSTEK : Bozma
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle,başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Sanık hakkında, 5271 sayılı CMK'nun 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına dair .... 1. Asliye Ceza Mahkemesi'nin 04/11/2009 tarih, 2007/329 Esas ve 2009/868 Karar sayılı ilamının 18/12/2009 tarihinde kesinleştiği, mahkemece ihbara konu olarak alınan.... Ağır Ceza Mahkemesi'nin 09/07/2013 tarih, 2012/138 Esas ve 2013/239 Karar sayılı ilamı ile 5237 sayılı TCK'nun 157. maddesi uyarınca dolandırıcılık suçundan verilen cezanın kesinleştiği ancak hükümden sonra 02/12/2016 tarihinde 29906 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nun 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bendler arasında yer alan ve 5237 sayılı TCK'nun 157. maddesinde tanımı yapılan dolandırıcılık suçunun uzlaşma kapsamına alınması nedeniyle, 5237 sayılı TCK'nun 7/2. maddesi uyarınca; ''Suçun işlendiği zaman yürürlükte bulunan kanun ile sonradan yürürlüğe giren kanunların hükümleri farklı ise, failin lehine olan kanun uygulanır ve infaz olunur.'' hükmü de gözetilerek 6763 sayılı Kanunun 35. maddesi ile değişik CMK'nun 254. maddesi uyarınca aynı kanunun 253. maddesinde belirtilen esas ve usûle göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Kabule ve uygulamaya göre de;
+2-Anayasa'nın 141 ve 5271 sayılı CMK'nun 34, 230 ve 289 maddeleri uyarınca mahkeme kararlarının denetimine imkan verecek şekilde açık ve gerekçeli olması, gerekçe bölümünde mevcut delillerin tartışılması, değerlendirilmesi, reddedilen veya kanıtlama yönünden üstün tutulan delillerin neler olduğu ve nedenlerinin gösterilmesi, delillerle sonuç arasında bağ kurulması, bir başka deyişle eldeki delillerle neden bu sonuca varıldığının anlatılması gerektiği, tüm bunların ışığında ulaşılan kanaat, sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddesi ve CMK’nun 230 maddesinde belirtilen diğer unsurların bulunması gerektiği gözetilmeden gerekçesiz yazılı şekilde karar verilmesi,
+
+Bozmayı gerektirmiş, sanık ...’in temyiz nedeni bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 18.03.2019 tarihinde oybirliğiyle karar verildi.
