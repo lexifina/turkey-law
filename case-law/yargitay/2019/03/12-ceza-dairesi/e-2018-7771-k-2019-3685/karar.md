@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/7771 E. , 2019/3685 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma
+Hüküm : CMK’nın 231/11. maddesi gereğince açıklan; TCK’nın 179/3-2, 62, 50/3, 50/1-a, 52/2-4 maddeleri gereğince mahkumiyet
+
+Trafik güvenliğini tehlikeye sokma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/73-2, 62, 50/3, 50/1-a, 52/2-4 maddeleri gereğince 500 TL adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Silivri 1. Sulh Ceza Mahkemesinin 16.05.2014 tarihli ve 2014/72esas, 2014/490 karar sayılı kararının 26.05.2014 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 05.09.2015 tarihinde TCK'nın 179/3-2. maddesinde tanımlanan trafik güvenliğini tehlikeye sokma suçunu işlediği ve Çatalca Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 08.12.2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Silivri 4. Asliye Ceza Mahkemesinin 03.05.2016 tarihli ve 2016/79 Esas, 2016/336 Karar sayılı kararını kapsayan dosya incelendi.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, lehine olan kanun hükümlerinin uygulanmadığına, verilen kararın usul ve yasaya aykırı olduğuna yönelik temyiz itirazlarının reddiyle hükmün isteme uygun olarak ONANMASINA, 18/03/2019 tarihinde oy birliğiyle karar verildi.
