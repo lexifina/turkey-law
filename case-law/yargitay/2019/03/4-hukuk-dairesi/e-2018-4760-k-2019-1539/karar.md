@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2018/4760 E. , 2019/1539 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Asıl ve birleşen dava davacısı Bayındırlık ve İskan Bakanlığı (Karayoları Genel Müdürlüğü) vekili Avukat ... tarafından, asıl ve birleşen dava davalıları ... ve diğerleri aleyhine 30/05/2007 ve 25/07/2011 gününde verilen dilekçeler ile hırsızlık nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; asıl davanın kısmen kabulüne, birleşen davanın derderstlik nedeniyle usulden reddine dair verilen 13/07/2018 günlü kararın Yargıtayca incelenmesi davacı vekili ile davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan davacı vekilinin temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1) Davalı ...’nun temyiz itirazları yönünden;
+Dava, hırsızlık eylemi nedeniyle maddi tazminat istemine ilişkindir. Mahkemece asıl davanın kısmen kabulüne, birleşen davanın derdestlik nedeniyle usluden reddine karar verilmiş; hüküm, davacı vekili ile davalı ... tarafından temyiz edilmiştir.
+İlam, temyiz eden davalı ...’na 31/08/2018 tarihinde, davacının temyiz dilekçesi ise 12/09/2018 tarihinde tebliğ edilmiş, davalı ... vekili tarafından temyiz dilekçesi ise 19/10/2018 tarihinde verilmiştir. Davacının temyiz dilekçesinin davalı ...’e tebliğ tarihi ile temyiz edildiği gün gözetildiğinde, davalı ... vekili HUMK’nun 432/1 maddesinde yazılı onbeş gülük ve 427/4 ve 433/2. maddelerinde belirlenen on günlük süreleri geçirdikten sonra temyiz ettiğine göre temyiz isteminin reddine karar vermek gerekmiştir.
+2) Davacı vekilinin temyiz itirazları yönünden ise;
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazları reddedilmelidir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... vekilinin temyiz isteminin reddine, davacı vekilinin temyiz itirazları bakımından (2) nolu bentte gösterilen nedenlerle reddi ile kararın ONANMASINA ve temyiz eden davalıdan peşin alınan harcın istek halinde geri verilmesine 18/03/2019 gününde oy birliğiyle karar verildi.
