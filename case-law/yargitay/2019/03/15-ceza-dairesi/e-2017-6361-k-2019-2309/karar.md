@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/6361 E. , 2019/2309 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 51, 52/2-4 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılanın yanında satış sorumlusu olarak çalışırken müşterilerden değişik zamanlarda tahsil ettiği 5.460 TL parayı uhdesinde tutmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sair temyiz itirazlarının reddine, ancak;
+a- Sanığın, 5237 sayılı TCK'nın 43/1 maddesi kapsamında, aynı suç işleme kararıyla Kanun'un aynı hükmünü değişik zamanlarda birden fazla kez ihlal ederek haksız menfaat temin etmiş olması karşısında, sanık hakkında zincirleme suç hükümlerinin uygulanmayarak eksik ceza tayin edilmesi,
+b- Kasıtlı suçtan hapis cezasına mahkûmiyetin kanuni sonucu olan 5237 sayılı TCK’nın 53/1, a, b ve d fıkralarında yazılı hak yoksunluğuna karar verilmesi gerektiğinin gözetilmemesi,
+c-5237 sayılı TCK'nın 52/1. maddesine göre, adli para cezasının, beş günden az ve kanunda aksine hüküm bulunmayan hallerde yedi yüz otuz günden fazla olmamak üzere belirlenen tam gün sayısının, bir gün karşılığı olarak takdir edilen miktar ile çarpılması suretiyle hesaplanan paranın hükümlü tarafından Devlet hazinesine ödenmesinden ibaret olduğu, sonuç gün sayısı ile bir gün karşılığının, aynı Kanun'un 52. maddesi uyarınca, 20-100 TL arasında gerekçesi gösterilerek takdir olunacak miktarla çarpılması neticesinde sonuç adli para cezası belirleneceği, somut olayda,sanığın, işçi olarak çalıştığını ve aylık gelirinin 1.000 TL olduğunu belirtmesi karşısında, sanığın sosyal ve ekonomik durumu ile hakkaniyet ve nesafet ile orantılılık ilkeleri de gözetilerek bir miktar belirlenmesi gerektiği gözetilmeden, gün para cezasının, aynı Kanun'un 52. maddesi gereğince adli para cezasına çevrilmesi sırasında, sanığın şahsi ve sosyal durumuna uygun olmayan gerekçeyle, en üst hadden uygulama yapılarak fazla ceza tayini,
+d-5237 sayılı TCK’nın 51/4, 5, 6. maddesi gereğince, cezası ertelenen ve hakkında denetim süresi belirlenen sanığa uzman kişi görevlendirilip görevlendirilmeyeceği hususunda bir karar verilmesi gerektiği gözetilmeden, infazda tereddüt oluşturacak şekilde hüküm kurulması,
+Kanuna aykırı olup, O yer Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 18/03/2019 tarihinde oybirliğiyle karar verildi.
