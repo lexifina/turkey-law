@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2019/340 E. , 2019/1716 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, Hırsızlık
+HÜKÜM : Sanıklar ... ve ... hakkında İstinaf başvurusunun düzeltilerek esastan reddine,
+Sanıklar ... ve ... hakkında ise İstinaf başvurusunun esastan reddine
+
+... 2. Ağır Ceza Mahkemesinin 29.06.2018 günlü, 2017/288 Esas, 2018/493 Karar sayılı ilamı ile sanıklar ..., ... ve ... hakkında nitelikli yağma, sanık ... hakkında gece vakti hırsızlık suçundan verilen mahkumiyet hükümlerine karşı, sanıklar savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 04/10/2018 gün ve 2018/2900 Esas, 2018/1693 Karar sayılı sanıklar ... ve ... hakkında "Düzeltilerek İstinaf başvurusunun esastan red"; sanıklar ... ve ... hakkında ise "İstinaf başvurusunun esastan red" kararına karşı sanıklar ..., ..., ... ve ... savunmanlarınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ..., ..., ... ve ... hakkında kurulan hükümlerin usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar ..., ..., ... ve ... savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Erzurum Bölge Adliye Mahkemesi 4. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 04.10.2018 gün ve 2018/2900 Esas, 2018/1693 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 18.03.2019 tarihinde oy birliğiyle karar verildi.
