@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/1865 E. , 2019/3227 K.
+
+"İçtihat Metni"Kaçakçılıkla Mücadele Kanununa muhalefet ve muhafaza görevini kötüye kullanma suçlarından sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İzmir 1. Asliye Ceza Mahkemesiyle Afyonkarahisar 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve İzmir 1. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Afyonkarahisar 1. Asliye Ceza Mahkemesinin 07/05/2018 gün ve 2018/277 E. 2018/393 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 18/03/2019 tarihinde oy birliğiyle karar verildi.
