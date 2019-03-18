@@ -1,0 +1,19 @@
+19. Hukuk Dairesi 2019/861 E. , 2019/1757 K.
+
+"İçtihat Metni"19. HUKUK DAİRESİ
+
+Davacı ... vek. Av. ... ile davalı ... vek. Av. ... aralarındaki menfi tespit davası hakkında Bursa 6. Asliye Hukuk Mahkemesi'nce verilen 13/04/2018 gün ve 2018/429 E. - 2018/344 K. sayılı kararın istinaf edilmesi üzerine Bursa Bölge Adliye Mahkemesi 5. Hukuk Dairesi'nden verilen 19/12/2018 gün ve 2018/1125 E. - 2018/1143 K. sayılı hükmün davalı vekili tarafından temyiz edilmesi nedeniyle dosya incelendi, gereği konuşuldu.
+
+- KARAR -
+
+Dava, bonodan dolayı menfi tespit davasıdır.
+Davalı vekili görev itirazında bulunmuştur. Yerel mahkemece davaya bakma görevinin Asliye Ticaret Mahkemesi'ne ait olduğu gerekçesiyle görevsizlik kararı verilmiş bu karara karşı davalı vekilince istinaf yoluna başvurulmuştur.
+Bölge Adliye Mahkemesi'nce istinaf talebinin reddine karar verilmiş bu karara karşı davalı vekilince temyiz başvurusunda bulunulmuştur.
+HMK’nun 353/1-a-3 maddesi gereğince, “Mahkemenin görevli ve yetkili olmasına rağmen görevsizlik veya yetkisizlik kararı vermiş olması veya mahkemenin görevli ya da yetkili olmamasına rağmen davaya bakmış bulunması…” hallerinde Bölge Adliye Mahkemesi esası incelemeden kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye veya kendi yargı çevresi içinde uygun göreceği başka bir yer mahkemesine ya da görevli ve yetkili mahkemeye gönderilmesine duruşma yapmadan kesin olarak karar verir.
+HMK’nun 362/1-c maddesi gereğince, Bölge Adliye Mahkemeleri’nin “Yargı çevresi içinde bulunan ilk derece mahkemeleri arasındaki yetki ve görev uyuşmazlıklarını çözmek için verilen kararlar ile merci tayinine ilişkin kararlar.” hakkında temyiz yoluna başvurulamaz.
+HMK sisteminde, yukarıda belirtilen maddelerle; ilk derece mahkemesinin görevli veya yetkili olmasına rağmen görevsizlik veya yetkisizlik kararı vermesi veya görevli veya yetkili olmadığı halde işin esasına girmesi halleri ile birinci mahkemenin görevsizlik veya yetkisizlik kararının istinaf edilmeden kesinleşmesi ancak ikinci mahkemece verilen görevsizlik veya yetkisizlik kararının istinaf edilmesi halinde bu başvuru sonucu verilen veya her iki mahkemenin de görevsizlik veya yetkisizlik kararlarının istinaf edilmeden kesinleşmiş olması halinde merci tayini için verilen Bölge Adliye Mahkemesi kararlarının kesin olduğu ve temyiz edilemeyeceği düzenlenmiştir.
+Ancak yargılama süreçlerinde görev ve yetki çekişmelerinde ihtimaller bunlardan ibaret değildir.
+İlk derece mahkemesince verilen görevsizlik veya yetkisizlik kararının Bölge Adliye Mahkemesi’nce benimsenerek bu karara karşı başvurulan istinaf talebinin reddedilmesi halinde veya ilk derece mahkemesince verilen görevsizlik veya yetkisizlik kararına karşı başvurulan istinaf talebinin Bölge Adliye Mahkemesi’nce kabul edilerek ilk derece mahkemesinin kararı kaldırılıp ilk derece mahkemesi kararında belirtilen mahkemeden başka bir mahkemenin görevli veya başka bir yer mahkemesinin yetkili olduğuna karar verilmesi halinde; Bölge Adliye Mahkemesi’nin bu tür kararlarına karşı temyiz yoluna başvurulup başvurulamayacağı diğer bir değişle bu kararların kesin olup olmadığı hususunda HMK’da bir düzenleme bulunmamaktadır.
+Bu durumda ilk bakışta, bir lafzi bir engel bulunmadığı için bu kararlara karşı temyiz yolunun açık olduğu düşünülebilir ise de bu kabul HMK’nun sistematiğine ve mantığına aykırı olacaktır. Zira bu sistemin mantığına göre görev ve yetki ihtilafları istinaf aşamasında kesinleşmelidir.
+Bu itibarla Dairemizce bu kararların ve somut olayda temyize konu Bölge Adliye Mahkemesi kararının kesin olduğu kanaatine varılmakla temyiz talebinin bu nedenle reddine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle itiraz eden davalı vekilinin temyiz isteminin REDDİNE, peşin harcın istek halinde temyiz eden davalıya iadesine, 18/03/2019 gününde oybirliğiyle karar verildi.
