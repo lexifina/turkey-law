@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2016/11844 E. , 2019/2714 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Beraat
+
+... Vergi Dairesinin ... sicil numaralı mükellefi olan sanığın, 2012 takvim yılında sahte fatura düzenlediği iddiasıyla açılan kamu davasında; sanığın savunmasında, borçlarından dolayı iş yeri ile ilgilenmediği, faturaların birlikte çalışmış olduğu ... tarafından düzenlendiğini, fatura içeriklerinin gerçek olup olmadığını bilmediğini, ... Gıda Ltd.Şti. ile Yunus Kala’yı tanımadığını, bu kişilere herhangi bir mal ya da hizmet de satmadığını söylemesi nedeniyle, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+1- 2012 takvim yılına ait faturaların, kullanan mükelleflerden ve bağlı bulunduğu vergi dairesinden araştırılarak dosyaya getirtilmesi, faturaların ve adli emanette bulunan dip koçanlarının sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını ...’ye ait olduğunu söylemesi halinde; ...’nin açık kimlik ve adres bilgileri ... İcra Dairesinin 2007/4054 Esas sayılı dosyası yeniden incelenerek ve gerekirse kolluk marifetiyle araştırılarak tespit edilip, bu kişinin CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenilmesi, faturalar gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması,
+2- ...de faturalardaki yazı ve imzaların kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya bu kişiye ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+3- Faturalardaki yazı ve imzaların, ...’ye ait olduğunun belirlenmesi halinde, bu kişi hakkında suç duyurusunda bulunulması ve dava açıldığı taktirde bu dava ile birleştirilmesi,
+4- Faturalardaki yazı ve imzaların sanığa ya da belirtilen kişiye ait olmadığının anlaşılması halinde ise; faturaları kullanan ve aynı zamanda... Gıda Ltd.Şti.’nin de yüzde elli ortağı olduğu vergi tekniği raporunda belirtilen...’nın, CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenmesi; kendisinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldığının, sanığı tanıyıp tanımadığının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 18.03.2019 tarihinde oy birliğiyle karar verildi.
