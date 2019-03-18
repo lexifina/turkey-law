@@ -1,0 +1,19 @@
+14. Hukuk Dairesi 2016/16216 E. , 2019/2425 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalılar aleyhine 25.05.2015 gününde verilen dilekçe ile elbirliği mülkiyetinin paylı mülkiyete çevrilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 04.02.2016 günlü hükmün Yargıtayca incelenmesi davalı ... vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, elbirliği mülkiyetin paylı mülkiyete çevrilmesi isteğine ilişkindir.
+Davacı vekili, tarafların müşterek murisi ...'nun ... İli, Merkez İlçesi 100 ada 16 parsel sayılı taşınmazdaki payının elbirliği mülkiyetinin müşterek mülkiyete çevrilmesine karar verilmesini istemiştir.
+Davalı ... vekili, davanın reddini savunmuştur.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Hükmü, davalı ... vekili temyiz etmiştir.
+1-Yapılan yargılamaya, toplanan delillere ve dosya kapsamına göre davalı ... vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
+2-TMK’nin 644. maddesi gereğince bir mirasçı, terekeye dahil malların tamamı veya bir kısmı üzerindeki elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesi isteminde bulunduğu takdirde sulh hakimi, diğer mirasçılara çağrıda bulunarak belirleyeceği süre içinde varsa itirazlarını bildirmeye davet eder.
+Elbirliği mülkiyetinin devamını haklı kılacak bir itiraz ileri sürülmediği veya mirasçılardan biri belirlenen süre içinde paylaşma davası açmadığı takdirde, istem konusu mal üzerindeki elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesine karar verilir.
+Mirasçılara gönderilecek davetiyede "Belirlenen süre içinde elbirliği mülkiyetinin devamını haklı kılacak bir itiraz ileri sürülmediği veya paylaşma davası açılmadığı takdirde istem konusu mal üzerindeki elbirliği mülkiyetinin paylı mülkiyete dönüştürülmesine karar verileceğinin" bildirilmesi zorunludur.
+Bu tür davalarda mirasçılık belgesine atıf yapılmakla yetinilmemeli; hüküm sonucunda infazda tereddüte neden olunmayacak şekilde elbirliği halindeki mülkiyetin veya payın mirasçılık belgesindeki paylar oranında paylı mülkiyete çevrilmesine karar verilmelidir.
+Dava TMK'nin 644. maddesi uyarınca elbirliği mülkiyetinin paylı mülkiyete çevrilmesine ilişkin olup, hüküm sonucunda infazda tereddüte neden olunmayacak şekilde elbirliği halindeki mülkiyetin veya payın mirasçılık belgesindeki paylar oranında paylı mülkiyete çevrilmesine karar verilmesi gerekirken, mahkemece dava konusu taşınmaz üzerindeki elbirliği mülkiyetinin 22.10.2015 tarihli bilirkişi raporu dikkate alınarak paylı mülkiyete çevrilmesine, 22.10.2015 tarihli bilirkişi raporunun karar ekinde sayılmasına şeklinde karar verilmesi doğru görülmemiş ise de bu husus kararın bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden HUMK'nun 438/7. maddesi uyarınca hüküm sonucunun aşağıdaki şekilde düzeltilerek onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle; davalı ... vekilinin diğer temyiz itirazlarının reddine, 2. bent uyarınca hüküm fıkrasının 1. paragrafının çıkarılarak yerine "Davanın kabulü ile ... İli, Merkez İlçesi, Piriçelebi Mahallesi 100 ada, 16 parsel sayılı taşınmazda 3/6 pay sahibi ...'nun bu payının ... 2. Sulh Hukuk Mahkemesinin 2012/1485 Esas, 2012/1234 Karar sayılı mirasçılık belgesi ve tapu kaydındaki paylar dikkate alınmak suretiyle; ...'nun 2/16, ...'nun 3/16, ...'nun 3/16 pay olmak üzere elbirliği halindeki mülkiyetin paylı mülkiyete çevrilmesine" sözcük ve rakamlarının yazılmasına, hükmün HUMK'nun 438/7. maddesi gereğince DEĞİŞTİRİLMİŞ ve DÜZELTİLMİŞ bu şekliyle ONANMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, 18.03.2019 tarihinde oybirliği ile karar verildi.
