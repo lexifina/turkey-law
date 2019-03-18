@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/15397 E. , 2019/2476 K.
+
+"İçtihat Metni"
+1-... Proje Mimarlık İnşaat Madencilik Gıda Turizm San. ve Tic. Ltd. Şti. adına Av. ... 2-... Proje İnşaat Madencilik Mimarlık Gıda Turizm San. ve Tic. Ltd. Şti. adına Av. ... ile Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... aralarındaki dava hakkında ... 1. Asliye Hukuk (İş) Mahkemesi'nden verilen 26.05.2016 günlü ve 2015/76 E. - 2016/516 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Birleşen dava dosyası, fiilen çalışması tespit edilen çalışanların Kurum müfettişi tarafından alınan beyanları, 16.10.2014 tarih 14.116.501 sayılı Kurum yazısının dosya kapsamında olmadığı anlaşılmakla; fiilen çalışması tespit edilen çalışanların Kurum müfettişi tarafından alınan beyanları, 16.10.2014 tarih 14.116.501 sayılı Kurum yazısının ve resen prim tahakkuk dayanağı tüm bilgi ve belgelerin temin edilerek gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 18.03.2019 gününde oybirliğiyle karar verildi.
