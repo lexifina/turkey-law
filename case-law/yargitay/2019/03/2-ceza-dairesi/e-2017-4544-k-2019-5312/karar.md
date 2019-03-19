@@ -1,0 +1,13 @@
+2. Ceza Dairesi 2017/4544 E. , 2019/5312 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+O yer Cumhuriyet savcısının temyiz dilekçesinin kapsamına göre temyiz isteminin sanık hakkında hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik olduğu belirlenerek yapılan incelemede;
+5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+1-Olay tarihinde, sanığın müştekiye ait konuta girerek içeriden müştekinin 2 adet yarım altınını çaldığı olayda; 6545 sayılı Yasa'nın 104. maddesi uyarınca Kanun'un yayımı tarihinde yürürlüğe gireceğinin belirtildiği, 6545 sayılı Yasa'nın 62. maddesi ile değişik TCK'nın 142/2-h maddesinin 28.06.2014 tarihli Resmi Gazete'de yayınlanarak yürürlüğe girdiği ve suç tarihinin 11/05/2012 olduğunun anlaşılması karşısında; sanığın eyleminin suç tarihinde yürürlükte bulunan ve daha lehe olan TCK'nın 142/1-b maddesine uyduğu ve 6545 sayılı Yasa ile yapılan değişiklikten önceki TCK'nın 142/1-b maddesi ile hüküm kurulması gerektiği gözetilmeden suç tarihinde yürürlükte olmayan ve sanığın aleyhine olan TCK'nın 142/2-h maddesi ile hüküm kurulmak suretiyle sanığa fazla ceza tayini,
+
+2- Sanığın adli sicil kaydında yer alan .... Asliye Ceza Mahkemesinin 2012/534 Esas 2013/316 Karar sayılı 20/06/2013 tarihli ilamına konu hırsızlık suçundan aldığı mahkumiyet hükmü tekerrüre esas alınarak, sanık hakkında TCK'nın 58. maddesi uygulanmış ise de; 02/12/2016 tarihinde yürürlüğe giren 6763 sayılı Yasa'nın 34.maddesi ile değişik 5271 sayılı CMK'nın 253.maddesi ile uzlaştırma hükümleri yeniden düzenlenmiş olup, sanığın eylemine uyan TCK'nın 141/1. maddesinde düzenlenen hırsızlık suçunun uzlaşma kapsamına alındığı, sanığın adli sicil kaydında tekerrüre esas olabilecek .... Asliye Ceza Mahkemesinin 2012/335 Esas 2013/134 Karar sayılı ilamının da TCK’nın 141/1.maddesinde yazılı hırsızlık suçuna ilişkin olduğu ve başkaca tekerrüre esas sabıkası bulunmadığı nazara alındığında, öncelikle tekerrüre esas alınan ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre tekerrür hükümlerinin uygulanması gerekip gerekmediğinin değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebeplerden dolayı hükmün BOZULMASINA, 19.03.2019 gününde oybirliğiyle karar verildi.
