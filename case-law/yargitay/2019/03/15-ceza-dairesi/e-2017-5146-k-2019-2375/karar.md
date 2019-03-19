@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/5146 E. , 2019/2375 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanık hakkında verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın protez ustası olduğu, katılanın da medikal tıbbi protez alanında iş yeri bulunduğu, olay öncesinde sanık ile katılanın bir sözleşme olmaksızın yapılan işlerden elde edilen karı paylaşma konusunda anlaşıp ortak olarak birlikte çalışmaya başladıkları, bu ortaklık kapsamında katılanın protez yapım aletlerini sanığın işyerine taşıdığı, bir müddet bu şekilde çalıştıktan sonra aralarının bozulduğu ve katılanın ortaklığı bitirmek istediği, akabinde ortak olarak çalıştıkları sanığa ait iş yerinden malzemelerini almak istediği ancak sanığın malzemeleri vermek istemeyerek mal edindiği iddia olunan olayda; taraflar arasında bir "hizmet" ilişkisinin bulunmaması, aralarındaki mevzunun adi ortaklığın son bulmasının ardından dükkandaki malların iadesine yönelik olduğu keza bu konuda da taraflar arasında aralarındaki hukuk davaları ile konunun çözüme ulaştığı, bu kapsamda sanığın TCK kapsamında herhangi bir suç teşkil eden eyleminin bulunmadığı, aralarındaki hususun hukuki ihtilaf konusu teşkil ettiği anlaşılmakla, eylemin TCK 155/1. maddesi kapsamına girdiği ve bu konuda şikayetin süresinde yapılıp yapılmadığının araştırılması gerektiğinden bahisle bozma talep eden tebliğnamedeki düşünceye iştirak edilmemiş, sanığın beraatine dair mahkemenin kabulünde isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçun yasal unsurları oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle, sanığın beraatine ilişkin hükmün ONANMASINA, 19/03/2019 tarihinde oybirliğiyle karar verildi.
