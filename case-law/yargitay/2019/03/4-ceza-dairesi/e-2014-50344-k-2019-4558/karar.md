@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2014/50344 E. , 2019/4558 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre,
+1-Açıklanmasına karar verilecek yeni hükmün Yargıtay incelemesine tabi olacak ve kesinleşmesi halinde infaza verilecek hüküm olacağı bu nedenle kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eyleminin ve yüklenen suçun unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması gerekirken, açıklanan ilkelere uyulmadan, Anayasanın 141/3 ve 5271 sayılı CMK'nın 34, 230, 232, 289/1-g (1412 sayılı CMUK'nın 308/7.) maddelerine aykırı davranılarak gerekçesiz hüküm kurulması,
+2-Kabule göre de;
+a-5271 sayılı Kanun’un 231/11. maddesinde yer alan “Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkumiyet hükmü kurabilir.” şeklindeki hüküm gereğince, cezanın bir kısmının infaz edilmesine karar verilebilmesi için, sanığın kendisine yüklenen yükümlülüklerini yerine getirmemesi gerektiği gözetilmeden, mahkemece kendisine herhangi bir yükümlülük yüklenmeyen ve denetim süresi içerisinde kasten yeni bir suç işlediği anlaşılan sanık hakkındaki hükmün ilk şekliyle aynen açıklanması gerektiği gözetilmeyerek, “CMK 231/11.maddesinin ikinci hükmü uyarınca sanığa verilen cezanın takdiren yarısına kadar olan kısmının infaz edilmesine” şeklinde karar verilmesi,
+b-Anayasa Mahkemesi'nin karar tarihinden sonra 24.11.2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 Esas, 2015/85 Karar sayılı TCK'nin 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının gözetilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş ve sanık ...’ün temyiz nedenleri yerinde görüldüğünden, HÜKMÜN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 1412 sayılı CMUK'un 326/son. maddesi gereği sanığın ceza süresi yönünden kazanılmış hakkının gözetilmesine, 19/03/2019 tarihinde oybirliğiyle karar verildi.
