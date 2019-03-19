@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/1301 E. , 2019/3877 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 09.04.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1., 15/1. maddeleri ve fıkraları uyarınca mahkumiyetine dair; ÇİVRİL Asliye Ceza Mahkemesinin 13.09.2018 gün ve 2018/450 esas, 2018/800 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Ruhsatsız tabancanın sanık ...'a ait olduğuna ilişkin her türlü şüpheden uzak, kesin ve inandırıcı delil bulunmadığından sanığın beraati yerine yazılı şekilde mahkumiyetine karar verilmesi,
+Kabul ve uygulamaya göre de;
+1- Suça konu tabanca ve kamanın 6136 sayılı Yasa kapsamında yasak niteliği haiz olup olmadığının tespiti hususunda Adli Tıp Kurumu, Emniyet Kriminal veya Jandarma Kriminal Laboratuvar Müdürlüğü'nden alınacak rapor ile kesin olarak saptandıktan sonra sanığın hukuki durumunun tayin ve takdiri gerektiğinin gözetilmemesi,
+2- Ruhsatsız tabanca ve kama ele geçirilen sanık hakkında, 5237 sayılı TCK.nun 44. maddesinde düzenlenen fikri içtima kuralı uyarınca, en ağır cezayı gerektiren fiilden hüküm kurulması, buna göre de, sadece 6136 sayılı Kanunun 13/1. madde ve fıkrasında tanımlanan temel cezanın alt sınırdan uzaklaşılmak suretiyle tayini gerektiği gözetilmeden, ayrıca aynı Yasanın 15/1 madde ve fıkrası uyarınca yasak niteliği haiz bıçak taşımak suçundan da hüküm kurulması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nun 321. maddesi uyarınca BOZULMASINA, 19.03.2019 gününde oybirliğiyle karar verildi.
