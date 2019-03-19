@@ -1,0 +1,11 @@
+4. Ceza Dairesi 2014/50757 E. , 2019/4563 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜMLER : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, tehdit suçunun, uzlaşma kapsamında olmayan temyiz dışı altsoya karşı kasten yaralama suçu ile birlikte işlendiği belirlenerek ve sanıkların olay günü konuşmak üzere mağdur ...'e ait ikamete gittikleri, konuşmaya başlayan taraflar arasında ani çıkıp gelişen olayda sınakların birlikte mağdur ...'ı tehdit etmeye yönelik irade birliği içinde eylemi gerçekleştirdiğinden söz edilemeyeceğinden tebliğnamedeki görüşye iştirak edilmeyerek yapılan incelemede;
+Tehdit fiili, kişinin ruh dinginliğini bozan, iç huzurunu, bilinç ve irade özgürlüğünü ihlal eden bir olgudur. Fiilin mağdur üzerinde ciddi bir korku yaratabilmesi açısından sonuç almaya objektif olarak elverişli, yeterli ve uygun olması gerekir. Ayrıca tehdidin somut olayda muhatap üzerinde etkili olması şart değildir. Bu nedenle mağdurun korkup korkmadığının araştırılması gerekmez. Tehdit suçunun manevi öğesi genel kasttan ibaret olup suçun yasal tanımındaki unsurlarının bilerek ve istenerek işlenmesini ifade eder. Olayda tasarlamanın varlığı aranmadığı gibi, saikin de önemi yoktur.
+Bu açıklamalar doğrultusunda; olay günü sanıkların, mağdur ...’ı öldürmekle tehdit ettiklerinin iddia edilmesi ve mağdurun da, sanıkların kendisine “ seni keseriz, öldürürüz” dediğini beyan etmesi karşısında, söylenen sözlerin objektif olarak elverişli ve yeterli olması nedeniyle eylemin TCK'nın 106/1-1. cümlesinde düzenlenen tehdit suçunu oluşturduğu gözetilmeden, yerinde olmayan gerekçeyle beraat kararı verilmesi,Kanuna aykırı ve o yer Cumhuriyet savcısının temyiz nedenleri yerinde görüldüğünden, başkaca yönleri incelenmeksizin HÜKÜMLERİN BOZULMASINA, yargılamanın CMK'nın 7. maddesi de gözetilerek sürdürülüp sonuçlandırılmak üzere dosyanın 1412 sayılı CMUK'nın 323. maddesi uyarınca görevli o yer Asliye Ceza Mahkemesine gönderilmesine 19/03/2019 tarihinde oybirliğiyle karar verildi.
