@@ -1,0 +1,23 @@
+4. Ceza Dairesi 2014/49230 E. , 2019/4679 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, kasten yaralama, hakaret
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1) Sanığa yükletilen kasten yaralama ve silahla tehdit eylemleriyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemlerin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemlerin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tiplerine uyduğu,
+Cezaların kanuni bağlamda uygulandığı,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükümleri etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+Sanığın adli sicil kaydında tekerrüre esas başka ilamları bulunmasına karşın, kesin nitelikteki adli para cezası içeren ilamın TCK'nın 58. maddesi uyarınca tekerrüre esas alınması,
+Kanuna aykırı ve sanık ...'un temyiz iddiaları yerinde görüldüğünden, hükümlerin bu nedenle BOZULMASINA, 5320 sayılı Kanunun 8/1. madde ve fıkrası aracılığıyla 1412 sayılı CMUK’nın 322. maddesi uyarınca bu aykırılık, yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte bulunduğundan, temyiz edilen kararların açıklanan noktalarının; tekerrür uygulamalarına ilişkin kısmın karardan çıkarılarak yerine “Sanığın adli sicil kaydında yer alan İncesu Asliye Ceza Mahkemesinin 2012/2006 tarihli ve 2006/12 Esas, 2006/53 Karar sayılı ilamı ile kasten yaralama suçundan verilen 6 ay hapis cezasından dolayı mükerrir olduğu anlaşıldığından, TCK’nın 58. maddesi uyarınca cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine, cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına ve 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın aleyhine değiştirmeme ilkesi gözetilerek, 5275 sayılı Kanunun 108/2. maddesi uyarınca koşullu salıverme süresine eklenecek miktarın Kayseri 1. Sulh Ceza Mahkemesinin 2005/751 esas, 2007/969 sayılı kararına konu hükümlülüğün esas alınarak belirlenmesine” ibaresinin eklenmesi biçiminde DÜZELTİLMESİNE ve başkaca yönleri Kanuna uygun bulunan hükümlerin bu bağlamda ONANMASINA,
+2) Sanık hakkında, silahla kasten yaralamaya teşebbüs ve hakaret suçlarından kurulan mahkumiyet hükümlerine yönelik temyize gelince,
+TCK'nın 125/1 ve 86/2. maddelerinde hapis cezası ile adli para cezasının seçenekli olarak öngörülmesi ve mahkemece seçimlik cezalardan hapis cezasının tercih edilmesi karşısında, aynı Kanunun 50/2. maddesi gereğince hapis cezalarının adli para cezalarına dönüştürülemeyeceği gözetilmemiş ve kasten yaralama suçunda TCK’nın 35/2. maddesi uyarınca yapılan indirim sırasındaki hesap hatası nedeniyle, sonuç cezanın 3 ay yerine, 2 ay olarak eksik tayini belirlenmiş ise de, aleyhe temyiz olmadığından bu hususlar bozma yapılmamıştır.
+Başkaca nedenler yerinde görülmemiştir. Ancak;
+a) Sanığın kasten yaralamaya teşebbüs eyleminin yukarıda onanmasına kararı verilen yaralama suçunun devamı niteliğinde olduğu gözetilip, tek bir kasten yaralama suçundan hüküm kurulması gerekirken ayrıca kasten yaralamaya teşebbüs suçundan da hüküm kurulması,
+b) Mağdur ...'un, 10/07/2012 tarihli duruşmada şikayetinden vazgeçmesi ve hakaret suçunun takibinin şikayete bağlı bulunması karşısında, TCK'nın 73/4. maddesi uyarınca sanığın şikayetten vazgeçmeyi kabul edip etmediği saptanarak sonucuna göre davanın düşmesine karar verilip verilmeyeceğinin değerlendirilmesi zorunluluğu,
+c) Sanığın adli sicil kaydında tekerrüre esas başka ilamları bulunmasına karşın, kesin nitelikteki adli para cezası içeren ilamın TCK'nın 58. maddesi uyarınca tekerrüre esas alınması,
+Kanuna aykırı ve sanık ...'un temyiz nedenleri yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA, yeniden hüküm kurulurken 1412 sayılı CMUK'nın 326/son maddesi uyarınca sanığın aleyhine değiştirmeme ilkesi gözetilerek 5275 sayılı Kanunun 108/2. maddesi uyarınca koşullu salıverme süresine eklenecek miktarın Kayseri 1. Sulh Ceza Mahkemesinin 2005/751 esas, 2007/969 sayılı kararına konu hükümlülüğün esas alınmasına, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 19/03/2019 tarihinde oybirliğiyle karar verildi.
