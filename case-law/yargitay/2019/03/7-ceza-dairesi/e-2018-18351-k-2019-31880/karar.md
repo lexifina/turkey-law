@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2018/18351 E. , 2019/31880 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Dairemizin 23/05/2017 tarih ve 2014/35625 E. ve 2017/4433 K. sayılı bozma ilamı ile “Olay tarihinde, sanık ...'ın sevk ve idaresindeki ... plaka sayılı araçta yapılan aramada, 50 adet, her biri 50 kg ağırlığında, çuvallar içerisinde toplam 2500 kilo gümrük kaçağı şekerin yakalandığı, dosya içerisinde mevcut bilirkişi raporunda, dava konusu şekerlerin kaçak olup olmadığı belirtilmeyip, güvenilir gıda olduğundan, sanık hakkında beraat kararı verilmiş ise de, dava konusu şekerlerin kaçak olup olmadığı hususunda uzman bilirkişiden rapor alınarak, yerli üretim olup olmadığının tespit edilmesi ve sonucuna göre sanığın hukuki durumunun tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması," gerekçesiyle bozma kararı verilmiştir. Yerel Mahkemece bozma ilamına uyulması sonrasında dava konusu şekerlerin sanığa iade edilmesi sebebiyle bilirkişi raporu alınamadığından sanığın beraatine karar verilmiş ise de, dava konusu şekerlerin halen sanıkta bulunup bulunmadığı sorularak, şekerlerin sanıkta bulunduğu tespit edilirse, şekerlerin kaçak olup olmadığı hususunda uzman bilirkişiden rapor alınarak sonucuna göre sanığın hukuki durumunun tespiti gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan Gümrük İdaresi adına Hazine vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 19/03/2019 tarihinde oy birliğiyle karar verildi.
