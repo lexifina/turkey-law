@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2243 E. , 2019/3266 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Giresun 2. Ağır Ceza Mahkemesiyle İzmir 19. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Giresun 2. Ağır Ceza Mahkemesinin gerekçesi yerinde olmamakla birlikte sonucu itibarıyla doğru bulunmasına göre, yerinde görülmeyen İzmir 19. Ağır Ceza Mahkemesinin 16/01/2019 gün ve 2018/211 E. 2019/6 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 19/03/2019 tarihinde oy birliğiyle karar verildi.
