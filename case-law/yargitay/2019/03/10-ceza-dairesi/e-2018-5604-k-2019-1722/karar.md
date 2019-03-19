@@ -1,0 +1,17 @@
+10. Ceza Dairesi 2018/5604 E. , 2019/1722 K.
+
+"İçtihat Metni"Mahkeme : ADANA Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : İstinaf başvurusunun esastan reddi
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği ve istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, Cumhuriyet savcısı ve sanık müdafiinin temyiz itirazlarının yerinde görülmemesi nedeniyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan bölge adliye mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA, 19.03.2019 tarihinde Üye ...'nın karşı oyu ve oyçokluğuyla karar verildi.
+KARŞI OY GEREKÇESİ
+
+Sanığın annesi ...’nın olay tarihinde oğlu ...’ın uyuşturucu bağımlısı olmasının verdiği çaresizlikle kolluğa müracaat ederek evinde uyuşturucu madde bulunduğunu ihbar etmesi üzerine, kolluk tarafından evde yapılan aramada evin oturma odasında sehpa üzerinde, açık bir şekilde 20 parça halinde net 0.16 gram eroin bulunduğu, sanığın annesinin, kollukta verdiği ilk beyanında oğlunun sürekli uyuşturucu kullandığını, saldırgan davranışlar sergilediğini, kendisinden uyuşturucu satın almak için para istediğini ve uyuşturucu sattığını,
+Sanığın ele geçen uyuşturucuyla ilgili olarak, tüm aşamalarda istikrarlı bir şekilde sürekli uyuşturucu kullandığını ve bulunan uyuşturucu maddeyi kullanmak için mevcut şekli ile aldığını ve bulundurduğunu, beyan etmiştir.
+Sanığın annesi, yargılama sırasında alınan beyanında da, oğlunun uyuşturucu maddesi kullanıcısı olduğunu, oğlunun başına kötü şeyler gelmemesi amacıyla şikâyetçi olduğunu, uyuşturucu madde sattığına yönelik herhangi bir bilgisinin olmadığını belirtmiştir.
+Kaldı ki, ev hanımı olduğu anlaşılan sanığın annesinin, oğlunun uyuşturucu madde satıcısı olduğunu bilmesinin mümkün olmadığı, ayrıca sanığın uyuşturucu madde ticareti yaptığının kabulü durumunda, parasal ihtiyaçlarını gidereceği ve bu nedenle annesinden sürekli olarak para istemesinin somut olayın şartlarına uymayacağı açıktır.
+Sanığın, satış amacıyla uyuşturucuları paketlediğine ve bulundurduğuna ilişkin bir bilginin bulunmadığı, aksine sanığın paketleme işlemini satış amacıyla yaptığının kabulü halinde paketleri yerine görünmeyecek bir şekilde gizlemesinin hayatın olağan akışına daha uygun olduğu, yakalanan eroin maddesinin şahsi kullanım miktarı içinde bulunduğu, sanık hakkında uyuşturucu madde ticareti yaptığına dair herhangi bir ihbar, istihbarı bilgi, muhbir bilgisi, tanık beyanı, kamera kaydı gibi herhangi bir delil bulunmadığı, bu durumda, oturma odasında sehpanın üzerinde bulunan net 0.16 gr eroin sanık tarafından içmek için alınmış olmasının kabulünün adalet ve hukuka daha uygun düşeceğinin açık olduğu,
+Açıklanan nedenlerle sanığın annesinin, ilk aşamada kızgınlık ve çaresizlikle verdiği çelişkili beyanları dışında, kuşku sınırlarını aşan yeterli ve kesin delil bulunmadığı düşüncesiyle, sanığın sabit olan eyleminin “kullanmak için uyuşturucu madde bulundurma “suçunu oluşturduğu gözetilmeden sanık hakkında “uyuşturucu madde ticareti yapma “suçundan mahkûmiyet hükmü kurulması yasaya aykırı olduğu düşüncesi ile, Sayın çoğunluğun “Onama” yönündeki görüşüne katılmıyorum. 19.03.2019
