@@ -1,0 +1,16 @@
+3. Hukuk Dairesi 2017/6365 E. , 2019/2246 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kiracılık sıfatının ve kira bedeli tespiti ile kira sözleşmesinin tapuya şerhi davasının mahkemece yapılan yargılaması sonucunda, davanın kabulüne yönelik olarak verilen hükmün, süresi içinde davalı vekili tarafından temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, ... Köyü Tüzel Kişiliği ile 01/02/2008 başlangıç tarihli, yıllık 7.020 TL bedelli, 30 yıl süreli kira sözleşmesi düzenlendiğini, kiraya verenin tüzel kişiliğinin sona erdiğini ve kiralananın davalıya devredildiğini, davalının kira sözleşmesinin varlığını inkar ederek muaraza yarattığını belirterek 01/02/2008 başlangıç tarihli kira sözleşmesinin yeni mal sahibi ... Belediye Başkanlığına karşı geçerliliğinin tespitine, kira sözleşmesinin mahkeme kararı uyarınca tapuya şerh edilmesine ve 2014-2015 döneminde ödenmesi gereken kira bedelinin belirlenmesine karar verilmesini talep etmiştir.
+Davalı, davanın reddini istemiştir.
+Mahkemece, davanın kabulü ile ... İnş.Nak. Gıda A.Ş. İle ... Köyü Tüzel Kişiliği arasında atfedilen 01/02/2008 başlangıç tarihli kira kontratının davalı ... ile geçerliliğinin tespitine, taraflar arasında 2014-2015 dönemi için kira bedelinin 17.050,00 TL olduğunun belirlenmesine, kira akdinin tapuya şerh edilmesine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
+1-)Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalının aşağıdaki bendin dışında kalan sair temyiz itirazları yerinde değildir.
+2-) Türk Medeni Kanununun 1009. maddesinde, kira sözleşmesinin tapu kütüğüne şerh edilebileceği hususu düzenlenmiştir. Ayrıca, Türk Borçlar Kanununun 312. maddesinde, taşınmaz kiralarında, sözleşmeyle kiracının kiracılık hakkının tapu siciline şerhinin karlaştırılabileceği hükmüne yer verilmiştir. Taşınmaz kira sözleşmesinin tapu siciline şerh verilmesi hususunda iki taraf sözleşme yapabilir. Bu sözleşme kira sözleşmesinden bağımsız
+bir sözleşme olup, kira sözleşmesi içinde veya ondan ayrı olarak düzenlenebilir. Türk Medeni Kanunu ve Türk Borçlar Kanunundaki bu düzenlemeler gereğince kira sözleşmesinin şerh anlaşması olduğu sürece tapuya şerhi olanaklıdır.
+Somut olayda, davaya dayanak yapılan 01/02/008 tarihli kira sözleşmesinde, sözleşmenin tapu siciline şerh edileceğine ilişkin bir düzenleme bulunmadığı gibi bu konuda ayrıca yapılmış bir sözleşme de ibraz edilmemiştir. Bu nedenle, kira sözleşmesinin tapu siciline şerhine yönelik isteminin reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlere hükmün HUMK.nun 428. maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere olmak üzere, 19/03/2019 gününde oybirliğiyle karar verildi.
