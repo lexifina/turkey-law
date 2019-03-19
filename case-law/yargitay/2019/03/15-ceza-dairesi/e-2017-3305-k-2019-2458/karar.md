@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/3305 E. , 2019/2458 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik, açığa imzanın kötüye kullanılması
+HÜKÜM : Sanık ... hakkında nitelikli dolandırıcılık (5 kere) ve resmi belgede sahtecilik (6 kere) suçlarından beraat
+Sanık ... hakkında nitelikli dolandırıcılık suçundan (5 kere) ve resmi belgede sahtecilik suçundan (3 kere) beraat
+Sanık ... hakkında açığa imzanın kötüye kullanılması suçundan 3 kere TCK'nın 209/1, 53 maddeleri uyarınca mahkumiyet
+
+Sanıkların nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından beraatine dair hükümler ve ayrıca sanık ...'in açığa imzanın kötüye kullanılması suçundan mahkumiyetine dair hükümler katılan ... vekilleri tarafından, ayrıca sanık ...'in açığa imzanın kötüye kullanılması suçundan mahkumiyetine dair hükümler sanık ... müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+1278378 numaralı çek ile ilgili nitelikli dolandırıcılık ve resmi belgede sahtecilik suçundan katılan sıfatını alabilecek şekilde zarar gören ...'un 04/07/2011 tarihinde soruşturma aşamasında; İzmir ilinde bulunan 283/5 sokak, 11/1 numara, Bayraklı adresini beyan ettiği ve şikayetçi olduğu halde, yargılama aşamasında beyanının alınması için Ankara/Sincan'da bulunan Selçuklu Mahallesi, Karabağ Caddesi, 22/9 numaralı MERNİS adresine talimat yazıldığı ve müştekinin adresinden taşınması nedeniyle beyanının alınamadığı, dinlenilmesinden vazgeçildikten sonra gerekçeli kararında Ankara'daki aynı adrese tebliğe çıkarıldığı ancak iade olduğu nazara alındığında; 7201 sayılı Tebligat Kanunu'na göre; müştekinin beyanında son bildirdiği İzmir'deki adresi yerine Ankara'da bulunan MERNİS adresine gerekçeli kararın doğrudan tebliğe çıkarıldığı ve söz konusu tebligatın usulsüz olduğu anlaşılmakla, gerekçeli kararın usulüne uygun bir şekilde müşteki ...'a tebliğ edilip temyiz dilekçesi vermesi halinde ek tebliğname de düzenlendikten sonra incelenmek üzere iadesinin mahallince sağlanması için dosyanın Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 19/03/2019 tarihinde oy birliği ile karar verildi.
