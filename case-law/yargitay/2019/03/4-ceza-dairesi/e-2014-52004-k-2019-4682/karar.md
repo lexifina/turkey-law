@@ -1,0 +1,12 @@
+4. Ceza Dairesi 2014/52004 E. , 2019/4682 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir. Ancak;
+1) Sanık ile mağdurlar arasında meydana gelen trafik kazası nedeniyle taraflar arasında tartışma çıktığı, daha sonra sanığın, elindeki bıçakla mağdurların üzerine doğru yürüdüğü, mağdurların geri çekildiği, dosyada tanık olarak ifadesi alınan ...'ın, sanığın elindeki bıçakla diğer mağdurların üzerine saldırıp bıçağı savurduğunu, herhangi bir şey söylemediğini beyan ettiği, sanığın elinde bıçak bulunduğu sırada mağdurlara tehdit içeren herhangi bir söz söylemediği de dikkate alındığında, sanığın eyleminin silahla kasten yaralamaya teşebbüs suçunu oluşturup oluşturmayacağı tartışılmadan silahla tehdit suçundan hüküm kurulması,
+2) Sanığın sabıkasında görülen ilamın hükmün açıklanmasının geri bırakılmasına ilişkin olması, CMK'nın 231/8. maddesine 6545 sayılı Yasanın 28/06/2014 tarihinde yürürlüğe giren 72. maddesiyle "Denetim süresi içinde, kişi hakkında kasıtlı bir suç nedeniyle bir daha hükmün açıklanmasının geri bırakılmasına karar verilemez." cümlesi eklenmiş ise de; suç tarihi itibariyle adli sicil kaydında yer alan hükmün açıklanmasının geri bırakılmasına dair ilamın engel oluşturmaması karşısında, yargılama sürecindeki davranışları olumlu bulunarak, takdiri indirim uygulanan ve hapis cezası adli para cezasına çevrilen sanık hakkında "adli sicil kaydına göre kasıtlı suçtan mahkumiyetinin bulunduğu" şeklindeki kanuni olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+3)Sanık hakkında silahla tehdit suçundan TCK'nın 43. maddesi gereğince 1/4 oranında arttırım yapılırken cezanın 2 yıl 6 ay hapis yerine, 2 yıl 4 ay hapis olarak belirlenip, eksik tayini,Kanuna aykırı ve sanık ...'nın temyiz nedenleri yerinde görüldüğünden HÜKMÜN BOZULMASINA, yeniden hüküm kurulurken karşı temyiz olmadığından 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte olan 1412 sayılı CUMK'nun 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 19/03/2019 tarihinde oybirliğiyle karar verildi.
