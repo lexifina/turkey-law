@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/3971 E. , 2019/2412 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Sanık ... hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından beraat,
+Sanık ... hakkında nitelikli dolandırıcılık suçundan TCK'nın 158/1-f-son, 62, 52 ve 53. maddeleri gereğince mahkumiyet
+
+Sanık ... hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen beraat hükümleri O yer Cumhuriyet savcısı tarafından, sanık ... hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmü ise sanık ... müdafisi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanık ...’ın, yetkilisi olduğu İstanbul Pazarlama şirketine ait suça konu çek yaprağını, 20.000 TL bedelli ve diğer sanık ...’in yetkilisi olduğu ... Ev Mobilyaları şirketi lehine olacak şekilde doldurduğu ve tespit edilmeyen bir kişiye keşide ettirerek, diğer sanık ...’e verdiği, sanık ... tarafından da ciro edilmek suretiyle yapmış olduğu bir ticaretinde kullanıldığı, bu sırada sanık ...’ın suça konu çekin elinden rızası dışında çıktığını belirterek bankaya ödemeden men talimatı verdiği, sanıkların bu surette nitelikli dolandırıcılık ve resmi belgede sahtecilik suçunu işledikleri iddia olunan somut olayda,
+Sanık ...’ın suçtan kurtulmaya yönelik soyut savunması, diğer sanık ...’in tüm aşamalardaki istikrarlı savunmaları, katılan beyanı, suça konu gerçek çek üzerindeki yazıların sanık ... eli ürünü olması ve rızası dışında elinden çıktığına ilişkin soyut iddiası dışında her hangi bir delil sunamaması ve tüm dosya kapsamı karşısında, sanık ... hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen beraat hükümleri ile sanık ... hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmünde her hangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, O yer Cumhuriyet savcısının sanık ... yönünden suçun sübut bulduğuna ve sanık ... müdafisinin suçun yasal unsurlarının gerçekleşmediğine ve eksik incelemeye yönelik temyiz itirazının reddiyle hükümlerin ONANMASINA, 19/03/2019 tarihinde oybirliğiyle karar verildi.
