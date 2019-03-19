@@ -1,0 +1,22 @@
+14. Hukuk Dairesi 2016/16117 E. , 2019/2450 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı tarafından, davalı aleyhine 14.04.2015 gününde verilen dilekçe ile intifa hakkına dayalı elatmanın önlenmesi talebi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 23.03.2016 günlü hükmün Yargıtayca incelenmesi davacı tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava intifa hakkına dayalı elatmanın önlenmesi ve yıkım istemine ilişkindir.
+Davacı, 176 ada 4 parsel sayılı taşınmazı kullanmasının davalı tarafından engellendiğini ileri sürerek davalının intifa hakkına yönelik elatmasının önlenmesini talep etmiştir.
+Davalı, davanın reddini savunmuştur.
+Mahkemece, dava tapu kaydının iptali ve tescili istemine ilişkin olarak değerlendirilerek ispatlanamayan davanın reddine karar verilmiştir.
+Hükmü, davacı temyiz etmiştir.
+TMK'nın 779. ve devamı maddelerinde irtifak türleri; taşınmaz lehine irtifak hakkı, intifa hakkı, oturma hakkı, üst hakkı, kaynak hakkı ve diğer irtifaklar olarak belirlenmiş mülkiyetten farklı olarak irtifaklar için kanun genel hüküm koymamıştır. Buna karşılık, eşyaya bağlı irtifaklara ilişkin hükümlerin (TMK m. 779-793), diğer kişisel irtifaklarda da uygulanacağı TMK'nın 838/son maddesinde belirtilmiştir.
+İntifa hakkı, menkul ve gayrimenkuller ile haklar ve bir mamelek üzerine tesis olunabilir. Aksine düzenleme bulunmadıkça sahibine, üzerine tesis olunduğu şeyden tamamıyla istifade etme hakkını bahşeyler.
+Daha açık bir ifadeyle Türk Medeni Kanununa göre intifa hakkı, sahibine bu hakkının konusu üzerinde istimal (kullanma) ve istifade (yararlanma) yetkileri veren, başkasına temlik edilemeyen ve hakiki veya tüzel kişiye ait olabilen bir ayni haktır. İntifa hakkı sahibi, intifanın konusu bulunan mal veya hakkın sağlayabileceği bütün menfaatlerden (gelir ve semeresinden) yararlanmak ve kullanmak yetkisine sahiptir.
+Dolayısıyla, intifa hakkı buna kaynak olan hukuk ilişkisinin düzenlenmesi sırasında taraflarca aykırı bir şart kararlaştırılmış olmadıkça, hakkın konusu olan şeyden tam ve sınırsız bir faydalanma hakkı sağlar.
+İntifa hakkının kurulması ile mülkiyet hakkına konu olan mal üzerinde çıplak mülkiyet sahibinin yararlanma ve kullanma yetkisini kaldırır. İntifa hakkı, üzerine yüklendiği mülkiyet hakkını içi boşalmış bir hak durumuna sokar. İntifa hakkı varken bir mülkiyet hakkının sahibine verdiği mutat kullanma yetkilerinden mülkiyet hakkı sahibi mahrum kalmış olur. Kuru mülkiyet hakkı sahibinin sadece bu mülkiyet hakkını başkasına devretme yetkisi vardır.
+“Ayni haklar, kütüğe tescil ile doğar, sıralarını ve tarihlerini tescile göre alır” (TMK m.1022/1). “Kurulması kanunen tescile tabi ayni haklar, tescil edilmedikçe varlık kazanamaz” (TMK m. 1021/1). Değinilen yasa hükümlerinde öngörüldüğü üzere, hukukumuzda ayni hakkın doğumu veya ortadan kaldırılması tescil işleminin yapılmış olmasına bağlıdır. Başka bir deyişle bir hak tescil edilmedikçe ayni hak niteliğini kazanamaz.
+İntifa hakkı süresi gerçek kişiler için intifa hakkı sahibinin ömrüyle sınırlanmışken tüzel kişilerde TMK’nın 797. maddesi gereğince 100 seneyi aşamaz.
+TMK’nın 795. maddesinin birinci cümlesinde; menkullerin, gayrimenkullerin ve hakların intifa hakkına konu olabileceği belirtilmiştir. İntifa hakkı bir ayni hak olarak sahibine mal üzerinde fiili hakimiyet sağlar. Bu hakkın sağladığı zilyetlik sayesinde intifa hakkı sahibi malı kullanabilir. Böylece zilyede tanınmış bulunan dava haklarını intifa hakkı sahibinin kullanmaya hakkı bulunduğu gibi mülkiyet hakkı sahibine tanınmış bulunan dava haklarından da intifa hakkı sahibi yararlanır.
+Bu genel açıklamalardan sonra somut olaya gelince; davacının 176 ada 4 parsel sayılı taşınmazı 02.04.2014 tarihinde intifa hakkını üzerinde bırakarak çıplak mülkiyetini davalıya sattığı; mahkemece, davanın ispatlanamadığı gerekçesiyle reddine karar verilmiş ise de davacının isteminin intifa hakkına dayalı elatmanın önlenmesine ilişkin olduğu anlaşıldığından bu doğrultuda taraf delilleri değerlendirilerek işin esası hakkında karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA, peşin harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19.03.2019 tarihinde oybirliği ile karar verildi
