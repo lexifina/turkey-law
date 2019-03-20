@@ -1,0 +1,13 @@
+15. Ceza Dairesi 2017/6309 E. , 2019/2551 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2, 53, 51 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Gerekçeli karar başlığında yer alan suç tarihinin ‘‘29/07/2009’’ olarak mahallinde düzeltilmesi olanaklı görülmüştür.
+Katılan şirket ile sanığın yetkilisi olduğu Merve İnşaat Taah. Müh ve Nak. Tic. Ltd. Şti. arasında 17/07/2007 tarihinde finansal kiralama sözleşmesi yapıldığı, sözleşme gereğince sanığa sözleşmede belirtilen ürünlerin teslim edildiği, borcun ödemesinde temerrüde düşülmesi üzerine katılan şirket tarafından ihtarname ile finansal kiralamaya konu malların teslim edilmesi hususlarının ihtar edilmesine rağmen, sanığın iade etmediği bu şekilde hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen somut olayda; sanığın savunması, katılan şirket beyanı, finansal kiralama sözleşmesi ve tüm dosya kapsamından sanığın atılı suçtan mahkumiyetine dair hükümde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafiilerinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+2-Kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nın 53/4. Maddesi uyarınca anılan yasanın 53/1. maddesindeki hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş olup, sanık müdafiilerinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak; bu aykırılığın yeniden yargılama yapılmaksızın aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "30 gün'', "25 gün" ve "500 TL" adli para cezası ibarelerinin çıkarılarak yerine ''5 gün, “4 gün” ve ''80 TL'' adli para cezası ibarelerinin eklenmesi ve hüküm fıkrasından 5237 sayılı Kanun'un 53. maddesinin uygulanmasına ilişkin bölümün tamamen çıkarılması suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 20/03/2019 tarihinde oybirliğiyle karar verildi.
