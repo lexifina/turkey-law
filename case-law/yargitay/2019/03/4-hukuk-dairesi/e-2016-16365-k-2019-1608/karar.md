@@ -1,0 +1,14 @@
+4. Hukuk Dairesi 2016/16365 E. , 2019/1608 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... tarafından, davalı .... Şti. aleyhine 17/06/2014 gününde verilen dilekçe ile menfi tespit istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın hukuki yarar yokluğundan reddine dair verilen 21/01/2015 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+1-Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik görülmemesine, özellikle dava konusuz kaldığından karar verilmesine yer olmadığına kararı verilmesi gerekirken, hukuki yarar yokluğundan davanın reddine karar verilmiş olması doğru değil ise de, icra takibi ve dava tarihi itibariyle davacı dava açmakta haklı olduğuna ve temyiz edenin sıfatına göre davalının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları reddedilmelidir.
+2-Davalının vekalet ücretine ilişkin temyiz itirazlarına gelince;
+Dava, İİK'nın 89. maddesi uyarınca menfi tespit istemine ilişkindir. Mahkemece, davanın hukuki yarar yokluğundan reddine karar verilmiş; hüküm, davalı vekili tarafından temyiz olunmuştur.
+6100 sayılı Hukuk Muhakemeleri Kanunu ’nun 114/h maddesinde, hukuki yarar açıkça dava şartları içerisinde sayılmıştır.
+Avukatlık Asgari Ücret Tarifesinin 7. maddesi “Görevsizlik, yetkisizlik, dava ön şartlarının yokluğu veya husumet nedeniyle davanın reddinde, davanın nakli ve açılmamış sayılmasında ücret” başlığını taşımakta; maddenin 2.fıkrasında ise “davanın dinlenebilmesi için kanunlarda öngörülen ön şartın yerine getirilmemiş olması ve husumet nedeniyle davanın reddine karar verilmesinde, davanın görüldüğü mahkemeye göre tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmolunur” düzenlemesi bulunmaktadır.
+Anılan tarifenin 7/2 maddesi hükmü gereğince; konusu para veya para ile değerlendirilmesi mümkün bulunan bir şey olan davanın dava şartlarından birinin bulunmaması (noksan olması) nedeniyle usulden reddine ilişkin kararda, vekalet ücreti nispi tarifeye göre takdir edilir; ancak, bu nispi vekalet ücretinin miktarı, maktu vekalet ücretini geçemez.
+Mahkemece hukuki yarar yokluğundan davanın reddine karar verilmiş olmasına göre davalı yararına maktu vekalet ücretine karar verilmemesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenlerle davalı yararına BOZULMASINA, davalının diğer temyiz itirazlarının ilk bentte gösterilen nedenlerle reddine ve peşin alınan harcın istek halinde geri verilmesine 20/03/2019 gününde oy birliğiyle karar verildi.
