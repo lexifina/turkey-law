@@ -1,0 +1,18 @@
+20. Ceza Dairesi 2015/15048 E. , 2019/1759 K.
+
+"İçtihat Metni"Mahkeme : İSTANBUL 7. Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Değişen suç vasfına göre kullanmak için uyuşturucu
+madde bulundurma suçundan mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+1-)Olay yakalama tutanak içeriğine göre,suç tarihinde polislerin Esenler otogarında rutin devriye görevini ifa ettikleri sırada... plakalı ticari taksinin durdurulduğu, taksi içinde hakkında takipsizlik kararı verilen ... ve sanık ...'in bulunduğu, sanığın oturduğu koltukta poşet içinde 477 adet MDMA içeren uyuşturucu hapın ve neti 2 gram JWH-018 etken maddesini içeren bitki kırıntılarının ele geçirildiği sanık tüm aşama beyanlarında kullanıcı olduğunu suça konu maddeleri Esenler'de tanımadığı bir şahıstan aldığını beyan ettiği somut olayda suça konu maddelerin miktarı, çeşitliliği ve ele geçiriliş biçimi ve tüm dosya kapsamına göre sanığın eyleminin bir bütün halinde uyuşturucu madde ticareti yapma suçunu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde “kullanmak için uyuşturucu madde bulundurma” suçundan mahkûmiyetine karar verilmesi,
+2-)Kabul ve uygulamaya göre,
+Sanık hakkında kullanmak için uyuşturucu veya uyarıcı madde bulundurma suçundan dolayı başka dava olup olmadığı, varsa sanığın bu suçu diğer davaya konu olan suç nedeniyle verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işleyip işlemediği belirlendikten sonra;
+a) Sanık hakkında aynı suçtan açılmış başka dava yoksa veya sanık bu suçu daha önce işlediği suçtan dolayı verilen tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş değilse, bu suç nedeniyle tedavi ve/veya denetimli serbestlik tedbiri uygulanmamış olan sanık hakında, hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesi ve aynı Kanun'un 85. maddesi ile 5320 sayılı Kanun'a eklenen geçici 7. maddenin 2. fıkrası uyarınca, 191. madde hükümleri çerçevesinde "hükmün açıklanmasının geri bırakılmasına",
+b)Sanık bu suçu, daha önce işlediği suçtan dolayı yapılan kovuşturma aşamasında hükmolunan tedavi ve/veya denetimli serbestlik tedbirinin infazı sırasında işlemiş ise, 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nın 191. maddesinin 5. fıkrasında öngörülen “Erteleme süresi zarfında kişinin kullanmak için tekrar uyuşturucu veya uyarıcı madde satın alması, kabul etmesi veya bulundurması ya da uyuşturucu veya uyarıcı madde kullanması, dördüncü fıkra uyarınca ihlâl nedeni sayılır ve ayrı bir soruşturma ve kovuşturma konusu yapılmaz” hükmü uyarınca, ikinci suçtan açılan bu davanın kovuşturma şartının ortadan kalkması nedeniyle, CMK'nın 223. maddesinin 8. fıkrası uyarınca “davanın düşmesine”karar verilmesinde zorunluluk bulunması,
+c-) Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumun yeniden belirlenmesinde zorunluluk bulunması,
+d-)İstanbul Kriminal Polis Laboratuvarı Müdürlüğü tarafından suç konusu maddelerden alınan tanık numunelerin müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+e-)İstanbul 24. Sulh Ceza Mahkemesinin 2012/656 D.İş sayılı önleme arama kararının aslı veya onaylı suretinin dosya içerisinde bulundurulmaması,
+Bozmayı gerektirmiş, Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde olduğundan, hükmün BOZULMASINA, 20/03/2019 tarihinde oybirliği ile karar verildi.
