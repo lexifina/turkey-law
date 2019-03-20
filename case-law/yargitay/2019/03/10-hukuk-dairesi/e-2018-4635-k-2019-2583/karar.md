@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/4635 E. , 2019/2583 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... . İş Mahkemesi'nden verilen 12/03/2015 günlü ve 2013/721 E. - 2015/238 K. sayılı hükmün, taraflar avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamı incelemesinden, davalı vasisine, davalı tarafça verilmiş vekaletnameye ve temyiz dilekçesine icazet verip vermediğinin, yasal sorumluluğu hatırlatılmak kaydıyla sorulması istenilmiş, mahkemece bu hususta muhtıra çıkarılarak ilgili vasiye tebliğ yapılmış ve vasi tarafından herhangi bir cevap verilmediğinden dosya Dairemize gönderilmiş ise de; söz konusu muhtırada, vasinin yasal sorumlulukları yönünden, Türk Medeni Kanunu'nun ilgili maddeleri belirtilmediğinden, yeniden belirtilen hususlar nazarında muhtıra düzenlenerek ilgili vasiye, davacının temyiz dilekçesi de eklenmek suretiyle, usulüne uygun tebliği için dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.03.2019 gününde oybirliğiyle karar verildi.
