@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2019/306 E. , 2019/1807 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma, hırsızlık
+HÜKÜM : Esastan reddine-Düzeltilerek esastan reddine
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+... 4. Ağır Ceza Mahkemesinin 2017/431 Esas ve 2018/210 Karar sayılı ilâmı ile yağma ve hırsızlık suçlarından verilen mahkûmiyet hükmüne karşı; sanık ... ile savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurmaları üzerine; ... Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 30/10/2018 gün ve 2018/2989 Esas, 2018/2113 Karar sayılı yağma bakımından "esastan red" ve hırsızlık bakımından da “düzeltilerek esastan red” kararına karşı, sanık savunmanınca usûlüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hâkimler Kurulunun takdirine göre; sanık ... hakkında yağmadan kurulan hükmün usûl ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin “esastan reddine” dair verilen karar ile sanık ... hakkında hırsızlıktan kurulan hükmün, aynı eyleme dair kesinleşmiş mahkûmiyet kararı bulunduğu gerekçesi ile bozulup, davanın reddine karar verilmesi suretiyle istinaf isteminin “düzeltilerek esastan reddine” ilişkin kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 6. Ceza Dairesinin 30/10/2018 gün ve 2018/2989 Esas, 2018/2113 Karar sayılı “esastan red” ile “düzeltilerek esastan red” kararlarının tebliğnameye uygun olarak ONANMASINA, 20.03.2019 tarihinde oy birliğiyle karar verildi.
