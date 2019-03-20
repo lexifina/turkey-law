@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/5560 E. , 2019/2509 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Sanık ... hakkında hizmet nedeniyle güveni kötüye kullanma suçundan ve sanık ... hakkında görevi kötüye kullanma suçundan verilen beraat hükümleri O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Mahkemelerce bir yargılama faaliyetinin yapılabilmesi ve hüküm kurulabilmesi için, yargılamaya konu edilecek eylemle ilgili usulüne uygun olarak açılmış bir ceza davası bulunmalıdır. Nitekim, 5271 sayılı Ceza Muhakemesi Kanununun 170/4. maddesinde, “İddianamede, yüklenen suçu oluşturan olaylar, mevcut delillerle ilişkilendirilerek açıklanır.” ve aynı kanunun 225/1. maddesinde, “Hüküm, ancak iddianamede unsurları gösterilen suça ilişkin fiil ve faili hakkında verilir.” düzenlemelerine yer verilmiş olup, iddianamede, yüklenen suçun unsurlarını oluşturan fiilin ya da fiillerin nelerden ibaret olduğunun hiçbir tereddüte yer bırakmayacak biçimde açıklanması ve açıklanan fiil ve faili hakkında yargılama yapılarak hüküm verilmesi gerekir.
+Yargılamaya konu somut olayda; sanıklara yüklenen ve suç oluşturduğu kabul edilen eylemlerin neler olduğundan bahsedilmeksizin sanığın sevk maddelerine göre cezalandırılmasını isteme şeklindeki iddianamenin, eylemler açıklanmadığı için suç yükleme niteliğinde sayılamayacağı, dolayısıyla anılan belgenin hukuken iddianame niteliğini taşımadığı gözetilip, sanıklar hakkında usulüne uygun dava açılmasının sağlanması gerekirken, yargılamaya devamla yazılı şekilde hükümler kurularak, 5271 sayılı CMK'nın 225/1. maddesine uyulmaması,
+Kanuna aykırı olup, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görüldüğünden, sair yönleri incelenmeksizin hükümlerin bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 20/03/2019 tarihinde oybirliğiyle karar verildi.
