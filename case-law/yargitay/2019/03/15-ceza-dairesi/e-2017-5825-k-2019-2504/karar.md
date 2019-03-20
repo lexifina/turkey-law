@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/5825 E. , 2019/2504 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nun 155/2, 62, 50/1-a, 52/2, 52/2. maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Müşteki Funzi Ankara Gıda Pazarlama Sanayi ve Tic.Ltd.Şti.'nin merkezi İstanbul'da bulunan Sistem Pazarlama Ltd.Şti.'nin Ankara Distrübütörü olduğu bu firmanın ürettiği malların Plasiyer adı verilen çalışanları tarafından tahsis edilen araçlarla Ankara'da çeşitli bölgelerde satış ve pazarlamasını yaptığı, sanık ...'ın 2011 yılı Aralık ayında müşteki firmada pazarlama satış elemanı olarak işe başladığı ve 2012 yılı Kasım ayında işten çıkarıldığı, sanığın müşteki firmada çalıştığı dönem sonunda firma yetkililerince yapılan kontrollerde satışlara ilişkin faturaların gerçeği yansıtmadığı, müşteriler adına kesilmiş faturaların içeriğinde bulunan malların müşterilere teslim edilmediği, müşterilerin de bu durumda haberdar olmadıkları malların piyasada başka firmalara satıldığı, paraların ise alınarak şirkete teslim edilmediği, ayrıca müşterilere satılan mallarla ilgili olarak ta tahsil edilen malların şirkete teslim edilmediğinin belirlendiği ve bu nedenle işine son verildiğinin iddia edildiği olayda; sanığın savunması katılan beyanları bilirkişi raporu ve dosya kapsamından,sanığın atılı suçu işlediği sabit olmakla mahkemenin mahkumiyet yönünde kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin alt sınırdan hüküm kurulmaması gerektiğine ilişkin temyiz itirazlarının reddi ile mahkumiyet hükmünün ONANMASINA, 20/03/2019 tarihinde oybirliğiyle karar verildi.
