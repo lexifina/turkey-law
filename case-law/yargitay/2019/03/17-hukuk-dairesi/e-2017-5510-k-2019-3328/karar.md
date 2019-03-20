@@ -1,0 +1,10 @@
+17. Hukuk Dairesi 2017/5510 E. , 2019/3328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... ile davalılar arasındaki dava hakkında ... 12. Asliye Hukuk Mahkemesinden verilen 26.11.2013 gün ve 2013/390- 2013/569 sayılı hükmün Dairenin 05.05.2016 gün ve 2014/8406-2016/5535 sayılı kararı ile karar verilmiştir. Davalı ... vekili ilamda hata yapıldığını iddia ederek ilamın bu kısmının düzeltilmesini istemiş olmakla, dosya incelendi, gereği düşünüldü.
+
+- K A R A R -
+
+Mahkemece verilen hükmün aynı/tek dilekçe ile davalı ... vekili ve davalı ... vekili tarafından temyiz edildiği, temyiz incelemesi sırasında davalıların temyiz itirazlarının kabulü ile dairece hükmün bozulmasına karar verildiği halde, bozma ilamında maddi bir hata sonucu hükmü temyiz eden davalının “... .....” olduğunun belirtildiği, bozma ilamının “... davalı ... vekili ve davalı ... vekili..” şeklinde olması gerektiği anlaşılmakla, Daire ilamında yapılan bu maddi hatanın düzeltilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... vekilinin maddi hatanın düzeltilmesi isteminin kabulü ile Daire ilamının sonuç kısmındaki “Yukarıda açıklanan nedenlerle davalı ...Tramvay ve Tünel İşl. Genel Müdürlüğü vekilinin temyiz itirazlarının kabulü ile hükmün daval.... Tramvay ve Tünel İşl. Genel Müdürlüğü yararına BOZULMASINA,”, ibaresinin ilamdan çıkarılarak yerine “Yukarıda açıklanan nedenlerle davalı.... Tramvay ve Tünel İşl. Genel Müdürlüğü vekilinin ve davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün davalı.... Tramvay Ve Tünel İşl. Genel Müdürlüğü ve davalı ... yararına BOZULMASINA,” ibaresinin yazılmasına ve yine ilamda “... Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre davanın kabulüne karar verilmiş, hüküm davalı.... Tramvay ve Tünel İşl. Genel Müdürlüğü vekili...” ibaresinden sonra gelmek üzere “...ve davalı ... ...” ve "peşin alınan harcın istek halinde temyiz eden davalı İETT Müdürlüğü'ne" ibaresinden sonra gelmek üzere "davalı ...'na geri verilmesine" ibaresinin yazılmasına ve ilamdaki maddi hatanın bu şekilde DÜZELTİLMESİNE, 20/03/2019 gününde oybirliğiyle karar verildi.
