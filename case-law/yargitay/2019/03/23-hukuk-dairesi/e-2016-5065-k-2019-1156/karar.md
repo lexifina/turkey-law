@@ -1,0 +1,16 @@
+23. Hukuk Dairesi 2016/5065 E. , 2019/1156 K.
+
+"İçtihat Metni"......
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, müvekkilinin davalı kooperatiften 2014 yılı bilanço döneminde istifa ederek 23.10.2014 tarihinde üyelikten ayrıldığını, 2014 yılı bilanço döneminin olağan genel kurul toplantısının 17.05.2015 tarihinde yapıldığını ve genel kurulu izleyen 1 ayın dolmasına rağmen ödeme yapılmayınca müvekkilinin ortak olduğu dönemde kooperatife yatırdığı toplam 44.230,00 TL.nin faizleriyle birlikte tahsili için 24.06.2015 tarihinde ..... 1. İcra Müdürlüğünün 2015/8260 E.sayılı dosyası ile icra takibi başlatıldığını, fakat davalının haksız ve yersiz itirazı üzerine takibin durdurulduğunu ileri sürerek icra takibine vaki itirazın iptali ile takibin devamına, %20 icra inkar tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davacının 2014 yılında kooperatiften istifa ettiğini ancak yaptığı ödemelerin kendisine tamamının ödenmesinin talep hakkının bulunmadığını, müvekkili kooperatiften davacı ile birlikte çok fazla sayıda üyenin istifa ettiğini bu çerçevede davacı kooperatifin 2009 - 2010 - 2011 - 2012 yıllarında yapılan genel kurullarda 3 yıl geciktirilmesi kararının alındığını savunarak davanın reddine, %20 kötü niyet tazminatının tahsiline karar verilmesini talep etmiştir.
+Mahkemece, iddia savunma ve dosya kapsamına göre, davacı ortağın üyelik süresince davalı kooperatife yaptığı toplam ödeme tutarının 44.230,00 TL. payına düşen genel gider tutarının 1.651,98 TL. olduğu, ödenen miktardan genel gider payının çıkarılması ile kalan 42.578,02 TL.nin davacıya ödenmesi gereken aidat toplamı olduğu, bu tutarın davacının istifa ettiği yıla ait bilançonun kesinleştiği 17.05.2015 tarihinden itibaren 1 ay sonra muaccel hale geldiği ve davalının 18.06.2015 tarihinde temerrüde düştüğü, takip tarihi itibari ile işlemiş faiz tutarının 62,99 TL. olduğu, davacı kooperatifin, 17.05.2015 tarihli olağan genel kurul toplantısının 9.gündem maddesi ile kooperatife ait birden fazla parselde bulunan birden fazla dükkan ve konutun satışına karar verildiği, bu taşınmazların satışından elde edilecek asgari hasılatın kooperatif tarafından 1.071.000,0 TL olarak belirlendiği dolayısıyla genel kurulda kararlaştırılan taşınmazların satılması halinde de kooperatifin ayrılan 8 ortağa ayrılma paylarını ödeyebileceği dolayısıyla "ödemelerin geciktirilmesi" yönünde davalı kooperatif genel kurulunca alınmış kararın geçerli olmadığı gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı, davalı vekili temyiz etmiştir.
+
+.../...
+S.2.
+
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davalı vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 20.03.2019 tarihinde oy birliğiyle karar verildi.
