@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/5806 E. , 2019/2503 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanıklar hakkında TCK'nın 155/2, 62/1, 52/2, 51 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıklar hakkında verilen mahkumiyet hükümleri sanıklar müdafiileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...’ın, müşteki ...'ın sahibi olduğu Önder Mobiyla isimli mağazanın sorumlu müdürü olarak, diğer sanık Evran Aakyürek’in ise aynı işyerinde servis şöförü olarak çalıştıkları, müştekinin olay günü işyerine ait depoda yapılan sayımda 30.000-TL değerinde mobilyanın eksik olduğunu tespit ederek şikayetçi olduğu, sanık ...’in ikametinde yapılan arama sonucunda müştekinin işyerine ait koltuk takımı, sandalye ve kanepenin bulunduğunun tespit edildiği, sanığın alınan beyanında mobilyaları müştekinin bilgisi dışında sanık ... ile birlikte mağazanın deposundan alarak evine götürdüğünü ve bunların bedelini müştekiye ödemediğini maaş alacağına karşılık aldığını beyan ettiği, sanıkların beyanlarında sanık ...’ın Arpaköyünde bulunan ailesine ait evde müştekinin mağazasına ait bir adet kanape bulunduğunu bildirdikleri, sanık ...’ın alınan beyanında dükkanda bulunan sandalyeyi kimsenin satın almadığını, bunun üzerine bu kanepeyi alarak köydeki evine götürdüğünü kabul ettiği, bu konuda yine müştekinin bilgi ve rızasının bulunmadığı,sanıkların bu şekilde üzerlerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediklerinin iddia edildiği olayda;
+sanıkların savunmaları,müşteki ve tanıkların beyanları ve dosya kapsamından,sanıkların atılı suçu işledikleri sabit olmakla mahkemenin mahkumiyet yönünde kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanıklar müdafiilerinin suçun sübut bulmadığına ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 20/03/2019 tarihinde oybirliğiyle karar verildi.
