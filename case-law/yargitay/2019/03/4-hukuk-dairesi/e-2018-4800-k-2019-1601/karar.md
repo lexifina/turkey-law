@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2018/4800 E. , 2019/1601 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı Sosyal Güvenlik Kurumu Başkanlığına vekili Avukat ... tarafından, davalılar Muharrem Yorga ve ... aleyhine 14/04/2008 gününde verilen dilekçe ile itirazın iptali istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 08/07/2015 günlü kararın Yargıtayca incelenmesi davalılardan ... vasisi ile icra inkar tazminatına yönelik olarak davacı vekili tarafından süresi içinde istenilmekle, temyiz dilekçelerinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Mahkemece; davalılardan ... tarafından temyiz harcı yatırılmadığı gerekçesi ile 27/10/2015 tarihli ek karar ile anılan davalının temyiz talebinden vazgeçmiş sayılmasına karar verildiği, ancak yargılama esnasında davalının adli yardım talebinin kabul edilmiş olduğu anlaşılmakla, 27/10/2015 tarihli davalılardan ...'ın temyiz talebinden vazgeçmiş sayılmasına ilişkin ek kararın kaldırılmasına karar vermek gerekmiştir.
+Dosyanın incelenmesinde; dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın taraflar yönünden ONANMASINA ve aşağıda yazılı onama harcının davalı ...'a yükletilmesine 20/03/2019 gününde oy birliğiyle karar verildi.
