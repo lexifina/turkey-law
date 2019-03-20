@@ -1,0 +1,14 @@
+15. Ceza Dairesi 2017/4386 E. , 2019/2487 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : 5237 sayılı TCK’nın 158/1-f-son, 62, 53 ve 204/1, 62, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık hakkında verilen mahkumiyet hükümleri sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Müşteki ...'ın Üsküdar Acıbadem'de 34 DT 7033 plaka sayılı aracını park ettikten sonra aracından bir çanta içinde bulunan bir takım belgelerle beraber suça konu edilen çekin çalındığı, daha sonra bu çekin bir şekilde sanık ... Kızılaslan'ın eline geçtiği ve sanığın bu çeki 08.02.2008 keşide tarihli ve 7.600 TL bedelli olarak keşide ettiği veya ettirdiği, sonrasında ... isimli şahıstan almış olduğu kumaşın bedeli olarak ciro ederek verdiği, bu şekilde sanığın üzerine atılı suçları işlediğinin iddia edildiği olayda,
+1-Sanık hakkında resmi belgede sahtecilik suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın temyiz itirazlarının reddi ile hükmün ONANMASINA,
+2-Sanık hakkında nitelikli dolandırıcılık suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın sair temyiz itirazlarının reddine; ancak,
+5237 sayılı TCK.nun 61/8. maddesi uyarınca, temel adli para cezasının tayininde esas alınacak tam gün birim sayısı üzerinden artırım ve indirimler yapıldıktan sonra belirlenen sonuç gün ile bir gün karşılığı takdir edilen miktarın çarpılması suretiyle sonuç adli para cezasının tayini gerektiği gözetilmeden, elde edilen haksız menfaatin iki katı esas alınıp yazılı şekilde uygulama yapılarak adli para cezasına hükmolunması,
+Bozmayı gerektirmiş olduğundan hükmün, 5320 sayılı Yasanın 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu durum aynı kanunun 322. maddesi gereğince yeniden yargılamayı gerektirmediğinden, sanığın 12666 TL adli para cezasıyla cezalandırılmasına ilişkin bölümlerin hüküm fıkrasından çıkartılarak yerine, ''sanığın, 5237 sayılı TCK'nın 158/1-f-son maddesi gereğince haksız menfaatin iki katı olan 15200 TL karşılığı 760 gün adli para cezası ile cezalandırılmasına, aynı yasanın 62. maddesi gereğince 1/6 oranında indirim yapılarak 633 gün karşılığı, 52/2 maddesi gereğince günlüğü 20 TL’den hesap edilerek sonuç olarak 12.660 TL adli para cezası ile cezalandırılmasına'' denilmek suretiyle hükmün DÜZELTİLEREK ONANMASINA, 20/03/2019 tarihinde oybirliğiyle karar verildi.
