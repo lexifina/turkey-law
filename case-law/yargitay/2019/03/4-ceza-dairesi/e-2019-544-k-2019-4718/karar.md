@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2019/544 E. , 2019/4718 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hakaret, tehdit
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, hükmün tefhim edildiği tarihte cezaevinde bulunan ve duruşmada hazır edilen sanığa, cezaevi kanalıyla da temyiz dilekçesi verilebileceğinin yasa yolu bildiriminde açıklanmaması ve ayrıca temyiz süresinin başlangıcının “tebliğ ve tefhimden itibaren” şeklinde yanıltıcı gösterilmesi nedeniyle sanığın temyiz isteğinin süresinde olduğu kabul edilerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunması, hakaret suçunun ise, suç tarihi itibariyle 5271 sayılı CMK’nın 253/3-son cümlesi uyarınca tehditle birlikte işlenmesi nedeniyle uzlaşma kapsamında bulunmadığının anlaşılması ve yeni düzenleme karşısında hakaret suçu yönünden de uzlaştırma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+2-Kabule göre de;
+a-Sanığın aşamalarda, katılan ile aralarında geçimsizlik olduğunu, katılanın evlilik birliği içinde sorumsuz hareketlerde bulunduğunu ve bu sebeple kavga ettiklerini beyan etmesi karşısında, olayın başlangıcı ve gelişimi üzerinde durularak, sonucuna göre sanık hakkında haksız tahrik hükümlerin uygulanıp uygulanmayacağının tartışılmaması,
+b-Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 esas- 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle 5237 sayılı TCK'nin 53. maddesinde belirilen hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısı ve sanık ...’ün temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 20/03/2019 tarihinde oybirliğiyle karar verildi.
