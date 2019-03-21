@@ -1,0 +1,11 @@
+12. Hukuk Dairesi 2018/6205 E. , 2019/4988 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:
+Alacaklı tarafından başlatılan ilama dayalı takipte, borçlunun icra mahkemesine başvurusunda 26/11/2014 tarihli dosya hesabının şikayet konusu yapıldığı; mahkemece, alınan bilirkişi raporu üzerine bakiye dosya borcunun düzeltildiği görülmektedir.
+Sair temyiz itirazları yerinde değil ise de;
+193 sayılı Gelir Vergisi Kanunu'nun 94. maddesinde, kazanç ve ücretlerde kesinti halleri belirtilmiş ve 3. fıkrasında ise; “Yaptıkları serbest meslek işleri dolayısı ile bu işleri icra edenlere yapılan ödemelerden (18.inci maddede yazılı olanlarla kazançları götürü olarak tespit edilen serbest meslek erbabına ve noterlere serbest meslek faaliyetlerinden dolayı yapılan ödemeler hariç).. istihkak sahiplerinin gelir vergilerine mahsuben (Avans olarak ödenenler dâhil) tevkifat yapmaya mecburdurlar.” düzenlemesi mevcuttur.
+İİK'nun 138/3. maddesi gereğince de; vekil vasıtasıyla yapılan takiplerde vekalet ücreti miktarının, alacaklı ile borçlu arasında yapılmış sözleşmeye bakılmaksızın icra müdürü tarafından avukatlık ücret tarifesine göre hesaplanacağı, bu şekilde tayin olunan vekalet ücretinin de takip masraflarına dahil olduğu belirtilmiştir. Bu nedenle borçlu bankanın icra vekalet ücreti borcunu, icra dairesi vasıtasıyla öderken gelir vergisi kesintisi yapması anılan Yasa maddeleri çerçevesinde mümkün değildir.
+O halde mahkemece, açıklanan nedenler ile icra vekalet ücreti hesabında stopaj ile ilgili kesinti yapılamayacağı dikkate alınarak dosya hesabının belirlenmesi gerekirken, yanılgılı değerlendirmeye dayalı bilirkişi raporu ile sonuca gidilmesi isabetsizdir.
+SONUÇ: Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 21/03/2019 gününde oy birliğiyle karar verildi.
