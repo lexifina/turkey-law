@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/14675 E. , 2019/2706 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
+Mahkemece, yapılan yargılama neticesinde ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalılar vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+06.10.1994-31.12.1999 tarihleri arası ... , 05.01.2000-19.12.2001 tarihleri arası ... Amb. A.Ş ve 25.01.2002-10.06.2005 tarihleri arası ... unvanlı işyerlerinde geçen çalışmalarının 506 sayılı Yasanın Ek 5/II maddesi uyarınca itibari hizmet süresinden yararlanmayı gerektirir koşullarda geçtiğinin tespiti istemli davada; Mahkemece, yapılan yargılama neticesinde isteğin kabulüne karar verilmiştir.
+506 sayılı Kanun'un 4'üncü maddesi ile "işveren; ...sigortalıları çalıştıran... kişiler..." olarak tanımlandığı, yine 5510 sayılı Kanun'un 12'inci maddesi ile "işveren; 4 üncü maddenin birinci fıkrasının (a) ve (c) bentlerine göre sigortalı sayılan kişileri çalıştıran gerçek veya tüzel kişiler ile tüzel kişiliği olmayan kurum ve kuruluşlar" olarak tanımlandığı, itibari hizmet tespitine yönelik davalarda, çalışma ilişkisinin nitelik ve süresinin belirlenmesinde, bu yöndeki işyeri bilgi ve belgelerine ulaşılmasında, bir başka deyişle, davanın sübutu, kanıtlama yükümlülüğü ve verilen kararın infazı açısından, işverene husumet yöneltilmesi zorunludur.
+Somut olayda, davacının 6.10.1994-31.12.1999 tarihleri arası (1031843) sicil nolu ..., 5.1.2000-19.12.2001 tarihleri arası (28831) sicil nolu ... . A.Ş ve 25.1.2002-10.6.2005 tarihleri arası (1192091) sicil nolu ... unvanlı işyerlerinden bildirimleri olduğu, Mahkemece, davacının çalışmalarının geçtiği işverenlerden ... veya vefat etti ise mirasçıları davaya dahil edilmeden yargılamaya devam olunarak sonuca gidilmesi isabetsiz olmuştur.
+Yapılacak iş, işveren ... hayatta ise kendisine vefat etti ise mirasçılarına husumet yöneltilmesi için HMK. 124. maddesi dikkate alınmak suretiyle davacıya mehil verilmeli; dahil edilen işverenin göstereceği bütün deliller toplandıktan sonra karar verilmelidir.
+Bu maddi ve hukuki olgular göz önünde bulundurulmaksızın, mahkemece eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O halde, davalılar vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, temyiz harcının istem halinde davalılara iadesine, 21.03.2019 gününde oybirliğiyle karar verildi.
