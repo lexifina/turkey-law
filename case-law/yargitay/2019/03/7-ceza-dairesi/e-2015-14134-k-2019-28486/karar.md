@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/14134 E. , 2019/28486 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1.24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+2. Sanığın tekerrüre esas alınan adli sicil kaydındaki ilamın kullanmak için uyuşturucu veya uyarıcı madde bulundurmak suçuna ilişkin olduğu, hükümden sonra 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanunun 68. maddesi ile TCK'nun 191. maddesinin değiştirildiği gözetilerek tekerrüre esas alınan ilam ile ilgili olarak uyarlama yargılaması yapılıp yapılmadığı belirlendikten sonra ve adli sicil kaydındaki diğer ilamların ise 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nun 253. maddesine göre uzlaşma kapsamında kaldığı anlaşılmakla; bu suç yönünden uzlaştırma hükümlerinin uygulanıp uygulanmadığı mahkemesinden araştırılarak sonucuna göre sanığın sabıkalarının tekerrüre esas teşkil edip etmeyeceğinin tartışılmasında zorunluluk bulunması, TCK'nun 51. maddesinin de buna göre değerlendirilmesi gerekliliğinin gözetilmemesi
+3. Dava konusu eşyanın müsaderesi sırasında uygulama maddesi olan TCK'nun 54/4. madde ve fıkrası yerine TCK'nun 54/1. madde ve fıkrasının gösterilmesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi, ayrıca kaçak eşyanın müsaderesine karar verilirken uygulama yeri olmayan 4733 sayılı Yasanın 8/4. maddesine atıf yapılması ve müsadere hükmünün yanında tasfiyeye de karar verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 21.03.2019 tarihinde oy birliğiyle karar verildi.
