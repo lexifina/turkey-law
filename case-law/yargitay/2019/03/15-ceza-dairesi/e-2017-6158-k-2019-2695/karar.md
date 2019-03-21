@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/6158 E. , 2019/2695 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2-4, 51 ve 53 maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Katılanın, King Nakliye şirketinin sahibi ve yetkilisi olduğu, suç tarihinde sanık ile 26 ton pirincin Karaman'a nakliye edilmesi hususunda anlaşmaya varıldığı, bunun üzerine sanığın kullanmış olduğu kamyona suça konu pirincin yüklenerek teslim edildiği, ancak sanık tarafından teslim alınan pirincin alıcıya teslim edilmeyerek ortadan kaybolduğu, bu surette hizmet nedeniyle güveni kötüye kullanma suçunu işlediği, sanığın ikrar içeren savunması, katılan beyanı ve tüm dosya kapsamında anlaşılmakla, sanığın üzerine atılı suçu işlediği yönünde mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Sanık hakkında verilen hapis cezasının alt sınırdan tayin olunmasına karşılık adli para cezasının yasal ve yeterli gerekçe gösterilmeksizin alt sınırdan uzaklaşılmak suretiyle adli para cezası tayini,
+2-Kısa süreli hapis cezası ertelenen sanık hakkında 5237 sayılı TCK’nın 53/4. maddesi uyarınca anılan yasanın 53/1. maddesindeki hak yoksunluklarına hükmedilemeyeceğinin gözetilmemesi,
+Bozmayı gerektirmiş olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi gereğince BOZULMASINA, ancak; bu aykırılığın yeniden yargılama yapılmaksızın aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasından adli para cezasına ilişkin sırasıyla "30 gün'', "25 gün" ve "500 TL" adli para cezası ibarelerinin çıkarılarak yerine ''5 gün, “4 gün” ve ''80 TL'' adli para cezası ibarelerinin eklenmesi ve hüküm fıkrasından 5237 sayılı Kanun'un 53. maddesinin uygulanmasına ilişkin bölümün tamamen çıkarılması suretiyle, diğer yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 21.03.2019 tarihinde oybirliğiyle karar verildi.
