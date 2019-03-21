@@ -1,0 +1,12 @@
+15. Ceza Dairesi 2017/5771 E. , 2019/2659 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nun 155/2, 62, 52 ve 51/1-3. maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan şirket ile finansal kiralama sözleşmesi imzalayarak birer adet kanal kazıcı ve yükleyici ile bir adet hidrolik kırıcı kiraladığı, kira borcunun ödenmemesi sebebiyle kiralanan malların iadesi istendiğinde suça konu malları iade etmeyip uhdesinde tutarak haksız yarar sağladığı, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Mülga 3226 sayılı Finansal Kiralama Kanunu'ndaki sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın suça konu malları ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında; eylemin şikayete tabi olan ve 5237 sayılı TCK’nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu oluşturduğu, suç tarihinin ihtarnamenin sanığa tebliğ edildiği 17/07/2009 tarihinden itibaren kendisine verilen 65 günlük sürenin sona erdiği 21/09/2009 tarihi olup, katılan şirketin sanık hakkında 21/09/2009 olan suç tarihinden itibaren 6 aylık yasal şikayet süresi geçtikten sonra 14/01/2011 tarihinde şikayetçi olduğu dikkate alındığında, 5237 sayılı TCK’nın 73/1-2 ve 5271 sayılı CMK’nın 223/8 maddeleri gereğince sanık hakkında güveni kötüye kullanma suçundan süresinde şikayette bulunulmaması nedeni ile düşme kararı verilmesi gerekirken, suç vasfında hataya düşülerek yazılı şekilde hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine hükmedilmesi,
+Kabule göre de;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Kanuna aykırı olup, O yer Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 21/03/2019 tarihinde oybirliğiyle karar verildi.
