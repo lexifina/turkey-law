@@ -1,0 +1,5 @@
+8. Hukuk Dairesi 2019/1442 E. , 2019/3026 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ..., davaya konu taşınmaz üzerine sonradan davalılardan Nedim’in koydurduğu haczin muvazaalı olduğunu, borcun doğumundan sonra gerçekleştirildiğini ileri sürerek taşınmaz üzerindeki haczin kaldırılmasını istemiştir. Dava Asliye Hukuk Mahkemesinde, davacı ...’nın davalılar aleyhine İİK'nin 277 vd. maddelerinde düzenlenen tasarrufun iptali davası olarak açılmış olup Mahkemece İcra Hukuk Mahkemesine görevsizlik kararı verilmiştir. Yargıtay Başkanlar Kurulunun 11.01.2019 tarihli ve 1 sayılı kararı ile hazırlanan, 30.01.2019 tarihli ve 2019/1 sayılı Yargıtay Büyük Genel Kurulunca kabul edilip, 31.01.2019 tarihli ve 30672 sayılı Resmi Gazete'de yayımlanarak 01.02.2019 günü yürürlüğe giren Hukuk Dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (17.) Hukuk Dairesi'nin görevi cümlesinden bulunmakla, dosyanın anılan Daire Başkanlığı'na GÖNDERİLMESİNE, 21.03.2019 tarihinde oy birliğiyle karar verildi.
