@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/5736 E. , 2019/2655 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2, 58/7 ve 53 maddeleri uyarınca mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, işletmekte olduğu Tepe Telekom adlı işyerinde katılandan 148 TL’lik fatura bedelini tahsil ettiği halde, ilgili elektrik dağıtım şirketine söz konusu paraları yatırmayıp uhdesinde tutarak haksız yarar sağladığı, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanları, fatura ödeme belgesi, ilgili kurumlardan gelen cevabi yazılar, Elazığ 2.Asliye Ceza Mahkemesi’nin 2011/169-2011/592 sayılı dosyası ile oluşa ve tüm dosya kapsamına göre; sanığın işlettiği fatura ödeme merkezinin faaliyeti kapsamında katılandan tahsil ettiği fatura bedelini ilgili elektrik dağıtım şirketine intikal ettirmeyip uhdesinde tutarak üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediğine yönelik mahkumiyete ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından adli para cezasına ilişkin sırasıyla “6 gün” “5 gün” ve “100 TL” adli para cezası terimlerinin tamamen çıkartılarak yerlerine, sırasıyla “5 gün” “4 gün” ve “80 TL“ adli para cezası ibarelerinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 21.03.2019 tarihinde oybirliğiyle karar verildi.
