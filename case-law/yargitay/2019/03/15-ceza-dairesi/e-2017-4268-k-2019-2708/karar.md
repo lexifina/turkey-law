@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/4268 E. , 2019/2708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanık hakkında TCK'nın 155/2, 62, 52/2-4, 53, 58 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan şirketin akaryakıt dağıtım firması olarak hizmet verdiği ve 04/07/2008 tarihinde temyiz dışı sanık ...'e ait Şereflikoçhisar ilçesinde faaliyet gösteren Abim Petrol ile akaryakıt bayilik sözleşmesi imzaladığı, bundan sonraki ticari ilişkinin Abim Petrol yetkilisi olan sanık ... aracılığıyla devam ettiği, katılan şirketin sözleşmeye istinaden sanıkların akaryakıt istasyonlarında kullanıp, kullandıktan sonrada geri iade etmeleri kaydıyla, piyasa değeri yaklaşık 59.000 TL civarında olan üç adet akaryakıt pompasını sanıklara teslim ettiği, sanıkların ekonomik düzenlerinin bozulması nedeniyle ilçedeki ticari faaliyetlerine ara verdikleri, bu esnada kendilerine teslim edilen pompaları da katılan şirkete iade etmedikleri ve bu şekilde sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia edilen somut olayda; sanığın ikrar içeren savunması, temyiz dışı sanığın savunması, katılanın beyanı ve tüm dosya kapsamından sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunun sübut bulduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin sanığın nitelikli dolandırıcılık suçundan da cezalandırılması gerektiğine ilişkin ve sanık müdafiinin ise gerekçe içermeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 21.03.2019 tarihinde oy birliğiyle karar verildi.
