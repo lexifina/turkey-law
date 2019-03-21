@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2018/6358 E. , 2019/2667 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile ... aralarındaki dava hakkında ... . İş Mahkemesi'nden verilen 05.05.2015 günlü ve 2013/699 K. - 2015/257 E. sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Dosya üzerinde yapılan incelemede, kararı temyiz eden davalı ...’ın halen cezaevinde bulunduğu anlaşılmakla, adı geçen davalının hükümlülük süresi, şartla veya bihakkın tahliye tarihleri belirlenip, Türk Medeni Kanunun 407. ve devamı maddeleri gereği bir yıl ve daha fazla hürriyeti bağlayıcı bir cezaya mahkûm olan her ergine vasi tayini gerektiğinden, hükümlülük süresi bir yıl veya daha fazla ise anılan davalıya vasi tayin edilip gerekçeli kararın vasisine yöntemince tebliğ edilmesi ve usulüne uygun yapılan tebligat uyarınca temyiz süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 21/03/2019 gününde oybirliğiyle karar verildi.
