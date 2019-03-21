@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2018/11195 E. , 2019/6039 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Tüm dosya kapsamına göre; tarafların olayın çıkış nedenini ve gelişimini farklı şekilde anlattıkları ve sanığın da kavga sırasında yaralandığı ve olay tanığı olup aynı zamanda mağdurun ağabeyi olduğu anlaşılan ve kovuşturmada beyanına başvurulmayan ...'nın soruşturma aşamasındaki 07.10.2014 tarihli ifadesi nazara alındığında, sanık hakkında haksız tahrik hükümlerinin uygulanma olasılığı bulunduğu cihetle öncelikle adı geçen şahsın tanık sıfatıyla beyanına başvurulup sanık ile mağdur kardeşi arasında geçen tartışmanın hangi sebeple ve kim tarafından başlatıldığı belirlenmeye çalışılıp belirlenememesi halinde Yargıtay Ceza Genel Kurulunun 22.10.2002 tarih ve 2002/4 - 238 Esas - 367 sayılı Kararı uyarınca ve bu kararla uyumlu Ceza Dairelerinin yerleşmiş ve süreklilik gösteren kararlarında kabul edildiği üzere, ilk haksız hareketin kimden kaynaklandığı şüpheye yer bırakmayacak şekilde belirlenemediğinde, şüpheli kalan bu halin sanık lehine 5237 sayılı TCK'nin 29. maddesinde düzenlenen haksız tahrik hükümlerinin asgari seviyede uygulanması gerektiği gözetilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini yerine tahrik hükümlerine ilişkin eksik araştırma ve delil takdirinde hataya düşülerek yazılı şekilde hüküm tesisi,
+2) Sanığa 5271 sayılı CMK’nin 226. maddesi hükmü gereğince ek savunma hakkı tanınmadan, iddianamede gösterilmeyen TCK’nin 87/1-son maddesinin uygulanması suretiyle savunma hakkının kısıtlanması,
+3) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme uygun olarak BOZULMASINA, 21.03.2019 tarihinde oy birliğiyle karar verildi.
