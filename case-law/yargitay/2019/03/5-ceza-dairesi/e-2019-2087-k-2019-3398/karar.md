@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2087 E. , 2019/3398 K.
+
+"İçtihat Metni"Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında; Mardin 3. Ağır Ceza Mahkemesiyle Bilecik Ağır Ceza Mahkemesi Şanlıurfa 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Bilecik Ağır Ceza Mahkemesi tarafından Mardin 3. Ağır Ceza Mahkemesine, Mardin 3. Ağır Ceza Mahkemesi tarafından da Sivas Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, ancak dosyanın bu mahkemeye gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 21/03/2019 tarihinde oy birliğiyle karar verildi.
