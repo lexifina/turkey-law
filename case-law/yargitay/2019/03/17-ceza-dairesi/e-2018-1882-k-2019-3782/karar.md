@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2018/1882 E. , 2019/3782 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+TEBLİĞNAMEDEKİ İSTEK : Bozma
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık hakkında hırsızlık suçu bakımından, TCK'nun 142/1-b, 35 ve 62. maddeleri uyarınca hükmolunan 10 ay hapis cezasının CMK'nun 231. maddesi gereğince hükmün açıklanmasının geri bırakılmasına, 5 yıl süre ile denetime tâbi tutulmasına dair verilen kararının kesinleşmesini müteakip, denetim süresinde suç işlediğinden bahisle yapılan ihbar üzerine, sanık hakkında yeniden yapılan yargılama neticesinde 5237 sayılı TCK'nun 142/1-b, 35 ve 62. maddeleri uyarınca 10 ay hapis cezasına hükmedildiği ve TCK’nun 50/1-a maddesi uyarınca 6.000,00 TL adli para cezasına çevrildiği anlaşılmakla, kurulan yeni hükümde 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. fıkrasında yer alan "Denetim süresi içinde kasten yeni bir suç islemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da şartlarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkûmiyet hükmü kurabilir." şeklindeki düzenlemeye aykırı olarak hükmü değiştirmek suretiyle yazılı şekilde uygulama yapılması, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ...’in, temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında, usul ve kanuna uygun bulunan hükmün tebliğnameye aykırı olarak ONANMASINA, 21.03.2019 tarihinde oy birliğiyle karar verildi.
