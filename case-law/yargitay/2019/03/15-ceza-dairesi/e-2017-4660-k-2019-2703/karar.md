@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/4660 E. , 2019/2703 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, başkalarına ait kimlik bilgilerini kullanma
+HÜKÜM : 1- Sanığın dolandırıcılık suçundan, TCK’nın 157/1, 52/2-4 ve 53. maddeleri uyarınca mahkumiyet
+2- Sanığın başkalarına ait kimlik bilgilerini kullanma suçundan, TCK'nın 268/1 maddesi delaletiyle TCK'nın 267/1 ve 53. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık ve başkalarına ait kimlik bilgilerini kullanma suçundan sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, katılan ...'un kimlik bilgilerini kullanarak kendi fotoğrafını yapıştırarak oluşturduğu sahte nüfus cüzdanı ile katılan ...'dan iki günlüğüne kiraladığı fotoğraf makinesi, lens ile iki adet orjinal bataryayı teslim aldıktan sonra ortadan kaybolduğu, katılan ...'a irtibat için verilen cep telefonu numarasının başka bir şahıs adına kayıtlı ve kapalı olup, yine imzalı olarak verilen belgedeki adresin de sahte olduğunun tespiti üzerine katılan ... tarafından şikayette bulunulduğu, bu surette sanığın dolandırıcılık ve başkalarına ait kimlik bilgilerini kullanma suçunu işlediği iddia ve kabul olunan somut olayda, sanığın kamu kurumu olan nüfus müdürlüğünün maddi varlıklarından sayılan nüfus cüzdanı kullanması nedeniyle, eylemlerinin TCK'nın 158/1-d maddesinde düzenlenen nitelikli dolandırıcılık ve başkalarına ait kimlik bilgilerini kullanma suçlarını oluşturup oluşturmayacağına ilişkin delilleri takdir ve değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükümlerin bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı kanunun 326/son maddesi uyarınca ceza miktarı yönünden kazanılmış hakkın saklı tutulmasına, 21/03/2019 tarihinde oybirliğiyle karar verildi.
