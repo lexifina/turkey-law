@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2016/6902 E. , 2019/2700 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Dava, ... şoförler ve otomobilciler odasına kayıtlı olduğunun tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle, davanın reddine karar verilmiştir.
+Hükmün, davacı avukatı tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Anayasa'nın 37. maddesine göre, "Hiç kimse kanunen tabi olduğu mahkemeden başka bir merci önüne çıkarılamaz". 6100 sayılı Hukuk Muhakemeleri Kanununun 1. maddesine göre, "Mahkemelerin görevi, ancak kanunla düzenlenir. Göreve ilişkin kurallar, kamu düzenindendir." 114/c maddesine göre, mahkemenin görevli olması dava şartıdır. 115. maddesine göre, "Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler. Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir." Bu yasal çerçevede, görev konusunun, mahkemelerce her aşamada resen gözetilmesi gerekir.
+İş Mahkemeleri, 5521 sayılı Kanun ile kurulmuş istisnai nitelikte, esas olarak iş ve sosyal güvenlik hukuku uygulamasından kaynaklanan bireysel ve toplu hak uyuşmazlıklarını çözen özel mahkemeler olup, bu kapsamda Sosyal Güvenlik Kurumu'nun prim ve diğer alacaklarının hesaplanması, sigortalı olma hakkının kazanılması ya da kaybedilmesi, gelir/aylık bağlanması, işçilik alacaklarının belirlenmesi gibi kendi içinde bütünlük ve uzmanlık gerektiren konular görev alanına girmektedir.
+5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu’nun 106. maddesi ile mülga 1479 sayılı Kanunun 70. maddesinde ve 506 sayılı Kanunun 134. maddesinde, bu Kanunların uygulamasından doğan uyuşmazlıkların yetkili iş mahkemelerinde görüleceği, 5510 sayılı Kanun’un 101. maddesinde de, aksine hüküm bulunmayan hallerde, 5510 sayılı Kanun hükümlerinin uygulanmasıyla ilgili ortaya çıkan uyuşmazlıkların iş mahkemelerinde görüleceği düzenlenmiştir.
+Mahkemece, öncelikle davacının beyanı alınarak talep sadece oda kaydının tespitine yönelik ise genel mahkemenin görevli olduğunun kabulü gerekir. Aksi halde davacının talebi bağkur sigortalılığının tespiti istemine ilişkin ise esastan incelenerek sonucuna göre karar verilmelidir.
+O hâlde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istem halinde davacıya iadesine, 21.03.2019 gününde oybirliğiyle karar verildi.
