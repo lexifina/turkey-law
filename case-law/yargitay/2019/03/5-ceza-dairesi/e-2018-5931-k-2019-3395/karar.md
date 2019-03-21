@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2018/5931 E. , 2019/3395 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklar hakkında görevi kötüye kullanma suçundan kamu davası açıldığı, 10/05/1969 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 1163 sayılı Kanunun Ek 2/son maddesinde yer alan "İlgili bakanlık, kooperatifler ve üst kuruluşlarının yönetim ve denetim kurulu üyeleri ile memurları hakkında görevlerine ilişkin olarak işledikleri suçlardan dolayı açılan kamu davalarına katılma talebinde bulunabilir." şeklindeki düzenleme karşısında; CMK'nın 260/1. maddesi uyarınca kamu davasından haberdar edilmemiş olup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada Çevre ve Şehircilik Bakanlığı ile ... Konut Yapı Kooperatifinin dava ve duruşmalardan haberdar edildiklerine ve temyiz haklarını kullanabilmeleri için hükmün tebliğ edildiğine ilişkin bilgi ve belgeye rastlanmadığı anlaşıldığından, davanın Çevre ve Şehircilik Bakanlığı ile ... Konut Yapı Kooperatifine haber verildiğini ve hükmün tebliğ edildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlıklarının giderilerek alınacak tebligat parçaları ile verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, temyiz vaki olursa da bu hususta ek tebliğname düzenlenmesinden sonra iadesi için esası incelenmeyen dosyanın mahalline gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİNE, 21/03/2019 tarihinde oy birliğiyle karar verildi.
