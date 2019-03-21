@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2015/6286 E. , 2019/3340 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanıklar hakkında görevi kötüye kullanma suçundan kamu davası açıldığı, Siirt Belediyesi ile T.C. Başbakanlık Toplu Konut İdaresi Başkanlığının bu suçun zarar göreni oldukları ve bu sıfatlarının gereği olarak CMK'nın 234/1-b maddesi gereğince kovuşturma evresinde sahip oldukları davaya katılma ve öteki haklarını kullanabilmeleri için dava ve duruşmalardan haberdar edilmeleri gerektiği, diğer yandan aynı Kanunun 260/1. maddesine göre kamu davasından haberdar edilmemiş bulunup da katılan sıfatını alabilecek surette suçtan zarar görmüş olanların kanun yollarına başvurma haklarının bulunduğu gözetilerek hükmün bildirilmesinin gerektiği, ancak dosyada suçun zarar göreni konumundaki Siirt Belediye Başkanlığı ile T.C. Başbakanlık Toplu Konut İdaresi Başkanlığının duruşmadan haberdar edildiklerine ilişkin bilgi ve belgeye rastlanmadığının anlaşılması karşısında; evvela davanın ve hükmün adı geçen kurumlara bildirildiğini gösteren bilgi ve belgeler var ise dosya içine konulmasından, aksi halde anılan tebligat noksanlıklarının giderilmesi ile tebellüğ belgelerinin ve verildiği takdirde temyiz ve cevap dilekçelerinin eklenmesinden, hükmün temyiz edilmesi durumunda ise ek tebliğname düzenlenmesinden sonra iade edilmek üzere esası incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 21/03/2019 tarihinde oy birliğiyle karar verildi.
