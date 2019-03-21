@@ -1,0 +1,15 @@
+16. Ceza Dairesi 2018/7004 E. , 2019/1952 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK’nın 314/2, 3713 sayılı Kanunun 5/1., TCK’nın 53/1-2-3, 58/9, 63. maddeleri uyarınca kurulan mahkumiyet hükmüne yönelik İstinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hükümler temyiz edilmekle;
+Temyiz edenlerin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre yapılan temyiz incelemesi sonunda dosya incelenerek gereği düşünüldü;
+Sanık hakkında tayin olunan cezanın süresi itibariyle yasal şartları oluşmadığından, sanığın duruşma isteminin CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu anlaşılmakla sair itirazların reddine, ancak;
+
+TCK'nın 62/2. maddesinde takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failinin geleceği üzerindeki olası etkileri gibi hususlar göz önünde bulundurulması gerektiği belirtilmiş olup; dosya kapsamına göre geçmişte suç işlediği tespit edilemeyen ve duruşma tutanaklarına olumsuz hali yansıtılamayan sanığın yargılama aşamasında, suçun açığa çıkmasına yardımcı olacak şekilde savunma yaparak bir kısım örgüt mensupları hakkında bilgi vererek pişmanlığını belirttiği anlaşılmakla sanık hakkında etkin pişmanlık hükümlerinin uygulanmasına yasal olanak yok ise de; sanığın kişiliği, duruşmalar sırasındaki hal ve tavırlarıyla işlediği suça ilişkin pişman olduğuna dair samimi, olumlu ve somut bir davranışı gözlemlenmediği ve ceza adaletinin tesisi gibi dosya kapsamına uygun bulunmayan, yasal ve yeterli olmayan gerekçelerle TCK'nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı CMK'nın 302/2. maddesi uyarınca BOZULMASINA, sanığın tutuklulukta geçirdiği süre, bozma nedeni, atılı suç için kanun maddelerinde öngörülen ceza miktarı ve mevcut delil durumu gözetilerek tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Ardahan Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 21.03.2019 tarihinde oybirliğiyle karar verildi.
