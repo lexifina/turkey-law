@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/31531 E. , 2019/2581 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : CMK'nın 223/2-e maddesi uyarınca beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan şirkette satış temsilcisi olarak görev yapan sanığın, yapmış olduğu satışlar sonrası tahsilatları muhasebeye bildirmediği, faturasız mal sattığı ve şirketi 11.342 TL zarara uğrattığı, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Sanığın suçlamayı kabul etmediğinin anlaşılması karşısında; maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için öncelikle, sanığın tahsilat yaptığı halde parasını teslim etmediği firma yetkililerinin tanık olarak dinlenmesi ve sanığa yaptıkları ödemelere ilişkin varsa makbuz, irsaliye, kredi kartı ödemesine ilişkin belge ve senetlerin sorulup ibraz edilmesi halinde incelenmesi, iddia konusu eylemlere ilişkin şirkette bulunan tüm senet, fatura, cari hesap vb. belgeler getirtilip; ardından bunlara karşı herhangi bir itiraz olduğunda değerlendirilmek suretiyle, katılan şirket tarafından kayıt altına alınan defter ve belgelerle birlikte, bilirkişiye teslimi ile dava konusu edilen iddialara ilişkin ayrıntılı ve denetime elverişli olacak şekilde bilirkişi raporu alınarak, katılan vekilinin bildirdiği tanıklar da dinlendikten sonra, sanığın uhdesinde para olup olmadığı var ise miktarının ne olduğu ve gerektiğinde belgelerde imza ve yazılarının bulunup bulunmadığı belirlenip, tüm delliller birlikte değerlendirildikten sonra, hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ve yetersiz gerekçe ile yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanun'un 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA, 21/03/2019 tarihinde oybirliğiyle karar verildi.
