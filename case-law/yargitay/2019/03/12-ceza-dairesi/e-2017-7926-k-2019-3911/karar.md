@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/7926 E. , 2019/3911 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : CMK 231/11. maddesi maddesi uyarınca hükmün açıklanmasıyla TCK'nın 89/1, 62, 52/1- 4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle dosya incelenerek gereği düşüldü.
+Taksirle yaralama suçundan sanık hakkında yapılan yargılama sonucunda, TCK'nın 89/1, 62, 52/1-4, 53/6. maddeleri gereğince 1.500 TL adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tabi tutulmasına dair Adana (Kapatılan) 2. Sulh Ceza Mahkemesinin 12/06/2014 tarihli ve 2013/975 esas, 2014/896 karar sayılı kararının 12/07/2014 tarihinde kesinleşmesine müteakip sanığın denetim süresi içinde 03/02/2015tarihinde TCK'nın 86/2. maddesinde tanımlanan kasten yaralama suçunu işlediği ve Adana 12. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 23/03/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair Adana 20. Asliye Ceza Mahkemesinin 13/07/2015 tarihli ve 2015/528 Esas, 2015/624 Karar sayılı kararını kapsayan dosya incelendi.
+Sanık hakkında 13/07/2015 tarihli hükümle 1.500 TL adli para cezası yanında, TCK'nın 53/6. maddesi uyarınca sürücü belgesinin de geçici olarak geri alınmasına karar verilmesi sebebiyle hükmün temyizi kabil olduğu anlaşılmakla,yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin kusur durumuna ve sanığın beraat etmesi gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 22.03.2019 tarihinde oybirliğiyle karar verildi.
