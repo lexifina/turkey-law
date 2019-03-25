@@ -1,0 +1,41 @@
+T.C.
+İSTANBUL
+18. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2017/368 Esas
+KARAR NO : 2019/261
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ : 18/04/2017
+KARAR TARİHİ : 25/03/2019
+
+Taraflar arasında görülen davanın mahkememizde yapılan açık yargılaması sonunda:
+GEREĞİ DÜŞÜNÜLDÜ:
+İDDİA VE TALEP : Davacı vekili dava dilekçesinde özetle; davacı şirket ile davalı/borçlu arasında imzalanan sözleşmenin “İhtilafların halli” başlıklı 14.maddesinde sözleşmenin yorum ve uygulamasından doğan her türlü ihtilafın çözülmesinde, İstanbul Mahkemeleri ve İcra Dairelerinin yetkili olduğu kararlaştırıldığım, yetkiye yönelik itirazların iptalinin gerektiğini, davalı borçlu ile davacı arasında imzalanan 04.03.2014 tarihli “Madeni Yağ Sözleşmesi” kapsamında ürün satıldığını, 07.09.2016 tarih ... no.lu 27.152,83 TL bedelli, 06.10.2016 tarih ... no.lu 35.383,48 TL bedelli, 10.11.2016 tarih ... no.lu 29.910,00 TL bedelli, 22.11.2016 tarih ... no.lu 25.827,73 TL bedelli, 29.11.2016 tarih ... no.lu 5.547,06 TL bedelli faturaları kestiğini, davalı borçlu faturalara itiraz etmemiş dolayısıyla fatura içerikleri kabul edildiğini, faturaları teslim aldıktan sonra sekiz gün içinde faturalara itiraz edilmediğini, davalı borçlunun faturaları ve içeriğindeki borcu kabul ettiğini, fatura bedellerini ödemediğinden ... İcra Müdürlüğü’nün ... E. sayılı dosyasından icra takibine başladığım, davalı asıl alacağa, faize, tüm ferilerine itiraz ederek takibin haksız yere durdurduğunu, açıklamalar ve yargılama sırasında sayın mahkeme tarafından res’en dikkate alınacak sair hususlar ışığında davalı/borçlunun haksız ve dayanıksız yetkiye ve borca itirazımn iptaline, takibin devamına, haksız ve kötü niyetli itiraz nedeniyle borçlu/davalının %20 den az olmamak üzere icra inkar tazminatı ödemesine, tüm yargılama giderleri ile avukatlık ücretinin de davalı/borçluya yükletilmesine karar verilmesini talep etmişlerdir.
+SAVUNMA VE KARŞI TALEP : Davalı vekili cevap dilekçesinde özetle; davacı yan dava dilekçesinde varlığını iddia ettiği bakiye borcun tahsilim talep etmiş olsa da bu hususta belge sunmamış bakiye borcun hangi borç yada faturaya dayandığım beyan etmediğini, kabul anlamına gelmemekle birlikte davacı ile davalı şirket arasında 17.05.2017 tarihli tutanak tutulduğunu ve ... .Aş. borcuna karşılık ... Aş. ye değeri KDV dahil 66.308,27 TL olan 36 varil maden yağı teslim ettiği, yapılan ödemenin ... Asliye Ticaret ... E. sayılı itirazın iptali dosyasına sunulacağı hususunda anlaşıldığını, davacı tarafa herhangi bir borcunun bulunmadığını, icra dosyasında başlatmış olduğu ilamsız takipte gönderilmiş olduğu takipte asıl alacak, icra giderleri, vekalet ücreti için takip tarihinden itibaren ticari faiz iletildiğini uygulanan faiz hukuka aykırılık teşkil ettiğini, davada ortada likit bir alacak bulunmadığını, yargılamayı gerektirdiği buna rağmen alacağın icra inkar tazminatı talebinin hukuka aykırı olduğunu, bu nedenlerle, haksız davanın reddine, yargılama giderleri ile vekalet ücretinin davacı yana yüklenilmesi yönünde karar verilmesini talep etmişlerdir.
+DELİLLER VE GEREKÇE :
+Tüm dosya kapsamı birlikte değerlendirildiğinde, Dava; Davalının davacıdan satın aldığı ürünlerin bedelinin ödememesi nedeni ile ... İcra müdürlüğünün ... esas sayılı dosyasından başlatılan icra takibine davalının itirazı sonucu İİK 67. Madde gereği açılan itirazın iptali davasıdır.
+Deliller; Dosya Mevcudu, ... İcra Müdürlüğü 'nün ... esas sayılı dosyası, bilirkişi incelemesi.
+Mahkememiz dosyasından 04/06/2018 havale tarihli bilirkişi raporu alınmıştır.
+İbraz edilen davalı ... Aş.’nin 2016 yılına ilişkin ticari defterlerin elektronik ortamda tutulduğunu, İbraz edilen ... Aş.’nin 2016 yılına ilişkin ticari defterlerin TTK md. 64/4 sayılan ve VUK. uyarınca tutulması zorunlu ticari defterlerde; TTK 64/3. maddesi uyarınca ibraz edilen 2016 yılı defteri elektronik ortamda e defter olarak tutulduğunu, TTK 64/4. maddesi uyarınca 2016 yılı defter beratları kanuni süresinde verildiğini, TTK 65. maddesi ve VUK kayıt nizamı hükümleri uyannca defterler ve gerekli diğer kayıtlar türkçe tutulduğunu, 14.03.2017 takip tarihinde davacı ile davalı arasında fatura ve ödemelere ilişkin devam eden ve sürekli bir ticari ilişki olduğu görülmüştür. Davalının defter incelemesinde takip tarihi itibariyle davacıya 123.821,10 TL borçlu olduğu tespit edilmiştir.
+Davalı ile davacı arasında imzalanan 04.03.2014 tarihli “madeni yağ sözleşmesi”dava dilekçesi ekinde sunulmuştur.
+Madde 6. Müşteri yaptığı ürün alımlarına ilişkin ödemelerini madde 4’de belirilen 91 günlük fatura vade tarihinin bitimindeki ilk iş günü ... Şb. ... nolu ... Aş. hesabına ... nun önceden yazılı olarak bildireceği müşteri kode belirtilerek ... müşteri kodu ve madeni yağ ödemesidir.” Açıklamasını içerecek şekilde havala/eft ile yapacaktır. Müşterinin borçlarını yukarıda belirtilen ödeme vadesinde ... ne ödememesi durumunda geciken kısım ve fiili tahsilat tarihine kadar geçen süre dikkate alınarak resmi gecikme faizi ile birlikte ödemeyi kabul ve taahhüt eder.
+Takip talebinde 1.789,51 TL işlemiş faiz talep edilmiş olup, Asıl alacağa hesaplanacak işlemiş faiz; Uygulanacak Yasal Faiz Oranı: 07.09.2016 ilk fatura tarihinden 14.03.2017 takip tarihine kadar uygulanacak ticari faiz oranı, 2005/9831 sayılı Bakanlar Kurulu Kararıyla faiz oram 01.01.2015-31.12.2016 tarihileri arasında % 10,50 31.12.2016 tarihinden bu güne kadar % 9,75 olarak belirlenmiştir.
+Takip talebinde 1.789,51 TL talep edilmiştir. Talep edilen faiz 1.789,51 TL (-) 1.656,37 TL = 133,14 TL fazla talep edilmiştir.
+14.03.2017 takip tarihinde davacı ile davalı arasında fatura ve ödemelere ilişkin devam eden ve sürekli bir ticari ilişki olduğu görülmüştür. Davalının defter incelemesinde takip tarihi itibariyle davacıya 123.821,10 TL borçlu olduğu tespit edilmiştir.
+Davacı ile davalı arasında 04.03.2014 tarihli madeni yağ sözleşmesinde “91 günlük fatura vade tarihinin bitimindeki ilk iş günü geciken kısım ve fiili tahsilat tarihine kadar geçen süre dikkate alınarak resmi gecikme faizi ile birlikte ödemeyi kabul ve taahhüt eder.” Şeklinde kararlaştırılmıştır. Talep edilen faiz 133,14 TL fazla talep edildiği anlaşıldığından, davanın kısmen kabulü ile davalının ... İcra Müdürlüğü 'nün ... esas sayılı doyasına yaptığı itirazın kısmen iptali ile takibin 123.821,10 TL asıl alacak, 1.656,37 TL işlemiş faiz üzerinden aynen devamına, 24.764,22 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilerek aşağıdaki şekilde hüküm kurulması gerekmiştir.
+HÜKÜM :
+1-Davanın kısmen kabulü ile davalının ... İcra Müdürlüğü 'nün ... esas sayılı doyasına yaptığı itirazın kısmen iptali ile takibin 123.821,10 TL asıl alacak, 1.656,37 TL işlemiş faiz üzerinden aynen devamına,
+2-24.764,22 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine,
+3-Alınması gerekli 8.571,37 TL karar ve ilam harcından peşin alınan 1.517,07 TL'nin düşümü ile eksik kalan 7.054,30 TL harcın davalıdan tahsili ile hazineye gelir kaydedilmesine,
+4-Davacı taraf kendisini vekille temsil ettirdiğinden kabul üzerinden hesaplanan karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesap ve taktir olunan 12.788,20 TL vekalet ücretinin davalıdan alınarak davacıya ödenmesine,
+5-Davalı taraf kendisini vekille temsil ettirdiğinden red üzerinden hesaplanan karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesap ve taktir olunan (dava değeri) 133,14 TL vekalet ücretinin davacıdan alınarak davalıya ödenmesine,
+6-Davacı tarafından yapılan (36,00 TL ilk masrafı+ 135,25 TL posta masrafı+ 600,00 TL bilirkişi ücreti =) 771,25 TL yargılama giderinin red ve kabul oranına ( %99,89 kabul ) nazaran 770,40 TL'sinin davalıdan alınarak davacıya verilmesine, kalan kısmın davacı üzerinde bırakılmasına,
+7-Davacı tarafça yatırılan 1.517,07 TL peşin harcın davalıdan alınarak davacıya verilmesine,
+8-Davacı tarafça yatırılan gider avansından geriye kalan kısmının karar kesinleştiğinde davacıya iadesine,
+Davacı vekilinin yüzüne karşı, kararın tebliğinden itibaren iki hafta içerisinde İstanbul Bölge Adliye Mahkemesine İstinaf Kanun yolu açık olmak üzere verilen karar açıkça okunup anlatıldı. 25/03/2019
+
+Katip ...
+e-imzalıdır
+
+Hakim ...
+e-imzalıdır
