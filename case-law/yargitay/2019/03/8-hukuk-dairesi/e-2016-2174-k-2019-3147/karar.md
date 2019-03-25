@@ -1,0 +1,9 @@
+8. Hukuk Dairesi 2016/2174 E. , 2019/3147 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali Ve Tescil
+
+K A R A R
+1. Davalılardan aleyhine hüküm verilen ... (...) ... kızı ... (...) gerekçeli kararda gösterilmediği gibi bu kişiye gerekçeli karar tebliği de hiç yapılmamış olup bu kişiye Tebligat Kanunu'na uygun tebligat çıkarılması gerekmektedir.
+2. Davalılardan ...’e gerekçeli karar tebliğe çıkarılmış olup muhatabın bu yerden taşınmış olduğu işaretlenmek suretiyle kişinin adres kayıt sistemindeki adresi olduğu belirtilerek aynı gün içinde mernis şerhi konulmadığı halde mernis adresine doğrudan TK'nin 21/2. maddesine göre tebligat yapılmıştır. Yerleşik Yargıtay kararları ve uygulama doğrultusunda bilinen son adresi mernis adresi dahi olsa mernis şerhi konulmaksızın bu adrese önce normal tebligat yapılması, tebligatın yapılamaması halinde ise mernis adresi olan bu yere TK'nin 21/2. maddesi hükmü gereği tebligat yapılması gerekmekte olup yapılan bu tebligat usulüne uygun görülmemiştir.
+3. Aleyhine hüküm verilen davalılardan ... ve ... ...'a yapılan tebligatlarda tevziat saatlerinde nerede oldukları yazılmaksızın aynı konutta oturan yakınına tebligat yapılmış olup yapılan tebligat usulüne uygun görülmemiştir. O halde; yukarıda ayrıntılı şekilde açıklanan ve isimleri belirtilen davalılardan ... (...)' e gerekçeli karar tebliği hiç, diğer davalılar ..., ... ve ... ...’a ise gerekçeli karar tebliğlerinin 7201 sayılı Tebligat Kanunu hükümlerine uygun olarak yapılmadığı anlaşıldığından, adı geçenlere 7201 sayılı Tebligat Kanunu hükümleri uyarınca yöntemine uygun biçimde karar tebliğ edilerek bu noksanlığın giderilmesi, usulüne uygun karar tebliğlerinden sonra temyiz süresinin beklenilmesi, ondan sonra Dairemize temyiz incelemesine gönderilmesi için dosyanın Yerel Mahkemeye GERİ ÇEVRİLMESİNE, 25.03.2019 tarihinde oy birliğiyle karar verildi.
