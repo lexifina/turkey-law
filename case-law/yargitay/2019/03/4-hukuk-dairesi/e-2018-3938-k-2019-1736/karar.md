@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2018/3938 E. , 2019/1736 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Taraflar arasındaki ilk derece mahkemesinde görülen maddi tazminat davasında verilen hüküm hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelemesi sonucunda; istinaf başvurusunun HMK'nın 353/1-b-1 maddesi gereğince esastan reddine dair verilen 08/05/2018 günlü kararın Yargıtayca incelenmesi davacılar vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 25/03/2019 gününde kesin olarak oybirliğiyle karar verildi.
