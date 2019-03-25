@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/22137 E. , 2019/4193 K.
+
+"İçtihat Metni" Banka veya kredi kartlarının kötüye kullanılması suçundan sanık ... hakkında 30.12.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 245/1. madde ve fıkrası uyarınca mahkumiyetine dair; KOZAN 1. Asliye Ceza Mahkemesinin 17.03.2015 gün ve 2014/172 esas, 2015/106 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya göre sanığın sair temyiz itirazlarının reddine, ancak;
+Temel hapis cezası alt sınırdan tayin edildiği halde, aynı gerekçelerle adli para cezalarına esas birim gün sayısının alt sınırın üstünde belirlenmesi suretiyle hükümde çelişkiye neden olunması,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümde sanık hakkında 5237 sayılı TCK.nun 245/1. madde ve fıkrası uyarınca hapis cezası yanında hükmolunan adli para cezasına esas alınan 12 günün 5 güne, TCK.nun 168/2. maddesi uygulanması ile belirlenen 6 günün 2 güne, TCK.nun 62. maddesinin uygulanması ile belirlenen 5 günün 1 güne, 5237 sayılı TCK.nun 52/2. maddesi uyarınca günlüğü 20.00 liradan hükmolunan 100.00 TL adli para cezasının 20.00 TL'ye indirilmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 25.03.2019 gününde oybirliğiyle karar verildi.
