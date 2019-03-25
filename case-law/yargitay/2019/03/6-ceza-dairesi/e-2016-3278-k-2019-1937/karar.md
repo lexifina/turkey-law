@@ -1,0 +1,12 @@
+6. Ceza Dairesi 2016/3278 E. , 2019/1937 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tehdit
+HÜKÜM : Mahkumiyet, hükmün açıklanmasının geri bırakılması
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle ve Yargıtay 4. Ceza Dairesinin 16/02/2016 tarihli görevsizlik kararı ile Dairemize gönderilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+1-Sanık ... savunmanının temyiz talebinin incelemesinde:
+Hükmün açıklanmasının geri bırakılmasına ilişkin karar 5271 sayılı CMK'nin 231/12. maddesi uyarınca itiraza tabi olup, gereğinin itiraz merciince de kesin olarak yerine getirildiği anlaşıldığından, dosyanın incelenmeksizin mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE,
+II-Sanık ... hakkında tehdit suçundan kurulan hükmün incelemesine gelince;
+Malatya Cumhuriyet Başsavcılığının 21.04.2011 gün ve 2011/2705-835 sayılı iddianamesinde, "Müşteki ... kendisine ait işyerini tadilat yaptırmak için şüpheliler ile yaklaşık olarak 10.000 TL ile 13.000 TL'ye anlaştıkları, şüpheli ... müştekiye 19.000 TL hesap çıkardığı ve 19.000 TL'den aşağıya olmayacağını söylediğini, ücret hususunda anlaşamadıklarını, bunun üzerine 27.03.2011 günü müşteki ...'in kullanmış olduğu ... numaralı telefonu şüphelilerin arayarak, müştekiye "Bu parayı ödeyeceksin, sana 3 gün müddet ya da farklı yollara başvuracağız" yine "Sen bu parayı ... Yapı'ya ödememişsin, illa zor mu kullanalım, yarın sabaha kadar sana müsaade bu parayı getirmezsen seni aldırırım" diyerek tehdit edildiğini bu nedenle şüphelilerden şikayetçi olduğunu beyan etmiş, ifadelerine müracaat edilen şüpheliler üzerlerine atılı suçlamaları tevil yollu ikrar etmişler, bu şekilde şüphelilerin üzerine atılı birden fazla kişi ile birlikte tehdit suçunu işlediği"nin iddia edilmesi karşısında, eylemin yağma ve/veya yağmada "daha az cezayı gerektiren hal" başlıklı 5237 sayılı TCK'nin 150/1. maddesindeki suçu oluşturup oluşturmayacağına ilişkin delilleri takdir ve tartışmanın üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek, görevsizlik kararı verilmesi gerekirken, duruşmaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'ün temyiz itirazları ve tebliğnamedeki düşünce bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle BOZULMASINA, 5320 sayılı Kanunun 8/1. maddesi aracılığı ile 1412 sayılı CMUK’un 326/son maddesi uyarınca sanığın kazanılmış hakkının korunmasına, 25.03.2019 tarihinde oy birliğiyle karar verildi.
