@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2018/6315 E. , 2019/6215 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+KARAR : İkinci kez açıklanan hükmün açıklanmasına dair kararın yok hükmünde olduğunun tespitine dair
+Mahalli mahkemece verilen karar temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+
+Eskil Sulh Ceza Mahkemesinin 10.04.2012 tarihli, 2011/91 Esas ve 2012/35 Karar sayılı kararı ile sanık ... hakkında "kasten yaralama" suçundan TCK'nin 86/2, 86/3-a, 62, 52. maddelerine göre verilen 3000 TL adli para cezasına dair hükmün açıklanmasının geri bırakılmasına karar verildiği,
+Sanık hakkındaki Eskil Asliye Ceza Mahkemesinin 12.01.2015 tarihli, 2014/77 Esas sayılı ihbar yazısı üzerine; Eskil Asliye Ceza Mahkemesinin 26.05.2015 tarihli, 2015/5 Esas ve 2015/133 Karar sayılı kararı ile sanık hakkında Eskil Sulh Ceza Mahkemesinin 10.04.2012 tarihli, 2011/91 Esas ve 2012/35 Karar sayılı açıklanması geri bırakılan hükmün açıklanmasına karar verilmiş olduğu halde;
+Sanık hakkındaki Aksaray 2. Asliye Ceza Mahkemesinin 27.02.2015 tarihli, 2014/618 Esas sayılı ihbar yazısı üzerine; sanık hakkında Eskil Asliye Ceza Mahkemesinin 03.06.2015 tarihli 2015/61 Esas ve 2015/145 Karar sayılı kararı ile sanık hakkında ikinci kez aynı hükmün açıklanmasına karar verilmesi üzerine bu durumun mahkemece belirlenerek 22.06.2015 tarihli ek karar ile Eskil Asliye Ceza Mahkemesinin 03.06.2015 tarihli, 2015/61 Esas ve 2015/145 Karar sayılı kararının yok hükmünde olduğunun tespit edildiği, ek kararın o yer Cumhuriyet savcısı tarafından temyiz edildiği anlaşılmış ise de;
+Eskil Asliye Ceza Mahkemesinin 03.06.2015 tarihli 2015/61 Esas ve 2015/145 Karar sayılı kararı sayılı hükmün açıklanmasına dair kararına karşı o yer Cumhuriyet savcısına ait temyiz dilekçesinde de işaret edildiği gibi kanun yararına bozma yoluna gidilmesi gerekirken mahkemenin ek kararla daha önce verilen kararının yok hükmünde olduğunun tespitine karar verilmesi yasaya aykırı ise de, 22.06.2015 tarihli ek kararın temyiz yoluyla incelenmesinin mümkün olmadığından, kanun yoluna başvurulmak üzere dosyanın incelenmeksizin mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 25.03.2019 gününde oy birliğiyle karar verildi.
