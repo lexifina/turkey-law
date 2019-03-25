@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/1969 E. , 2019/3439 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık ve silahlı terör örgütüne üye olma suçlarından sanık ... hakkında yapılan yargılama sırasında; Hatay 2. Ağır Ceza Mahkemesiyle Ankara 14. Ağır Ceza Mahkemesi ve Kastamonu Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Ankara 14. Ağır Ceza Mahkemesiyle Kastamonu Ağır Ceza Mahkemesi kararlarındaki gerekçeye göre, yerinde görülmeyen Hatay 2. Ağır Ceza Mahkemesinin 07/02/2019 gün ve 2019/63 E. 2019/66 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 25/03/2019 tarihinde oy birliğiyle karar verildi.
