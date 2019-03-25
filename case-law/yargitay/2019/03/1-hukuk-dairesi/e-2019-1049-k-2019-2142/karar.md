@@ -1,0 +1,17 @@
+1. Hukuk Dairesi 2019/1049 E. , 2019/2142 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen tapu iptali ve tescil davası sonunda, yerel mahkemece davanın kabulüne ilişkin olarak verilen karar bir kısım davalılar... ve...tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...’ın raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü;
+
+-KARAR-
+
+Davacı Bakanlık, Köy Hizmetleri Genel Müdürlüğüne tahsisli 2385 parselin ifrazı ile oluşan 325 adet taşınmazın Köy Hizmetleri Genel Müdürlüğü tarafından Mülga 1306 sayılı Kanun ile Değişik 2510 sayılı İskan Kanunu hükümlerine göre oluşturulan komisyon tarafından hazırlanıp ...Valiliği'nce 14/08/1990 ve 11/11/1993 tarihlerinde onaylanan temlik cetvellerine göre hak sahiplerine dağıtım işlemlerinin tamamlandığını ve 2510 sayılı Kanuna göre "10 yıl takyidatlıdır" şerhi ile hak sahipleri adına tescillerinin yapıldığını, taşınmazların İskan Kanunu amaçlarına uygun yapı yapılması şartı ile dağıtıldığını, 2385 nolu parselden ifraz edilen 150 ada 4 parsel sayılı taşınmazın bir kısım davalıların murisi ... adına tescil edildiğini, muris ile mirasçısı davalıların taşınmaza yapı yapmadıkları gibi diğer davalı ...’a sattıklarını, 2510 sayılı yasa gereğince 10 yıllık takyidat süresi sonunda üzerinde tasarruf yapılmayan ya da amaç dışı kullanılan taşınmazlar için geri alım hakkı doğduğunu ileri sürerek dava konusu taşınmazın tapu kaydının iptali ile Hazine adına tesciline, olmadığı takdirde 1.000 TL taşınmaz değerinin ... mirasçıları olan davalılardan tahsiline karar verilmesini istemiştir.
+Davalı ..., dava konusu taşınmazı iyiniyetle edindiğini ve taşınmaz üzerinde inşaat halinde olan yapı yapmaya başladığını, diğer davalılar, ekonomik sebeplerle taşınmaz üzerine yapı yapamadıklarını ve taşınmazı diğer davalıya sattıklarını belirterek davanın reddini savunmuşlardır.
+Mahkemece, İskan Kanunu uyarınca takyidat süresi içerisinde amacına uygun bina yapılmaması nedeniyle Maliye Hazinesi'nin taşınmazı geri alım hakkının doğduğu gerekçesi ile davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden, 2385 parsel sayılı taşınmazın ifrazından doğan 150 ada 4 parsel sayılı taşınmazın, 2510 Sayılı Yasa hükümleri gereğince üzerine bina yapılmak şartı ile ve 10 yıl takyidatlıdır şerhi konularak davalılardan..., ... ve ...’nin mirasbırakanı ... adına tahsis edilerek, 29.08.1990 tarihinde tescil edildiği, ...’in ölümü üzerine mirasçılarına intikal eden taşınmazın, davalı mirasçılar tarafından 17.02.2004 tarihinde diğer davalı ...’a satış yoluyla devredildiği anlaşılmıştır.
+Dosya kapsamından davalıların murisi ...’e yapılan tahsis işleminin halen ayakta olduğu ve iptaline karar verilmediği anlaşılmaktadır.
+Öte yandan, davalı ...’in ediniminde kötü niyetli olduğu davacı tarafından kanıtlanmış değildir. Adı geçenin 4721 sayılı Türk Medeni Kanunu'nun (TMK'nın) 1023. maddesinin koruyuculuğu altında olduğu kuşkusuzdur.
+Hal böyle olunca davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi doğru değildir.
+Davalılar ..., ... ve...’in yerinde bulunan temyiz itirazlarının kabulü ile, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 25.03.2019 tarihinde oybirliğiyle karar verildi.
