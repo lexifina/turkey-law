@@ -1,0 +1,19 @@
+16. Ceza Dairesi 2018/6857 E. , 2019/1984 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 5, TCK'nın 53,
+58/9, 63. maddeleri gereğince hükmedilen hapis
+cezasına ilişkin istinaf başvurusunun düzeltilerek
+esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi, gereği düşünüldü;
+Temyiz taleplerinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre çocuğunu örgütle iltisaklı okula göndermenin ve sanığın eşinin örgüte müzahir kurumlarda çalışmasının örgütsel faaliyet kapsamında değerlendirilemeyeceği belirlenerek yapılan incelemede;
+Toplanan deliller suçun sübuta erdiği hususunda vicdani kanaatin oluşması için yeterli olup, şüpheye yer bırakmamış olması karşısında; sanığın Bylock kullanıp kullanmadığının tespiti için ayrıntılı Bylock tespit değerlendirme raporunun beklenmemesi sonuca etkili görülmediğinden sair temyiz itirazlarının REDDİNE,
+Ancak;
+1-TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle, 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde; suçun işleniş biçimi, işlenmesinde kullanılan araçlar, işlendiği zaman ve yer, konusunun önem ve değeri, meydana getirdiği zarar ve tehlikenin ağırlığı ile sanığın kasta dayalı kusurunun ağırlığı, güttüğü amaç ve saik de göz önünde bulundurularak hukuka, vicdana, dosya kapsamına uygun olarak makul bir cezaya hükmedilmesi, gerekçelerin de cezaların şahsiliği ilkesine uygun bulunması, keyfilikten uzak olması, sanığın yargılama sırasında izlenen kişiliği ile ilgili bilgi ve belgelerin oluşa ve tüm dosya kapsamına göre yerinde takdir edildiğini göstermesi gerekir.
+Yukarıda açıklanan ilkeler doğrultusunda; sanığın toplanan deliller ve dosya kapsamına göre sanığın örgütteki konumu ve kaldığı süre ile faaliyetlerindeki nitelik, yoğunluk ve çeşitlilik itibariyle temel cezanın tayininde asgari hadden uzaklaştırmayı gerektirir bir sebep bulunmadığından suçun unsurlarının ayrıca teşdit sebebi kabul edilerek 5237 sayılı TCK'nın 61/3 maddesine muhalefet edilerek yazılı gerekçe ile fazla ceza tayini,
+2-Takdiri indirim nedeni olarak; failin geçmişi, sosyal ilişkileri, fiilden sonraki ve yargılama sürecindeki davranışları, cezanın failin geleceği üzerindeki olası etkileri gibi hususların göz önünde bulundurulması gerektiği gözetilmeden geçmişte hakkında herhangi bir suç kaydı ve sabıkası bulunmayan, dosyaya yansıyan olumsuz bir davranışı da tespit edilemeyen sanık hakkında dosya kapsamı ile uyumlu bulunmayan ve yeterli olmayan gerekçe ile TCK'nın 62. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, kanser tedavisi gördüğü dosyaya sunulan raporlardan anlaşılan sanığın sağlık sorunları nazara alınarak delillerin toplanmış olması ve kendiliğinden gelerek teslim olması nedeni ile kaçacağına dair somut olgu da bulunmamasına nazaran 5271 sayılı CMK’nın 109/3-a maddesi gereğince ‘yurtdışına çıkmamak’ adli kontrol tedbiri uygulanmak suretiyle TAHLİYESİNE, başka suçtan tutuklu ya da hükümlü değil ise salıverilmesi için yetkili C. Başsavcılığına müzekkere yazılmasına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Afyonkarahisar 2. Ağır Ceza Mahkemesine, kararın bir örneğinin Antalya Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 25.03.2019 tarihinde oybirliğiyle karar verildi.
