@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/38127 E. , 2019/2754 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : a-TCK’nın 158/1-f, son, 62, 52/2, 53. maddeler gereğince mahkumiyet
+b-TCK’nın 204/1, 62, 53. maddeler gereğince mahkumiyet
+
+Nitelikli dolandırıcılık, resmi belgede sahtecilik suçlarından sanığın mahkumiyetine dair hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Temyiz dışı sanık ...’ın, evinin kapı ve pencerelerini yaptığı sanıktan suça konu 2.500 TL bedelli çeki aldığı, daha sonra sahte olduğunu bildiği bu çeki katılana aldığı malzemelere karşılık verdiği, katılanın söz konusu çeki bankaya ibrazında karşılığının bulunmadığı ve sahte olduğunun belirlendiği, yapılan incelemede çekteki yazı ve imzaların sanığa ve katılana ait olmadığının tespit edildiği, böylece sanığın, diğer sanıkla eylem ve fikir birliği içinde hareket ederek çeki sahte olarak oluşturmak suretiyle haksız menfaat ederek nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda,
+Temyiz dışı sanık ... ve tanık ...'ın, taktıkları kapı ve pencerelere karşılık olarak suça konu çeki sanıktan aldıklarını ve sanığın daha önce kendilerine bir çek verdiğini belirtmelerine rağmen, bu maddi olgunun ispatlanamadığı, çekin, sanık tarafından temyiz dışı sanığa verildiğinin yazılı veya başkaca bir delille ortaya konamadığı ve taraflar arasındaki hukuksal ilişkinin doğrulanamadığı, sanığın, çeki alan kişi ile bir muhatabiyetinin bulunmadığı, çekteki yazı ve imzaların sanığa ait olmadığı, sanığın, katılanla arasında bir ticari ilişki bulunmadığı, buna göre, katılanın, çeki, temyiz dışı sanık ...’tan aldığını belirttiği dikkate alındığında, sanığın temyiz dışı sanıkla birlikte hareket ettiğine dair mahkumiyete yeter kesin ve inandırıcı delil bulunmadığı anlaşılmakla, sanığın, atılı suçlardan, 5271 sayılı CMK’nın 223/2-e maddesi gereğince beraatine karar verilmesi gerektiği gözetilmeden yazılı şekilde mahkumiyet kararı verilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükümlerin BOZULMASINA, 25/03/2019 tarihinde oybirliğiyle karar verildi.
