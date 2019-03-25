@@ -1,0 +1,14 @@
+13. Hukuk Dairesi 2016/10052 E. , 2019/3939 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi(Tüketici Mahkemesi Sıfatıyla)
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün süresi içinde davacı ... davalılardan ... Petrol. Nak. Otom. Tur. İnş. ve Tic. Ltd. Şti. avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, aracına yanlış akaryakıt konulması sebebiyle aracının hasar gördüğünü, tamiratta geçen süre boyunca aracını kullanamadığını, bu nedenle 4 gün işten kaldığını, günlük ücretinin 100.00 TL olduğunu, aracını kullanamadığı dönemde araç kiralamak zorunda kaldığını, bunun için de 14.514,00 TL ve bunun KDV'sini ödemek zorunda kaldığını ileri sürerek toplam 14.914,00 TL'nin her iki davalıdan aracını teslim aldığı 08/08/2013 tarihinden itibaren işleyecek yasal faiziyle birlikte müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir .
+Davalılar, davanın reddini istemiştir.
+Mahkemece, davanın kısmen kabulüyle 552,00 TL nin davalılardan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davacı ile davalı ...(...)Ltd.Şti tarafından temyiz edilmiştir.
+1-14.7.2004 günlü ve 5219 sayılı yasa ile HUMK.nun 427/2 maddesindeki temyiz ile ilgili parasal sınır 1.000.000.000 TL, 5236 sayılı yasanın 19. maddesi uyarınca 1.1.2015 tarihinden itibaren 2.080,00 TL.ye çıkarılmıştır. Anılan yasada derdest davalar yönünden ne şekilde uygulanacağı yönünde açık bir uygulama hükmü bulunmamakta ise de Yargıtay Hukuk Genel Kurulunun 23.2.2005 gün ve esas 2005/13-32, karar 2005/85 sayılı kararı uyarınca yerel mahkemelerce kurulan hükümlerin temyizinin ve temyiz incelemesi sonucunda Yargıtay daireleri ya da Hukuk Genel Kurulunca verilen kararlara karşı karar düzeltme yoluna gidilmesi durumunda temyiz ya da karar düzeltme istemi hangi karara yönelik ise, o karar tarihinde yürürlükte bulunan kanun hükmünün esas alınacağı belirtilmiştir. Davalı tarafından temyiz edilen miktar karar tarihi itibariyle 2.080,00 TL.yi geçmediğinden HUMK.nun 5219 sayılı yasa ile değiştirilen 427.maddesinin 2.fıkrası gereğince davalının temyiz hakkı bulunmamaktadır. O nedenle miktar itibariyle kesin olan karara ilişkin temyiz dilekçesinin reddine karar vermek gerekmiştir.
+2-Davacının temyiz itirazlarına gelince, dosyadaki yazılara, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının temyiz dilekçesinin REDDİNE, 2. bentte açıklanan nedenlerle davacının temyiz itirazlarının reddiyle hükmün ONANMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 25/03/2019 gününde oybirliğiyle karar verildi.
