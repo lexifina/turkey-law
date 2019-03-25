@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2019/1435 E. , 2019/2759 K.
+
+"İçtihat Metni"
+Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1- ... Gemi İnş. San. Ve Tic. A.Ş. adına Av. ... ve 2- ... arasındaki dava hakkında ... 7. İş Mahkemesi'nden verilen 25.02.2016 günlü ve 2013/31 E. - 2016/163 K. sayılı hükmün, davacı Sosyal Güvenlik Kurumu Başkanlığı ve davalılardan ... Gemi İnş. San. Ve Tic. A.Ş. vekilleri tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Önceki geri çevirme kararında, temyiz dilekçelerinin karşılıklı olarak usulüne uygun tebliğ edilerek dairemize gönderilmesi için dosya geri çevrilmişse de davacı Sosyal Güvenlik Kurumu Başkanlığı ve davalılardan ... Gemi İnş. San. Ve Tic. A.Ş.'ne tebligat yapılmasına rağmen, davacı tarafın temyiz dilekçesi davalı ...'na tebliğ edilmemiş, bu nedenle geri çevirme kararının gereği yerine getirilmemiştir.
+Gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, davacı kurum vekilinin sunmuş olduğu temyiz dilekçesinin davalı ...'na usulüne uygun bir şekilde tebliğ edilerek cevap süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 25.03.2019 gününde oybirliğiyle karar verildi.
