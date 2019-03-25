@@ -1,0 +1,18 @@
+19. Ceza Dairesi 2019/17042 E. , 2019/6211 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+I-Sanık ...'ın temyiz talebinin incelenmesinde;
+Sanığın, 29/12/2014 tarihinde tebliğ olunan kararı, CMUK'nun 310/1. maddesinde öngörülen bir haftalık süreden sonra 12.01.2015 tarihinde temyiz etmesi nedeniyle temyiz isteminin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II-Katılan vekilinin temyiz talebinin incelenmesinde;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca temyiz sebeplerinin reddi,
+Ancak,
+1-Hapis cezasından çevrili adli para cezasının 1 gününün 20 TL'den hesabı sırasında uygulama maddesinin 5237 sayılı TCK'nun 52/2. maddesi yerine TCK'nun 50/1. maddesinin yazılması suretiyle CMK'nun 232/6. maddesine aykırı davranılması,
+2-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nun 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+3-Davaya konu sigaralar hakkında 09.01.2014 günü tasfiye kararı verildiğinin anlaşılması karşısında, eşya tasfiye edilmiş ise tasfiye bedelinin hazine adına irad kaydına, tasfiye edilmemiş ise 5237 sayılı TCK'nun 54. maddesi uyarınca müsaderesine karar verilmesi gerektiğinin gözetilmemesi ve dava konusu eşyanın müsaderesi ile yetinilmesi gerekirken söz konusu eşyanın tasfiyesine de hükmedilmesi,
+4-Açılan davanın niteliğine göre, suçtan doğrudan zarar görmeyen ve davaya katılma hakkı bulunmayan TAPDK'nun müdahilliğine karar verilerek lehine vekalet ücreti takdir edilmesi,
+Bozmayı gerektirmiş ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün BOZULMASINA, bu aykırılık yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, Hükmün üçüncü paragrafındaki ''5237 sayılı madde 50/1." ibaresinin çıkarılıp yerine gelmek üzere "TCK'nun 52/2. maddesi" ibaresinin eklenmesi, Hükümden TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine "24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesi'nin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek 5237 sayılı TCK'nun 53/1-2-3. madde fıkralarının tatbikine," ifadesinin eklenmesi, Dava konusu eşyanın müsaderesine ilişkin bendin hükümden çıkartılarak yerine "dava konusu eşya tasfiye edilmiş ise tasfiye bedelinin hazine adına irad kaydına, tasfiye edilmemiş ise 5607 sayılı Kanun'un 13. maddesi delaletiyle 5237 sayılı TCK'nun 54. maddesi uyarınca müsaderesine" bendinin eklenmesi, Hükmün vekalet ücretine ilişkin bendinin çıkarılması, yerine gelmek üzere "Katılan ... İdaresi kendisini vekil ile temsil ettirdiğinden, yürürlükteki tarifeye göre 1.500,00 TL vekalet ücretinin sanıktan alınarak katılan ... İdaresi'ne verilmesine," ibaresinin eklenmesi, başkaca yönleri kanuna uygun bulunan hükmün, tebliğnameye kısmen uygun olarak, DÜZELTİLEREK ONANMASINA, 25/03/2019 tarihinde oy birliğiyle karar verildi.
