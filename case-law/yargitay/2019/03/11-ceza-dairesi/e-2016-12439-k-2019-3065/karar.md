@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2016/12439 E. , 2019/3065 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter ve belge gizlemek
+HÜKÜM : Mahkumiyet
+
+Yapılan duruşmaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkemenin inanç ve takdirine, incelenen dosya içeriğine göre, katılan vekilinin ve sanığın diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1- Ayrıntıları Yargıtay Ceza Genel Kurulunun 03.02.2009 tarihli ve 2008/250-13 sayılı kararında açıklandığı üzere, hükmün açıklanmasının geri bırakılmasına ilişkin 5271 sayılı CMK’nin 231. maddesinin 6. fıkrasının (c) bendinde yer verilen zarar kavramının, kanaat verici basit bir araştırma ile belirlenebilir, ölçülebilir maddi zararlara ilişkin olduğu, manevi zararların bu kapsama dahil edilmemesi gerektiği, zarar koşulunun ancak zarar suçlarında dikkate alınması gereken bir unsur olduğu; bir tehlike suçu olan defter ve belge ibraz etmeme suçunda sözü edilen maddenin aradığı anlamda somut bir zarardan söz edilemeyeceği suç tarihi itibarıyla adli sicil kaydında engel sabıkası ve tutanaklara yansıyan olumsuz kişiliği bulunmayan sanığın hukuksal durumunun belirtilen yasal ölçütlere göre değerlendirilmesi yerine, "izlenen tutum ve davranışı, kişilik özelikleri göz önüne alınarak ileride yeniden suç işlemekten çekineceğine dair mahkememizde olumlu kanaat oluşmadığından.." biçimindeki yasal ve yeterli olmayan gerekçe ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+2- Sanığın mahkûmiyetine karar verildiği halde kendisini vekille temsil ettiren katılan lehine hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücreti yerine dilekçe yazım ücretine hükmolunması,
+Yasaya aykırı, katılan vekilinin ve sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 25.03.2019 tarihinde oy birliği ile karar verildi.
