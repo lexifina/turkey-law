@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2338 E. , 2019/3551 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Keşan 1. Asliye Ceza Mahkemesiyle Gelibolu 1. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; Gelibolu 1. Asliye Ceza Mahkemesinin yetkisizlik kararı üzerine dosyanın Mersin Nöbetçi Asliye Ceza Mahkemesine gönderilmesi yerine Dairemize gönderildiği, Mersin Nöbetçi Asliye Ceza Mahkemesince usulüne uygun verilmiş bir karşı yetkisizlik kararı bulunmadığı, bu itibarla henüz yetki ihtilafı oluşmadığı anlaşılmakla, incelenmeyen dosyanın gereği için mahalline iade edilmek üzere Yargıtay C.Başsavcılığına TEVDİNE, 26/03/2019 tarihinde oy birliğiyle karar verildi.
