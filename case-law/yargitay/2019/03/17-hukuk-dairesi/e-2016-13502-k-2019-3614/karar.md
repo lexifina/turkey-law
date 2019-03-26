@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/13502 E. , 2019/3614 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği düşünüldü:
+-K A R A R-
+
+Davacılar vekili, 09/11/2014 tarihinde dava dışı ...'in kullandığı ... plakalı aracın karıştığı tek taraflı trafik kazası sonucu davacıların murisi müteveffa ...un hayatını kaybettiğini, ... 1. Asliye Ticaret Mahkemesinin 2014/2435 E. sayılı dava dosyasında aldırılan bilirkişi raporuna göre kazalı aracın sürücüsünün %60 oranında, kazaya karışan ve fakat plakası tespit edilemeyen aracın sürücüsünün ise %40 oranında kusurlu olduklarını beyanla, fazlaya ilişkin haklar saklı kalmak üzere şimdilik 12.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre davanın kabulü ile davacı ... için 14.997,20 TL, ... için 18.509,30 TL olmak üzere toplam 33.506,50 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine, davacıların tazminata kaza tarihinden itibaren reeskont faizi işletilmesi yönündeki taleplerinin reddine karar verilmiş; hüküm, davalı sigorta vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine karar verilmesi gerekmiştir.
+2-Dava, trafik kazası nedeni ile destekten yoksun kalma tazminatı istemine ilişkindir.
+Davacı taraf, trafik kazası sonucu desteğin öldüğünü ileri sürerek destekten yoksun kalma tazminatı talep etmiş, aktüerya bilirkişisi tarafından hazırlanan hesap raporunda TRH-2010 yaşam tablosu dikkate alınarak davacıların ve ölen desteğin kaza tarihinden sonraki muhtemel yaşam süresi belirlenmiş hesaplama yapılmış, mahkemece bu rapor hükme esas alınmıştır.
+Ancak karara esas alınan hesaplama, Hukuk Genel Kurulu'nun 1989/4-586 esas, 1990/199 sayılı kararı ve Dairemizin yerleşik içtihatlarına uygun değildir. Bu itibarla, Dairemizin yerleşik kriterlerine uygun olarak Population Masculine Et – Feminine (PMF 1931) Tablosu esas alınarak davacının ve ölen desteğin muhtemel yaşam süresinin belirlenmesi ile davacıların destekten yoksun kalma zararının hesaplanması gerekirken tazminat esaslarına uygun olmayan yaşam süresine göre hesaplama yapılan bilirkişi raporunun hükme esas alınarak yazılı olduğu biçimde karar verilmiş olması doğru görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, 26/03/2019 gününde oybirliğiyle karar verildi.
