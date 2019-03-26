@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/35713 E. , 2019/2853 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'ın komisyon karşılığında sanık ...'in yetkilisi olduğu ... Elektronik Güvenlik Sistemleri Ltd. Şti.'ne çalıştığı, katılandan kesintisiz güç kaynağı alarak ödemeyi suça konu 19/10/2007 ve 15/06/2007 tarihli, 5.000 TL lik iki adet senet ile yaptığı ve bu senetlere ... Güvenlik şirketinin kaşesini basarak imzaladığı, senetlerin günü geldiğinde ödenmemesi üzerine katılanın ... Güvenlik şirketi ile iletişime geçtiğinde kaşenin şirkete ait olduğunu, ancak sanık ...'ın senetleri kendilerinin haberi olmadan imzaladığını belirtmeleri üzerine, sanıkların birlikte hareket ederek nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia olunduğu olayda; sanıklar ile katılanın yıllardır süregelen ticari alışverişlerinin olması, katılanın önceleri de ...şirketinin kaşesinin basılı olduğu çok sayıda senedi sanık ...'dan aldığı ve bu senetlerin ödenmesi, sanık ...'ın senetlerdeki imzayı ve borcu kabul etmesi hususları gözönüne alındığında, sanıkların suç işleme kastı ile hareket ettiklerine dair cezalandırılabilmeleri için her türlü şüpheden uzak, kesin ve inandırıcı deliller elde edilemediğinden mahkemece verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılanın sanık ...'ın çalıştığı firmanın kaşesini izinsiz kullandığı, atılı suçların oluştuğuna yönelik temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 26/03/2019 tarihinde oybirliğiyle karar verildi.
