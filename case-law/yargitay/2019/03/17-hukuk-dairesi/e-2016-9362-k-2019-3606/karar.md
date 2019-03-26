@@ -1,0 +1,18 @@
+17. Hukuk Dairesi 2016/9362 E. , 2019/3606 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda kararda yazılı nedenlerden dolayı davanın kabulüne dair verilen hükmün süresi içinde davalı vekilince temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkilinin, 18/06/2009 tarihinde kendi sevk ve idaresindeki bisiklet ile seyir halinde iken davalı şirkete sigortalı bulunan ve ...'in sevk ve idaresindeki ... plakalı aracın çarpması sonucunda meydana gelen trafik kazasında yaralandığını, genel beden gücünden kayba uğradığını beyanla, fazlaya ilişkin haklarını saklı tutarak, 500,00 TL'nin davalı sigortacıya başvuru tarihini müteakip 8 iş gününün bitimi tarihinden başlayarak işleyecek yasal faizi ile birlikte davalıdan tahsiline, yapılan kısmi ödemenin öncelikle belirlenecek maddi tazminata işleyecek faiz ve ferilerine mahsubuna karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece toplanan deliller ve tüm dosya kapsamına göre, davanın kabulü ile 23.813,00 TL'nin 22/07/2010 temerrüde düşme tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazası sonucu yaralanmadan kaynaklanan maddi tazminat istemine ilişkindir.
+“Cismani Zarar Halinde Lazım Gelen Zarar ve Ziyan” başlığı altında düzenlenen BK'nın 46. maddesinde, bedensel zarara uğranılması nedeni ile talep edilebilecek zarar türleri belirtilmekrtedir. Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir.
+Sözkonusu belirlemenin ise ... Kurumu 3. İhtisas Dairesi veya Üniversite Hastanelerinin ... Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikayetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümleri dikkate alınarak yapılması gerekmektedir.(HGK 17.06.2015 tarih, 2013/17-2423 esas, 2015/1661 karar sayılı ilamı)
+Mahkemece, davacının kaza nedeniyle meydana gelen işgücü kaybı hususunda ... Üniversitesi Tıp Fakültesi ... Anabilim Dalı Başkanlığı tarafından düzenlenen 28/03/2014 tarihli ve %43.2 oranında maluliyet olduğunu belirten raporu hükme esas alınmış ise de bu rapor, davacı tarafça dosyaya ibraz edilen ... Devlet Hastanesi'nin %7 maluliyet oranına ilişkin 17/01/2011 tarihli Özürlü Sağlık Kurulu raporuyla çelişki arzetmektedir.Dosya içinde davacının maluliyetine ilişkin çelişkili iki ayrı rapor bulunmaktadır. Eksik inceleme ile hüküm kurulamaz.
+Bu durumda mahkemece, raporlar arasındaki çelişkinin giderilmesi açısından ATK'dan usulüne uygun, denetime ve hüküm kurmaya elverişli olacak şekilde davacının maluliyet oranının belirlenmesi amacıyla rapor alınıp sonucuna göre göre hüküm kurulması gerekirken eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmemiştir.
+2-Bozma sebebine göre davalı vekilinin sair temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, (2) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 26/03/2019 gününde oybirliğiyle karar verildi.
