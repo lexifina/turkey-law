@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2330 E. , 2019/3530 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; İnebolu Asliye Ceza Mahkemesiyle Kars 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kars 3. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen İnebolu Asliye Ceza Mahkemesinin 04/09/2018 gün ve 2018/429 E. 2018/828 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 26/03/2019 tarihinde oy birliğiyle karar verildi.
