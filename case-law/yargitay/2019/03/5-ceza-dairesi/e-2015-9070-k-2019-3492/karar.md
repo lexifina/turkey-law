@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2015/9070 E. , 2019/3492 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Yetkili olmadığı bir iş için yarar sağlama
+HÜKÜM : Mahkumiyet, temyiz isteminin reddi
+
+Mahalli mahkemece verilen hüküm ve ek karar temyiz edilmekle dosya incelendi;
+Yetkili olmadığı bir iş için yarar sağlama suçundan katılan sıfatını alabilecek surette doğrudan zarar görmesi söz konusu olmayan SGK'nın hükmü temyiz hakkı bulunmadığından, vekilinin temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 317. maddesi uyarınca REDDİNE, yargılama aşamasında müdafi tarafından temsil edilmeyen sanığın yokluğunda verilen kararın kendisine tebliğ edilmesi gerekirken, vasisine yapılan tebligatın, temyiz hakkının şahsa sıkı sıkıya bağlı haklardan olup, 5271 sayılı CMK'nın 37, 7201 sayılı Yasanın 11/3, 19 ve 32. maddeleri gereğince hukuken geçersiz olması karşısında, öğrenme üzerine gerçekleşen temyizin süresinde yapıldığının kabulü ile temyiz talebinin reddine dair 19/01/2015 tarihli ek kararın kaldırılarak esasın incelenmesine karar verildikten sonra gereği düşünüldü:
+UYAP kayıtlarına göre; 31/10/2013 olan karar tarihinde Kalecik Açık Ceza İnfaz Kurumunda başka suçtan hükümlü olduğu anlaşılan sanığın, istinabe yolu ile 11/09/2012 tarihinde savunmasının alınması sırasında kendisine duruşmadan vareste tutulmak isteyip istemediği sorulmadan ve hükmün tefhim olunduğu oturumda SEGBİS aracılığıyla hazır edilmeden, yokluğunda yargılama yapılarak hükümlülüğüne karar verilmesi suretiyle CMK’nın 196. maddesine aykırı davranılarak savunma hakkının kısıtlanması,
+Kabule göre de;
+Sanığın sübutu kabul edilen "yetkili olmadığı bir iş için yarar sağlama" suçunun hükümden önce 05/07/2012 tarihli ve 28344 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Yasanın 89. maddesi ile 5237 sayılı TCK'nın 255. maddesinin "nüfuz ticareti" başlığı altında yeniden düzenlenip suç unsurlarında değişiklik yapılarak kamu görevlisi olmayan gerçek kişilerin de suçun faili haline getirilmesi, failin kamu görevlisi olmasının suçun daha ağır cezayı gerektiren nitelikli hali olarak düzenlenmesi karşısında, yeni düzenlemeler ve unsurlarının oluşması durumunda dolandırıcılık fiili de değerlendirilerek sanığın hukuki durumunun takdir ve tayini gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanık vasisinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca esası incelenmeyen hükmün BOZULMASINA, 26/03/2019 tarihinde oy birliğiyle karar verildi.
