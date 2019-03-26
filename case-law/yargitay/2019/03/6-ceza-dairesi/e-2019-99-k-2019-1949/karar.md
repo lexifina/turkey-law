@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2019/99 E. , 2019/1949 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Bölge Adliye Mahkemesince verilen hüküm sanık ... savunmanı tarafından duruşmalı olarak da temyiz edilmekle, sanık ... savunmanının duruşma gününden usulen haberdar edildiği halde geçerli mazereti bulunmadan duruşmaya gelmediği anlaşılmakla, adı geçen sanık hakkında duruşmasız olarak yapılan inceleme sonunda, başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü;
+... ... 3. Ağır Ceza Mahkemesinin 26.04.2018 gün ve 2015/287 esas ve 2018/198 karar sayılı ilamı ile, sanıklar ... ve ... hakkında, nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanıklar ve savunmanlarının CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinde yapılan inceleme sonucunda, 17.09.2018 gün ve 2018/2511 Esas ve 2018/1765 sayılı karar ile, “Düzeltilerek istinaf başvurusunun esastan reddine” karar verildiği; anılan karara karşı, sanıklar savunmanları tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanıklar ... ve ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, düzeltilerek istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanıklar savunmanlarının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 7. Ceza Dairesinin 17.09.2018 gün ve 2018/2511 Esas ve 2018/1765 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, 26/03/2019 tarihinde oy birliğiyle karar verildi.
