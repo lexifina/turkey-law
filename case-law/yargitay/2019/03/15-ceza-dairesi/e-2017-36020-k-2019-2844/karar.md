@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/36020 E. , 2019/2844 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2, 52/4, 51. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan şirket ile 31/01/2007 tarihinde finansal kiralama sözleşmesi imzalayarak bir adet traktör kiraladığı, sözleşme gereği ödenmesi gereken kira borçları vadesinde ödenmeyince kendisine 07/02/2008 tarihli ihtarname gönderildiği, ihtarnamenin 11/02/2008 tarihinde usulüne uygun şekilde tebliğ edildiği, buna göre, birikmiş tüm borçların temerrüt faiziyle birlikte ödenmesi ve kiralanan malın belirtilen süre içinde şikayetçi şirkete teslim etmesi istendiği, ancak sanığın sürenin sonunda ihtarnameye konu borçlarını ödemediği gibi finansal kiralamaya konu traktörü de iade etmeyerek hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda;
+Mülga 3226 sayılı Finansal Kiralama Kanunundaki, sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın kira konusu traktörün bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğunun anlaşılması karşısında; eylemin 6763 sayılı Kanun ile uzlaşma kapsamına alınan 5237 sayılı TCK’nın 155/1. maddesinde düzenlenen “basit güveni kötüye kullanma suçunu” oluşturacağı gözetilmeksizin, suç vasfında yanılgıya düşülmek suretiyle yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış hakkın gözetilmesine, 26/03/2019 tarihinde oybirliğiyle karar verildi.
