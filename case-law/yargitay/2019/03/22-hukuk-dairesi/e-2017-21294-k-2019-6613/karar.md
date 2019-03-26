@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2017/21294 E. , 2019/6613 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Bir kısım işçilik alacaklarının tahsili istemiyle açılan davada, davanın kabulüne dair verilen kararın davalı tarafından temyiz edilmesi üzerine Dosya Dairemize gönderilmiştir.
+Davacı asıl tarafından 13.06.2016 havale tarihli dilekçe ile davalı ... yönünden davada feragat edildiği bildirilmiştir.
+06.08.2015 tarihli ve 29347 sayılı Resmi Gazete'de yayımlanarak yürürlüğü giren, Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 215. maddesinde "Hükmün kesinleşmesinden önce davada feragat, davayı kabul veya sulh halinde, hakim dosya üzerinden bu konuda ek karar verir. Taraflarca kanun yoluna başvurulmuş olsa dahi sırf bu nedenlerle dosya istinaf veya temyiz incelemesine gönderilmez." düzenlemesi yer almaktadır.
+Anılan sebeple, hükümden sonra ortaya çıkan ve dosyanın incelemesine usulen engel oluşturan davadan feragat beyananın mahkemece değerlendirilip karara bağlanması için dosyanın mahkemesine iadesine karar vermek gerekmiştir.
+Sonuç: Yukarıda açıklanan sebeple, dava dosyasının MAHKEMESİNE İADESİNE, 26.03.2019 tarihinde oybirliğiyle karar verildi.
