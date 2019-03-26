@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/5703 E. , 2019/2832 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanık hakkında verilen beraat hükmü katılan vekili tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın, katılana ait şirkette Denizli bölge satış temsilcisi olarak çalıştığı ve olay döneminde müşterilere teslim edilmek üzere kendisine verilen 138 karton sigara ile müşterilerden tahsil edilip şirkete teslim edilmesi gereken 1.576,92 TL nakit para olmak üzere toplam 7.520,12 TL parayı uhdesine geçirip hizmet nedeni ile güveni kötüye kullanma suçunu işlediği iddia olunan olayda; sanığın aşamalarda atılı suçu kabul etmeyerek kasa açığı ve 138 karton sigaranın uhdesinde olduğuna dair imzalatılan belgeleri baskı altında imzaladığını gerçeği yansıtmadığını, kendisi gibi ...’a da bu yönde belge imzalatılmaya çalışıldığını beyan etmesi ile katılanın iddiaları kapsamında iş yerine ait defter ve kayıtlar üzerinde herhangi bir inceleme yapılmamış olması karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; Yasin Karaşın’ın konu ile ilgili beyanının alınması, katılana ait şirketin defterleri, banka ve sair her türlü kayıtları üzerinde alanında uzman bilirkişilerce inceleme yaptırılarak sanığın satış temsilcisi olarak katılanın işyerinde çalıştığı dönemde uhdesine geçirdiği mal yahut para bulunup bulunmadığının var ise miktarının tespitinin ardından sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ve araştırma ile beraatine hükmedilmesi,
+Kanuna aykırı olup, katılan vekilinin sübuta dair temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 26/03/2019 tarihinde oybirliğiyle karar verildi.
