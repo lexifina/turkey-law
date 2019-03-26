@@ -1,0 +1,17 @@
+11. Ceza Dairesi 2016/12867 E. , 2019/3072 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenleme
+HÜKÜM : Mahkumiyet
+
+1- Sanık... hakkında "2006, 2007 ve 2008 takvim yıllarında sahte fatura düzenleme", sanık ... hakkında "2008 ve 2009 takvim yıllarında sahte fatura düzenleme" suçlarından açılan kamu davasında, maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+a) Suçlara konu olan faturaları kullandığı belirlenen mükellefler hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi,
+b) Sahte olduğu iddia olunan faturaların asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanıkların müdürü oldukları ...Kağıt Reklam ... Limited Şirketinin bağlı bulunduğu Vergi Dairesi Başkanlıklarından sorulmak suretiyle, getirtilip sanıklara gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması, kendilerine ait olmadığını söylemleri hâlinde; sanıklar ile aynı dönemlerde şirkete ortak olan ... ve ...’nun, CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak, tanık sıfatıyla dinlenmeleri ve faturalar kendilerine gösterilerek faturalardaki yazı ve imzaların kendilerine ait olup olmadığının sorulması,
+c) ... ve ... da faturalardaki yazı ve imzaların kendilerine ait olmadığını söyledikleri takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya ... ve...’na ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+d) Faturalardaki yazı ve imzaların sanıklara,... ve ...’na ait olmadığının anlaşılması veya faturaların asıllarının temin edilememesi hâlinde ise; faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak, tanık sıfatıyla dinlenmeleri; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanıkları tanıyıp tanımadıklarının ve faturaların alınması konusunda sanıkların bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanıkların hukuki durumlarının belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hükümler kurulması,
+2- Kabule göre;
+a) Her takvim yılının ayrı ve bağımsız suçları oluşturduğu, aynı takvim yılında birden fazla sahte düzenlenmesi durumunda zincirleme suç hükümlerinin uygulanması ve her bir takvim yılı için ayrı ayrı hüküm kurulması gerektiği gözetilmeden, hangi takvim yılına ilişkin hüküm kurulduğu da belirtilmeksizin, yazılı şekilde tek hüküm kurulması,
+b) Sanık...’e ek savunma hakkı tanınmadan TCK’nin 43/1. maddesi uyarınca cezanın artırılması suretiyle CMK'nin 226. maddesine aykırı davranılması,
+c) Hükümden sonra 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140-2015/85 sayılı kararı ile, 5237 sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanıkların durumlarının yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ... müdafii ile sanık ...’ün temyiz talepleri bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca hükümlerin BOZULMASINA, sanıkların kazanılmış haklarının saklı tutulmasına, 26.03.2019 tarihinde oy birliği ile karar verildi.
