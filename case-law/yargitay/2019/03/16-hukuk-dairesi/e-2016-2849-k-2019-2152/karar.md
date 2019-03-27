@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/2849 E. , 2019/2152 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamlarında özetle; "Mahkemece yapılan araştırma ve incelemenin hüküm için yetersiz olduğu açıklanarak; tespite esas tapu kaydı ile davacı tarafın dayandığı tapu kaydının tesislerinden itibaren eksiksiz olarak getirildikten sonra mahallinde keşif yapılarak her iki tapu kaydının yöntemince uygulanması, tapu kayıt kapsamı dışında kalan bölümler yönünden zilyetlik araştırması yapılması, ondan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, bu hususlara riayet edilmemiş olmasının ve kabule göre de; davada taraf olmayan ve davaya katılımı bulunmayan kişiler lehine karar verilmesinin isabetsizliğine" değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda, katılan davacı Hazinenin davasının reddine, davacı ...’in davasının kabulüne, çekişmeli 194 ada 32 parsel sayılı taşınmazın kadastro tespitinin iptali ile davacı ... adına tesciline karar verilmiş; hüküm, katılan davacı Hazine vekili ve davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden davalılardan alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.03.2019 gününde oybirliği ile karar verildi.
