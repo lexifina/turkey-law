@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/8013 E. , 2019/2193 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu .... Köyü çalışma alanında bulunan 195 ada 32 parsel sayılı 10683.28 metrekare yüzölçümündeki taşınmaz ham toprak vasfıyla Hazine adına tespit ve tescil edilmiş, daha sonra ifraz edilerek 195 ada 72 ve 73 parsel sayılı sırasıyla 8.242,97 ve 2.440,31 metrekare yüzölçümünde sırasıyla ham toprak ve göl sahası vasıflı taşınmazlar Hazine adına tescil edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda, davanın reddine karar verilmesi üzerine yapılan temyiz incelemesi neticesinde hava fotoğraflarından da yararlanılmak suretiyle taşınmaz üzerinde sürdürülen zilyetliğin süre ve niteliğinin belirlenmesi gereğine değinilerek hüküm bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda gider avansı yatırılmadığından davanın reddine karar verilmiş, hükmün davacı tarafından temyizi üzerine Yargıtay 16. Hukuk Dairesince “Mahkemece hükme esas alınan ara kararın usulüne uygun olmadığı” belirtilerek hüküm bozulmuştur. Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, karar düzeltme yolu kapalı olmak üzere, 27.03.2019 gününde oybirliği ile karar verildi.
