@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2017/15450 E. , 2019/28646 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, iade
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Tüm dosya kapsamının incelenmesinde 04.12.2013 tarihinde saat 16.00 sıralarında by-pass yolu olarak tabir edilen ve köylüler tarafından kullanılan yol güzergahı üzerinde sanıklardan ...'ın kullandığı araçta yapılan aramada davaya konu yabancı menşeili 4.350 kg ceviziçinin yakalanması şeklinde gerçekleşen olayda; ... Tesktil, Nakliye, Gıda, Akaryakıt, Kuyumculuk İnş. San. ve Tic. Ltd. Şti. nin sahibi sanık ... tarafından fotokopileri sunulan 17.05.2013 tarihli Gümrük Beyannamesi ve eki belgeler ile 445 kap, 4.445 kg ceviziçinin ithal edildiği, yine sanığa ait şirket tarafından düzenlenen alıcısı belli olmayan sevk irsaliyesi ile Hakkari ilinden pazarlanmak üzere Van iline 4.350 kg ceviziçinin sevkedildiği, bu duruma ilişkin yalnızca sanıkların sunduğu belgeler üzerinden inceleme yapıldığı anlaşılmakla;
+Bilirkişi raporuna göre söz konusu faturanın şirketin defter ve belgelerine işlendiği tespit edilmiş ise de, envanter stok listesinde malların mevcut olup olmadığı ile suça konu yabancı menşeili eşyanın ithaline kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanması, ilgili Gümrük İdaresi'nden fatura ile ilgili gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşei ve sair özellikleri itibariyle ayniyet tespiti yaptırılması ve sonucuna göre karar verilmesi gerekirken yazılı şekilde eksik inceleme ile hüküm tesisi,
+Yasaya aykırı, katılan ... İdaresi temsilcisinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 27.03.2019 tarihinde oy birliğiyle karar verildi.
