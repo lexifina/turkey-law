@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/7956 E. , 2019/2182 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu... Köyü çalışma alanında bulunan 190 ada 3 parsel sayılı 113,79 metrekare yüzölçümündeki taşınmaz kazandırıcı zamanaşımı zilyetliği nedeniyle arsa vasfıyla ... Köyü Tüzel Kişiliği adına tespit ve tescil edilmiştir. Davacı ..., irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne...Köyünde bulunan 196 ada 3 nolu parselin tapu kaydının iptali ile muris ...'ın mirasçıları adına miras hisseleri oranında kayıt ve tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Mahkemece; davacı lehine zilyetlikle edinim koşullarının oluştuğu gerekçesi ile davanın kabulüne karar verilmiştir. Dava konusu taşınmaz arsa vasfıyla .... Köyü Tüzel Kişiliği adına tespit ve tescil edilmiştir. Davacı ... kazandırıcı zamanaşımı zilyetliğine dayanarak taşınmazın tapusunun iptali ile adına tescilini talep etmiş, dava dilekçesinde taşınmazın tespit maliki olan köy tüzel kişiliği ile birlikte Hazineyi davalı olarak göstermiştir. Dava konusu taşınmaz, köy tüzel kişiliği adına tescil edilmiş olduğuna göre; davacı tarafından davalı olarak Hazinenin de gösterilmiş olması Hazineye taraf sıfatı kazandırmaz. Hal böyle olunca, Hazine aleyhine açılan davanın husumet yokluğu nedeniyle reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi isabetsiz olup, davalı Hazine temsilcisinin temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.03.2019 gününde oybirliğiyle karar verildi.
