@@ -1,0 +1,9 @@
+4. Hukuk Dairesi 2018/5398 E. , 2019/1781 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... ve Su İşleri Bakanlığına izafeten Orman ve Su İşleri Bakanlığı IV. Bölge Müdürlüğü vekili Avukat ... tarafından, davalı ... aleyhine 19/10/2015 gününde verilen dilekçe ile 6831 sayılı Orman Kanunu kapsamında alacak istenmesi üzerine mahkemece yapılan yargılama sonunda; mahkemenin görevsizliğine dair verilen 07/12/2015 günlü kararın Yargıtayca incelenmesi davalı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hâkimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dava, 6831 sayılı Kanun'a 25/06/2010 tarihinde eklenen ek 11. madde uyarınca alacak talebine ilişkindir. Mahkemece talebin üst hakkına ilişkin olduğu gerekçesiyle asliye hukuk mahkemesinin görevli olduğundan bahisle görevsizlik kararı verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+3533 sayılı Kanun'un 1. maddesine göre genel, katma ve özel bütçelerle yönetilen daireler ve belediyelerle sermayesinin tamamı devlete veya belediyelere yahut özel idarelere ait olan daire ve müesseseler arasında çıkan uyuşmazlıklardan adli yargının görevi içinde bulunanlar o Kanun'da yazılı tahkim usulüne göre çözümlenir.
+Tarafların sıfatı ve uyuşmazlığın alacak istemine ilişkin olması nedeniyle tahkim usulüne göre çözümlenmesi gerektiği gözetilerek sözü edilen Kanun uyarınca dava dilekçesinin görev yönünden reddine karar verilmesi gerekirken asliye hukuk mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiş olması usul ve yasaya aykırı olup kararın bu nedenle bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın gösterilen nedenle BOZULMASINA; bozma nedenine göre öteki yönlerin incelenmesine şimdilik yer olmadığına ve peşin alınan harcın istek halinde geri verilmesine 27/03/2019 gününde oy birliğiyle karar verildi.
