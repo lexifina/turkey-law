@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/4556 E. , 2019/4095 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Trafik güvenliğini tehlikeye sokma, suç üstlenmeye azmettirme
+Hüküm : CMK'nın 231/11. maddesi uyarınca açıklanan TCK'nın 179/3-2, 62, 50/3.1-a, 52/2-4. ve TCK'nın 270, 62, 50/3.1-a, 52/2-4 maddeleri gereğince mahkûmiyet
+
+Trafik güvenliğini tehlikeye sokma ve suç üstlenmeye azmettirme suçlarından sanığın mahkumiyetine ilişkin hükümler, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Trafik güvenliğini tehlikeye sokma ve suçu üstlenmeye azmettirme suçlarından sanık hakkında yapılan yargılama sonucunda, TCK'nın 179/3-2, 62. maddeleri gereğince 25 gün hapis cezası ile TCK'nın 38, 270, 62. cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair İmamoğlu Sulh Ceza Mahkemesinin 29/07/2010 tarihli ve 2009/313 esas, 2010/246 karar sayılı kararını müteakip sanığın denetim süresi içerisinde 20/11/2011 tarihinde basit yaralama suçunu işlediği ve Adana 3. Sulh Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği ve hükmün 26/01/2013 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair İmamoğlu Asliye Ceza Mahkemesinin 13/05/2015 tarihli ve 2015/66 esas, 2015/210 karar sayılı ilamını kapsayan dosya incelendi;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, eksik incelemeye ilişkin temyiz itirazlarının reddiyle, hükümlerin isteme uygun olarak ONANMASINA, 27/03/2019 tarihinde oybirliğiyle karar verildi.
