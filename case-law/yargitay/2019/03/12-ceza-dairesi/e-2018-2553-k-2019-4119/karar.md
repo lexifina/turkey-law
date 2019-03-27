@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/2553 E. , 2019/4119 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : 5271 sayılı CMK'nın 231/11 maddesi uyarınca hükmün açıklanması ile 2863 sayılı Kanunun 67/1, 5237 sayılı TCK'nın 62/1, 53/1-ab-c-d-e maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+2863 sayılı Kanuna aykırılık suçundan yapılan yargılama sonucunda, sanığın 2863 sayılı kanun 67/1, 5237 sayılı TCK’nın 62/1 maddeleri gereğince 5 ay hapis cezasıyla cezalandırılmasına, CMK’nın 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca sanığın 5 yıllık denetim süresine tabi tutulmasına dair Denzili 4. Asliye Ceza Mahkemesinin 17.12.2013 tarih, 2013/424 esas, 2013/624 karar sayılı, 07.02.2014 tarihinde kesinleşmesi yapılan kararını müteakip denetim süresi içerisinde 29.11.2014 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve Denizli 11. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, hükmün 15/04/2015 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanunu'nun 231/11. maddesi gereğince açıklanmasına dair Denizli 4. Asliye Ceza Mahkemesinin 14/07/2015 tarihli ve 2015/235 esas – 2015/350 karar sayılı ilamını kapsayan dosya incelendi;
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın, lehe hükümlerin uygulanması gerektiğine ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA; 27.03.2019 tarihinde oybirliğiyle karar verildi.
