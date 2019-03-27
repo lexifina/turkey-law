@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2016/6138 E. , 2019/2212 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu... Köyü çalışma alanında bulunan 104 ada 60 parsel sayılı 837.658,35 metrekare yüzölçümündeki taşınmaz, devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilerek ham toprak vasfıyla Hazine adına tespit edilmiştir. Davacı ..., bu taşınmazın bir bölümü hakkında kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 104 ada 60 parsel sayılı taşınmazın fen bilirkişi raporunda (A) harfi ile gösterilen 2.006,12 metrekarelik kısmının tapu kaydının iptali ile bu kısmın ifraz edilerek 104 adanın son parsel numarası verilmek suretiyle davacı ... adına tesciline, kalan kısmın tespit gibi tesciline karar verilmiş; hüküm, davalı Hazine temsilcisi tarafından temyiz edilmiştir.
+Mahkemece, çekişmeli taşınmaz bölümü üzerinde davacı lehine zilyetlikle edinme koşullarının oluştuğu gerekçesiyle davanın kabulü ile yazılı olduğu şekilde karar verilmiş ise de, verilen karar usul ve Yasa’ya uygun bulunmamaktadır. Dosya kapsamından, dava konusu 104 ada 60 parsel sayılı taşınmazın kadastro tutanağının kesinleşmediği, halen Kadastro Mahkemesinin 2013/57 Esas sayılı dosyasında dava konusu olduğu anlaşılmaktadır. Hakkındaki kadastro tutanağı kesinleşmemiş olan dava konusu taşınmaza ilişkin davaya bakma görevi Kadastro Mahkemesine aittir. 6100 sayılı HMK'nın 1. maddesi uyarınca mahkemelerin görevi kamu düzenine ilişkin olup bu hususun mahkemece re'sen gözetilmesi gerekir. O halde, somut olayda mahkemece görevsizlik kararı verilmesi gerekirken, işin esasına girilerek kabul kararı verilmiş olması isabetsiz olup, davalı Hazine temsilcisinin temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+27.03.2019 gününde oybirliğiyle karar verildi.
