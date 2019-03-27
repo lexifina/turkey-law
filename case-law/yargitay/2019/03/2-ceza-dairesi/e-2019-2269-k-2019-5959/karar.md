@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2019/2269 E. , 2019/5959 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLÜ : ...
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1- Dosya kapsamından, hükümlü hakkında katılan.... 'a yönelik eylem yönünden kamu davası açılan.... Asliye Ceza Mahkemesi'nin 24/12/1980 tarihli ve1980/27 Esas, 1980/54 Karar sayılı kararı ile söz konusu davanın, aynı mahkemenin 1980/26 Esas sayılı dava dosyası ile birleştirilmesine karar verildiği anlaşılmakla birlikte, birleşen 1980/27 Esas sayılı dava dosyasının ve dava dosyası içinde bulunması gereken katılan .... 'a yönelik soruşturma evrakları ve iddianamenin dava dosya arasında bulunmadığının ve katılan .... a uyarlamaya ilişkin 11/03/2015 tarihli gerekçeli hükmün de tebliğ edilmediğinin anlaşılması karşısında; mahallince, katılan .... 'a yönelik eylemle ilgili birleşen dosya olan .... Asliye Ceza Mahkemesi'nin 1980/27 Esas, 1980/54 Karar sayılı dava dosyasının soruşturma evrakıyla birlikte aslı veya okunaklı onaylı suretinin denetime olanak verecek şekilde dosya içerisine konulması ve 11/03/2015 tarihli gerekçeli hükmün katılan .... ş'a usulüne uygun şekilde (öncelikle katılanın ifadesinde bildirdiği son bilinen adresine tebliğ yapılması, bu adrese tebligat yapılamaması halinde güncel MERNİS adresine tebliğ yapılmak suretiyle) tebliğiyle, tebligat belgesi ile birlikte verilmesi halinde temyiz dilekçesi de eklenerek ve ek tebliğname de düzenlenerek incelenmek üzere iadesinin mahallince sağlanması,
+2- Hükümlünün 12/03/2015 tarihli temyiz isteminin hükümlü hakkında katılan.... 'a yönelik iş yeri dokunulmazlığını bozma suçundan kurulan mahkumiyet hükmünü de kapsadığı halde, tebliğnamede bu suç yönünden görüş belirtilmediği anlaşıldığından, hükümlünün, iş yeri dokunulmazlığını bozma suçundan kurulan mahkumiyet hükmüne yönelik temyiz istemi ile ilgili ek tebliğname düzenlenerek Dairemize gönderilmesi için dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na GÖNDERİLMESİNE, 27/03/2019 gününde oy birliğiyle karar verildi.
