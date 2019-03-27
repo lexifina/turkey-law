@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/6643 E. , 2019/2929 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın mahkumiyetine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Katılanın Almanya'da bulunan Çekingen Kardeşler Reisen Seyahat Acentesi ile turizm işi yaptığı, Antalya ilinde sanıklardan uçak biletleri talep ettiği, uçak biletlerinin toplam 3.950 Euro tutarındaki ücretini sanık ... Dalkılıç adına gönderdiği halde uçak biletlerinin sanıklar tarafından alınmadığı ve paranın da iade edilmediğinin iddia edildiği olayda; sanıkların savunmalarında, yurtdışındaki konaklama işlemlerini yürüten Hera isimli şirketin iflas etmesi nedeniyle organizasyonu yerine getiremediklerini beyan ettikleri ve UYAP'ta yapılan araştırmada da sanıklar hakkındaki benzer şikayetler nedeniyle farklı davalar açılmış olduğunun anlaşılması karşısında, sanıkların suç işleme kastıyla hareket edip etmediklerinin belirlenebilmesi, eğer suç işleme kastıyla hareket ediyorlarsa eylemlerinin ayrı ayrı suçlara vücut verip vermediğinin, ya da müteselsil suç olup olmadığının tespiti amacıyla sanıklar hakkında benzer şekildeki şikayetler nedeniyle açılan davaların araştırılarak tespit edilmesi, birleştirme imkanı var ise birleştirilmesi, bileştirme imkanı yoksa bu dosyaların onaylı örneklerinin dosya arasına alınarak sonucuna göre her bir sanığın hukuki durumunun ayrı ayrı tayin ve takdiri gerekirken eksik araştırma ile yazılı şekilde hükümler kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321.maddesi uyarınca BOZULMASINA, 27.03.2019 tarihinde oy birliğiyle karar verildi.
