@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/7826 E. , 2019/2908 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanık hakkında nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın suç tarihinde kendisi için yeşil kart başvuru ve bilgi formu doldurmadan ve Valilik İl İdare Kurulu tarafından alınmış yeşil kart almasının uygun olduğuna dair bir karar olmadan usulüne uygun olmayan bir şekilde yeşil kart aldığı, bu kart ile eczanelerden 45,06 TL tutarında ilaç harcaması yaptığı,bu şekilde üzerine atılı nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda, sanık hastanede iken tanımadığı bir kişinin yeşil kart alması yönünde yardım etmeyi teklif ettiği, sağlık güvencesi ve geliri olmadığı için bunu kabul ettiği, yaşlı kişinin yeşil kartı getirdiği, yeşil kartın sahte olduğunu bilmediği şeklindeki sanık savunmasının aksini gösterir hiç bir delilin bulunmaması, sahteliği iddia edilen yeşil kartın temin edilememesi nedeniyle yeşil kart üzerinde herhangi bir gözlem ve inceleme yapılamaması karşısında dosyada sanığın dolandırıcılık ve sahtecilik kastıyla hareket ettiğine dair, mahkumiyete yeterli her türlü şüpheden uzak kesin ve inandırıcı delil elde edilemediği gerekçelerine dayanan mahkemenin beraat yönünde kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre katılan vekilinin atılı suçların sübut bulduğuna ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 27/03/2019 tarihinde oybirliğiyle karar verildi.
