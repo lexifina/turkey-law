@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/2394 E. , 2019/3242 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+Sanık hakkında, yetkilisi olduğu şirket adına 2008, 2009 ve 2010 takvim yıllarında sahte fatura düzenlediği, yasal defter ve belgelerini ibraz etmediği iddiasıyla açılan kamu davasında, sanığın suçlamayı kabul etmeyerek şirketteki mevcut hissesini 23.08.2006 tarihinde...'a devrettiğini, suç tarihleri itibariyle şirket ile fiili ve hukuki bağlantısının bulunmadığını ifade etmesi karşısında; gerçeğin kuşkuya yer vermeyecek şekilde belirlenmesi bakımından, öncelikle dosyadaki bilgi ve belgelere göre sanığın şirket hissesini devrettiği...'un ifadesine başvurulması, sonucuna göre, gerektiğinde suça konu faturaları kullanan mükellefler hakkında sahte fatura kullanmak suçundan düzenlenmiş olması halinde karşıt inceleme raporlarının getirtilerek bu mükellefler hakkında dava açılıp açılmadığının araştırılması, açılmış ise, dava dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması, gerektiğinde faturaları kullanan kişi/şirket yetkililerinin faturaları hangi hukuki ilişkiye istinaden kimden aldıkları, sanığı tanıyıp tanımadıkları hususunda dinlenmelerinden sonra, toplanan tüm deliller birlikte değerlendirilerek sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ile yazılı şekilde beraat karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 28.03.2019 tarihinde oybirliği ile karar verildi.
