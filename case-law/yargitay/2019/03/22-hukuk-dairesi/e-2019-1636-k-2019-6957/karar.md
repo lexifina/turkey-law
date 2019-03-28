@@ -1,0 +1,14 @@
+22. Hukuk Dairesi 2019/1636 E. , 2019/6957 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Davacı vekili, davanın belirsiz alacak davası olduğunu belirterek, davacının iş sözleşmesinin haksız şekilde işverence feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile yıllık izin, ücret, vergi iadesi, fazla çalışma ve genel tatil alacaklarını istemiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, yazılı gerekçeyle davanın kabulüne dair verilen karar, davalı vekilinin temyizi üzerine Dairemizin 17.02.2015 tarihli ilamıyla, dava konusu kıdem ve ihbar tazminatı ile yıllık izin, ücret ve asgari geçim indirimi alacaklarının gerçekte belirlenebilir alacaklar olduğu ve dolayısıyla belirsiz alacak davasına konu edilemeyeceklerinden anılan talepler yönünden hukuki yarar yokluğundan davanın usulden reddi gerekirken esasa girilerek karar verilmesinin hatalı olduğu gerekçesiyle bozulmuştur.
+Mahkemenin 14.04.2015 tarihli kararıyla, bozma kararına karşı direnilmesine karar verilmiştir.
+Direnme kararı, davalı vekili tarafından temyiz edilmiştir.
+Yargıtay Hukuk Genel Kurulu’nun 12.12.2018 tarihli kararıyla, Mahkemenin direnme kararının yerinde olduğu kabul edilerek, Dairemizin bozma ilamında açıklanan bozma nedenine göre davalının esasına yönelik diğer temyiz itirazlarının incelenmesi için dosyanın Dairemize gönderilmesine karar verilmiştir.
+Yargıtay Hukuk Genel Kurulu’nun 12.12.2018 tarihli kararıyla, dava dosyasının Dairemize gönderilmesi üzerine, Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temtyiz giderinin temyiz edene yükletilmesine 28.03.2019 tarihinde oybirliği ile karar verildi.
