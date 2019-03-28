@@ -1,0 +1,5 @@
+6. Ceza Dairesi 2019/790 E. , 2019/2236 K.
+
+"İçtihat Metni" Nitelikli yağma suçundan sanıklar ... ve ... hakkında yapılan duruşma sonunda; mahkumiyetlerine ilişkin ... 14. Ağır Ceza Mahkemesinden verilen 10/12/2015 tarih ve 2015/52 Esas, 2015/412 Karar sayılı hükmün, sanıklar ... ve ... savunmanları ile sanık ...'nin temyizi üzerine, Dairemizin 30/05/2016 gün ve 2016/2821 Esas, 2016/4601 Karar sayılı ilamı ile düzeltilerek onanmasına karar verilmiş olmakla; Yargıtay Cumhuriyet Başsavcılığının 24/03/2017 gün ve 2017/9616 sayılı itiraz yazısı (karar düzeltme) isteminde bulunulması ve Yargıtay Ceza Genel Kurulunun 25.12.2018 gün 2017/6-619 esas, 2018/674 sayılı kararı ile 12/03/2019 tarihinde Daireye gönderilmekle okunarak gereği görüşülüp düşünüldü:
+T Ü R K M İ L L E T İ A D I N A
+Dosyanın Yargıtay Ceza Genel Kurulu'nun 25.12.2018 gün 2017/6-619 esas, 2018/674 sayılı kararında açıklandığı şekilde işlem yapılmak üzere, mahalline gönderilmesi için Yargıtay Cumhuriyet Başsavcılığı’na İADESİNE, 28/03/2019 tarihinde oy birliğiyle karar verildi.
