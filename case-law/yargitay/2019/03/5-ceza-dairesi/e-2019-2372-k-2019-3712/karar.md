@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2372 E. , 2019/3712 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Mersin 10. Ağır Ceza Mahkemesiyle Bursa 5. Ağır Ceza Mahkemesi ve Bursa 11. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine göre, yerinde görülmeyen Bursa 5. Ağır Ceza Mahkemesinin 09/10/2018 gün ve 2018/501 E. 2018/339 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 28/03/2019 tarihinde oy birliğiyle karar verildi.
