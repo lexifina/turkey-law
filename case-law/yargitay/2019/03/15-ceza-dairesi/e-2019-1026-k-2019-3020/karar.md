@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/1026 E. , 2019/3020 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Gerekçeli karar başlığında suç tarihinin 31/12/2007 ile 25/04/2008 tarihi arasında olması gerekirken 07/01/2007 olarak gösterilmesi mahallinde düzeltilebilir maddi hata olarak kabul edilmiştir.
+Sanığın, katılanın yetkilisi ve ortağı olduğu ... Yapı Denetim Ltd. Şti’nin 2005-2007 yılları arasında mali müşavirliğini yaptığı, 2008 yılında ise şirketle çalışmaktan vazgeçtiği, 2012 yılında vergi dairesi tarafından istenilen ve kendisine teslim edilen işyerinin 2007 yılına ait belge ve defterlerini vergi dairesine teslim etmediği, yapılan denetim sonunda ise katılanın yetkilisi olduğu şirketin vergi cezası aldığı ve bu şekilde sanığın kendisine teslim edilen defterleri katılana ve müfettişlere teslim etmeyerek katılanı zarara uğratmak suretiyle hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda,
+Katılanın 20.03.2008 tarihinde Antalya 11. Noterliği kanalıyla 2007 yılına ait defter ve belgelerin kendisine teslimini isteyen ihtarnameyi sanığa gönderdiği, sanığın da Antalya 7. Noterliğinden katılana karşı gönderdiği ihtarnamede, katılanın 2007 yılına ait yasal defterlerinin uhdesinde olduğunu belirttiği ve 25.04.2008 tarihine kadar düzenlenmesi gereken 2007 yılı kurumlar vergisi beyannamesini düzenleyip tahakkuk ettirdikten sonra teslim edeceğini bildirdiği ancak teslim ödevi mali müşavire ait olmasına rağmen, beş yıl geçtikten sonra katılanın şikayeti üzerine kollukta ifade verdiği sırada teslimde bulunduğunun anlaşılması karşısında, sanığın hizmet nedeniyle güveni kötüye kullanma suçunun sabit olduğu gözetilmeden, mahkumiyeti yerine, yazılı şekilde beraat hükmü verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA, 28.03.2019 tarihinde oybirliğiyle karar verildi.
