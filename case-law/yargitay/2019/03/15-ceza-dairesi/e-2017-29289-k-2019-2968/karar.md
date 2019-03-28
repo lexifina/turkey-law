@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/29289 E. , 2019/2968 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Gerekçeli karar başlığında 2007 olarak yazılan suç tarihinin 01/05/2007 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+... İnşaat Tesisat San ve Tic. Ltd. Şti. ortakları olan sanıkların, aralarındaki ticari ilişki sırasında 28.250 ile 27.000 TL bedelli çekleri ... Kimya San ve Tic. Ltd. Şti.’ye verdikleri, bu şirketin de söz konusu çekleri 17/08/2007 tarihinde Bankpozitif Kredi ve Kalkınma Bankası’na ibrazında çek üzerinde sanıkların ödemeden men talimatı vermeleri sebebiyle çek hakkında işlem yapılmadığı ve bedelinin ödenmediği, yapılan imza incelemesinde çekler üzerindeki keşideci imzalarının sanıklara ait olmadığının ortaya çıktığı iddia edilen olayda, ... İnşaat Tesisat San ve Tic. Ltd. Şti. ortakları olan sanıkların ... Kimya San ve Tic. Ltd. Şti.’ye verdikleri çekin adı geçen şirket tarafından Bankpozitif Kredi ve Kalkınma Bankası’na ibraz edildiği, sanıkların ödemeden men talimatı vermeleri sebebiyle çeklerin ödenmemesi üzerine ilgili banka tarafından suç duyurusunda bulunulduğu, daha sonradan adı geçen bankanın alacağını katılan şirkete temlik ettiği ve bahse konu olayda katılan şirketin sanıkların üzerine atılı suçlardan doğrudan zarar görmediği gibi davaya katılma ve hükmü temyiz hakkının bulunmadığı, usulsüz olarak verilen ve hukuken geçerli olmayan katılma kararının hükmü temyiz yetkisi vermeyeceği anlaşılmakla, vaki temyiz isteminin 5320 sayılı Kanunun 8/1. maddesine istinaden uygulanması gereken 1412 sayılı CMUK'nın 317. maddesi uyarınca REDDİNE, 28/03/2019 tarihinde oybirliğiyle karar verildi.
