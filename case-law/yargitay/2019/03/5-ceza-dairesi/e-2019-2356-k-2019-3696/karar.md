@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2356 E. , 2019/3696 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; İstanbul 19. Ağır Ceza Mahkemesiyle İzmir 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, İzmir 8. Ağır Ceza Mahkemesi tarafından İstanbul 19. Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, İstanbul 19. Ağır Ceza Mahkemesi tarafından da Bakırköy Ağır Ceza Mahkemesine yetkisizlik kararı verildiği ancak dosyanın ilgili mahkemeye gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık doğmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 28/03/2019 tarihinde oy birliğiyle karar verildi.
