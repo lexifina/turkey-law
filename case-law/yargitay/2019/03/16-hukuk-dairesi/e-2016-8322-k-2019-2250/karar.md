@@ -1,0 +1,11 @@
+16. Hukuk Dairesi 2016/8322 E. , 2019/2250 K.
+
+"İçtihat Metni"
+MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+KANUN YOLU : TEMYİZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... İlçesi, ....Köyü çalışma alanında ve tapuda Hazine adına kayıtlı bulunan eski 271 parsel sayılı 11.700,00 metrekare yüzölçümündeki taşınmaz, 153 ada 4 parsel numarasıyla ve 11.436,46 metrekare yüzölçümlü olarak; ... adına tapuda kayıtlı bulunan eski 272 parsel sayılı 8.300,00 metrekare yüzölçümündeki taşınmaz, 153 ada 5 parsel numarasıyla ve 12.347,67 metrekare yüzölçümlü olarak tespit edilmiştir. Davacı Hazine vekili, uygulama kadastrosu sırasında Hazineye ait taşınmazın yüzölçümünün eksildiği ve eksikliğin davalıya ait 153 ada 5 parsel sayılı taşınmazdan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı Hazine vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı Hazine vekilinin sair temyiz itirazları yerinde değildir. Ancak, 3402 sayılı Kadastro Kanunu'nun 1. maddesi uyarınca kadastro hakimi doğru, infazı kabil, infaz sırasında tereddüt oluşturmayacak ve taşınmaz hakkında sicil oluşturmaya elverişli şekilde karar vermek zorundadır. Kadastro Mahkemesi sicil oluşturmak zorunda olduğuna ve çekişmeli taşınmazlara yönelik dava reddedildiğine göre taşınmazların uygulama tespiti gibi tesciline karar verilmesi gerekirken, taşınmazlar hakkında tescil hükmü kurulmaması isabetsiz ve bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, kararın hüküm fıkrasının 1. bendinde yer alan “reddine” sözcüğünden sonra “dava konusu 153 ada 4 ve 5 sayılı parsellerin uygulama tespiti gibi tesciline” sözlerinin yazılmasına ve hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+28.03.2019 gününde oybirliği ile karar verildi.
