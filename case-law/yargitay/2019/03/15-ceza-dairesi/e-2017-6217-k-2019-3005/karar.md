@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/6217 E. , 2019/3005 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, özel belgede sahtecilik
+HÜKÜM : CMK'nın 223/2-e maddesi uyarınca ayrı ayrı beraat
+
+Hizmet nedeniyle güveni kötüye kullanma ve özel belgede sahtecilik suçlarından sanığın beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın, suç tarihleri itibari ile Başakşehir Mehmet Yarengümeli İlköğretim Okulu Müdür vekili, aynı zamanda Okul Aile Birliğinin doğal üyesi olduğu, sanık hakkında yürütülen soruşturma kapsamında, görev yaptığı 05/11/2007-12/02/2010 tarihleri arasındaki okul aile birliğinin gelirlerinin 190.901,38 TL, giderlerinin 199.278,72 TL olduğu, birliğin banka ekstrelerinin incelenmesinde bu farkın para olarak bankada bulunmadığı, birliğin defter, alındı ve diğer belgelerinin ve harcamaların kontrolünün sanıkta bulunduğu, bu nedenle gelir-gider arasındaki 8.377,34 TL'nin sanığın uhdesinde bulunduğu, yine sanığın okul aile birliğinin hesaplarında ve gider defterlerinde sahte faturalar düzenleyerek kullandığı, bu surette sanığın hizmet nedeniyle güveni kötüye kullanma ve özel belgede sahtecilik suçlarını işlediği iddia olunan somut olayda, sanık savunması, katılan vekili beyanları, tanık anlatımları, alınan bilirkişi raporu ile tüm dosya kapsamından, sanığın müsnet suçları işlediğine dair cezalandırılmaları için yeterli, kesin ve inandırıcı delil elde edilemediği gerekçelerine dayanan mahkemenin beraat yönünde kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 28.03.2019 tarihinde oybirliğiyle karar verildi.
