@@ -1,0 +1,17 @@
+22. Hukuk Dairesi 2017/21132 E. , 2019/6903 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, davacının iş sözleşmesinin haklı sebep olmaksızın davalı işveren tarafından feshedildiğini ileri sürerek kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarının tahsilini talep etmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve bilirkişi raporu doğrultusunda, davanın kısmen kabulüne karar verilmiştir.
+Karar, taraflar vekillerince süresinde temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre; davalının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12. maddesinde Tarifenin ikinci kısmının ikinci bölümünde gösterilen hukuki yardımların konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, davanın görüldüğü mahkeme için Tarifenin İkinci Kısmında belirtilen maktu ücretlerin altında kalmamak kaydıyla (yedinci maddenin ikinci fıkrası, dokuzuncu maddenin birinci fıkrasının son cümlesi ile onuncu maddenin son fıkrası hükümleri saklı kalmak kaydıyla,) Tarifenin üçüncü kısmına göre belirleneceği, ancak hükmedilen ücret kabul veya reddedilen miktarı geçemeyeceği düzenlenmiştir.
+Somut olayda, mahkemece karar tarihinde yürürlükte bulunan Avukatlık Asgari Üceret Tarifesine göre 1.800,00 TL avukatlık ücretinin davacıdan tahsili ile davalıya verilmesine, 250,00 TL avukatlık ücretinin davalıdan tahsili ile davacıya verilmesine hükmedilmiştir. Ne var ki, yukarıda belirtilen esaslar çerçevesinde mahkemece kabul ve ret miktarlarına göre 1.800,00 TL avukatlık ücretinin davacı lehine, 250,00 TL avukatlık ücretinin ise davalı lehine hükmedilmesi gerekirken yazılı şekilde karar verilmesi hatalı olup, bozma sebebi ise de, bu yanlışlıkların düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/6, 438/7. maddeleri uyarınca kararın düzeltilerek onanmasına karar verilmiştir.
+SONUÇ: Temyiz olunan kararın hüküm fıkrasında “Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 1.800,00 TL avukatlık ücretinin davacıdan tahsili ile davalıya verilmesine, Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 250,00 TL avukatlık ücretinin davalıdan tahsili ile davacıya verilmesine” rakam ve sözcüklerinin çıkarılarak yerine, “Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 1.800,00 TL avukatlık ücretinin davalıdan tahsili ile davacıya verilmesine, Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre 250,00 TL avukatlık ücretinin davacıdan tahsili ile davalıya verilmesine” rakam ve sözcüklerinin yazılmasına ve hükmün bu şekilde DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde davacıya iadesine, aşağıda yazılı temyiz giderinin temyiz edenlerden davalıya yükletilmesine, 28/03/2019 gününde oybirliğiyle karar verildi.
