@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/4707 E. , 2019/3019 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52 ve 51. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın yetkilisi olduğu Mavi Yapı İnşaat Mühendislik Madencilik San. ve Tic. Ltd. Şti. ile katılan şirket arasında, 01.08.2011 tarihinde Finansal Kiralama Sözleşmesi akdedildiği, bu sözleşme gereği, katılan şirketin, kiracı sanığa sözleşmede belirtilen silindir ile ekipman ve aksesuarlarını teslim ettiği, sözleşme gereği ödenmesi gereken kira borçları vadesinde ödenmeyince sanığa 14.11.2012 tarihli ihtarname gönderildiği, ihtarnamenin 27.12.2012 tarihinde usulüne uygun olarak tebliğ edildiği, buna göre, birikmiş tüm borçların temerrüt faiziyle birlikte ödenmesi ve kiralanan malın belirtilen süre içinde katılan şirkete teslim edilmesinin istendiği ancak sanığın sürenin sonunda ihtarnameye konu borçlarını ödemediği gibi finansal kiralamaya konu makineyi de iade etmeyerek hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia olunan somut olayda;
+Gerçeğin kuşkuya yer vermeyecek şekilde tespiti ve sanığın ceza hukuku açısından sorumluluğu bulunup bulunmadığının belirlenebilmesi açısından; sanığın savunmasında suç tarihinden önce şirketten ayrıldığını, herhangi bir sorumluluğunun bulunmadığını belirtmesi karşısında, sanığın şirketteki yetkisinin suç tarihi itibariyle sona erip ermediğinin araştırılması ve sonucuna göre hukuki durumunun belirlenmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, katılan vekilinin ve sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, 28.03.2019 tarihinde oy birliğiyle karar verildi.
