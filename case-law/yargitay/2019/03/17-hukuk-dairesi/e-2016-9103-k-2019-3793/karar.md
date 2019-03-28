@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2016/9103 E. , 2019/3793 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davası üzerine yapılan yargılama sonunda davanın kısmen kabulüne ilişkin verilen hüküm davacı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, davacının yolcu olarak bulunduğu eşinin idaresindeki araç ile davalı ... adına kayıtlı diğer davalı ... yönetimindeki ticari taksinin karıştığı kazada yaralandığını, kazanın davalı sürücünün kusuru sonucu gerçekleştiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile 1.000,00 TL maddi, 50.000,00 TL manevi tazminatın haksız fiil tarihi olan 15/07/2007 tarihinden itibaren işleyecek yasal faizi ile tahsilini talep etmiş, yargılama sırasında maddi tazminata ilişkin talebini yükseltmiştir.
+Davalılar davanın reddini savunmuştur.
+Mahkemece; iddia, savunma, toplanan deliller ve tüm dosya kapsamına göre davanın kısmen kabulüne 57.902,21 TL nin davalı ... şirketinden dava tarihinden davalılar ... ve ...'den kaza tarihinden itibaren işleyecek yasal faizi ile birlikte tahsili ile davacıya verilmesine, davalının ekonomik durumu da dikkate alınarak 5.000,00 TL manevi tazminatın 15/07/2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsili ile davacıya verilmesine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan manevi tazminat istemine ilişkindir.
+BK'nın 47. maddesindeki (6098 sayılı TBK m. 56) hükmüne göre hakimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek, tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları, tarafların sosyal ve ekonomik durumları, paranın satın alma gücü, tarafların kusur durumu, olayın ağırlığı, olay tarihi gibi özellikleri gözönünde tutması ve buna göre manevi tazminat takdir edilmesi gerektiği açıkça ortadadır. (HGK 23/06/2004, 13/291-370)
+Yukarıda belirtilen hususlar dikkate alındığında, davacı için takdir edilen manevi tazminatın bir miktar az olduğu görülmüş ve hakkaniyete uygun bir manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 28/03/2019 gününde oybirliğiyle karar verildi.
