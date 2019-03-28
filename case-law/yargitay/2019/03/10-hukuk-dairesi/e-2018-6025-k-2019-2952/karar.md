@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2018/6025 E. , 2019/2952 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava 5510 sayılı Kanun’un geçici 7/1’inci maddesi uyarınca uygulama alanı bulan, mülga 506 sayılı Kanun’un 79/10 hükmü uyarınca açılmış hizmet tespiti davasıdır. Bu tür sigortalı hizmetlerin tespitine ilişkin davalar, kamu düzenine ilişkindir. Bu nedenle özel bir duyarlılıkla ve özenle yürütülmesi zorunludur. Bu çerçevede hak kayıplarının ve gerçeğe aykırı sigortalılık süresi edinme durumlarının önlenmesi, temel insan haklarından olan sosyal güvenlik hakkının korunabilmesi için, bu tür davalarda tarafların gösterdiği kanıtlarla yetinilmeyerek, gerekli araştırmaların re'sen yapılması ve kanıtların toplanması gerektiği göz önünde bulundurulmalıdır.
+Somut olayda davacı, 01.01.2006-01.10.2012 ve 01.10.2012 - 01.04.2013 tarihleri arasında davalı işyerinde çalıştığının tespitini istemiştir. Mahkemece, davanın reddine karar verilmiş ise de yapılan araştırma ve inceleme hüküm kurmaya yeterli ve elverişli değildir.
+Bu aşamada kapsam durumuna göre 10.11.2007-26.05.2009 tarihleri arası dönem bordroları da celp edilerek belirlenmeli, şirketin tescil kaydına göre kapsam öncesi dönemde faal olup olmadığı irdelenmeli, davacının calıştığı birimden re’sen bordro tanıkları belirlenerek tanık olarak dinlenilmeli,davacının beyanında belirtilen kişilerin tanık olarak dava ile ilgili bilgi ve görgülerine başvurulmalı, ayrıca komşu iş yeri tanıkları re’sen tespit edilerek dava kunusu dönemde davacının çalışması ile ilgili bilgileri alınmalı, tanık beyanları arasında çelişki oluşması halinde çelişki giderilmeli, bu şekilde çalışmanın varlığı ve süresi tereddütsüz bir şekilde tespit edilmeli, aynı işverene karşı açılmış başka hizmet tespiti davaları da olduğu görüldüğünden her bir dosya yönünden tanık beyanları ayrı ayrı alınmalı, deliller ayrı toplanmalı, elde edilecek sonuç değerlendirilmek suretiyle hüküm kurulmalıdır.
+Mahkemece, bu maddi ve hukuki olgular göz önünde tutulmaksızın, eksik araştırma ile yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 28.03.2019 gününde oybirliğiyle karar verildi.
