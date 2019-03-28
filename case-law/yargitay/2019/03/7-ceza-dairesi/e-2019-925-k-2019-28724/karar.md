@@ -1,0 +1,18 @@
+7. Ceza Dairesi 2019/925 E. , 2019/28724 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Gümrük İdaresi vekilinin temyizine yönelik yapılan incelemede;
+Açılan kamu davasının niteliğine ve suç tarihine göre suçtan doğrudan zarar görmeyen ve katılma hakkı bulunmayan Gümrük İdaresi vekilinin temyiz inceleme isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan CMUK'nun 317. maddesi uyarınca oy birliğiyle REDDİNE,
+II) Sanığın temyizine yönelik yapılan incelemede ise;
+Sanık hakkında 5607 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 12.07.2010 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği ve sanığın denetim süresinde yeniden suç işlemesi üzerine de temyize konu 14.04.2015 tarihli hükmün kurulduğu anlaşılmış ise de,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturup, bu suçtan doğrudan zarar görenin ise suç tarihi itibarıyla Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, Gümrük İdaresi'nin davaya katılma hakkının olmadığı ve mahkemece katılmasına karar verilmesinin de yasa yollarını kullanma hakkını vermeyeceği,bu anlamda hükmün açıklanmasının geri bırakılmasına ilişkin 12.07.2010 tarihli, 2010/687 Esas ve 2010/1174 Karar sayılı hükme yönelik anılan kurumun itiraz hakkının bulunduğu gözetilerek, yargılamaya katılma hakkı bulunan kurum olan Tütün ve Alkol Piyasası Düzenleme Kurumu duruşmadan haberdar edilmeden yargılamanın sonlandırılması ve adı geçen kuruma hükmün açıklanmasının geri bırakılmasına ilişkin mahkemenin 12.07.2010 tarihli kararının tebliğ edilmemesi nedeniyle henüz kesinleşmediği ve deneme süresi başlamadığı cihetle, CMK'nun 231/11. maddesindeki şartların oluşmadığı gözetilmeden açıklanması geri bırakılan hükmün açıklanmasına karar verilmek suretiyle yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321.maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 28/03/2019 tarihinde oy çokluğuyla karar verildi.
+
+KARŞI DÜŞÜNCE
+
+Sanık ... hakkında, 5607 sayılı Yasaya aykırılık suçundan kurulan hükmün, sanık tarafından temyizi üzerine sayın çoğunluğun bozmaya ilişkin kararı yerinde değildir. Şöyle ki;
+Hükmün açıklanmasının geri bırakılmasına ilişkin 12.07.2010 tarihli kararın suç tarihi itibariyle suçtan zarar gören ve yokluğunda karar verilen Tütün ve Alkol Piyasası Düzenleme Kurumu’na gerekçeli karar tebliğ edilmeden 14.09.2010 tarihinde kesinleştirildiği, yoklukta verilen kararın tebliğ edilmemesi nedeniyle hükmün açıklanmasının geri bırakılmasına ilişkin 12.07.2010 tarihli kararın usulüne uygun olarak henüz kesinleşmediği, kesinleştiğinin kabulü ile denetim süresi içerisinde kasıtlı suç işlediğinden bahisle dosya ele alınarak hükmün açıklanmasına ilişkin verilen 14.04.2015 tarihli kararın hukuki değerden yoksun yok hükmünde olması nedeniyle temyizi kabil bir karar niteliğinde olmaması karşısında, sanığın temyiz isteminin 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi gereğince REDDİNE, 12.07.2010 tarihli kararın kesinleşmesi hususunun mahallinde takdir ve ifasına karar verilmesi yerine, yerel mahkemenin yok hükmünde olması nedeniyle temyize mümkün olmayan 14.04.2015 tarihli kararının bozulmasına dair sayın çoğunluğun kararına katılmıyorum. 28.03.2019
