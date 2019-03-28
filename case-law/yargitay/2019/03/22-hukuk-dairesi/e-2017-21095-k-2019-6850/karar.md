@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2017/21095 E. , 2019/6850 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili ile davalılardan Gençlik ve Spor Genel Müdürlüğü vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı ... Genel Müdürlüğünün tüm, davacının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 124. maddesi'nin 3. fıkrası ''Ancak, maddi bir hatadan kaynaklanan veya dürüstlük kuralına aykırı olmayan taraf değişikliği talebi, karşı tarafın rızası aranmaksızın hakim tarafından kabul edilir.'' şeklindedir.
+Somut olayda, Mahkemece davalı ... ile davacı arasında herhangi bir iş ilişkisi bulunmadığı, ve bu davalı yönünden husumet bulunmadığı kabulünde isabetsizlik bulunmasa da, davacı vekilince yapılan maddi hata neticesinde davada taraf olarak gösterilen ... lehine vekalet ücretine hükmedilmesi hatalı olmuştur. Ancak bu yanlışlıkların düzeltilmesi yeniden yargılamayı gerektirmediğinden hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 Sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432/6, 438/7. maddeleri uyarınca kararın düzeltilerek onanmasına karar verilmiştir.
+SONUÇ:Hüküm fıkrasınında yazılı “Aleyhine dava açılmasında kusuru bulunmayan ... kendini vekille temsil ettirdiğinden yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 1.500,00 TL maktu vekalet ücretinin davacıdan alınarak davalıya verilmesine,” rakam ve sözcüklerin hükümden çıkartılarak hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, davalılardan Gençlik ve Spor Genel Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına, peşin alınan temyiz harcının istek halinde temyiz edenlerden davacı tarafa iadesine, 28/03/2019 gününde oybirliğiyle karar verildi.
