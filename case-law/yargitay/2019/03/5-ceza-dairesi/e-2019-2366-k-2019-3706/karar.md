@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2366 E. , 2019/3706 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Birecik Sulh Ceza Hakimliğiyle Adana 7. Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Birecik Sulh Ceza Hakimliği kararındaki gerekçeye göre, yerinde görülmeyen Adana 7. Sulh Ceza Hakimliğinin 13/05/2016 gün ve 2016/1019 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 28/03/2019 tarihinde oy birliğiyle karar verildi.
