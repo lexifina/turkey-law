@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2016/7793 E. , 2019/3730 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki asıl ve birleşen davada davacılar vekilince istenmiş olmakla duruşma için tayin edilen 20.03.2019 Salı günü taraflardan gelen olmadı. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, asıl ve birleşen davalarda, müvekkiline ait akaryakıt istasyonunun davalı şirkete sigortalı olduğunu, müvekkili adına yetkili kılınan... ve ...'ın nakit ödemeli petrol ürünleri alımı için bayisi oldukları şirketin Mersin'deki merkezine doğru özel araçları ile yola çıktıklarını, bu alım için yanlarında toplam 179.000,00 TL nakit para bulunduğunu, 12.09.2009 tarihinde saat 03.40 sularında bir benzin istasyonunun lokantasında mola verdikleri sırada anılan nakit para ve çeşitli eşyaların bulunduğu çantanın otomobilin camının kırılması suretiyle çalındığını, davalının poliçedeki hırsızlık teminatı dolayısıyla bu zarardan sorumlu olduğunu ileri sürerek, ıslah ile birlikte toplam 179.000,00 TL'nin 30.06.2010 temerrüt tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece, bozma ilamı, iddia, savunma, toplanan kanıtlara ve benimsenen bilirkişi raporuna göre; davacıların yetkililerinin olay günü araçta taşıdıkları ve davalı şirketin teminatı kapsamında olan paralarının gerçekten çalındığını somut, inandırıcı, kesin delillerle kanıtlayamadıkları, dosyadaki tüm bulguların hırsızlık olayının senaryo olduğuna delalet ettiği gerekçesi ile kanıtlanamayan asıl ve birleşen davanın reddine karar verilmiş, hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, asıl ve birleşen davada davacılar vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA ve duruşmada vekille temsil olunmayan asıl ve birleşen davada davalı yararına vekalet ücreti takdirine yer olmadığına ve aşağıda dökümü yazılı 61,10 TL kalan onama harcının temyiz eden asıl ve birleşen davada davacılardan alınmasına, 28/03/2019 gününde oybirliğiyle karar verildi.
