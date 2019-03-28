@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2017/8861 E. , 2019/3401 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Aynı Kişi Olduğunun Tespiti Ve Tescil
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Mahkemece, davanın kısmen kabulüne karar verilmiş olup hükmün davalı ... tarafından temyiz edilmesi üzerine, Dairece dosya incelendi, gereği düşünüldü.
+
+Davacı vekili, dava dilekçesinde; Suriye uyruklu davacı ...”ın Türkiye vatandaşı .... olduğunun tespitine ve nüfus kaydına tesciline karar verilmesini talep ve dava etmiştir
+Mahkemece; toplanan deliller, dinlenen taraf ve tanık beyanlar ile tüm dosya kapsamı esas alınarak, ... Kayıtlarında..... vatandaşlık nolu ......'den olma 1923 doğumlu halep il.... köyü nüfusuna kayıtlı olan annesi ''.......'' ile Türkiye Cumhuriyeti Nüfus kayıtlarında ... ili .... nolu Hasan ve Safiyeden olma 01/0.... ... doğumlu '' ... ....'un'' aynı kişi olduğunun tespitine, davacının annesinin hanesine kayıt ve tesciline ilişkin talebinin, idareyi bu yönde işlem yapmaya zorlayıcı karar verilemeyeceğinden reddine karar verilmiştir.
+Dava, Türkiye vatandaşı annesi ile aralarında nüfus kaydına göre bağlantı bulunmayan davacının annesinin T.C. vatandaşı ... .... olduğunun tespiti istemine ilişkindir.
+Nüfus kayıtlarındaki düzeltme istemine ilişkin davalarda, mahkemelerin hiç bir kuşku ve duraksamaya neden olmaksızın doğru sicil oluşturmak zorunluluğu bulunduğu gözetilerek, somut olayda mahkemece salt taraflar ve tanık beyanları ile yetinilmeyip bu iddia ile ilgili olarak (Anne olacak ... Bozkurt'un mezarının Suriye'de bulunup ulaşılamadığının anlaşılması karşısında) anne bir kardeşleri ile davacı arasında ... testi yaptırılıp alınacak rapor da gözetilerek karar verilmesi gerektiğinin düşünülmemesi doğru görülmemiştir. Mahkemece ... incelemesi konusunda gerekli araştırma yapılarak dava ile ilgili olarak sonuç alınabilecek kişiler arasında ... testi yaptırılmalıdır.
+SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA, taraflarca HUMK'nİn 440/I maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine, 28/03/2019 tarihinde oybirliğiyle karar verildi.
