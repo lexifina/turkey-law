@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2014/46273 E. , 2019/5482 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, yaralama
+HÜKÜMLER : Beraat, ceza verilmesine yer olmadığı, hükmün açıklanmasının geri bırakılması
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+A-Sanığa isnat edilen yaralama suçundan kurulan hükmün açıklanmasının geri bırakılmasına ilişkin karara karşı yalnızca itiraz yolu açık ve dolayısıyla yapılan başvurunun bu doğrultuda değerlendirilmesinin gerekli bulunduğu,
+Anlaşıldığından, katılan ... vekilinin temyiz davası isteği hakkında bir KARAR VERMEYE YER OLMADIĞINA,
+B-Sanığa yükletilen tehdit suçundan kurulan beraat ve hakaret eyleminden kurulan ceza verilmesine yer olmadığına yönelik hükümlerin temyizine gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Katılan ...'ın, soruşturma ve kovuşturma evresinde tutarlı olarak sanığın kendisini dövmekle tehdit ettiğini iddia etmesi ve bu iddianın tanık ...'in beyanıyla doğrulanması karşısında, tanık anlatımına neden itibar edilmediği açıklanıp tartışılmadan yetersiz gerekçe ile tehdit eyleminden beraat kararı verilmesi,
+2-Bozma kararına uyulması ve tehdit suçunun oluştuğunun kabulü halinde, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+3-Sanığa isnat edilen hakaret suçundan verilen ceza verilmesine yer olmadığı kararı açısından ise, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen ve beraat kararı verilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu, hakaret suçu yönünden ise CMK'nın 253/3. maddesinde engel bulunduğu gözetilerek yeni düzenleme karşısında, hakaret suçu yönünden uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan ... vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 28.03.2019 tarihinde oybirliğiyle karar verildi.
