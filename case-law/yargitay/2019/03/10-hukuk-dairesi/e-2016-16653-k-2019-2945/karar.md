@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/16653 E. , 2019/2945 K.
+
+"İçtihat Metni"
+... adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... İş Mahkemesinden verilen 25/05/2016 günlü ve 2015/242 E - 2016/266 K sayılı hükmün, taraf avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosyanın incelenmesinde SGK Sigorta Tescil ve Hizmet Daire Başkanlığının 01/10/2013 tarihli yazısı ile davalının 01/02/1979-30/03/1979 tarihleri arasında 2 ay 5510 Sayılı Kanunun 4/1-c bendi kapsamında hizmet bildiriminin bulunduğu ve önceki hizmet bildiriminin sonradan iptal edildiğinin bildirildiği görülmekle , Emekli Sandığından başta bildirilen ve sonradan iptal edilen sürelerin iptal gerekçesinin sorularak verilecek cevabın dosya içerisine alınmasına, yine davalı tarafından SGK aleyhine açılan ... İş Mahkemesinin 2014/255 E sayılı dosyasının dosyasının celp edilip, eklendikten sonra dosyanın incelenmek üzere gönderilmesi için mahalline GERİ ÇEVRİLMESİNE, 28/03/2019 gününde oybirliğiyle karar verildi.
