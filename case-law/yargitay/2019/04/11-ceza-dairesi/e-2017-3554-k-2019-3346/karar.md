@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/3554 E. , 2019/3346 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında “2007 ve 2008 takvim yıllarında sahte fatura düzenleme” suçlarından açılan kamu davasında;
+1-Türkiye Cumhuriyeti Anayasası’nın 141/3, 5271 sayılı CMK’nin 34/1, 230, 232 ve 289/1-g. maddeleri gereğince mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması, Yargıtay'ın bu işlevini yerine getirmesi için gerekçede iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılıp değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi, bu delillere göre ulaşılan sonuçların, iddia, savunma ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın fiillerinin ve yüklenen suçların unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması, delillerle sonuç arasında bağ kurulması gerekirken, bu ilkelere uyulmadan gerekçeden yoksun olarak hüküm kurulması,
+2-Sahte fatura düzenleme suçunda her takvim yılında işlenen suçların birbirinden ayrı ve bağımsız suçları oluşturduğu gözetilmeden, hangi yıl olduğu da belirtilmeksizin tek hüküm kurulması,
+3-213 sayılı Vergi Usul Kanunu’nun ...... sayılı Kanun ile değişik 359/b-1 maddesinde onsekiz aydan üç yıla kadar hapis cezası öngörülmüş olup, aynı eylemin düzenlendiği 08.02.2008 tarihinde yürürlüğe giren ...... sayılı Kanun’un 276. maddesi ile değişik 213 sayılı Vergi Usul Kanunu’nun 359/b maddesinde ise üç yıldan beş yıla kadar hapis cezası öngörüldüğü nazara alındığında; 2007 takvim yılı yönünden sahte fatura düzenleme suçunun cezasının alt sınırının 18 ay hapis olduğu, 2008 takvim yılı yönünden ise; ilgili vergi dairesinden 2008 takvim yılında düzenlenen faturaların tarih ve ayrıntı bilgilerinin sorulması, sonucuna göre ceza miktarının belirlenmesi gerektiği gözetilmeden, temel cezanın 3 yıl hapis cezası olarak takdir edilmesi,
+4-Sanığın 2007 ve 2008 takvim yıllarında birden fazla sahte fatura düzenlemesi nedeniyle, her takvim yılı için zincirleme suçla ilgili TCK'nin 43. maddesi uygulanmayarak eksik ceza tayini,
+5-Sanığın mahkûmiyetine karar verildiği halde, kendisini vekil ile temsil ettiren katılan lehine, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca maktu vekalet ücretine hükmolunmaması,
+6-TCK’nin 53. maddesine ilişkin uygulamanın Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, ...... sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321. maddesi uyarınca hükmün BOZULMASINA, 01.04.2019 tarihinde oy birliğiyle karar verildi.
