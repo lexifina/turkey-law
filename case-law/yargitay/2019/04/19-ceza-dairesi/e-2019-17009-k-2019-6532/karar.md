@@ -1,0 +1,21 @@
+19. Ceza Dairesi 2019/17009 E. , 2019/6532 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜMLER : Mahkumiyet
+
+I-Sanık ... müdafiinin, hükme yönelik temyiz isteminin incelenmesinde;
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Sanık ... müdafiinin, 24/12/2014 tarihinde tebliğ olunan kararı, CMUK'nun 310/1. maddesinde öngörülen bir haftalık süreden sonra 08/01/2015 tarihinde temyiz etmesi nedeniyle temyiz isteminin, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 317. maddesi uyarınca tebliğnameye uygun olarak REDDİNE,
+II-Sanıklar ... ve ... müdafiinin, hükümlere yönelik temyiz isteminin incelenmesinde;
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede, başkaca temyiz sebepleri yerinde görülmemiştir.
+Ancak;
+Temel cezada TCK'nun 61. maddesi uyarınca teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulduğu, buna göre hükümden sonra 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile 5607 sayılı Kanun'un 3/18. maddesinde değişiklik yapılmakla, sanığın kaçak olarak ülkeye sokulan suça konu eşyayı ticari maksatla bulundurmak eyleminden dolayı 5607 sayılı Kanun'un 3/10. maddesindeki "Kaçakçılık suçunun konusunu oluşturan eşyanın akaryakıt ile tütün, tütün mamulleri, etil alkol metanol ve alkollü içkiler olması halinde, yukarıdaki fıkralara göre verilecek cezalar yarısından iki katına kadar arttırılır, ancak bu fıkranın uygulanması suretiyle verilecek ceza üç yıldan az olamaz." şeklindeki düzenlemeye nazaran 6545 sayılı Kanun ile değişik 5607 sayılı Kaçakçılıkla Mücadele Kanunu'nun 3/5-10. maddeleri ile 6455 sayılı Kanun ile değişik 5607 sayılı Kanun'un 3/18. maddelerinin ilgili tüm hükümlerinin olaya uygulanarak ortaya çıkan sonuçların birbiriyle karşılaştırılması suretiyle lehe Kanun'un belirlenmesinde zorunluluk bulunması,
+Kabule göre de;
+1-5607 sayılı Kanun'un 5/1. maddesinin 2. cümlesinde "...haber alındıktan sonra fiilin bütünüyle ortaya çıkmasına hizmet ve yardım eden kişiye verilecek cezanın üçte iki oranında indirileceği" hüküm altına alınmış olmakla, olay tarihinde sanık ...'in, sevk ve idaresindeki araç içerisinde yakalanan kaçak gümrük kaçağı çay ve makaronları, sanık ...'ye götürdüğünü ve sanık ...'ın da kendisine öncülük ettiği şeklindeki beyanda bulunarak, diğer iki sanığın suçla ilgili rollerini ortaya koyan sanığın, 5607 sayılı Kanun'un 5/1. maddesinin 2. cümlesi anlamında etkin pişmanlık hükümlerinden istifade edip etmeyeceğinin tartışılmadan yazılı şekilde hüküm tesisi,
+2-Sanıklar hakkında 5607 sayılı Kanun'un 3/18. maddesi gereğince belirlenen temel ceza üzerinden 5237 sayılı TCK'nun 4/2. maddesi uyarınca 1/4 oranında artırım yapılıp, neticede 4 yıl 15 ay hapis cezasına hükmedilmesi gerekirken hesap hatası sonucu 7 yıl hapis cezasına hükmedilmesi,
+2-Sanıklar hakkında tayin edilen adli para cezalarının taksitle tahsiline karar verilirken, TCK'nun 52/4. maddesi gereğince adli para cezasının 4 taksitten az olamayacağının gözetilmemesi,
+3-Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanıklar hakkında 5237 sayılı TCK'nun 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Bozmayı gerektirmiş ve sanıklar müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, bozma kararının, sanıkların eylemi toplu kaçakçılık olduğundan, süresinde temyiz talebinde bulunmayan sanık ...'e sirayet ettirilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 01/04/2019 tarihinde oy birliğiyle karar verildi.
