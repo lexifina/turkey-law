@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2018/6410 E. , 2019/5215 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davalı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Mahkemece, borçlunun 22.08.2016 tarihli temyiz başvurusunun süreden reddine karar verilmişse de borçluya TK’nun 21/2. maddesine göre çıkarılan gerekçeli karar tebliğinde TK'nun 21/2. maddesine göre tebligat yapılması gerektiğine ilişkin şerhin yazılmamış olduğu, borçlunun temyiz dilekçesinde tebligat usulsüzlüğü iddiasında bulunduğu, bu durumda gerekçeli karar tebliği usulüne uygun olmadığından ek kararın kaldırılmasına oy birliği ile karar verildikten sonra Menderes İcra Hukuk Mahkemesi'nin 23.06.2016 tarih ve 2016/62 E. - 2016/80 K. sayılı kararının esasına yönelik temyiz itirazlarının incelemesine geçildi.
+Alacaklının yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA), alınması gereken 44,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01.04.2019 gününde oybirliğiyle karar verildi.
