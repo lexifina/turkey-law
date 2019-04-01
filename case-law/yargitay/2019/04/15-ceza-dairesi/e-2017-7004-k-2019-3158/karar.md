@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/7004 E. , 2019/3158 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen beraat hükmü, O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, muhasebeci olarak çalıştığı şikayetçi şirketin müşterilerini, şirketin çok yoğun olduğunu bildirerek kasten karşılamayıp kendisine ve kardeşine ait olan Barikat Yangın Söndürme isimli şirkete yönlendirip bu şirket adına işi yaptığı fakat eğitim verildiğine dair belgeyi ise katılan Öncü Yangın Söndürme şirketinin kaşesi ile imzaladığı, yine katılan şirketin işlerinde kullanılmak üzere kendisine verilen on adet yangın söndürme tüpünü yerinde kullanmayıp kendisine mal edindiği ve kardeşinin şirketi Barikat Yangın Söndürme şirketine gönderdiği, 2.537 TL değerinde bir kısım malzemelerin parası alınmadığı halde bedeli tahsil edilmiş gibi katılan şirket adına fatura kesip verdiği fakat suretini ve dip koçanını yok ederek yanıltıcı muhasebe işlemleri yaptığı, bu şekilde sanığın üzerine atılı suçu işlediği iddia edildiği olayda; sanık savunmaları ile dosya kapsamına göre, sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine yeterli, somut ve inandırıcı delil olmadığı ve katılanın bildirdiği tanık Zeynel Çetin'in duruşmaya bir türlü getirilememesi gerekçesine dayanan beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; O yer Cumhuriyet savcısının eksik tahkikata yönelik temyiz itirazının reddiyle, hükümlerin ONANMASINA, 01/04/2019 tarihinde oybirliğiyle karar verildi.
