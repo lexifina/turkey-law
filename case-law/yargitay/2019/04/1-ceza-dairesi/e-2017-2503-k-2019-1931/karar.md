@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2017/2503 E. , 2019/1931 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme
+HÜKÜM : TCK'nin 81/1, 29, 53. maddeleri uyarınca 18 yıl hapis cezası (2 kez).
+
+TÜRK MİLLETİ ADINA
+Toplanan deliller karar yerinde incelenip, sanık ...’in maktuller ... ve ...’ı kasten öldürme suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, cezayı azaltıcı haksız tahrik indirim sebeplerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin temyiz dilekçesi ve duruşmalı incelemedeki; haksız tahrik indiriminin derecesine, takdiri indirim maddesinin uygulanması gerektiğine, katılan ... vekilinin haksız tahrik maddesinin uygulanmaması gerektiğine, suç vasfına yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle; 24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 Esas ve 2015/85 sayılı Kararı ile 5237 sayılı TCK'nin 53. maddesinin iptal edilen bölümleri dikkate alındığında, mahkemenin bu madde ile yaptığı uygulama yasaya aykırı ise de, CMUK'un 322. maddesi gereğince bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkralarında yer alan 5237 sayılı TCK'nin 53. maddesinin uygulanmasına ilişkin bölümlerin “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nin 53/1-2-3. maddelerinin tatbikine” şeklinde değiştirilmesine, karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünceye uygun olarak ONANMASINA, 01/04/2019 gününde oy birliğiyle karar verildi.
+01/04/2019 gününde verilen işbu karar Yargıtay Cumhuriyet Savcıs...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanık ... müdafii Avukat ...'ün yokluğunda 04/04/2019 gününde usulen ve açık olarak anlatıldı.
