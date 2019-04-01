@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2018/1107 E. , 2019/2137 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki malın iadesi davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, davacı şirket ile davalı arasında finansal kiralama sözleşmelerine konu aksesuar ve ekipmanların kiralanarak karşı tarafa teslim edildiğini, kira bedellerinin ödenmemesi sebebiyle birikmiş kira bedellerinin ödenmesi için 60 günlük süre verildiği aksi halde sözleşmenin feshedileceğinin ihtar edildiği, verilen sürede davalının ödeme yapmadığı gibi kira konusu malları da teslim etmediğini ve sözleşmenin feshedildiğini belirterek sözleşme konusu malların davacı şirkete aynen teslimine, teslimi mümkün olmadığı takdirde fazlaya ilişkin hakları saklı kalmak kaydıyla fiili imkansızlığın oluştuğu tarihten itibaren işleyecek akdi faizi ile birlikte ekipmanların değerinin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı davaya cevap vermemiştir.
+Mahkemece yapılan yargılama ve toplanan delillere göre, davacının, finansal kiralama sözleşmesine konu aksesuar ve ekipmanları kiralayıp karşı tarafa teslim ederek yükümlülüklerini yerine getirdiği, kira bedellerinin ödenmemesi nedeniyle davalının yükümlülüklerini yerine getirmediği, yasa ve sözleşme gereği sözleşmenin fesh olduğu, davalının kiralananı elinde bulundurmasını gerektirir hukuki dayanak kalmadığı gerekçesiyle davanın kabulüne karar verilmiş,hüküm davalı vekili tarafından temyiz edilmiştir.
+1-Dava finansal kiralama sözleşmesinden kaynaklanan aynen teslim davasıdır.Davacı harç yatırırken dava değeri olarak teslime konu malların toplam değeri üzerinden harcı yatırması gerekirken, 10.000,00 TL üzerinden harç yatırmıştır. Mahkemece de eksik harç tamamlanmaksızın davaya devamla hüküm kurulması doğru olmamıştır.
+2-Mahkemece ön inceleme duruşmasına iştirak etmeyen davalı yokluğunda karar verilmişse de tahkikat için davalıya tebligat çıkartılmayarak hukuki dinlenilme hakkının ihlali suretiyle HMK'nın 27.madde hükmüne aykırı karar verilmesi de usul ve yasaya aykırı olup, hükmün bu nedenlerle de bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle de hükmün BOZULMASINA, bozma nedenlerine göre davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin harcın istek halinde davalıya iadesine, 01/04/2019 gününde oybirliğiyle karar verildi.
