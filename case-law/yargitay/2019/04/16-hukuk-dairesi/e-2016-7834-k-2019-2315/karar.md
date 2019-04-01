@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/7834 E. , 2019/2315 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sonucunda, ... İlçesi Ortakonuş Köyü çalışma alanında bulunan 112 ada 2 parsel sayılı 461,64 metrekare yüzölçümündeki taşınmaz, şahıslar lehine zilyetlikle kazanım koşullarının oluşmadığı gerekçesiyle 3402 sayılı Yasa'nın 18. maddesi uyarınca ... adına tespit edilmiş, askı ilan süresi içerisinde ... tarafından açılan davanın reddine karar verilmesi üzerine de ... adına hükmen tapuya tescil edilmiştir. Davacı ..., kazandırıcı zamanaşımı zilyetliği ve satın almaya dayanarak çekişmeli taşınmazın bir bölümü hakkında tapu iptali ve tescil istemiyle dava açmıştır. Asli Müdahil ..., kazandırıcı zamanaşımı zilyetliği, miras yoluyla gelen hak ve hibeye dayanarak çekişmeli taşınmazın adına tapuya tescili istemiyle davaya katılmıştır. Mahkemece yapılan yargılama sonunda, davacı Mahmet Akdağ tarafından açılan davanın reddine, asli müdahil ... tarafından ... aleyhine açılan davanın kesin hüküm nedeniyle, ... aleyhine açılan davanın ise husumet yokluğundan reddine karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 01.04.2019 gününde oybirliği ile karar verildi.
