@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2018/8449 E. , 2019/4295 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : 16.053,42 TL maddi ve 33.000 TL manevi tazminatın davalıdan alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili ve davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+694 sayılı KHK ile 5271 sayılı CMK'nın 142. maddesine eklenen 9. fıkranın karar tarihinde yürürlükte olmadığı dikkate alındığında, tebliğnamedeki görüşe iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre davalı vekili ve davacı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1- Geliri ve tutuklu kaldığı döneme ilişkin kazanç kaybı miktarı konusunda itibar edilebilecek herhangi bir belge ibraz edemeyen davacının tutuklu kaldığı süreye ilişkin olarak 16 yaşından büyükler için belirlenen net asgari ücret miktarları üzerinden hesaplama yapılarak 15.758,27 TL’nin maddi tazminat olarak davacıya ödenmesine karar verilmesi gerekirken, yazılı şekilde maddi tazminatın fazla tayini,
+2- Davacı tarafça tutuklama tarihinden itibaren yasal faize hükmolunmasının talep edildiği dikkate alınarak, maddi ve manevi tazminat miktarlarına tutuklama tarihinden itibaren yasal faize hükmedilmesi gerektiğinin gözetilmemesi,
+3- Karar tarihi itibariyle 694 sayılı KHK ile 5271 sayılı CMK'nın 142. maddesinde yapılan değişiklik öncesindeki düzenleme dikkate alındığında, davacı lehine hükmolunan nispi vekalet ücretinin eksik tayini,
+Kanuna aykırı olup, davalı vekili ve davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konularda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükmün maddi ve manevi tazminata ilişkin 2. fıkrasının içeriği hüküm fıkrasından çıkarılarak yerine ''15.758,27 TL maddi, 33.000 TL manevi tazminatın tutuklama tarihi olan 10/07/2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... Hazinesinden alınarak davacıya verilmesine, davacının fazlaya ilişkin talebinin reddine,'' cümlesinin yazılması ve değişen toplam tazminat miktarı da dikkate alınarak vekalet ücreti miktarının 5.663,40 TL'ye yükseltilmesi suretiyle sair yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 01/04/2019 tarihinde oybirliğiyle karar verildi.
