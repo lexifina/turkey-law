@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2018/3920 E. , 2019/2916 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 05.03.2015 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 02.09.2015 günlü hükmün Yargıtayca incelenmesi davalı ... tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, İİK'nun 121. maddesi uyarınca alınan yetki belgesine dayalı olarak alacaklı tarafından açılan ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, davalılardan ...'nın davacıya olan borcundan dolayı ... . İcra Müdürlüğünün 2013/28013 Esas sayılı dosyası ile takip başlatıldığını, borçlunun elbirliği halinde tapu kayıt maliki olduğu ... İli, ... İlçesi, 372 ve 1021 parsel sayılı taşınmazlarda borçlunun hissesine alacak nedeniyle haciz konulduğunu ve icra mahkemesinden iş bu davayı açmak üzere yetki verildiğini ileri sürerek, dava konusu taşınmazlar üzerindeki ortaklığın satış yoluyla giderilmesine karar verilmesini talep etmiştir.
+Davalılardan ..., davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile ortaklığın satış suretiyle giderilmesine karar verilmiştir.
+Hükmü, davalı ... temyiz etmiştir.
+1- Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, dava konusu 1021 parsel sayılı taşınmaz yönünden verilen mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün bu parsel yönünden ONANMASINA,
+2-Dava konusu 372 parsel sayılı taşınmaz yönünden temyiz itirazlarına gelince;
+Paydaşlığın (ortaklığın) giderilmesi davaları, paylı mülkiyet veya elbirliği mülkiyetine konu taşınır veya taşınmaz mallarda paydaşlar (ortaklar) arasında mevcut birlikte mülkiyet ilişkisini sona erdirip ferdi mülkiyete geçmeyi sağlayan, iki taraflı, tarafları için benzer sonuçlar doğuran davalardır.
+Paydaşlığın giderilmesi davasını paydaşlardan biri veya birkaçı diğer paydaşlara karşı açar. HMK'nin 27. maddesi uyarınca davada bütün paydaşların yer alması zorunludur. Paydaşlardan veya ortaklardan birinin ölümü halinde alınacak mirasçılık belgesine göre mirasçılarının davaya katılmaları sağlandıktan sonra işin esasının incelenmesi gerekir.
+Somut olayın incelenmesinde, dava konusu 372 parsel sayılı taşınmazın 1/2 payının tapu kayıt maliki ölü ... mirasçılarının davaya dahil edilmediği görülmüştür. Adı geçen tapu kayıt malikinin tüm mirasçılarının sağ ise kendilerinin, ölü ise mirasçılık belgelerinin temini ile mirasçılarının davaya dahil edilmesi gerekirken, taraf teşkili usulüne uygun bir şekilde sağlanmadan davanın esası hakkında karar verilmesi doğru görülmemiş, hükmün bu sebeple bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) No'lu bentte açıklanan nedenlerle; davalı ...'nın 1021 parsel sayılı taşınmaz yönünden temyiz itirazlarının reddi ile bu parsel yönünden hükmün ONANMASINA; taşınmaz malın satış bedelinden payına düşecek paranın % 011,38 oranında hesaplanacak onama harcından peşin alınan 27.70 TL'nin mahsubu ile bakiyesinin temyiz edene yükletilmesine; (2) No'lu bentte açıklanan nedenlerle; 372 parsel sayılı taşınmaz yönünden davalı ...'nın temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair temyiz itirazlarının bu aşamada incelenmesine yer olmadığına, 01.04.2019 tarihinde oybirliğiyle karar verildi.
