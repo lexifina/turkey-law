@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2239 E. , 2019/3732 K.
+
+"İçtihat Metni"Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ... hakkında yapılan yargılama sırasında; Bursa 14. Ağır Ceza Mahkemesiyle Bakırköy 8. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve Bursa 14. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Bakırköy 8. Ağır Ceza Mahkemesinin 19/12/2018 gün ve 2018/579 E. 2018/549 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 01/04/2019 tarihinde oy birliğiyle karar verildi.
