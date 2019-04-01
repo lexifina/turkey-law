@@ -1,0 +1,10 @@
+1. Hukuk Dairesi 2016/8200 E. , 2019/2287 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL - TENKİS
+
+Taraflar arasında görülen davada;
+Davacılar, mirasbırakanları ...'in, ... ada ... parseldeki ... nolu bağımsız bölümü satın aldıktan bir gün sonra çıplak mülkiyetini ikinci eşi olan davalıya satış suretiyle devrettiğini, kısa bir süre sonra da davalı ile evlendiğini, işlemin kendisinden genç olan davalı ile evlenebilmek amacıyla bedelsiz, muvazaalı ve mal kaçırma amacıyla yapıldığını ileri sürerek tapu kaydının iptali ile taraflar adına tesciline, mümkün olmadığı takdirde tenkise karar verilmesini istemişlerdir.
+Davanın kabulüne ilişkin olarak verilen karar Dairece; “...Somut olaya gelince; miras bırakanın kendisinden 15 yaş küçük olan davalı ile evlenebilmek amacıyla dava konusu taşınmazın çıplak mülkiyetini davalıya devrettiği, aynı gün de davalı ile evlendiği, esasen bu durumun davacılar ile mahkemenin de kabulünde olduğu, o halde, miras bırakanın diğer mirasçılardan mal kaçırma amacıyla değil, kendisinden küçük olan davalı ile evlenmek amacıyla temliki yaptığının kabulü gerektiği, bu durumda, 1.4.1974 tarih 1/2 sayılı İçtihadı Birleştirme Kararının uygulama yerinin bulunmadığı açıktır. Öte yandan tenkis koşullarının oluştuğundan da sözedilemez. Hal böyle olunca; davanın reddine karar verilmesi gerekirken, yanılgılı değerlendirme ile yazılı şekilde hüküm kurulmuş olması doğru değildir....” gerekçesiyle bozulmuş, mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiştir.
+Karar, davacılar vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...’ın raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü. -KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacıların yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 15.20.-TL. bakiye onama harcının temyiz eden davacılardan alınmasına, 01.04.2019 tarihinde oybirliğiyle karar verildi.
