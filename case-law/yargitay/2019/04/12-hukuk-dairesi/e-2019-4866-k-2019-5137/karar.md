@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2019/4866 E. , 2019/5137 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Borçlunun icra mahkemesine başvurusunda; ödeme emri tebliğ işleminin usulsüz olduğundan bahisle tebligatın geçersiz sayılmasını, tebliğ tarihinin ıttıla tarihi olan 30.06.2015 olarak kabulünü ve takibin durdurulmasını talep ettiği; mahkemece, 15.07.2015 tarihinde dosya borcunun ödenmesi suretiyle dosyanın infaz edilmiş olduğu gerekçesiyle dava konusuz kaldığından karar verilmesine yer olmadığına karar verildiği, iş bu kararın borçlu tarafından temyiz edildiği anlaşılmaktadır.
+Şikayetçi tarafından açıkça şikayetten vazgeçilmedikçe dosya borcunun ödenmiş olması, icra mahkemesince usulsüz tebligata ilişkin şikayetin incelenmesine engel teşkil etmez. Her dava ve şikayet yapıldığı andaki şartlara göre değerlendirilmelidir.
+O halde mahkemece, ödeme emrinin usulsüz tebliğ edildiğine ilişkin şikayetin esası incelenerek sonucuna göre olumlu veya olumsuz bir karar verilmesi gerekirken, dosya borcunun ödenmesi sebebiyle "davanın konusu kalmadığından karar verilmesine yer olmadığına" şeklinde hüküm tesisi isabetsiz olup, bozmayı gerektirmiştir.
+SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca BOZULMASINA, peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 01/04/2019 gününde oy birliğiyle karar verildi.
