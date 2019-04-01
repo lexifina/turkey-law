@@ -1,0 +1,13 @@
+12. Ceza Dairesi 2019/145 E. , 2019/4267 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : 466 sayılı Kanun gereği tazminat
+Hüküm : Davanın kısmen kabulüne 509.17 TL maddi, 2.500 TL manevi tazminatın davalı Hazineden alınarak davacıya verilmesine
+
+Davacının tazminat talebinin kısmen kabulüne ilişkin hüküm, davalı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, incelenen dosya kapsamına göre, davalı vekilinin sair temyiz itirazlarının reddine, ancak;
+Tazminat talebinin dayanağını oluşturan Eyüp 1. Ağır Ceza Mahkemesinin 2004/525 Esas 2006/370 karar sayılı ceza dava dosyasında davacı hakkında verilen beraat kararının kesinleşip kesinleşmediğinin araştırılarak kesinleşmeye ilişkin belge aslı ya da onaylı suretinin dosya arasına alınmadan ve davacının gözaltına alınıp tutuklandığı tarihte yürürlükte bulunan 466 sayılı Kanun hükümlerine dayalı tazminat istemlerinde üç aylık dava açma süresinin başlangıcı için kesinleşen beraat kararından davacının haberdar olup olmadığının tespiti amacıyla tazminat davasının dayanağı olan dosyadaki davacı ile ilgili beraat hükmüne dair kesinleşme şerhli karar örneğinin davacıya tebliğ edilip edilmediği veya davacının hakkında verilen beraat kararının kesinleştiğini, dosyadan belge almak ya da benzeri yollarla öğrenip öğrenmediği hususları tespit edilerek 466 sayılı Kanunda öngörülen tazminat isteme koşullarının bulunup bulunmadığının değerlendirilmesi gerektiği gözetilmeden, eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi,
+Kabule Göre de;
+1-)Nesnel bir ölçüt olmamakla birlikte, hükmedilecek manevi tazminatın davacının sosyal ve ekonomik durumu, üzerine atılı suçun niteliği, tutuklanmasına neden olan olayın cereyan tarzı, tutuklu kaldığı süre ve benzeri hususlar ile tazminat davasının kesinleşeceği tarihe kadar davacının elde edeceği parasal değer dikkate alınıp, hak ve nesafet ilkelerine uygun makul bir miktar olarak tayin ve tespiti gerekirken, davacı lehine belirlenen ölçütlere uymayacak miktarda fazla manevi tazminata hükmolunması,
+2-)Gerekçeli karar başlığında, ''Dava'' yerine ''Suç'', ''466 sayılı Kanun gereğince tazminat''' olan dava adı yerine ''Yakalama veya Tutuklama Sonrası KYO veya Beraat Kararı Verilmesi Halinde Tazminat'', ''Dava tarihi'' yerine ''Suç tarihi'' yazılması ile ''Suç yeri:Istanbul'' ibarelerine yer verilmesi,
+Kanuna aykırı olup, davalı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 01/04/2019 tarihinde oybirliğiyle karar verildi.
