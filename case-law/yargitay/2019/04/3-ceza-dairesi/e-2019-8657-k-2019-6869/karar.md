@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2019/8657 E. , 2019/6869 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Dairemizin 23.02.2016 tarih ve 2015/24746 Esas, 2016/4310 Karar sayılı ilamında, 28.06.2014 tarihli Resmi Gazete'de yayımlanıp aynı tarihte yürürlüğe giren 6545 sayılı Kanun'un 84. maddesi ile 5320 sayılı Kanun'a eklenen geçici 6. madde hükmü ile Sulh Ceza Mahkemelerinin kaldırılarak anılan maddenin yürürlüğe girdiği 28.06.2014 tarihi itibariyle Sulh Ceza Mahkemelerinde görülmekte olan dava dosyalarının bir ay içinde yetkili Asliye Ceza Mahkemelerine devredileceğinin bildirilmesi karşısında, karar tarihinde görevli olmayan Ankara Batı 1. Sulh Ceza Mahkemesince verilen 09.07.2014 tarih ve 2014/336 Esas ve 2014/800 Karar sayılı mahkumiyet kararının yok hükmünde olduğu belirlenerek yapılan incelemede; 6545 sayılı Yasanın geçici 6. maddesinin 7. fıkrasında öngörülen biçimde kaldırılan mahkemeye ait dava dosyanın ilgili Asliye Ceza Mahkemesine devri sağlanarak, yargılamaya hüküm öncesi aşamadan devam olunarak bir karar verilmek üzere dosyanın mahalli mahkemesine gönderilmesi için Yargıtay Cumhuriyet Başsavcılığına tevdiine karar verildiği, bu karara Yargıtay Cumhuriyet Başsavcılığı tarafından itiraz edilmesi üzerine Yargıtay Ceza Genel Kurulunun 15.01.2019 tarih ve 2016/3-1167 Esas, 2019/9 Karar sayılı kararıyla Yargıtay Cumhuriyet Başsavcılığının itirazının kabulüne, Dairemizin 23.02.2016 tarih ve 2015/24746 Esas, 2016/4310 Karar sayılı tevdi kararının kaldırılmasına karar verildiği anlaşılmakla;
+Yapılan yargılamaya, toplanan ve karar yerinde açıklanan delillere, mahkemenin kovuşturma sonucunda oluşan inanç ve takdirine, gösterilen gerekçeye ve uygulamaya göre sanığın temyiz itirazlarının reddiyle hükmün ONANMASINA, 01.04.2019 gününde oy birliğiyle karar verildi.
