@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2500 E. , 2019/3758 K.
+
+"İçtihat Metni"Suç eşyasının satın alınması veya kabul edilmesi suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Elbistan 1. Asliye Ceza Mahkemesiyle Kadirli 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Kadirli 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Elbistan 1. Asliye Ceza Mahkemesinin 22/01/2019 gün ve 2019/64 E. 2019/67 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 01/04/2019 tarihinde oy birliğiyle karar verildi.
