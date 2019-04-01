@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/30395 E. , 2019/3170 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından sanık ...'nun, nitelikli dolandırıcılık suçundan sanık ...'nin beraatlerine ilişkin hükümler, O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'ın Toyaş Kimyevi Boya Ltd. Şt'nin eski ortağı ve yetkilisi, diğer sanık ...'ın ise söz konusu şirketin suç tarihindeki ortağı ve yetkilisi ve katılana ait firma ile sanıklara ait firma arasında ticari bir ilişkinin olduğu, sanık ...’nin kargo ile katılanın şirketine gönderdiği suça konu çekin katılan tarafından bankaya ibrazında sahte çıktığı; bu suretle sanık ...'ın resmi belgede sahtecilik ve nitelikli dolandırıcılık; sanık ...'ın nitelikli dolandırıcılık suçlarını işlediklerinin iddia edildiği olayda; sanık savunmaları, katılan ve tanık beyanları, sanık ... hakkında anılan çekle ilgili olarak Ankara 23. Asliye Ceza Mahkemesinde sahtecilik suçundan açılmış ve beraatle sonuçlanmış kamu davası, bilirkişi raporu ile tüm dosya kapsamından; suça konu çekin önceden doğan borca karşılık sanık ... tarafından katılana gönderilmiş olması nedeniyle sanık ... hakkında nitelikli dolandırıcılık suçunun yasal unsurları oluşmadığı ve sanık ...'nun ise savunmasının aksine mahkumiyetine yeter delil bulunmadığından, sanıkların atılı suçlardan beraatlerine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; O yer Cumhuriyet savcısının temyiz itirazlarının reddi ile hükümlerin ONANMASINA, 01/04/2019 tarihinde oybirliğiyle karar verildi.
