@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/278 E. , 2019/4298 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddine
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Dosya içeriğine göre; tazminat davasının dayanağı olan ceza dava dosyasında davacı hakkında üzerine atılı terör örgütü adına suç işlemek ve görevi yaptırmamak için direnme suçlarından beraat kararı verilmiş ise de, davacının terör örgütünün propagandasını yapma suçundan da tutuklandığı, anılan suçtan 6352 sayılı Kanunun geçici 1/1-b. maddesi gereğince kovuşturmanın ertelenmesine karar verildiği, 6352 sayılı Kanunun geçici 1/1-b. maddesine göre hakkında kovuşturmanın ertelenmesi kararı verilen kişinin, erteleme kararının verildiği tarihten itibaren üç yıl içinde aynı maddenin birinci fıkra kapsamına giren yeni bir suç işlememesi hâlinde düşme kararı verileceği, işlenmesi hâlinde ise bu suçtan dolayı kesinleşmiş hükümle cezaya mahkûm olunduğu takdirde, ertelenen kovuşturmaya devam olunacağı dikkate alındığında, bu aşamada 5271 sayılı CMK'nın 141/1. ve devamı maddelerinde belirtilen tazminat isteme koşullarının oluşmadığı ancak bahse konu kamu davasının sonuçlanmasından sonra tazminat isteme koşullarının değerlendirilebileceği nazara alındığında, davanın reddine karar verilmesinde isabetsizlik bulunmadığı anlaşılmakla,
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; davacı lehine tazminat isteme şartlarının oluşmadığı gerekçe gösterilerek davanın reddine karar verilmesinde usul ve kanuna aykırı yön bulunmadığından, davacı vekilinin tüm temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 01/04/2019 tarihinde oybirliğiyle karar verildi.
