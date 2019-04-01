@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2019/271 E. , 2019/4300 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Dava : Koruma tedbirleri nedeniyle tazminat
+Hüküm : Davanın reddine
+
+Davacının tazminat talebinin reddine ilişkin hüküm, davacı vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+5320 sayılı Kanunun 6/1. maddesine göre, davacının tazminat talebinin 5271 sayılı CMK'nın 141. - 144. maddeleri hükümlerine göre incelenip karara bağlanacağı gözetilerek, 5271 sayılı CMK'nın 142. maddesinin 5. fıkrasındaki; ''Mahkeme, dosyayı inceledikten sonra yeterliliğini belirlediği dilekçe ve eki belgelerin bir örneğini Devlet Hazinesinin kendi yargı çevresindeki temsilcisine tebliğ ederek, varsa beyan ve itirazlarını onbeş gün içinde yazılı olarak bildirmesini ister.'', 6. fıkrasındaki ''İstemin ve ispat belgelerinin değerlendirilmesinde ve tazminat hukukunun genel prensiplerine göre verilecek tazminat miktarının saptanmasında mahkeme gerekli gördüğü her türlü araştırmayı yapmaya veya hâkimlerinden birine yaptırmaya yetkilidir.'' ve 7. fıkrasındaki; ''Mahkeme, kararını duruşmalı olarak verir. İstemde bulunan ile Hazine temsilcisi, açıklamalı çağrı kâğıdı tebliğine rağmen gelmezlerse, yokluklarında karar verilebilir.'' şeklindeki düzenlemeler gereğince davacının tazminat talebi ile ilgili gerekli araştırmalar yapılarak dava dilekçesi ve ekindeki belgeler davalı ... Hazinesinin yargı çevresindeki temsilcisine tebliğ edilip, davacı vekili ile davalı ... Hazinesinin temsilcisi duruşmadan haberdar edilerek, Cumhuriyet savcısının da katılımıyla duruşma yapılarak karar verilmesi gerektiğinin düşünülmemesi,
+Kanuna aykırı olup, sair yönleri incelenmeyen hükmün bu sebepten 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi gereğince, isteme aykırı olarak BOZULMASINA, 01/04/2019 tarihinde oybirliğiyle karar verildi.
