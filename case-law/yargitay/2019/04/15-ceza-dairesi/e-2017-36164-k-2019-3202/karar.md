@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/36164 E. , 2019/3202 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK 204/1, 62, 53, TCK 158/1-f-son, 62, 53. maddeleri gereği mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanık hakkında verilen mahkumiyet hükümleri sanık tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın keşideci imzası sahte olan 2750 TL'lik çeki bu özelliğini bilerek katılan Mepsan A.Ş'ye verip resmi belgede sahtecilik yapmak sureti ile nitelikli dolandırıcılık suçunu işlediği iddia olunan olayda; davaya konu çek üzerinde banka tarafından ödemeden men talimatı verildiğine dair kaşe bulunmasına ve katılanın çekin rıza dışı ellerinden çıktığına, bu konuda mahkeme kararı bulunduğuna dair beyanı ile sanığın bozma sonrasında çek bedelini katılan şirkete ödediğini beyan etmesi karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından; katılan ...’den çekin ne şekilde ellerinden çıktığının sorulması, çek iptaline konu ilgili mahkeme kararının yazı ve belgelerin araştırılması, TCK 168. maddesinin uygulanma ihtimali kapsamında katılan Mepsan şirketi yetkilisinin davet edilerek sanık tarafından kendilerine ödeme yapılıp yapılmadığı, ödeme yapıldıysa miktarı, kısmi ödeme yapılmışsa muvafakati olup olmadığının araştırılmasının ardından sanığın suç kastının bulunup bulunmadığının tespiti neticesinde hüküm kurulması gerekirken eksik inceleme ve araştırma ile doğrudan mahkumiyetine hükmedilmesi,
+Kanuna aykırı olup, sanığın sübuta dair temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, 02/04/2019 tarihinde oybirliğiyle karar verildi.
