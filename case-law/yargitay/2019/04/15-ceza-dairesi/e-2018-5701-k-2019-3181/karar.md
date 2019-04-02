@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/5701 E. , 2019/3181 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanıklar hakkında ayrı ayrı TCK'nın 157/1, 52, 53/1-3 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanıkların mahkumiyetine ilişkin hükümler sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Dairemizin 14/06/2017 tarihli bozma ilamı üzerine dosyanın uzlaşma bürosuna gönderildiği ancak usulüne uygun uzlaşma teklifine rağmen tarafların uzlaşamadıkları belirlenerek yapılan incelemede;
+Sanıkların, katılan ...'dan üç adet büyükbaş hayvan satın alarak Adapazarına gidip patronlarını bulup parasını vereceklerini söyleyerek katılana ait hayvanları araçlarına yükledikleri, katılan ile birlikte araçla terminale geldikleri, burada temyiz dışı sanık ...'un patronum dediği şahsı telefonla arayarak “adam burada parayı getir” diyerek telefonu kapattığı, sanık ...'un araçtan inip patronu alıp geleceğini söyleyerek ayrıldığı, bir süre sonra beyaz bir minibüs ile yanında sanık ... ile birlikte geldiği ve katılan ile temyiz dışı sanık ...'un ...'ın içerisinde bulunduğu minibüse binerek terminalden ayrıldıkları, temyiz dışı sanık ...'un aracı bir kahvehanenin önünde park ettiği ve kahvehaneye gidip parayı alıp geleceğini söyleyerek araçtan indiği ancak geri gelmediği, bu sırada araç içerisinde bulunan sanık ...'ın, katılana "kahvehaneye gidip paranı al, niye burada oturuyorsun" demesi üzerine katılanın araçtan inerek kahvehaneye girdiği, ancak içeride ...'u bulamadığı, dışarı çıktığında ise sanık ...'ın da gittiğini gördüğü, bu suretle sanıkların dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; tüm dosya kapsamına göre sanıkların mahkumiyetlerine yönelik mahkemenin kabulünde isabetsizlik görülmemiştir.
+Sanıklar hakkında 5237 sayılı TCK'nın 58/6 maddesi gereğince tekerrür hükümlerinin uygulanması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 02/04/2019 tarihinde oy birliğiyle karar verildi.
