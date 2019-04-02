@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/28267 E. , 2019/3196 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK 158/1-f-son, 62, 52, 53. maddeleri gereği mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanık hakkında verilen mahkumiyet hükmü sanık müdafi tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın keşideci imzası ve cirantaları sahte olan 15.12.2007 tarihli 6480TL meblağlı çeki ödünç para aldığı katılana verip nitelikli dolandırıcılık suçunu işlediği anlaşılmakla, mahkemenin kabulünde isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+5237 sayılı TCK'nın 158/1-f-son maddesine göre adli para cezası tayin edilirken, suçtan elde edilen haksız menfaatin iki katından az olmayacak şekilde asgari bu miktara yükseltilerek belirlenecek gün sayısı üzerinden arttırma ve eksiltmeler yapıldıktan sonra ortaya çıkacak sonuç, gün sayısı ile bir gün karşılığı aynı Kanunun 52. maddesi uyarınca 20-100 TL arasında takdir olunacak miktarın çarpılması neticesinde sonuç adli para cezası belirlenmesi gerekirken yazılı şekilde sonuç olarak doğrudan haksız elde olunan yararın iki katı uygulanmak suretiyle fazla ceza tayini,
+Kanuna aykırı olup, sanık müdafinin sübuta dair temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususların aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, dolandırıcılık suçundan kurulan hükmün adli para cezasına ilişkin kısmının "5gün", "4gün", "80 TL" "sanığın netice para cezasının 12.960,00 TL adli para cezası olarak belirlenmesine" ibarelerinin kaldırılarak yerine "648 gün", "540 gün" ve "10800 TL adli para cezası" ibareleri getirilmek suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.04.2019 tarihinde oybirliği ile karar verildi.
