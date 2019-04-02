@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/1846 E. , 2019/3800 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... Dağlı ve diğer sanıklar hakkında yapılan yargılama sırasında; Silifke Ağır Ceza Mahkemesiyle İstanbul 16. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve CMK'nın 18/2. maddesi hükmüne göre, yerinde görülmeyen İstanbul 16. Ağır Ceza Mahkemesinin 15/11/2018 gün ve 2018/352 E. 2018/372 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 02/04/2019 tarihinde oy birliğiyle karar verildi.
