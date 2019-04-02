@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/429 E. , 2019/3190 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık ... hakkında; TCK 157, 62, 58 maddeleri gereği,
+Sanık ... hakkında; TCK 157/1, 62 madeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanıklar hakkında verilen mahkumiyet hükümleri sanıklar ve müdafiileri tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Katılan ...'ın Kağızman'da seyyar olarak pestil denilen şekerleme türlerini sattığı, olay tarihinden önce Iğdır'a yine satış yapmak üzere geldiğinde, sanık ...'nın katılanın yanına gelerek ithalat ihracat işi ile uğraştığını kendisinden bir ton kadar pestil alacağını söyleyerek katılana anlaştığı ve güven telkin etmek için kapora olarak katılana 05/06/2008 tarihli PTT havalesi ile 300 TL gönderdiği, bunun üzerine katılanın pestilleri temin ederek pestil içine konulacak yer fıstığını da sanığın alması için kargoya verip arkadaşı olan tanık Selahattin ile birlikte Iğdır’a gittiği, Iğdır’da sanık ... ile buluştuğu, sanığın kendisine ait olduğunu söylediği kepenkleri kapalı bir dükkan önüne pestil kutularını bıraktırıp katılan ve tanığı yemeğe götürdüğü, bu sırada iştirak iradesi içindeki sanık ...’ün bu dükkanın yanında beklemekte olduğu, yemek sonunda sanık ...’in dükkanın anahtarını alma bahanesi ile yanlarından ayrılıp ortadan kaybolduğu, sanığın gelmemesi üzerine katılanın pestilleri bıraktığı işyerine gittiğinde pestillerin orada olmadığını, kargodan da fıstıkların sanıklar tarafından teslim alındığını öğrendiği, toplam 62 kg pestil ve 10.5 kg fıstığa sanık ...’ün evinde rastlandığı, sanıkların bu şekilde iştirak halinde katılanı dolandırdığı, taraflar arasında uzlaşmanın sağlanamadığı dosya kapsamından anlaşılmakla, mahkemenin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıklar ve müdafilerinin temyiz itirazlarının reddi ile hükmün ONANMASINA, 02.04.2019 tarihinde oybirliğiyle karar verildi.
