@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2016/12033 E. , 2019/2366 K.
+
+"İçtihat Metni"
+MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : ... TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 02.04.2019 gün ve saatte temyiz eden ... aleyhine temyiz istenilen ... vekili Avukat ..., ... geldiler. Gelenlerin yüzlerine karşı duruşmaya başlandı. Tarafların sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında Güvendik Köyü çalışma alanında bulunan 101 ada 3 ve 109 ada 176 parsel sayılı 2.800,95 ve 9869,88 metrekare yüzölçümündeki taşınmazlardan 101 ada 3 parsel satın alma ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... ... adına tespit edilmiş, 109 ada 176 parsel ise kadim kullanıma dayanılarak mera niteliği ile sınırlandırılmıştır. Davacı ... miras yoluyla gelen hakka, tapu kaydına ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazların tespitlerinin iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 101 ada 3 parsel sayılı taşınmazın tespit gibi davalı ... ... adına tapuya tesciline, 109 ada 176 parselin ise tespit gibi mera olarak sınırlandırılmasına karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşması için belirlenen 2.037,00 TL vekalet ücretinin davacıdan alınarak, duruşmada kendisini vekil ile temsil ettiren davalı tarafa verilmesine,
+aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 02.04.2019 gününde oybirliği ile karar verildi.
