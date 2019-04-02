@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/34273 E. , 2019/3243 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK'nın 158/1-f-son, 43, 62, 53, 52 ve 204/1, 43, 62, 53. maddeleri gereğince mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'ın, 18.03.2008 tarihinde, Halk Bankası Büyükçekmece Şubesine giderek, Halk Bankası Bahçelievler Şubesi hesabına ait olan, 3474183 numaralı, 15.04.2008 keşide tarihli, 3.000 TL bedelli, keşidecisi Ortadoğu Sağlık Hizmetleri Anonim Şirketi yetkilisi olan ve temyiz dışı sanık ... tarafından ciro edilen çeki, tahsil amacıyla ibraz ettiği, ancak banka görevlisi tarafından çekin sahte olduğunun anlaşıldığı, sanık ...'ın ayrıca şikayetçi ...'ın iş yerine giderek otomobiline bir takım aksesuarlar yaptırdığı ve karşılığında Halk Bankası Bahçelievler Şubesine ait olan, ... numaralı, 01.04.2008 keşide tarihli, 1.500 TL bedelli, keşidecisi Ortadoğu Sağlık Hizmetleri Anonim Şirketi yetkilisi olan ve temyiz dışı sanık ... tarafından ciro edilen çeki vererek haksız menfaat temin ettiği, bu şekilde sanığın üzerine atılı olan resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işlediğinin iddia edildiği olayda; sanık savunması, tanık beyanı, bilirkişi raporu ile tüm dosya kapsamına göre mahkemenin mahkumiyet kararına ilişkin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 02/04/2019 tarihinde oybirliğiyle karar verildi.
