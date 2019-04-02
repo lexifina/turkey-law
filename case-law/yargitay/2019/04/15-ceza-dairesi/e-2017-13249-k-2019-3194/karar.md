@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/13249 E. , 2019/3194 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeni ile güveni kötüye kullanma
+HÜKÜM : TCK 155/2, 43/1, 62, 52 maddeleri gereği mahkumiyet
+
+Hizmet nedeni ile güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü sanık müdafi tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanığın, katılana ait Mersin Arsel Gemi Ltd Şti’de 2005 yılından itibaren acenta müdürü olarak çalışmaya başladığı, şirkete ait Ay- Yıldız isimli gemi ile Ovacı-Silifke'den Mersin Limanına sürekli mal taşındığı, geminin her seferi için tahmil, tahliye ve liman ücreti olmak için Mersin Limanına avans yatırıldığı, geminin masrafları hesaplandıktan sonra avanstan kalan ve sanığa teslim edilen parayı sanığın şirket hesabına yatırmayarak farklı zamanlarda toplam 37.390,29 TL'yi kendi adına açtırmış olduğu İşbankası Liman Şubesinin 2590053 nolu ve Garanti Bankası Mersin Şubesindeki 121/6619814 nolu hesabına yatırıp hizmet nedeni ile güveni kötüye kullanma suçunu işlediği anlaşılmakla, Mersin Liman İşletmeleri AŞ. 21.03.2012 tarihli yazısı ile iade edilen avans miktarları, defter ve kayıtlar ile sanığın hesapları incelenerek gerçekleştirilen 17.06.2013 tarihli bilirkişi raporundan sanığın eyleminin net şekilde tespit edilmiş olması karşısında, bozma talep eden tebliğnamedeki düşünceye iştirak edilmemiş, mahkemenin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+5237 sayılı TCK'nın 53.maddesi uyarınca sanığın belli hakları kullanmaktan yoksun bırakılmasının, kasten işlenen suçtan dolayı, hapis cezası ile cezalandırılmanın kanuni sonucu olması nedeniyle, bu hususun infaz aşamasında gözetilmesi mümkün olması karşısında bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin temyiz itirazlarının reddi ile hükmün ONANMASINA, 02/04/2019 tarihinde oybirliğiyle karar verildi.
