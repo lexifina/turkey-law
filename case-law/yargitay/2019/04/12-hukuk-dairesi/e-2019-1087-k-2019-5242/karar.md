@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2019/1087 E. , 2019/5242 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı Bölge Adliye Mahkemesince verilen kararın müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+6100 sayılı Hukuk Muhakemeleri Kanunu’nun duruşma yapılmadan verilecek kararları düzenleyen 353/1-a-4. maddesinde, diğer dava şartlarına aykırılık bulunması halinde, Bölge Adliye Mahkemesince, esası incelenmeden kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye veya kendi yargı çevresinde uygun göreceği başka bir yer mahkemesine ya da görevli ve yetkili mahkemeye gönderilmesine duruşma yapmadan kesin olarak karar verileceği hükmü düzenlenmiştir.
+Somut olayda, ilk derece mahkemesince dava şartı noksanlığından HMK’nun 114. maddesi uyarınca, “davanın reddine” şeklinde karar verildiği, anılan kararın istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 20. Hukuk Dairesince, istinaf başvurusunun HMK'nun 353/1-b-1.maddesi uyarınca esastan reddine karar verildiği görülmektedir.
+Yargıtayca incelenmesi istenen Bölge Adliye Mahkemesi kararı, HMK’nın 353/1-a-4. maddesinde belirtildiği üzere kesin nitelikte olduğundan, 5311 sayılı Kanunla değişik İİK'nun 364. maddesi ve 6100 sayılı HMK'nın 366.maddesinin göndermesi ile uygulanması gereken aynı Kanunun 352.maddesi uyarınca temyiz başvuru talebinin REDDİNE, 02/04/2019 gününde oy birliğiyle karar verildi.
