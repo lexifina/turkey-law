@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2018/12591 E. , 2019/4705 K.
+
+"İçtihat Metni"
+
+İnfaz kurumuna veya tutukevine yasak eşya sokma suçundan sanık ... hakkında 20.02.2014 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nun 297/1. madde ve fıkrası uyarınca mahkumiyetine dair;.... 4. Asliye Ceza Mahkemesinin 03.09.2018 gün ve 2017/1010 esas, 2018/571 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre sair temyiz itirazlarının reddine, ancak;
+Ceza Genel Kurulu'nun 03.04.2018 tarih ve 2017/853 esas, 2018/135 karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 esas, 2016/42 karar sayılı ilamı da gözetildiğinde; bozmadan önce verilen ve yalnızca sanık tarafından temyiz edilen .... 4. Asliye Ceza Mahkemesinin 07.10.2010 tarihli kararı ile hükmedilen hapis cezasının adli para cezasına çevrildiği ve aleyhe temyiz olmaması nedeniyle CMUK'nun 326/son madde ve fıkrası uyarınca sanık lehine kazanılmış hak oluşturduğu görülmekle, son hükümde verilen hapis cezasının adli para cezasına çevrilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükme sonuç cezanın belirlendiği bölümden sonra gelmek üzere “1412 sayılı CMUK.nun 326/son madde ve fıkrası uyarınca sanığın cezasının 1.800,00 TL adli para cezası üzerinden infazına" ibaresinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 02.04.2019 gününde oybirliğiyle karar verildi.
