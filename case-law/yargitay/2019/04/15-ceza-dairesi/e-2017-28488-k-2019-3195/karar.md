@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/28488 E. , 2019/3195 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, dolandırıcılık
+HÜKÜM : TCK 157/1, 43/2, 62, 52. maddeleri gereğince TCK 207/1, 62, 53. maddeleri gereği mahkumiyet
+
+Dolandırıcılık ve özel belgede sahtecilik suçlarından sanık hakkında verilen mahkumiyet hükümleri sanık müdafi tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Sanık ..., kardeş olan müştekilerin Selametli Köyünde bulunan ve babalarından kalan arazilerini tanzim ettiği 09/04/1973 tarihli harici köy senedini kendi adına satılmış gibi müştekiler ... ve ...'in imzalarını taklit ederek 2007 yılında Selametli Köyünde yapılan Tapu ve Kadastro İdaresi kadastro çalışmaları sırasında Kandıra İlçesi Selametli Köyünde bulunan arazileri kendi üzerine tespit ettirdiği ve bu tespit ile Kandıra Tapu Sicil Müdürlüğü’nde arazileri üzerine kaydettirip tapu çıkarttığı iddia olunan olayda; sahte imzalı köy senedini kadastro çalışması sırasında kadastro tespit komisyonuna vererek kayıt oluşturup sonrasında Tapu Müdürlüğü’nde kendi adına kayıt oluşturmaktan ibaret eyleminin TCK'nın 158/1-d maddesinde düzenlenen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün bu nedenle, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına 02.04.2019 tarihinde oybirliğiyle karar verildi.
