@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2018/827 E. , 2019/1481 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı bozmaya uyularak verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekili tarafından istenmiş olmakla duruşma için tayin edilen günde davalı vekili Avukat ... geldi. Davacı ve fer'i müdahil vekilleri gelmedi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan davalı avukatı dinlendikten sonra vaktin darlığından ötürü işin incelenerek karara bağlanması başka güne bırakılmıştı. Bu kere dosyadaki kağıtlar okunduktan sonra işin gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Dosyadaki yazılara, mahkemece uyulan bozma ilamı gereğince inceleme yapılıp hüküm verilmiş olmasına delillerin takdirinde bir isabetsizlik bulunmamasına ve özellikle hükmün tefhim edildiği 03.01.2016 tarihli celsede davalı vekilinin esasa ilişkin beyan için süre istediği, bu talebin ara kararı ile reddedilerek tahkikatın bittiğinin bildirilip sözlü yargılamaya geçilmesine karar verildiği, bu aşamada davalı vekilinin sözlü yargılama için süre talebinde bulunmadığı gibi yargılama sırasında 2 kez karar verilip bu aşamalarda davalı tarafın savunma hakkı kapsamında hukuki dinlenilme hakkının yeterince kullandığının anlaşılmasına, mahkemece verilen 2. kararını temyiz eden davalının temyiz dilekçesinde sair deliller demek suretiyle yemin deliline dayandığını ve yemin teklif edildiğini ileri sürmemiş olmasına göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, Yargıtay duruşmasında vekille temsil edilmediğinden davacı yararına vekâlet ücreti takdirine yer olmadığına, aşağıda yazılı bakiye 3.688,30 TL temyiz ilam harcının temyiz eden davalıdan alınmasına, karara karşı tebliğ tarihinden itibaren 15 gün içinde karar düzeltme isteminde bulunulabileceğine 02.04.2019 gününde oybirliğiyle karar verildi.
