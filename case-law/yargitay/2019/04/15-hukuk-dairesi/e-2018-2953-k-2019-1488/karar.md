@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2018/2953 E. , 2019/1488 K.
+
+"İçtihat Metni"Davacı... San. ve Tic. Ltd. Şti. ile davalı ... birleşen 2014/314 Esas sayılı davada davacı ... ile davalı ... İnş. Teks. Gıda Turz. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 2. Asliye Hukuk Mahkemesince verilen 14.05.2015 gün ve 2013/956-2015/242 sayılı hükmü bozan 23. Hukuk Dairesi'nin 19.12.2017 gün ve 2016/101-2017/3793 sayılı ilamı aleyhinde davacı-birleşen dosya davalısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Karar düzeltme talebinin kural olarak temyiz incelemesini yapan Yargıtay Hukuk Dairesince incelenmesi gerekmekte ise de; Yargıtay Büyük Genel Kurulu'nun 09.02.2018 gün 2018/1 sayılı işbölümü kararı ile arsa payı karşılığı inşaat yapım sözleşmesinden kaynaklanan ve 01.07.2016 tarihinden sonra temyiz ya da karar düzeltme talepli olarak Yargıtay'a gelen dosyalardaki temyiz ya da karar düzeltme taleplerini incelemek görevi Yargıtay 15. Hukuk Dairesi'ne verildiğinden karar düzeltme talebi Dairemizce incelenmiştir.
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle arsa sahibinin açmış olduğu birleşen davada eksik m2 bedeli ile ilgili kararın bozma kapsamı dışında kaldığının anlaşılmasına göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacı-birleşen dosya davalısına yükletilmesine, 02.04.2019 gününde oybirliğiyle karar verildi.
