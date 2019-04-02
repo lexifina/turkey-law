@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2019/155 E. , 2019/4950 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Beraat
+
+Yerel mahkemece sanık ... hakkında karşılıksız yararlanma suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya kapsamında diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+30/03/2013 tarihli kaçak elektrik tespit tutanağına istinaden açılan kamu davasında mahkeme tarafından usulüne uygun olarak yapılan keşif ve alınan bilirkişi raporunda “Kaçak tutanağın tanzim edildiği tarihte dava konusu tarımsal sulama tesisinde kurulu bulunan sayaçtaki endeks tespit edilemediğinden Yargıtay bozma ilamında belirtilen son endeks ile kullanım süresini karşılaştırma ve orantılı tüketim olup olmadığı hususlarında değerlendirme yapma imkanı bulunmamaktadır.” şeklindeki yetersiz değerlendirme karşısında; suça konu yerde halen ekim yapılıyor ise keşfe gidilip kurulu güce göre, ekim yapılmıyor ise; aynı yörede bulunan benzer kullanım yerlerine göre suç tarihine kadar tüketilmesi gereken elektrik miktarının ve vergiler dahil cezasız usulsüz elektrik kullanım bedelinin tespitine yönelik sayaçtan geçirerek kullanım sebebiyle sayaçtan geçen miktara ilişkin endeksin belirlenen gerçek ihtiyaç ile karşılaştırılıp orantılı olup olmadığına dair yeterli içerik ve nitelikte ek bilirkişi görüşü alınması,
+Alınacak bilirkişi raporu ile sanığın tüketim miktarının belirlenmesini engelleyecek bir eyleminin olmadığı, karşılıksız yararlanma kastıyla hareket etmediğinin tespiti halinde beraat kararı verilmesi gerekeceği, karşılıksız yararlanma kastı ile hareket ettiğinin tespit halinde ise; kurum zararının soruşturma aşamasında ödenmesi halinde TCK'nun 168/5. fıkrası gereğince kovuşturmaya yer olmadığına karar verilmesi gerekli olduğu, bu konuda soruşturma aşamasında yapılması gerekip yapılmayan usuli işlemlerin kovuşturma aşamasında tamamlanması sebebiyle bilirkişi tarafından normal tarifeye göre hesaplanan vergili ve cezasız kurum zararının, varsa daha önce yapılan ödemeler kurumdan sorulup mahsup edildikten sonra kalan miktar belirlenip, verilecek makul sürede ödenmesi halinde etkin pişmanlıktan faydalanabileceği, TCK'nun 168/5. ve CMK'nun 223/8. fıkraları uyarınca kovuşturma şartı gerçekleşmediği için suç tarihine göre düşme kararı verileceği ödenmediği takdirde yargılamaya devamla dosyadaki delillere göre
+
+hüküm kurulacağı tebliğ ve ihtar edilip yüze karşı ise talep etmesi halinde, tebligat yapılıyor ise makul bir süre verilerek sonucuna göre hüküm kurulması gerektiği halde, eksik kovuşturma ile beraat hükmü kurulması,
+Bozmayı gerektirmiş, katılan Dicle Elektrik Dağıtım A.Ş. vekilinin temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 02/04/2019 tarihinde oy birliğiyle karar verildi.
