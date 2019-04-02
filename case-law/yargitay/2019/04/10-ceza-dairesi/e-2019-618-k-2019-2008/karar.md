@@ -1,0 +1,13 @@
+10. Ceza Dairesi 2019/618 E. , 2019/2008 K.
+
+"İçtihat Metni"Mahkeme : ERZİN Asliye Ceza Mahkemesi
+Suç : Kenevir ekme
+Hüküm : Hükmün açıklanması suretiyle mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Bozmaya uyularak verilen kararla ilgili olarak, hükmün açıklanmasının şartlarının oluştuğu yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipinin doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+Sanık hakkında bozma ilamından önce verilen mahkûmiyet hükmünün yalnızca sanık tarafından temyiz edildiği ve sonuç olarak 7000 TL adli para cezasına hükmedildiği ve bunun kazanılmış hak oluşturduğu gözetilmeden, hüküm açıklanırken sanık hakkında hükmedilen cezanın hapis cezası olarak bırakılması ve buna bağlı olarak TCK'nın 53. maddesinin uygulanması,
+Yasaya aykırı, sanık ve müdafiinin temyiz itirazları bu nedenle yerinde olduğundan CMUK'nın 321. maddesi gereğince hükmün BOZULMASINA; ancak bu aykırılığın yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; hükmün 3. 4. ve 5. fıkralarında yer alan ibarelerinin çıkarılarak 3. fıkrasına; Erzin Asliye Ceza Mahkemesi'nin 29/11/2007 tarihli 2007/87 esas ve 2007/272 karar sayılı kararındaki şekliyle; “Sanık hakkında hükmedilen kısa süreli hürriyeti bağlayıcı cezanın süresi, sanığın kişiliği,sosyal ve ekonomik durumu ile suç işlenmesindeki özelliklere göre TCK'nun 50/1-a. maddesi gereğince ADLİ PARA CEZASINA ÇEVRİLMESİNE,” ibaresinin,
+4. Fıkrasına “Sanık hakkında hükmedilen hürriyeti bağlayıcı cezasından çevrilmek adli para cezasının, TCK'nun 52/2. maddesi gereğince sanığın ekonomik ve diğer şahsi halleri göz önünde bulundurularak,takdiren günlüğü 20,00-TL'den paraya çevrilmek suretiyle sanığın 7.000,00-TL ADLİ PARA CEZASIYLA CEZALANDIRILMASINA,” ibaresinin,
+5. fıkrasına “Sanığın ekonomik ve şahsi halleri göz önünde bulundurularak, TCK'nun 52/4. maddesi gereğince hükmedilen adli para cezasının birer ay eşit ara ile, 20 eşit taksitte infazına, taksitlerden birini zamanında ödemediği takdirde geri kalan kısmın tamamının tahsil edileceğinin ve ödenmeyen adli para cezasının hapse çevrileceği hususunun sanığa ihtarına” ibaresinin yazılması, geri kalan fıkra numarasının da bu duruma göre değiştirilmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 02/04/2019 tarihinde oybirliğiyle karar verildi.
