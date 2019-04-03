@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2554 E. , 2019/3858 K.
+
+"İçtihat Metni"İdari para cezasına itiraz üzerine yapılan yargılama sırasında; Gaziantep 3. Sulh Ceza Hakimliğiyle Adana 4. Sulh Ceza Hakimliği ve Ceyhan Sulh Ceza Hakimliği arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve Adana 4. Sulh Ceza Hakimliğiyle Ceyhan Sulh Ceza Hakimliği kararlarındaki gerekçeye göre, yerinde görülmeyen Gaziantep 3. Sulh Ceza Hakimliğinin 20/01/2016 gün ve 2016/416 Değişik İş sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 03/04/2019 tarihinde oy birliğiyle karar verildi.
