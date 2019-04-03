@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/36328 E. , 2019/3270 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanık hakkında verilen beraat hükmü O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+Katılanın mülkiyetindeki gayrimenkulü kiralamak isteyen sanığın, kira, ortak gider, yakıt vs. bedellerini ödememek için daha önce örneğini temin ettiği ... adına tanzim edilmiş nüfus cüzdanının suretine kendi fotoğrafını yapıştırıp, tekrar bunun örneğini çıkartarak katılana gösterip kira kontratına eklenmek üzere katılana teslim ederek güven tesis edip ... kimlik bilgisiyle kira sözleşmesi ve eklerinin imzalayarak gayrimenkule kiracı olarak yerleştiği ancak baştan itibaren amaçladığı şekilde kira, ortak gider, yakıt vs. giderlerini ödemediği, adına gönderilen ihtarnameleri almadığı, bir süre sonrada tahakkuk eden 1.440 TL kira ve ortak gider bedellerini ödemeden gayrimenkulü boşaltmak suretiyle atılı suçu işlediğinin iddia edildiği olayda, sanığın, nüfus müdürlüğünün maddi varlığı olan nüfus cüzdanını suçta kullanıldığının iddia olunması karşısında, bu eylemin, 5237 sayılı TCK'nın 158/1-d maddesinde düzenlenen kamu kurumunun araç olarak kullanılması suretiyle dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır ceza mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde sanığın mahkûmiyetine hükmolunması,
+Bozmayı gerektirmiş, O yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 03/04/2019 tarihinde oybirliğiyle karar verildi.
