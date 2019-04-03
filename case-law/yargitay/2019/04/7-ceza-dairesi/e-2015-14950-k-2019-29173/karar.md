@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2015/14950 E. , 2019/29173 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Anayasa Mahkemesi'nin, TCK'nun 53. maddesindeki hak yoksunluklarına ilişkin 24.11.2015 tarihli Resmi Gazete'de yayımlanan 08.10.2015 tarihli ve 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede;
+Sanığın adli sicil kaydında bulunan hükmün açıklanmasının geri bırakılması kararının kasıtlı suçtan mahkumiyet sayılamayacağı dikkate alındığında, CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması müessesesine objektif şartlar yönünden engel hali bulunmayan ve savunmasında hükmün açıklanmasının geri bırakılması müessesesinden yararlanmak isteyip istemediği hususunda beyanına da başvurulmayan sanık hakkında yeterli gerekçe gösterilmeden, sadece mahkumiyeti bulunduğu gerekçesi ile hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi şeklindeki yasal olmayan ve yetersiz gerekçe ile CMK'nun 231. maddesinin uygulanmamasına karar verilmesi yasal değilse de bu husus kamu zararını gidermeyen sanık hakkında bozma sebebi yapılmamıştır.
+Suç tarihi itibariyle sanıkta ele geçirilen kaçak sigaralar yönünden 4733 sayılı Yasanın 8/4. maddesi; makaron yönünden de 5607 sayılı Yasanın 3/5. maddesi uyarınca ayrı ayrı ceza tayini gerekirken yazılı şekilde sadece 4733 sayılı Yasa uyarınca mahkûmiyetine hükmedilmesi aleyhe temyiz olmadığından bozma sebebi yapılmamıştır.
+1. Sanık hakkında doğrudan verilen adli para cezasının günlüğü 20,00 TL'den paraya çevrilmesi sırasında uygulama maddesi olan TCK'nun 52/2. maddesi yerine TCK'nun 52. maddesinin gösterilmesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi,
+2. Dava konusu eşyanın müsaderesi sırasında uygulama maddesi olan TCK'nun 54/4. madde ve fıkrası yerine TCK'nun 54/1. madde ve fıkrasının gösterilmesi suretiyle CMUK'nun 232/6. maddesine muhalefet edilmesi, Yasaya aykırı, sanık ...'in temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+1. Hükmün (3) numaralı bendinde yer alan ''TCK 52 maddesi de göz önüne alınarak'' ifadesinin çıkartılarak yerine ''TCK'nun 52/2. madde ve fıkrası gereğince'' ifadesinin eklenmesi,
+2. Hükmün müsadereye ilişkin paragrafı olan (C) bendinden ''TCK 54/1 maddesi'' ifadesinin çıkartılması, yerine ''TCK'nun 54/4 madde ve fıkrası'' ifadesinin eklenmesi ve diğer kısımlarının aynen bırakılması suretiyle hükmün DÜZELTİLEREK ONANMASINA, 03.04.2019 tarihinde oy birliğiyle karar verildi.
