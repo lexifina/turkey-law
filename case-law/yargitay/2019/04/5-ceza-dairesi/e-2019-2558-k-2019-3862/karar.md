@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2558 E. , 2019/3862 K.
+
+"İçtihat Metni"Koruma kararının kaldırılması istemine ilişkin yapılan yargılama sırasında; Tekirdağ Çocuk Mahkemesince verilen talebin reddi kararı temyiz incelemesi istemi ile gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+Her ne kadar mahkemeler arası yetki uyuşmazlığı oluştuğundan bahisle dosya dairemize gönderilmiş ise de Tekirdağ Çocuk Mahkemesinin 23/01/2019 tarih, 2018/77 D.İş sayılı kararı ile koruma kararının kaldırılması isteminin reddine dair kararın, davacı Aile, Çalışma ve Sosyal Hizmetler Bakanlığınca temyiz edildiği, somut olayda dairemizce çözülmesi gereken bir yetki uyuşmazlığı bulunmadığı anlaşıldığından, temyiz istemi konusunda gereğinin ifası için esası incelenmeyen dosyanın Yargıtay C.Başsavcılığına TEVDİNE, 03/04/2019 tarihinde oy birliğiyle karar verildi.
