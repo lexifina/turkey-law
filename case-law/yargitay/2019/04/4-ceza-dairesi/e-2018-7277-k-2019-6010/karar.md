@@ -1,0 +1,21 @@
+4. Ceza Dairesi 2018/7277 E. , 2019/6010 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Bozma üzerine, yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre gerekçeli kararın usülüne uygun olarak sanık ... müdafiine tebliğ edilmesine rağmen, temyiz isteğinde bulunmadığı, ancak sanık ...'ın hükmü süresinde temyiz ettiği belirlenerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre, yapılan incelemede,
+1-Sanık ...'e yükletilen tehdit eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Anayasa Mahkemesi'nin 24.11.2015 günü, Resmi Gazete'de yayınlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının infaz sırasında gözetilebileceği,
+Sanık ...'in tekerrüre esas alınan mahkumiyetine konu elektrik hırsızlığı suçunun, 6352 sayılı Kanunun 82. maddesi ile yürürlükten kaldırılması, 83. maddesi ile eylemin karşılıksız yararlanma suçuna dönüştürülerek unsurlarının TCK’nın 163/3. maddesinde düzenlenmesi ve 6352 sayılı Kanunun geçici 2. maddesinde de, elektrik hırsızlığı suçundan kesinleşmiş cezaların zararın tazmini şartıyla bütün sonuçları ile ortadan kaldırılmasının öngörülmesi karşısında, öncelikle uyarlama yargılaması yapılıp yapılmadığı saptanarak, sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağının infaz sırasında değerlendirilebileceği,
+Anlaşıldığından sanık ...'in ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+2-Sanık ... hakkında yaralama ve sanık ... hakkında tehdit suçundan kurulan hükümlere yönelik temyizde,
+Başkaca nedenler yerinde görülmemiştir.
+Ancak,
+a-Sanık ...'ın, katılan ...'ye yönelik isnat edilen 21.03.2009 suç tarihli silahla tehdit eyleminin 04.06.2009 tarihli iddaname tarihinden önce gerçekleştirildiğinin ve eylemler arasında hukuki kesinti oluşmadığının anlaşılması karşısında, sanık hakkında zincirleme suç hükümleri gereği tehdit suçundan bir kez ceza verilip, bu cezanın Türk Ceza Kanunu'nun 43/1. maddesi ile artırılması gerektiği gözetilmeden, her bir iddianameye konu eylemi için ayrı ayrı ceza verilmesi,
+b-Sanık ...'in tekerrüre esas alınan mahkumiyetine konu elektrik hırsızlığı suçunun, 6352 sayılı Kanunun 82. maddesi ile yürürlükten kaldırılması, 83. maddesi ile eylemin karşılıksız yararlanma suçuna dönüştürülerek unsurlarının TCK’nın 163/3. maddesinde düzenlenmesi ve 6352 sayılı Kanunun geçici 2. maddesinde de, elektrik hırsızlığı suçundan kesinleşmiş cezaların zararın tazmini şartıyla bütün sonuçları ile ortadan kaldırılmasının öngörülmesi karşısında, öncelikle uyarlama yargılaması yapılıp yapılmadığı saptanarak, sonucuna göre tekerrür hükümlerinin uygulanıp uygulanmayacağı ve TCK'nın 61. maddesi uyarınca yaralama suçunda seçenek yaptırımın hangisinin tercih edileceği ve CMK'nın 231. maddesinin uygulanıp uygulanmayacağı hususunun buna göre değerlendirmesi gerektiğinin gözetilmemesi,
+c-Anayasa Mahkemesi'nin 24.11.2015 günü, Resmi Gazete'de yayınlanarak yürürlüğe giren 08.10.2015 gün ve 2014/140 esas, 2015/85 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin kararının yeniden değerlendirilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanıklar ... ve ...'in temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 03/04/2019 tarihinde oybirliğiyle karar verildi.
