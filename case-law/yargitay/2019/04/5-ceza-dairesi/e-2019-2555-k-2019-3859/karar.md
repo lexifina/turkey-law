@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2555 E. , 2019/3859 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Burhaniye Ağır Ceza Mahkemesiyle Kayseri 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Burhaniye Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kayseri 5. Ağır Ceza Mahkemesinin 06/02/2019 gün ve 2019/56 E. 2019/48 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 03/04/2019 tarihinde oy birliğiyle karar verildi.
