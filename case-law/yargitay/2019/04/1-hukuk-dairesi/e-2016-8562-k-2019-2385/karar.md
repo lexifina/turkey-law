@@ -1,0 +1,18 @@
+1. Hukuk Dairesi 2016/8562 E. , 2019/2385 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL, TENKİS
+
+Taraflar arasında görülen tapu iptal ve tescil olmadığı takidirde tenkis davası sonunda, yerel mahkemece davanın kabulüne ilişkin olarak verilen karar davalılar vekili tarafından yasal süre içerisinde temyiz edilmiş olmakla dosya incelendi, Tetkik Hakimi ...'in raporu okundu, açıklamaları dinlendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil olmadığı takdirde tenkis isteğine ilişkindir.
+Davacılar, mirasbırakanları ...’ın ... parsel sayılı taşınmazını mirasçılardan mal kaçırma amaçlı ve muvazaalı olarak satış suretiyle kızları davalılara devrettiğini ileri sürerek çekişmeli taşınmazın tapu kaydının miras payları oranında iptali ile adlarına tesciline, olmazsa tenkise karar verilmesini istemişlerdir.
+Davalılar, mirasbırakanın sağlığında hak dengesini gözeterek kabul edilebilir ölçüde ve tüm mirasçıları kapsar biçimde bir paylaştırma yaptığını belirterek davanın reddini savunmuşlardır.
+Mahkemece, temlikin muvazaalı olduğun gerekçesi ile davanın kabulüne karar verilmiştir.
+Dosya içeriği ve toplanan delillerden; mirasbırakan ...’nin 19.04.2014 tarihinde öldüğü, geride davacı oğulları ... ve ... ile davalı kızları ... ve ...’nin mirasçı olarak kaldıkları, mirasbırakanın maliki olduğu ... parsel sayılı taşınmazı 03.05.2001 tarihinde eşit paylarla davalılara satış suretiyle temlik ettiği anlaşılmaktadır.
+Hemen belirtmek gerekir ki; bu tür uyuşmazlıkların sağlıklı, adil ve doğru bir çözüme ulaştırılabilmesi, davalıya yapılan temlikin gerçek yönünün, diğer bir söyleyişle mirasbırakanın asıl irade ve amacının duraksamaya yer bırakmayacak biçimde ortaya çıkarılmasına bağlıdır. Bir iç sorun olan gizlenen gerçek irade ve amacın tespiti ile durumun aydınlığa kavuşturulması genellikle zor olduğundan bu yöndeki delillerin eksiksiz toplanılması yanında birlikte ve doğru şekilde değerlendirilmesi de büyük önem taşımaktadır.
+Bunun için de ülke ve yörenin gelenek ve görenekleri, toplumsal eğilimleri, olayların olağan akışı, mirasbırakanın sözleşmeyi yapmakta haklı ve makul bir nedeninin bulunup bulunmadığı, davalı yanın alım gücünün olup olmadığı, satış bedeli ile sözleşme tarihindeki gerçek değer arasındaki fark, taraflar ile mirasbırakan arasındaki beşeri ilişki gibi olgulardan yararlanılmasında zorunluluk vardır.
+Öte yandan, muvazaa iddiasına dayalı davalarda mirasbırakanın kastının açık bir şekilde saptanması gerekmektedir. Bu kapsamda, 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 190. maddesi ile Türk Medeni Kanununun (TMK) 6. maddesi uyarınca herkes iddiasını ispatla mükelleftir. Bir başka ifade ile temlikin mirasçılardan mal kaçırma amaçlı olduğunu ispat külfeti davacı tarafa aittir.
+Somut olaya gelince, davacı tanığının beyanlarıyla mirasbırakanın diğer mirasçılarından mal kaçırmasını gerektirir bir neden ve muvazaanın varlığı konusunda somut bir olgu ortaya konulamamış olup, davalı tanıkları ise mirasbırakanın dava dışı taşınmazlarını satarak satış bedellerini davacılara verdiğini ve bu nedenle dava konusu taşınmazı da davalılara temlik ettiğini ifade etmişlerdir.
+Hal böyle olunca, iddianın kanıtlanamadığı gözetilerek davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi isabetsizdir.
+Davalı yanın yerinde görülen temyiz itirazlarının kabulüyle, hükmün (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 03.04.2019 tarihinde oybirliğiyle karar verildi.
