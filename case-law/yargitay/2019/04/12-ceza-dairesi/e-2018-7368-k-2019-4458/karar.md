@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/7368 E. , 2019/4458 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirme
+Hüküm : TCK'nın 136/1, 53/1. maddeleri gereğince 60 kez ayrı ayrı mahkumiyet
+
+Verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanıkların mahkumiyetine ilişkin hükümler, sanık ... müdafii ve sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yokluğunda verilen kararın sanık ...’in bilinen en son adrerine bila tebliğ iade edilmesi üzerine adres araştırması yapılmaksızın ve mernis adresleri tespit edilmeksizin aynı adrese doğrudan Tebligat Kanunu'nun 35. maddesi gereğince tebliğ edildiği ve yapılan tebligatların geçersiz olduğu anlaşıldığından, sanık ... tarafından verilen 20.01.2018 tarihli dilekçe ile yaptığı eski hale getirme ve temyiz talebinin süresinde olduğu kabul edilerek yapılan incelemede:
+T.C. Anayasa Mahkemesinin, TCK'nın 53. maddesine ilişkin olan 2014/140 esas, 2015/85 karar sayılı iptal kararının 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanmış olması nedeniyle, iptal kararı doğrultusunda TCK'nın 53. maddesindeki hak yoksunluklarının yeniden değerlendirilmesi gerekliliğinin infaz aşamasında gözetilmesi mümkün görülmüştür.
+Dosya kapsamına göre; sanık ... tarafından temin edilen kart kopyalama cihazı ile sanık ...’in çalıştığı lokantaya gelen mağdurların banka kartı bilgilerini fikir ve eylem birliği içinde kopyalamaları şeklinde sübutu kabul edilen eylemlerinin TCK’nın 136/1. madde ve fıkrasında düzenlenen verileri hukuka aykırı olarak verme veya ele geçirme suçunu oluşturduğuna ilişkin yerel mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafiinin sanığın beraat etmesi gerektiğine, sanık hakkıda eylemlerin tek suç olduğuna, sanık ...’in cezanın mükkerrer olduğuna, ana dosyanın ... 1. Asliye Ceza Mahkemesinin 2011/309 esas sayılı dosyası olduğuna ilişkin temyiz itirazlarının reddiyle, hükümlerin isteme uygun olarak ONANMASINA, 03.04.2019 tarihinde oybirliğiyle karar verildi.
