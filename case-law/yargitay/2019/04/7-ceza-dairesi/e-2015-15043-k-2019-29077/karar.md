@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2015/15043 E. , 2019/29077 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında 4733 sayılı Yasaya muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 28/09/2011 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın ... ve ... ... Kurumu'na tebliğ edilmeden 10/10/2011 tarihinde kesinleştirildiği, sonrasında sanığın 05/01/2012 ve 10/11/2011 tarihlerinde işlediği kaçakçılık suçu nedeniyle hakkında verilen 1 yıl 8 ay hapis ve 80,00 TL adli para cezasının 12/11/2012 tarihinde kesinleşmesi nedeniyle hükmün açıklanmasının geri bırakılmasına dair kararın açıklanması için mahkemesine bildirimde bulunulduğu, bunun üzerine yeni esasa kaydedilen dosyada sanık hakkında verilen önceki hükmün açıklanmasına karar verilerek temyize konu hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Yasaya muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise ... ve ... ... Kurumu olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 28/09/2011 tarihli hükme yönelik ... ve ... ... Kurumu’nun itiraz hakkının bulunduğu, ancak söz konusu karar anılan Kuruma tebliğ edilmediği için henüz kesinleşmediği ve sanık hakkındaki denetim süresinin de başlamadığı, dolayısıyla sanığın 05/01/2012 ve 10/11/2011 tarihlerinde işlediği suç nedeniyle verilen mahkumiyet kararının kesinleşmesi üzerine yapılan bildirim sonucunda sanık hakkında açıklanması geri bırakılan hükmün açıklanamayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/l. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 03.04.2019 tarihinde oy birliğiyle karar verildi.
