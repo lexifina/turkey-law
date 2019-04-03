@@ -1,0 +1,16 @@
+13. Hukuk Dairesi 2016/12778 E. , 2019/4502 K.
+
+"İçtihat Metni"......
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün süresi içinde davalı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalının 31.10.2008 tarihli 53.000,00 TL faturadan dolayı işlemiş faiz ile birlikte 70.661,34 TL borçlu olduğunu, fatura karşılığı traktörün alınmış olmasına rağmen borcun ödenmediğini, icra takibi başlatıldığını, davalının ......esas sayılı dosya ile yapılan takibe itiraz edildiğini belirterek itirazın iptali ile takibin devamına % 20’ den az olmamak üzere icra inkar tazminatına karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece,davacının davasının kabulü ile ..... 2012/26 esas sayılı dosyası üzerinden takip edilen 53.000,00 TL asıl alacak ve işlemiş faiz ve diğer alacaklar yönünden yapılan itirazın iptaline, takibin devamına, 10.600,00 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddine,
+
+2-Davacı fatura tarihi ile takip tarihine kadar işlemiş faiz de talep edilmiş, mahkemece ''davacının davasının kabulü ......2012/26 esas sayılı dosyası üzerinden takip edilen 53.000,00 TL asıl alacak ve işlemiş faiz ve diğer alacaklar yönünden yapılan itirazın iptaline, takibin devamına'' denilmek suretiyle 17.661,34 TL işlemiş işlemiş faiz alacağı yönünden de dava kabul edilmiştir. Fatura düzenlenmesi borçluyu temerrüde düşürücü nitelikte bir işlem olmadığından fatura tarihi faize başlangıç yapılamaz. Takip öncesi temerrüt faizi talep edilebilmesi için borçlunun alacak miktarını gösterir ve ödeme talebini içerir bir ihtarla temerrüde düşürülmesi (TBK. m. 117/1) ya da borcun ödeneceği günün tarafların anlaşmasıyla kesin olarak belirlenmesi (TBK. m. 117/2) gerekir. Somut olayda icra takibinden önce alacak miktarı gösterilmek ve ödenmesi talep edilmek suretiyle borçlu temerrüde düşürülmediğinden ve kararlaştırılmış kesin vade bulunmadığından temerrüt, icra takibinin başlatıldığı tarihte oluşmuştur. Mahkemece fatura tarihinin temerrüde esas alınarak ve faize başlangıç yapılarak fatura tarihi ile takip tarihi arasındaki işlemiş faiz alacağı yönünden davanın kabulü doğru olmamıştır. İcra takibinden önce temerrüdün varlığı kanıtlanamadığından takip öncesine ait işlemiş faiz alacağına ilişkin itirazın iptâli talebinin reddi gerekir.O halde mahkemece, açıklanan husus gözetilmek suretiyle yapılacak hesaba göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup, bozma nedenidir.
+SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 03/04/2019 gününde oybirliğiyle karar verildi.
+
+.....
