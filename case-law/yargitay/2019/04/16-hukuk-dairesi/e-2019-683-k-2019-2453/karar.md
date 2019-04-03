@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2019/683 E. , 2019/2453 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sonucu ... İlçesi Gürdere Köyü çalışma alanında bulunan 104 ada 9 parsel sayılı 2.167,74 metrekare yüzölçümündeki taşınmaz, satın alma ve kazandırıcı zamanaşımı zilyetliği nedeni ile davalılar ... ve ... adlarına tespit ve tescil edilmiştir. Davacı ..., 4753 sayılı Yasa ile oluşan tapu kaydına ve taşınmazın 1936 yılından beri Hazinenin hüküm ve tasarrufunda olduğu iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 104 ada 9 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına ve ... tapusunun oluşturulduğu tarihe kadar 3402 sayılı ... Kanunu'nun 46/1 ve 14. maddelerinde öngörülen zilyetlikle mülk edinme şartlarının gerçekleştiği mahkemece yapılan keşif, uygulama, bilirkişi ve tanık sözleri ile belirlendiğine göre, davacı ... vekilinin sair temyiz itirazları yerinde değildir. Ancak, dava tapu iptali ve tescil davası olup çekişmeli taşınmaz tapuda kayıtlı olduğuna göre davanın reddine karar verilmesi ile yetinilmesi gerekirken, çekişmeli taşınmazın tespit gibi tesciline karar verilmesi isabetsiz ise de, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, kararın hüküm fıkrasının 2. bendinin hüküm yerinden çıkartılarak hükmün DÜZELTİLMİŞ bu şekliyle ONANMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.04.2019 gününde oybirliğiyle karar verildi.
