@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2019/4792 E. , 2019/5410 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Ceza Mahkemesi
+SUÇ : 2004 Sayılı Kanuna Aykırılık
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Hükmüne uyulan Yargıtay 19. Ceza Dairesinin 2015/21173 Esas ve 2017/7604 Karar sayılı bozma ilamında, '' Birinci haciz ihbarnamesinin tebliğ edildiği 27.02.2012 tarihi itibariyle üçüncü şahıs ... Taş Fırın Sanayi Limited şirketinin asıl borçlu Batı Gıda Sanayi Ticaret Limited şirketine kesinleşmiş ve muaccel borcu bulunup bulunmadığı hususunda her iki şirkete ait defter ve belgeler üzerinde bilirkişi incelemesi yaptırılıp sonucuna göre hukuki durumun takdiri yerine sadece ... Taş Fırın Sanayi Limited şirketinin defter ve belgelerine göre düzenlenmiş bilirkişi raporu esas alınarak yazılı şekilde beraat kararı verilmesi''nin usul ve yasaya aykırı olduğu belirtildiği, mahkemece de bozma ilamı çerçevesinde, borçlu şirketin ticari defterlerinin temini yoluna gidildiği ve bu hususta borçlu şirketin muhasebecisi de tespit edildiği halde, ticari defterlerin temini yoluna gidilmediği, bu nedenle borçlu şirkete ait ticari defterlerin muhasebecisinden, bulunamadığı taktirde zabıta marifetiyle şirket yetkililerinden temin edilerek her iki şirkete ait ticari defter ve belgeler üzerinde bilirkişi incelemesi yaptırılıp sonucuna göre sanığın hukuki durumunun takdiri gerekirken eksik kovuşturma ile yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı ve şikayetçi vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye uygun olarak HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 03/04/2019 tarihinde oy birliğiyle karar verildi.
