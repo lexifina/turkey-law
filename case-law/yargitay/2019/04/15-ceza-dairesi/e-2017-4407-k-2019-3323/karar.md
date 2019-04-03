@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/4407 E. , 2019/3323 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 52/2, 52/4, 53, 51 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanık hakkında verilen mahkumiyet hükmü, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Avukat bürosunda sekreter olarak çalışan sanığın, borcundan dolayı hakkında icra takibi yapılan katılana, kendisine verilen hesaba her ay 100 TL para göndermesi halinde, borcunun indirilebileceğini söylediği, katılanın 30/03/2009 ve 24/04/2011 tarihleri arasında her ay 100 TL para göndermesine rağmen, sanığın gönderilen paraları icra dosyasına aktarmadığı bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; 5237 sayılı TCK’nın 155/2. madde ve fıkrasında düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunun oluşabilmesi için; meslek ve sanat, ticaret veya hizmet ilişkisinin ya da hangi nedenden doğmuş olursa olsun, başkasının mallarını idare etmek yetkisinin gereği olarak tevdi ve teslim edilmiş eşya hakkında işlenmesi gerekmekte olup sanık ile katılan arasında hizmet ilişkisinin bulunmaması ve sanığın, katılana hileli hareketler sergileyerek haksız menfaat temin ettiği dikkate alınarak, eylemin, uzlaştırma kapsamında bulunan TCK’nın 157/1. maddesi kapsamında kaldığı gözetilmeden suç vasfında yanılgıya düşmek suretiyle hizmet nedeniyle güveni kötüye kullanmak suçundan hüküm kurulması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükmün BOZULMASINA, aynı kanunun 326/son maddesi gereğince sonuç ceza miktarı yönünden sanığın kazanılmış haklarının gözetilmesine, 03/04/2019 tarihinde oybirliği ile karar verildi.
