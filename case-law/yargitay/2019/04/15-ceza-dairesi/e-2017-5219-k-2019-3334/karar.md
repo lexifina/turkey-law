@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/5219 E. , 2019/3334 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 62, 53, 51. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın yetkilisi olduğu şirketin temyiz dışı sanık ...'in sahibi olduğu ve sanık ...'un da çalıştığı Mir Tekstil şirketiyle yaptıkları fason imalat sözleşmesine dayanılarak ütü paketlerinin yapılması için katılan şirketinin leasing şirketinden kiraladığı Juki marka dikiş makinesini temyiz dışı sanık ve sanık ...'a irsaliyesiz olarak emaneten verdikleri, ancak temyiz dışı sanık ...'in iflas etmesi üzerine geçici olarak aldıkları bu dikiş makinesini geri vermeden ve ileri tarihte yapacakları işe karşılık çek alıp, belirtilen işleri de yapmayarak dükkanı terk ettikleri, bu suretle sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işledikleri iddia edilen olayda;
+Sanık ...'un, iflas üzerine Kerim'in terk ettiği iş yerini bir süre daha çalıştırdığı, iade edilmeyen makinenin de onun kullanımında kaldığı, ancak sanık ...'un Mir Tekstil ile bir ortaklığının bulunmadığı, firmada işçi olarak çalıştığı, ancak şikayet dilekçesinde sanık ... ile muhatap olduklarını belirtmeleri gözetilerek; gerçeğin kuşkuya yer vermeyecek biçimde ortaya çıkarılması açısından, katılanın dilekçesinde ve beyanlarında isimleri geçen, makinenin teslimi hususunda sanıkla irtibata geçildiği, hakkında bilgileri bulunduğu belirtilen şahıslar dinlendikten ve katılanın firması ile sanıkların firması arasında bu konuda yapılmış, altında imzası olan belgelerdeki imzaların sanık ... veya sanık ...'a aidiyetleri belirlendikten sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 03/04/2019 tarihinde oybirliğiyle karar verildi.
