@@ -1,0 +1,11 @@
+1. Hukuk Dairesi 2018/2416 E. , 2019/2381 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ ... HUKUK DAİRESİ
+DAVA TÜRÜ : TAPU İPTALİ-TESCİL
+
+Taraflar arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 1. Hukuk Dairesince verilen 22.02.2018 gün ve 2017/63 Esas – 2018/10 Karar sayılı kararın Yargıtayca incelenmesi davalılar vekili tarafından istenilmiş olmakla, dosya tetkik olunarak gereği düşünüldü.
+-KARAR-
+Dava, tapu iptali ve tescil isteğine ilişkin olup, 17.12.2012 tarihinde herhangi bir değer gösterilmeksizin açılmış, yargılama sırasında davacı Hazine vekili tarafından 27.02.2014 tarihli celsede dava değeri 15.000,00-TL olarak belirtilmiş, davalılarca yasal süre içinde dava değerine yönelik herhangi bir itirazda bulunulmamış, ilk derece mahkemesi tarafından 17.10.2017 tarihinde davanın reddine karar verilmiş, bölge adliye mahkemesince anılan karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK.'nın 353/1-b-1 maddesi uyarınca esastan reddine kesin olarak karar verilmiştir. Kesin kararın davalılar tarafından temyizi üzerine, dava değerinin temyiz kesinlik sınırının altında kaldığı gerekçesiyle 22.02.2018 tarihli ek karar ile davalıların temyiz isteğinin reddine karar verilmiş, anılan ek karar süresi içinde davalılarca temyiz edilmiştir.
+Bilindiği üzere; 6100 sayılı HMK.'nun 362. maddesinde bölge adliye mahkemelerinin temyiz olunamayan kararları düzenlenmiş, aynı maddenin 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanunun 42. maddesiyle değişik 1/a bendinde de "Miktar veya değeri kırkbin Türk Lirasını (bu tutar dahil) geçmeyen davalara ilişkin kararlar" hükmüne yer verilmiş; anılan 40.000.00-TL'lik kesinlik sınırı 2018 yılı itibarıyla 47.530,00-TL olarak uygulanmaya başlamıştır.
+Öte yandan, temyiz kesinlik sınırı içinde kalması nedeniyle temyiz kabiliyeti bulunmayan kararlar hakkında 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtayca da bir karar verilebileceği açıktır.
+Yukarıda açıklanan nedenlerle temyiz kesinlik sınırı içinde kaldığı anlaşılan eldeki dava yönünden davalılar vekilinin temyiz dilekçesinin değerden REDDİNE, peşin alınan harcın istek halinde yatırana iadesine, 03/04/2019 tarihinde oybirliğiyle karar verildi.
