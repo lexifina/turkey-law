@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/37520 E. , 2019/3326 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+UFK Uğur Kağıt Limited Şirketinin yetkilisi olan sanıkların, katılan bankaya olan kredi borçlarını ödemek için keşidecisi Yeşil Nokta Ambalaj Temizlik Gıda Sanayi ve Ticaret Limited Şirketi olan A Bank Eskişehir Şubesine ait 22.1.2009 tarihli, 20.000 TL bedelli ve Yapı ve Kredi Bankası Eskişehir Organize Şubesine ait 11.12.2008 tarihli, 23.600 TL bedelli çekleri verdikleri, söz konusu çeklerin karşılığının çıkmaması üzerine katılan banka tarafından yapılan şikayet nedeniyle keşideci olarak gözüken şirket yetkilisi ... hakkında karşılıksız çek keşide etme suçundan kamu davası açıldığı, ancak alınan bilirkişi raporuna göre suça konu çeklerde bulunan imzaların ...'e ait olmadığının anlaşılması üzerine beraat kararı verildiği, bu şekilde sanıkların sahte olarak tanzim edilmiş çekleri katılan bankaya vererek nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediklerinin iddia edildiği olayda, sanık savunması, katılan beyanı, tanık anlatımları ve tüm dosya kapsamından, mahkemece sanıklara atılı suçların yasal unsurlarının oluşmaması ve sanıklar tarafından işlenmediğinin sabit olması gerekçelerine dayanan beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya sonunda, yüklenen suçların yasal unsurlarının oluşmaması ve sanıklar tarafından işlenmediğinin sabit olduğu gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin atılı suçun sübut bulduğuna dair temyiz itirazının reddiyle, hükümlerin ONANMASINA, 03/04/2019 tarihinde oybirliğiyle karar verildi.
