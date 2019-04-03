@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/6406 E. , 2019/3335 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma suçuna teşebbüs
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçuna teşebbüs suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın suç tarihinde Dünya Göz Hastanesinde görevli ameliyathane hemşirelerinden biri olduğu, kendisi ile birlikte diğer hemşirelere lazer cihazının kontrolünü temin eden Wavefront isimli kartın teslim edildiği, ancak çalışma bitiminde söz konusu kartın yerinde olmadığı, sanığın söz konusu kartı çalışmaları sonrasında iade etmesi gerekirken, kendi cüzdanına koyduğu, işyerinin mutad üst kontrolü sırasında kartın sanıkta bulunduğu, bu suretle sanığın hizmet nedeniyle güveni kötüye kullanma suçuna teşebbüs suçunu işlediği iddia edilen olayda; sanığın savunması, katılan ve tanık beyanları ile dosya kapsamından, sanığın ameliyat hemşiresi olduğu, lazer ameliyatları için Star S4 IR Excimer Laser System makinelerinde kullanılan dosyaya konu kartın yerinde olmaması nedeni ile arama yapıldığı ve bulunamadığı, ancak daha sonra aynı kartın iş çıkışı sırasında sanıkta ele geçtiği, kayıp kartın önce aynı kişilerin üzerinde ve diğer yerlerde aranmasına rağmen bulunamadığı, sonra iş çıkışı sanığın üzerinde ele geçmesinin şüpheli olduğu gerekçesiyle sanığın üzerine atılı suçun işlendiğine dair yeterli delil bulunmadığına yönelik mahkemece verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, isnat edilen suçun işlendiğine dair yeterli delil bulunmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin beraat hükmünün kanuna aykırı olduğuna ve eylemin suç teşkil ettiğine, eksik incelemeye, delillerin takdirine ilişkin temyiz itirazlarının reddiyle hükmün ONANMASINA, 03/04/2019 gününde oy birliğiyle karar verildi.
