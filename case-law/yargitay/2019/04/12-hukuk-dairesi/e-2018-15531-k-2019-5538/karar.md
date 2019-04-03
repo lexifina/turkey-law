@@ -1,0 +1,7 @@
+12. Hukuk Dairesi 2018/15531 E. , 2019/5538 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+İşin niteliği bakımından temyiz incelemesinin murafaalı olarak yapılmasına HUMK'nin 438. ve İİK'nin 366. maddeleri hükümleri uygun bulunmadığından bu yoldaki isteğin oy birliğiyle reddine karar verildikten sonra işin esası incelendi:
+... 13. İş Mahkemesinin 2010/580 E.-2014/1766 K. sayılı ilamında karar başlığında borçlu ...'ın adresinin ... olduğuna ve borçlu veya vekili tarafından adres değişikliğine ilişkin mahkeme dosyasına açıkça bir bildirimde bulunulmadığının anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nin 366. ve HUMK'nin 438. maddeleri uyarınca ONANMASINA, alınması gereken 44,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 03/04/2019 gününde oy birliğiyle karar verildi.
