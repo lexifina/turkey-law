@@ -1,0 +1,12 @@
+1. Hukuk Dairesi 2016/5835 E. , 2019/2355 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TENKİS
+
+Taraflar arasında görülen davada;
+Davacı, ortak mirasbırakan ...’nin maliki olduğu ... ada ... parsel sayılı taşınmazdaki payını ölünceye kadar bakma akdi ile davalı kızlarına temlik ettiğini, işlemin mirastan mal kaçırma amacıyla ve muvazaalı olarak yapıldığını, mirasbırakanın bakıma muhtaç olmadığını, ayrıca mirasbırakan adına kayıtlı dava dışı taşınmazlar olduğunu, bu taşınmazları satarak elde ettiği parayı da davalılara verdiğini ileri sürerek, ... ada ... parsel sayılı taşınmaz yönünden ölünceye kadar bakma akdinin iptali ile tapu iptal ve tescile, aksi halde saklı payı oranında tenkise karar verilmesini istemiştir.
+Davalılar, sözleşmenin düzenlendiği tarihte mirasbırakanın 82 yaşında bakıma muhtaç olduğunu, sözleşmeden doğan yükümlülükleri yerine getirdiklerini belirterek davanın reddini savunmuşlardır.
+Mahkemece, iddianın ispatlanamadığı gerekçesiyle davanın reddine ilişkin olarak verilen karar Dairece; “...mirasbırakanın davalıların içinde bulunduğu aile ortamında yaşamını sürdürdüğü, ölümüne dek aynı ortamda bakılıp gözetildiği, ayrıca mirasbırakan tarafından sağlığında akde aykırılığı ileri sürerek herhangi bir talepte bulunmadığı dosya kapsamı ile sabittir. Ne var ki, temlik edilen taşınmazın niteliği ve değeri tespit edilerek bakım karşılığı temlik olma vasfını taşıyıp taşımadığı değerlendirilmemiş bu konuda hükme elverişli olacak nitelikte bir araştırma ve inceleme yapılmamıştır...” gerekçesiyle bozulması üzerine mahkemece verilen direnme hükmü Yargıtay Hukuk Genel Kurulunca; “..mahkemece özel daire bozma kararında gösterilen nedenlerden dolayı bozma kararına uyulması gerektiği halde önceki kararda direnilmesi usul ve yasaya aykırıdır.” gerekçesiyle bozulmuş, mahkemece, Hukuk Genel Kurulu bozma kararına uyulduktan sonra yapılan yargılama sonunda ispatlanamayan davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla Tetkik Hâkimi ...’un raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, aşağıda yazılı 15.20.-TL. bakiye onama harcının temyiz eden davacıdan alınmasına, 03.04.2019 tarihinde oybirliğiyle karar verildi.
