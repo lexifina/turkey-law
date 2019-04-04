@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2596 E. , 2019/3944 K.
+
+"İçtihat Metni"Özel belgede sahtecilik suçundan sanıklar ... ve ... hakkında yapılan yargılama sırasında; Aydın 5. Asliye Ceza Mahkemesiyle Ankara 39. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Aydın 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 39. Asliye Ceza Mahkemesinin 09/01/2019 gün ve 2019/26 E. 2019/28 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 04/04/2019 tarihinde oy birliğiyle karar verildi.
