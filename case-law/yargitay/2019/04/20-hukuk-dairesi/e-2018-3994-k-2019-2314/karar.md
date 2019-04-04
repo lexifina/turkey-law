@@ -1,0 +1,11 @@
+20. Hukuk Dairesi 2018/3994 E. , 2019/2314 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki davanın yapılan duruşması sonunda kurulan hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle, süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı dava dilekçesi ile davalıların ... ili, ... ilçesi, ... mahallesi 7178 ada 10 sayılı parselde kayıtlı ... apartmanı A Blok zemin katın malikleri olduğunu, ancak mülkiyetlerindeki taşınmazı apartmanın ortak kullanım alanını işgal ederek genişlettiklerini, davacılar tarafından müdahalenin men'i davası açıldığını ... 4. Sulh Hukuk Mahkemesinin 2013/648 E. - 2014/ 288 K. sayılı kararı ile elatmanın önlenmesi kararı verildiğini, söz konusu taşınmazın davalılar tarafından 13.11.2012 tarihinden teslim edildiği 14.05.2015 tarihine kadar haksız olarak işgal edildiğini, haksız işgal yapılan yerin davalılarca dükkan olarak kullanıldığını, ticari kazanç sağlandığını ancak davacılara herhangi bir ödeme yapılmadığını, davacıların haksız işgalden kaynaklı olarak ecrimisil ödemesi için ... 12. Noterliğinin 15/05/2015 tarih 06467 yevmiye nolu ihtarname ile ecrimisil ödenmesi için ihtarname gönderdiklerini davalılar tarafından ihtarnameye olumsuz cevap verdiklerini bu nedenlerle fazlaya dair hakları saklı kalmak kaydı ile davanın kabulüne davalının haksız olarak elinde bulundurduğu süre ile işbu taşınmazdan haksız olarak elde ettiği kazançtan davacının taşınmazdan yararlanamaması nedeniyle şimdilik 5.000,00 TL ecrimisil bedelinin davalıdan yasal faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Mahkemece Kat Mülkiyeti Kanununun 33 ve 25. maddesi gereğince ortak alanlar ile ilgili ecrimisil talep edilemeyeceğinden yerleşik Yargıtay kararları da bu yönde olduğu gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
+Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edene yükletilmesine 04/04/2019 günü oy birliği ile karar verildi.
