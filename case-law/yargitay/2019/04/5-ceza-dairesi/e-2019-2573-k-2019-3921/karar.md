@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2573 E. , 2019/3921 K.
+
+"İçtihat Metni"Karşılıksız çek düzenleme suçundan ... adına sanık ... hakkında yapılan yargılama sırasında; Adana 1. İcra Ceza Mahkemesiyle Ankara 11. İcra Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 1. İcra Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Ankara 11. İcra Ceza Mahkemesinin 15/05/2018 gün ve 2017/471 E. 2018/231 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 04/04/2019 tarihinde oy birliğiyle karar verildi.
