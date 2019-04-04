@@ -1,0 +1,14 @@
+12. Ceza Dairesi 2018/1678 E. , 2019/4611 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Öldürme
+Hüküm : TCK'nın 85/1, 62/1, 50/1-a, 52/2-4, 53/6. maddeleri uyarınca mahkumiyet
+
+Taksirle öldürme suçundan sanığın mahkumiyetine ilişkin hüküm, sanık müdafii ve katılanlar vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafii ve katılanlar vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Dosya içeriğine göre, olay günü saat 10.00 sıralarında sanık sürücü sevk ve idaresindeki vinç olarak kullanılan kamyon ile meskun mahalde, iki yönlü, asfalt kaplama yolda seyrederken, olay mahalli kavşakta sola yönelmek istediğinde, yolun sağında kaplama üstünde yürümekte olan yaya ....'e çarparak ölümüne neden olması şeklinde meydana gelen olayda; taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanunun 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekirken, eşit kusurlu olarak meydana getirdiği kaza sonucu bir kişinin ölmesine neden olan sanık hakkında, adalet ve hakkaniyet kuralları uyarınca cezada orantılılık ilkesi gözetilerek alt sınırdan daha fazla uzaklaşılmak suretiyle ceza tayini gerekirken, yazılı şekilde hüküm kurularak sanık hakkında eksik cezaya hükmolunması;
+Kabul ve uygulamaya göre de;
+2-Sanık müdafiinin 30.06.2015 tarihli celsede, lehe hükümlerin uygulanmasını talep etmesine rağmen, sanık hakkında TCK'nın 51. maddesinde yer alan hükümlerin uygulanıp uygulanmayacağı hususunun karar yerinde tartışılmaması,
+3-TCK'nın 53/6. maddesi uyarınca sürücü belgesinin geri alınması tedbirinin, hakkaniyet, hak ve nasafet ilkeleri nazara alınarak uygulanması gerektiği gözetilmeden mesleği vinç operatörü olan ve meydana gelen kazada eşit kusurlu bulunan sanık hakkında, 2 yıl süreyle ehliyetin geri alınmasına karar verilmesi,
+4-Yargıtay Ceza Genel Kurulunun 07/07/2009 tarih 2009/9-62-191 sayılı kararında da vurgulandığı üzere, taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. maddesinin (b) bendinde yer alan ''suçun işlenmesinde kullanılan araçlar" gerekçesine dayanılamayacağının gözetilmemesi,
+Kanuna aykırı olup, katılanlar vekilinin temyiz itirazları belirtilen nedenlerle yerinde görülerek, hükmün 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 04/04/2019 tarihinde oybirliğiyle karar verildi.
