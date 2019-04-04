@@ -1,0 +1,15 @@
+20. Ceza Dairesi 2015/16374 E. , 2019/2148 K.
+
+"İçtihat Metni"
+İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkemesi :Ağır Ceza Mahkemesi
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+a) Dosya içeriğinden Sanık ...'nin inşaat işçiliği ile çobanlık yaptığı ve geçimini sağlayacak geliri olduğunun anlaşılması karşasında, görevlendirilen zorunlu müdafii için ödenen avukatlık ücretinin sanığa yükletilmemesine ilişkin tebliğnamadeki görüşe,
+b) 05/07/2012 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 6352 sayılı Kanun'un 100. maddesiyle CMK'nın 324/4. maddesine eklenen “Devlete ait yargılama giderlerinin 21/7/1953 tarihli ve ... sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutarlardan az olması halinde, bu giderin Devlet Hazinesine yüklenmesine karar verilir.” şeklindeki cümle ile yargılama giderlerinin tahsili bakımından ... sayılı Kanun'un 106. maddesine atıfta bulunulduğu, anılan maddede “Yapılacak takip sonunda tahsili imkansız veya tahsili için yapılacak giderlerin alacaktan fazla bulunduğu anlaşılan ve 213 sayılı Kanun kapsamına giren amme alacaklarında 10 Türk Lirasına (10 Türk Lirası dahil), diğer amme alacaklarında 20 Türk Lirasına (20 Türk Lirası dahil) kadar amme alacakları, amme idarelerinde terkin yetkisini haiz olanlar tarafından tahsil zamanaşımı süresi beklenilmeksizin terkin olunabilir. Bakanlar Kurulu, bu tutarları topluca veya ayrı ayrı on katına kadar artırmaya yetkilidir” düzenlemesine yer verildiği, incelemeye konu dosyada, hüküm tarihi itibariyle yargılama giderleri 12 TL olarak hesaplamış ise de, hükmün kesinleşmesine kadar yapılan harcamaların tamamının yargılama giderleri kapsamında olması, dosyanın Yargıtay'a gönderilmesi için yapılan giderin henüz hesaplanmamış olması ve bu giderin hesaplanmasından sonra ortaya çıkan bakiyenin, ... sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutardan az olması halinde hazine üzerinde bırakılabileceği hususunun infaz aşamasında değerlendirilmesinin mümkün olması nedeniyle,
+c) Oluş ve tüm dosya kapsamı nazara alınarak, sanık hakkında TCK 192/3.maddesinin uygulanmamasına ilişkin mahkemenin kabul ve uygulanmasında
+isabetsizlik bulunmadığı anlaşıldığından, tebliğnamedeki bozma isteyen düşünceler benimsenmemiştir.
+TCK'nın 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanık tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık müdafiinin ve Cumhuriyet Savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün ONANMASINA, 04.04.2019 tarihinde oy birliğiyle karar verildi.
