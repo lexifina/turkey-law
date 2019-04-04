@@ -1,0 +1,9 @@
+3. Ceza Dairesi 2018/12360 E. , 2019/7256 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Oluşa ve tüm dosya kapsamına, katılanın aşamalarda, sanığın yumrukla vurarak darp ettiğini belirtmesine, beyanlarını destekleyen Karabük Devlet Hastanesinin 27.10.2013 tarihli raporunda, ''alt çene ön dişlerde ağrı ve hassasiyet, sağ yanakta akut ağrı ve hassasiyet'' tespit edilmesine göre; sanığın üzerine atılı suçtan mahkumiyetine karar verilmesi gerekirken, yerinde olmayan gerekçe ile yazılı şekilde beraatine karar verilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenlerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 04.04.2019 gününde oy birliğiyle karar verildi.
