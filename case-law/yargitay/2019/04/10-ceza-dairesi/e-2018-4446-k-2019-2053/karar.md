@@ -1,0 +1,19 @@
+10. Ceza Dairesi 2018/4446 E. , 2019/2053 K.
+
+"İçtihat Metni"Mahkeme : ... Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma (Tüm sanıklar hakkında)
+Hükümler : a- Mahkûmiyet (Tüm sanıklar hakkında)
+b- İstinaf başvurusunun esastan reddi (Tüm sanıklar hakkında)
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Temyiz incelemesinin duruşmalı olarak yapılmasını gerektiren bir sebep bulunmadığından, sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, 696 sayılı KHK’nın 100’üncü maddesi ve 7079 sayılı Kanunun 94. maddesiyle değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek, duruşmasız inceleme yapılmıştır.
+A) Sanık ... hakkında istinaf başvurusunun esastan reddine ilişkin hükme yönelik temyiz isteğinin incelenmesinde:
+5271 sayılı CMK'nın 294. maddesindeki ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi, ancak hükmün hukuki yönüne ilişkin olabilir'' şeklindeki düzenlemeye rağmen, sanık ve müdafiinin temyiz dilekçesinde temyiz sebeplerinin nelerden ibaret olduğunu açıkça göstermediği, somut sebepler ileri sürmediği, ne kastedildiği belli olmayan genel ifadelerle yapılan temyiz isteğinin ise usulüne uygun olmaması nedeniyle incelenmesinin mümkün olmadığı, CMK'nın 295/1. maddesinde belirtilen süre içinde de temyiz sebeplerini içeren ek dilekçe verilmediği anlaşıldığından, sanık ve müdafiinin temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+B) Sanıklar ... ve ... hakkında istinaf başvurusunun esastan reddine yönelik hükümlerin incelenmesinde:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği ve istinaf istemlerinin esastan reddine dair karar hukuka uygun bulunduğundan, sanıklar müdafilerinin temyiz itirazlarının yerinde görülmemesi nedeniyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan bölge adliye mahkemesi kararına yönelik TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKÜMLERİN ONANMASINA, hükmolunan hapis cezasının süresi ile tutuklama tarihine göre sanık ... hakkındaki salıverilme isteğinin reddine,
+C) Sanık ... hakkında istinaf başvurusunun esastan reddine yönelik hükmün incelenmesinde:
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği ve aşağıda belirtilenin dışında istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin bölge adliye mahkemesi kararına yönelik diğer temyiz itirazlarının reddine, ancak;
+Diğer sanık ... hakkında aynı suça karıştığı iddiası ile suç duyurusunun yapıldığı 14/05/2015 tarihli oturumda, bir kısım beyanları sanık İbrahimden alıntı olduğu halde, haklarında etkinlik pişmanlık hükümleri uygulanan diğer sanıklar ... ve ... ile birlikte aynı yönde ifade vererek, onlarla beraber anlam bütünlüğü içinde diğer sanık ...’ın suçunun ortaya çıkmasına hizmet ve yardım eden sanık hakkında TCK’nın 192/3. maddesinde öngörülen etkin pişmanlık hükmünün uygulanması gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan hükmün BOZULMASINA, bozma nedenine göre sanığın SALIVERİLMESİNE, başka suçtan hükümlü veya tutuklu olmadığı takdirde salıverilmesinin sağlanması için ilgili Cumhuriyet Başsavcılığına yazı yazılmasına,
+Dosyanın Osmaniye 1. Ağır Ceza Mahkemesine, kararın bir örneğinin ise ... Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına verilmesine, 04.04.2019 tarihinde oybirliğiyle karar verildi.
