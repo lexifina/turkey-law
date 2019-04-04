@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2018/937 E. , 2019/409 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki “maden ruhsatının devri” davasından dolayı, bozma kararı üzerine direnme yoluyla Ankara 10. Asliye Ticaret Mahkemesinden verilen 08.06.2016 tarihli ve 2016/189 E., 2016/372 K. sayılı kararın onanmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 04.07.2018 tarihli ve 2017/4-1469 E., 2018/1297 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla, Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu onama kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine; Harçlar Kanunu uyarınca eksik yatırılan 17,70TL harcın karar düzeltme talep edenden alınmasına, 04.04.2019 tarihinde oy çokluğu ile kesin olarak karar verildi.
