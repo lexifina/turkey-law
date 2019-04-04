@@ -1,0 +1,22 @@
+17. Hukuk Dairesi 2016/9087 E. , 2019/4153 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, davalı ... tarafından zorunlu trafik sigorta poliçesi düzenlenen dava dışı ....in idaresindeki araç ile davacının kullandığı motorsikletin karıştığı kaza sonucu motosiklet sürücüsü olan davacının yaralandığını belirterek iş gücü kaybı nedeni ile oluşan 2.000,00 TL tazminatın kaza tarihinden itibaren hesaplanacak ticari faizi ile birlikte davalıdan alınmasına karar verilmesini istemiş, 17.11.2015 tarihli dilekçesi ile talebini 82.120.00 TL'ye yükseltmiştir.
+Davalı vekili davanın reddini talep etmiştir.
+Mahkemece; 82.120,00 TL'nin kısmi ödemenin yapıldığı 02.01.2014 tarihinden itibaren hesaplanacak değişen oranlı yasal faizi ile birlikte davalıdan alınıp davacıya ödenmesine
+karar verilmiş; hüküm, davalı vekili tarafından süresinde temyiz edilmiştir.
+10.04.1992 gün 7/4 sayılı İçtihadı Birleştirme Kararı hakimin tefhim etmiş olduğu kısa kararla gerekçeli kararın uyum içinde olmasını öngörmektedir. Kısa kararda hükmedilen bir yükümlülüğünün gerekçeli kararda hüküm altına alınmamış olmasının çelişki teşkil etmediğini söylemek mümkün değildir. Yargı erkinin görev ve yetkisi Anayasa ile yasaları amaçlarına uygun olarak yorumlayıp uygulamak keza İBK'nın bağlayıcılığını gözetmekten ibarettir. Kısa kararla gerekçeli karar arasındaki çelişkiye cevaz verilmemesinin amacı, kamunun mahkemelere olan güveninin sarsılmamasına yöneliktir.
+
+Gerekçenin hükümle farklı olması halinde bu durumun mahkemelere olan güveni sarsacağı tartışmasızdır. Öyle ki İBK ile bu konuya çok büyük bir önem verilmiş, çelişkinin varlığı tespit edildiği takdirde başka bir incelemeye gerek görülmeksizin ve tarafların bu konuyu temyiz sebebi yapıp yapmadıklarına bakılmaksızın kararın salt bu nedenle bozulması gerektiğine işaret edilmiştir.
+Diğer taraftan 1086 sayılı HUMK.’nun 381.- 389. maddelerinde (6100 sayılı HMK m. 294-297), hükmün tefhimi, nasıl tesis edileceği ve sonrasında kararın nasıl yazılacağı etraflıca düzenlenmiştir. HUMK’nun 388. maddesinde (HMK m.
+297/II); hüküm sonucu kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, istek sonuçlarından her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında birer birer, açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesinin zorunlu olduğu açıklanmıştır. Başka bir anlatımla, tesis edilen hüküm, infazı kabil ve uygulanabilir olmalıdır.
+Bu hükümler yargıda açıklık ve netlik prensibinin gereği ve kamu düzeni ile ilgili olup, yasanın aradığı anlamda oluşturulacak kısa ve gerekçeli kararların hüküm fıkralarının açık, anlaşılır, çelişkisiz, uygulanabilir olmasının gerekliliği kadar, kararın gerekçesinin de, sonucu ile tam bir uyum içinde, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıkta olması zorunludur.
+Yargıtay'ın hukuka uygunluk denetimini yapabilmesi için de ortada usulüne uygun şekilde oluşturulmuş bir hükmün bulunması gerektiği açıktır.
+Somut uyuşmazlıkta, mahkemece kararının gerekçesinde olayın oluş şekli anlatılarak sigortalı araç sürücüsünün kavşaklarda geçiş önceliğine ilişkin kuralı ihlal ederek %80 oranında davacının ise kavşağa giren aracı dikkate almayarak yoluna devam etmek suretiyle %20 oranında kusurlu olduklarının kabul edildiği belirtildiği halde davalı sürücünün %100 kusurlu kabul edildiği, kusur indirimi yapılmayan 21.10.2015 tarihli hesap raporundaki miktar üzerinden hüküm kurulmuştur. Bu durum HMK'nin 294/3. maddesine aykırılık teşkil ettiğinden 10.4.1992 gün ve 1991/7 Esas-1992/4 Karar Sayılı Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu Kararı uyarınca kısa karar ile gerekçe arasındaki çelişkinin giderildiği bir hüküm kurulmak üzere kararın bozulmasına karar vermek gerekmiştir.
+2-Bozma neden ve şekline göre davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, (2) nolu bentte açıklanan nedenlerle bozma nedenine göre bu aşamada davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 04/04/2019 gününde oybirliğiyle karar verildi.
