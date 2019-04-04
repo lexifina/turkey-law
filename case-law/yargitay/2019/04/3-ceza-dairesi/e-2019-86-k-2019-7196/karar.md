@@ -1,0 +1,12 @@
+3. Ceza Dairesi 2019/86 E. , 2019/7196 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Anayasa Mahkemesi'nin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümler iptal edilmiş ise de, bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer itirazların reddine,ancak;
+Sanık hakkında tekerrür hükümleri uygulanırken, tekerrüre esas mahkûmiyetlerden en ağır cezayı içeren Antalya 14. Asliye Ceza Mahkemesinin 29.03.2012 tarihli 2011/119 Esas - 2012/292 Karar sayılı ilamının tekerrüre esas alınması gerektiği gözetilmeden, daha hafif cezayı içeren Antalya 9. Sulh Ceza Mahkemesinin 21.01.2004 tarihli 2013/10 Esas - 2014/14 Karar sayılı ilamının tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince hüküm fıkrasının tekerrür hükümlerinin uygulanmasına ilişkin kısmının karar metninden çıkarılarak yerine "Sanığın adli sicil kaydında bulunan Antalya 14. Asliye Ceza Mahkemesinin 29.03.2012 tarihli 2011/119 Esas - 2012/292 Karar sayılı ilamı ile 5237 sayılı Kanun'un 125/3-a, 125/4, 43, 62. maddelerinden verilen 12.06.2012 tarihinde kesinleşen 1 yıl 2 ay 17 gün hapis cezasına ilişkin mahkumiyetinin tekerrüre esas alınmasına, sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nin 58/6. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine, mükerrir olan sanık hakkında cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına, 1412 sayılı CMUK'un 326/son maddesi uyarınca da Ceza Genel Kurulunun 14/06/2011 tarihli, Esas 2011/2-60, Karar 2011/126
+sayılı kararında ayrıntıları belirtildiği üzere, 5275 sayılı Kanun'un 108/2. maddesi gereğince mükerrir olan sanık hakkında koşullu salıverme süresine eklenecek miktarın, Antalya 9. Sulh Ceza Mahkemesinin 21.01.2004 tarihli 2013/10 Esas - 2014/14 Karar sayılı ilamının esas alınarak belirlenmesine" şeklinde cümlenin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04.04.2019 gününde oy birliğiyle karar verildi.
