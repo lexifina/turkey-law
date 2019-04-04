@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2018/269 E. , 2019/2654 K.
+
+"İçtihat Metni"MAHKEMESİ : ... BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... 4. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 24/04/2017 tarih ve 2016/117 E. - 2017/167 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi’nce verilen 02/11/2017 tarih ve 2017/907-2017/959 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketçe yapılan 2014/42687 sayılı, "TG EXPO THINK GLOBAL" ibareli, 35. sınıf mal ve hizmetleri kapsayan marka başvurusuna, davalı şirketçe 2011/03746 sayılı, 35. sınıf mal ve hizmetleri de kapsayan, "ŞEKİL + TG YAPI CONSTRUCTİON "YAŞAM TARZI"" ibareli markalarına dayanarak yapılan itirazın, nihai olarak ... ... tarafından kabul edilerek müvekkilinin marka başvurusunun reddedildiğini, kararın haksız ve hukuka aykırı olduğunu ileri sürerek, davalı ... ...'nın 2015-M-12842 sayılı kararının iptalini talep ve dava etmiştir.
+Davalı Türk Patent ve Marka Kurumu vekili, kurum kararının usul ve yasaya uygun olduğunu savunarak davanın reddini istemiştir.
+Davalı ... Yapı Sanayi ve Ticaret A.Ş. vekili, taraf markaları arasında benzerliğin bulunduğunu, müvekkili markasının tanınmış olduğunu belirterek davanın reddini savunmuştur.
+İlk derece mahkemesince, davacının "ŞEKİL + TG EXPO THINK GLOBAL" ibareli başvuru markası ile davalının "ŞEKİL + TG YAPI CONSTRUCTION "YAŞAM TARZI"" ibareli markası arasında görsel olarak ortalama tüketicileri iltibasa düşürecek derecede bir benzerlik bulunduğu, ortalama düzeydeki alıcı kitlesinin taraf markalarının farklı bir marka olduğunu algılayamayacağı, 556 sayılı KHK'nın 8/1-b maddesinde belirtilen iltibasın bulunduğu gerekçesiyle davanın reddine karar verilmiştir.
+İlk derece mahkemesinin kararına karşı, davacı vekili tarafından istinaf yoluna başvurulmuştur.
+... Bölge Adliye Mahkemesince, tüm dosya kapsamına göre, istinaf talebinin esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı, davacı vekili tarafından temyiz edilmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz istemininreddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 13,00 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 04/04/2019 tarihinde kesin olarak oybirliğiyle karar verildi.
