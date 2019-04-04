@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2017/4009 E. , 2019/2641 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada ... 2. Asliye Hukuk Mahkemesi'nce (Ticaret Mahkemesi Sıfatıyla) verilen 09/12/2015 gün ve 2015/721 - 2015/789 sayılı kararı bozan Daire'nin 20/06/2017 gün ve 2016/5017-2017/3880 sayılı kararı aleyhinde davacı vekili, davalı ... ve ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalı şirketin içinde bulunduğu Yimpaş Grubu'nun 1990 yılından itibaren ... başta olmak üzere birçok ülkede garanti verilerek binlerce insandan mevduat toplandığını, müvekkilinin 09.08.2000 tarihinde 55.000 DM (28.125 Euro) karşılığı 47.913,75 YTL karşılığında hisse senedi ile ortak olduğunu, parasını her istediği anda alabileceği garantisinin verildiğini, müvekkiline herhangi bir faiz ve para ödemesi yapılmadığını ileri sürerek, müvekkili tarafından yatırılan 28.125 Euro (55.000 DM) karşılığı 47.913,75 YTL'nın talep tarihinden itibaren işleyecek yasal faizi ile birlikte müvekkiline ödenmesini talep ve dava etmiştir.
+Davalılar vekili, davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, bozma ilamına uyularak, iddia, savunma ve tüm dosya kapsamına göre, davanın kısmen kabulü ile davacıyla davalı ...Ş. arasında geçerli bir ortaklık ilişkisi bulunmadığının tespitine, 47.913,75 TL'nin dava tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, fazlaya ilişkin istemlerin reddinedair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce davalı ... ... İhtiyaç Maddeleri Pazarlama ve Ticaret A....yararına bozulmuştur.
+Davacı vekili, davalı ... ve ... vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacı vekili, davalı ... ve ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekili, davalı ... ve ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davacı ve davalı ...Ş. ve ...'dan ayrı ayrı alınarak Hazine'ye gelir kaydedilmesine, 04/04/2019 tarihinde oybirliğiyle karar verildi.
