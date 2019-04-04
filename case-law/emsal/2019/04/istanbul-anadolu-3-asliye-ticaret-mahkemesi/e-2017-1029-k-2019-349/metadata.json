@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/1029",
+  "karar_no": "2019/349",
+  "decision_date": "2019-04-04",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=497312400",
+  "source_id": "497312400",
+  "source_sha256": "4df6ff3f22f60d83bd55e64d9c9c313cbe914c71eefd8caa8c87f874e683c6e4",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:497312400)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
