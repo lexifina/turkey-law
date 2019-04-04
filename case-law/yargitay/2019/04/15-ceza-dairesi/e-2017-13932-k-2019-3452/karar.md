@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/13932 E. , 2019/3452 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan verilen sanığın beraatine ilişkin hüküm, katılan tarafından ve vekalet ücreti ile sınırlı olmak üzere sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılanın işyerinde pazarlama elemanı olarak çalıştığı, müşterilerden tahsil ettiği 5.000 TL'yi katılana vermediği gibi katılandan değişik tarihlerde almış olduğu paraları da iade etmeyip uhdesine geçirdiği, bu suretle hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda; sanık savunması ve katılan beyanı ile tüm dosya kapsamına göre; katılana ait ticari defter ve belgelerin temin edilemediği de dikkate alınarak, sanığın üzerine atılı hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin sabit olmadığı gerekçesine dayanan sanığın beraatine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin ve katılanın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1136 sayılı Kanun'un 168. ve hüküm tarihinde yürürlükte bulunan "avukatlık asgari ücret tarifesinin" 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekille temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle 5320 sayılı Kanun'un 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, fakat bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün ilgili kısmına "sanık ...’nun kendisini vekil ile temsil ettirdiği anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre belirlenen 1.800 TL vekalet ücretinin hazineden alınarak adı geçen sanığa verilmesine" fıkrasının eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 04.04.2019 tarihinde oybirliğiyle karar verildi.
