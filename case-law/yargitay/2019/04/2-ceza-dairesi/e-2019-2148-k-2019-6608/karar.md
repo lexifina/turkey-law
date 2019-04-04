@@ -1,0 +1,12 @@
+2. Ceza Dairesi 2019/2148 E. , 2019/6608 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık hakkında iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen temyiz isteminin esastan reddine dair kararlara yönelik sanık müdafinin temyiz isteminin incelenmesinde;
+Hükmolunan cezanın miktar ve türü gözetildiğinde, 5271 sayılı CMK'nın 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan bölge adliye mahkemesi kararlarının temyizi mümkün olmadığından, sanık hakkında iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarına yönelik temyiz isteminin 5271 sayılı CMK'nın 298. maddesi uyarınca REDDİNE,
+2-Sanık hakkında hırsızlık suçundan verilen temyiz isteminin esastan reddine dair karara yönelik sanık müdafinin temyiz isteminin incelenmesinde;
+5271 sayılı CMK'nın 288. maddesinin ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'' ve aynı Kanunun 294. maddesinin ise; ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' şeklinde düzenlendiği de gözetilerek, sanık müdafiinin temyiz isteminin dosya kapsamındaki deliller itibariyle suçun sübut bulmadığına, sanık hakkında 5237 sayılı TCK'nın 50, 51 ve 5271 sayılı CMK'nın 231. maddelerinin uygulanmadığına yönelik olduğu belirlenerek anılan sebebe yönelik yapılan incelemede;
+Tüm dosya içeriğine göre; sanığın katılanın çalıştığı camideki imam odasına girerek şarj aletlerini çalması şeklinde gerçekleşen olayda, suçun sanık tarafından işlendiğinin sabit olduğu, hırsızlık suçundan kurulan hükümde verilen ceza miktarına göre sanık hakkında 5237 sayılı TCK'nın 50, 51 ve 5271 sayılı CMK'nın 231. maddelerinin uygulanma koşullarının oluşmadığı ve sanık hakkında hırsızlık suçundan kurulan hükümde herhangi bir isabetsizlik bulunmadığı anlaşılmakla; sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesinin kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKMÜN ONANMASINA, 04/04/2019 gününde oybirliğiyle karar verildi.
