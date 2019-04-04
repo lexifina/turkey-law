@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2598 E. , 2019/3946 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Karaman 1. Asliye Ceza Mahkemesiyle Söke Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki ve görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Söke Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Karaman 1. Asliye Ceza Mahkemesinin 11/12/2018 gün ve 2018/596 E. 2018/615 K. sayılı GÖREVSİZLİK ve YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 04/04/2019 tarihinde oy birliğiyle karar verildi.
