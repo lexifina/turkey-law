@@ -1,0 +1,11 @@
+9. Hukuk Dairesi 2019/3113 E. , 2019/7804 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+Dava tarihinin karar başlığında 11/09/2015 yerine bozmadan sonra UYAP'a kayıt tarihi olan 08/06/2018 olarak yazılması mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+Dosyadaki yazılara, delillerin takdirinde bir isabetsizlik bulunmamasına ve kararın bozmaya uygun olmasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, aşağıda yazılı temyiz giderinin temyiz edene yükletilmesine, 04/04/2019 gününde oybirliği ile karar verildi.
