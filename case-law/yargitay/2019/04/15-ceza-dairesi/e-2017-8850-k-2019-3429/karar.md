@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/8850 E. , 2019/3429 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırcılık ve resmi belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan vekili ve O yer Cumhuriyet savcısı tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Meka İlaçlama.... ve San.Tic.Ltd Şirketi'nin suç tarihinde sanıklar ... ve ...'in şirket sahibi, sanık ...'in şirketin gizli ortağı, sanık ...'in şirket muhasebecisi olduğu, diğer sanıkların aynı şirkette sigortalı olarak çalıştıklarından bahisle SGK aleyhine nitelikli dolandırıcılık ve sahte işe giriş bildirgesi düzenlemek suretiyle resmi belgede sahtecilik suçlarını işledikleri iddia edilen somut olayda;
+Suça konu iş yerinin gerçek bir iş yeri olması, işe giriş bildiriminde bulunulan kişilerin isim ve adres bilgilerinin Sosyal Güvenlik Kurumu'na bildirilmiş olması, ilgili kurumun mevzuatı gereği söz konusu işyeri üzerinde denetim yetkisinin bulunması, sanıkların kurumun denetim imkanını ortadan kaldıracak mahiyette hileli bir hareketinin bulunmaması, kişilerin sigorta primlerini katılan kuruma yatırmış olmaları halinde, 5510 sayılı Kanun'un 89. maddesince primlerin irat kaydedileceği, aynı kanunun 96. maddesince de yapılan sağlık harcamalarının da geri alınacağının düzenlenmiş olması karşısında, atılı suçların yasal unsurlarının oluşmadığı gerekçesine dayanan mahkemenin beraat hükümlerinde bir isabetsizlik görülmemiştir. Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekili ve O yer Cumhuriyet savcısının yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 04/04/2019 tarihinde oybirliğiyle karar verildi.
