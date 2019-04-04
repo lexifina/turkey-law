@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/6049 E. , 2019/3438 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Değişen suç vasfına göre hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Sanık hakkında TCK’nın 155/2, 52/2-4 ve 53. maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılanın Sınırlı Sorumlu...Motorlu Taşıyıcılar Koop. başkanı olduğu buğday pazarında esnaf olan ...’den almış oldukları 15.820 kg buğdayı sanığın, kullanımındaki... plaka sayılı kamyona taşıma senedi düzenleyerek yükledikleri, ancak sanığın ...'ya ait sürücü belgesine kendi resmini yapıştırıp kullandığı ve taşıma senedini Nihat Sarıkaya olarak imzalayıp, İzmir İli Bornova İlçesi Pastavilla makarna fabrikasına teslim etmek üzere ayrıldığı, 19.07.2007 günü teslim aldığı yükü İzmir'deki alıcısına götürmeyip mal edindiğinin kabul edildiği olayda; eylemin Trafik Tescil Şube Müdürlüğü'nün maddi varlığı olan sürücü belgesinin sahte olarak düzenlenip kullanılması suretiyle işlendiğinin iddia ve kabul olunması dikkate alınarak, 5237 sayılı TCK'nın 158/1-d maddesinde düzenlenen kamu kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli ağır ceza mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Kanunun 8. maddesi uyarınca uygulanması gereken CMUK'nın 321. maddesi gereğince BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 04.04.2019 tarihinde oybirliğiyle karar verildi.
