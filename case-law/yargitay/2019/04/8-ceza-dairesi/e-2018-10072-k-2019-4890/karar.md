@@ -1,0 +1,15 @@
+8. Ceza Dairesi 2018/10072 E. , 2019/4890 K.
+
+"İçtihat Metni"
+
+İhbarname No : KYB - 2018/78995
+
+Gözetim altındayken firara teşebbüs suçundan sanık ...'ın, 5237 sayılı Türk Ceza Kanunu’nun 292/1. ve 35/2. maddeleri gereğince 4 ay 15 gün hapis cezası ile cezalandırılmasına, 5237 sayılı Türk Ceza Kanunu'nun 58/6. maddesi gereğince cezasının mükerrirlere özgü infaz rejimine göre çektirilmesine dair ... 43. Asliye Ceza Mahkemesinin 12.11.2015 tarihli ve 2015/242 esas, 2015/614 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, sanığın tekerrüre esas alınan ... 27. Asliye Ceza Mahkemesinin 19.06.2007 tarihli ve 2005/597 esas, 2007/713 sayılı ilamına konu suç tarihinin 12.02.2002 olması ve kayden 07.05.1984 doğumlu olan sanığın söz konusu ilama konu suçu işlediği tarihte 15...18 yaş grubu aralığında bulunması karşısında, 5237 sayılı Kanun'un 58/5. maddesinde yer alan “Fiili işlediği sırada onsekiz yaşını doldurmamış olan kişilerin işlediği suçlar dolayısıyla tekerrür hükümleri uygulanmaz” şeklindeki hüküm ile sanığın adli sicil kayında tekerrüre esas alınabilecek surette başkaca bir mahkumiyet kaydının bulunmaması hususları birlikte değerlendirildiğinde, sanık hakkında tekerrür hükümlerinin uygulanmasına karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 24.09.2018 gün ve 2018...9892 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 02.10.2018 gün ve KYB/2018...78995 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+TCK'nın 292. maddesinde yazılı suçun failinin ancak tutuklu ya da hükümlü olması gerektiği, 24.10.2014 tarihli Olay Yakalama ve Savcı ile Görüşme Tutanağı içeriğine göre; 23.10.2014 günü Polis Merkezine yapılan bir ihbar üzerine harekete geçen kolluk güçlerince sokak üzerinde görülen ve görevlilerden kaçmak isterken yakalanan sanığın üst aramasında uyuşturucu madde ve av tüfeği mermilerinin ele geçirildiği, hakkında yapılan GBT sorgulamasında Çorlu 5. Kolordu Komutanlığı Askeri Mahkemesince arandığı tespit edilerek Cumhuriyet Savcısı talimatıyla göz altına alındığı, 24.10.2014 günü polis ekip aracıyla ... Cumhuriyet Başsavcılığına götürüldüğü esnada araç camından atlayarak kaçmaya çalıştığının ancak kovalamaca sonucu yakalandığının anlaşılması karşısında, .... Kolordu Komutanlığı Askeri
+
+Mahkemesince ne amaçla arandığının mahkemesinden sorulup TCK.nun 292/1. maddesinde suçun failine ilişkin olarak öngörülen hükümlü veya tutuklu olma koşulunun gerçekleşip gerçekleşmediğinin tespitinden sonra sanığın hukuki durumunun takdir ve tayini gerekirken eksik araştırma ile hüküm kurulması hususuna yönelik olarak kanun yararına bozma isteminde bulunulup bulunulmayacağının takdiri için dosyanın Adalet Bakanlığına sunulmak üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, sonucuna göre diğer kanun yararına bozma istemlerinin incelenmesine, 04.04.2019 gününde oybirliğiyle karar verildi.
