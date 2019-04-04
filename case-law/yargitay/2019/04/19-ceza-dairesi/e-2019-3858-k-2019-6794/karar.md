@@ -1,0 +1,13 @@
+19. Ceza Dairesi 2019/3858 E. , 2019/6794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararların niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Dosya kapsamında Tarım ve Orman Bakanlığına duruşma gününü bildirir tebligat yapıldığına dair tebligat parçasına rastlanılmadığından ve suçtan zarar gören Tarım ve Orman Bakanlığının hükmü temyiz etmesi kamu davasına katılma isteğini yansıttığından CMK'nun 237/2. maddesi uyarınca suçtan zarar gören İdarenin davaya katılmasına karar verilerek;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanık hakkında 5607 sayılı Kanuna muhalefet iddiası ile açılan kamu davasının yapılan yargılaması neticesinde, 25/10/2011 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, kararın Tütün ve Alkol Piyasası Düzenleme Kurumuna tebliğ edilmeden 08/12/2011 tarihinde kesinleştirildiği, sonrasında sanığın 27/03/2012 tarihinde işlediği kasıtlı suç nedeniyle hakkında verilen mahkumiyet hükmünün 18/04/2013 tarihinde kesinleşmesi nedeniyle hükmün açıklanmasının geri bırakılmasına dair kararın açıklanması için mahkemesine bildirimde bulunulduğu, bunun üzerine yeni esasa kaydedilen dosyada sanık hakkında verilen önceki hükmün açıklanmasına karar verilerek temyize konu hükmün kurulduğu anlaşılmakla,
+Suç tarihi ve ele geçen eşyanın niteliği nazara alındığında, sanığın eyleminin 4733 sayılı Kanuna muhalefet suçunu oluşturduğu, bu suçtan doğrudan zarar görenin ise Tütün ve Alkol Piyasası Düzenleme Kurumu olduğu, bu nedenle hükmün açıklanmasının geri bırakılmasına ilişkin 25/10/2011 tarihli hükme yönelik Tütün ve Alkol Piyasası Düzenleme Kurumunun itiraz hakkının bulunduğu, ancak söz konusu karar anılan Kuruma tebliğ edilmediği için henüz kesinleşmediği ve sanık hakkındaki denetim süresinin de başlamadığı, dolayısıyla sanığın 27/03/2012 tarihinde işlediği suç nedeniyle verilen mahkumiyet kararının kesinleşmesi üzerine yapılan bildirim sonucunda sanık hakkında açıklanması geri bırakılan hükmün açıklanamayacağı gözetilmeden yazılı şekilde hüküm tesisi,
+Bozmayı gerektirmiş; O Yer Cumhuriyet savcısı ile katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden HÜKMÜN, tebliğnameye kısmen uygun olarak, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 04/04/2019 tarihinde oy birliğiyle karar verildi.
