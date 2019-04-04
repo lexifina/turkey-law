@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2450 E. , 2019/3895 K.
+
+"İçtihat Metni"Hükümlü ve tutuklunun kaçması suçundan sanık ... hakkında yapılan yargılama sırasında; Kuşadası 4. Asliye Ceza Mahkemesiyle Söğüt Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Söğüt Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kuşadası 4. Asliye Ceza Mahkemesinin 06/02/2019 gün ve 2019/177 E. 2019/160 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 04/04/2019 tarihinde oy birliğiyle karar verildi.
