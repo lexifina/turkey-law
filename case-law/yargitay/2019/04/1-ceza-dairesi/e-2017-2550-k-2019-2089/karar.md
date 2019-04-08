@@ -1,0 +1,19 @@
+1. Ceza Dairesi 2017/2550 E. , 2019/2089 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, 6136 sayılı Kanuna aykırılık, tehdit, kasten yaralama
+HÜKÜM : 1- Sanıklar ... ve ...'ın maktul ...'yi kasten öldürme suçundan TCK'nin 37, 81/1, 29, 62/1, 53. maddeleri uyarınca 15 yıl hapis cezası,
+2- Sanıklar ... ve ...'ın maktul ...'yi kasten öldürme suçundan TCK'nin 81/1, 39/2-c, 62/1, 53. maddeleri uyarınca 8 yıl 4 ay hapis cezası,
+3- Sanıklar ... ve ...'ın 6136 sayılı Kanuna aykırılık suçundan 6136 sayılı Kanunun 13/2, TCK'nin 62/1, 52/2-4, 53. maddeleri uyarınca 4 yıl 2 ay hapis ve 8.320TL adli para cezası,
+4- Sanık ...'ın 6136 sayılı Kanuna aykırılık suçundan 6136 sayılı Kanunun 13/1, TCK'nin 62/1, 52/2-4. maddeleri uyarınca verilen 10 ay hapis ve 500TL adli para cezasına dair hükmün 5271 sayılı CMK'nin 231/5-8. maddesi uyarınca açıklanmasının geri bırakılmasına ve 5 yıl süre ile denetim süresine tabi tutulmasına,
+5- Sanık ...'ın katılan ...'ye karşı silahla tehdit suçundan TCK'nin 106/2-a, 62/1. maddeleri uyarınca verilen 1 yıl 8 ay hapis cezasına dair hükmün 5271 sayılı CMK'nin 231/5-8. maddesi uyarınca açıklanmasının geri bırakılmasına ve 5 yıl süre ile denetim süresine tabi tutulmasına,
+6- Sanık ...'ın katılan ...'ye karşı kasten yaralama suçundan TCK'nin 86/2, 86/3-a, 62/1. maddeleri uyarınca verilen 5 ay hapis cezasına dair hükmün 5271 sayılı CMK'nin 231/5-8. maddesi uyarınca açıklanmasının geri bırakılmasına ve 5 yıl süre ile denetim süresine tabi tutulmasına,
+7- Sanık ...'ın müşteki ...'ye karşı kasten yaralama suçundan TCK'nin 86/2, 62/1. maddeleri uyarınca verilen 3 ay 10 gün hapis cezasına dair hükmün 5271 sayılı CMK'nin 231/5-8. maddesi uyarınca açıklanmasının geri bırakılmasına ve 5 yıl süre ile denetim süresine tabi tutulmasına,
+8- Sanıklar ..., ... ve ...'ın maktul ..., katılanlar ... ve ... ile müşteki ...'ye karşı birden fazla kişiyle silahla tehdit suçundan beraatlerine,
+9- Sanık ...'ın 6136 sayılı Kanuna aykırılık suçundan beraat,
+10- Sanık ...'ın katılan ...'ye karşı kasten yaralama suçundan TCK'nin 86/2, 62/1. maddeleri uyarınca verilen 3 ay 10 gün hapis cezasına dair hükmün 5271 sayılı CMK'nin 231/5-8. maddesi uyarınca açıklanmasının geri bırakılmasına ve 5 yıl süre ile denetim süresine tabi tutulmasına.
+
+TÜRK MİLLETİ ADINA
+Tebliğnamenin değerlendirilmesinde, Cumhuriyet savcısının 01.07.2015 tarihli gerekçeli temyiz dilekçesinde sanık ... hakkında kasten yaralama suçundan beraat kararı verilmesinin hatalı olduğu belirtilmek suretiyle "sanık ... hakkında mağdur ...'e yönelik kasten yaralama" suçundan kurulan beraat hükmünün de açıkça temyiz edildiği ancak tebliğnamede bu suçtan kurulan hükmün Cumhuriyet savcısının temyizinin kapsamı dışında olduğu kabul edilerek inceleme dışı bırakıldığı; yokluklarında kurulan 21.04.2015 tarihli hükme ilişkin gerekçeli kararın da katılanlar ... ve ...'ye tebliğ edilmediği anlaşılmakla;
+Sanık ... hakkında mağdur ...'e yönelik kasten yaralama suçundan kurulan beraat hükmüne yönelik olarak Cumhuriyet savcısının temyiz talebi ile ilgili görüş bildirir ek tebliğname düzenlenmesi yönünden ve ayrıca 21.04.2015 tarihli hükme ilişkin gerekçeli kararın adı geçen katılanlara CMUK'un 310. maddesi uyarınca, hükmün tebliğinden itibaren bir hafta içinde hükmü veren mahkemeye bir dilekçe verilmesi veya zabıt katibine yapılacak bir beyanla hükmü temyiz edebileceklerini gösterir açıklamalı tebligatla birlikte tebliğ edilerek, tebligatı gösteren belge ve verilirse temyiz dilekçeleri ile bu durumda düzenlenecek ek tebliğnameyle birlikte Dairemize iadesi için dosyanın incelenmeksizin mahkemesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 08/04/2019 gününde oy birliği ile karar verildi.
+08/04/2019 gününde verilen işbu karar Yargıtay Cumhuriyet savcısı ...'in huzurunda ve duruşmada savunmasını yapmış bulunan sanıklar ... ve ... müdafii Avukat ...'ın yokluğunda 11/04/2019 gününde usulen ve açık olarak anlatıldı.
