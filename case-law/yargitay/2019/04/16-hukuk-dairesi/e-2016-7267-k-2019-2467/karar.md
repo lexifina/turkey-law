@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/7267 E. , 2019/2467 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+
+Kadastro sonucu Milas İlçesi Kemikler Mahallesi çalışma alanında bulunan 349 parsel sayılı ve 8.600,00 metrekare yüzölçümündeki taşınmaz tapu kaydı nedeniyle ve "kışla" vasfıyla Kemikler Köyü Tüzel Kişiliği adına tespit ve tescil edilmiştir. Davacılar irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil davası açmışlardır. Mahkemece yapılan yargılama sonunda davanın zamanaşımı nedeniyle reddine karar verilmiş; hüküm, davacı ... ve arkadaşları vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazları yerinde değildir. Ancak, dava kadastro tespitinden önceki hukuki sebebe dayalı tapu iptali ve tescil davası niteliğinde olup, 3402 sayılı Yasa'nın 12/3. maddesine göre reddedildiğine ve bu nitelikteki davalarda "zamanaşımı" söz konusu olmayıp, anılan yasal düzenlemedeki süre mahkemece re'sen dikkate alınması gereken "hak düşürücü" süre olduğuna göre, hüküm kısmında "davanın zamanaşımı nedeniyle reddine" şeklinde karar verilmiş olması isabetsiz ise de bu yanılgının giderilmesi yeniden yargılamayı gerektirmediğinden 1. bendinde yer alan cümlenin tamamen çıkartılmasına yerine "davanın hak düşürücü süre geçtikten sonra açılması nedeniyle reddine" sözlerinin yazılmasına ve hükmün açıklanan şekilde DÜZELTİLEREK ONANMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere,
+08.04.2019 gününde oybirliğiyle karar verildi.
