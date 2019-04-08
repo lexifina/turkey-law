@@ -1,0 +1,7 @@
+11. Ceza Dairesi 2019/2481 E. , 2019/3535 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mühür bozma
+HÜKÜM : Beraat
+
+Sanık hakkında Banaz Asliye Ceza Mahkemesinin 12.10.2017 tarih ve 2017/129-300 sayılı kararıyla mühür bozma suçundan TCK'nın 203/1, 62, 52/2, 52/4. maddeleri uyarınca 3000 TL adli para cezası ile cezalandırılmasına kesin olarak karar verilmesinden sonra Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü'nün 14.12.2017 tarih ve 2017/11612 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığı’nca düzenlenen 29.12.2017 tarih ve ...... sayılı ihbarnamesi üzerine 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca kanun yararına bozma isteminde bulunulduğu, Dairemizin 15.01.2018 tarih ve 2018/1-283 sayılı kararıyla "...ihbarnamedeki kanun yararına bozma istemi yerinde görüldüğünden, Banaz Asliye Ceza Mahkemesi’nin 12.10.2017 tarih ve 2017/129 E., 2017/300 K. sayılı hükmünün CMK'nın 309. maddesi uyarınca BOZULMASINA, bozma nedenine göre aynı maddenin 4. fıkrasının (d) bendi uyarınca karar verilmesi mümkün görüldüğünden, yüklenen suç unsurları itibariyle oluşmadığından sanığın beraatine, cezanın çektirilmemesine…..." karar verildiği ve Yargıtay Cumhuriyet Başsavcılığınca itiraz edilmeksizin kesinleştiği halde mahkeme tarafından yeniden duruşma açılıp 04.10.2018 tarih ve 2018/305-414 sayılı karar ile verilen hükmün yok hükmünde olduğu ve temyizen incelenecek hüküm bulunmadığı cihetle, dosyanın incelenmeksizin mahalline İADESİNE, 08.04.2019 tarihinde oy birliği ile karar verildi.
