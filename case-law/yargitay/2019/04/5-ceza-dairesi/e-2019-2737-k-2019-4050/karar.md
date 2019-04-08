@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2737 E. , 2019/4050 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... hakkında yapılan yargılama sırasında; Denizli 1. Ağır Ceza Mahkemesiyle Afyonkarahisar 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre, Afyonkarahisar 1. Ağır Ceza Mahkemesi tarafından Denizli 1. Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, Denizli 1. Ağır Ceza Mahkemesi tarafından Ödemiş Ağır Ceza Mahkemesine yönelik yetkisizlik kararı verildiği, ancak dosyanın ilgili mahkemeye gönderilmeden Dairemize gönderildiği, bu aşamada ortada çözümü gereken bir uyuşmazlık olmadığı anlaşıldığından, incelenmeyen dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 08/04/2019 tarihinde oy birliğiyle karar verildi.
