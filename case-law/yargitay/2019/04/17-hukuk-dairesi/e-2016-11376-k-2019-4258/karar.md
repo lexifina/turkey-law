@@ -1,0 +1,25 @@
+17. Hukuk Dairesi 2016/11376 E. , 2019/4258 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı .... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, 01.09.2009 tarihinde, müvekkilinin sürücüsü olduğu araçla davalıların işleteni, sürücüsü ve trafik sigortacısı oldukları aracın çarpışması sonucu, müvekkilinin yaralandığını belirterek fazlaya dair hakları saklı kalmak kaydıyla 1.000,00 TL maddi tazminatın tüm davalılardan ve 40.000,00 TL manevi tazminatın davalılar sürücü ve işletenden olay tarihinden işleyecek avans faiziyle birlikte tahsiline karar verilmesini talep etmiştir.
+Davalı ...Anonim Türk Sigorta A.Ş vekili davanın reddini savunmuştur.
+Davalı .... vekili, müvekkilinin kayıt maliki ise de araç işleteni olmadığını, davaya konu aracın uzun süreliğine kiralandığını ileri sürerek davanın husumetten reddini talep etmiştir.
+Diğer davalı davaya cevap vermemiştir.
+Mahkemece, maddi tazminat davasının feragat nedeniyle reddine; manevi tazimat davasının kısmen kabulü ile 6.000,00 TL'nin olay tarihinden işleyecek yasal faizi ile birlikte davalılar ... ve ... Oto Ticaret A.Ş.'den tahsiline
+karar verilmiş; hüküm, davalı .... vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi ve manevi tazminat istemine ilişkindir.
+2918 sayılı KTK.nun hükümlerine göre, trafik kaydı işleteni kesin olarak gösteren bir karine değilse de, onun kim olduğunu belirleyen güçlü bir kanıt niteliğindedir. Ancak, trafik kaydına rağmen işletenliğin 3. kişi üzerinde bulunmasını engelleyen bir yasa hükmü yoktur. Aynı yasanın 3. maddesinde, "İşleten: Araç sahibi olan veya mülkiyeti muhafaza kaydıyla satışta alacı sıfatıyla sicilde kayıtlı görülen veya aracın uzun süreli kiralama, ariyet veya rehin gibi hallerde kiracı, ariyet veya rehin alan kişidir. Ancak, ilgili tarafından başka bir kişinin aracı kendi hesabına ve tehlikesi kendisine ait olmak üzere işlettiği ve araç üzerinde fiili tasarrufu bulunduğu ispat edilirse, bu kimse işleten sayılır." şeklinde tanımlanmıştır. Aynı kanunun 85. maddesinde ise, "Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün ünvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen bilet ile işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar." hükmüne yer verilmiştir.
+Bu yasal düzenleme karşısında, kazaya karışan araçların meydana getirdikleri zararlardan araç sahiplerinin hukuken sorumlu olacağı ilkesi benimsenmiş ise de, araç malikleri tarafından herhangi bir sebeple yararlanılması için bir başka kimseye devir edilmesi halinde (kısa bir süre için kiralanmaması kaydıyla) artık üzerindeki fiili hakimiyeti kalmaması ve bu sebeple ekonomik yönden de bir yararlanma olanağının kalktığı durumlarda, o araca kaza sırasında fiili hakimiyeti altında bulunduran ve ondan iktisaden yararlanan kimsenin işleten sıfatıyla meydana gelen zarardan sorumlu tutulması gerekir. Bunun sonucu olarak da, araç maliki sorumlu tutulmamalıdır. Gerek doktrinde, gerekse Yargıtay'ın uygulamalarında, kiracının işleten sıfatının belirlenmesinde, kira sözleşmesinin uzun süreli olması, araç üzerinde fiili hakimiyet ve ekonomik yararlanma unsurlarının birlikte bulunması gerekmektedir.
+Somut olayda, davalı .... kayıt maliki olup kayden işletendir.Yukarıda açıklandığı üzere K.T.K. m.85 uyarınca işletenlik sıfatı değişebilmektedir. Davalı şirket aracı kiraya verdiğini iddia etmiş ve kira sözleşmesini
+
+sunmuştur. Bu iddiasının doğru olması halinde davalı ....'nin işletenlik sıfatı sona erecektir.
+Davalı, yargılama aşamasında aracı uzun süreli kiralama sözleşmesi ile ihbar olunan ...Tekstil Turizm Gıda İnş. Deri Mamulleri San. ve Tic. A.Ş.'ye kiraladığını ve işleten sıfatı bulunmadığını ileri sürmüş, mahkeme tarafından bu konuda bir araştırma yapılmamıştır.
+Bu durumda mahkemece davaya konu araç nedeni ile tanzim edilen kira sözleşmesinin uzun süreli ve üçüncü kişileri bağlayacak güçte bir kira sözleşmesi olup olmadığı, aracın fiilen teslim edilip edilmediği, ekonomik yararlanmanın kime ait olduğu, kira sözleşmesi ve kira bedelinin maliye ve vergi dairelerine bildirilip bildirilmediği, davalının ve kiracının ticari defter ve kayıtlar üzerinde bilirkişi marifetiyle inceleme yaptırılmak suretiyle kira sözleşmesinin fatura, ruhsat ve cari hesap hareketleri gibi yan delillerle desteklenip desteklenmediği, davalının işletenlik sıfatının devam edip etmediği hususları tartışılarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile hüküm kurulması isabetli görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı .... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA,
+peşin alınan harcın istek halinde temyiz eden davalı ... Tic. A.Ş.'ye geri verilmesine 08/04/2019 gününde oybirliğiyle karar verildi.
