@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2019/211 E. , 2019/7433 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Şikayetten vazgeçme nedeniyle kamu davalarının düşürülmesine dair
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+Olay günü sanık ... ve eşi sanık ... ile sanık ... arasında çayır taşıma meselesinde çıkan tartışmada, sanık ...'in telefonla haber vermesi üzerine sanıklar ... ve ...'in olay yerine geldiği, taraflar arasında çıkan kavgada, sanıklar...'in soruşturma aşamasında alınan ve kovuşturma aşamasında içeriğini kabul ettikleri beyanları ile ... ve ...'in soruşturma aşamasında alınan sanıklar ...'in savunmalarını doğrular nitelikteki beyanlarına göre, sanık ...'in TCK'nin 6. maddesine göre silahtan sayılan biber gazını sıkmak sureti ile ...'e yönelik yaralama eylemini gerçekleştirdiği, sanık ...'in ise yine TCK'nin 6. maddesine göre silahtan sayılan taşı atarak ve elleri ile vurarak Yeşim, Mihrap ve Yasin'e yönelik yaralama eylemini gerçekleştirdiği, sanıklar Halil İbrahim ve Sevim'in soruşturma aşamasında alınan ve kovuşturma aşamasında içeriğini kabul ettikleri beyanlarına göre ise sanık ...'in TCK'nin 6. maddesine göre silahtan sayılan taş ile, sanıklar ...'in "herek" isimli TCK'nin 6. maddesine göre silahtan sayılan sopa ile vurarak ... ve...'e yönelik yaralama eylemini gerçekleştirdikleri, aldırılan adli raporların ve sanıkların beyanlarının eylemlerin silahtan sayılan aletlerle gerçekleştiğini doğruladığının anlaşılması karşısında, sanıkların haklarında atılı suçlardan mahkumiyet hükümleri kurulması yerine, yerinde olmayan gerekçe ile yazılı şekilde kamu davalarının düşürülmesine karar verilmesi,
+Bozmayı gerektirmiş, o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme uygun BOZULMASINA, 08.04.2019 gününde oy birliğiyle karar verildi.
