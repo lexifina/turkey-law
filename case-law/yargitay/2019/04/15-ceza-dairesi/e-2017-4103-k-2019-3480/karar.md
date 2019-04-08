@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/4103 E. , 2019/3480 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, özel belgede sahtecilik, görevi kötüye kullanma
+HÜKÜM : Beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçundan sanık ... hakkında verilen beraat hükmü, özel belgede sahtecilik suçundan sanıklar ..., ..., ... ve ... hakkında verilen beraat hükümleri, özel belgede sahtecilik ve görevi kötüye kullanma suçundan sanıklar ..., ... ve ... hakkında verilen beraat hükümleri katılan vekilleri tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanık ...’in, diğer sanıklar ..., ..., ... ve ...’nin malik olduğu taşınmazı kiraladığı, kira süresi devam ederken ve sanık ...’in henüz hasılatı almadan, taşınmazın malikler tarafından katılan şirkete satıldığı, başlangıçta kira sözleşmesini yazılı yapmayan sanıkların, sonradan yazılı kira sözleşmesi yaptıkları ve bu sözleşmenin muhtar ve aza olan diğer sanıklar tarafından imzalandığı, böylece sanıkların nitelikli dolandırıcılık, özel belgede sahtecilik ve görevi kötüye kullanma suçlarını işlediklerinin iddia edildiği olayda, yasada, kira sözleşmesinin yazılı yapılması zorunluluğunun bulunmadığı, taraflar arasında sözlü de olsa bir kira sözleşmesinin bulunduğunun taraflarca kabul edildiği, buna göre, yapılan sözleşmenin gerçeğe aykırı olmadığı ve sahtecilik suçunun unsurlarının bulunmadığı, ortada sahte bir belge bulunmadığına göre, diğer suçların da yasal unsurlarının oluşmadığının anlaşılması karşısında bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Yapılan yargılama sonunda, yüklenen suçların yasal unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekillerinin, beraat hükümlerinin kanuna aykırı olduğuna ve eylemlerin suç teşkil ettiğine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 08/04/2019 tarihinde oybirliği ile karar verildi.
