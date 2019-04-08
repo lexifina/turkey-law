@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2019/576 E. , 2019/2335 K.
+
+"İçtihat Metni"
+Davacılar 1-... 2-... Taah. Nak. Turz. San. Tic Ltd. Şti. vek. Av. ... ile davalı ... vek. Av. ... aralarındaki menfi tespit davası hakkında ... . Asliye Ticaret Mahkemesinden verilen 11/07/2016 gün ve 2013/556 E. - 2016/484 K. sayılı hükmün taraf vekilleri tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+- K A R A R -
+Dairemizin 10.12.2018 günlü geri çevirme kararında istenilen ... . İcra Müdürlüğü’nün 2013/13844 Esas sayılı dosyasının mahkeme dosyası içerisinde bulunan fotokopilerin onaylanmak suretiyle gönderildiği, ayrıca davacılar vekilinin temyiz dilekçesinde bahsedilen alacaktan feragate ilişkin dilekçenin aslının ya da onaylı suretinin hiç gönderilmediği anlaşılmış olup temyiz incelemelerinde gecikmeye mahal verilmemesi için Dairemiz geri çevirme kararları gereğinin yerine getirilmesinde gerekli dikkat ve özenin gösterilmesi ve bu bağlamda ... . İcra Müdürlüğü’nün 2013/13844 Esas sayılı dosyasının aslının ya da onaylı suretinin, ayrıca davacılar vekilinin temyiz dilekçesinde bahsedilen alacaktan feragate ilişkin dilekçenin aslının ya da onaylı suretinin eklendikten sonra yeniden gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 08/04/2019 gününde oybirliğiyle karar verildi.
