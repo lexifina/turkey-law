@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2017/9977 E. , 2019/3586 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanığın resmi belge niteliğindeki suça konu gümrük beyannamesi ile ...... Devletinden granit ithal etmek istediği, söz konusu eşyanın ...... Gümrük Müdürlüğünde 17.01.2014 tarihli ve ...... sayılı sahte gümrük beyannamesi ile işlem gördüğü, eşya dolu aracın ...... sınırlarında durumdan şüphelenilmesi üzerine durdurulduğu, 17.01.2014 tarihli olay tutanağına göre gümrük memurunun hazır bulunduğu kontrol sırasında beyan edilen granit eşyasından çok farklı cep telefonu, batarya, kulaklık vs. eşyaların ele geçirildiği olayda; sanık ... ve diğer sanıklar haklarında kaçakçılık suçundan dolayı ...... Cumhuriyet Başsavcılığının 25.02.2014 tarih ve 2014/423 soruşturma sayılı iddianamesiyle ...... 1. Asliye Ceza Mahkemesine 2014/126 esas sayılı kamu davası açıldığının anlaşılması karşısında; bu davanın sonucunun araştırılması, davanın derdest olması halinde, aralarında hukuki ve fiili irtibat bulunan iki davanın birleştirilmesi, hüküm verilmiş ve kesinleşmiş ise dosyanın getirtilip incelenerek, ilgili belgelerin onaylı örneğinin dosya içine konması, sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiği gözetilmeden, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 08.04.2019 gününde oy birliğiyle karar verildi.
