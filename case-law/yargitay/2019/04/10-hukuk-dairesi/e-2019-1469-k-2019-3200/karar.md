@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2019/1469 E. , 2019/3200 K.
+
+"İçtihat Metni"Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... ile 1-Neova Sigorta A.Ş. adına Av. ... 2- ... Belediye Başkanlığı adına Av. ... 3-... aralarındaki dava hakkında ... Mahkemesinden verilen 10.05.2016 tarihli ... E. - 2016/263 K. sayılı sayılı hükmün, davalılardan Neova Sigorta A.Ş. ve Filyos Belediye Başkanlığı avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı Belediye ile özel halk otobüsü işleteni arasındaki ilişki, özel halk otobüslerinin işletme şartları, davalı belediye veya Büyşehir Belediye Başkanlığı ile aralarında sözleşme olup olmadığı, işletme ruhsatının şartlarına dair kayıt ve belgeler celp edilerek gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 08.04.2019 gününde oybirliğiyle karar verildi.
