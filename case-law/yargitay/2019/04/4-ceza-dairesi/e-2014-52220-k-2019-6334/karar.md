@@ -1,0 +1,13 @@
+4. Ceza Dairesi 2014/52220 E. , 2019/6334 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret
+HÜKÜMLER : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, katılan sıfatını alabilecek surette suçtan zarar gören mağdurlar Çoşkun Kökner ve ... vekiline kamu davasına katılmak isteyip istemediği sorulup katılma konusunda bir karar verilmemiş ise de; CMK'nın 260/1. maddesi uyarınca kanun yoluna başvuru hakkının bulunduğunun saptanması ve temyiz dilekçesinin kapsamı karşısında, CMK’nın 237/2. maddesi uyarınca mağdurlar Çoşkun Kökner ve ...'in davaya katılan, vekilinin de katılanlar vekili olarak kabulüne karar verilerek dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1-Tanık ... beyanlarında, sanığın kendisini arayarak katılanlara yönelik iletme kastıyla sinkaflı küfürler edip ölümle tehdit ettiğini ifade etmesi, tanık ...'in ise çelişkili beyanlarda bulunması karşısında; tanık ...'in beyanlarına hangi nedenle itibar edilmeyip çelişkili beyanda bulunan tanık ...'in soruşturma aşamasındaki beyanlarına ne suretle üstünlük tanındığı açıklanıp tartışılmadan eksik inceleme ve yetersiz gerekçeyle yazılı şekilde karar verilmesi,
+2-Bozmaya uyularak yapılan değerlendirme neticesinde, suçların sübut bulduğuna kanaat getirilmesi durumunda; 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 106/1. maddesi kapsamındaki tehdit suçunun uzlaştırma kapsamında bulunduğu, hakaret suçu yönünden ise, uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK'nın 253/3. maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında bu suç yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılanlar Çoşkun Kökner ve ... vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN, 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 08/04/2019 tarihinde oybirliğiyle karar verildi.
