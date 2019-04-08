@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2016/18112 E. , 2019/3168 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+KARAR
+
+Dava, ödeme emrinin iptali istemine ilişkindir.
+Mahkemece, hükümde belirtilen gerekçelerle davanın reddine karar verilmiştir.
+Hükmün, davacı vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Somut olayda, davacının ortağı olduğu dava dışı Asya Sağlık Medikal Danışmanlık Hizmetleri Bilişim Turizm San. Tic. Ltd. Şti.’nin 2014/10. ve 2015/4. ayları ve arasına ilişkin döneme ait prim, damga vergisi, işsizlik sigortası prim borçlarından ve fer'ilerinden sorumlu tutulmak suretiyle aleyhine yapılan takip sonucu tarafına gönderilen ödeme emrindeki borç muhteviyatından öncelikle şirket tüzel kişiliğinin sorumlu olduğu, şirketteki hissesinin %33 oranında olduğu ve her bir ortağın hissesi nispetinde sorumlu tutulabileceğini belirterek,öncelikle takibin iptalini, bu talebin reddi halinde şirket payı oranı dışında kalan miktar bakımından takibin iptalini, iptali istenen miktarın %20’sinden az olmamak üzere tazminata hükmedilmesini talep ettiği davada, Mahkemece, davacının 2014 yılında, dava dışı Limited şirketin yönetim kurulu üyesi olduğu ve şirketin Kuruma olan borcundan, 5510 sayılı Kanunun 88/20. maddesine göre, müteselsilen sorumlu olduğu gerekçesiyle davanın reddine karar verilmiştir.
+Dosyada yer alan kayıt ve belgelere göre; davacının 23 Ocak 2014 tarihli Ticaret Sicili Gazetesine göre, 33 pay karşılığı 6.600,00 TL sermaye ile şirketin yönetim kurulu üyesi ve ortağı konumunda olduğu, dava dışı şirkete ait 27.08.2015 tarihli Yönetim Kurulu Kararı, Siirt Noterliğinin 20.07.2015 tarih ve 12476 sayılı devir sözleşmesi ile şirket ortaklarından davacı ...’in şirketteki 33 adet hissesine tekabül eden, 6.600,00 TL kıymetinde olan hisselerinin tamamını şirket ortaklarından Mehmet Asım Hanaz’a devrettiği anlaşılmakla, davacının Kanuni temsilciliğinin sona erme tarihi belirlenerek, davacının sorumluluğunun açıklığa kavuşturulması için, gerek ortaklık gerek temsilcilik sıfatları irdelenmeli, ayrıca yargılama esnasında davacı asil tarafından, 26.05.2016 tarihli duruşma celsesinde, hisse payına düşen borcun ödendiği yönündeki iddiası da usulünce araştırılmak suretiyle, toplanan deliller ışığında varılacak sonuca göre karar verilmelidir.
+Mahkemece, bu maddi ve hukuki olgular gözetilmeksizin, eksik araştırma ve inceleme sonucu yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacıya iadesine, 08/04/2019 gününde oybirliğiyle karar verildi.
