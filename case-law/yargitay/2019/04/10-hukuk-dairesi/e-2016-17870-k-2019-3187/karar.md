@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2016/17870 E. , 2019/3187 K.
+
+"İçtihat Metni"Mahkemesi : Asliye Hukuk (İş) Mahkemesi
+
+KARAR
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamda belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı ... vekili ile davalı ... mirascıları tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava; 25.11.2010 tarihli trafik-iş kazası sonucu yaralanan sigortalıya yapılan tedaviye masraflarının rücuan tahsili istemine ilişkindir.
+25.02.2011 tarihli Resmi Gazetede yayımlanarak yürürlüğe giren, 13.02.2011 tarih 6111 sayılı Yasanın 59. maddesi ile 2918 sayılı Karayolları Trafik Kanunu'nun 98. maddesi değiştirilmiş, anılan değişiklik ile trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedelleri, kazazedenin sosyal güvencesi olup olmadığına bakılmaksızın Sosyal Güvenlik Kurumu tarafından karşılanacağı esası getirilmiştir.
+6111 sayılı Kanunun, yayımı tarihinde yürürlüğe giren Geçici 1. maddesi ile de, bu Kanunun yayımlandığı tarihten önce meydana gelen trafik kazaları nedeniyle sunulan sağlık hizmet bedelleri, yine Sosyal Güvenlik Kurumu tarafından karşılanacağı belirtilmiştir.
+2918 sayılı Karayolları Trafik Kanunu'nun 85/1 maddesine göre “Bir motorlu aracın işletilmesi bir kimsenin ölümüne veya yaralanmasına yahut bir şeyin zarara uğramasına sebep olursa, motorlu aracın bir teşebbüsün unvanı veya işletme adı altında veya bu teşebbüs tarafından kesilen biletle işletilmesi halinde, motorlu aracın işleteni ve bağlı olduğu teşebbüsün sahibi, doğan zarardan müştereken ve müteselsilen sorumlu olurlar.” 91. maddesine göre de “İşletenlerin, bu Kanunun 85 inci maddesinin birinci fıkrasına göre olan sorumluluklarının karşılanmasını sağlamak üzere mali sorumluluk sigortası yaptırmaları zorunludur.”
+Tedavi giderleri kapsamında, sigorta şirketinin, Güvence Hesabının, sürücünün ve işletenin, zorunlu olarak sigorta teminatına bağlanması nedeniyle yasadan ve sözleşmeden doğan bu yükümlülüğü, 6111 sayılı Yasa ile getirilen düzenlemenin yürürlüğe girmesi ile sona erdirilmiş bulunmaktadır.
+Ancak, bu haktan, sigorta sözleşmesinin tarafı olan işleteni ve şoförlerinin yararlanması gerekmekte olup, poliçe limiti kapsamında kalan tedavi giderleri nedeniyle sorumlulukları sona erecektir. Ancak, zorunlu sigorta teminat tutarlarını aşan tedavi giderlerinin, zarara sebep olan veya hukuken sorumlu olanlar tarafından karşılanacağı, bu kişiler yönünden poliçe limitini aşan kısım yönünden sorumluğun devam edeceği de kabul edilmelidir. Yine Karayolları Trafik Kanunundaki mali mesuliyet sigortası yaptırmaya ilişkin zorunluluğa rağmen sigorta yapılmaması halinde; işletenin hukuki sorumluluğunu üzerine alan Güvence Hesabının sorumluluğu ortadan kalkmasına karşın, bu haktan zorunlu mali mesuliyet sigortasının yaptırmayan araç işleteni ve şoförü yararlanamayacaktır.
+6111 sayılı Yasa ile getirilen düzenlemede; trafik kazaları sebebiyle üniversitelere bağlı hastaneler ve diğer bütün resmî ve özel sağlık kurum ve kuruluşlarının sundukları sağlık hizmet bedellerinin karşılanacağı belirtilmiş olup, geçici iş göremezlik ödemeleri yasa kapsamı içerisinde bulunmamaktadır.
+Yukarıda yapılan açıklamalar doğrultusunda eldeki dosyada; tedavi giderine yönelik talebin reddine karar verilmesi gerekirken, yazılı şekilde kabulüne karar verilmesi, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davalı ... vekili ile davalı ...mirascılarının bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davalılardan ... mirascılarına iadesine, 08/04/2019 gününde oybirliğiyle karar verildi.
