@@ -1,0 +1,8 @@
+15. Ceza Dairesi 2017/34716 E. , 2019/3525 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, görevi kötüye kullanma
+HÜKÜM : CMK 281/1. maddesi gereğince davanın reddine
+
+Sanık hakkında hizmet nedeniyle güveni kötüye kullanma ve görevi kötüye kullanma suçlarından verilen mahkumiyet hükümlerinin İstanbul Bölge Adliye Mahkemesinde esastan reddine ilişkin hükmü temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanık hakkında İstanbul 6. Ağır Ceza Mahkemesinin 26/10/2016 tarih 2013/180 Esas 2016/275 Karar sayılı dosyasıyla hizmet nedeniyle güveni kötüye kullanma ve görevi kötüye kullanma suçlarından mahkumiyet hükümleri kurulduğu, sanığın süresinde hükmü istinaf ettiği İstanbul Bölge Adliye 22. Ceza Dairesince yapılan incelemesinde duruşma açılmasına karar verilerek sanığa 27/01/2017 tarihinde ihtarlı davetiye tebliğ edildiği, sanığın gelmemesi üzerine 01/03/2017 tarihinde Bölge Adliye Mahkemesince CMK 281/1 maddesi gereğince davanın reddine karar verildiği, sanığın 08/03/2017 tarihinde rapor ekli dilekçe ile eski hale getirme ve yeniden duruşma açılmasını talep ettiği, İstanbul Bölge Adliye Mahkemesinin bu konuda herhangi bir karar vermeksizin dosyayı Yargıtay’a gönderdiği, oysa raporu değerlendirme ve yeniden duruşma açılması talebini değerlendirecek merciinin İstanbul Bölge Adliye Mahkemesinin olduğu görülmekle tebliğnamede ki bozma içeren düşünceye itibar edilmemiş, Yargıtay tarafından denetlenecek bir hüküm bulunmadığından dosyanın incelenmeksizin iadesine mahaline gönderilmesi için Cumhuriyet Başsavcılığına TEVDİİNE, 08/04/2019 tarihinde oybirliği ile karar verildi.
