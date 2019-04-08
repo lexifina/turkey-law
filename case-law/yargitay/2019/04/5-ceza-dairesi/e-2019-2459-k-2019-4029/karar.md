@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2459 E. , 2019/4029 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; İstanbul Anadolu 14. Ağır Ceza Mahkemesiyle Mersin 5. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine ve iddianamede olayın anlatılış biçimine göre yerinde görülmeyen İstanbul Anadolu 14. Ağır Ceza Mahkemesinin 25/02/2019 gün ve 2019/206 E. 2019/29 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 08/04/2019 tarihinde oy birliğiyle karar verildi.
