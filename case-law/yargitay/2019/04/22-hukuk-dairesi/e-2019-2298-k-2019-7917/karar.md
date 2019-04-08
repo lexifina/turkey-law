@@ -1,0 +1,21 @@
+22. Hukuk Dairesi 2019/2298 E. , 2019/7917 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalıya ait işyerinde 29.06.2011-01.07.2013 tarihleri arasında kesintisiz elektrik arıza bakım onarım işinde çalıştığını, davalı tarafça 01.07.2013 tarihinde Ağrı İlindeki işyerinde işbaşı yapmaları gerektiğinin bildirildiğini, müvekkili ve arkadaşlarının çalışma koşullarında esaslı değişiklik teşkil eden bu duruma muvafakat etmediklerini, bunun üzerine hakları ödenmeksizin işverence işine son verildiğini, 2 yıl çalıştığı halde yıllık izin alacağının ödenmediğini, haftalık 48-50 saat çalıştıklarını büyük arıza çıktığında 4-5 saat fazla çalıştığını 3 ayda bir defa 16 saat mesai yaptığını, vardiya değişimlerinde tüm işçilerin çift vardiya çalıştığını beyanla kıdem ihbar tazminatı ile yıllık izin fazla mesai alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacıyla yapılan sözleşmeye istinaden hak ettiği ücretlerin süresinde ve usule uygun olarak ödendiğini, davacının fazla çalışma alacağının olmadığını, yıllık izinlerinin kullandırıldığını, iş bitiminde davalı firmanın kendilerine ait başka bir işyerinde çalışmak üzere davacıya davetiye gönderdiğini, davacının söz konusu işyerinde işbaşı yapmadığını, bu nedenle iş sözleşmesinin feshedildiğini, davacının aynı işyerinde yeni işveren nezdinde işe başladığını belirterek davanın reddini istemiştir.
+Mahkeme Kararının Özeti:
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar davalı tarafından temyiz edilmiştir.
+Gerekçe :
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Taraflar arasında, işçinin fazla çalışma ücreti alacağı bulunup bulunmadığı bulunup bulunmadığı noktasında uyuşmazlık vardır.Fazla çalışma yaptığını, iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp ispatlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla mesai yapıldığı iddia edilen çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları şahit beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille yapılabilir. Bordroların imzalı ve ihtirazi kayıtsız olması durumunda, işçinin bordroda belirtilenden daha fazla çalışmayı yazılı belge ile ispatlaması gerekir.Somut olayda;davacı tanıklarından ... ile ...’nin davalı işverene karşı davaları olduğu anlaşılmaktadır. Davacının dahil olduğu şehir arıza grubu çalışması yönünden davalı işyerinde üçlü vardiya sistemi ile çalışıldığı, üçlü vardiya sisteminde fazla çalışma yapılmasının mümkün olmadığı, bu hususun aksinin yazılı belge ile ispatlanamadığı gözetilmeden fazla çalışma ücreti talebinin reddi yerine yazılı şekilde kabulüne karar verilmesi hatalı olup, bozmayı gerektirmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine 08.04.2019 tarihinde oybirliği ile karar verildi.
