@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2017/34016 E. , 2019/6671 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı idare ile bir kısım davalılar vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R –
+1-Davalı ...'ın 22.04.2015 tarihinde vefat ettiği anlaşıldığından veraset ilamı ilgilisinden temin edilerek, tespit edilecek mirasçılarına mahkemenin gerekçeli kararı ve davacı idare vekilinin temyiz dilekçesi usulüne uygun olarak tebliğ edilip temyiz süresi de beklenildikten ,
+2-Davalı ... vd. vekili, davalı ... vd. vekili, davalı ... vd. vekili, davalı ... vd. vekili, davalı ..., davalı ... ve davalı ... dışındaki davalılara davacı idarenin temyiz başvuru dilekçesinin tebliğ edildiğine dair tebligat parçasına dosya arasında rastlanmamıştır. Varsa dosya içerisine konulduktan, yoksa mahkemenin davacı idare vekili temyiz başvuru dilekçesinin adı geçen davalılar dışındaki tebliğ edilmeyen davalılara vekiline usulüne uygun tebliği ile temyiz süresi de beklendikten,
+3-Davalı ... vekil ile temsil edildiği ve tebligat evrakının vekilinin adresine tebliğ edilmesi gerektiği halde tebligat evrakında davalının adresi belirtildiğinden usulüne uygun şekilde vekiline tebliğ edilmediği anlaşıldığından davalı vekiline mahkemenin gerekçeli kararı ve davacı idare vekilinin temyiz dilekçesi usulüne uygun olarak tebliğ edilip temyiz süresi de beklenildikten,
+4-Bir kısım davalılar Vek. Av. ... tarafından verilen dilekçe ile davalılar ..., ... ..., ..., ..., ...., ..., ..., ..., ..., ... ve ...'ın vekilliğinden istifa ettiğinin beyan edildiği halde vekillikten istifa dilekçesi ile mahkeme gerekçeli kararı ve davacı idarenin temyiz başvuru dilekçesinin adı geçen davalılara tebliğ edildiğine dair tebligat parçasına dosya arasında rastlanmamıştır. Varsa dosya içerisine konulduktan, yoksa vekillikten istifa dilekçesi ile birlikte mahkeme gerekçeli kararı ve davacı idarenin temyiz başvuru dilekçesinin adı geçen davalılara usulüne uygun olarak tebliğ edilip temyiz süresi de beklendikten,
+Sonra, birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 08/04/2019 gününde oybirliğiyle karar verildi.
