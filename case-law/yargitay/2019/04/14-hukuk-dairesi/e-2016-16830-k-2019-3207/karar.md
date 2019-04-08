@@ -1,0 +1,14 @@
+14. Hukuk Dairesi 2016/16830 E. , 2019/3207 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacılar vekili tarafından, davalı aleyhine 23.10.2014 gününde verilen dilekçe ile menfi tespit ve ipoteğin fekki talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 17.11.2015 günlü hükmün Yargıtayca incelenmesi davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Dava, menfi tespit ve ipoteğin kaldırılması istemlerine ilişkindir.
+Davacı vekili, müvekkili ...’ın oğlu ... ’ın davalı şirkette çalışıyor olması nedeniyle doğabilecek muhtemel zararlar için oğlunun işsiz kalmaması adına teminat olarak taşınmazında ipotek tesis ettiğini, bu nedenle müvekkili ...’ın ... . İcra Müdürlüğünün 2014/3859 Esas sayılı dosyasında takibe konu borç sebebiyle borçlu olmadığının tespitini ve müvekkilinin taşınmazındaki ipoteğin kaldırılmasını talep ve dava etmiştir.
+Davalı vekili, ipotek senedinin resmi bir senet olduğunu aksinin yine aynı güçte bir resmi senetle ispat edilebileceğini, davacı ...’ın oğlu ... ’ın borçları için ipotek verdiğini bu nedenle davanın reddini savunmuştur.
+Mahkemece, davanın kabulü ile 21 ada 17 parsel sayılı taşınmazın üzerindeki davalı lehine olan 03.09.2010 tarihli ipoteğin kaldırılmasına karar verilmiştir.
+Hükmü, davalı vekili temyiz etmiştir.
+Taşınmazın aynına ilişkin davaların, taşınmazın tapu siciline kayıtlı bulunduğu yer mahkemesinde açılması gerektiği 6100 sayılı HMK'nin 12. maddesinde hüküm altına alınmıştır. Taşınmaz üzerindeki ayni hakka ilişkin veya ayni hak sahipliğinde değişikliğe yol açabilecek davaların taşınmazın bulunduğu yer mahkemesinde açılması hakkındaki bu yetki kuralı, kamu düzenine ilişkin olup kesindir. Bu nedenle, mahkeme yetkili olup olmadığını kendiliğinden gözetmek zorundadır.
+Somut olayda, ipotekten doğan uyuşmazlıklar, HMK’nin 12. maddesinde açıklandığı üzere taşınmaz üzerindeki bir hakka ilişkin olması sebebiyle taşınmazın bulunduğu yer mahkemesinde bakılıp incelenmesi gerekir. Bu husus kamu düzeni ile ilgili olması nedeniyle re’sen gözetilir. Davacının ipoteğin kaldırılmasını istediği 21 ada 17 parsel sayılı taşınmazın ... İli sınırları içinde bulunduğu, davaya bakmaya sözü edilen yer mahkemesinin yetkili olduğu anlaşıldığından, dosyanın yetkili ... Mahkemesine gönderilmesi gerekirken işin esasına girilerek davanın sonuçlandırılması doğru görülmemiş, bu nedenle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 08.04.2019 tarihinde oybirliği ile karar verildi.
