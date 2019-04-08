@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2015/9064 E. , 2019/3975 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Tefecilik
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanığın iş yerinde herhangi bir alışveriş yapılmadığı halde, alışveriş yapılmış gibi kendisine para ihtiyacı nedeniyle başvuran şahısların hamili oldukları kredi kartı ile pos cihazı aracılığıyla işlem yapıp, gerçek olmayan bu alışveriş tutarlarından belli bir komisyon kesintisi yaparak geriye kalan kısmı nakit olarak ödeme biçiminde eylemler gerçekleştirmesi ve bankaya komisyon ödememesi veya kredi kartı sahiplerinden aldığı komisyon miktarından az ödemesi halinde, eylemin kazanç elde etmek maksadıyla başkasına ödünç para verme niteliğinde olacağı gözetilerek, öncelikle suç tarihlerine göre pos cihazından yapılan alışverişler karşılığında bankaya komisyon ödenip ödenmediği ve ödenmiş ise miktarlarının ilgili bankalardan sorulması, hesap dökümlerinde adı geçen ... , ..., ..., ... ve ... ile soruşturma aşamasında beyanı alınan ...'in tanık sıfatıyla dinlenilerek gerçekten alışveriş yapıp yapmadıklarının tespit edilmesi, sanığın tefecilik yapıp yapmadığına dair kolluk marifetiyle araştırma yaptırılması ve ayrıca sanık hakkında UYAP kayıtlarında yapılan araştırmada Vergi Usul Kanununa muhalefet suçundan Şanlıurfa 6. Asliye Ceza Mahkemesinin 2013/324 Esas, 2018/573 Karar sayılı ilamı ile mahkumiyet hükmü kurulduğu anlaşılmakla, akıbetinin araştırılması ve anılan dosyanın onaylı örneğinin dosya arasına alınması sonrasında hasıl olacak sonuca göre bir karara varılması gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 08/04/2019 tarihinde oy birliğiyle karar verildi.
