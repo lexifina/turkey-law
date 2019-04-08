@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/7707 E. , 2019/2497 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+1- Davalılar ... ve ... adlarına tebliğe çıkartılan gerekçeli kararın "gösterilen adresin adres kayıt sistemindeki adresi olup tebliğ imkansızlığı nedeniyle Tebligat Kanunu'nun 21/2. maddesi gereğince mahalle muhtarı ... 'a tebliğ edildiği" şerhi ile tebliğ edildiği, ancak çıkartılan tebligat evraklarında adreslerin davalıların adres kayıt sistemlerindeki adresleri olduğuna dair şerh bulunmadığı, tebliğ imkansızlığı nedeninin açıklanmadığı ve tebligat sırasında davalıların en yakın komşularına haber verilmeksizin evrakların doğrudan muhtara teslim edildiği, bu haliyle yapılan tebligat işlemlerinin usulsüz olduğu,
+2- Gerekçeli karar davacı ... adına vasisi ...'a tebliğ edilmiş ise de, UYAP’tan alınan nüfus kaydından davacının tebliğ tarihinden önce 22.03.2016 tarihinde vefat ettiği bu nedenle yapılan tebligatın usulüne uygun olmadığı anlaşılmakla; Gerekçeli kararın ve davalı ...’in temyiz dilekçesinin, vefat eden davacı ... tespit mirasçılarına ve davalılar ... ve ...’a 7201 sayılı Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmelik hükümlerine uygun şekilde tebliğ edilerek temyiz süresinin beklenmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.04.2019 gününde oybirliğiyle karar verildi.
