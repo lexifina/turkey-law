@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "chamber_as_listed": "İstanbul Bölge Adliye Mahkemesi 3. Hukuk Dairesi",
+  "esas_no": "2019/669",
+  "karar_no": "2019/567",
+  "decision_date": "2019-04-08",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=498193500",
+  "source_id": "498193500",
+  "source_sha256": "2732b705c0b21da4d60e37125e8ff8cb5db588c87a6e48388eb623f21486e251",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:498193500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
