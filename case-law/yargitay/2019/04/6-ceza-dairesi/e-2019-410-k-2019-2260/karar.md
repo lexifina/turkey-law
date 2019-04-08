@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2019/410 E. , 2019/2260 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+... 3. Ağır Ceza Mahkemesinin 17/04/2018 gün, 2016/411 E, 2018/253 K. sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 8.Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 11/09/2018 gün, 2018/2962 E, 2018/1615 K. sayılı "İstinaf başvurusunun esastan reddi'' kararına karşı, sanık ... ve savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçelerinde ileri sürülen hukuka aykırılıklar ile re'sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... ve savunmanının, temyiz itirazlarının CMK'nın 302/1 maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 8. Ceza Dairesi'nin 11/09/2018 gün, 2018/2962 E, 2018/1615 K. sayılı mahkumiyet hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304.maddesi gereğince, dosyanın ... 3.Ağır Ceza Mahkemesine; kararın bir örneğinin ... Bölge Adliye Mahkemesi 8.Ceza Dairesine gönderilmesine, 08.04.2019 tarihinde oy birliğiyle karar verildi.
