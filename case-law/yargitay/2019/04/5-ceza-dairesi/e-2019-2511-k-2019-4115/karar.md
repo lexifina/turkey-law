@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2511 E. , 2019/4115 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan sanık ... ve diğer sanıklar hakkında yapılan yargılama sırasında; Milas 4. Asliye Ceza Mahkemesiyle İstanbul Anadolu 55. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve İstanbul Anadolu 55. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Milas 4. Asliye Ceza Mahkemesinin 11/01/2019 gün ve 2018/498 E. 2019/46 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 09/04/2019 tarihinde oy birliğiyle karar verildi.
