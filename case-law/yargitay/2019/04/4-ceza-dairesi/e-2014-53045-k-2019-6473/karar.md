@@ -1,0 +1,10 @@
+4. Ceza Dairesi 2014/53045 E. , 2019/6473 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : Basit tehdit
+HÜKÜM : Düşme
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede:
+Şikayetten vazgeçme nedeniyle verilen düşme kararına yönelik o yer Cumhuriyet savcısının temyiz iddiaları yerinde görülmediğinden TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA, 09.04.2019 tarihinde oybirliğiyle karar verildi.
