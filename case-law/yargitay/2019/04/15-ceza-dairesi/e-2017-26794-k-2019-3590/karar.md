@@ -1,0 +1,15 @@
+15. Ceza Dairesi 2017/26794 E. , 2019/3590 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43/1, 62, 52, 51 ve 53 maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Muhasebeci olan sanığın, katılanın muhasebe işlemlerini kendi bürosunda takip ettiği ve katılandan SSK ve vergi ödemelerini yapmak üzere farklı tarihlerde, tahsilat makbuzu ile paralar almasına rağmen, bu paraları ilgili kurumlara yatırmayarak uhdesinde tuttuğu, sanığın bu surette hizmet nedeniyle güveni kötüye kullanma suçunu işlediği iddia ve kabul olunan somut olayda,
+Serbest muhasebecilerin, 3568 sayılı Serbest Muhasebeci ve Mali Müşavirlik Kanunu'nun 2/A maddesinde belirtilen görevleri arasında “vergi ve prim borcunu yatırmak” gibi bir görevinin olmadığı, ayrıca Türkiye Serbest Muhasebeciler Mali Müşavirler ve Yeminli Mali Müşavirler Odaları Birliğinin Mecburi Meslek Kararları'na ilişkin 26/01/1996 tarihli Resmi Gazete'de yayımlanan 1996/1 sayılı genelgesinin 1. maddesinde yer alan "meslek mensupları, müşteri adına üçüncü kişilere ödeme yapmak üzere her ne isim altında olursa olsun mali değerler alamazlar" şeklindeki hükmü de dikkate alınmak suretiyle; sanığın, vergi ve SSK prim borcunu yatırmak üzere katılandan aldığı paraları kurumlara yatırmayarak özel işlerinde kullandığının anlaşılması karşısında, 6763 sayılı yasa ile uzlaşma kapsamına alınan 5237 sayılı TCK'nın 155/1. maddesinde düzenlenen “güveni kötüye kullanma” suçunu oluşturacağı gözetilmeden, yazılı şekilde hüküm verilmesi,
+Kabule göre de,
+1) 5271 sayılı CMK'nın 216/3. maddesine aykırı olarak, hükmün verildiği 07/05/2013 tarihli duruşmada hazır olan sanıktan son sözü sorulmadan yazılı şekilde karar verilmesi,
+2) Sanığın denetim süresi içinde kasıtlı bir suç işlemesi halinde; ertelenen hapis cezasının kısmen veya tamamen infaz kurumunda çektirileceği kararı ile sanığın denetim süresini iyi halli olarak geçirdiği takdirde ertelenmiş bulunan hapis cezasının infaz edilmiş sayılacağına kararı verilirken uygulama maddelerinin gösterilmemesi suretiyle 5271 sayılı CMK'nın 232/6 maddelerine aykırı davranılması,
+3) 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanunun 81. maddesi ile değişik 5275 sayılı Kanunun 106/3. maddesi uyarınca adli para cezalarının ödenmemesi halinde kamuya yararlı bir işte çalışma kararı verilebileceği de gözetilerek hükümde infaz yetkisini kısıtlayacak şekilde para cezasının ödenmemesi halinde kalan cezanın hapse çevrilmesine karar verilmesi,
+4) Suç tarihinin, 2007- Mayıs 2012 tarihleri arası olmasına rağmen, gerekçeli karar başlığında 2007 olarak yazılması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazı bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 09/04/2019 tarihinde oybirliğiyle karar verildi.
