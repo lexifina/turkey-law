@@ -1,0 +1,12 @@
+20. Ceza Dairesi 2018/1680 E. , 2019/2218 K.
+
+"İçtihat Metni"
+İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkeme : GAZİANTEP Bölge Adliye Mahkemesi 5. Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm sanıklar müdafileri tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+Temyiz incelemesi sanık ... müdafiinin süresindeki isteği nedeniyle bu sanık hakkında duruşmalı olarak, duruşmalı inceleme talebinde bulunan sanıklar ... müdafiinin yöntemine uygun davetiye tebliğine rağmen duruşmaya gelmemesi ve duruşmalı inceleme talebi bulunmayan sanık ... yönünden duruşmasız olarak yapılmıştır.
+... sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık ... ve ... müdafiinin temyiz dilekçesinde belirttiği; şüpheden sanık yararlanır ilkesine aykırı olarak karar verildiğine, eylemin yardım etme olduğuna, iştirak iradesinin bulunmadığına ve etkin pişmanlık hükümlerinin uygulanması gerektiğine; sanık ... müdafiinin temyiz dilekçesinde belirttiği; şüpheden sanık yararlanır ilkesine aykırı olarak karar verildiğine, temel cezanın alt sınır aşılaarak belirlenmesinin hukuka aykırı olduğuna ve etkin pişmanlık hükümlerinin uygulanması gerektiğine; sanık ... müdafiinin temyiz dilekçesinde belirttiği; etkin pişmanlık hükümlerinin uygulanması gerektiğine dair temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede, sanıklar hakkında uyuşturucu madde ticareti yapma suçundan kurulan hükme ilişkin yapılan istinaf başvurularının esastan reddine dair Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesinin kararı hukuka uygun bulunduğundan, sanıklar müdafilerinin temyiz istemleri ile sanık ... müdafiinin duruşmadaki sözlü savunması yerinde görülmediğinden CMK'nın 302/1. maddesi uyarınca temyiz isteminin ESASTAN REDDİNE, dosyanın Siverek Ağır Ceza Mahkemesine, kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesi’ne gönderilmesine, 09/04/2019 tarihinde oybirliğiyle karar verildi.
+TEFHİM TUTANAĞI : 09.04.2019 tarihinde verilen bu karar Yargıtay Cumhuriyet savcısı ...'nın katılımıyla ve duruşmada savunmasını yapmış bulunan sanık ... ... müdafii Avukat ......in yüzüne karşı, 18.04.2019 tarihinde, açık olarak okunup anlatıldı.
