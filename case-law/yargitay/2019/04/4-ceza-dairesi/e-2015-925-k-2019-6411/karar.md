@@ -1,0 +1,14 @@
+4. Ceza Dairesi 2015/925 E. , 2019/6411 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede; başkaca nedenler yerinde görülmemiştir. Ancak;
+1) Sanık hakkında verilen ve CMK'nın 231. maddesi gereğince açıklanması geri bırakılan hükümden sonra deneme süresi içinde kasıtlı suç işlemesi nedeniyle duruşma açılarak açıklanması geri bırakılan hükmün açıklanması, Yargıtay incelemesine tabi olan ve kesinleşmesi halinde infaza verilecek hükmün, açıklanan hüküm olması karşısında; CMK'nın 230. ve 223. maddeleri gereğince kararın dayandığı tüm kanıtların, bu kanıtlara göre ulaşılan sonuçların, iddia, savunma, tanık anlatımları ve dosyadaki diğer belgelere ilişkin değerlendirmeler ile sanığın eylemlerinin ve yüklenen suçların unsurlarının nelerden ibaret olduğunun, hangi gerekçeyle hangi delillere üstünlük tanındığının açık olarak gerekçeye yansıtılması ve bu şekilde cezanın şahsileştirilmesi gerekirken, açıklanan ilkelere uyulmadan, Anayasa'nın 141 ve 5271 sayılı CMK'nın 34 ve 230. maddelerine aykırı davranılarak hükmün gerekçesiz bırakılması,
+2) Sanığın aşamalardaki beyanlarında silahla tehdit iddiasını kabul etmemesi ve tanık ...ş’ın soruşturma aşamasında alınan ifadesinden olaya ilişkin bilgi sahibi olduğunun anlaşılması karşısında, adı geçen tanığın beyanı alınmadan, gerekçesi gösterilip dinlenilmesinden vazgeçilmesine dair karar verilmeden,soruşturma aşamasındaki beyanı da okunmadan ve mağdur ...ş’ın da aşamalardaki çelişkili beyanı giderilmeden eksik kovuşturma sonucu silahla tehdit suçundan hüküm kurulması,
+3) Daha önce hakkında hükmün açıklanmasının geri bırakılması kararı verilen ve denetim süresi içinde kasten yeni bir suç işleyen sanıkla ilgili olarak, CMK'nın 231/11. maddesi gereğince açıklanması daha evvel geri bırakılan hükümde herhangi değişiklik yapma imkanı bulunmadığı, hükmün ilk şekliyle açıklanması gerektiği gözetilmeden, yaralama suçundan hükmedilen kısa süreli hapis cezasının adli para cezasına çevrilmesine karar verilmesi,
+4) Tehdit suçu yönünden TCK'nın 53/1. maddesi uyarınca hak yoksunluğunun karar yerinde gösterilmemesi,
+Kanuna aykırı ve sanık ...’nın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yeniden hüküm kurulurken üçüncü maddedeki bozma nedeni yönünden 1412 sayılı CMUK'nın 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 09/04/2019 tarihinde oybirliğiyle karar verildi.
