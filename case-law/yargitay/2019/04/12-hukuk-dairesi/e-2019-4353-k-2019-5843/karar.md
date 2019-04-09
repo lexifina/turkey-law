@@ -1,0 +1,8 @@
+12. Hukuk Dairesi 2019/4353 E. , 2019/5843 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu vekili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+... 2. İcra Hukuk Mahkemesi'nin 06/11/2018 tarih ve 2018/445 Esas 2018/955 Karar sayılı kararına karşı davacı borçlu vekili tarafından istinaf yoluna başvurulduğu, ... Bölge Adliye Mahkemesi 7. Hukuk Dairesi'nin 15/01/2019 tarih ve 2019/42 E. 2019/75 K. sayılı istinaf başvurusunun kabulüne, ilk derece mahkemesinin kararının kaldırılmasına ve yeniden esas hakkında verilen kararına karşı davacı borçlu tarafından temyiz yoluna başvurulduktan sonra, davacı vekili ve yetkilisinin 22/03/2019 tarihli dilekçeleri ile davadan ve temyiz isteminden feragat ettikleri tespit edilmiştir.
+HGK'nun 20.09.1995 tarih ve 1995/12-661 E.-1995/763 K. sayılı kararında da benimsendiği üzere davadan ve temyiz isteminden feragat edilen durumlarda öncelikle davadan feragat hakkında Bölge Adliye Mahkemesince bir karar verilmek üzere hükmün bozulması gerekmiştir.
+SONUÇ: Borçlu vekilinin davadan feragatı hakkında Bölge Adliye Mahkemesince bir karar verilmek üzere Bölge Adliyesi Mahkemesi kararının, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA), 09/04/2019 tarihinde oybirliği ile karar verildi.
