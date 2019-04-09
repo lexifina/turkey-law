@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/7171 E. , 2019/4724 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna Aykırılık
+Hüküm : CMK’nın 231/11. maddesi uyarınca hükmün açıklanması ile 2863 sayılı Kanunun 70/1, TCK’nın 62/1, 53/1. maddeleri uyarınca mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+2863 sayılı Kanuna aykırılık suçundan sanık hakkında yapılan yargılama sonucunda, 2863 sayılı Kanunun 70/1, TCK’nın 62/1. maddeleri gereğince 10 ay hapis ve 375 TL adli para cezası ile cezalandırılmasına, 5271 sayılı Ceza Muhakemesi Kanununun 231/5. maddesi gereğince sanık hakkındaki hükmün açıklanmasının geri bırakılmasına, aynı maddenin 8. fıkrası uyarınca 5 yıllık denetim süresine tâbi tutulmasına dair İstanbul 55. Asliye Ceza Mahkemesinin 09.09.2014 tarihli ve 2014/21 esas, 2014/336 sayılı kararının 01.10.2014 tarihinde kesinleşmesini müteakip sanığın denetim süresi içerisinde 21.05. 2015 tarihinde trafik güvenliğini tehlikeye sokma suçunu işlediği ve İstanbul 80. Asliye Ceza Mahkemesinin bu suçtan sanığın mahkumiyetine karar verdiği, 21.01.2016 tarihinde kesinleştiği ve ihbar üzerine dosya yeniden ele alınarak önceki hükmün 5271 sayılı Ceza Muhakemesi Kanununun 231/11. maddesi gereğince açıklanmasına dair İstanbul 55. Asliye Ceza Mahkemesinin 15.03.2016 tarihli ve 2016/79 esas, 2016/172 sayılı kararını kapsayan dosya incelendi.
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın suç işleme kastının olmadığına, hükmün açıklanması halinde işten çıkarılacağına ilişkin temyiz itirazlarının reddiyle, hükmün isteme uygun olarak ONANMASINA, 09.04.2019 tarihinde oybirliğiyle karar verildi.
