@@ -1,0 +1,8 @@
+18. Ceza Dairesi 2019/663 E. , 2019/6914 K.
+
+"İçtihat Metni"KARAR
+
+Hakaret ve tehdit suçlarından sanık ...'in 5237 sayılı Türk Ceza Kanunu'nun 106/1, 125/1, 43/1 ve 62/1. maddeleri gereğince 6 ay 7 gün ve 1 yıl 15 gün hapis cezaları ile cezalandırılmasına, sanığın cezalarının aynı Kanun’un 58/6. maddesi uyarınca ikinci kez mükerrirlere özgü infaz rejimine göre çektirilmesine dair Iğdır 2. Asliye Ceza Mahkemesinin 06/06/2018 tarihli ve 2016/610 esas, 2018/ 373 sayılı kararının, Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının, 14/01/2019 gün ve 3198 sayılı istem yazısıyla Dairemize gönderilen dava dosyası incelendi.
+İstem yazısında; “Dosya kapsamına göre, tekerrüre esas alınan Iğdır 2. Asliye Ceza Mahkemesinin 18/06/2009 tarihli ve 2008/390 esas, 2009/329 sayılı kararı ile sanık hakkında tekerrür hükümlerinin uygulanmadığı, dolayısıyla sanığın mükerrir olduğu sabit olmakla beraber sanık hakkında ikinci kez tekerrür hükümlerinin uygulanamayacağı gözetilmeden yazılı şekilde karar verilmesinde isabet görülmemiştir.” denilmektedir.
+GEREĞİ DÜŞÜNÜLDÜ:
+İddianamede açıklanan eylemlere, verilen hükümlere, 2797 sayılı Yargıtay Kanunu'na 6752 sayılı Kanun'un 27. maddesi ile eklenen Geçici 14. madde uyarınca oluşturulan Birinci Başkanlık Kurulu'nca hazırlanan ve 31/01/2019 tarih ve 30672 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 30/01/2019 tarih ve 2019/1 sayılı iş bölümü kararına, kanun yararına bozma talebinin kapsamı ile tebliğname tarihine göre, işin incelenmesi Yüksek 4. Ceza Dairesinin görevine girdiğinden, dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 09/04/2019 tarihinde oy birliğiyle karar verildi.
