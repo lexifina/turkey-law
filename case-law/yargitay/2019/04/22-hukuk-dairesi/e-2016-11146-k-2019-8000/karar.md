@@ -1,0 +1,20 @@
+22. Hukuk Dairesi 2016/11146 E. , 2019/8000 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalıya ait işyerinde 28.04.2010 yılında işe başladığını, iş akdinin işverence 16.02.2015 tarihinde haksız feshedildiğini, kıdem ve ihbar tazminatının ödendiğini, ancak fazla çalışma, ulusal bayram ve genel tatil çalışmasının, kullandırılmayan yıllık izinlere ait ücret ve asgari geçim indirimi alacağının ödenmediğini belirterek ödenmeyen işçilik alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının çalıştığı döneme ilişkin başka alacağının bulunmadığını savunarak davanın reddini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Kararı davalı vekili temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Taraflar arasındaki uyuşmazlık davacının fazla çalışma ücretine hak kazanıp kazanmadığı noktasında toplanmaktadır.Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp ispatlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları şahit beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada gözönüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille ispatlaması gerekir.
+Dosya içeriğinde fazla çalışma konusunda delil olarak tanık beyanları bulunmaktadır. Fazla çalışma konusunda beyanda bulunan davacı tanıklarının işyeri çalışanı veya çalışma şartlarını bilecek durumda olması aranır. Oysa somut olayda dinlenen tanıklardan komşu işyeri tanığı ... (komşu işyerinin yakınlığı ve işyerindeki çalışma süresi belli değil) dışındakiler davacının arkadaşlarıdır ve davalı işyeri çalışanı olmadıklarından fazla çalışma konusunda beyanlarının tek başına hükme esas alınması hatalı olmuştur. Bu bağlamda yapılan iş, tanık beyanları ve dosya kapsamı birlikte değerlendirildiğinde kışın 08.30-18.30, yazın 08.00-20.00 arası çalışıldığının kabulü dosya içeriğine uygun düşecektir.
+3- Taraflar arasında davacının asgari geçim indirimi alacağının ödenip ödenmediği konusunda uyuşmazlık bulunmaktadır.Dosyaya sunulu bordroların tamamının davacı tarafından imzalı olup asgari geçim indirimi tahakkuklarının bulunması karşısında asgari geçim indirimi alacağının reddi gerekirken gerekçesi açıklanmaksızın talebin kabulü yönünde hüküm kurulması da isabetsiz olmuştur.SONUÇ:Temyiz olunan kararın, yukarıda yazılı nedenlerden BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 09.04.2019 tarihinde oybirliğiyle karar verildi.
