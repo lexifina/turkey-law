@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2018/7557 E. , 2019/5085 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Başkasına ait kimlik veya kimlik bilgilerinin kullanılması
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+5237 sayılı TCK.nun 268/1. maddesinde düzenlenen başkalarına ait kimlik veya kimlik bilgilerini kullanma suçunun oluşabilmesi için işlediği suç nedeniyle kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimlik veya kimlik bilgilerinin kullanılarak soruşturma ve kovuşturma işlemlerinin kimlik bilgileri verilen mağdur hakkında yapılmasına neden olunması gerekir. Bir adli soruşturma ya da kovuşturma işlemi olmaksızın kimlik bilgilerinin gizlenmesi amacıyla başkalarına ait kimlik bilgilerinin kullanılması halinde 5326 sayılı Kabahatler Kanunu'nun 40/1. maddesinde düzenlenen kimliği bildirmeme kabahati oluşturduğu, bunun da aynı maddeye göre idari yaptırımı gerektirdiği, ancak anılan Yasanın 20/2...c maddesi uyarınca soruşturma zamanaşımı süresinin 3 yıl olduğu, kabahat tarihinden karar tarihine kadar bu sürenin gerçekleştiği anlaşılmakla sanıkların temyiz itirazları bu nedenle yerinde görülmekle sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta anılan Yasanın 322. maddesinin verdiği yetkiye dayanılarak karar verilmesi mümkün olduğundan 5326 sayılı Kanunun 20/2...c maddesi uyarınca sanığın kabahat oluşturan eylemiyle ilgili soruşturma zamanaşımı dolduğundan hakkında aynı Kanunun 20/1. maddesi gereğince İDARİ PARA CEZASI VERİLMESİNE YER OLMADIĞINA, 09.04.2019 gününde oybirliğiyle karar verildi.
