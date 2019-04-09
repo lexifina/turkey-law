@@ -1,0 +1,9 @@
+22. Hukuk Dairesi 2016/8838 E. , 2019/8062 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen karar, süresi içinde taraflar vekillerince temyiz edilmiş ve davalı vekilince duruşma talep edilmiş ise de; duruşma gününün taraflara tebliği için tebligat gideri verilmediğinden duruşma isteğinin reddine ve incelemenin dosya üzerinden yapılmasına karar verildikten sonra Tetkik Hakimi ... tarafından düzenlenen rapor sunuldu, dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı vekilinin tüm, davacı vekilinin aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil alacakları bakımından reddedilen miktarın hakimce uygulanan takdiri indirime dayanması halinde, reddedilen kısım üzerinden davalı lehine vekalet ücretine hükmedilmemesi Daire uygulaması ile benimsenmiş olup, Mahkemece bu yön gözetilmeksizin davalı lehine hakkaniyet indirimi uyarınca reddedilen miktar nedeniyle vekalet ücreti takdir edilmesi hatalıdır.Ne var ki, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden, hükmün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/7. maddesi uyarınca aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.SONUÇ:Temyize konu olan kararın hüküm kısmında yer alan;''8-Reddedilen miktar üzerinden aynı tarife üzerinden ölçümlenen 1.522,01 TL vekalet ücretinin davacıdan alınarak kendisini vekille temsil ettiren davalıya verilmesine,'' bendinin hükümden çıkartılmasına, hükmün bu şekliyle DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istek halinde davacı tarafa iadesine, 09.04.2019 gününde oybirliği ile karar verildi.
