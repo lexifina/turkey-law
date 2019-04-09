@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2018/8746 E. , 2019/29794 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+30.11.2011 tarihli olay tutanağına göre devriye görevi esnasında...Dersanesi önünde beyaz kaşkollu bir şahsın kaçak sigara sattığı anonsu üzerine kolluk görevlilerince bildirilen yerde görülen sanığın üzerinde 2 karton kaçak sigara olduğunu ve satmak için bulundurduğunu beyan ederek görevlilere teslim ettiğinin belirtildiği, sanığın aşamalardaki savunmalarında sigaraları içmek için aldığını beyan ettiği, Mahkemesince 2012/49 Esas-2012/1404 Karar numarasında verilen beraat kararının, Dairemizin 2013/1275 Esas numarasında tutanak mümziilerin dinlenmesi gerektiğinden eksik incelemeye dayalı hükmün bozulduğu, bozma üzerine yapılan yargılamada dinlenen tutanak mümziilerin tutanağı doğruladığı, sanığın satmak için bulundurduğunu beyan ettiğini belirttikleri cihetle; tutanak mümzilerin beyanları ve tutanak doğrultusunda sanığın mahkumiyeti yerine ''Sanığın sigaraları ticari amaçla aldığına dair herhangi bir ikrarı bulunmadığı, tutanak tanıklarının beyanlarının sanığın cezalandırılmasına yeterli olmadığı, hukuka aykırı arama sonucu ele geçen eşyanın yasak delil niteliğinde olduğu, bu eşyanın kaçak olmasının durumu değiştirmeyeceği'' gerekçesi ile yazılı şekilde hüküm tesisi,
+Yasaya aykırı, katılan... vekilinin ve o yer Cumhuriyet Savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 09.04.2019 tarihinde oy birliğiyle karar verildi.
