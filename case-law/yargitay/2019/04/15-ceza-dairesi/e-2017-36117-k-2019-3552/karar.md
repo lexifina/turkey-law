@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/36117 E. , 2019/3552 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : TCK 158/1-f-h-son, 62, 52, 53 maddeleri, TCK 204/1, 62, 51, 53 maddeleri gereği mahkumiyet
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar hakkında verilen mahkumiyet hükümleri sanıkların müdafileri tarafından temyiz edilmekle, dosya incelendi, gereği düşünüldü;
+...Güvenlik Sis ve Yönetim ve turizm Ltd. Şti'nin 05.03.2002 tarihinde kurulduğu, 07.08.2003 tarihinde sahiplerinin sanık ... ve... olduğu, 27.12.2004'de hisselerin tamamının sanık ... ve...a devredildiği, 06.12.2005 tarihinde şirket adının... Güvenlik Yönetim ve turizm Ltd şirketi olarak değiştirildiği, ve 26.07.2007 tarihinde hisselerinin tamamının ... ve ...’a devredildiği, bunun dışında sanık ...’ın.. şirketini devrettikten sonra şirketin adının da... olarak değiştirilmesinden faydalanarak ... şirketinin eski adresinde ... Güvenlik Ltd. isimli yeni bir şirket kurduğu ve hisselerinin bir kısmını da diğer sanık ...’ın üvey kardeşi ... ve ...’a devrettiği, sanıkların devrettikleri ve sonradan adı... olan ... Güvenlik yönetim Turizm Ltd. Şirketine ait çekleri şirketi devrederken teslim etmeyerek kullanmaya devam edip 30.10.2007 keşide tarihli 10.000 TL meblağlı çeki yetkisiz olmaları ve bu isimle bir şirket bulunmadığını bilmelerine rağmen sahte olarak doldurtup piyasaya sürerek resmi belgede sahtecilik yapmak sureti ile dolandırıcılık suçunu işlediği anlaşılmakla, mahkemenin kabul ve uygulamasında isabetsizlik bulunmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanıkların müdafilerinin temyiz itirazlarının reddi ile hükmün ONANMASINA, 09/04/2019 tarihinde oybirliğiyle karar verildi.
