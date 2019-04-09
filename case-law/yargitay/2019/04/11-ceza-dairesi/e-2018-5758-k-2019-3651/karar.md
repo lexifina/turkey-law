@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2018/5758 E. , 2019/3651 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Mahkumiyet
+
+I- Sanık ... hakkında 2009 takvim yılında sahte fatura düzenlemek suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesinde;
+Dairemizce de benimsenen Yargıtay Ceza Genel Kurulu‘nun 08.11.2018 tarihli 2018/427 Esas ve 2018/517 Karar sayılı ilamı ile sahte fatura düzenleme ve kullanma suçlarında suça konu faturaların, 213 sayılı VUK‘nin 230. maddesine göre yalnızca unsurlarının tespiti amacıyla incelenmesinde zorunluluk bulunmadığının anlaşılması tebliğnamedeki bu yönde bozma isteyen düşünceye iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamada, toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin, cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA,
+II- Sanık ... hakkında 2009 takvim yılında sahte fatura düzenlemek suçundan kurulan hükme yönelik temyiz itirazlarının incelenmesine gelince;
+Sanık hakkında “2009 takvim yılında sahte fatura düzenleme” suçundan kamu davası açılmış ise de, atılı suça ilişkin verilmiş bir mütalaa bulunmadığı, Mahkemece 213 sayılı VUK'nin 367. maddesi gereğince dava şartı olan mütalaanın verilip verilmeyeceği hususunun Vergi Dairesi Başkanlığından sorulması üzerine, sanık ... hakkında 2009 yılına ilişkin gelir vergisi, KDV ve geçici gelir vergi matrahlarının takdir komisyonu marifetiyle takdiri yapıldığından yapılacak bir işlemin bulunmadığının bildirilmesi karşısında, sanık hakkında CMK’nin 223/8. maddesi gereğince düşme kararı verilmesi gerektiği gözetilmeden yazılı şekilde mahkumiyet kararı verilmesi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarıca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının dava şartı yokluğu nedeniyle 213 sayılı VUK'nin 367. ve CMK’nin 223/8. maddeleri gereğince DÜŞÜRÜLMESİNE, 09.04.2019 tarihinde oy birliği ile karar verildi.
