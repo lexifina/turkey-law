@@ -1,0 +1,5 @@
+10. Hukuk Dairesi 2016/17908 E. , 2019/3237 K.
+
+"İçtihat Metni"
+Formet Çelik Kapı Taşımacılık Petrol Ürünleri Makine Otomotiv İnş. San. ve Tic. Ltd. Şti. adına Av. ... ile ... adına Av. ... aralarındaki dava hakkında ... İş Mahkemesinden verilen 14/06/2016 günlü ve ... E. - 2016/475 K. sayılı hükmün, davalı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Eldeki dosyada, davalı kurum vekilinin temyiz başvurusunun reddine dair ek kararın temyizine ilişkin 26.10.2016 tarihli dilekçesi ekinde sunduğu 14.06.2016 gün ve saat 17:37'de oluşturulduğu iddia edilen UYAP Avukat Bilgi Sistemi'nde kayıtlı görünen “Avukat Evrak Kaydı (süre tutum dilekçesi)”ne ilişkin tüm UYAP kayıtları ile ilgili süre tutum dilekçesinin mahallinden celbi ile davalı kurum vekilince süre tutum dilekçesi olarak verildiği iddia edilen 14.06.2016 günlü kaydın içeriğine ilişkin hususların açıklığa kavuşturularak ilgili belgelerin celbi sonrasında gönderilmek üzere, dosyanın mahalline GERİ ÇEVRİLMESİNE, 09/04/2019 gününde oybirliğiyle karar verildi.
