@@ -1,0 +1,5 @@
+17. Hukuk Dairesi 2018/3291 E. , 2019/4421 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacı ... ile asıl ve birleşen davada davalılar ..., ..., .... Eğitim Tic. San. İnş. ve Tur. Ltd. Şti. ve ihbar olunanlar Sosyal Güvenlik Kurumu Başkanlığı, ... Sigorta A.Ş., ... Örme San. Tic. A.Ş., EGS Sigorta A.Ş., ... Sigorta A.Ş. aralarındaki dava hakkında ....Asliye Hukuk Mahkemesinden verilen 17.04.2014 gün ve 2013/2-2014/147 sayılı hükmün Dairenin 27.02.2018 gün ve 2015/7060-2018/1358 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı ... tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00 TL para cezasının davalı ...'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda dökümü yazılı 17,70 TL kalan red harcının karar düzeltme isteyen davalı ...'den alınmasına 09/04/2019 tarihinde oybirliğiyle karar verildi.
