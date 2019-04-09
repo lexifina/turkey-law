@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/37414 E. , 2019/3603 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanık ...'ın beraatine ilişkin hüküm katılan vekili ve O yer Cumhuriyet savcısı tarafından; dolandırıcılık suçundan sanık ...'ın beraatine ilişkin hüküm ise katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+2004-2005 yılları arasında S.S. ... Konut Yapı Kooperatifinin Yönetim Kurulu Başkanı olarak görev yapan sanık ...'ın kooperatif yönetim kurulunca alınan 25.06.2007 tarihli karar ile kooperatif ortaklığından çıkarılmasına ve kooperatifte yer alan taşınmazlar üzerinde herhangi bir hakkı olmamasına rağmen kooperatifte bulunan bir daireyi kendisine aitmiş gibi 21.09.2007 tarihinde Eyüp 4. Noterliğinin 21110 yevmiye numaralı kooperatif hisse devir sözleşmesi ile katılana sattığı, katılanın kooperatif hisse bedeli olan 75.000 TL'yi emlakçılık yapan ve sanık ... ile iştirak halinde hareket ettiği anlaşılan sanık ...'a verdiği, bu şekilde sanıkların basit dolandırıcılık suçunu işlediklerinin iddia edildiği olayda; sanıkların birbirlerini suçlayan beyanları, sanık ...'in katılan tarafından kooperatif hisse bedeli olarak verilen parayı aldığına dair ikrarı ile tanık beyanları karşısında, sanıklar hakkında üzerlerine atılı 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaşmaya tabi olan dolandırıcılık suçundan mahkumiyetleri yerine, yazılı şekilde beraatlerine karar verilmesi,
+Kanuna aykırı olup, katılan vekili ve O yer Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA, 09/04/2019 tarihinde oybirliğiyle karar verildi.
