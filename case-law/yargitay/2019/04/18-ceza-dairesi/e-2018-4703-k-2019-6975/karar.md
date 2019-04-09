@@ -1,0 +1,12 @@
+18. Ceza Dairesi 2018/4703 E. , 2019/6975 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İmar kirliliğine neden olma
+HÜKÜM : Beraat
+
+KARAR
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından şen esasına geçildi.
+Vicdani kanının oluştuğu duruşma süreceini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+Eyleme ve ükletilen suça yönelik, katılan ... vekilinin temyiz iddiaları yerinde görülmediğinden, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA, 09/04/2019 tarihinde oy birliğiyle karar verildi.
