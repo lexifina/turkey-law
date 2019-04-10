@@ -1,0 +1,15 @@
+17. Ceza Dairesi 2018/3408 E. , 2019/5288 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+1)Sanık ... hakkında konut dokunulmazlığının ihlali suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Sanığın gündüz sayılan zaman diliminde müştekiye ait ikamete girerek içerden arabanın anahtarını alarak, müştekinin aracını çalması şeklindeki eylemine uyan 5237 sayılı TCK'nun 116/1. maddesinde tanımlanan konut dokunulmazlığının ihlali suçunun gerektirdiği cezanın türü ve üst sınırına göre, aynı Yasa'nın 66/1-e ve 67/4. maddelerinde öngörülen 12 yıllık kesintili dava zamanaşımı süresinin suç tarihi olan 02/05/2006 gününden inceleme tarihine kadar geçmiş bulunması,
+Bozmayı gerektirmiş, sanık ...’in temyiz talebi bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, sanık hakkında konut dokunulmazlığının ihlali suçundan dolayı açılan kamu davasının 5271 sayılı CMK'nun 223/8. maddesi uyarınca zamanaşımı nedeniyle DÜŞÜRÜLMESİNE,
+2)Sanık ... hakkında hırsızlık suçundan kurulan mahkumiyet hükmüne yönelik temyiz isteminin incelenmesinde;
+Dosya ve duruşma tutanakları içeriğine, uyulan bozmaya, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığı anlaşılmış, diğer temyiz nedenleri de yerinde görülmemiştir.
+Ancak;
+Sanık ... hakkında CMUK'nun 326/son maddesi uyarınca kazanılmış hakka konu olan cezanın 3 yıl hapis cezası olduğu ve infazın bu miktar üzerinden yapılmasına karar verilmesi gerektiği gözetilmeden, sanığın sonuç 3 yıl hapis cezası ile cezalandırılmasına karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’in temyiz sebepleri bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, bozma nedeni yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından “Hüküm yalnız sanık tarafından temyiz edilmiş olduğundan dolayı CMK'nun 307/4 maddesi uyarınca verilen hükmün önceki hükümde tesis edildiği şekilde 3 yıl hapis cezası ile cezalandırılmasına şeklinde uygulanmasına" cümlesinin çıkarılarak yerine "CMUK'nun 326/son maddesi uyarınca kazanılmış hak nedeniyle, sanık hakkında hükmolunan 6 yıl hapis cezasının, 3 yıl hapis cezası üzerinden infazına” cümlesinin yazılması suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 10.04.2019 tarihinde oy birliğiyle karar verildi.
