@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2018/2291 E. , 2019/5122 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Sanık hakkında verilen hükmün açıklanmasının geri bırakılmasına ilişkin kararın 19.03.2012 tarihinde kesinleştiği, ihbara konu 5 yıllık deneme süresi içerisinde 06.05.2012 tarihinde işlediği Gebze 5. Asliye Ceza Mahkemesi'nin 29.06.2012 tarih, 2012/294 Esas ve 2012/674 Karar sayılı ilamıyla bildirimde bulunulduğu, ancak ilamdaki 5 ay hapis cezasına ilişkin mahkumiyetinin, TCK'nun 141. maddesinde düzenlenen hırsızlık suçuna ilişkin olması ve hükümden sonra 02.12.2016 tarihinde 29906 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 34. maddesi ile değişik 5271 sayılı CMK'nun 253. maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve 5237 sayılı TCK'nun 141. maddesinde tanımı yapılan hırsızlık suçunun da uzlaşma kapsamına alındığı ancak; UYAP üzerinden alınan adli sicil kaydı üzerinden yapılan incelemede; denetim süresi içerisinde 27.04.2012 tarihinde işlediği Gebze 1. Asliye Ceza Mahkemesinin 2011/941 Esas ve 2013/583 Karar sayılı ilamına konu TCK'nun 116/4 maddesi uyarınca hapis cezası ile mahkumiyetine ilişkin kasıtlı suçunun da bulunduğunun tespiti üzerine yapılan incelemede;
+Sanık hakkında kasten işlenmiş bir suçtan dolayı verilen hapis cezası ile mahkumiyetin kanuni sonucu olmasından dolayı 5237 sayılı TCK'nun 53/1. maddesinde düzenlenen hak yoksunluğuna hükmedilmemesi, infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine,toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre,sanık ...'nın temyiz nedenleri yerinde görülmemiş olduğundan reddiyle,usul ve kanuna uygun bulunan hükmün tebliğnameye uygun olarak ONANMASINA, 10.04.2019 tarihinde oy birliğiyle karar verildi.
