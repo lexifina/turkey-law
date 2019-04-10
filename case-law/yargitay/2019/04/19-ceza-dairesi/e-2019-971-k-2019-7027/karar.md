@@ -1,0 +1,18 @@
+19. Ceza Dairesi 2019/971 E. , 2019/7027 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : 677 Sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+5728 sayılı Kanunla değişik 5271 sayılı CMK'nun 231/14. madde fıkrasında öngörülen, "Bu maddenin hükmün açıklanmasının geri bırakılmasına ilişkin hükümleri, Anayasanın 174'üncü maddesinde koruma altına alınan inkılâp kanunlarında yer alan suçlarla ilgili olarak uygulanmaz." hükmü uyarınca yasal olarak bulunmadığından tebliğnamedeki (1) no’lu bozma görüşüne iştirak edilmemiştir.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yükletilen suçun sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu,
+Cezanın kanuni bağlamda uygulandığı,
+Anlaşılmış ve ileri sürülen başkaca temyiz nedenleri yerinde görülmediği gibi hükmü etkileyecek oranda hukuka aykırılığa da rastlanmamıştır.
+Ancak,
+1-TCK'nun 52/4. maddesi gereğince ödenmeyen adli para cezasının infaz aşamasında hapis cezasına çevrilebileceğinin ihtarı ile yetinilmesi gerekirken adli para cezasının ödenmemesi halinde hapis cezasına çevrilmesine karar verilmesi suretiyle infazda yetkinin kısıtlanması,
+2- Kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak sanık hakkında 5237 sayılı TCK'nun 53. maddesi uyarınca hak yoksunluklarına hükmedilmiş ise de, 24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı kararı ile anılan maddenin bazı hükümlerinin iptal edilmiş olması nedeniyle yeniden değerlendirme yapılması zorunluluğu,
+Kanuna aykırı ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün BOZULMASINA, bu aykırılık yeniden yargılama yapılmasına gerek olmaksızın düzeltilebilir nitelikte olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 322. maddesi uyarınca, hükmün (3-h) bendinde yer alan "...Sanığın tebliğ olunan ödeme emri üzerine belli süre içerisinde adli para cezasını ödememesi halinde, Cumhuriyet Savcısının kararı ile ödenmeyen kısma karşılık gelen gün miktarı hapis cezasına çevrilerek sanığın 2 saat çalışması karşılığı 1 gün olmak üzere kamuya yararlı bir işte çalıştırılmasına karar verilmesine," cümlesinin çıkartılıp yerine "TCK'nun 52/4. maddesi gereğince taksitlerden birisinin zamanında ödenmemesi halinde geri kalan kısmın tamamının tahsil edilebileceğinin ve ödenmeyen adli para cezasının infaz aşamasında Cumhuriyet Başsavcılığı'nca hapis cezasına çevrilebileceğinin ihtarına" ibaresinin yazılması; TCK’nun 53. maddesinin uygulanmasına ilişkin bölümün çıkartılıp yerine ''24/11/2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarih ve 2014/140 E., 2015/85 K. sayılı iptal kararı da gözetilerek, kasıtlı suçtan hapis cezasına mahkumiyetin kanuni sonucu olarak, TCK’nun 53. maddesinin uygulanmasına," ibaresinin yazılması suretiyle başkaca yönleri kanuna uygun bulunan hükmün, tebliğnameye aykırı olarak, DÜZELTİLEREK ONANMASINA, 10/04/2019 tarihinde oy birliği ile karar verildi.
