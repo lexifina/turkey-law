@@ -1,0 +1,11 @@
+12. Ceza Dairesi 2018/8139 E. , 2019/4827 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirme
+Hüküm : CMK'nın 223/2-c maddesi gereğince beraat
+
+Verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, incelenen dosya kapsamına göre, katılan vekilinin sair temyiz itirazlarının reddine, ancak;
+Star Gazetesinde köşe yazarı olan katılan ...'in, kamuoyunda “Kabataş Olayı” olarak bilinen ve bu olayda mağdur olduğunu iddia eden bir kadınla röportaj yapmasının ardından, kendisi gibi gazeteci olan sanık ...'ya ait twitter hesabından yapılan paylaşımlardan dolayı sanık hakkında hakaret suçundan soruşturma başlatılması için Ankara Cumhuriyet Başsavcılığına vekili aracılığıyla 14.02.2014 tarihli şikayet dilekçesi vermesini müteakip, sanığın, twitter hesabından; “Medya siteleri alın size haber. ... adlında ....'miş. .... takma soy ismiymiş.” ibareleri ile birlikte 14.02.2014 tarihli şikayet dilekçesinin ilk sayfasının görüntüsünü paylaşması ve katılanın 04.04.2014 tarihli şikayeti üzerine başlatılan adli soruşturma sonunda, sanığın, 14.02.2014 tarihli şikayet dilekçesinde yer alan katılana ait yerleşim bilgilerini yayımlayarak TCK'nın 136/1. madde ve fıkrasında tanımlanan verileri hukuka aykırı olarak verme veya ele geçirme suçunu işlediğinin iddia edildiği olayda;
+Kamu yararı bulunmadığı ve hiç gerekmediği halde, katılanın adı, soyadı, yerleşim yeri gibi kişisel verilerini tüm ayrıntılarıyla başkalarının görgüsüne sunan sanığın, üzerine atılı genel kastla işlenen TCK'nın 136/1. madde ve fıkrasındaki verileri hukuka aykırı olarak verme veya ele geçirme suçunun yasal unsurlarının oluştuğu gözetilmeden, yasal ve yeterli olmayan yazılı gerekçelerle sanık hakkında CMK'nın 223/2-c madde, fıkra ve bendi gereğince beraat hükmü kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, 10.04.2019 tarihinde oybirliğiyle karar verildi.
