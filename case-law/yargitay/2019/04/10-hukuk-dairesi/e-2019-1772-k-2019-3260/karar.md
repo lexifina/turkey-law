@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2019/1772 E. , 2019/3260 K.
+
+"İçtihat Metni"KARAR
+
+SGK Başkanlığı adına Av. ... ile 1-Fi Yapı İnşaat San. ve Tic. A.Ş. adına Av. ... 2-Yayla İnş. San. Tic. Ltd. Şti. adına Av. ... 3-Fyüce Yapı İnş. San. Tic. Ltd. Şti. aralarındaki dava hakkında ... İş Mahkemesinden verilen 01.03.2016 günlü ve 2013/297 E. - 2016/310 K. sayılı hükmün, davalı Yayla İnş. San. Tic. Ltd. Şti. avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davalı şirketler Fi Yapı İnşaat San. ve Tic. A.Ş., Yayla İnş. San. Tic. Ltd. Şti. ve Fyüce Yapı İnş. San. Tic. Ltd. Şti.'nin 675 sayılı KHK'nın 16. maddesi kapsamında olup olmadıkları, Tasarruf Mevduatı Sigorta Fonu kapsamına alınıp alınmadıklarının ilgili Fona da sorulmak suretiyle belirlenmesi, Fon'a devredilen şirketin olması halinde o şirket adına Fon'a gerekçeli kararın yöntemince tebliğ edilerek, yasal temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedür işletildikten sonra; gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, bu eksiklikler giderilip dosya geldikten sonra temyiz itirazlarının incelenmesine, 10.04.2019 gününde oybirliğiyle karar verildi.
