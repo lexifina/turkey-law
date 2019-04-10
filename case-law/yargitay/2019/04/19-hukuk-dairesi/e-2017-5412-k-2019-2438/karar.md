@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2017/5412 E. , 2019/2438 K.
+
+"İçtihat Metni"
+Davacılar 1-..., 2-..., 3-..., 4-... vek. Av. ... ile davalılar 1-... vek. Av. ... 2-... Nak. San. İnş. Gıda Hay. Tur. San. Tic. Ltd. Şti. vek. Av. ... 3-... 4-... vek. Av. ... aralarındaki alacak davası hakkında ... 2. Asliye Hukuk Mahkemesi'nden verilen 23/02/2017 gün ve 2016/114 E. - 2017/96 K. sayılı hükmün davacılar vekilince duruşmasız, davalılar ... ve ... vekillerince duruşmalı olarak temyiz edilmesi üzerine dosya incelendi, gereği konuşuldu.
+- KARAR -
+Dairemizin 2017/3206 E. 2017/5591 K. sayılı ve 05.07.2017 tarihli geri çevirme kararı ile hükmü temyiz eden ... ve ... bakımından adli yardım talebinin reddine, red kararının adli yardım talep eden ... ve ... vekiline tebliğ edilerek itiraz ederlerse itiraz sonucu beklenerek, itiraz etmezlerse harcı tamamlamak üzere muhtıra çıkarılarak sürecin tamamlanmasına karar verilmiş olmasına karşın mahkemece ... ve ... vekiline tebligat çıkarmak yerine hükmü temyiz etmeyen ...'e tabligat çıkarılmıştır. Bu nedenle geri çevirme kararının gereği yapılmamıştır. Bu itibarla geri çevirme kararının titizlikle yerine getirilmesi için dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 10/04/2019 gününde oybirliğiyle karar verildi.
