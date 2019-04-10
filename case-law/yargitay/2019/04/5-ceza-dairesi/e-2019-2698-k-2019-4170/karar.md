@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2698 E. , 2019/4170 K.
+
+"İçtihat Metni"7258 sayılı Yasaya muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Siverek 2. Asliye Ceza Mahkemesiyle Adana 5. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Adana 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Siverek 2. Asliye Ceza Mahkemesinin 26/10/2018 gün ve 2018/309 E. 2018/560 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 10/04/2019 tarihinde oy birliğiyle karar verildi.
