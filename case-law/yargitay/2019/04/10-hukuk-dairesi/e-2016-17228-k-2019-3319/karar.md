@@ -1,0 +1,19 @@
+10. Hukuk Dairesi 2016/17228 E. , 2019/3319 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+KARAR
+
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteğinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Dava, 11.04.2012 tarihinde gerçekleşen iş kazası nedeniyle sigortalının vefatı üzerine hak sahibine bağlanan gelirin rücuan tazmini istemine ilişkin olup yasal dayanağı 5510 sayılı Kanunun 21. maddesidir.
+6098 sayılı Türk Borçlar Kanunu 74. (818 sayılı Borçlar Kanunu 53.) maddesi hükmü gereğince, hukuk hâkimi kesinleşen ceza mahkemesi kararındaki maddi olgu ile bağlıdır. Ceza mahkemesi kendine has usuli olanakları nedeniyle hükme esas aldığı maddi olayların varlığını saptamada daha geniş yetkilere sahiptir. Bu nedenle, hukuk hâkiminin, ceza hâkiminin fiilin hukuka aykırılığını ve illiyet bağı saptayan maddi vakıa konusundaki kabulü ve ceza mahkemesinin kabul ettiği olayın gerçekleşme şekli diğer bir deyişle maddi vakıanın kabulü konusunda kesinleşmiş olan bir mahkûmiyet veya maddi vakıa tespiti yapan beraat hükmüyle bağlı olacağı hem ilmi (Prof. Dr. Kemal Gözler, “Res Judicata’nın Türkçesi Üzerine”, Ankara Üniversitesi Hukuk Fakültesi Dergisi, Cilt 56, sayı 2, 2007, s.45-61) hem de kökleşmiş kazai içtihatlarla benimsenmiş bulunmaktadır.
+Yargıtay Hukuk Genel Kurulunun 01.02.2012 gün 2011/19–639 Esas, 2012/30 Kararı; Yargıtay Ceza Genel Kurulunun 03.02.2009 gün ve 2009/4–13 Esas, 2009/12 Karar; Yargıtay Ceza Genel Kurulunun 06.04.2010 gün ve 2010/2–76 Esas, 2010/77 Karar sayılı kararlarında da belirtildiği üzere düşme, takipsizlik, hükmün açıklanmasının geri bırakılmasına ilişkin kararlar kesinleşmiş mahkûmiyet kararları olarak kabul edilemeyecektir.
+Borçlar Kanunu'nun 74. maddesi hükmüne göre, kusurun takdiri ve zarar miktarının tayini hususunda hukuk hakimi ceza mahkemesi kararı ile bağlı değil ise de ceza mahkemesinde saptanan maddi olgularla bağlı olduğundan, mahkumiyetin kesinleşmesi halinde mahkum olanlara az da olsa bir miktar kusur verilmesi gerekmektedir.
+Sigortalı veya hak sahipleri tarafından tazmin sorumluları aleyhine açılan tazminat davalarında alınan kusur tespitine ilişkin bilirkişi raporları ile ulaşılan sonuçlar, rücu davasında Kurumun taraf olmaması nedeniyle bağlayıcı nitelikte bulunmamakta, işçi sağlığı ve iş güvenliği kuralları yönünden ayrıntılı irdeleme içermesi halinde güçlü delil olarak kabul edilmektedir.
+Somut durumda, kesinleşen ceza dosyasında sanık ... asli kusurluluğunun , sigortalı müteveffanın tali kusurluluğunun saptandığı, dava dışı ... adli para cezasına mahkum olduğu; dosya kapsamında alınan raporda ise davalı işveren şirket Sır Kimya Boya San.ve Tic.A.Ş.’ye %70 kusur, müteveffa sigortalıya %30 kusur atfedildiği görülmekle; raporlar arasındaki çelişki giderilmeksizin hüküm kurulduğu anlaşılmıştır.
+Mahkemece, yukarıda yapılan açıklamalar ışığında, olayın gerçekleştiği iş kolunda iş güvenliği bakımından uzman kişilerden oluşan bilirkişi heyetinden mevcut raporlar arasındaki çelişki giderilmek suretiyle yeniden kusur raporu alınmalı, alınacak kusur raporunda ceza davasında yargılanan sanığın mahkumiyetinin kesinleşmesi karşısında, mahkum olana az da olsa bir miktar kusur verilmesi gerektiği gözetilmeli, sonuca göre tüm kusur oran ve aidiyetleri tespit edilerek bir karar verilmelidir.
+Bu maddi ve hukuki olgular gözetilmeksizin eksik araştırma ve inceleme sonucu, yazılı şekilde hüküm kurulması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum vekilinin bu yönlerini amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 10.04.2019 gününde oybirliğiyle karar verildi.
