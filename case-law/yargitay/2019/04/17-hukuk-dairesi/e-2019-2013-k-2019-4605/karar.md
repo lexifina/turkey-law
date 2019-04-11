@@ -1,0 +1,7 @@
+17. Hukuk Dairesi 2019/2013 E. , 2019/4605 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı ... Tur. Sey. ve Oto İşl.Ltd.Şti., ihbar olunanlar ....Anonim Türk Sigorta Şirketi, Axa Sigorta A.Ş. aralarındaki dava hakkında .... Asliye Hukuk Mahkemesi’nden verilen 13/11/2015 gün ve 2012/421-2015/414 sayılı kararın Dairemiz’in 24/12/2018 gün ve 2016/3023-2018/12644 sayılı kararı ile kesinlikten reddine-bozulmasına karar verilmiş olup, süresi içinde davacı vekili tarafından manevi tazminat ile sınırlı olarak kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2018 tarihinden itibaren 15.911 TL olarak belirlenmiştir.
+Davacı tarafça fazlaya dair haklar saklı tutularak 500,00 TL maddi, 10.000,00 TL manevi tazminat talep edilmiş, mahkemece davanın kısmen kabulü ile 500,00 TL maddi, 3.000,00 TL manevi tazminata hükmedilmiş, davalı tarafın temyizi üzerine Dairemizce maddi tazminatın kesin olması nedeniyle temyiz isteminin reddine, manevi tazminatın bir miktar fazla olduğundan bahisle hükmün bozulmasına karar verilmiştir. Dairemizin kesinlikten red-bozma ilam tarihi dikkate alındığında, davacı vekilinin karar düzeltme dilekçesinin miktar itibariyle REDDİNE, tashihi karar peşin harcın karar düzeltme isteyen davacıya geri verilmesine 11/04/2019 tarihinde oybirliğiyle karar verildi.
