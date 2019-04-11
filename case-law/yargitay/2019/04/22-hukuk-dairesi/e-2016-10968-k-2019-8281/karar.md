@@ -1,0 +1,23 @@
+22. Hukuk Dairesi 2016/10968 E. , 2019/8281 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekillerince istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalı işyerinde 26/11/2011 tarihinde çalışmaya başladığını ve iş sözleşmesini haklı nedenle feshettiği 10/06/2013 tarihine kadar çalıştığını ileri sürerek kıdem tazminatı, hafta tatili, ulusal bayram ve genel tatil, ikramiye, iş bitimi primi ve fazla çalışma ücret alacaklarının davalıdan tahsilini talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının iş sözleşmesini haklı neden olmaksızın feshettiğini belirterek davanın reddini talep edilmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak davanın kısmen kabulüne karar verilmiştir.
+Temyiz :
+Kararı taraflar temyiz etmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, tarafların aşağıdaki bentlerin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2- Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Ücret bordrolarına ilişkin kurallar burada da geçerlidir. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp kanıtlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları delil niteliğindedir. Ancak, fazla çalışmanın yazılı belgelerle kanıtlanamaması durumunda tarafların, tanık beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+Fazla çalışmanın yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Yukarıda fazla çalışmanın ispatı konusunda anlatılan ilkeler, hafta tatili günlerinde yapılan çalışmaların ispatı açısından da geçerlidir.Çalışılmayan hafta tatili günü için bir iş karşılığı olmaksızın işçinin ücreti tam olarak ödenir (İş K. m.46/2).İş Kanununda hafta tatilinde çalışan işçinin ücretinin nasıl hesaplanacağının düzenlenmemiş ise de, hafta tatilinde yapılan çalışmanın fazla çalışma sayılacağı ve buna göre ücretin yüzde elli zamlı ödenmesi gerektiği görüşü Dairemizce benimsenmiştir Buna göre hafta tatilinde çalışılmışsa, çalışma karşılığı olmaksızın ödenmesi gereken bir yevmiye yanında çalışmanın karşılığı da bir buçuk yevmiye olarak ödenmelidir. Şu hale göre çalışılan hafta tatilinin ücreti 2.5 yevmiye olmalıdır.
+Hafta tatili ücretleri çalışılan dönem ücreti üzerinden hesaplanır. Son ücrete göre hesaplama yapılması doğru olmaz. Bu durumda hafta tatili ücretlerinin hesabı için işçinin son ücretinin bilinmesi yeterli değildir. İstek konusu dönem içinde işçi ücretlerinin miktarı da belirlenmelidir. İşçinin geçmiş dönemlere ait ücretinin belirlenememesi halinde bilinen ücretin asgari ücrete oranı yapılarak bilinmeyen ücretin buna göre tespiti de Dairemiz tarafından kabul görmektedir.
+Somut uyuşmazlıkta, hafta tatili çalışması iddialarına ilişkin olarak işyeri kaydı mevcut olmayıp dinlenen tanıkların beyanına itibar edilerek davacının 2012 yılı haziran ayına kadar ayda 2 hafta tatilinde, sonrasında ise sürekli hafta tatili çalışması yaptığı kabul edilerek söz konusu alacak hüküm altına alınmıştır. Ne var ki, davacı tanığı ... işyerinde 2013 yılı Mart ayına kadar ayda 2 hafta cuma günleri çalışma olmadığına dair beyanları dikkate alındığında, davacının 2012 yılı Haziran ayından sonra hafta tatili kullanmaksızın çalıştığı kabul edilerek hafta tatili hesaplanması isabetli olmadığı gibi anılan alacağın çalışılan her hafta tatili günü için yukarıda işaret edilen şekilde 1,5 yevmiye ücret üzerinden hesaplanmaması da yerinde olmayıp bozmayı gerektirmiştir.3-Davacı tarafça dava ve ıslah dilekçesinde kıdem tazminatı dışındaki alacakların brüt ücret üzerinden talep edildiği gözetilmeksizin net ücrete göre hesaplanması isabetli olmamıştır.SONUÇ:Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 11/04/2019 gününde oybirliğiyle karar verildi.
