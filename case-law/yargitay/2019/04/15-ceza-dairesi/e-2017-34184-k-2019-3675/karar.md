@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/34184 E. , 2019/3675 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanıklar ... ve ...'ün resmi belgede sahtecilik suçundan beraatlerine ilişkin hükümler, O yer Cumhuriyet savcısı ve katılan vekili tarafından, nitelikli dolandırıcılık suçundan beraatlerine ilişkin hükümler, katılan vekili tarafından; sanıklar ..., ..., ... ve ...'ın resmi belgede sahtecilikve nitelikli dolandırıcılık suçlarından beraatlerine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanıklar ... ile ...’ün,...İnşaat ve Gıda Sanayi ve Ticaret Limited Şirketinin ortağı oldukları, sanıklar ..., ..., ..., ... ile temyiz dışı sanıklar ... ... ... ve ...’ü adı geçen şirkete ait işyerinde fiilen hiç çalışmadıkları halde 01 Nisan 2008 tarihinden itibaren şirkete ait işyerinde çalışıyormuş gibi göstererek sigortalı bildiriminde bulundukları iddia edilen somut olayda, suça konu iş yerinin gerçek bir iş yeri olduğu, herhangi bir kamu zararının oluşmadığı, kurumun denetim imkanını ortadan kaldıracak mahiyette hileli hareketlerde bulunulmadığı, bildirimlerin internet üzerinden yapılmış olduğu, kurumun kendisine bildirilen işyerlerini ve işe giriş bildirgelerini denetleme yetkisinin bulunduğu, nitekim sigortalı gösterilen kişilerin anılan şirketinde çalıştıkları anlaşıldığından, sanıkların beraatine ilişkin mahkemenin kabulünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, sanıkların üzerine atılı suçların yasal unsurlarının oluşmadığı mahkemece kabul ve takdir kılınmış olduğundan, O yer Cumhuriyet savcısının, sanıklar ... ve ...'in üzerine atılı resmi belgede sahtecilik suçunun yasal unsurlarının oluştuğuna, katılan vekilinin, sanıkların atılı suçlardan cazalandırılması gerektiğine ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin ONANMASINA, 11/04/2019 tarihinde oybirliğiyle karar verildi.
