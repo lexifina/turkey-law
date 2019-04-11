@@ -1,0 +1,8 @@
+5. Ceza Dairesi 2018/7259 E. , 2019/4220 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu görevlisinin resmi belgede sahteciliği
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+2797 sayılı Yargıtay Kanununun 6545 sayılı Yasanın 31. maddesi ile değişik 14. maddesinde "Daireler arasındaki iş bölümünün belirlenmesinde mahkeme kararındaki nitelendirme, mahkumiyet dışındaki kararlarda ise iddianamede veya iddianame yerine geçen belgedeki nitelendirme esas alınır. Çeşitli suçlara ait davalarda, suçların en ağırını incelemeye yetkili olan daire görevlidir" şeklindeki düzenleme ile 21/02/2018 tarihli ve 30339 sayılı Resmi Gazete'de yayımlanarak 01/03/2018 tarihinde yürürlüğe giren Yargıtay Büyük Genel Kurulunun iş bölümüne ilişkin 09/02/2018 tarihli ve 2018/1 sayılı kararının Yargıtay Ceza Daireleri İş Bölümü Ortak Hükümlerin 6. maddesinde "Ceza Dairelerinin görevlerinin belirlenmesinde, mahkumiyet kararlarında mahkeme hükmündeki, mahkumiyet dışındaki kararların temyiz incelemesinde ise dava açan belgedeki nitelenen suç esas alınır." şeklinde yer alan düzenlemeler karşısında; Bodrum 4. Asliye Ceza Mahkemesinin görevsizlik kararındaki kamu görevlisinin resmi belgede sahteciliği suçuna ilişkin nitelemeye, temyizin kapsamına ve tebliğname tarihine göre; temyiz incelemesi yapma görevi Yüksek 11. Ceza Dairesine ait olduğundan Dairemizin GÖREVSİZLİĞİNE, daha önceden görevsizlik kararı veren Yargıtay 11. Ceza Dairesi ile Dairemiz arasında çıkan görev uyuşmazlığının giderilmesi için dosyanın Ceza Daireleri Başkanlar Kuruluna GÖNDERİLMESİNE, 11/04/2019 tarihinde oy birliğiyle karar verildi.
