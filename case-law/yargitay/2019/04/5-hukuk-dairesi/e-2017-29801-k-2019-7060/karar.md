@@ -1,0 +1,13 @@
+5. Hukuk Dairesi 2017/29801 E. , 2019/7060 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince (... 2. Asliye Hukuk Mahkemesi 2016/25 Esas–2016/584 Karar) davanın kısmen kabulüne ilişkin olarak verilen karara karşı, davacılar vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesinin 5. Hukuk Dairesince esastan reddine dair hükmün duruşmalı olarak Yargıtayca incelenmesi davacılar vekilince verilen dilekçe ile istenilmiş olmakla, duruşma için belirlenen 04/04/2019 günü temyiz eden davacılar vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden aleyhine temyiz olunan davalı idare vekilinin yokluğunda duruşmaya başlanarak sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kısmen kabulüne ilişkin olarak verilen karara karşı, davacılar vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacılar vekilince temyiz edilmiştir.
+Dosyada bulunan bilgi ve belgelere göre; taraflar arasında aynı taşınmazlara ilişkin olarak ... 3. Asliye Hukuk Mahkemesinin 2011/833E. sayılı dosyası ile açılan davada, dava konusu ... ili, ... ilçesi, ... mahallesi, 573 ada 15 parsel ve 574 ada 12 parsel sayılı taşınmazların kamulaştırmasız el atma bedeli belirlendikten sonra mahkemece davacı tarafın talebi ile bağlı kalınarak ve fazlaya ilişkin haklar saklı tutulmak kaydıyla davanın kabulüne karar verildiği, iş bu kararın Yargıtay denetiminden geçerek 24.04.2013 tarihinde kesinleştiği, bu itibarla yukarıda bahsi geçen dava dosyasında taşınmazların kamulaştırmasız el atma bedelinin kesin olarak saptanması
+sebebiyle eldeki davanın saklı tutulan bölüm için açılan ek dava niteliğinde olduğunun kabulü ile taraflar arasında görülüp kesinleşen önceki davada tespit edilen bedel esas alınmak suretiyle davanın kısmen kabulüne dair ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 11/04/2019 gününde oybirliğiyle karar verildi.
