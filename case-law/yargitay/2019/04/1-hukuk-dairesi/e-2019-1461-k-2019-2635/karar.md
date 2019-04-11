@@ -1,0 +1,13 @@
+1. Hukuk Dairesi 2019/1461 E. , 2019/2635 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ-TESCİL
+
+Taraflar arasında görülen davada,
+Davacı, mirasbırakanı ...’ün maliki olduğu ... ada ... parsel sayılı taşınmazdaki 16/32 payından 9/32 payını davalı çocuklarına 29/12/1988 tarihinde satış suretiyle temlik ettiğini, yapılan temlikin mirasçılardan mal kaçırma amaçlı ve muvazaalı olduğunu ileri sürerek, temlike konu payın tapusunun iptali ile miras payı oranında adına tescilini istemiştir.
+Davalılar, satışın gerçek olduğunu, çekişmeli taşınmaz üzerindeki iki binadan birisinin taraflarından yapıldığını davacının katkısının bulunmadığını bildirip davanın reddini savunmuşlardır.
+İlk Derece Mahkemesince, temlikin muvazaalı olduğu gerekçesiyle davanın kabulüne karar verilmiş, davalılar tarafından yapılan istinaf başvurusu Bölge Adliye Mahkemesince esastan reddedilmiş ve istinaf başvurusunun esastan reddine ilişkin olarak verilen kararın davalılar vekili tarafından temyizi üzerine Dairece ''...mirasbırakan ...’in dava konusu taşınmazdaki 7/32 payı temlik sırasında üzerinde bıraktığı yine muristen ... ili ... ilçesi ... köyünde değişik miktarlarda ve vasıflarda ... parça taşınmazının kaldığı, mal kaçırma amacı taşıyan mirasbırakanın anılan taşınmazları da devredebileceği, ne var ki böyle bir yola başvurmadığı, ayrıca 6100 sayılı HMK’nın 190. ve 4721 sayılı TMK’nın 6. maddeleri uyarınca herkesin iddiasını ispatla mükellef olduğu gözetildiğinde davacı tarafın muvazaa iddiasını kanıtlayamadığı, akitte gösterilen bedel ile keşfen saptanan gerçek değer arasındaki farkın tek başına temlikin muvazaalı olduğunu göstermeyeceği hususları bir bütün halinde değerlendirildiğinde mirasbırakan tarafından yapılan temlikin mal kaçırma amaçlı ve muvazaalı olduğunu söyleyebilme olanağı bulunmamaktadır.
+Hal böyle olunca, davanın reddine karar verilmesi gerekirken yanılgılı değerlendirme ile yazılı şekilde karar verilmesi doğru değildir. '' gerekçesi ile bozulmuş, ilk derece mahkemesince bozmaya uyularak yapılan yargılama neticesinde davanın reddine karar verilmiştir.
+Karar, davacı vekili tarafından süresinde temyiz edilmiş olmakla; Tetkik Hakimi ...'nun raporu okundu, düşüncesi alındı. Dosya incelendi, gereği görüşülüp, düşünüldü.
+-KARAR-
+Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının yerinde bulunmayan temyiz itirazının reddiyle, usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA, onama harcı peşin alındığından başkaca harç alınmasına yer olmadığına, 11/04/2019 tarihinde oybirliğiyle karar verildi.
