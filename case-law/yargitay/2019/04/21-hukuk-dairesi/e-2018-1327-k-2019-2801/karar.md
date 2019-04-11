@@ -1,0 +1,21 @@
+21. Hukuk Dairesi 2018/1327 E. , 2019/2801 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+
+Davacı, iş kazası sonucu maluliyetinden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
+Mahkeme ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.
+Hükmün, taraf vekilleri tarafından temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
+K A R A R
+Dava, 10/01/2009 tarihinde meydana gelen iş kazası sonucu sürekli iş göremezliğe uğrayan sigortalının maddi zararının giderilmesi istemine ilişkindir.
+Mahkemece, davanın kabulüne karar verilmiştir.
+Dosyanın incelenmesinden davaya konu iş kazasına ilişkin düzenlenen 06/04/2015 tarihli kusur raporunda davalıların % 50, davacının % 50 oranında kusurlu olduklarının belirtildiği; dosya arasında mevcut Kurum'un açtığı rücuan tazminat dosyasında aldırılan 02/03/2015 tarihli kusur raporu ile 18/06/2015 tarihli kusur raporunda davalıların % 60, kazalının % 40 oranında kusurlu olduklarının belirtildiği Mahkemece 06/04/2015 tarihli rapor doğrultusunda hüküm tesis edildiğinin zikredildiği anlaşılmaktadır.
+İş kazalarında olay, İş Hukuku ve Sosyal Güvenlik İlkeleri çerçevesinde değerlendirilmeye tabi tutulmalıdır. İşverenin iş kazası sonucu meydana gelen zarar nedeniyle hukuki sorumluluğu yasa ve içtihatlarla belirlenmiş olan ayrık haller dışında ilke olarak iş akdinden doğan işçiyi gözetme (koruma) borcuna aykırılıktan kaynaklanan kusura dayalı sorumluluktur. İnsan yaşamının kutsallığı çerçevesinde işverenin işçilerin sağlığını ve güvenliğini sağlamak için gerekli olanı yapmak ve bu husustaki şartları sağlamak ve araçları noksansız bulundurmakla yükümlü olduğu İş Kanunu'nun 77. maddesinin açık buyruğudur.
+İş kazasından doğan tazminat davalarının özelliği gereği, İş Kanunu'nun 77. maddesinin öngördüğü koşulları göz önünde tutarak ve özellikle işverenin niteliğine göre, iş yerinde uygulanması gereken İşçi Sağlığı ve İş Güvenliği Tüzüğü'nün ilgili maddelerini incelemek suretiyle, işverenin iş yerinde alması gerekli önlemlerin neler olduğu, hangi önlemleri aldığı, hangi önlemleri almadığı, alınan önlemlere işçinin uyup uymadığı gibi hususlar ayrıntılı bir biçimde incelenmek suretiyle kusurun aidiyeti ve oranı hiçbir kuşku ve duraksamaya yer vermeyecek biçimde belirlenmelidir. (Hukuk Genel Kurulunun 16.06.2004 gün ve 2004/21-365 E.-369 K.sayılı ilamı da aynı yöndedir.)
+
+Bu açıklamalar doğrultusunda şüphesiz ki tarafların kusur durumu irdelenirken konusunda ehil bilirkişilere olayı inceletmek kadar olaya neden olan tüm saiklerin bir bütün olarak ele alındığı, bu kapsamda taraflarca ortaya konulan iddia ve savunmalar ile tüm delillerin titizlikle değerlendirildiği ayrıca aynı olaya ilişkin alınan raporlar arasında ihtilaf var ise bu ihtilafların giderildiği bir kusur raporunun hükme esas alınması gerektiği izahtan varestedir.
+Somut olaya geldiğimizde; yukarıda tarihleri belirtilen kusur raporları arasındaki çelişki giderilmeden, yeterli inceleme yapılmaksızın neticeye varılması doğru olmamıştır.
+Mahkemece yapılacak iş; kusur raporları arasındaki çelişkinin giderilmesi noktasında İş Kanunu'nun 77.maddesi kapsamında tarafların iş güvenliği konusunda sorumluluklarının tespiti açısından dosyanın alanında uzman iş güvenliği uzmanlarından oluşturulacak üç kişilik bilirkişi heyetine incelettirilerek, tarafların kusur ve sorumluluklarını duraksamaya yer vermeyecek biçimde belirlemek suretiyle, akabinde de belirlenecek kusur oranları doğrultusunda 03/07/2015 tarihli hesap raporunda belirtilen doneler ile tarihler esas alınmak ve taraflar lehine oluşan usulü kazanılmış haklara riayet edilerek rapor neticesine göre bir karar vermekten ibarettir.
+Mahkemece bu maddi ve hukuki olgular nazara alınmaksızın yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O halde, davacı vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA, tarafların diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, temyiz harcının istek halinde taraflara iadesine,
+11/04/2019 gününde oybirliğiyle karar verildi.
