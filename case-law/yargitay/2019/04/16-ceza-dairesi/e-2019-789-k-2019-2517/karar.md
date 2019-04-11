@@ -1,0 +1,18 @@
+16. Ceza Dairesi 2019/789 E. , 2019/2517 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi :... 8. Ağır Ceza Mahkemesinin 11.12.2017 tarih ve 2017/106 - 2017/40 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 3-5/1, TCK'nın 53, 58/6-7-9, 63, 62 maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+Temyiz edenler : Sanık ve müdafii
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiinin duruşmalı inceleme talebinin yasal şartları oluşmadığından CMK'nın 299. maddesi gereğince REDDİNE,
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine ve sanığın çocuğunu örgütle iltisaklı kreşe göndermesi ve gazete aboneliğinin örgütsel faaliyet olarak değerlendirilemeyeceği kabul edilerek yapılan incelemede;
+Yerel mahkemenin, bylock delilinin hukuka uygunluğu ile ilgili olarak esas itibariyle ayrıntıları Yargıtay Ceza Genel Kurulu tarafından onanarak kesinleşen Dairemizin ilk derece mahkemesi sıfatıyla verdiği 24.04.2017 tarih, 2015/3 esas, 2017/3 karar sayılı kararında açıklanan gerekçeleri de benimsemiş olması karşısında gerekçede ayrıca Yargıtay uygulamalarına yanlış anlam yüklenerek; “Bu çerçevede MİT ve Emniyet Genel Müdürlüğü tarafından ana kaynağı (server) yurt dışında olan ve genellikle cep telefonuna kurulan ve internet üzerinden yazışma imkanı veren
+kriptolu ''bylock" programına dair gerekli teknik araştırma, analiz yapmak ve elde edilen verileri bilgi haline getirip, bunları ilgili güvenlik birimlerine ve buradan da adli birimlere ulaştırma yetki ve görevi olduğu pek çok Yargıtay kararında istihbarat kaynaklarından gelen veri ve bilgilerin delil olarak kabul edildiği bilinmekle” denilmek suretiyle hukuki dayanaktan yoksun değerlendirilmelere yer verilmesi sonuca etkili görülmemiş;
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine ancak;
+Örgüt mensubu olduğuna karar verilen sanık hakkında sadece TCK'nın 58/9 maddesi uyarınca tekerrür hükümleri uygulanması gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle BOZULMASINA, ancak bu husus yeniden yargılamayı gerektirmeden CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hükmün tekerrür uygulamasına dair kısmından “maddesi delaletiyle TCK'nin 58/6 ” ibaresinin çıkarılması suretiyle diğer yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın... 8. Ağır Ceza Mahkemesine, kararın bir örneğinin ...Bölge Adliye Mahkemesi 21. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11.04.2019 tarihinde oybirliğiyle karar verildi.
