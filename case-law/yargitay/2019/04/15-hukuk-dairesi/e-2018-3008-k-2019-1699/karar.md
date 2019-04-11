@@ -1,0 +1,7 @@
+15. Hukuk Dairesi 2018/3008 E. , 2019/1699 K.
+
+"İçtihat Metni"Davacılar ... San. ve Tic. A.Ş. 2-Aksa İnş. Tic. ve Taş. A.Ş. davalı ..., birleşen 2009/483 Esas sayılı davada davacı ... A.Ş. (Eski ... A.Ş.) ile davalı ..., birleşen 2010/384 Esas sayılı davada davacı ... ile davalılar 1-... İnş. San. ve Tic. A.Ş. 2-... İnş. Tic. ve Taş. A.Ş. arasındaki davadan dolayı ... 3. Asliye Ticaret Mahkemesince verilen 25.12.2013 gün ve 2008/532-2013/753 sayılı hükmü bozan Dairemizin 20.12.2017 gün ve 2017/1093-4515 sayılı ilamı aleyhinde davacı-birleşen dosya davalıları ile birleşen dosya davacısı ... A.Ş. vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında davacı-birleşen dosya davalıları ile birleşen dosya davacısı ... A.Ş.'nin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen birleşen dosya davacısı ...'na, 315,00 TL para cezasının davacı-birleşen dosya davalıları.... San. ve Tic. A.Ş. ile ... İnş. Tic. ve Taş. A.Ş.'ye yükletilmesine, fazla alınan karar düzeltme harcının istek halinde temyiz eden davacı-birleşen dosya davalıları ... İnş. San. ve Tic. A.Ş. ile ... İnş. Tic. ve Taş. A.Ş.'ye geri verilmesine, 11.04.2019 gününde oybirliğiyle karar verildi.
