@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2018/10065 E. , 2019/5279 K.
+
+"İçtihat Metni"
+
+İhbarname No : KYB - 2018/79842
+
+Evlenme olmaksızın dinsel törenle evlenme suçundan sanık ...'in, 5237 sayılı Türk Ceza Kanunu’nun 230/5, 62 ve 52. maddeleri gereğince 1.000,00 Türk lirası adlî para cezası ile cezalandırılmasına dair ... 5. Asliye Mahkemesinin 01.03.2017 tarihli ve 2015/637 esas, 2017/193 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre; diğer sanık ... Karapınar'ın evlenme olmaksızın dinsel törenle evlenme suçu yönünden hakkında verilen mahkumiyet kararını istinaf etmesi üzerine, ... Bölge Adliye Mahkemesi 14. Ceza Dairesinin 10/07/2017 tarihli ve 2017/1849 esas, 2017/1070 sayılı kararı ile "...Anayasa Mahkemesi'nin 10.06.2015 gün ve 29382 sayılı Resmi Gazete'de yayımlanan 27.05.2015 gün ve 2014/36 esas, 2015/51 sayılı kararı ile, 5237 sayılı Türk Ceza Kanunu'nun 230. maddesinin (5) ve (6) numaralı fıkralarının Anayasa'ya aykırı olduğu gerekçesiyle iptallerine karar verilmiş olması karşısında, sanığın hukuki durumunun iptal kararı uyarınca değerlendirilmesi ve karar yerinde tartışılması gerektiğinin gözetilmemesi,...Hukuka aykırı, sanığın istinaf iddiaları bu itibarla yerinde görülmekle hükmün 5271 sayılı CMK.nun 289/1...g, 289/1...h ve 280/1...b madde ve fıkraları uyarınca BOZULMASINA..." şeklinde karar verildiğinin anlaşılması karşısında, sanık ...'in beraatine karar verilmesi gerektiği gözetilmeden, yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nun 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 27.09.2018 gün ve 11006 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 03.10.2018 gün ve KYB/2018...79842 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Evlenme akdi olmaksızın dinsel törenle evlenmeye ilişkin düzenlemenin Anayasa Mahkemesi'nin 27.05.2015 tarihli ve 2014/36 esas, 2015/51 sayılı kararı ile iptal edilmesi sebebiyle sanığın eyleminin karar tarihi itibariyle suç oluşturmadığı gözetilerek beraati yerine yazılı şekilde mahkumiyetine hükmedilmesi,
+Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığı'nca düzenlenen ihbarname içeriği bu nedenle yerinde görüldüğünden, ... 5. Asliye Ceza Mahkemesi'nin 01.03.2017 gün ve 2015/637 esas, 2017/193 sayılı kararının 5271 sayılı CMK.nun 309/4...d maddesi uyarınca BOZULMASINA, yüklenen fiilin kanunda suç olarak tanımlanmaması nedeniyle sanık ...'in CMK.nun 223/2...a maddesi uyarınca beraatine, yargılama giderlerinin kamu üzerinde bırakılmasına, dosyanın Adalet Bakanlığı'na gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na tevdiine, 11.04.2019 gününde oybirliğiyle karar verildi.
