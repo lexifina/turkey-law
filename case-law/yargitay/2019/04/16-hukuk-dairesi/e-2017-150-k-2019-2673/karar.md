@@ -1,0 +1,10 @@
+16. Hukuk Dairesi 2017/150 E. , 2019/2673 K.
+
+"İçtihat Metni"
+MAHKEMESİ :... MAHKEMES
+DAVA TÜRÜ : ... TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ... İlçesi Kutlu Köyü çalışma alanında bulunan 135 ada 6 parsel sayılı taşınmaz ..., 136 ada 10 ve 11 parsel sayılı taşınmazlar, ..., 137 ada 30, 54, 139 ada 8 ve 169 ada 1 parsel sayılı taşınmazlar ... ve ..., 136 ada 12, 168 ada 8, 10 ve 11 parsel sayılı taşınmazlar ..., 135 ada 7, 8, 137 ada 62, 63 ve 139 ada 1 parsel sayılı taşınmazlar ..., 139 ada 3 parsel sayılı taşınmaz ..., ... ve ..., 139 ada 5 parsel sayılı taşınmaz ..., 147 ada 4 parsel sayılı taşınmaz ... ve ... adına tapu kaydı nedeniyle tespit edilmiştir. Davacılar ... ve arkadaşları, irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak dava açmışlardır. Mahkemece yapılan yargılama sonunda mahkemenin görevsizliğine, dosyanın talep halinde yetkili ve görevli ... Asliye Hukuk Mahkemesi'ne gönderilmesine karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, toplanan delillere, kararda yazılı gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazları yerinde değildir. Ancak; dava, görev nedeniyle reddedildiğine göre, ... tutanaklarının tespitlerinin olağan usule göre kesinleştirme işlemlerinin tamamlanması için ... Müdürlüğüne gönderilmesi gerekirken, bu hususta karar verilmemesi isabetsiz ve bozma nedeni ise de bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden, gerekçeli kararın hüküm fıkrasının 2 numaralı bendinden sonra gelmek üzere "dava konusu taşınmazların ... tutanak asıllarının, tespitlerinin olağan usule göre kesinleştirilmesi için ... Müdürlüğüne gönderilmesine" sözcüklerinin yazılmasına ve hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA, karar düzeltme yolu kapalı olmak üzere,
+11.04.2019 gününde oybirliği ile karar verildi.
