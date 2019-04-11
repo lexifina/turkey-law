@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2017/29164 E. , 2019/7066 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10.maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince (... 2. Asliye Hukuk Mahkemesi 2015/749 Esas–2016/493 Karar) davanın kabulüne ilişkin olarak verilen karara karşı, taraf vekilleri tarafından yapılan istinaf başvurularının ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesince davalı vekilinin istinaf kanun yoluna başvurma dilekçesinin HMK.'nun 352/1. maddesi gereğince süre yönünden reddine, davacı vekilinin istinaf başvurusunun ise HMK'nın 353/1-b.1. maddesi gereğince esastan reddine dair hükmün Yargıtayca incelenmesi taraf vekillerince verilen dilekçeler ile istenilmiş; davalı vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 04/04/2019 günü davalı vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediğinden davacı idare vekilinin yokluğunda duruşmaya başlanarak davalı vekilinin sözlü açıklamaları dinlendikten ve dosyadaki kağıtlar okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dosyada bulunan tebligat evrakına göre davalı vekili Av. ...’a ilk derece mahkemesinin gerekçeli kararının 03.01.2017 tarihinde tebliğ edildiği, davalı vekilinin 23.01.2017 tarihinde istinaf kanun yoluna başvurduğu, ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince davalı vekilinin istinaf başvurusunun HMK’nun 352/1. maddesi uyarınca süre yönünden reddine karar verildiği, uyap sisteminden yapılan sorgulamada söz konusu kararın davalı vekiline 23.01.2017 tarihinde tebliğ edildiği, davalı vekilince ise gerekçeli kararın kendisine 03.02.2017 tarihinde tebliğ edildiğini ileri sürdüğü anlaşıldığından;
+Uyap sorgusu sonucu alınan ekran çıktısı da eklenmek suretiyle ilk derece mahkemesi olan ... 2. Asliye Hukuk Mahkemesinin 2015/749E.-2016/493K. sayılı ilamının davalı vekili Av....’a hangi tarihte tebliğ edildiği ilgili Posta Müdürlüğünden sorularak tebliğ tarihine ilişkin belgeler eklendikten,
+Sonra, gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 11/04/2019 gününde oybirliğiyle karar verildi.
