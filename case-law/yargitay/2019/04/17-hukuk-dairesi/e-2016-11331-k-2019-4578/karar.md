@@ -1,0 +1,14 @@
+17. Hukuk Dairesi 2016/11331 E. , 2019/4578 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ... şirketi vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacı vekili, müvekkilinin olay günü karşıdan karşıya geçmeye çalıştığı sırada davalıların sürücü, işleten ve trafik sigortacısı olduğu aracın çarptığını, yaralanmasına sebebiyet verdiğini beyan ederek tedavi giderleri için 500,00 TL, iş görememezlik ve kira gideri olarak 500,00 TL olmak üzere toplam 1.000,00 TL’nin tüm davalılardan müştereken ve müteselsilen tahsilini, 30.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte araç sürücüsü ve malikinden müştereken ve müteselsilen tahsilini talep etmiş, ıslah dilekçesi ile maddi talebini yükseltmiştir.
+Davalılar vekilleri,davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre, davanın maddi tazminat yönünden iş görmezlik tazminatı olarak 42.520,67 TL ve kira kaybı yönünden 1.171,88 TL olmak üzere toplam 43.692,55 TL’nin kaza tarihinden itibaren yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, davanın manevi tazminat yönünden 20.000,00 TL üzerinden davanın kabulüne karar verilmiş; hüküm, davalı ... şirketi vekili tarafından temyiz edilmiştir.
+Dava, trafik kazasından kaynaklanan cismani zarar nedeni ile maddi tazminat ve manevi tazminat istemine ilişkindir.
+Davalı ... şirketi kazaya neden olan aracın trafik sigortacısıdır. 2918 sayılı KTK.nun 98/1, 99/1. maddeleri ile Zorunlu Mali Sorumluluk Sigorta Poliçesi Genel Şartları’nın B.2. maddesi uyarınca rizikonun, bilgi ve belgeleri ile birlikte sigortacıya ihbar edildiği tarihten itibaren 8 iş günü içinde sigortanın tazminatı ödeme yükümlülüğü bulunmakta, bu sürenin sonunda ödememe halinde temerrüt gerçekleşmektedir. Somut uyuşmazlıkta, davalı ... şirketine kazanın ihbar edildiğine dair bir iddia, bilgi ve belge bulunmamaktadır. Bu durumda davalı ... şirketinin en erken dava tarihinde temerrüde düştüğünün kabul edilmesi gerekirken kaza tarihinden itibaren faizle sorumlu tutulması doğru olmayıp, bozma nedeni ise de; bu yanılgının giderilmesi yargılamanın tekrarını gerektirir nitelikte görülmediğinden, hükmün HMK.nın 370/2. maddesi gereğince düzeltilerek onanması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davalı ... şirketi vekilinin temyiz itirazının kabulü ile hüküm fıkrasının (2) nolu bendinde yer alan “kaza tarihinden" ibaresinin hükümden çıkarılarak yerine “davalı ... şirketi yönünden dava tarihinden diğer davalılar yönünden kaza tarihinden” ibaresinin eklenmesine ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA, peşin alınan harcın istek halinde temyiz eden davalı ...Ş.'ye geri verilmesine 11/04/2019 gününde oybirliğiyle karar verildi.
