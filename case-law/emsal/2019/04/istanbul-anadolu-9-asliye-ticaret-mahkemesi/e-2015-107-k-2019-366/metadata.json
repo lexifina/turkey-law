@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 9. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 9. Asliye Ticaret Mahkemesi",
+  "esas_no": "2015/107",
+  "karar_no": "2019/366",
+  "decision_date": "2019-04-11",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=493585900",
+  "source_id": "493585900",
+  "source_sha256": "677c990db6641cf49739783ca1afe826b245459d734c0d234af0f8e3a2fb845e",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:493585900)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
