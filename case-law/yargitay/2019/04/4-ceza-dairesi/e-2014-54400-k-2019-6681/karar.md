@@ -1,0 +1,18 @@
+4. Ceza Dairesi 2014/54400 E. , 2019/6681 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre, sanığın yaralama eylemiyle hakaret ve tehdit suçlarına konu mesaj gönderme eylemlerini farklı tarihlerde gerçekleştirdiğinin kabulüyle dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1) Sanığa yükletilen yaralama eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+Yerel mahkemece kendisine herhangi bir yükümlülük yüklenmeyen ve denetim süresi içerisinde kasıtlı suç işleyen sanık hakkında, önceki hükmün aynen açıklanması ile yetinilmesi gerekirken, yeniden değerlendirme sonucu, açıklanması geri bırakılan hükümdeki hapis cezasının adli para cezasına çevrilmesi suretiyle CMK'nın 231. maddesinin 7. fıkrasına ve 11. fıkrasının 1. cümlesine aykırı davranılmış ise de, aleyhe temyiz olmadığından bozma yapılamayacağı,
+Anlaşıldığından sanık ...’ın ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+2) Sanık hakkında katılanlar Nalan ve Hakime’ye yönelik hakaret ve tehdit suçlarından kurulan mahkumiyet hükümlerine yönelik temyiz isteğinin incelenmesinde, başkaca nedenler yerinde görülmemiştir. Ancak;
+a) Sanık hakkında katılan ...’a yönelik tehdit suçu açısından; iddianame içeriği ve mahkemenin kabulüne göre sanığın katılana gönderdiği mesajdaki; “Ben eğer seni sevmeseydim öldürürdüm.” şeklinde sözlerinin tehdit suçunun unsurlarını taşımadığı gözetilmeden, yerinde olmayan gerekçeyle sanığın mahkumiyetine karar verilmesi,
+b)Sanığın katılan ...’a yönelik eyleminin TCK’nın 106/1-1. cümle kapsamında tehdit suçu kabul edilmesi halinde ve ayrıca mağdur ...’ye yönelik tehdit suçu ile katılan ...’a yönelik hakaret suçundan kurulan mahkumiyet hükümleri yönünden ise;
+02/12/2016 tarihli Resmi Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 34. maddesiyle değişik 5271 sayılı CMK’nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaştırma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK’nın 106/1. maddesi kapsamındaki tehdit suçlarının uzlaştırma kapsamında bulunduğu, hakaret suçları yönünden ise, uzlaşma önerisinin yapıldığı tarihte 5271 sayılı CMK’nın 253/3. maddesinde engel bulunduğu gözetilerek, yeni düzenleme karşısında bu suçlar yönünden de uzlaşma önerisinde bulunulması gerektiği anlaşılmış olmakla, 5237 sayılı Türk Ceza Kanunu’nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması;
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, (2-a) numaralı bozma nedeni hariç diğer yönleri incelenmeksizin HÜKÜMLERİN 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 11.04.2019 tarihinde oybirliğiyle karar verildi.
