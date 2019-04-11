@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2017/29800 E. , 2019/7063 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda; İlk Derece Mahkemesince (... Batı 3. Asliye Hukuk Mahkemesi 2016/444 Esas–2016/319 Karar) davanın davalı ... yönünden reddine, davalı ... yönünden kısmen kabulüne ilişkin olarak verilen karara karşı, davacılar vekili ve davalı ... vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesinin 14. Hukuk Dairesince esastan reddine dair hükmün Yargıtayca incelenmesi, davacılar vekili ve davalı ... vekilince verilen dilekçeler ile istenilmiş; davalı ... vekili de temyiz dilekçesinde duruşma isteminde bulunmuş olmakla, duruşma için belirlenen 04/04/2019 günü davacılar vekilinin yüzüne karşı; usulüne göre çağrı kağıdı gönderilmesine rağmen gelmediklerinden davalı idareler vekillerinin yokluklarında duruşmaya başlanarak davacılar vekilinin sözlü açıklamaları dinlendikten ve dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince ... hakkındaki davanın husumetten reddine, ... aleyhine açılan davanın kısmen kabulüne ilişkin olarak verilen karara karşı, davacılar vekili ile davalılardan ... vekili tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince HMK’nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup; hüküm, davacılar vekili ile davalı ... vekillerince temyiz edilmiştir.
+Aşağıda açıklanan gerekçelerle ... Bölge Adliye Mahkemesi 14. Hukuk Dairesinin istinaf başvurusunun esastan ret kararı kaldırıldıktan sonra ... . 3. Asliye Hukuk Mahkemesinin kararının incelenmesinde;
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arsa niteliğindeki ... ili, ... ilçesi, ... mahallesi, 216, 2203 ve 2643 parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanununun 11/1-g maddesi uyarınca emsal karşılaştırması yapılarak değer biçilmesine ve alınan rapor uyarınca bedelinin davalı ... Başkanlığından tahsiline, davalı ... hakkındaki davanın ise husumetten reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+Dava konusu taşınmazların tapu kaydında bulunan haciz şerhlerinin hükmedilen bedele yansıtılmaması,
+Doğru değilse de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+İlk derece mahkemesi olan ... . 3. Asliye Hukuk Mahkemesinin 2016/444 E-319 K sayılı ilamının hüküm fıkrasına ayrı bir bent olarak (Dava konusu taşınmazların tapu kayıtlarında bulunan haciz şerhlerinin hükmedilen bedele yansıtılmasına) cümlesinin eklenmesine,
+Hükmün böylece HMK'nun 370/2. maddesi uyarınca DÜZELTİLEREK ONANMASINA, HMK'nun 373/1 maddesi uyarınca kararın bir örneğinin ... Bölge Adliye Mahkemesi 14. Hukuk Dairesine GÖNDERİLMESİNE, davacılar ve davalı ...'ndan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, temyiz eden davacılar yararına yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca takdir olunan 2.037,00-TL. vekalet ücretinin karşı tarafa yükletilmesine, 11/04/2019 gününde oybirliğiyle karar verildi.
