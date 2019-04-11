@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2017/7570 E. , 2019/3716 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma, özel belgede sahtecilik
+HÜKÜM : Beraat
+
+Sanıklar hakkında hizmet nedeniyle güveni kötüye kullanma ve özel belgede sahtecilik suçlarından verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ...'nın katılan Moda Aktif Tekstil'in Osmanbey mağazasında satış yetkilisi, sanık ...'ın da muhasebe işlemini yürüten personeli olduğu, 2009 Mayıs ayında ... ve ... adlı kişilere 10 ABD dolarından mal sattıkları halde 9 ABD doları üzerinden satış yaptıklarını beyan ve buna göre fiş ve irsaliye tanzim ederek ve 738 ABD doları tutarındaki satışı da hiç göstermeyerek toplam 847 ABD dolarını uhdelerine geçirdikleri, bu olayın ortaya çıkmasından sonra mağazada yapılan sayım ile 27.450 adet malında eksik çıktığı, dolayısıyla sanıkların malları belge düzenlenmeksizin sattıklarının tespit edildiği, böylece firmanın sanıklar tarafından 267.000 ABD doları zarara uğratıldığının iddia edildiği olayda,
+a)Sanıklar hakkında hizmet nedeniyle güveni kötüye kullanma suçundan kurulan beraat hükmüne yönelik incelemede, sanıkların savunmaları, katılan ve tanıkların beyanları, ve dosya kapsamından sanıkların Mehmet ... ve ...'e sattıkları mal bedellerini katılan işverenlerine daha düşük bedel bildirip eksik teslim ettikleri, bu doğrultuda gerçeğe aykırı düşük bedelli fiş ve irsaliye düzenleyip vererek, zincirleme olarak hizmet nedeniyle güveni kötüye kullanma suçunu işledikleri sabit olmakla atılı suçtan mahkumiyetleri yerine yazılı şekilde beraatlerine hükmedilmesi,
+b)Sanıklar hakkında özel belgede sahtecilik suçundan kurulan beraat hükmüne yönelik incelemede, sanıkların tanıklar Mehmet ... ve ...’e düşük bedelle yaptıkları satışlara ilişkin fiş ve irsaliyelerin asıllarının getirtilerek mahkeme tarafından iğfal kabiliyeti yönünden incelenmesi ve sonucuna göre sanıkların hukuki durumunun tayin ve tespiti gerekirken eksik inceleme ile özel belgede sahtecilik suçundan beraat hükümlerinin kurulması,
+Kanuna aykırı olup, hükümlerin bu nedenle 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, 11/04/2019 tarihinde oybirliğiyle karar verildi.
