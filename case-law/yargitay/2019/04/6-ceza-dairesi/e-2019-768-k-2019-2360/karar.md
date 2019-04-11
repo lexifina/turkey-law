@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2019/768 E. , 2019/2360 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurularının esastan reddine
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+İzmir 4. Ağır Ceza Mahkemesinin 22/02/2017 tarihli ve 2016/335 Esas, 2017/31 Karar sayılı ilamı ile sanık ... hakkında katılan ...'a yönelik yağma suçundan verilen mahkumiyet kararına karşı sanık ... savunmanı ile katılan ... vekilinin CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesince duruşmasız olarak yapılan inceleme sonucu verilen 26/09/2017 gün ve 2017/1805 Esas, 2017/1483 Karar sayılı karar ile “İstinaf başvurularının esastan reddine” karar verildiği; anılan karara karşı sanık ... savunmanı ile katılan ... vekili tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında İzmir Bölge Adliye Mahkemesi 6. Ceza Dairesi tarafından, kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanı ile katılan ... vekilinin temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İznir Bölge Adliye Mahkemesi 6. Ceza Dairesi'nin 26/09/2017 gün ve 2017/1805 Esas, 2017/1483 Karar sayılı "İstinaf Başvurusunun
+Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304.maddesi gereğince, dosyanın İzmir 4. Ağır Ceza Mahkemesine; kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 6.Ceza Dairesine gönderilmesine, 11/04/2019 tarihinde oy birliğiyle karar verildi.
