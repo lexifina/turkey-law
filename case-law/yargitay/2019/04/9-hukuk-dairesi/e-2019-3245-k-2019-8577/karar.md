@@ -1,0 +1,38 @@
+9. Hukuk Dairesi 2019/3245 E. , 2019/8577 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davacı vekili ile davalı ...Ş. vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+A) Davacı İsteminin Özeti:
+Davacı vekili özetle; davacının davalı alt işveren ... şirketinin sigortalısı olarak diğer davalı ... San A.Ş. bünyesinde 22/07/1991-31/12/2012 tarihleri arasında iş makinası operatörü olarak çalıştığını, maaşının 2500 TL olduğunu, kendi isteğiyle işten emeklilik sebebiyle ayrıldığını iddia ederek; kıdem tazminatı, fazla mesai ücreti, yıllık izin ücreti, hafta tatili ücreti ve genel tatil ücreti alacaklarının faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı ... Maden İnş. Taah.Tic ve San Ltd Şti vekili özetle; işten ayrılırken kıdem tazminatının davacıya ödendiğini, müvekkili firmada fazla mesai yapılmadığını, yalnızca yaz aylarında fazla mesai yapıldığını, davacının genel tatil ücretlerinin tamamını aldığını, yıllık izinlerinin tamamını kullandığını, müvekkili firmanın yalnızca ... firması ile çalıştığını, tüm mesai, çalışma saatleri, izin vs. konularda ... firmasına bağlı olduğunu, davacıya işten ayrılırken kıdem tazminatı dışında fazladan bir ödeme daha yapıldığını, bu duruma davacının ihtirazı kayıt ileri sürmediğini, davacıya işten ayrılmasını müteakip işçilik alacaklarına istinaden 28.000,00 TL. ödendiğini savunarak, davanın reddini talep etmiştir.
+Davalı ... Sanayii A.Ş. vekili özetle; müvekkili şirket ile ... şirketi arasında anahtar teslim sözleşmesi akdedildiğini, davalılar arasında herhangi bir alt işveren asıl işveren ilişkisinin bulunmadığını, müvekkili şirkete husumet yöneltilemeyeceğini savunarak davanın reddini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkemece, toplanan kanıtlar ve bilirkişi raporuna dayanılarak; davanın kısmen kabulüne dair verilen kararın davalılar tarafından temyizi üzerine, karar Dairemizce özetle ve sonuç olarak;
+“1-6100 sayılı Hukuk Muhakemeleri Kanununun 297 nci maddesi uyarınca, mahkeme kararlarının;
+a) Hükmü veren mahkeme ile hâkim veya hâkimlerin ve zabıt kâtibinin ad ve soyadları ile sicil numaraları, mahkeme çeşitli sıfatlarla görev yapıyorsa hükmün hangi sıfatla verildiğini,
+b) Tarafların ve davaya katılanların kimlikleri ile Türkiye Cumhuriyeti kimlik numarası, varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerini,
+c) Tarafların iddia ve savunmalarının özetini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri,
+ç) Hüküm sonucu, yargılama giderleri ile taraflardan alınan avansın harcanmayan kısmının iadesi, varsa kanun yolları ve süresini,
+d) Hükmün verildiği tarih ve hâkim veya hâkimlerin ve zabıt kâtibinin imzalarını,
+e) Gerekçeli kararın yazıldığı tarihi, içermesi, hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi zorunludur. Bu biçim yargıda açıklık ve netlik prensibinin gereğidir. Aksi hal, hükmün infazında zorluklara ve tereddütlere, yargılamanın ve davaların gereksiz yere uzamasına, davanın tarafı bulunan kişi ve kurumların mağduriyetlerine sebebiyet verecek ve Kamu düzeni ve barışını olumsuz yönde etkileyecektir (Hukuk Genel Kurulu - 2007/14-778 E, 2007/611 K, Dairemizin 01.04.2008 gün ve 2007/38353 Esas, 2008/7142 Karar sayılı ilamı).
+Somut uyuşmazlıkta, Mahkemenin gerekçeli kararında dava dilekçesi kısaca özetlenmiş, davalıların savunmalarının ne olduğu yazılmadan, soyut biçimde “ Davalılar davanın reddini istemişler. “ şeklinde bir açıklama yapılmış,
+Delillerin neler olduğu ve tanık beyanları yazılmadan, gerekçe olarak “Tüm bu deliller ve dosya kapsamı göz önüne alındığında davacının davalılardan ...'nın taşeron diğerinin de asıl işveren olduğu iş yerinde çalışırken hastalığı sebebiyle işi bırakmak zorunda kaldığı ve bu konuda taraflar arasında kıdem tazminatının hak edilişi konusunda ihtilaf olmadığı görüldüğünden kıdem tazminatının hüküm altına alınması gerektiği görülmüş, ayrıca davacının yıllık ücretli izin bakiyesi olduğu görülerek bunun da hüküm altına alınması gerekmiştir. Davacının tanık beyanlarına göre fazla mesai ücreti aldığı görülmekle bu konudaki talebinin reddi gerekmiş ancak genel tatil ve hafta tatili taleplerinin kısmen kabulü gerektiği kanaatine varılmıştır.
+Genel tatil ve hafta tatili alacaklarına %35 oranında indirim yapmanın hakkaniyete uygun olacağı görülmüştür. “ şeklinde bir açıklama yazılmıştır.
+Mahkemenin gerekçeli kararı yukarıda içeriği belirtilen HMK. nun 297. Maddesine uygun değildir.
+Mahkemece davacının iddiaları kısaca açıklanmış ise de, davalıların savunmalarının ne olduğu yazılmamış, anlaştıkları ve anlaşamadıkları hususlar, çekişmeli vakıalar hakkında toplanan deliller belirtilmemiş, delillerin tartışılması ve değerlendirilmesi, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri açıklanmamıştır.
+Sonuç olarak Mahkemenin gerekçeli kararının T.C. Anayasası’ nın 141. Maddesinin amacına ve 6100 sayılı Hukuk Muhakemeleri Kanununun 297 nci maddesine uygun olmadığı anlaşıldığından kararın bozulması gerekmiştir.
+2-Ayrıca, infazda tereddüt yaratacağı ve HMK‘nun 297. maddesine aykırı olacağı düşünülmeden; harçlar, yargılama giderleri ve hükmedilen vekalet ücretleri hakkında, davada iki davalı olduğu halde “davalıdan” tahsiline şeklinde hüküm kurulması da isabetsizdir.” gerekçeleriyle,bozma sebeplerine göre esasa ilişkin temyiz itirazlarının bu aşamada incelenmesine yer olmadığı belirtilerek bozulmuştur.
+Mahkemece bozmaya uyularak yeniden yapılan yargılama sonunda davanın kısmen kabulüne karar verilmiştir.
+D) Temyiz:
+Kararı, davalı ... Sanayii A.Ş. ve davacı vekili temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara, toplanan delillere kararın dayandığı kanuni gerektirici sebeplere göre, davacının tüm, davalı ...Ş.'nin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Mahkemece karineye dayalı makul indirim sonrasında 14.131,44 TL olarak hesaplanan fazla mesai ücretinin taleple bağlı kalınarak 10.400,00 TL olarak hüküm altına alınması doğru isede, buna ilişkin hüküm kurulurken 10.400,00 TL’ye hükmedilmesinin sebebinin taleple bağlılık olduğu yazılmayıp hükmün “...fazla mesai ücret alacağına ilişkin talebin KISMEN KABULÜ ile, 14.131,44 TL'nin 10.400,00 TL'sine dava tarihi olan 25/04/2013 tarihinden itibaren, işleyecek ve hesaplanacak en yüksek banka mevduat faizi ile birlikte davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine, fazlaya ilişkin hakların saklı tutulmasına” şeklinde ve infazda tereddüt yaratacak şekilde kurulması hatalıdır.
+3-Somut uyuşmazlıkta; davacı dava dilekçesi ile 5.400,00 TL hafta tatili ücreti talep etmiş, 25/07/2014 tarihli ıslah dilekçesinde ise bu talebini 2.064,77 TL’ye indirmiştir. Aradaki fark kadar davacının hafta tatili talebinden kısmi feragatı söz konusudur. Bu itibarla hafta tatili ücretinin 2.064,77 TL olarak kabul edilmesi ve açıklanan kısmi feragat nedeniyle red hükmü kurulması gerektiğinin gözetilmemesi isabetsizdir.
+F)Sonuç:
+Temyiz olunan kararın yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 11.04.2019 tarihinde oybirliğiyle karar verildi.
