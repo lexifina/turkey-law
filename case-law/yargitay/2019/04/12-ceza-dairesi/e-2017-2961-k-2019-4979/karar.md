@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/2961 E. , 2019/4979 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Beraat
+
+2863 sayılı Kanuna aykırılık suçundan yapılan uyarlama yargılaması sonunda hükümlünün beraatine ilişkin karar, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+2863 Sayılı Kanuna aykırılık suçundan sanığın mahkumiyetine ilişkin Beykoz 1. Asliye Ceza Mahkemesinin 24/06/2009 tarihli hükmünün sanık tarafından temyizi üzerine, Dairemizin 28/02/2013 tarihli ve 2012/13469 Esas, 2013/4884 Karar sayılı ilamı ile hükmün düzeltilerek onanmasına karar verildiği, Beykoz Cumhuriyet Başsavcılığının 06/08/2013 havale tarihli yazısı ile, 2863 sayılı Kanunun 65. maddesinde 11/10/2013 tarihli Resmi Gazetede yayınlanarak yürürlüğe giren 08/10/2013 tarihli 6498 sayılı Kanunun 3. maddesi ile yapılan değişiklik sonrası infazda tereddüt hasıl olduğu gerekçesiyle hükümlünün hukuki durumunun yeniden değerlendirilmesinin talep edildiği, mahkemece uyarlama yargılaması yapılarak sanığın beraatine karar verildiği, 6498 sayılı Kanunun 3. maddesi ile değişik 2863 sayılı Kanunun 65/1 maddesinde öngörülen yaptırım miktarında sanık lehine herhangi bir değişiklik olmadığı anlaşılmış ise de;
+Hükümlü ... hakkında 2863 sayılı Kanuna aykırılık suçundan yapılan uyarlama yargılaması sonunda verilen beraate ilişkin karar, 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 98 ve 101. maddeleri uyarınca itiraza tabi olduğu ve 5271 sayılı CMK’nın 264. maddesine göre de kabul edilebilir bir başvuruda mercide yanılmanın başvuranın hakkını ortadan kaldırmayacağı nazara alınarak, katılan vekilinin söz konusu karara yönelik temyiz isteminin, itiraz mahiyetinde değerlendirilmesi suretiyle CMK'nın 264/2. maddesi uyarınca gereği merciince yapılmak üzere dosyanın incelenmeksizin mahkemesine iadesinin temini için Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 11/04/2019 tarihinde oybirliğiyle karar verildi.
