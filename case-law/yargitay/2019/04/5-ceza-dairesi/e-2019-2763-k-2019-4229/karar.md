@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2763 E. , 2019/4229 K.
+
+"İçtihat Metni"Hakaret suçundan sanık ... hakkında yapılan yargılama sırasında; Mazgirt Asliye Ceza Mahkemesiyle ... 41. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Mazgirt Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 41. Asliye Ceza Mahkemesinin 07/08/2018 gün ve 2018/471 E. 2018/402 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 11/04/2019 tarihinde oy birliğiyle karar verildi.
