@@ -1,0 +1,38 @@
+T.C.
+BAKIRKÖY
+2. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO : 2019/42 Esas
+KARAR NO : 2019/402
+
+DAVA : Haksız Rekabetin Tespiti ve Önlenmesi
+DAVA TARİHİ : 17/01/2019
+KARAR TARİHİ : 12/04/2019
+
+Mahkememizde görülmekte olan haksız rekabetin tespiti ve önlenmesi davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili tarafından davalı aleyhine açılan iş bu davanın dava dilekçesinde özetle; davacı müvekkili şirkete daha önce çalıştıklarını ve iş akdi mutabakat ile sonlandığını, davalının tüm hakları kendisine verildiğini, aradan iki ay geçtikten sonra davacının dava dilekçesi ekinde sunulan metni 07 Ocak 2019 günlü yorumu internet ortamında paylaştığını, 16 Ocak 2019 günü tekrarlandığını, e-posta ile uyarıldığını ancak sonuç alınamadığını beyanla davalının eylemlerinin haksız rekabet olduğunun tespitini, davalının haksız rekabet teşkil eden fillerinin menine, yayınlanmakta olan yazının davalı yanca internet ortamından kaldırılmasını, Bilgi Teknolojileri ve İletişim Kurumu'nca erişiminin engellenmesini, haksız rekabete konu yanının yayından kaldırılması, erişimin engellenmesi yönünden ihtiyati tedbir kararı verilmesini, tedbir karının uygulanması için Bilgi Teknolojileri ve İletişim Kurumu'na müzekkere yazılmasını, yargılama giderleri ve vekalet ücretinin davalıya tahmiline karar verilmesini talep ve dava etmiştir.
+Davalıya usulüne uygun tebligat yapılmış olup davalı duruşmaya katılmış ancak cevap dilekçesi sunmamıştır.
+DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE;
+Taraflar arasındaki uyuşmazlığın davalının eylemlerinin haksız rekabet oluşturup oluşturmadığı hususunda olduğu anlaşıldı.
+6102 Sayılı T.T.K.'nun 4. maddesinin 1. fıkrası 6335 Sayılı Yasanın 1. maddesi ile değiştirilerek ticari davalar her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları, T.T.K.'nun 4. Maddesinin a bendi gereğince T.T.K."dan kaynaklanan davalar, T.T.K.'nun 4. maddesinin b, c, d, e, f bentlerinde sayılan davalar ve diğer özel kanunlarda Ticaret Mahkemelerinin görevli olduğu kararlaştırılan davalar ticari dava olarak Ticaret Mahkemelerinde görülecektir.
+6102 sayılı Türk Ticaret Kanunu'nun 4.maddesinde hangi işlerin ticari dava olarak nitelendirilecekleri belirlendikten sonra anılan kanunun 5.maddesinde ticaret mahkemelerinin kuruluşu ve hangi mahkemelerin ticaret mahkemesi sıfatıyla bakacağı belirlendikten sonra asliye ticaret mahkemesi ile asliye ve diğer hukuk mahkemeleri arasındaki ilişkinin görev ilişkisi olduğu belirtilmiştir.
+Ticari davaları, mutlak ticari davalar, nisbi ticari davalar, yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç grubta toplamak mümkündür.
+Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır. Mutlak ticari davalar, 6102 sayılı TTK'nın 4/1. maddesinde bentler halinde sayılmıştır. Bunların yanında Kooperatifler Kanunu (m.99), İcra İflas Kanunu (m.154), Finansal Kiralama Kanunu (m.31), Ticari İşletme Rehni Kanunu (m.22) gibi bazı özel kanunlarda belirlenmiş ticari davalar da bulunmaktadır. Bu guruptaki davaların ticari dava sayılabilmesi için taraflarının tacir olması veya ticari işletmeleriyle ilgili olması gibi şartlar aranmaz. TTK'nın 4/1. bendinde sınırlı olarak sayılan davalar arasında yer alması veya özel kanunlarda ticari dava olarak nitelendirilmesi yeterlidir. Bu davalar kanun gereği ticari dava sayılan davalardır.
+Nispi ticari davalar, her iki tarafın ticari işletmesiyle ilgili olması halinde ticari nitelikte sayılan davalardır. 6102 sayılı TTK'nın 4/1. maddesine göre, her iki tarafın ticari işletmesiyle ilgili hususlardan doğan ve iki tarafı da tacir olan hukuk davaları ticari dava sayılır. Bu hükme göre bir davanın ticari dava sayılabilmesi için, hem iki tarafın ticari işletmesini ilgilendirmesi, hem de iki tarafın tacir olması gereklidir. Bu şartlar birlikte bulunmadıkça, uyuşmazlık konusunun ticari iş niteliğinde olması veya ticari iş karinesi sebebiyle diğer taraf için de ticari iş sayılması davanın ticari dava olması için yeterli değildir. 6102 sayılı Türk Ticaret Kanunu'nun 19/2. maddesi uyarınca, taraflardan biri için ticari iş sayılan bir işin diğeri için de ticari iş sayılması, davanın niteliğini ticari hale getirmeyecektir. Zira; Türk Ticaret Kanunu, kanun gereği ticari dava sayılan davalar haricinde, ticari davayı ticari iş esasına göre değil, ticari işletme esasına göre belirlemiştir. Hal böyle olunca, işin ticari nitelikte olması davayı ticari dava haline getirmez.
+Üçüncü grup ticari davalar, yalnızca bir tarafın ticari işletmesini ilgilendiren havale, vedia ve fikri haklara ilişkin davalardır. Yukarıda açıklandığı üzere bir davanın ticari dava sayılması için kural olarak ya mutlak ticari davalar arasında yer alması ya da her iki tarafın ticari işletmesiyle ilgili bulunması gerekirken havale, vedia ve fikri haklara ilişkin davaların ticari nitelikte sayılması için yalnızca bir yanın ticari işletmesiyle ilgili olması TTK'da yeterli görülmüştür.
+TTK'nın haksız rekabete ilişkin 54 ve devamı maddeleri dikkate alındığında TTK 54/2 maddesinde rakipler arasında veya tedarik edenlerle müşteriler arasındaki ilişkileri etkileyen aldatıcı veya dürüstlük kuralına diğer şekillerdeki aykırı davranışlar ile ticari uygulamaların haksız ve hukuka aykırı olduğunun belirtildiği, buna göre bu madde çerçevesinde düşünüldüğünde somut olayda, davalının internet ortamında paylaşmış olduğu metin sebebiyle bu eylemlerinin haksız rekabet kapsamında değerlendirilemeyeceği, diğer taraftan davalının, davacıya karşı rekabet etmeme yönünde yazılı olarak üstlendiği bir yükümlülüğünün bulunmadığı, bu anlamda TBK'nun rekabet yasağına ilişkin hükümlerinin de uygulanmasının söz konusu olmadığı, davacının talebinin olsa olsa davalının eylemlerinin haksız fiil olduğu değerlendirilerek ancak TMK 24 ve 25 maddesi kapsamında kabul edilebileceği, bu haliyle ise uyuşmazlığın çözümünde Mahkememizin görevli olmadığı, genel hükümler çerçevesinde davanın Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerektiği anlaşılmakla davanın görev dava şartı yokluğundan reddine dair karar verilerek aşağıdaki şekilde hüküm oluşturulmuştur.
+HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;
+AÇILAN DAVANIN GÖREV DAVA ŞARTI YOKLUĞUNDAN REDDİNE
+1-Karar kesinleştiğinde ve talep halinde dosyanın görevli Bakırköy Nöbetçi Asliye Hukuk Mahkemesine gönderilmesine,
+2-01/10/2011 tarihinde yürürlüğe giren 6100 Sayılı HMK'nun 20. maddesi gereğince taraflardan birinin görevsizlik kararı süresi içinde kanun yoluna başvurulmayarak kesinleşmiş ise kararın kesinleştiği tarihten, kanun yoluna başvurulmuşsa bu başvurunun reddi kararının tebliğ tarihinden itibaren 2 hafta içerisinde mahkememize başvurarak dava dosyasının görevli Bakırköy Nöbetçi Asliye Hukuk Mahkemesine gönderilmesini talep etmelerinin gerektiğine, aksi taktirde mahkememizce davanın açılmamış sayılmasına karar verileceğine,
+3-6100 sayılı HMK'nun 331/2 maddesi gereğince görevsizlik kararından sonra davaya bir başka mahkemede devam edilmesi halinde yargılama giderlerine o mahkemenin hükmedeceğine; şayet görevsizlik kararından sonra davaya başka bir mahkemede devam edilmemiş ise talep üzerine mahkememizin dosya üzerinden bu durumu tespiti ile davacıyı yargılama giderlerini ödemeye mahkum edeceğine,
+Dair tarafların yüzlerine karşı, kararın tebliğ tarihinden itibaren 2 haftalık süre içerisinde İstanbul Bölge Adliye Mahkemelerinde İstinaf yolu açık olmak üzere verilen karar açıkça okunup, usulen anlatıldı. 12/04/2019
+
+Katip ...
+¸e-imzalıdır
+
+Hakim ...
+¸e-imzalıdır
+
+İş bu evrak 5070 sayılı Elektronik İmza Kanunu hükümleri uyarınca imzalanmış olup HMK Yönt. 8/5 maddesi gereği fiziki olarak imzalanmayacaktır
