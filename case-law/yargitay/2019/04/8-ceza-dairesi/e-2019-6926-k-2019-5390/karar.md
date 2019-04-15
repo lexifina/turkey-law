@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2019/6926 E. , 2019/5390 K.
+
+"İçtihat Metni"
+
+Kişiyi hürriyetinden yoksun kılma suçundan sanık ... hakkında 30.12.2009 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 765 sayılı TCK.nun 429/1. madde ve fıkrası uyarınca mahkumiyetine dair;.... . Ağır Ceza Mahkemesinin 24.02.2015 gün ve 2014/304 esas, 2015/32 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve taktirine göre sair temyiz itirazlarının reddine, ancak;
+CGK.nun 03.04.2018 tarih ve 2017/853 esas, 2018/135 karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 esas, 2016/42 karar saylı ilamı da gözetildiğinde; bozmadan önce verilen ve yalnızca sanık müdafii tarafından temyiz edilen .... . Ağır Ceza Mahkemesinin 01.02.2006 tarihli kararı ile hükmedilen hapis cezasının ertelendiği ve aleyhe temyiz olmaması nedeniyle CMUK.nun 326/son madde ve fıkrası uyarınca sanık lehine kazanılmış hak oluşturduğu görülmekle, son hükümde verilen hapis cezasının ertelenmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı ise de, yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK'nın 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hükümde sanık hakkında cezanın belirlendiği bölümden sonra gelmek üzere "1412 sayılı CMUK.nun 326/son maddesi uyarınca hükmedilen hapis cezasının, 647 sayılı Yasanın 6. maddesi uyarınca ertelenmesine," ibaresinin eklenmesi suretiyle sair yönleri usul ve yasaya uygun olan hükmün DÜZELTİLEREK ONANMASINA, 15.04.2019 gününde oybirliğiyle karar verildi.
