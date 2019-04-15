@@ -1,0 +1,8 @@
+7. Ceza Dairesi 2015/13465 E. , 2019/30694 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Kaçakçılık
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+10.08.2008 tarihinde İran'dan Türkiye'ye giriş yapan ...plakalı yolcu otobüsünde ... İlçe Jandarma Komutanlığı'na bağlı Efeler önleme araması noktasında yapılan aramada sanık ...'in de dahil olduğu otobüs yolcularına ait olduğu anlaşılan 39 karton ... marka sigara, toplam 45,5 kg. ağırlığında ... ve ... marka çay, 610 kg şekerleme, 1077 kg toz şeker, 70 kg pirinç, 420 kg küp şeker, 1820 kg süzme bal, 75 kg petek bal, 45 kg peynir ele geçirildiği, sanıkların ele geçen malzemeleri kendi nam ve hesaplarına aldıklarını belirttikleri olayda, sanığın üzerine atılı eylemin bireysel kaçakçılık suçunu oluşturduğu, zamanaşımını kesen son işlem tarihi olan sanık hakkında mahkumiyet kararı verilen 10/08/2008 tarihinden temyiz inceleme tarihine kadar 5237 sayılı TCK'nun 66/1-e, TCK'nun 67/2-a maddelerine göre öngörülen asli zamanaşımı süresi olan 8 yıl tamamlanmış olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5237 sayılı TCK'nun 66/1-e ve TCK'nun 67/2-a ve 5721 sayılı CMUK'nun 223/8. maddeleri uyarınca sanık ... hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, sanıktan ele geçen dava konu kaçak eşyanın 5607 sayılı Yasanının 13/1. maddesi delaleti ile 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine, 15.04.2019 tarihinde oy birliğiyle karar verildi.
