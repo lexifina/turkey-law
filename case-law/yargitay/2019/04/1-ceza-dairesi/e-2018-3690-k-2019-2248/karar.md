@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2018/3690 E. , 2019/2248 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme, 6136 sayılı Kanuna muhalefet
+HÜKÜM : 1-Sanığın maktule yönelik olası kasıtla öldürme suçundan TCK'nin 81/1, 21/2, 62, 53. maddeleri uyarınca 16 yıl 8 ay hapis cezasına ilişkin İstanbul 16. Ağır Ceza Mahkemesinin 13/04/2017 tarih, 2016/150 esas ve 2017/53 karar sayılı hükmüne karşı istinaf başvurusunun esastan reddine,
+2-Sanığın 6136 sayılı Kanunun 13/1. maddesine muhalefet suçundan 10 ay hapis ve 500 TL adli para cezasına ilişkin İstanbul 16. Ağır Ceza Mahkemesinin 13/04/2017 tarihli, 2016/150 esas ve 2017/53 karar sayılı hükmüne karşı, istinaf başvurusunun esastan reddine.
+
+TÜRK MİLLETİ ADINA
+Sanık ...’un, maktul ...’a karşı olası kastla öldürme suçundan TCK’nin 81, 21/2 ve 62. maddeleri uyarınca 16 yıl 8 ay hapis cezası ile cezalandırılmasına dair İstanbul 16. Ağır Ceza Mahkemesince kurulan mahkumiyet hükmüne yönelik olarak sanık müdafii ile katılan vekili tarafından istinaf başvurusunda bulunulması üzerine, istinaf talebinin esastan reddine dair İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesinin 07.07.2017 gün ve 2017/631 esas, 2017/608 sayılı kararında isabetsizlik görülmemiş olduğundan; sanık ve müdafiinin, mahkumiyete yeterli delil bulunmadığına, bilinçli taksirden hüküm kurulması gerektiğine; katılan vekilinin, eksik inceleme yapıldığına, sanığın kasten öldürme suçundan cezalandırılması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının, tebliğnamedeki düşünceye uygun olarak, 5271 sayılı CMK'nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın İstanbul 16. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise İstanbul Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15/04/2019 gününde oy birliği ile karar verildi.
