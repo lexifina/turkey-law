@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2016/3407 E. , 2019/3862 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Beraat
+
+1-Sanık hakkında defter ve belge ibraz etmeme suçundan verilen beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Defter ve belgeleri ibraz etmeme suçunda suç tarihi, sanığa ibraz için verilen 15 günlük sürenin bitimini izleyen tarih olduğu cihetle; gerekçeli karar başlığında 2010 şeklinde yanlış yazılan suç tarihinin 23.10.2010 olarak, mahallinde düzeltilmesi mümkün görülmüştür.
+Yapılan yargılama sonucunda, sanığın yüklenen suçu işlemediği sabit olduğundan CMK'nin 223/2-b madde ve bendi uyarınca beraati gerektiği mahkemece dosya içeriğine uygun şekilde gerekçeleri gösterilerek kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün istem gibi ONANMASINA,
+2-Sanık hakkında 2005 takvim yılında sahte fatura kullanma suçundan verilen beraat hükmüne yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Sahte fatura kullanma suçunda suç tarihi, sahte faturalar hangi vergi türünde kullanılmışsa bu vergiye göre sunulması gereken son beyanname tarihi olacağından, kullanılan son fatura 31.12.2005 tarihli olup, suça konu faturaların KDV indiriminde kullanılmış olması nedeniyle suç tarihi “21.01.2006” olacağından, gerekçeli karar başlığında "2010" olarak yanlış yazılan suç tarihinin, mahallinde düzeltilmesi mümkün görülmüştür.
+5237 sayılı Türk Ceza Kanunu'nun 7 ve ...... sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanun'un 9. maddeleri hükmü karşısında; sanığa yüklenen "2005 takvim yılında sahte fatura kullanma" suçunun yasada gerektirdiği cezasının üst sınırı itibariyle tabi olduğu, suç tarihinde yürürlükte bulunan 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün, ...... sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken ...... sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen zaman aşımı nedeniyle ...... sayılı TCK’nin 66/1-e, 67/4 ve 5271 sayılı CMK’nin 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 15.04.2019 tarihinde oy birliği ile karar verildi.
