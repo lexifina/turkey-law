@@ -1,0 +1,10 @@
+17. Ceza Dairesi 2019/5562 E. , 2019/5486 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık suçundan verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Hükmün açıklanmasına esas olan İstanbul Anadolu 54. Asliye Ceza Mahkemesinin 2014/477 Esas, 2014/439 Karar sayılı ilama esas suçun TCK’nun 191. maddesinde düzenlenen kullanmak için uyuşturucu ve uyarıcı madde kabul etmek veya bulundurmak olduğu, her ne kadar tebliğnamede, 28.06.2014 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 6545 sayılı Kanun'un 68. maddesi ile değiştirilen TCK'nun 191. maddesinin olaya tatbik kabiliyeti bulunup bulunmadığının araştırılıp sonucuna göre karar verilmesi nedeni ile bozma kararı verilmesi istenmişse de; İstanbul Anadolu 54. Asliye Ceza Mahkemesinin 2014/477 Esas ve 2014/439 Karar sayılı ilamın karar tarihinin 10.12.2014 olması ve hükmün gerekçe kısmında bu düzenlemenin tartışılmış olması sebebiyle tebliğnamedeki bozma düşüncesi benimsenmemiştir.
+Anayasa'nın 141 ve 5271 sayılı CMK'nun 34, 230 ve 289. maddeleri uyarınca mahkeme kararlarının denetimine imkan verecek şekilde açık ve gerekçeli olması, gerekçe bölümünde mevcut delillerin tartışılması, değerlendirilmesi, reddedilen veya kanıtlama yönünden üstün tutulan delillerin neler olduğu ve nedenlerinin gösterilmesi, delillerle sonuç arasında bağ kurulması, bir başka deyişle eldeki delillerle neden bu sonuca varıldığının anlatılması gerektiği, tüm bunların ışığında ulaşılan kanaat, sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddesi ve CMK’nun 230. maddesinde belirtilen diğer unsurların bulunması gerektiği gözetilmeden 19.07.2010 tarihli hükmün açıklanmasının geriye bırakılmasına dair karara atıfta bulunularak gerekçesiz yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenle tebliğnameye kısmen uygun olarak BOZULMASINA, 15.04.2019 tarihinde oy birliğiyle karar verildi.
