@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2019/679 E. , 2019/2449 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+Kahramanmaraş 5. Ağır Ceza Mahkemesinin 2018/157 Esas, 2018/73 Karar sayılı ilamı ile yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 28.11.2018 gün, 2018/3850 Esas, 2018/2364 Karar sayılı "Esastan red" kararına karşı, sanık savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nın 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf isteminin esastan reddine dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesinin 2018/3850 Esas, 2018/2364 Karar sayılı esastan red hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 Sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Kahramanmaraş 5. Ağır Ceza Mahkemesine; kararın bir örneğinin Gaziantep Bölge Adliye Mahkemesi 6. Ceza Dairesine gönderilmesine, 15.04.2019 tarihinde oy birliğiyle karar verildi.
