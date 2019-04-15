@@ -1,0 +1,10 @@
+19. Hukuk Dairesi 2018/1336 E. , 2019/2520 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerle davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyizi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, taraflar arasındaki cari hesap ilişkisi nedeniyle davacının davalıdan alacaklı olduğu, alacağın tahsili için başlatılan icra takibine davalının itirazının haksız olduğunu ileri sürerek itirazın iptaline ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalı vekili, taraflar arasında ticari ilişki bulunduğunu ancak davacıya borcunun olmadığını, davacının hatalı işlemleri sebebi ile terkin edemediği ÖTV bedelini davalıdan tahsil etmeye çalıştığını, mevzuata göre davalı şirketin vergiden muaf olduğunu ve buna istinaden tarafların anlaşarak davalı şirketin KDV ve ÖTV’den sorumlu tutulmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
+Mahkemece, yapılan yargılama ve benimsenen bilirkişi raporuna göre, dava konusu alacağın ÖTV kanunu uyarınca terkin edilmeyen vergiye dayalı olduğu, davacının Dahilde İşleme İzin Belgesinde (DİİB) belirtilen yağları üretip davalıya teslim etmeyi kabul etmesine rağmen, DİİB’de gösterilen trafo yağı yerine faturalara farklı numaralı yağların satışının yapıldığının yazıldığı, faturaların içeriğine DİİB’de belirtilen yağ numaralarının yazılmamış olması nedeniyle ÖTV kapsamında tecil-terkin işleminin gerçekleştirilemediği, terkin işleminin yaptırılmamasında davalının kusurunun bulunmadığı, ÖTV iadesinden yararlanamamanın davacının kendi kusurundan kaynaklandığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
+Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz eden davacıdan alınmasına, 15/04/2019 gününde oybirliğiyle karar verildi.
