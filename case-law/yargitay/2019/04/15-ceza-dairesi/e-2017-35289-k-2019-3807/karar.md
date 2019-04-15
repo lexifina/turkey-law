@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/35289 E. , 2019/3807 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Beraat
+
+Dolandırıcılık suçundan sanığın beraatına ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü.
+Sanık ...'ın, Nevşehir ili Özel Kapadokya hastanesine giderek sosyal güvencesi bulunmayan 1991 doğumlu temyiz dışı ...ı, 12 yaşındaki kızı ... olarak tanıtıp, durumunun acil olması nedeniyle bir anda evden çıktıklarını söyleyerek nüfus cüzdanlarını yanlarına almayı unuttuklarını belirtip, kızı ...'ın bilgilerini vermek suretiyle kayıt yaptırarak hastaneye yatışını sağladığı, ...ın yapılan muayenesinde hamile olduğunun ve yaşının küçük olduğunun tespit edilmesi neticesinde, hastane yetkilileri tarafından 12 yaşındaki kız çocuğunun gebe kaldığının ihbar edilmesiyle başlatılan soruşturmada durumun anlaşıldığının iddia edildiği olayda; hastane görevlilerinin 18 yaşını bitirmiş ve yetişkin görünümlü olan ...ın, 12 yaşındaki ... olmadığını basit bir denetimle tespit edebilme imkânına sahip olmalarına ve durumdan şüphelendiklerini belirtmelerine rağmen ...ın nüfus cüzdanını istemeyerek veya herhangi bir araştırma yoluna gitmeyerek sanık ...’ın vermiş olduğu kimlik numarası doğrultusunda işlem yapmaları karşısında, denetim yükümlülüğü bulunan görevli memurların hataları ve ihmalleri sonucunda ...ın tedavi olması hususları birlikte değerlendirildiğinde, mahkemece unsurları oluşmayan dolandırıcılık suçundan verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 15.04.2019 tarihinde oybirliğiyle karar verildi.
