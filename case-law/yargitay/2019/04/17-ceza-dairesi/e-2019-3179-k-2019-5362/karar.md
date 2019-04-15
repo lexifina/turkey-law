@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2019/3179 E. , 2019/5362 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında suç eşyasının satın alınması veya kabul edilmesi suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+1-Anayasa'nın 141 ve 5271 sayılı CMK'nun 34, 230 ve 289. maddeleri uyarınca mahkeme kararlarının denetimine imkan verecek şekilde açık ve gerekçeli olması, gerekçe bölümünde mevcut delillerin tartışılması, değerlendirilmesi, reddedilen veya kanıtlama yönünden üstün tutulan delillerin neler olduğu ve nedenlerinin gösterilmesi, delillerle sonuç arasında bağ kurulması, bir başka deyişle eldeki delillerle neden bu sonuca varıldığının anlatılması gerektiği, tüm bunların ışığında ulaşılan kanaat, sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddesi ve CMK’nun 230. maddesinde belirtilen diğer unsurların bulunması gerektiği gözetilmeden, önceki hükmün açıklanmasının geri bırakılması kararına atıfta bulunularak, yazılı şekilde gerekçesiz karar verilmesi,
+Kabule göre de;
+2-5271 sayılı CMK'nun 231/5. madde ve fıkrasının son cümlesinde, hükmün açıklanmasının geri bırakılmasının, kurulan hükümlerin sanık hakkında bir hukukî sonuç doğurmayacağını ifade ettiği, 7. fıkrasında açıklanması geri bırakılan hükümlerde, mahkûm olunan hapis cezasının ertelenemeyeceği ve kısa süreli olması halinde seçenek yaptırımlara çevrilemeyeceği, 11. fıkrasında da denetim süresi içinde kasten yeni bir suç işlemesi halinde hükümlerin açıklanması gerektiği şeklindeki yasal düzenlemelere göre, hükümlerin açıklanmasının geri bırakılmasına karar verildikten sonra denetim süresi içinde sanığın kasıtlı bir suç işlemesi halinde dosyanın yeniden ele alınarak, hukuki durumunun tayin ve takdiri gereken durumlarda duruşma açılması gerektiği gözetilmeden, dosya üzerinden yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz nedeni bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 15/04/2019 tarihinde oy birliğiyle karar verildi.
