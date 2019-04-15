@@ -1,0 +1,16 @@
+14. Hukuk Dairesi 2016/9007 E. , 2019/3359 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 20.05.2015 gününde verilen dilekçe ile mirası reddin İcra İflas Kanununun 277 ve devamı maddeleri uyarınca iptali talebi üzerine yapılan duruşma sonunda; davanın reddine dair verilen 15.12.2015 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Davacı vekili, davacının, davalı ...’nin alacaklısı olduğunu, ... . İcra Müdürlüğünün 2015/676 Esas sayılı dosyasında icra takibi yaptıklarını ve takibin kesinleştiğini, davalının murisi olan babasından intikal eden bir kısım taşınmazlarına haciz konulduğunu, ancak davalının babası ... mirasını ... 5. Sulh Hukuk Mahkemesinin 2014/239 Esas, 2014/278 Karar sayılı dosyada reddettiğini, davalının murisinin terekesinin borca batık olmadığını, davalının alacaklılarını zarara uğratmak kastıyla mirasın reddettiğini, söz konusu tasarrufunun İcra İflas Kanununun 277 ve devamı maddelerinde düzenlenen iptale konu olabilecek tasarruflardan olduğundan bahisle davalının mirasın reddine ilişkin tasarrufunun iptalini, davacıya cebri icra ve satış yetkisi verilmesine karar verilmesini talep etmiştir.
+Davalı vekili, hak düşürücü sürenin geçtiği, davalının murisin sağlığından miras payı aldığı gerekçesiyle mirası reddettiğinden bahisle davanın reddini istemiştir.
+Mahkemece, davanın hukuki niteliği bakımından TMK'nin 617. maddesine dayalı mirası reddin iptali isteği olduğu, iptali istenen ... 5. Sulh Hukuk Mahkemesinin 2014/239 E. sayılı dosyada davalının 28.03.2014 mirasın reddi talebinde bulunduğu, mirasın reddinin iptali davasının ise 20.05.2015 tarihinde açıldığı ve 6 aylık hak düşürücü sürenin geçtiği gerekçesiyle davanın reddine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+Mirasın reddinin iptali davasının koşulları; davanın mirasın reddedildiği günden itibaren altı aylık hak düşürücü süre içinde açılması, borçlu mirasçının alacaklıları zararlandırma kastı ile hareket ettiğinin alacaklı tarafından kanıtlanması, borçlunun alacaklıya teminat göstermemesi borçlunun mevcut mallarının borçlarına ödemeye yetmemesi ve borcunu ödemekten imtina etmesidir.
+Somut olaya gelince; davacı vekili, dava dilekçesinde açıkça İcra İflas Kanununun 277 ve devamı maddelerine dayanmış olmakla, davacı vekilinin talebi doğrultusunda bir araştırma yapılıp sonucuna göre karar verilmesi gerekirken davanın TMK 617. maddesine göre mirasın reddinin iptali davası olarak nitelendirilerek karar verilmesi doğru değildir.
+Mahkemece belirtilen husus üzerinde durulmadan yazılı şekilde karar verilmesi doğru görülmemiş, bu nedenlerle hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.04.2019 tarihinde oy çokluğuyla karar verildi.
+KARŞI OY
+Yapılan yargılamaya, toplanan delillere ve dosya içeriğine göre, mahkeme kararı ve dayandığı gerekçeler usul ve yasaya uygun bulunduğundan yerinde olmayan temyiz itirazlarının reddiyle hükmün onanması görüşünde olduğumuzdan sayın çoğunluğun bozma yönündeki görüşüne katılmıyoruz.
