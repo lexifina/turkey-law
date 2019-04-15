@@ -1,0 +1,10 @@
+13. Ceza Dairesi 2019/1384 E. , 2019/6442 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Sanık hakkında Batman 2. Asliye Ceza Mahkemesinin hırsızlık, konut dokunulmazlığını ihlal, mala zarar verme ve kasten yaralama suçlarına ilişkin olarak yapılan yargılama sonucunda hırsızlık, konut dokunulmazlığını ihlal ve kasten yaralama suçlarından hükmün açıklanmasının geri bırakılması kararları verildiği ve bu kararın 02.01.2012 tarihinde kesinleştiği, sanığın denetim süresi içinde yeniden kasıtlı bir suç işlemesi nedeniyle hükmün Batman 2.Asliye Ceza Mahkemesinin 23/01/2015 tarih ve 2015/23 esas ve 2015/54 karar sayılı karar ile açıklandığı, kararın sanık tarafından temyiz edilmesi üzerine, Dairemizin 18.03.2019 tarihli 2018/10562 Esas, 2019/4058 Karar sayılı ilamı ile hükümlerin reddine ve onanmasına karar verildiği, ancak başka mahkemelerden gelen ihbarlar üzerine mahkemece daha önce açıklanmış hükümlerin tekrar farklı bir esasa kaydı (2015/422 esas ve 2015/477 karar sayılı karar) yapılarak 13/11/2015 tarihinde mükerrer şekilde hükümlerin açıklanmasına karar verildiği belirlenerek yapılan incelemede;
+Batman 2.Asliye Ceza Mahkemenin 23/01/2015 tarih ve 2015/23 esas ve 2015/54 karar sayılı kararı ile hükmün açıklanmasına karar verildiği ve bu karar Yargıtay incelemesinden geçerek kesinleştiğinden mahkemenin sonraki kararının aynı dosyaya ilişkin mükerrer verilmiş bir karar olduğu ve bu haliyle kurulan bu ikinci hüküm, hukuki değer ve geçerlilikten yoksun yok hükmünde bir karar olması nedeniyle, 5271 sayılı CMK’nın 223/7. maddesi gereğince reddine karar verilmesi gerektiği gözetilmeyerek, yargılamaya devamla yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’ın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, 15.04.2019 tarihinde oybirliği ile karar verildi.
