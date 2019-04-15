@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2016/18572 E. , 2019/3437 K.
+
+"İçtihat Metni"KARAR
+
+... adına Av. ... ile 1-Sosyal Güvenlik Kurumu Başkanlığı adına Av. ... 2-Erdoğan Madencilik adına Av ... 3-..., 4-..., 5-... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesi'nden verilen 10.12.2015 günlü ve 2005/229 E. - 2015/640 K. sayılı hükmün, davalılardan Kurum ve ... avukatları tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü;
+Eldeki dosyada aleyhine hüküm kurulan davalılar ..., ... ve ...’a gerekçeli kararın tebliğ edildiğine dair tebligat parçası dosya arasında bulunmamaktadır. Bu sebeple belirtilen davalılara gerekçeli karar tebliğ edilmiş ise tebligat parçasının bulunup dosya arasına konulması, tebliğ edilmemiş ise Mahkemece, gecikmeye ve yeni bir geri çevirmeye mahal verilmeksizin, gıyabi hükmün davalı ..., ... ve ...’'a usulüne uygun tebliğ yapılarak takiben, temyiz süresi geçtikten ve 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla gerektiğinde Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 15/04/2019 gününde oybirliğiyle karar verildi.
