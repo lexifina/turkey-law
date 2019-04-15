@@ -1,0 +1,5 @@
+5. Ceza Dairesi 2019/2968 E. , 2019/4311 K.
+
+"İçtihat Metni"Kasten yaralama ve 6136 sayılı Kanuna muhalefet suçlarından sanık ... hakkında açıklanması geri bırakılan hükümlere ilişkin yapılan yargılama sırasında; ... Bölge Adliye Mahkemesi 1. Ceza Dairesiyle ... 6. Ağır Ceza Mahkemesi arasında oluşan olumsuz görev uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+... Bölge Adliye Mahkemesi 1. Ceza Dairesinin 18/02/2019 tarihli kararının görevsizlik niteliğinde olduğu kabul edilerek yapılan incelemede;
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... Bölge Adliye Mahkemesi 1. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen ... 6. Ağır Ceza Mahkemesinin 04/03/2019 gün ve 2019/294 Değişik İş sayılı GÖREVSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 15/04/2019 tarihinde oy birliğiyle karar verildi.
