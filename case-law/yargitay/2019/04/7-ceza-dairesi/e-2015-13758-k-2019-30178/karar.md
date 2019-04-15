@@ -1,0 +1,11 @@
+7. Ceza Dairesi 2015/13758 E. , 2019/30178 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Suç tarihi ve ele geçen eşyanın niteliğine göre, sanığın eyleminin 4733 sayılı Yasanın 8/4. maddesi kapsamında kaldığı gözetilerek yapılan incelemede;
+Temyiz incelemesine konu bu dosyaya ilişkin suç tarihinin 28.04.2010, iddianame düzenleme tarihinin ise 04.05.2010 olduğu, sanık hakkında Dairemizin 11.03.2014 tarihli ve 2013/8013 Esas, 2014/3978 Karar sayılı ilamı ile düzeltilerek onama kararı verilerek kesinleşen Van 1. Asliye Ceza Mahkemesi’nin 2010/414 Esas - 2010/557 Karar sayılı dosyasında suç tarihinin 22.04.2010, iddianame düzenleme tarihinin ise 25.05.2010 olduğu anlaşılmakla;
+Sanığın anılan dosyadaki eylemi ile temyiz incelemesine konu dava dosyasındaki eyleminin benzer suç vasfına yönelik olduğu gözetilerek Yargıtay Ceza Genel Kurulu'nun 08/04/2014 tarihli ve 2013/7-591 Esas 2014/171 Karar sayılı kararında ayrıntıları belirtildiği şekilde, suçun işleniş biçimi, suçun işlenmesindeki özellikler, fiillerin işlendikleri yer ve işlenme zamanı, fiiller arasında geçen süre, korunan değer ve yarar, hareketin yöneldiği maddi konunun niteliği, olayların oluş ve gelişimi ile dış dünyaya yansıyan diğer tüm özelliklerin birlikte değerlendirilmesiyle, sanığın eylemlerinin 5237 sayılı TCK'nun 43. maddesi kapsamında zincirleme biçimde kaçakçılık suçunu oluşturup oluşturmadığının takdir ve değerlendirilmesi bakımından kesinleşen dosyanın getirtilip incelenerek ilgili belgelerin örneklerinin dosya arasına konulması, eylemin TCK'nun 43. maddesi kapsamında değerlendirilmesi halinde kesinleşen cezanın mahsubunun düşünülmesi ve sonucuna göre sanığın hukuki durumunun değerlendirilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca sair yönleri incelenmeksizin BOZULMASINA, 15.04.2019 tarihinde oy birliği ile karar verildi.
