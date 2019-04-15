@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/3068 E. , 2019/4263 K.
+
+"İçtihat Metni"İhmal suretiyle görevi kötüye kullanma suçundan sanıklar ..., ... ve ... haklarında ... 23. Ağır Ceza Mahkemesinin 18/03/2019 gün ve 2018/150 Esas, 2019/65 sayılı Kararıyla verilen son soruşturmanın açılmasına ilişkin dava dosyası Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine göre; dava dosyasının Yargıtay C.Başsavcılığının 5-2019/32120 sayılı tebliğnamesi ile Yargı Yeri Belirleme dosyası olarak gönderildiği ve bu nedenle Dairemizin temyiz Esas sırasına kaydının yapıldığı anlaşılmış olup; ilk derece sıfatıyla yargılamasının yapılması gerektiğinden, dava dosyasının gerekli işlemlerin yapılması için Yargıtay Üst Düzey Memur Suçları Soruşturma Bürosuna gönderilmek üzere Yargıtay C.Başsavcılığına TEVDİNE, 15/04/2019 tarihinde oy birliğiyle karar verildi.
