@@ -1,0 +1,11 @@
+8. Ceza Dairesi 2017/13052 E. , 2019/5352 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Nitelikli mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Gereği görüşülüp düşünüldü:
+5237 sayılı TCK.nun 50/1...b maddesine göre; kısa süreli hapis cezasının, mağdurun veya kamunun uğradığı zararın aynen iade, suçtan önceki hâle getirme veya tazmin suretiyle, tamamen giderilmesi tedbirine çevrilebileceğinin hüküm altına alındığı, aynı yasanın, mal varlığına yönelik bazı suçlarda etkin pişmanlığı düzenleyen 168. maddesinde, failin, azmettirenin veya yardım edenin etkin pişmanlık göstererek mağdurun uğradığı zararı aynen geri verme ya da tazmin suretiyle tamamen gidermesi halinde mağdurun rızası aranmaksızın, kısmî geri verme veya tazmin halinde ise mağdurun ... göstermesi koşuluyla ve etkin pişmanlığın gerçekleştiği yargılama aşamasında dikkate alınarak ceza indirimi öngörüldüğü, öte yandan aynen geri verme veya tazmin tedbiri aynı Kanunun 50/1. maddesinde hapis cezasına seçenek yaptırımlar arasında gösterilmiş ise de, yasal bir indirim nedeninin, bundan yararlanmama iradesini ortaya koyan failin cezasını etkisiz kılacak biçimde aynen tazmin tedbirine dönüştürülmesinin mümkün olmadığı, böyle bir uygulamanın mağdurun zararını soruşturma veya kovuşturma aşamalarında gidermeyen faillere yeni bir olanak tanıma olacakken, soruşturma veya kovuşturma aşamalarında zararı ödeyen sanık aleyhine ve adalete aykırı bir sonuç doğuracağı, maddenin düzenleniş amacının da bu şekilde yorumlanamayacağı gözetilmeyerek, etkin pişmanlık hükümlerinden yararlanmayan sanık hakkında dikili ağaç, fidan veya bağ çubuğuna zarar verme suçundan verilen hapis cezasının 5237 sayılı TCK.nun 50/1...b maddesi uyarınca katılanın uğradığı zararın giderilmesi tedbirine dönüştürülmesi, aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun,
+
+yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin suçun unsurlarının oluşmadığına, eksik araştırma ile karar verildiğine, lehe hükümler uygulanmadığına yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 15.04.2019 gününde oybirliğiyle karar verildi.
