@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2016/11177 E. , 2019/4758 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili ile davalı ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacılar vekili, 07.05.2012 tarihinde, davalıların sürücüsü, işleteni ve zorunlu mali mesuliyet sigortacısı olduğu aracın (vidanjörün) müvekkillerinin karşıdan karşıya geçmeye çalışan murisine çarparak ölümüne neden olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla davacı eş ... için 5.000,00 TL ve kız çocuk Esma için 500,00 TL maddi tazminatın tüm davalılardan ve davacı eş ... ve kız çocuk ... için 20.000,00'er TL, diğer davacıların her biri için 10.000,00'er TL manevi tazminatın davalı sürücü ve işletenden kaza tarihinden itibaren işleyecek avans faizi ile birlikte müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
+Davalılar, davanın reddini savunmuştur.
+
+Mahkemece, iddia, savunma ve toplanan kanıtlara göre; davacı eş...ve kız çocuk...'nın tazminat davalarının reddine, manevi tazminat davalarının kısmen kabulü ile davacı eş .... için 5.000,00 TL ve diğer davacıların her biri için 2.500,00'er TL'nin kaza tarihinden işleyecek yasal faizi ile birlikte davalılar ... ve ...'ndan müştereken ve müteselsilen tahsiline karar verilmiş; hüküm, davacılar vekili ile davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde ve özellikle, yargılama sırasında alınan Adli Tıp Kurumu raporundaki kusur dağılımının oluşa uygun olması sebebiyle benimsenmesinde ve uzman bilirkişice düzenlenen maddi tazminata ilişkin raporun hükme esas alınmasında, manevi tazminatın takdirinde B.K.nun 47.maddesindeki özel haller dikkate alınarak hak ve nasafet kuralları çerçevesinde karar verilmesinde bir usulsüzlük bulunmamasına göre davacılar vekilinin ve davalı ... vekilinin tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA, aşağıda dökümü yazılı 15,20 TL kalan onama harcının temyiz eden davacıdan alınmasına, aşağıda dökümü yazılı 1.151,97 TL kalan onama harcının temyiz eden davalı ...'ndan alınmasına 15/04/2019 gününde oybirliğiyle karar verildi.
