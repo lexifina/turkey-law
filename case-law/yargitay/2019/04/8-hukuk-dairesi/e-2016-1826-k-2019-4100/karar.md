@@ -1,0 +1,11 @@
+8. Hukuk Dairesi 2016/1826 E. , 2019/4100 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Tapu İptali Ve Tescil
+
+... A R A R
+Davacı vekili tarafından açılan, haricen satış nedenine dayalı tapu iptal tescil davasında daha önce dosyadaki eksiklik nedeniyle dava konusu 9196 ada 7 numaralı parselin öncesi olan 949 ada 4 numaralı parselin ilk tesisinden itibaren tüm tedavülleriyle birlikte gönderilmesi istenmiş olup, gönderilen kayıtların eksik olduğu anlaşılmıştır.
+Tapu kaydının incelenmesinde; davalıların murisi olan ve davacının kendisinden satın aldığını iddia ettiği ... oğlu ...’in isminin bulunmadığı, ancak dosya içinde bulunan ... 3. Sulh Hukuk Mahkemesinin 1991/292 Esas, 1991/404 Karar sayılı dosyadaki tapu kaydında ... oğlu ...’in 3555/14232 payı olduğu görülmektedir. Geri çevirme nedeniyle gönderilen 949 ada 4 numaralı parsele ait tedavüllü tapu kaydında ise ...’in isminin görülmediği gibi kayıtların 16.07.1985’ten itibaren gönderildiği, tapu kaydının ilk oluştuğu tarihten itibaren tüm tedavüllerinin olmadığı, ... oğlu ...’e ait 3555/14232 payın tesciline esas bilgi ve belgenin de bulunmadığı anlaşıldığından;
+1. Dava konusu 9196 ada 7 numaralı parselin öncesi olan 949 ada 4 numaralı parselde ... oğlu ...’e ait 3555/14232 payın oluşumuna ilişkin akit belgesi veya dayanağıyla ilgili tüm bilgi ve belgelerin, söz konusu payın herhangi bir şekilde tedavül görüp görmediği, hususunun ve görmesi halinde ilgili belgelerin,
+2. Dava konusu 9196 ada 7 numaralı parselde ... adına kayıtlı 82/159 payın eski eşi İzzet oğlu ...’den satış yoluyla geldiği görülmekte olup, 949 ada 4 numaralı parselde 02/08/1993 tarih, 7111 yevmiye ile davalı ... adına hükmen tescil edilen 1790/227696 payın oluşumuna ilişkin hüküm dosyası ve ilgili tüm belgelerin,
+3. 949 ada 4 numaralı parselde 10/03/1992 tarih, 1881 yevmiye ile davalı ... adına intikal yoluyla tescil olan 4350/227696 payın oluşumuna ilişkin tüm bilgi ve belgelerin, dosyaya eklendikten sonra yeniden temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın Yerel Mahkemeye GERİ ÇEVRİLMESİNE, eksiklik nedeniyle yargılamanın gereksiz yere uzamasının engellenmesi bakımından bir an önce tamamlanarak ve mahkeme hakimi tarafından bizzat kontrol edilerek yazı gereğinin yerine getirilmesine 15/04/2019 tarihinde oybirliğiyle karar verildi.
