@@ -1,0 +1,13 @@
+8. Ceza Dairesi 2018/11887 E. , 2019/5492 K.
+
+"İçtihat Metni"
+
+6136 sayılı Yasaya aykırılık suçundan sanık ... hakkında 04.12.2012 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1. madde ve fıkrası uyarınca mahkumiyetine dair; ... 4. Asliye Ceza Mahkemesinin 09.10.2018 gün ve 2018/327 esas, 2018/705 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine göre yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Ceza Genel Kurulu'nun 03.04.2018 tarih ve 2017/853 Esas, 2018/135 Karar sayılı ilamı ve 09.02.2016 tarih ve 2014/71 Esas, 2016/42 Karar sayılı ilamı da gözetildiğinde, bozma öncesi verilen ve yalnızca sanık müdafii tarafından temyiz edilen 09.11.2007 tarihli hükümde, sanık hakkında 6136 sayılı Kanunun 13/1, TCK.nun 62. ve TCK 50/1...a maddeleri gereğince 6000,00 TL ve 375,00 TL adli para cezasına çevrildiği gözetilmeden, bozma kararından sonra hakkında hükmün açıklanmasının geri bırakılmasına karar verilen ancak denetim süresi içerisinde kasıtlı suç işlemesi nedeniyle hakkındaki hükmün açıklanmasına karar verilen sanık hakkında 6136 sayılı Kanunun 13/1 ve TCK.nun 62. maddeleri uygulanarak 10 ay hapis ve 375 TL adli para cezasının hükmolunarak 1412 sayılı CMUK.nun 326/son maddesi uyarınca sanık lehine kazanılmış hak kuralının ihlal edilmesi;
+
+Yasaya aykırı ise de yeniden yargılama yapılmasını gerektirmeyen bu hususun, 5320 sayılı yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan, hüküm fıkrasında sonuç cezanın belirlendiği bölümden sonra gelmek üzere "CMUK.nun 326/son maddesi gereğince sanığın kazanılmış hakları gözetilerek, verilen kısa süreli hapis cezasının 5237 sayılı TCK.nın 50/1...a maddesi uyarınca adli para cezasına çevrilmesine, sanığın
+
+ekonomik ve diğer şahsi halleri dikkate alınarak günlüğü TCK 52/2 maddesi gereğince 20 TL' den hesaplanmak sureti ile sanığın 6000 TL adli para cezası ile cezalandırılmasına, neticeten sanığın cezasının 6000 TL ve 375 TL adli para cezası üzerinden infazına" ibarelerinin eklenmesi suretiyle diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16.04.2019 gününde oybirliğiyle karar verildi.
