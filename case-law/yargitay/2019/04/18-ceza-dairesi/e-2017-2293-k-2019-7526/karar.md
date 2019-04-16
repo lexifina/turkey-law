@@ -1,0 +1,29 @@
+18. Ceza Dairesi 2017/2293 E. , 2019/7526 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Görevi yaptırmamak için direnme, hakaret
+HÜKÜMLER : Mahkumiyet
+
+KARAR
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede,
+A- Sanık hakkında ... ve ...’e yönelik yükletilen hakaret eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı,
+Eylemin doğru olarak nitelendirildiği ve Kanunda öngörülen suç tipine uyduğu,
+TCK'nın 62. maddesi uyarınca yapılan indirim sırasındaki hesap hatası nedeniyle sonuç hapis cezası 1 yıl 2 ay 17 gün yerine, 1 yıl 2 ay 7 gün olarak eksik belirlenmiş ise de, aleyhe temyiz olmadığından bozma yapılamayacağı,
+TCK’nın 53/1-b maddesinin, Anayasa Mahkemesi’nin 08/10/2015 tarih ve 2014/140 esas, 2015/85 sayılı kararı ile iptal edilmesinin infaz evresinde resen gözetilebileceği,
+Anlaşıldığından, sanık ...’nun ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye uygun olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA,
+B- Sanık hakkında mağdur ...’a yönelik hakaret ve görevi yaptırmamak için direnme suçlarından kurulan hükümlerin temyizinde ise, başkaca nedenler yerinde görülmemiştir.
+Ancak,
+1- Hakaret fiillerinin cezalandırılmasıyla korunan hukuki değer, kişilerin onur, şeref ve saygınlığı olup, bu suçun oluşabilmesi için, davranışın kişiyi küçük düşürmeye matuf olarak gerçekleşmesi gerekmektedir. Bir hareketin tahkir edici olup olmadığı bazı durumlarda nispi olup, zamana, yere ve duruma göre değişebilmektedir. Bu şekilde kişilere yönelik her türlü ağır eleştiri veya rahatsız edici sözlerin hakaret suçu bağlamında değerlendirilmemesi, sözlerin açıkça, onur, şeref ve saygınlığı rencide edebilecek nitelikte somut bir fiil veya olgu isnadını veya sövme fiilini oluşturması gerekmektedir.
+Olay günü sanığın, mağdura söylediği kabul edilen "sen doktormusun ben gazeteciyim, seni gazetede yayınlayacağım, senin ne olduğun belli değil" şeklindeki sözün, muhatabın onur, şeref ve saygınlığını rencide edici boyutta olmayıp, rahatsız edici, kaba ve nezaket dışı hitap tarzı niteliğinde olduğu, dolayısıyla hakaret suçunun unsurları itibariyle oluşmadığı gözetilmeden, sanık hakkında mahkûmiyet kararı verilmesi,
+2- Dairemizce de benimsenen CGK'nın 16/04/2013 tarih, 2012/6-1307 Esas, 2013/151 sayılı kararında da belirtildiği üzere;
+CMK’nın 170, 225. maddelerindeki düzenlemelere göre, iddianamede açıklanan ve suç oluşturduğu iddia olunan eylemin dışına çıkılması, dolayısıyla davaya konu edilmeyen fiil veya olaydan dolayı yargılama yapılması ve açılmayan davadan hüküm kurulması kanuna açıkça aykırılık oluşturacaktır. Öğretide “davasız yargılama olmaz” ve “yargılamanın sınırlılığı” olarak ifade edilen bu ilke uyarınca hâkim, ancak hakkında dava açılmış bir fiil ve kişi ile ilgili yargılama yapabilecek ve önüne getirilen somut uyuşmazlığı hukuki çözüme kavuşturacaktır.
+Soruşturma aşamasında elde ettiği delillerden ulaştığı sonuca göre iddianameyi hazırlamakla görevli iddia makamı, düzenlenen iddianame ile CMK’nın 225/1. maddesi uyarınca kovuşturma aşamasının sınırlarını belirlemektedir. Bu bakımdan iddianamede, yüklenen suçun unsurlarını oluşturan fiil/fiillerin nelerden ibaret olduğunun hiçbir tereddüte yer bırakmayacak biçimde açıklanması zorunludur. Böylelikle sanık; iddianameden üzerine atılı suçun ne olduğunu hiçbir şüpheye yer vermeyecek şekilde anlamalı, buna göre savunmasını yapabilmeli ve delillerini sunabilmelidir."
+Buna açıklamalar ışığında, iddianamede sanık hakkında sadece hakaret suçundan dava açıldığı belirtilmesine rağmen, somut olayın anlatımı kapsamında geçen ifadeler nedeniyle sanığın eyleminin ayrıca görevi yaptırmamak için direnme suçunu da oluşturduğu değerlendirilerek sanık hakkında mahkûmiyet hükmü kurulmuş ise de, yargılamaya konu edilen ve hüküm kurulan görevi yaptırmamak için direnme suçundan usulüne uygun olarak açılmış bir ceza davası olmadığından, öncelikle Mahkemesince Cumhuriyet Başsavcılığına suç duyurusunda bulunulması ve sonucuna göre sanığın hukuki durumunun yeniden belirlenmesi gözetilmeden, davaya konu edilmeyen eylemden dolayı mahkumiyete hükmedilmesi,
+3-Kabule göre de;
+a- TCK'nın 265. maddesinde "görevi yaptırmamak için direnme" başlığıyla "seçenekli hareketli" ve "amaçlı bir fiil" olarak düzenlenen ve görevin yapılmasını önleme maksadıyla kamu görevlisine karşı gelinmesi eylemleri cezalandırılan suç tipinde; hareketin "cebir veya tehdit" şeklindeki icrai davranışlarla işlenebileceğinin öngörüldüğü ve belirtilen tipik hareketleri içermeyen pasif direnme fiillerinin bu suçu oluşturmayacağı göz önüne alınmalıdır;
+Somut olayda, sanığın doktora karşı, görevin yapılmaması için gerçekleştirdiği cebir veya tehdit eylemlerinin nelerden ibaret olduğu CMK'nın 230/1-c maddesi gereğince tartışılıp değerlendirilmeden yetersiz gerekçeyle mahkûmiyetine karar verilmesi,
+b) TCK'nın 53/1-b maddesinin Anayasa Mahkemesi'nin, 08/10/2015 tarih ve 2014/140 esas, 2015/85 sayılı kararıyla, iptal edilmiş olması nedeniyle, uygulanma olanağının ortadan kalkmış olması,
+Bozmayı gerektirmiş ve sanık ...’nun temyiz nedenleri yerinde görüldüğünden, tebliğnameye uygun olarak HÜKÜMLERİN BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 16/04/2019 tarihinde oy birliğiyle karar verildi.
