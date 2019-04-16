@@ -1,0 +1,16 @@
+11. Ceza Dairesi 2016/2642 E. , 2019/3947 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura kullanma, defter ve belge gizleme
+HÜKÜM : Sanıklar hakkında sahte fatura kullanmak suçu için; mahkumiyet
+
+A)Sanıklar hakkında 2005 yılında sahte fatura kullanmak suçundan verilen mahkûmiyet hükümlerine yönelik sanıklar müdafinin ve katılan vekilinin temyiz talebinin incelenmesi:
+Suça konu faturaların 2005 takvim yılında kurumlar vergisi beyannamesinde kullanılmasından dolayı, suç tarihinin 16.04.2006 olduğu belirlenerek inceleme yapılmıştır.
+Sanığa yüklenen "2005 takvim yılında sahte fatura kullanma" suçunun cezasının miktarı ve üst sınırına göre, ...... sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, sanıklar müdafinin ve katılan vekilinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, ...... sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken ...... sayılı CMUK’nin 321. maddesi uyarınca hükümlerin BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, kamu davalarının gerçekleşen zamanaşımı nedeniyle, ...... sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE,
+B)Sanık ... hakkında defter ve belge gizleme suçundan verilen beraat hükmüne yönelik katılan vekilinin temyiz talebinin incelenmesi:
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, yüklenen fiilin sanık tarafından işlenmediğinin sabit olduğuna ilişkin vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu verilere dayandırıldığı, kurulan hükümde bir aykırılık bulunmadığı anlaşılmış; katılan vekilinin temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+C)Sanık ... hakkında defter ve belge gizleme suçundan verilen mahkûmiyet hükmüne yönelik katılan vekilinin ve sanık müdafinin temyiz talebinin incelenmesi:
+Yapılan yargılamaya, toplanıp gerekçeli kararda gösterilerek tartışılan delillere, Mahkeme’nin oluşan inanç ve takdirine, incelenen dosya içeriğine göre, sanık müdafiinin ve katılan vekilinin diğer temyiz nedenleri yerinde görülmemiştir, ancak;
+1- Suç tarihinde, engel sabıkası bulunmayan, iyi halli olması nedeniyle hakkında TCK‘nin 62. maddesi hükmü uygulanan sanık hakkında, hükümden önce 08.02.2008 tarihli ...... sayılı Resmi Gazete'de yayımlanarak aynı gün yürürlüğe giren ...... sayılı Kanun’un 562. maddesi ile değişik ...... sayılı CMK'nin 231 ve TCK'nin 7/2. maddeleri gereğince, "hükmün açıklanmasının geri bırakılması" kararı verilip verilmeyeceği hususunun tartışılmaması,
+2- Defter ve belgeleri gizleme suçu yönünden suç tarihi itibariyle ...... sayılı Kanunun 23. maddesi ile değişik 213 sayılı Kanun'un 359/a-2. maddesince öngörülen temel cezanın alt sınırının 18 ay olduğu gözetilmeyerek temel cezanın 1 yıl olarak belirlenmesi suretiyle eksik ceza tayini,
+Yasaya aykırı, sanık müdafinin ve katılan vekilinin temyiz nedenleri yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı, ...... sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken ...... sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 16/04/2019 tarihinde oy birliği ile karar verildi.
