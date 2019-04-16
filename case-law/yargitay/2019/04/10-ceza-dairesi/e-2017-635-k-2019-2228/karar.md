@@ -1,0 +1,27 @@
+10. Ceza Dairesi 2017/635 E. , 2019/2228 K.
+
+"İçtihat Metni"Mahkeme : Ağır Ceza Mahkemesi
+Suç : Uyuşturucu madde ticareti yapma
+Hükümler : 1- ... hakkında beraat
+2- Diğer sanıklar hakkında mahkûmiyet
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+Tebliğnamede sanık ... hakkında verilen hüküm incelemeye tabi tutulmuş ise de, sanık hakkında uyuşturucu madde ticareti suçundan verilen hükmün temyiz talebi bulunmaması nedeniyle 09/09/2014 tarihinde kesinleştirildiği anlaşıldığından, bu sanık hakkındaki hüküm temyiz incelemesi dışında tutulmuştur.
+1- Sanıklar ... ve ... hakkında verilen hükümlerin incelenmesinde:
+24.11.2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarih ve 2014/140 esas, 2015/85 sayılı kararı gözetilerek, sanık hakkında 5237 sayılı TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının 1. cümlesinin uygulanmasının infaz aşamasında dikkate alınması mümkün görülmüştür.
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve
+bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanık ... ve müdafii ile sanık ... müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA,
+2- Sanıklar ..., ..., ..., ..., ... ve ... hakkında verilen hükümlerin incelenmesinde:
+Sanık ... müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, hükmolunan hapis cezasının süresine göre, 5320 sayılı Kanunun 8. maddesinin 1. fıkrası, 1412 sayılı CMUK'nın 318 ve 5271 sayılı CMK'nın 299. maddeleri uyarınca reddine karar verilerek, temyiz incelemesi duruşmasız olarak yapılmıştır.
+Bozmaya uyulduğu, yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipi ile yaptırımların doğru biçimde belirlendiği anlaşıldığından; yerinde görülmeyen temyiz itirazlarının reddine, ancak;
+a) Sanıklar hakkında hükmolunan 5 yıl temel hapis cezasına TCK'nın 62. maddesi uyarınca 1/6 oranında indirim yapılırken 4 yıl 2 ay hapis cezasına hükmedilmesi gerekirken, hesap hatası sonucu 4 yıl 2 ay 15 gün hapis cezasına hükmedilmesi suretiyle fazla ceza tayini,
+b) 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nın 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanıkların durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar ..., ..., ..., ... ve ... ile sanık ... müdafiinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, CMUK’nın 321. maddesi gereğince hükümlerin BOZULMASINA; ancak bu aykırılıkların yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; TCK’nın 62. maddesinin uygulandığı hüküm fıkrasında yer alan "4 yıl 2 ay 15 gün" ibaresinin çıkarılarak yerine "4 yıl 2 ay" ibaresinin yazılması suretiyle, yine TCK'nın 53. maddesinin uygulanması ile ilgili bölümün hüküm fıkrasından çıkarılması ve yerine “Anayasa Mahkemesi'nin 08.10.2015 tarihli iptal kararından sonra oluşan durumuna göre, sanık hakkında, TCK'nın 53. maddesinin 1 ve 2. fıkraları ile 3. fıkrasının birinci cümlesinin uygulanmasına” ibaresinin eklenmesi suretiyle, hükümlerin DÜZELTİLEREK ONANMASINA,
+3- Sanık ... hakkında verilen beraat hükmüne ilişkin vekalet ücreti yönünden yapılan temyiz itirazının incelenmesinde:
+1136 sayılı Kanunun 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanık lehine maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün CMUK’nın 321. maddesi gereğince BOZULMASINA; ancak bu durumun yeniden duruşma yapılmaksızın aynı Kanunun 322. maddesi gereğince düzeltilmesi mümkün bulunduğundan; sanık hakkındaki yargılama giderlerine ilişkin bölümün sonuna "Sanığın kendisini vekil ile temsil ettirdiği anlaşıldığından hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi hükümlerine göre 3000 TL avukatlık ücretinin hazineden alınarak sanığa verilmesine" ibaresinin eklenmesi suretiyle, hükmün DÜZELTİLEREK ONANMASINA,
+4- Sanık ... hakkında verilen hükmün incelenmesinde:
+Hükümden sonra UYAP sistemi üzerinden MERNİS'ten alınarak dosyasına konulan nüfus kayıt örneğinde; sanığın 22/02/2019 tarihinde öldüğünün belirtilmesi karşısında, bu hususun Mahkemece araştırılarak, ölmüş olduğunun tespiti halinde hakkındaki kamu davasının 5237 sayılı TCK’nın 64. maddesinin 1. fıkrası uyarınca düşmesine karar verilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin, CMUK'nın 321. maddesi uyarınca hükmün BOZULMASINA,
+16/04/2019 tarihinde oybirliğiyle karar verildi.
