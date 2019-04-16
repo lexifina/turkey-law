@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2015/1086",
+  "karar_no": "2019/371",
+  "decision_date": "2019-04-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=498554100",
+  "source_id": "498554100",
+  "source_sha256": "1a5c2e74722a3be94d3d86c97d47c85f5f39bf7c03e4fad5a6b2cab14344a076",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:498554100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
