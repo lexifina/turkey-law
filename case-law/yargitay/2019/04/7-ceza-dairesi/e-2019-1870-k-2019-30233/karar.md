@@ -1,0 +1,12 @@
+7. Ceza Dairesi 2019/1870 E. , 2019/30233 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) ... İdaresi vekilinin temyiz istemi yönünden yapılan incelemede;
+Sanığın eyleminin suç tarihi ve ele geçen eşyanın niteliği itibariyle 5752 sayılı Yasa ile değişik 4733 sayılı Yasa kapsamında kaldığı cihetle, suçtan doğrudan zarar görmeyen ... İdaresi'nin kamu davasına katılmasına karar verilmiş olması hükmü temyize hak vermeyeceğinden ... İdaresi vekilinin temyiz isteğinin 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 317. maddesi uyarınca REDDİNE,
+II) ... davaya katılabilecek surette suçtan zarar gördüğünden, CMK'nun 260. maddesi uyarınca hükmü temyize hakkı bulunduğu gözetilerek yapılan incelemede;
+1. Suç tarihi itibariyle suçtan doğrudan zarar gören ...'na (Tarım ve Orman Bakanlığına) 5271 sayılı Ceza Muhakemesi Yasası'nın 234/1-b/1. maddesi uyarınca davadan haberdar edilip duruşma günü bildirilmeden yokluğunda yargılamaya devamla hüküm kurulması,
+2. Sanık ... ve... hakkında içerisinde bulundukları araçta ele geçen 1000 karton sigaraya ilişkin olarak 4733 sayılı Yasaya muhalefet iddiası ile kamu davası açıldığı, yargılama aşamasında ...'a ilişkin evrakın tefrik edilerek 2011/58 esas sayılı ana dava dosyasında bulunan soruşturma evrakının aslı veya onaylı örneği de alınmadan temyize konu dosyanın oluşturularak yapılan yargılama neticesinde yazılı şekilde hüküm tesis edildiği, Uyap kayıtlarında yapılan incelemede...'a ilişkin Eleşkirt Asliye Ceza Mahkemesi'nin 2011/58 Esas, 2013/145 Karar sayılı dava dosyasının ise Dairemizin 27/09/2018 tarih ve 2018/5235 Esas, 2018/9457 Karar sayılı kararı ile bozulduğu anlaşılmakla, delillerin birlikte değerlendirilmesi bakımından, her iki dava dosyasının birleştirilip delillerin birlikte taktir edilerek sanığın hukuki durumunun tayin ve taktiri gerekirken eksik inceleme sonucu yazılı şekilde hüküm kurulması,Yasaya aykırı, suçtan zarar gören ... vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Yasanın 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 16/04/2019 tarihinde oy birliğiyle karar verildi.
