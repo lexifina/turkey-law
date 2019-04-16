@@ -1,0 +1,9 @@
+1. Ceza Dairesi 2019/653 E. , 2019/2268 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Eşini öldürmeye teşebbüs
+HÜKÜM : TCK'nin 82/1-d, 35/2, 62, 53. maddeleri uyarınca 14 yıl 2 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında; mağdur ...’a yönelik nitelikli kasten öldürmeye teşebbüs suçundan yerel mahkemenin 01/04/2015 tarihli, 2014/93 esas, 2015/17 sayılı kararıyla kurulan mahkumiyet hükmüne yönelik yapılan temyiz incelemesinden önce Dairemiz 22/05/2017 tarihli, 2016/3688 esas 2017/1848 karar sayılı tevdii kararıyla, suçtan zarar gören Aile, Çalışma ve Sosyal Hizmetler Bakanlığına gerekçeli kararın tebliğ edildiği, bu tebliğe rağmen Kurum tarafından süresi içinde temyiz yoluna başvurulmadığı, bozma ilamı üzerine kurulan hükmün yeniden Aile, Çalışma ve Sosyal Hizmetler Bakanlığına tebliğ edilmesinin adı geçen Kuruma yeni bir temyiz hakkı vermediğinden Aile, Çalışma ve Sosyal Hizmetler Bakanlığı vekilinin temyiz isteminin CMUK'un 317. maddesi uyarınca REDDİNE karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanık ...’in, mağdur ...’ı nitelikli kasten öldürmeye teşebbüs suçunun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçun niteliği tayin, takdiri indirim nedenlerinin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle değerlendirilip reddedilmiş, bozma üzerine verilen hükümde bir isabetsizlik görülmediğinden; sanık ve müdafiinin vasfa, haksız tahrikin varlığına, alt sınırdan uzaklaşılmanın hatalı olduğuna vesaireye, Cumhuriyet savcısının; haksız tahrik hükümlerinin uygulanması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün tebliğnamedeki düşünceye uygun olarak ONANMASINA, sanık hakkında tayin olunan ceza miktarı ile tutuklu kaldığı süre dikkate alınarak sanık ve müdafiinin tahliye talebinin REDDİNE, 16/04/2019 gününde oy birliği ile karar verildi.
