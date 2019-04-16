@@ -1,0 +1,11 @@
+6. Ceza Dairesi 2016/5289 E. , 2019/2454 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Yağma, hakaret
+HÜKÜM : Beraat
+
+Yerel Mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya görüşüldü:
+Sanık ... hakkında yağma ve hakaret suçlarından kurulan beraat hükmünün incelenmesinde;
+Oluş ve dosya içeriğine göre, haber ajansı çalışanı olan müştekilerin aldıkları duyum üzerine olay yeri olan okula haber yapmak üzere geldikleri, mağdur ...’in okul bahçesi dışında geldikleri aracın yanında kaldığı, mağdur ...’in haber ajansına ait kamera ile kalabalık olan okul bahçesine girdiği, kamerayı gören kalabalığın çekim yaptırmamak için ...’in üzerine yürümesi üzerine korkan ...’in dışarıda bekleyen mağdur ...’i telefonla arayıp kamerayı almasını istediği ve okul bahçesinin korkuluğundan kamerayı İskender’e verdiği, bunun üzerine kalabalığın kamerayı alan İskender’in üzerine yürüdüğü, İskender’in BTM ile giderilir şekilde yaralanarak kameranın elinden alındığı, mağdurların okulun karşısında bulunan muhtarlık ofisine sığındığı, bu sırada ofise gelen sanığın mağdurlara “o....çocukları, şerefsizler, neden buraya geldiniz” diyerek küfür ve hakaret ederek üstlerine yürüdüğü, araya giren şahısların sanığı ofisten çıkarttığı, bir süre sonra olay yerine gelen polisin çevrede yaptığı soruşturma üzerine olaya karışan kişiler arasında olduğu söylenilen sanığın adına ve telefon numarasına ulaştığı, kendisine telefon edilerek karakola çağrılması üzerine karakola gelen sanığın kamerayı okulun yanındaki çay ocağında masa üzerinde bulduğunu ve polise teslim etmek üzere aldığını söyleyerek hasarlı olduğu halde polise teslim ettiği, sanığın mağdurlar tarafından “Kalabalıkla birlikte kendilerine saldıran şahıs” olarak teşhis edildiği olayda, sanık ...’ın üzerine atılı yağma ve hakaret suçlarının sübut
+bulduğu düşünülmeden, delillerin takdirinde yanılgıya düşülerek yerinde ve yeterli olmayan gerekçe ile yazılı şekilde beraatine kararı verilmesi;
+Bozmayı gerektirmiş, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle isteme uygun olarak BOZULMASINA, 16/04/2019 tarihinde oy birliğiyle karar verildi.
