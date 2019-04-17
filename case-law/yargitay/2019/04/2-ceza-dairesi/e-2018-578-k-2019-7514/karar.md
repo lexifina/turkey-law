@@ -1,0 +1,9 @@
+2. Ceza Dairesi 2018/578 E. , 2019/7514 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanığın yokluğunda verilen 08.07.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin kararın, sanığın son bildirdiği adrese tebliğ edilmeden "234 Sok. No...Bayraklı/İzmir" adresine gönderildiği ve iade gelmesi üzerine, aynı adrese bu defa 7201 sayılı Tebligat Kanunu'nun 35. maddesi uyarınca 27.09.2011 tarihinde tebliğ yapıldığı, ancak, Tebligat Kanunu'nun 35/2. maddesine göre tebliğin usulüne uygun olarak yapılabilmesi için, daha önce aynı adrese Kanun'un gösterdiği usullere uygun bir tebligat yapılmış olması ve muhatabın adres kayıt sisteminde yerleşim yeri adresinin de tespit edilememesi gerekmektedir. Aksi halde aynı Kanun'un 35. maddesine göre tebligat yapılması mümkün değildir. Bu nedenle gerekçeli kararın öncelikle sanığın kovuşturma aşamasında bildirdiği adresine (cezaevinde ise cezaevi adresinde bizzat kendisine) buradan iade dönerse MERNİS adresine usulüne uygun olarak tebliğ edilmesi gerektiği gözetilmeden koşulları oluşmadığı halde aynı Kanun'un 35. maddesine göre yapılan tebliğ işleminin geçersiz olduğu, buna dayanarak yapılan hükmün kesinleştirilmesinin de usulüne uygun olmadığı, hükmün açıklanmasının geri bırakılması kararının kesinleşmediği ve denetim süresinin işlemeye başlamadığı gözetilmeden, hukuken geçerliliği bulunmayan 16.12.2014 tarihli karar ile açıklanması koşulları oluşmayan 08.07.2011 tarihli hükmün açıklanmasına dair yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı isteme aykırı olarak BOZULMASINA, 17.04.2019 tarihinde oybirliğiyle karar verildi.
