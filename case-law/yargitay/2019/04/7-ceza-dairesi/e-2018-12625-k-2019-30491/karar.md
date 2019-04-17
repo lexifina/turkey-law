@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2018/12625 E. , 2019/30491 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Beraat, eşyaların ve aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanığın yönetimindeki ... plakalı kamyonetin kaçarken devrilmesi sonucu araçtan 176 kg ceviz, 150 kg şeker, 117.498 adet sigara ele geçirilerek tutanak düzenlendiği, ele geçirilen bu eşyaların yediemin deposuna gönderilmek üzere yola çıkartıldığı sırada kimliği tespit edilemeyen şahıslar tarafından yağmalandığı, eşyaların emanete alınamaması nedeniyle suça konu ceviz, şeker ve sigaralar üzerinde yabancı menşeili olup olmadığı konusunda bilirkişi incelemesi yapılamamış ise de, araç şoförü olan sanık ...'ın 17.12.2012 tarihinde alınan ifadesinde suça konu kaçak sigaraların kendisine ait olmadığını, İran uyruklu bir şahıs tarafından ... isimli bir yere nakledilmek üzere verildiğini beyan ettiği gibi, 17.12.2012 tarihli muhafaza altına alma tutanağına göre ele geçen sigaralardan Prestige ve MM markalarının Türkiye'de yasal satışının bulunmadığı, ayrıca dosya içerisinde bulunan KEMT varakasına göre de ele geçirilen sigaraların kaçak olduğunun kabulü ile miktar itibariyle ticari mahiyette bulunduğu anlaşılmakla, sanığın ele geçirilen kaçak sigaralar yönü ile 4733 sayılı Yasanın 8/4. maddesi uyarınca mahkumiyetine karar verilmesi gerekirken yazılı şekilde beraatine karar verilmesi,
+Yasaya aykırı, ... İdaresi vekilinin ve ... İdaresi vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 17.04.2019 tarihinde oy birliğiyle karar verildi.
