@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2018/8164 E. , 2019/5164 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirme, hakaret, kişilerin huzur ve sükununu bozma
+Hüküm : CMK’nın 223/2-b. maddesi gereğince beraat
+
+Verileri hukuka aykırı olarak verme veya ele geçirme, hakaret ve kişilerin huzur ve sükununu bozma suçlarından sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya incelenen dosya kapsamına göre, katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Dosya kapsamına göre; sanığın, katılana ait cep telefonu numarasını bir şekilde ele geçirerek katılana mesajlar atıp tanışmak istediğini belirterek rahatsız ettiği, katılanın kabul etmemesi üzerine katılana mesaj atıp hakaret ettiği, daha sonra katılanın numarasını dağıtarak katılanın yabancı kişilerce aranmasına neden olduğu iddia edilen olayda; sanığın savunmasında kendi adına kayıtlı bulunan GSM hattını oğlunun kullandığını beyan ettiği, tanık olarak dinlenen sanığın oğlu olan tanık ...’un hattı kullandığını ve iddiaya konu eylemleri kendisinin gerçekleştirdiğini beyan etmesi karşısında, tanık ... hakkında suç duyurusunda bulunulup dava açıldığı takdirde davaların birleştirilmesi, sanık adına kayıtlı ve suçta kullanılan numaranın suç tarihi olan 12.12.2013 tarihinden bir ay önce ve bir ay sonraki iletişim bilgilerinin getirtilip görüşülen kişilerin tespit edilerek hattı kullanan kişinin sanık veya tanık olup olmadığı belirlenip, toplanan delirler bir bütün olarak değerlendirilip, iddia ve savunmanın doğruluk derecesi açıklığa kavuşturulduktan sonra sanığın hukuki durumunun tayin ve takdiri gerekirken eksik inceleme ile yazılı şekilde sanık hakkında beraat hükmü kurulması,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme uygun olarak BOZULMASINA, 17.04.2019 tarihinde oybirliğiyle karar verildi.
