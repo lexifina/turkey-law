@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/8028 E. , 2019/3929 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK’nın 155/2, 62/1, 52/2, 51/3-6-7. maddeleri gereğince mahkumiyet
+
+Sanıklar hakkında hizmet nedeniyle güveni kötüye kullanma suçundan kurulan mahkumiyet hükümleri sanık ... Başer müdafii ve sanık ... (Demir) Babat tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıklar Fatma Başer ile Derya (Demir) Babat'ın katılanın Ankara Bölge Müdürlüğü görevini yaptığı Keçiören Ayvalı Mahallesindeki Kiler Mağazasında kasiyer olarak çalıştıkları, sanıkların görev yaptıkları markette çok miktarda kasa iptallerinin bulunduğunun bildirilmesi ve yapılan inceleme sonucunda sanıkların çalıştıkları kasalarda geriye doğru çok miktarda iptal işleminin tespit edildiği, sanıklarla yapılan görüşmede sanık ... Başer'in 5.000 TL, sanık ... (Demir) Babat'ın 7.000 TL parayı kasa iptal işlemi yaparak kasadan aldıklarını kabul ederek ve senet imzalayarak müşteki markete verdiklerinin iddia edildiği olayda, her ne kadar sanıkların savunmalarında kendilerine yapılan baskı sonucu senet verdiklerini beyan etmişler ise de sanıkların savunmaları,katılan beyanları ve dosya kapsamından; sanıkların atılı suçu işlediklerinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet yönünde kabulünde bir isabetsizlik görülmemiş olup, sonuca etkili olmayacağından tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık ... Başer müdafii ve sanık ... (Demir) Babat'ın atılı suçu işlemediklerine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 17/04/2019 tarihinde oybirliğiyle karar verildi.
