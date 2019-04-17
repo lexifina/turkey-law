@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2019/717 E. , 2019/2382 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı asıllar ... ve ... tarafından, davalı ... aleyhine 18/01/2013 gününde verilen dilekçe ile kasten öldürme nedeniyle manevi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın kabulüne dair verilen 25/02/2016 günlü kararın Yargıtayca incelenmesi davalı vasisi tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda yazılı onama harcının temyiz edene yükletilmesine 17/04/2019 gününde oy birliğiyle karar verildi.
