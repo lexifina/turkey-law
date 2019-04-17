@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2016/4748 E. , 2019/1455 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasında görülen genel kurul kararının iptali davası sonucunda verilen hükmün onanmasına ilişkin Dairemizin 22.12.2015 gün ve 2015/1346 Esas, 2015/8350 Karar sayılı ilamının karar düzeltme yoluyla incelenmesi asıl ve birleşen davada davalı vekilince istenilmekle dosya incelendi, gereği görüşüldü.
+
+- KARAR -
+
+Asıl davada davacı vekili, müvekkilinin, 14.12.2012 tarihinde davalı birliğe üye olduğunu, sermaye taahhüdünü yerine getirmediklerinden bahisle üyeliklerinin iptal edildiğinin bildirildiğini, çıkarma kararının usul ve yasaya aykırı olduğunu ileri sürerek 16.05.2013 tarihli kararın iptalini talep ve dava etmiştir. Birleşen davada ise 08.01.2014 tarihli genel kurul toplantısına müvekkilinin çağrılmadığını, alınan kararların usul ve yasaya aykırı olduğunu ileri sürerek genel kurulda alınan kararların iptalini istemiştir.
+Asıl ve birleşen davada davalı vekili, davaların yönetim kurulu tarafından açılması gerektiği halde tek başına yönetim kurulu başkanının açtığını, davalının sermaye taahhüdünü yerine getirme koşulu ile üyeliğe kabul edildiğini, bu koşulun yerine getirilip sermaye ödemesi yapılmadığı için üyeliğin düştüğünü, davacı kooperatifin kurucularının başka bir kooperatifin daha üyesi olmaları nedeni ile davalı birliğe üye olma koşullarını da taşımadıklarını savunarak asıl ve birleşen davaların reddini istemiştir.
+Mahkemece, davacı yönetim kurulunun, yönetim kurulu üyesi olan ...'ya 08.04.2013 tarihinde yapılan toplantıda kooperatifi mahkemelerde tek başına temsil etmesi için yetki verilmesi nedeniyle davanın usulüne uygun olarak açıldığı, ticaret sicilinden gelen yazılara göre, ... ve ...'in halen davacı kooperatifin üyesi oldukları, bu kişilerin başka kooperatif üyeliklerinin bulunmadığı, çıkarma kararının birlik anasözleşmesinin 14. maddesine uygun olmadığı, davacının birlik üyeliğine kabulüne ilişkin birlik yönetim kurulu kararının genel kurulda iptaline karar verilmesinin doğru olmadığı, ihraç prosedürünün işletilmesi gerektiği gerekçesiyle asıl davanın kabulüne, birleşen davanın ise 9 no.lu karar yönünden kabulüne dair verilen karar dairemizin 22.12.2015 tarihli 2015/1346 Esas, 2015/8350 Karar sayılı ilamıyla onanmıştır.
+Bu kez davalı vekili karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle asıl ve birleşen davada davalı vekilinin karar düzeltme isteminin REDDİNE, 31,70 TL harç ve takdiren 384,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine 17.04.2019 tarihinde oy birliğiyle karar verildi.
