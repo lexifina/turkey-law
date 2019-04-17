@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2019/1445 E. , 2019/8501 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece bozma üzerine verilen hüküm temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1)Katılan hakkında düzenlenen ... Osmangazi Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalınca düzenlenen 05.01.2011 tarihli raporunda "Göğüs sol tarafta 8. interkostal aralıkta tarif edilen kesci delici alet yarasının kişinin yaşamını tehlikeye sokan bir durum olduğu, kişi üzerindeki etkisinin basit bir tıbbi müdahale ile giderilebilecek ölçüde hafif nitelikte olmadığı, sağ ingunial bölgede tarif edilen kesici delici alet yarasının kişinin yaşamını tehlikeye sokan bir durum olmadığı, kişi üzerindeki etkisinin basit bir tıbbi müdahale ile giderilebilecek ölçüde hafif nitelikte olduğu" şeklinde belirtilmesi, katılanda hayati tehlikeye yol açan yaralanmanın bir adet olması, sanıkla katılan arasında önceye dayalı husumet bulunmaması, engel halin olmaması, yara yerleri ve nitelikleri birlikte değerlendirildiğinde sanığın kastının yaralamaya yönelik olduğu ve silahla kasten yaralama suçundan alt sınırdan uzaklaşılarak hüküm kurulması gerektiği gözetilmeksizin, suç vasfında yanılgıya düşülerek yazılı şekilde öldürmeye teşebbüs suçundan hüküm kurulması,
+2)Anayasa Mahkemesinin 24.11.2015 tarihli ve 29542 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren 08.10.2015 tarihli ve 2014/140 Esas - 2015/85 Karar sayılı ilamı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden 6723 sayılı Kanun’un 33. maddesi ile değişik 5320 sayılı Kanun’un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 1412 sayılı CMUK'un 326/son maddesi uyarınca sanığın kazanılmış hakkının saklı tutulmasına, 17.04.2019 gününde oy birliğiyle karar verildi.
