@@ -1,0 +1,12 @@
+12. Ceza Dairesi 2016/12612 E. , 2019/5223 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : Sanık ... hakkında; TCK'nın 85/1, 62, 51/1-3-6-7-8 maddeleri gereğince mahkûmiyet
+Sanık ... hakkında; TCK'nın 85/1, 62, 51/1-3-6-7-8, 53/6. maddeleri gereğince mahkumiyet
+
+Taksirle öldürme suçundan sanıkların mahkumiyetine ilişkin hükümler, sanıklar müdafiileri tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Oluş, dosya kapsamı ve mahkeme kabulüne göre sanıkların asli kusurlu olarak ...'ın ölümüne sebebiyet verdikleri anlaşılmakla, temel cezanın alt sınırdan uzaklaşılarak tayin edilmesi gerektiğinin gözetilmemesi, aleyhe temyiz bulunmadığından bozma nedeni yapılmamıştır.
+Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre, sanıklar müdafiilerinin yerinde görülmeyen sair temyiz itirazlarının reddine; ancak;
+Sanıklar hakkında kurulan hükümlerde, TCK'nın 51/7. maddesi uyarınca, sanıkların denetim süresi içinde kasıtlı bir suç işlemeleri halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin ve TCK'nın 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağının ihtarı yerine, infazı kısıtlar biçimde, ''sanıkların denetim süresi içerisinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine ve denetim süresini iyi halli olarak geçirmesi halinde cezanın infaz edilmiş sayılmasına'' karar verilmesi;
+Kanuna aykırı olup, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA; ancak, yeniden yargılamayı gerektirmeyen bu hususlarda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden; hüküm fıkrasının 6-7. bentlerinin çıkarılarak yerine ''TCK'nın 51/7. maddesi uyarınca, sanıkların denetim süresi içinde kasıtlı bir suç işlemesi halinde ertelenen cezanın kısmen veya tamamen infaz kurumunda çektirilmesine karar verileceğinin ve TCK'nın 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağının ihtarına'' ibaresinin eklenmesi suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA; 17/04/2019 tarihinde oybirliğiyle karar verildi.
