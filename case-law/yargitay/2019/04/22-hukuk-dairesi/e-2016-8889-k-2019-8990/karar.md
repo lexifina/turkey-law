@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2016/8889 E. , 2019/8990 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Y A R G I T A Y K A R A R I
+Kararı temyiz eden davalı ... Tic. Ltd. Şti. tarafından temyiz yoluna başvurma harcının yatırıldığına dair makbuz dosya içerisinde ve UYAP sisteminde bulunamadığından, anılan davalı şirket tarafından ödenmesi gereken temyiz yoluna başvurma harcının yatırılması için 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi gereğince uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 434. maddesi uyarınca gerekli işlemler yerine getirildikten,Davalı ... Tic. Ltd. Şti. vekili tarafından 24.02.2016 e-imza tarihli dilekçesinde ekte sunduğunu belirttiği kayıtlar dilekçe ekinde ve UYAP sisteminde bulunmadığından söz konusu dilekçede belirtilen kayıtlar eklendikten,Yargılama esnasında dosyaya celbedilmekle birlikte dosya ekinde bulunmayan ve incelenmesine ihtiyaç duyulan ...13. İş Mahkemesinin 2011/541 esas sayılı dosyası eklendikten,Yine incelenmesine ihtiyaç duyulduğundan; dava dışı ...San. A.Ş., Tasarım Aksesuar ... Ltd. Şti ve davalı ... Tic. Ltd. Şti.’ne ilişkin olarak, başlangıçtan itibaren şirketlerin ortakları, temsil ve ilzama yetkili kişileri (yetkili-temsilci), yönetim kurulu üyeleri, faaliyet adresleri, ortaklık payları, kuruluş tarih ve adresleri, kurucuları, şubeleri, iş kolları, faaliyet konularını gösteren ticaret sicil kayıtları ile davaya konu dönemde davacının çalıştığı işverenlerin davalı ... Giy. İht. Mad. Tic. San. A.Ş. ile aralarındaki sözleşmeler temin edilerek eklendikten,
+Sonra tekrar Dairemize gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 17.04.2019 tarihinde oybirliği ile karar verildi.
