@@ -1,0 +1,16 @@
+5. Hukuk Dairesi 2017/26548 E. , 2019/7621 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 5. Hukuk Dairesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı davacı vekilinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesinin 4. Hukuk Dairesinin istinaf isteminin esastan reddine dair karar ile birlikte ... 2. Asliye Hukuk Mahkemesinin 2016/52-2016/233 sayılı kararının Yargıtay'ca incelenmesi, davacı vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+İlk derece mahkemesince davanın kabulüne ilişkin verilen karara karşı davacı idare vekilince yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 5. Hukuk Dairesince HMK’nın 353/1-b-1 maddesi uyarınca esastan reddine karar verilmiş olup, hüküm davacı idare vekilince temyiz edilmiştir.
+Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; arazi niteliğindeki ... köyü, 3406 ve 3407 parsel sayılı taşınmazlara 2942 sayılı Kamulaştırma Kanununun 11/1-f maddesi uyarınca net geliri esas alınarak değer biçilmesine ve aynı kanunun 11/son maddesi uyarınca taşınmaz malın niteliği, tamamının yüzölçümü, geometrik durumu ve irtifak hakkına konu olan bölüm dikkate alınarak değer düşüklüğü oranı belirtilmek suretiyle irtifak hakkı karşılığının tespit edilmesine ve tespit edilen bedelin bloke ettirilerek hükmün kesinleşmesi beklenmeden davalı tarafa ödenmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir. Ancak;
+
+2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, tespit edilen bedelden acele el koyma bedeli mahsup edildikten sonra fark bedele 20/06/2016 tarihinden, 29.09.2016 karar tarihine kadar geçen süre için yasal faiz yürütülmesine karar verilmesi gerektiği halde kamulaştırma bedelinin tamamına faiz yürütülmesi ve faiz bitişi tarihinin belirtilmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+... 2.Asliye Hukuk Mahkemesinin 2016/52 Esas 233 Karar sayılı gerekçeli kararının hüküm fıkrasının; 4 nolu bendindeki (olarak tespit edilen 71.726,18) kelimeleri ve rakamının hükümden çıkartılmasna, yerine (ile aceleel koyma dosyasında belirlenen bedel arasındaki fark bedel olan 23.546,54 TL ye dava tarihinden 4 ay sonrası olan 20/06/2016 tarihinden 29.09.2016 karar tarihine kadar yasal faiz işletilmesine ) ibaresinin yazılmasına,
+Hükmün böylece HMK'nun 370/2 maddesi gereğince DÜZELTİLEREK ONANMASINA, peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 17/04/2019 gününde oybirliğiyle karar verildi.
