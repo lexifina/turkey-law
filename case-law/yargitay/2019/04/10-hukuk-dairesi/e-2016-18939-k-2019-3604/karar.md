@@ -1,0 +1,12 @@
+10. Hukuk Dairesi 2016/18939 E. , 2019/3604 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+KARAR
+
+Dava, hizmet tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Hüküm ... İş Mahkemesinden verilmiştir. Karar tarihinde yürürlükte bulunan 5521 sayılı İş Mahkemeleri Kanununun 8. maddesi hükmüne göre, iş mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyiz olunması gerekir.
+5521 sayılı İş Mahkemeleri Kanunu'nun 7. maddesine göre, iş mahkemelerinde şifahi yargılama usulü uygulanır. 8. maddesine göre, iş mahkemelerinden verilmiş bulunan nihai kararların 8 gün içinde temyizinin yapılması gerekir ise de; 01.10.2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun; Adli tatil süresi başlıklı 102. maddesi, "Adli tatil, her yıl yirmi temmuzda başlar, otuz bir ağustosta sona erer. Yeni adli yıl bir eylülde başlar." Adli tatilde görülecek dava ve işler başlıklı 103. maddesi, "(1)Adli tatilde, ancak aşağıdaki dava ve işler görülür:...ç) Hizmet akdi veya iş sözleşmesi sebebiyle işçilerin açtıkları davalar...h) Kanunlarda ivedi olduğu belirtilen veya taraflardan birinin talebi üzerine, mahkemece ivedi görülmesine karar verilen dava ve işler...(3) Adli tatilde, yukarıdaki fıkralarda gösterilenler dışında kalan dava ve işlerle ilgili olarak verilen dava, karşı dava, istinaf ve temyiz dilekçeleri ile bunlara karşı verilen cevap dilekçelerinin ve dosyası işlemden kaldırılan davaları yenileme dilekçelerinin alınması, ilam verilmesi, her türlü tebligat, dosyanın başka bir mahkemeye, bölge adliye mahkemesine veya Yargıtaya gönderilmesi işlemleri de yapılır...." düzenlemelerini içermektedir.
+Bu kapsamda, davanın hizmet tespiti talebine ilişkin olması sebebiyle adli tatile tabi olmayan eldeki davada; hüküm, 22.08.2016 tarihinde davalı kurum vekiline usulünce tebliğ edilmiş, temyiz süresinin bitimi 30.08.2016 tarihinde Zafer Bayramı olmasından dolayı 31.08.2016 tarihinde sona erdiği, adli tatilde temyiz süresinin kesilmediği, temyizin ise, 02.09.2016 tarihinde vuku bulduğu, şu duruma göre, davada 8 günlük temyiz süresi geçtiği anlaşılmakla; davalı Kurumun temyiz dilekçesinin süre aşımı yönünden REDDİNE, 17.04.2019 gününde oybirliğiyle karar verildi.
