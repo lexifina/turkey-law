@@ -1,0 +1,23 @@
+9. Hukuk Dairesi 2019/3371 E. , 2019/9006 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK (İŞ) MAHKEMESİ
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi taraflar vekilleri tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+YARGITAY KARARI
+
+A) Davacı İsteminin Özeti:
+Davacı vekili, davacının davalı iş yerinde 01/09/2005 tarihinde kasap olarak çalışmaya başladığını, en son aylık ücretinin net 2.357,00 TL olduğunu, yemeğinin karşılandığını, kendisine ayda 2 kg et iaşesi verildiğini, sigorta girişi, işe giriş tarihinden yaklaşık 3 ay sonra 01/01/2006 tarihinde yapıldığını, tüm çalışma süresi boyunca aylık net ücretlerinin SGK ya asgari ücretten eksik bildirildiğini, prim kaybına uğratıldığını, yıllık ücretli izin hakkının kullandırılmadığını, fazla mesai, hafta tatili, ulusal bayram ve genel tatil çalışmalarının karşılığı olan alacakların kanun dahilinde hesap edilip ödenmediğini, mobbing uygulanarak müvekkiline sürekli taciz edildiğini, ... 10 Noterliği’nden 12/08/2013 tarihinde ihtarname göndererek davalı ile olan iş akdinin haklı nedenlerle feshedildiğini, haklarının ödenmesinin talep edildiğini, davalı tarafça ... 2 Noterliğinden 20/08/2013 tarihinde 10014 yevmiye numarası ile keşide edilen cevabi ihtarnamede taleplerinin yerine getirilemeyeceğinin bildirildiğini iddia ederek kıdem tazminatı, fazla çalışma ücreti, ulusal bayrama ve genel tatil ücreti, hafta tatili ücreti ve yıllık ücretli izin alacaklarının tahsilini talep etmiştir.
+B) Davalı Cevabının Özeti:
+Davalı vekili, davacının haksız ve bildirimsiz feshi nedeniyle kıdem tazminatı talep hakkının olmadığını, diğer alacaklarının da bulunmadığını savunarak davanın reddini talep etmiştir.
+C) Yerel Mahkeme Kararının Özeti:
+Mahkeme, bozmaya uyarak fazla çalışmanın yeniden hesaplanması için alınan bilirkişi raporunda yaz dönemi ve kış dönemi olarak ayrı ayrı hesaplamanın yapıldığı ve taraf vekillerinin itirazları doğrultusunda alınan son rapor ile davacının brüt 84.666,78-TL fazla mesai alacağı olduğu tespit edildiği, davalı vekili tarafından bekletici mesele yapılması istenen 2018/292 Esas sayılı sayılı hizmet tespit davasının incelendiği, hizmet tespiti davasının da Yargıtay 21. Hukuk Dairesi'nin 09/04/2018 tarih 2016/16712 Esas 2018/3498 Karar sayılı ilamı ile bozularak yeni esas aldığı ve işbu dosyanın mahkemenin ilk kararından sonra açıldığı, beklenilmesinin şu aşamada sadece fazla mesai yönünden bozma nedeni yapılan dosyada herhangi bir etkisi olmadığı hususu da dikkate alınarak beklenilmesine yer olmadığına karar verildiği gerekçesiyle davanın kısmen kabulüne karar vermiştir.
+D) Temyiz:
+Kararı taraflar vekilleri temyiz etmiştir.
+E) Gerekçe:
+1-Dosyadaki yazılara, toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, tarafların aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Dosyadaki bilgi ve belgeler ile UYAP kayıtlarından çıkarılan dava dilekçesi ile 21. Hukuk Dairesinin bozma ilamı içeriğinden; davacının işbu alacak davasının temyiz incelemesi devam ederken hizmet süresi ve giydirilmiş ücretin tespitini birlikte içerir şekilde davalı işveren ve Sosyal Güvenlik Kurumu aleyhine dava açtığı ve bu davada verilen kararın Yargıtay 21. Hukuk Dairesi'nin 09/04/2018 tarihli ve 2016/16712 E., 2018/3498 K. sayılı ilamı ile bozulduğu anlaşılmıştır.
+Hizmet süresinin ve giydirilmiş ücretin tespiti sonunda verilecek karar işbu davayı doğrudan doğruya etkileyecek niteliktedir. Temyiz incelemesi sırasında taraflarca bildirilmediğinden Dairemizce hizmet tespit davasından haberdar olunmamış, böyle bir dava yokmuş gibi değerlendirme yapılmıştır. Hizmet tespiti sonucunda davacının hizmet süresi ve giydirilmiş ücreti saptanacağından verilen karar taraflar açısından kesin hüküm oluşturacağından o davanın sonucunun beklenmesi için kararın bozulması gerekmiştir.
+3-Ayrıca Mahkemenin ilk kararı, davacının fazla çalışma süresinin yaz ve kış ayları için farklı hesaplanması gerekçesiyle bozulmuştur. Dairemizin bozma ilamında, kış ayları yönünden bir sınırlandırma yapılmamıştır. Bu durumda Kasım, Aralık ve Ocak aylarının tamamının (12 hafta) kış ayları kapsamında hesaplanması gerekirken sadece Aralık ve Ocak ayları (8 hafta) için bu şekilde hesaplama yapılıp, Kasım ayının yaz dönemine göre hesaplanması isabetsizdir. Bu hesap tarzı, bozma ile davalı lehine oluşan usulü müktesap hakkı bertaraf etmekte olup, yerinde değildir.
+F) Sonuç:
+Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine 17.04.2019 tarihinde oybirliğiyle karar verildi.
