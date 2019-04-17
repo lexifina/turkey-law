@@ -1,0 +1,8 @@
+22. Hukuk Dairesi 2019/3123 E. , 2019/8945 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı vekili, müvekkilinin 10.11.2009-26.03.2013 tarihleri arasında davalı işveren nezdinde meydancı, kat şefi, garson olarak çalıştığını, iş sözleşmesinin işveren tarafından haksız olarak feshedildiğini belirterek kıdem ve ihbar tazminatları ile fazla çalışma, yıllık izin, asgari geçim indirimi, ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsilini talep etmiştir.Davalı tarafça davaya cevap verilmemiştir.Mahkemece, toplanan deliller ve bilirkişi raporuna dayanılarak, yazılı gerekçe ile davanın kabulüne karar verilmiştir.Kararı davalı vekili temyiz etmiştir.Somut olayda davacının hizmet tespit davası açtığı ve bu davanın halen derdest olduğu anlaşılmaktadır. Hizmet tespit davasının sonucu bu davayı da doğrudan etkileyeceğinden hizmet tespit davasının sonucu beklenerek oluşan hukuki duruma göre mahkemece karar verilmesi gerekirken bunun yapılmayarak davacının taleplerinin hüküm altına alınması hatalıdır. Kararın bu nedenle bozulması gerekmiştir.Sonuç:Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, bozma sebebine göre davalının sair temyizlerinin bu aşamada incelenmesine yer olmadığına, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 17.04.2019 tarihinde oybirliğiyle karar verildi.
