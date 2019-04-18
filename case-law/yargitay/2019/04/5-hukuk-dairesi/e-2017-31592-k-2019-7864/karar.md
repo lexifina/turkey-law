@@ -1,0 +1,17 @@
+5. Hukuk Dairesi 2017/31592 E. , 2019/7864 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davalı idare vekilince verilen dilekçe ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R –
+
+1-Yapılan incelemede, davalılar ..., ..., ..., ...,... ’a tebliğe çıkartılan dava dilekçelerinin bila tebliğ iade edildiği halde; davalılar ..., ..., ..., ..., ...’na çıkartılan dava dilekçelerinin usulüne uygun tebliğ edilmediği halde adı geçenlerin aynı adreslerine gerekçeli karar ile temyiz dilekçesinin Tebligat Kanununun 35. maddesine göre tebliğ edildiği anlaşılmıştır.
+Tebligat Kanununun 35. maddesi gereğince tebligat çıkartılan adrese kanunun gösterdiği usule göre daha önce yapılmış bir tebliğ bulunması gerekir. Davalıların adresine daha önce usulüne uygun yapılmış bir tebligat bulunmadığından 35. madde gereğince yapılan tebliğ geçersizdir.
+Bu nedenle, adı geçenlerin adresi, 2942 sayılı Kamulaştırma Kanununun 7. maddesi ve Tebligat Kanununun 28. maddesinde yazılı tapu, vergi ve nüfus kayıtları üzerinden, resmi ve özel müessese ile dairelerden ve ayrıca zabıta marifetiyle araştırılarak, tespit edilen adresine gerekçeli karar ile davacı idarenin temyiz dilekçesinin tebliğe çıkartılması, adresinin tespit edilememesi halinde ilânen tebligat yapıldıktan ve temyiz süresi de beklendikten,
+2-Davalılar ... ve ... adına çıkartılan gerekçeli karar tebligatının adı geçenlerin ölü olduğundan bahisle, bila tebliğ iade edildiği anlaşılmıştır.
+Bu nedenle; adı geçenlerin veraset ilamı ilgilisinden getirtilerek mirasçılarına mahkemenin gerekçeli kararı ve davacı idarenin temyiz dilekçesi tebliğ edilerek, temyiz süresi de beklenildikten,
+3-Değerlendirme tarihi olan 2010 yılında, dava konusu...-İmar Mahallesi, 111327 ada 1 parsel (eski 342) sayılı taşınmaz ile hükme esas alınan bilirkişi raporunda emsal kabul edilen Tuluntaş Mahallesi 635 parsel sayılı taşınmazın, Arsa Metrekare Rayiç Bedeli Takdir Komisyonu tarafından resen belirlenen emlak vergisine esas olan m2 değerlerinin, ilgili Belediye Başkanlığı Emlak Vergi Dairesinden istenildikten,
+4-Dava konusu taşınmaz ile somut emsalin şehir halihazır haritasında konumları, birbirlerine olan uzaklıkları ve Kaymakamlık, Belediye Binası, Adliye, ticari nitelikte olan yerlere olan mesafeleri fen bilirkişisi tarafından işaretlettirildikten,
+5-Dava konusu taşınmazın değerlendirme tarihi,hükme esas alınan bilirkişi raporunda somut emsal kabul edilen taşınmazın bilirkişilerce değerlendirmeye esas alınan satış tarihi itibariyle fiili imar uygulaması sonucu oluşan imar parseli mi, yoksa imar planına dahil olmakla birlikte olduğu gibi bırakılan kadastro parseli mi olduğunun ilgili Belediye İmar Müdürlüğü ile Tapu Müdürlüğünden ayrı ayrı sorulduktan,
+6-Bilirkişi kurulunca incelenen ve değer biçmeye esas alınan emsal taşınmazın, bilirkişi raporunda belirtilen tarihteki satışına ilişkin akit tablosunun, Tapu Müdürlüğünden istenildikten,
+Sonra, alınacak cevaplarla birlikte gönderilmek üzere dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 18/04/2019 gününde oybirliğiyle karar verildi.
