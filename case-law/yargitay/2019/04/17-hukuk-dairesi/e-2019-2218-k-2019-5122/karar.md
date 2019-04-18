@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2019/2218 E. , 2019/5122 K.
+
+"İçtihat Metni" Davacılar ..., ..., ..., ... ile davalılar .... Teks. Tic. ve San. A.Ş., ..., .... aralarındaki dava hakkında .... Asliye Hukuk Mahkemesi’nden verilen 07/05/2015 gün ve 2014/220-2015/88 sayılı kararın Dairemiz’in 31/10/2018 gün ve 2015/18550-2018/9889 sayılı kararı ile bozulmasına karar verilmiş olup, süresi içinde davalı .... vekili tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+-K A R A R-
+6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 440/III-1 maddesinde öngörülen karar düzeltme parasal sınırı 01.01.2018 tarihinden itibaren 15.910,00 TL olarak belirlenmiştir.
+Mahkemece davanın kısmen kabulü ile davacı ... için 12.000,00 TL manevi, davacı ... için 7.000,00 TL manevi, davacı ... için 7.000,00 TL manevi ve davacı ... için 7.000,00 TL manevi tazminata hükmedilmiş, davalıların temyizi üzerine sair temyiz itirazları reddolarak hükmün davalılar lehine bozulmasına karar verilmiştir. Dairemizin bozma ilam tarihi dikkate alındığında, davalı .... vekilinin karar düzeltme dilekçesinin her bir davacı yönünden ayrı ayrı miktar itibariyle REDDİNE, tashihi karar red harcının karar düzeltme isteyen davalı ...'ye geri verilmesine 18.4.2019 tarihinde oybirliğiyle karar verildi.
