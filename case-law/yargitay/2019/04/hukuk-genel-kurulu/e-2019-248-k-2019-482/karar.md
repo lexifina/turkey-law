@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/248 E. , 2019/482 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki "tapu iptali ve tescil" davasından dolayı, bozma kararı üzerine direnme yoluyla Ayvalık 2. Asliye Hukuk Mahkemesince verilen 08.02.2018 tarihli ve 2017/327 E., 2018/54 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 13.12.2018 tarihli ve 2018/1-889 E., 2018/1939 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davalı mirasçıları vekili tarafından verilen dilekçe ile istenilmiş olmakla; Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulunun bozma kararında yer alan açıklamalara göre 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici Madde 3 atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 440. maddesinde sayılan sebeplerden hiçbirisine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370,00TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, karar düzeltme harcı peşin alındığından harç alınmasına yer olmadığına, 18.04.2019 tarihinde oy birliği ile kesin olarak karar verildi.
