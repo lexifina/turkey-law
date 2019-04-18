@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/1193 E. , 2019/4060 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : TCK nın 158/1-h, 52/2 ve 53. maddeleri gereğince ayrı ayrı mahkumiyet
+
+Nitelikli dolandırıcılık suçundan sanıkların mahkumiyetlerine ilişkin hükümler, sanık ... müdafii ile sanık ... tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıkların, suç tarihi itibariyle ... Nakliyat Otomotiv” ünvanlı işyerinde ayrı vergi mükellefi olarak otomobil alım-satım işi yaptıkları, olay tarihinde katılanın sahibi bulunduğu... plaka sayılı otomobilin satımı hususunda sanık ... ile 19.000 TL'ye anlaştığı, bu esnada sanık ...’in iş yerinde iken katılana kendisini emekli polis memuru olarak tanıtıp güvenilir kişi olduğunu söylemek suretiyle katılanın güvenini kazanmaya çalıştığı, diğer sanık ...’in katılana kapora olarak 3.300 TL verdiği, geri kalan borç için ise olaya hukuki bir görüntü vermek kastıyla bir bono düzenleyerek katılana verdiği, katılanı borcunu zamanında ödeyeceği konusunda kandırıp aracın satışını temyiz kapsamında bulunmayan diğer sanık ... üzerine alınmasını sağladığı, katılana olan bakiye borcunu ise ödemediği, katılanın aracı hukuki yollara başvurarak geri alma ihtimaline karşı da alelacele bir başka şahsa satıp devrederek haksız çıkar sağladıkları, bu surette sanıkların iştirak halinde nitelikli dolandırıcılık suçunu işledikleri iddia ve kabul olunan somut olayda,
+Sanıkların şirket faaliyeti kapsamında olmayan bireysel kapsamda faaliyette bulunan galerici olduklarının anlaşılması karşısında, sanıkların eylemlerinin 6763 sayılı Kanun ile uzlaşma kapsamına alınan TCK'nın 157. maddesi kapsamında “basit dolandırıcılık” suçunu oluşturacağı gözetilmeden yasal ve yeterli olmayan gerekçe ile yazılı şekilde, nitelikli dolandırıcılık suçundan mahkumiyet hükümleri verilmesi,
+Bozmayı gerektirmiş, sanık ... müdafiinin ve sanık ...'in temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca BOZULMASINA, 18/04/2019 tarihinde oybirliğiyle karar verildi.
