@@ -1,0 +1,11 @@
+10. Hukuk Dairesi 2018/6740 E. , 2019/3615 K.
+
+"İçtihat Metni".......
+
+Dava, sigortalılık başlangıç tarihinin 16.04.1986 olduğunun tespiti istemine ilişkindir.
+Mahkemece, bozmadan sonra ilâmında belirtilen nedenlerle davanın kısmen kabulüne dair hüküm tesis edilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Yargıtay Hukuk Genel Kurulun 16.03.2005 tarihli 2005/13 - 97 Esas, 2005/150 Karar sayılı ilamında ayrıntıları açıklandığı üzere; bilindiği gibi, ıslah, taraflardan birinin usule ilişkin bir işlemini, bir defaya mahsus olmak üzere kısmen veya tamamen düzeltmesine olanak tanıyan ve karşı tarafın onayını gerektirmeyen bir yoldur. Hüküm tarihinde yürürlükte bulunan Hukuk Muhakemeleri Kanunu’nun 176. ve ardından gelen maddelerinde ıslah kurumu ayrıntılı şekilde düzenlenmiş; 176. maddede, davanın her iki tarafının da, yargılama usulüyle ilgili bir işlemini kısmen veya tamamen ıslah edebileceği, ancak aynı dava içerisinde bu yola sadece bir kez başvurulabileceği; 177. maddede, ıslahın tahkikatın sona ermesine kadar yapılabileceği belirtilmiştir. Bunun yanında Hukuk Muhakemeleri Kanunu’nun 176/2. maddesine göre de; Aynı davada, tarafların ancak bir kez ıslah yoluna başvurulabileceği belirtilmiştir. Uyuşmazlıkla doğrudan ilgisi bulunduğundan, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu’nun, 04.02.1948 tarih ve 1944/10 E. - 1948/3 K. ve belirtilen içtihatın değiştirilmesine gerek olmadığına dair 13.05.2016 tarih ve 2015/1 E. - 2016/1 K. sayılı kararları uyarınca bozmadan sonra ıslah yapılabilmesinin mümkün olmadığı sonucuna varılmış olmakla, bozma sonrası davacı vekilinin talep sonucunu ıslah ederek değiştirdiği nazara alınarak, ıslaha konu talebin ancak ayrı bir dava konusu yapılabileceği gözetilerek davanın reddine karar verilmesi gerekirken, mahkemece yanılgılı değerlendirmeyle yazılı şekilde karar verilmesi usul ve yasaya aykırı olup bozma nedenidir.
+O hâlde, davalı kurum vekilinin bu yönleri amaçlayan itirazları kabul edilmeli ve hüküm bozulmalıdır.
+S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, 18.04.2019 gününde oybirliğiyle karar verildi.
+.......
