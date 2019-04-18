@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/8348 E. , 2019/5034 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda verilen hükmün duruşmalı olarak temyizen tetkiki davalı vekilince istenmiş olmakla duruşma için tayin edilen 27.03.2019 Çarşamba günü davacı vekili Av. ... ile davalı vekili Av. ... geldi. Temyiz dilekçesinin süresi içinde verildiği anlaşıldıktan ve hazır bulunan taraf vekilleri dinlendikten sonra vaktin darlığından dolayı işin incelenerek karara bağlanması başka güne bırakılmış olup dosya incelendi, gereği düşünüldü:
+-K A R A R-
+Davacı vekili, müvekkiline ait, davalıya kasko sigorta poliçesi ile sigortalı aracın çalındığını, araç bedelinin davalı ... şirketince ödenmediğini açıklayıp 52.500,00 TL'nin tahsiline karar verilmesini talep etmiştir.
+Davalı vekili, aracın anahtarı ile çalındığını, anahtarla çalınma halinin kasko sigorta poliçesi teminatı kapsamında olmadığını belirterek davanın reddini savunmuştur.
+Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre; davanın kısmen kabulü ile 47.000,00 TL'nin tahsiline karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+Dava, kasko sigorta sözleşmesinden kaynaklanan tazminat istemine ilişkindir.
+Kasko Sigortası Genel Şartları’nın A.4.11. maddesi gereğince, araç anahtarının ek sözleşmede belirtilen haller sonucunda ele geçirilmesi suretiyle aracın çalınması ve çalınmaya teşebbüsü sonucu meydana gelecek ziya ve hasarlar teminat haricidir. Ancak, sigortalı araç anahtarının gasp sonucunda ele geçirilmesi, araç anahtarlarının sigortalının
+veya aracı kullanımına tahsis ettiği kişinin kendi ev veya işyeri niteliğindeki kapalı veya kilitli bir mekanda muhafazası esnasında, bu mekana; kırma, delme, yıkma, devirme, zorlama, öldürme, yaralama, zor ve şiddet kullanarak veya tehditle yada araç gereç veya bedeni çeviklik sayesinde tırmanmak suretiyle ele geçirilerek aracın çalınması veya çalınmaya teşebbüs edilmesi, teminat kapsamındadır.
+Dava konusu olayda sigortalı aracın anahtarı, kilit altındaki bir yerden çalınmadığı gibi gasp sonucunda ele geçirilmiş de değildir. Somut olayda araç, anahtar üzerinde, çalışır vaziyette iken çalınmıştır. Kasko Sigortası Genel Şartları A.1.e maddesi gereğince, aracın çalınması veya çalınmaya teşebbüs edilmesi halinde meydana gelen hasarlar teminata dahil ise de, Genel Şartlar A.4.11. maddesine göre, aracın anahtarı ile çalınması halinde poliçede ek teminat verilmediğinden, riziko teminat kapsamı dışındadır. Bu durumda, teminat dışında bulunan zararın tazmini istemine yönelik bu davanın reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
+SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma ilamının neden ve şekline göre davalı vekilinin sair temyiz itirazlarının şimdilik incelenmesine yer olmadığına, 2.037,00 TL vekalet ücretinin davacıdan alınarak duruşmada vekille temsil olunan davalıya verilmesine, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 18/04/2019 tarihinde oybirliğiyle karar verildi.
