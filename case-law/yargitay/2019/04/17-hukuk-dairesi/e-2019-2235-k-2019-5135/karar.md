@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2019/2235 E. , 2019/5135 K.
+
+"İçtihat Metni"
+Davacı ... ile davalı .... arasındaki dava hakkında ... Bölge Adliye Mahkemesi 20. Hukuk Dairesi'nden verilen 03/05/2018 gün ve 2018/611-2018/474 sayılı hükmün Dairemizin 19/11/2018 gün ve 2018/3882-2018/10848 sayılı kararı ile bozulmasına karar verilmiş olup, bu defa bozma ilamının maddi hata nedeniyle düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dairemizin 19/11/2018 gün ve 2018/3882-2018/10848 sayılı ilamı ile istinaf başvurusunun esastan reddine dair verilen bölge adliye mahkemesi hükmünün kaldırılarak bozulmasına karar verildiği halde, hükmün sonuç kısmında sehven 6100 sayılı HMK'nın 373/2. maddesi uyarınca dosyanın karar veren Bölge Adliye Mahkemesine gönderilmesine karar verildiği anlaşılmakla yapılan maddi hatanın düzeltilmesi gerekmiştir. Buna göre, Dairemizin 19/11/2018 gün ve 2018/3882-2018/10848 sayılı ilamının sonuç kısmındaki “6100 sayılı HMK'nın 373/2. maddesi uyarınca dosyanın karar veren Bölge Adliye Mahkemesine gönderilmesine” ibareleri hükümden çıkartılarak yerlerine “HMK’nın 373/1. maddesi uyarınca dava dosyasının ilk derece mahkemesine, kararın bir örneğinin Bölge Adliye Mahkemesi’ne gönderilmesine” ibarelerinin yazılması suretiyle MADDİ HATANIN DÜZELTİLMESİNE, 18/04/2019 gününde oybirliğiyle karar verildi.
