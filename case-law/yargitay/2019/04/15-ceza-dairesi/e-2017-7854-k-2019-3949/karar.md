@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/7854 E. , 2019/3949 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm, O yer Cumuriyet savcısı ve katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan şirketten Finansal Kiralama Kanunu kapsamında bir adet John Deere marka traktörü kiraladığı, sözleşmedeki edimlerini yerine getirmemesi nedeniyle katılan şirket tarafından finansal kiralama sözleşmesinin fesh edildiği ve kiralananın iadesi ihtar edildiği halde sanığın traktörü teslim etmediğinin iddia edildiği somut olayda,
+Sanığın kira bedelini ödememesi nedeniyle, katılan şirket tarafından sözleşmenin feshedildiği dikkate alınarak, sanığın, 3226 sayılı Finansal Kiralama Kanunu'nun 15., 17., 24., ve 25. maddeleri ile Finansal Kiralama Sözleşmesi'nde öngörülen "iade zorunluluğunu" yerine getirmediği gibi bunun için yasal bir gerekçe göstermediği, kiralanan malın tesliminden hukuka aykırı olarak kaçındığı, ayrıca suç tarihinde yürürlükte bulunan mülga 3226 sayılı Finansal Kiralama Kanunundaki sözleşmeden doğan davaların ticari dava niteliğinde bulunduğu yönündeki 31. madde hükmüne benzer bir düzenlemenin inceleme tarihinde yürürlükte bulunan 6361 sayılı Finansal Kiralama, Faktoring ve Finansman Şirketleri Kanunu’nda yer almaması ve finansal kiralama sözleşmesinin tarafı konumunda bulunan sanığın kira konusu aracı ticari bir işletmenin faaliyetleri çerçevesinde kiralamamış olduğu ve bu şekilde sanığın uzlaşmaya tabi olan ve 5237 sayılı TCK’nın 155/1. maddesinde düzenlenen güveni kötüye kullanma suçunu işlediği gözetilmeden yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı, O yer Cumhuriyet savcısı ve katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu nedenle 5320 sayılı Kanun'un 8/1.maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321.maddesi uyarınca BOZULMASINA, 18/04/2019 tarihinde oybirliğiyle karar verildi.
