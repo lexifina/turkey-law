@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2017/3998 E. , 2019/3140 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Küçükçekmece 4. Asliye Hukuk Mahkemesi'nce verilen 09/02/2016 gün ve 2014/480 - 2016/53 sayılı kararı bozan Daire'nin 13/06/2017 gün ve 2016/4880 - 2017/3679 sayılı kararı aleyhinde asıl davada davacı-birleşen davada davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı ... vekili, müvekkilinin davalı ve dava dışı kız kardeşi ile birlikte Garanti Bankası'nda ortak hesap açtırdıklarını, ancak davalının ortak hesabı tamamen boşaltarak 902.006,68 TL'yi kendi hesabına geçirdiğini, bu paranın 1/3'ünün müvekkiline ait olduğunu ileri sürerek, 300.668,89 TL'nin davalıdan tahsilini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Birleşen davada davacı ... vekili, müvekkilinin eşi vefat ettikten sonra müvekkili ve eşi adına olan hesaplardaki tüm paranın tek bir hesapta toplandığını, toplam 2.121.506,92 TL paranın müvekkili davalı ve dava dışı kızı arasında eşit olarak paylaşıldığını, ancak müvekkilinin yaşlı olması, seyahat etmekte zorlanması ve finansal piyasaları takip etmekte yetersiz olması oğlu olan davalıya güveninden ötürü kendi payına düşen 1/3 oranındaki parayı kişisel hesabı değil de davalının da dahil olduğu ortak hesapta tuttuğunu, müvekkilinin oğlu olan davalı ile ilişkilerinin bozulması üzerine ortak hesapta tutulan parasının davalının üzerinde tasarruf edebilme ihtimaline binaen kendi kişisel hesabına aktardığını ileri sürerek, müşterek hesapta bulunan ancak daha sonra müvekkil tarafından kendi şahsi hesabına aktarılan tüm paranın kendine ait olduğunun ve bu paranın davalı tarafça talep edilen 1/3'ünün davalıya ait olmadığının tespiti ile muarazanın giderilmesini talep ve dava etmiştir.
+Birleşen davada davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, asıl davanın kabulüne, birleşen davanın reddine dair verilen kararın asıl davada davalı-birleşen davada davacı ... vekilince temyizi üzerine karar Dairemizce bozulmuştur.
+Asıl davada davacı-birleşen davada davalı ... vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, asıl davada davacı-birleşen davada davalı ... vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, asıl davada davacı-birleşen davada davalı ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen asıl davada davacı-birleşen davada davalı ... alınarak Hazine'ye gelir kaydedilmesine, 18/04/2019 tarihinde oybirliğiyle karar verildi.
