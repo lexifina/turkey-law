@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2017/4416 E. , 2019/2688 K.
+
+"İçtihat Metni"
+Davacı ... ile davalılar 1-... 2-... 3-... 4-... vek. Av. ... 5-... 6-... 7-... 8-... arasında görülen dava hakkında ... . Asliye Hukuk Mahkemesi’nden verilen 08.10.2015 gün, 2014/575 E.-2015/368 K. sayılı hükme karşı davalıların katılma yoluyla temyiz hakkı davacının önceden temyiz isteminden feragati nedeniyle ortadan kalktığından temyiz istemlerinin reddine ilişkin Dairemizin 13.03.2017 gün, 2016/8084 E.-2017/2007 K. sayılı ilamına karşı davacı asil tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle yerel mahkeme tarafından verilen 16.11.2015 tarihli ek kararın davacıya tebliğ edilmiş olmasına rağmen temyiz edilmemiş olmasına, davacının verdiği temyiz dilekçesinin ilk karara ait olmasına göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan davacı asilin karar düzeltme isteminin REDDİNE, 27,10-TL harç ve takdiren 384,00-TL para cezasının karar düzeltme isteyen davacıdan alınarak Hazineye gelir kaydedilmesine, 18/04/2019 gününde oybirliğiyle karar verildi.
