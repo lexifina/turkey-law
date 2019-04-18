@@ -1,0 +1,14 @@
+2. Ceza Dairesi 2018/5263 E. , 2019/7631 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, iş yeri dokunulmazlığını bozma, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanıklar hakkında hükmün esasını oluşturan kısa kararda, döküm ve miktarı belirtilmeden yargılama giderinin sanıklardan tahsiline karar verildiği halde, gerekçeli kararda hazine üzerine bırakılmasına karar verilmek suretiyle hükmün esasını oluşturan kısa karar ile gerekçeli karar arasında çelişki yaratılmış olması ve 5237 sayılı TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında değerlendirilmesi mümkün görülmüştür.
+1- Sanık ... hakkında kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hakimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+2- Sanık ... hakkında kurulan hükümlere yönelik temyiz itirazlarının incelenmesine gelince;
+Dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanığın tekerrüre esas alınan Kars 1. Sulh Ceza Mahkemesinin 28/03/2013 gün ve 2012/230 Esas, 2013/427 Karar sayılı ilamındaki mahkûmiyetin kullanmak için uyuşturucu madde bulundurma suçuna ilişkin olup, 28/06/2014 tarihinde yürürlüğe giren 6545 sayılı Kanun ile değişik 5237 sayılı TCK'nın 191. maddesi ile aynı Kanunla 5320 sayılı Kanun'a eklenen geçici 7/2. maddesi uyarınca koşulları oluştuğu takdirde "davanın düşmesi" ve "hükmün açıklanmasının geri bırakılması" seçeneklerine de yer verilmesi nedeniyle, lehe olan bu düzenleme ve TCK'nın 7/2. maddesi uyarınca sözü edilen hükümlülüğün tekerrüre esas alınamayacağı ve bu mahkumiyeti yerine adli sicil kaydında yer alan Beykoz 1. Asliye Ceza Mahkemesinin 09/01/2014 tarih, 2013/684 Esas, 2014/11 Karar sayılı kararı ile TCK'nın 142/1-e maddesi uyarınca verilen 3.000,00 TL adli para cezasına mahkumiyetinin tekerrüre esas alınması gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebepten dolayı istem gibi BOZULMASINA, ancak bu aykırılık yeniden yargılamayı gerektirmediğinden, 5320 sayılı Kanun'un 8/1. maddesi aracılığıyla 1412 sayılı CMUK'nın 322. maddesinin verdiği yetkiye dayanılarak, Beykoz 1. Asliye Ceza Mahkemesinin 09/01/2014 tarih, 2013/684 Esas, 2014/11 Karar sayılı kararı ile TCK'nın 142/1-e maddesi uyarınca verilen 3.000,00 TL adli para cezasına ilişkin mahkumiyetinin tekerrüre esas alınmasına, karar verilmek suretiyle diğer yönleri usul ve yasaya uygun bulunan hükümlerin DÜZELTİLEREK ONANMASINA, 18.04.2019 gününde oy birliğiyle karar verildi.
