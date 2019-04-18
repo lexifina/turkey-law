@@ -1,0 +1,10 @@
+22. Hukuk Dairesi 2019/2777 E. , 2019/9189 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi asıl ve birleşen dosyada davacı vekili ile birleşen dosyada davalı vekili tarafından istenilmekle, temyiz taleplerinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+1. Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, birleşen dosya davalısının tüm, davacının aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2. Davanın davalı ... yönünden husumetten reddedildiği ve davalı Belediyeye karşı açılan davanın 500,00 TL değerinde olduğu dikkate alındığında davalı ... lehine 500,00 TL vekalet ücretine hükmedilmesi gerekirken maktu vekalet ücretine hükmedilmesi hatalıdır. Ne var ki bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi uyarınca uygulanmasına devam olunan mülga 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 438/8. maddesi uyarınca hükmün aşağıda belirtilen şekilde düzeltilerek onanması uygun bulunmuştur.
+SONUÇ: Temyiz konusu kararın hüküm fıkrasının “5-Asıl davada Davalı taraf kendisini vekil vasıtasıyla temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 2725,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,” kısımlarının çıkarılarak yerine “ 5-Asıl davada davalı taraf kendisini vekil vasıtasıyla temsil ettirdiğinden Avukatlık Asgari Ücret Tarifesi gereğince hesaplanan 500,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine, ” rakam ve sözcükleri eklenerek hükmün bu şekliyle DÜZELTEREK ONANMASINA, Karayolları Genel Müdürlüğü harçtan muaf olduğundan harç alınmasına yer olmadığına, peşin alınan temyiz harcının istek halinde davacı tarafa iadesine, 18.04.2019 tarihinde oybirliği ile karar verildi.
