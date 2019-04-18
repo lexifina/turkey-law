@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2017/7772 E. , 2019/5291 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle yaralama
+Hüküm : CMK'nın 223/2-c maddesi uyarınca beraat
+
+Taksirle yaralama suçundan sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+08/08/2014 günü saat: 11.35 sıralarına katılan sürücü ...’in idaresindeki araç ile yerleşim yeri dışında, 7 metre genişliğinde, bölünmüş, tek yönlü, düz, kuru, eğimsiz, asfalt kaplama yolda Samandağ ilçe istikametinden Antakya ili istikametine yolun sağ şeridinde seyir halindeyken 17 km civarında bulunan .... mobilya karşısına geldiği esnada, sol şeride geçmesi neticesi aracının sol ön çamurluk kısmıyla; yine aynı istikamette seyir halinde olan sanık sürücü ... idaresindeki aracın ön tamponunun sağ kısmı ve sağ ön çamurluk kısmına çarpması neticesinde ...’in basit tıbbi müdahale ile giderilecek şekilde yaralandığı olayda, karakol aşamasında dinlenen tanık ....’in katılan sürücünün kendisini sollamakta olan sanık idaresindeki aracı fark etmeyerek sola yönelmesi neticesinde kazanın gerçekleştiğine ilişkin anlatımı, dosya içerisindeki fotoğraflar, çarpışma noktası, araçlardaki hasar durumu ve araçların kazadan sonra aldıkları konum dikkate alındığında, katılanın kendisini sollamakta olan sanığı fark edemeyerek sol şeride geçmek istemesi neticesinde kazaya tam kusuru ile sebep olduğu, meydana gelen olayda sanığa atfedilecek kusur bulunmadığı anlaşılmakla, tebliğnamede bozma öneren görüşe iştirak edilmemiştir.
+Yapılan yargılama sonunda, yüklenen suç açısından sanığın taksirinin bulunmadığı,gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin kusura ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükmün isteme aykırı olarak ONANMASINA, 18/04/2019 tarihinde oybirliğiyle karar verildi.
