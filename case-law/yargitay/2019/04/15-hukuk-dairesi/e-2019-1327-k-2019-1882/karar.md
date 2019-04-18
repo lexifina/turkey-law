@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2019/1327 E. , 2019/1882 K.
+
+"İçtihat Metni"Davacılar ... vs. ile davalılar ... vs. arasındaki davadan dolayı ... Bölge Adliye Mahkemesi 36. Hukuk Dairesince verilen 01.02.2019 gün ve 2017/3138-2019/185 sayılı hükmün Yargıtayca incelenmesi davacılar vekili tarafından istenilmekle dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Taraflar arasındaki uyuşmazlık, davacılar dava konusu taşınmazda hissedar olan ...mirasçılarıdır. İlk dört sıradaki davalılar ise yine aynı taşınmazda pay sahibi olan maliklerdir. Davacı ile davalı gerçek kişiler ve davalı şirket arasında eser sözleşmesi ya da arsa payı karşılığı inşaat sözleşmesi ilişkisi bulunmayıp, arsa payı karşılığı inşaat yapım sözleşmesi, davalı gerçek kişiler ile davalı şirket arasında mevcuttur. Davada talep edilen davacı ve gerçek kişi davalılar arasında görülmekte olan ortaklığın giderilmesi davasında, arsa payı karşılığı inşaat yapım sözleşmesinin davanın sonucuna etkili olmayacağının tespitine ilişkin olup, ihtilâfın ortaklığın giderilmesi hükümlerine göre değerlendirilip çözümlenmesi gerektiğinden kararın temyizen incelenmesi görevi Yargıtay Yüksek 3. Hukuk Dairesi'ne aittir. Ne var ki uyuşmazlıkla ilgili Yargıtay Yüksek 3. Hukuk Dairesi görevsizlik kararı vererek dosyayı Dairemize göndermiş olmakla 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21/2. maddesi ile değişik 2797 sayılı Kanun'un 60/3. maddesi gereğince görevli dairenin belirlenmesi için dosyanın Hukuk İşbölümü İnceleme Kurulu'na gönderilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle dosyanın Yargıtay Yüksek Hukuk İşbölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 18.04.2019 gününde oybirliğiyle karar verildi.
