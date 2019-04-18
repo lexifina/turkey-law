@@ -1,0 +1,20 @@
+17. Hukuk Dairesi 2016/10999 E. , 2019/5061 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen kararın süresi içinde davacılar vekili ve davalı şirket vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili; davacı ... idaresindeki araç ile davalıların maliki ve sürücüsü olduğu aracın karıştığı kazada davacı ...'ın eşi diğer davacıların babasının vefat ettiğini belirterek davacı ... için 16.000,00 TL, ... için 16.000,00 TL ...., ... ile ..., ... ve ... için 8.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili talep ve dava etmiştir
+Davalılar davanın reddini talep etmişlerdir.
+Mahkemece, davacı ... için 1500,00 TL, davacı ... için 1000,00 TL diğer davacılar ... ve ... için 400,00 TL
+manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacılara verilmesine karar verilmiş; hüküm, davacılar vekili ve davalı şirket vekili tarafından temyiz edilmiştir.
+1-Davalı şirket vekilinin temyiz talebinin incelenmesinde; 6100 sayılı HMK'nun geçici 3/2. maddesi delaletiyle 1086 sayılı HUMK'nun 427. maddesinde öngörülen kesinlik sınırı 01.01.2016 tarihinden itibaren 2.190,00 TL'ye çıkarılmıştır.
+Temyize konu kararda, davalılar aleyhine hükmolunan tazminat miktarı bahsedilen miktarın altındadır. Karar, anılan yasanın yürürlüğünden sonra verildiğinden, hüküm altına alınan tazminat miktarları kesin niteliktedir. Kesin olan kararların temyiz istemleri hakkında mahkemece bir karar verilebileceği gibi, 01.06.1990 gün 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca Yargıtay'ca da temyiz isteminin reddine karar verilebileceğinden; davalı şirket vekilinin temyiz isteminin reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan ölüm ve cismani zarar nedeniyle manevi tazminat istemine ilişkindir.
+BK'nın 47. maddesindeki (6098 sayılı TBK m. 56) hükmüne göre hakimin özel halleri göz önünde tutarak manevi zarar adı ile hak sahibine verilmesine karar vereceği para tutarı adalete uygun olmalıdır. Hükmedilecek bu para, zarara uğrayanda manevi huzuru doğurmayı gerçekleştirecek, tazminata benzer bir fonksiyonu olan özgün bir nitelik taşır. Bir ceza olmadığı gibi, mamelek hukukuna ilişkin zararın karşılanmasını da amaç edinmemiştir. O halde, bu tazminatın sınırı onun amacına göre belirlenmelidir. Takdir edilecek miktar, mevcut halde elde edilmek istenilen tatmin duygusunun etkisine ulaşmak için gerekli olan kadar olmalıdır. 22.06.1966 günlü ve 7/7 sayılı Yargıtay İçtihadı Birleştirme Kararı'nın gerekçesinde takdir olunacak manevi tazminatın tutarını etkileyecek özel hal ve şartlar da açıkça gösterilmiştir. Bunlar her olaya göre değişebileceğinden hakim bu konuda takdir hakkını kullanırken ona etkili olan nedenleri de karar yerinde objektif ölçülere göre isabetli bir biçimde göstermelidir.
+Hakimin bu takdir hakkını kullanırken, ülkenin ekonomik koşulları, tarafların sosyal ve ekonomik durumları, paranın satın alma gücü, tarafların kusur durumu, olayın ağırlığı, olay tarihi gibi özellikleri gözönünde tutması ve buna göre manevi tazminat takdir edilmesi gerektiği açıkça ortadadır. (HGK 23/06/2004, 13/291-370)
+Yukarıda belirtilen hususlar dikkate alındığında davacılar için takdir edilen manevi tazminatın bir miktar az olduğu görülmüş ve hakkaniyete uygun bir manevi tazminata hükmedilmek üzere kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı şirket vekilinin temyiz dilekçesinin, davalı aleyhine hükmolunan tazminata ilişkin kısım yönünden, mahkeme hükmünün kesin olması nedeniyle REDDİNE; (2) numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacılar ve davalı şirkete geri verilmesine 18.04.2019 gününde oybirliğiyle karar verildi.
