@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/2999 E. , 2019/4512 K.
+
+"İçtihat Metni"Askeri Ceza Kanununa muhalefet suçundan sanık ... hakkında yapılan yargılama sırasında; Saray Asliye Ceza Mahkemesiyle Kars 3. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve Saray Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen Kars 3. Asliye Ceza Mahkemesinin 18/02/2018 gün ve 2018/73 E. 2018/247 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 18/04/2019 tarihinde oy birliğiyle karar verildi.
