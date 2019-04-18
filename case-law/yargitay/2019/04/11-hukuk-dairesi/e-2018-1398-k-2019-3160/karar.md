@@ -1,0 +1,16 @@
+11. Hukuk Dairesi 2018/1398 E. , 2019/3160 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 14. HUKUK
+DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Bakırköy 5. Asliye Ticaret Mahkemesince verilen 24/05/2017 tarih ve 2014/1281 E. - 2017/479 K. sayılı kararın davacılar vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair İstanbul Bölge Adliye Mahkemesi 14. Hukuk Dairesi’nce verilen 27/12/2017 tarih ve 2017/686-2017/910 sayılı kararın Yargıtayca incelenmesi davacılar vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkilleriyle davalıların dava dışı Denizyıldızı Tur. Tic. Ltd. Şti.'nin ortakları olduğunu, davalıların yönetici olduğu dönemde yapmış oldukları işlemler nedeniyle şirketi zarara uğrattıklarını ileri sürerek, fazlaya ilişkin hakları saklı kalmak koşuluyla şimdilik 5.000,00 TL tazminatın davalılardan müteselsilen tahsili ile şirkete ödenmesine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili, davacılar tarafından müvekkillerinin kusurlu olduğunun ve zarar miktarının ispatlanması gerektiğini, toplanan delillere göre müvekkillerinin kusurlu olduklarına ilişkin dosyaya herhangi bir delil sunulmadığını belirterek, davanın reddine karar verilmesini talep etmiştir.
+İlk derece mahkemesince, davalıların bilirkişi raporunda belirlenen zarardan sorumlu tutulabilmeleri için TTK 553/1.maddesi gereğince kendilerinin kusurlu olduğunun davacılar tarafından ispatlanması gerektiği, zira 553. maddeye göre düzenlenen sorumluluğun kusur sorumluluğu olduğu, bu bağlamda davacıların davalı yöneticilerin kusurlu olduğuna ilişkin dosyaya herhangi bir delil sunulmadığı gibi bilirkişiler tarafından da davalıların kusurlu olduğu yönünde herhangi bir tespit yapılmadığı gerekçesiyle davanın reddine karar vermiştir.
+İlk derece mahkemesinin kararına karşı, davacılar vekili tarafından istinaf yoluna başvurulmuştur.
+İstanbul Bölge Adliye Mahkemesince, tüm dosya kapsamına göre, istinaf talebinin esastan reddine karar verilmiştir.
+Bölge Adliye Mahkemesi kararı, davacılar vekili tarafından temyiz edilmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 8,50 TL temyiz ilam harcının temyiz eden davacılardan alınmasına, 18/04/2019 tarihinde kesin olarak oybirliğiyle karar verildi.
