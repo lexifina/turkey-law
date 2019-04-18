@@ -1,0 +1,10 @@
+12. Ceza Dairesi 2017/2717 E. , 2019/5269 K.
+
+"İçtihat Metni"Mahkemesi :Ağır Ceza Mahkemesi
+Suç : Taksirle öldürme
+Hüküm : CMK'nın 223/2-c maddesi gereğince beraat
+
+Taksirle öldürme suçundan sanığın beraatine ilişkin hüküm katılanlar vekili ve mahalli Cumhuriyet savcısı tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılanlar vekilinin ve mahalli Cumhuriyet savcısının sair temyiz itirazlarının redine,ancak;
+TCK'nın "Trafik Güvenliğini Tehlikeye Sokma" başlıklı 179. maddesinin 3. fıkrasında alkol ve uyuşturucu madde etkisiyle emniyetli bir şekilde araç sevk ve idare edemeyecek olan kişinin araç kullanma halinin suç olarak düzenlendiği, maddede belirtilen suçun tehlike suçu, somut olayda ise bir kişinin ölmüş bir kişinin yaralanmış olması sebebiyle zarar suçunun oluştuğu, olay sonrası kaçıp ancak 2 gün sonra teslim olan sanığın olay anında alkollü olup olmadığı tespit edilememiş ise de, tanık ...’ın kolluk beyanında bir 35’lik ve bir 20’lik rakı ve birer bira içtiklerini, ....’nin ise üç bira içtiğini söylemesi, mağdur ...’in ise talimatla alınan duruşmadaki beyanında sanığın 2-3 kadeh rakı içtiğini beyan etmesi nazara alındığında; sanığın taksirle öldürme suçundan kusurunun bulunmaması nedeniyle CMK'nın 223/2-c maddesi gereğince beraatine karar verilmiş ise de, olay anında güvenli sürüş yeteneğini ortadan kaldıracak şekilde alkollü olarak araç kullanmasından dolayı sanığın trafik güvenliğini tehlikeye sokma suçundan mahkumiyetine karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılanlar vekili ve mahalli Cumhuriyet savcısının temyiz itirazları bu nedenle yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince tebliğnamedeki isteme uygun olarak BOZULMASINA, 18.04.2019 tarihinde oybirliğiyle karar verildi.
