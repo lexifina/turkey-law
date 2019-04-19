@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/5845 E. , 2019/2915 K.
+
+"İçtihat Metni"
+MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : UYGULAMA KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Uygulama kadastrosu sırasında ... İlçesi, Güledar Mahallesi çalışma alanında ve tapuda davacılar ... ve ... adına kayıtlı bulunan eski 219 parsel sayılı 45000 metrekare yüzölçümündeki taşınmaz, 109 ada 74 parsel numarasıyla ve 23.761,15 metrekare yüzölçümlü olarak; davalılar ... ve müşterekleri adına tapuda kayıtlı bulunan eski 207 parsel sayılı 23800 metrekare yüzölçümündeki taşınmaz, 109 ada 75 parsel numarasıyla ve 19.554,96 metrekare yüzölçümlü olarak, davalılar ... ve müşterekleri adına tapuda kayıtlı bulunan eski 206 parsel sayılı 25200 metrekare yüzölçümündeki taşınmaz, 109 ada 76 parsel numarasıyla ve 25.113,76 metrekare yüzölçümlü olarak tespit edilmiştir. Davacılar ... ve ..., uygulama kadastrosu sırasında kendilerine ait taşınmazın yüzölçümünün eksildiği ve eksikliğin davalılara ait taşınmazlardan kaynaklandığı iddiasına dayanarak dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine ve çekişmeli taşınmazların uygulama tespiti gibi tapuya tesciline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 19.04.2019 gününde oybirliği ile karar verildi.
