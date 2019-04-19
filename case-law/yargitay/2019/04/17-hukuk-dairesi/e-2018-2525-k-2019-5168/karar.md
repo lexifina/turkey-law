@@ -1,0 +1,6 @@
+17. Hukuk Dairesi 2018/2525 E. , 2019/5168 K.
+
+"İçtihat Metni"
+Davacı ... Factoring Hizmetleri A.Ş.(Temlik alan Final Varlık Yönetim A.Ş.) ile davalılar ...Gıda San. Tic. A.Ş., ..., ... Gıda San. ve Tic. A.Ş., ..., ... Kumanyacılık Paketleme Gıda Tar. Ürn. San. ve Tic. A.Ş. aralarındaki dava hakkında ... Asliye Hukuk Mahkemesinden verilen 30.02.2014 gün ve 2013/425-2014/601 sayılı hükmün Dairenin 31.1.2018 gün ve 2015/8730-2018/484 sayılı kararı ile onanmasına karar verilmiş olup, süresi içinde davalılar vekili... Gıda San. Tic. A.Ş., Altunoğlu Gıda San. Tic. A.Ş. ve ... vekilleri tarafından kararın düzeltilmesi istenilmekle, dosya incelendi, gereği düşünüldü:
+- K A R A R -
+Dosya içeriğine, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre 6100 Sayılı HMK.nin geçici 3.maddesinin 2.fıkrası delaletiyle 1086 Sayılı HUMK.nin 440. maddesinde sayılan nedenlerden hiç birisine uygun olmayan karar düzeltme isteğinin REDDİNE, aynı Yasanın 442. maddesi uyarınca 384,00'er TL para cezasının davalılar ...Gıda San. Tic. A.Ş., ... ve ... Gıda San. Tic. A.Ş.'den alınarak Hazineye gelir kaydettirilmesine ve aşağıda yazılı 57,10 TL fazla alınan tashihi karar peşin harcının karar düzeltme isteyen davalılar .... Gıda San. Tic. A.Ş., ... ve Altunoğlu Gıda San. Tic. A.Ş.'e geri verilmesine 19/04/2019 tarihinde oybirliğiyle karar verildi.
