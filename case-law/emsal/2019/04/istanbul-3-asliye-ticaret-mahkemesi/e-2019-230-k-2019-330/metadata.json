@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2019/230",
+  "karar_no": "2019/330",
+  "decision_date": "2019-04-19",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=498968100",
+  "source_id": "498968100",
+  "source_sha256": "ef69934586a5e5f894323b7d08a9ecadb4cf1837c4e1452ad9bb62c47d6cebd7",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:498968100)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
