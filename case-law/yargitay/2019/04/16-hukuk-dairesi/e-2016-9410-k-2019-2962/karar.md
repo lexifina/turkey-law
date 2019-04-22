@@ -1,0 +1,7 @@
+16. Hukuk Dairesi 2016/9410 E. , 2019/2962 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Dosya, uyuşmazlığın ... tutanağı kesinleşmeyen taşınmaza yönelik satın alma ve kazanmayı sağlayan eklemeli zilyetliğe dayalı tapu iptali ve tescil istemine ilişkin olması nedeniyle Dairemize gönderilmiş ise de; davaya konu taşınmazın ... tespiti 1970 yılında yapılıp 21.02.2008 tarihinde hükmen tapu kaydı oluşmuştur. Davacı taraf taşınmazın ayrı ayrı bölümlerinin ... tespit tarihinden sonraki tarihe ilişkin 03.12.2002 ve 04.04.1995 tarihli senetlerle satın aldıkları iddiası ile dava açmışlardır. Yargıtay Büyük Genel Kurulu‘nun 30.01.2019 tarih, 2019/1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümüne göre Dairemizin görevi ... tespit günü itibariyle hukuki durumun belirlenmesi gereken tespitten önceki haklara dayalı tapu iptali ve tescil isteminin incelenmesine ilişkindir. Dayanılan senetlerin düzenlendiği tarihte ... tespitlerinin henüz kesinleşmemiş olması satın alma olgusunu tespitten önceki hale getirmeyecektir. Bu nedenle temyiz inceleme görevi Yargıtay 8. Hukuk Dairesine aittir. Hukuk İş Bölümü İnceleme Kurulu tarafından maddi hata sonucu bu yön göz ardı edilerek dosyanın görevli gönderildiği anlaşıldığından dosyanın görevli Daireye gönderilmek üzere Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 22.04.2019 gününde oybirliğiyle karar verildi.
