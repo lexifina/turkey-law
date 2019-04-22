@@ -1,0 +1,20 @@
+22. Hukuk Dairesi 2016/9343 E. , 2019/9360 K.
+
+"İçtihat Metni"MAHKEMESİ:Asliye Hukuk (İş) Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalılar vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin davalı işyerinde ağır vasıta şoförü olarak çalıştığı, fazla mesai, hafta ve genel tatil çalışması yaptığı halde ücretinin ödenmediği, iş akdinin haksız feshedildiği iddiası ile fazla mesai, hafta ve genel tatil ücreti alacaklarının tahsilini talep etmiştir.
+Davalıların Cevabının Özeti:
+Davalılar vekili davanın reddi gerektiğini savunmuştur.
+Mahkeme Kararının Özeti:
+Mahkemece davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar davalılar vekili tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre davalıların aşağıdaki bendin kapsamı dışındaki tüm temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Fazla çalışma ücretlerinin hesabı konusunda taraflar arasında uyuşmazlık bulunmaktadır.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. Fazla çalışmanın ispatı konusunda işyeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, işyeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları şahit beyanları ile sonuca gidilmesi gerekir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada göz önüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.Ara dinlenme 4857 sayılı İş Kanunu'nun 68. maddesinde düzenlenmiştir. Anılan hükümde ara dinlenme süresi, günlük çalışma süresine göre kademeli bir şekilde belirlenmiştir. Buna göre dört saat veya daha kısa süreli günlük çalışmalarda ara dinlenmesi en az on beş dakika, dört saatten fazla ve yedi buçuk saatten az çalışmalar için en az yarım saat ve günlük yedi buçuk saati aşan çalışmalar bakımından ise en az bir saat ara dinlenmesi verilmelidir. Uygulamada yedi buçuk saatlik çalışma süresinin çok fazla aşıldığı günlük çalışma sürelerine de rastlanılmaktadır. İş Kanununun 63. maddesi hükmüne göre, günlük çalışma süresi on bir saati aşamayacağından, 68. maddenin belirlediği yedi buçuk saati aşan çalışmalar yönünden en az bir saatlik ara dinlenmesi süresinin, günlük en çok on bir saate kadar olan çalışmalarla ilgili olduğu kabul edilmelidir. Başka bir anlatımla günde on bir saate kadar olan (on bir saat dahil) çalışmalar için ara dinlenmesi en az bir saat, on bir saatten fazla çalışmalarda ise en az bir buçuk saat olarak verilmelidir.
+Somut olayda; davacı gündüz vardiyasında 07.30-18.30 saatleri arasında 11 saat, gece vardiyasında ise 18.30-07.30 saatleri arasında çalıştığını iddia etmiş, davacı tanıkları gündüz 07.30-18.30 arası gece 20.30-06.30 arası çalıştıklarını, davalı tanığı ise gündüz 07.30-18.30 arası, gece 18.30-05.30 arası çalıştıklarını beyan etmişler, karar dayanak alınan raporda gündüz vardiyasında davacının 07.30-18.30 arası 1 saatlik dinlenme süresi hariç günlük 10 saatlik çalışma yaptığı kabul edilmiştir.Davacının gündüz vardiyasında 07.30-18.30 arası 1 saatlik dinlenme süresi hariç günlük 10 saatlik çalışma yaptığının kabul edilmesi isabetli ise de, günlük 10 saatlik çalışmada haftalık çalışma süresi 60 saat olup 45 saati aşan haftalık 15 saatlik fazla mesai süresi karşılığı hesaplama yapılması gerektiği halde, davacının gündüz çalışmasında günlük 3 saatten haftalık 18 saat fazla mesai yaptığının kabulü hatalı olup bozmayı gerektirmiştir.SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgililere iadesine, 22.04.2019 tarihinde oybirliği ile karar verildi.
