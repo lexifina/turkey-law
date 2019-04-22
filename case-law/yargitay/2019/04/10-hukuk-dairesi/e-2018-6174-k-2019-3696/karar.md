@@ -1,0 +1,13 @@
+10. Hukuk Dairesi 2018/6174 E. , 2019/3696 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+KARAR
+
+Dava hizmet tespiti istemine ilişkindir.
+Mahkemece, bozmaya uyularak ilamında belirtildiği şekilde davanın kısmen kabulüne karar verilmiştir.
+Hükmün, davacı ve davalı Kurum ile dahili davalı ... vekilleri tarafından temyiz edilmesi üzerine, temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkim, ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra, işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Yargılamanın sağlıklı bir biçimde sürdürülebilmesi, iddia ve savunma ile ilgili delillerin eksiksiz toplanıp tartışılabilmesi, davanın süratle sonuçlandırabilmesi, öncelikle tarafların yargılama gününden haberdar edilmesi ile mümkündür. Kişinin hangi yargı merciinde duruşmasının bulunduğunu, hakkındaki iddia ve isnatların nelerden ibaret olduğunu bilebilmesi, usulüne uygun olarak tebligat yapılması ile sağlanabilir. Hukuki dinlenilme hakkı olarak bilinen ve Hukuk Muhakemeleri Kanununun 27. maddesi hükmünde çok açık bir şekilde vurgulanan temel kurala göre, mahkeme, tarafları dinlemeden, onları iddia ve savunmalarını bildirmeleri için usulüne uygun olarak davet etmeden hükmünü veremez. Bu bakımdan, davetin ve bunun yazılı şeklinin, davadaki önemi büyüktür. Asıl olan, tarafların huzurunda yargılamanın yürütülmesi olmakla birlikte, hukuk mahkemelerinde, taraflar yargılamaya katılmasalar bile, mutlaka duruşmadan haberdar edilmelidirler. Duruşmaya gelinmese dahi, ilgilinin yokluğunda davaya devam edilip karar verilmesine usulün olanak tanıdığı hallerde; açıklanan biçimdeki uyarıyı taşıyan davetiyenin tebliğ edilmesinden ve yasaya uygun biçimde taraf teşkilinin tamamlanmasından sonra işin esasına girilmesi, deliller toplanarak bir sonuca ulaşılması gereklidir. Değinilen işlemleri nedeniyle tebligat, bilgilendirme yanında belgelendirme özelliği de bulunan bir usul işlemidir.
+Somut olayda; bozma sonrası yapılan yargılamada, dahili davalı olarak yer alan, ... Mirasçılarına, dava dilekçesinin tebliğ edilmediği anlaşılmakla, dava dilekçesinin anılan mirasçılara yöntemince tebliğ edilerek savunma imkanı verilmeden, Anayasa ve HMK ile koruma altına alınan hukuki dinlenilme ve savunma hakkı kısıtlanarak hüküm tesisi usul ve yasaya aykırı olup, bozmayı gerektirir.
+O hâlde, sair hususlar incelenmeksizin, davacı, davalı Kurum ile dahili davalı ... vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA, temyiz harcının istek halinde davacı ve dahili davalılardan ...'e iadesine, 22.04.2019 gününde oybirliğiyle karar verildi.
