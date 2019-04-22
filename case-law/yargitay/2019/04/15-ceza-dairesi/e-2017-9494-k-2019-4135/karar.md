@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/9494 E. , 2019/4135 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanığın beraatine ilişkin hüküm katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, katılan şirketin Batı Karadeniz Bölge Müdürlüğüne bağlı İzzet Baysal şubesinde müdür olarak çalıştığı, Batı Karadeniz bölge müdürü ve müdür yardımcısı tarafından yapılan rutin kontrolde toplam değeri 3.611.01 TL olan 340 adet tahsilat faturasının şubede bulunmadığı ve fatura bedellerinin sanık tarafından mal edinildiğinin belirlendiği, bu suretle sanığın hizmet nedeniyle güveni kötüye kullanma suçunu işlediğinin iddia edildiği olayda;
+Sanığın üzerine atılı suçlamayı kabul etmediği, bilirkişi tarafından katılan şirketin genel merkezinde yapılan incelemede, teslim edilen sorunlu süspan belgesinin ticari belge sayılmaması ve yevmiye kayıt bilgileri ile tahsilat faturalarının da bilirkişiye sunulmaması nedeniyle sanığın menfaat temin ettiğine dair delil bulunmadığının belirlendiği anlaşılmakla, sanığın mahkumiyetine yönelik her türlü şüpheden uzak ve somut delil olmadığı gerekçesi ile kurulan beraat hükmünde isabetsizlik görülmemiş olup, katılan şirketin talebi üzerine mahkemenin 16/04/2012 tarihli yazısı ile bilirkişiye katılan şirketin belirttiği genel merkez adresinde inceleme yapılması için yetki verildiği, bilirkişi tarafından belirtilen adreste inceleme yapıldığı ancak katılan tarafından sunulan belgelerin incelenmesi neticesinde sanığın mahkumiyetine yönelik delil elde edilemediğinin belirlenmesi karşısında, tebliğnamedeki bozma düşüncesine iştirak edilmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; katılan vekilinin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 22/04/2019 tarihinde oybirliğiyle karar verildi.
