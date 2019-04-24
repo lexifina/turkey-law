@@ -1,0 +1,15 @@
+10. Hukuk Dairesi 2016/11827 E. , 2019/3835 K.
+
+"İçtihat Metni"Mahkemesi :İş Mahkemesi
+
+KARAR
+
+Dava, 1479 sayılı Yasa kapsamında sigortalılığın tespiti istemine ilişkindir.
+Mahkemece, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
+Hükmün, davalı Kurum vekili tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hakimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+Hukuk Muhakemeleri Kanunu'nun 26. maddesi uyarınca; "Hakim tarafların talep sonuçlarıyla bağlıdır; ondan fazlasına veya başka bir şeye karar veremez. Duruma göre, talep sonucundan daha azına karar verebilir. Aynı Kanunun 294-301 maddelerinde ise mahkeme kararlarının nasıl olması gerektiği belirlenmiştir. Bu düzenlemelere göre Mahkeme, usule veya esasa ilişkin bir nihai kararla davayı sona erdirir. Yargılama sonunda uyuşmazlığın esası hakkında verilen nihai karar, hükümdür. Yine aynı Kanunun 297. maddesinin (2). fıkrasında “hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, mümkünse sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir”, hükümleri öngörülmüş olup, hüküm sonucu kısmında gerekçeye ait her hangi bir söz tekrar edilmeksizin isteklerin her biri hakkında verilen hükümle taraflara yüklenen borç ve tanınan hakların mümkünse sıra numarası altında birer birer açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekir. Zira tarafların o dava yönünden, hukuk düzenince hangi nedenle haklı veya haksız görüldüklerini anlayıp değerlendirebilmeleri ve Yargıtay’ın hukuka uygunluk denetimini yapabilmesi için, ortada, usulüne uygun şekilde oluşturulmuş; hükmün hangi nedenle o içerik ve kapsamda verildiğini ayrıntılarıyla gösteren, ifadeleri özenle seçilmiş ve kuşkuya yer vermeyecek açıklıktaki bir gerekçe bölümünün ve buna uyumlu hüküm fıkralarının bulunması zorunludur.
+Eldeki davada davacının, 15.07.1986 - 03.11.1998 tarihleri arasında taksi ve yolcu taşımacılığı faaliyetleri nedeniyle oluşan zorunlu Bağ-Kur tespitine hükmedilmesini talep ettiği anlaşılmaktadır.
+Mahkemece karar gerekçesinde belirtildiği üzere, 15.07.1986 - 03.11.1988 tarihleri arasında taksi ve yolcu taşıma faaliyetinde bulunduğunun kanıtlarla ortaya konulduğu belirtilmiş olmasına karşın, hüküm fıkrasında 15.07.1986 - 03.11.1998 tarihleri arasına ilişkin tespitine dair belirtme yapılmış olup ancak gerekçeye aykırı şekilde davanın kısmen kabulüne dair hüküm kurulması gerekirken, davanın kabulüne dair karar ile kararın gerekçesi arasında çelişki oluştuğu anlaşılmaktadır.
+Mahkemece, açıklanan maddi ve hukuki olgular üzerinde durulmadan çelişkili şekilde hüküm kurulmuş olması, usul ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, temyiz eden davalı Kurum vekilinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ: Yukarıda açıklanan nedenle, sair temyiz nedenleri incelenmeksizin hükmün BOZULMASINA, 24/04/2019 gününde oybirliği ile karar verildi.
