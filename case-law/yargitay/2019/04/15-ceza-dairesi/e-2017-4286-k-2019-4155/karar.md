@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/4286 E. , 2019/4155 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık suçundan, sanığın beraatine ilişkin hüküm, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...'nın acele kamulaştırma kararı alınan Ermenek ilçesi, Güneyyurt beldesi, Aralık mahallesindeki 335 ada 33 numaralı parsel üzerinde bulunan tarlasına daha fazla kamulaştırma bedeli almak amacıyla taşıma yoluyla getirdiği ceviz ağaçlarını dikerek kamu kurum ve kuruluşlarının zararına dolandırıcılığa kalkışma suçunu işlediğinin iddia edildiği olayda; sanık savunması, tanık ifadeleri ve dosya kapsamından; sanığın üzerine atılı dolandırıcılık suçunun hile unsurunun gerçekleşmediği, bu nedenle nitelikli dolandırıcılık suçunun yasal unsurlarının oluşmadığı anlaşıldığından, CMK'nın 223/2-a maddesi yerine anılan Yasanın 223/2-b maddesi uyarınca beraat karar verilmesi suretiyle, gerekçeli karar ile hüküm fıkrası arasında çelişkiye neden olunması,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun'un 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak, yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Kanunun 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından “sanığa yüklenen bu suçun, sanık tarafından işlenmediğinin sabit olduğu anlaşılmakla; sanığın, müsnet suçtan, CMK'nın 223/2-b maddesi uyarınca beraatine" cümlesinin çıkartılarak “Yüklenen fiilin kanunda suç olarak tanımlanmamış olması nedeniyle, sanığın üzerine atılı nitelikli dolandırıcılık suçundan CMK'nın 223/2-a maddesi gereğince beraatine" cümlesinin eklenmesi suretiyle hükmün DÜZELTİLEREK ONANMASINA, 24.04.2019 tarihinde oybirliğiyle karar verildi.
