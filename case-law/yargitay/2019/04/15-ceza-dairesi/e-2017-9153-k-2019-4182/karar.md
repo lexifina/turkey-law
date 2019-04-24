@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/9153 E. , 2019/4182 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/2, 43/1, 62, 52/2-4 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Sanığın, hizmet nedeniyle güveni kötüye kullanma suçundan mahkumiyetine ilişkin hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, katılan ... Döviz Ticaret A.Ş isimli iş yerinde kasiyer olarak çalıştığı, şirket yetkilileri tarafından işyerine ait kasa hesabının kontrolünde yaklaşık 170.000 TL miktarında açık olduğunun tespit edildiği, kasa defterinde yapılan incelemede, işyeri ortaklarının değişik tarihlerde muhtelif kişilere borç olarak para verdiklerine dair bir takım notların yazılı olduğunun belirlenmesi üzerine yapılan araştırmada, esasen kimseye gerçekte para verilmediği, kayıtları tutan sanığın yaklaşık iki yıl süresince değişik tarihlerde kasadan değişik miktarlarda para aldığı ve bu paraların şirket ortakları tarafından üçüncü kişilere verilmiş gibi notlar yazdığı anlaşılmakla; eylemin zincirleme şekilde hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğunu takdir eden mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin, sanık hakkında verilen ilk hükmün bozulması üzerine tayin olunan cezanın daha ağır olamayacağına, sabıkasız olan sanık hakkında alt sınırdan uzaklaşılarak ceza tayin edilmesinin hükmün diğer kısımlarıyla çeliştiğine ve subjektif olduğuna, eksik inceleme sonucu hatalı karar verildiğine ilişkin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 24/04/2019 tarihinde oy birliğiyle karar verildi.
