@@ -1,0 +1,18 @@
+22. Hukuk Dairesi 2016/9848 E. , 2019/9445 K.
+
+"İçtihat Metni"MAHKEMESİ:İş Mahkemesi
+DAVA TÜRÜ: ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+Y A R G I T A Y K A R A R I
+Davacı İsteminin Özeti:
+Davacı vekili, müvekkilinin 26.12.2003-23.06.2012 tarihleri arasında davalı işyerinde çalıştığını, iş sözleşmesinin haksız olarak feshedildiğini ileri sürerek, kıdem ve ihbar tazminatı ile bir kısım işçilik alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı Cevabının Özeti:
+Davalı vekili, davacının iş sözleşmesinin haklı nedenle feshedildiğini savunarak davanın reddini talep etmiştir.
+Mahkeme Kararının Özeti:
+Mahkemece, toplanılan deliller ve bilirkişi raporuna dayanılarak yazılı gerekçe ile davanın kısmen kabulüne karar verilmiştir.
+Temyiz:
+Karar süresi içerisinde davalı vekili tarafından temyiz edilmiştir.
+Gerekçe:
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalının aşağıdaki bendin kapsamı dışındaki temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Somut uyuşmazlıkta, davacı davasını 07.07.2014 tarihinde ıslah etmiş olup, ıslaha karşı davalı tarafından süresinde zamanaşımı defi ileri sürülmüştür. Mahkemece ıslaha karşı zamanaşımı def'i değerlendirilerek davacının hak kazandığı ulusal bayram ve genel tatil ücreti alacağı belirlenmiş ise de, ulusal bayram ve genel tatil ücreti alacağı hüküm altına alınırken bu husus gözardı edilerek zamanaşımına uğrayan kısmında hüküm altına alınması hatalı olmuştur.SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebeple BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 24.04.2019 tarihinde oybirliğiyle karar verildi.
