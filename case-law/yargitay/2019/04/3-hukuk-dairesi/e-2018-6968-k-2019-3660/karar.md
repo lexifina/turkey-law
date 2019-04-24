@@ -1,0 +1,10 @@
+3. Hukuk Dairesi 2018/6968 E. , 2019/3660 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+Taraflar arasındaki istirdat davasının yapılan yargılaması sonucunda, davanın yetkisizlik nedeniyle reddine yönelik olarak verilen hükmün, süresi içinde davacı vekili tarafından temyiz edilmesi üzerine, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+Y A R G I T A Y K A R A R I
+Dairemizin 18/09/2018 tarihli ve 2016/19205 Esas 2018/8653 karar sayılı geri çevirme kararıyla; temyize konu olan işbu dosyanın, 2015/1364 Esas sayılı dava dosyasından ayrıldığı halde, dava dilekçesinin tasdiklenmediği gibi ayırma kararından önceki dava dilekçesinin tebliğine dair davetiyeler, davalı tarafça verilen cevap dilekçesi, duruşma tutanakları ile taraflarca imzalanmış olan abonelik sözleşmesinin dosya içerisinde yer almadığından bahisle, anılan eksikliklerin giderilmesi ve ondan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için yerel mahkemesine geri çevrilmesine karar verilmiştir.
+Geri çevirme kararı üzerine yerel mahkemece; işbu davanın tefrik edildiği 2015/1364 Esas sayılı dava dosyasının yetkisizlik kararı verilerek ....Asliye Hukuk Mahkemesine (2016/287 Esas) gönderildiği, dosya aslı bulunmadığından UYAP'tan davalıya ait cevap dilekçeleri çıktılarının alındığı ve dava dilekçesinin tasdik edildiği bildirilerek, dosya temyiz incelemesi yapılmak üzere Dairemize gönderilmiştir.
+Buna göre; yerel mahkemece, Dairemiz geri çevirme kararının gerekleri tam olarak yerine getirilmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, mahkemece; yeniden yazışmaya mahal verilmeden geri çevirme kararımızın gereğinin tam olarak yerine getirilmesi, bu bağlamda işbu davanın ayrıldığı 2015/1364 Esas sayılı dava dosyasının aslının (derdest ise onaylı suretinin) yetkisizlik kararı ile gönderildiği mahkemeden getirtilmesi, ayrıca taraflarca imzalanmış olan abonelik sözleşmesinin celbedilerek dosya içerisine konulması ve ondan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın yeniden GERİ ÇEVRİLMESİNE, 24/04/2019 tarihinde oy birliği ile karar verildi.
