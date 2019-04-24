@@ -1,0 +1,9 @@
+10. Hukuk Dairesi 2019/2181 E. , 2019/3819 K.
+
+"İçtihat Metni"KARAR
+
+Körfez Enerji San. ve Tic. A.Ş. adına Av. ... ile SGK Başkanlığı adına Av. ... arasındaki dava hakkında ... İş Mahkemesinden verilen 25.09.2018 günlü ve ... E. - 2018/268 K. sayılı hükmün, Dairemizin 06.02.2019 tarih ve 2019/11-831 sayılı ilamı ile onanmasına karar verilmiştir. Davacı vekili tarafından kararın düzeltilmesi istenilmiş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+7036 sayılı İş Mahkemeleri Kanunu 7'nci maddesinde;yargılama usulü ve kanun yolları"(1) İş mahkemelerinde basit yargılama usulü uygulanır. (2) Davaların yığılması hâlinde, her bir talebe ilişkin vakıalar bakımından ispat yükü ve deliller ayrı ayrı değerlendirilir. (3) 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanununun kanun yollarına ilişkin hükümleri, iş mahkemelerince verilen kararlar hakkında da uygulanır. (4)Kanun yoluna başvuru süresi, ilamın taraflara tebliğinden itibaren işlemeye başlar. (5) Kanun yoluna başvurulan kararlar, bölge adliye mahkemesi ve Yargıtayca ivedilikle karara bağlanır."şeklinde düzenlenmiştir.Aynı Kanunun geçici 1'nci maddesi 4'üncü bendinde "(4) İlk derece mahkemeleri tarafından bu Kanunun yürürlüğe girdiği tarihten önce verilen kararlar, karar tarihindeki kanun yoluna ilişkin hükümlere tabidir"şeklinde düzenleme yapılmıştır.
+7036 sayılı Kanunun yukarıda belirtilen maddeleri 25.10.2017 tarihi itibariyle yürürlüğe girmiştir. 6100 sayılı Hukuk Muhakemeleri Kanununda Karar Düzeltme Kanun yolu düzenlenmemiştir. İşbu yasal düzenlemede tarafların karar düzeltme hakları yoktur.
+Yukarıda belirtilen yasal düzenlemeler kapsamında, Dairemizin 06.02.2019 tarihli onama kararına karşı tarafların karar düzeltme hakkı bulunmadığından davacı vekilinin karar düzeltme isteği niteliğini taşıyan başvurusunun reddi gerekir.
+SONUÇ : Yukarıda yazılı sebepten ötürü davacı vekilinin karar düzeltme talebinin REDDİNE, 24.04.2019 gününde oybirliği ile karar verildi.
