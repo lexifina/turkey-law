@@ -1,0 +1,9 @@
+20. Ceza Dairesi 2018/2497 E. , 2019/2601 K.
+
+"İçtihat Metni"İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkeme : ANKARA Bölge Adliye Mahkemesi 3. Ceza Dairesi
+
+Bölge Adliye Mahkemesince verilen hüküm sanık ve müdafii tarafından temyiz edilmekle, temyiz edenlerin sıfatı, başvuruların süresi, kararın niteliği ve temyiz sebeplerine göre dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+... sayılı CMK'nın 288. ve 294. maddelerinde yer alan düzenlemeler ile CMK'nın 289. maddesinde sayılan kesin hukuka aykırılık halleri dikkate alınarak, sanık müdafiinin sanığın uyuşturucu madde kullanıcısı olması nedeniyle uyuşturucu madde ticareti ile alakasının bulunmadığına ilişkin temyiz sebeplerinin hükmün hukuki yönüne ilişkin olduğu belirlenerek anılan sebeplere bağlı olarak yapılan incelemede, sanık hakkında Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesi'nin kararı hukuka uygun bulunduğundan, sanık ve müdafiinin temyiz istemleri yerinde görülmediğinden CMK'nın 302/1. maddesi uyarınca temyiz isteminin ESASTAN REDDİNE, 7165 sayılı Kanun'un 8. maddesi ile değişik CMK'nın 304/2. fıkrası uyarınca dosyanın Konya 1. Ağır Ceza Mahkemesi'ne, kararın bir örneğinin Ankara Bölge Adliye Mahkemesi 3. Ceza Dairesi'ne GÖNDERİLMESİNE, 24.04.2019 tarihinde oybirliğiyle karar verildi.
