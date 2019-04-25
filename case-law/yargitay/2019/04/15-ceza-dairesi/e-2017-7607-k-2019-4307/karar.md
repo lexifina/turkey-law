@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/7607 E. , 2019/4307 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜMLER : Beraat
+
+Dolandırıcılık suçundan sanıkların beraatine ilişkin hükümler, katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanıkların katılana ait... plaka sayılı aracı 7000 TL karşılığında satın almak için pazarlık yaparak anlaştıkları, sözkonusu aracın bedeli olan 7000 TL’nin 2000 TL'sini peşin olarak noterde yapılan satış işlemi sırasında katılana ödedikleri, geri kalan 5000 TL'yi ise satış işlemi sonrasında bankadan çekerek ödeyeceklerini beyan ettikleri, katılanın bu hususu kabul ederek aracın bedeli tamamen ödenmiş gibi gösterilen noter satış belgesini imzaladığı ve aracın devrini sanık ...'a verdiği, paranın geri kalan 5000 TL'sini almak için birlikte bankaya gitmek üzere noterden ayrıldıkları, sanık ...'ın aracı kendisinin kullanmak istediğini beyan ederek katılandan araca ait anahtarı alarak, katılanın araca binmesine fırsat vermeden aracı alarak olay yerinden kaçarak uzaklaştığı, aracın geriye kalan bedeli olan 5000 TL'lik kısmının ödenmediği ve bu şekilde sanıkların üzerlerine atılı dolandırıcılık eylemini gerçekleştirdikleri iddia olunan somut olayda;
+Dosyada bulunan noter satış sözleşmesinde sanıkların beyan ettikleri adreslerinden sanıklara ulaşılamadığı, sanıkların savunmalarının yapılan araştırmalar sonucunda alınabildiği, alınan savunmalarının da birbirleriyle çelişkili olduğu ve sanıkların baştan itibaren dolandırıcılık kastı ile hareket ettikleri, katılanın sanıklara suç isnadını gerektirir bir durumun bulunmadığı, sanıkların üzerlerine atılı uzlaştırma kapsamında kalan dolandırıcılık eyleminin sabit olduğu gözönünde bulundurulmadan yazılı şekilde beraatlerine hükmedilmesi,
+Bozmayı gerektirmiş, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nun 321.maddesi uyarınca BOZULMASINA, 25.04.2019 tarihinde oybirliğiyle karar verildi.
