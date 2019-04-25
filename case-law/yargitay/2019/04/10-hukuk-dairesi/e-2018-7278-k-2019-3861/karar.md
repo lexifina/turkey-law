@@ -1,0 +1,6 @@
+10. Hukuk Dairesi 2018/7278 E. , 2019/3861 K.
+
+"İçtihat Metni"KARAR
+
+SGK Başkanlığı adına Av. ... ile 1- ... Köyoğlu Makna İnş.Nak.San. ve Tic.Ltd.Şti. adına Av. ... 2-... adına Av. ... aralarındaki dava hakkında ... İş Mahkemesinden verilen 18.09.2018 günlü ve ... sayılı hükmün, davacı Kurum avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+7201 sayılı Tebligat Kanunu'nun 12. maddesine göre, tüzel kişilere tebligat yetkili temsilcilerine yapılır. Dosya içindeki evraklardan gerekçeli kararın davalı şirket vekiline tebliğ edildiği ancak anılan şirketin hüküm öncesi tasfiyeye girdiği ve tasfiye memuru atandığı anlaşılmaktadır. Bu sebeple davalı şirketin ticaret sicilinden son durumu sorularak, gerekçeli karar atanmış yetkili tasfiye memuruna usulüne uygun bir şekilde tebliğ edilerek, temyiz süresi geçtikten ve gerektiğinde 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi gereğince, Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine, 25.04.2019 gününde oybirliğiyle karar verildi.
