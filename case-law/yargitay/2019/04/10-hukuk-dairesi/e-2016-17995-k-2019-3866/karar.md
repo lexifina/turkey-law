@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/17995 E. , 2019/3866 K.
+
+"İçtihat Metni"SGK Başkanlığı adına Av. ... ile 1-... adına Av. ... 2-... 3-... aralarındaki dava hakkında ... Asliye Hukuk (İş) Mahkemesinden verilen 18.05.2016 günlü ve ... E. - 2016/460 K. sayılı hükmün, davacı Kurum avukatı ve davalılardan ... tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Mahkemeye sunulan temyiz dilekçelerinin karşılıklı olarak taraflara usulüne uygun tebliğ edilmediği anlaşılmakla; temyiz dilekçelerinin karşılıklı olarak davacı ve davalı taraflara usulüne uygun bir şekilde tebliğ edilerek cevap süreleri geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanununu Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 25.04.2019 gününde oybirliğiyle karar verildi.
