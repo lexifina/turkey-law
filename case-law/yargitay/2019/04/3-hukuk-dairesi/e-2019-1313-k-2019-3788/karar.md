@@ -1,0 +1,14 @@
+3. Hukuk Dairesi 2019/1313 E. , 2019/3788 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki tazminat davasının mahkemece yapılan yargılaması sonucunda, davalı ... hakkındaki davanın açılmamış sayılmasına, davalı ... hakkındaki davanın reddine, davalılar .... hakkındaki davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde davacı vekili ile davalı ... vekili ve davalı ... tarafından temyiz edilmesi üzerine; dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Dairemizin 01.11.2018 tarihli ve 2018/6079 E., 2018/10923 K. sayılı geri çevirme ilamı ile hükmü temyiz eden davacı tarafın temyiz dilekçesinin bir kısım davalılara tebliğine dair belgeye rastlanılmadığı, tebliğe ilişkin eksikliğin giderilmesi, ayrıca davacı şirketin 14.07.2016 tarihinde iflasına karar verilmekle, davacı vekilinin vekilliği sona erdiğinden davanın iflas masasına bildirilmesi ve İİK 194. maddesine göre işlem yapılması istenilmiş ise de, mahkemece davalı ...'ya usulüne uygun tebliğ yapılmadan ve iflas masasına 26.11.2018 ve 13.02.2019 tarihli yazılarla gerekçeli karar bildirilip bu eksiklik yönünden başkaca işlem yapılmaksızın dosyanın Dairemize gönderildiği, bu şekilde geri çevrime kararımızın gereğinin eksiksiz yerine getirilmediği anlaşılmıştır.
+Bu durumda mahkemece,
+1-) Davacı taraf, kimlik ve adres bilgileri bulunamayan davalı ... yönünden davayı takip etmediğini bildirdiğinden, gerekirse Tebligat Kanunu 28. maddesi gereği ilanen tebligat yapılmak suretiyle, gerekçeli karar ile davacı tarafın temyiz dilekçesinin davalı ...'ya tebliğ edilerek temyiz süresinin beklenilmesi,
+
+2-) Davacı şirketin, ....Asliye Ticaret Mahkemesinin 2014/1151 E.sayılı dosyası üzerinden 14.07.2016 tarihinde iflasına karar verildiği, iflas kararının verildiği 14.07.2016 tarihi itibariyle (aynı zamanda iş bu davada verilen kararın temyiz edildiği tarihi itibariyle) davacı vekilinin vekilliği sona erdiği, İİK.nun 194.maddesi uyarınca da müflisin davacı ... davalı olduğu hukuk davalarının duracağı ve davaya ikinci alacaklılar toplanmasından 10 gün sonra devam olunacağı hüküm altına alındığı, .....İcra Dairesinin 2016/29 İflas sayılı dosyası üzerinden gönderilen 27.01.2017 tarihli yazıda, "13.07.2017 tarihinde 2.alacaklılar toplantısı yapılacağı, devam eden davaların takibine ilişkin olarak müflis şirketin eski vekilinin dosyaların takibi için yetki talebinde bulunduğu, bu hususun 2.alacaklılar toplantısında karar verileceği" de bildirildiğinden, ilgili yazının da akıbeti araştırılarak, İİK 194. maddesine göre işlem yapılması,
+Temyiz incelemesinin daha fazla uzamasına sebebiyet verilmemesi açısından, yukarıda anılan eksikliklerin titizlikle yeniden yazışmaya gerek olmadan tamamlanması sonucunda, dosyanın temyiz incelemesi yapılmak üzere Başkanlığımıza gönderilmesi için dosyanın mahkemesine GERİ ÇEVRİLMESİNE, 25.04.2019 gününde oybirliğiyle karar verildi.
