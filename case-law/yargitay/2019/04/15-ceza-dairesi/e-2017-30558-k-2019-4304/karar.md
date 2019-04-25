@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/30558 E. , 2019/4304 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık,özel belgede sahtecilik
+HÜKÜM : Sanıkların her iki suçtan CMK’nın 223/2-a maddesi uyarınca ayrı ayrı beraatlerine
+
+Nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından sanıkların beraatine ilişkin hükümler, katılan ... A.Ş. vekili ile katılan ... vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanıkların suç tarihlerinde, katılan ...’un yetkilisi olduğu ...Pazarlama Organizasyon Müşavirlik İnşaat Gıda İthalat İhracaat San. ve Tic. Ltd. Şti’ye ait ürünlerin pazarlama işini yaptıkları sırada, şirketin ... Çekirge şubesi nezdinde bulunan 2790713 numaralı hesabından, para çekme talimatları düzenledikleri ve bu talimat yazıları ile; sanık ...’in, 14/02/2008 tarihinde 10.000 TL, 18/02/2008 tarihinde 68 TL, 21/01/2008 tarihinde 13.770 TL, sanık ...’ın, 20/01/2008 tarihinde 17.000 TL, sanık ...’un, 28/02/2008 tarihinde 8.790 TL parayı çektikleri, sanıkların bu surette üzerlerine atılı nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarını işledikleri iddia olunan somut olayda; katılanların beyanları, sanıkların savunmaları, tanıkların beyanları, bilirkişi raporu ve tüm dosya kapsamına göre, sanıkların üzerlerine atılı bankayı aracı kılmak suretiyle dolandırıcılık ve özel belgede sahtecilik suçlarının unsurlarının bulunmadığı gerekçesine dayanan mahkemenin kabulünde herhangi bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan ... A.Ş. vekili ile katılan ... vekilinin sanıkların üzerine atılı suçların sübut bulduğuna ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 25.04.2019 tarihinde oy birliğiyle karar verildi.
