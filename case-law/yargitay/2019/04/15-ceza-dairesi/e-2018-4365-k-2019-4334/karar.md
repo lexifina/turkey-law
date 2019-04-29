@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/4365 E. , 2019/4334 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62/1, 52/2, 53 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanık ...’in mahkumiyetine ilişkin hüküm sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanık ... ile katılan ... Çelik'in bir internet sitesinde tanıştıkları, bir süre arkadaşlık yaptıkları daha sonra görüşmeye başladıkları, arkadaşlık yaptıkları süre zarfında , askeri birliklere süt sattığını babasının askeriyeden emekli olduğunu , katılanı askeriyeye memur olarak aldırabileceğini , bunun için sanığın katılana 15.000 TL para vermesi gerektiğini söylediği, katılanın 05/06/2013 tarihinde Garanti Bankası Gaziemir Şubesinden 15.000 TL kredi çekerek aynı gün Manavkuyu semtinde Site unlu mamulleri isimli iş yerinde sanığa 10.400 TL sini verdiği, ancak sanığın parayı aldıktan sonra ortadan kaybolduğu, katılanın zararının ödenmediği bu suretle sanığın dolandırıcılık suçunu işlediğinin iddia edildiği olayda; dairemizin 23/05/2017 tarih ve 2015/11187 E-2017/11493 K sayılı bozma ilamı doğrultusunda uzlaştırma işlemleri yapılmak üzere uzlaşma bürosuna gönderilmesi neticesinde, katılanın uzlaşmayı kabul etmemesi nedeniyle uzlaştırmanın gerçekleşmediğine dair 24/11/2017 tarihli rapor, sanık savunması, katılan beyanı ve dosya kapsamından sanığın atılı suçu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin mahkumiyet yönünde kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafiinin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 29/04/2019 tarihinde oybirliğiyle karar verildi.
