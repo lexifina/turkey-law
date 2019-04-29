@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/4780 E. , 2019/6396 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, İş yeri dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, iş yeri dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Tanık ...'ın 23/02/2015 tarihli duruşmada, olay tarihinde saat 04.00 sıralarında iş yerinde bir kişinin olduğunu, çatal ve bıçaklar ile bilgisayarı poşete koymaya çalıştığını, kendisinin dışarıdan kapıyı kapattığını, ancak içerideki kişinin elinde bıçak olduğunu ve kendisine "Su içmek için girdim, beni bırakın." dediğini, kendisinin bırakmak istemediğini ancak elinde bıçak olduğu için kapıyı bıraktığını beyan ettiği ve sanığın müştekiye ait çek yapraklarını alarak götürüldüğü anlaşılmakla, sanığın eyleminin bir bütün olarak 5237 sayılı Türk Ceza Kanunu'nun 148. maddesine konu yağma suçunu oluşturup oluşturmadığının takdirinin 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 12. maddesine göre üst dereceli olan Ağır Ceza Mahkemesine ait olduğu gözetilerek görevsizlik kararı verilmesi gerekirken yargılamaya devamla sanık hakkında yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanık ...'in ve müdafiinin temyiz talepleri bu bakımdan yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, aleyhe temyiz bulunmadığından, yeniden hüküm kurulurken 5320 sayılı Kanun'un 8/1. maddesi yollamasıyla 1412 sayılı CMUK'nun 326/son maddesi uyarınca sanığın kazanılmış haklarının GÖZETİLMESİNE, 29/04/2019 tarihinde oy birliğiyle karar verildi.
