@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/3198 E. , 2019/4633 K.
+
+"İçtihat Metni"Başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama ve kişisel verileri hukuka aykırı olarak ele geçirmek veya yaymak suçlarından sanık ... hakkında yapılan yargılama sırasında; ... 5. Asliye Ceza Mahkemesiyle ... 7. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçların niteliğine, iddianamede olayın anlatılış biçimine ve ... 5. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 7. Asliye Ceza Mahkemesinin 14/02/2019 gün ve 2018/585 E. 2019/169 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 29/04/2019 tarihinde oy birliğiyle karar verildi.
