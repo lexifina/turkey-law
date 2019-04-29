@@ -1,0 +1,15 @@
+11. Hukuk Dairesi 2018/1607 E. , 2019/3263 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 3. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 30/03/2017 tarih ve 2016/137 E. - 2017/154 K. sayılı kararın davacı vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesince verilen 25/01/2018 tarih ve 2017/1264-2018/78 sayılı kararın Yargıtayca incelenmesi davacı vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacı vekili, müvekkili şirketin, "MAKRO" ve "MACRO" esas unsurlu, 03, 05, 08, 16, 18, 21, 24, 28, 29, 30, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42 ve 43. sınıf mal ve hizmetleri kapsayan, tanınmış markaların sahibi olduğunu, davalı şirketçe yapılan, 2014/78872 sayılı, 38. sınıf bir kısım mal ve hizmetleri kapsayan, "MACROSKOP + ŞEKİL" ibareli marka başvurusuna, müvekkili şirketçe iltibas ve tanınmışlık hukuki sebebine dayanılarak yapılan itirazın nihai olarak TPMK YİDK tarafından reddedildiğini, kararın haksız ve hukuka aykırı olduğunu ileri sürerek, YİDK'nın 2014/M-1329 sayılı kararının iptalini ve anılan marka tescil edilmiş ise markanın hükümsüzlüğü ile sicilden terkin edilmesini talep ve dava etmiştir.
+Davalı vekilleri davanın reddini savunmuştur.
+Mahkemece, başvuru kapsamdaki 38. sınıf hizmetlerin benzer olduğu, markalardaki benzerlik seviyesinin düşük olduğu, taraf markalarının işitsel, görsel, kavramsal olarak ve genel izlenim itibariyle karıştırılması riski bulunacak düzeyde benzer olmadıkları, 556 sayılı KHK'nın 8/1-b hükmü anlamında tescil engelinin gerçekleşmediği gerekçesiyle, davanın reddine karar verilmiştir.
+Kararı, davacı vekili istinaf etmiştir.
+Ankara Bölge Adliye Mahkemesince, mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı gerekçesiyle istinaf başvurusunun esastan reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 8,50 TL temyiz ilam harcının temyiz eden davacıdan alınmasına, 29/04/2019 tarihinde kesin olarak oybirliğiyle karar verildi.
