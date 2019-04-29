@@ -1,0 +1,14 @@
+7. Ceza Dairesi 2016/12295 E. , 2019/30599 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4733 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, müsadere, tasfiye
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1. Sanık hakkında verilen hapis cezasının ertelenmesi üzerine; TCK'nun 51/7. maddesi ihtaratına karar verildiği halde uygulama maddesinin gösterilmemesi suretiyle CMK'nun 232/6. maddesine muhalefet edilmesi ve TCK'nun 51/8. maddesi gereğince denetim süresinin iyi halli olarak geçirilmesi halinde cezanın infaz edilmiş sayılacağına yönelik ihtaratın yapılmaması,
+2. 24.11.2015 tarihli 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesinin 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 sayılı iptal kararı ile 5237 sayılı TCK'nun 53. maddesinin bazı bölümlerinin iptal edilmesi nedeniyle, anılan maddenin yeniden değerlendirilmesinde zorunluluk bulunması,
+3. Suçta ele geçen eşyanın müsaderesine karar verilirken 5607 sayılı Yasanın 13/1. maddesi yerine uygulama yeri olmayan 4733 sayılı Kanunun 8/4 ve 5607 sayılı KMK'nun 16’ncı maddesinin gösterilmesi ayrıca; TCK'nun 54/4. maddesi yerine TCK'nun 54. maddesi gereğince müsaderesine karar verilmesi,
+Yasaya aykırı, sanık ...'ın temyiz itirazları bu nedenlerle yerinde görüldüğünden ve bu hususlar yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322. maddesi uyarınca,
+1. Sanık ... hakkında kurulan hükmün 5237 sayılı TCK'nun 51/7. maddesinin uygulanmasına ilişkin 8 numaralı bendin başına gelmek üzere "TCK'nun 51/7. maddesi gereğince” ibaresinin eklenmesi ve bu fıkradan sonra gelmek üzere "TCK'nun 51/8. maddesi gereğince denetim süresinin iyi halli geçirilmesi halinde cezanın infaz edilmiş sayılacağının ihtarına" fıkrasının eklenmesi ile sonrası fıkraların buna göre sirayet ettirilmesine,
+2. Hükümden TCK'nun 53. maddesinin uygulanmasına ilişkin bölümün çıkarılması, yerine “24/11/2015 tarihli ve 29542 sayılı Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08/10/2015 tarihli ve 2014/140 E., 2015/85 K. sayılı kararındaki iptal edilen hususlar gözetilerek, 5237 sayılı TCK'nun 53/1-2-3. madde ve fıkralarının tatbikine,” ifadesinin eklenmesi,
+3. Hükmün dava konusu eşyanın müsaderesine ilişkin bendinde yer alan "5752 Sayılı Kanunun 3’ncü maddesiyle değişik 4733 sayılı Kanunun 8/4 ve 5607 Sayılı KMK'nun 16’ncı maddelerine göre imha suretiyle tasfiyesine ve TCK’nun 54’ncü'' ifadesinin çıkartılarak yerine "5607 sayılı Yasanın 13/1. maddesi delaletiyle TCK'nun 54/4." ifadesinin eklenmesi suretiyle sair kısımları aynen bırakılan hükmün DÜZELTİLEREK ONANMASINA, 29.04.2019 tarihinde oy birliğiyle karar verildi.
