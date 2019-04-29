@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2018/2677 E. , 2019/7784 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Suç eşyasının satın alınması veya kabul edilmesi
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık hakkında, 07.02.2012 tarih ve 2009/373 E - 2012/110 K sayılı kararla suç eşyasının satın alınması veya kabul edilmesi suçundan mahkumiyet kararı verilerek hükmün açıklanmasının geri bırakılmasına ve sanığın 5 yıl süreyle denetime tabi tutulmasına karar verilmiş olup, hükmün 22.03.2012 tarihinde kesinleşmesinden sonra, sanığın 08.01.2014 tarihinde kasıtlı suç işlediği, bu suçtan mahkumiyetinin kesinleştiği ve açıklanması geri bırakılan hüküm yönünden mahkemesine ihbarda bulunulması üzerine, mahkemece duruşma açılmaksızın dosya üzerinden yapılan inceleme ile 06.02.2015 tarihli ek kararla hükmün açıklanmasına karar verildiği anlaşılmış olmakla; mahkemece duruşma açılarak, sanık çağrılıp, 5271 sayılı CMK'nın 231. maddesine uygun olarak geri bırakılan hükmün açıklanması gerektiği gözetilmeden, dosya üzerinde yapılan inceleme sonucu yazılı şekilde duruşma açılmadan karar verilmesi,
+2-Türkiye Cumhuriyeti Anayasası'nın 141, CMK'nın 34/1, 230. maddeleri uyarınca mahkeme kararlarının Yargıtay denetimine olanak verecek biçimde açık ve gerekçeli olması ve Yargıtay'ın bu işlevini yerine getirmesi için gerekçe bölümünde iddia ve savunmada ileri sürülen görüşlerin belirtilmesi, mevcut delillerin tartışılması ve değerlendirilmesi, hükme esas alınan ve reddedilen delillerin açıkça gösterilmesi ve ulaşılan kanaat, sanığın suç oluşturduğu sabit görülen fiili ve bunun nitelendirilmesinin belirtilmesi, delillerle sonuç arasında bağ kurulması gerektiği gözetilmeden, sanık hakkında açıklanması geri bırakılan hükmün neden açıklandığına ilişkin gerekçeyle yetinilip yazılı şekilde gerekçesiz hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükmün bu sebepten dolayı istem gibi BOZULMASINA, 29/04/2019 gününde oybirliğiyle karar verildi.
