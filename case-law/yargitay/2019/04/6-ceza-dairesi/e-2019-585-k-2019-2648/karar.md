@@ -1,0 +1,8 @@
+6. Ceza Dairesi 2019/585 E. , 2019/2648 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Yağma, kasten yaralama
+HÜKÜM : İstinaf başvurusunun esastan reddine
+
+İstanbul Anadolu 12. Ağır Ceza Mahkemesinin 06.09.2018 gün ve 2018/293 Esas, 2018/336 Karar sayılı ilamı ile yağma ve kasten yaralama suçlarından verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının, CMK 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 29.11.2018 gün ve 2018/3440 Esas, 2018/2315 Karar sayılı "Esastan red" kararına karşı, sanık ve sanık savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde ileri sürülen hukuka aykırılıklar CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre, sanık ... hakkında kurulan hükmün usul ve mevzuata uygun olduğu gerekçesiyle, istinaf başvurusunun esastan reddine (eleştiri ile) dair verilen kararda hukuka aykırılık bulunmadığından, sanık ... ve savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesinin 29.11.2018 gün ve 2018/3440 Esas, 2018/2315 Karar sayılı "İstinaf Başvurusunun Esastan Reddi” hükmünün tebliğnameye uygun olarak ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın İstanbul Anadolu 12. Ağır Ceza Mahkemesine; kararın bir örneğinin İstanbul Bölge Adliye Mahkemesi 9. Ceza Dairesi’ne gönderilmesine, 29.04.2019 tarihinde oy birliğiyle karar verildi.
