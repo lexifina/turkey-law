@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/9316 E. , 2019/3224 K.
+
+"İçtihat Metni"
+MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : KULLANIM KADASTROSU
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kullanım kadastrosu sırasında Döşemealtı İlçesi Yeşilbayır Köyü çalışma alanında bulunan 1382 ada 2 ve 3 parsel sayılı her biri 543.00 metrekare yüzölçümündeki taşınmazlar, ... tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca ... sınırları dışına çıkarıldığı ve 2001 tarihinden itibaren ...'ın fiili kullanımında bulunduğu şerhi yazılarak ... adına tespit edilmiştir. Davacı ..., taşınmazların kendi fiili kullanımında bulunduğunu belirterek dava açmıştır. Asli müdahil ..., taşınmazlar üzerinde muhdesatın bulunmadığı ve tarımsal faaliyet yapılmadığını belirterek dava konusu taşınmazların beyanlar hanesindeki kullanıcı tespitinin iptalini talep etmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazların ... adına tapuya tesciline, tapu kaydının beyanlar hanesine, taşınmazın 6831 sayılı Yasa'nın 2/B maddesi uyarınca ... sınırları dışına çıkarıldığı ve 2001 tarihinden beri ...'ın fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davacı ... vekili ile asli müdahil ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, ... harçtan muaf olduğundan harç alınmasına yer olmadığına, aşağıda yazılı bakiye temyiz karar harcının temyiz eden Belediyeden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 29.04.2019 gününde oybirliği ile karar verildi.
