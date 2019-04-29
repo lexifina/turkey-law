@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/3244 E. , 2019/4609 K.
+
+"İçtihat Metni"Müddetnameye itiraz üzerine yapılan yargılama sırasında; ... Bölge Adliye Mahkemesi 5. Ceza Dairesiyle ... Bölge Adliye Mahkemesi 5. Ceza Dairesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, talebin niteliğine ve ... Bölge Adliye Mahkemesi 5. Ceza Dairesi kararındaki gerekçeye göre, yerinde görülmeyen ... Bölge Adliye Mahkemesi 5. Ceza Dairesinin 13/11/2018 gün ve 2018/97 E. 2018/77 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 29/04/2019 tarihinde oy birliğiyle karar verildi.
