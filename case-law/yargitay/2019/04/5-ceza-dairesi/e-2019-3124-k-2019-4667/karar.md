@@ -1,0 +1,4 @@
+5. Ceza Dairesi 2019/3124 E. , 2019/4667 K.
+
+"İçtihat Metni"Nitelikli dolandırıcılık suçundan sanıklar ... ve .... hakkında yapılan yargılama sırasında; ... 1. Ağır Ceza Mahkemesiyle ... 1. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanıkların üzerlerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 1. Ağır Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 1. Ağır Ceza Mahkemesinin 22/01/2019 gün ve 2019/44 E. 2019/54 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 29/04/2019 tarihinde oy birliğiyle karar verildi.
