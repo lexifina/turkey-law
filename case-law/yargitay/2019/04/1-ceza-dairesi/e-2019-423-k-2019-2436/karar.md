@@ -1,0 +1,10 @@
+1. Ceza Dairesi 2019/423 E. , 2019/2436 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Tasarlayarak öldürmeye teşebbüs, kişiyi hürriyetinden yoksun kılma
+HÜKÜM : Sanık hakkında;
+1-Tasarlayarak öldürmeye teşebbüs suçundan, CMK'nin 223/2-e maddesi uyarınca beraat,
+2-Kişiyi hürriyetinden yoksun kılma suçundan, TCK'nin 109/2, 109/3-a, 62/1, 53, 63, 54. ve 54/1. maddeleri uyarınca, 7 yıl 6 ay hapis cezasına ilişkin, İzmir 1. Ağır Ceza Mahkemesinin 12/03/2018 tarih, 2017/257 esas ve 2018/54 karar sayılı hükmüne karşı, istinaf incelemesi sonucu müsadere kararları yönünden hükmün düzeltilerek, katılan Aile ve Sosyal Politikalar Bakanlığı vekili, katılan ... vekili ve sanık müdafiinin istinaf başvurularının esastan reddine dair.
+
+TÜRK MİLLETİ ADINA
+Sanık ... hakkında katılan ...’ya karşı kişiyi hürriyetinden yoksun kılma suçundan kurulan mahkumiyet ve tasarlayarak kasten öldürmeye teşebbüs suçundan verilen beraat hükümlerinin sanık müdafii ile katılan Aile, Çalışma ve Sosyal Hizmetler Bakanlığı vekili tarafından temyiz edilmesi üzerine yapılan incelemede; İzmir Bölge Adliye Mahkemesi 4. Ceza Dairesi 03/07/2018 gün ve 2018/1988 E. 2018/1823 K. sayılı kararında bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin suçun unsurlarının oluşmadığına, haksız tahrikin varlığına, cezanın derecesine ve suç vasfına, katılan kurum vekilinin sanığın tasarlayarak kasten öldürmeye teşebbüs suçu nedeni ile mahkumiyetine karar verilmesi gerektiğine, sanık hakkında verilen kişiyi hürriyetinden yoksun kılma suçu yönünden takdiri indirim hükümlerinin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen temyiz itirazlarının 5271 sayılı CMK’nin 302/1. maddesi uyarınca ESASTAN REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın İzmir 1. Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 4. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, sanık hakkında tayin olunan ceza miktarları ile tutuklu kaldığı süre dikkate alınarak sanık müdafiinin tahliye talebinin reddine, 29/04/2019 gününde oy birliği ile karar verildi.
