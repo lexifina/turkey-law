@@ -1,0 +1,12 @@
+(Kapatılan) 13. Hukuk Dairesi 2016/10768 E. , 2019/5347 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+KARAR
+Davacı, davalıların emlakçı olduğunu, dava dışı 3. Kişiye ait olan .../... bulunan işyeri niteliğindeki taşınmazın kendisine satılması için aracılık sözleşmesi imzaladıklarını, sözleşmeyle satış bedelinin 100.000,00 TL olacağının kararlaştırıldığını, fakat malikin bu bedel üzerinden satmayı kabul etmemesi nedeniyle satışın gerçekleşmediğini, bunun üzerine başlangıçta verdiği kaparoyu geri istediğini, kaparonun iade edilmemesi üzerine davalılar hakkında icra takibi başlattığını, takibin davalıların haksız itirazı üzerine durduğunu ileri sürerek davalıların takibe vaki itirazlarının iptaline alacağın %20 sinden az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
+Davalılar davanın reddini istemiştir.
+Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
+1-Dava, simsarlık sözleşmesinden kaynaklanan alacağın tahsiline ilişkin olarak başlatılan ilamsız icra takibine vaki itirazın iptaline ilişkindir. Taraflar arasındaki sözleşmenin niteliğine göre dava mutlak ticari davalardan olmadığı gibi, her iki tarafın da tacir olmadığının anlaşılmasına göre nispi ticari dava da değildir. Bu nedenle iş bu davada genel yetkili mahkeme olan asliye hukuk mahkemesi görevlidir. Davanın açıldığı tarihte yürürlükte olan 6102 sayılı Türk Ticaret Kanunu ile asliye ticaret mahkemesi ile asliye hukuk mahkemesi arasındaki ilişki görev ilişkisine dönüştürüldüğüne ve görev hususu kamu düzenine ilişkin olup davanın her aşamasında resen gözetilmesi gereken hususlardan olduğuna göre mahkemece görevsizlik kararı verilmesi gerekirken, davanın esasına girilerek yazılı şekilde karar verilmesi usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
+2-Bozma nedenine göre davacının temyiz itirazlarının incelenmesine bu aşamada gerek görülmemiştir.
+SONUÇ: 1. bentte açıklanan nedenlerle kararın BOZULMASINA, 2. bentte açıklanan nedenlerle davacının sair temyiz itirazlarının incelenmesine şimdilik yer olmadığına peşin alınan harcın istek halinde iadesine, HUMK’nun 440/III-1 maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 29/04/2019 gününde oybirliğiyle karar verildi.
