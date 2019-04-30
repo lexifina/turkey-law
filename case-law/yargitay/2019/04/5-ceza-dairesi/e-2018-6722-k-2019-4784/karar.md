@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2018/6722 E. , 2019/4784 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi kötüye kullanma, bilişim sistemine hukuka aykırı olarak girme ve orada kalma, kamu görevlisinin ticareti
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Bayrampaşa Vergi Dairesi Müdürlüğünde gelir uzmanı olarak görev yapan sanığın, görevinin sağladığı nüfuzdan yararlanarak ... isimli şahıs adına kayıtlı muhasebe ofisine müşteri temin ettiği, 10/01/2011 tarihi itibarıyla evrak kayıt servisinde görevlendirilmesine rağmen görevi olmadığı halde mükelleflerle ilgili sorgulama yaparak hukuka aykırı bir şekilde bilişim sistemine girip mükellef sorgulaması yaparak haksız kazanç sağladığı iddia edilen olayda; öncelikle sanığın vergi dairesi bilişim sistemine erişim yetkisi bulunup bulunmadığı ile ... Bakanlığı Vergi Denetim Kurulu Marmara Küçük ve Orta Ölçekli Mükellefler Grup Başkanlığının 13/05/2014 tarihli ön inceleme raporunda sanığın vergi mükelleflerini sorgulayarak elde ettiği bilgilerle sahte fatura ticareti yapıp yapmadığı ve bu bilgileri üçüncü kişilere aktardığı iddiası ile ilgili tespitlerin vergi incelemesi yapılmadan tespit edilemeyeceği belirtildiğinden, bu hususlara ilişkin herhangi bir araştırma ve soruşturma yapılıp yapılmadığı ilgili kurum ya da kurumlardan sorularak, araştırma yapıldığının tespiti halinde buna ilişkin evrak örneklerinin dosya içerisine alınması ve hasıl olacak sonuca göre hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ve yetersiz gerekçeyle yazılı şekilde tüm suçlardan beraatine karar verilmesi,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA, 30/04/2019 tarihinde oy birliğiyle karar verildi.
