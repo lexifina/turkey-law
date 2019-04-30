@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2019/1377 E. , 2019/2827 K.
+
+"İçtihat Metni"
+Davacı ... Katılım Bankası vek. Av. ... ile davalı ... vek. Av. ... aralarındaki itirazın iptali davası hakkında ... 1.Asliye Hukuk Mahkemesi'nden verilen 21.11.2017 gün ve 2014/369 E. - 2017/619 K. sayılı davanın kısmen kabulüne dair verilen hükmün istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi . Hukuk Dairesi'nin 22.11.2018 gün 2018/777 E. - 2018/1271 K. sayılı istinaf talebinin yapılmamış sayılmasına dair kararın temyizi üzerine Dairemizin 11/02/2019 gün 2019/401 Esas 2019/793 Karar sayılı onama ilamına karşı davalı vekili tarafından karar düzeltme yoluna başvurmuş olmakla dosya incelendi, gereği konuşuldu.
+-KARAR-
+Karar düzeltme talebine konu olan ilam, Bölge Adliye Mahkemesi kararının temyizi üzerine Dairemizce verilmiş olan onama kararına ilişkindir. Yargıtay’ın temyiz incelemesi sonucunda vermiş olduğu bir kısım kararlara yönelik 1086 sayılı HUMK döneminde tanınmış olan “karar düzeltme” hakkına, istinaf müessesesini getiren 6100 sayılı Hukuk Muhakemeleri Kanunu'nda yer verilmediğinden davalı vekilinin 11/02/2019 gün 2019/401 Esas 2019/793 Karar sayılı Dairemiz kararına yönelik karar düzeltme talebinin REDDİNE, peşin harcın istek halinde karar düzeltme isteyen davalıya iadesine, 30/04/2019 gününde oybirliğiyle karar verildi.
