@@ -1,0 +1,14 @@
+23. Hukuk Dairesi 2016/6150 E. , 2019/1622 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki kooperatif genel kurul kararının iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne yönelik verilen hükmün süresi içinde taraf vekilllerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Davacı vekili, davalı kooperatifin 04.....2006 tarihli olağanüstü genel kurul toplantısına vekaleten katılan üyelerin vekaletnamelerinin geçersiz olduğunu, toplantı ve karar yeter sayısı bulunmadığından genel kurulda alınan kararın mutlak butlan batıl olduğunu, genel kurulda alınan bazı kararların kanuna, iyi niyet kurallarına ve eşitlik ilkesine aykırı olduğunu ileri sürerek toplantı nisabı sağlanamadığından olağanüstü genel kurulda alınan tüm kararların iptalini, olmadığı taktirde davacının muhalefet şerhi koyduğu ..., ..., ..., .... ve .../..., ..., ..., ..., ...-b ve c maddelerinin iptalini talep ve dava etmiştir.
+Davalı vekili, tasfiye halindeki kooperatiflerde genel kurullarda çoğunluk ve nisap aranmayacağını, davacının alınan kararlara ilişkin iptal talebinin hiçbir hukuki dayanağı olmadığını savunarak davanın reddini istemiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, 04.....2014 tarihinde yapılacak olan toplantının olağanüstü genel kurul toplantısı olduğunun üyelere bildirildiği, ancak gönderilen bazı vekaletnamelerde toplantı tarihi doğru olarak yazılmasına rağmen sadece olağanüstü yerine olağan genel kurul yazılmış olmasının vekaletnameleri geçersiz kılmayacağı, davalı kooperatifin ortaklar listesinde kayıtlı 430 ortağı bulunduğu, 73 ortağın asaleten 61 ortağın vekaleten olmak üzere toplam 134 ortağın toplantıda hazır olduğu davalı kooperatifin tasfiye halinde bulunması nedeniyle Kooperatifler Kanunu ve ana sözleşme hükümleri uyarınca taşınmaz satışının görüşüleceği toplantılar haricinde toplantı nisabı aranmayacağı, iptali istenen .... maddede kooperatife ait taşınmazın satışı ile ilgili karar alındığı toplantı yeter sayının altına düşülerek kararın alındığı ve bu hususun mutlak butlan nedeni olduğu iptali istenilen diğer maddelerde mutlak butlanı gerektiren herhangi bir nedenin bulunmadığı ve alınan kararların Yasa, ana sözleşme hükümlerine ve iyi niyet esaslarına aykırı olmadığı gerekçesiyle davanın kısmen kabulüne karar verilmiştir.
+Kararı, taraf vekilleri temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre taraf vekillerinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlerden alınmasına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere ....04.2019 tarihinde oy birliğiyle karar verildi.
