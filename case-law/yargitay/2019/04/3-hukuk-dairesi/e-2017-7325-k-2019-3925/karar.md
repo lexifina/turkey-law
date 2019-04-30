@@ -1,0 +1,18 @@
+3. Hukuk Dairesi 2017/7325 E. , 2019/3925 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki kira bedelinin tespiti davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün süresi içerisinde davacı ve davalı tarafından temyiz edilmesi üzerine, temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, davalı ile aralarında 01.05.2009 başlangıç tarihli beş yıl süreli kira sözleşmesi bulunduğunu, son dönemde ödenen kira bedelinin brüt 37.795TL olduğunu, emsallere göre düşük kalan kira bedelinin 01.05.2014 tarihinden itibaren aylık 40.000TL+KDV olarak tespitine karar verilmesini istemiştir.
+Davalı, davanın reddini dilemiştir.
+Mahkemece, davanın kısmen kabulüne, dava konusu taşınmazın aylık kira bedelinin 01.05.2014 tarihinden itibaren geçerli olmak üzere aylık 36.000TL +KDV olarak tespitine karar verilmiş, hüküm davacı ve davalı tarafından temyiz edilmiştir.
+1-) Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre davacının tüm, davalının aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazlarının reddi gerekir.
+2-) Davalının, sair temyiz itirazlarının incelenmesinde;
+Avukatlık Asgari Ücret Tarifesinin 9. maddesinde yer alan kira bedelinin tespiti davalarında mahkemece tespit olunan kira bedeli farkının bir yıllık tutarı üzerinden tarifenin üçüncü kısmı gereğince hesaplanacak nispi vekâlet ücretine hükmedileceği düzenlemesine göre tespit edilen yıllık brüt kira bedelinden davalı tarafından ödenen yıllık brüt kira bedeli çıkartılarak, aradaki fark üzerinden davacı yararına vekalet ücreti ve reddedilen kısım üzerinden davalı yararına vekalet ücreti takdir edilmesi gerekir. Bu husus gözetilmeksizin
+
+davacı lehine fazla miktarda vekalet ücretine hükmedilmiş olduğu; öte yandan kendisini vekille temsil ettiren davalı taraf lehine reddedilen kısım yönünden vekalet ücretine hükmedilmesi yoluna gidilmiş ise de mahkemece hüküm fıkrasının yazımı sırasında davacı ve davalı kelimelerinin yazımında hata edildiği anlaşılmıştır.
+Ne var ki, bu yanlışlıkların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK 438/7 maddesi hükmü gereğidir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının tüm davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz olunan kararın hüküm fıkrasının 3. bendinde yer alan " Davacı kendisini vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Av. ... uyarınca hesaplanan 9.474,80 -TL vekalet ücretinin davalıdan tahsili ile davacıya ödenmesine," ibaresi çıkarılarak, yerine " Davacı kendisini vekili ile temsil ettirdiğinden A.A.Ü.T. ye göre belirlenen 6.534,2TL vekalet ücretinin davalıdan alınarak davacıya verilmesine," ifadesinin yazılmasına; hükmün 4. bendinde yer alan " Davalı kendisini vekil ile temsil ettirdiğinden hüküm tarihinde yürürlükte bulunan Av. ...uyarınca hesaplanan 6.580,40 -TL vekalet ücretinin davalıdan tahsili ile davacıya ödenmesine," ibaresi çıkarılarak, yerine " Davalı kendisini vekil ile temsil ettirdiğinden A.A.Ü.T. ye göre belirlenen 6.580,40TL vekalet ücretinin davacıdan alınarak davalıya verilmesine," ifadesinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi uyarınca karar düzeltme yolu kapalı olmak üzere, 30.04.2019 tarihinde oybirliğiyle karar verildi.
