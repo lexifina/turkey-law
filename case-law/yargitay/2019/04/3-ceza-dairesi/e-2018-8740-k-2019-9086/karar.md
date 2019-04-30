@@ -1,0 +1,11 @@
+3. Ceza Dairesi 2018/8740 E. , 2019/9086 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyetler
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+Sanık hakkında kurulan hükümler Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas, 2015/85 Karar sayılı kararı ile TCK'nin 53. maddesindeki bazı ibareler iptal edilmiş ise de; bu husus infaz aşamasında dikkate alınabileceğinden bozma nedeni yapılmamıştır.
+Yerinde görülmeyen diğer itirazların reddine, ancak;
+Sanık hakkında kurulan hükümler bakımından tekerrür hükümleri uygulanırken 5275 sayılı Kanun'un 108/2. maddesi dikkate alınarak, en ağır cezayı içeren mahkûmiyetin tekerrüre esas alınması gerektiği gözetilmeden, sanığın adli sicil kaydında yer alan ve daha az ceza içeren mahkûmiyetinin tekerrüre esas alınması,
+Bozmayı gerektirmiş, sanığın ve o yer Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu nedenle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, ancak sanığın tekerrüre esas daha ağır bir ilamı bulunduğu anlaşılmakla ve bu husus yeniden yargılamayı gerektirmediğinden 1412 sayılı CMUK'un 322. maddesi gereğince, sanık hakkında 5237 sayılı TCK'nin 58. maddesi gereğince mükerrirlere özgü infaz rejiminin uygulamasına ilişkin paragrafların hükümlerden çıkartılarak yerlerine "Sanığın, tekerrüre esas mahkumiyetlerinden en ağır ceza hükmünü içeren Antalya 1. Ağır Ceza Mahkemesinin 2012/135 Esas, 2012/568 Karar sayılı ilamı ile 5237 sayılı TCK'nin 81/1, 39/2-c, 62. maddelerinden verilen ve 24.09.2014 tarihinde kesinleşen 12 yıl 6 ay hapis cezasına ilişkin mahkumiyetinin tekerrüre esas alınmasına, sanık hakkında hükmolunan cezanın 5237 sayılı TCK'nin 58. maddesi uyarınca mükerrirlere özgü infaz rejimine göre çektirilmesine ve cezanın infazından sonra denetimli serbestlik tedbiri uygulanmasına ibaresinin eklenmesine, tekerrüre esas alınan ceza yönünden sanığın CMUK'un 326/son maddesi gereğince sanığın kazanılmış hakkının dikkate alınarak hükümlerin DÜZELTİLEREK ONANMASINA, 30.04.2019 gününde oy birliğiyle karar verildi.
