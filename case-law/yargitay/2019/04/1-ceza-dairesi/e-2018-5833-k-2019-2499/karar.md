@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2018/5833 E. , 2019/2499 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Kasten öldürme, ruhsatsız tabanca taşıma
+HÜKÜM : Nazilli Ağır Ceza Mahkemesinden verilen hükümlerle ilgili olarak yapılan istinaf incelemesi sonucunda;
+A- Kasten öldürme suçundan TCK'nin 81, 53, 58. maddeleri uyarınca müebbet hapis cezasına ilişkin hükme yönelik istinaf başvurusunun hüküm düzeltilerek esastan reddi,
+B- Ruhsatsız tabanca taşıma suçundan 6136 sayılı Kanunun 13/1, TCK'nin 52, 53, 58. maddeleri uyarınca 1 yıl hapis ve 600 TL adli para cezasına ilişkin hükme yönelik istinaf başvurusunun esastan reddi.
+
+Sanık ... hakkında maktul ...'i kasten öldürme suçu nedeniyle Nazilli Ağır Ceza Mahkemesi tarafından verilen 20/07/2017 tarih ve 2017/77 esas, 2017/155 karar, sayılı mahkumiyet hükmü sanık müdafii ve katılan vekili tarafından istinaf edilmiş, istinaf başvurusu üzerine İzmir Bölge Adliye Mahkemesi 1. Ceza Dairesi vermiş olduğu 19/02/2018 tarih ve 2018/449 esas, 2018/438 sayılı kararıyla istinaf başvurusu esastan reddedilmiş ve İzmir Bölge Adliye Mahkemesi 1. Ceza Dairesi tarafından verilen karar katılan vekili tarafından temyiz edilmiş ise de, 5271 sayılı CMK'nin 294/1 ve 295/1. maddeleri uyarınca temyiz dilekçesinin temyiz sebepleri içermediğinden, katılan vekilinin temyiz isteminin 5271 sayılı CMK'nin 298. maddesi uyarınca REDDİNE, karar verilmiştir.
+Sanık ... hakkında kasten öldürme suçundan yerel mahkemece kurulan hükme yönelik yapılan istinaf başvurusu üzerine verilen karara karşı sanık müdafinin temyiz istemi ile ilgili yapılan incelemede;
+Sanık müdafiinin duruşmalı inceleme isteğinin, 696 sayılı Kanunun Hükmünde Kararnamenin 100. maddesi ile değişik 5271 sayılı CMK’nin 299. maddesi uyarınca takdiren duruşmasız olarak inceleme yapılmasına karar verilmiştir.
+İzmir Bölge Adliye Mahkemesi 1. Ceza Dairesinin 19/02/2018 tarih ve 2018/449 esas, 2018/438 sayılı kararında isabetsizlik görülmemiş olduğundan, sanık müdafisinin meşru savunmaya, öldürme kastı ile hareket edilmediğine, cezadan takdire bağlı indirim yapılmamasına ilişkin temyiz başvurularının tebliğnamedeki düşünce gibi ESASTAN REDDİNE, hükmolunan cezanın miktarı ve temyiz incelemesi dışında tutuklulukta geçen süre gözönüne alınarak sanık müdafinin tahliye taleplerinin REDDİNE, aynı Kanunun 304/1. maddesi uyarınca dosyanın Nazilli Ağır Ceza Mahkemesine, Yargıtay ilamının bir örneğinin ise İzmir Bölge Adliye Mahkemesi 1. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Bassavcılığına TEVDİİNE, 30/04/2019 gününde oy birliği ile karar verildi.
