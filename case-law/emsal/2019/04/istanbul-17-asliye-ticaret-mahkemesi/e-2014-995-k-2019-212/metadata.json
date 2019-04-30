@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 17. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 17. Asliye Ticaret Mahkemesi",
+  "esas_no": "2014/995",
+  "karar_no": "2019/212",
+  "decision_date": "2019-04-30",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=531641000",
+  "source_id": "531641000",
+  "source_sha256": "347baf3e52ca581554a1a61953b6076e44338f54c3eab53fb5ba54b07285cdd6",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:531641000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
