@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2017/3829 E. , 2019/3316 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nce verilen 11/06/2015 gün ve 2015/12 - 2015/560 sayılı kararı onayan Daire'nin 18/05/2017 gün ve 2015/15798 - 2017/2938 sayılı kararı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkili adına sahte evraklar düzenlenerek dava dışı kişilerce davalı bankadan kredi çekildiğini, bankanın kredi borçlusu olmadığını bildiği halde müvekkiline ihtarname gönderdiğini, sorunun çözümü hakkında müvekkiline hiçbir şekilde yardımcı olmadığını, müvekkilinin bankalara müracaat ettiğinde her zaman davalının Bankalar Birliğine bildirdiği olumsuz sicil kayıtlarının engel olarak karşısına çıktığını, müvekkilinin önüne çıkan uygun fiyatlı araç ve konut alma imkanlarından yararlanamadığını, konut alamadığı için kira ödemek zorunda kaldığını, müvekkili tarafından bankaya sicil kayıtlarının düzeltilmesi için çekilen ihtarnameden bir sonuç alınamadığını, üzerine düşen yükümlülüklerini tam, eksiksiz ve özenle yerine getirmeyen bankanın ağır kusurlu olduğunu, müvekkilinin 2 yıldır maddi ve manevi zarara uğradığını, noter masrafı, avukatlık ücreti ve psikolojik danışmanlık hizmeti ücreti ödemek zorunda kaldığını ileri sürerek 10.000 TL maddi 100.000 TL manevi tazminatın tahsilini talep ve dava etmiştir. Davacı vekili ıslah dilekçesi ile maddi tazminat yönünden talep sonucunu 11.750 TL'sına çıkarmıştır.
+Davalı vekili davanın reddini istemiştir.
+Mahkemece, uyulan bozma ilamı sonrasında yapılan yargılamada iddia, savunma ve tüm dosya kapsamına göre maddi tazminat yönünden yeniden karar verilmesine yer olmadığına, manevi tazminat talebinin kısmen kabulüne dair verilen karar davalı vekilinin temyizi üzerine Dairemizce onanmıştır.
+Davalı vekili bu kez karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalıdan alınarak Hazine'ye gelir kaydedilmesine, 30/04/2019 tarihinde oybirliğiyle karar verildi.
