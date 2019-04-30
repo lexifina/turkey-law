@@ -1,0 +1,12 @@
+17. Hukuk Dairesi 2016/11951 E. , 2019/5342 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki, trafik kazası nedeniyle maddi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kabulüne ilişkin verilen hüküm, davalı vekili tarafından yasal süresi içerisinde temyiz edilmekle dosya incelendi, gereği düşünüldü;
+
+-K A R A R-
+Davacı vekili, davacının desteği Abdurrahman'ın tek taraflı kazada vefat ettiğini belirterek 96.000,00 TL destekten yoksun kalma tazminatının davalıdan tahsilini talep etmiştir.
+Davalı davanın reddini savunmuştur.
+Mahkemece davanın kabulü ile 96.000,00 TL'nin davalıdan tahsiline karar verilmiş; hüküm, davalı vekili tarafından temiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde; usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin temyiz itirazlarının reddiyle hükmün ONANMASINA ve aşağıda dökümü yazılı 4.918,32 TL kalan onama harcının temyiz eden davalıdan alınmasına 30/04/2019 gününde oybirliğiyle karar verildi.
