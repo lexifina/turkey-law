@@ -1,0 +1,8 @@
+3. Hukuk Dairesi 2017/11001 E. , 2019/3949 K.
+
+"İçtihat Metni"MAHKEMESİ : ...BÖLGE ADLİYE MAHKEMESİ 1. HUKUK DAİRESİ
+
+Taraflar arasında ilk derece mahkemesinde görülen vasiyetnamenin iptali davasının reddine dair verilen karar hakkında bölge adliye mahkemesi tarafından yapılan istinaf incelenmesi sonucunda; davacı tarafın istinaf başvurusunun esastan reddine yönelik olarak verilen karar, davacılar vekili tarafından duruşmalı olarak temyiz edilmekle; duruşma günü olarak belirlenen 30/04/2019 tarihinde davacılar ..., ..., ..., ... ve vekilleri Av. ... ile davalılardan ... ve ... geldi. Başka gelen olmadı. Açık duruşmaya başlandı ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+Dosyadaki yazılara, kararın dayandığı bilgi ve belgelere, temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere ve özellikle davacı tarafça temyiz dilekçesinde ileri sürülmeyen hususların süresinden sonra verilen 16/02/2017 tarihli ek temyiz dilekçesi ile ileri sürülemeyecek olmasına göre, yerinde bulunmayan bütün temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı HMK’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA, 13,00 TL bakiye temyiz harcının temyiz edene yükletilmesine,dosyanın İlk Derece Mahkemesine, kararın bir örneğinin de Bölge Adliye Mahkemesine GÖNDERİLMESİNE, 30/04/2019 tarihinde oy birliği ile karar verildi.
