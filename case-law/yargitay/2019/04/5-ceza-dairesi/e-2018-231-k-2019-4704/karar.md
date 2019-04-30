@@ -1,0 +1,9 @@
+5. Ceza Dairesi 2018/231 E. , 2019/4704 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : İcrai davranışla görevi kötüye kullanma
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+... Kadın Konukevi Müdürlüğünde hemşire ve temizlik personeli olarak görev yapan sanıkların, kurum ambarında yer alan kıyafetleri bedelini kısmen tahsil ederek usulsüz olarak kurum personeline verdikleri, tahsil edilen paraların bir kısmıyla kıyafetleri tekrar satın alarak yerine koydukları ve ambar tutanaklarını düzenli tutmayarak kamu zararına sebebiyet vermek suretiyle görevi kötüye kullanma suçunu işledikleri iddia edilen somut olayda; dosya kapsamına göre sanıkların kamu görevlisi sıfatını taşımadıkları ve ilgili kurumda taşeron firma personeli olarak çalıştıkları, ayrıca UYAP sisteminden yapılan sorgulamada sanıklar hakkında aynı eylemlerle ilgili olarak 25/05/2016 tarihinde ... Cumhuriyet Başsavcılığınca hizmet nedeniyle güveni kötüye kullanma suçundan iddianame düzenlendiği ve davanın ... 32. Asliye Ceza Mahkemesinin 2016/520 Esas sırasında derdest olduğunun anlaşılması karşısında, sanıkların sıfatlarına nazaran özgü suç niteliğindeki görevi kötüye kullanma suçunun oluşmayacağı, suç niteliğinin tayini ve delillerin birlikte değerlendirilmesinin zorunlu olmasına göre ... 32. Asliye Ceza Mahkemesinin 2016/520 esas sayılı davası ile temyize konu bu davanın birleştirilmesi ve hasıl olacak sonuca göre karar verilmesi gerekirken sanıklar hakkında eksik araştırma ve yetersiz gerekçeyle yazılı şekilde hükümler kurulması,
+Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA, 30/04/2019 tarihinde oy birliğiyle karar verildi.
