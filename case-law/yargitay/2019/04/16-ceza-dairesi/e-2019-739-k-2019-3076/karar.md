@@ -1,0 +1,17 @@
+16. Ceza Dairesi 2019/739 E. , 2019/3076 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+İlk Derece Mahkemesi :...3. Ağır Ceza Mahkemesinin 17.04.2018 tarih ve 2017/410 - 2018/1334 sayılı kararı
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 53, 58/9, 63, 3713 sayılı Kanunun 5/1 maddeleri uyarınca mahkumiyet kararına yönelik istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Sanık müdafiince yapılan temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler, sanık savunmaları, tanık beyanları ve gerekçe içeriğine göre, sanığın örgütle iltisaklı gazete aboneliğinin bulunmasının örgütsel faaliyet olarak kabul edilemeyeceği belirlenerek yapılan inceleme sonunda;
+TCK'nın 314 maddesi uyarınca verilen 5 yıl 6 ay hapis cezasının, 3713 sayılı Kanunun 5/1. maddesi uyarınca 1/2 oranında artırımı sonucu, 7 yıl 15 ay hapis cezası yerine 8 yıl 3 ay hapis cezası olarak belirlenmesi, TCK’nın 62. maddesinin uygulanması neticesinde “6 yıl 10 ay 15 gün” olarak hesap edilen sonuç ceza doğru tayin edildiğinden bozma nedeni yapılmamıştır.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin,
+tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği ve kanunda öngörülen suç tipine uyduğu, yaptırımların kanuni bağlamda şahsileştirilmek suretiyle uygulandığı anlaşılmakla; sanık müdafiinin temyiz dilekçesinde ileri sürdüğü sair nedenler yerinde görülmediğinden CMK’nın 302/1. maddesi gereğince temyiz davasının esastan reddine, ancak;
+1-Hüküm fıkrasının 1. maddesinde atıf maddesi olarak silahlı terör örgütlerine uygulama imkanı bulunmayan 3713 sayılı Kanunun 7/1 maddesinin gösterilmesi,
+2-25,00 TL'den ibaret yargılama giderinin, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutarlardan az olduğu anlaşıldığından, CMK'nın 324/4. maddesi uyarınca bu giderin Devlet Hazinesine yüklenmesine karar verilmesi gerektiğinin gözetilmemesi,
+Bozmayı gerektirmiş, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün BOZULMASINA, ancak yeniden yargılama yapılması gerektirmeyen bu hususun 5271 sayılı CMK'nın 303/1-c maddesi uyarınca düzeltilmesi mümkün bulunduğundan hükmün birinci fıkrasından "3713 sayılı kanunun 7/1" kısmı çıkarılmak ve beşinci maddesinin çıkarılarak yerine "25,00 TL'den ibaret yargılama giderinin, 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 106. maddesindeki terkin edilmesi gereken tutarlardan az olduğu anlaşıldığından, CMK'nın 324/4. maddesi uyarınca bu giderin Devlet Hazinesine yüklenmesine" olarak eklenmesi suretiyle sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın...3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için ...Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 30.04.2019 tarihinde oybirliğiyle karar verildi.
