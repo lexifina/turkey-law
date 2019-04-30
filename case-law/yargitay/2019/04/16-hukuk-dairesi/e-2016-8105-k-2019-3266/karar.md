@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/8105 E. , 2019/3266 K.
+
+"İçtihat Metni"
+MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... İlçesi Dereiçi Köyü çalışma alanında bulunan 134 ada 8 parsel sayılı 655,83 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak taşınmazın bir bölümü hakkında tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 134 ada 8 parsel sayılı taşınmazın 30.11.2015 tarihli fen bilirkişi raporunda (A) harfi ile gösterilen bölümünün davalı adına olan tapu kaydının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davacı vekili tarafından yargılama giderleri ve vekalet ücretine yönelik olarak temyiz edilmiştir.
+Dava tapu iptali ve tescil davası olup, mahkemece davanın kabulüne karar verildiğine göre, kendisini vekille temsil ettiren davacı yararına karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 7. maddesinin 1. fıkrasına göre 1.500,00 TL maktu vekalet ücretine hükmedilmesi gerekirken, mahkemece 199,27 TL vekalet ücretine hükmolunması isabetsiz olduğu gibi, yargılama giderlerinin davalıdan alınarak davacıya verilmesi gerekirken, yargılama giderlerine yönelik hüküm kurulmaması dahi isabetsiz olup, davacı vekilinin temyiz itirazları açıklanan nedenle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 30.04.2019 gününde oybirliğiyle karar verildi.
