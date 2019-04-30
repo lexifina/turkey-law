@@ -1,0 +1,15 @@
+3. Ceza Dairesi 2019/549 E. , 2019/9070 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜM : Mahkumiyet, beraat
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanık hakkında katılan ...'a karşı kasten yaralama eylemi nedeni ile verilen beraat kararına yönelik katılan vekilinin temyiz itirazlarının incelenmesinde;
+Sanık ile ... arasında geçen tartışma nedeni ile sinirlenen sanık ...'in ...'nin evine taş atarak camlarını kırdığı esnada, evde uyumakta olan ...'nin oğlu olan katılan ...'ın kırılan cam parçaları ile yüzünden yaralandığına dair iddia ve kabul karşısında; sanığın eylemi sonucu gerçekleşebilecek neticeyi öngördüğü, bu nedenle sanık hakkında olası kast hükümlerinin uygulanıp uygulanmayacağının tartışılmaması,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeple 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA,
+2) Sanık hakkında müşteki ...'ye karşı kasten yaralama eylemi nedeni ile verilen mahkumiyet hükmüne yönelik temyiz itirazlarının incelenmesinde;
+a) Sanığın üzerine atılı 5237 sayılı TCK'nin 86/2. maddesinde düzenlenen basit yaralama suçunun uzlaşmaya tabi olması karşısında, soruşturma ve kovuşturma aşamasında taraflara uzlaşmayı kabul edip etmediklerinin sorulmadığı anlaşılmakla, taraflar arasında 6763 sayılı Kanun ile değişik 5271 sayılı CMK'nin 253 ve 254. maddeleri gereğince uzlaştırma işlemi yapılması için dosyanın uzlaştırma bürosuna gönderilmesi, uzlaştırma girişiminin başarısızlıkla sonuçlanması halinde yargılamaya devamla hüküm kurulması lüzumu,
+b) 5275 sayılı Ceza ve Güvenlik ve Tedbirlerinin İnfazı Hakkında Kanun'un 108. maddesinin 4, 5 ve 6. fıkralarına göre, denetim süresini belirleme ve gerektiğinde uzatma görevi, hükmü veren mahkemeye değil, hükümlünün infaz aşamasındaki davranışlarını da değerlendirerek koşullu salıverme ile ilgili kararı verecek olan mahkemeye ait olup, mahkumiyet hükmünde, mükerrir olan sanık hakkında 5237 sayılı TCK’nin 58/7. maddesi gereğince mükerrirlere özgü infaz rejiminin ve cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi ile yetinilmesi gerekirken, sanık hakkında 1 yıl denetimli serbestlik süresinin belirlenmesi,
+c) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas-2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerle 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca isteme aykırı olarak BOZULMASINA, 30.04.2019 gününde oy birliğiyle karar verildi.
