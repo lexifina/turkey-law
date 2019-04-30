@@ -1,0 +1,25 @@
+Ceza Genel Kurulu 2019/65 E. , 2019/359 K.
+
+"İçtihat Metni"
+Kararı Veren
+Yargıtay Dairesi : 15. Ceza Dairesi
+Mahkemesi :Asliye Ceza
+Günü : 15.01.2015
+Sayısı : 568-68
+
+Mala zarar verme suçundan sanıklar ... ve ...'in beraatine ilişkin Niğde 1. Asliye Ceza Mahkemesince verilen 08.03.2012 tarihli ve 24-260 sayılı hükümlerin, katılan ... vekili tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay 15. Ceza Dairesince 22.10.2014 tarih ve 26787-17012 sayı ile;
+"...Şikayetçi ... ve akrabaları ile sanık ... arasında yaşanan kavga olayından sonra, sanık ...'in akrabası olan sanık ... ile birlikte şikayetçilerin evlerinin önüne gittikleri, evin avlu duvarının bitişiğinde duran saksıları devirerek zarar verdikleri, evin camlarını kırdıkları ve bu eylemleriyle mala zarar verme suçunu işlediklerinin iddia edildiği olayda; sanıkların savunması, katılanlar ve tanıklar beyanı ile tüm dosya kapsamına göre, atılı suçun sanıklar tarafından işlendiği gözetilmeden mahkûmiyet hükmü yerine eksik inceleme ile yazılı şekilde beraat kararı verilmesi," isabetsizliğinden bozulmasına karar verilmiştir.
+Niğde 1. Asliye Ceza Mahkemesi ise 15.01.2015 tarih ve 568-68 sayı ile bozmaya direnerek ilk hükümler gibi sanıkların beraatlerine karar vermiştir.
+Direnme kararına konu bu hükümlerin de katılan ... vekili tarafından temyiz edilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 22.04.2015 tarihli ve 127807 sayılı “Bozma” istekli tebliğnamesiyle Yargıtay Birinci Başkanlığına gelen dosya, Ceza Genel Kurulunca 14.12.2016 tarih ve 397-1552 sayı ile; 6763 sayılı Kanun'un 38. maddesi ile 5320 sayılı Kanun'a eklenen geçici 10. madde uyarınca kararına direnilen daireye gönderilmiş, aynı madde uyarınca inceleme yapan Yargıtay 15. Ceza Dairesince 28.01.2019 tarih ve 8558-17 sayı ile, direnme kararının yerinde görülmemesi üzerine Yargıtay Birinci Başkanlığına iade edilen dosya, Ceza Genel Kurulunca değerlendirilmiş ve açıklanan gerekçelerle karara bağlanmıştır.
+TÜRK MİLLETİ ADINA
+CEZA GENEL KURULU KARARI
+Özel Daire ile Yerel Mahkeme arasında oluşan ve Ceza Genel Kurulunca çözümlenmesi gereken uyuşmazlık; sanıklara atılı mala zarar verme suçunun sabit olup olmadığının belirlenmesine ilişkin ise de; Yargıtay İç Yönetmeliği'nin 27. maddesi uyarınca öncelikle aleyhe olan bozma kararına karşı sanık ...'in beyanı alınmadan direnme kararı verilip verilemeyeceğinin değerlendirilmesi gerekmektedir.
+İncelenen dosya kapsamından;
+Yerel Mahkemece, bozmadan sonra yapılan yargılamada, sanıklara bozma kararı ve duruşma günü davetiyesinin tebliğ edildiği, sanıklardan ...'in tebliğe rağmen duruşmaya gelmemesi üzerine, diğer sanık ...'in dinlenilmesi ile yetinilip sanık ...'in aleyhe olan bozmaya karşı diyecekleri sorulmadan, önceki hükümlerde direnilmesine karar verildiği anlaşılmaktadır.
+1412 sayılı CMUK'un 326. maddesinin ikinci fıkrasına göre, hükmün aleyhe bozulması hâlinde davaya yeniden bakacak mahkemece, sanıktan bozmaya karşı diyeceğinin sorulması zorunlu olup müdafinin dinlenilmesi ile de yetinilemez. Aynı kurala karar tarihi itibarıyla yürürlükte bulunan 5271 sayılı CMK'nın 307. maddesinin birinci fıkrasında da yer verilmiş olup anılan bu Kanun hükümleri uyarınca sanığa, bozmada belirtilen ve aleyhinde sonuç doğurabilecek olan hususlarda beyanda bulunma, kendisini savunma ve bu konudaki delillerini ileri sunma imkânı tanınmalıdır. Bu düzenleme, savunma hakkının sınırlanamayacağı ilkesine dayandığından, uyulmasında zorunluluk bulunan emredici kurallardandır.
+Bu zorunluluk beraat hükmünde direnilmesi hâlinde de geçerlidir. Zira Ceza Genel Kurulunca yapılacak inceleme sonucunda Özel Dairenin aleyhe bozması isabetli bulunup Yerel Mahkeme hükmünün bozulması mümkündür. 5271 sayılı CMK'nın 307. maddesinin üçüncü fıkrasına göre ısrar üzerine Yargıtay Ceza Genel Kurulunca verilen kararlara uymak mecburidir. Bu durumda sanıktan aleyhe bozmaya karşı diyeceği sorulmadan beraat hükmünde direnilebileceğinin kabulü savunma hakkının kısıtlanması sonucunu doğurabilecektir. Savunma hakkı, sanığın en önemli hakkı olup bu hakkın sınırlanması 5271 sayılı CMK'nın 289. maddesinin birinci fıkrasının (h) bendi uyarınca mutlak bozma nedenidir. Nitekim Ceza Genel Kurulunun duraksamasız uygulamaları da ısrar edilen önceki hüküm beraat dahi olsa sanıktan aleyhe bozmaya karşı diyecekleri sorulmadan direnme kararı verilemeyeceği yönündedir.
+Bu itibarla, Yerel Mahkemece verilen direnme kararına konu hükümlerin, aleyhe olan bozmaya karşı sanık ...'in beyanı alınmadan yargılamaya devam edilerek hüküm kurulması isabetsizliğinden sair yönleri incelenmeksizin her iki sanık yönünden bozulmasına karar verilmelidir.
+SONUÇ:
+Açıklanan nedenlerle;
+1- Niğde 1. Asliye Ceza Mahkemesinin 15.01.2015 tarihli ve 568-68 sayılı direnme kararına konu hükümlerin, aleyhe olan bozmaya karşı sanık ...'in beyanı alınmadan yargılamaya devam edilerek hüküm kurulması isabetsizliğinden, sair yönleri incelenmeksizin her iki sanık yönünden BOZULMASINA,
+2- Dosyanın, mahalline iadesi için Yargıtay Cumhuriyet Başsavcılığına TEVDİ EDİLMESİNE, 30.04.2019 tarihinde yapılan müzakerede oy birliğiyle karar verildi.
