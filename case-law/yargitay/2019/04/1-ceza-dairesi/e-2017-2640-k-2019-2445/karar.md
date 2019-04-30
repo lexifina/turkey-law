@@ -1,0 +1,13 @@
+1. Ceza Dairesi 2017/2640 E. , 2019/2445 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Kasten öldürme, 6136 sayılı Yasaya aykırılık
+HÜKÜM : ... ve ... hakkında;
+Kasten öldürme ve 6136 sayılı Yasaya aykırılık suçlarından ayrı ayrı beraat.
+... hakkında;
+1- TCK'nin 81/1, 29/1, 62/1, 53/1. maddeleri uyarınca 15 yıl hapis cezası,
+2- 6136 sayılı Yasanın 13/1, TCK'nin 62, 52, 53/1, 63. maddeleri uyarınca 10 ay hapis ve 500,00.- TL adli para cezası.
+
+Sanık ... müdafii tarafından kararın duruşmalı olarak temyiz istemi üzerine duruşma günü belirlenerek sanık müdafiine meşruhatlı davetiye çıkarılmasına rağmen belirlenen gün ve saatte hazır bulunmadığı anlaşıldığından, duruşmasız olarak yapılan temyiz incelemesinde;
+Katılan ...’nın, sanıklar ..., ... ve... hakkında 6136 sayılı Yasaya aykırılık suçundan kurulan hükümleri temyiz etmeye hak ve yetkisi olmadığından, katılan vekilinin temyiz isteminin CMUK’un 317. maddesi uyarınca REDDİNE karar verilmiştir.
+Toplanan deliller karar yerinde incelenip, sanık ...’ın, maktul ...’ı kasten öldürme, 6136 sayılı Yasaya aykırılık suçlarının sübutları kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin, takdire ve tahrike ilişen cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş, sanıklar... ve ... hakkında; maktul ...’a yönelik kasten öldürme suçundan elde edilen delillerin hükümlüğüne ... nitelik ve derecede olmadığı kabul ve takdir kılınmış, incelenen dosyaya göre verilen hükümlerde düzeltme nedeni dışında bir isabetsizlik görülmemiş olduğundan, sanık ... müdafiinin; eksik incelemeye, sübuta, katılan vekilinin ise; bir sebebe dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle, Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas, 2015/85 sayılı kararı ile TCK'nin 53. maddesinin iptal edilen bölümleri nazara alınarak yeniden değerlendirme yapılmasında zorunluluk bulunması bozmayı gerektirmiş, ancak; bu husus yeniden yargılama yapılmasını gerektirmediğinden, CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, TCK'nin 53. maddesinin uygulanmasına ilişkin bölümlerin "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek TCK'nin 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN, sanık ...’ın, maktul ...’ı kasten öldürme, 6136 sayılı Yasaya aykırılık suçlarından kurulan mahkumiyet hükümleri ile sanıklar ... ve ... hakkında; maktul ...'a yönelik kasten öldürme suçundan kurulan beraat hükümlerinin tebliğnamedeki düşünce gibi ONANMASINA, hükmolunan cezaların miktarı ve temyiz incelemesi dışında tutuklulukta geçen süre göz önüne alınarak sanık ... müdafiinin tahliye talebinin REDDİNE, 30/04/2019 gününde oy birliği ile karar verildi.
