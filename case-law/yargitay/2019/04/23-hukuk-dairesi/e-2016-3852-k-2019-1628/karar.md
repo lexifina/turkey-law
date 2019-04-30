@@ -1,0 +1,13 @@
+23. Hukuk Dairesi 2016/3852 E. , 2019/1628 K.
+
+"İçtihat Metni"MAHKEMESİ :... Hukuk Mahkemesi
+
+Taraflar arasındaki şikayetin yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı şikayetin reddine yönelik verilen hükmün süresi içinde şikayetçi vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+
+- K A R A R -
+
+Şikayetçi vekili, şikayet dışı ... Dondurulmuş Gıda Ltd. Şti'nin ....02.2015 tarihinde iflasına karar verildiğini, .... İflas Müdürlüğünce müvekkili bankaya gönderilen 09.04.2015 ve 07.05.2015 tarihli yazılarda müflis şirketin iflas tarihi ve sonrasındaki mevduatlarındaki tüm paraların iflas müdürlüğüne bildirilmesinin ve mevduatında bulunan bakiyenin ödenmesinin talep edildiğini, iflas tarihinden önce müflis tarafından borcu için temlik cirosuyla davacı bankaya çek verildiğini, çekin karşılıksız çıkması üzerine çekin keşidecisi şikayet dışı şirket ile çek bedelinin taksitler halinde ödenmesi için protokol imzaladıklarını, müflisin mevduat hesabındaki paranın şikayet dışı şirketin protokole istinaden yapmış olduğu ödeme olduğunu müflisin iflasın açılmasından önceki aşamada çeki davacı bankaya devrettiğini ve müflisin çeki temlik tarihinde tasarruf yetkisinin tam olduğunu bu dönemde yapılan alacakların devrininden kaynaklı ödemelerin iflas masasına girmesinin mümkün olmadığını ileri sürerek .... İflas Müdürlüğünün 09.04.2015 ve 07.05.2015 tarihli işlemlerin iptaline karar verilmesini talep ve şikayet etmiştir.
+Mahkemece, iddia, savunma ve dosya kapsamına göre, İİK'nın 184/.... maddesinin “İflas açıldığı zamanda müflisin haczi kabil bütün malları hangi yerde bulunursa bulunsun bir masa teşkil eder ve alacakların ödenmesine tahsis olunur. İflasın kapanmasına kadar müflisin uhdesine geçen mallar masaya girer'' hükmünü içerdiği, anılan yasal düzenleme uyarınca müflisin mevduat hesabına iflas tarihinden sonra, 02.03.2015 tarihinde yatırılan paranın bankanın kendi alacaklarına mahsup edilmeyip iflas masasına bildirilmesi gerektiği şikayetçi bankanın müflisin mevduat hesabına yatan paraları müflis firma risklerine mahsup etme hakkının bu aşamada bulunmadığı gerekçesiyle şikayetin reddine karar verilmiştir.
+Kararı, şikayetçi vekili temyiz etmiştir.
+Dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre şikayetçi vekilinin temyiz itirazları yerinde görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle şikayetçi vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenden alınmasına, kararın tebliğinden itibaren ... gün içerisinde karar düzeltme yolu açık olmak üzere ....04.2019 tarihinde oy birliğiyle karar verildi.
