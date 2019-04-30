@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/4072 E. , 2019/4610 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sİ...Bİ Yem Gıda ve Tarım Ürün. San. Tic. Ltd. Şti.'nin yetkili müdürü olan sanığın, katılanın sahibi olduğu ... Gıda San. ve Tic. Ltd. Şti.'den satın aldığı 18 ton kepek karşılığında, Garanti Bankası'na ait, ... Kurşunlu adına keşide edilmiş, 8.500 TL bedelli, 15.12.2008 keşide tarihli tamamen sahte çeki vermek suretiyle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda; sanığın savunmasında suça konu çeki, sattığı mal karşılığında Hamza Küçük isimli şahıstan aldığını beyan edip buna ilişkin fatura sunmasına karşın, faturada Hamza Küçük isimli şahsın açık kimlik bilgilerinin belirtilmemiş olması, var olan vergi numarası ile Hamza Küçük isimli bir şahsa ait olmadığının belirlenmesi, faturada belirtilen adreste yapılan kolluk araştırmasında Hamza Küçük isimli bir şahsa ulaşılamaması, sanığın suça konu çeki kimden ne şekilde aldığını delillendirememiş olması ve suça konu çekin sahte olduğunun tespit edilmesinden sonra katılana herhangi bir ödemede bulunmaması karşısında, sanığın üzerine atılı 5237 sayılı TCK'nın 158/1...f ve 204/1 maddelerinde düzenlenen nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından mahkumiyeti yerine, yazılı şekilde beraatine karar verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA, 30/04/2019 tarihinde oybirliğiyle karar verildi.
