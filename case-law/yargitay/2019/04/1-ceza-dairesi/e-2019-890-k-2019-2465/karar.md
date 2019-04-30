@@ -1,0 +1,11 @@
+1. Ceza Dairesi 2019/890 E. , 2019/2465 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli öldürme, 6136 sayılı Kanuna muhalefet.
+HÜKÜM : A) Kasten çocuğu öldürme suçundan; TCK'nin 82/1-e, 29, 62, 53 ve 58. maddeleri uyarınca 17 yıl 6 ay hapis cezası,
+B) Ruhsatsız silah taşıma suçundan; 6136 sayılı Kanunun 13/1, TCK'nin 62, 52, 53 ve 58. maddeleri uyarınca 10 ay hapis ve 500. TL adli para cezası.
+
+Sanık ...’ın, maktule karşı nitelikli kasten öldürme suçundan kurulan mahkumiyet hükmünde; 08/01/2015 tarihli Bilirkişi raporu ve tanık ...'in beyanları dikkate alındığında, TCK’nin 29. maddesinin uygulanmasına ilişkin mahkemenin kabul ve takdirinde bir isabetsizlik görülmediğinden, TCK’nin 29. maddesinin uygulanmaması gerektiğine yönelen tebliğnamedeki düşünceye iştirak olunmamıştır.
+Toplanan deliller karar yerinde incelenip, sanık ...’ın yaşı küçük maktul ...’e yönelik nitelikli kasten öldürme, 6136 sayılı Yasaya muhalefet suçlarının sübutu kabul oluşa ve soruşturma sonuçlarına uygun şekilde suçların niteliği tayin edilmiş, takdire ve tahrike ilişkin cezayı azaltıcı sebeplerin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, bozma üzerine verilen hükümlerde düzeltme nedenleri dışında bir isabetsizlik görülmediğinden, sanık ... müdafiinin, öldürme kastının olmadığına, eksik incelemeye, haksız tahrikin derecesine, katılan ... vekilinin, takdiri indirimin uygulanmaması gerektiğine yönelen ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, kısmen re’sen de yapılan incelemede;
+24.11.2015 günlü Resmi Gazetede yayımlanan Anayasa Mahkemesinin 08.10.2015 tarih, 2014/140 esas ve 2015/85 sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında mahkemenin bu maddeyle yaptığı uygulamanın hukuka aykırı olduğu anlaşılmakta ise de;
+Bu husus yeniden yargılama yapılmasını gerektirmediğinden, 1412 sayılı CMUK'un 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasında yer alan 5237 sayılı TCK'nin 53. maddesinin uygulanmasına ilişkin bölümün "Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek 5237 sayılı TCK'nin 53/1-2-3. maddelerinin tatbikine" şeklinde değiştirilmesine karar verilmek suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünceye uygun kısmen uygun olarak ONANMASINA, 30/04/2019 gününde oy birliği ile karar verildi.
