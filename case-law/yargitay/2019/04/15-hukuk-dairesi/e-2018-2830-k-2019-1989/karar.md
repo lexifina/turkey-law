@@ -1,0 +1,9 @@
+15. Hukuk Dairesi 2018/2830 E. , 2019/1989 K.
+
+"İçtihat Metni"Asıl ve birleşen davada davacılar 1-... Mirasçıları a-... b-... c-... d-... e-... f-... 2-... Mirasçıları a-... b-... c-... d-... 3-... 4-... 5-... 6-... 7-..., asıl ve birleşen davada davalılar 1-... 2-... İnş. Ltd. Şti. 3-... arasındaki davadan dolayı ... 3. Asliye Hukuk Hakimliğince verilen 26.05.2015 gün ve 2010/472-2015/289 sayılı hükmü bozan 23. Hukuk Dairesinin 23.03.2017 gün ve 2015/7898-2017/907 sayılı ilamı aleyhinde davacılar ..., ..., ..., ..., ... ile davalılar ... ve ... İnş. Ltd. Şti. vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+
+- K A R A R -
+
+Karar düzeltme talebinin kural olarak temyiz incelemesini yapan Yargıtay Hukuk Dairesince incelenmesi gerekmekte ise de; Yargıtay Büyük Genel Kurulu'nun 09.02.2018 gün 2018/1 sayılı işbölümü kararı ile arsa payı karşılığı inşaat yapım sözleşmesinden kaynaklanan ve 01.07.2016 tarihinden sonra temyiz ya da karar düzeltme talepli olarak Yargıtay'a gelen dosyalardaki temyiz ya da karar düzeltme taleplerini incelemek görevi Yargıtay 15. Hukuk Dairesi'ne verildiğinden karar düzeltme talebi Dairemizce incelenmiştir.
+
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında davacılar ..., ..., ..., ..., ... ile davalılar ... ve ... İnş. Ltd. Şti.'nin HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 275,00 TL para cezası ile bakiye 27,10 TL red harcının karar düzeltme isteyen davacılar ..., ..., ..., ..., ...'a, 275,00 TL para cezası ile bakiye 27,10 TL red harcının karar düzeltme isteyen davalı ...'ne, 275,00 TL para cezası ile bakiye 27,10 TL red harcının karar düzeltme isteyen davalı ... İnş. Ltd. Şti.'ye yükletilmesine, 30.04.2019 gününde oybirliğiyle karar verildi.
