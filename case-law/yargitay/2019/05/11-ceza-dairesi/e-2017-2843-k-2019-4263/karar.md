@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2017/2843 E. , 2019/4263 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgenin düzenlenmesinde yalan beyan
+HÜKÜM : Mahkumiyet
+
+...... sayılı TCK'nin 268. maddesinde tanımlanan suçun oluşabilmesi için sanığın öncelikle bir suç işleyip kendisi hakkında soruşturma ve kovuşturma yapılmasını engellemek amacıyla, başkasına ait kimliği veya kimlik bilgilerini kullanmasının gerekeceği; hakkında başka bir suç nedeni ile yakalama kararı bulunan sanığın, yakalanmamak maksadıyla başkasına ait kimlik ya da kimlik bilgilerini kullanmaktan ibaret eyleminin başkalarına ait kimlik veya kimlik bilgilerini kullanma suçunu oluşturmayacağı anlaşıldığından tebliğnamedeki görüşe iştirak edilmemiştir.
+Bir başka suçtan aranmakta olan sanığın, trafik kontrolü sırasında kendisini ... olarak tanıttığının, kollukça yapılan inceleme ve araştırma sonucunda gerçek kimliğinin saptandığının; resmi belgenin düzenlenmesinde yalan beyan suçunun oluşması için, kişinin açıklamaları üzerine yetkili bir kamu görevlisi tarafından resmi bir belgenin düzenlenmesi gerektiğinin anlaşılması karşısında; suçun unsurlarının tespiti bakımından, sanığın gerçeğe aykırı olarak beyan ettiği isme göre düzenlenmiş herhangi bir belge bulunup bulunmadığının araştırılması, bulunduğunun tespiti halinde ...... sayılı Kanun'un 206. maddesinde düzenlenen resmi belgenin düzenlenmesinde yalan beyan suçunun oluşacağı, bulunmaması halinde ise eylemin ...... sayılı Kabahatler Kanunu'nun 40/1. maddesi kapsamında idari para cezası yaptırımını gerektiren kabahat olarak nitelendirilmesi gerektiği gözetilmeden, eksik araştırma ile mahkûmiyetine hükmedilmesi,
+Yasaya aykırı, sanığın temyiz talebi bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken ...... sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 02.05.2019 tarihinde oybirliği ile karar verildi.
