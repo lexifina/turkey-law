@@ -1,0 +1,8 @@
+15. Hukuk Dairesi 2017/2025 E. , 2019/2020 K.
+
+"İçtihat Metni"Mahkemesi:Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi
+
+Yukarıda tarih ve numarası yazılı olan Bölge Adliye Mahkemesi Hukuk Dairesi’nce verilen kararın temyizen tetkiki taraf vekillerince istenmiş ve temyiz dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+İncelenmesine gerek görülen,Taraflar arasında düzenlenen 30.04.2009 tarihli ... Astsubay MYO, Açık Spor Tesisleri İnşaatı Oto Tabur Komutanlığı Otopark ve İdari Bina Er Koğuşu ve Gazinosu, Subay-Astsubay Yemekhanesi İnşaatı İşi"ne ait sözleşmenin eki olan teknik şartnameler, 1-6 nolu hakedişler ve varsa bu hakedişlere itiraz dilekçeleri, ihale evrakları ile birlikte verilen CD, WC imalâtlarına ilişkin tüm yazışmalar, revise projeler, etüt raporları, (İzmir/İnşaat Emlak Bölge Başkanlığı'nın 12.02.2010 tarih ve 4230-255-10/İnş.S.(İnş.Kent) 5/5 sayılı yazısı ekinde M.S.B. İnşaat Emlak ve Nato Güvenlik Yatırımlar Dairesi Başkanlığı'na gönderilen 4 adet WC'lerin yerlerinin değiştirilmesi ile ilgili tüm zemin etüt raporları, vaziyet planı, revize projeleri, pursantajlar ve bunların dayanaklarına ilişkin belgeler) ile işin ifası sırasında düzenlenen artış-azalış tutanaklarının tüm, 26.06.2012 tarihinde İzmir/Küçükyol İnşaat Emlak Bölge Başkanlığınca onaylanan kesin hakediş ve 16.08.2012 tarihinde M.S.B İnşaat Emlak ve Nato Enf. Daire Başkanlığınca onaylanan kesin hakedişler ile her iki kesin hakedişin ekleri ve varsa yüklenicinin bu hakedişlere itiraz dilekçelerinin,
+M.S.B. ... İnşaat Emlak Bölge Müdürlüğün'den istenilerek birlikte gönderilmesi için dosyanın ... 8. Asliye Hukuk Mahkemesi'ne GERİ ÇEVRİLMESİNE, 02.05.2019 gününde oybirliğiyle karar verildi.
