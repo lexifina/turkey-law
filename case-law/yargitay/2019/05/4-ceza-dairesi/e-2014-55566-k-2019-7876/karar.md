@@ -1,0 +1,9 @@
+4. Ceza Dairesi 2014/55566 E. , 2019/7876 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, 6136 sayılı Kanuna aykırılık, suç üstlenme
+HÜKÜMLER : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Yargıtay Cumhuriyet Başsavcılığı'nın tebliğnamesinin, o yer Cumhuriyet savcısının sanık ... hakkında suç üstlenme suçuna ilişkin temyizi hakkında görüş içermediği,
+Anlaşıldığından, o yer Cumhuriyet savcısının temyiz davası isteği hakkında şimdilik bir KARAR VERMEYE YER OLMADIĞINA, dosyanın EK TEBLİĞNAME DÜZENLENDİKTEN sonra Dairemize yollanılmak üzere Yargıtay Cumhuriyet Başsavcılığı'na GERİ GÖNDERİLMESİNE, 02.05.2019 tarihinde oybirliğiyle karar verildi.
