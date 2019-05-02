@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/2652 E. , 2019/2041 K.
+
+"İçtihat Metni"Davacı ... Elek. Mak. Tur. San. A.Ş. ile davalılar 1-... Elektrik Dağıtım A.Ş. 2-..., ihbar olunan Başbakanlık ... arasındaki davadan dolayı ... 6. Asliye Ticaret Mahkemesince verilen 27.05.2015 gün ve 2014/792-2015/300 sayılı hükmü bozan Dairemizin 18.01.2018 gün ve 2017/1428-2018/89 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacıya, 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalı ...Ş.'ye, 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalı ...'ne yükletilmesine, 02.05.2019 gününde oybirliğiyle karar verildi.
