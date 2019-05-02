@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2016/6945 E. , 2019/4302 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Bozmaya uyularak yapılan yargılamada, sanığa yüklenen "defter ve belgeleri ibraz etmeme" suçunun suç tarihinde yürürlükte bulunan 213 sayılı VUK'nin 359/a-2. maddesinde öngörülen cezasının üst sınırı itibariyle tabi olduğu ... sayılı TCK'nin 66/1-e maddesinde öngörülen asli dava zamanaşımının, kesici son işlem olan sanık hakkında mahkumiyet kararının verildiği 25.06.2009 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün ... sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı Kanun'un 322. maddesinde öngörülen yetkiye dayanılarak sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle ... sayılı CMK'nin 223/8. maddeleri uyarınca DÜŞÜRÜLMESİNE, 02.05.2019 tarihinde oy birliği ile karar verildi.
