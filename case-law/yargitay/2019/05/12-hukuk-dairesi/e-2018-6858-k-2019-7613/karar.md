@@ -1,0 +1,9 @@
+12. Hukuk Dairesi 2018/6858 E. , 2019/7613 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki davacı ve feri müdahil tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hâkimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+1-Müdahale talebinde bulunan TMSF'nin temyiz isteminin incelenmesinde;
+Dar yetkili icra mahkemelerinde asli yada feri müdahillik mümkün olmayıp TMSF'nin kanun yollarına başvuru hakkı bulunmadığından temyiz isteminin REDDİNE,
+2-Davacının temyiz itirazlarına gelince;
+Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nin 366. ve HUMK'nin 438. maddeleri uyarınca ONANMASINA, alınması gereken 44,40 TL temyiz harcından, evvelce alınan harç varsa mahsubu ile eksik harcın temyiz edenden tahsiline, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02/05/2019 gününde oy birliğiyle karar verildi.
