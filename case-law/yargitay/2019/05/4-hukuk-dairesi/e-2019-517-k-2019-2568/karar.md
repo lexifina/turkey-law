@@ -1,0 +1,8 @@
+4. Hukuk Dairesi 2019/517 E. , 2019/2568 K.
+
+"İçtihat Metni"
+MAHKEMESİ : ...... Bölge Adliye Mahkemesi 4. Hukuk Dairesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 27/03/2017 gününde verilen dilekçe ile haksız fiilden kaynaklanan tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın yargı yolu nedeni ile usulden reddine ilişkin yapılan itirazın ...... Bölge Adliye Mahkemesi 4. Hukuk Mahkemesince esastan reddine dair verilen 10/07/2018 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Mahkeme gerekçeli kararında dava tarihinin 27/03/2017 olması gerekirken dosyanın tefrik edilerek Uyap sistemine kayıt tarihi olan 28/11/2017 olarak yazılması mahalde düzeltilebilir maddi hata olarak görülmekle bozma sebebi yapılmamıştır.
+Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve HMK 355. maddesindeki kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde inceleme yapılıp karar verilmiş ve verilen kararda bir isabetsizlik görülmemiş olmasına göre yerinde olmayan bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün HMK 370/1. maddesi gereğince ONANMASINA, HMK 302/5 ve 373. maddeleri uyarınca dosyanın ilk derece mahkemesine, kararın bir örneğinin de bölge adliye mahkemesi hukuk dairesine gönderilmesine ve aşagıda yazılı onama harcının temyiz edene yükletilmesine 02/05/2019 gününde oy birliğiyle kesin olarak karar verildi.
