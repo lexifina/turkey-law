@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2017/1929 E. , 2019/2859 K.
+
+"İçtihat Metni"
+Asıl davada davacı/birleşen davada davalı ... vek. Av. ... asıl dava davalıları ..., ..., ... vek. Av. ... Çiftçi ile birleşen dava davacısı ... Müh. İnş. San. ve Tic. Ltd. Şti vek. Av. ... Çiftçi arasında görülen dava hakkında ... 9. Asliye Ticaret Mahkemesi'nden verilen 01/12/2015 gün ve 2014/427 E.-2015/746 K. sayılı hükmün onanmasına ilişkin Dairemizin 15/11/2016 gün ve 2016/6774 E.-2016/14778 K. sayılı ilamına karşı asıl davada davacı/birleşen davada davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+10/04/2019 tarihli daire eksiklik talebi yazısı ile Antalya İli Merkez İlçesi Yeşilbayır Köyü'nde 1596 ada ve 1 parselde bulunan taşınmaz üzerinde ... Mühendislik İnş. San. ve Tic. Ltd. Şti'nin borcuna teminat olarak ...yararına tesis edilen 1.derecedeki, 1.200.000 TL limitli 26/09/2006 tarihli ipoteğin terkinini gösterir tüm kayıt ve belgelerin Uyap üzerinden Dairemize gönderilmesi gerektiği belirtilmiştir ancak gelen cevabi yazıda talep edilen belgelerin temin edilemediği görülmüştür.
+Karar düzeltme incelemesine esas olmak üzere yukarıda ada, parsel, limit ve taraf bilgileri yazılı bulunan ...'un maliki bulunduğu taşınmaz üzerinde 14267 yevmiye numarasıyla kurulan ipoteğin terkinine ilişkin tüm kayıt ve belgelerin (terkin talep yazısını da içerecek şekilde dosyaya eklenerek birlikte gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 02/05/2019 gününde oybirliğiyle karar verildi.
