@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/2003 E. , 2019/6019 K.
+
+"İçtihat Metni" Banka veya kredi kartlarının kötüye kullanmak suçundan sanık ... hakkında 11.05.2010 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 245/1. madde ve fıkrası uyarınca mahkumiyetine dair; MANİSA 1. Ağır Ceza Mahkemesinin 18.12.2018 gün ve 2018/434 esas, 2018/609 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak; yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin kararın usul ve yasaya aykırı olduğuna, ihbara konu suçun kesinleşme tarihinin atılı suç açısından esas alınması gerektiğine yönelik temyiz itirazlarının reddiyle hükmün ONANMASINA, 02.05.2019 gününde oybirliğiyle karar verildi.
