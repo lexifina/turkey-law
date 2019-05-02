@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/8861 E. , 2019/3313 K.
+
+"İçtihat Metni"MAHKEMESİ :... MAHKEMESİ
+DAVA TÜRÜ : ... TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+... sırasında ... İlçesi, ... Köyü çalışma alanında bulunan 265 ada 53 parsel sayılı 62.393,35 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği nedeniyle tarla vasfıyla ... Köyü Tüzel Kişiliği adına tespit edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişmeli taşınmazın adına tapuya tescili ve taşınmaz üzerinde bulunan muhdesatların kendisine ait olduğunun beyanlar hanesinde gösterilmesi istemiyle dava açmıştır. Yargılama sırasında davacının ölümü üzerine mirasçıları tarafından davaya devam olunmuş ve 5393 sayılı Yasa gereğince ... Köyünün tüzel kişiliği sona erdiğinden ... davaya dahil edilmiştir. Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli taşınmazın tespit gibi tesciline karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren ... gün içinde karar düzeltme yolu açık olmak üzere, 02.05.2019 gününde oybirliği ile karar verildi.
