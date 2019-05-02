@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2018/5977 E. , 2019/4663 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : TCK'nın 155/1, 62, 50, 52. maddeleri uyarınca mahkumiyet
+
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Güveni kötüye kullanma suçundan sanığın mahkumiyetine dair Bakırköy 26. Asliye Ceza Mahkemesi'nin 06/05/2010 tarihli ve 2009/841 Esas, 2010/444 Karar sayılı kararı aleyhine vaki temyiz istemi üzerine bozma talebine dayanılarak dava dosyasının Yargıtay Cumhuriyet Başsavcılığı'nın 24/01/2013 gün ve 11-2011/18293 sayılı tebliğnamesiyle dairemize geldiği, Dairemizin 13/11/2014 tarih ve 2013/2684 Esas, 2014/18784 Karar sayılı kararıyla sanık hakkındaki hükmün bozulmasına karar verilmesinden sonra mahkemece bozmaya uyulmayarak daha önceki kararında direnildiği, Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına dair 6763 sayılı Kanunun 02.12.2016 tarihli Resmi Gazetede yayımlanarak yürürlüğe girmesi nedeniyle anılan kanunun 36. maddesiyle değişik 5271 sayılı CMK'nın 307. maddesi uyarınca dairemize gönderildiği anlaşılmakla; dosya incelenerek gereği düşünüldü:
+Sanığın, müştekinin sahibi olduğu .... isimli şirketten ... plakalı aracı 21.06.2008 tarihinde kiraladığı, kiralama sırasında sanığın, kendisini ... olarak tanıttığı ve ele geçirilemeyen ... adına düzenlenmiş sürücü belgesinin fotokopisini ibraz ettiği, kiralanan aracın sözleşmedeki süre dolduğu halde iade edilmemesi üzerine müştekinin durumu emniyet müdürlüğüne bildirdiği, araçta bulunan GPRS sistemi sayesinde aracın yerinin tespit edilerek bulunduğu şeklinde gerçekleşen somut olayda;
+Dairemizin 13/11/2014 tarih ve 2013/2684 Esas, 2014/18784 Karar sayılı bozması yerinde olup Bakırköy 26.Asliye Ceza Mahkemesi'nin 2014/604 Esas, 2015/245 Karar sayılı direnme kararı usul ve yasaya aykırı olduğundan temyiz talebinin incelenmesi için dosyanın Yargıtay Ceza Genel Kurulu Başkanlığı'na GÖNDERİLMESİNE, 02/05/2019 tarihinde oybirliğiyle karar verildi.
