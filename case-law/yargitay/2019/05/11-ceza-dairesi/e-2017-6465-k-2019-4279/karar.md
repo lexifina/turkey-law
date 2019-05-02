@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2017/6465 E. , 2019/4279 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Sanığa yüklenen “resmi belgede sahtecilik” ve “resmi belgenin düzenlenmesinde yalan beyan” suçlarının, ... sayılı TCK’nin 204/1 ve 206/1. maddelerinde öngörülen cezalarının miktarı ve üst sınırlarına göre, 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, suçun işlendiği 04.09.2005 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan diğer yönleri incelenmeyen hükümlerin ... sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanunun 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davalarının gerçekleşen zamanaşımı nedeniyle, ... sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 02.05.2019 tarihinde oy birliği ile karar verildi.
