@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2017/14966 E. , 2019/5972 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Mala zarar verme, tehdit
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Mahkemece kanıtlar değerlendirilip gerektirici nedenleri açıklanmak suretiyle verilen beraat kararları usul ve yasaya uygun bulunduğundan, katılanların suçların sübut bulduğuna yönelik temyiz itirazları yerinde görülmediğinden reddiyle hükümlerin ONANMASINA, 02.05.2019 gününde oybirliğiyle karar verildi.
