@@ -1,0 +1,8 @@
+19. Hukuk Dairesi 2017/4520 E. , 2019/2874 K.
+
+"İçtihat Metni"
+Davacı ... Dönüşüm Sistemleri İmalat San. ve Tic. Ltd. Şti. vek. Av ... ile davalı ... Servis ve Ticaret A.Ş. vek. Av. ... arasında görülen dava hakkında ... 9.Asliye Ticaret Mahkemesinden verilen 02/12/2014 gün ve 2013/64-2014/463 E.- K. sayılı hükmün onanmasına ilişkin Dairemizin 08.06.2017 gün ve 2016/1685 -2017/4717 E.-K. sayılı ilamına karşı davalı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+1-Davalı vekilinin aşağıdaki karar düzeltme istemleri dışındaki sair karar düzeltme isteminin reddine,
+2- Davaya konu aracın dava dışı VDF kurumu lehine rehinli olduğu dosya içindeki belgeden anlaşılmaktadır.Mahkemece araç üzerindeki rehnin kaldırılması veya misli ile değiştirilecek araç üzerine rehin konulması şartına bağlı olarak davanın kabulüne karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmayıp hükmün bu nedenle bozulması gerekirken onandığı anlaşılmakla Dairemizin 08.06.2017 gün ve 2016/1685 -2017/4717 E.-K. sayılı onama ilamının kaldırılarak hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda (1) nolu bendde belirtilen nedenlerle davalı vekilinin sair karar düzeltme isteminin reddine,(2) nolu bendde belirtilen gerekçe doğrultusunda davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 08.06.2017 gün ve 2016/1685 -2017/4717 E.-K. sayılı onama ilamının kaldırılarak hükmün BOZULMASINA, evvelce alınan onama harcı ile peşin harcın istek halinde karar düzeltme isteyen davalıya iadesine, 02/05/2019 gününde oybirliğiyle karar verildi.
