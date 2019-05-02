@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2016/3201 E. , 2019/4289 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Bozmaya uyularak yapılan yargılama sonunda, sanığa yüklenen "defter ve belge ibraz etmeme" suçunun yasada gerektirdiği cezasının türü ve üst sınırına göre, suç tarihinde yürürlükte bulunan ... sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen dava zamanaşımının, 09.12.2005 suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükmün, ... sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Yasanın 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan sanık hakkında açılan kamu davasının gerçekleşen zamanaşımı nedeniyle ... sayılı CMK’nin 223/8. maddesi uyarınca DÜŞÜRÜLMESİNE, 02.05.2019 tarihinde oy birliği ile karar verildi.
