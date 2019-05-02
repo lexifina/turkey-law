@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/10129 E. , 2019/4644 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Resmi belgede sahtecilik, hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : 1-Sanık hakkında resmi belgede sahtecilik suçundan, TCK'nın 204/1 ve 53 maddeleri uyarınca mahkumiyet
+2-Sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan, TCK'nın 155/2,52/2 ve 53 maddeleri uyarınca mahkumiyet
+
+Resmi belgede sahtecilik ve hizmet nedeniyle güveni kötüye kullanma suçlarından sanığın mahkumiyetlerine ilişkin hükümler, sanık tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Sanığın aldığı para karşılığında muayenesini yaptırmak üzere katılanın araç ruhsat belgesini ve 310 TL para aldığı ve resmi olarak muayenesini yaptırmış gibi ruhsatın muayene işlemleri kısmında sahtecilik yapıp katılana iade ettiği, katılan tarafından ruhsat üzerinde yapılan incelemede durumun ortaya çıktığı iddia edilen olayda; eylemin, kamu kurumlarından olan Emniyet Müdürlüğü Trafik Tescil Büro Amirliği'nin maddi varlıklarından sayılan motorlu araç tescil belgesi kullanılmak suretiyle gerçekleştirdiğinin anlaşılması karşısında, 5237 sayılı TCK'nun 158/1-d maddesinde öngörülen “kamu kurumunun vasıta olarak kullanılması suretiyle dolandırıcılık” suçunu oluşturup oluşturmayacağına ilişkin delillerin takdir ve değerlendirmesinin üst dereceli Ağır Ceza Mahkemesi'ne ait olduğu, resmi belgede sahtecilik suçunun da bu suçla bağlantılı olup yargılamanın birlikte yürütülmesi gerektiği gözetilerek görevsizlik kararı verilmesi yerine, yargılamaya devamla, yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu nedenle sair yönleri incelenmeksizin 5320 sayılı Kanun'un 6723 sayılı Kanun’un 33. maddesi ile değişik 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, aynı Kanunun 326/son maddesi uyarınca ceza miktarı bakımından kazanılmış haklarının saklı tutulmasına, 02/05/2019 tarihinde oybirliğiyle karar verildi.
