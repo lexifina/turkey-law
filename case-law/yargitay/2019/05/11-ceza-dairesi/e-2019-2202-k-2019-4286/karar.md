@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2019/2202 E. , 2019/4286 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+
+Bozmaya uyularak yapılan yargılama sonunda, ... sayılı Türk Ceza Kanununun 7 ve ... sayılı Türk Ceza Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen "resmi belgede sahtecilik ve dolandırıcılık" suçlarının yasada gerektirdiği cezalarının türü ve üst sınırı itibariyle tabi olduğu, suç tarihlerinden sonra yürürlüğe giren ve lehe olan ... sayılı TCK’nin 66/1-e ve 67/4 maddelerinde öngörülen dava zamanaşımının, suçun işlendiği tarihlerden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış; sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükümlerin bu sebepten dolayı ... sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Yasanın 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle ... sayılı CMK’nin 223/8. maddesi gereğince DÜŞÜRÜLMESİNE, 02.05.2019 tarihinde oy birliği ile karar verildi.
