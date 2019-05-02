@@ -1,0 +1,10 @@
+11. Ceza Dairesi 2017/5990 E. , 2019/4319 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik
+HÜKÜM : Beraat
+
+... sayılı Ceza Muhakemesi Kanunu'nun "Hakim ve mahkeme kararlarına karşı Cumhuriyet savcısı, şüpheli, sanık ve bu Kanuna göre katılan sıfatını almış olanlar ile katılma isteği karara bağlanmamış, reddedilmiş veya katılan sıfatını alabilecek surette suçtan zarar görmüş bulunanlar için kanun yolları açıktır" şeklindeki 260/1. maddesi gereğince, 24.09.2013 havale tarihli dilekçe ile katılma talebinde bulunan ve mahkemece bu talebi karara bağlanmayan suçtan zarar gören şikayetçi kurumun CMK'nin 237/2. maddesi uyarınca katılan vekilininde katılan vekili olarak davaya kabullerine karar verilerek yapılan incelemede;
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma neticelerine uygun şekilde oluşan inanç ve takdirine, incelenen dosya içeriğine göre sanıklar müdafii, katılan kurum vekili ve katılan vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+... sayılı Kanun'un 168 ve hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13. maddesinin 5. fıkrası uyarınca, beraat eden ve kendisini vekil ile temsil ettiren sanıklar lehine ayrı ayrı maktu avukatlık ücretine hükmedilmesi gerektiğinin gözetilmemesi,
+Yasaya aykırı olup, sanıklar müdafiinin, temyiz itirazı bu itibarla yerinde görüldüğünden, hükümlerin bu sebepten dolayı ... sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususun aynı Yasanın 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan, hüküm fıkrasının vekalet ücretine ilişkin kısmının çıkartılarak yerine "Sanıklar ... ve ...’ın kendilerini vekil ile temsil ettirdikleri anlaşıldığından, hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca her sanık için ayrı ayrı 1.320,00 TL vekalet ücretinin hazineden alınıp adı geçen sanıklara verilmesine" cümlesinin eklenmesi suretiyle, hükümlerin DÜZELTİLEREK ONANMASINA, 02.05.2019 tarihinde oy birliği ile karar verildi.
