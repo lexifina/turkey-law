@@ -1,0 +1,10 @@
+12. Hukuk Dairesi 2018/6554 E. , 2019/7495 K.
+
+"İçtihat Metni"MAHKEMESİ :İcra Hukuk Mahkemesi
+
+Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :
+Alacaklı tarafından işçilik alacağına ilişkin ilama dayalı olarak başlatılan ilamlı icra takibinde borçlunun icra mahkemesine başvurusunda; ilama konu alacak kalemlerinin kesintiler yapıldıktan sonra net olarak takibe konulması gerekirken brüt üzerinden talep edildiğini belirterek icra emrinin iptalini talep ettiği, mahkemece davanın reddine karar verildiği görülmektedir.
+HMK'nun 308. maddesi gereğince, kabul, davacının talep sonucuna, davalının kısmen veya tamamen muvafakat etmesidir. Aynı maddenin ikinci fıkrası hükmüne göre kabul, ancak tarafların üzerinde serbestçe tasarruf edebilecekleri davalarda hüküm doğurur.
+Davayı kabul, kesin hüküm gibi hukuki sonuç doğurur (HMK'nun 311/1). Davalının davayı kabul etmesi ile dava konusu uyuşmazlık sona erer.
+Somut olayda, alacaklı vekilinin 05/11/2015 tarihli duruşmada, davanın kabulüne karar verilmesini talep ettiği görülmektedir. Alacaklı vekilinin bu beyanı davayı kabul anlamında olup, HMK'nun 308/2. maddesinde belirtilen tarafların üzerinde serbestçe tasarruf edemeyecekleri bir dava da olmadığına göre ve ayrıca mahkemece aldırılan 17.06.2016 tarihli bilirkişi raporu da dikkate alındığında, mahkemece, davanın kabulüne karar verilmesi gerekirken yazılı şekilde sonuca gidilmesi isabetsiz olup bozmayı gerektirmiştir.
+SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca (BOZULMASINA), peşin alınan harcın istek halinde iadesine, ilamın tebliğinden itibaren 10 gün içinde karar düzeltme yolu açık olmak üzere, 02/05/2019 gününde oy birliğiyle karar verildi.
