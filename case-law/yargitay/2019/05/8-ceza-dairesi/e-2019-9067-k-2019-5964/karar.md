@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/9067 E. , 2019/5964 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 18.09.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 765 sayılı TCK.nın 316/3. madde ve fıkrası uyarınca mahkumiyetine dair; MANİSA 1. Ağır Ceza Mahkemesinin 22.11.2018 gün ve 2018/321 esas, 2018/541 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Bozmaya uyularak yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre; sanık müdafinin delil yetersizliğine ve eksik incelemeye yönelik yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 02.05.2019 gününde oybirliğiyle karar verildi.
