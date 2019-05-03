@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2017/9699 E. , 2019/4390 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+02.08.2012 tarihli vergi suçu raporu ve mütalaanın 2007 yılında sahte belge düzenleme suçuna ilişkin olması, kamu davasının ise 2007, 2008, 2009, 2010, 2011 ve 2012 takvim yıllarında sahte belge düzenleme suçlarından açılmış olması karşısında; 2008, 2009, 2010, 2011 ve 2012 takvim yıllarına ilişkin durma kararı verilerek sanık hakkında 2008, 2009, 2010, 2011 ve 2012 takvim yılları yönünden anılan Kanunun 367. maddesi uyarınca dava şartı olan "mütalaanın" verilip verilmeyeceği sorulup sonucuna göre sanığın hukuki durumun takdir ve tayini yerine "sahte belge düzenleme" ve "sahte belge kullanma" suçlarının farklı suçlar olduğuda gözetilmeden, hükmün gerekçesinde ve hüküm fıkrasında verilmiş mütalaa ve açılmış kamu davası bulunmayan "2007 takvim yılında sahte belge kullanma" suçundan hüküm kurulması suretiyle hükmün karıştırılması,
+Yasaya aykırı, sanığın temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, ... sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca diğer yönleri incelenmeyen hükmün BOZULMASINA, 03.05.2019 tarihinde oy birliği ile karar verildi.
