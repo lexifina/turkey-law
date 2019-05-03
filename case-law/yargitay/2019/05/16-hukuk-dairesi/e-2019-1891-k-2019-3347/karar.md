@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2019/1891 E. , 2019/3347 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Yargıtay bozma ilamında özetle; "bozmaya uyulduğu halde gereklerinin tam olarak yerine getirilmediği açıklandıktan sonra, sağlıklı bir sonuca varılabilmesi için davacı ...'ın tutunduğu 958 tarih 7 sayılı tapu kaydının geldisi olan ... 1271 tarih 238 sayfa sayılı tapu kaydı ile gittisi olan 959 tarih 59 sayılı tapu kaydı tüm tedavülleri ile birlikte getirtilmesi, dayanılan kaydın dava dışı başka taşınmazlara revizyon görüp görmediğinin araştırılması ve usulünce yeniden tapu kayıt uygulaması yapılması" gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davanın kabulüne, ... İlçesi, ... Mahallesi 125 ada 1 parsel ve 124 ada 2 parsel sayılı taşınmazların 31.08.2006 tarihli kadastro komisyon kararlarının iptaline, taşınmazların komisyon kararlarındaki yüzölçümleri ile ve ''çayır'' vasıfları ile payları hüküm fıkrasında gösterilmek suretiyle davacı ... ve müşterekleri adına tesciline karar verilmiş; hüküm, davalı ... temsilcisi tarafından temyiz edilmiştir.
+Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı gibi işlem yapılıp sonucuna göre hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, dava konusu taşınmazlar hakkında kesinleşmiş mera komisyon kararı bulunmadığına göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA, Hazine harçtan muaf olduğundan harç alınmasına yer olmadığına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 03.05.2019 gününde oybirliği ile karar verildi.
