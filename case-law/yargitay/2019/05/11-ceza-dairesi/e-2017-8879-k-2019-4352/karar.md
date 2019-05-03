@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2017/8879 E. , 2019/4352 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa Muhalefet
+HÜKÜM : Sanık hakkında defter ve belgeleri ibraz etmeme suçundan: Beraat
+
+1-Sanık hakkında 2007 takvim yılında sahte fatura düzenlemek suçundan verilen mahkûmiyet hükmünün açıklanmasının geri bırakılması kararlarına yönelik sanığın temyiz talebinin incelenmesi:
+Hükmün açıklanmasının geri bırakılması kararları, ... sayılı Kanunla değişik ... sayılı CMK’nin 231. maddesinin 12. fıkrası uyarınca temyiz değil itiraz kanun yoluna tabi olup itiraz konusunda merciince karar verildiği anlaşıldığından, dosyanın incelenmeksizin mahalline İADESİNE,
+2-Sanık hakkında 2008 takvim yılında sahte belge düzenlemek suçundan verilen mahkûmiyet kararına yönelik sanığın temyiz talebinin incelenmesi:
+... sayılı TCK’nin 53. maddesinin uygulanmasında, aynı maddenin 1. fıkrasının (c) bendinde yer alan alt soy dışındaki diğer haklardan, cezanın infazı tamamlanıncaya kadar yoksun bırakılması gerektiğinin gözetilmemesi isabetsizliği, Anayasa Mahkemesi'nin 08.10.2015 tarihli 2014/140 esas ve 2015/85 karar sayılı iptal hükmü ile birlikte infaz aşamasında yeniden değerlendirilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin hukuka uygun olarak yapıldığı, iddia ve savunmada ileri sürülen görüşler ile delillerin gerekçeli kararda gösterilip tartışılarak değerlendirildiği, vicdanî kanının deliller ve dosyadaki bilgilerle uyumlu olarak kesin verilere dayandırıldığı, fiillerin sanık tarafından gerçekleştirildiğinin saptandığı, fiile uyan suç tipi ile yaptırımların doğru biçimde belirlenip uygulandığı, kurulan hükümde eleştiri dışında bir aykırılık bulunmadığı anlaşılmış; sanığın temyiz nedenleri yerinde görülmemiş olduğundan, hükmün ONANMASINA,
+3-Sanık hakkında defter belge gizleme suçundan verilen beraat kararına yönelik katılan vekilinin temyiz talebinin incelenmesi:
+Sanık hakkında “defter ve belgeleri gizleme” suçundan açılan kamu davasında, ayrıntıları Yargıtay Ceza Genel Kurulunun 23.11.1999 tarihli ve 1999/11-273/288 sayılı kararında açıklandığı üzere, defter ve belgelerin çalındığı-kaybolduğu-bulunmadığı ileri sürülerek ibrazından kaçınılması hâlinde VUK'nin 139. maddesinde yazılı durumların ve usulüne uygun tebligatın aranmasına gerek bulunmaması ve defter ile belgeleri saklama sorumluluğunun mükellef sanığa ait olması karşısında; sanığın ibrazı istenen defterlerin muhasebecide kaybolduğunu savunması karşısında; yüklenen suçun unsurları itibarıyla oluştuğu gözetilmeden, sanığın mahkûmiyeti yerine isabetsiz gerekçeyle beraatine karar verilmesi,
+Yasaya aykırı, katılan vekilinin temyiz talebi bu nedenlerle yerinde görülmüş olduğundan, ... sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 03.05.2019 tarihinde oy birliğiyle karar verildi.
