@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/16212 E. , 2019/3986 K.
+
+"İçtihat Metni"... adına Av.... ile ... Başkanlığı adına Av. ... arasındaki dava hakkında ... 1. İş Mahkemesinden verilen 21.06.2016 tarih 2016/101 E 2016/244 K sayılı hükmün davalı Kurum vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Dosya kapsamındaki kayıt ve belgelerden; prim borçlusu A.Ş.'nin borcundan dolayı davacı hakkında, 2006/1-2008/6 arası dönem borçlarından dolayı takip yapıldığı, 14.04.2007 Genel Kurulu karar tarihinden öncesine ait prim borçlusu şirketi temsil ve ilzam yetkisi olan kişilerle ilgili dosya kapsamında bilgi ve belge olmadığı anlaşılmaktadır. Davaya konu takiplerin borç dönemleri itibariyle temsil ve ilzama yetkili olan kişilerin Ticaret Sicil Müdürlüğünden temin edilerek gönderilmek üzere mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlıklar giderilip dosya geldikten sonra incelenmesine 06.05.2019 gününde oybirliğiyle karar verildi.
