@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2019/2321 E. , 2019/4806 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK.’nın 157/1, 62, 52 ve 53. maddeleri gereğince mahkumiyet
+
+Dolandırıcılık suçundan sanık ...’ın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Müşteki ...'in suç tarihinde Isparta Karaağaç mahallesinde kurulan pazara yetiştirdiği ürünleri satmak amacıyla geldiği ve tezgah açtığı, akşam saatlerinde müştekinin tezgahına gelen sanığın müştekiye nereli olduğunu sorduğu, ...'li olduğunu öğrenince de bende ...' lıyım dediği, müştekinin ... köyünden kendisine 200 TL borcu olan bir şahsı sanıktan sorması üzerine sanığın o şahsın kendisinin akrabası olduğunu söyleyerek, telefonunu çıkarıp birisini arar gibi yaptığını ve borcun varmış ben vereceğim senden alırım diyerek telefonu kapattığı, daha sonra yeniden telefonla bir başka arama yapıp "kahvenin oraya hemen parayı getir, burada arkadaşa ben 250 TL vereceğim" diyerek telefonu kapattığı ve müştekiden bana 50 TL ver hemen paranı alıp gelip sana 250 TL vereyim diyerek müştekiden 50 TL para aldığı ve olay yerinden ayrıldığı, bir müddet sonra geri dönerek müştekiden 100 TL daha para istediğini, müştekinin ise dolandırıldığını anlayarak sanıktan 50 TL sini geri istediği fakat sanığın bu parayı vermediği böylece dolandırıcılık suçunun işlendiği iddia edilen olayda;
+Sanığa yüklenen dolandırıcılık suçu nedeniyle, hükümden sonra 02.12.2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesi ile değişik 5271 sayılı CMK'nın 253. ve 254. madde fıkraları gereğince uzlaştırma işlemleri için gereği yapılarak sonucuna göre sanığın hukuki durumunun takdir ve tayini zorunluluğu,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca sair hususlar incelenmeksizin BOZULMASINA, 06/05/2019 tarihinde oybirliğiyle karar verildi.
