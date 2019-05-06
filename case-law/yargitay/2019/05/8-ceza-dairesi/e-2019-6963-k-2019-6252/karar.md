@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2019/6963 E. , 2019/6252 K.
+
+"İçtihat Metni" Zorla kaçırıp alıkoyma suçundan sanık ... hakkında 12.03.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 765 sayılı TCK.nın 429/1. madde ve fıkrası uyarınca mahkumiyetine dair; ANTALYA 2. Ağır Ceza Mahkemesinin 28.09.2017 gün ve 2017/128 esas, 2017/182 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile Daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre, sanığın herhangi bir gerekçe içermeyen temyiz itirazının reddiyle hükmün ONANMASINA, 06.05.2019 gününde oy birliğiyle karar verildi.
