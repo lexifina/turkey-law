@@ -1,0 +1,6 @@
+8. Hukuk Dairesi 2018/3561 E. , 2019/4592 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVA TÜRÜ : Elatmanın Önlenmesi Ve Kal
+
+Dava; elatmanın önlenmesi ve kal talebine ilişkin olup mahkemece davanın kabulüne karar verilmiştir. Aleyhine hüküm verilen davalılardan Ahmet oğlu ..., Ahmet oğlu ..., Ömer kızı ... ve Muhammet oğlu ...’ye gerekçeli karar tebliği “muhatabın adresine gidildiğinde muhatabın geçici olarak çarşıya gittiği komşusu beyanından anlaşılmış olup Tebligat Kanunu 21. maddesine göre muhtara evrak teslim edildi, 2 nolu ihbar muhatabın kapısına yapıştırılıp isim ve imzasını vermeyen komşusuna haber verildi.” denilmek suretiyle muhtara yapılmışsa da komşu ismi ve imzası alınmadan yapılan tebligat usulsüzdür. O halde yukarıda isimleri tek tek belirtilen davalılara gerekçeli karar tebliğlerinin 7201 sayılı Tebligat Kanunu hükümlerine uygun olarak yapılmadığı anlaşıldığından, adı geçenlere 7201 sayılı Tebligat Kanunu hükümleri uyarınca yöntemine uygun biçimde karar tebliğ edilerek bu noksanlığın giderilmesi, usulüne uygun karar tebliğlerinden sonra temyiz süresinin beklenilmesi, ondan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için yerel mahkeme'ye GERİ ÇEVRİLMESİNE, 06.05.2019 tarihinde oybirliğiyle karar verildi.
