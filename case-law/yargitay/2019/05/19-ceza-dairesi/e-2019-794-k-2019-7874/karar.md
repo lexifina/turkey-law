@@ -1,0 +1,11 @@
+19. Ceza Dairesi 2019/794 E. , 2019/7874 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Görevi Kötüye Kullanma
+HÜKÜMLER : Beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle; başvuruların süresi, kararın niteliği ve suç tarihine göre dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteklerinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Sanıklar hakkında, iddianamede sevk maddesi olarak 1163 sayılı Kanun’un Ek 2/2. maddesinin gösterildiği, bu normun kooperatifin denetim kurulu üyelerinin cezai sorumluluğuna ilişkin olduğu, sanıkların ise yönetim kurulu üyesi oldukları, bu nedenle atılı suçun unsurlarının oluşmadığı gerekçesiyle beraat kararı verilmiş ise de 5271 sayılı CMK’nın 225/2. maddesindeki düzenlemeye nazaran iddianamede anlatılan eylemlerin sanıkların yönetim kurulu üyesi olarak 1163 sayılı Kanun’dan ve kooperatif ana sözleşmesinden kaynaklanan bir kısım görevlerini gereği gibi ya da hiç yerine getirmemelerine yönelik olması, 1163 sayılı Kanun’un 62. maddesinde yer alan "... Yönetim Kurulu üyeleri ve kooperatif memurları, kendi kusurlarından ileri gelen zararlardan sorumludurlar. Bunların suç teşkil eden fiil ve hareketlerinden ve özellikle kooperatifin para ve malları bilanço, tutanak, rapor ve başka evrak, defter ve belgeleri üzerinde işledikleri suçlardan dolayı kamu görevlisi gibi cezalandırılır..." şeklindeki düzenleme karşısında, sanıkların eylemlerinin CMK'nun 225/2. maddesi kapsamında dava konusu edilen fiil olan TCK'nun 257/2. maddesi kapsamında kalıp kalmadığı değerlendirilmek suretiyle, sanıkların hukuki durumlarının tayin ve takdiri gerekirken, suç vasfında hataya düşülerek, yazılı şekilde hüküm kurulması,
+Bozmayı gerektirmiş olup, katılanlar vekillerinin temyiz nedenleri bu itibarla yerinde görüldüğünden, HÜKÜMLERİN, tebliğnameye uygun olarak, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 06/05/2019 tarihinde oy birliğiyle karar verildi.
