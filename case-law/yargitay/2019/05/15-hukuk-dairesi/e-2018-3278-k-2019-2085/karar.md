@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/3278 E. , 2019/2085 K.
+
+"İçtihat Metni"Davacı ... Taş Kömürü Kurumu Genel Müdürlüğü ile davalılar 1-... İnşaat Sanayi Ticaret A.Ş. 2-...., birleşen 2014/7 Esas sayılı davada davacı ... Taş Kömürü Kurumu Genel Müdürlüğü ile davalı .... arasındaki davadan dolayı ... 1. Asliye Hukuk Mahkemesince verilen 11.05.2016 gün ve 2013/461-2016/377 sayılı hükmü onayan Dairemizin 12.04.2018 gün ve 2016/6406-2018/1535 sayılı ilamı aleyhinde asıl ve birleşen dosya davacısı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen asıl ve birleşen dosya davacısına yükletilmesine, 06.05.2019 gününde oybirliğiyle karar verildi.
