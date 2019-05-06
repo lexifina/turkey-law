@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/3547 E. , 2019/2100 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Tur. San. ve Tic. Ltd. Şti. ... İnş. San. ve Tic. Ltd. Şti. ... ve ihbar olunan ... Yapı Elemanları İnş. Taah. San. ve Tic. A. Ş. arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 11.03.2014 gün ve 2012/127-2014/67 sayılı hükmü onayan Dairemizin 19.03.2018 gün ve 2016/5166-2018/1056 sayılı ilamı aleyhinde davacı ile davalı vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında davacı ile davalının HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezasının davacıdan alınmasına, 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 2547 sayılı Yasanın 56/b maddesi gereğince davacı harçtan muaf olduğundan harç alınmasına yer olmadığına, 06.05.2019 gününde oybirliğiyle karar verildi.
