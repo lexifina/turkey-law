@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2019/1534 E. , 2019/2911 K.
+
+"İçtihat Metni"
+Davacı ...Yem Enerji Tar. Gıda Hay. San. Tic. A.Ş. vek. Av. ... ile davalı .... San. Tic. A.Ş. vek. Av. ... Tütüncüoğlu aralarındaki alacak davası hakkında ... 2. Asliye Hukuk Mahkemesi'nden verilen 26/04/2017 gün ve 2016/187 E. - 2017/190 K. sayılı davanın kabulüne dair verilen hükmün istinaf edilmesi üzerine ... ... 11. Hukuk Dairesi'nin 14/12/2017 gün 2017/1417 E. - 2017/1391 K. sayılı istinaf isteminin reddine dair kararın temyizi üzerine Dairemizin 14/11/2018 gün 2018/750 esas 2018/5777 karar sayılı onama ilamına karşı davalı vekili tarafından karar düzeltme yoluna başvurmuş olmakla dosya incelendi, gereği konuşuldu.
+- KARAR -
+Karar düzeltme talebine konu olan ilam, Bölge Adliye Mahkemesi kararının temyizi üzerine Dairemizce verilmiş olan onama kararına ilişkindir. Yargıtay’ın temyiz incelemesi sonucunda vermiş olduğu bir kısım kararlara yönelik 1086 sayılı HUMK döneminde tanınmış olan “karar düzeltme” hakkına, istinaf müessesesini getiren 6100 sayılı Hukuk Muhakemeleri Kanununda yer verilmediğinden davacı vekilinin 14/11/2018 gün 2018/750 esas 2018/5777 karar sayılı Dairemiz kararına yönelik karar düzeltme talebinin REDDİNE, peşin harcın istek halinde karar düzeltme isteyen davalıya iadesine, 06/05/2019 gününde oybirliğiyle karar verildi.
