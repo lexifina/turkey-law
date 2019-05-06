@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/1823 E. , 2019/6730 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : Temyiz isteminin reddine ilişkin ek karara ilişkin
+
+Ankara 31. Asliye Ceza Mahkemesinin 2016/972 Esas ve 2017/2072 Karar sayılı ilamı ile hırsızlık suçlarından verilen mahkumiyet hükümlerine karşı, sanığın CMK'nun 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesince duruşma açılarak yapılan inceleme sonucu verilen 14/11/2018 gün, 2018/120 Esas ve 2018/625 Karar sayılı "mahkumiyet" ve 07/12/2018 tarihli ek kararına karşı, sanık tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü;
+Hükmolunan cezaların miktarı ve türü gözetildiğinde, 5271 sayılı CMK'nun 286/2-b maddesi uyarınca, ilk derece mahkemelerinden verilen beş yıl veya daha az hapis cezalarını artırmayan Bölge Adliye Mahkemesi kararlarının temyizi mümkün olmadığı, Ankara Bölge Adliye Mahkemesi 15. Ceza Dairesi'nin 14/11/2018 tarih, 2018/120 Esas ve 2018/625 Karar sayılı hükmüne yönelik sanık ...’ın temyiz talebinin Bölge Adliye Mahkemesi tarafından CMK'nun 296/1 maddesi ile verilen yetkiye dayanılarak reddedildiği, sanık ...’ın, CMK'nun 296/2 maddesindeki düzenleme ile temyizi kabil hale getirilen bu karara karşı temyiz talebinde bulunduğu, Bölge Adliye mahkemesince verilen temyiz isteminin reddine ilişkin 07/12/2018 tarih, 2018/120 Esas ve 2018/625 Karar sayılı ek kararda bir isabetsizlik görülmediği anlaşılmakla, CMK'nun 302/1. maddesi uyarınca, usul ve yasaya uygun olan Bölge Adliye Mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİNE, 06/05/2019 tarihinde oy birliğiyle karar verildi.
