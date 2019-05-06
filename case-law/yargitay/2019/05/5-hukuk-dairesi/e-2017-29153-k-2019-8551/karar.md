@@ -1,0 +1,12 @@
+5. Hukuk Dairesi 2017/29153 E. , 2019/8551 K.
+
+"İçtihat Metni"MAHKEMESİ : ... Bölge Adliye Mahkemesi 14. Hukuk Dairesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne ilişkin verilen ilk derece mahkemesinin kararına karşı taraf vekillerinin istinaf başvurusu üzerine ... Bölge Adliye Mahkemesi 14. Hukuk Dairesinin istinaf isteminin esastan reddine dair karar ile birlikte ... 8. Asliye Hukuk Mahkemesinin 2015/140-2016/263 sayılı kararının Yargıtay'ca incelenmesi, davacılar ile davalılardan ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+- K A R A R -
+
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+İlk derece mahkemesince davanın kısmen kabulüne ilişkin verilen karara karşı taraf vekilleri tarafından yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi 14. Hukuk Dairesince esastan reddine karar verilmiş olup; hüküm, davacılar ve davalılardan ... vekillerince temyiz edilmiştir.
+Karar tarihinde yürürlükte bulunan 6100 sayılı Hukuk Muhakemeleri Kanununun 362/1-a maddesi gereğince, miktar veya değeri 41.530,00-TL'yi geçmeyen davalara ilişkin olarak Bölge Adliye Mahkemesi kararları kesin olup bu kararlar aleyhine temyiz yoluna başvurulamaz.
+Bu nedenle davalılardan ... vekilinin temyiz istemi yönünden hüküm kesin olduğundan temyiz dilekçesinin reddine karar verildikten sonra, davacılar vekilinin temyiz istemi yönünden yapılan incelemede; Dosyada bulunan kanıt ve belgelere, kararın dayandığı gerekçelere göre; mahallinde yapılan keşif sonucu ... ili, ... ilçesi, Kubaroğlu mahallesi, 155 ada 59 parsel sayılı taşınmazın dava tarihindeki değerinin biçilmesinde ve alınan rapor uyarınca bedelinin tahsiline karar verilmesine ilişkin ilk derece mahkemesinden verilen karara karşı yapılan istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi uyarınca esastan reddine karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün HMK 370. maddesi gereğince ONANMASINA, davacılardan aşağıda yazılı kalan harcın istenildiğinde iadesine, ... Büyükşehir Belediye Başkanlığından peşin alınan temyiz harcının istenildiğinde iadesine ve temyiz edenlerden peşin alınan temyize başvurma harçlarının Hazineye irad kaydedilmesine, 06/05/2019 gününde oybirliğiyle karar verildi.
