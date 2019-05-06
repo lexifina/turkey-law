@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2018/4010 E. , 2019/2607 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... vekili Avukat... tarafından, davalı Maliye Hazinesine izafeten ... aleyhine 30/11/2012 gününde verilen dilekçe ile tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davanın reddine dair verilen 24/10/2013 günlü kararın Yargıtayca incelenmesi davacı vekili tarafından süresi içinde istenilmekle dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Dosyanın incelenmesinde; Dairemizin 17/06/2014 gün, 2014/4833 esas ve 2014/10060 karar sayılı ilamı ile davacı vekili olarak dava ve duruşmalara kabul edilen ve kararı temyiz eden Avukat ...'ın davacı ...'dan alınmış vekaletnamesi eklenmek üzere dosyanın mahal mahkemesine geri çevrildiği, mahkemece geri çevirme kararı gereği hem Avukat ...'a hem de davacı asile vekaletname ibraz edilmesi konusunda ihtaratlı tebligat yapıldığı ancak dosyaya vekaletname ibraz edilmediği ve yerel mahkemece dosyanın başkaca işlem yapılmaksızın temyiz incelemesi yapılmak üzere Dairemize gönderildiği anlaşılmış ise de hak kaybına sebebiyet verilmemesi için mahkeme gerekçeli kararı davacı asile tebliğ edilmek üzere dosyanın geri çevrilmesi gerekmiştir.
+SONUÇ: Yukarıda açıklanan şekilde işlem yapılıp, eksiklikler tamamlandıktan ve temyiz için gerekli yasal süre beklendikten sonra temyiz incelemesi yapılmak üzere Yargıtay’a yeniden gönderilmesi için, dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE 06/05/2019 gününde oy birliğiyle karar verildi.
