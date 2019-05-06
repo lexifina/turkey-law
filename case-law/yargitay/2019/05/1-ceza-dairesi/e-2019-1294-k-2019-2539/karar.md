@@ -1,0 +1,12 @@
+1. Ceza Dairesi 2019/1294 E. , 2019/2539 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Tasarlayarak öldürme teşebbüs
+HÜKÜM : Sanık ... hakkında; TCK'nin 37. maddesi yollamasıyla, 81/1, 35/2, 62, 53, 63. maddeleri gereğince 7 yıl 6 ay hapis cezası,
+Sanık ... hakkında; TCK'nin 37. maddesi yollamasıyla, 81/1, 35/2, 62, 53, 63. maddeleri gereğince 7 yıl 6 ay hapis cezası.
+
+TÜRK MİLLETİ ADINA
+
+Oluş ve dosya kapsamına göre ,sanıklar... ve ...’in mağdur ... ...’i solda göğüs boşluğuna geçerek perikard ve kalp sağ ventrikül lezyonlarına neden olacak basit bir tıbbi müdahale ile giderilemeyecek, yaşamını tehlikeye sokacak şekilde yaraladıkları anlaşılan olayda, 9 ile 15 yıl hapis cezası öngören TCK'nin 35. maddesinin uygulanması sırasında, mağdurda meydana gelen zarar ve tehlikenin ağırlığı göz önünde bulundurularak makul bir ceza tayini yerine , hiç isabet olmayan hallerde uygulanabilecek şekilde 9 yıl hapis cezasına hükmedilmek suretiyle eksik ceza tayini ,aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Toplanan deliller karar yerinde incelenip, sanıklar... ve ...’in mağdur ... ...’e yönelik karşı kasten öldürmeye teşebbüs suçlarının sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde suç niteliği tayin, takdire ilişkin cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunmaları inandırıcı gerekçelerle reddedilmiş, incelenen dosyaya göre verilen hükümde düzeltme ve eleştiri nedenleri dışında bir isabetsizlik görülmemiş olduğundan sanık müdafinin sanık ... yönünden sübuta, sanık ... yönünden haksız tahrikin varlığına, suç niteliğine, meşru müdafaa hükümlerinin uygulanmasına yönelen ve yerinde görülmeyen temyiz itirazlarının reddiyle,
+24.11.2015 tarihli Resmi Gazete'de yayımlanan Anayasa Mahkemesinin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesinin iptal edilen bölümleri nazara alındığında, mahkemenin bu madde ile yaptığı uygulama yasaya aykırı ise de, CMUK'un 322. maddesi gereğince bu husus yeniden yargılamayı gerektirmediğinden, hüküm fıkrasında yer alan 5237 sayılı TCK'nin 53. maddesinin uygulanmasına ilişkin bölümlerin “Anayasa Mahkemesinin iptal kararındaki hususlar gözetilerek, 5237 sayılı TCK'nin 53/1-2-3. maddelerinin tatbikine” şeklinde değiştirilmesi suretiyle DÜZELTİLEN hükümlerin tebliğnamedeki düşünceye uygun olarak ONANMASINA, 06/05/2019 gününde oy birliği ile karar verildi.
