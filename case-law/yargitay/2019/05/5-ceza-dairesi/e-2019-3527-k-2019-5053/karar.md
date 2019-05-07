@@ -1,0 +1,6 @@
+5. Ceza Dairesi 2019/3527 E. , 2019/5053 K.
+
+"İçtihat Metni"
+
+Silahlı terör örgütüne üye olma suçundan sanık ... hakkında yapılan yargılama sırasında;... Ağır Ceza Mahkemesiyle ...2. Ağır Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
+İncelenen dosya içeriğine, sanığın üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve daha önce Bursa 2. Ağır Ceza Mahkemesiyle... Ağır Ceza Mahkemesi arasında doğan yetki uyuşmazlığının çözümüne ilişkin Dairemizin 08/10/2018 tarihli, 2018/10483 Esas, 2018/6851 Karar sayılı merci tayini kararının, halen geçerliliğini sürdüren 10/06/1942 gün ve 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı uyarınca kesin ve uyulmasının zorunlu bulunmasına göre yetki hususu tekrar değerlendirme konusu yapılamayacağından, yerinde görülmeyen... Ağır Ceza Mahkemesinin 13/02/2019 gün ve 2018/677 E. 2019/87 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA, dosyanın mahalline gönderilmesi için Yargıtay C.Başsavcılığına TEVDİNE, 07/05/2019 tarihinde oy birliğiyle karar verildi.
