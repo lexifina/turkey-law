@@ -1,0 +1,15 @@
+8. Hukuk Dairesi 2017/12006 E. , 2019/4708 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+DAVACILAR : ... vs.
+DAVALILAR : ... vs.
+DAVA TÜRÜ : Tapu İptali Ve Tescil
+
+K A R A R
+
+1. Davalılardan ..., ... ve ...'a gerekçeli karar tebliği Tebligat Kanunu'nun 21/2 maddesine göre yapılmış olup,
+19.01.2011 tarihinde yürürlüğe giren 6099 sayılı Kanun'un 3. maddesi ile değişik 7201 sayılı Tebligat Kanunu’nun 10/2. maddesine göre “Bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, muhatabın adres kayıt sisteminde bulunan yerleşim yeri adresi, bilinen en son adresi olarak kabul edilir ve tebligat buraya yapılır.”; Yine, 6099 sayılı Kanun'un 5. maddesi ile 7201 sayılı Kanun'un 21. maddesine eklenen ikinci fıkrasına göre,“Gösterilen adres muhatabın adres kayıt sistemindeki adresi olup, muhatap o adreste hiç oturmamış veya o adresten sürekli olarak ayrılmış olsa dahi, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza karşılığında teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırır. İhbarnamenin kapıya yapıştırıldığı tarih, tebliğ tarihi sayılır.” düzenlemelerine yer verilmiştir.
+Tüm bu düzenlemeler gözetildiğinde, artık, adres kayıt sisteminde yazılı adresi bulunanlara, bilinen en son adresin tebligata elverişli olmadığının anlaşılması veya tebligat yapılamaması hâlinde, adres kayıt sisteminde yazılı adresine, 21. maddenin ikinci fıkrasına göre tebliğ yapılması gerekecektir.
+Mahkemece,adı geçen davalılara gerekçeli karar tebliği, Tebligat Kanunu'nun 21/2 maddesine göre yukarıda bahsedilen usullere göre yapılmadığı anlaşıldığından, öncelikle bahsi geçen davalılara bilinen adresine normal tebligat çıkarılması, tebligatın yapılmaması durumunda 21. maddenin ikinci fıkrasına göre tebliğ yapılarak, tebligat evraklarının dosya arasına konulmasından ve temyiz süresinin beklenmesi,
+2. Davalılardan ... vekiline, gerekçeli karar tebliği, muhatabın adresinin kapalı olduğu, komşusunun imzadan imtina ettiği, 2 nolu haber kağıdının kapıya yapıştırıldığı ve en yakın komşusuna haber verildiği belirtilerek, Tebligat Kanunu'nun 21 maddesi gereğince yapılmış olup, komşu ismi ve imzası alınmadan yapılan tebligat usulsüzdür. O halde bahsi geçen davalı vekiline gerekçeli karar tebliğinin 7201 sayılı Tebligat Kanunu hükümlerine uygun olarak yapılmadığı anlaşıldığından, adı geçene 7201 sayılı Tebligat Kanunu hükümleri uyarınca yöntemine uygun biçimde tebligat yapılarak tebligat evraklarının dosya arasına konulmasından ve temyiz süresinin beklenmesi,
+3. Dava konusu 633 parsel sayılı taşınmazın ilk oluşumundan itibaren tüm intikalleri gösterir şekilde tedavüllü tapu kaydı ile güncel tapu kaydının ilgili Tapu Müdürlüğünden getirtilerek dosyaya eklenmesi ondan sonra temyiz incelemesi yapılmak üzere dosyanın Dairemize gönderilmesi için Yerel Mahkemeye GERİ ÇEVRİLMESİNE, 07/05/2019 tarihinde oy birliğiyle karar verildi.
