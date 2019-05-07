@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2019/1491 E. , 2019/2944 K.
+
+"İçtihat Metni"
+Davacılar 1-... 2-... 3-... Tic. Top... Gıda Ve San. Ltd. Şti. vek. Av. ... ile davalı T.C. Ziraat Bankası AŞ vek. Av. ... aralarındaki menfi tespit davası hakkında ... 1. Asliye Ticaret Mahkemesi'nden verilen 14/12/2017 gün ve 2016/117 E. - 2017/637 K. sayılı davanın reddine dair verilen hükmün istinaf edilmesi üzerine ... Bölge Adliye Mahkemesi 9. Hukuk Dairesi'nin 09.03.2018 gün 2018/166 E. - 2018/190K. sayılı istinaf isteminin reddine dair kararın temyizi üzerine Dairemizin 12/12/2018 gün 2018/3148 esas 2018/6542 karar sayılı onama ilamına karşı davacılar vekili tarafından karar düzeltme yoluna başvurmuş olmakla dosya incelendi, gereği konuşuldu.
+- K A R A R -
+Karar düzeltme talebine konu olan ilam, Bölge Adliye Mahkemesi kararının temyizi üzerine Dairemizce verilmiş olan onama kararına ilişkindir. Yargıtay’ın temyiz incelemesi sonucunda vermiş olduğu bir kısım kararlara yönelik 1086 sayılı HUMK döneminde ...ınmış olan “karar düzeltme” hakkına, istinaf müessesesini getiren 6100 sayılı Hukuk Muhakemeleri Kanununda yer verilmediğinden davacılar vekilinin 12/12/2018 gün 2018/3148 esas 2018/6542 karar sayılı Dairemiz kararına yönelik karar düzeltme talebinin REDDİNE, peşin harcın istek halinde karar düzeltme isteyen davacılara iadesine, 07/05/2019 gününde oybirliğiyle karar verildi.
