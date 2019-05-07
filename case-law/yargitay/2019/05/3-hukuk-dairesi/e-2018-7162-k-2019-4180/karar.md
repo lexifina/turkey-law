@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2018/7162 E. , 2019/4180 K.
+
+"İçtihat Metni"MAHKEMESİ : ASLİYE HUKUK MAHKEMESİ
+
+Taraflar arasındaki tazminat davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, duruşmalı olarak incelenmesi davacı vekili tarafından istenilmekle; daha önceden belirlenen, 07/05/2019 tarihli duruşma günü için yapılan tebligat üzerine; davalı vekili Av.... geldi. Başka gelen olmadı. Açık duruşmaya başlandı ve hazır bulunan vekilin sözlü açıklamaları dinlenildikten sonra işin incelenerek karara bağlanması için saat 14.00'e bırakılması uygun görüldüğünden, belli saatte dosyadaki bütün kağıtlar okunarak, Tetkik Hakiminin açıklamaları dinlenip, gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı, taraflar arasında düzenlenen 13/08/2003 tarihli sözleşme gereğince davalının, dava konusu kiralananı 01/07/2007 tarihinde teslim etmeyerek sözleşmeye aykırı davrandığını belirterek 250.000 TL müspet zararının tahsiline karar verilmesini talep etmiştir.
+Davalı, davanın reddini istemiştir.
+Mahkemece, bozmaya uyularak yapılan yargılama sonucunda, davanın kısmen kabulü ile 670,95 TL'nin davalıdan tahsili ile davacıya verilmesine karar verilmiş, hüküm taraflarca temyiz edilmiştir.
+1-) Dosyadaki yazılara, kararın bozmaya uygun olmasına ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre davacının temyiz itirazları yerinde değildir.
+2-) Mahkemece, davacı tarafından yatırılan peşin harçtan, alınması gerekli harç mahsup edildikten sonra davacıya iadesine karar verilen kısmın da ayrıca davalıdan tahsiline karar verilmesi doğru görülmemiştir.
+Ne var ki bu yanlışlıkların düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden hükmün düzeltilerek onanması HUMK 438/7. maddesi hükmü gereğidir.
+SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz olunan hükmün 3.bendinde yer alan "Davacı tarafça yapılan 213,00 TL tebligat gideri, 192,93 TL müzekkere-posta gideri, 600,00 TL bilirkişi ücreti olmak üzere toplam 1.005,93 TL'den davanın kabul ve red oranı dikkate alınarak hesaplanan 2,69 TL yargılama gideri ile 3.732,40 TL dava açılış harcı olmak üzere toplam 3.735,09 TL'nin davalı taraftan tahsili ile davacı tarafa verilmesine" ibaresi çıkarılarak yerine " Davacı tarafça yapılan 213,00 TL tebligat gideri, 192,93 TL müzekkere-posta gideri, 600,00TL bilirkişi ücreti olmak üzere toplam 1.005,93 TL'den davanın kabul ve red oranı dikkate alınarak hesaplanan 2,69 TL yargılama gideri ile 65,73 TL dava açılış harcı olmak üzere toplam 68,42 TL'nin davalı taraftan tahsili ile davacı tarafa verilmesine" ifadesinin yazılmasına, hükmün bu suretle düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA, 2.037 TL Yargıtay duruşması vekalet ücretinin davacı taraftan alınıp davalı tarafa verilmesine, peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun Geçici Madde 3 atfıyla 1086 sayılı HUMK'nun 440. maddesi gereğince kararın tebliğinden itibaren 15 günlük süre içinde karar düzeltme yolu açık olmak üzere, 07.05.2019 tarihinde oy birliğiyle karar verildi.
