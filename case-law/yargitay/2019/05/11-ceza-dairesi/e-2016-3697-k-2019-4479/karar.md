@@ -1,0 +1,12 @@
+11. Ceza Dairesi 2016/3697 E. , 2019/4479 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Sahte fatura düzenlemek
+HÜKÜM : Beraat
+
+2009 takvim yılında sahte fatura düzenleme suçundan açılan kamu davasında; maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından;
+1. 2009 takvim yılında sahte olduğu iddia olunan faturaların asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin bağlı bulunduğu vergi dairesinden sorulmak suretiyle, getirtilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını, ...’ye ait olduğunu söylemesi hâlinde; ...’nin, CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak, tanık sıfatıyla dinlenmesi ve faturalar kendisine gösterilerek faturalardaki yazı ve imzaların kendisine ait olup olmadığının sorulması; ...’de faturalardaki yazı ve imzaların kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa veya...’ye ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+2. Faturaları kullandığı belirlenen mükelleflerden ... Petrol … Ltd. Şti. hakkında düzenlenen vergi tekniği raporunun onaylı örneğinin getirtilmesi; ... … Ltd. Şti. ve... hakkında karşıt inceleme raporu düzenlenip düzenlenmediğinin ilgili vergi dairesinden sorularak, düzenlenmiş ise onaylı örneklerinin getirtilmesi; aynı mükellefler hakkında dava açılıp açılmadığının araştırılması; dava açılmış ise, dosyalarının getirtilerek incelenmesi ve bu davayla ilgili belgelerin onaylı örneklerinin çıkartılarak dosya içine konulması,
+3. Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak, tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması, gerekirse sanık ile tanıkların yüzleştirilmesi,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılan vekilinin temyiz talebi bu nedenlerle yerinde görülmüş olduğundan, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin .... maddesi uyarınca hükmün BOZULMASINA, 07.05.2019 tarihinde oy birliği ile karar verildi.
