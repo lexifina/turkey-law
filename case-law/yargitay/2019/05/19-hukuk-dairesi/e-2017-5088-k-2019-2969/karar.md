@@ -1,0 +1,9 @@
+19. Hukuk Dairesi 2017/5088 E. , 2019/2969 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+DAVALILARI : 1-... Gıda Maddeleri İth. İhr. ve Pazarlama Ltd. Şti. 2-Tutak Tarım Ürünleri İth. İhr. A.Ş. 3-... Veteriner Aşıları ... Pazarlama A.Ş. 4-... 5-... 6-... ... Tutak mirasçıları 7-... 8-... 9-... 10-Halil Tutak 11-... 12-... vek. Av. ... 13-... 14-... 15-... 16-... 17-...
+Taraflar arasındaki itirazın iptali davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı bir kısım davalılar hakkında davanın kısmen kabulüne kısmen reddine, bir kısım davalılar hakkında karar verilmesine yer olmadığına yönelik olarak verilen hükmün davalılardan ... Gıda Maddeleri İthalat İhracat ve Pazarlama Ltd. Şti., Tutak Tarım Ürünleri İthalat İhracat A.Ş., ... Veteriner Aşıları ... Pazarlama A.Ş., ..., ..., ..., ..., ..., ..., ..., ..., ... vekilince duruşmalı olarak, davacı vekilince duruşmasız olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde gelen olmadığından, incelemenin evrak üzerinde yapılmasına karar verildikten ve temyiz dilekçesinin süresinde olduğu anlaşıldıktan sonra dosya incelendi, gereği konuşulup düşünüldü.
+-KARAR-
+Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına ve bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalılardan ... Gıda Maddeleri İthalat İhracat ve Pazarlama Ltd. Şti., Tutak Tarım Ürünleri İthalat İhracat A.Ş., ... Veteriner Aşıları ... Pazarlama A.Ş., ..., ..., ..., ..., ..., ..., ..., ..., ... ve davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA, aşağıda yazılı onama harçlarının temyiz eden taraflardan alınmasına, 07/05/2019 gününde oybirliğiyle karar verildi.
