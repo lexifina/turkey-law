@@ -1,0 +1,21 @@
+10. Ceza Dairesi 2019/516 E. , 2019/2540 K.
+
+"İçtihat Metni"Mahkeme :Bölge Adliye Mahkemesi 5. Ceza Dairesi
+Suç : Uyuşturucu madde ticareti yapma
+Hüküm : Düzeltilerek istinaf başvurusunun esastan reddi
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ :
+A) Sanık ... hakkındaki mahkûmiyet hükmünün incelenmesinde:
+Dosya kapsamına göre; temyiz incelemesinin duruşmalı olarak yapılmasını gerektirir bir neden görülmediğinden, sanık müdafiinin duruşmalı inceleme isteğinin 696 sayılı KHK'nın 100. maddesi ve 7079 sayılı Kanunun 94. maddesi ile değişik 5271 sayılı CMK'nın 299. maddesi uyarınca takdiren reddine karar verilerek duruşmasız inceleme yapılmıştır.
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği ve hukuka aykırılığın düzeltilerek istinaf başvurusunun esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin temyiz itirazlarının yerinde görülmemesi nedeniyle 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usul ve yasaya uygun olan bölge adliye mahkemesi kararına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA, hükmolunan hapis cezasının süresi ile tutuklama tarihine göre sanık hakkındaki salıverilme isteğinin reddine,
+B) Sanık ... hakkındaki mahkûmiyet hükmünün incelenmesinde:
+Sanık müdafiinin temyiz incelemesinin duruşmalı olarak yapılmasına ilişkin isteğinin, hükmolunan hapis cezasının süresine göre, 5271 sayılı CMK'nın 299. maddesi uyarınca reddine karar verilerek, temyiz incelemesi duruşmasız olarak yapılmıştır.
+Yargılama sürecindeki işlemlerin yasaya uygun olarak yapıldığı, delillerin gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eyleme uyan suç tipinin doğru biçimde belirlendiği ve aşağıda belirtilenlerin dışında istinaf isteminin esastan reddine dair karar hukuka uygun bulunduğundan, sanık müdafiinin Bölge Adliye Mahkemesi kararına yönelik diğer temyiz itirazlarının reddine, ancak;
+1- 833 gün olarak tayin edilen adli para cezası, günlüğü 20 TL'den paraya çevrilerek sonuç adli para cezası belirlenirken, "16.660 TL" yerine, yazım hatası yapılarak "16.666 TL" olarak fazla ceza tayini,
+2- 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanun’un 106. maddesinin 4. fıkrasında, “Çocuklar hakkında hükmedilen adli para cezasının ödenmemesi halinde, bu ceza hapse çevrilmez. Bu takdirde onbirinci fıkra hükmü uygulanır.” hükmünün öngörülmüş olması karşısında; sanığın ödenmeyen adli para cezasının hapse çevrilmesinin olanaklı olmadığı ve sözü edilen maddenin 11. fıkrası uyarınca 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanuna göre tahsil edilmesi gerektiği gözetilmeden, “ödenmeyen adli para cezasının hapse çevrileceğinin” belirtilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde olduğundan, hükmün CMK'nın 302. maddesi gereğince BOZULMASINA; ancak bu durumun yeniden yargılama yapılmaksızın aynı Kanunun 303. maddesi uyarınca düzeltilmesi mümkün bulunduğundan;
+1- Hüküm fıkrasının sanık hakkında hükmolunan gün adli para cezasının, paraya çevrilmesine ilişkin bölümünde yer alan "16.666TL" ibaresinin çıkarılarak yerine "16.660 TL” ibaresinin yazılması,
+2- Hüküm fıkrasının sanık hakkında hükmolunan adli para cezasının taksitlendirilmesine ilişkin bölümünde yer alan "ve ödenmeyen adli para cezasının hapse çevrileceğinin sanığa ihtarına, (ihtarat yapıldı )" ibaresinin çıkarılarak yerine "ödenmeyen adli para cezasının 5275 sayılı Ceza ve Güvenlik Tedbirlerinin İnfazı Hakkında Kanunun 106. maddesinin 4 ve 11. fıkraları uyarınca 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanuna göre tahsil edileceğinin bildirilmesine” ibaresinin yazılması,
+Suretiyle hukuka aykırılıkların DÜZELTİLEREK TEMYİZ İSTEMLERİNİN ESASTAN REDDİ İLE HÜKMÜN ONANMASINA, hükmolunan hapis cezasının süresi ile tutuklama tarihine göre sanık hakkındaki salıverilme isteğinin reddine,
+Dosyanın Şanlıurfa 1. Ağır Ceza Mahkemesine, kararın bir örneğinin ise Gaziantep Bölge Adliye Mahkemesi 5. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına verilmesine, 07/05/2019 tarihinde oybirliğiyle karar verildi.
