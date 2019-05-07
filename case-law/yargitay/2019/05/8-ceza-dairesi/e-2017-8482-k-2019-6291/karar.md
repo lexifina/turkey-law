@@ -1,0 +1,5 @@
+8. Ceza Dairesi 2017/8482 E. , 2019/6291 K.
+
+"İçtihat Metni" İftira suçundan sanık ... hakkında 22.03.2011 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 267/1. madde ve fıkrası uyarınca mahkumiyetine dair; EREĞLİ (KONYA) 1. Asliye Ceza Mahkemesinin 25.02.2014 gün ve 2010/368 esas, 2011/147 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Yapılan yargılamaya, dosya içeriğine, toplanıp karar yerinde gösterilen ve değerlendirilen delillere, oluşa ve mahkemenin soruşturma sonucunda oluşan inanç ve takdirine, suçun oluşumuna ve niteliğine uygun kabul ve uygulamasına, hukuka uygun, yasal ve yeterli olarak açıklanan gerekçeye göre sanık müdafiinin, lehe hükümlerin uygulanması gerektiğine ilişkin temyiz itirazları yerinde görülmediğinden reddiyle hükmün ONANMASINA, 07.05.2019 gününde oybirliğiyle karar verildi.
