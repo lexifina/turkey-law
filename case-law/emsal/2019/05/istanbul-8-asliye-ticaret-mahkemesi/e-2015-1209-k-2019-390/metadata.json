@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul 8. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul 8. Asliye Ticaret Mahkemesi",
+  "esas_no": "2015/1209",
+  "karar_no": "2019/390",
+  "decision_date": "2019-05-07",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=501743000",
+  "source_id": "501743000",
+  "source_sha256": "28c8b4cadd503f3ef7a8b4be8e43579d137885333aed4c1f89fce81919aad060",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:501743000)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
