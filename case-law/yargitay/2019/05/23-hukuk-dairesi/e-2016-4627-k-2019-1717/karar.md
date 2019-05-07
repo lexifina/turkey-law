@@ -1,0 +1,15 @@
+23. Hukuk Dairesi 2016/4627 E. , 2019/1717 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki alacak davasının bozma ilamına uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik verilen hükmün süresi içinde davalı kooperatif vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacılar vekili, müvekkillerinin murisi ile davalı yüklenici ... arasında 12.12.1996 tarihinde, anılan yüklenici ile diğer davalı arasında ise 26.05.1998 tarihinde yapılan düzenleme şeklindeki arsa payı karşılığı inşaat sözleşmesi uyarınca, arsa sahiplerine ait dairelerin temel üstü ruhsatı tarihinden itibaren 36 ay içinde teslimi gerekmesine rağmen aradan geçen 13 yıla rağmen teslim edilmediğini, müvekkillerine ait dairelerdeki eksik ve kusurlu işlerin 2009 yılında mahkemece yapılan tespitte belirlendiğini ileri sürerek davacılara ait dairelerin sözleşmeye göre eksik ve kusurlu imalatının davalılarca tamamlanmasına, aksi halde değerinin belirlenerek tahsiline, davacılara ait dairelerin sözleşmede belirlenen sürede teslim edilmemesi nedeniyle 14.08.2002 ile 02.07.2010 tarihleri arasındaki kira alacağı için şimdilik 30.000.00 TL.nin tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı S.S. ... Konut Yapı Kooperatifi vekili, davacılara ait dairelerin 12.04.2004 tarihinde tamamlanarak teslim edildiğini, dairelerin uzun zamandır kullanılabilir halde olduğunu, kat irtifakının davalıların eylemleri nedeniyle kurulamadığını savunarak davanın reddini istemiştir.
+Davalı ..., davanın reddini istemiştir.
+Mahkemece davanın kısmen kabulüne dair verilen karar Dairemizin 12.11.2013 günlü, 2013/3829 E. 2013/7006 K. numaralı ilamı ile bozulmuştur. Davacının 03/12/2015 havale tarihli dilekçesi ile taleplerini bilirkişi raporunda hesaplanan değerlere göre ıslah ettiği anlaşılmıştır. Bozma ilamına uyularak yapılan yargılama sonunda, sözleşme kapsamında eksik iş ve ayıplı imalat ile kira tazminatı taleplerinin yerinde olduğu gerekçesiyle davanın kabulüne karar verilmiştir.
+Kararı, davalı kooperatif vekili temyiz etmiştir.
+1-Mahkemece davanın kısmen kabulüne dair ilk verilen karar Dairemizin 12.11.2013 günlü, 2013/3829 E. 2013/7006 K. numaralı ilamı ile bozulmuş olup, bozma sonrası davacı tarafından 03.12.2015 tarihinde ıslah yapılmıştır.
+Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 04.02.1948 tarihli 1944/10 E. 1948/3 K. ve 12.05.2016 tarihli 2015/4-268 E. 2016/1 K. sayılı kararları uyarınca bozmadan sonra ıslah yapılabilmesi mümkün değildir. Mahkemece, bu husus gözetilmeden karar verilmesi doğru görülmemiştir.
+2- Bozma nedenine göre davalı kooperatif vekilinin temyiz itirazlarının şimdilik incelenmesine gerek görülmemiştir.
+SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle hükmün, re'sen BOZULMASINA, (2) numaralı bentte açıklanan nedenlerle bozma nedenine göre davalı kooperatif vekilinin temyiz itirazlarının şimdilik incelenmesine yer olmadığına, peşin alınan harcın istel halinde temyiz edene iadesine, kararın tebliğinden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere 07.05.2019 tarihinde oy birliğiyle karar verildi.
