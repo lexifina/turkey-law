@@ -1,0 +1,14 @@
+10. Hukuk Dairesi 2019/1743 E. , 2019/4016 K.
+
+"İçtihat Metni".....
+Dava, rücuan tazminat istemine ilişkindir.
+Mahkemece, ilâmında belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
+Hükmün, davacı Kurum ile davalılardan ... ve ...... vekilleri tarafından temyiz edilmesi üzerine temyiz isteklerinin süresinde olduğu anlaşıldıktan ve Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kâğıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+...-Dava, ....04.2005 tarihinde meydana gelen ... kazası sonucu vefat eden sigortalının hak sahiplerine bağlanan gelirden oluşan kurum zararının rücuan tahsili istemine ilişkin olup davanın yasal dayanağı 506 sayılı Kanunun 26. maddesidir.
+... Hukuk Genel Kurulu'nun 01.02.2012 gün 2011/...-639 Esas, 2012/30 Kararı; ... Ceza Genel Kurulu'nun 03.02.2009 gün ve 2009/...-... Esas, 2009/... Karar; ... Ceza Genel Kurulu'nun 06.04.2010 gün ve 2010/...-76 Esas, 2010/77 Karar sayılı kararlarında da belirtildiği üzere düşme, takipsizlik, hükmün açıklanmasının geri bırakılmasına ilişkin kararlar kesinleşmiş mahkûmiyet kararları olarak kabul edilemeyecektir. Borçlar Kanununun 53. maddesi hükmüne göre, kusurun takdiri ve zarar miktarının tayini hususunda hukuk hakimi ceza mahkemesi kararı ile bağlı değil ise de ceza mahkemesinde saptanan maddi olgularla bağlı olduğundan, mahkumiyetin kesinleşmesi halinde mahkum olanlara az da olsa bir miktar kusur verilmesi gerekmektedir.
+İnceleme konusu davada, ....... işveren olduğu ...’nın işveren vekili, ... ‘in ise .... kişi olup, kesinleşen ... Asliye Ceza Mahkemesinin 2008/655 E, 2009/118 K sayılı dosyasında alınan ....04.2006 tarihli kusur raporunda, davalılar ... .../...,... .../..., dava dışı ...’in .../... ve vefat eden sigortalının .../... oranında kusurlu olduğu, dava dosyasında kusur raporu alınmamış ise, hükme esas alınan kusur raporu ile ceza dosyası kusur oranlarında çelişki bulunduğu barizdir. Ceza davasında tespit edilen kusurun varlığına ilişkin maddi olgu hukuk hakimini bağlayacağından, mahkemece, kesinleşen ceza mahkemesi kararı ile mahkum olanlara da bir miktar kusur verilmesi gerektiği gözetilmeli, yukarıdaki açıklamalar ışığında hak sahibinin tazminat dava dosyasındaki kusur oranıda gözetilerek ve tarafların kusur ve aidiyet oranın belirlenmesi için yeniden rapor alınarak, oluşması halinde çelişki de giderilerek hasıl olacak sonuca göre hüküm kurulmalıdır.
+Mahkemece, açıklanan maddi ve hukuki ilkeler gözetilmeksizin, eksik araştırma ve incelemeye dayalı olarak yazılı şekilde hüküm kurulması, usûl ve yasaya aykırı olup, bozma nedenidir.
+O hâlde, davacı Kurum, davalılardan ... ve ..... vekillerinin bu yönleri amaçlayan temyiz itirazları kabul edilmeli ve hüküm bozulmalıdır.
+SONUÇ : Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA, temyiz harcının istek halinde davalılardan ... ve .....iadesine, 07.05.2019 gününde oybirliğiyle karar verildi.
+
+......
