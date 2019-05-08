@@ -1,0 +1,16 @@
+2. Ceza Dairesi 2018/3269 E. , 2019/8452 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, mala zarar verme, konut dokunulmazlığının ihlali
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+1-Sanık ... hakkında hırsızlık, mala zarar verme, konut dokunulmazlığının ihlali suçlarından verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Yokluğunda verilip usulüne uygun şekilde 26.01.2015 tarihinde tebliğ edilen hükmü, 1412 sayılı CMUK'nun 310. maddesinde öngörülen yasal bir haftalık süreden sonra 09.02.2015 tarihinde temyiz eden sanığın temyiz isteminin aynı Kanun'un 317. maddesi gereğince istem gibi REDDİNE,
+2-Sanık ... hakkında hırsızlık ve mala zarar verme suçlarından verilen mahkumiyet hükümlerine yönelik temyiz itirazlarının incelenmesinde;
+Adli sicil kaydına göre, Bakırköy 20. Asliye Ceza Mahkemesinin 19.03.2013 tarihli ve 2011/503 E., 2013/150 K. sayılı tekerrüre esas teşkil eden mahkumiyeti bulunan sanık hakkında hükmolunan hapis cezasının 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca, mükerrirlere özgü infaz rejimine göre çektirilmesine ve mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yapılan duruşmaya, toplanan delillere, gerekçeye, hâkimin kanaat ve takdirine göre temyiz itirazları yerinde olmadığından reddiyle hükümlerin istem gibi ONANMASINA,
+3- Sanık ... hakkında konut dokunulmazlığının ihlali suçundan verilen mahkumiyet hükmüne yönelik temyiz itirazlarına gelince;
+Adli sicil kaydına göre, Bakırköy 20. Asliye Ceza Mahkemesinin 19.03.2013 tarihli ve 2011/503 E., 2013/150 K. sayılı tekerrüre esas teşkil eden mahkumiyeti bulunan sanık hakkında hükmolunan hapis cezasının 5237 sayılı TCK'nın 58/6-7. maddesi uyarınca, mükerrirlere özgü infaz rejimine göre çektirilmesine ve mükerrir hakkında cezanın infazından sonra denetimli serbestlik tedbirinin uygulanmasına karar verilmesi gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamış, TCK'nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesinin 24.11.2015 tarihinde yürürlüğe giren 08.10.2015 gün ve 2014/140 E., 2015/85 K. sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş; dosya içeriğine göre diğer temyiz itirazları yerinde görülmemiştir. Ancak;
+Sanık hakkında hırsızlık ve mala zarar verme suçlarından kurulan hükümlerde 5237 sayılı TCK'nın 62. maddesi uyarınca takdiri indirim uygulandığı halde konut dokunulmazlığının ihlali suçundan kurulan hükümde gerekçe gösterilmeden takdiri indirim uygulanmayarak hükümde çelişki yaratılması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan bu sebepten dolayı hükmün istem gibi BOZULMASINA, 08.05.2019 gününde oy birliğiyle karar verildi.
