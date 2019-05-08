@@ -1,0 +1,31 @@
+T.C.
+İSTANBUL
+13. ASLİYE TİCARET MAHKEMESİ
+
+ESAS NO: 2016/1217 Esas
+KARAR NO: 2019/413
+
+DAVA : Alacak (Hizmet Sözleşmesinden Kaynaklanan)
+DAVA TARİHİ: 01/04/2016
+KARAR TARİHİ: 08/05/2019
+
+Mahkememizde görülen davanın yapılan açık yargılaması sonucunda,
+GEREĞİ DÜŞÜNÜLDÜ:
+Davacı vekili Mahkememize tevzi edilen dava dilekçesi ile, müvekkili bakanlık ile aralarında davalı şirketin bulunduğu şirketlerle imzalanan sözleşme gereğince ... Merkez Komutanlığına hazır yemek hizmeti verildiğini, davalı şirketler bünyesinde çalışan dava dışı işçi ...' ın işçilik alacaklarına ilişkin olarak Balıkesir ... İş Mahkemesinin... esas sayılı dosyasında davanın kabulüne karar verildiğini, kararın Balıkesir ... İcra Müdürlüğünün ... esas sayılı dosyasında takibe konulduğunu, müvekkili kurum tarafından icra dosyasına 06/02/2016 tarihinde 22.284,78 TL ödeme yapıldığını belirterek, alt işveren konumunda bulunan davalılardan ödenen işçilik alacağının rücu talebinde bulunulduğu, yine davacı vekilinin 19/04/2016 havale tarihli dilekçesinde davalılardan ... Şti' nin İstanbul ... Asliye Ticaret Mahkemesinin 20/11/2014 tarihli, ... esası ile iflasına karar verildiğini, tasfiyesinin İstanbul ... İflas Dairesinin ... iflas sayılı dosyasında devam ettiğini, bu davalı yönünden davaya bakma görevinin İstanbul Asliye Ticaret Mahkemesine ait olduğunu belirterek, davalı şirket aleyhine açılan davanın asıl dosyadan tefriki ile görevsizlik kararı verilmesini talep etmiştir.
+Dava Bursa...Asliye Hukuk Mahkemesinde 01.04.2016 tarihinde açılmış, davalı ...yönünden tefrik ile yetkisizlik ve görevsizlik kararı ile dosya Mahkememizin yukarıda belirtilen esas sırasına kaydedilmiştir.
+6100 sayılı Yasanın 114/1-c maddesi gereğince mahkemenin görevli olması dava şartlarından olup 115.madde gereğince de Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler. Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir. Ancak, dava şartı noksanlığının giderilmesi mümkün ise bunun tamamlanması için kesin süre verir. Bu süre içinde dava şartı noksanlığı giderilmemişse davayı dava şartı yokluğu sebebiyle usulden reddeder.
+Aynı yasanın 137 ve devam maddeleri gereğince dilekçelerin karşılıklı verilmesinden sonra ön inceleme yapılır. Mahkeme ön incelemede; dava şartlarını ve ilk itirazları inceler, uyuşmazlık konularını tam olarak belirler, hazırlık işlemleri ile tarafların delillerini sunmaları ve delillerin toplanması için gereken işlemleri yapar, tarafların üzerinde serbestçe tasarruf edebileceği davalarda onları sulhe veya arabuluculuğa teşvik eder ve bu hususları tutanağa geçirir. Mahkeme, öncelikle dava şartları ve ilk itirazlar hakkında dosya üzerinden karar verir; gerektiği takdirde kararını vermeden önce, bu konuda tarafları ön inceleme duruşmasında dinleyebilir. Yasanın 138.maddesi gerekçesinde de belirtildiği üzere yargılamada usule ilişkin iddia ve savunma sebeplerinin hallinden sonra işin esasına girilerek uyuşmazlık çözümlenir. Usule ilişkin hususlar ya dava şartıdır ya ilk itiraz niteliğindedir. Usule ilişkin hususlar şekli nitelik taşıdığından yargılamanın başında dosya üzerinden de incelenerek karar bağlanabilir. Ancak Mahkeme kararını vermek için tarafların dinlenmesine ihtiyaç duyuyorsa bunu da tahkikat aşamasında değil ön inceleme oturumunda yapacaktır. Aynı husus Yasanın 140/1.maddesinde de belirtilmiş olup ön inceleme duruşmasında dava şartları ve ilk itirazlar hakkında karar verebilmek için hakimin gerekli gördüğü takdirde tarafları dinleyebileceği hükme bağlanmıştır.
+İflas tarihinden sonra doğan bir alacağın masa borcu olup olmadığı yönündeki inceleme, alacağın dayandığı hukuksal ilişkiye göre genel hükümler doğrultusunda, genel mahkemelerce tespit edilecektir. İİK'da masa borçları için İİK'nın 235/1. maddesindeki gibi kayıt kabul ve 154/3. maddesindeki gibi iflas davaları için ticaret mahkemelerinin görevli olduğu yolundaki açık bir düzenleme bulunmadığından, bu mahkemenin HMK'nın 2. maddesine göre asliye hukuk mahkemesi olduğunun kabulü gerekir.
+İflas masrafları ve masa borçları sıra cetvelinde yer alamayacağından, iflas masası aleyhine genel mahkemede açılması gereken davada İİK'nın 235. maddesindeki süreler uygulanmaz. Kayıt kabul davaları, iflasından önce müflisten alacaklı olanların, bir diğer ifade ile iflas alacaklılarının alacaklarını iflas masasına kaydettirmek için açtıkları ve dayanağını İİK’nın 235. maddesinden alan davalardır.
+Somut olayda, davalı şirketin bozmadan sonra 20/11/2014 tarihinde iflasına karar verildiği, davacı tarafça 06/02/2016 tarihinde yani iflastan sonra icra dosyasına ödeme yapıldığı anlaşılmış olup, BK'nın 147. maddesine dayalı olarak kullanılan rücu hakkına dayalı alacak iflastan sonra ödenerek doğmuştur. Buna göre uyuşmazlığın çözümünde asliye hukuk mahkemeleri görevlidir.
+Bu itibarla, Mahkememizce yapılan değerlendirme sonucunda görevsizlik kararı verilerek aşağıdaki hüküm tesis edilmiştir. Yargıtay 20.Hukuk Dairesinin 28/06/2017 tarih, 2017/7326 esas ve 2017/5923 karar sayılı ilamı; 28/06/2017 tarih, 2017/7019 esas ve 2017/5926 karar sayılı ilamı. Aynı yönde Baki KURU, İcra ve İflas Kanunu Şerhi El Kitabı, 2.baskı, sayfa 1212 ve devamı; sayfa 1293 dipnot 13.
+
+HÜKÜM:
+1-Davanın 6100 sayılı Yasanın 114/1-c maddesi delaleti ile 115/2.maddesi gereğince görev dava şartı yokluğu nedeni ile usulden reddine,
+2-6100 sayılı Yasanın 20/1 maddesi delaletiyle kararın kesinleşmesinden itibaren 2 hafta içinde Mahkememize başvurularak dosyanın görevli İstanbul Asliye Hukuk Mahkemesine gönderilmesinin talep edilmesi gerektiği, aksi durumda davanın açılmamış sayılmasına karar verileceğinin kararın tebliği ile birlikte ihtarına,
+3-6100 sayılı Yasanın 331/2.maddesi gereğince davaya görevli mahkemede devam edilmesi halinde yargılama giderlerinin görevli mahkemece hüküm altına alınmasına, davaya devam olunmaması halinde Mahkememizce dosya üzerinden durumun tespiti ile davacının yargılama giderlerini ödemeye mahkum edilmesine,
+Dair, gerekçeli kararın tebliğinden itibaren 2 haftalık yasal süresi içerisinde Bölge Adliye Mahkemesi nezdinde istinaf kanun yolu kabil olmak üzere karar verildi.
+
+Katip
+
+Hakim
