@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2017/5129 E. , 2019/2794 K.
+
+"İçtihat Metni"İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkeme : SİVEREK Ağır Ceza Mahkemesi
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1) Sanıklar hakkında kullanmak için uyuşturucu madde bulundurma suçundan verilen tedavi ve denetimli serbestlik tedbiri uygulanmasına ilişkin kararların incelenmesinde:
+Yargıtay Ceza Genel Kurulunun 20.03.2012 tarihli ve 2011/785 esas, 2012/101 sayılı kararında açıklandığı üzere; “kullanmak için uyuşturucu veya uyarıcı madde satın alma, kabul etme veya bulundurma” suçundan dolayı, TCK'nın 191. maddesinin 2. fıkrası gereğince verilen “tedavi ve/veya denetimli serbestlik tedbiri uygulanmasına” ilişkin kararın, sözü edilen fıkraya ... sayılı Kanunla eklenen cümlenin yürürlüğe girdiği 14.04.2011 tarihinden önce ya da sonra verilip verilmediğine bakılmaksızın, temyiz değil itiraz kanun yoluna tabi olması nedeniyle, itirazla ilgili gerekli kararın yetkili ve görevli itiraz merciince verilmesi için, bu suç yönünden dosyanın incelenmeksizin Yargıtay Cumhuriyet Başsavcılığı'na İADESİNE,
+2) Sanıklar hakkında uyuşturucu madde ticareti yapma suçundan verilen mahkumiyet hükümlerinin incelenmesinde:
+Gerekçeli karar başlığında tahliye tarihinin 29/11/2011 yerine 15/09/2011 olarak yanlış yazılması mahallinde düzeltilmesi mümkün maddi hata olarak kabul edilmiş ve sanıklar hakkında TCK'nin 53. maddesinin uygulanması ile ilgili olarak Anayasa Mahkemesi'nin 08.10.2015 tarih ve E.2014/140; K.2015/85 sayılı kararının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Sanık ... hakkında tekerrüre esas alınan İzmir 4. Sulh Ceza Mahkemesi’nin 2007/2728 esas ve 2008/1824 karar sayılı ilamına konu suçun TCK'nın 106/1-1 cümle maddesi kapsamında olduğu, 02.12.2016 tarihinde ...... sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 6763 sayılı Ceza Muhakemesi Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 34. maddesi ile değişik ... sayılı CMK'nın .... maddesinin 1. fıkrasının (b) bendine eklenen alt bentler arasında yer alan ve ... sayılı TCK'nın 106/1. maddesinde tanımı yapılan tehdit suçunun da uzlaşma kapsamına alındığı anlaşılmış olup, tekerrüre esas alınan bu ilam sebebi ile uyarlama yargılaması yapılarak sonucuna göre sanık hakkında tekerrür hükümlerinin uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüştür.
+Yargılama sürecindeki işlemlerin kanuna uygun olarak yapıldığı, aşamalarda ileri sürülen iddia ve savunmaların toplanan tüm delillerle birlikte gerekçeli kararda gösterilip tartışıldığı, vicdanî kanının dosya içindeki belge ve bilgilerle uyumlu olarak kesin verilere dayandırıldığı, eylemin sanıklar tarafından gerçekleştirildiğinin saptandığı, eyleme uyan suç tipi ile eleştiri dışında yaptırımların doğru biçimde belirlendiği anlaşıldığından; sanıkların yerinde görülmeyen temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 08/05/2019 tarihinde oy birliğiyle karar verildi.
