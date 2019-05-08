@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/3136 E. , 2019/5093 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 62, 52/2-4 ve 53/1-2-3. maddeleri gereğince mahkumiyet
+
+Sanıkların dolandırıcılık suçundan mahkumiyetlerine ilişkin hükümler, sanıklar tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+01/07/2016 gün ve 6723 sayılı Kanun’la değişik 5320 sayılı Kanun’un 8. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK’nın 305 ve 310. maddeleri uyarınca, Yargıtay incelemesinden geçen dosyalar için temyiz süresinin tefhim ve tebliğ tarihinden itibaren 7 gün olmasına rağmen, mahkeme tarafından temyiz süresinin 15 gün olarak belirtilmesi ve bu durumun sanık ... açısından yanıltmaya yol açması nedeniyle, sanığın 7 günlük yasal süre geçtikten sonra yaptığı temyiz isteminin süresinde olduğu kabul edilerek yapılan incelemede;
+Sanıklara yüklenen “dolandırıcılık” suçunun, 5237 sayılı TCK’nın 157/1. maddesinde öngörülen cezasının miktarı ve üst sınırı itibarıyla tabi olduğu aynı kanunun 66/1-e ve 67/4. maddelerinde öngörülen 12 yıl olağanüstü dava zamanaşımı süresi ile 5271 sayılı CMK’nın 253/21. maddesi gereğince “şüpheli, mağdur veya suçtan zarar görenden birine ilk uzlaşma teklifinde bulunulduğu” tarih olan 24/05/2017 tarihi ile uzlaştırma raporunun uzlaştırma bürosuna verildiği tarih olan 01/06/2017 tarihine kadar duran 8 günlük zamanaşımı süresi de eklenerek dikkate alındığında, suç tarihinden inceleme tarihine kadar olağanüstü dava zamanaşımının gerçekleştiği anlaşıldığından; 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca hükümlerin BOZULMASINA, ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden aynı kanunun 322. maddesinin verdiği yetkiye dayanılarak kamu davasının gerçekleşen zamanaşımı nedeniyle 5271 sayılı CMK’nın 223/8. maddesi uyarınca DÜŞMESİNE, 08/05/2019 tarihinde oy birliğiyle karar verildi.
