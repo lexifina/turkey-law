@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2016/3698 E. , 2019/4530 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Defter ve belgeleri gizleme suçunun, varlığı noter tasdik kayıtları veya sair suretlerle sabit ve saklama mecburiyeti bulunan defter ve belgelerin vergi incelemesine yetkili kimselere ibraz edilmemesi ile oluştuğu, defter ve belgeleri saklama sorumluluğunun mükellef sanığa ait olduğu, 213 sayılı VUK’nin 253. maddesi uyarınca defter ve belgelerin ait olduğu yılı takip eden takvim yılından başlamak üzere 5 yıl saklama ve tekrar istendiğinde ibraz edilme zorunluluğu bulunduğu; somut olayda, varlığı noter tasdik bilgileri ile sabit olan 2007 yılına ait, defter ve belgelerin 23.03.2012 tarihli yazı ile istenildiği ve yazının sanığın işyeri adresinde 04.04.2012 tarihinde tebliğ edildiği halde, sanığın tebligatın yapıldığı tarihte Adem Kara isimli muhasebecisinde olduğunu, cezaevine girdiğini duyduğu muhasebecisine ulaşamadığı için süresi içerisinde ibraz edemediğini belirtmesi karşısında; tüm unsurları itibarıyla oluşan "defter ve belgeleri gizleme" suçundan mahkumiyeti yerine, beraatine hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz talebi bu nedenle yerinde görülmüş olduğundan, ... sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca hükmün BOZULMASINA, 08.05.2019 tarihinde oy birliği ile karar verildi.
