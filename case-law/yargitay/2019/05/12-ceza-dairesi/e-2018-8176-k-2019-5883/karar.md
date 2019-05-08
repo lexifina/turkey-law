@@ -1,0 +1,9 @@
+12. Ceza Dairesi 2018/8176 E. , 2019/5883 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Şikayetçi : Komtek İletişim Teknolojileri Sanayi ve Ticaret Limited Şirketi
+Suç : Verileri hukuka aykırı olarak verme veya ele geçirme
+Hükümler : Sanıklar hakkında CMK'nın 223/2-e maddesi gereğince ayrı ayrı beraat
+
+Verileri hukuka aykırı olarak verme veya ele geçirme suçundan sanıkların beraatlerine ilişkin hükümler, şikayetçi vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+CMK'nın 237/1. madde ve fıkrasında, mağdur, suçtan zarar gören gerçek ve tüzel kişiler ile malen sorumlu olanların, ilk derece mahkemesindeki kovuşturma evresinin her aşamasında hüküm verilinceye kadar şikayetçi olduklarını bildirerek kamu davasına katılabilecekleri belirtilmiş olup, aynı maddenin 2. fıkrasının, “Kanun yolu muhakemesinde davaya katılma isteğinde bulunulamaz. Ancak, ilk derece mahkemesinde ileri sürülüp reddolunan veya karara bağlanmayan katılma istekleri, kanun yolu başvurusunda açıkça belirtilmişse incelenip karara bağlanır.” hükmü de nazara alındığında, duruşma gününü bildirir davetiyeyi 23.09.2014 tarihinde bizzat tebellüğ eden şikayetçi ... İletişim Teknolojileri Sanayi ve Ticaret Limited Şirketi vekilinin yerel mahkemece karar verilinceye kadar davaya katılma talebinde bulunmadığı gibi, şikayetçi ... İletişim Teknolojileri Sanayi ve Ticaret Limited Şirketi'nin iddianame kapsamına göre sanıklara yüklenen verileri hukuka aykırı olarak verme veya ele geçirme suçundan dolayı doğrudan zarar görmediği de anlaşılmakla, katılan sıfatını almayan ve hükümleri temyiz etme hakkı bulunmayan şikayetçi ... İletişim Teknolojileri Sanayi ve Ticaret Limited Şirketi adına vekili tarafından yapılan temyiz isteminin, 5320 sayılı Kanun'un 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 317. maddesi gereğince isteme aykırı olarak REDDİNE, 08.05.2019 tarihinde oybirliğiyle karar verildi.
