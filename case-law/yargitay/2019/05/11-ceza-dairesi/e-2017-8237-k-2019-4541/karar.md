@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2017/8237 E. , 2019/4541 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+... sayılı TCK’nin 53. maddesinin 1. fıkrasının (c) bendinde yer alan hak yoksunluklarının sanığın kendi alt soyu dışındakiler için hapis cezasının infazı tamamlanana kadar uygulanması gerektiğinin gözetilmemesi isabetsizliğinin Anayasa Mahkemesinin 08.10.2015 tarihli 2014/140 Esas ve 2015/85 Karar sayılı iptal kararı ile birlikte infaz aşamasında yeniden değerlendirilmesi; gerekçeli karar başlığında “2007” şeklinde yanlış yazılan suç tarihinin, suça konu faturalar gelir vergisinde kullanıldığından ve son kullanılan fatura 12. aya ait olduğundan, 21.01.2008 olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Toplanan deliller karar yerinde incelenip, sanığa yüklenen suçun sübutu kabul, oluşa ve soruşturma sonuçlarına uygun şekilde vasfı tayin edilmiş, temel cezayı teşdit gerekçesi ile cezayı azaltıcı sebebin nitelik ve derecesi takdir kılınmış, savunması inandırıcı gerekçelerle reddedilmiş ve incelenen dosyaya göre verilen hükümde bir isabetsizlik görülmemiş olduğundan, sanık müdafiinin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA, 08/05/2019 tarihinde oy birliği ile karar verildi.
