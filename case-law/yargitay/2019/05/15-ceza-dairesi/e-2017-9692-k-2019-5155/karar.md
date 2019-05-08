@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/9692 E. , 2019/5155 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Güveni kötüye kullanma
+HÜKÜM : Sanık hakkında; TCK’nun 155/2, 62, 51, 52, CMUK'un 326/son maddeleri gereğince mahkumiyet
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın mahkumiyetine ilişkin hüküm, sanık müdafi tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın Adana İlinde faaliyet gösteren ... İnşaat Turizm Makine Asansör Sanayi ve Ticaret Limited Şirketinin sahibi olduğu, adı geçen sanığın ... Noterliğince tanzim edilen 14/11/2005 tarih ve ... yevmiye numaralı finansal kiralama sözleşmesi ile işyerinde kullanacağı torna tezgahı, freze tezgahı, hava kompresörü, kaynak makinesi gibi bir takım iş makinelerini katılan ... Anonim Ortaklığından kiraladığı, söz konusu sözleşmeye istinaden sözleşmeye konu eşyaların katılan firma tarafından sanığa devredildiği, ancak zaman içerisinde sanığın borçlarını ödemede temerrüde düştüğü, katılan firma tarafından yapılan ihtarlara rağmen sanığın borçlarını ödemediği, bunun üzerine katılan şirket tarafından sanıkla imzalanan finansal kiralama sözleşmesinin feshedildiği, ancak buna karşın sanığın mülkiyeti katılan şirkete ait olan sözleşme konusu iş makinelerini iade etmediği, bu şekilde sanığın üzerine atılı güveni kötüye kullanma suçunu işlediğinin iddia ve kabul olunan somut olayda;sanık savunması ve dosya kapsamından; sanığın mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin temyiz itirazlarının reddiyle, hükmün ONANMASINA, 08.05.2019 tarihinde oy birliğiyle karar verildi.
