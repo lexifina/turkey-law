@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2016/9265 E. , 2019/31157 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Yasaya muhalefet
+HÜKÜM : Hükümlülük, erteleme, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+1-Sanık savunmasında ele geçirilen makaronlara ilişkin faturalar ibraz ettiğinden dava konusu makarona ilişkin ibraz edilen faturalarla ile ilgili olarak düzenleyici firma yetkililerinin beyanlarının alınması, faturaların firma defterlerinde kayıtlı olup olmadığının tespiti ile ithale kadar inilmek suretiyle zincirleme menşei araştırmasının tamamlanması, ilgili gümrük idaresinden gümrük giriş beyannameleri tüm ekleriyle birlikte getirtilip, dava konusu tüm belgeler konusunda uzman bilirkişiye tevdi edilerek cins, miktar, menşei ve sair özellikleri itibariyle ayniyet tespiti yaptırılması ve sonucuna göre karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması,
+2-CMK'nun 231. maddesinde düzenlenen hükmün açıklanmasının geriye bırakılması müessesine engel hali bulunmayan sanığın talimat duruşmasında, hükmün açıklanmasının geriye bırakılması müessesesinden yararlanmak istediğini beyan ettiği ve talimat evrakına kaçak eşyaya mahsus tespit varakasında belirtilen 14.698,08 TL.lik gümrüklenmiş değer sanığa sorulduğu nazara alınarak, sanığa dava konusu eşyaya ait kaçak eşyaya mahsus tespit varakasında belirtilen vergiler toplamı zarar bedeli olan 2.698,08 TL.nin bildirilmesi ve sonucuna göre, gerektiğinde Ceza Muhakemesi Kanunu'nun 231/9. maddesi de gözetilerek bir karar verilmesi gerekirken, kamu zararı sanık tarafından giderilmediği gerekçesi ile sanık hakkında hükmün açıklanmasının geri bırakılmasına yer olmadığına karar verilmesi,
+Yasaya aykırı, sanık müdafiinin temyiz itirazları bu itibarlarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 08/05/2019 tarihinde oy birliğiyle karar verildi.
