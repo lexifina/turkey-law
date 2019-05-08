@@ -1,0 +1,20 @@
+T.C. İstanbul Anadolu 1. ASLİYE TİCARET MAHKEMESİ
+ESAS NO : 2018/819 Esas
+KARAR NO : 2019/512
+DAVA : İtirazın İptali (Ticari Satımdan Kaynaklanan)
+DAVA TARİHİ: 10/07/2018
+KARAR TARİHİ: 08/05/2019
+Mahkememizde görülmekte olan İtirazın İptali (Ticari Satımdan Kaynaklanan) davasının yapılan açık yargılaması sonunda,
+GEREĞİ DÜŞÜNÜLDÜ :
+DAVA : Davacı vekili dava dilekçesinde özetle: davacı ile davalı arasında ticari ilişki gereğinc 01/10/2016 düzenleme tarihli ,--------- sıra nolu fatura düzenlendiğini davalı şirketin ---------- yapım ve tadilat işlerini üstlendiğini zaman esnasında davacıdan kendisine sermaik malzemesi ve bu malzemeyi uygulayacak bir usta temin etmesini istediğini, davacı tarafından bu talebin yerine getirilen firmaya fatura tanzim edildiğini, davalının bahse konu fatura borcunu ödememesi üzerine İstanbul Anadolu 25. İcra Müdürlüğü'nün --------- esas sayılı dosyası ile takip başlatıldığını davalının takibe itiraz ettiğini davalının yapmış olduğu itirazın iptali ile takibin devamına karar verilmesini talep ve dava etmiştir.
+Davacı vekili sunmuş olduğu 07/05/2019 tarihli dilekçesi ile davadan feragat ettiklerini, dosyada mevcut olması halinde masraf avansının davacıya iadesine karar verilmesini talep etmiş, vekaletnamesinin incelenmesinde davadan feragate yetkisinin bulunduğu anlaşılmıştır.
+HMK 307 - 309 ve devamı maddeleri gereğince feragat davayı kesin hüküm gibi sonuçlandıran, karşı taraf ve mahkemenin muvafakatına bağlı olmayan taraf işlemi olmakla; usul ekonomisi gözetilip duruşma günü beklenmeksizin dosya ele alınıp davanın feragat nedeniyle reddine karar verilerek aşağıdaki hüküm kurulmuştur.
+HMK.nın “Feragat ve kabul hâlinde yargılama giderleri” başlıklı, 312/1.maddesinde, feragat beyanında bulunan tarafın, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkûm edileceği açıklanmıştır.
+1136 sayılı Avukatlık Kanununun 164. maddesinde avukatlık ücretinin avukatın hukukî yardımının karşılığı olan meblâğı veya değeri ifade ettiği, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin, 1.maddesinin birinci fıkrasında mahkemelerde, tüm hukuki yardımlarda, taraflar arasındaki uyuşmazlığı sonlandıran her türlü merci kararlarında ve ayrıca kanun gereği mahkemelerce karşı tarafa yükletilmesi gereken avukatlık ücretinin tayin ve takdirinde, Avukatlık Kanunu ve işbu Tarife hükümlerinin uygulanacağı, 6. maddesinde, davanın konusuz kalması, feragat, kabul, sulh veya herhangi bir nedenle; ön inceleme tutanağı imzalanıncaya kadar giderilirse, tarife hükümleriyle belirlenen ücretlerin yarısına, ön inceleme tutanağı imzalandıktan sonra giderilirse tamamına hükmolunacağı düzenlenmiştir. Anılan mevzuat hükümlerine göre, haklı çıkan taraf yararına yargılama gideri olarak vekalet ücretine hükmedilebilmesi için, vekilin yargılama ile yazılı yada sözlü (duruşmada) hukuki yardımda bulunması gerekmektedir. Davaya konu uyuşmazlıkta feragat ön inceleme safhası tamamlandıktan sonra yapılmış ve davalı taraf vekilin hukuki yardımından yararlanmıştır. HMK.nın 312/1.maddesinde, feragat beyanında bulunan tarafın, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkûm edileceği düzenlendiğinden davalı lehine A.A.Ü.T md.6 gereğince nisbi vekalet ücretine hükmolunmuş ve aşağıdaki şekilde hüküm kurulmuştur.
+HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;
+Davanın FERAGAT NEDENİYLE REDDİNE,
+1-Alınması gereken 44,40 TL harcın davacı tarafça yatırılan 146,95 TL harçtan mahsubu ile 102,55 TL'nin davacıya iadesine,
+2-Davacı tarafça yapılan giderlerin kendi üzerinde bırakılmasına,
+3-Davacı yanca yatırılan ancak sarf olunmayan gider avansı olduğu takdirde karar kesinleştiğinde kendisine iadesine,
+4-Karar tarihinde yürürlükte bulunan A.A.Ü.T uyarınca hesaplanan 2.725,00 TL vekalet ücretinin davacıdan alınarak davalıya verilmesine,
+Dair, tarafların yokluğunda gerekçeli kararın tebliğden itibaren 2 hafta içinde İstanbul Bölge Adliye Mahkemesinde istinaf yolu açık olmak üzere açıkça okunup usulen anlatıldı. 08/05/2019
