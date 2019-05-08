@@ -1,0 +1,10 @@
+10. Hukuk Dairesi 2019/2635 E. , 2019/4061 K.
+
+"İçtihat Metni"Bölge Adliye
+Mahkemesi : Bölge Adliye Mahkemesi 10. Hukuk Dairesi
+
+Dava, hak sahibi konumunda yer alan davalıya bağlanan ölüm aylığının 5510 sayılı Kanunun 56/2. fıkrası gereğince kesilmesi nedeniyle ödenen yersiz aylıkların tahsili,karşı dava ise aylıkların kesilmesi yönündeki davacı SGK Başkanlığı işleminin iptali ile borçlu olmadığının ve aylığın kesilme tarihi itibarıyla yeniden bağlanması gerektiğinin tespiti istemine ilişkindir.
+İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulü-karşı davanın reddine dair verilen karara karşı davalı vekili tarafından istinaf yoluna başvurulması üzerine, Gaziantep Bölge Adliye Mahkemesi 10. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiştir.
+Gaziantep Bölge Adliye Mahkemesi 10. Hukuk Dairesince verilen karar, 28.11.2017 tarihinde temyiz edilmiş olup temyiz talebi üzerine 29.11.2017 tarih ve E. 2017/85 - K. 2017/1330 sayılı ek kararla “...asıl davanın konusu davalıdan tahsiline karar verilen Kurum zararı toplamı olan 40.628,40 TL; kesinlik sınırının altında olduğundan davalı vekilinin temyiz hakkının olmaması” gerekçesiyle temyiz başvuru dilekçesinin reddine karar verilmiş bu karar davalı vekiline 12.12.2017 tarihinde tebliğ edilmiş ancak ek karar temyiz edilmemiştir.
+Ek kararın temyiz edilmemesine rağmen dosyanın Dairemize gönderilmesi nedeniyle ek kararın temyiz edilmemesi nedeniyle Dairemizin 12/12/2018 tarih ve E.2018/22 - K.2018/10504 sayılı kararıyla dosyanın Gaziantep Bölge Adliye Mahkemesi 10. Hukuk Dairesine gönderilmesine karar verilmiştir.
+Bu defa, davalı vekilinin Gaziantep Bölge Adliye Mahkemesi 10. Hukuk Dairesini muhatap 29.03.2019 tarihli dilekçesi nedeniyle dosyanın tekrar Dairemize gönderildiği anlaşılmakla, dilekçenin muhatabı ve değerlendirme yeri ilgili Bölge Adliye Mahkemesi Dairesi olup bu nedenle dosyanın Gaziantep Bölge Adliye Mahkemesi 10. Hukuk Dairesine gönderilmesine, 08.05.2019 gününde oybirliğiyle karar verildi.
