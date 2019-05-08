@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2019/2017 E. , 2019/4524 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+... sayılı CMK'nin 225. maddesi uyarınca hükmün konusu duruşmanın neticesine göre iddianamede gösterilen fiil ve failden ibaret olup, iddianamade açıklanan ve suç oluşturduğu ileri sürülen fiilin dışına çıkılarak açılmayan davadan yargılama yapılıp hüküm kurulmasının mümkün bulunmadığı; Kaman Cumhuriyet Başsavcılığının 14.08.2012 tarih ve 2012/223 esas sayılı iddianamesi ile 213 sayılı VUK’nin 367. maddesine göre dava şartı olan mütalaa ve vergi suçu raporuna uygun olarak sanık hakkında, "sahte fatura düzenleme" suçundan kamu davası açıldığı, “sahte fatura kullanma” suçundan açılmış bir dava bulunmadığı gibi birbirinden ayrı ve bağımsız suçlar olan "sahte fatura düzenleme" ve “sahte fatura kullanma” suçlarının birbirine dönüşmeyeceği gözetilmeden, iddianame dışına çıkılarak “sahte fatura kullanma” suçundan hüküm kurulması,
+Yasaya aykırı, sanık ... müdafii ile katılan vekilinin temyiz itirazları bu nedenlerle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün, bu sebeplerden dolayı ... sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 08/05/2019 tarihinde oy birliği ile karar verildi.
