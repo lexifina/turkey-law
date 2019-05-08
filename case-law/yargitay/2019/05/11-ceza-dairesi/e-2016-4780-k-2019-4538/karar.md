@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2016/4780 E. , 2019/4538 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+... sayılı Türk Ceza Kanunu'nun 7 ve ... sayılı Türk Ceza Kanunu'nun Yürürlük ve Uygulama Şekli Hakkında Kanunun 9. maddeleri hükmü karşısında; sanığa yüklenen “defter ve belge ibraz etmeme” suçunun 213 sayılı VUK’un 359/a-2 maddesindeki cezasının türü ve üst sınırına göre, TCK'nin 66/1-e maddesinde öngörülen asli dava zamanaşımının, son kesici işlem olan sanığın sorgusunun yapıldığı 28/12/2009 tarihinden temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış, katılan vekilinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün ... sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA; ancak bu husus yeniden yargılama yapılmasını gerektirmediğinden, aynı Kanunun 322. maddesindeki yetkiye dayanılarak sanık hakkındaki kamu davasının gerçekleşen zamanaşımı nedeniyle ... sayılı CMK’nin 223/8. maddeleri gereğince DÜŞMESİNE, 08/05/2019 tarihinde oybirliği ile karar verildi.
