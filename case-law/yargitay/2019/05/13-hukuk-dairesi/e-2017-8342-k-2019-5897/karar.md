@@ -1,0 +1,13 @@
+13. Hukuk Dairesi 2017/8342 E. , 2019/5897 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki maddi manevi tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın reddine yönelik olarak verilen hükmün süresi içinde davacı avukatınca temyiz edilmesi üzerine dosya incelendi gereği konuşulup düşünüldü.
+
+KARAR
+
+Davacı, annesi üzerine kayıtlı dava konusu aracı kullanırken kaza yaptıklarını, hava yastıklarının açılmaması nedeni ile ağır şekilde yaralandığını, aracın bu noktada ayıplı olup beklenen faydanın sağlanamadığını ileri sürerek yaralanma nedeni ile 15.000,00 TL maddi ve 40.000,00 TL manevi tazminatın kaza tarihinden itibaren işleyecek ticari faizi ile davalı ... Motorlu Araçlar İmal ve Satış Anonim Şirketi'nden tahsiline karar verilmesini istemiştir.
+Davalı, davalının annesine ait aracın ikinci el olarak satın alınmış olduğunu, taraflarına husumet yöneltilemeyeceğini savunarak davanın reddini dilemiştir.
+Mahkemece, araç malikin davacının annesi olduğu bu nedenle ayıplı mal iddiası ile eldeki davayı açma ehliyeti bulunmadığı ayrıca davanın haksız fiil temeline dayalıolarak da açılmadığı belirtilerek dava şartı yokluğpndan davanın usulden reddine karar verilmiş; hüküm, davacı tarafındana temyiz edilmiştir.
+Davacı, dava konusu aracı kullanmaktayken geçirdiği kaza sonucu, hava yastıklarının açılmaması nedeni ile yaralandığını ileri sürerek maddi ve manevi tazminat istemi ile eldeki davayı açmıştır. Davalı, araç malikinin davacı olmadığını, kaldı ki aracın ikinci el olarak satın alınması nedeni ile kendilerine husumet yöneltilemeyeceğini savunarak davanın reddini dilemiştir. Mahkemece, davanın haksız fiil hukuki sebebine dayalı açılmamış olduğu, ayıp hukuki sebebine dayalı olarak ise araç maliki olmayan davacının dava ehliyeti olmadığı elirtilerek davanın reddine karar verilmiştir. 6100 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 33. maddesinde “Hakim, Türk hukukunu resen uygular” hükmü düzenlenmiştir. Buna göre olayları açıklamak taraflara, hukuki nitelendirme hakime aittir. Davacı, trafik kazası geçirdiğini ve kullandığı aracın hava yastıklarının açılmadığını bu ileri sürerek maddi ve manevi tazminat istemektedir. Hal böyle olunca hukuki nitelendirme mahkemece yapılarak, araçta kusur olup olmadığı, bu durumun haksız fiil teşkil edip etmediği tespit edilerek işin esasına girilip sonucuna göre hüküm tesisi gerekirkken yanılgılı gerekçe ile davanın reddi usul ve yasaya aykırı olup, bozma sebebidir.
+SONUÇ: yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 08/05/2019 gününde oybirliğiyle karar verildi.
