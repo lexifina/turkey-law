@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2019/2036 E. , 2019/3494 K.
+
+"İçtihat Metni"MAHKEMESİ :KADASTRO MAHKEMESİ
+DAVA TÜRÜ : KADASTRO TESPİTİNE İTİRAZ
+
+Taraflar arasında görülen dava sonucunda verilen kararın onanmasına ilişkin yukarda belirtilen ilamın karar düzeltme yolu ile incelenmesi ... tarafından süresinde istenilmekle; inceleme raporu ve dosyadaki belgeler okundu GEREĞİ GÖRÜŞÜLDÜ:
+Önceki günlü geri çevirme kararı ile ... Köyü'nde çekişmeli 347 ada 1, 371 ada 1, 370 ada 1 taşınmazların bulunduğu yörede orman kadastrosu yapılıp yapılmadığı Orman İdaresinden sorularak yapılmış ise orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile çekişmeli taşınmazlarının bulunduğu yerin orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin getirtilmesi istenmiş olmasına rağmen, ... Orman İşletme Şefliği tarafından gönderilen 12.04.2019 tarihli yazıda işe başlama, bitirme ve sonuçlandırma askı tutanaklarının kendi işletme müdürlüklerinde bulunmadığından gönderilemediği belirtilerek yalnızca orman tahdit harita örnekleri yazıya eklenmek suretiyle cevap verilmiş, geri çevirme kararının gereği tam olarak yerine getirilmemiştir.
+O halde; ... Köyü'nde çekişmeli 347 ada 1, 371 ada 1, 370 ada 1 sayılı taşınmazların bulunduğu yörede yapıldığı anlaşılan orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanaklarının onaylı örneklerinin bulunduğu yerden getirtilerek dosya arasına konulması, gelen cevapların ilgili hakim tarafından denetlenerek yeniden geri çevirmeye sebebiyet verilmemesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi için dosyanın Mahkemesine GERİ ÇEVRİLMESİNE, 08.05.2019 gününde oybirliğiyle karar verildi.
