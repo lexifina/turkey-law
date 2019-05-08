@@ -1,0 +1,5 @@
+11. Ceza Dairesi 2019/2090 E. , 2019/4529 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+Bozma kararına uyularak yapılan yargılamada, sanığa yüklenen “Resmi belgenin düzenlenmesinde yalan beyan” suçunun ... sayılı TCK'nin 206/1. maddesinde öngörülen cezasının üst sınırına göre tabi olduğu, aynı Kanun’un 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, 27.07.2006 olan suç tarihinden, temyiz inceleme tarihine kadar gerçekleştiği anlaşılmış ve sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, sair yönleri incelenmeyen hükmün, ... sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA; ancak yeniden yargılama yapılmasını gerektirmeyen bu hususta aynı Kanun’un 322. maddesinde öngörülen yetkiye dayanılarak karar verilmesi mümkün olduğundan, sanık hakkında açılan kamu davasının gerçekleşen dava zamanaşımı nedeniyle ... sayılı CMK’nin 223/8. maddesi uyarınca DÜŞMESİNE, 08/05/2019 tarihinde oy birliği ile karar verildi.
