@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/7718 E. , 2019/3426 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Fethiye İlçesi ... Köyü çalışma alanında bulunan 582 ada 32 parsel sayılı 2.337,82 metrekare yüzölçümündeki taşınmaz, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit edilmiş, davalı ...’ün kadastro komisyonuna yaptığı itiraz üzerine kadastro komisyon kararı ile taşınmazın, hibe ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalılar ... ve ... adlarına tespitine karar verilmiş ve tespitin kesinleşmesi üzerine tapuya tescil edilmiştir. Davacı ... ve müşterekleri, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve tescil istemiyle dava açmışlardır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli taşınmazın tapu kaydının iptali ile davacılar adlarına payları oranında tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 08.05.2019 gününde oybirliği ile karar verildi.
