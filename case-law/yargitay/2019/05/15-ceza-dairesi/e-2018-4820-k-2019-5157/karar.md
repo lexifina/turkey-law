@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/4820 E. , 2019/5157 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan, sanığın beraatine ilişkin hüküm katılan tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın katılan ... Kardeşler İletişim Hizmetleri Konfeksiyon Sanayi ve Limited Şirketi adına Telekomünikasyon Anonim Şirketi hakkında 250.000 Türk Lirası meblağlı alacak davası açmak üzere .... Noterliğince düzenlenen 12/02/2010 tarih ve ... yevmiye sayılı vekaletname ile katılan şirketin vekilliğini üstlenip, katılan şirket yetkilisi ...'dan masraf ve harç adı altında belge karşılığında 17/02/2010 tarihinde 7.000 TL aldığı halde, müvekkilinin bilgi ve talimatı olmaksızın 18/02/2010 tarihinde İstanbul Asliye 1. Hukuk Mahkemesinin 2010/66 esas sayısına kayden 10.000 TL alacağın tahsili konusunda dava açtığı gibi, bu dava ile ilgili olarak 178.40 Türk Lirası harç ve masraf yapması nedeniyle müvekkilinden masraf karşılığında aldığı bakiye meblağı da uhdesinde tutmak suretiyle üzerine atılı suçu işlediğinin iddia edildiği olayda; sanık savunması, katılan beyanı ve dosya kapsamından; sanığın İstanbul 1. Asliye Hukuk Mahkemesinin 2010/66 Esas sayılı dava dosyası ile 10.000 TL miktarlı kısmi dava açtığını katılana bildirdiğinin katılan beyanlarıyla sabit olduğu, 27.05.2010 tarihinde katılanın sanığı vekillikten azlettiği anlaşılmakla; sanığın üzerine atılı suçu işlediğine dair şüpheden uzak kesin ve inandırıcı delil bulunmadığı gerekçesiyle verilen beraat hükmünde bir isabetsizlik görülmemiştir.
+Yapılan yargılama sonunda, yüklenen suç yönünden gerekçesi gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılanın temyiz itirazlarının reddiyle, beraate ilişkin hükmün ONANMASINA, 08.05.2019 tarihinde oybirliğiyle karar verildi.
