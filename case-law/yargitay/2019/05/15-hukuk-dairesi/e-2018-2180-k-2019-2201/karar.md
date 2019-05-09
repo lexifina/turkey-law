@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/2180 E. , 2019/2201 K.
+
+"İçtihat Metni"Davacı ... Müh. İnş. Elek. Taah. Nak. Tur. İth. İhr. San. ve Tic. Ltd. Şti., temlik alan davacılar 1-... 2-... ile davalı ... Taah. İnş. Dek. İml. Eml. Alım Sat. İth. İhr. San. ve Paz. Ltd. Şti., ihbar olunan ... İnş. Tur. Teks. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Asliye Ticaret Mahkemesince verilen 23.12.2015 gün ve 2011/529-2015/1817 sayılı hükmü bozan Dairemizin 02.11.2017 gün ve 2016/2138-2017/3776 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacıya yükletilmesine, 09.05.2019 gününde oybirliğiyle karar verildi.
