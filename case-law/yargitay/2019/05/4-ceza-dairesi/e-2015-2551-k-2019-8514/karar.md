@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2015/2551 E. , 2019/8514 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, konut dokunulmazlığını ihlal
+HÜKÜMLER : Mahkumiyet, beraat
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi, kararın niteliği ile suç tarihine göre dosya görüşüldü:
+İddianamede; ".... Müşteki şüpheli kollukta vermiş olduğu beyanında kumar oynamaktan dolayı.. borcunun olduğunu ve bu borcundan dolayı .. kendisini sıkıştırdığını ve bir kısmını ödediğini ancak ödeyemediği kısım ile ilgili olarak .. kendisine hakaret ettiğini ve karını sinkaf ederim, koynundan alırım, diyerek tehdit ettiğini, bunlara sinirlendiğini ve alkol aldığını 07.11.2012 tarihinde gece saat 01.00 sıralarında ...'u aradığını, onun da kendisine kendisinin evinin önünde olduğunu söylediğini, bunun üzerine kendisinin de evine gitmekte olduğu sırada köyün girişinde ... ile karşılaştığını ve evine gittiğini ...'un da kendisinin peşinden evine geldiğini, orada ....'un kendisine eşinin yanında küfürler ettiğini, kendisini yaşatmayacağını belirterek tehdit ettiği, ....”şeklinde iddianamede açıklanan, sanık ...’un alacağını almak amacıyla müşteki sanık ... ve katılan ...’ye yönelik eylemlerine, Yargıtay Kanunu’nun 14. maddesine, Yargıtay Büyük Genel Kurulunun kararına, iddianame anlatımına ve dosya kapsamına göre, Ceza Daireleri Başkanlar Kurulu'nun 27/12/2016 tarihli ve 2016/215, 19/04/2017 tarihli ve 2017/110 sayılı kararlarının içeriğine, Yargıtay Ceza Genel Kurulu'nun13/12/2018 tarihli ve 2017/402 Esas, 2018/644 sayılı kararına ve temyizin kapsamına göre, işin incelenmesi Yüksek 6. Ceza Dairesinin görevine girdiğinden, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine, 09.05.2019 tarihinde oybirliğiyle karar verildi.
