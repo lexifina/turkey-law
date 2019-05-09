@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2019/757 E. , 2019/5255 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK'nın 157/1, 52, 53, 58. maddeleri uyarınca mahkumiyet
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+İzmir Fevzi Paşa Bulvarında bulunan ... ,Döviz isimli işyerinin sahibi olan katılan ...'yı telefon ile arayan ve isminin ... olduğunu söyleyen bir şahsın ismini vermediği bir savcıya 20.000 Euro para lazım olduğunu, parayı İzmir Adliyesi C Blok Kapısına göndermesini, burada bekleyen bir kişinin parayı alacağını söylemesi üzerine, katılanın parayı hazırlayarak yanında çalışan müşteki ... ile gönderdiği ve kendisini arayan şahsın ilettiği telefon numarasını da verdiği, müşteki ...'nın para ile metroda yolculuk yaptığı sırada kendisini arayan kişinin Emniyet Müdürlüğü önüne gelmesini söylediği, bunun üzerine Emniyet Müdürlüğü önüne giden müştekinin aldığı talimat üzerine, burada parayı sanığa verdiği, ancak karşılığında alması gereken TL'sının kendisine ödenmediği, bu şekilde sanığın dolandırıcılık suçunu işlediğinin iddia ve kabul edildiği olayda; sanık savunması, katılan ve müşteki beyanı, uzlaşmanın sağlanamadığına dair rapor ile tüm dosya kapsamına göre sanığın dolandırıcılık suçunu işlediğine yönelik mahkemenin kabulünde bir isabetsizlik görülmemiş olup, arayan kişinin kendisini kamu görevlisi olarak tanıtmaması karşısında eylemin basit dolandırıcılık suçunu oluşturması karşısında; sanığın eyleminin TCK’nın 158/1-L maddesi kapsamında olduğunun belirtilerek görev yönünden bozma isteyen tebliğnamedeki düşünceye iştirak edilmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın temyiz itirazının reddiyle hükmün ONANMASINA, 09/05/2019 tarihinde oybirliğiyle karar verildi.
