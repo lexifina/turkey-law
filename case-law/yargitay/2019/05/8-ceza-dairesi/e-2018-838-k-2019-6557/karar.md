@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2018/838 E. , 2019/6557 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Bilişim suçu
+HÜKÜM : Beraat
+
+Gereği görüşülüp düşünüldü:
+Oluşa ve dosya kapsamına göre; katılan ...'ın 01.11.2011 tarihinde internette KNİGHT ONLİNE WORLD isimli oyunu oynarken oyuna ait 5 farklı karakterin kullanıcı adı, şifre ve e-posta hesaplarının elde edilmesi suretiyle ele geçirildiğini,bu karakterlerin www.kopazar.com isimli sitede satıldığı ve satış sonrası elde edilen 600 TL'nin hakkında mahkumiyet kararı verilen ... ve sanığın akrabası olan ....'in hesabına gönderilerek Diyarbakır Ziraat Bankası Ofis Şubesi'nden çekildiğinin iddia olunduğu somut olayda;sanığın yalnızca işyerinde bulunan flash diski ...'e verdiğini beyan ederek suçlamayı kabul etmemesi, anılan mail adresini kullanmadığını savunması,.. Bil. Ve İth. Şti'den gönderilen 03.12.2013 tarihli yazı cevabında yalnızca katılanın bildirdiği oyun karakterlerine dair IP bilgilerinin bulunup bu oyun karakterlerinin değerinin belirlenmemiş olması karşısında; oyun sitesinden suç tarihinde, katılanın kullanıcı adı ve şifresiyle hangi IP numaraları ile oyuna giriş yapıldığı tespit edilip, çalındığı iddia edilen oyun karakterine ait sanal eşyaların suç tarihinden itibaren kimin kullanımında olduğu araştırılarak tüm deliller birlikte değerlendirilip sübutu halinde eylemin TCK.nun 244/4. maddesindeki suçu oluşturacağı da dikkate alınarak sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik incelemeye dayanarak yazılı şekilde hüküm kurulması,
+Yasaya aykırı, katılanın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 09.05.2019 gününde oybirliğiyle karar verildi.
