@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/7041 E. , 2019/5286 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : a) 765 sayılı TCK 102/4, ve CMK 223/8, maddeleri gereğince düşme (Katılanlar ..., ... ve ...'a yönelik eylemleri hakkında)
+b) CMK'nin 223/2-a maddesi gereğince beraat. (Katılanlar ..., ..., ..., ... ve ...'e yönelik eylemleri hakkında)
+
+Nitelikli dolandırıcılık suçundan sanıkların mahkumiyetine beraatine ilişkin hüküm hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanık ...’nun ... Turizm ve Ticaret A.Ş. nin yönetim kurulu başkanı, sanık ...’ın ise yönetim kurulu üyesi oldukları, adı geçen şirketin Muğla ili, Bodrum ilçesi, Türkbükü köyünde devre mülk tatil sitesi sahibi olduğu, katılanların da bahse konu devre mülkleri 30 yıl süreyle kullanmak üzere adı geçen şirket ile 2004 yılında ayrı ayrı sözleşme imzaladıkları ve ücretini peşin olarak ödedikleri, devre mülkleri 2009 yılına kadar düzenli olarak tatil için kullandıkları ancak, sanıkların 2009 yılında bahse konu tatil sitesini üçüncü kişilere satmaları nedeniyle sonraki yıllarda haklarını kullanamadıklarının iddia edildiği somut olayda, dosya kapsamında toplanan delillere göre sanıkların, katılanlar ..., ..., ..., ... ve ...'e yönelik eylemlerinin dolandırıcılık suçunun yasal unsurlarını oluşturmadığına, ayrıca katılanlar ..., ... ve ...'a yönelik eylemleri yönünden zamanaşımı süresinin dolduğuna ilişkin mahkemenin kabülünde bir isabetsizlik görülmemiş, taraflar arasındaki ihtilafın hukuki nitelikte olması nedeniyle tebliğnamedeki bozma isteyen düşünceye iştirak edilmemiştir.
+Yapılan yargılama sonunda, sanıkların, katılanlar ..., ..., ..., ... ve ...'e yönelik eylemlerinin dolandırıcılık suçunun yasal unsurlarını oluşturmadığı, katılanlar ..., ... ve ...'a yönelik eylemleri yönünden ise zamanaşımı süresinin dolduğu mahkemece kabul ve takdir kılınmış olduğundan, O yer Cumhuriyet savcısı ve katılanlar vekilinin atılı suçun unsurlarının oluştuğuna ilişkin temyiz itirazlarının reddiyle, beraate ilişkin hükümlerin ONANMASINA, 09/05/2019 tarihinde oybirliğiyle karar verildi.
