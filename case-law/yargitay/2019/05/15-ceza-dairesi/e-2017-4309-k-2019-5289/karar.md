@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2017/4309 E. , 2019/5289 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık
+HÜKÜM : Sanığın TCK ‘nın 158/1-f-son, 62/1, 52/2-4, 53. maddeleri uyarınca mahkumiyetine
+
+Nitelikli dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü,
+Sanık ...'in temyiz dışı sanık ...’ün kimlik bilgilerini kullanarak www.sanalpazar.com internet adresinde ... rumuzu ile suça konu IPhone 4S 32 GB marka cep telefonunu satışa koyduğu, katılanın suç tarihinde bu cep telefonunu internet sitesinde görerek beğendiği ve almak üzere ilanda belirtilen irtibat telefonu ile bağlantı kurarak söz konusu cep telefonunu kapıda ödeme yapmak şartı ile 1500 TL'ye almak üzere anlaştığı, sanık ...' in kargo paketinin üzerine eşi sanık ...’ nin ismini yazarak katılanın adresine PTT kargo yolu ile gönderdiği, katılanın parayı ödeyip kargoyu teslim alıp açtığında sipariş verdiği telefon olmadığını gördüğü, sanık ...'in eşi olan temyiz dışı sanık ... adına gönderilen paranın ... tarafından çekildiği ve bu şekilde sanığın üzerine atılı nitelikli dolandırıcılık suçunu işlediği iddia olunan somut olayda; sanık savunması, temyiz dışı sanıkların savunmaları, katılan beyanı ve tüm dosya kapsamından sanığın üzerine atılı bilişim sistemlerinin araç olarak kullanılması suretiyle nitelikli dolandırıcılık suçunu işlediğinin sabit olduğu gerekçesine dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın lehe olan hükümlerin uygulanmadığına ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükmün ONANMASINA, 09.05.2019 tarihinde oybirliğiyle karar verildi.
