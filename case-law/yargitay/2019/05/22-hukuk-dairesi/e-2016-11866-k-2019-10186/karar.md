@@ -1,0 +1,22 @@
+22. Hukuk Dairesi 2016/11866 E. , 2019/10186 K.
+
+"İçtihat Metni"MAHKEMESİ :İş Mahkemesi
+DAVA TÜRÜ : ALACAK
+
+Taraflar arasında görülen dava sonucunda verilen kararın, temyizen incelenmesi davalı vekili tarafından istenilmekle, temyiz talebinin süresinde olduğu anlaşıldı. Dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten sonra dosya incelendi, gereği konuşulup düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili, davacının davalıya ait işyerinde 12/05/2007 - 22/11/2011 tarihleri arasında kesintisiz olarak çalıştığını, haftalık 45 saatlik çalışma süresinin aşılmasına rağmen davacıya yaptığı fazla çalışmaların ücretlerinin ödenmediğini, davacının çalıştığı son yıla ait hakketmiş olduğu yıllık ücretli iznini tam olarak kullanamadığını ileri sürerek fazla çalışma, yıllık izin, hafta tatili ile ulusal bayram ve genel tatil alacaklarının hüküm altına alınmasını talep etmiştir.
+Davalı vekili, davanın reddi gerektiğini savunmuştur.
+Mahkemece, toplanan deliler ve bilirkişi raporu doğrultusunda, davanın kısmen kabulüne karar verilmiştir.
+Karar, davalı vekili tarafından temyiz edilmiştir.
+1-Dosyadaki yazılara toplanan delillerle kararın dayandığı kanuni gerektirici sebeplere göre, davalı vekilinin aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
+2-Davacı işçinin fazla çalışma ücretine hak kazanıp kazanmadığı hususu taraflar arasında uyuşmazlık konusudur.
+Fazla çalışma yaptığını iddia eden işçi bu iddiasını ispatla yükümlüdür. İşçinin imzasını taşıyan bordro sahteliği ispat edilinceye kadar kesin delil niteliğindedir. Bir başka anlatımla bordronun sahteliği ileri sürülüp ispatlanmadıkça, imzalı bordroda görünen fazla çalışma alacağının ödendiği varsayılır.
+Fazla çalışmanın ispatı konusunda iş yeri kayıtları, özellikle işyerine giriş çıkışı gösteren belgeler, iş yeri iç yazışmaları, delil niteliğindedir. Ancak, fazla çalışmanın bu tür yazılı belgelerle ispatlanamaması durumunda tarafların dinletmiş oldukları şahit beyanları ile sonuca gidilmesi gerekir. Bunun dışında herkesçe bilinen genel bazı vakıalar da bu noktada gözönüne alınabilir. İşçinin fiilen yaptığı işin niteliği ve yoğunluğuna göre de fazla çalışma olup olmadığı araştırılmalıdır.
+İmzalı ücret bordrolarında fazla çalışma ücreti ödendiği anlaşılıyorsa, işçi tarafından gerçekte daha fazla çalışma yaptığının ileri sürülmesi mümkün değildir. Ancak, işçinin fazla çalışma alacağının daha fazla olduğu yönündeki ihtirazi kaydının bulunması halinde, bordroda görünenden daha fazla çalışmanın ispatı her türlü delille söz konusu olabilir. Buna karşın, bordroların imzalı ve ihtirazi kayıtsız olması durumunda dahi, işçinin geçerli bir yazılı belge ile bordroda yazılı olandan daha fazla çalışmayı yazılı delille ispatlaması gerekir. Bordrolarda tahakkuk bulunmasına rağmen bordroların imzasız olması halinde ise, varsa ilgili dönem banka ve tüm ödeme kayıtları celp edilmeli ve ödendiği tespit edilen miktarlar yapılan hesaplamadan mahsup edilmelidir.
+Fazla çalışmanın yazılı delil ya da tanıkla ispatı imkan dahilindedir. İşyerinde çalışma düzenini bilmeyen ve bilmesi mümkün olmayan tanıkların anlatımlarına değer verilemez.
+Fazla çalışmanın belirlenmesinde 4857 sayılı İş Kanunu'nun 68. maddesi uyarınca ara dinlenme sürelerinin dikkate alınması gerekir.
+Somut olayda, davalıya ait işyerinde bilgi işlem uzmanı olarak çalışan davacının bilirkişi raporunda hesaplanan fazla çalışma ücreti hüküm altına alınmıştır. Hükme esas alınan raporda tanık anlatımları doğrultusunda davacının haftada 5 gün 9 saat üzerinden 45 saat çalıştığı ve ayrıca ayda 2 hafta günlük 7,5 saatten 15 saat daha cumartesi çalıştığı belirlenmiştir. Raporda davacının ayrıca 2011 yılında il dışına gidip gelmeleri nedeniyle haftanın 5 günü günlük 3 saati aşan fazla çalışma hesaplanmıştır. Ne var ki, Dairemizden geçen emsal 2016/11922 esas - 2019/9413 karar sayılı dosya ve işbu dosya kapsamına göre davacının il dışına gidip geldiği sürelerin netlik kazanmadığı anlaşılmıştır. Nitekim davacı tarafından ispatlanamayan bu süre dışlanarak, davacının fazla çalışma süresi belirlenmeli ve buna göre yeniden belirlenecek fazla çalışma alacağı hüküm altına alınmalıdır. Mahkemece bu yön gözetilmeden karar verilmesi hatalı olup kararın bu sebeple bozulması gerekmiştir.
+SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA, peşin alınan temyiz harcının istek halinde ilgiliye iadesine, 09/05/2019 gününde oybirliği ile karar verildi.
