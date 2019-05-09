@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/9952 E. , 2019/3585 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu ... Köyü çalışma alanında bulunan temyize konu 124 ada 174 ve 179 parsel sayılı sırasıyla 4.667,17 ve 2.760,52 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle payları oranında ... ve müşterekleri adına tespit ve tescil edilmiştir. Davacı ..., dava konusu taşınmazlarda kendisinin pay sahibi olmasına rağmen, sehven davalının adına tespit ve tescil edildiği iddiasına dayanarak tapu iptali ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulü ile çekişmeli taşınmazlarda davalı adına olan tapu kaydının iptali ile davacı adına tapuya tesciline karar verilmiş; hüküm, davalı ... Sicil Müdürlüğü'nü temsilen Hazine vekili tarafından temyiz edilmiştir.
+Çekişmeli taşınmazlar davalı ... adına kayıtlı olup, dava dilekçesinde davalı olarak gösterilen Tapu Sicil Müdürlüğü tapu kayıt maliki olmadığına göre eldeki davada taraf sıfatı bulunmamaktadır. Hal böyle olunca mahkemece, Tapu Sicil Müdürlüğü aleyhine açılan davanın husumetten reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 09.05.2019 gününde oybirliğiyle karar verildi.
