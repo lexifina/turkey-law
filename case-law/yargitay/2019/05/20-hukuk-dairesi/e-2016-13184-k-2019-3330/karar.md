@@ -1,0 +1,13 @@
+20. Hukuk Dairesi 2016/13184 E. , 2019/3330 K.
+
+"İçtihat Metni"........
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davalılar vekilleri tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1) Orman Yönetimince verilen 21.11.2013 tarihli yazı cevabında, dava konusu alanla ilgili 4999 sayılı Kanun uygulaması çalışmasının yapıldığı ancak ilan edilerek kesinleştirilmediği belirtildiğinden bu çalışmanın kesinleşip kesinleşmediğinin Orman Yönetiminden sorulması, kesinleşmişse bu çalışmanın eldeki davaya etkisinin 2. bent uyarınca alınacak ek raporda değerlendirilmesi,
+2) Dava konusu taşınmazın bulunduğu yörede yapılan orman tahdidine ve 2. madde ve 2/B uygulamalarına ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir orijinal orman tahdit harita örneği, varsa kullanım kadastrosu haritası getirtilip dava dosyası hükme esas alınan raporu düzenleyen bilirkişilere verilerek değişik açı ve uzaklıklarda olan en az 4 ya da 5 orman tahdit sınır (.....) noktası görülecek biçimde, dava konusu taşınmaz ile komşu taşınmazların orman kadastro haritası ile varsa aplikasyon ve 2/B madde uygulama haritasına göre konumu ve orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları bu haritalar ile paftaların tümü üzerinde ayrı renkli kalemlerle çizilip gösterilecek şekilde ve dava konusu taşınmazın orman tahdit sınırı içinde kalıp kalmadığına, kalıyorsa ne kadarının orman tahdit sınırı içinde kaldığına veya dava konusu taşınmazın 2/B alanında kalıp kalmadığına, kalıyorsa ne kadarının 2/B alanında kaldığına dair kendilerinden müşterek imzalı krokili rapor alınması,
+3) Dava konusu taşınmazın bulunduğu alanla ilgili aynı nitelikle açılan başka bir dava olup olmadığının hükme esas alınan raporun krokisi de yazılacak yazıya eklenerek Orman Yönetiminden ve mahkeme yazı işleri müdürlüklerinden araştırılarak varsa dava dosyalarının alınacak bütün cevabî yazıların bu dosya arasına alınması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
+SONUÇ: Değinilen eksikliklerin giderilmesi için, dosyanın yerel mahkemeye gönderilmesine 09/05/2019 gününde oy birliği ile karar verildi.
