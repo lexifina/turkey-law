@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/4209 E. , 2019/5185 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanığın beraatine ilişkin hükümler, katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın, yetkilisi olduğu şirket adına katılan bankadan kredi kullanmak amacıyla, teminat olarak katılan ...’ın borçlu gözüktüğü 1.500 TL bedelli sahte senedi katılan bankaya ciro ederek haksız yarar sağladığı, bu suretle nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda;
+Sanığın savunmalarında kendisine suça konu senedi verdiğini belirttiği kişinin açık kimliğini açıklayamaması ve söz konusu senedin katılan bankaya sanık tarafından ciro edildiğinin sabit olması karşısında, 5.000 TL tutarındaki kredinin suça konu senedin katılan bankaya verilmesinden sonra kullandırıldığı ve kredi teminatı olarak suça konu senetle birlikte katılan ... adına düzenlenmiş başka senetlerin de katılan bankaya verilmiş olduğu dikkate alınarak, sanığın aşamalardaki birbiriyle çelişen savunmaları, katılan ve tanık beyanları, kriminal raporlar, kredi evrakları, katılan bankadan gelen cevabi yazılar ve ekleri, bono-poliçe teslim tutanağı, icra dosyaları ile tüm dosya kapsamından; sanığın, yetkilisi olduğu şirkete katılan banka tarafından tahsis edilmemesi gereken krediyi alabilmek amacıyla sahte senet vererek bankadan 5.000 TL tutarında haksız yarar sağlaması şeklinde sübut bulan eylemlerinin, TCK’nın 158/1-j maddesinde düzenlenen nitelikli dolandırıcılık suçu ile TCK’nın 204/1. maddesinde düzenlenen resmi belgede sahtecilik suçunu oluşturduğu gözetilmeden, sanığın atılı suçlardan mahkumiyeti yerine, delillerin takdirinde hataya düşülerek yazılı şekilde beraatine hükmedilmesi,
+Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden 5320 sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nın 321. maddesi uyarınca, hükümlerin BOZULMASINA, 09.05.2019 tarihinde oybirliğiyle karar verildi.
