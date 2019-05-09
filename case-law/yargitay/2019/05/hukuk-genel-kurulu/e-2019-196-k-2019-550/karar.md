@@ -1,0 +1,6 @@
+Hukuk Genel Kurulu 2019/196 E. , 2019/550 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki “itirazın iptali” davasından dolayı, bozma kararı üzerine direnme yoluyla Gaziantep 3. Asliye Hukuk Mahkemesince verilen 28.05.2014 tarihli, 2014/57 E., 2014/533 K. sayılı kararın bozulmasını kapsayan ve Yargıtay Hukuk Genel Kurulundan çıkan 18.10.2018 tarihli, 2017/13-566 E., 2018/1464 K. sayılı kararın, karar düzeltme yoluyla incelenmesi davacı vekili tarafından verilen dilekçe ile istenilmiş olmakla Hukuk Genel Kurulunca dilekçe, düzeltilmesi istenen karar ve dosyadaki ilgili bütün belgeler okunduktan sonra gereği görüşüldü:
+Hukuk Genel Kurulu bozma kararında yer alan açıklamalara göre 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 440. maddesinde sayılan sebeplerden hiçbirine uygun olmayan karar düzeltme isteminin REDDİNE, aynı Kanunun 442/3. ve 4421 sayılı Kanunun 4/b-1 maddeleri gereğince takdiren 370TL para cezasının karar düzeltme isteyenlerden alınarak Hazineye gelir kaydedilmesine; gerekli karar düzeltme harcı peşin alındığından başka harç alınmasına yer olmadığına, 09.05.2019 tarihinde oy birliği ile kesin olarak karar verildi.
