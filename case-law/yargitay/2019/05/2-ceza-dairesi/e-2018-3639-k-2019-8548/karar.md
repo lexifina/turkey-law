@@ -1,0 +1,10 @@
+2. Ceza Dairesi 2018/3639 E. , 2019/8548 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık, konut dokunulmazlığını bozma
+HÜKÜM : Mahkumiyet
+
+Dosya incelenerek gereği düşünüldü;
+Sanık hakkında hırsızlık suçundan kurulan hükümde, takdiri indirim nedeni uygulanırken uygulama maddesi olan TCK'nın 62 maddesinin gösterilmemesi , mahallinde tamamlanması mümkün eksiklik kabul edilmiş, sanık hakkında TCK'nın 53. maddesinin 1. fıkrasındaki hak yoksunluklarının uygulanması hususunda karar verilmemiş ise de; mahkumiyetin kanuni sonucu olarak uygulanması gereken TCK’nın 53. maddesinin bazı bölümlerinin iptaline ilişkin Anayasa Mahkemesi’nin 24/11/2015 tarihinde yürürlüğe giren 08/10/2015 gün ve 2014/140 esas, 2015/85 sayılı kararı da nazara alınarak bu maddede öngörülen hak yoksunluklarının uygulanmasının infaz aşamasında gözetilmesi mümkün görülmüş, dosya içeriğine göre sair temyiz itirazları yerinde görülmemiştir. Ancak;
+Müşteki ...’ın kolluk ifadesinde; olay günü saat 03.00 sıralarında uyanarak havanın sıcak olmasından dolayı evinin kapı ve penceresini açıp yattığını, sabah saat 07.00 sıralarında uyandığında cep telefonlarının çalındığını farkettiğini beyan etmesi ve UYAP'tan alınan güneşin doğuş ve batış çizelgesine göre yaz saati uygulaması da dikkate alındığında, suç tarihinde, güneşin saat 05.34’te doğduğu, gece vaktinin saat 04.34’te sona erdiğinin anlaşılması karşısında, şüpheden sanık yararlanır ilkesi gereği, hırsızlık ve konut dokunulmazlığını bozma suçlarının sanık lehine gündüz sayılan zaman dilimi içerisinde işlendiğinin kabul edilmesi gerektiği gözetilmeden hırsızlık ve konut dokunulmazlığını bozma suçlarının gece vakti işlendiğine ilişkin kanıtlar denetime olanak verecek biçimde karar yerinde gösterilip tartışılmadan, hırsızlık suçundan hükmolunan cezanın 5237 sayılı TCK'nın 143/1. maddesiyle artırılması ve konut dokunulmazlığını bozma suçundan aynı Kanun'un 116/2. maddesi yerine 116/4. maddesinin uygulanması,
+Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebeplerden dolayı BOZULMASINA, 09/05/2019 gününde oybirliğiyle karar verildi.
