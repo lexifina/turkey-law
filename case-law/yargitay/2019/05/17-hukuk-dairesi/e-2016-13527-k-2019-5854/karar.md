@@ -1,0 +1,16 @@
+17. Hukuk Dairesi 2016/13527 E. , 2019/5854 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki, trafik kazası sonucu oluşan maddi tazminat davası üzerine yapılan yargılama sonunda, kararda yazılı nedenlerle, davanın kabulüne ilişkin verilen hüküm, davalı vekili tarafından süresi içinde temyiz edilmekle, dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili, davalı ... şirketine sigortalı bulunan aracın davacı ...'a çarparak yaralanmasına neden olduğunu belirterek fazlaya ilişkin tüm talep ve dava hakları saklı kalmak kaydıyla, 1.000,00 TL maddi tazminatın dava tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
+Davacı vekili 09.02.2016 tarihli dilekçesi ile talebini toplam 8.147,22 TL'ye yükseltmiştir.
+Davalı vekili, davanın reddini savunmuştur.
+Mahkemece, iddia, savunma, yapılan yargılama ve toplanan delillere göre; davanın kabulü ile; tedavi giderlerinden doğan 5.000,00 TL maddi tazminat ile bakıcı giderlerinden doğan 3.147,22 TL maddi tazminat olmak üzere toplam 8.147,22 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalı ... şirketinin olay tarihi itibariyle trafik poliçesi geçerli tedavi teminat limiti ile sınırlı olarak davalıdan tahsili ile davacıya ödenmesine, karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Davacı vekili davacının kazadaki yaralanması nedeniyle yaptığı tedavi giderlerinin davalıdan tahsilini talep etmiş; mahkemece, 14.12.2015 havale tarihli adli tıp uzmanı doktor bilirkişiden alınan rapora göre tedavi giderleri için hüküm tesis edilmiştir. Hükme esas alınan bilirkişi raporu incelendiğinde davacının tedavisi amacıyla belgesiz tedavi giderleri; ulaşım, rehabilitasyon, pansuman, özel diyet, özel hastane farkı vb giderler olarak belirtilerek toplamda 5.000,00 TL hesap edilmiştir. Belgeli tedavi giderlerinin SGK tarafından karşılandığı değerlendirildiğinde hesaba dahil edilen özel hastane farkı bedelinin ne olduğu anlaşılamamakla, hangi masraf için hangi miktarda harcama yapıldığı da tek tek gösterilmediğinden rapor denetime elverişli değildir. Yetersiz bilirkişi raporuna göre karar verilmesi doğru değildir. Eksik inceleme ile hüküm verilemez.
+Açıklanan nedenlerle mahkemece; aynı bilirkişiden belgesiz tedavi giderleri konusunda dava konusu kaza nedeniyle meydana gelen yaralanmanın niteliği ve yapılan tedaviler göz önüne alınarak bu tür yaralanmalarda yapılacak olan belgesiz tedavi giderleri hakkında denetime elverişli, ayrıntılı, gerekçeli bir rapor alınarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile hüküm verilmesi isabetli değildir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davalıya geri verilmesine 09/05/2019 gününde oybirliğiyle karar verildi.
