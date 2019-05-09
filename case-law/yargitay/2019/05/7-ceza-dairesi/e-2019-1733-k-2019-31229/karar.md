@@ -1,0 +1,10 @@
+7. Ceza Dairesi 2019/1733 E. , 2019/31229 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 4926 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Anayasanın 40/2., 5271 sayılı CMK'nun 34/2., 231/2. ve 232/6. maddeleri uyarınca karar ve hükümlerde, başvurulabilecek yasa yolu, süresi, başvuru yapılacak mercii ve başvuru yönteminin tereddüde yer vermeyecek şekilde açıkça gösterilmesi gerekir.
+Sanık ...'ın SEGBİS yoluyla yüzüne karşı verilen kararda yasa yolu gösterilirken, hüküm temyiz yasa yoluna tabi olmasına karşın itiraz kanun yolunu düzenleyen ilgili maddelere atıf yapılmak ve temyiz süresi 15 gün olup bu sürenin tefhim tarihinden itibaren başlayacağının belirtilmesi gerekirken bu bildirim de yapılmadan yanıltıcı şekilde "...CMK 231/12 ve 268 maddeleri gereğince 7 gün içinde mahkememize dilekçe ile yahut tutanağa geçirilmek kaydıyla sözlü olarak başvurularak yerinde görülmemesi halinde Yargıtay'ın ilgili Ceza Dairesinde incelenmek suretiyle temyiz yolu açık olmak üzere" denilmek suretiyle sanığın yasa yolunda yanıltıldığı, gerekçeli kararın sanığa cezaevinde tebliği üzerine temyize geldiğinin anlaşılması karşısında sanık ...'ın temyiz istemi süresinde kabul edilerek inceleme yapılmıştır.
+Suç tarihi olan 04.10.2006 tarihi itibarıyla temyiz inceleme gününde 5237 sayılı TCK’nun 66. ve 67. maddeleri uyarınca öngörülen 12 yıllık zamanaşımı gerçekleşmiş bulunduğundan 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK’nun 321. maddesi uyarınca hükmün BOZULMASINA, anılan maddeler uyarınca sanıklar hakkındaki kamu davasının zamanaşımı nedeniyle 5271 sayılı CMK’nun 223/8. maddesine göre DÜŞÜRÜLMESİNE, kaçak olduğu anlaşılan 430 litre mazotun ve 4 kg çayın MÜSADERESİNE, nakil aracı olarak kullanılan 34 AAD 16 plaka sayılı aracın müsaderesine yer olmadığına, hak sahibine İADESİNE, varsa araç üzerindeki şerhin kaldırılmasına, 09/05/2019 tarihinde oy birliğiyle karar verildi.
