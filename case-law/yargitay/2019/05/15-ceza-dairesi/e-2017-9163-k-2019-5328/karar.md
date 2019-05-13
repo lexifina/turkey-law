@@ -1,0 +1,18 @@
+15. Ceza Dairesi 2017/9163 E. , 2019/5328 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : a-TCK’nın 157/1, 62, 52/2, 53. maddeler gereğince mahkumiyet
+b-TCK’nın 207/1, 43, 62, 53. maddeler gereğince mahkumiyet
+
+Dolandırıcılık ve özel belgede sahtecilik suçlarından sanık hakkında verilen mahkumiyet hükümleri sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanığın, Digitürk bayii olan bir işyerinde çalışırken mağdurlar adına toplam otuz bir adet abonelik sözleşmesi hazırlayarak kullanım bedellerini ödemediği, bu şekilde dolandırıcılık ve özel belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda,
+1-Dolandırıcılık suçundan verilen mahkumiyet hükmüne yönelik temyiz incelemesinde;
+Sanık, katılan ve tanık beyanları ile dosya kapsamına göre, suçun sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabulünde bir isabetsizlik bulunmamıştır.
+Sanığın, farklı mağdurlara ait abonelik sözleşmelerini farklı tarihlerde sahte olarak düzenleyip kullanım bedellerini ödemediği olayda, mağdur sayısınca dolandırıcılık suçunun oluştuğu gözetilmeden tek bir suçtan hüküm kurularak eksik ceza tayin edilmiş ise de, aleyhe temyiz bulunmadığından bu husus bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, sair temyiz itirazlarının reddine, ancak;
+Hapis cezası alt sınırdan tayin edildiği halde adli para cezası belirlenirken yeterli ve yasal gerekçe gösterilmeksizin, aynı gerekçeyle tam gün sayısının asgari hadden uzaklaşılması suretiyle belirlenerek sanığa fazla ceza tayini,
+Kanuna aykırı olup, hükmün bu nedenlerle 5320 sayılı Kanun'un 8.maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, fakat, bu aykırılığın yeniden yargılama yapılmaksızın aynı Kanun'un 322. maddesi uyarınca düzeltilmesi mümkün bulunduğundan; hüküm fıkrasından, adli para cezasının uygulanmasına ilişkin olarak sırasıyla ''30 gün'', ''25 gün'' ve ''500 TL'' adli para cezası terimlerinin tamamen çıkartılarak yerine, sırasıyla ''5 gün'' , ''4 gün'' ve ''80 TL'' adli para cezası ibaresinin eklenmesi hükmün DÜZELTİLEREK ONANMASINA,
+2-Özel belgede sahtecilik suçundan verilen mahkumiyet hükümlerine yönelik temyiz incelemesinde;
+Hüküm tarihlerinden sonra 19.02.2014 tarih ve 28918 sayılı Resmi Gazete’de yayımlanarak aynı gün yürürlüğe giren 6518 sayılı Kanunun 104 ve 105. maddeleri ile değişik 5809 sayılı Elektronik Haberleşme Kanunu'nun 63. maddesinin 10. fıkrası ile yaptırıma bağlanan 56. maddesinin 4. fıkrasındaki "Kişinin bilgisi ve rızası dışında işletmeci veya adına iş yapan temsilcisi tarafından abonelik tesisi, işlemi veya elektronik kimlik bilgisini haiz cihazların kayıt işlemi yapılamaz ve yaptırılamaz, bu amaçla gerçeğe aykırı evrak düzenlenemez, evrakta değişiklik yapılamaz ve bunlar kullanılamaz" ve 5. fıkrasındaki "gerçeğe aykırı evrak düzenlemek veya değiştirmek suretiyle kişinin bilgi ve rızası dışında tesis edilmiş olan abonelikler kullanılamaz" hükmü karşısında; özel hüküm niteliğinde bulunan 5809 sayılı Elektronik Haberleşme Kanunu'nun 56. maddesindeki düzenleme de gözetilip, sonucuna göre sanığın hukuki durumunun takdir ve tayininde zorunluluk bulunması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, sair yönleri incelenmeyen hükmün BOZULMASINA, 13/05/2019 tarihinde oybirliği ile karar verildi.
