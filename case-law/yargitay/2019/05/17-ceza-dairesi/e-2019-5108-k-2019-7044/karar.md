@@ -1,0 +1,11 @@
+17. Ceza Dairesi 2019/5108 E. , 2019/7044 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle,başvurunun süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+Sanığın 26/06/2009 tarihli talimat duruşmasında, duruşmalardan bağışık tutulma talebinin bulunması nedeniyle tebliğnamedeki (1) numaralı bozma düşüncesi benimsenmemiştir.
+1-5271 sayılı Ceza Muhakemesi Kanun'un 231/11. fıkrasında yer alan “Denetim süresi içinde kasten yeni bir suç işlemesi veya denetimli serbestlik tedbirine ilişkin yükümlülüklere aykırı davranması halinde, mahkeme hükmü açıklar. Ancak mahkeme, kendisine yüklenen yükümlülükleri yerine getiremeyen sanığın durumunu değerlendirerek; cezanın yarısına kadar belirleyeceği bir kısmının infaz edilmemesine ya da koşullarının varlığı halinde hükümdeki hapis cezasının ertelenmesine veya seçenek yaptırımlara çevrilmesine karar vererek yeni bir mahkumiyet hükmü kurabilir.” şeklindeki düzenleme nazara alındığında, sanığın dinlenmesi amacıyla usule uygun olarak tebligat çıkarılmadan, yöntemine uygun şekilde duruşmadan haberdar edilmeyen sanık hakkında savunma hakkını kısıtlayacak şekilde hüküm kurulması,
+2-Anayasa'nın 141 ve 5271 sayılı CMK'nun 34, 230 ve 289 maddeleri uyarınca mahkeme kararlarının denetimine imkan verecek şekilde açık ve gerekçeli olması, gerekçe bölümünde mevcut delillerin tartışılması, değerlendirilmesi, reddedilen veya kanıtlama yönünden üstün tutulan delillerin neler olduğu ve nedenlerinin gösterilmesi, delillerle sonuç arasında bağ kurulması, bir başka deyişle eldeki delillerle neden bu sonuca varıldığının anlatılması gerektiği, tüm bunların ışığında ulaşılan kanaat, sanığın suç oluşturduğu kabul edilen eylemi, bunun yasal unsurları ve nitelendirmesi, uygulanacak kanun maddesi ve CMK’nun 230 maddesinde belirtilen diğer unsurların bulunması gerektiği gözetilmeden gerekçesiz yazılı şekilde karar verilmesi,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedenleri bu bakımdan yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 13.05.2019 tarihinde oy birliğiyle karar verildi.
