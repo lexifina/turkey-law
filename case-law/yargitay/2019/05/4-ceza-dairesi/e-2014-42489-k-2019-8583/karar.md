@@ -1,0 +1,8 @@
+4. Ceza Dairesi 2014/42489 E. , 2019/8583 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Hükümlerde, mağdur ...'ün eşi olan ...'in sanığa 60 TL borcunun olduğu, sanığın şikayet tarihinden 10 gün önce mağdurların ikametine geldiği, parasını istediği, mağdur ...'ün, eşinin alacaklarını alamadığını belirtmesi üzerine sanığın "kocanın alacağı beni ilgilendirmez, ya paranı getir ya da kolunu bacağını kırdırırım öldürürüm" diyerek tehditte bulunduğu, olay günü de mağdurun oğlu olan diğer mağdur ...'ye, mağdurların ikametinin önünde sinkaflı küfürler edip, "siz kimsiniz lan beni bu kadar bekleteceksiniz, seni öldüreceğim" diyerek bıçakla tehdit eyleminde bulunduğu, adı geçen mağdurun motosikletine zarar verdiği, mağdur ...'ün de bunun üzerine sanığa 60 TL'yi vermesiyle, sanığın oradan uzaklaştığı biçiminde kabul edilen eylemlere, Yargıtay Kanunu’nun 14. maddesine, Yargıtay Büyük Genel Kurulu'nun kararına, sanık hakkında, hukuki alacağın tahsili amacıyla tehdit ile hakaret ve mala zarar verme suçlarından hükümler kurulmasına, Ceza Daireleri Başkanlar Kurulu’nun 27.12.2016 tarihli ve 2016/215, 19.04.2017 tarihli ve 2017/110 sayılı kararlarının içeriğine, Yargıtay Ceza Genel Kurulu’nun 13.12.2018 tarihli ve 2017/402 esas, 2018/644 sayılı kararına ve temyizin kapsamına göre, işin incelenmesinin Yüksek 6. Ceza Dairesi'nin görevine girdiği anlaşıldığından, Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daire'ye GÖNDERİLMESİNE, 13.05.2019 tarihinde oybirliğiyle karar verildi.
