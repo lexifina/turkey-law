@@ -1,0 +1,8 @@
+17. Ceza Dairesi 2019/611 E. , 2019/7118 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali
+HÜKÜMLER : İstinaf başvurusunun esastan reddi
+
+Kırıkhan 2. Asliye Ceza Mahkemesinin 2017/382 Esas ve 2018/328 Karar sayılı ilamı ile hırsızlık ve konut dokunulmazlığının ihlali suçlarından verilen mahkumiyet hükmüne karşı, sanığın CMK'nun 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; Adana Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 04.06.2018 gün, 2018/1380 Esas ve 2018/1352 Karar sayılı "Esastan Red" kararına karşı, sanık tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü;
+Temyiz dışı sanık ...’ye Adana Bölge Adliye Mahkemesi 7. Ceza Dairesinin 04.06.2018 tarih, 2018/1380 Esas ve 2018/1352 Karar sayılı ilamın 13.06.2018 tarihinde tebliğinde, 5271 sayılı CMK'nun 35/3. maddesine uygun şekilde kararın okunup anlatıldığına dair tebligat evrakının bulunmadığı, sadece okumak almak suretiyle tebliğ edildiğine dair evrakın bulunduğunun anlaşılması karşısında; sanık ...’ye hükmü temyiz etme yetkisi olduğu, nereye, nasıl ve ne şekilde başvurabileceği ve temyiz süresi de gösterilmek suretiyle açıklamalı davetiyeyle cezaevinde ise CMK'nun 35/3. fıkrası gereğince "Okunup anlatılarak" usulüne uygun tebliği ile bunu gösterir belgeler ve sunması halinde temyiz dilekçesi ve bu konuda düzenlenecek olan ek tebliğname de eklendikten sonra incelenmek üzere Dairemize gönderilmesi için dosyanın Yargıtay Cumhuriyet Başsavcılığına İADESİNE, 13.05.2019 tarihinde oy birliğiyle karar verildi.
