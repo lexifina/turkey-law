@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/10242 E. , 2019/3665 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucunda Kurşunlu İlçesi ... Köyü çalışma alanında bulunan 152 ada 4 parsel sayılı 598,43 metrekare yüzölçümündeki taşınmaz, kazandırıcı zamanaşımı zilyetliği, miras yoluyla gelen hak ve taksime dayanılarak davalıların murisi ... adına tespit ve tescil edilmiştir. Davacı ..., başlangıçta, çekişmeli taşınmazın bir bölümünün yol olarak tapudan terkini istemiyle dava açmış daha sonra davasını ıslah ederek kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptali ve tescil isteminde bulunmuştur. Mahkemece yapılan yargılama sonunda davanın kabulüne, dava konusu taşınmazın tapu kaydının iptali ile fen bilirkişi raporunda gösterilen 52,43 metrekare yüzölçümündeki kısmın davacı adına, geriye kalan kısmın ise davalılar adına tapuya tesciline karar verilmiş; hüküm, davalı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 13.05.2019 gününde oybirliği ile karar verildi.
