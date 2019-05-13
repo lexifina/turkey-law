@@ -1,0 +1,12 @@
+19. Hukuk Dairesi 2018/3319 E. , 2019/3108 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki itirazın iptali davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın mahkemenin yetkisizliği nedeni ile usulden reddine yönelik olarak verilen hükmün süresi içinde davalılar vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- KARAR -
+Davacı vekili, davalıların ... T.A.Ş. ye olan borçlarının davacı şirket tarafından temlik alındığını,davalılar hakkında başlatılan icra takibine davalılar tarafından itiraz edildiğini belirterek davalıların itirazının iptali ile %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
+Davalılar vekili,taraflarınca icra takibine yetki itirazında bulunulduğunu,davada ... Mahkemeleri ve İcra Dairelerinin yetkili olduğunu,mahkemenin görevsiz olduğunu,davalılar hakkında başlatılan icra takibinin mükerrer olduğunu ileri sürerek davanın reddini istemiştir.
+Mahkemece yapılan yargılama ve toplanan delillere göre, taraflar arasındaki sözleşmenin tarafı olan ... T.A.Ş. ve davalıların ikametgahının ... ve sözleşmenin ifa yerinin Fatih adresi olduğu,temlik alanın temlik edenin haklarına halef olarak temlik edene karşı sahip oldukları savunmalarını temlik alana karşı da ileri sürebilecekleri bu nedenle davalıların süresinde yaptığı yetki itirazlarının kabulüne,yetkisiz bir mahkemenin icra dairesinin yetkisini değerlendiremeyecek olduğu,öncelikle mahkemenin kendi yetkisi hakkında karar vermesi gerektiği gerekçesiyle mahkemenin yetkisizliğine karar verilmiş,hüküm davalılar vekili tarafından temyiz edilmiştir.
+Dava, itirazın iptali talebine ilişkindir. Davalılar tarafından mahkemenin yetkisine itirazda bulunulduğu gibi, süresi içinde icra dosyasına sunulan itiraz dilekçesinde de icra dairesinin yetkisine itiraz edilmiştir. Yetkili icra dairesinde takip yapılması itirazın iptali davasında dava şartlarından biridir. Hem icra dairesinin hem de mahkemenin yetkisine itiraz edildiği durumlarda mahkemece İİK.nın 50.maddesi gözetilerek öncelikle icra dairesinin yetkisine yönelik itiraz incelenerek sonucuna göre bir karar verilmesi gerekirken, bu yön gözetilmeksizin yazılı şekilde mahkemece hüküm kurulmasında isabet görülmemiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA, peşin harcın istek halinde temyiz eden davalılara iadesine, 13/05/2019 gününde oybirliğiyle karar verildi.
