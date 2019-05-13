@@ -1,0 +1,8 @@
+12. Ceza Dairesi 2019/3596 E. , 2019/6035 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Taksirle öldürme
+Hüküm : İstinaf başvurusunun ESASTAN REDDİ
+
+Adana Bölge Adliye Mahkemesi 4. Ceza Dairesi tarafından yapılan istinaf incelemesi sonucunda, İskenderun 3. Asliye Ceza Mahkemesinin 03/07/2018 tarih 2018/208 esas, 2018/478 sayılı kararı ile taksirle öldürme suçundan sanığın mahkumiyetine ilişkin kurulan hüküm, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Yapılan yargılamaya, toplanıp yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık müdafiinin tutukluluk süresinin sona erdirilmesi gerektiğine ve sair nedenlere ilişkin, katılanlar vekilinin atılı suçun olası kastla öldürme olduğuna, sanık hakkında lehe hükümlerin uygulanmaması gerektiğine ve sair nedenlere ilişkin temyiz itirazlarının reddiyle, usul ve yasaya uygun Adana Bölge Adliye Mahkemesi 4. Ceza Dairesinin 21/09/2018 tarih, 2018/2854 esas, 2018/1361 karar sayılı istinaf başvurusunun esastan reddine ilişkin karara karşı yapılan temyiz isteminin isteme uygun olarak CMK'nın 302/1. maddesi uyarınca ESASTAN REDDİNE; 5271 sayılı CMK'nın 7165 sayılı Ceza Muhakemesi Kanunu ve Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanunun 8. maddesi ile değişik 304/1. maddesi uyarınca, dosyanın gereği için İskenderun 3. Asliye Ceza Mahkemesine; kararın bir örneğinin de Adana Bölge Adliye Mahkemesi 4. Ceza Dairesine iletilmek üzere Yargıtay Cumhuriyet Başsavcılığına GÖNDERİLMESİNE; 13/05/2019 tarihinde oy birliği ile karar verildi.
