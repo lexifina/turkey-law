@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/6498 E. , 2019/5381 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat (ayrı ayrı)
+
+Nitelikli dolandırıcılık ve resmi belgede sahtecilik suçlarından sanıklar hakkında verilen beraat hükümleri katılan vekili tarafından temyiz edilmekle dosya incelenerek gereği düşünüldü;
+Eczacı olan sanıkların, sahte ilaç kupürlerini katılan kuruma vererek bedellerini tahsil etmek suretiyle resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarını işledikleri iddia olunan somut olayda, sanıkların savunması, katılan ve tanık beyanları, bilirkişi raporu ve dosya kapsamına göre; davaya dayanak iddianamede açıkça hangi ilaç küpürlerinin sahte olduğunun belirtilmemesi ve SGK tarafından söz konusu ilaç küpürlerinin dosyaya sunulmamış olması nedeniyle bozma ilamında belirtilen şekilde aldatma kabiliyeti hususunun belirlenememesi ve ilaç küpürleri ibraz edilmediği için bozma ilamında belirtilen şekilde söz konusu ilaçların alınıp alınmadığı konusunda reçete sahiplerinin tanık olarak dinlenememesi nedeniyle bilirkişi raporunda belirtilen kesilen faturalar ile uyumlu olmadığı iddia edilen küpürlerin sayısının azlığı, sanıkların bilerek ve kuruma ibraz ederek söz konusu suçları işlediklerine ilişkin savunmalarının aksine kanıtın bulunmayışı nedeniyle yüklenen suçların sabit olmadığı gerekçesine dayanan mahkemenin kabulünde herhangi bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin atılı suçların sübut bulduğuna ilişkin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 13/05/2019 tarihinde oy birliğiyle karar verildi.
