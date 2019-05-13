@@ -1,0 +1,10 @@
+15. Ceza Dairesi 2017/10413 E. , 2019/5346 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hizmet nedeniyle güveni kötüye kullanma
+HÜKÜM : Beraat (ayrı ayrı)
+
+Hizmet nedeniyle güveni kötüye kullanma suçundan sanıkların beraatlerine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Katılan şirket ile şirket yetkilisi olan sanıklar arasında, finansal kiralama sözleşmesi yapıldığı ve sözleşmeye konu ticari malların sanıklara teslim edildiği, sanık kiracıların, kira borcunun bir kısmını ödemeyerek, sözleşmedeki yükümlülüklerini yerine getirmemesi sebebiyle, katılan şirketin, sözleşmedeki fesih yetkisine dayanarak sözleşmeyi feshetmek suretiyle sanıklara ihtarname gönderdiği, ihtarnamenin sanıklara tebliğ edildiği, bu ihtarnameyle, sözleşmeye konu malların iadesinin talep edilmesine rağmen sanıkların malları teslim etmediği, böylece sanıkların, kendilerine teslim edilen eşyayı iade etmeyerek hizmet nedeniyle güveni kötüye kullanmak suçunu işlediklerinin iddia edildiği olayda,
+Sanıkların kira bedelini ödememeleri nedeniyle, katılan şirket tarafından sözleşmenin feshedildiği dikkate alınarak, sanıkların 3226 sayılı Finansal Kiralama Kanunu'nun 15., 17., 24., ve 25. maddeleri ile sözleşmede öngörülen "iade zorunluluğunu" yerine getirmeyerek, suça konu eşyaları, ihbarnamenin tebliğini müteakip katılan şirketin gösterdiği adrese iade etmedikleri, bunun için yasal bir gerekçe göstermedikleri ve kiralanan malların tesliminden hukuka aykırı olarak kaçındıkları, böylece, sanıkların hizmet nedeniyle güveni kötüye kullanma suçunu işledikleri tüm dosya kapsamına göre sabit olduğunun anlaşılması karşısında, sanıkların, 5237 sayılı TCK'nın 155/2 maddesine göre mahkumiyetlerine karar verilmesi gerektiği gözetilmeden yazılı şekilde beraat kararı verilmesi,
+Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, hükümlerin BOZULMASINA, 13/05/2019 tarihinde oybirliğiyle karar verildi.
