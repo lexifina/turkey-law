@@ -1,0 +1,12 @@
+13. Hukuk Dairesi 2017/8775 E. , 2019/6073 K.
+
+"İçtihat Metni"MAHKEMESİ : Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kabulüne yönelik olarak verilen hükmün taraflar avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde duruşmalı temyiz eden davalı...tic. Ltd. Şti.vekili avukat ... ile duruşmalı temyiz eden davacı Asil...ve vekili avukat ...'in gelmeleriyle duruşmaya başlanılmış ve hazır bulunanların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+
+Davacı, davalıdan satın aldığı kiraz fidanlarının ayıplı çıkması nedeniyle uğradığı, 56.007,90 TL zararının ve tesbit giderlerinin tahsilini talep etmiştir.
+Davalı, yetki itirazında bulunarak davanın reddini dilemiştir.
+Mahkemece ... Asliye Ticaret Mahkemelerinin yetkili olduğu gerekçesi ile yetkisizlik kararı verilmiştir. Hükmün davacı tarafından temyizi üzerine Dairemizin 04.07.2013 tarih 2013/16330 E.-2013/18523 K. sayılı ilamı ile hükmün bozulmasına karar verilmiş, mahkemece, bozmaya uyularak yapılan yargılama sırasında davacı taraf 30.01.2017 havale tarihli ıslah dilekçesi ile birlikte, dava değerini 91.545,78 TL’na yükselttiklerini ifade etmiş, mahkemece ıslah edilen talep esas alınarak davanın kabulüne karar verilmiştir. Oysa ki, 4.2.1948 tarih, 10/3 sayılı Yargıtay İçtihadı Birleştirme Kararı gereğince bozmadan sonra ıslah yapılması mümkün değildir. Bu nedenle mahkemece, davacının ıslahtan önceki talebi dikkate alınarak sonucuna uygun bir hüküm kurulması gerekirken, değinilen bu husus gözardı edilerek yazılı şekilde karar verilmiş olması, usul ve yasaya aykırı olup, bozmayı gerektirir.
+2-Bozma nedenine göre tarafların temyiz itirazlarının incelenmesine şimdilik gerek görülmemiştir.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA, (2) nolu bentte açıklanan nedenle tarafların temyiz itirazlarının incelenmesine şimdilik yer olmadığına, 2.037,00 TL duruşma avukatlık parasının karşılıklı alınarak birbirlerine ödenmesine, peşin alınan harcın istek halinde iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 13/05/2019 gününde oybirliğiyle karar verildi.
