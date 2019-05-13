@@ -1,0 +1,9 @@
+17. Ceza Dairesi 2019/60 E. , 2019/7120 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Hırsızlık
+HÜKÜM : İstinaf başvurusunun düzeltilerek esastan reddi
+
+Edirne 2. Asliye Ceza Mahkemesinin 2017/609 Esas ve 2018/194 Karar sayılı ilamı ile hırsızlık ve mala zarar verme suçlarından verilen mahkumiyet hükmüne karşı, sanık müdafiinin ve suçtan zarar gören vekilinin CMK'nun 272 ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurması üzerine; İstanbul Bölge Adliye Mahkemesi 6. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 02.10.2018 gün, 2018/2104 Esas ve 2018/2183 Karar sayılı "Düzeltilerek Esastan Red" kararına karşı, sanık müdafii tarafından usulüne uygun olarak açılan temyiz davası incelenip görüşüldü:
+5271 sayılı CMK'nun 288. maddesi ''Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır.'', aynı Kanunun 294. maddesi ''Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır. Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir.'' ve aynı Kanunun 301. maddesi ''Yargıtay, yalnız temyiz başvurusunda belirtilen hususlar ile temyiz istemi usule ilişkin noksanlardan kaynaklanmışsa, temyiz başvurusunda bunu belirten olaylar hakkında incelemeler yapar.'' şeklinde düzenlenmiştir.
+Sanık müdafiinin temyiz isteminin sanığın suçu işlediğine dair şüpheden uzak somut kesin ve inandırıcı delil bulunmadığına yönelik olduğu belirlenmekle, sanık müdafiinin temyiz isteminin maddi vakıa denetimi gerektiren bir sebebe dayandığının ve CMK’nun 289. maddesinde düzenlenen hukuka aykırılık nedenlerinin de bulunmadığının anlaşılması karşısında; sanık ... müdafiinin temyiz isteminin 5271 sayılı CMK'nun 298. maddesi uyarınca REDDİNE, 13.05.2019 tarihinde oy birliğiyle karar verildi.
