@@ -1,0 +1,6 @@
+16. Hukuk Dairesi 2016/9998 E. , 2019/3619 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : ALACAK
+
+Davacı ... ve müşterekleri vekili, 101 ada 64 parsel sayılı taşınmazın tarafların müşterek murisine ait olduğu ve taksime konu edilmediği halde davalı ... adına tespit ve tescil edildiğini, bilahare ise taşınmaz hakkında "Kamulaştırma Bedel Tespiti ve Tescil" davası açıldığını ve bu davanın yargılaması sırasında kamulaştırma bedelinin davalıya ödenmek üzere mahkeme veznesine depo edildiğini öne sürülerek kamulaştırılma dosyasında depo edilen kamulaştırma bedelinden davacıların miras paylarına düşecek kısmın tazmini istemiyle dava açmış olup, elde kadastro öncesi nedene dayalı olarak açılmış tapu iptali ve tescil isteğine ilişkin bir dava bulunmamaktadır. İddianın ileri sürülüşüne göre dava; sebepsiz zenginleşmeden kaynaklanan alacak istemine ilişkin olup; verilen kararı inceleme görevi Yargıtay Büyük Genel Kurulu'nun 30.01.2019 tarih, 2019/1 sayılı kararı ile kabul edilen Hukuk Dairelerine ilişkin iş bölümü uyarınca Yargıtay 3. Hukuk Dairesi'ne ait olduğu halde bu husus maddi hata sonucu göz ardı edilerek dosyanın Dairemize gönderilmiş olduğu anlaşılmış olmakla dosyanın Hukuk İş Bölümü İnceleme Kurulu'na GÖNDERİLMESİNE, 13.05.2019 gününde oybirliğiyle karar verildi.
