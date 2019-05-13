@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2017/4822 E. , 2019/3660 K.
+
+"İçtihat Metni"MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada İzmir 4. Asliye Ticaret Mahkemesi'nce verilen 16/07/2015 gün ve 2014/440 - 2015/593 sayılı kararı bozan Daire'nin 25/04/2017 gün ve 2015/15318 - 2017/2389 sayılı kararı aleyhinde davalı ... vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, müvekkilinin 01.12.2004 tarihinden 31.07.2010 tarihine kadar davalı şirkette genel müdür olarak çalıştığını, çalışmasının sona ermesinden sonra 01.07.2011 tarihinde bir araya gelen tarafların müvekkilinin davalı şirkette çalışmasından doğan prim alacaklarının, kendisine satışı yapılan araç bedeli düşüldükten sonra 150.000.- TL olduğu hususunda anlaşmaya vardıklarını, müvekkilinin alacağından oluşan şirket borcunu diğer davalının da üstlendiğini, 150.000.- TL'den oluşan alacağın 25.000.- TL'sinin 30.07.2011 tarihine kadar, 25.000.-TL'sinin 30.06.2012 tarihine kadar ödenmesi, kalan 100.000.- TL karşılığında Akçay Sanford A.Ş.'nin %3 payının 30.07.2011 tarihine kadar verilmesinin taahhüt edildiğini, oysa davalıların ödemeyi yapmadıkları gibi şirket hisse devrini de gerçekleştirmediklerini, davalılara yapılan ihtarın da sonuçsuz kalması üzerine aleyhlerine icra takibi başlattıklarını ancak, davalıların haksız itirazı ile takibi durdurduklarını ileri sürerek, itirazın iptali ile takibin devamını ve davalılar aleyhine tazminata hükmedilmesini talep ve dava etmiştir.
+Davalı ... Sanford vekili ve davalı şirket vekili ayrı ayrı davanın reddini istemiştir.
+Mahkemece iddia, savunma, toplanılan deliller, bilirkişi raporu ve tüm dosya kapsamına göre, davanın reddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine karar Dairemizce davalı Martin Erdemir Sanford yönünden bozulmuştur.
+Bu kez davalı Martin Erdemir Sanford karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, Martın Erdemir Sanford vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı ... vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen ...'den alınarak Hazine'ye gelir kaydedilmesine, 13/05/2019 tarihinde oybirliğiyle karar verildi.
