@@ -1,0 +1,15 @@
+7. Ceza Dairesi 2015/15615 E. , 2019/31284 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna muhalefet
+HÜKÜM : Hükümlülük, müsadere, aracın müsaderesine yer olmadığına
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+I) Sanıklar hakkında kurulan mahkumiyet hükmüne yönelik yapılan temyiz incelemesinde;
+Ele geçen eşyanın niteliğine ve suç tarihine göre, sanığın 5752 sayılı Yasa ile değişik 4733 sayılı Yasanın 8/4. maddesi uyarınca cezalandırılması gerektiği gözetilmeksizin yazılı şekilde hüküm tesisi ayrıca ele geçirilen kaçak eşyanın miktarına göre, hükmolunan hürriyeti bağlayıcı cezada da TCK'nun 61. maddesi uyarınca teşdit uygulanarak alt sınırdan uzaklaşılması suretiyle hüküm kurulması gerektiğinin gözetilmemesi aleyhe temyiz olmadığından bozma nedeni yapılmamıştır.
+Suç konusu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi delaletiyle 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine karar verilmesi gerekirken yazılı şekilde hüküm tesisi,
+Yasaya aykırı, sanıkların temyiz itirazları bu nedenle yerinde görüldüğünden ve bu husus yeniden yargılamayı gerektirmediğinden, 5320 sayılı Yasanın 8. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 322 nci maddesi uyarınca; hükmün müsadereye ilişkin bendinin hükümden çıkarılarak yerine "suça konu kaçak eşyanın 5607 sayılı Yasanın 13/1. maddesi delaletiyle 5237 sayılı TCK'nun 54/4. maddesi uyarınca müsaderesine" ifadesinin eklenmesi ve diğer hususların aynen bırakılması suretiyle DÜZELTİLEREK ONANMASINA,
+II) Nakil aracının iadesine yönelik hükmün temyizen incelenmesinde;
+Dava konusu kaçak eşyanın miktarı itibarıyla nakil aracı ile taşınmasının zorunlu olması, yine araç ve eşyanın değeri itibarıyla aracın müsaderesinin 5237 sayılı TCK'nun 54/3. maddesi gereğince işlenen suça nazaran daha ağır sonuçlar doğurmayacağı gibi hakkaniyete de aykırılık oluşturmayacağı, sanıkların hazırlık aşamasında vermiş oldukları beyanlarında, dava konusu aracın sanık ...'e ait olduğunu ifade etmeleri,
+kovuşturma aşamasında bu ifadelerini tekrar etmeleri karşısında 5607 sayılı Kanunun 13/a-b,10. ve TCK'nun 54. maddelerinde belirtilen zoralım şartlarının oluştuğu, soruşturma ve kovuşturma aşamasında nakil aracı üzerine satılamaz/devredilemez şerhi konulmadığı, suç tarihinden sonra 31/03/2011 tarihinde malen sorumlu ...'ye noter satışı ile devrinin yapıldığı, devir tarihinde araç üzerinde şerh bulunmaması nedeniyle ...'nin iyiniyetli 3. kişi olduğunun anlaşılması karşısında, TCK'nun 54/2. maddesi uyarınca, nakil vasıtasının 31/03/2011 tarihli ve 14597 yevmiye satış nolu noter satış sözleşmesindeki değerinin müsadere edilmesi gerekirken araç satış bedelinin müsaderesine yer olmadığına karar verilmesi,
+Yasaya aykırı, sanıkların temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 13.05.2019 tarihinde oy birliğiyle karar verildi.
