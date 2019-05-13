@@ -1,0 +1,7 @@
+4. Hukuk Dairesi 2019/617 E. , 2019/2776 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı ... Müdürlüğüne izafeten ... Orman İşletme Müdürlüğü vekili Avukat ... tarafından, davalı ... mirasçıları aleyhine 28/08/2014 gününde verilen dilekçe ile haksız eylem nedeniyle maddi tazminat istenmesi üzerine mahkemece yapılan yargılama sonunda; davalılardan ... aleyhine açılan davanın dava tarihi itibari ile ölü olması nedeni ile taraf sıfatı yokluğundan reddine, diğer davalılar aleyhine açılan davanın kısmen kabulüne dair verilen 19/11/2015 günlü kararın Yargıtayca incelenmesi davalılar tarafından süresi içinde istenilmekle temyiz dilekçesinin kabulüne karar verildikten sonra tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Mahkemece; davalılardan ..., ..., ..., ... ve ... tarafından temyiz harcı yatırılmadığı gerekçesi ile 25/08/2016 tarihli ek karar ile anılan davalıların temyiz taleplerinin reddine karar verildiği, ancak davalılarca temyiz harcının yatırıldığı anlaşılmakla, 25/08/2016 tarihli ek kararın kaldırılmasına karar verilerek asıl kararın temyiz incelemesine geçilmiştir..
+Dosyadaki yazılara, kararın dayandığı kanıtlarla yasaya uygun gerektirici nedenlere, özellikle delillerin değerlendirilmesinde bir isabetsizlik görülmemesine göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan kararın ONANMASINA ve aşağıda yazılı onama harcının temyiz eden davalılara yükletilmesine, peşin alınan harcın bundan mahsubuna 13/05/2019 gününde oy birliğiyle karar verildi.
