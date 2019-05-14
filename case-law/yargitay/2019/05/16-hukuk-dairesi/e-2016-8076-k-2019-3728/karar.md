@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/8076 E. , 2019/3728 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Koyulhisar İlçesi ... Köyü çalışma alanında bulunan 128 ada 1, 197 ada 37 ve 41 parsel sayılı 5.308.60, 515,47 ve 372,41 metrekare yüzölçümündeki taşınmazlar, kazandırıcı zamanaşımı zilyetliği nedeniyle her birinin 1/2 payı davalıların murisi ..., 1/2 payı ise davacı ... adına olmak üzere tespit ve tescil edilmiştir. Davacı ..., satın alma ve kazandırıcı zamanaşımı zilyetliği iddiasına dayanarak ve taşınmazların tamamının kendisine ait olduğunu öne sürerek tapu kayıtlarının iptali ve adına tescili istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın kabulüne, çekişmeli 128 ada 1, 197 ada 37 ve 41 parsel sayılı taşınmazlarda davalıların murisi ... adına kayıtlı olan 1/2 paya ilişkin tapu kayıtlarının iptali ile davacı ... adına tapuya tesciline karar verilmiş; hüküm, davalılar vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenlerden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 14.05.2019 gününde oybirliği ile karar verildi.
