@@ -1,0 +1,12 @@
+5. Ceza Dairesi 2015/10501 E. , 2019/5315 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇ : İhmali davranışla görevi kötüye kullanma
+HÜKÜM : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin soruşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya içeriğine göre yerinde görülmeyen sair temyiz itirazlarının reddine,
+Ancak;
+5271 sayılı CMK'nın 231/5. maddesinde düzenlenen hükmün açıklanmasının geri bırakılması kararının verilebilmesi için, aynı maddenin 6. fıkrasında zararın ödenmesi koşulu öngörülmüş ise de bu koşulun aranabilmesi için suçun niteliği veya işleniş biçimine ve doğurduğu sonuçlarına göre ortada maddi bir zararın bulunmasının zorunlu olduğu, Ceza Genel Kurulunun Dairemizce de benimsenen 03/02/2009 tarihli ve 2008/11-250 Esas, 2009/13 sayılı Kararında da açıklandığı üzere, CMK'nın 231/6-c maddesinde düzenlenen "giderilmesi gereken zarar" kavramının, somut, belirlenebilir maddi zarar olduğu, buna karşın dava konusu edilen eylem itibarıyla, katılanların giderilmesi gereken somut ve maddi bir zararının belirlenmediği gözetilerek, CMK'nın 231. maddesinin uygulanmasına engel sabıkası bulunmayan sanıkların kişilik özellikleri ve duruşmadaki tutum ve davranışları irdelenerek yeniden suç işleyip işlemeyecekleri hususunda ulaşılacak kanaate göre hükmün açıklanmasının geri bırakılmasının gerekip gerekmediğine karar verilmesi gerekirken, 231/6. maddedeki objektif ve subjektif koşullar değerlendirilmeksizin, zararın giderilmediği şeklindeki yasal ve yeterli olmayan gerekçe ile sanıklar hakkında CMK'nın 231/5. maddesinin uygulanmasına yer olmadığına karar verilmesi,
+TCK'nın 53/1-a maddesindeki hak ve yetkilerin kötüye kullanılması suretiyle yüklenen suçu işledikleri kabul edilen ve adli para cezasıyla cezalandırılan sanıkların aynı Kanunun 53/5. maddesi uyarınca, ayrıca, cezanın infazından sonra başlamak üzere hükümde belirtilen gün sayısının yarısından bir katına kadar bu hak ve yetkileri kullanmalarının yasaklanmasına karar verilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı, sanıklar müdafin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin 5320 sayılı Yasanın 8/1. maddesi de gözetilerek CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA, 14/05/2019 tarihinde oy birliğiyle karar verildi.
