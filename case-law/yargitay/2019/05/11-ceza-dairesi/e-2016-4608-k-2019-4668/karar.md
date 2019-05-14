@@ -1,0 +1,9 @@
+11. Ceza Dairesi 2016/4608 E. , 2019/4668 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Beraat
+
+1-Sanığın 2006 yılına ait defter ve belgelerini yasal süresi içinde ibraz etmediği gerekçesiyle açılan kamu davasında; sanığın savunmasında; vergi dairesine defter ve belgelerini incelenmek üzere götürdüğü sırada arabasından çalındığını savunması, bu olay nedeniyle karakola başvuru tarihinin 16/04/2007 olduğu, ancak vergi dairesinden gelen yazıda ise sanığın defter ve belgelerinin ilk olarak 14/10/2010 tarihinde tebliğ edilen defter ve belge isteme yazısı ile istendiğinin bildirilmesi, hırsızlık olayı nedeniyle düzenlenen görgü tespit tutanağında; çalınan eşya bilgileri bölümünde, varlığı noter tasdikiyle sabit olan envanter defteri, defter-i kebir ve bilanço defterlerinden bahsedilmemiş olması, sanık defter ve belgelerinin çalındığını vergi dairesine bildirmediği gibi 03/05/2011 tarihli defter belge isteme yazısının sanığa 13/05/2011 tarihinde tebliğ edilmesinden sonra 25/05/2011 tarihinde sanığın muhasebecisinin elemanı olan ...’in 2006 yılına ait defter ve belgelerin yandığını beyan ederek incelemeye başlama tutanağını imzalaması, defter ve belgelerin zayi olduğuna dair hukuk mahkemesinden alınmış zayi belgesinin de bulunmaması nedeniyle sanığın savunmasına itibar edilemeyeceği ve suçun sübut bulduğu anlaşılmakla sanığın atılı suçtan mahkûmiyeti yerine eksik inceleme ve isabetsiz gerekçe ile beraate hükmolunması,
+2-Suç tarihinin 29.05.2011 yerine 2011 olarak eksik yazılması,
+Yasaya aykırı, katılan vekilinin ve Cumhuriyet savcısının temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükmün bu sebepten dolayı ... sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 14.05.2019 tarihinde oy birliği ile karar verildi.
