@@ -1,0 +1,16 @@
+3. Ceza Dairesi 2019/2822 E. , 2019/10414 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Sanıklar hakkında mağdur ...'e karşı işlediği kasten yaralama suçundan kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+a) Adli tıp kriterleri açısından kemik kırıklarının hayat fonksiyonlarına etkisinin hafif (1) ila ağır (6) derece şeklinde sınıflandırılması ve 5237 sayılı TCK'nin 87/3. maddesinde kemik kırığının hayat fonksiyonlarına etkisine göre cezanın en fazla (1/2) oranında arttırılması öngörülmüş olması karşısında, mağdurun adli raporunda vücudundaki kemik kırığının hayat fonksiyonlarına etkisinin orta (2) derece olduğunun belirtilmesine rağmen, TCK'nin 3. maddesine göre orantılılık ilkesine aykırı olarak sanıkların cezasında (1/3) oranında arttırım yapılması suretiyle fazla ceza verilmesi,
+b) Sanıklar hakkında tekerrür hükümleri uygulanırken, Kocaeli 4. Asliye Ceza Mahkemesinin 28.01.2009 tarih ve 2008/100 Esas, 2009/56 Karar sayılı mahkumiyet hükmünün, suç tarihinden sonra 25.09.2013 tarihinde kesinleşmesi nedeniyle 5237 sayılı TCK'nin 58/1. maddesi gereğince tekerrür esas alınamayacağı gözetilmeksizin sanıklar hakkında tekerrür hükümlerinin uygulanması,
+c) Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA,
+2) Sanıklar hakkında mağdur ...'e karşı işlediği kasten yaralama suçundan kurulan hükümlere yönelik temyiz itirazlarının incelenmesinde;
+a) Sanıklar hakkında tekerrür hükümleri uygulanırken, Kocaeli 4. Asliye Ceza Mahkemesinin 28.01.2009 tarih ve 2008/100 Esas, 2009/56 Karar sayılı mahkumiyet hükmünün, suç tarihinden sonra 25.09.2013 tarihinde kesinleşmesi nedeniyle 5237 sayılı TCK'nin 58/1. maddesi gereğince tekerrür esas alınamayacağı gözetilmeksizin sanıklar hakkında tekerrür hükümlerinin uygulanması,
+b) Kasti suçtan verilen hapis cezasına mahkumiyetin kanuni sonucu olarak, Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı ibarelerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanıkların hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden 6723 sayılı Kanun'un 33. maddesi ile değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321. maddesi uyarınca BOZULMASINA, 14.05.2019 gününde oy birliğiyle karar verildi.
