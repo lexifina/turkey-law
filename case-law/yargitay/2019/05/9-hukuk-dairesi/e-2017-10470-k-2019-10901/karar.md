@@ -1,0 +1,6 @@
+9. Hukuk Dairesi 2017/10470 E. , 2019/10901 K.
+
+"İçtihat Metni"MAHKEMESİ :İŞ MAHKEMESİ
+
+YARGITAY KARARI
+Dosyanın incelenmesinde, davalı işveren tarafından dosyaya ibraz edilen temyiz dilekçesinin davacıya tebliğine dair belgeye rastlanmamıştır. Temyiz dilekçesinin davacıya tebliğine dair tebligat parçası var ise dosyaya eklenmesi, aksi halde usulüne uygun tebligat yapılıp ilgili usuli işlemlerin tamamlanması için dosyanın yerel Mahkemesine GERİ ÇEVRİLMESİNE, 14/05/2019 tarihinde oybirliğiyle karar verildi.
