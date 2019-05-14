@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4395 E. , 2019/2265 K.
+
+"İçtihat Metni"Davacı ... ile davalı ... Yapı İnş. Taah. San. ve Tic. Ltd. Şti. arasındaki davadan dolayı ... 1. Tüketici Mahkemesince verilen 14.04.2016 gün ve 2015/27-2016/509 sayılı hükmü onayan Dairemizin 19.06.2018 gün ve 2018/911-2018/2548 sayılı ilamı aleyhinde davacı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezasının karar düzeltme isteyen davacıya yükletilmesine, 6502 sayılı Kanun'un 73. maddesi gereğince tüketici mahkemeleri nezdinde tüketiciler, tüketici örgütleri ve Bakanlıkça açılacak davalar her türlü harçtan muaf olduğundan davacıdan harç alınmasına yer olmadığına, 14.05.2019 gününde oybirliğiyle karar verildi.
