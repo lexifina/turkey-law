@@ -1,0 +1,10 @@
+6. Ceza Dairesi 2019/1025 E. , 2019/2973 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağma
+HÜKÜM : Mahkumiyet
+
+... 18. Ağır Ceza Mahkemesinin 26/04/2018 tarih, 2013/179 Esas ve 2018/204 Karar sayılı ilamı ile nitelikli yağma suçundan verilen mahkumiyet hükmüne karşı, sanık ... savunmanının, CMK'nin 272 ve müteakip maddeleri uyarınca istinaf kanun yoluna başvurması üzerine; ... Bölge Adliye Mahkemesi 9. Ceza Dairesince dosya üzerinden yapılan inceleme sonucunda 05/07/2018 gün, 2018/1952 Esas ve 2018/1501 Karar sayılı kararı ile, "İstinaf başvurusunun esastan reddine" karar verildiği, anılan karara karşı sanık ... savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, Dairemizin 11/12/2018 gün, 2018/3221 Esas ve 2018/7773 Karar sayılı ilamıyla anılan hükmün bozulmasına karar verildiği, bozma üzerine ... Bölge Adliye Mahkemesi 9. Ceza Dairesince duruşma açılarak, ... 18. Ağır Ceza Mahkemesinin 26/04/2018 tarih, 2013/179 Esas ve 2018/204 Karar sayılı kararının kaldırılmasına ve sanığın 5237 sayılı TCK’nin 149/1-a,c,h, 53. maddeleri uyarınca 12 yıl hapis cezası ile cezalandırılmasına ilişkin kararına karşı, sanık ... savunmanınca usulüne uygun olarak açılan temyiz davası üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288 ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, gerekçeye ve Hakimler Kurulunun takdirine göre; ilk derece mahkemesinin hükmü kaldırılarak, sanık hakkında nitelikli yağma suçundan verilen mahkumiyet kararında hukuka aykırılık bulunmadığından, sanık ... ve savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, ... Bölge Adliye Mahkemesi 9. Ceza Dairesinin 30/01/2019 gün, 2019/133 Esas ve 2019/159 Karar sayılı hükmünün tebliğnameye uygun olarak
+ONANMASINA, CMK’nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince dosyanın ... 18. Ağır Ceza Mahkemesine; kararın bir örneğinin ... Bölge Adliye Mahkemesi 9. Ceza Dairesine gönderilmesine, 14/05/2019 tarihinde oy birliğiyle karar verildi.
