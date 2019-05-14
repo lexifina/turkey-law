@@ -1,0 +1,12 @@
+17. Ceza Dairesi 2019/4885 E. , 2019/7252 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Karşılıksız yararlanma
+HÜKÜM : Mahkumiyet
+
+Yerel mahkemece sanık hakkında karşılıksız yararlanma suçundan verilen hüküm temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hâkimin takdirine göre; suçun sanık tarafından işlendiğini kabulde ve nitelendirmede usul ve yasaya aykırılık bulunmadığından, diğer temyiz nedenleri yerinde görülmemiştir.
+Ancak;
+1-Sanık hakkında karşılıksız yararlanma suçundan neticeten 1 yıl 15 gün hapis cezası verildiği, 5237 sayılı TCK'nun 51/3. maddesindeki "Cezası ertelenen hükümlü hakkında, 1 yıldan az, 3 yıldan fazla olmamak üzere, bir denetim süresi belirlenir. Bu sürenin alt sınırı, mahkum olunan ceza süresinden az olamaz" şeklindeki düzenlemeye rağmen sanık hakkında hükmedilen ceza süresinden az olacak şekilde 1 yıl denetim süresi belirlenmesi,
+2- Anayasa Mahkemesinin 08.10.2015 günlü, 2014/140 Esas ve 2015/85 Karar sayılı, 24.11.2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan kısmi iptal kararı uyarınca, 5237 sayılı TCK'nun 53. madde 1. fıkra b bendinde düzenlenen “Seçme ve seçilme ehliyetinden ve diğer siyasi hakları kullanmaktan yoksun bırakılmasına” hükmünün iptal edilmesi nedeniyle uygulanamayacağının gözetilmesi zorunluluğu,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedeni bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye aykırı olarak BOZULMASINA, bozma nedenleri yeniden yargılama yapılmasını gerektirmediğinden, 5320 sayılı Yasa'nın 8/1. maddesi yollamasıyla 1412 sayılı CMUK’nun 322. maddesinin verdiği yetkiye dayanılarak, hüküm fıkrasından erteleme nedeni ile belirlenen denetim süresindeki “1 yıl denetim süresi belirlenmesine” ibaresi çıkarılarak yerine “1 yıl 15 gün denetim süresi belirlenmesine” ibaresinin eklenmesi; “53. maddenin uygulanmasına” ilişkin bölüm çıkartılarak, yerine “T.C. Anayasa Mahkemesinin TCK’nun 53. maddesine ilişkin olan, 2014/140 Esas ve 2015/85 Karar sayılı iptal kararının, 24.11.2015 gün ve 29542 sayılı Resmi Gazete’de yayımlamış olması nedeniyle iptal kararı doğrultusunda TCK’nun 53. maddesindeki hak yoksunluklarının uygulanmasına” cümlesi yazılmak suretiyle, diğer yönleri usul ve yasaya uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 14/05/2019 tarihinde oy birliğiyle karar verildi.
