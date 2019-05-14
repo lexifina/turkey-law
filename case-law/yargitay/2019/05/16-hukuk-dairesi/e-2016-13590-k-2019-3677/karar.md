@@ -1,0 +1,9 @@
+16. Hukuk Dairesi 2016/13590 E. , 2019/3677 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca duruşmalı olarak incelenmesi istenilmekle; duruşma için belli edilen 14.05.2019 gün ve saatte temyiz eden ... vekili Avukat ... geldi. Aleyhine temyiz istenilen taraftan gelen olmadı. Gelenin yüzüne karşı duruşmaya başlandı. Sözlü açıklamaları dinlendikten sonra duruşmanın bittiği bildirildi. Süresi içinde inceleme raporu ve dosyadaki belgeler okundu. GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Orhangazi İlçesi ... Mahallesi çalışma alanında bulunan 139 ada 26 parsel sayılı 21.131,26 metrekare yüzölçümündeki taşınmaz irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği nedeniyle davalı ... adına tespit ve tescil edilmiştir. Davacı ..., çekişmeli taşınmazın müşterek muristen intikal ettiği ve mirasçılar arasında terekenin taksim edilmediği iddiasına dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece, terekeye temsilci tayini ile yapılan yargılama sonunda, davanın kabulü ile çekişmeli 139 ada 26 sayılı parselin davalı adına tapu kaydının iptaliyle, muris ...'in Bursa 3. Sulh Hukuk Mahkemesi'nce verilen 2009/2359 Esas, 2010/1962 Karar sayılı veraset ilamındaki mirasçılar adına miras hisseleri oranında tapuya tesciline karar verilmiş; hüküm, davalı ... vekili tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye nispi temyiz karar harcının temyiz edenden alınmasına,
+yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 14.05.2019 gününde oybirliği ile karar verildi.
