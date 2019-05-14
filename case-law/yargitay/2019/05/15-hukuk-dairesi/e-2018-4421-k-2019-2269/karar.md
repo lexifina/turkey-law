@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4421 E. , 2019/2269 K.
+
+"İçtihat Metni"Davacı ... Baskı Otomasyon Reklam Teks. İnş. San. ve Tic. Ltd. Şti.'yi Temsilen ... ile davalı ... Otomotiv Yazılım Don. İnş. Taah. Tur. Rek. San. Tic. Ltd. Şti. arasındaki davadan dolayı ... 2. Asliye Ticaret Mahkemesince verilen 28.01.2016 gün ve 2014/617-2016/69 sayılı hükmü onayan Dairemizin 22.05.2018 gün ve 2016/6348-2018/2092 sayılı ilamı aleyhinde davalı vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteğinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile 92,50 TL red harcının karar düzeltme isteyen davalıya yükletilmesine, 14.05.2019 gününde oybirliğiyle karar verildi.
