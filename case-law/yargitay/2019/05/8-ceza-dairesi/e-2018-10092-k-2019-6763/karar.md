@@ -1,0 +1,14 @@
+8. Ceza Dairesi 2018/10092 E. , 2019/6763 K.
+
+"İçtihat Metni"
+
+İhbarname No : KYB - 2018/78905
+
+Kumar oynanması için yer ve imkân sağlama suçundan sanık ...’ın, 5237 sayılı Türk Ceza Kanunu'nun 228/1, 62/1 ve 52/2. maddeleri uyarınca 25 gün hapis ve 80 Türk Lirası adlî para cezası ile cezalandırılmasına ilişkin BAKIRKÖY 20. Asliye Ceza Mahkemesinin 14/03/2018 tarihli ve 2017/619 esas, 2018/163 sayılı kararını kapsayan dosyası ile ilgili olarak;
+Dosya kapsamına göre, 5237 sayılı Türk Ceza Kanunu'nun 50/3. maddesinde yer alan, “Daha önce hapis cezasına mahkûm edilmemiş olmak koşuluyla, mahkûm olunan otuz gün ve daha az süreli hapis cezası ile fiili işlediği tarihte onsekiz yaşını doldurmamış veya altmışbeş yaşını bitirmiş bulunanların mahkûm edildiği bir yıl veya daha az süreli hapis cezası, birinci fıkrada yazılı seçenek yaptırımlardan birine çevrilir.” şeklindeki düzenleme karşısında, suç tarihinden önce hapis cezasına mahkûm edilmediği anlaşılan sanık hakkında tayin olunan 25 gün hapis cezasının 5237 sayılı Türk Ceza Kanunu'nun 50/3. maddesi uyarınca aynı maddenin 1. fıkrasındaki seçenek yaptırımlardan birine çevrilmesi gerektiği gözetilmeden yazılı şekilde karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK'nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 24/09/2018 gün ve 2018-8931 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 01/10/2018 gün ve KYB/2018-78905 sayılı ihbarnamesi ile dairemize tevdii kılınmakla incelendi.
+
+TÜRK MİLLETİ ADINA
+
+Gereği görüşülüp düşünüldü:
+Ceza Genel Kurulu'nun, 22.04.2014 tarihinde ve 2013/3-752 esas, 2014/200 sayılı kararı gözetildiğinde, suç tarihinden daha önce hapis cezasına mahkum edilmemiş olan hükümlü hakkında, TCK'nın 228/1 ve 62. maddeleri uyarınca hükmedilen 25 gün hapis cezasının, TCK'nın 50/3. maddesi uyarınca, TCK'nın 50/1. maddesinde belirtilen seçenek yaptırım veya tedbirlerden birine çevrilmesi zorunluluğunun gözetilmemesi,
+Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayalı Yargıtay Cumhuriyet Başsavcılığının ihbarname içeriği bu itibarla yerinde görüldüğünden Bakırköy 20. Asliye Ceza Mahkemesi'nin 14.03.2018 gün, 2017/619 esas 2018/163 karar sayılı kararının CMK'nın 309. maddesi uyarınca BOZULMASINA, hükümlü hakkında 5237 sayılı TCK'nın 228/1 ve 62. maddeleri uyarınca tayin edilen 25 gün hapis cezasının, 5237 sayılı TCK'nın 50/3. madde ve fıkrası yollamasıyla aynı Yasanın 50/1. maddesi uyarınca sanığın kişiliği, şahsi ve ekonomik durumu gözetilerek, TCK'nın 52/1. maddesi gereğince günlüğü 20 TL'den 500 TL adli para cezasına çevrilmesine, infazın hapisten çevrilen 500 TL ve doğrudan verilen 80 TL adli para cezası üzerinden yapılmasına, hükmün sair yönlerinin aynen muhafazasına; dosyanın Adalet Bakanlığına gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığı'na TEVDİİNE, 14.05.2019 gününde oybirliğiyle karar verildi.
