@@ -1,0 +1,11 @@
+18. Ceza Dairesi 2019/3791 E. , 2019/8935 K.
+
+"İçtihat Metni"
+
+KARAR
+
+Basit tehdit ve hakaret suçlarından şüpheli ... hakkında yapılan soruşturma evresi sonucunda İstanbul Cumhuriyet Başsavcılığınca düzenlenen 10/11/2018 tarihli ve 2018/30533 soruşturma, 2018/43061 esas, 2018/30251 sayılı iddianamenin iadesine dair İstanbul 45. Asliye Ceza Mahkemesinin 19/11/2018 tarihli ve 2018/528 iddianame değerlendirme sayılı kararına karşı yapılan itirazın reddine ilişkin İstanbul 19. Ağır Ceza Mahkemesinin 27/11/2018 tarihli ve 2018/1244 değişik iş sayılı kararının Adalet Bakanlığı tarafından kanun yararına bozulmasının istenilmesi üzerine, Yargıtay Cumhuriyet Başsavcılığının 04/02/2019 gün ve 2019/11031 sayılı tebliğnamesiyle dava dosyası Dairemize gönderilmekle incelendi:
+İstem yazısında; “ Dosya kapsamına göre, İstanbul 45. Asliye Ceza Mahkemesince, ... sayılı Türk Ceza Kanunu'nun 106/1-2. cümlesinde düzenlenen basit tehdit suçunun ön ödemeye tâbi olduğu ve ön ödeme tanzim edilmeden iddianame düzenlendiğinden bahisle iddianamenin iadesine karar verilmiş ise de; basit tehdit suçunun ... sayılı Ceza Muhakemesi Kanunu'nun 253/b-3 bendi gereğince uzlaştırmaya tâbi olduğu ve ... sayılı Kanun'un 75/1. maddesinde yer alan, "Uzlaşma kapsamındaki suçlar hariç olmak üzere, yalnız adlî para cezasını gerektiren veya kanun maddesinde öngörülen hapis cezasının yukarı sınırı altı ayı aşmayan suçların faili;..." şeklindeki düzenleme karşısında basit tehdit suçunun uzlaştırmaya tâbi olması nedeniyle hakkında ön ödeme hükümlerinin uygulanmayacağı gözetilmeksizin, itirazın kabulü gerekirken, yazılı şekilde reddine karar verilmesinde isabet görülmemiştir.” denilmektedir.
+GEREĞİ DÜŞÜNÜLDÜ:
+Yargıtay Cumhuriyet Başsavcılığının 04/02/2019 gün ve 2019/11031 sayılı tebliğnamesine göre istemin basit tehdit suçundan verilen karara yönelik olduğu belirlenerek dosya görüşüldü.
+Tebliğname tarihine, temyizin kapsamına, ... sayılı Kanun’un 27. maddesi ile değişik Yargıtay Kanunu’nun geçici 14. maddesi uyarınca oluşturulan Birinci Başkanlık Kurulu’nun hazırlamış olduğu işbölümü kararına göre işin incelenmesi Yüksek (4) Ceza Dairesi’nin görevine girdiğinden Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili Daireye gönderilmesine 14/05/2019 tarihinde oy birliğiyle karar verildi.
