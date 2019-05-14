@@ -1,0 +1,17 @@
+17. Hukuk Dairesi 2016/14869 E. , 2019/6045 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın reddine dair verilen hükmün süresi içinde davacı vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+- K A R A R -
+
+Davacı vekili; davalı ... şirketinin trafik sigortacısı olduğu aracın yaya olan davacıya çarpması neticesinde meydana gelen trafik kazasında davacının yaralandığını işgöremezlik ve kalıcı sakatlık nedeniyle meslekte kazanma gücünü ve kaybettiğini ve gelir kaybına uğradığını belirterek fazlaya ilişkin haklar saklı kalmak kaydıyla 5.000,00 TL maddi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep edilmiştir.
+Davalı vekili; kazaya karışan aracın müvekili nezdinde trafik sigortasının olduğunu, sorumluluğunun sigortalının kusuru oranında poliçe limiti ile sınırlı olduğunu, işgücü kaybının tespiti ile SGK dan ödeme alıp almadığının tespitinin gerektiğini ileri sürerek davanın reddini savunmuştur.
+Mahkemece, iddia, savunma ve toplanan delillere göre; davanın çalışma gücü kaybının tespiti için hastaneye sevk edilmek üzere davacıya verilen 4 haftalık kesin süreye uyulmaması nedeniyle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
+1-Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
+Haksız fiil sonucu çalışma gücü kaybının olduğu iddiası ve buna yönelik bir talebinin bulunması halinde, zararın
+kapsamının belirlenmesi açısından maluliyetin varlığı ve oranının belirlenmesi gerekmektedir. Söz konusu belirlemenin ise Adli Tıp Kurumu İhtisas Dairesi veya Üniversite Hastanelerinin Adli Tıp Anabilim Dalı bölümleri gibi kuruluşların çalışma gücü kaybı olduğu iddia edilen kişide bulunan şikâyetler dikkate alınarak oluşturulacak uzman doktor heyetinden, haksız fiilin gerçekleştiği tarihte yürürlükte olan Sosyal Sigortalar Sağlık İşlemleri Tüzüğü veya Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği veya Maluliyet Tespiti İşlemleri Yönetmeliğine hükümleri dikkate alınarak yapılması gerekmektedir.
+Maluliyete ilişkin alınacak raporların, kaza tarihi 11.10.2008 tarihinden önce ise Sosyal Sigorta Sağlık İşlemleri Tüzüğü, 11.10.2008 tarihi ile 01.09.2013 tarihleri arasında Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği, 01.09.2013 tarihinden sonrada Maluliyet Tespiti İşlemleri Yönetmeliğine uygun olarak düzenlenmesi gerekir.
+Somut olayda, kaza neticesinde davacının maruz kaldığı yaralanma nedeniyle yukarıdaki açıklamalar kapsamında herhangi bir maluliyet raporu alınmamış olup, davacı tarafa sevk için verilen kesin süreye uyulmaması nedeniyle davanın reddine karar verilmiştir. Mahkemece, öncelikle davacının geçirdiği kazaya ilişikin tüm tedavi belgelerinin getirtilerek, gelen belgelerin Adli Tıp Kurumu 3.İhtisas Kurulu'na gönderilerek, kaza tarihinin 05.10.2012 olması sebebiyle Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerine göre, davacının vücut fonksiyon kayıp oranı, iyileşme süresi ile devamlı surette bakıcı ihtiyacı olup olmadığının belirlenmesi için rapor alınarak sonucuna göre karar verilmesi gerekirken yazılı şekilde karar verilmesi isabetli değildir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine 14/05/2019 gününde oybirliğiyle karar verildi.
