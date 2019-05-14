@@ -1,0 +1,14 @@
+17. Ceza Dairesi 2019/5938 E. , 2019/7327 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇLAR : Hırsızlık, konut dokunulmazlığının ihlali, mala zarar verme
+HÜKÜMLER : Mahkumiyet
+
+Yerel mahkemece sanıklar hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından verilen hükümler temyiz edilmekle, başvuruların süresi ve kararların niteliği ile suçların tarihine göre dosya görüşüldü:
+I)Sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde;
+Konut dokunulmazlığının ihlali suçunun birden fazla kişi tarafından birlikte işlenmiş olması na rağmen sanık hakkında TCK’nun 119/1-c maddesinin uygulanmaması, aleyhe temyiz olmadığından ve Anayasa Mahkemesinin hükümden sonra 24/11/2015 gün ve 29542 sayılı Resmi Gazete'de yayımlanan 08/10/2015 tarih, 2014/140 Esas ve 2015/85 sayılı kararı ile TCK'nun 53. maddesinin (1) numaralı fıkrasının (b) bendine yönelik olarak vermiş olduğu iptal kararlarının da kapsam ve içerik itibarıyla infaz aşamasında mahallinde gözetilebileceğinden, bozma nedeni yapılmamıştır.
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan hukuken geçerli ve elverişli kanıtlara, gerekçeye ve hakimin takdirine göre, sanık ... müdafiinin temyiz nedenleri yerinde görülmemiş olduğundan reddiyle, eleştiri dışında usul ve kanuna uygun bulunan hükümlerin tebliğnameye uygun olarak ONANMASINA,
+II)Sanık ... hakkında hırsızlık, konut dokunulmazlığının ihlali ve mala zarar verme suçlarından kurulan hükümlerin temyiz incelemesinde;
+Yargıtay Ceza Genel Kurulunun 03/04/2018 tarih, 2014/851 Esas ve 2018/144 Karar sayılı kararında, aynı yargı çevresindeki Ceza İnfaz Kurumu'nda başka bir suçtan hükümlü olarak bulunan ve Yargıtay Ceza Genel Kurulu'nun 15/11/2018 tarih, 2018/339 Esas ve 2018/536 Karar sayılı kararında farklı yargı çevresindeki Ceza İnfaz Kurumu'nda başka bir suçtan hükümlü olarak bulunan, asıl mahkemesince yapılan sorgusu sırasında duruşmalardan bağışık tutulma isteğinde bulunmayan sanığın hükmün açıklandığı son duruşmada hazır bulundurulmayıp yokluğunda yargılama yapılarak karar verilmesinin savunma hakkının kısıtlanması niteliğinde olduğunun belirtildiği, UYAP'ta yer alan bilgilere göre hükmün açıklandığı duruşmanın yapıldığı 05/05/2015 tarihinde sanık ...’in başka bir suçtan
+dolayı Mardin E Tipi Kapalı Ceza İnfaz Kurumunda hükümlü olarak bulunduğu ve duruşmalardan bağışık tutulma talebi olmadığı, sanığın duruşmaya getirilmesi ya da SEGBİS aracılığıyla bağlanılması suretiyle duruşmaya katılımlarının sağlanması gerekirken yokluğunda mahkumiyetine karar verilerek 5271 sayılı CMK'nun 196. maddesine aykırı olarak savunma hakkının kısıtlanması,
+Bozmayı gerektirmiş, sanık ...’in temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, diğer yönleri incelenmeyen hükümlerin açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA, 14/05/2019 tarihinde oy birliğiyle karar verildi.
