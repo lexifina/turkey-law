@@ -1,0 +1,14 @@
+11. Ceza Dairesi 2016/4543 E. , 2019/4666 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Vergi Usul Kanununa muhalefet
+HÜKÜM : Mahkumiyet
+
+Sanık hakkında 2009-2010 yıllarında sahte fatura düzenlediği iddiasıyla açılan kamu davasında; sanığın inşaatlarda çalıştığını, Hamza Kasap ve Şahin isimli kişilerin kendisini Kuzey Irak’ta yapılan inşaatlarda çalışmak üzere oraya göndereceklerini söyleyerek notere götürüp bazı belgelere imza attırdıklarını, işyerini kendisinin açmadığını, işyerindeki malzemeleri bu kişilerin getirdiklerini, kendisinin işyerinde kalmasını söylediklerini, karşılığında kendisine yevmiye verdiklerini, iş yerinde kaldığı 3-4 ay boyunca hiçbir ticari faaliyetin olmadığını, kendisinin hiç fatura düzenlemediğini, işyerinde fatura düzenlenip düzenlenmediğini de bilmediğini savunması karşısında, maddi gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından;
+1- 2009 ve 2010 takvim yıllarında sahte olarak düzenlendiği iddia olunan faturaların asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanığın bağlı bulunduğu vergi dairesinden sorulmak suretiyle getirtilip sanığa gösterilerek yazı ve imzaların kendisine ait olup olmadığının sorulması, kendisine ait olmadığını söylemesi hâlinde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanığa ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+2- Faturalardaki yazı ve imzaların sanığa ait olmadığının anlaşılması veya faturaların asıllarının temin edilememesi hâlinde ise;
+a) Mükellef adına basımı yapılan ve vergi tekniği raporunun 2. sayfasında basım bilgileri açıklanan irsaliyeli faturaların kim tarafından sipariş edilip teslim alındığının ilgili matbaadan sorulması, varsa teslim tutanağının getirtilip dosya içine konulması,
+b) Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak, tanık sıfatıyla dinlenmeleri; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanığı tanıyıp tanımadıklarının ve faturaların alınması konusunda sanığın bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanığın hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile hüküm kurulması,
+3-Kabule göre; ... sayılı TCK’nin 53. maddesinin Anayasa Mahkemesi'nin 08.10.2015 tarihli, 2014/140 esas ve 2015/85 karar sayılı iptal kararı ile birlikte yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanığın temyiz talepleri bu itibarla yerinde görülmüş olduğundan, hükümlerin bu sebeplerden dolayı ... sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 14.05.2019 tarihinde oy birliği ile karar verildi.
