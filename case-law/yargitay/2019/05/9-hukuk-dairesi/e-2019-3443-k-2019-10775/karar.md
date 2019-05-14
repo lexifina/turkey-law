@@ -1,0 +1,6 @@
+9. Hukuk Dairesi 2019/3443 E. , 2019/10775 K.
+
+"İçtihat Metni"MAHKEMESİ : İSTANBUL BÖLGE ADLİYE MAHKEMESİ 30. HUKUK DAİRESİ
+
+YARGITAY KARARI
+25.10.2017 tarihinde yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu’nun geçici 1. maddesinin 4. fıkrasında “İlk Derece Mahkemeleri tarafından bu Kanunun yürürlüğe girdiği tarihten önce verilen kararlar, karar tarihindeki kanun yoluna ilişkin hükümlere tabidir.” düzenlemesi bulunduğu, İlk Derece Mahkemesi karar tarihinin 15.03.2017 olduğu, buna göre karar tarihinde yürürlükte olan 5521 sayılı İş Mahkemeleri Kanunu’nun 8. maddesinin 3. fıkrası uyarınca temyiz süresinin gerekçeli kararın taraflara tebliğinden itibaren 8 gün olduğu, gerekçeli kararın temyiz talebinde bulunan ... İnşaat Taahhüt Ticaret ve Sanayi A.Ş vekiline 24.01.2019 tarihinde tebliğ edildiği, ancak 8 günlük temyiz süresi geçtikten sonra 07.02.2019 tarihinde kararın ... İnşaat Taahhüt Ticaret ve Sanayi A.Ş vekilince temyiz edildiği, buna göre temyizin süresinde yapılmadığı anlaşıldığından ... İnşaat Taahhüt Ticaret ve Sanayi A.Ş vekilinin temyiz isteminin süreden dolayı REDDİNE, dava dosyasının İlk Derece Mahkemesi'ne, kararın bir örneğinin Bölge Adliye Mahkemesi'ne gönderilmesine, 14/05/2019 tarihinde oybirliğiyle karar verildi.
