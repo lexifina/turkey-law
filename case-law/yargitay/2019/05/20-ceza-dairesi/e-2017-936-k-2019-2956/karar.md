@@ -1,0 +1,14 @@
+20. Ceza Dairesi 2017/936 E. , 2019/2956 K.
+
+"İçtihat Metni"
+İNCELENEN KARARLA
+İLGİLİ BİLGİLER
+Mahkeme : KAYSERİ 3. Ağır Ceza Mahkemesi
+
+Dosya incelendi.
+GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:
+1-)Dosya kapsamından, olay tarihinde kolluk güçlerince yapılan istihbari çalışmalarda uyuşturucu madde ticareti yapan sanıkların yüklü miktarda uyuşturucuyu Bünyan ilçesine götürüp satacakları yönünde bilgiler elde edilmesi üzerine içerisinde bulundukları aracın takibe alındığı, karanlık bir bölgede duran aracın burada uyuşturucu madde temin edeceği değerlendirildiğinden müdahale edilmediği ve hareket eden aracın tekrar takip edildiği, devamında bir petrol istasyonuna giren araca yaklaşılarak müdahale edildiği, gecikmede sakınca bulunma hali gözetilerek Cumhuriyet savcısının vermiş olduğu arama kararına istinaden yapılacak arama sırasında sanıklardan ...'nın karın bölgesinde siyah bir poşet görüldüğü, poşet içerisinden net 233, 25 gram esrar ele geçirildiği, sanık ...'in aşamalarda aynı zamanda eşi olan diğer sanık ...'da ele geçirilen esrardan haberinin olmadığını, sanık ...'nın ise bu maddeyi oğlunun tedavisi için kullanacağını beyan ettiği, dosya içerisinde mevcut Kayseri Cumhuriyet Başsavcılığı'nın 07/03/2014 tarihli yazısı ile, Malatya Cumhuriyet Başsavcılığı'nın 2013/16049 sayılı soruşturma dosyasında yer alan ve bu suçla ilgili telefon görüşme kayıtlarının mahkeme dosyasına gönderildiği anlaşılmakla, Malatya Cumhuriyet Başsavcılığı'nın 2013/16049 soruşturma sayılı, Malatya 2. Ağır Ceza Mahkemesi'nin 2013/392 esas ve 2014/319 karar sayılı dosyasının akibetinin araştırılarak, anılan dosyanın, iletişimin tespiti kararları ve telefon görüşme kayıtlarının aslı yada onaylı suretlerinin getirtilip bu dosya içine konulması ve sonucuna göre tüm deliller birlikte değerlendirilerek sanıkların hukuki durumunun belirlenmesi gerekirken eksik araştırma ile hüküm kurulması,
+Kabüle göre ;
+2-) Üretimi, bulundurulması, kullanılması, taşınması, alım ve satımı suç oluşturan uyuşturucu maddenin TCK'nın 54/4 maddesi gereğince müsaderesi yerine ve "yırtık gazete kağıdı ve siyah naylon poşetin" suçta kullanılması nedeniyle TCK'nın 54/1 maddesi gereğince müsaderesi yerine fıkrası belirtilmeden sadece TCK'nın 54. maddesi gereğince müsaderesine karar verilmesi ve Kayseri Kriminal ... Laboratuvarı Müdürlüğü'nce şahit numune olarak alınan uyuşturucu maddenin de müsaderesine karar verilmesi gerektiğinin gözetilmemesi,
+3-) Dosya kapsamına göre; sanık ... üzerinde ele geçen suç konusu uyuşturucu maddelerin , araçta herhangi bir gizli bölmede saklanmadığının da anlaşılması karşısında, ... plaka sayılı aracın sahibine iadesi yerine, müsaderesine karar verilmesi,
+Kanuna aykırı, sanıklar müdafinin temyiz itirazları bu nedenle yerinde olduğundan, hükümlerin BOZULMASINA, 14/05/2019 tarihinde oybirliğiyle karar verildi.
