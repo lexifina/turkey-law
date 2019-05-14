@@ -1,0 +1,16 @@
+4. Ceza Dairesi 2015/6792 E. , 2019/8911 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Ceza Mahkemesi
+SUÇLAR : Tehdit, hakaret, kasten yaralama
+HÜKÜMLER : Mahkumiyet
+
+Yerel Mahkemece verilen hükümler temyiz edilmekle, başvurunun süresi ve kararın niteliği ile suç tarihine göre dosya görüşüldü:
+A-Sanığa yükletilen hakaret ve kasten yaralama suçlarından dolayı kararda öngörülen cezaların nitelik ve niceliğine göre, verildikleri tarih itibariyle hükümlerin temyiz edilemez olduğu anlaşıldığından, 5320 sayılı Kanunun 8/1 ve 1412 sayılı CMUK’nın 317. maddeleri uyarınca sanık ...'ın TEMYİZ İSTEĞİNİN REDDİNE,
+B-Sanık hakkında tehdit suçundan kurulan hükme yönelik temyize gelince;
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede başkaca nedenler yerinde görülmemiştir.
+Ancak;
+1)Hükmün açıklanmasına esas alınan kasıtlı suçlardan birincisinin TCK'nın 151/1. maddesi uyarınca hükmolunan mala zarar verme suçu olması, diğer suçların ise tehdit ve kasten basit yaralama suçları olması, 02/12/2016 tarihli Resmi Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanunun 34. maddesiyle değişik 5271 sayılı CMK'nın 253. maddesi ve maddeye eklenen fıkraya göre uzlaşma hükümleri yeniden düzenlenmiş ve sanığa isnat edilen TCK'nın 151/1. maddesi kapsamındaki mala zarar verme suçunun uzlaştırma kapsamına alındığı, yine diğer ilama konu TCK'nın 106/1. maddesinin ilk cümlesinde düzenlenen tehdit suçunun da aynı Kanunla uzlaşma kapsamına alındığı, hükmün açıklanmasına esas olan ikinci suçlardan tehdit ve kasten yaralama suçları ile ilgili olarak sanığın tehdit suçundan beraat etmesi karşısında, TCK'nın 86/2. maddesinde düzenlenen kasten yaralama suçunun CMK'nın 253/3. maddesi uyarınca uzlaşmaya tabi hale geldiği anlaşılmakla, 5237 sayılı Türk Ceza Kanunu'nun 2 ve 7. maddeleri de gözetilerek, uzlaştırma işlemi uygulanarak sonucuna göre sanığın hukuki durumunun bu kapsamda tekrar değerlendirilip belirlenmesinde zorunluluk bulunması karşısında, mala zarar verme suçu yönünden uyarlama yargılaması yapılıp yapılmadığı araştırılarak, anılan hüküm yönünden uzlaştırma işleminin olumlu sonuçlanmış olması durumunda, kasten yaralama suçu ile ilgili olarak yukarıda belirtilen nedenlerle aynı Kanunun 253 ve 254. maddeleri uyarınca uzlaşma hükümlerinin uygulanması ve sonucuna göre, açıklanması geri bırakılan hükmün açıklanıp açıklanmayacağının değerlendirilmesi zorunluluğu,
+2)Kabule göre de;
+Daha önce hakkında hükmün açıklanmasının geri bırakılması kararı verilen ve denetim süresi içinde kasten yeni bir suç işleyen sanıkla ilgili olarak, CMK'nın 231/11. maddesi gereğince açıklanması daha evvel geri bırakılan hükümde herhangi değişiklik yapma imkanı bulunmadığı, hükmün ilk şekliyle açıklanması gerektiği gözetilmeden, hükmedilen hapis cezalarının adli para cezasına çevrilmesi,
+Bozmayı gerektirmiş ve sanık ...'ın temyiz nedenleri yerinde görüldüğünden HÜKMÜN BOZULMASINA, yeniden hüküm kurulurken, aleyhe temyiz bulunmadığından, 1412 sayılı CMUK'nun 326/son maddesinin gözetilmesine, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın esas/hüküm mahkemesine gönderilmesine, 14/05/2019 tarihinde oybirliğiyle karar verildi.
