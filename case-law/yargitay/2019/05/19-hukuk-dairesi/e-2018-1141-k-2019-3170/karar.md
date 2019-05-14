@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2018/1141 E. , 2019/3170 K.
+
+"İçtihat Metni"
+Davacı ... vek. Av. ... ile davalılar 1- ... vek. Av. ... 2- ...Tic. Ltd. Şti. 3- ...Değerleme Sağlık İnş. Tic. Ltd. Şti. arasında görülen dava hakkında ... 1. Asliye Ticaret Mahkemesinden verilen 28/03/2016 tarihli ve 2015/240-2016/197 E.-K. sayılı hükmün onanmasına ilişkin Dairemizin 18/12/2017 tarihli ve 2016/14758-2017/8046 E.-K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacının davalı ... İnş. Ltd. Şti.'den konut satın almak amacıyla peşinat olarak dava konusu senedi verdiği, bu itibarla tüketici olduğu anlaşılmaktadır. Bu nedenle ihtilafın çözümünde tüketici mahkemesi görevli olup, görev kamu düzenine ilişkin olduğundan yargılamanın her aşamasında resen dikkate alınması gerektiğinden mahkemece görevsizlik kararı verilmesi gerekirken işin esasına girilmesi ve bu kararın Dairemizce onanması doğru olmamıştır. Bu nedenle davacı vekilinin karar düzeltme talebinin kabulü ile Dairemizin onama kararının kaldırılarak yerel mahkeme kararının bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteğinin kabulü ile Dairemizin 18/12/2017 tarihli ve 2016/14758-2017/8046 E.-K. sayılı onama kararının kaldırılarak yerel mahkeme kararının BOZULMASINA, evvelce alınan onama harcı ile peşin harcın istek halinde karar düzeltme isteyen davacıya iadesine, 14/05/2019 gününde oybirliğiyle karar verildi.
