@@ -1,0 +1,14 @@
+{
+  "court": "Antalya 2. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Antalya 2. Asliye Ticaret Mahkemesi",
+  "esas_no": "2018/796",
+  "karar_no": "2019/375",
+  "decision_date": "2019-05-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=692805600",
+  "source_id": "692805600",
+  "source_sha256": "3069d1a1c2ec87ea3ce1249bfb464a0c5579f8d9ddcd996ad66fa397a5147022",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:692805600)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
