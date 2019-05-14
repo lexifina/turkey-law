@@ -1,0 +1,14 @@
+{
+  "court": "Antalya 4. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "Antalya 4. Asliye Ticaret Mahkemesi",
+  "esas_no": "2017/324",
+  "karar_no": "2019/322",
+  "decision_date": "2019-05-14",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=1173336800",
+  "source_id": "1173336800",
+  "source_sha256": "2e1c4cf20040e6a17ee4d9ae604eacc390c4fd355466dda7cff531fd82d7b505",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:1173336800)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
