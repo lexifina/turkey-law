@@ -1,0 +1,6 @@
+19. Hukuk Dairesi 2019/1021 E. , 2019/3212 K.
+
+"İçtihat Metni"
+Asıl ve birleşen dosya davacıları 1-... 2- ...San.ve Tic. Ltd. Şti. vek.Av. ... ile asıl dosya davalıları 1- ... San. ve Tic. A.Ş. İflas İdare Memurları ..., ... 2- ... San. ve Tic. Ltd. Şti., birleşen dosya davalısı 3- ... Bankası T.A.O. vek. Av. ... aralarındaki asıl ve birleşen menfi tespit davası hakkında ... 11.Asliye Ticaret Mahkemesi'nden verilen 21/12/2015 gün ve 2014/309 E. - 2015/946 K. sayılı hükmün asıl ve birleşen dosya davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi gereği görüşülüp düşünüldü.
+- KARAR -
+Davalılardan ... San. ve Tic.Ltd.Şti. vekilinin söz konusu şirketin iflası ve iflasın açılmasıyla vekalet akdinin sona erdiği, bu durumda iflas ortadan kalkmış olsa dahi vekaletin devam etmeyeceği gözetilerek tebligatların davalı .....Ltd.Şti.ne yapılması gerekirken vekile tebligat yapılması doğru olmayıp bu durumda mahkemenin gerekçeli karar ve davacılar vekilinin temyiz dilekçesinin davalı .....Ltd.Şti. adına yapılarak temyiz süresi beklendikten sonra temyiz incelemesi için Dairemize gönderilmek üzere dosyanın yerel mahkemesine GERİ ÇEVRİLMESİNE, 15/05/2019 gününde oybirliğiyle karar verildi.
