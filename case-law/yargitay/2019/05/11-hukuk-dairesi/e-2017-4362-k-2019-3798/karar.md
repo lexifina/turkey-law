@@ -1,0 +1,13 @@
+11. Hukuk Dairesi 2017/4362 E. , 2019/3798 K.
+
+"İçtihat Metni"MAHKEMESİ :FİKRİ VE SINAÎ HAKLAR HUKUK MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nce verilen 28/04/2015 gün ve 2014/132 - 2015/120 sayılı kararı onayan Daire'nin 19/06/2017 gün ve 2016/636 - 2017/3861 sayılı kararı aleyhinde davalı şirket vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacı vekili, davalının 2007/45676 ve 2007/45675 sayılı markaları açılan davalar sonucu hükümsüz kılınmışken, bunlarla ayırt edilemeyecek kadar benzer 2011/17375 sayılı marka başvurusunu yaptığını, bu yeni başvurunun diğerlerinden tek farkının ürün görseliyle onun yerleştirildiği fonun rengi ve ürünün içinden akan çikolata içeriğine yer verilmiş olması olduğunu, bu küçük ayrıntının farklılaşmayı sağlamadığını, müvekkili markası ile daha da benzer hale geldiğini, davalının 2007/45676 ve 2007/45675 sayılı markalarının iptaline sebep olan ve kullanım önceliği müvekkiline ait olan 2007/51134 ve 2007/51135 sayılı markaların halen kullanımda olduğunu, bununla birlikte; Ankara 3. Fikri ve Sınai Haklar Hukuk Mahkemesi’nin 2009/276 E. sayılı dosyasında müvekkilin 2007/51134 sayılı markasıyla ilgili açılan işlem iptali ve hükümsüzlük davasında yerel mahkemece davanın reddine karar verildiğini ve kararın kesinleştiğini, davalının başvuruda kötü niyetli olduğunu ileri sürerek, TPMK YİDK kararının iptaline, bu arada tescile bağlanması halinde markanın hükümsüzlüğüne ve sicilden terkinine karar verilmesini talep ve dava etmiştir.
+Davalılar vekilleri, davanın reddini istemiştir.
+Mahkemece davanın kabulüne dair verilen kararın davalılar vekillerince temyizi üzerine karar Dairemizce onanmıştır.
+Bu kez davalı şirket vekili karar düzeltme talebinde bulunmuştur.
+Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere göre, davalı şirket vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirisini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı şirket vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, aşağıda yazılı bakiye 27,10 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davalı şirketten alınarak Hazine'ye gelir kaydedilmesine, 15/05/2019 tarihinde oybirliğiyle karar verildi.
