@@ -1,0 +1,8 @@
+11. Ceza Dairesi 2016/4920 E. , 2019/4709 K.
+
+"İçtihat Metni" MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Defter belge gizleme
+HÜKÜM : Beraat
+
+2006 takvim yılına ait defter ve belgelerini tebligata rağmen ibraz etmeyen sanığın, defter ve belgelerin çalındığını ileri sürerek ibrazdan kaçınmış olması, sanığın 15.10.2008 tarihinde iş yerinde meydana gelen hırsızlık olayında defter ve belgelerinin buradan çalındığını savunmuş ise de, hırsızlık olayına ilişkin 15.10.2008 tarihli olay yeri inceleme ve tespit tutanağında defter ve belgelerin çalındığı hususundan bahsedilmemesi, sadece fatura ve yazar kasa fişlerinin yerde dağınık olduğunun belirtilmesi, sanığın iddia olunan hırsızlık olayının hemen akabinde verdiği ifadede, bir kısım faturalarının çalındığını söylediği, ancak defter ve diğer belgelerden bahsetmediği, 2006 takvim yılına ait varlığı noter tasdik kayıtlarıyla sabit yevmiye, envanter ve kebir defterlerinin hırsızlandığına dair o tarihte beyanının bulunmaması bir bütün halinde değerlendirildiğinde, sanığın ibrazı istenen defter ve belgelerin çalındığına ilişkin savunmasının kanıtlanamadığı ve 213 sayılı VUK'nin 13/4. maddesindeki mücbir sebep kapsamında değerlendirilmesinin mümkün olmadığı, suçun tüm unsurları itibariyle oluşup sübuta erdiği ve mahkûmiyetine karar verilmesi gerektiği gözetilmeden beraatine hükmolunması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri bu itibarla yerinde görüldüğünden, hükmün bu sebepten dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nin 321. maddesi uyarınca BOZULMASINA, 15.05.2019 tarihinde oy birliğiyle karar verildi.
