@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/7867 E. , 2019/5586 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Nitelikli dolandırıcılık, resmi belgede sahtecilik
+HÜKÜM : Beraat
+
+Resmi belgede sahtecilik ve nitelikli dolandırıcılık suçlarından, sanığın beraatine ilişkin hükümler, katılan ... vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın Türkiye İş Bankası Taşköprü Kastamonu şubesine ait 28/09/2008 tarih ve 4.100 TL tutarlı çeki yapmış olduğu bir alışveriş nedeni ile katılan ...'e verdiği, çekin katılan ... tarafından bankaya ibraz edildiğinde keşideci tarafından ödeme yasağı talimatı verilmesi nedeniyle ödeme yapılmadığı; sanığın bu şekilde katılan ... adına çek keşide etmeye yetkisi olmadığı halde onun şahsi çekini elde ederek keşideci yerini imzaladıktan sonra katılan ...'e vermek sureti ile üzerine atılı resmi belgede sahtecilik ve nitelikli dolandırıcılık suçunu işlediği iddia edilen somut olayda; sanık savunması, katılan beyanı, tanık ifadeleri ve dosya kapsamından; sanığın beyanlarının aksine söz konusu suçta kullanılan çekin, çek hesabı sahibi ...'ın rızası hilafına düzenlenerek kullanıldığı yönünde cezalandırılmasını gerektirir düzeyde her türlü şüpheden uzak, kesin, somut ve inandırıcı delil elde edilemediği, sanığın çeki katılan ...’e verirken hileli bir hareketinin bulunmadığı, suça konu çeki keşideci yerine doldurduğunun katılandan saklamadığı gibi katılanın sanığın yetkisiz çeki doldurduğunu görerek çeki aldığı, katılanın denetim olanağının ortadan kaldırılmadığı; bu nedenle nitelikli dolandırıcılık suçunun yasal unsurları oluşmadığı gerekçesiyle verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, yüklenen suçun unsurlarının oluşmadığı gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 15.05.2019 tarihinde oybirliğiyle karar verildi.
