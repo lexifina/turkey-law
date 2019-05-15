@@ -1,0 +1,7 @@
+19. Hukuk Dairesi 2018/292 E. , 2019/3220 K.
+
+"İçtihat Metni"
+Davacı ... İnş. Hafriyat Nak. Teks. Mark. Gıda Tur. San. ve Tic. Ltd. Şti. vek. Av. ... ile davalı ... vek. Av.... arasındaki dava hakkında ... 1. Asliye Hukuk Mahkemesi'nden verilen 31.12.2015 gün ve 2015/424 E. - 2015/619 K. sayılı hükmün onanmasına ilişkin Dairemizin 12.09.2017 gün ve 2016/11456 E. - 2017/5804 K. sayılı ilamına karşı davacı vekili tarafından süresi içinde karar düzeltme yoluna başvurulmuş olmakla dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacının davası kabul edilmiş ancak icra inkar tazminatı talebi reddedilmiştir. Dava konusu alacak muayyen (likit) olduğundan mahkemece davacı yararına icra inkar tazminatı verilmesi gerekirken verilmemesi ve Dairemizce hükmün bu haliyle onanması doğru olmamıştır. Davacının karar düzeltme talebinin kabulü ile Dairemizin 12.09.2017 gün ve 2016/11456 E. - 2017/5804 K. sayılı kararı kaldırılarak hükmün davacı yararına icra inkar tazminatı verilmesi gerektiğinden bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme talebinin kabulü ile Dairemizin 12.09.2017 gün ve 2016/11456 E. - 2017/5804 K. sayılı onama kararının kaldırılarak hükmün belirtilen nedenlerle BOZULMASINA, evvelce alınan onama harcı ile peşin harcın istek halinde karar düzeltme isteyen davacıya iadesine, 15/05/2019 gününde oybirliğiyle karar verildi.
