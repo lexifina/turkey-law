@@ -1,0 +1,15 @@
+19. Ceza Dairesi 2019/27097 E. , 2019/8466 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : 5607 sayılı Kanuna Aykırılık
+HÜKÜM : Mahkumiyet
+
+Yerel Mahkemece bozma üzerine verilen hüküm temyiz edilmekle; başvurunun süresi, kararın niteliği ve suç tarihine göre, mahkemenin kararında temyiz süresini 15 gün olarak göstermesi sonucu sanığın yanıltılmış olması nedeniyle temyiz talebi süresinde kabul edilerek dosya incelendi, gereği görüşülüp düşünüldü:
+Temyiz isteğinin reddi nedenleri bulunmadığından işin esasına geçildi.
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+1-Gümrük kaçakçılığı suçlarında korunan hukuki yarar; devletin egemenlik hakkının bir kısmı olarak ortaya çıkan kendi milli sınırları dahilindeki her türlü eşya giriş ve çıkışını kontrol etme ve düzenleme yetkisidir. Anılan fiiller ile devletin söz edilen egemenlik hakkının ihlali ile birlikte devletin vergilendirme hakkı ve mali yararlarını da ihlal ettiği kuşkusuzdur. Verginin ise devletin kamu hizmetlerini finanse etmek için toplumu oluşturan kişilerden zorunlu olarak alınan ekonomik değerler olduğu nazara alındığında gümrük kaçakçılığı suçlarının vergi kaybına sebep olması sonucu, kamu hizmetlerinin finansmanında güçlükler doğuracağı muhakkaktır. Bu itibarla, gümrük kaçakçılığı suçlarının mağdurunun da devletin yürüttüğü kamu hizmetlerinden yararlanan bireylerden oluşan toplum olduğu cihetle;
+UYAP ortamında yapılan araştırmada, sanık hakkında 03.05.2013 tarihinde işlediği aynı suç nedeniyle açılan kamu davası üzerine, Maden Asliye Ceza Mahkemesi'nce verilen 2013/66 (E) ve 2014/26 (K) sayılı hükmün Dairemizce incelenerek 15.05.2019 tarihinde bozulmasına karar verilmesi,
+Yine sanık hakkında 03/04/2013 tarihinde işlediği aynı suç nedeniyle açılan kamu davası üzerine, Karakoçan Asliye Ceza Mahkemesi'nce verilen 2013/68 (E) ve 2014/130 (K) sayılı hükme dair temyiz istemi 05.05.2015 tarihinde Yargıtay 7. Ceza Dairesi'nce reddedilerek hükmün kesinleşmesi karşısında ;
+Anılan dava dosyaları getirtilip incelenerek mümkün olanların birleştirilmesi, kesinleşmiş olanların ise suç ve iddianame tarihleri dikkate alınıp hukuki kesintinin iddianamenin düzenlenmesiyle gerçekleşeceği gözetilmek sureti ile sanığın bir suç işleme kararının icrası kapsamında, değişik zamanlarda aynı mağdura karşı aynı suçu birden fazla işleyip işlemediğinin ve hakkında TCK'nin 43/1. maddesinin uygulanması gerekip gerekmediğinin tartışılması zorunluluğu,
+2-Suçun işlenmesi sırasında kullanılan nakil vasıtası "..." plakalı olduğu hâlde "..." plakalı aracın müsaderesine karar verilmesi,
+Bozmayı gerektirmiş ve sanığın temyiz nedenleri bu itibarla yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKMÜN 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA, yargılamanın bozma öncesi aşamadan başlayarak sürdürülüp sonuçlandırılmak üzere dosyanın mahkemesine gönderilmesine, 15/05/2019 tarihinde oy birliğiyle karar verildi.
