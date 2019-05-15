@@ -1,0 +1,12 @@
+20. Hukuk Dairesi 2016/12980 E. , 2019/3496 K.
+
+"İçtihat Metni".......
+Taraflar arasındaki davadan dolayı yerel mahkemece verilen hüküm davacı Hazine vekili ve davalı vekil tarafından temyiz edilmekle, dosya incelendi gereği düşünüldü:
+
+K A R A R
+
+Temyiz incelemesi yapılabilmesi için;
+1-Çekişmeli taşınmazın bulunduğu yeri kapsayan en eski ve tespit tarihinden 15 - 20 yıl önce (1989 ve öncesi yıllara ait) iki ayrı tarihte çekilmiş stereoskopik hava fotoğrafları ve bu fotoğraflara dayanılarak üretilmiş orijinal renkli memleket haritaları ile keşifte uygulanan 1954 tarihli memleket haritasının dayanağı hava fotoğrafı bulunduğu yerden getirtilerek dosya içine konulduktan sonra, dava dosyasının hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek bilirkişilerden; dosya kapsamında yer alan tüm hava fotoğrafları ve memleket haritaları ölçekleri kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritaları ve hava fotoğrafları ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, bu haritaların komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunun çevre parsellerle birlikte memleket haritası ve hava fotoğrafları üzerinde gösterildiği, hava fotoğraflarının stereoskop aleti vasıtasıyla üç boyutlu incelemesi yapılarak, temyize konu taşınmazların o tarihlerde hava fotoğraflarında ne şekilde gözüktüğü, niteliğinin ne olduğu, varsa üzerinde bulunan bitki örtüsü, ağaçların cinsi, yaşı, sayısı, dağılımı, kapalılık oranı ile kullanım şekli, mülkiyet (tasarruf) sınırının belirgin olarak görülüp görülmediği, tasarruf edilen yerlerden olup olmadığı hususlarının detaylı olarak açıklanması,
+2-Ziraat bilirkişisince 463 ada 1 parselin "1/A" ile gösterilen bölümü üzerinde meşe ve ceviz ağaçları bulunduğu belirtildiğinden en eski tarihli ve son 20 yıllık memleket haritası ve hava fotoğrafları incelenirken bu bölümün de incelenerek, orman sayılan yerlerden olup olmadığını açıklayacak şekilde ek rapor alınarak alınacak bütün cevabi yazıların bu dosya arasına konulması,
+Ayrıca, dava dosyasının, 6100 sayılı Kanunun 302/4. maddesi ve Bölge ..... İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddesi uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlanmasından sonra; dosyanın gönderilmesi gerekmektedir.
+SONUÇ: Yukarıda değinilen eksikliklerin giderilmesi için dosyanın YEREL MAHKEMEYE GÖNDERİLMESİNE 15/05/2019 günü oy birliği ile karar verildi.
