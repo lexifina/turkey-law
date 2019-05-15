@@ -1,0 +1,21 @@
+5. Hukuk Dairesi 2018/12433 E. , 2019/9688 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca BOZULMASI hakkında Daireden çıkan kararı kapsayan 06/06/2018 gün ve 2017/2485 Esas - 2018/11636 Karar sayılı ilama karşı davacı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R –
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkin davanın kabulüne dair verilen hüküm taraf vekillerinin temyizi üzerine bozulmuş, bu karara karşı davacı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay ilamında yazılı gerekçelere göre davacı idare vekilinin aşağıdaki bentler kapsamı dışında kalan sair karar düzeltme istekleri HUMK’nun 440.maddesinde yazılı nedenlerden hiç birisine uymadığından yerinde değildir. Ancak;
+a-Dosyadaki bilgi ve belgelere göre ; münavebe ürünlerinden zeytinin dekara verim ve brüt gelirinden indirilen üretim masraflarının uygun olduğu,
+b-7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiği, bu kez yapılan incelemede anlaşıldığından;
+Davacı idare vekilinin bu yönlere ilişkin karar düzeltme isteminin kabulü ile Dairemizin 06/06/2018 gün ve 2017/2485 Esas - 2018/11636 Karar sayılı bozma kararının kaldırılmasına karar verildikten sonra yapılan incelemede;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak terkini istemine ilişkindir.
+Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Bilirkişi incelemesi yaptırılmıştır. Kapama zeytin bahçesi niteliğindeki ... köyü 547 parsel ile kuru tarım arazisi niteliğindeki 552 ve 757 parsel sayılı taşınmazlara gelir metoduna göre değer biçilmesi yöntem itibariyle doğrudur. Ancak;
+1-Taşınmazın kuru tarım arazisi niteliği, konumu ve yüzölçümü dikkate alındığında değeri belirlenirken kapitalizasyon faiz oranının % 5 uygulanması gerekirken, bu oranın % 6 kabulü ile eksik bedel tespiti,
+2-Dava konusu taşınmazların konumu ve bilirkişi kurulu raporunda belirtilen özellikleri dikkate alınarak, tespit edilen metrekare birim fiyatına ilave edilecek objektif değer artırıcı unsurun % 250 oranında olacağı gözetilmeden, daha düşük objektif değer artış oranı kabul eden bilirkişi raporuna göre eksik bedele hükmedilmesi,
+3-Dava konusu taşınmazların kullanım amacı, yüzölçümü ve geometrik durumu nazara alındığında kamulaştırmadan arta kalan bölümlerinde herhangi bir değer kaybı olmayacağı gözetilmeden, kalan alanın bir kısmı için değer azalışı hesaplayan bilirkişi raporu hükme esas alınmak suretiyle fazlaya hükmedilmesi,
+4-Dava konusu 552 parsel sayılı taşınmazın kamulaştırmaya konu olan 4.326,12 m2 alanının 490,59 m²'lik kısmının DSİ Genel Müdürlüğü tarafından (... 2. Asliye Hukuk Mahkemesi’nin 2014/48 Esas sayılı dosyası ile) kamulaştırılan alanda kaldığının tespit edildiği ve mükerrer kamulaştırmaya konu bu alanın mahsubu ile kalan 3.835, 53 m²'lik kısmın bedeline hükmedildiği halde ; 4.326,12 m²'lik kısmın tapusunun iptaline karar verilmesi,
+Doğru olmadığı gibi;
+5)7139 sayılı Kanunla değişik Kamulaştırma Kanununun 10/8 fıkrası gereğince, bozma sonrası bankaya hak sahibi adına yatırılacak bedelde artış olması halinde bu kısım için; 7139 sayılı Kanun ile yapılan değişiklik hükümlerine göre işlem yapılması gerektiğinden,
+Hükmün yukarıda açıklanan gerekçelerle taraf vekillerinin temyiz isteminin kabulü ile BOZULMASINA, davalıdan peşin alınan temyiz harcının istenildiğinde iadesine ve temyize başvurma harcının Hazineye irad kaydedilmesine, 15/05/2019 gününde oybirliğiyle karar verildi.
