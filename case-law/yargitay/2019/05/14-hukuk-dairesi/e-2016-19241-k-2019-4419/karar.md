@@ -1,0 +1,15 @@
+14. Hukuk Dairesi 2016/19241 E. , 2019/4419 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalı aleyhine 14.10.2014 gününde verilen dilekçe ile tapu iptali ve tescil, olmadığı takdirde alacak talebi üzerine yapılan duruşma sonunda; davanın alacak istemi yönünden kabulüne dair verilen 08.06.2016 günlü hükmün Yargıtayca incelenmesi davacı vekili ve davalı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+_ K A R A R _
+Davacı vekili, davacının davalı yüklenici firma ile anahtar teslimi daire satım anlaşması yaptığını, davalıya toplam 73.500,00TL ödediğini kalan borcunu da ödeyeceğini, davalının dava konusu taşınmazı 18 ayda teslim edeceğini sözleşme ile vaat etmesine rağmen edimini yerine getirmediğini belirterek, 6061 ada 1 parsel sayılı taşınmazda E Blok 7. Kat doğu- batı- güney cepheli dairenin davacı adına tapuya tescilini, bu mümkün olmadığı takdirde davacının ödediği miktarda gözönüne alınarak bu miktar itibariyle tapu hisse kaydının iptali ile davacı adına tescilini, terditli olarak da davacının yaptığı ödemelerin davalıdan faiz ve masrafları ile birlikte tahsilini istemiştir.
+Davalı şirket yetkilisi, davanın reddini savunmuş, ihtiyati tedbirin kaldırılmasını istemiştir.
+Mahkemece, davanın ikinci kademedeki talep olan alacak istemi yönünden kabulüne karar verilmiştir.
+Hükmü davacı vekili ve davalı vekili temyiz etmiştir.
+Dava, davalı yükleniciden temlik alınan kişisel hakka dayalı tapu iptali ve tescil, mümkün olmadığı takdirde tazminat istemine ilişkindir.
+28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanun her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsamaktadır. Konut satış sözleşmesiyle devre tatil ve uzun süreli tatil hizmeti sözleşmeleri de Kanun kapsamına alınmıştır. Söz konusu taşınmazın da bir konut satış sözleşmesiyle satın alındığı belirtilerek bu dava açılmıştır. 6502 sayılı Kanunun 73. maddesi bu Kanunun uygulanması ile ilgili her türlü ihtilafa tüketici mahkemelerinde bakılacağı öngörmüştür.
+Somut olayda; davacının tüketici sıfatıyla yüklenicinin temlikine dayalı tapu kaydının iptali ve tescil, olmadığı takdirde alacak isteminde bulunduğu anlaşıldığından o yerde ayrı bir tüketici mahkemesi varsa çekişmenin tüketici mahkemesinde görülmesi aksi halde davaya tüketici mahkemesi sıfatıyla bakılması Yasadan kaynaklanan bir zorunluluktur. Mahkemece kamu düzeninden olan ve re'sen gözetilmesi gereken görev hususu gözden kaçırılarak çekişmenin esasının incelenip karar verilmesi doğru görülmemiş, hükmün bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların şimdilik incelenmesine yer olmadığına, peşin yatırılan temyiz harcının istek halinde yatırana iadesine, kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.05.2019 tarihinde oybirliği ile karar verildi.
