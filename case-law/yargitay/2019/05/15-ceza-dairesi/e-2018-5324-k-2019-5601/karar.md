@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/5324 E. , 2019/5601 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : Sanık hakkında; TCK’nun 157/1, 52/2, 53 maddeleri gereğince mahkumiyet (2 kez)
+
+Dolandırıcılık suçundan, sanığın mahkumiyetine ilişkin hükümler, sanık müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Suç tarihinin gerekçeli karar başlığında "02/06/2009 ve 26.05.2009" olarak mahallinde düzeltilmesi mümkün görülmüştür.
+Sanığın üzerine atılı dolandırıcılık suçunun 6763 sayılı Kanun’un 34. maddesi ile değişik 5271 sayılı CMK’nın 253. ve 254. madde fıkraları gereğince uzlaşma kapsamında olması nedeniyle, dosyanın uzlaşma bürosuna tevdii edildiği ancak; uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanık ...’in arzuhalcilik ve iş takipçiliği işleriyle uğraştığı, katılan ...’ın sanığa başvurarak kendisinin emeklilik işlerini yaptırmak istediğini belirttiği, sanığın 2.250.00 TL karşılığı bu işleri yapacağını belirtmesi üzerine katılanın sanığa noterden vekaletname verdiği, bir müddet sonra birlikte Ankara S.S.K. Genel Müdürlüğüne gittikleri, sanığın burada iş yapıyormuş görüntüsü vererek bir kağıda imza attırdığı, katılana işini hallettiğini belirttiği, ancak herhangi bir iş yapmadığı, işlerini takip ediyormuş görüntüsü vererek kendisine menfaat sağladığı ayrıca katılan ... da sanığa başvurarak kendisinin emeklilik işlerini yaptırmak istediğini belirttiği, sanığın 5.000 TL karşılığı bu işleri yapacağını belirtmesi üzerine katılanın sanığa noterden vekaletname verdiği, buna karşın sanık herhangi bir iş yapmaması ve katılanı devamlı oyalaması üzerine katılanın bizzat emeklilik işlerini hallettiği ve bu suretle nitelikli dolandırıcılık suçlarını işlediği iddia olunan somut olayda; sanık savunması, katılan beyanı, tanık ifadeleri, bilirkişi raporları ve dosya kapsamından; sanığın mahkumiyetine ilişkin mahkemenin kabul ve uygulamasında bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanık müdafinin temyiz itirazlarının reddiyle, hükümlerin ONANMASINA, 15.05.2019 tarihinde oy birliğiyle karar verildi.
