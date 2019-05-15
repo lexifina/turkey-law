@@ -1,0 +1,9 @@
+23. Hukuk Dairesi 2019/404 E. , 2019/1957 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+K A R A R
+Davacı vekilince açılan asıl davada görülen alacak davası sonucunda mahkemece davanın reddine, birleşen ... 1. Asliye Ticaret Mahkemesi 2008/233 Esas sayılı dosyada görülen murazanın önlenmesi davasında mahkemecece talebin kabulüne, birleşen ... 2. Asliye Ticaret Mahkemesi 2002/442 Esas sayılı murazanın önlenmesi, tahsis belgesinin iptali kararının iptali ve sözleşmenin geçerli olduğunun tespiti davasında davanın kabulüne, birleşen 9. Asliye Ticaret Mahkemesinin 2002/25 Esas sayılı dosyasında talep edilen menfi tespit talebinin kısmen kabulüne, birleşen ... 17. Asliye Ticaret Mahkemesi 2011/351 Esas sayılı dosyasında sözleşmenin geçerli olduğunun tespiti ile murazanın giderilmesi davasında davanın kabulüne, birleşen ... 1. Asliye Ticaret Mahkemesi 2008/290 Esas sayısında görülen tazminat davasında davanın kabulüne dair verilen kararın temyizi üzerine tespit davasında olup, verilen kararın asıl ve birleşen 2002/25 Esas ve 2008/290 Esas sayılı davalarda davacı vekili ile asıl ve birleşen davalarda davalı vekilince temyiz edilmesi üzerine Dairemizce yerel mahkeme kararının, birleşen 2002/25 Esasa kayıtlı dosya yönünden düzeltilerek onanmasına, birleşen 2008/209 Esas sayılı dosya yönünden ise bozulmasına karar verilmiştir.
+Bu kez Dairemiz kararına asıl ve birleşen davada davacı vekilince karar düzeltme talebinde bulunulmuştur.
+Yargıtay ilamında belirtilen gerektirici sebeplere göre HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle asıl ve birleşen davada davacı vekilinin karar düzeltme isteminin REDDİNE, alınması gereken harç peşin yatırıldığından yeniden harç alınmasına yer olmadığına, takdiren 384,00 TL para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine 15.05.2019 tarihinde oy birliğiyle karar verildi.
