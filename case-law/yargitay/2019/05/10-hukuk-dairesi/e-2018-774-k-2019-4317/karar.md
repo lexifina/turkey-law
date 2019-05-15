@@ -1,0 +1,7 @@
+10. Hukuk Dairesi 2018/774 E. , 2019/4317 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Hukuk (İş) Mahkemesi
+
+Şirket borlarından sorumlu olunmadığından bahisle Kurum işleminin iptali davasının yapılan yargılaması sonunda; ilâmda yazılı nedenlerle davanın reddine ilişkin hükmün süresi içinde duruşmalı olarak temyizen incelenmesi davacı avukatınca istenilmesi üzerine, dosya incelenerek, işin duruşmaya tâbi olduğu anlaşılmış ve duruşma için 08/05/2019 Salı günü tayin edilerek taraflara çağrı kağıdı gönderilmişti. Duruşma günü davacı adına Av. ... ile davalı Kurum adına Av. ... geldiler. Duruşmaya başlanarak, hazır bulunan avukatların sözlü açıklamaları dinlendikten sonra duruşmaya son verilerek bırakılan günde Tetkik Hâkimi ... tarafından düzenlenen raporla dosyadaki kağıtlar okunduktan sonra işin gereği düşünüldü ve aşağıdaki karar tespit edildi.
+
+Dosyadaki yazılara, kararın dayandığı delillerle kanunî gerektirici sebeplere ve özellikle, dava konusu ihtiyati haczin, davacıya gönderilen ödeme emirlerinin kesinleşmesi sonucu kesin hacze dönüşmesi karşısında, mahkeme hükmünün bu gerekçeyle yerinde olmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA, davalı Kurum avukatı yararına takdir edilen 2.037,00 TL duruşma avukatlık parasının davacıya yükletilmesine, aşağıda yazılı temyiz harcının davacıdan alınmasına, 15/05/2019 gününde oybirliğiyle karar verildi.
