@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2018/11432 E. , 2019/9564 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini davasının ve birleştirilen kamulaştırmasız el atılan taşınmaz bedelinin tahsili davasının kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca DÜZELTİLEREK ONANMASI hakkında Daireden çıkan kararı kapsayan 20/06/2015 gün ve 2018/28149 Esas - 2018/12315 Karar sayılı ilama karşı davalı (davacı) vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+- K A R A R -
+4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini istemine ilişkin davanın e birleştirilen kamulaştırmazı el atılan taşınmaz bedelinin tahsili davasının kabulüne dair mahkemece verilen karar, davacı idare ve bir kısım davalı vekillerinin temyizi üzerinde Dairemizce düzeltilerek onanmış, bu karara karşı bir kısım davalı vekilince karar düzeltme isteminde bulunulmuştur.
+Bir kısım davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair karar düzeltme istekleri HMK'nun 440. maddesinde yazılı nedenlerden hiçbirine uymadığından yerinde değildir. Ancak;
+Mahkemenin kararında iadesine hükmedilen miktar doğru olduğu halde, Dairemizin düzeltilerek onama kararında iade kararı verilen bedelin maddi hata sonucu (98.821,43 TL) yazıldığı bu kez yapılan incelemede anlaşıldığından;
+Bir kısım davalı vekilinin karar düzeltme isteminin kabulüne, Dairemizin 20.06.2018 tarih ve 2018/28149 esas, 2018/12315 karar sayılı düzeltilerek onama ilamının kaldırılmasına karar verildikten sonra, işin esasının incelenmesinde;
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın yol olarak tapudan terkini ve birleştirilen kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş, karar davacı idare ve bir kısım davalı vekillerince temyiz edilmiştir.
+Mahkemece uyulan bozma ilamı gereğince yapılan inceleme sonucunda; davaların kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.
+Davacı idare ve bir kısım davalı vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, davacı idare harçtan muaf olduğundan harç alınmamasına, davalıdan peşin alınan karar düzeltme harcının istenildiğinde iadesine ve peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 15/05/2019 gününde oybirliğiyle karar verildi.
