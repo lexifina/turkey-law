@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/10063 E. , 2019/3761 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Karadeniz Ereğli İlçesi ... Mahallesi çalışma alanında bulunan 5 ada 236 parsel sayılı 106.175 metrekare yüzölçümündeki taşınmaz hali arazi vasfıyla devletin hüküm ve tasarrufu altında bulunan yerlerden olması nedeniyle Hazine adına tespit ve tescil edilmiş, daha sonra 1991 yılında yapılan ifraz sonucunda 5 ada 61 parsel sayı ve 103.481 metrekare yüzölçümü ile Hazine adına tescil edilmiştir. Davacı ... tarafından davalı Türk Silahlı Kuvvetlerine izafeten Karadeniz Ereğli Bölge Komutanlığı aleyhine irsen intikal, hibe ve kazandırıcı zamanaşımı zilyetliğine dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın davalı TSK aleyhine açılan davanın pasif husumet yokluğu nedeniyle reddine, karar verilmiş; hüküm, davacı ... tarafından temyiz edilmiştir.
+Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı bakiye temyiz karar harcının temyiz edenden alınmasına, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.05.2019 gününde oybirliği ile karar verildi.
