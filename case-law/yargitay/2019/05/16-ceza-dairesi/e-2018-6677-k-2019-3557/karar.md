@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2018/6677 E. , 2019/3557 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK 314/2, 3713 sayılı Kanunun 5/1, TCK'nın 53, 58/9, 63. maddeleri uyarınca mahkumiyet kararına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı,başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Silahlı terör örgütüne üye olma suçu temadi eden suçlardan olup yakalanma ile temadi kesileceğinden gerekçeli karar başlığında suç tarihinin temadinin kesildiği yakalanma tarihi olan “26.04.2017” yerine "2016" olarak yazılması mahallinde düzeltilebilir maddi hata kabul edilmiştir.
+Yargılama sürecindeki usuli işlemlerin kanuna uygun olarak yapıldığı, hükme esas alınan tüm delillerin hukuka uygun olarak elde edildiğinin belirlendiği, aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde eksiksiz olarak sergilendiği, özleri değiştirmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, eylemlerin doğru olarak nitelendirildiği, ancak;
+Ankara Cumhuriyet Başsavcılığınca yürütülen ve kamuoyunda mahrem imam olarak bilinen soruşturma kapsamında elde edilen sd kartın incelenmesi sonucunda düzenlenen raporda; sanığın mahrem imam olarak belirtilmesi karşısında sanığın örgütteki konumu, faaliyetleri nazara alındığında, mahkumiyetine karar verilen terör örgütü üyeliği suçu nedeni ile temel ceza belirlenirken, Anayasanın 138/1. maddesi ile 5237 sayılı TCK'nın 61. maddesinde düzenlenen cezanın belirlenmesi ve bireyselleştirilmesine ilişkin ölçütlerle, aynı Kanunun 3/1. maddesinde düzenlenen orantılılık ilkesi çerçevesinde, sanık hakkında temel cezanın alt sınırdan makul bir oranda uzaklaşılmak suretiyle hukuka, vicdana, dosya kapsamına uygun olarak tayin edilmesi gerekirken, yazılı şekilde asgari hadden eksik cezaya hükmedilmesi,
+Kanuna aykırı, sanık müdafiinin ve Bölge Adliye Mahkemesi Cumhuriyet savcısının temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı BOZULMASINA, verilen ceza miktarı ve tutuklulukta geçirilen süre, mevcut delil durumu dikkate alındığında tahliye talebinin reddine, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Samsun 3. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Samsun Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 15.05.2019 tarihinde oybirliği ile karar verildi.
