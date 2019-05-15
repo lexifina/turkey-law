@@ -1,0 +1,5 @@
+15. Hukuk Dairesi 2018/4289 E. , 2019/2320 K.
+
+"İçtihat Metni"Davacı ... ile davalılar 1-... Yönetimi ve Danışmanlık Hiz. A.Ş. 2-... İnşaat Taahhüt Turizm İç ve Dış Tic. Ltd. Şti. arasındaki davadan dolayı ... 17. Asliye Hukuk Mahkemesince verilen 12.07.2016 gün ve 2016/73-2016/302 sayılı hükmü düzelterek onayan Dairemizin 29.05.2018 gün ve 2018/1107-2018/2207 sayılı ilamı aleyhinde taraf vekillerince karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçelerinin süresi içinde verildiği anlaşılmış olmakla dosyadaki kağıtlar okundu gereği konuşulup düşünüldü:
+- K A R A R -
+Yargıtay ilamında belirtilen gerektirici nedenler karşısında tarafların HUMK’nın 440. maddesinde sayılan nedenlerden hiç birisine uymayan karar düzeltme isteklerinin REDDİNE ve HUMK’nın 442. maddesi hükmünce 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davacıya, 315,00 TL para cezası ile bakiye 17,70 TL red harcının karar düzeltme isteyen davalılara yükletilmesine, 15.05.2019 gününde oybirliğiyle karar verildi.
