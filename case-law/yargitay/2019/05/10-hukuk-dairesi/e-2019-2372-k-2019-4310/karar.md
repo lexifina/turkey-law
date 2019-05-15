@@ -1,0 +1,3 @@
+10. Hukuk Dairesi 2019/2372 E. , 2019/4310 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile ... vekili Av. ... arasındaki dava hakkında ... 21. Mahkemesinden verilen 06.04.2017 günlü ve 2015/117 Esas 2017/94 Karar sayılı hükmün, Dairemizin 20.02.2018 tarih 2017/5488 E. 2018/1252 K. sayılı ilamı ile bozulmasına karar verildikten sonra, bozma kararında maddi hata olup olmadığı hususunun değerlendirilmesi yönünden inceleme yapılması için, dava dosyasının mahkemece, Dairemize gönderildiği anlaşılmış ise de, usulüne uygun bir temyiz dilekçesi dosya kapsamında bulunmadığından, dosyanın ilk derece mahkemesine İADESİNE, 15.05.2019 gününde oybirliğiyle karar verildi.
