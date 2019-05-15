@@ -1,0 +1,8 @@
+16. Hukuk Dairesi 2016/10045 E. , 2019/3749 K.
+
+"İçtihat Metni"MAHKEMESİ :ASLİYE HUKUK MAHKEMESİ
+DAVA TÜRÜ : TAPU İPTALİ VE TESCİL
+
+Taraflar arasında görülen dava sonucunda verilen hükmün Yargıtay'ca incelenmesi istenilmekle; temyiz isteğinin süresinde olduğu anlaşıldı, inceleme raporu ve dosyadaki belgeler okundu, GEREĞİ GÖRÜŞÜLDÜ:
+Kadastro sonucu Kozan İlçesi/... Köyü çalışma alanında bulunan 103 ada 1145 ve 1149 parsel sayılı sırasıyla 9.610,58 metrekare ve 11.602,50 metrekare yüzölçümündeki taşınmazlar kazandırıcı zamanaşımı zilyetliği nedeniyle ... adına tespit ve tescil edilmiştir. Davacı ..., miras yoluyla gelen hakka dayanarak tapu iptal ve tescil istemiyle dava açmıştır. Mahkemece yapılan yargılama sonunda davanın reddine karar verilmiş; hüküm, davacı ... vekili tarafından temyiz edilmiştir.
+6100 sayılı HMK’nın 297. maddesinde mahkeme kararının neleri ihtiva edeceği ayrıntılı olarak belirtilmiştir. Belirtilen yasa hükmüne göre tarafların ve davaya katılanların kimlikleri ile varsa kanuni temsilci ve vekillerinin ad ve soyadları ile adreslerinin karar başlığında gösterilmesi zorunludur. Somut olayda, davacı muris ... terekesi temsilcisi ...'ın gerekçeli karar başlığında gösterilmemesi ve taraf sıfatıyla davada yer almaması bir eksiklik olup bozma nedenidir. Temyiz itirazları bu nedenlerle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların bu aşamada incelenmesine yer olmadığına, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 15.05.2019 gününde oybirliğiyle karar verildi.
