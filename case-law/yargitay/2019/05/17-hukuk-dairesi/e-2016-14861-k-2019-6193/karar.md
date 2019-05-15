@@ -1,0 +1,13 @@
+17. Hukuk Dairesi 2016/14861 E. , 2019/6193 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki tazminat davası yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davacılar vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+-K A R A R-
+
+Davacılar vekili; davalı ...'in sevk ve idaresindeki maliki olduğu diğer davalı şirkete sigortalı olan ... plakalı araç ile davacı ... Çetinkaya nın sürücüsü olduğu motorsikletin çarpışması sonucunda meydana gelen çift taraflı kazada müvekkilinin yaralandığını, kazanın meydana gelmesinde davalının asli kusurlu olduğunu belirterek fazlaya ilişkin haklar saklı kalmak kaydı ile ... için 5.000,00 TL maddi tazminat, ... için 1.000,00 TL maddi tazminat davalılardan müştereken ve müteselsilen tahsilini, ... için 20.000,00 TL, ... için 5.000,00 TL, ... için 7.000,00 TL manevi tazminatın davalı ... den kaza tarihnden itibaren işleyecek yasal faizi ile tahsilini talep ve dava etmiştir.
+Davalılar vekili, davanın reddini savunmuştur.
+Mahkemece, toplanan deliller ve tüm dosya kapsamına göre, davanın kısmen kabulü ile ... yönünden 42,50 TL geçici iş göremezlik zararı ve 500,00 TL refakatçi gideri olmak üzere toplam 542,50 TL maddi tazminatın davalılardan ... yönünden kaza tarihi olan 03/10/2011 tarihinden, davalı ... yönünden ise dava tarihi olan 05/04/2013 tarihinden itibaren işleyecek
+yasal faiz oranları uygulanmak suretiyle davalılardan müştereken ve müteselsilen tahsiline, davacı ... yönünden 183,60 TL tedavi amaçlı yol giderine ilişkin maddi tazminat isteminin davalılardan ... yönünden kaza tarihi olan 03/10/2011 tarihinden, davalı ... yönünden ise dava tarihi olan 05/04/2013 tarihinden itibaren işleyecek yasal faiz oranları uygulanmak suretiyle davalılardan müştereken ve müteselsilen tahsiline, davacı ... yönünden taktiren 3.000,00 TL, davacılar anne ve baba ... ve ...yönünden her biri için taktiren 1.000,00 TL'şer olmak üzere toplam 5.000,00 TL manevi tazminatın kaza tarihi olan 03/10/2011 tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmiş; hüküm, davacılar vekili tarafından temyiz edilmiştir.
+Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde, dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına ve bedel farkı olmasına göre davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 15,20 TL kalan onama harcının temyiz eden davacılardan alınmasına 15/05/2019 gününde oybirliğiyle karar verildi.
