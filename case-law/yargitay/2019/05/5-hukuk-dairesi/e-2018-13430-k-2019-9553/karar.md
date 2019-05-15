@@ -1,0 +1,14 @@
+5. Hukuk Dairesi 2018/13430 E. , 2019/9553 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+Taraflar arasındaki 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili davasından dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, taraf vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü.
+
+- K A R A R -
+Dava, 4650 sayılı Kanunla değişik 2942 sayılı Kamulaştırma Kanununun 10. maddesine dayanan kamulaştırma konusu irtifak hakkı bedelinin tespiti ve bu hakkın davacı idare adına tescili istemine ilişkindir.
+Mahkemece, uyulan bozma kararı gereğince inceleme ve işlem yapılarak hüküm kurulmuş; karar, taraf vekillerince temyiz edilmiştir.
+HUMK'nun 432.maddesine göre verilecek nihai kararlara karşı tebliğden itibaren 15 gün içinde temyiz yoluna başvurulabilir. Yine HUMK'nun 433/2.maddesi uyarınca katılma yoluyla temyiz süresi 10 gün olup, yasal süreler geçtikten sonra verilen davacı idare vekilinin temyiz dilekçesinin reddine karar verildikten sonra, davalı vekilinin temyizi yönünden yapılan incelemede;
+Davalı vekilinin aşağıdaki bendin kapsamı dışında kalan sair temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan yerinde değildir. Şöyle ki;
+2942 sayılı Kamulaştırma Kanununun 10. maddesine 6459 sayılı Yasanın 6. maddesi ile eklenen hüküm uyarınca, dava dört ay içerisinde sonuçlandırılamadığından, kamulaştırma bedeline yasal faiz yürütülmesine karar verilmiş ise de; bozmadan önce tespit edilen kamulaştırma bedelinden acele el koyma bedelinin mahsubundan sonra kalan fark bedel olan 35.115,00 TL'lik kısma 16.10.2012 tarihinden ilk karar tarihi olan 18.06.2013 tarihine kadar, bozma sonrası artan 9.274,00 TL'lik kısma ise 16.10.2012 tarihinden ikinci karar tarihi olan 19.11.2014 tarihine kadar yasal faiz işletilmesi gerektiğinin düşünülmemesi,
+Doğru değil ise de; bu yanılgının giderilmesi yeniden yargılama yapılmasını gerektirmediğinden,
+Gerekçeli kararın hüküm fıkrasının (2) numaralı bendinde yer alan (tespitine) kelimesinden sonra gelen kısmın hükümden çıkartılmasına, yerine (dava konusu taşınmaz hakkında bozmadan önce tespit edilen kamulaştırma bedelinden acele el koyma bedelinin mahsubundan sonra kalan fark bedel olan 35.115,00 TL'lik kısma 16.10.2012 tarihinden ilk karar tarihi olan 18.06.2012 tarihine kadar, bozma sonrası artan 9.274,00 TL'lik kısma ise 16.10.2012 tarihinden ikinci karar tarihi olan 19.11.2014 tarihine kadar yasal faiz işletilmesine,) ibaresinin yazılmasına,
+Hükmün böylece DÜZELTİLEREK ONANMASINA, taraflardan peşin alınan temyiz harçlarının istenildiğinde iadesine ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, 15/05/2019 gününde oybirliğiyle karar verildi.
