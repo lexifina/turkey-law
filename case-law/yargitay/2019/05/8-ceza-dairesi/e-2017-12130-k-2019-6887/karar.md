@@ -1,0 +1,9 @@
+8. Ceza Dairesi 2017/12130 E. , 2019/6887 K.
+
+"İçtihat Metni" 6136 sayılı Yasaya aykırılık ve kasten yaralama suçlarından sanık ... hakkında 01.10.2013 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 6136 sayılı Yasanın 13/1, 5237 sayılı TCK.nın 86/2. maddeleri ve fıkraları uyarınca mahkumiyetine dair; İZMİR 21. Asliye Ceza Mahkemesinin 08.12.2014 gün ve 2014/774 esas, 2014/792 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+I- Sanık hakkında üç ayrı yaralama suçundan tayin olunan adli para cezalarının tutarına ve hüküm tarihine göre hükümler, 6217 sayılı Yasayla 5320 sayılı Yasaya eklenen geçici 2. madde maddesi uyarınca kesin nitelikte olup temyizleri olanaklı olmadığından, sanığın temyiz isteminin CMUK.nın 317. maddesi uyarınca REDDİNE,
+II- Sanık hakkında 6136 sayılı Yasaya muhalefet suçundan kurulan hükme yönelik yapılan temyiz incelemesinde;
+Yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+Hükmün açıklanmasının geri bırakılması kararının kesinleşmesinden sonra hükmün açıklanmasını gerektiren koşulların oluşup oluşmadığının değerlendirilmesi için duruşma açılıp sanığın da usulüne uygun şekilde duruşmadan haberdar edilmesinin gerekmesi karşısında, sanığa usulüne uygun tebligat yapılmadan yokluğunda yargılama yapılmak suretiyle savunma hakkının kısıtlanması,
+Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan sair yönleri incelenmeyen hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA, 15.05.2019 gününde oybirliğiyle karar verildi.
