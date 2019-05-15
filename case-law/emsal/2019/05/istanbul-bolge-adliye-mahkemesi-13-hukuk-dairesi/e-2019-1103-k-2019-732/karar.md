@@ -1,0 +1,17 @@
+T.C.
+İSTANBUL
+BÖLGE ADLİYE MAHKEMESİ
+13. HUKUK DAİRESİ
+DOSYA NO: 2019/1103
+KARAR NO : 2019/732
+T Ü R K M İ L L E T İ A D I N A
+İ S T İ N A F K A R A R I
+İNCELENEN KARARIN
+MAHKEMESİ : İSTANBUL ANADOLU 4. ASLİYE TİCARET MAHKEMESİ
+TARİH : 21/02/2019
+NUMARASI : 2017/203 Esas - 2019/193 Karar
+DAVA : Alacak
+KARAR TARİHİ 15/05/2019
+İstanbul Anadolu 4. Asliye Ticaret Mahkemesi tarafından verilen 21/02/2019 tarih ve 2017/203 Esas - 2019/193 Karar sayılı kararına karşı istinaf kanun yoluna başvurulmuş ve dosya dairemize gönderilmiş olmakla; HMK 352 maddesi uyarınca yapılan ön inceleme sonucunda;
+GEREĞİ DÜŞÜNÜLDÜ:Taraflar arasındaki uyuşmazlık, taraflar arasındaki bireysel tüketici sözleşmesi kapsamında davalı bankanın murislerinin ölümü nedeniyle bakiye kredi borcunun sigortacıdan tahsili yerine kendilerinden tahsil edilmesi nedeni ile tahsil edilen paranın istirdatı talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nin 25/10/2018 tarihli ve 1666 sayılı kararı ile düzenlenen iş bölümünün 18. ve 19. Hukuk Daireleri iş bölümü 3. bendine göre; 6502 sayılı Tüketicinin Korunması Hakkındaki Kanunda düzenlenen abonelik, eser, taşıma, sigorta, bankacılık sözleşmeleri dışındaki sözleşmelerden (devre mülk, devre tatil, paket tur, kapıdan satış gibi) kaynaklanan davalar sonucu verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 18. ve 19. Hukuk Daireleri' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 18. veya 19. Hukuk Dairesi' ne gönderilmesine karar verilmiştir.
+HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Dairemizin GÖREVSİZLİĞİNE, 2-Dosyanın istinaf incelemesi için görevli İSTANBUL BÖLGE ADLİYE MAHKEMESİ 18. HUKUK DAİRESİ' NE GÖNDERİLMESİNE, 6100 sayılı HMK.' nın 352/1 maddesi gereğince, dosya üzerinde yapılan ön inceleme sonucunda 15/05/2019 tarihinde oy birliği ile karar verildi.
