@@ -1,0 +1,9 @@
+15. Ceza Dairesi 2018/1823 E. , 2019/5690 K.
+
+"İçtihat Metni"MAHKEMESİ :Ağır Ceza Mahkemesi
+SUÇ : Özel belgede sahtecilik, kamu kurum ve kuruluşlarının zararına dolandırıcılık
+HÜKÜM : Beraat
+
+Özel belgede sahtecilik ve kamu kurum ve kuruluşlarının zararına dolandırıcılık suçlarından sanıkların beraatlerine ilişkin hükümler katılan vekili tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Sanıklar ... ve ...'in, sanık ...'nın, gayri resmi olarak ortak olduğu sanık ...'in iş yerinde sanık ...'nın eşi olan sanık ...'ü çalışmadığı halde çalışıyor gibi gösterdikleri ve gerçeğe aykırı olarak iş yeri bildirgesi tanzim edip katılan kuruma verdikleri ve sanık ...'ün bu dönemde 436,26 TL sağlık hizmetlerinden yararlandığı, bu suretle sanıkların üzerilerine atılı kamu kurum ve kuruluşlarının zararına dolandırıcılık ve özel belgede sahtecilik suçlarını işledikleri iddia edilen olayda; sanıklar savunması, tanık beyanı, denetim raporu, ... yazıları ile dosya kapsamından, katılan kurumun, sanıklar tarafından ibraz edilen belgenin gerçeği yansıtıp yansıtmadığı hususunu araştırmak, denetlemek ve yaptıkları denetim sonrası yapılan işlemleri iptal etme yetkisinin olduğu ve sanıkların denetleme olanağını ortadan kaldıracak davranışlarının olmadığı gerekçesiyle sanıkların üzerine atılı eylemlerin suç olarak tanımlanmadığına yönelik mahkemece verilen beraat hükümlerinde bir isabetsizlik görülmemiştir.
+Bozmaya uyularak yapılan yargılama sonunda, isnat edilen eylemlerin suç olarak tanımlanmamış olduğu gerekçe gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin beraat hükmünün kanuna aykırı olduğuna ve eylemlerin suç teşkil ettiğine, eksik incelemeye, delillerin takdirine ilişkin temyiz itirazlarının reddiyle hükümlerin ONANMASINA, 15/05/2019 gününde oybirliğiyle karar verildi.
