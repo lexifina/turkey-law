@@ -1,0 +1,10 @@
+3. Ceza Dairesi 2019/10409 E. , 2019/10487 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+HÜKÜMLER : Mahkumiyet
+
+Mahalli mahkemece verilen hükümler temyiz edilmekle evrak okunarak;
+Gereği görüşülüp düşünüldü:
+1) Müştekinin aşamalarda değişmeyen anlatımlarına göre, suç tarihinde arkadaşı ...'in doğum günü olduğu için ... ve ...ile yanlarında tanıklar ... ve ... olduğu halde işletmeciliğini sanık ...’ın yaptığı eğlence yerine gittikleri, bir süre sonra iş yeri çalışanları ile ... ve ...arasında tartışma çıktığı, kendisi olayı yatıştırmaya çalışırken ... ve ...’in suç yerinden ayrıldıkları ve sonrasında sanıklar tarafından başka bir cafeye götürülerek burada zorla tutulduğu ve sanıklar tarafından hep birlikte darp edildiğini beyan ettiği, anlatımlarının dosyasındaki yüzleştirme ve teşhis tutanağı, tanık anlatımları ve... Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen 23.09.2013 tarihli rapor ile doğrulandığı ve buna göre müştekinin iştirak iradesiyle birlikte hareket eden sanıklarca ... ve ...ile yaşanan tartışma esnasında iş yerinde meydana gelen zarardan sorumlu addedilerek iş yerinin yanında bulunan ve yine aynı kişilerce işletildiği iddia olunan... isimli iş yerinde tutulmak suretiyle hürriyetinden yoksun kılındığı anlaşılmakla, sanıklar hakkında yanılgılı değerlendirme ile kasten basit yaralama suçundan hükümler kurularak eksik ceza tayini,
+2) Anayasa Mahkemesinin 24.11.2015 tarih ve 29542 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 08.10.2015 tarih ve 2014/140 Esas - 2015/85 Karar sayılı kararı ile 5237 sayılı TCK'nin 53. maddesindeki bazı hükümlerin iptal edilmesi nedeniyle hak yoksunlukları yönünden sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükümlerin bu sebeplerle 6723 sayılı Kanun'un 33. maddesiyle değişik 5320 sayılı Kanun'un 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, CMUK’un 326/son maddesi uyarınca sanıkların kazanılmış haklarının saklı tutulmasına, 15.05.2019 tarihinde oy birliğiyle karar verildi.
