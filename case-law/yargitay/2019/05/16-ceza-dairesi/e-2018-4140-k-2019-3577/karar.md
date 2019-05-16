@@ -1,0 +1,14 @@
+16. Ceza Dairesi 2018/4140 E. , 2019/3577 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK’nın 314/2, 53/1, 58/9, 63 ve 3713 sayılı Kanunun 5/1 maddeleri gereğince verilen mahkumiyet kararına yapılan istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Yerinde görülmeyen diğer temyiz itirazlarının reddine, ancak;
+1-Başka dosya sanığı olduğu anlaşılan ...'nün 06.09.2016, ..., ..., ... ile ...'in 07.09.2016, ... ve ...’ın 08.09.2016, ... ve ...’ın 09.09.2016, ...’un ise 21.09.2016 tarihinde kolluk tarafından ifade alma tutanağı başlığı altında ve ifadesi alınan olarak alınan beyanlarını, kovuşturma aşamasında tanık sıfatıyla dinlendikleri oturumda kabul etmemeleri karşısında beyanlarının delil olarak değerlendirilmeyeceği ve hükme esas alınamayacağı cihetle, dosyada mevcut Emniyet Genel Müdürlüğü veri inceleme raporunda SAYA kodu ile isminin yer aldığı belirtilen sanık ile ilgili olarak; yukarıda ismi belirtilen şahısların sanık sıfatıyla yargılandıkları dosyalardaki aşama ifadeleri ile sanık hakkında Emniyet Genel Müdürlüğü KOM Daire Başkanlığınca dosyaya gönderilen 27.07.2017 tarihli veri inceleme raporuna dayanak delilin elde edilişi ve CMK’nın 134. maddesine göre alınan mahkeme kararı emniyet mahrem yapılanması soruşturmasını yürüten Ankara Cumhuriyet Başsavcılığı'ndan araştırılıp Yargıtay denetimine olanak verecek şekilde dosyaya getirtilmesi ve yine sanıktan ele geçirilen dijital materyallere ilişkin inceleme sonuçları da getirtilerek duruşmada sanık ve müdafiine okunduktan sonra tüm deliller birlikte değerlendirilmek suretiyle bir karar verilmesi gerektiği gözetilmeden eksik araştırma ile yazılı şekilde hüküm kurulması,
+2-Şüpheli sıfatıyla müdafii huzurunda alınan beyanların hükme esas alınması yasaya uygun olmakla birlikte, şüpheli ...’ın 19.09.2016 tarihli ifadesinin dosya içinde bulunmamasına rağmen gerekçede yer verilmesi,
+Kanuna aykırı, sanık ve müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, bu sebeplerden dolayı hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA, sanığın tutuklulukta geçirdiği süre, mevcut delil durumu, bozma nedeni ve öngörülen ceza miktarı nazara alınarak tahliye talebinin reddi ile tutukluluk halinin devamına, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın İzmir 13. Ağır Ceza Mahkemesine, kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 16.05.2019 tarihinde oybirliğiyle karar verildi.
