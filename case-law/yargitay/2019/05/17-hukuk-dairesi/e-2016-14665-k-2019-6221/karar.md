@@ -1,0 +1,15 @@
+17. Hukuk Dairesi 2016/14665 E. , 2019/6221 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki tazminat davasının yapılan yargılaması sonunda; kararda yazılı nedenlerden dolayı davanın kısmen kabulüne dair verilen hükmün süresi içinde davalı ...vekili ile davalı ... ile ... vekili tarafından temyiz edilmesi üzerine dosya incelendi, gereği düşünüldü:
+
+K A R A R
+
+Davacı vekili, davalıların sürücüsü, trafik sigortacısı olduğu araç ile davacı yayaya çarpması sonucunda yaralandığını belirterek, HMK 107.maddesine göre 500,00 TL maddi tazminatın tüm davalılardan, 20.000,00 TL manevi tazminatın ise davalı ... dışında davalılardan talep etmiş, davacı maddi tazminat talebini 875,00 TL’ye yükseltmiştir.
+Davalılar, davanın reddine karar verilmesini savunmuştur.
+Mahkemece, iddia, savunma, toplanan delillere ve benimsenen bilirkişi raporuna göre; maddi tazminata ilişkin davanın kısmen kabulü ile davalı ... Şirketi dava tarihinden, diğer davalılar 08.10.2010 tarihinden itibaren yasal faizle sorumlu olmak üzere 875,00 TL'nın davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine, manevi tazminata ilişkin davanın kısmen kabulü ile 3.000,00 TL'nın 08.10.2010 tarihinden başlayacak yasal faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine karar verilmiş; hüküm, davalı ...vekili ile davalı ... ile ... vekili tarafından temyiz edilmiştir.
+1-Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre davalı ... ile ... vekilinin tüm temyiz itirazları ile davalı ...vekilinin sair temyiz itirazlarının reddine karar vermek gerekmiştir.
+2-Dava, trafik kazasından kaynaklanan cismani zarara dayalı tazminat ile manevi tazminat istemine ilişkindir.
+Karayolları Trafik Kanunu’nun 92. maddesinin (f) bendi ile Zorunlu Trafik Genel Şartları’nın 3. maddesinin (e) bendi uyarınca manevi zararlar trafik sigortası teminatının dışındadır. Bununla birlikte somut olayda davacı taraf, dava konusu kaza nedeniyle 20.000,00 TL manevi tazminatın davalı ... şirketi dışındaki davalılardan tahsilini talep etmiş; mahkeme tarafından da davacıların talebi kısmen kabul edilerek hükümde belirtilen miktarlarda manevi tazminatın davalılardan tahsiline karar verilmiştir. Davacı vekilince dava dilekçesi içeriğinden de anlaşıldığı üzere davalı zorunlu trafik sigortacısından manevi tazminat isteminde bulunulmadığı halde, mahkemece manevi tazminattan davalı zorunlu trafik sigortacısının da sorumlu tutulması doğru olmamıştır.
+SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı ... ile ... vekilinin tüm temyiz itirazları ile davalı ...vekilinin sair temyiz itirazlarının REDDİNE; (2) nolu bentte açıklanan nedenlerle, davalı ...vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA; aşağıda dökümü yazılı 197,93 TL kalan onama harcının temyiz eden davalılar ... ile ...'den alınmasına, peşin alınan harcın istek halinde temyiz eden davalı ...Ş.'ye geri verilmesine 16/05/2019 gününde oybirliğiyle karar verildi.
