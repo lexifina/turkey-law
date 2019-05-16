@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2016/18390 E. , 2019/4421 K.
+
+"İçtihat Metni"... Başkanlığı adına Av. ... ile 1-Tasfiye Halinde ... Petrol Ür.Ltd.Şti. adına Av. ... 2-... İnş. ve Tic.A.Ş. aralarındaki dava hakkında ... 4. İş Mahkemesinden verilen 22.05.2014 günlü ve 2013/400-2014/128 sayılı hükmün, davalı Tasfiye Halinde ... Petrol Ür.Ltd.Şti. avukatı tarafından temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Hükmü, davalılardan ... adına temyiz ettiği görülen vekilin, adı geçen şirketin Ticaret Sicilinden terkinine müteakip yapılan ihya sonrası şirket adına verilen herhangi bir vekaletnamesinin bulunmadığı görülmekle, ilgili vekilin davalı şirket adına varsa usulüne uygun olarak düzenlenmiş vekaletnamesinin iş bu dosyaya eklendikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, temyiz itirazlarının bu noksanlık giderilip dosya geldikten sonra incelenmesine, 16.05.2019 gününde oybirliğiyle karar verildi.
