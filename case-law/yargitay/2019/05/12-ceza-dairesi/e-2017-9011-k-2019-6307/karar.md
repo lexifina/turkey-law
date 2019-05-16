@@ -1,0 +1,15 @@
+12. Ceza Dairesi 2017/9011 E. , 2019/6307 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : Taksirle Yaralama
+Hüküm : TCK'nın 89/4, 62/1, 50/4-1.a, 52/2-4, 53/6. maddeleri
+uyarınca mahkumiyet
+
+Taksirle yaralama suçundan sanığın mahkumiyetine ilişkin hüküm, sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın gözaltında geçirdiği bir günlük sürenin TCK'nın 63. maddesi uyarınca mahsubuna karar verilmemiş ise de, bu husus infaz aşamasında değerlendirilebileceğinden bozma nedeni yapılmamıştır.
+Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanığın yerinde görülmeyen sair temyiz itirazlarının reddine, ancak;
+1-Dosya içeriğine göre, olay günü saat 23.30 sıralarında sanık sürücü ... sevk ve idaresindeki minibüsle, meskun mahal dışında, orta refüjle bölünmüş, tek yönlü yolda gece vakti seyir halindeyken, karşı yönden gelen trafiğin şeridine girerek, bu yönden gelmekte olan katılan sürücü ... sevk ve idaresindeki otomobille çarpışması sonucu biri nitelikli olmak üzere iki kişinin yaralanması ile sonuçlanan olayda; taksirli suçlar açısından temel cezanın belirlenmesinde TCK'nın 61/1. ve 22/4. madde ve fıkralarında yer alan ölçütlerden olan failin kusuru, meydana gelen zararın ağırlığı, suçun işleniş biçimi ile suçun işlendiği yer ve zaman nazara alınmak suretiyle aynı Kanun'un 3/1. maddesi uyarınca işlenen fiilin ağırlığıyla orantılı olacak şekilde maddede öngörülen alt ve üst sınırlar arasında hakkaniyete uygun bir cezaya hükmolunması gerekmekte olup, dava konusu olayda sanık tam kusurlu olmakla birlikte yaralanan kişi sayısı, yaralanmaların niteliği, maddede öngörülen cezanın alt sınırı nazara alınmak suretiyle, cezada orantılılık ilkesi ile adalet ve hakkaniyet kurallarına uygun bir cezaya hükmedilmesi gerektiği gözetilmeden, alt sınırdan çok fazla uzaklaşılarak teşdidin derecesinde yanılgıya düşülmek suretiyle sanık hakkında fazla ceza tayini,
+Kabul ve uygulamaya göre de;
+2-Sanığın ters şeritte seyir halinde iken, her an karşı yönden ve kendi şeridinden seyir halinde olan bir araca çarpabileceğini öngörmesine rağmen seyrine devam ederek kazaya neden olduğunun ve bu nedenle eylemini bilinçli taksirle işlediğinin kabulü ile hakkında TCK'nın 22/3. maddesi uygulanarak hüküm kurulması gerektiği gözetilmeden, yazılı şekilde eksik ceza tayini,
+3-Sanık hakkında tayin edilen uzun süreli hapis cezasının gün para cezasına çevrilmesi sırasında, adli para cezasının tespitine esas tam gün sayısının gösterilmemesi suretiyle TCK'nın 52/3. maddesine aykırı hareket edilmesi,
+Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenlerle 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince isteme aykırı olarak BOZULMASINA, aynı kanunun 326/son maddesi uyarınca ceza miktarı yönünden sanığın kazanılmış hakkının saklı tutulmasına, 16.05.2019 tarihinde oybirliğiyle karar verildi.
