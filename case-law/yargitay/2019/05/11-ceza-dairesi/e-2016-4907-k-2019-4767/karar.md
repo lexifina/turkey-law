@@ -1,0 +1,6 @@
+11. Ceza Dairesi 2016/4907 E. , 2019/4767 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+... sayılı VUK’nin ‘Muhafaza ve İbraz Ödevleri, Defter ve Vesikaları Muhafaza’ başlıklı 253. maddesi “Bu Kanuna göre defter tutmak mecburiyetinde olanlar, tuttukları defterlerle üçüncü kısımda yazılı vesikaları, ilgili bulundukları yılı takip eden takvim yılından başlayarak beş yıl süre ile muhafaza etmeye mecburdurlar.” hükmü ile kanun koyucu vergi mükelleflerine tutmak zorunda oldukları defter ve belgeleri, yapılması muhtemel vergi incelemeleri için, 5 yıl boyunca saklama ve istendiğinde ibraz yükümlülüğü getirmiş olup, bu yükümlülüğün vergi mükellefine ait olması karşısında; sanığın mükellef şirketin ortağı ve yetkilisi olup, suça konu defter ve belgeleri ibraz mecburiyetinin kendisinde olduğu anlaşılmakla, defter ve belge gizleme suçunun yasal unsurlarının oluştuğu gözetilmeden sanık hakkında yasal olmayan gerekçeyle beraat hükmü kurulması,
+Yasaya aykırı, katılan vekilinin temyiz nedenleri yerinde görülmüş olduğundan hükmün bu sebepten dolayı ... sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken ... sayılı CMUK’nin 321. maddesi uyarınca BOZULMASINA, 16.05.2019 tarihinde oy birliğiyle karar verildi.
