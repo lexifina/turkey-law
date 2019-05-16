@@ -1,0 +1,14 @@
+11. Hukuk Dairesi 2017/4289 E. , 2019/3834 K.
+
+"İçtihat Metni"
+MAHKEMESİ :TİCARET MAHKEMESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 6. Asliye Ticaret Mahkemesince verilen 19/10/2015 gün ve 2014/802 - 2015/616 sayılı kararı bozan Daire'nin 13/04/2017 gün ve 2016/7386 - 2017/2141 sayılı kararı aleyhinde davacılar vekili tarafından karar düzeltilmesi isteğinde bulunulmuş ve karar düzeltme dilekçesinin süresi içinde verildiği de anlaşılmış olmakla, dosya için düzenlenen rapor dinlenildikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra gereği konuşulup düşünüldü:
+Davacılar vekili, davacılar adına Dışbank... Şubesi'nde açılan ortak hesabın 2001 yılında Siteler Şubesi'ne geçildiğini, ana hesap sahibinin Özlem Kaygısız olarak değiştirildiğini, 2003 yılında paralarının yaklaşık 38.000.000.000 TL (eski) kadarının... Şubesi'ndeki bir hesaba aktarıldığını, davacı Zöhre Kaygısız'ın 2005 tarihinden ev almak için bankadaki paranın tahsili için gittiğinde bankada paraların olmadığını ve hesabın 2002 yılında kapatıldığını, bir kısmının nakit çekildiğini, bir kısmının ise Tayser adlı şirket hesabına nakledildiğini, işlemlerin Bülent Kaygısız tarafından internet şubesi aracılığıyla gerçekleştirildiğini öğrendiğini, yapılan işlemlerin davacıların bilgisi ve talimatı olmadan gerçekleşmesi nedeniyle davacıların mağdur olduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 50.000,00 TL ve 10.000,00 Euro ile 30.000,00 USD'nin ödeme tarihindeki TL karşılığının davalı bankaca alınan para cinslerine tatbik edilen 1 yıl vadeli mevduata verilecek Merkez Bankası'na bildirilen oranlardaki faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
+Davalı vekili, davanın reddini istemiştir.
+Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre; davanın kısmen kabulüne, 7.081,98 Euro ve 600,00 USD'nin dava tarihinden itibaren işleyecek 3095 sayılı Kanun'un 4/a maddesi kapsamında Devlet bankalarının yabancı parayla açılmış 1 yıllık mevduat hesabına yönelik vereceği en yüksek faizi ile birlikte davalıdan tahsiline, 9.492,30 TL'nin davalıdan tahsiline dair verilen kararın taraf vekillerince temyizi üzerine karar Dairemizce davalı yararına bozulmuştur.
+Davacılar vekili, bu kez karar düzeltme isteminde bulunmuştur.
+Yargıtay ilamında benimsenen gerektirici sebeplere göre, davacılar vekilinin HUMK 440. maddesinde sayılan hallerden hiçbirini ihtiva etmeyen karar düzeltme isteğinin reddi gerekir.
+SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin karar düzeltme isteğinin HUMK 442. maddesi gereğince REDDİNE, alınmadığı anlaşılan 92,50 TL karar düzeltme harcının ve 3506 sayılı Yasa ile değiştirilen HUMK 442/3. maddesi hükmü uyarınca takdiren 389,49 TL para cezasının karar düzeltilmesini isteyen davacılardan alınarak Hazine'ye gelir kaydedilmesine, 16/05/2019 tarihinde oybirliğiyle karar verildi.
