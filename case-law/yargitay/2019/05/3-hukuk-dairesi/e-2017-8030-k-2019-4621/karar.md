@@ -1,0 +1,15 @@
+3. Hukuk Dairesi 2017/8030 E. , 2019/4621 K.
+
+"İçtihat Metni"MAHKEMESİ :SULH HUKUK MAHKEMESİ
+
+Taraflar arasındaki alacak davasının mahkemece yapılan yargılaması sonucunda, davanın kısmen kabulüne yönelik olarak verilen hükmün, süresi içinde taraflarca temyiz edilmesi üzerine; temyiz dilekçesinin kabulüne karar verildikten sonra, dosya içerisindeki kağıtlar okunup gereği düşünüldü:
+
+Y A R G I T A Y K A R A R I
+
+Davacı vekili; davalı ile dere yatağından 25.000,00 m3 kum malzemesi alınmak üzere 25.550,00 TL bedelle 23/10/2002 tarihli kira sözleşmesi imzalandığını; davalının kira borcunun ödememesi sonucunda tek taraflı olarak sözleşmenin feshedildiğini belirterek; 25.550,00 TL alacağın kısmi ödemeler düşülerek 6183 sayılı yasanın 51. Maddesi uyarınca gecikme zammı ile birlikte tahsiline, fazlaya ilişkin haklarının saklı tutulmasına karar verilmesini talep ve dava etmiştir.
+Davalı; davaya konu 25.550,00 TL olan asıl alacağa yönelik borcu kabul ettiğini, 25.550,00 TL asıl alacaktan kısmi yaptığı 11.702,00 TL düşüldükten sonra geriye kalan 13.848,00 borcu ödemediğini ve bu ana borçtan sorumlu olduğunu, ancak gecikme zammı ödeyemeyeceğini savunmuştur.
+Mahkemece; bilirkişi raporu doğrultusunda kısmi ödemeler düşüldükten sonra davanın kısmen kabulü ile 15.341,93 TL kira alacağın davalının temerrüde düştüğü tarih olan dava tarihinden itibaren 6183 Sayılı yasanın 51. Maddesi uyarınca işleyecek gecikme tazminatı ile birlikte davalıdan tahsili ile davacıya ödenmesine, davacının fazlaya ilişkin taleplerinin reddine karar verilmiş, hüküm süresi içerisinde taraflarca temyiz edilmiştir.
+1- Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere ve özellikle delillerin takdirinde bir isabetsizlik görülmemesine göre, davalı vekilinin tüm, davacı vekilinin aşağıdaki bent dışında kalan sair temyiz itirazlarının reddi gerekir.
+2- 6098 sayılı TBK'nun 117.maddesinde "borcun ifa olunacağı gün sözleşme ile belli edilmiş ise ihtar şartı aranmadan bu günün bitmesi ile borçlu mütemerrit olur." hükmü mevcuttur.
+Taraflar arasında düzenlenen 23/10/2002 başlangıç tarihli kira sözleşmesinin 6. maddesinde “ kira bedeli üçer aylık dönemler halinde peşin olarak tahsil edilecektir. Vadesinde ödenmeyen kira bedelleri 6183 sayılı yasanın 51. maddesinde belirtilen oranda gecikme zammı uygulanmak suretiyle tahsil edilir” hükmüne yer verilmiştir. Sözleşmenin ilgili maddesinde kira bedelinin üçer aylık dönemlerde peşin olarak ödeneceği belirlendiğinden uygulanacak gecikme zammının kademeli olarak belirlenmesi gerekirken, yazılı şekilde dava tarihinden itibaren karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir.
+SONUÇ; Yukarıda birinci bentte açıklanan nedenlerle davalı vekilinin tüm, davacı vekilinin sair temyiz itirazlarının reddine,ikinci bentte açıklanan nedenlerle hükmün davacı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 6100 sayılı HMK'nun geçici madde 3 atfıyla 1086 sayılı HUMK.nun 440.maddesi gereğince karar düzeltme yolu kapalı olmak üzere, 16/05/2019 tarihinde oy birliğiyle karar verildi.
