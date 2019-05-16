@@ -1,0 +1,19 @@
+12. Ceza Dairesi 2017/2086 E. , 2019/6313 K.
+
+"İçtihat Metni"Mahkemesi :Asliye Ceza Mahkemesi
+Suç : 2863 sayılı Kanuna aykırılık
+Hüküm : Sanık ... hakkında; Beraat
+Sanık ... hakkında; 2863 sayılı Kanunun 65/b,
+TCK'nın 62, 52/2, 51/1-3, 53. maddeleri gereğince mahkumiyet
+
+2863 sayılı Kanuna aykırılık suçundan sanık ...’in beraatine, sanık ...’ın mahkumiyetine ilişkin hükümler, katılan vekili ve sanıklar müdafii tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+1) Katılan vekilinin ve sanıklar müdafinin, sanık ...’in beraatine ilişkin temyiz itirazlarının incelenmesinde:
+Sanıklar müdafinin temyiz isteminin vekalet ücretine hasren olduğu anlaşılarak yapılan değerlendirmede;
+Bozma ilamına uyularak yapılan yargılama sonunda, sanığın atılı suçu işlediğine dair mahkumiyetine yeter nitelikte, her türlü şüpheden uzak, kesin ve inandırıcı delil elde edilemediği gerekçeleri gösterilerek, mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin, kararın usul ve yasaya aykırı olduğuna ilişkin temyiz itirazlarının reddine, ancak;
+Kendisini vekil ile temsil ettiren ve beraat eden sanık lehine, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13/5. maddesi uyarınca maktu vekalet ücreti tayin edilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, sanıklar müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hükme yargılama giderlerinden sonra gelmek üzere, “Kendisini vekil ile temsil ettiren ve beraat eden sanık lehine karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi uyarınca maktu 1.980 TL vekalet ücretinin Hazineden alınarak sanığa verilmesine” cümlesinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA;
+2) Katılan vekilinin ve sanıklar müdafinin, sanık ...’ın mahkumiyetine ilişkin temyiz itirazlarının incelenmesine gelince;
+Anayasa Mahkemesinin, TCK'nın 53. maddesindeki hak yoksunluklarına ilişkin 24/11/2015 günlü Resmi Gazete'de yayımlanan 08/10/2015 tarihli, 2014/140 esas, 2015/85 karar sayılı iptal kararının infaz aşamasında gözetilebileceği değerlendirilerek yapılan incelemede:
+Bozma ilamına uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, katılan vekilinin ertelemenin şartlarının oluşmadığına, sanıklar müdafinin, sanığın mahkumiyetine yeterli delil bulunmadığına ilişkin temyiz itirazlarının reddine, ancak;
+Sanık hakkında tesis edilen mahkumiyet hükmünde, 2863 sayılı Kanunun 5728 sayılı Kanun ile değişik ve Anayasa Mahkemesince iptal edilen 65/b. maddesi yerine, suç tarihinden sonra yürürlüğe giren 6498 sayılı Kanun ile değişik 65/1. maddesinin dayanak gösterilmesi gerektiğinin gözetilmemesi,
+Kanuna aykırı olup, katılan vekilinin ve sanıklar müdafinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu nedenle 5320 sayılı Kanunun 8. maddesi gereğince halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA, ancak yeniden yargılamayı gerektirmeyen bu konuda, aynı Kanunun 322. maddesi gereğince karar verilmesi mümkün bulunduğundan, aynı maddenin verdiği yetkiye istinaden hüküm fıkrasının (3). paragrafında yer alan “2863 sayılı Yasanın 65/b” ibaresinin hükümden çıkarılarak yerine, “2863 sayılı Kanunun 6498 sayılı Kanun ile değişik 65/1” ibaresinin eklenmesi ve hükümdeki diğer hususların aynen bırakılması suretiyle, sair yönleri usul ve kanuna uygun bulunan hükmün DÜZELTİLEREK ONANMASINA, 16/05/2019 tarihinde oybirliğiyle karar verildi.
