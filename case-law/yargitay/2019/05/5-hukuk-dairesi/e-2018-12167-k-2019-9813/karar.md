@@ -1,0 +1,11 @@
+5. Hukuk Dairesi 2018/12167 E. , 2019/9813 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemli asıl dava ile 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın idare adına tescili istemli birleştirilen davadan dolayı yapılan yargılama sonunda: Davanın kısmen kabulüne, birleştirilen davanın kabulüne dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca incelenmesi, davacı (davalı) ile davalı ... ... vekillerince verilen dilekçeler ile istenilmiş olmakla, dosyadaki belgeler okunup uyuşmazlık anlaşıldıktan sonra gereği görüşülüp düşünüldü:
+
+- K A R A R -
+Dava, kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil, birleştirilen dava ise 2942 sayılı Kamulaştırma Kanununun .... maddesine dayanan kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın idare adına tescili istemine ilişkindir.
+Mahkemece uyulan bozma kararı gereğince inceleme ve işlem yapılarak asıl davada kamulaştırmasız el atma nedeniyle tazminat talebi yönünden konusuz kaldığından karar verilmesine yer olmadığına, ecrimisil talebinin davalı ... yönünden kabulüne, birleştirilen davanın ise kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
+Birleştirilen davada, arazi niteliğindeki ... İli, ... İlçesi, ... Köyü, ... ve ... parsel sayılı taşınmazlara gelir metodu esas alınarak değer biçilmesinde ve 7139 sayılı Kanunla değişik Kamulaştırma Kanununun .../... fıkrası gereğince, bozma sonrası artan fark bedelin kararın kesinleşmesine kadar üçer aylık vadeli hesapta nemalandırılarak karar kesinleştiğinde davalı tarafa ödenmesine karar verilmesinde, asıl davada ise kamulaştırmasız el atma nedeniyle tazminat talebi yönünden konusuz kaldığından karar verilmesine yer olmadığına, ecrimisil isteminin ise davalı ... yönünden kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.
+Taraf vekillerinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun olan hükmün ONANMASINA, davalı ... harçtan muaf olduğundan harç alınmamasına, davacıdan peşin alınan temyiz ve temyize başvurma harçlarının Hazineye irad kaydedilmesine, .../05/2019 gününde oybirliğiyle karar verildi.
