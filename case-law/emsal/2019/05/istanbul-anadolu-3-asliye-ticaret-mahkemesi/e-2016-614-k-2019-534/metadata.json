@@ -1,0 +1,14 @@
+{
+  "court": "İstanbul Anadolu 3. Asliye Ticaret Mahkemesi",
+  "chamber_as_listed": "İstanbul Anadolu 3. Asliye Ticaret Mahkemesi",
+  "esas_no": "2016/614",
+  "karar_no": "2019/534",
+  "decision_date": "2019-05-16",
+  "source_system": "UYAP Emsal Karar Arama",
+  "source_url": "https://emsal.uyap.gov.tr/getDokuman?id=504560500",
+  "source_id": "504560500",
+  "source_sha256": "5982cc2eaee0038c4059dc955d041d4ca7fdf353136011843101a90f8df806ce",
+  "text_copy": "https://huggingface.co/datasets/mrfg/turkish-court-decisions (CC0-1.0, Türk İçtihat Korpusu; row emsal:504560500)",
+  "text_status": "as-published text, as extracted from the official page by the dataset compiler",
+  "anonymisation": "as published in UYAP Emsal (names replaced by \"...\")"
+}
