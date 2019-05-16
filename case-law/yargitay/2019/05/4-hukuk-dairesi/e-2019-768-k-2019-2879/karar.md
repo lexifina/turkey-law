@@ -1,0 +1,11 @@
+4. Hukuk Dairesi 2019/768 E. , 2019/2879 K.
+
+"İçtihat Metni"MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı ... vekili Avukat ... tarafından, davalı ... aleyhine 19/08/2011 gününde verilen dilekçe ile basın yoluyla kişilik haklarına saldırıya dayalı manevi tazminat isteminde bulunulmuş, mahkemece yapılan yargılama sonunda; davanın kısmen kabulüne dair verilen 19/07/2012 günlü kararın taraflarca temyizi üzerine Dairemizin 03/04/2014 tarihli ilamıyla hükmün onanmasına karar verilmiştir.
+Hükmün kesinleşmesine müteakip davalı ... tarafından Anayasa Mahkemesine yapılan bireysel başvuru neticesinde, Anayasa Mahkemesi Başkanlığı'nın 07/06/2018 gün, 2014/8875 başvuru numaralı ilamıyla kararın bir örneğinin ifade ve basın özgürlüklerinin ihlalinin sonuçlarının ortadan kaldırılması için yeniden yargılama yapılmak üzere mahkemesine gönderilmesine karar verilmiştir.
+Mahkemece yapılan yargılama sonucunda; davanın reddine dair verilen 18/12/2018 günlü kararın Yargıtayca incelenmesi davacı tarafından süresi içinde istenilmekle tetkik hakimi tarafından hazırlanan rapor ile dosya içerisindeki kağıtlar incelenerek gereği görüşüldü.
+Bölge Adliye Mahkemeleri, 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 25 ve geçici 2. maddeleri uyarınca kurulmuş ve Adalet Bakanlığının 07/11/2015 tarihli 29525 sayılı Resmi Gazete'de yayınlanan kararı uyarınca tüm yurtta 20/07/2016 tarihinde göreve başlamışlardır. 6100 sayılı Hukuk Muhakemeleri Kanununun 341. maddesi uyarınca ilk derece mahkemelerinden verilen nihai kararlar istinaf yoluna tabidir.
+Görülmekte olan dava basın yoluyla kişilik haklarının ihlaline dayalı yeniden yargılama yapılması talepli bağımsız yeni bir dava niteliğindedir ve karar 20/07/2016 tarihinden sonra verilmiştir.
+Yukarıda açıklanan sebeple kanun yolu inceleme görevi Bölge Adliye Mahkemesine ait olduğundan, ilgili Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmek üzere dosyanın mahalli mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda gösterilen sebeple dosyanın ilgili Bölge Adliye Mahkemesi Hukuk Dairesine gönderilmesi için mahalli mahkemesine İADESİNE 16/05/2019 gününde oybirliğiyle karar verildi.
