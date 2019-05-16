@@ -1,0 +1,12 @@
+8. Hukuk Dairesi 2017/14842 E. , 2019/5130 K.
+
+"İçtihat Metni"MAHKEMESİ : Ankara Bölge Adliye Mahkemesi 12. Hukuk Dairesi
+DAVA TÜRÜ : Katkı Payı Alacağı
+İLK DERECE
+MAHKEMESİ : Karabük Aile Mahkemesi
+
+Taraflar arasında görülen ve yukarıda açıklanan davada yapılan yargılama sonunda Karabük Aile Mahkemesi hükmüne karşı, davalı vekili tarafından istinaf yoluna başvurulması sonunda Ankara Bölge Adliye Mahkemesi 12. Hukuk Dairesince istinaf başvurusunun esastan reddine karar verilmiş, bu kez davalı vekilinin Bölge Adliye Mahkemesi kararını temyizi üzerine Dairece dosya incelendi, gereği düşünüldü.
+
+KARAR
+
+Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına göre yerinde olmayan temyiz itirazlarının reddiyle Usul ve Kanuna uygun bulunan hükmün 6100 sayılı HMK'nin 370. maddesi uyarınca ONANMASINA, 1.068,00 TL peşin harcın onama harcına mahsubu ile kalan 3.206,84 TL'nin temyiz edenden alınmasına 16.05.2019 tarihinde oy birliğiyle karar verildi.
