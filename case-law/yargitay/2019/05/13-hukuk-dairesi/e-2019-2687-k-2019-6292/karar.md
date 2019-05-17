@@ -1,0 +1,15 @@
+13. Hukuk Dairesi 2019/2687 E. , 2019/6292 K.
+
+"İçtihat Metni" aralarındaki dava hakkında ... 5. Asliye Hukuk Mahkemesinden verilen 30/09/2016 tarih ve 2015/179-2016/399 sayılı hükmün davalı avukatı tarafından temyiz edilmesi üzerine dosya incelendi gereği konuşuldu.
+
+KARAR
+
+Dava, taraflar arasında imzalanan ilaç teminine ilişkin protokol kapsamında davalı kurum tarafından yapılan kesintinin iadesi istemine ilişkin olup, ... 1. Asliye Hukuk Mahkemisi'nin 25.02.2014 tarih, 2013/613 esas, 2014/365 karar sayılı ilamı ile ... Asliye Hukuk Mahkemeleri’ne verilen yetkisizlik kararı, taraflarca temyiz edilmeksizin kesinleşmiş, dosya kendisine gönderilen ... 5. Asliye Hukuk Mahkemesince, 30.09.2016 tarih, 2015/179 esas, 2016/399 karar sayılı ilamı ile davanın kabulüne karar verilmiş; hüküm, davalı vekili tarafından temyiz edilmiştir.
+6100 sayılı HMK'nun 373/4 maddesi; "Yargıtayın bozma kararı üzerine ilk derece mahkemesince bozmaya uygun olarak karar verildiği takdirde, bu karara karşı temyiz yoluna başvurulabilir." hükmünü,
+Geçici 3/2 maddesi ise; "Bölge adliye mahkemelerinin göreve başlama tarihinden önce verilen kararlar hakkında, kesinleşinceye kadar 1086 sayılı Kanunun 26.09.2004 tarihli ve 5236 sayılı Kanunla yapılan değişiklikten önceki 427 ilâ 454 üncü madde hükümlerinin uygulanmasına devam olunur. Bu kararlara ilişkin dosyalar bölge adliye mahkemelerine gönderilemez." hükmünü içermektedir.
+Yukarıda açıklanan yasa maddelerinin düzenleniş amacı, Bölge Adliye Mahkemelerinin göreve başlama tarihinden önce verilen kararlara karşı Yargıtay yoluna başvurulmasını ve karar kesinleşinceye kadar kanun yolu denetiminin Yargıtay tarafından yapılmasını sağlamaktır. Diğer bir anlatımla, Yargıtay’ın verdiği bozma kararları üzerine verilen kararların tekrar Yargıtay denetiminden geçmesi, eş söyleyişle Yargıtay kararının istinaf yolu ile denetlenmesinin önüne geçilmesi amaçlanmıştır.
+5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 25. ve Geçici 2.maddeleri uyarınca kurulan Bölge Adliye Mahkemeleri, 07.11.2015 tarih ve 29525 sayılı Resmi Gazete'de yayımlanan karar ile 20.07.2016 tarihinden itibaren tüm yurtta göreve başlamıştır.
+Somut uyuşmazlıkta; ... 1. Asliye Hukuk Mahkemesi’nin yetkisizlik kararı temyiz edilmeksizin kesinleşmiş, bu aşamadan sonra ... 5. Asliye Hukuk Mahkemesi tarafından esasa ilişkin yargılama yapılıp, karar verilmiştir.
+Aleyhine istinaf yoluna gidilen karar, ... 5. Asliye Hukuk Mahkemesi’nin kararı olup, bu karar ile ilgili olarak Yargıtay’ın bir denetimi söz konusu değildir.
+Bu itibarla, 30.09.2016 tarihinde verilen ve daha önce Yargıtay denetiminden geçmeyen kararın kanun yolu denetimi “İstinaf“ olup, dosyanın ilgili Bölge Adliye Mahkemesine gönderilmek üzere işlemsiz olarak mahkemesine iadesine karar vermek gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenle dosyanın ilgili Bölge Adliye Mahkemesine gönderilmek üzere mahkemesine İADESİNE, 17/05/2019 gününde oybirliğiyle karar verildi.
