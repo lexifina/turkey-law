@@ -1,0 +1,7 @@
+13. Hukuk Dairesi 2017/8863 E. , 2019/6343 K.
+
+"İçtihat Metni"MAHKEMESİ :Tüketici Mahkemesi
+
+Taraflar arasındaki ayıplı mal davasının bozmaya uyularak yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın kısmen kabulüne kısmen reddine yönelik olarak verilen hükmün davalılar avukatınca duruşmasız, davacı avukatınca duruşmalı olarak temyiz edilmesi üzerine ilgililere çağrı kağıdı gönderilmişti. Belli günde davalı ... Grup Gayrimenkul Ltd. Şti vekili avukat ... ile diğer temyiz eden davalı ... Konut Gayr.Yat.Ort. A.Ş. vekili avukat ... Kabadayı'nın gelmeleriyle duruşmaya başlanılmış ve hazır bulunan avukatların sözlü açıklamaları dinlenildikten sonra karar için başka güne bırakılmıştı. Bu kez temyiz dilekçesinin süresinde olduğu saptanarak dosya incelendi, gereği konuşulup düşünüldü.
+KARAR
+Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına göre her iki tarafın yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, 2.037,00 TL duruşma avukatlık parasının davacıdan alınarak davalıya ödenmesine, aşağıda dökümü yazılı 759,40 TL. kalan harcın davalı-Hektaş Grup Gayrimenkul Ltd. Şti'den alınmasına, 60,60 TL harcın davalı-... Konut Gayr.Yat.Ort. A.Ş.'ne iadesine, HUMK’nun 440/I maddesi uyarınca tebliğden itibaren 15 gün içerisinde karar düzeltme yolu açık olmak üzere, 20/05/2019 gününde oybirliğiyle karar verildi.
