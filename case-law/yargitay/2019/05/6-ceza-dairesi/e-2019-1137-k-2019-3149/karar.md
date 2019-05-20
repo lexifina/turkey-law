@@ -1,0 +1,9 @@
+6. Ceza Dairesi 2019/1137 E. , 2019/3149 K.
+
+"İçtihat Metni"MAHKEMESİ :Ceza Dairesi
+SUÇ : Yağmaya teşebbüs
+HÜKÜM : Mahkumiyet
+
+Karşıyaka 1. Ağır Ceza Mahkemesinin 2018/76 Esas, 2018/246 Karar sayılı ilamı ile yağmaya teşebbüs suçundan verilen mahkumiyet hükmüne karşı, sanık ... ve savunmanının CMK 272. ve müteakip maddeleri uyarınca İstinaf kanun yoluna başvurmaları üzerine; İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesince dosya üzerinden yapılan inceleme sonucu verilen 12.06.2018 günlü, 2018/1620 Esas, 2018/915 Karar sayılı "Esastan red" kararına karşı, sanık savunmanı tarafından usulüne uygun olarak açılan temyiz davası üzerine, Yargıtay 6. Ceza Dairesinin 26.11.2018 günlü, 2018/3195 Esas 2018/7220 Karar sayılı kararı ile sanık hakkında verilen mahkumiyet kararının bozulması üzerine, İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesince bozmaya uyularak yapılan yargılama sonunda verilen “Mahkumiyet” kararının, sanık savunmanı tarafından temyiz edilmesi üzerine, temyiz dilekçesinde hukuka aykırı olduğu ileri sürülen hususlar ile re’sen incelenmesi gereken konular CMK'nin 288. ve 289. maddeleri kapsamında incelenip görüşüldü;
+
+Dosya ve duruşma tutanakları içeriğine, toplanıp karar yerinde incelenerek tartışılan elverişli kanıtlara, uyulan bozmaya, gerekçeye ve Hakimler Kurulunun takdirine göre; sanık ... hakkında İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesi tarafından kurulan hükmün, usul ve mevzuata uygun olduğu gerekçesiyle, sanık ... savunmanının temyiz itirazlarının CMK'nin 302/1. maddesi gereğince reddiyle, İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesinin 10.01.2019 günlü, 2018/3267 Esas ve 2019/31 Karar sayılı hükmün, tebliğnameye uygun olarak, ONANMASINA, CMK'nin 7165 sayılı Kanun ile değişik 304. maddesi gereğince, dosyanın Karşıyaka 1. Ağır Ceza Mahkemesine; kararın bir örneğinin İzmir Bölge Adliye Mahkemesi 7. Ceza Dairesine gönderilmesine, 20.05.2019 tarihinde oy birliği ile karar verildi.
