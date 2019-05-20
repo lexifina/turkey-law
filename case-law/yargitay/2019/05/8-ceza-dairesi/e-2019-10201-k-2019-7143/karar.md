@@ -1,0 +1,8 @@
+8. Ceza Dairesi 2019/10201 E. , 2019/7143 K.
+
+"İçtihat Metni" Parada sahtecilik suçundan sanık ... hakkında 25.09.2008 tarihli hükmün açıklanmasının geri bırakılmasına ilişkin karar kaldırılarak hükmün açıklanmasına ve 5237 sayılı TCK.nın 197/2. madde ve fıkrası uyarınca mahkumiyetine dair; İSTANBUL ANADOLU 2. Ağır Ceza Mahkemesinin 25.10.2018 gün ve 2018/351 esas, 2018/561 karar sayılı hükmünün süresi içinde Yargıtay'ca incelenmesi sanık müdafii tarafından istenilmiş olduğundan dava evrakı Cumhuriyet Başsavcılığından tebliğname ile daireye gönderilmekle incelendi:
+Gereği görüşülüp düşünüldü:
+Mahkemenin gerekçesi yeterli görüldüğünden tebliğnamedeki bu hususa ilişkin bozma düşüncesine iştirak edilmemiştir.
+Bozmaya uyularak; yapılan duruşmaya, toplanıp karar yerinde gösterilen kanıtlara, mahkemenin yargılama sonuçlarına uygun olarak oluşan kanaat ve takdirine göre sanık müdafinin delillerin hukuka aykırı olduğuna ve suçun sabit olmadığına yönelik yerinde görülmeyen sair itirazlarının reddine, ancak:
+Oluşa ve dosya kapsamına göre; başka bir soruşturma kapsamında yakalanan sanığın üstünde yapılan arama sonucunda suça konu sahte paraların yakalanması şeklinde gerçekleşen olayda, ele geçen sahte para miktarı dikkate alındığında eylemin 5237 sayılı TCK.nın 197/1. madde ve fıkrasına uyan suçu oluşturduğu gözetilmeden, suç vasfında yanılgıya düşülerek yazılı şekilde eksik ceza tayini,
+Yasaya aykırı, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken CMUK.nın 321. ve 326/son maddeleri uyarınca BOZULMASINA, 20.05.2019 gününde oybirliğiyle karar verildi.
