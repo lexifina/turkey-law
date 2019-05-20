@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2019/2398 E. , 2019/5886 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık
+HÜKÜM : TCK’nın 157/1, 52/2-4, 53. maddeleri gereğince mahkumiyet (7 Kez)
+
+Dolandırıcılık suçundan sanığın mahkumiyetine ilişkin hüküm sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü;
+Hükümden sonra 02/12/2016 tarih ve 29906 sayılı Resmi Gazetede yayımlanarak aynı tarihte yürürlüğe giren 6763 sayılı Kanun’un 14. maddesi ile 5237 sayılı TCK'nın 158/1. maddesine eklenen (L) bendi kapsamında kaldığı ve delillerin takdiri ile değerlendirme yetki ve görevinin üst dereceli Ağır Ceza Mahkemesine ait olduğu anlaşılmış ise de; halen geçerliliğini sürdüren 10/06/1942 gün 26-16 sayılı Yargıtay İçtihadı Birleştirme Kurulu Kararı ile Yargıtay Ceza Genel Kurulu’nun 23/05/2000 gün ve 111-117; 27/12/2011 gün ve 2010/1-158-2011/296 sayılı kararlarında da vurgulandığı üzere merci tayini kararları kesin olup, tekrar değerlendirme konusu yapılamayacağı, somut olaya ilişkin yapılan yargılama sırasında da, Bakırköy 2. Ağır Ceza Mahkemesi ile Büyükçekmece 7. Asliye Ceza Mahkemesi arasında çıkan görev uyuşmazlığı sonucunda, Yargıtay 5. Ceza Dairesinin 02/10/2013 tarih ve 2013/12623, 2013/9533 E.K. sayılı ilamıyla Büyükçekmece 7. Asliye Ceza Mahkemesinin görevsizlik kararının kaldırılmasına karar verildiği anlaşılmakla, bu kapsamda yapılan incelemede;
+Dairemizce, uzlaştırma hükümlerinin uygulanması gerektiğinden bahisle hükmün bozulması üzerine, taraflar arasında uzlaşmanın sağlanamadığı belirlenerek yapılan incelemede;
+Sanığın, kendisini Gümrük memuru olarak tanıtıp katılanlar aleyhine haksız menfaat temin etmek suretiyle yedi kez dolandırıcılık suçunu işlediğinin iddia edildiği olayda, sanık, müşteki ve tanık beyanları ile dosya kapsamına göre, suçların sanık tarafından işlendiği sabit olmakla bu gerekçelere dayanan mahkemenin kabul ve uygulamasında bir isabetsizlik bulunmamıştır.
+Bozmaya uyularak yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre; sanığın, suçun sabit olmadığı ve lehe hükmün uygulanmadığına ilişkin itirazlarının reddiyle, hükümlerin ONANMASINA, 20/05/2019 tarihinde oybirliğiyle karar verildi.
