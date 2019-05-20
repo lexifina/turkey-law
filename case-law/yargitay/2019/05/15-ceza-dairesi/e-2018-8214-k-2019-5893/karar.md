@@ -1,0 +1,11 @@
+15. Ceza Dairesi 2018/8214 E. , 2019/5893 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Dolandırıcılık, özel belgede sahtecilik
+HÜKÜM : TCK'nın 157/1, 52/2-4, 58/6, 53/1-3, 207/1, 58/6, 53/1-3 maddeleri gereğince mahkumiyet
+
+Dolandırıcılık ve özel belgede sahtecilik suçlarından sanığın mahkumiyetine ilişkin hükümler sanık tarafından temyiz edilmekle, dosya incelenerek gereği düşünüldü:
+Sanığın sorgusunda beyan ettiği adresine tebligat çıkarılmadan mernis adresine tebligat çıkarılmasının usule aykırı olduğu anlaşılmakla, sanığın temyizinin öğrenme üzerine ve süresinde olduğu kabul edilerek ve sanık hakkında verilen İzmir 21. Asliye Ceza Mahkemesi’nin 17/01/2018 tarihli temyiz talebinin reddine dair ek kararı kaldırılarak yapılan temyiz incelemesinde;
+Sanığın, ruhsat sahibi ...’den çalınmış olan ... plakalı aracı kendisini ... ismi ile tanıtarak katılan ...’ya haricen sattığı ve 9.000 TL kaparo aldığı, ruhsat sahibinin vekaletnamesini getireceğini söyleyerek ayrıldığı ancak daha sonra katılanın sanığa ulaşamadığı, aracın emniyet ekipleri tarafından ruhsat sahibine iade edildiği, katılanın ifadesinde, sözleşme yapmadan önce sanığın kimliğini kontrol ettiğini, ... adına düzenlenmiş nüfus cüzdanı üzerinde sanığın resmi bulunduğunu beyan ettiği, bu suretle sanığın dolandırıcılık ve özel belgede sahtecilik suçlarını işlediğinin iddia edildiği olayda;
+Sanığın Nüfus Müdürlüğü'nün maddi varlığı olan nüfus cüzdanı kullanarak eylemin gerçekleştirildiğinin iddia olunması karşısında, dolandırıcılık eyleminin 5237 sayılı TCK'nın 158/1-d maddesinde öngörülen nitelikli dolandırıcılık suçunu oluşturup oluşturmayacağına ilişkin delillerin takdirinin üst dereceli Ağır Ceza Mahkemesine ait olduğu ve görevsizlik kararı verilmesi gerektiği gözetilmeksizin, yargılamaya devamla yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca, sair yönleri incelenmeyen hükümlerin BOZULMASINA, aynı Kanun'un 326/son maddesi uyarınca sonuç ceza miktarı yönünden sanığın kazanılmış haklarının saklı tutulmasına, 20/05/2019 tarihinde oy birliğiyle karar verildi.
