@@ -1,0 +1,9 @@
+13. Ceza Dairesi 2018/14998 E. , 2019/8531 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Hırsızlık
+HÜKÜM : Beraat
+
+Mahalli mahkemece verilen hüküm temyiz edilmekle dosya incelenerek, gereği düşünüldü:
+Müştekinin 01.03.2014 günü gece vakti... Spor Tesisi önünde aracının kapılarını kilitlemeyi unutarak park ettiği, araç içerisindeki torpido gözünden.... M marka cep telefonunun çalındığı ve 01.03.2014 günü şikayetçi olduğu, soruşturma devam ederken sanığın telefonu bulduğunu söyleyerek 13/03/2014 tarihinde karakola geldiği ve telefonu teslim ettiği, TİB kayıtlarına göre telefonun 01.03.2014-03.03.2014 tarihleri arasında sanığın üzerine kayıtlı hatla kullanıldığının tespit edildiği, sanığın savunmalarında “çocuğuna mama almak için dışarıya çıktığında telefonu yerde bulduğunu ve gece geç saat olması nedeniyle telefonu eve getirdiğini, telefonun kendisine ait olduğunu zanneden kardeşinin kendi üzerine kayıtlı SİM kartı takarak telefonu kısa bir süre kullandığını ifade ettiği, daha sonra görüştüğü bir polis memurunun telefonu karakola teslim etmesi yönünde tavsiyede bulunması üzerine telefonu karakola götürerek teslim ettiğini” beyan ettiği olayda gerçeğin kuşkuya yer bırakmayacak şekilde tespiti açısından; sanığın suç tarihinde kullandığı cep telefonu numarasının suç tarihinde ve zaman diliminde baz istasyonlarını gösterir ayrıntılı HTS kayıtlarının temin edilerek sanığın cep telefonunun suç saatinde olay mahallinde sinyal verip vermediğinin tespit edilip sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik araştırmayla yazılı biçimde hüküm kurulması,
+Bozmayı gerektirmiş, o yer Cumhuriyet Savcısının temyiz istemleri bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenlerle tebliğnameye uygun olarak BOZULMASINA, 20.05.2019 gününde oybirliğiyle karar verildi.
