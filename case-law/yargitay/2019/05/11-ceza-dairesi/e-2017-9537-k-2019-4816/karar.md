@@ -1,0 +1,13 @@
+11. Ceza Dairesi 2017/9537 E. , 2019/4816 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+
+2007 takvim yılında sahte fatura düzenlemek suçundan sanık ... hakkında verilen beraat hükmüne yönelik katılan vekilinin, sanık ... hakkında verilen mahkûmiyet hükmüne yönelik katılan vekilinin ve sanık müdafiinin temyiz taleplerinin incelenmesinde:
+Sanıkların, şirkette sadece kağıt üzerinde ortak olduklarını, ... isimli şahısın kendi adlarına şirket kurduğunu, şirketin bütün işleri ile ...’nun ilgilendiğini, sahte fatura düzenlemediklerini savunmaları nedeniyle, suçun unsurlarının ve maddi gerçeğin kuşkuya yer vermeyecek şekilde tespiti için;
+1- Sahte olarak düzenlendiği iddia olunan faturaların asıllarının, bu faturaları kullanan mükelleflerden veya bu mükelleflerin ve sanıkların bağlı bulunduğu vergi dairesinden sorulmak suretiyle, getirtilip dosya içine konulması,
+a) Faturaların sanıklara gösterilerek yazı ve imzaların kendilerine ait olup olmadığının sorulması, kendilerine ait olmadığını, ...’ya ait olduğunu söylemeleri halinde; ...’nun CMK'nin 48. maddesi uyarınca çekinme hakkı hatırlatılarak tanık sıfatıyla dinlenmesi ve faturalar kendisine gösterilerek faturalardaki yazı ve imzaların kendisine ait olup olmadığının sorulması,
+b) ... da faturalardaki yazı ve imzaların kendisine ait olmadığını söylediği takdirde; yazı ve imza örnekleri temin edilerek, faturalardaki yazı ve imzaların sanıklara veya ...’ya ait olup olmadığı konusunda uzman bir kurum veya kuruluştan rapor alınması,
+c) Faturaları kullanan şirket yetkilileri veya kişilerin, CMK'nin 48. maddesi uyarınca çekinme hakları hatırlatılarak tanık sıfatıyla dinlenmesi; kendilerinden, sözü edilen faturaları hangi hukuki ilişkiye dayanarak kimden aldıklarının, sanıkları tanıyıp tanımadıklarının ve faturaların alınması konusunda sanıkların bir iştirakinin bulunup bulunmadığının sorulması,
+Sonucuna göre tüm deliller birlikte tartışılarak sanıkların hukuki durumunun belirlenmesi gerekirken, eksik araştırma ve inceleme ile hüküm kurulması,
+2- Kabule göre; sanık ... hakkında kurulan hükümden sonra 24/11/2015 tarih ve ... sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Anayasa Mahkemesi'nin 08/10/2015 tarihli 2014/140 esas ve 2015/85 karar sayılı kararı ile, ... sayılı TCK'nin 53. maddesinin bazı hükümlerinin iptal edilmesi nedeniyle, bu maddenin uygulanması açısından, sanığın durumunun yeniden belirlenmesinde zorunluluk bulunması,
+Bozmayı gerektirmiş, katılan vekilinin ve sanık müdafiinin temyiz nedenleri bu itibarla yerinde görülmüş olduğundan, ... sayılı Kanunun 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca hükümlerin BOZULMASINA, 20.05.2019 tarihinde oy birliği ile karar verildi.
