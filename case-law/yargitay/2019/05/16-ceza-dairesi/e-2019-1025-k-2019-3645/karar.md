@@ -1,0 +1,15 @@
+16. Ceza Dairesi 2019/1025 E. , 2019/3645 K.
+
+"İçtihat Metni"Mahkemesi :Ceza Dairesi
+Suç : Silahlı terör örgütüne üye olma
+Hüküm : TCK'nın 314/2, 3713 sayılı Kanunun 3. maddesi delaleti ile 5/1, TCK'nın 62/1, 53/1, 2, 3, 58/9, 63 maddeleri uyarınca hükmedilen hapis cezasına ilişkin istinaf başvurusunun esastan reddi
+
+Bölge Adliye Mahkemesince verilen hüküm temyiz edilmekle;
+Temyiz edenin sıfatı, başvurunun süresi, kararın niteliği ve temyiz sebebine göre dosya incelendi, gereği düşünüldü;
+Temyiz talebinin reddi nedenleri bulunmadığından işin esasına geçildi;
+Vicdani kanının oluştuğu duruşma sürecini yansıtan tutanaklar, belgeler ve gerekçe içeriğine göre yapılan incelemede;
+Örgüt kurma, yönetme, örgüte üye olma, üye olmamakla birlikte örgüt adına suç işleme veya örgüte bilerek isteyerek yardım etme suçlarında etkin pişmanlık şahsi cezasızlık veya cezadan indirim yapılması gereken haller olarak kabul edilmiştir.
+Amaç suçun işlenişine iştirak etmeksizin, hakkında bir soruşturma başlamadan önce örgütten gönüllü olarak ayrıldığını ilgili makamlara bildirmesi halinde (221/2 m.), hakkında soruşturma başladıktan sonra, gönüllü olarak teslim olup, örgütün yapısı ve faaliyetleri çerçevesinde işlenen suçlarla ilgili bilgi vermesi (221/4 m. ilk cümle), verilen bilgilerin samimi ve örgütlü suçlarla mücadelede yararlı olması halinde, sanık yakalandıktan sonra pişmanlık duyarak örgütün dağılmasını veya mensuplarının önemli ölçüde yakalanmasını sağlamaya elverişli bilgi vermesi halinde (221/3 m.), sanık hakkında şahsi cezasızlık nedeni uygulanacaktır.
+Amaç suça elverişli vahim nitelikte sayılan eylemler gerçekleştirilmeden yakalanan, örgüt kuran, yöneten, örgüte üye olan, üye olmamakla birlikte örgüt adına suç işleyen veya örgüte bilerek isteyerek yardım edenlerin örgütün yapısı ve faaliyetleri hakkında bilgi vermesi halinde cezadan indirim yapılacaktır. (221/4. fıkra 2. cümle)
+Somut olayda dosya kapsamına göre herhangi bir eyleme katıldığı tespit edilemeyen, örgüt üyesi olan ve kollukta alınan ifadesinde etkin pişmanlıktan faydalanmak istediğini belirten sanığın, yakalandıktan sonra örgütün yapısı ve mensupları ile ilgili bilgi verdiği anlaşılmakla, verdiği bilgilerin örgütteki konum ve faaliyetine uygun nitelikte faydalı olup olmadığı ilgili birimlerden sorulup değerlendirildikten sonra sonucuna göre hakkında TCK'nın 221/4-2. cümle maddesinde yazılı etkin pişmanlık hükümlerinin uygulanması gerekirken yerinde ve hukuki olmayan gerekçe ile yazılı şekilde hüküm kurulması,
+Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden BOZULMASINA, 28.02.2019 tarihinde yürürlüğe giren 20.02.2019 tarih ve 7165 sayılı Kanunun 8. maddesiyle değişik 5271 sayılı Kanunun 304. maddesi uyarınca dosyanın Bitlis 2. Ağır Ceza Mahkemesine, kararın bir örneğinin bilgi için Erzurum Bölge Adliye Mahkemesi 2. Ceza Dairesine gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, verilen ceza miktarı ile tutuklulukta geçirilen süre ve mevcut delil durumu dikkate alınarak tahliye talebinin reddiyle sanığın tutukluluk halinin devamına, 20.05.2019 tarihinde oybirliğiyle karar verildi.
