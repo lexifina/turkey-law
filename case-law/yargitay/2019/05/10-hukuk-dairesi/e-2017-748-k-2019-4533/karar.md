@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2017/748 E. , 2019/4533 K.
+
+"İçtihat Metni"... adına Av. ... ile ... Turz. Tic. Taah. San. A.Ş. adına Av. ... arasındaki dava hakkında ... İş Mahkemesi'nden verilen 02.06.2016 günlü ve 2015/414 E. - 2016/474 K. sayılı hükmün taraf vekillerince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+Davacı ... vekili tarafından sunulan temyiz dilekçesinin davalı ... Turz. Tic. Taah. San. A.Ş. vekiline tebliğ edilmediği anlaşılmakla; temyiz dilekçesinin davalı tarafa usulüne uygun bir şekilde tebliğ edilerek cevap süresi geçtikten ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi gereğince, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 432. maddesindeki prosedürün işletilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 20.05.2019 gününde oybirliğiyle karar verildi.
