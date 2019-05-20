@@ -1,0 +1,12 @@
+23. Hukuk Dairesi 2016/5332 E. , 2019/2137 K.
+
+"İçtihat Metni"MAHKEMESİ :Ticaret Mahkemesi
+
+Taraflar arasındaki alacak davasının yapılan yargılaması sonunda ilamda yazılı nedenlerden dolayı davanın usulden reddine yönelik verilen hükmün süresi içinde davacı vekilince temyiz edilmesi üzerine dosya incelendi, gereği konuşulup düşünüldü.
+- K A R A R -
+Davacı vekili, dava dışı işçiye ödenen tazminatın rücuen tahsiline karar verilmesini talep ve dava etmiştir.
+... 10. Asliye Hukuk Mahkemesi'nin 13/08/2015 tarihli 2015/331 E. 2015/316 sayılı Görevsizlik Kararı ile yargılamaya Asliye Ticaret Mahkemesince devam olunmuştur.
+Mahkemece, davalı şirketin iflasına karar verildiği, davacı tarafça ... 1. İş Mahkemesinin 2011/123 esas sayılı kararına dayalı olarak 29.05.2015 tarihinde, iflastan sonra ödeme yapıldığı, davacının dava tarihi itibariyle yürürlükte bulunan TBK' nın 168. maddesine dayalı rücu hakkına dayalı alacağının, iflas tarihinden sonra doğduğu bu durumda alacak, iflastan önce doğmadığından, sırasına ve esasına itiraz edebilecek, İİK' nın 235. maddesine dayalı kayıt kabul istemine konu olabilecek müflis borçlarından olmayıp, iflastan sonra doğan ve müflisin genel hükümlere göre sorumlu olduğu, tasfiyede bakiye kalırsa alacaklıya ödenecek olan bir alacak niteliğinde olduğu, İİK' nda iflastan sonra doğan alacaklar için ticaret mahkemelerinin görevli olduğu yolundaki açık bir bir düzenleme bulunmadığı yine asliye hukuk mahkemesi ile arasında olumsuz görev uyuşmazlığı bulunduğu gerekçesiyle davanın usulden reddine karar verilmiştir.
+Kararı, davacı vekili temyiz etmiştir.
+Dava, rücuen tahsilat istemine ilişkindir. Rücuen tahsilat isteminin dayanağı olan dava dışı işçilere yapılan ödemelerin kaynağı ... 1. İş Mahkemesinin 2011/123 esas sayılı dosyasındaki yargılama sonucu alınan ilam olup, davalı müflislerin iflas tarihinden önce doğan bir alacaktan kaynaklanmaktadır. Bu itibarla, davanının İİK'nın 235'inci maddesi gereği kayıt kabul istemi olarak görülmesi ve bu istemler yönünden de iflasa karar verilen yer Asliye Ticaret Mahkemeleri'nin görevli ve kesin yetkili olduğu anlaşıldığından, mahkemenin görevli olması sebebiyle işin esasına girilip inceleme yapılması gerekirken davanın görev dava şartı yokluğundan usulden reddine karar verilmesi hatalı olup, bozmayı gerektirmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına ve re'sen BOZULMASINA, karar düzeltme yolu kapalı olmak üzere, 20.05.2019 tarihinde oy birliğiyle karar verildi.
