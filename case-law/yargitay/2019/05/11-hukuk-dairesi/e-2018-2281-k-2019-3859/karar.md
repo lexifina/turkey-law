@@ -1,0 +1,17 @@
+11. Hukuk Dairesi 2018/2281 E. , 2019/3859 K.
+
+"İçtihat Metni"MAHKEMESİ : ANKARA BÖLGE ADLİYE MAHKEMESİ 20. HUKUK DAİRESİ
+
+TÜRK MİLLETİ ADINA
+
+Taraflar arasında görülen davada Ankara 2. Fikri ve Sınaî Haklar Hukuk Mahkemesince verilen 04/05/2017 tarih ve 2016/269 E.-2017/189 K.
+sayılı kararın davalı TPMK vekili tarafından istinaf edilmesi üzerine, istinaf isteminin esastan reddine dair Ankara Bölge Adliye Mahkemesi 20. Hukuk Dairesi’nce verilen 01/03/2018 tarih ve 2017/1356-2018/224 sayılı kararın Yargıtayca incelenmesi davalı TPMK vekili tarafından istenmiş ve temyiz dilekçesinin süresi içinde verildiği anlaşılmış olmakla, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve yine dosya içerisindeki dilekçe, layihalar, duruşma tutanakları ve tüm belgeler okunup, incelendikten sonra işin gereği görüşülüp, düşünüldü:
+Davacılar vekili, davacıların “ÇELEBİ” esas unsurlu ve tanınmış markaların sahibi olduklarını, davalının görsel, fonetik, işitsel ve umumî intiba olarak, davacıların "ÇELEBİ" ibareli tanınmış markalarına iltibas ve tecavüz oluşturacak nitelikte 6, 25, 35, 37 ve 39. sınıf ürün ve hizmetleri içeren "ÇLB" ibareli marka tescil başvurusunda bulunduğunu, 2014/92049 kod numarası verilen başvuruya yapılan itirazın diğer davalı TPMK YİDK tarafından 2016/M-4479 sayılı kararla reddedildiğini, kararın haksız ve hukuka aykırı olduğunu ileri sürerek, davalı TPMK YİDK'nin anılan kararının iptaline, tescil edilmiş olması halinde diğer davalı markasının hükümsüzlüğüne karar verilmesini istemiştir.
+Davalı Türk Patent ve Marka Kurumu vekili, Kurum kararının usul ve yasaya uygun bulunduğunu savunarak davanın reddine karar verilmesini istemiştir.
+Davalı Şirket davaya cevap vermemiştir.
+İlk derece mahkemesince, davacının markalarının asıl ve ayırt edici unsurunun "ÇELEBİ" ibaresinden oluştuğu, başvuru konusu olan işaretin "ÇLB" ibaresinden, yani "ÇELEBİ" kelimesinin sessiz harflerinden oluştuğu, markalar arasında görsel ve sescil olarak bıraktığı umumi intiba itibariyle bağlantı kurulabilecek derecede benzerlik bulunduğu gerekçesiyle davanın kabulü ile TPMK YİDK'nin 2016/M-4479 sayılı kararının iptaline, marka başvurusu tescil edilmediğinden hükümsüzlükle ilgili karar verilmesine yer olmadığına karar verilmiştir.
+Bu karara karşı davalı TPMK vekili istinaf başvurusunda bulunmuştur.
+Ankara Bölge Adliye Mahkemesi 20.Hukuk Dairesi'nce, mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı gerekçesiyle davalı TPMK vekilinin istinaf başvurusunun esas yönünden reddine karar verilmiştir.
+Kararı davalı TPMK vekili temyiz etmiştir.
+Yapılan yargılama ve saptanan somut uyuşmazlık bakımından uygulanması gereken hukuk kuralları gözetildiğinde İlk Derece Mahkemesince verilen kararda bir isabetsizlik olmadığının anlaşılmasına göre yapılan istinaf başvurusunun HMK'nın 353/b-1 maddesi uyarınca Bölge Adliye Mahkemesince esastan reddine ilişkin kararın usul ve yasaya uygun olduğu kanısına varıldığından Bölge Adliye Mahkemesi kararının onanmasına karar vermek gerekmiştir.
+SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA, HMK'nın 372. maddesi uyarınca işlem yapılmak üzere dava dosyasının Bölge Adliye Mahkemesine gönderilmesine, aşağıda yazılı bakiye 8,50 TL temyiz ilam harcının temyiz edenden alınmasına, 20/05/2019 tarihinde kesin olarak oybirliğiyle karar verildi.
