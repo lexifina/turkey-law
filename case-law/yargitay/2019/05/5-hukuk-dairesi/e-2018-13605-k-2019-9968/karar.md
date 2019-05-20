@@ -1,0 +1,9 @@
+5. Hukuk Dairesi 2018/13605 E. , 2019/9968 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Hukuk Mahkemesi
+
+Taraflar arasındaki kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil davasının yer bedeli yönünden davanın konusu kalmadığından karar verilmesine yer olmadığına ecrimisil talebinin ise feragat nedeniyle reddine dair verilen yukarıda gün ve sayıları yazılı hükmün Yargıtay'ca ONANMASI hakkında Daireden çıkan kararı kapsayan 25/09/2018 gün ve 2017/21558 Esas - 2018/15379 Karar sayılı ilama karşı davalı idare vekilince verilen dilekçe ile karar düzeltilmesi istenilmiş olmakla, dosyadaki belgeler okunup gereği konuşulup düşünüldü:
+-K A R A R-
+Kamulaştırmasız el atılan taşınmaz bedelinin tahsili ve ecrimisil istemli davada, mahkemece taşınmaz bedeli yönünden konusuz kalan dava hakkında karar verilmesine yer olmadığına, ecrimisil talebinin feragat nedeniyle reddine dair verilen hüküm davalı idare vekilinin temyizi üzerine Dairemizce Onanmış, bu karara karşı davalı idare vekilince karar düzeltme isteminde bulunulmuştur.
+Taşınmaz bedelinin tespiti tescili davası 28.04.2014 tarihinde, kamulaştırmasız el atılan taşınmaz bedelinin tahsili istemli dava 14.10.2015 tarihinde açılmış ise de, bedel tespit tescil davasında 22.10.2015 tarihli dahili dava dilekçesi ile iş bu dava davacısı ...'nın davalı olarak gösterildiği ve 04.12.2015 tarihinde bedel tespit davasında haberdar olduğu anlaşıldığından, idare aleyhine hükmedilen vekalet ücreti usul ve yasaya uygundur.
+Dosyada bulunan kanıt ve belgelere, Yargıtay kararında yazılı gerekçelere göre davacı idare vekilinin karar düzeltme isteği HUMK'nun 440.maddesinde yazılı nedenlerden hiçbirine uymadığından REDDİNE, peşin alındığından harç alınmasına yer olmadığına, H.U.M.K’nun 442. maddesi göz önünde bulundurularak takdiren 370,00-TL. para cezasının karar düzeltme isteyenden alınarak Maliye Hazinesine gelir kaydedilmesine, 20/05/2019 gününde oybirliğiyle karar verildi.
