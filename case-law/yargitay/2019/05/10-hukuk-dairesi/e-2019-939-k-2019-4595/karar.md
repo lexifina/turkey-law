@@ -1,0 +1,4 @@
+10. Hukuk Dairesi 2019/939 E. , 2019/4595 K.
+
+"İçtihat Metni"... adına Av. .. ile ... adına Av. ... arasındaki dava hakkında ... 25. İş Mahkemesinden verilen 20.12.2017 günlü ve 2016/980-217/437 sayılı kararın davalı Kurum avukatı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 10. Hukuk Dairesinin 13.11.2018 gün ve 2018/946-2018/1882 sayılı hükmü ile istinaf isteminin esastan reddine dair verilmiş olan kararın temyizen incelenmesi ve davalı Kurum avukatı tarafından istenilmesi üzerine, dosya incelendi gereği konuşulup düşünüldü;
+... Asliye Hukuk Mahkemesinin 28.12.2006 tarih 2006/7-2006/161 sayılı dava dosyasının kesinleşip kesinleşmediği ilgili mahkemeden araştırılıp ve varsa kesinleşmeye ilişkin bilgi ve belgenin ikmal edilerek gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 21.05.2019 gününde oybirliğiyle karar verildi.
