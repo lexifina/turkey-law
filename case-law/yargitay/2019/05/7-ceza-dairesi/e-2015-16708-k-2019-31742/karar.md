@@ -1,0 +1,9 @@
+7. Ceza Dairesi 2015/16708 E. , 2019/31742 K.
+
+"İçtihat Metni"MAHKEMESİ :Asliye Ceza Mahkemesi
+SUÇ : Petrol Kaçakçılığı
+HÜKÜM : Hükümlülük, HAGB, müsadere
+
+Yerel mahkemece verilen hüküm temyiz edilmekle; başvurunun nitelik, ceza türü, süresi ve suç tarihine göre dosya okunduktan sonra Türk Milleti adına gereği görüşülüp düşünüldü;
+Sanık hakkında açılan kamu davasının yapılan yargılaması neticesinde, 19.12.2008 tarihinde hükmün açıklanmasının geri bırakılmasına karar verildiği, 19.01.2008 suç tarihi ve suça konu eşyanın niteliği dikkate alınarak sanığa atılı eylemin 5015 sayılı Kanuna muhalefet suçunu oluşturduğu anlaşılmakla; 5015 sayılı Kanun uyarınca suçtan zarar gören ve katılma hakkı bulunan EPDK'nun aşamalardan haberdar olmadığı, EPDK vekiline tebliğ edilmeden 26.01.2009 tarihinde hükmün kesinleştirdiği, 19.12.2008 tarihli hükme yönelik EPDK'nun itiraz hakkı bulunduğundan anılan kuruma tebliğ edilmeyen hükmün henüz kesinleşmediği ve infaz yönüyle zamanaşımını durdurmadığı, mahkemece hükmün açıklanmasına dair 31.12.2013 tarihli kararın hukuki değerden yoksun olduğu, zamanaşımını kesen en son işlemin sanığın mahkemece savunmasının alındığı 21.04.2008 tarih olduğu anlaşılmakla yapılan incelemede;
+Zamanaşımını kesen son işlem olan sanığın savunmasının alındığı 21.04.2008 tarihinden sonra zamanaşımını kesen başkaca bir işlem yapılmadığından temyiz inceleme gününde 5237 sayılı TCK'nun 66/1-e maddesinde öngörülen 8 yıllık asli zamanaşımı süresi tamamlanmış olmakla sanığın temyiz itirazları yerinde görülerek hükmün 5320 sayılı Yasanın 8/1. maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA, 5271 sayılı CMK'nun 223/8. maddeleri uyarınca sanık hakkındaki kamu davasının zamanaşımı nedeniyle DÜŞÜRÜLMESİNE, dava konusu kaçak akaryakıtın 5607 sayılı Kanunun 13/1. maddesi yollamasıyla TCK'nun 54/4. maddesi uyarınca MÜSADERESİNE, 21/05/2019 tarihinde oy birliğiyle karar verildi.
