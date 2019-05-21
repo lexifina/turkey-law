@@ -1,0 +1,17 @@
+14. Hukuk Dairesi 2016/5874 E. , 2019/4636 K.
+
+"İçtihat Metni"
+MAHKEMESİ :Sulh Hukuk Mahkemesi
+
+Davacı vekili tarafından, davalılar aleyhine 12.12.2014 gününde verilen dilekçe ile ortaklığın giderilmesi talebi üzerine yapılan duruşma sonunda; davanın kabulüne dair verilen 04.02.2016 günlü hükmün Yargıtayca incelenmesi davacı vekili tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
+K A R A R
+Dava, İcra ve İflas Kanunu'nun 121. maddesi uyarınca alınan yetki belgesine dayalı olarak açılan ortaklığın giderilmesi istemine ilişkindir.
+Davacı vekili, müvekkilinin davalı ...'dan olan alacağını tahsil etmek amacıyla,... İcra Müdürlüğünün 2012/946 Esas sayılı dosyası ile davalı aleyhine icra takibi yapıldığını, ...İcra Hukuk Mahkemesinin 2014/24-23 D.İş ve yine aynı mahkemenin 2014/35-35 D.İş. sayılı Kararları ile gerekli yetkinin alındığını ileri sürerek, bu nedenle 494, 834 ve 1193 parsel sayılı taşınmazlar üzerindeki ortaklığın satış yoluyla giderilmesini talep ve dava etmiştir.
+Bir kısım davalılar ve bir kısım davalılar vekili, davaya konu taşınmazlarda borçlu ... ile diğer paydaşların müşterek malik olduklarını, borçlunun payı sattırılmak suretiyle alacağın tahsili yoluna gidilmesi gerektiğini, taşınmazların tamamı ile ilgili olarak ortaklığın giderilmesi talebinin reddine karar verilmesini savunmuştur.
+Mahkemece, dava konusu 494, 834 ve 1193 parsel sayılı taşınmazlar üzerindeki ortaklığın satış yoluyla giderilmesine karar verilmiştir.
+Hükmü, davacı vekili temyiz etmiştir.
+5578 sayılı Kanunla değiştirilen 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanununun 8. maddesi gereğince bölünemez büyüklükteki tarım arazilerinin mirasa konu olmaları ve üzerlerinde her ne sebeple gerçekleşmiş olursa olsun birlikte mülkiyetin mevcut olması durumunda bu arazilerin ifraz edilemeyeceği, payların 3. şahıslara satılamayacağı, devredilemeyeceği hükmü mevcutken, 5403 sayılı Kanunun 8. maddesinde 30.04.2014 tarihli ve 6537 sayılı Kanunun 4. maddesi ile yapılan ve 15.05.2014 tarihinde yürürlüğe giren değişiklikle "Tarım arazileri Bakanlıkça belirlenen büyüklüklerin altında ifraz edilemez, hisselendirilemez. Hazine taşınmazlarının satış işlemleri hariç olmak üzere pay ve paydaş adedi artırılamaz...." şeklinde düzenleme yapıldığından artık asgari tarımsal arazi büyüklüklerinin altındaki arazilerde de payın üçüncü şahıslara satışı ve devri mümkün hale gelmiştir.
+Bu durum kanun değişikliğinden kaynaklandığından usuli kazanılmış hak da oluşturmaz.
+Somut uyuşmazlıkta; dosya içerisindeki tapu kayıtlarına göre borçlu (davalı) ..., dava konusu taşınmazlarda paylı malik durumundadır. Yukarıda bahsedilen yasal değişiklik sonunda alacaklı (davacı) tarafından borçlunun haczedilen payının doğrudan icra yolu ile satışı mümkün hale geldiğinden alacaklının (davacı) İcra ve İflas Kanununun 121. maddesi gereğince yetki alarak dava konusu taşınmazlar yönünden ortaklığın giderilmesi davası açmasında hukuki yararı kalmamıştır.
+Mahkemece, dava konusu taşınmazlar yönünden hukuki yarar yokluğundan davanın reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru görülmemiş, bu sebeple kararın bozulması gerekmiştir.
+SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA, peşin yatırılan harcın istek halinde yatıranlara iadesine, 21.05.2019 tarihinde oybirliği ile karar verildi.
